@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2015/14957 E. , 2016/342 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada... Asliye Hukuk Mahkemesi’nce verilen 08/01/2015 tarih ve 2014/515-2015/6 sayılı kararın Yargıtayca incelenmesi davalı... vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili; müvekkili ile davalı ... şirketi arasında...İlçesi ... köyünde bulunan 6 adet zeytinlik vasfındaki taşınmaz için ...Poliçeleri akdedildiğini, kış döneminde yaşanan yağış, dolu ve fırtına dolayısıyla müvekkilinin sigortalattırdığı zeytinliklerin zarar gördüğünü ve ürünlerinden verim alamadığını, dolu, fırtına, hortum, yangın, heyelan ve depremden ileri gelen kalite kaybı ile sel baskınlarının sigorta teminatının kapsamında olduğunu, müvekkilinin sigorta şirketine başvurmasına rağmen teminat kapsamındaki hasar oranının % 0 olduğu gerekçesiyle zararın ödenmediğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 2.000,00 TL'lik zararın en yüksek ticari faizi ile birlikte davalılardan tahsilini talep ve dava etmiştir.
+Davalı ...Ş. vekili; müvekkili şirketin davada taraf ehliyeti bulunmadığını savunarak davanın reddini istemiştir.
+Davalı ...vekili; davacının ürünlerinin teminat altına alındığı mevsimin ilkbahar olduğunu, kış döneminde meydana gelen dolu ve fırtına nedeniyle oluşan hasarın teminat dışı olduğunu savunarak davanın reddini istemiştir.
+Mahkemece, tüm dosya kapsamına göre; sigorta sözleşmeleri ve zarar sigortalarının TTK'da düzenlendiği, ayrıca davalılardan birinin de sigorta şirketi olduğu, bu haliyle davanın TTK 4/1-a gereğince ticari dava niteliğinde olduğu, 5216 sayılı Büyükşehir Belediyesi Kanunu'nun Geçici 2. maddesi ile...ilçesinin ... ili, Büyükşehir Belediyesi sınırları içerisine alındığı, HSYK'nın 24.03.2005 gün ve 188 sayılı kararı gereğince ... Ticaret Mahkemesi'nin görevli olduğu gerekçesiyle davanın usulden reddine karar verilmiştir.
+Kararı, davalı ...vekili temyiz etmiştir.
+Dosyadaki yazılara kararın dayandığı deliller ile gerektirici sebeplere H.S.Y.K Genel Kurulu'nun 26.03.2014 gün ve 141 sayılı kararına göre, davalı ...vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ...vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 1,50 TL temyiz ilam harcının temyiz eden davalı ...'den alınmasına, 18/01/2016 tarihinde oybirliğiyle karar verildi.
