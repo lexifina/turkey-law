@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2015/14570 E. , 2016/373 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Asliye Hukuk Mahkemesi’nce verilen 27/11/2014 gün ve 2013/514-2014/948 sayılı hükmün Yargıtayca incelenmesi davalı .... vekili tarafından istenilmekle dosyadaki kağıtlar elektronik ortamda okundu gereği konuşulup düşünüldü:
+Ulusal Yargı Ağı Bilişim Sistemi (UYAP) kullanılarak Yargıtay'a elektronik ortamda gönderilen dosyaların elektronik ortamda incelenebilmesi için dosyadaki tüm evrakların “taranma” suretiyle okunaklı biçimde elektronik ortama aktarılmış olması zorunludur. (HUMK.md.445) Hiç kaydedilmemiş veya sisteme kaydedildiği halde taranmamış, eksik ya da hatalı taranmış veya usulüne uygun tarandığı halde doğru isimlendirilmemiş evrak barındıran dosyaların elektronik ortamda incelenebilmesi mümkün değildir. Açıklanan sebeple, fiziki imkansızlık sebebiyle taranmayan belge var ise, dosyanın elektronik ortamda değil, fiziki olarak gönderilmesi (duruşmalı dosyaların her halükarda elektronik değil, fiziki olarak gönderilmesi) gerekmektedir.
+Temyize konu, Dairemize elektronik ortamda gönderilen ve sisteme kaydedilen dosyanın yapılan ön incelemesinde davaya konu krediye ilişkin evrakların dosyada görülmediği gibi var olan bir kısım evrakların okunaklı olmadığı görülmüştür. Bu halde temyiz denetiminin sağlıklı şekilde yapılabilmesi için dosyanın fiziki nüshası üzerinde inceleme yapılması gerektiğinden dava dosyasının fiziki nüshasının gönderilmesi amacıyla dosyanın mahalli mahkemesine iadesine karar verilmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahalli mahkemesine İADESİNE, 18/01/2016 tarihinde oybirliğiyle karar verildi.
