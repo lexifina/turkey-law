@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2015/19184 E. , 2016/513 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacı vekili, davacının bisikletle seyri sırasında, davalının trafik sigorta şirketi bulunduğu aracın kazası sonucu, davacının yaralandığını belirterek fazlaya ilişkin haklarını saklı tutarak 1.000,00 TL daimi ve geçici işgöremezlik tazminatının, davalı şirkete müracaat tarihinden itibaren işletilecek ticari işlere uygulanan en yüksek faizi ile birlikte davalıdan tahsilini talep etmiştir.
+Davalı vekili, araç serviste iken kaza meydana geldiğinden davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve dosya kapsamına göre aracın bakım için bırakıldığı sırada kaza meydana geldiğinden araç işletenin ve aracın mali sorumluluk sigortasının zarardan sorumlu olmayacağının belirlenmesi karşısında davacının iddiasının ispatlanamadığından davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, Karayolları Trafik Kanunu'nun 104. maddesi hükmü “Motorlu araçlarla ilgili mesleki faaliyette bulunan teşebbüslerin sahibi, gözetim, onarım, bakım, alım-satım, araçta değişiklik yapılması amacı ile veya benzeri bir amaçla kendisine bırakılan bir motorlu aracın sebep olduğu zararlardan dolayı; işleten gibi sorumlu tutulur. Aracın işleteni ve araç için zorunlu mali sorumluluk sigortası yapan sigortacısı bu zararlardan sorumlu değildir.” şeklinde olup kazaya sebep olan aracın tamir ve bakım için bırakıldığı tarihte kazanın meydana gelmiş olmasına göre davacı vekilinin
+yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA 18.1.2016 gününde oybirliğiyle karar verildi.
