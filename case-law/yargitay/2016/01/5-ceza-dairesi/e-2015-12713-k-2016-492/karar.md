@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12713 E. , 2016/492 K.
+
+"İçtihat Metni"5607 sayılı Kanuna muhalefet suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Hopa 1. Asliye Ceza Mahkemesiyle Diyarbakır 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hopa 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Diyarbakır 1. Asliye Ceza Mahkemesinin 22/05/2015 gün ve 2015/377 E. 2015/522 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/01/2016 tarihinde oybirliğiyle karar verildi.
