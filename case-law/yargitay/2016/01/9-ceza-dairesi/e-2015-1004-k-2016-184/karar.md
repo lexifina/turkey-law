@@ -1,0 +1,12 @@
+9. Ceza Dairesi 2015/1004 E. , 2016/184 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : 1- Sanıklar ..., ..., ... ve ... hakkında: 5237 sayılı TCK'nın 188/3, 62, 53, 63, 54, 2918 sayılı Kanunun 119. maddeleri uyarınca mahkumiyet, müsadere, sürücü belgesinin sürekli olarak geri alınmasına 2- Sanık ... hakkında: 5237 sayılı TCK'nın 188/3, 62, 53, 63, 54. maddeleri uyarınca mahkumiyet, müsadere
+
+Dosya incelenerek gereği düşünüldü:
+Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren ve TCK'nın 53. maddesinin bazı hükümlerini iptal eden Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140-2015/85 sayılı kararının infaz aşamasında dikkate alınması mümkün görülmüştür.
+Yapılan yargılama sonunda aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda tartışılıp, sanıkların suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, incelenen dosyaya göre verilen hükümlerde aşağıdaki hususlar dışında bir isabetsizlik görülmemiş olduğundan, sanıklar ..., ..., ... ile sanıklar ... ve ... müdafilerinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Sanıklar hakkında hüküm kurulurken tayin edilen gün para cezasının adli para cezasına çevrilmesi sırasında uygulanan Kanun ve maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine muhalefet edilmesi,
+2- TCK'nın 5 ve 53. maddeleri ile 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun geçici 1. maddesi hükmü karşısında sanıklar ..., ..., ... ve ... hakkında 2918 sayılı Yasanın 119. maddesinin uygulanma olanağının ortadan kalkmış bulunması,
+Bozmayı gerektirdiğinden, hükümlerin bu nedenlerle BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan; hüküm fıkrasının 5. paragrafındaki gün para cezasının adli para cezasına çevrilmesine ilişkin bölümüne ''bir günü" ibaresinden önce gelmek üzere "5237 sayılı TCK'nın 52/2. maddesi uyarınca" ibaresinin eklenmesi ve sanıklar ..., ..., ... ile ... hakkındaki 2918 sayılı Kanunun 119. maddesinin uygulanması ile ilgili bölümün karardan çıkartılması suretiyle diğer yönleri usul ve Kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 18.01.2016 tarihinde oybirliğiyle karar verildi.
