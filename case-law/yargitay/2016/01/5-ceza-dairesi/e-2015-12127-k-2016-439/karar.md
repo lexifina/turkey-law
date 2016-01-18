@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12127 E. , 2016/439 K.
+
+"İçtihat Metni"Hakaret ve tehdit suçlarından sanık ...'nın yapılan yargılanması sırasında; İstanbul Anadolu 41. Asliye Ceza Mahkemesiyle Bayburt Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 41. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bayburt Asliye Ceza Mahkemesinin 30/03/2015 gün ve 2015/239 E. 2015/285 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/01/2016 tarihinde oybirliğiyle karar verildi.
