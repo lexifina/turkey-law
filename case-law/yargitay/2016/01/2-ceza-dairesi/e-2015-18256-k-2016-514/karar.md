@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2015/18256 E. , 2016/514 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+21/05/2014 tarihli hükmün, sanığın ... E Tipi Kapalı Ceza İnfaz Kurumundaki SEGBİS salonunda hazır edilerek yüzüne karşı verildiği, sanığın hükümlü bulunduğu ceza infaz kurumundan göndermiş olduğu 09/06/2014 tarihli temyiz dilekçesinde, bu dosyadan almış olduğu cezasını temyiz etmek için dilekçe yazdığını ancak mahkeme adı ve dosya numarasını yanlış yazdığından mahkemesince kendisine cevap geldiğini, bu nedenle yanlışlığın düzeltilip dilekçesinin geçerli sayılarak dosyanın Yargıtay'a gönderilmesini istediği, temyiz incelemesi için Dairemize gönderilen dosyanın, sanığın dilekçesinde belirttiği hususların araştırılması için Dairemizce mahalline iade edildiği, mahkemece yapılan araştırmada, sanığın hükmün tefhim edildiği tarihten sonra, 23/05/2014 tarihinde ... Asliye Ceza Mahkemesine hitaben temyiz dilekçesi yazdığı, dosya numarasını da 20014/2013 olarak belirttiği, ancak ... Asliye Ceza Mahkemesince, mahkemelerinde sanığa ait dosya bulunmadığından bahisle dilekçesinin iade edildiği; sanığın beyanına, ... E Tipi Kapalı Ceza İnfaz Kurumunun yazısına ve dilekçe içeriğine göre, sanığın 23/05/2014 tarihli temyiz dilekçesinin bu dosyaya ilişkin olduğu ve sanığın 23/05/2014 tarihli temyiz istemi ile ilgili tebliğname de düzenlenmediği anlaşıldığından, sanığın 23/05/2014 tarihli temyiz istemi ile ilgili ek tebliğname düzenlenerek Dairemize gönderilmesi için dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığı'na GÖNDERİLMESİNE, 18/01/2016 gününde oybirliğiyle karar verildi.
