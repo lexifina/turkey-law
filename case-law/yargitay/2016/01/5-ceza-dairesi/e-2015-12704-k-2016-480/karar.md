@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12704 E. , 2016/480 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından sanık ...'ın yapılan yargılanması sırasında; Adıyaman 1. Ağır Ceza Mahkemesiyle Adıyaman 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adıyaman 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adıyaman 1. Ağır Ceza Mahkemesinin 26/12/2014 gün ve 2014/419 E. 2014/420 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/01/2016 tarihinde oybirliğiyle karar verildi.
