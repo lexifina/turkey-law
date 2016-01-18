@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12684 E. , 2016/469 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu ve uyarıcı madde kabul etmek veya bulundurmak suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Diyarbakır 6. Ağır Ceza Mahkemesiyle Ergani 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ergani 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 6. Ağır Ceza Mahkemesinin 26/10/2015 gün ve 2015/361 E. 2015/310 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/01/2016 tarihinde oybirliğiyle karar verildi.
