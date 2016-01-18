@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12142 E. , 2016/455 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek veya bulundurmak suçundan sanık ...'un yapılan yargılanması sırasında; Bakırköy 1. Çocuk Mahkemesiyle Bakırköy 2. Çocuk Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 1. Çocuk Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 2. Çocuk Ağır Ceza Mahkemesinin 13/02/2014 gün ve 2013/193 E. 2014/40 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/01/2016 tarihinde oybirliğiyle karar verildi.
