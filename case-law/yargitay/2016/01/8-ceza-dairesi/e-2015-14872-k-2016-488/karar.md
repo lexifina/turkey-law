@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2015/14872 E. , 2016/488 K.
+
+"İçtihat Metni" Genel güvenliğin kasten tehlikeye sokulması suçundan sanıklar ... ve ... haklarında yapılan yargılama sonucunda sanıkların beraatlerine dair ... Asliye Ceza Mahkemesinin 13.04.2015 tarihli ve 2013/99 esas, 2015/172 sayılı kararını kapsayan dosyası ile ilgili olarak;
+
+Dosya kapsamına göre, genel güvenliğin kasten tehlikeye sokulması suçundan sanıklar ... ve ... haklarında yapılan yargılama sonucunda sanıkların beraatlerine karar verilmesini müteakip suçta kullanılan av tüfekleriyle ilgili olarak hüküm fıkrasının 2 nolu bendinde, “Suç dolayısıyla ele geçirilen Adli Emanetin 2009/60 ve 2009/61 sırasına kayıtlı av tüfeklerinin iadesine” şeklinde yazılmasına rağmen, söz konusu hükmün 3 nolu bendinde, “Adli Emanetin 2009/61 sırasına kayıtlı 1 adet YILMAZ marka 8627 nolu tek kırma ruhsatsız av tüfeği ile Adli Emanetin 2009/60 sırasına kayıtlı 1 adet YILMAZ marka seri numarasız tek kırma ruhsatsız av tüfeğinin kararın kesinleşmesine müteakip 2521 sayılı Yasanın 13'üncü maddesi uyarınca görevli ve yetkili Muradiye Kaymakamlık makamına kesinleşme şerhi ile gerekçeli karar da eklenerek gönderilmesine” şeklinde karar verilerek hükümde çelişki oluşturulmasında isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 12.10.2015 gün ve 65137 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 20.10.2015 gün ve KYB/2015-344883 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+
+Haklarında genel güvenliğin kasten tehlikeye sokulması suçundan beraat kararı verilen sanıklardan ele geçen ruhsatsız tüfeklerle ilgili olarak, hükmün 2. fıkrasında tüfeklerin sanıklara iadesine, 3. fıkrasında ise karar kesinleştiğinde tüfeklerin Muradiye Kaymakamlığı'na gönderilmesine karar verilmesi suretiyle çelişkiye neden olunması,
+Yasaya aykırı ve Adalet Bakanlığı'nın kanun yararına bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığı'nın ihbarname içeriği bu itibarla yerinde görüldüğünden ... Asliye Ceza Mahkemesi'nin 13.04.2015 gün, 2013/99 esas, 2015/172 sayılı kararının CMK.nun 309. maddesi uyarınca (BOZULMASINA), hükümden ele geçen tüfeklerin sahiplerine iadesine ilişkin 2. fıkranın çıkarılmasına, diğer hususların aynen muhafazasına, dosyanın Adalet Bakanlığı'na gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na tevdiine, 18.01.2016 gününde oybirliğiyle karar verildi.
