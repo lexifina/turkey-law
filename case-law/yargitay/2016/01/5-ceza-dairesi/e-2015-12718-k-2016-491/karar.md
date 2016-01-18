@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2015/12718 E. , 2016/491 K.
+
+"İçtihat Metni"5490 sayılı Kanuna muhalefet suçundan sanık ...'ın yapılan yargılanması sırasında; Kırklareli 1. Asliye Ceza Mahkemesiyle Kırklareli Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmalığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Kırklareli Ağır Ceza Mahkemesinin itiraz üzerine verdiği 16/01/2014 gün ve 2013/1638 Değişik İş Karar sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kırklareli Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırklareli 1. Asliye Ceza Mahkemesinin 17/12/2013 gün ve 2013/406 E. 2013/460 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/01/2016 tarihinde oybirliğiyle karar verildi.
