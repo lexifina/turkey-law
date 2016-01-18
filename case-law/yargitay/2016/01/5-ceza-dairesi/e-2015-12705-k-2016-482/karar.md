@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12705 E. , 2016/482 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ...'nin yapılan yargılanması sırasında; Sinop Ağır Ceza Mahkemesiyle Sinop 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sinop Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sinop 1. Asliye Ceza Mahkemesinin 01/06/2015 gün ve 2015/36 E. 2015/322 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/01/2016 tarihinde oybirliğiyle karar verildi.
