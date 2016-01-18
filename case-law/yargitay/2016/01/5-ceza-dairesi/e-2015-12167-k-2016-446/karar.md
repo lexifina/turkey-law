@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12167 E. , 2016/446 K.
+
+"İçtihat Metni"Hakkında verilip kesinleşen hücreye koyma cezasına ilişkin kararın kaldırılmasını talep eden hükümlü ...'in yapılan yargılanması sırasında; Silivri 1. İnfaz Hakimliğiyle Tekirdağ 1. İnfaz Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine ve Silivri 1. İnfaz Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen Tekirdağ 1. İnfaz Hakimliğinin 29/05/2015 gün ve 2014/514 E. 2015/545 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/01/2016 tarihinde oybirliğiyle karar verildi.
