@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12680 E. , 2016/489 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Niğde Ağır Ceza Mahkemesiyle Niğde 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Niğde Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Niğde 5. Asliye Ceza Mahkemesinin 23/12/2014 gün ve 2014/933 E. 2014/471 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/01/2016 tarihinde oybirliğiyle karar verildi.
