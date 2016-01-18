@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12672 E. , 2016/467 K.
+
+"İçtihat Metni"Türk Ticaret Kanununa muhalefet suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Bandırma 2. Sulh Ceza Mahkemesiyle İzmir 9. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 9. Sulh Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Bandırma 2. Sulh Ceza Mahkemesinin 31/10/2013 gün ve 2013/386 E. 2013/132 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18/01/2016 tarihinde oybirliğiyle karar verildi.
