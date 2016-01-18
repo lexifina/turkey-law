@@ -1,0 +1,12 @@
+21. Ceza Dairesi 2015/6003 E. , 2016/361 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/302317
+MAHKEMESİ : Bakırköy 3. Asliye Ceza Mahkemesi
+TARİHİ : 10/05/2012
+NUMARASI : 2010/734 (E) ve 2012/555 (K)
+SUÇ : Resmi belgede sahtecilik
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan kanaat ve takdirine, incelenen dosya içeriğine göre; verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine,
+Ancak;
+Ayrıntıları Yargıtay Ceza Genel Kurulu'nun 18.06.2013 gün 2013/8-151/304 sayılı ilamında açıklandığı üzere, birden fazla tekerrüre esas alınabilecek hükümlülüğün bulunması halinde bunlardan en ağırının esas alınması gerektiği cihetle; Bakırköy 2. Ağır Ceza Mahkemesi'nin 2003/203 Esas 2008/264 Karar sayılı 02.06.2010 tarihinde kesinleşen 8 yıl 9 ay 18 gün hapis cezasını içerir ilamın, tekerrüre esas alınan Bakırköy 4. Ağır Ceza Mahkemesi'nin ilamından daha ağır hükümlülük içerdiği ve mükerrirlik uygulamasına esas alınması gerektiğinin gözetilmemesi,
+Yeniden yargılama yapılmasını gerektirmeyen bu hususda 5320 sayılı Yasa'nın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı Yasa'nın 322. maddesi gereğince karar verilmesi mümkün bulunduğundan; hükmün tekerrür uygulamasına ilişkin fıkrasından "Bakırköy 4. Ağır Ceza Mahkemesi'nin 2006/295 Esas 2007/313 Karar sayılı ilamı ile yaralama, 6136 sayılı Kanun'a muhalefet suçundan mahkum olmuş olması '' ibaresi çıkartılıp yerine ''Bakırköy 2. Ağır Ceza Mahkemesi'nin 2003/203 Esas 2008/264 Karar sayılı 02.06.2010 kesinleşme tarihli ibaresinin eklenmesi suretiyle ve T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümden çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına” ibaresi eklenmek suretiyle, sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, aleyhe temyiz bulunmadığından 1412 sayılı CMUK'nun 326/son ve 5275 sayılı Yasa'nın 108/2. maddeleri gereğince koşullu salıverilmeye eklenecek sürenin, hatalı uygulama sonucu hükümde gösterilen ilam nedeniyle koşullu salıverilmeye eklenecek süreden fazla olmayacağı hususunun infaz aşamasında gözetilmesine, 18.01.2016 gününde oybirliğiyle karar verildi.
