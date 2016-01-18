@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2015/9063 E. , 2016/49 K.
+
+"İçtihat Metni"MAHKEMESİ : İcra Hukuk Mahkemesi
+FER'İ MÜDAHİL : ...
+DAVA TÜRÜ : İtirazın kaldırılması
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı ve fer'i müdahil tarafından süresi içinde duruşmalı olarak temyiz edilmiş ancak nitelik itibariyle duruşmaya tabi olmadığından duruşma isteminin reddine karar verildikten sonnra dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+İncelenmesine gerek görülen .... Sulh Hukuk Mahkemesi'nin ...Esas ve ... Karar , ...Sulh Hukuk Mahkemesi'nin ...Esas ve ...., .... İcra Hukuk Mahkemesi'nin ... Esas ve ... Karar sayılı dosyalarının evraka eklenerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 18.01.2016 tarihinde oybirliğiyle karar verildi.
