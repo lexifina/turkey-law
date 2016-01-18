@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12171 E. , 2016/418 K.
+
+"İçtihat Metni"İstanbul Anadolu Cumhuriyet Başsavcılığı ile Bakırköy Cumhuriyet Başsavcılığı arasındaki yetki ihtilafının çözümüne ilişkin olarak yapılan yargılama sırasında; İstanbul 18. Ağır Ceza Mahkemesiyle İstanbul Anadolu 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, ihtilafın niteliğine, CMK'nın 161/7. Maddesi hükmüne ve İstanbul 18. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 1. Ağır Ceza Mahkemesinin 10/07/2015 gün ve 2015/780 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/01/2016 tarihinde oybirliğiyle karar verildi.
