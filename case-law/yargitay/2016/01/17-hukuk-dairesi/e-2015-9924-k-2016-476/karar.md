@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/9924 E. , 2016/476 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı tarafça, trafik kazasında davacı aracının hasara uğramasına yol açan ve davalı ... şirketi tarafından ZMSS poliçesi ile sigortalandığı iddia olunan, davalı ... şirketi vekili tarafından da poliçe tanzim olunmakla birlikte başlangıçtan itibaren iptal edildiği savunulan, davalı tarafça sunulup mahkeme kasasına alınan ... plakalı araçla ilgili ZMSS poliçe örneğinin dosya içerisinde bulunmadığı görülmüştür. Bu nedenle davalı ... şirketinden, ... plakalı araç ile ilgili olarak düzenlenen ZMSS poliçesinin, bu poliçeye ilişkin olarak sigortalıları tarafından prim ödemesi yapılıp yapılmadığının, ödeme yapılmışsa ödeme belgelerinin, poliçenin başlangıçtan itibaren ya da sonradan iptaline ilişkin olarak zeyilname düzenlenip düzenlenmediğinin sorularak, alınacak yazı cevabının ve poliçe örneğinin dosya arasına konulup, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 18/01/2016 tarihinde oybirliğiyle karar verildi.
