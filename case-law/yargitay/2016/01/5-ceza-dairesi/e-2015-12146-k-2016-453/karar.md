@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12146 E. , 2016/453 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan elde edilen paraya el koyma kararı verilmesi talebine ilişkin yapılan yargılama sırasında; Ankara 11. Ağır Ceza Mahkemesiyle Ankara 2. Sulh Ceza Hakimliği arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Ankara 2. Sulh Ceza Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen Ankara 11. Ağır Ceza Mahkemesinin 09/10/2015 gün ve 2015/716 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/01/2016 tarihinde oybirliğiyle karar verildi.
