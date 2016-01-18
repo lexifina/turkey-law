@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12727 E. , 2016/488 K.
+
+"İçtihat Metni"Dolandırıcılık ve banka veya kredi kartlarının kötüye kullanılması suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 73. Asliye Ceza Mahkemesiyle Adana 16. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 73. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 16. Asliye Ceza Mahkemesinin 26/05/2015 gün ve 2015/331 E. 2015/380 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/01/2016 tarihinde oybirliğiyle karar verildi.
