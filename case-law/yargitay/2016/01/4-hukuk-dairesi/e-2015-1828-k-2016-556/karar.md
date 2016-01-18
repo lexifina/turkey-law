@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2015/1828 E. , 2016/556 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı .... (....) aleyhine 16/10/2012 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 05/06/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davacının diğer temyiz itirazlarına gelince;
+Dava, davalıya ait televizyon kanalında gerçeğe aykırı yayın nedeniyle davacının kişilik hakları zarar gördüğünden manevi tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Hüküm tarihinde yürürlükte bulunan Avukatlık Asgarı Ücret Tarifesi'nin 10. maddesinde manevi tazminat talepleri için vekalet ücretinin ne şekilde takdir ve tayin edileceği düzenlenmiştir. Mahkemece, manevi tazminat talebine ilişkin davanın reddine karar verildiğine göre, tarifenin 10/3 maddesi uyarınca maktu vekalet ücretine hükmedilmesi gerekirken nispi vekalet ücreti hesaplanması doğru değil ise de yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden HUMK'un 438/son maddesi gereğince kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte gösterilen nedenlerle hüküm fıkrasının vekalet ücretine ilişkin 7 numaralı bendinde yer alan "2.400,00 TL" rakamının çıkarılarak yerine "1.500,00" rakamının yazılmasına, diğer temyiz itirazlarının ilk bentte gösterilen nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 18/01/2016 gününde oybirliğiyle karar verildi.
