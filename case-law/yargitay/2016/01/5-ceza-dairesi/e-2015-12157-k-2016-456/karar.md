@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12157 E. , 2016/456 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek veya bulundurmak ve uyuşturucu veya uyarıcı madde kullanılmasını kolaylaştırma suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Vize Asliye Ceza Mahkemesiyle Kırklareli Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kırklareli Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Vize Asliye Ceza Mahkemesinin 28/05/2014 gün ve 2014/30 E. 2014/145 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/01/2016 tarihinde oybirliğiyle karar verildi.
