@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2015/19095 E. , 2016/598 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili ve vekalet ücreti yönünden davalılar ..., ... vekilleri tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+
+Davacı alacaklı vekili, borçlu davalı ... hakkında takip başlatıldığını, borçlunun alacağı karşılayacak mal varlığı bulunmadığı ve hakkındaki takipleri sonuçsuz bırakmak için dava konusu taşınmazını ortağı olduğu ...'ne devrettiğini, onun da yine ortakları arasında organik bağ olan diğer davalı ... ne devrettiğinden bu devirlere ilişkin tasarrufun iptaline karar verilmesini istemiştir.
+Davalı vekilleri, ayrı ayrı verdikleri cevap dilekçelerinde hakdüşürücü sürenin geçtiğini ve dava koşullarının oluşmadığından haksız açılan davanın reddi gerektiğini savunmuştur.
+Mahkemece, davanın İİK'nnu 277 ve devamı maddelerine dayalı olarak açılan tasarrufun iptali davasına ilişkin olduğu ve İİK'nun 284.maddesi gereğince bu tür davaların 5 yıllık hak düşürücü sürede açılması gerektiği, ilk tasarrufun 08.09.2009 tarihinde yapıldığı davanın ise 17.12.2014 tarihinde açıldığından bahisle davanın reddine karar verilmiş; hüküm, davacı vekili ve vekalet ücreti yönünden davalılar ... ve ... vekilleri tarafından temyiz edilmiştir.
+1-Davalı ... vekilinin temyiz dilekçesinin, temyiz esas defterine kaydı olmadığı ve temyiz harcı da yatırılmadığı anlaşıldığından usulüne uygun olmayan temyiz dilekçesinin reddi gerekmiştir.
+2-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde ve değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, 30.06.2015 tarihli oturumda hakimin uyuşmazlığı İİK'nun 277 ve devamı maddelerine dayalı olarak açılan tasarrufun iptali davası niteliğinde olduğuna ilişkin tesbitinin davacı vekili tarafından da imzalanmış bulunmasına, BK'nun 19.maddesine dayalı davanın her zaman açılmasının mümkün bulunmasına ve dava ön koşul yokluğundan red edildiğinden maktu vekalet üceretine hükmedilmesinde bir isabetsizlik bulunmamasına göre davacı ve davalı ... ile ... vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanunun uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 26,20 TL fazla alınan peşin harcın temyiz eden davalılar ..., ...'ye geri verilmesine 19.01.2016 gününde oybirliğiyle karar verilmiştir.
