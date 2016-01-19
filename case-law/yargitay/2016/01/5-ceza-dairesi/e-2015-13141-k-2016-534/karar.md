@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13141 E. , 2016/534 K.
+
+"İçtihat Metni"Hırsızlık, konut dokunulmazlığını ihlal etme ve mala zarar verme suçlarından sanık ...'ın yapılan yargılanması sırasında; Kayseri 8. Asliye Ceza Mahkemesiyle Kütahya 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kütahya 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kayseri 8. Asliye Ceza Mahkemesinin 23/02/2015 gün ve 2015/129 E. 2015/125 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/01/2016 tarihinde oybirliğiyle karar verildi.
