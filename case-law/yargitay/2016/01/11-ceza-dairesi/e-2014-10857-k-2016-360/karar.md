@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2014/10857 E. , 2016/360 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1.Yargıtay Ceza Genel Kurulunun 08/06/2010 tarihli ve 2010/11-98, 143 sayılı kararında da belirtildiği üzere, 5237 sayılı TCK'nun 43/1. maddesinde düzenlenen, “değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi” ifadesi nedeniyle zincirleme suç hükümlerinin uygulanabilmesi için, bir kişiye karşı aynı suçların mutlaka değişik zamanlarda işlenmesi gerekli olup, somut olayda, belgelerin sanıktan aynı anda ele geçirildiği, farklı tarihlerde düzenlendiğine dair de delil bulunmadığı, cihetle; zincirleme suç hükümlerinin uygulanamayacağı, sanığın eyleminin bütün halinde 5237 sayılı TCK'nun 204/1. maddesinde düzenlenen tek bir resmi belgede sahtecilik suçunu oluşturacağı gözetilmeden, resmi belgede sahtecilik suçunun zincirleme olarak işlendiğinin kabulü ile yazılı şekilde hüküm kurulması,
+2-Adli emanete kayıtlı suça konu belgelerin dosyada delil olarak saklanması yerine müsaderelerine karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususların aynı Yasa'nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından 5237 sayılı TCK'nun 43.maddesinin uygulanmasına ilişkin kısım çıkartılarak, sonuç cezanın 2 yıl 6 ay hapis cezasına indirilmesi ve “müsaderesine” ibaresi hükümden çıkartılarak yerine dosyada “delil olarak saklanmasına” denilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19/01/2016 gününde oybirliği ile karar verildi.
