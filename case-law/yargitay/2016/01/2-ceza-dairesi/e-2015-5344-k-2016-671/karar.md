@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2015/5344 E. , 2016/671 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın yokluğunda verilen 28.01.2014 tarihli gerekçeli karar, sanığın sorgusu sırasında bildirdiği aynı zamanda mernis adresinde 7201 sayılı Tebligat Kanunu’nun 21.maddesi uyarınca 05.02.2014 tarihinde evrakın mahalle muhtarına teslim edilmesi suretiyle tebliğ edilmiş ise de, Besni Askerlik Şubesi Başkanlığının 05.02.2015 tarihli cevabi yazısına göre, sanığın tebligatın yapıldığı 05.02.2014 tarihinde askerlik görevinde bulunduğunun anlaşılması karşısında, 05.02.2014 tarihinde yapılan tebligat işlemi hukuken geçersiz olduğundan, sanığın ögrenme üzerine yaptığı 03.04.2014 tarihli temyiz isteminin süresinde olduğu kabul edilerek ve temyiz isteminin reddine dair 04.04.2014 tarihli ek karar kaldırılarak yapılan incelemede;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi ve hüküm tarihine kadar yapılan yargılama gideri toplamı, 5271 sayılı CMK'nın 324/4 maddesinde atıfta bulunulan 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutar olan 20 TL'den az olduğu halde yargılama giderinin sanıktan tahsiline karar verilmiş ise de, hüküm kesinleşinceye kadar yapılacak yargılama giderlerinin de toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıktan tahsili gereken yargılama giderinin yukarda açıklanan terkin edilmesi gereken miktardan az olması halinde Devlet Hazinesi üzerinde bırakılmasının infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün ONANMASINA, 19/01/2016 gününde oybirliğiyle karar verildi.
