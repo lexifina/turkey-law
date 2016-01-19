@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2014/10209 E. , 2016/132 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+İncelemeye konu... Asliye Ceza Mahkemesi'nin 2012/428 Esas ve 2012/502 Karar sayılı dosyasında suç tarihinin 13.12.2010 ,iddianame düzenleme tarihinin 11.01.2011 olduğu Dairemizin 2014/14083 Esas numarasında kayıtlı .... Asliye Ceza Mahkemesi'nin 2012/429 E. - 2012/501 K. sayılı dosyasına ilişkin suç tarihinin 18.10.2010 ve iddianame düzenleme tarihinin 28.03.2011 olduğu gözetilerek suç tarihine ve işlenen suçun niteliğine göre adı geçen sanığın eylemlerinin TCK 43. madde kapsamında zincirleme biçimde kaçakçılık suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından dosyaların incelenmesi, gerektiğinde birleştirilmesi ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+Uygulamaya göre;
+1- Suç tarihi ve suça konu eşyanın niteliğine göre, sanığın 5752 sayılı Yasa ile değişik 4733 sayılı Yasa'nın 8/4. maddesi uyarınca cezalandırılması gerektiği gözetilmeksizin yazılı şekilde hüküm tesisi,
+2- Hapis cezasının adli para cezasına çevrilmesi sırasında uygulama maddesinin TCK.nun 50/1-a yerine, TCK.nun 50/1.maddesi olarak yazılması ve hapisten çevrili adli para cezasının günlüğünün 20 TL üzerinden hesaplanması esnasında uygulama maddesi olan TCK.nun 52/2. maddesinin gösterilmemesi suretiyle CMK.nun 232/6. maddesine aykırı davranılması,
+3- Sanık hakkında hükmolunan hapisten çevrili adli para cezasının taksitle tahsiline karar verilirken 5237 sayılı TCK'nun 52/4, 5275 sayılı Yasa'nın 109 ve bu maddeye dayanılarak çıkarılan Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Tüzüğün 51. maddelerine aykırı olarak sanığın aleyhine ve infaz yetkisini de kısıtlar şekilde adli para cezasının hükmün kesinleşme tarihinden itibaren taksitlendirilmesine karar verilmesi,
+4- Hükümden önce 01.03.2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6 madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasa'nın 106. maddesinin 4. ve 9. fıkralarının yeniden düzenlenip, 10. fıkrasının da yürürlükten kaldırılması karşısında, hükümde infaz yetkisini kısıtlayacak şekilde adli para cezasının ödenmemesi halinde, sanıklar hakkında ödenmeyen adli para cezasının hapse çevrilmesine karar verilmesi,
+Yasaya aykırı, sanığın ve o yer cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 19.01.2016 günü oybirliği ile karar verildi
