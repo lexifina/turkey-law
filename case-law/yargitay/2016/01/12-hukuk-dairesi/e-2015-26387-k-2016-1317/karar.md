@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/26387 E. , 2016/1317 K.
+
+"İçtihat Metni"MAHKEMESİ : İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından kambiyo senetlerine özgü haciz yolu ile icra takibine başlandığı, borçlunun, iflas erteleme davasında verilen tedbir ara kararı nedeniyle takibin iptali talebiyle icra mahkemesine başvurduğu, mahkemece, takibin iptaline karar verildiği anlaşılmıştır.
+.... 1. Asliye Ticaret Mahkemesi'nin 2014/1016 Esas sayılı dosyasında, borçlu tarafından açılan iflasın ertelenmesi davasında, mahkemece 03.11.2014 tarihinde; "davacı şirket hakkında iflasın ertelenmesi hakkında bir karar verilinceye kadar İİK'nun 179/b maddesinin 2 ve 3. sırasındaki yazılı alacaklar için (hariç) olmak üzere, davacı şirket lehine, 6183 Sayılı Kanuna göre yapılan takiplerde dahil olmak üzre takip işlemlerinin yapılmasının durdurulmasına" şeklinde tedbir kararı verildiği, takibin ise tedbir kararından sonra 16.01.2015 tarihinde başlatıldığı görülmüştür. Mahkemece anılan ihtiyati tedbir kararı uyarınca icra takibinin durdurulmasına karar verilmesi gerekirken, takibin iptali yönünde hüküm tesisi isabetsiz ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından hükmün düzeltilerek onanması gerekmiştir.
+SONUÇ: Alacaklının temyiz itirazlarının kısmen kabulü ile.... 4. İcra Hukuk Mahkemesi'nin 09/02/2015 tarih ve 2015/1.... K. sayılı kararının hüküm kısmında yer alan "takibin iptaline" sözcüklerinin silinerek karar metninden çıkartılmasına, yerine "takibin durdurulmasına" ibaresinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19.01.2016 gününde oybirliğiyle karar verildi.
+
+L.B.
