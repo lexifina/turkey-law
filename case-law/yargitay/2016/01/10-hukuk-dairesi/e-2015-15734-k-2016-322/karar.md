@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2015/15734 E. , 2016/322 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, .... sigortalılığının tespiti istemine ilişkindir.
+Mahkemece, bozma üzerine, ilamında belirtildiği şekilde, davanın kısmen kabulüne, kısmen reddine karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı Kurum vekilinin sair temyiz itirazlarının reddi gerekir.
+2-Davanın yasal dayanağı olan 2926 sayılı Kanunun “Sigortalılığın başlangıcı ve zorunlu oluşu” başlığını taşıyan 5. maddesinin birinci fıkrasında, “2. madde kapsamına girenler, on sekiz yaşını doldurdukları tarihi takip eden yıl başından itibaren sigortalı sayılırlar. Ancak, 7. maddede belirtilen süre içinde kayıt ve tescillerini yaptırmayan sigortalıların hak ve yükümlülükleri kayıt ve tescil edildikleri tarihi takip eden ay başından itibaren başlar.”, anılan Kanunun 36. maddesi gereği olarak da, Kurumun prim alacaklarını Bakanlar Kurulu kararıyla ürün bedellerinden tevkif suretiyle tahsili olanaklı kılınmıştır. İşte bu bağlamda, sigorta primlerinin ürün bedellerinden Bağ-Kur adına tevkif suretiyle tahsili halinde, kişinin yukarıda izah edilen 5. maddede yer alan anlamda sigorta başlangıcı olarak; bu tevkifatın, kamu kuruluşlarına yapılan ürün tesliminde yapılmış olması durumunda tevkifat tarihini takip eden aybaşı; özel kuruluşlara yapılan ürün tesliminde yapılmış olması durumunda tevkifatın Kuruma intikal etmiş olması şartıyla tevkifatın yapıldığı tarihi takip eden aybaşı esas alınır.
+Eldeki davada; davacının sattığı ürün bedellerinden özel kuruluşlarca yapılan ve intikal eden ilk tevkifatın, 1994 yılı Kasım ayında gerçekleştiğinin anlaşılması karşısında, takip eden aybaşı olan 01.12.1994 tarihinden itibaren sigortalılığın başlatılması gerekirken, yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının 2. paragrafında yer alan " 1994/Ekim tarihini takip eden ay başı olan 01/11/1994 tarihi itibarı ile" sözcüklerinin silinerek yerine, " 1994/ Kasım tarihini takip eden ay başı olan 01/12/1994 tarihi itibarı ile"yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 19.01.2016 gününde oybirliğiyle karar verildi.
