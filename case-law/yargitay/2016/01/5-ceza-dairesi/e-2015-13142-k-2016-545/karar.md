@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13142 E. , 2016/545 K.
+
+"İçtihat Metni"Yaralama ve tehdit suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Akhisar 1. Asliye Ceza Mahkemesiyle Akhisar Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Akhisar Ağır Ceza Mahkemesinin görevsizlik kararına karşı itiraz edilmiş olduğu, bu itirazın itiraz mercii olan Manisa 2. Ağır Ceza Mahkemesince usulünce incelenerek kararın kesinleşmesi sağlanmadan dosyanın Yargıtay'a gönderildiği, bu haliyle henüz görev ihtilafı oluşmadığından dosyanın incelenmeksizin mahalline iadesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/01/2016 tarihinde oybirliğiyle karar verildi.
