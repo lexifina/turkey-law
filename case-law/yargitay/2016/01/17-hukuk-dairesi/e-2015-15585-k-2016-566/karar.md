@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2015/15585 E. , 2016/566 K.
+
+"İçtihat Metni"Davacılar ... ve ... ile davalılar ..., ...., ...., ...., ... ve (Müflis) .... arasındaki dava hakkında .... Asliye Hukuk Mahkemesi’nden verilen 19/03/2013 gün ve 2008/247-2013/191 Esas-Karar sayılı kararı ile kısmen kabulüne dair verilen hükmün, Dairemizin 14.05.2015 gün ve 2013/17970 – 2015/7499 Esas-Karar sayılı kararı ile onanmasına karar verilmişti. Süresi içerisinde davalı .... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi,gereği düşünüldü;
+- K A R A R -
+
+6100 Sayılı HMK.nun geçici 3/2.maddesi delaletiyle, HUMK.nun 427/5, 440/III-1.maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2015 tarihinden itibaren 12.690 TL'ye çıkarılmıştır. Mahkemenin davacı ... için toplam 6.203,31 TL maddi, 10.000 TL manevi, davacı ... için 3.631,62 TL maddi, 10.000 TL manevi tazminatın davalılardan tahsiline ilişkin hükmü, davacılar arasında ihtiyari dava arkadaşlığının bulunması ile hükmedilen maddi ve manevi tazminatlar bakımından esasen ayrı davalar bulunması sebebiyle, anılan tarihten sonra incelenmekle davalı .... vekilinin karar düzeltme isteminin REDDİNE, karar düzeltme peşin harcın istek halinde davalı ...'ne geri verilmesine, 19/01/2016 tarihinde oybirliğiyle karar verildi.
