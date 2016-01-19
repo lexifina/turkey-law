@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/31348 E. , 2016/1424 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 22.04.2015 tarih, 2015/8758-10956 sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu satış ilanı tebliğinin usulsüz olduğunu ileri sürerek ihalenin feshini talep etmiştir.
+7201 Tebligat Kanunu'nun “Aynı konutta oturan kişilere veya hizmetçiye tebligat” başlıklı 16. maddesinde; “Kendisine tebliğ yapılacak şahıs adresinde bulunmazsa tebliğ kendisi ile aynı konutta oturan kişilere veya hizmetçilerinden birine yapılır.” hükmü, aynı Kanunun 23/9. maddesinde; “Tebliğ evrakı kime verilmiş ise onun imzası ile tebliğ memurunun adı, soyadı ve imzasını, İhtiva etmesi lazımdır” hükmü ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 25. maddesinde; “Kendisine tebligat yapılacak kişi adresinde bulunmazsa tebliğ, kendisi ile aynı konutta oturan kişilere veya hizmetçilerinden birine yapılır.” hükmü yer almaktadır.
+Somut olayda borçluya satış ilanının “aynı konutta oturan damadı İsmal Yekdaş imzasına tebliğ edildi” şerhiyle tebliğ edildiği, tebligat parçasında muhatabın bulunup bulunup belirtilmediği, tebliğ memurunun adı ve soyadının bulunmadığı, dolayısıyla tebligatın usulsüz olduğu görülmektedir.
+İİK.nun 127. maddesi gereğince taşınmaz satışlarında, satış ilanının bir örneği borçluya tebliğ edilmelidir. Borçluya satış ilanının tebliğ edilmemiş olması veya usulsüz tebliğ edilmesi başlı başına ihalenin feshi sebebidir.
+O halde mahkemece açıklanan nedenlerle ihalenin feshine karar verilmesi gerekirken yazılı gerekçe ile istemin reddi yönünde hüküm tesisi isabetsiz olup, kararın bozulması gerekirken, Dairemizce onandığı anlaşılmakla karar düzeltme isteminin kabulüne karar vermek gerekmiştir.
+SONUÇ : Borçlunun karar düzeltme isteminin kabulü ile Dairemizin 22.04.2015 tarih ve 2015/8758-10956 sayılı onama ilamının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 19/01/2016 gününde oybirliğiyle karar verildi.
