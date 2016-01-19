@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/21963 E. , 2016/508 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan verilen beraat hükmü, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında "2007" olarak yazılan suç tarihinin, mahallinde 14.12.2007 olarak düzeltilmesi mümkün görülmüştür.
+Sanığın, katılan ... ile imzaladığı tali acentelik sözleşmesi gereğince...Sigorta Acentelik hizmetleri Ltd Şti ünvanı altında...Sigorta tali acentelik hizmetleri yaptığı, katılan ...’un ... plakalı aracının zorunlu trafik sigortası ve kasko sigortasını sanığın firmasından yaptırdığı, 15.10.2007 tarihinde aracının çalındığı, aracının çalınması ile ilgili gerekli tutanaklar tanzim edildikten sonra sanığa verdiği, sanığın 1 ay beklemesi gerektiğini söylediği, bu arada aracın 20.10.2007 tarihinde hasarlı bir şekilde bulunduğu sigortaya başvurmasına rağmen tarafına ödeme yapılamaması üzerine konuyu araştırdığında poliçenin ödeme yapılmaması nedeniyle iptal edildiğini tespit ettiği, katılanın ödemelerini sanığa yaptığına dair tahsilat makbuzları bulunmasına rağmen ödemelerin asıl acente sahibi katılan ...'ye yapılmaması nedeniyle ...tarafından poliçenin iptal edildiğinin belirlendiği, sanığın bu şekilde üzerine atılı suçu işlediğinin iddia edildiği olayda, gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımında, katılan ...'nin ve sanığın ticari defter, belge ve hesapları üzerinde bilirkişi incelemesi yaptırılarak, sanığın, katılan ...'dan aldığı sigorta bedellerini katılan ...'ye verip vermediğinin tespiti bakımından rapor alındıktan sonra, sonucuna göre sanığın hukuki durumunun tayini yerine, eksik araştırma sonucu yazılı şekilde karar verilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün BOZULMASINA, 19.01.2016 tarihinde oybirliğiyle karar verildi.
