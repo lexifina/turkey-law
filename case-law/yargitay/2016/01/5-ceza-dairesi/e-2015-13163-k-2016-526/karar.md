@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13163 E. , 2016/526 K.
+
+"İçtihat Metni"Evi terk eden çocuğu ailesini veya yetkili makamları durumdan haberdar etmeksizin yanında tutmak suçundan sanık ...'ın yapılan yargılanması sırasında; Ankara (Kapatılan) 13. Sulh Ceza Mahkemesiyle Ankara 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve Ankara 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara (Kapatılan) 13. Sulh Ceza Mahkemesinin 25/03/2014 gün ve 2013/815 E. 2014/277 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/01/2016 tarihinde oybirliğiyle karar verildi.
