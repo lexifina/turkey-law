@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13108 E. , 2016/529 K.
+
+"İçtihat Metni"2313 sayılı Kanuna aykırılık suçundan sanık ...'ın yapılan yargılanması sırasında; Akhisar 1. Asliye Ceza Mahkemesiyle Akhisar Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Akhisar 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akhisar Ağır Ceza Mahkemesinin 09/09/2015 gün ve 2015/304 E. 2015/263 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/01/2016 tarihinde oybirliğiyle karar verildi.
