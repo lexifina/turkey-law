@@ -1,0 +1,15 @@
+20. Ceza Dairesi 2015/16029 E. , 2016/171 K.
+
+"İçtihat Metni"Mahkemesi : DİYARBAKIR 4. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Açık kimlik bilgileri kollukça bilinen muhbirden, ... plakalı beyaz renkli ... marka araç ile ...plakalı siyah renkli Fiorino marka araçları kullanan şahısların ... ilçesinden esrar alarak ... şehir merkezi istikametine doğru ilerledikleri şeklinde bilgi elde edilmesi üzerine, öncü ve artçı şeklinde hareket eden araçların kolluk görevlilerince durdurulduğu; .... Sulh Ceza Hakimliği'nin 2015/249 sayılı önleme arama kararına istinaden bahse konu araçlarda yapılan aramalarda ... plakalı aracın torpido gözünde 15 gram, arka bagajının içerisinde 11 kilogram suça konu esrarın ele geçirildiği anlaşılmaktadır.
+2559 sayılı PVSK'nın 9. maddesine göre "önleme araması", suç işlenmesinin veya bir tehlikenin önlenmesi için yapılan aramadır. Önleme aramasının muhatapları suç şüphesi altında olmayan kişilerdir.
+CMK'nın 116 ve 119. maddelerine göre "adli arama" ise, şüphelinin veya sanığın yakalanması ya da suç delillerinin elde edilmesi için yapılan aramadır. Somut bir suçun işlendiği şüphesi varsa önleme araması değil ancak adli arama yapılabilir.
+Yargıtay Ceza Genel Kurulu'nun 2013/610 - 2014/512, 2013/841 - 2014/513 ve 2014/166 - 514 sayılı kararlarında da belirtildiği üzere; adli arama kararı gerektiren bir olayda önleme araması kararına dayanılarak ya da koşullarına uygun olmayan arama kararı üzerine yapılan arama hukuka aykırıdır. Böyle bir arama sonucu bulunan deliller ya da suçun maddi konusu "hukuka aykırı yöntemlerle elde edilmiş" olacağından, Anayasa'nın 38. maddesinin 6. fıkrası ile CMK'nın 206. maddesinin 2. fıkrasının (a) bendi, 217. maddesinin 2. fıkrası, 230. maddesinin 1. fıkrasının (b) bendi ve 289. maddesinin 1. fıkrasının (i) bendi uyarınca hükme esas alınamaz.
+Somut olayda muhbirden alınan bilgi nedeniyle bir suçun işlendiği konusunda şüphe oluşmuştur. CMK'nın 116, 117 ve 119. maddelerine uygun şekilde "adli arama kararı" veya “yazılı adli arama emri” alınmadan, "önleme araması kararına" dayanılarak sanıkların aracında ve üzerinde arama yapılması hukuka aykırıdır. Bu arama sonucu bulunan uyuşturucu madde ise hem "suçun maddi konusu" hem de "suçun delili" olup hukuka aykırı yöntemle elde edildiğinden hükme esas alınamayacağı gözetilerek,
+Sanıklara isnat olunan suçun maddi konusu olan uyuşturucu maddenin hukuka aykırı yöntemle elde edilmesi halinde suçun maddi konusu bulunmadığı ve hükme esas alınamayacağı dikkate alınarak; olayla ilgili adli arama kararı ya da yazılı adli arama emri olup olmadığının araştırılması, varsa aslı veya onaylı örneğinin getirtilmesi, sonucuna göre sanıkların hukuki durumunun belirlenmesi gerekirken, eksik araştırma ile hüküm kurulması,
+Kanuna aykırı, sanık...ve müdafii ile sanıklar ..., ...müdafilerinin yerinde görülmeyen temyiz itirazları ile sanık ...müdafiinin duruşma sırasındaki sözlü savunmaları bu nedenle yerinde olduğundan, hükümlerin BOZULMASINA, 19.01.2016 tarihinde oybirliğiyle karar verildi.
