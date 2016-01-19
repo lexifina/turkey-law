@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13099 E. , 2016/539 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ...'in yapılan yargılanması sırasında; İzmir 2. Ağır Ceza Mahkemesiyle Tunceli Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tunceli Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 2. Ağır Ceza Mahkemesinin 11/05/2015 gün ve 2015/159 E. 2015/131 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/01/2016 tarihinde oybirliğiyle karar verildi.
