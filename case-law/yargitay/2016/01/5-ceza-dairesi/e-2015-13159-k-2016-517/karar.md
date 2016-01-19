@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2015/13159 E. , 2016/517 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanıklar ... ve ...'un yapılan yargılanmaları sırasında; Bodrum 6. Asliye Ceza Mahkemesiyle Bodrum Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Bodrum Ağır Ceza Mahkemesinin itiraz üzerine verdiği 09/09/2015 gün ve 2015/567 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bodrum Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bodrum 6. Asliye Ceza Mahkemesinin 24/06/2015 gün ve 2014/319 E. 2015/459 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/01/2016 tarihinde oybirliğiyle karar verildi.
