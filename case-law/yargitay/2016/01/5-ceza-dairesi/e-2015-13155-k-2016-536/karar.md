@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13155 E. , 2016/536 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ...'in yapılan yargılanması sırasında; İstanbul 11. Ağır Ceza Mahkemesiyle Zile Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Zile Ağır Ceza Mahkemesinin 16/09/2015 gün ve 2015/104 E. 2015/87 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/01/2016 tarihinde oybirliğiyle karar verildi.
