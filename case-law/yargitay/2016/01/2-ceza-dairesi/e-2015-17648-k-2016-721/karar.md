@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2015/17648 E. , 2016/721 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+Dosya incelenerek gereği düşünüldü;
+Satın almış olduğu suça konu kapıları başkasına sattıktan sonra yakalandığı anlaşılan sanık hakkında hırsızlık suçundan açılan kamu davasının 23.10.2012 tarihli celsesinde sanığa TCK'nın 165/1. maddesinin uygulanması ihtimaline binaen CMK'nın 226. maddesi uyarınca ek savunma hakkı verilmesi yeterli olup, bu hususda suç duyurusu ya da ek iddianame düzenlenmesi gerekmeyeceği düşünülmekle tebliğnamedeki görüşe iştirak edilmemiş, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydında bulunan ve tekerüre esas alınan Konya 2. Asliye Ceza Mahkemesinin 2011/334 esas, 2011/791 karar sayılı ilamın 02/03/2012 tarihinde kesinleştiği, sanığın bu dosyaya konu suçu ise 23/02/2012 tarihinde işlediği anlaşılmakla bu ilamın tekerrüre esas olmayacağının gözetilmemesinden dolayı hükmün bu sebepten dolayı 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından 5237 sayılı TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün çıkarılmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19/01/2016 gününde oybirliğiyle karar verildi.
