@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/3483 E. , 2016/606 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle öldürme
+Hüküm : Beraat
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihinde, meskun mahalde, gündüz vakti, 11 metre genişliğinde, tek yönlü bölünmüş, dik eğimli, sert virajlı yolda idaresindeki kamyon ile seyri sırasında, direksiyon hakimiyetini kaybedip, yol dışı kalarak, bir kişinin ölümüne sebebiyet verdiğinin iddia edildiği olayda, sanık ile kaza sırasında araçta bulunan tanık ...'ın ifadelerinin birbiri ile uyumlu olduğu ve kaza sırasında aracın frenlerinin patladığını belirttikleri tankerin 1997 model olduğu, aracın fren sisteminin bakımının yapıldığına ve güvenli şekilde kullanılabileceğine dair herhangi bir belgenin dosya kapsamında bulunmadığı dikkate alındığında, sanığın suça karışan aracı ne kadar zamandır kullandığı ve araçla ilgili arıza bildirimi yapıp yapmadığının tespiti ile suça konu olayın meydana geldiği yolda keşif yapılmak suretiyle, yüklü kamyonla fren yaparak hız azaltmanın fren arızasına sebep olup olmayacağı hususunun araştırılmadığı ve kamyonun sahibi ve işleteni şirket yetkilisi hakkında yapılan suç duyurusunun akibeti araştırılıp bu kişi hakkında dava açılmış ise incelenen dosya ile birleştirilmesi, dava açılmamış ise açılmasının sağlanıp, biri hakkında verilecek kararın diğerini etkileyebilecek nitelikte olması nedeniyle, davaların birleştirilmesi ve sonucuna göre sanıkların hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik soruşturma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, katılanın temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi gereğince, beraate ilişkin hükmün isteme aykırı olarak BOZULMASINA, 19.01.2016 tarihinde oybirliğiyle karar verildi.
