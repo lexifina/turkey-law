@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2013/22597 E. , 2016/509 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma, özel belgede sahtecilik, tehdit
+
+Sanık ..... hakkında tehdit suçundan verilen beraat hükmü ve sanık ..... hakkında hizmet nedeniyle güveni kötüye kullanma ve özel belgede sahtecilik suçlarından verilen mahkumiyet hükümleri ile tehdit suçundan verilen beraat hükümleri katılanlari tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ......'in 20/09/2010 günü katılan ......'ün sahibi ve yasal temsilcisi olduğu ...... isimli firmada satış ve pazarlama elamanı olarak işe başladığı, işi gereği firmadan kendisine verilen ürünleri müşterilere satarak ve pazarlayarak tahsil ettiği ürün bedellerini firmaya vermesi gerektiği ancak sanık ......'in mal satımı sonrası düzenlenen faturalar için tahsil ettiği ürün bedelleriyle yine karşılığında herhangi bir ürün satımı yapılmayan faturaları sanki ürünleri satmış gibi sahte olarak düzenleyerek hem gerçek fatura karşılığı tahsil ettiği hem de gerçekte satmamasına rağmen bedellerini sahiplendiği fatura karşılıklarını firmaya teslim etmediği, bu şekilde 25.645 tl'lik ürün bedeli ve ürünü kendisine mal edindiği, sanık......'in söz konusu borcu ödeyeceği konusunda firma yetkilisi katılan .... taahütte bulunduğu ancak borcu ödemesi istendiğinde katılanın kardeşi olan diğer katılan .......“benim size borcum yok şikayetçi olursanız sahipsiz değilim, başıma bir şey geldiğinde seni ve abini rahatsız ederim” diyerek tehdit ettiği, sanık ......'in borcu ödeme konusunda taahütte bulunmasına tanıklık eden ..... arkadaşı sanık .....'ın borcun ödenmemesi üzerine kendisini arayan katılan ..... “nasıl alacaksan al gel mahalleye görüşelim” diyerek müştekiyi tehdit ettiği, sanıkların bu şekilde üzerlerine atılı suçları işlediklerinin iddia edildiği olayda,
+1-Katılan .....’ün temyiz isteminin incelenmesinde,
+Katılanın yokluğunda verilen 19/10/2011 tarihli kararın, katılana 19/12/2011 tarihinde tebliğ edildiği, katılanın yasal süresi geçtikten sonra yaptığı 27/12/2011 günlü temyiz inceleme başvurusunun, 5320 sayılı kanunun 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK'nın 317. maddesi uyarınca REDDİNE,
+2-Katılan .....’ün temyiz itirazlarının incelenmesinde,
+Sanık ve katılan beyanları ile tüm dosya kapsamına göre sanıklar hakkında verilen mahkumiyet ve beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılanın temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 19.01.2016 tarihinde oybirliğiyle karar verildi.
