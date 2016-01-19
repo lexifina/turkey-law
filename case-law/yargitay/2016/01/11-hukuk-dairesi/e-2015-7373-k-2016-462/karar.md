@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2015/7373 E. , 2016/462 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+.
+
+Taraflar arasında görülen davada ... Asliye Ticaret Mahkemesi’nce verilen 12/06/2014 gün ve 2010/1614-2014/189 sayılı kararı onayan Daire’nin 18/02/2015 gün ve 2014/14369-2015/2137 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı ...'nın müvekkili şirket bünyesinde 01/05/1989 - 28/07/2010 tarihleri arasında çalıştığını, iş çıkışı olan 28/07/2010 tarihinden hemen sonra yine müvekkili şirkette çalışmış olan ...ile birlikte davalı şirketi kurduklarını, dolayısıyla davacı şirket ile davalı şirketin faaliyet konularının aynı olduğunu, davalı ...'nın müvekkili şirkette 21 sene çalışmış olması sebebiyle müvekkili şirketin müşterileri ile temas kurabilecek nitelikte olduğunu, müvekkili şirketin ... A.Ş. ve...Koleji (... Tesisleri ve Tic. A.Ş.) ile 21 sene çalışmış olması sebebiyle elde ettiği bilgileri de kullanarak müşteriler ile tanışıklığını da kullanarak anlaşma yaptığını, bu sebeple müvekkilinin yıllardır hizmet verdiği müşterilerini kaybettiğini, müvekkili şirketin ... Kurumları ve Avrupa Koleji ile yapmış olduğu sözleşmeler kapsamında cirolarının oldukça yüksek olduğunu, davalıların bu şirketlerle yaptığı sözleşme sebebiyle müvekkili şirketin büyük kayıplar yaşadığını, çalışmakta olan işçilerin işlerine son verdiklerini, ...'nın müvekkili şirketten elde ettiği bilgileri kullanarak şirketi zarara uğrattığını, davalıların eylemlerini TTK'nın 56. maddesine göre haksız rekabet teşkil ettiğini, bu kapsamda davalıların büyük oranda zenginleştiğini ileri sürerek, haksiz rekabetin önlenmesine, fazlaya ilişkin haklarının saklı kalması kaydı ile şimdilik 100.000,00 TL maddi tazminat ile 400.000,00 TL manevi tazminatın davalılardan faizleri ile birlikte müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen karar davacı vekilinin temyizi üzerine Dairemizce onanmıştır.
+Davacı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 3,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 265,00 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak hazineye gelir kaydedilmesine, 19/01/2016 tarihinde oybirliğiyle karar verildi.
+
+.
