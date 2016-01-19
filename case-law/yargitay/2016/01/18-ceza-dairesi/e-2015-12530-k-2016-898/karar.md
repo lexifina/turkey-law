@@ -1,0 +1,11 @@
+18. Ceza Dairesi 2015/12530 E. , 2016/898 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Kişilerin huzur ve sükununu bozma
+HÜKÜM : Mahkumiyet
+KARAR
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+Sanığın denetim süresi içerisinde kasten yeni bir suç işlediği gerekçesiyle hükmün açıklanmasına karar verildiği, kasten yeni bir suç işlendiğinden bahsedebilmek için bu suçtan yapılan yargılama sonunda verilen kesinleşmiş bir mahkumiyetin bulunması gerektiği, ancak denetim süresi içerisinde kasten yeni bir suç işlendiği ihbarında bulunan Orhangazi Sulh Ceza Mahkemesi'nin 2012/113 esas, 2012/329 sayılı dosyasının incelenmesinde, sanık hakkında uyuşturucu madde kullanma suçundan, 5560 sayılı Kanunla değişik TCK'nın 191/2. maddesine göre tedavi ve denetimli serbestlik tedbirine hükmedildiği, tedavi ve denetimli serbestlik tedbirinin gereklerine uyulması halinde ise açılmış olan davanın düşürülmesine aksi takdirde davaya devam olunarak karar verileceğinin belirtildiği, aynı Kanunun 191/2 maddesi son cümlesine göre, bu kararın durma kararının hukuki sonuçlarını doğurduğu, verildiği tarih itibariyle yürürlükte bulunan TCK'nın 191/2. maddesi uyarınca sanık hakkında uygulanan tedavi ve denetimli serbestlik kararının, CMK'nın 223. maddesinde sayılan davayı sonuçlandıran ve uyuşmazlığı çözen hükümlerden olmadığı, dolayısıyla daha önce verilen hükmün açıklanmasının geri bırakılması kararının denetim süresi içerisinde işlenmiş bir suç nedeniyle kesinleşmiş bir mahkumiyetten söz edilemeyeceği, bu nedenlerle hükmün açıklanmasının geri bırakılması kararının kaldırılmasına karar verilmesinin hukuka aykırı olduğu gözetilmeden, CMK'nın 231/11. maddesine aykırı şekilde karar verilmesi,
+Kanuna aykırı ve O Yer Cumhuriyet Savcısının temyiz nedenleri yerinde görüldüğünden tebliğnameye aykırı olarak başkaca yönleri incelenmeksizin HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 19/01/2016 tarihinde oy birliğiyle karar verildi.
