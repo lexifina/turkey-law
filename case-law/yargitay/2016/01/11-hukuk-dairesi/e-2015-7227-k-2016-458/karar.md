@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2015/7227 E. , 2016/458 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Asliye Ticaret Mahkemesi'nce verilen 11/06/2014 gün ve 2010/35 - 2014/131 sayılı kararı bozan Daire'nin 02/03/2015 gün ve 2014/18329 - 2015/2761 sayılı kararı aleyhinde asıl ve birleşen davacılar vekili tarafından karar düzeltmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+
+Asıl davada davacılar vekili, müvekkillerinin ....'nin ortağı olduklarını, şirket ortağı ve müdürü ...'in 2007 yılında davalı ... 'yi kurduğunu, ....'nin de müdürlüğünü yaptığını, ...'nin işlerini bu şirketlere aktardığını, şirket hesaplarındaki bir kısım paraları kendi hesabına geçirdiğini ileri sürerek haksız rekabetin tespitini, ...'in müdürlük görevinden azlini ve ortaklıktan çıkartılmasını talep ve dava etmiştir.
+Davalı .... vekili, husumetin ...'e yöneltilmesi gerektiğini savunarak davanın reddini istemiştir.
+Davalı ... Ltd. Şti. vekili, iddiaların gerçeği yansıtmadığını, davacıların kötüniyetli olduklarını, davanın ...'e karşı açılması gerektiğini savunarak davanın reddini istemiştir.
+Birleşen davada, davacılar vekili aynı iddialarını tekrarlayarak rekabet yasağına aykırılığın ve haksız rekabetin tespitini, davalının müdürlük görevinden azlini ve ortaklıktan çıkartılmasını talep ve dava etmiştir.
+Davalı ... vekili, davacıların müvekkilinin ...'ndeki ortaklığını bildiklerini, müvekkilinin ....'ne müdür atanırken bu kararda davacı ...'nın da imzasının bulunduğunu, anılan şirketlerin farklı alanlarda iştigal ettiklerini, davacıların kötüniyetli olduklarını savunarak davanın reddini istemiştir.
+Mahkemece, asıl davanın husumet yönünden reddine, birleşen davanın kabulüne, davalının rekabet yasağına aykırı davrandığının ve haksız rekabet yaptığının tespitine, şirket ortaklığından çıkarılmasına, konusuz kalan müdürlükten azle ilişkin talep hakkında karar verilmesine yer olmadığına dair verilen karar davacı vekili, birleşen davada davalı ... vekili ve asıl davada davalı ... temyizi istemi üzerine Dairemizce bozulmuştur.
+Bu kez asıl ve birleşen davacılar vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, asıl ve birleşen davacılar vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, asıl ve birleşen davacılar vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 3,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 265,00 TL para cezasının karar düzeltilmesini isteyen asıl ve birleşen davacılardan alınarak hazineye gelir kaydedilmesine, 19/01/2016 tarihinde oybirliğiyle karar verildi.
