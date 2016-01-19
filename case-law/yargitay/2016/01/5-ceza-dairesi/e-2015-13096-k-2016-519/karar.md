@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13096 E. , 2016/519 K.
+
+"İçtihat Metni"Kasten yaralama ve hakaret suçlarından müşteki sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Aksaray 1. Asliye Ceza Mahkemesiyle Aksaray Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, müşteki sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Aksaray 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Aksaray Ağır Ceza Mahkemesinin 19/10/2015 gün ve 2015/363 E. 2015/477 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/01/2016 tarihinde oybirliğiyle karar verildi.
