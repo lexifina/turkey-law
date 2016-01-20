@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12999 E. , 2016/685 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'nun yapılan yargılanması sırasında; İstanbul Anadolu 20. Asliye Ceza Mahkemesiyle İstanbul Anadolu 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 20. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 5. Ağır Ceza Mahkemesinin 14/10/2014 gün ve 2014/201 E. 2014/354 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/01/2016 tarihinde oybirliğiyle karar verildi.
