@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2015/24927 E. , 2016/1534 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine başlatılan kambiyo senetlerine mahsus haciz yolu ile takipte borçlunun diğer itirazları yanı sıra satışın iptalini talep ettiği,mahkemece yargılama devam ederken ihalenin gerçekleştiği ve şikayetçinin talebini değiştirip ihalenin feshini talep ettiği gerekçesi ile ihalenin feshine yönelik şikayetin reddine karar verildiği anlaşılmıştır.
+28.11.1956 tarih ve 15/15 sayılı İ.B.K. ve H.G.K'nun 17.3.1954 tarih ve 3/40-49 sayılı kararı gereğince, her dava açıldığı tarihteki koşullara ve hukuki duruma göre hükme bağlanır. Şikayet tarihi olan 27/04/2015 tarihinde henüz ihale yapılmamış olup şikayet dilekçesinde satışın durdurulması talebinde bulunulduğundan bu husustaki şikayet incelenip sonucuna göre karar verilmesi gerekirken şikayet tarihinden sonra 18/05/2015 tarihinde ihale yapılması sonrasında şikayetçinin talebini ihalenin feshi olarak değiştirdiğinden bahisle şikayetin ihalenin feshi olarak nitelenip yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 20/01/2016 gününde oybirliğiyle karar verildi.
