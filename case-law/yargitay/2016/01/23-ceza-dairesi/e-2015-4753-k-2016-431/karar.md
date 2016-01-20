@@ -1,0 +1,16 @@
+23. Ceza Dairesi 2015/4753 E. , 2016/431 K.
+
+"İçtihat Metni"Tebliğname No : 15 - 2012/91986
+MAHKEMESİ : Silifke Ağır Ceza Mahkemesi
+TARİHİ : 17/11/2011
+NUMARASI : 2010/318 (E) ve 2011/420 (K)
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+SUÇ TARİHİ : 20/09/2005, 02/12/2005, 04/02/2006
+
+Dosya incelenerek gereği düşünüldü:
+Katılanın G.G. P.Dağıtım Turizm İnş. İml. Ürt. San. ve Tic. Ltd. Şti. adlı işyerinin bulunduğu, sanığın söz konusu şirkette 2004 yılından 06.02.2006 tarihine kadar muhasebeci olarak görev yaptığı, hesap işlerini sanığın takip ettiği, katılanın ise sadece hesapları belli zamanlarda kontrol ettiği, sanığın bir hizmet ilişkisine dayanarak katılanın mallarını idare etme yetkisini kullanırken şirkete bir ticari ilişki nedeniyle verilen çeklerden olan F.. E.. (E. M.) tarafından verilen 1.800 YTL'lik çek ile G. H. Market tarafından verilen 2.748.00 YTL'lik çekin sanık tarafından teslim alındığı, şirket kayıtlarına işlenmesi gerektiği halde sanığın söz konusu çek bedellerini tahsil ederek şirket hesabına yatırmadığı ve sahiplendiği, yine bu şekilde "G. G." tarafından katılanın şirketine verilen 972 YTL'lik çekin sanık tarafından A.. B..'a ödenecek şekilde kullanıldığı, ancak sonradan bu çekin bedelinin sanığın yakını tarafından şirkete iade edildiği olayda sanığın hizmet nedeniyle kendisine müşteriler tarafından teslim edilen çeklerin bedellerini sahiplenmek suretiyle katılanın şirketine karşı işlendiği, müşterilere karşı işlenmediği anlaşıldığından hizmet nedeniyle güveni kötüye kullanma suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin ve sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine,
+Ancak ;
+1- Mahkemenin uygulama maddelerine göre, hükmolunan sonuç hapis cezasının 1 yıl 15 gün hapis yerine 12 ay 15 gün hapis cezası olarak belirlenmesi suretiyle eksik ceza tayini,
+2- 5237 sayılı TCK'nın 53/1. maddesinde düzenlenen hak yoksunluklarının, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararı doğrultusunda infaz aşamasında gözetilmesi mümkün görülmekle beraber, maddenin (b) fıkrasında yer alan "ve diğer siyasi hakları kullanmaktan" şeklindeki ibarenin Anayasa Mahkemesi tarafından iptal edilmesi nedeniyle bu husus,
+Bozmayı gerektirmiş, katılan vekilinin ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususların aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki "12 ay 15 gün hapis" ibaresi çıkartılıp yerine "1 yıl 15 gün" ibaresi eklenmek ve TCK'nın 53/1. maddesinin (b) bendinin uygulanmasına ilişkin hüküm fıkrasında yer alan "ve diğer siyasi hakları kullanmaktan" ibaresinin tamamen çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 20/01/2016 tarihinde oybirliğiyle karar verildi.
