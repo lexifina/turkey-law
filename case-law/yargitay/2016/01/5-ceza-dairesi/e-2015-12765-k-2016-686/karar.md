@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12765 E. , 2016/686 K.
+
+"İçtihat Metni"Banka ve kredi kartlarının kötüye kullanılması suçundan sanık ...'nın yapılan yargılanması sırasında; Kilis 2. Asliye Ceza Mahkemesiyle Edremit 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kilis 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Edremit 1. Asliye Ceza Mahkemesinin 15/04/2014 gün ve 2014/349 E. 2014/316 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/01/2016 tarihinde oybirliğiyle karar verildi.
