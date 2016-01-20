@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12585 E. , 2016/588 K.
+
+"İçtihat Metni"Cebir tehdit veya hile kullanarak kişiyi hürriyetinden yoksun kılma ve tehdit suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Mersin 6. Ağır Ceza Mahkemesiyle Mersin 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 6. Ağır Ceza Mahkemesinin 18/09/2015 gün ve 2015/34 E. 2015/9 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/01/2016 tarihinde oybirliğiyle karar verildi.
