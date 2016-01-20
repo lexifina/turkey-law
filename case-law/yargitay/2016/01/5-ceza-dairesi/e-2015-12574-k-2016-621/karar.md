@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2015/12574 E. , 2016/621 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu ve uyarıcı madde bulundurmak suçundan sanıklar ... ve ...'nin yapılan yargılanmaları sırasında; Elbistan Ağır Ceza Mahkemesiyle Afşin 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Elbistan Ağır Ceza Mahkemesinin itiraz üzerine verdiği 12/10/2015 gün ve 2015/505 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Elbistan Ağır Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Afşin 1. Asliye Ceza Mahkemesinin 16/04/2015 gün ve 2014/729 E. 2015/668 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/01/2016 tarihinde oybirliğiyle karar verildi.
