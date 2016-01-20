@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12271 E. , 2016/632 K.
+
+"İçtihat Metni" Tehdit suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Konya 4. Ağır Ceza Mahkemesiyle Konya 16. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Konya 16. Asliye Ceza Mahkemesinin 17/06/2015 gün ve 2015/264 E. 2015/802 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/01/2016 tarihinde oybirliğiyle karar verildi.
