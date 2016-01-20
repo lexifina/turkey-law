@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12605 E. , 2016/581 K.
+
+"İçtihat Metni"Kaçakçılık Kanuna muhalefet suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Iğdır Ağır Ceza Mahkemesiyle Kelkit Asliye Ceza Mahkemesi arasında oluşan olumsuz görev ve yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Iğdır Ağır Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Kelkit Asliye Ceza Mahkemesinin 30/01/2014 gün ve 2013/49 E. 2014/9 K. sayılı GÖREVSİZLİK ve YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/01/2016 tarihinde oybirliğiyle karar verildi.
