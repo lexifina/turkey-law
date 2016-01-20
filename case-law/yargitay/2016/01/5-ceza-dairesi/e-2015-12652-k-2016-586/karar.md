@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12652 E. , 2016/586 K.
+
+"İçtihat Metni"Cebir tehdit veya hile kullanarak kişiyi hürriyetinden yoksun kılma, silahla kasten yaralama ve silahla tehdit suçlarından sanık ...'ın yapılan yargılanması sırasında; Kahramanmaraş 2. Ağır Ceza Mahkemesiyle Kahramanmaraş 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kahramanmaraş 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kahramanmaraş 2. Ağır Ceza Mahkemesinin 02/10/2015 gün ve 2015/257 E. 2015/266 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/01/2016 tarihinde oybirliğiyle karar verildi.
