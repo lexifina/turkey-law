@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12747 E. , 2016/664 K.
+
+"İçtihat Metni"Kasten öldürmeye teşebbüs, tehdit, hakaret ve 6136 sayılı Yasaya muhalefet suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Tunceli Asliye Ceza Mahkemesiyle Tunceli Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Tunceli Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tunceli Ağır Ceza Mahkemesinin 03/07/2015 gün ve 2015/145 E. 2015/113 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/01/2016 tarihinde oybirliğiyle karar verildi.
