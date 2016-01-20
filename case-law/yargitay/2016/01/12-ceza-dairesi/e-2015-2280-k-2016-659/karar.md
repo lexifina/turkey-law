@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2015/2280 E. , 2016/659 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2013/359415
+Mahkemesi : İzmir 7. Ağır Ceza Mahkemesi
+Tarihi : 08/02/2013
+Numarası : 2011/323 - 2013/36
+Dava : Koruma tedbirleri nedeniyle tazminat
+
+Davacı vekilinin 30.09.2011 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan İzmir 11. Ağır Ceza Mahkemesinin, 2011/29 Esas - 2011/17 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan, tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, hükmün temyiz edilmeksizin 16.02.2011 tarihinde kesinleştiği, tazminat davasının 30.09.2011 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmakla,
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Tutuklanmadan önce şoför olarak çalıştığını iddia eden davacının bu dönem içerisinde maddi zararını vergi kaydı, gelir vergisi beyannamesi gibi resmi bir belgeyle ispatlayamadığı nazara alınıp, davacının vasıfsız bir işçi gibi değerlendirilerek tutuklu kaldığı dönemde geçerli olan 16 yaşından büyükler için geçerli net asgari ücret üzerinden kesinti yapmadan hesaplanacak 6.520,75 TL’nin maddi zarar olarak ödenmesine karar verilmesi gerekirken, brüt asgari ücret üzerinden yapılan hesaplama sonucu maddi tazminatın fazla hesaplanması,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazı bu itibarla yerinde görüldüğünden hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün 1. bendinde yer alan maddi tazminat miktarının 6.520,75 TL’ye indirilmesi ve hükmün 1. bendinde yer alan “18.368,86 TL” ibaresinin hükümden çıkartılarak yerine “ 16.520,75 TL” ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 20.01.2016 tarihinde oybirliğiyle karar verildi.
