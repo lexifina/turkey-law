@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2015/15424 E. , 2016/500 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+.
+
+Taraflar arasında görülen davada .... Asliye Hukuk Mahkemesi’nce verilen 21/04/2015 tarih ve 2014/427-2015/122 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davacının... istasyonuna arkadaşıyla birlikte giriş yaparak asansörle üst kata çıkıp, istasyonun tren hareket peronuna gitmek istediği sırada asansörün çalışmadığını fark ettiğini ve o bölümdeki elektriklerin de yanmaması sebebiyle asansörün yakınında bulunan 1-1,5 m yükseklikteki kenarında hiç bir korkuluk ve bariyer olmayan bir yerden düştüğünü, ayak, kol ve omuz kemiklerinin kırıldığını, olayın arkasından davacının yanında bulunan arkadaşı tarafından ambulansla hastaneye götürüldüğünü, 03.01.2014 günü ameliyata alındığını, sol ayak bileği kırığı, sağ ayak tibia kırığı ve çatlağı ile sağ omuz kırığı nedeniyle ameliyat geçirdiğini, 10 gün hastanede yattığını, daha sonra taburcu olduğunu ve 3 ay evinde kırıkları nedeniyle yatak istirahatı aldığını ileri sürerek, davacının rahatsızlığı nedeniyle yapmış olduğu masraflar ve çalışamadığı dönemlere ait aylık ücreti ile birlikte toplam 10.746,00 TL maddi tazminatın olay tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline, kazadan sonra hastanedeki ameliyat ve sonrası dönemde yaşadığı ve hayatının olumsuz şartlarda devam etmesi, engellilik durumunun artması, yaşama gücünün olumsuz yönde gelişmesi, yaşama güvenliği ve ruh bütünlülüğünün bozulması nedeniyle duyduğu elem ve ızdırap için 100.000 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; davanın niteliği itibariyle 6502 sayılı Tüketicinin Korunması Hakkında Kanunun 3/1-1 ve 73. maddesi gereğince Tüketici Mahkemesi'nin görev alanına girdiği gerekçesiyle, davanın görev yönünden usulden reddine, mahkemenin görevsizliğine, davaya bakmaya Tüketici Mahkemesi'nin görevli olduğuna, dosyanın HMK 20/1 maddesi gereği karar kesinleştikten sonra yasal iki haftalık süre içeresinde gönderilmesi için başvurulması halinde görevli ve yetkili ... Tüketici Mahkemesine gönderilmesine karar verilmiştir.
+Kararı davalı vekili temyiz etmiştir.
+Dosyadaki yazılara kararın dayandığı deliller ile gerektirici sebeplere göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 1,50 TL temyiz ilam harcının temyiz edenden alınmasına, 20/01/2016 tarihinde oybirliğiyle karar verildi.
+
+.
