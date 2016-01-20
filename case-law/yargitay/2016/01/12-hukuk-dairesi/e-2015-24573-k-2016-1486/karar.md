@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2015/24573 E. , 2016/1486 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi n tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1)Borçluların temyiz itirazlarının incelenmesinde,
+Tarafların iddia ve savunmalarına, dosya içeriğindeki bilgi ve belgelere ve kararın gerekçesine göre borçluların temyiz itirazlarının REDDİNE;
+2)Alacaklının temyiz itirazlarına gelince;
+Borçlunun daha önce ipotek ettiği taşınmazı hakkında sonradan haczedilmezlik şikayetinde bulunabilmesi için ipoteğin mesken kredisi, esnaf kredisi, zirai kredi gibi zorunlu olarak kurulmuş ipoteklerden olması gerekir. Zira zorunlu olarak kurulan ipoteğin meskeniyet şikayetine engel teşkil etmeyeceği ilkesi, bu ipoteğin sosyal amaçlı olarak verilen kredinin teminatını oluşturmasından kaynaklanmaktadır. Bunun dışında, borçlunun serbest iradesi ile kurduğu ipotekler, adı geçenin daha sonra bu yerle ilgili olarak meskeniyet iddiasında bulunmasını engeller ise de, haciz tarihi itibariyle ipotek konusu borcun ödenmiş olması halinde, ipotekle yükümlü bulunmayan taşınmaz hakkında meskeniyet şikayetinde bulunulabilir.
+Somut olayda, meskeniyet şikayetine konu 133 ada 49 parselde bulunan 2 no'lu bağımsız bölüm üzerinde ......lehine 22.06.2006 tarihli ipotek kurulduğu, adı geçen bankanın 02.02.2015 tarihli cevabi yazısına göre ipoteğin devam ettiğinin bildirildiği, 465,01 TL borcun bulunduğu ve borçluların bankadan kullandıkları kredinin teminatı olarak verildiği ve zorunlu ipotek olmadığının bildirildiği görülmüştür.
+Bu durumda ipotek konusu borcun şikayete konu haciz tarihinden önce ödenmemiş olduğu ve ipoteğin zorunlu ipotek nevinden olmadığı sabit ve tartışmasız olduğuna göre 133 ada 49 parselde bulunan 2 no'lu bağımsız bölüm yönünden şikayetin reddine karar verilmesi gerekirken kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 20/01/2016 gününde oybirliğiyle karar verildi.
