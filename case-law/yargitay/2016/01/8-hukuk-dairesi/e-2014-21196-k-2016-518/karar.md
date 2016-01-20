@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2014/21196 E. , 2016/518 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Takas Mahsup Talebi
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+KARAR
+Borçlu vekili, müvekkili aleyhine ilama dayalı olarak.... İcra Müdürlüğü'nün 2014/2269 Esas sayılı dosyasında takip başlatıldığını, müvekkili tarafından da alacaklı aleyhine aynı ilamdan kaynaklanan alacakları için.... İcra Müdürlüğü'nün 2014/1490 Esas sayılı dosyasında icra takibi başlatıldığını, takasın yasal şartlarının oluştuğunu, müvekkili aleyhine başlatılan takipteki borç ile alacaklı aleyhine başlatılan takibe konu alacakların takas ve mahsubunu talep etmiştir.
+Mahkemece, talebe konu dosyalardan.... İcra Müdürlüğü'nün 2014/2269 sayılı takip dosyasında dayanak ilamın tehir-i icra talepli olarak temyiz edildiği, İcra Müdürlüğü'nce de 26.03.2014 tarihinde mehil vesikası verilmiş olmakla henüz kesinleşmediği, ilamın temyiz sonucunun da beklenemeyeceği, takas mahsup şartlarının mevcut olmadığı gerekçesiyle talebin reddine karar verilmiş, hüküm, borçlu vekilince temyiz edilmiştir.
+İcra takibinin dayanağının... Asliye Hukuk Mahkemesi'nin 2012/271 Esas 2013/861 Karar sayılı ilamı olduğu borçluya icra emrinin tebliğ edildiği, kararın temyiz edilmesi nedeniyle borçlu tarafından alınan mehil vesikasının dosyaya ibraz edildiği, dosya bu aşamadayken, borçlunun aynı ilama dayalı olarak başlattığı.... İcra Müdürlüğü'nün 2014/1490 Esas sayılı takip dosyasındaki alacağı için takas def'inde bulunduğu anlaşılmaktadır. İlamdan kaynaklanan alacakların takas ve mahsuba konu edilebilmesi için ilamın kesinleşmesi koşulu aranmamaktadır. Bu nedenle, borçlunun itfa niteliğindeki takas iddiasının Mahkemece değerlendirilerek oluşacak sonuca göre bir karar verilmesi yerine yazılı gerekçe ile borçlunun takas mahsup talebinin reddine karar verilmesi isabetsizdir.
+SONUÇ: Borçlu vekilinin temyiz itirazının kabulü ile Mahkeme kararının yukarıda açıklanan nedenle İİK'nun 366. ve HUMK'nun 428. maddesi uyarınca BOZULMASINA, taraflarca İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 20.01.2016 tarihinde oybirliğiyle karar verildi...
