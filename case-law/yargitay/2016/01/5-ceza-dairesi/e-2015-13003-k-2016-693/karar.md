@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13003 E. , 2016/693 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; Eskişehir 2. Ağır Ceza Mahkemesiyle Kütahya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Eskişehir 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kütahya 1. Ağır Ceza Mahkemesinin 17/02/2014 gün ve 2014/39 E. 2014/27 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/01/2016 tarihinde oybirliğiyle karar verildi.
