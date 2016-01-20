@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2015/4559 E. , 2016/384 K.
+
+"İçtihat Metni"Asıl ve birleşen davada davacılar 1-... 2-... 3-... 4-... 5-... vek. Av. ... ile asıl ve birleşen davada davalı ... vek. Av. ... aralarındaki menfi tespit davası hakkında ... Asliye Ticaret Mahkemesinden verilen 05.06.2014 gün ve 2012/301 E. - 2014/151 K. sayılı hükmün davacılar vekilince duruşmalı, davalı vekilince duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacılar vek. Av. ... ve davalı vek. Av. Murat Birgül'ün gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Asıl ve birleşen davaya ilişkin hükümleri birlikte temyiz eden davacılar vekilince asıl ve birleşen davaların bağımsızlıklarını korumaları nedeniyle iki ayrı maktu temyiz harcı ve temyiz yoluna başvurma harcı yatırılması gerekirken bir adet maktu temyiz harcı ve temyiz yoluna başvurma harcı tahsil edildiği dosya arasındaki sayman mutemedi alındı belgesinin tetkikinden anlaşılmaktadır. Dairemizce kararın temyiz incelemesinin yapılabilmesi için gerekli olan bir adet maktu temyiz harcı ve temyiz yoluna başvurma harcının ikmaline yönelik HUMK'nın 434/3 maddesi uyarınca mahkemece işlem yapıldıktan sonra sonucuna göre dosyanın yeniden gönderilmek üzere mahkemesine GERİ ÇEVRİLMESİNE, 20.01.2016 gününde oybirliğiyle karar verildi.
