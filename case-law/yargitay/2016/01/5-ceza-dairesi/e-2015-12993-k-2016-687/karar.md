@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12993 E. , 2016/687 K.
+
+"İçtihat Metni"6136 sayılı Yasaya muhalefet suçundan sanık ...'nın yapılan yargılanması sırasında; Kızıltepe 3. Asliye Ceza Mahkemesiyle Mardin 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kızıltepe 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mardin 1. Ağır Ceza Mahkemesinin 17/11/2015 gün ve 2015/448 E. 2015/354 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/01/2016 tarihinde oybirliğiyle karar verildi.
