@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/26418 E. , 2016/1514 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu .....'nin icra mahkemesine başvurusunda.... ve .... adi ortaklığı adına kayıtlı .... plakalı araçlar üzerine haciz konulamayacağından bahisle haciz işleminin iptalini talep etmiş, mahkemece istemin kabulüne ve hacizlerin kaldırılmasına karar verilmiştir.
+6098 sayılı Türk Borçlar Kanunu'nun 638/1. maddesinde "Ortaklık için edinilen veya ortaklığa devredilen şeyler, alacaklar ve ayni haklar, ortaklık sözleşmesi çerçevesinde elbirliği hâlinde bütün ortaklara ait olur" hükmü mevcuttur. Bu hükme göre adi ortaklık mallarının üzerinde, adi ortaklığı oluşturan gerçek ve tüzel kişilerin elbirliği ile mülkiyet hakları bulunmaktadır. Herhangi bir şeyin tamamının veya hissesinin üzerinde adi ortaklığın mülkiyetinin var olabilmesi için, bu şeyin adi ortaklık adına kayıtlı olması gerekmektedir.
+Somut olayda; şikayete konu olan ..... plakalı araçların trafik kayıtlarında maliklerinin .... ve ... olduğu, araç ruhsatlarının malik hanesinde de adi ortaklığın malik olduğuna ilişkin şerh bulunmadığı dikkate alındığında maliklerden borçlu ...'nin borcu sebebiyle ve onun hissesi oranında araçlar üzerine haciz şerhi konulmasında yasaya uymayan bir yön bulunmamaktadır.
+O halde mahkemece şikayetin reddi yerine yazılı gerekçe ile kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 20/01/2016 gününde oybirliğiyle karar verildi.
