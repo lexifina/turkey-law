@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13011 E. , 2016/667 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'nun yapılan yargılanması sırasında; Alanya 1. Asliye Ceza Mahkemesiyle Alanya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Alanya 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Alanya 1. Ağır Ceza Mahkemesinin 20/04/2012 gün ve 2012/73 E. 2012/81 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/01/2016 tarihinde oybirliğiyle karar verildi.
