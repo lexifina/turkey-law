@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2014/4547 E. , 2016/424 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1- Belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri hakime ait olduğu cihetle, dosyada fotokopisi bulunan suça konu çek aslının duruşmaya getirtilip incelenmek suretiyle, özellikleri tutanağa geçirilerek, belge aslının denetime olanak verecek şekilde dosyada bulundurulmasından sonra yasal unsurları taşıyıp taşımadığı ve iğfal kabiliyetinin bulunup bulunmadığı yöntemince araştırılıp tartışılmadan yazılı şekilde karar verilmesi,
+2- Sanığın savunmasında çeki, katılanın zeytinlerini satması sonucu çekte cirosu bulunan ... isimli şahıstan yanında katılan varken aldığını ve ...isimli şahsın yanlarında çeki imzaladığını savunması, ayrıca ... isimli kişinin aslında... olduğunu öğrendiğini, bu şahsın da... ilçesi... mevkiinde ikamet ettiğini ve [TELEFON] numaralı telefonu kullandığını beyan etmesi karşısında; gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından, katılanın beyanının yeniden alınarak sanığın çeki yanında aldığı ve ... olarak imza atan kişinin kendi yanlarında çeki ciroladığı savunmasının doğru olup olmadığı hususlarının sorulması, ayrıca...isimli şahsa ilişkin belirtilen adreste araştırma yapılması, kullandığı iddia edilen telefon hattının kimin adına kayıtlı olduğu ve kimin tarafından kullanıldığı hususlarının araştırılması,... ya da ... olarak bilinen şahsın temin edilmesi halinde ifadesine başvurulması ve çek üzerindeki imza ve yazıların eli ürünü olup olmadığına ilişkin bilirkişi raporu alınmasından sonra toplanan tüm delillerin sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik inceleme ile hüküm kurulması,
+Kabule göre ise ;
+3- 5237 sayılı TCK’nun 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 20.01.2016 gününde oybirliğiyle karar verildi.
