@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2015/12654 E. , 2016/587 K.
+
+"İçtihat Metni"Kasten yaralama ve tehdit suçlarından sanık ...'ın yapılan yargılanması sırasında; Bandırma Ağır Ceza Mahkemesiyle Bandırma 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Bandırma Ağır Ceza Mahkemesinin itiraz üzerine verdiği 16/11/2015 gün ve 2015/884 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bandırma Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bandırma 3. Asliye Ceza Mahkemesinin 06/10/2015 gün ve 2015/1162 E. 2015/796 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/01/2016 tarihinde oybirliğiyle karar verildi.
