@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2015/31874 E. , 2016/1451 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1)Borçlular ... ve ...'un temyiz itirazlarının incelenmesinde;
+Tarafların iddia ve savunmalarına, dosya içeriğindeki bilgi ve belgelere ve kararın gerekçesine göre borçluların temyiz itirazlarının REDDİNE,
+2)Borçlu ...'un (TC. Kimlik No: ....) temyiz itirazlarının incelenmesinde;
+İİK.'nun 62. maddesi hükmüne göre; genel haciz yolu ile ilamsız icra takibinde her türlü itirazın, ödeme emrinin tebliğ tarihinden itibaren yedi gün içinde icra dairesine yapılması zorunludur. Anılan yasal düzenleme uyarınca, itiraz süresi ödeme emrinin tebliği ile başlar. Ödeme emri tebliğ edilmeden borçlunun itiraz hakkı doğmaz.
+Somut olayda, alacaklı tarafından başlatılan genel haciz yolu ilamsız icra takibinde borçlu ... adına çıkarılan örnek 7 numaralı ödeme emrinin ismen tanınmadığından bahisle iade edildiği, borçlunun 09.03.2015 tarihinde icra müdürlüğüne başvurarak itiraz dilekçesi verdiği, anılan itirazın yasal sürede olmadığı gerekçesiyle icra müdürlüğünce reddedildiği anlaşılmaktadır. Bu durumda, adı geçen borçluya ödeme emri tebliğ edilmediğine göre itiraz hakkının doğduğundan da bahsedilemez. Dolayısıyla, borçlunun öğrenme üzerine icra dairesine yaptığı itiraz bu aşamada geçersiz olduğundan söz konusu itirazın reddinin gerektiği açıktır. Öte yandan, borçluya ödeme tebliğ edilmediğinden ve itiraz süresi işlemeye başlamadığından borçlu hakkındaki takip de henüz kesinleşmemiştir.
+Bu durumda, mahkemece, şikayetin açıklanan nedenlerle reddi yerine; yazılı gerekçeyle hüküm tesisi doğru değil ise de; sonuçta istem reddedildiğinden sonucu doğru mahkeme kararının onanması gerekmiştir.
+SONUÇ : Borçlu ...'un (TC. Kimlik No: ....) temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 29,20 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 20/01/2016 gününde oybirliğiyle karar verildi.
