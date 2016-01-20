@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2015/6909 E. , 2016/618 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığını ihlal,mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Sanık ...'nın adli sicil kaydında yer alan ... Asliye Ceza Mahkemesi'nin 27.09.2006 gün ve 2004/366 Esas, 2006/444 Karar sayılı kararına konu olan görevli memura mukavemet suçundan hükmedilen 1980 tl adli para cezasına ilişkin hükümlülüğünün tekerrüre esas alınması gerektiğinin gözetilmemesi, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Konut dokunulmazlığının ihlali suçunun birden çok kişi tarafından birlikte işlenmesi nedeni ile uzlaşma kapsamında olmadığı anlaşıldığından tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedeneleri yerinde görülmemiştir.
+Ancak;
+1-Sanıklar hakkında belirlenen ceza üzerinden 5237 sayılı TCK’nın 35. maddesi gereğince 1/4 oranında indirim yapılırken sonuç cezanın, 2 yıl 7 ay 15 gün olarak belirlenmesi gerekli iken hesap hatası sonucunda sanıklar aleyhine 2 yıl 11 ay olarak, fazla hapis cezası tayini,
+2- T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafii ile sanıklar ... ve ...'ın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hırsızlık suçundan kurulan hüküm fıkrasındaki teşebbüs hükümlerinin uygulandığı kısımdaki 2 yıl 11 ay hapis cezasının 2 yıl 7 ay 15 gün hapis cezası şeklinde düzeltilmesi ve T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; sanıklar hakkında "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümden çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" ibaresi eklenmek suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 20.01.2016 tarihinde oybirliğiyle karar verildi.
