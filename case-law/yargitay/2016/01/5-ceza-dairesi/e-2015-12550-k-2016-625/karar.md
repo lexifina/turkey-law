@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12550 E. , 2016/625 K.
+
+"İçtihat Metni"6222 sayılı Yasaya muhalefet suçundan sanık ...'nin yapılan yargılanması sırasında; Küçükçekmece 18. Asliye Ceza Mahkemesiyle Bandırma 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bandırma 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Küçükçekmece 18. Asliye Ceza Mahkemesinin 28/09/2015 gün ve 2015/471 E. 2015/699 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/01/2016 tarihinde oybirliğiyle karar verildi.
