@@ -1,0 +1,13 @@
+18. Hukuk Dairesi 2015/6469 E. , 2016/746 K.
+
+"İçtihat Metni" MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, ... İli ... İlçesi ... Köyü 0 ada 145 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+1-Dava konusu taşınmazın; 06.03.2014 olan değerlendirme tarihi itibariyle imar planı içinde bulunup bulunmadığının, imar planı içinde ise ilk olarak imara alınış tarihi, ölçeği ve türü (nazım-uygulama), bu tarih itibariyle belediye veya mücavir alan sınırları içinde kalıp kalmadığının, taşınmaz belediye nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca (nazım imar planı içinde bulunan ancak, belediye hizmetlerinden yararlanmayan ve meskûn yerler arasında yer almayan bir taşınmazın arsa olarak değerlendirilebilmesi için) bu plan içine alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, belediye ve diğer altyapı hizmetlerinden, (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumunun, etrafının meskûn olup olmadığının, yerleşim merkezine uzaklığının, beldenin gelişme yönünde olup olmadığının ilgili belediye başkanlığından,
+2-Dava konusu 145 parsel sayılı taşınmaz ile emsal olarak incelenen ...-... Mahallesi 999 parsel sayılı taşınmazın ilk tesisinden itibaren tedavüllü tapu kaydının tapu müdürlüğünden,
+3-Dava konusu 145 parsel sayılı taşınmazın 06.03.2014 olan değerlendirme ve somut emsal olarak incelenen 999 parsel sayılı taşınmazın değerlendirmeye esas alınan 03.07.2013 olan satış tarihi itibariyle imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadıklarının, imar parseli iseler düzenleme ortaklık payının düşülüp düşülmediğinin, düşülmüş ise oranının belediye imar ve tapu müdürlüklerinden,
+4-Dava konusu taşınmaza emsal alınarak incelenen 999 parsel sayılı taşınmazın 3.7.2013 tarihli satışına ilişkin alıcısını, satıcısını ve satış bedelini gösteren tapu kaydı ve resmi akit tablosunun onaylı örneğinin tapu müdürlüğünden,
+5-Dava konusu taşınmazlar ile somut emsal olarak incelenen 999 parsel sayılı taşınmazın bulundukları cadde veya sokak itibariyle belediyece belirlenen 2014 yılı emlak vergisine esas m² değerlerinin belediye başkanlığından,
+Sorularak alınacak cevap yazıları ile belgelerin dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 20.01.2016 gününde oybirliğiyle karar verildi.
