@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12285 E. , 2016/652 K.
+
+"İçtihat Metni" Hizmet nedeniyle güveni kötüye kullanma suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Silivri Ağır Ceza Mahkemesiyle Marmaraereğlisi Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Silivri Ağır Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Marmaraereğlisi Asliye Ceza Mahkemesinin 09/07/2014 gün ve 2009/139 E. 2014/73 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/01/2016 tarihinde oybirliğiyle karar verildi.
