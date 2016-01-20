@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13005 E. , 2016/676 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanık ...'nun yapılan yargılanması sırasında; Amasya 2. Asliye Ceza Mahkemesiyle Amasya Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Amasya 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Amasya Ağır Ceza Mahkemesinin 18/03/2014 gün ve 2013/242 E. 2014/87 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/01/2016 tarihinde oybirliğiyle karar verildi.
