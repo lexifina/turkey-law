@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12530 E. , 2016/643 K.
+
+"İçtihat Metni"Dolandırıcılık suçu nedeniyle el koyma kararı verilmesi talebi ile ilgili olarak yapılan yargılama sırasında; Büyükçekmece 11. Asliye Ceza Mahkemesiyle Bakırköy 12. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Bakırköy 12. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Büyükçekmece 11. Asliye Ceza Mahkemesinin 01/10/2015 gün ve 2015/125 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/01/2016 tarihinde oybirliğiyle karar verildi.
