@@ -1,0 +1,12 @@
+7. Hukuk Dairesi 2015/5267 E. , 2016/508 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi (İş Mahkemesi Sıfatıyla)
+Dava Türü : Alacak
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı ... vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalı Bakanlık vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-Davacı, iş akdinin haksız ve ihbar öneli verilmeksizin sona erdirildiğini bu nedenle hak etmiş olduğu kıdem ve ihbar tazminatı ile yıllık izin ücretinin ödetilmesini istemiştir. Davalı bakanlık, davacı ile davalı idare arasında iş akdi ya da sözleşme olmadığından idareye husumet tevcih edilemeyeceğini savunarak davanın reddini istemiştir. Davalı şirket, cevap dilekçesi vermemiştir.
+Mahkemece toplanan kanıtlar ve bilirkişi raporuna dayanılarak davanın kabulüne karar verilmiştir.
+Davalı ...'nın 492 sayılı Harçlar Kanunu' nun 13/j maddesi uyarınca harçtan muaf olduğu gözetilmeksizin ilam harcının ve davacının peşin yatırdığı harcın yargılama giderleri içine katılarak davalı Bakanlığın harçla sorumlu tutulmuş olması hatalı olup bozma sebebi ise de bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden karar bozulmamalı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ : Hüküm fıkrasının 4. ve 5. bendinin çıkartılarak yerine; “4- Dava değeri üzerinden alınması gereken 233,94 TL karar ve ilam harcından peşin yatırılan 58,50 TL'nin mahsubu ile eksik kalan 175,44 TL nisbi harcın davalı ... dışındaki davalılardan müştereken ve müteselsilen tahsili ile Hazine'ye gelir kaydına, davacı tarafından yatırılan 79,80 TL harcın ... harçtan muaf olduğundan ... dışındaki davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine,
+5- Davacı tarafından yapılan 77,00 TL davetiye gideri, 44,00 TL müzekkere gideri, 175,00 TL bilirkişi ücreti, 16,50 TL posta gideri, 64,00 TL talimat gideri olmak üzere toplam 376,50 TL yargılama giderinin davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine.” rakam ve sözcüklerinin yazılmasına, hükmün bu düzeltilmiş şekli ile ONANMASINA, 20/01/2016 gününde oybirliğiyle karar verildi.
