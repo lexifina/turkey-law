@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2015/3444 E. , 2016/28 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “tapu iptal terkin, elatmanın önlenmesi ve yıkım“ davasından dolayı verilen kararın bozulması üzerine direnme yoluyla; Mudanya 1. Asliye Hukuk Mahkemesinden verilen 04.12.2012 gün 2012/359 E. 2012/438 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 01.04.2015 gün, 2013/1-2153 E. 2015/1136 K. sayılı ilamın, karar düzeltilmesi yoluyla incelenmesi davalılardan ... ve ... vekilleri tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen ilam ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Temyiz ilamında yer alan açıklamalara göre 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 261 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine; Harçlar Kanunu uyarınca eksik yatırılan 3,20 TL harcın karar düzeltme talep edenden alınmasına, 20.01.2016 gününde oyçokluğu ile karar verildi.
