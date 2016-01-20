@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "6. Hukuk Dairesi",
+  "chamber_as_listed": "6. Hukuk Dairesi",
+  "esas_no": "2015/6329",
+  "karar_no": "2016/146",
+  "decision_date": "2016-01-20",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=208273000",
+  "source_id": "208273000",
+  "source_sha256": "ffe9f624d38ba27c13a887a2668d66c7e556d37be03f8e26e746c6ecfb6514fe",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:208273000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
