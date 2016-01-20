@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2015/3268 E. , 2016/26 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “tasarrufun iptali” davasından dolayı bozma üzerine direnme yoluyla; Asliye Hukuk Mahkemesinden verilen 25.06.2013 gün ve 2013/128 E.- 2013/263 K. sayılı direnme kararının uygun bulunması nedeniyle Daireye gönderilmesini kapsayan ve Yargıtay Hukuk Genel Kurulu'ndan çıkan 13.05.2015 gün 2013/17–2087 Esas, 2015/1330 Karar sayılı ilamın, karar düzeltme yoluyla incelenmesi davalılardan ...vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulu'nca dilekçe, düzeltilmesi istenen ilam ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Temyiz ilamında yer alan açıklamalara göre 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 261 TL para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine; Harçlar Kanunu uyarınca eksik yatırılan 3,20 TL harcın karar düzeltme talep edenden alınmasına, 20.01.2016 gününde oyçokluğuyla karar verildi.
