@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12531 E. , 2016/649 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve resmi belgenin düzenlenmesinde yalan beyan suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul Anadolu 11. Ağır Ceza Mahkemesiyle İstanbul Anadolu 39. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 39. Asliye Ceza Mahkemesinin 27/01/2015 gün ve 2013/514 E. 2015/88 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/01/2016 tarihinde oybirliğiyle karar verildi.
