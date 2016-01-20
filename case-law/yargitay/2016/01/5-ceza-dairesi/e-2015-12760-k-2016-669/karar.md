@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12760 E. , 2016/669 K.
+
+"İçtihat Metni"Açığa imzanın kötüye kullanılması suçundan sanıklar ... ve ...'ün yapılan yargılanmaları sırasında; Kuşadası 3. Asliye Ceza Mahkemesiyle Söke 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Söke 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kuşadası 3. Asliye Asliye Ceza Mahkemesinin 17/03/2015 gün ve 2014/571 E. 2015/270 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/01/2016 tarihinde oybirliğiyle karar verildi.
