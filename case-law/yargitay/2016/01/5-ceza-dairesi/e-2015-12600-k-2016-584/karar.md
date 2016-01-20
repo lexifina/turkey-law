@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12600 E. , 2016/584 K.
+
+"İçtihat Metni"Yağmaya teşebbüs ve hakaret suçlarından sanık ...'in yapılan yargılanması sırasında; Vezirköprü Asliye Ceza Mahkemesiyle Vezirköprü Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Vezirköprü Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Vezirköprü Ağır Ceza Mahkemesinin 22/06/2015 gün ve 2015/57 E. 2015/48 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/01/2016 tarihinde oybirliğiyle karar verildi.
