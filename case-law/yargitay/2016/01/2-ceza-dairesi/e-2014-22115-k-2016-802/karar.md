@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2014/22115 E. , 2016/802 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+O yer Cumhuriyet savcısının temyiz isteminin yalnızca sanık ... hakkında kurulan hükme yönelik olduğu sanık ... hakkında kurulan hükme yönelik temyiz itirazı olmadığı belirlenerek yapılan incelemede;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, yine hüküm tarihine kadar yapılan yargılama gideri toplamı, 5271 sayılı CMK'nun 324/4 maddesinde atıfta bulunulan 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutar olan 20 TL'den az (16 TL) olduğu halde yargılama giderinin sanıktan tahsiline karar verilmiş ise de, hüküm kesinleşinceye kadar yapılacak yargılama giderlerinin de toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıktan tahsili gereken yargılama giderinin yukarda açıklanan terkin edilmesi gereken miktardan az olması halinde Devlet Hazinesi üzerinde bırakılmasının infaz aşamasında değerlendirilmesi mümkün görülmüş ve dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Sanık ...'nın internet kafede bulundukları sırada müştekiden cep telefonunu görüşme yapma bahanesiyle istediği, müştekinin de telefonunu çıkartıp verdiği, bilahare sanığın suça konu telefonla internet kafeden çıkıp gittiğinin anlaşılması karşısında; eyleminin, 5237 sayılı TCK'nın 142/1-b maddesinde düzenlenen “bina veya eklentileri içinde muhafaza altına alınmış olan eşya hakkında hırsızlık” suçunu oluşturacağı gözetilmeden, suçun hukuki nitelendirmesinde yanılgıya düşülerek aynı Kanun'un 141/1. maddesinin uygulanması suretiyle eksik ceza tayini,
+2- Sanık ...'nın Ankara 16. Asliye Ceza Mahkemesinin 01/07/2010 tarih ve 2009/1236-2010/606 sayılı ilamı ile kasıtlı suçtan mahkumiyetinin 5237 Sayılı TCK'nın 58/1-2-b madde ve fıkraları gereğince tekerrüre esas olması nedeniyle hükmolunan cezanın aynı maddenin 6.fıkrası gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş o yer Cumhuriyet savcısı ve sanık ...'nun temyiz itirazları bu itibarla yerinde görüldüğünden hükmün istem gibi BOZULMASINA, 20/01/2016 gününde oybirliğiyle karar verildi.
