@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12759 E. , 2016/670 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ...'in yapılan yargılanması sırasında; Muğla 1. Ağır Ceza Mahkemesiyle Bodrum Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Muğla 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bodrum Ağır Ceza Mahkemesinin 04/11/2015 gün ve 2015/159 E. 2015/122 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/01/2016 tarihinde oybirliğiyle karar verildi.
