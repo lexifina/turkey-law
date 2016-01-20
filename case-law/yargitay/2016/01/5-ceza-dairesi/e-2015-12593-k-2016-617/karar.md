@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12593 E. , 2016/617 K.
+
+"İçtihat Metni"Hakaret, tehdit ve kişilerin huzur ve sükununu bozma suçlarından sanık ...'ın yapılan yargılanması sırasında; Milas 3. Asliye Ceza Mahkemesiyle Muğla 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Milas 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muğla 2. Asliye Ceza Mahkemesinin 26/06/2015 gün ve 2015/278 E. 2015/436 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/01/2016 tarihinde oybirliğiyle karar verildi.
