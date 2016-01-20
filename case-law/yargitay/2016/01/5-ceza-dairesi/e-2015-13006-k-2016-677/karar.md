@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13006 E. , 2016/677 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Malatya 1. Asliye Ceza Mahkemesiyle İstanbul 48. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 48. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Malatya 1. Asliye Ceza Mahkemesinin 04/11/2013 gün ve 2013/762 E. 2013/856 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/01/2016 tarihinde oybirliğiyle karar verildi.
