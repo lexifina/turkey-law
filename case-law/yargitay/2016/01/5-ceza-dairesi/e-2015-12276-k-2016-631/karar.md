@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12276 E. , 2016/631 K.
+
+"İçtihat Metni"Hakaret ve hukuki ilişkinin tahsili amacıyla yağma suçlarından sanık ...'nın yapılan yargılanması sırasında; Ünye Ağır Ceza Mahkemesiyle Fatsa 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ünye Ağır Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Fatsa 1. Asliye Ceza Mahkemesinin 02/07/2015 gün ve 2015/315 E. 2015/414 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/01/2016 tarihinde oybirliğiyle karar verildi.
