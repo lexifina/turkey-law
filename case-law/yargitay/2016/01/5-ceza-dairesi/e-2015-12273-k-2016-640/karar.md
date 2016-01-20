@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12273 E. , 2016/640 K.
+
+"İçtihat Metni"Konut dokunulmazlığını ihlal, yaralama, hakaret, kamu malına zarar verme ve görevi yaptırmamak için direnme suçlarından sanık ...'nın ve hakaret suçundan sanık ...'ın yapılan yargılanmaları sırasında; Adıyaman 2. Asliye Ceza Mahkemesiyle Adıyaman 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adıyaman 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Adıyaman 1. Ağır Ceza Mahkemesinin 15/05/2015 gün ve 2015/179 E. 2015/197 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/01/2016 tarihinde oybirliğiyle karar verildi.
