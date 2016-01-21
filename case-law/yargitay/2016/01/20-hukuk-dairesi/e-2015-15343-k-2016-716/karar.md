@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2015/15343 E. , 2016/716 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline itiraz davasında ... İcra Hukuk ile ... 2. Asliye Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeniyle yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dava, sıra cetvelinde sıraya itiraza ilişkindir.
+... İcra Hukuk Mahkemesince, davacının itirazının sıra cetveline şikayet kapsamında değerlendirilemeyeceği ve alacağa da itiraz edildiği gerekçesiyle görevsizlik kararı verilmiştir.
+... 2. Asliye Hukuk Mahkemesi tarafından ise, davacının sıra cetvelinde sırasına itiraz ettiği, alacağın esas ve miktarına itiraz etmediği gerekçesi ile görevsizlik yönünde hüküm kurulmuştur.
+İcra ve İflas Kanununun 142. maddesine göre sıra cetveline itiraz davaları, kural olarak genel mahkemede görülür; itiraz sadece sıraya ve icra müdürünün icra hukuku kurallarına uygun davranmadığına ilişkin ise görev icra mahkemesindedir. (İİK m. 142/son)
+Somut olayda davacı, kendi alacağı olan motorlu taşıtlar vergisi alacağının 1. sırada yer alması gerektiği halde 2. sırada yer aldığını belirterek ... 2. İcra Müdürlüğünün 24.003.2015 tarihli 2014/2490 Esas sayılı sıra cetveli kararının iptaline karar verilmesini talep etmiştir. Davacının alacağın sadece sırasına ilişkin itirazda bulunduğu anlaşılmakla, uyuşmazlığın icra hukuk mahkemesince görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince ... İcra Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 21/01/2016 tarihinde oy birliğiyle karar verildi.
