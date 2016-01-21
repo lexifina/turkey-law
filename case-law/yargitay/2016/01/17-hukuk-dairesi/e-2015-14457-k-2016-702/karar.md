@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/14457 E. , 2016/702 K.
+
+"İçtihat Metni"Davacılar ..., ... ile davalılar ..., ..., ..., ..., ..., ..., ..., ... ... aralarındaki dava hakkında ...Asliye Hukuk Mahkemesinden verilen 9.5.2012 gün ve 2012/127 E, 105 K sayılı hükmün Dairemizin 29.1.2015 gün ve 2014/1733 E, 2015/1117 K sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davacı ... ve davalılar tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 265,00 TL para cezasının davacı ... ve 265,00 TL para cezasının da davalılardan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 3,20 TL kalan red harçlarının karar düzeltme isteyen davacı ... ve davalılardan alınmasına 21.1.2016 tarihinde oybirliğiyle karar verildi.
