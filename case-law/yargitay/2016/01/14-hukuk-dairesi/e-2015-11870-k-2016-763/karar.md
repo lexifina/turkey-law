@@ -1,0 +1,13 @@
+14. Hukuk Dairesi 2015/11870 E. , 2016/763 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 12.04.2012 gününde verilen dilekçe ile mirasta denkleştirme istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 23.01.2014 günlü hükmün Yargıtayca incelenmesi davalı tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, mirasta denkleştirme istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalı temyiz etmiştir.
+Tarafların murisi .............'ın ölümünden önce yaklaşık 10 yıl kızı ...'ın yanında kaldığı ve mirasçılardan ...'ın babasına ait ......... Bankası Uzunköprü şubesinde bulunan hesabından 29.187,21 TL'yi 11.07.2011 tarihinde çektiği uyuşmazlık konusu değildir.
+Türk Medeni Kanununun 669. maddesinin 1. fıkrasında yasal mirasçıların mirasbırakandan kanundaki miras paylarına mahsuben elde ettikleri sağlararası karşılıksız kazandırmaları denkleştirmeyi sağlamak için terekeye geri vermekle birbirlerine karşı yükümlü oldukları; 2. fıkrasında miras bırakanın çeyiz veya kuruluş sermayesi vermek ya da bir mal varlığını devretmek veya borçtan kurtarmak v.b. gibi karşılık almaksızın alt soyuna yapmış olduğu kazandırmaların aksi mirasbırakan tarafından açıkça belirtilmiş olmadıkça denkleştirmeye tabi olacağı hükme bağlanmıştır. TMK'nın anılan maddesine göre altsoy açısından karşılıksız kazandırmada miras payına mahsup edilmek üzere hareket edildiği yönünde karine olup; kural olarak denkleştirme söz konusudur. Kazandırmanın miras payına mahsuben verilmediğinin ispat yükü kazandırmadan yararlanan davalıya düşer.
+Somut olaya gelince; mahkemece öncelikle ispat yükünün altsoy olan ...'ın üzerinde olduğu gözetilerek karşılıksız kazandırmanın miras payına mahsuben olmaksızın ve iade edilmemek koşuluyla kendisine verilip verilmediğinin araştırılması, miras payına mahsuben verilmediğinin tespit edilmesi halinde bu kez 29.187,21 TL'nin ..... Bankası ....... Şubesinden çekildiği 11.07.2011 tarihinden murisin vefat tarihi olan 20.02.2012 tarihine kadar muris ve bakmakla yükümlü olduğu eşi ........ için yapılan muhtemel giderler hesaplanarak bu paradan mahsubu ile kalan miktar üzerinden denkleştirme yapılması gerekirken yazılı şekilde karar verilmesi doğru görülmemiş, bu sebeple hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 21.01.2016 tarihinde oybirliği ile karar verildi.
