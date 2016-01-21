@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12193 E. , 2016/732 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Batman 2. Asliye Ceza Mahkemesiyle Batman 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve Batman 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Batman 2. Asliye Ceza Mahkemesinin 08/04/2015 gün ve 2015/167 E. 2015/285 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/01/2016 tarihinde oybirliğiyle karar verildi.
