@@ -1,0 +1,16 @@
+12. Ceza Dairesi 2015/5739 E. , 2016/785 K.
+
+"İçtihat Metni"Tebliğname no : 12 - 2015/5068
+Mahkemesi : Amasya 3. Asliye Ceza Mahkemesi
+Tarihi : 25/11/2014
+Numarası : 2014/183 - 2014/212
+Suç : Trafik güvenliğini tehlikeye sokma
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Mahkemece 13.10.2011 tarihinde sanık hakkında TCK'nın 179/3-2, 62. maddeleri gereğince 25 gün hapis cezasından ibaret mahkumiyet hükmünün açıklanmasının geri bırakılmasına karar verildiği, söz konusu kararın 15.11.2011 tarihinde kesinleştiği, denetim süresi içinde sanığın yeniden kasıtlı bir suç işlemesi nedeniyle Amasya 1. Sulh Ceza Mahkemesi tarafından sanık hakkında TCK'nın 179/3-2, 62, 50/1-a, 52. maddeleri gereğince 1000 TL Adli para cezasına hükmolunduğu, bu ikinci suçtan kurulan mahkumiyet hükmünün suç tarihinin 05.05.2014 olduğunun anlaşıldığı, bunun üzerine mahkemece ilk hükme yönelik dosya yeniden ele alınarak, hükmün açıklanmasına dair kararını kapsayan dosyanın incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+CMK'nın 231. maddesinin 11. fıkrasında, denetim süresi içerisinde kasten yeni bir suçun işlenmesi halinde veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranılması halinde mahkemece hükmün açıklanacağı belirtilmiş olup, bu iki halin gerçekleştiğinin saptanması durumunda, mahkemece yapılacak işlem, önceden verilen ancak, hükmün açıklanmasının geri bırakılması kararına konu olması nedeniyle hukuki varlık kazanmayan hükmün açıklanmasından ibarettir. Bu iki şarttan birine aykırılık nedeniyle hükmün açıklanması halinde mahkemece, uygulanmasında yasal zorunluluk bulunduğu halde, hükmün açıklanmasının geri bırakılması kararı verilmesi nedeniyle uygulanamayan yasal hükümler hariç olmak üzere önceki hükümde bir değişiklik yapılmayacağından, yeniden kurulan hüküm de önceden verilen hükmün infazını sağlamaya yöneliktir.
+Türk Ceza Kanunu'nun 50/3. bendinde yer alan "Daha önce hapis cezasına mahkûm edilmemiş olmak koşuluyla, mahkûm olunan otuz gün ve daha az süreli hapis cezası ile fiili işlediği tarihte onsekiz yaşını doldurmamış veya altmışbeş yaşını bitirmiş bulunanların mahkûm edildiği bir yıl veya daha az süreli hapis cezası, birinci fıkrada yazılı seçenek yaptırımlardan birine çevrilir." şeklindeki düzenleme karşısında, daha önce hapis cezasına mahkûm edilmemiş bulunan sanık hakkında tayin olunan 25 gün kısa süreli hapis cezasının 50/1. maddede öngörülen seçenek yaptırımlardan birine çevrilmesinde zorunluluk bulunduğunun gözetilmemesi,
+Kabul ve uygulamaya göre de;
+Sanık hakkında TCK'nın 53. maddesi tatbik edilirken, Anayasa Mahkemesinin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının gözetilmesinde zorunluluk bulunması;
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince hükmün isteme uygun olarak BOZULMASINA; 21.01.2016 tarihinde oybirliğiyle karar verildi.
