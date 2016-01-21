@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13031 E. , 2016/770 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; Bergama Ağır Ceza Mahkemesiyle Manavgat 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Manavgat 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bergama Ağır Ceza Mahkemesinin 11/11/2015 gün ve 2015/154 E. 2015/112 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/01/2016 tarihinde oybirliğiyle karar verildi.
