@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12184 E. , 2016/723 K.
+
+"İçtihat Metni"298 sayılı Yasaya muhalefet, resmi belgede sahtecilik ve görevi kötüye kullanma suçlarından sanık ...'un yapılan yargılanması sırasında; İstanbul 18. Asliye Ceza Mahkemesiyle İstanbul 13. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 13. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 18. Asliye Ceza Mahkemesinin 14/04/2015 gün ve 2014/352 E. 2015/119 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/01/2016 tarihinde oybirliğiyle karar verildi.
