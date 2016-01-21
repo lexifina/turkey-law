@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12203 E. , 2016/710 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Ankara Batı 2. Asliye Ceza Mahkemesiyle Afyonkarahisar 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara Batı 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Afyonkarahisar 2. Asliye Ceza Mahkemesinin 06/06/2014 gün ve 2014/298 E. 2014/261 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/01/2016 tarihinde oybirliğiyle karar verildi.
