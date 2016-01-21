@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "5. Daire",
+  "chamber_as_listed": "Danıştay 5. Daire Başkanlığı",
+  "esas_no": "2015/6949",
+  "karar_no": "2016/136",
+  "decision_date": "2016-01-21",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=205078800",
+  "source_id": "205078800",
+  "source_sha256": "40f329d95d03563bb01489dd72a0556dc86b56106d2cedcd4b13e21a940f8f9d",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:205078800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
