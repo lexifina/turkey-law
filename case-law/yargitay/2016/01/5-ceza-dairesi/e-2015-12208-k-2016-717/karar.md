@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12208 E. , 2016/717 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; Bakırköy 20. Asliye Ceza Mahkemesiyle Bakırköy 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 20. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 2. Ağır Ceza Mahkemesinin 14/02/2013 gün ve 2013/65 E. 2013/105 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/01/2016 tarihinde oybirliğiyle karar verildi.
