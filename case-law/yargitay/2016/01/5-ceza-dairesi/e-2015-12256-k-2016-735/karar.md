@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12256 E. , 2016/735 K.
+
+"İçtihat Metni"298 sayılı Yasaya muhalefet suçundan sanık ...'un yapılan yargılanması sırasında; İstanbul 85. Asliye Ceza Mahkemesiyle İstanbul 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 85. Asliye Ceza Mahkemesinin 26/05/2015 gün ve 2014/700 E. 2015/419 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/01/2016 tarihinde oybirliğiyle karar verildi.
