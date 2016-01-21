@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13088 E. , 2016/788 K.
+
+"İçtihat Metni"Hükümlü veya tutuklunun kaçması suçundan sanık ...'ın yapılan yargılanması sırasında; Sakarya 4. Asliye Ceza Mahkemesiyle Gölpazarı Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sakarya 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gölpazarı Asliye Ceza Mahkemesinin 11/09/2015 gün ve 2015/108 E. 2015/177 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/01/2016 tarihinde oybirliğiyle karar verildi.
