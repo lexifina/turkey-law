@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13086 E. , 2016/792 K.
+
+"İçtihat Metni"Yaralama ve hakaret suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Andırın Asliye Ceza Mahkemesiyle Kahramanmaraş 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Andırın Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen Kahramanmaraş 1. Ağır Ceza Mahkemesinin itirazı yerinde bularak, kaldırılmasına karar verdiği, Kahramanmaraş ilinde birden fazla Ağır Ceza Mahkemesi bulunduğu, kararın kesin nitelikte olduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının bulunmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/01/2016 tarihinde oybirliğiyle karar verildi.
