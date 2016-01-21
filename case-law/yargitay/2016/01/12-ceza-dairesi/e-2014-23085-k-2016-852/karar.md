@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2014/23085 E. , 2016/852 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : Beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gece saat 21:44 sıralarında sevk ve idaresindeki araçla park halinde bulunan araca çarpan sanığın, kaza tespit tutanağı tanzim edildiği sırada olay yerinden kaçtığı, bu nedenle alkol muayenesinin yapılamadığı, olaydan yaklaşık 10 saat sonra emniyete gelen sanığın saat 09:35 itibariyle devlet hastanesinde yapılan muayenesinde 43 promil alkollü olduğunun tespit edildiği, sanığın savunmasında, müştekiye ait araca çarptıktan sonra korktuğunu, olay yerinden kaçtığını, olaya dair birşey hatırlamadığını, polis ekibinin geldiğini görmediğini, eve gittiğinde 2 şişe bira içtiğini beyan ettiği, kolluk kuvvetleri tarafından tanzim edilen 27/10/2013 tarihli tutanakta, olay yerinde sanık ile yapılan görüşmede, sanıktan alkol kokusu geldiğinin, sanığın ayakta durmakta zorlandığının belirtildiği, müşteki ... ve tanık Serkan Atmaca'nın aynı mahiyetteki kolluk beyanlarında, olay anında sanığın alkol koktuğunu ve ayakta duramadığını, araçta bira şişesi olduğunu ifade ettikleri, tüm dosya kapsamından güvenli sürüş yeteneğini kaybettiği anlaşılan sanığın atılı suçtan mahkumiyetine karar verilmesi gerektiği halde, beraatine karar verilmesi isabetsiz olup, mahalli Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün isteme uygun olarak BOZULMASINA, 21/01/2016 tarihinde oybirliğiyle karar verildi.
