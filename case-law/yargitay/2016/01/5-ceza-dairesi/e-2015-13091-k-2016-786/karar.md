@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13091 E. , 2016/786 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ...'nun yapılan yargılanması sırasında; İstanbul 7. Ağır Ceza Mahkemesiyle İstanbul 60. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 60. Asliye Ceza Mahkemesinin 06/10/2015 gün ve 2015/1056 E. 2015/826 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/01/2016 tarihinde oybirliğiyle karar verildi.
