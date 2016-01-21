@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12209 E. , 2016/708 K.
+
+"İçtihat Metni"Güveni kötüye kullanma ve hırsızlık suçlarından sanık ...'nın yapılan yargılanması sırasında; Didim 1. Asliye Ceza Mahkemesiyle Bodrum 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bodrum 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Didim 1. Asliye Ceza Mahkemesinin 22/05/2014 gün ve 2014/143 E. 2014/242 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/01/2016 tarihinde oybirliğiyle karar verildi.
