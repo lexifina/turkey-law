@@ -1,0 +1,8 @@
+13. Ceza Dairesi 2016/3 E. , 2016/1022 K.
+
+"İçtihat Metni"
+Mala zarar verme, hırsızlığa teşebbüs ve işyeri dokunulmazlığını bozmaya teşebbüs suçlarından sanık ... hakkında yapılan duruşma sonunda; sanığın anılan suçlardan mahkumiyetine ilişkin.... Asliye Ceza Mahkemesi'nce verilen 08.10.2013 tarih 84-710 sayılı hükmün sanık temyizi üzerine Dairemizin 10.12.2015 tarih ve 2014/34129 - 2015/19785 sayılı ilamı ile işyeri dokunulmazlığını bozmaya teşebbüs suçunun oybirliği ile bozulması yolundaki kararına karşı, Yargıtay Cumhuriyet Başsavcılığının 31.12.2015 tarih ve 6-2013/398230 itiraz sayılı yazısı ile sanığın işyerinin kepenginin asma kilidini kurcalamaya başlaması ile işyeri dokunulmazlığının ihlali suçunun icrai hareketlerine başlamış olduğunu, anılan suç teşebbüs aşamasında kalmış olsa dahi sanığın hırsızlığa teşebbüs suçunun yanında işyeri dokunulmazlığını bozmaya teşebbüs suçundan da cezalandırılması gerektiğinden, ilamın işyeri dokunulmazlığını bozmaya teşebbüs suçu bakımından düzelterek onanması yönünde itiraz talebinde bulunulması üzerine dosya Daireye gönderilmekle okunarak gereği görüşülüp düşünüldü:
+
+T Ü R K M İ L L E T İ A D I N A
+
+Dairemizin anılan kararında usul ve yasaya aykırı bir yön bulunmaması nedeniyle Yargıtay C.Başsavcılığının 31.12.2015 tarih ve 6-2013/398230 sayılı itiraz istemi yerinde görülmemiş olduğundan itirazın REDDİ ile 5271 sayılı CMK’nın 308/2. fıkrası uyarınca Dairemizin 10.12.2015 tarih ve 2014/34129 - 2015/19785 sayılı kararı ile ilgili itirazı incelemek üzere dosyanın Yargıtay Ceza Genel Kuruluna GÖNDERİLMESİNE, 21.01.2016 tarihinde oy birliği ile karar verildi.
