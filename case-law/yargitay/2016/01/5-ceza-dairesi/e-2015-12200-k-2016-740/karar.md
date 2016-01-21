@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12200 E. , 2016/740 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ...'nın yapılan yargılanması sırasında; Kırıkkale 2. Asliye Ceza Mahkemesiyle Kırıkkale Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kırıkkale Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırıkkale 2. Asliye Ceza Mahkemesinin 17/06/2014 gün ve 2013/351 E. 2014/288 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/01/2016 tarihinde oybirliğiyle karar verildi.
