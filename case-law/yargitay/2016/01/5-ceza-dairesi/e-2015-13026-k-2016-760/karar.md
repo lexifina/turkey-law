@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13026 E. , 2016/760 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ...'in yapılan yargılanması sırasında; Bahçesaray Asliye Ceza Mahkemesiyle Hizan Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bahçesaray Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hizan Asliye Ceza Mahkemesinin 25/02/2015 gün ve 2015/22 E. 2015/34 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/01/2016 tarihinde oybirliğiyle karar verildi.
