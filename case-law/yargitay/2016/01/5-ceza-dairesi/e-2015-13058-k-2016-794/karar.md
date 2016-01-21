@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13058 E. , 2016/794 K.
+
+"İçtihat Metni"5607 sayılı Kanuna muhalefet suçundan sanık ...'in yapılan yargılanması sırasında; Bakırköy 1. Asliye Ceza Mahkemesiyle Niğde 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Niğde 1. Asliye Ceza Mahkemesinin 06/03/2015 gün ve 2015/139 E. 2015/236 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/01/2016 tarihinde oybirliğiyle karar verildi.
