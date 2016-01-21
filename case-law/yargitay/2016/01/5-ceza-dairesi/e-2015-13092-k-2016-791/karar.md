@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13092 E. , 2016/791 K.
+
+"İçtihat Metni"2313 sayılı Kanuna aykırılık suçundan sanıklar ... ile ...'nin yapılan yargılanmaları sırasında; Sürmene Asliye Ceza Mahkemesiyle Trabzon 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sürmene Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Trabzon 2. Ağır Ceza Mahkemesinin 27/08/2015 gün ve 2015/175 E. 2015/139 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/01/2016 tarihinde oybirliğiyle karar verildi.
