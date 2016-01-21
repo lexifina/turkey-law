@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12187 E. , 2016/737 K.
+
+"İçtihat Metni"Yaralama, hakaret ve tehdit suçlarından sanıklar ... ve ...'nun yapılan yargılanmaları sırasında; Silivri 3. Asliye Ceza Mahkemesiyle Silivri Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Silivri 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silivri Ağır Ceza Mahkemesinin 02/10/2015 gün ve 2015/229 E. 2015/229 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/01/2016 tarihinde oybirliğiyle karar verildi.
