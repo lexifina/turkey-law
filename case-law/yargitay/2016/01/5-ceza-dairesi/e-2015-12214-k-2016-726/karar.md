@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12214 E. , 2016/726 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ...'un yapılan yargılanması sırasında; Ceyhan (Kapatılan) 2. Sulh Ceza Mahkemesiyle Ceyhan 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ceyhan (Kapatılan) 2. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ceyhan 1. Ağır Ceza Mahkemesinin 12/06/2014 gün ve 2014/87 E. 2014/176 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/01/2016 tarihinde oybirliğiyle karar verildi.
