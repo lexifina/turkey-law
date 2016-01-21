@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12201 E. , 2016/712 K.
+
+"İçtihat Metni"Resmi belgenin düzenlenmesinde yalan beyan suçundan sanık ...'ın yapılan yargılanması sırasında; İstanbul (Kapatılan) Anadolu 34. Sulh Ceza Mahkemesiyle Elazığ (Kapatılan) 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Elazığ (Kapatılan) 1. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul (Kapatılan) Anadolu 34. Sulh Ceza Mahkemesinin 09/12/2013 gün ve 2013/1183 E. 2013/552 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/01/2016 tarihinde oybirliğiyle karar verildi.
