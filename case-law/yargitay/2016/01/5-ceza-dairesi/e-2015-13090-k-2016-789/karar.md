@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13090 E. , 2016/789 K.
+
+"İçtihat Metni"Özel belgede sahtecilik suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Burhaniye 1. Ağır Ceza Mahkemesiyle Ayvalık 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve Burhaniye 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ayvalık 1. Asliye Ceza Mahkemesinin 07/07/2015 gün ve 2014/161 E. 2015/288 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/01/2016 tarihinde oybirliğiyle karar verildi.
