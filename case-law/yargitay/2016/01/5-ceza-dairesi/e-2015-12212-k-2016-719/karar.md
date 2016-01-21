@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12212 E. , 2016/719 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu veya uyarıcı madde kabul etmek veya bulundurmak, infaz kurumuna veya tutukevine yasak eşya sokma suçlarından sanık ...'nin yapılan yargılanması sırasında; Elazığ 1. Asliye Ceza Mahkemesiyle Elazığ 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Elazığ 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elazığ 2. Ağır Ceza Mahkemesinin 10/10/2014 gün ve 2014/337 E. 2014/237 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/01/2016 tarihinde oybirliğiyle karar verildi.
