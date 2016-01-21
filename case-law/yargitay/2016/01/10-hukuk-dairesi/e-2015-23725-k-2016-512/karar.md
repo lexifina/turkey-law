@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/23725 E. , 2016/512 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-) ... adına Av. ... ve 2-) ... adına Av. ... arasındaki dava hakkında... Asliye Hukuk (İş) Mahkemesi’nden verilen 15.10.2015 gün ve 2014/332-2015/560 E.-K. sayılı hükmün temyiz yolu ile incelenmesi davalılar vekilleri tarafından istenilmesi üzerine dosya incelendi, gereği düşünüldü :
+Dava konusu döneme ait dönem bordroları, davacının işe giriş bildirgeleri, Kurumda bulunan özlük dosyası, Kuruma verilen davacı ile ilgili eksik gün nedenlerine ilişkin belgeler, Kurum denetim raporu gibi belgeler davalı Kurum’dan, davacının işyerinde tutulan özlük dosyası işverenden celbedilerek ve 22.06.2015 tarihli bilirkişi raporu ile incelenmesine rağmen dosyaya eklenmediği anlaşılan ücret bordroları, puantaj kayıtları da dosyaya eklendikten sonra gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu eksiklik giderilip dosya geldikten sonra incelenmesine, 21.01.2016 gününde oybirliğiyle karar verildi.
