@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2015/25000 E. , 2016/1776 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+1-İşin niteliği bakımından temyiz tetkikatının duruşmalı olarak yapılmasına HUMK.nun 438. ve İİK'nun 366. maddeleri hükümleri müsait bulunmadığından bu yoldaki isteğin reddi oybirliğiyle kararlaştırıldıktan sonra işin esası incelendi:
+2-Borçluların temyiz itirazlarının incelenmesinde:
+Sair temyiz itirazları yerinde değil ise de;
+Borçluların, birleşen 2014/848 Esas sayılı dava ile alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibinin kesinleşmesinden sonra oluşan zamanaşımı nedeniyle icranın geri bırakılmasına karar verilmesini talep ettikleri anlaşılmıştır.
+Takip dayanağı belge, kambiyo senedi niteliğinde bono olduğundan, olaya, tanzim tarihi itibariyle yürürlükte olan mülga 6762 Sayılı TTK. nun 690.maddesi göndermesiyle 661, 662 ve 663.maddelerinin uygulanması gerekir. T.T.K.’nun 662. maddesinde zaman aşımını kesen sebepler “dava açılması, takip talebinde bulunulması, davanın ihbar edilmesi veya alacağın iflas masasına bildirilmesi” şeklinde sınırlı olarak sayılmıştır. TTK. nun 662.maddesinde zamanaşımını keseceği belirtilen dava açılmasından anlaşılması gereken alacaklı tarafından açılan alacak davası olup, borçlu tarafından açılacak davada alacaklı durumundaki davalının itirazını defi yolu ile ileri sürdüğü cihetle borçlu tarafından alacaklı aleyhine açılan menfi tespit davasının da bu nedenle zamanaşımını kesmesi gerekir. Nitekim Yargıtay HGK. nun 20.1.1996 tarih 1996/12–654 esas 1996/805 karar sayılı kararı ile de aynı ilke kabul edilmiştir.
+Öte yandan, alacaklı tarafından icra takibinin devamını sağlamaya yönelik olarak yapılan icra takip işlemleri de zamanaşımını keser. TTK. nun 663/2.maddesine göre ise, zamanaşımının kesilmesi ile kesildiği tarihten itibaren yeni bir süre işlemeye başlar.
+Yukarıda yapılan açıklamalar dikkate alındığında İstanbul .Ağır Ceza Mahkemesi 2014/113 Esas (eski İstanbul Anadolu 12.Ağır Ceza Mahkemesi 2008/368Esas) sayılı dosyasından adam öldürme, yağma vs. suçlardan dolayı açılan ceza davası TTK. nun 662.maddesinde öngörülen davalardan olmadığından zamanaşımını kesmez.
+O halde mahkemece, birleşen dava yönünden zamanaşımı itirazının esasının incelenerek oluşacak sonuca göre karar verilmesi gerekirken ceza davasının zamanaşımını kestiği gerekçesi ile eksik yazılı şekilde hüküm tesisi isabetsizdir.
+
+SONUÇ : Borçluların temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 21.01.2016 gününde oybirliğiyle karar verildi.
