@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12206 E. , 2016/707 K.
+
+"İçtihat Metni"5607 sayılı Yasaya muhalefet suçundan sanık ...'ın yapılan yargılanması sırasında; Diyarbakır 1. Asliye Ceza Mahkemesiyle Kütahya 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kütahya 1. Asliye Ceza Mahkemesinin 10/12/2013 gün ve 2013/740 E. 2013/868 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/01/2016 tarihinde oybirliğiyle karar verildi.
