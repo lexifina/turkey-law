@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13067 E. , 2016/762 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ...'ın yapılan yargılanması sırasında; Yozgat Ağır Ceza Mahkemesiyle Sorgun Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sorgun Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yozgat Ağır Ceza Mahkemesinin 22/10/2015 gün ve 2015/199 E. 2015/139 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/01/2016 tarihinde oybirliğiyle karar verildi.
