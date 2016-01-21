@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/12199 E. , 2016/739 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ...'nin yapılan yargılanması sırasında; Sakarya 2. Asliye Ceza Mahkemesiyle Sakarya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 6. maddesi hükmüne ve Sakarya 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sakarya 1. Ağır Ceza Mahkemesinin 29/09/2015 gün ve 2015/196 E. 2015/288 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/01/2016 tarihinde oybirliğiyle karar verildi.
