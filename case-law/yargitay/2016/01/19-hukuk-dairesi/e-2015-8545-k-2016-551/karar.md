@@ -1,0 +1,13 @@
+19. Hukuk Dairesi 2015/8545 E. , 2016/551 K.
+
+"İçtihat Metni"ESAS NO : ...
+KARAR NO : ...
+
+ESAS NO :....
+KARAR NO : ...
+
+Y A R G I T A Y İ L A M I
+
+Asıl dosya davacısı ve birleşen dosya davalısı ....... ile asıl dosya davalısı ve birleşen dosya davacısı ...aralarındaki tazminat davası hakkında....Mahkemesinden verilen 24.02.2015 gün ve..E.-. ....K. sayılı hükmün asıl dosya davacısı ve birleşen dosya davalısı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Asıl dosya davacısı ve birleşen dosya davalısı vekili, asıl davanın reddine ve birleşen davanın kabulüne yönelik verilen kararları temyiz etmesine rağmen, birleşen davaya ilişkin olarak nispi temyiz harcı ve temyiz yoluna başvurma harcı yatırmıştır. Birleşen davalar bağımsızlıklarını koruduklarından dosyada asıl dava yönünden de davacı vekilince temyiz harçlarının yatırıldığına dair bilgi ve belge bulunmadığından, temyiz harcının asıl dosya için de tamamlanması ve yatırılması için muhtıra çıkartılarak, HUMK'nun 434/3 maddesi uyarınca işlem yapıldıktan sonra gönderilmesi için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 22.01.2016 gününde oybirliğiyle karar verildi.
