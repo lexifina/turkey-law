@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "10. Daire",
+  "chamber_as_listed": "Danıştay 10. Daire Başkanlığı",
+  "esas_no": "2015/2854",
+  "karar_no": "2016/384",
+  "decision_date": "2016-01-22",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=199036900",
+  "source_id": "199036900",
+  "source_sha256": "027ed0ba98ece9c78b0d9d0c9453d0ad9e6fb48324a9aa683221a8ba265b00dc",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:199036900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
