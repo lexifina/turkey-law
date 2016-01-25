@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2014/12704 E. , 2016/1021 K.
+
+"İçtihat Metni"Tebliğname No : 7 - 2012/254867
+MAHKEMESİ : Ahlat Asliye Ceza Mahkemesi
+TARİHİ : 19/04/2012
+NUMARASI : 2011/77 (E) ve 2012/127 (K)
+SUÇ : 4926 sayılı Yasaya Muhalefet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+M.. isimli şahsın işlettiği F... isimli işyerinde çok sayıda kaçak sigara olduğu ve sigaraların sanık M... tarafından satıldığına dair ihbar üzerine M...'in işyerinde yapılan aramada ele geçirilen sigaralar nedeniyle sanığın sigaraları satarken yakalandığı gerekçesiyle cezalandırılmasına karar verilmiş ise de sigaraların yakalandığı işyerinin M...'e ait olduğu ve sanığın savunmasında sigaraların kendisinin satmadığını beyan etmesi karşısında tutanak tanıklarının olaya ilişkin beyanları alınarak sanığın olay yerinde ne şekilde bulunduğu ve sigaraları satarken görülüp görülmediği belirlendikten sonra sonucuna göre karar verilmesi gerektiğinin gözetilmemesi,
+Kabule göre ise;
+1-4926 sayılı Yasa'nın 34. maddesinin son fıkrasında öngörülen bu maddenin uygulanmasında para cezasına esas alınacak değer, gümrük idaresince belirlenen değerdir" düzenlemesindeki "gümrük idaresince" ibaresinin hükümden önce 30.12.2008 gün ve 27096 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 18.09.2008 gün ve 2006/47 Esas, 2008/144 karar sayılı kararı ile Anayasaya aykırı görülerek iptal edildiği de dikkate alınmak suretiyle, dava konusu eşyanın uzman bilirkişi tarafından tespit edilen CİF değeri üzerinden Gümrük İdaresi'ne tespit ettirilecek gümrüklenmiş değere göre yeniden ödeme önerisi tebliğ edilerek sonucuna göre bir karar verilmesi gerekirken ödeme önerisinin yerine getirilmediğinden bahisle yazılı şekilde karar verilmesi,
+2-4926 sayılı yasa nedeniyle tayin edilen tazmini nitelikle adli para cezası uygulamasında, 5237 sayılı TCK'nın 52/4. maddesi gereğince taksit yapılamayacağının gözetilmemesi,
+3-4926 sayılı Kaçakçılıkla Mücadele Kanununda atılı eylemin müeyyidesi adli para cezasını, 5607 sayılı Kaçakçılıkla Mücadele Kanununda ise hürriyeti bağlayıcı cezanın yanında adli para cezasını da içermekte olduğu; kısa süreli hürriyeti bağlayıcı cezanın 5237 sayılı TCK.nun 50.maddesi gereğince adli para cezasına veya diğer seçenek yaptırımlara çevrilmesi halinde verilen sonuç ceza itibariyle 5607 sayılı Yasa'nın sanık lehine olabileceği gözetilerek;
+Suç tarihinde yürürlükte bulunan 4926 sayılı Kaçakçılıkla Mücadele Kanunu ile suç tarihinden sonra 31.03.2007 tarihinde yürürlüğe giren 5607 sayılı Kaçakçılıkla Mücadele Kanununun ilgili bütün hükümleri uygulanarak elde edilecek sonuçların birbiriyle karşılaştırılması ve karar yerinde tartışılması suretiyle lehe olan yasanın belirlenmesi ve sonucuna göre hüküm kurulması gerekirken, denetime olanak verecek şekilde bu husus tartışılmadan yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, sanığın cezada kazanılmış hakkının saklı tutulmasına 25/01/2016 tarihinde oybirliğiyle karar verildi.
