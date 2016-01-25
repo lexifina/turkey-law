@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2015/25393 E. , 2016/1844 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Ödeme emri tebliğ işleminin usulsüzlüğü iddiası İİK'nun 16. maddesi kapsamında şikayet olup aynı maddenin 1. fıkrası uyarınca öğrenme tarihinden itibaren yedi günlük sürede yapılması gerekir. Şikayet dilekçesinde tebliğ işleminin usulsüzlüğünün ileri sürülmemiş olması nedeniyle tebligat usulsüzlüğü iddiasının temyiz aşamasında dikkate alınamayacağının anlaşılmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 29,20 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 25/01/2016 gününde oybirliğiyle karar verildi.
