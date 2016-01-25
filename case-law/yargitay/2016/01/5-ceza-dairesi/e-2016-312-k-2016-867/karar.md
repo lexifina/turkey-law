@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/312 E. , 2016/867 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'in yapılan yargılanması sırasında; Kayseri 9. Asliye Ceza Mahkemesiyle Kayseri 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kayseri 9. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kayseri 3. Ağır Ceza Mahkemesinin 13/11/2015 gün ve 2015/330 E. 2015/295 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/01/2016 tarihinde oybirliğiyle karar verildi.
