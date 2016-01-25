@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13201 E. , 2016/847 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında; Küçükçekmece 13. Asliye Ceza Mahkemesiyle İzmir 13. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Küçükçekmece 13. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 13. Asliye Ceza Mahkemesinin 17/04/2015 gün ve 2015/308 E. 2015/275 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/01/2016 tarihinde oybirliğiyle karar verildi.
