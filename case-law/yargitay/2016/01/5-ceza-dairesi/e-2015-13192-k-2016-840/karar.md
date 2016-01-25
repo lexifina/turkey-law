@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13192 E. , 2016/840 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ...'ın yapılan yargılanması sırasında; Konya 3. Ağır Ceza Mahkemesiyle Konya 20. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Konya 20. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 3. Ağır Ceza Mahkemesinin 16/09/2015 gün ve 2015/215 E. 2015/264 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/01/2016 tarihinde oybirliğiyle karar verildi.
