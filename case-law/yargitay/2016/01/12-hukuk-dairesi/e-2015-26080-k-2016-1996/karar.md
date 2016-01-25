@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/26080 E. , 2016/1996 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Şikayetçi icra mahkemesine yazılı dilekçesi ile yaptığı başvuruda;... Vergi Dairesi tarafından, almakta olduğu emekli maaşına, kuruma olan vergi borcu nedeniyle haciz konulduğunu, ancak mevzuat gereği emekli maaşından kesinti yapılmasının mümkün olmadığını ileri sürerek maaşına konulan haczin kaldırılmasını talep etmiş, mahkemece; şikayetin kabulü ile haczin kaldırılmasına karar verilmiştir.
+İcra mahkemeleri, İİK'nun 4.maddesi gereğince, icra müdürlüğü işlemlerine karşı yapılan itiraz ve şikayetleri incelemekle görevlidir. Vergi daireleri tarafından, vergi borcunun tahsili amacıyla 6183 sayılı Yasa hükümlerine göre yapılan işlemlere yönelik şikayetler idari işlem niteliğinde olup, bu konudaki şikayetlerin, 2576 sayılı Bölge İdare Mahkemeleri, İdare Mahkemeleri ve Vergi Mahkemeleri'nin Kuruluşu ve Görevleri Hakkında Kanun'un 6/b. maddesi hükmüne göre vergi mahkemelerine yapılması gerekmektedir.
+Mahkemece, yukarıda açıklanan nedenlerle yargı yolu nedeniyle şikayet dilekçesinin reddine karar verilmesi gerekirken; işin esasının incelenerek yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 25.01.2016 gününde oybirliğiyle karar verildi.
