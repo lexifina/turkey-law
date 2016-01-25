@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13187 E. , 2016/834 K.
+
+"İçtihat Metni"Silahlı terör örgütü kurup yönetmek suçundan sanık ...'ın yapılan yargılanması sırasında; İskenderun 1. Ağır Ceza Mahkemesiyle Siirt Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İskenderun 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Siirt Ağır Ceza Mahkemesinin 04/05/2015 gün ve 2015/80 E. 2015/120 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/01/2016 tarihinde oybirliğiyle karar verildi.
