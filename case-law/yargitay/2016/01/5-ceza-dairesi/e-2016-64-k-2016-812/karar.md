@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/64 E. , 2016/812 K.
+
+"İçtihat Metni"Özel belgede sahtecilik ve dolandırıcılık suçlarından sanık ...'in yapılan yargılanması sırasında; Konya 1. Ağır Ceza Mahkemesiyle Konya 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Konya 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 1. Ağır Ceza Mahkemesinin 09/06/2015 gün ve 2015/143 E. 2015/203 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/01/2016 tarihinde oybirliğiyle karar verildi.
