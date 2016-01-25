@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/51 E. , 2016/821 K.
+
+"İçtihat Metni"İletişimin tespiti istemi üzerine yapılan yargılama sırasında; Kütahya 1. Ağır Ceza Mahkemesiyle Kütahya Sulh Ceza Hakimliği arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine, 12/12/2014 tarih ve 29203 sayılı Resmi Gazete'de yayımlanan 6572 sayılı Kanunun 42. maddesiyle değişik CMK'nın 135/1. maddesi hükmüne ve Kütahya 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kütahya Sulh Ceza Hakimliğinin 16/11/2015 gün ve 2015/1556 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/01/2016 tarihinde oybirliğiyle karar verildi.
