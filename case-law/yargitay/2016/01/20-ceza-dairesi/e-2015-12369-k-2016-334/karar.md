@@ -1,0 +1,12 @@
+20. Ceza Dairesi 2015/12369 E. , 2016/334 K.
+
+"İçtihat Metni"Mahkeme : Asliye Ceza Mahkemesi
+Suç : Kenevir ekme
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun ile 2313 sayılı Kanun'da yapılan değişiklikler gözetilerek yapılan incelemede:
+5271 sayılı CMK'nun 231/11. madde ve fıkrasında “Sanığın denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde, mahkeme hükmü açıklar. Ancak mahkeme, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkümiyet hükmü kurabilir” şeklindeki düzenlemeye göre, sanık hakkında 26/06/2009 tarihinde 10 ay hapis cezasına hükmedildikten sonra hükmün açıklanmasının geri bırakılmasına karar verildiği ve sanığın deneme süresi içinde kasıtlı bir suçtan mahkum olması karşısında, 5271 sayılı CMK'nın 231/11 madde ve fıkrası uyarınca açıklanması geri bırakılan hükmün aynen açıklanmasına karar verilmek ile yetinilmesi gerektiği halde, hükmedilen hapis cezasının adli para cezasına çevrilmesine karar verilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içerisindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile aşağıda belirtilen dışındaki yaptırımların doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak; Gün olarak belirlenen para cezasının, adli para cezasına çevrilmesi sırasında 5271 sayılı CMK’nın 232/6. maddesi hükmüne aykırı olarak; uygulanan kanun maddesinin gösterilmemesi,
+Kanuna aykırı, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, CMUK’nın 321. maddesi gereğince hükmün BOZULMASINA; ancak, bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasının (1). bölümünün 5. paragrafına "günlüğü" ibaresinden sonra gelmek üzere "TCK'nın 52/2. maddesi uyarınca" ibaresi eklenmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 25/01/2016 tarihinde oybirliğiyle karar verildi.
