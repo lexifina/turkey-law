@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13202 E. , 2016/848 K.
+
+"İçtihat Metni"Ankara C.Başsavcılığı tarafından yürütülen soruşturma kapsamında el konulan aracın sahibine iade edilmesi talebi üzerine yapılan yargılama sırasında; Ankara Batı 1. Sulh Ceza Hakimliğiyle Gebze 2. Sulh Ceza Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Ankara Batı 1. Sulh Ceza Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen Gebze 2. Sulh Ceza Hakimliğinin 27/08/2015 gün ve 2015/2239 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/01/2016 tarihinde oybirliğiyle karar verildi.
