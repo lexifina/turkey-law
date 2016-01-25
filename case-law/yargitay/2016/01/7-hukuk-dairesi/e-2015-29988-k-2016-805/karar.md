@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2015/29988 E. , 2016/805 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+Taraflar arasında görülen dava sonucunda verilen Direnme kararının süresi içinde davacı vekili tarafından temyiz edilmekle temyiz isteğinin süresinde olduğu ve Dairemizin 6352 sayılı Kanun'un 40.maddesi ile eklenen 5521 sayılı İş Mahkemeleri Kanunu'nun geçici ikinci maddesi uyarınca öncelikle inceleme yetkisi olduğu anlaşılmakla dosya incelendi, gereği konuşulup düşünüldü:
+Dairemiz ile yerel mahkeme arasındaki uyuşmazlık, davacının tanık delili ile ispatladığı fazla mesai ve ulusal bayram genel tatil alacaklarına uygulanacak hakkaniyet indiriminin makul oranda olup olmadığı noktasında toplanmaktadır.
+Dairemizin "...Mahkemece davacının fazla çalışma ve ulusal bayram genel tatil alacakları tanık beyanları ile ispatlandığından (%50)'şer oranda hakkaniyet indirimi yapılmıştır. Dosya kapsamına göre davacı 21.12.2000 ile 28.05.2012 tarihleri arasında davalı işyerinde çalışmış olup, çalışma süresi ve yaptığı iş dikkate alındığında mahkemece yapılan (%50) oranındaki hakkaniyet indirim miktarı fazladır. Şu haliyle, daha uygun bir oranda hakkaniyet indirimi yapılması için karar bozulmalıdır." gerekçesi ile verdiği bozma kararının, usul ve yasaya uygun olmasına, yerleşik uygulamanın da bu yönde bulunmasına göre direnme kararının yerinde olmadığı anlaşıldığından, temyiz incelemesi yapılmak üzere dosyanın 5521 sayılı İş Mahkemeleri Kanununun geçici ek ikinci maddesi uyarında yetkili ve görevli YARGITAY HUKUK GENEL KURULU'NA GÖNDERİLMESİNE, 25/01/2016 gününde oybirliğiyle karar verildi.
