@@ -1,0 +1,19 @@
+14. Hukuk Dairesi 2015/17617 E. , 2016/831 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 24.05.2013 gününde verilen dilekçe ile satış vaadi sözleşmesi nedeniyle tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 08.04.2014 günlü hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, tapu iptali ve tescil istemine ilişkindir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, taraf vekilleri temyiz etmişlerdir.
+Hükmün verilmesinden ve kararın temyizinden sonra davacılar vekili 30.06.2015 tarihli dilekçe ile davadan feragat ettiklerini, davalılar vekilinin de temyizden feragat etmiş olması nedeniyle dosyanın Yargıtay'dan istenmesini talep etmiştir.
+Dairemizin 07.09.2015 tarihli ve 2014/14763 Esas, 2015/7878 Karar sayılı mahalline iade kararından sonra davacılar vekili Av. ...'in dosyaya sunmuş olduğu ...... Noterliğinin 07.12.2015 tarihli ve 17683 yevmiye numaralı vekaletnamesinde davadan feragat yetkisi olduğu anlaşılmıştır.
+Davalılar vekili 30.06.2015 havale tarihli dilekçesi ile temyizden feragat etmiştir.
+Yargıtay Hukuk Genel Kurulu 19.12.2012 tarihli 2012/13-1369 Esas, 2012/1221 sayılı Kararının gerekçesinde ayrıntılı olarak açıklandığı üzere; kural olarak davadan feragatin temyiz isteğinden vazgeçme yanında daha geniş kapsamlı olduğu aşikârdır. Zira birincide temyiz dilekçesinin reddine karar vermekle yetinilecek, diğerinde ise feragatin hukuki niteliği gereği bu konuda karar verilmek üzere mahkeme kararı bozulacaktır. Aynı zamanda verilen bu iki dilekçenin birbirinin devamı niteliğinde olduğu ve davadan feragatin bir yerde temyizden feragat isteğini de içereceği görüşü ile davadan feragat isteği esas alınarak çözüme ulaşılması gerektiği görüşü benimsenmiştir.
+HMK'nın 307. maddesinde feragatin, davacının, talep sonucundan kısmen veya tamamen vazgeçmesi olduğu belirtilmiştir. Aynı kanunun 308. maddesi gereğince de; kabul, davacının talep sonucuna, davalının kısmen veya tamamen muvafakat etmesidir. Kabul, ancak tarafların üzerinde serbestçe tasarruf edebilecekleri davalarda hüküm doğurur.
+HMK'nın "Feragat ve kabulün şekli" başlıklı 309. maddesi hükmüne göre de feragat ve kabul, dilekçeyle veya yargılama sırasında sözlü olarak yapılır. Feragat ve kabulün hüküm ifade etmesi, karşı tarafın ve mahkemenin muvafakatine bağlı değildir. Kısmen feragat veya kabulde, feragat edilen veya kabul edilen kısmın, dilekçede yahut tutanakta açıkça gösterilmesi gerekir. Feragat ve kabul, kayıtsız ve şartsız olmalıdır.
+Yukarıda belirtildiği üzere feragatin kati bir hükmün hukuki neticelerini hasıl edeceği hükme bağlanmıştır. Yine belirtmek gerekir ki feragatin geçerliliği karşı tarafın muvafakatine bağlı değildir. Etkisini onu yapanın tek yönlü irade beyanı ile doğurur. Bu nedenle mahkemece verilen kararın davacının davadan feragati hakkında mahkemesince bir karar verilmek üzere bozulması gerekir. Yargıtay'ın yerleşmiş uygulamaları da bu doğrultudadır (11.04.1940 tarihli ve 70 sayılı Yargıtay İçtihadı Birleştirme Kararı, Yargıtay Hukuk Genel Kurulunun 27.05.1992 tarihli ve 1992/2-250/364 sayılı Kararları).
+Açıklanan nedenlerle davacılar vekilinin yukarıda belirtilen 30.06.2015 tarihli davadan feragat istemini içerir dilekçesi incelenerek sonucuna göre mahkemece bir karar verilmek üzere hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair hususların şimdilik incelenmesine yer olmadığına, peşin yatırılan temyiz harcının istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere 25.01.2016 gününde oybirliği ile karar verildi.
