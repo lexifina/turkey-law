@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2015/15217 E. , 2016/850 K.
+
+"İçtihat Metni"Davacılar ..., ... ve ... ile davalılar ... ve ... arasındaki dava hakkında ...14. Asliye Hukuk Mahkemesi'nce verilen 05/09/2013 gün ve 2013/95 Esas 2013/383 Karar sayılı hükmün, Dairemizin 11/06/2015 gün ve 2013/21324 Esas 2015/8503 Karar sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davacılar vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+a)Manevi tazminat yönünden karar düzeltme isteminin incelenmesinde;
+6100 Sayılı HMK.nun Geçici 3/2.maddesi delaletiyle, HUMK.nun 427/5, 440/III-1.maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2015 tarihinden itibaren 12.690,00 TL'ye çıkarılmıştır. Davacılar tarafından toplam 10.000,00 TL manevi tazminat talep edilmiş olup hüküm anılan tarihten sonra incelenmekle davacılar vekilinin manevi tazminat yönünden karar düzeltme dilekçesinin reddi gerekmiştir.
+b)Maddi tazminat yönünden karar düzeltme isteminin incelenmesinde;
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere, uygulanması gereken uzamış ceza zamanaşımı süresinin 5 yıl olmasına rağmen maddi hata sonucu 7 yıl 6 ay olduğunun belirtilmesinin sonuca etkili olmamasına göre, 6100 Sayılı HMK.nın geçici 3. maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 265,00 TL para cezasının davacılardan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 3,20 TL kalan red harcının karar düzeltme isteyen davacılardan alınmasına 25/01/2016 tarihinde oybirliğiyle karar verildi.
