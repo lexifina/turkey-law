@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/50 E. , 2016/817 K.
+
+"İçtihat Metni"5607 sayılı Yasaya muhalefet suçundan yürütülen soruşturma esnasında kaçakçılık fiilinin işlenmesinde kullanılan araçlar hakkında el koyma talebine ilişkin yapılan yargılama sırasında; Ankara 5. Ağır Ceza Mahkemesiyle Ankara 5. Sulh Ceza Hakimliği arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Ankara 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 5. Sulh Ceza Hakimliğinin 09/11/2015 gün ve 2015/4345 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/01/2016 tarihinde oybirliğiyle karar verildi.
