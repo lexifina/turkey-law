@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/65 E. , 2016/813 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve iftira suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; İstanbul Anadolu 10. Ağır Ceza Mahkemesiyle İstanbul Anadolu 17. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve İstanbul Anadolu 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 17. Asliye Ceza Mahkemesinin 16/07/2015 gün ve 2015/423 E. 2015/499 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/01/2016 tarihinde oybirliğiyle karar verildi.
