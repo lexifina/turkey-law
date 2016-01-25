@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/52 E. , 2016/807 K.
+
+"İçtihat Metni"Soruşturma aşamasında telekominikasyon yoluyla iletişimin tespitine yönelik talebe ilişkin olarak yapılan yargılama sırasında; Gaziantep 5. Ağır Ceza Mahkemesiyle Gaziantep 1. Sulh Ceza Hakimliği arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine, 12/12/2014 tarih ve 29203 sayılı Resmi Gazete'de yayımlanan 6572 sayılı Kanunun 42. maddesiyle değişik CMK'nın 135/1. maddesi hükmüne ve Gaziantep 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 1. Sulh Ceza Hakimliğinin 09/12/2015 gün ve 2015/6127 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/01/2016 tarihinde oybirliğiyle karar verildi.
