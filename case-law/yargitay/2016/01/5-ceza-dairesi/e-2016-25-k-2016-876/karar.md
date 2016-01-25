@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/25 E. , 2016/876 K.
+
+"İçtihat Metni"İftira suçundan sanık ...'in yapılan yargılanması sırasında; İstanbul Anadolu 32. Asliye Ceza Mahkemesiyle İstanbul 73. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 32. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 73. Asliye Ceza Mahkemesinin 02/07/2015 gün ve 2015/256 E. 2015/460 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/01/2016 tarihinde oybirliğiyle karar verildi.
