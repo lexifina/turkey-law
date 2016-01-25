@@ -1,0 +1,8 @@
+18. Hukuk Dairesi 2015/5327 E. , 2016/946 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... aralarındaki ... Köyü 343 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili davasına dair ... Asliye Hukuk Mahkemesinden verilen 16.05.2012 günlü ve 2011/88-2012/236 sayılı hükmün bozulması hakkında Dairece verilen 15.12.2014 günlü ve 2014/17332- 18338 sayılı ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Düzeltilmesi istenilen Yargıtay ilamında açıklanan gerekçelere göre düzeltme dileğinde ileri sürülen sebepler HUMK.nun 440. maddesindeki yazılı hallerden hiç birisine uymadığından vaki düzeltme isteğinin REDDİNE, 25.01.2016 gününde oybirliğiyle karar verildi.
