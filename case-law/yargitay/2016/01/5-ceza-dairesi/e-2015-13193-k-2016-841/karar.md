@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13193 E. , 2016/841 K.
+
+"İçtihat Metni"Yaralama ve ruhsatsız ateşli silahlarla mermileri satın alma veya taşıma veya bulundurma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Ankara 6. Ağır Ceza Mahkemesiyle Haymana Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Haymana Asliye Ceza Mahkemesinin görevsizlik kararına karşı sanık müdafii tarafından itiraz edilmiş olduğu, bu itirazın incelenerek kararın kesinleşmesi sağlanmadan dosyanın Dairemize gönderildiği, bu haliyle henüz görev ihtilafı oluşmadığı anlaşıldığından, gereği için incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 25/01/2016 tarihinde oybirliğiyle karar verildi.
