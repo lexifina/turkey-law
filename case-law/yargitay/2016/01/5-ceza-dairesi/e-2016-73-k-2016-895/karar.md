@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/73 E. , 2016/895 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ...'ın yapılan yargılanması sırasında; Ankara 3. Asliye Ceza Mahkemesiyle Ankara 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 10. Ağır Ceza Mahkemesinin 19/11/2015 gün ve 2015/465 E. 2015/287 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/01/2016 tarihinde oybirliğiyle karar verildi.
