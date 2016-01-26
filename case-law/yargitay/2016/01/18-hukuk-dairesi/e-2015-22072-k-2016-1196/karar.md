@@ -1,0 +1,10 @@
+18. Hukuk Dairesi 2015/22072 E. , 2016/1196 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el koyma nedenine dayalı olarak ... İli ... İlçesi ... Mahallesi 4756 ada 177 parsel sayılı taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Dava konusu taşınmazın (fiilen el atılan ve proje bütünlüğü dikkate alınarak) bedelinin ödenmesine karar verilen kısımlarına ilişkin, toplam tazminat bedelinin infazda tereddüt oluşturmayacak şekilde hüküm fıkrasında belirtilmemesi ve taşınmazın bedeline hükmedilen kısımlarından fen bilirkişi raporunda 11,921 m², 2,765 ve 0,310 m² olarak gösterilen bölümleri hakkında tescil-terkine ilişkin hüküm kurulmaması doğru değil ise de, bu yanılgıların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, gerekçeli kararın hüküm fıkrasının 1.bendinde yer alan “Davanın kabulüne, 10.000,00 TL” ibaresi çıkarılarak yerine “Davanın kabulüne, davacının payına isabet eden kamulaştırmasız el koyma nedeniyle ödenmesi gereken tazminat bedelinin 868.046,65 TL olduğunun tespiti ile taleple bağlı kalmak üzere 10.000,00 TL” yazılmak ve 2.bendin sonuna “aynı rapor ve krokide 11,921 m² asfalt olarak belirtilen kısımda davacı hissesinin tapu kaydının iptali ile yol olarak terkinine, yine aynı raporda 0,310 m² ve 2,765 m² olarak belirtilen kısımlardaki davacı payının iptali ile davalı idare adına tesciline” ibaresi yazılmak suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA,temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 26.01.2016 gününde oybirliğiyle karar verildi.
