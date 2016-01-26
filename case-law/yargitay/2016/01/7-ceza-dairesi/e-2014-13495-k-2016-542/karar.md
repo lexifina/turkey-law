@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/13495 E. , 2016/542 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Adli sicil kaydında silinme koşulları oluşan ilamları bulunan, CMK.nun 231. maddesinde düzenlenn hükmün açıklanmasının geri bırakılması müessesesine objektif koşullar yönünden engel hali bulunmayan, talimat mahkemesinde alınan savunmasında hükmün açıklanmasının geri bırakılmasına karar verilmesini talep eden ve talimat ekinde KEMT varakası bulunmadığından kamu zararından haberdar olmayan sanığa, davaya konu eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplamı olan miktarın kamu zararı olduğunun bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunu'nun 231/9 fıkrası da gözetilerek bir karar verilmesi gerekirken; talimatla savunması alınan sanığın olumsuz kişiliğe sahip olduğuna ilişkin mevcut bir delill ve tutanaklara yansıyan bir husus da bulunmadığı halde "sanık kamu zararını gidermediğinden ve sabıkasında elektrik enerjisi hakkında hırsızlık ve karşılıksız çek keşide etmek suçlarından sabıkaları bulunduğu anlaşıldığından, sanığın sabıkalı kişiliği nazara alınarak suç işlemekten kaçınacağı kanaati hasıl olmadığından..." şeklindeki ve "yasal koşulları oluşmadığından 51. maddenin uygulanmasına yer olmadığın" şeklindek yasal olmayan ve yetersiz gerekçeler ile hükmün açıklanmasının geri bırakılmasına ve TCK 51. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte olan 1412 sayılı CMUK.nun 321. maddesi uyarınca hükmün BOZULMASINA, 26/01/2016 gününde oybirliğiyle karar verildi.
