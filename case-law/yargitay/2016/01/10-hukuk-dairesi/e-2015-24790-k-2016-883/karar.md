@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2015/24790 E. , 2016/883 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... aralarındaki dava hakkında... İş Mahkemesi'nden verilen 07.11.2013 günlü ve 2011/265-2013/381 karar sayılı hükmün, davalılar avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dairemizin 15.09.2015 tarih ve 2014/9880- 2015/15063 sayılı geri çevirme kararı uyarınca belirtilen eksikliklerin giderilmesi amacıyla davalı ... adına Av. ...'a muhtıra tebliğ edilmişse de sonucu hakkında bir karar verilmemiştir.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3'üncü maddesi gözetilerek, Hukuk Usûlü Muhakemeleri Kanunu'nun 434'üncü maddesi ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadi Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, karar veren Hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.
+Böyle olunca da;
+1) Yatırılan temyiz harcının hangi davalı adına yatırıldığı tespit edildikten sonra,
+2)Adına temyiz harcı yatırılmayan davalılar yönünden temyiz dilekçesinin reddi yönüne gidilirse ilgili ek kararın davalılar vekiline tebliğ edilerek temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan iade edilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 26.01.2016 gününde oybirliğiyle karar verildi.
