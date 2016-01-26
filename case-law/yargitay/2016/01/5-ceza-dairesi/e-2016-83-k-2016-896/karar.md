@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/83 E. , 2016/896 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanıklar ... ve ...'un yapılan yargılanmaları sırasında; Kırıkkale 3. Asliye Ceza Mahkemesiyle Kırıkkale Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Kırıkkale Ağır Ceza Mahkemesinin itiraz üzerine verdiği 23/11/2015 gün ve 2015/868 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kırıkkale Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırıkkale 3. Asliye Ceza Mahkemesinin 15/10/2015 gün ve 2015/106 E. 2015/519 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/01/2016 tarihinde oybirliğiyle karar verildi.
