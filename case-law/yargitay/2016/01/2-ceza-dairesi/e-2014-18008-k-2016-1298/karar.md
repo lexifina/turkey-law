@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2014/18008 E. , 2016/1298 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı iptal kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, sanığın adli sicil kaydında bulunan ... Sulh Ceza Mahkemesinin 02/12/2010 tarih ve 515 – 935 sayılı kararında TCK'nın 58. maddesinin uygulanması nedeniyle sanığın ikinci kez mükerrir olduğunun gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamış, yapılan duruşmaya toplanan delillere mahkemenin soruşturma sonuçlarına uygun oluşan kanaat ve takdirine göre diğer itirazlar yerinde görülmemiştir. Ancak;
+Daha ağır cezayı içeren ... Asliye Ceza Mahkemesinin 22/08/2008 tarih ve 1279 - 150 sayılı kararının tekerrüre esas alınması gerekirken, ... Asliye Ceza Mahkemesinin 13/12/2007 tarih ve 1304 – 1720 sayılı kararının mükerrirliğe esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK’nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, sanık hakkında ... Asliye Ceza Mahkemesinin 22/08/2008 tarih ve 1279 - 150 sayılı kararına konu hırsızlık suçundan verilen 1 yıl 6 ay hapis cezasına ilişkin kararın mükerrirliğe esas alınmasına, ancak karşı temyiz bulunmaması nedeniyle 1412 sayılı CMUK'nın 326/son maddesi uyarınca sanığın kazanılmış hakkı korunarak, 5275 sayılı Kanun'un 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın, ... Asliye Ceza Mahkemesinin 13/12/2007 tarih ve 1304 – 1720 sayılı kararına konu 1 yıl hapis cezası esas alınarak belirlenmesine karar verilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 26/01/2016 gününde oybirliğiyle karar verildi.
