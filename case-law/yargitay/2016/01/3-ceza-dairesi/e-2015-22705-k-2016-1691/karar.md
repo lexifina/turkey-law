@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2015/22705 E. , 2016/1691 K.
+
+"İçtihat Metni"Tebliğname No : 3 - 2015/95103
+MAHKEMESİ : Elazığ ... Asliye Ceza Mahkemesi
+TARİHİ : 10/02/2015
+NUMARASI : 2014/423 (E) ve 2015/76 (K)
+
+Gereği görüşülüp düşünüldü;
+Sanık hakkında 5237 sayılı TCK'nin 53/1. maddesinde belirtilen hak yoksunluklarına karar verilmemiş ise de, 5237 sayılı TCK'nin 53/1. maddesinde belirtilen hak yoksunlukları, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı iptal kararı da gözetilerek infaz aşamasında dikkate alınabileceğinden, bu husus bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, Mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 26/01/2016 gününde oybirliğiyle karar verildi.
