@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2015/10316 E. , 2016/972 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı, aracıyla 06/01/2015 günü seyir halinde iken şiddetli yağış nedeniyle yol yüzeyinin kaldırıma kadar su ile kaplı olmasından dolayı kaza geçirdiğini ve aracında maddi hasar oluştuğunu, kazanın ... Belediyesi'ne ait rögar kapağının açık kalmasından dolayı meydana geldiğini, Belediyenin rögar kapağını açık unuttuğunu ve kaza mahallinde rögar kapağının açık olduğuna ilişkin herhangi bir işaret ve levha da koymadığını, ... Sulh Hukuk Mahkemesi'nin 2015/1 D.İş sayılı dosyası ile tespit yaptıklarını belirterek tespit masrafları ile tüm alacaklarının davalıdan tahsilinin talebi ile 20.672 TL değer üzerinden dava açmıştır.
+Davalı vekili, görev itirazında bulunmuş, davacının soyut beyanlarına istinaden tespit yapıldığını, bilirkişi raporlarının objektif olmayıp ve mevzuata aykırı olduğunu, rögar kapağının kapalı olduğunu, davacının kusurundan dolayı müvekkiline sorumluluk atfedilemeyeceğini, talep edilen hasar miktarının fahiş olduğunu savunmuştur.
+
+Mahkemece, davanın kabulü ile 20.672,00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı vekilince temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan tazminat istemine ilişkindir.
+Davaya konu olayda, rögar kapağının açık kalması nedeniyle kazanın meydana geldiği iddiası ile davalı aleyhine husumet yöneltilmiştir.
+Görev konusu, kamu düzenine ilişkin olup yargılamanın her aşamasında mahkemece kendiliğinden (re'sen) dikkate alınması zorunludur.
+Belediyelerin de içerisinde bulunduğu kamu tüzel kişileri, kamu hizmeti görmekle yükümlü bulunmaları nedeniyle kamu hizmetleri sırasında verdikleri iddia olunan zararlardan dolayı oluşan sorumlulukları özel hukuk hükümlerine tabi değildir. Kamu tüzel kişilerinin yasalar tarafından kendilerine verilen görev ve yetkileri kullanması sırasında oluşan zararlar niteliği itibariyle hizmet kusurundan kaynaklanan zararlar olup, bu zararların tazmini amacıyla anılan idarelere karşı hizmet kusurlarına dayalı olarak İdari Yargılama Usulü Hakkındaki Kanun’un 2. maddesi hükmü uyarınca idari yargı yerinde tam yargı davası ikame edilmesi gerekmektedir.
+O halde mahkemece, hizmet kusuruna dayanılarak ... aleyhine açılan davanın HMK 114/1-b maddesi gereğince yargı yolu caiz olmadığından HMK 115/2.maddesi gereğince dava şartı yokluğu nedeniyle usulden reddine karar verilmesi gerekirken, yazılı olduğu biçimde karar verilmesi yerinde görülmemiştir.
+Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA, bozma sebebine ve şekline göre davalı vekilinin sair temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 26.01.2016 gününde oybirliğiyle karar verildi.
