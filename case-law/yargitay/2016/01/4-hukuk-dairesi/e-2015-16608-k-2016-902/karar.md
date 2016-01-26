@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2015/16608 E. , 2016/902 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı .... vekili Avukat ... tarafından, davalı ... aleyhine 12/12/2011 gününde verilen dilekçe ile menfi tespit istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 12/02/2014 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalı vekilinin diğer temyiz itirazlarına gelince;
+Dava, 6183 sayılı Yasanın 79. maddesi gereğince açılmış menfi tespit istemine ilişkindir. Mahkemece istem kabul edilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1136 sayılı Avukatlık Kanunu'nun, 5904 sayılı Kanun'un 35. maddesi ile değişik 168. maddesindeki “6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun uygulanmasından doğan her türlü davalar için avukatlık ücreti tutarı maktu olarak belirlenir.” hükmü gereğince davacı lehine maktu vekalet ücreti verilmesi gerekirken nispi vekalet ücretine karar verilmesi usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de, bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, 6217 sayılı Kanun'un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen "Geçici madde 3" atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenlerle hüküm fıkrasının 6. bendinde yer alan “2.293,11 TL” ibaresinin silinerek yerine “1.500,00 TL” yazılmasına, davalının diğer itirazlarının ilk bentte gösterilen nedenlerle reddiyle kararın davalı yararına düzeltilmiş bu biçiminin ONANMASINA 26/01/2016 gününde oybirliğiyle karar verildi.
