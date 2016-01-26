@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2015/22510 E. , 2016/739 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Rücuan tazminat davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle davanın kabulüne ilişkin hükmün süresi içinde temyizen incelenmesini taraflar avukatlarınca istenilmesi ve davalı avukatınca duruşma talep etmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 26.01.2016 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmiştir. Duruşma günü davalı adına Av. ... ile karşı taraf adına Av. ... geldiler. Duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü.
+1- Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre davacı Kurum avukatının tüm, davalı avukatının sair temyiz itirazlarının reddi gerekir.
+2- Dava; 24.06.2008 tarihinde meydana gelen iş kazasında ölen sigortalı ...'nın hak sahiplerine bağlanan gelirden oluşan Kurum zararının tahsili istemine ilişkin olup, 5510 sayılı Kanunun 21. maddesiyle yeniden getirilen “sigortalı veya hak sahiplerinin işverenden isteyebilecekleri tutarlarla sınırlı” tazmin hükmünün, 5510 sayılı Kanunun yürürlüğü öncesinde gerçekleşen iş kazalarından kaynaklanan rücuan tazminat davalarında uygulanmasına olanak veren bir düzenleme bulunmadığı gözetildiğinde, davanın yasal dayanağı 506 sayılı Kanunun 26'ncı maddesinin birinci fıkrasıdır. Anılan maddede düzenlenmiş bulunan rücû davaları, kusur sorumluluğuna dayanmakta olup, iş kazasında kusurlu olanlar davacı Kurumun rücû alacağından kusurları karşılığı sorumludur.
+Somut olayda; davalı işverenin iş kazasının meydana gelmesindeki kusuru %80 olarak tespit edildiğine göre davalınn sorumluluğunun da belirlenen gelirlerin ilk
+peşin sermaye değerinin kusur karşılığı olduğu halde; Mahkemece peşin sermaye değerinin tümünün hüküm altına alınması usûl ve yasaya aykırı olup, bozma sebebidir.
+O hâlde, davalı avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, davalı avukatı yararına takdir edilen 1.350,00 TL duruşma avukatlık parasının davacıya yükletilmesine, temyiz harcının istek halinde davalıya iadesine, 26.01.2016 gününde oybirliğiyle karar verildi.
