@@ -1,0 +1,5 @@
+13. Ceza Dairesi 2016/4 E. , 2016/1235 K.
+
+"İçtihat Metni"Hırsızlık ve konut dokunulmazlığını ihlal suçlarından sanık ... ... hakkında yapılan duruşma sonunda; mahkumiyetine ilişkin Asliye Ceza Mahkemesince verilen 31.10.2013 tarih 2012/699 esas 2013/427 karar sayılı hükmün sanık tarafından temyizi üzerine Dairemizin 15.12.2015 tarih ve 2014/35431-2015/19971 sayılı ilamı ile konut dokunulmazlığını ihlal etme suçunun oy birliği ile bozulmasına dair kararına karşı, Yargıtay Cumhuriyet Başsavcılığı’nın 30.12.2015 tarih ve 2014/4260 sayılı itirazı ile dosya Daireye gönderilmekle okunarak gereği görüşülüp düşünüldü:
+TÜRK MİLLETİ ADINA
+Dairemizin anılan kararında usul ve yasaya aykırı bir yön bulunmaması nedeniyle Yargıtay Cumhuriyet Başsavcılığı’nın 30.12.2015 tarih ve 2014/4260 sayılı itiraz istemi yerinde görülmemiş olduğundan itirazın REDDİ ile 5271 sayılı CMK’nın 308/2. fıkrası uyarınca Dairemizin 15.12.2015 tarih ve 2014/35431-2015/19971 sayılı bozma kararı ile ilgili itirazı incelemek üzere dosyanın Yargıtay Ceza Genel Kuruluna GÖNDERİLMESİNE, 26.01.2016 tarihinde oybirliği ile karar verildi.
