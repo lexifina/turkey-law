@@ -1,0 +1,13 @@
+16. Hukuk Dairesi 2015/8935 E. , 2016/153 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ... ile aleyhine temyiz istenilen ... vekili Avukat ....., ... vekili Avukat ..., ... vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Dava konusu taşınmazlara komşu bulunan 112 ada 2, 15, 16, 19, 20, 22, 23, 25, 28, 29, 30, 31, 32, 34, 35, 36, 37, 38, 40, 41, 46, 48, 49, 107, 109, 122; 111 ada 3, 7, 5, 10, 13, 16, 21, 23, 24, 25, 26, 29, 30, 72, 73, 74, 75, 76, 77, 79, 80, 88, 93, 95, 99, 100, 101, 124, 125, 127, 175, 176, 178, 187, 193, 199, 200, 203, 205, 213, 215, 219, 220, 227, 231, 235, 237, 239, 247, 256, 257, 259, 262, 263, 265, 267, 268, 270, 273, 296, 297, 299, 310; 113 ada 3, 5, 8, 11, 10; 110 ada 5, 8; 116 ada 32, 33, 34, 35, 38, 39, 43, 45, 47; 114 ada 1, 3, 4; 115 ada 2, 3, 5 sayılı parsellerin kadastro tespit tutanaklarının onaylı suretleri ile varsa dayanağı kayıtlar ile tespitleri kesinleşmiş ise tapu kayıtlarının,
+2- Dava konusu 113 ada 4 ve 9 sayılı parseller ile etrafını gösterir birleşik kroki getirtilerek taşınmazlara doğudan komşu ... Köyünde kalan parsellerin ada ve parsel numaraları tespit edilerek komşu parsellerin onaylı tespit tutanakları suretleri ile dayanağı kayıtlar ile tespitleri kesinleşmiş ise tapu kayıtlarının,
+3- Dava konusu 111 ada 27 sayılı parsele batıdan komşu parsel tespit edilerek kadastro tespit tunatağının onaylı suretinin,
+4- Davacının dayandığı 27.11.1932 tarih, 135 sahife, 103 sıra numaralı tapu kaydının kadastro tespiti sırasında herhangi parsele revizyon görüp görmediği .... ve ...nden sorularak tapu kaydı revizyon görmüş ise kadastro tespit tutanağının onaylı suretinin,
+5- 27.11.1932 tarih, 135 sahife, 103 sıra numaralı tapu kaydının tesisinden itibaren tüm tedavüllerinin,
+6- ... kızı ... ile .... evlatları ..., ..., ..., ..., ..., ... ve ... adına aynı çalışma alanında belgesiz zilyetlikten tespit ve tescil edilen taşınmazlar bulunup bulunmadığı, ..., ... ve Hukuk Mahkemeleri Yazı İşleri Müdürlüğünden sorularak adı geçenler adına belgesizden verildiği bildirilen parsellerin kadastro tespit tutanaklarının onaylı suretlerinin dairesinden getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 26.01.2016 gününde oybirliğiyle karar verildi.
