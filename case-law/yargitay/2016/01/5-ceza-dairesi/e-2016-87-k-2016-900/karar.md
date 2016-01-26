@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/87 E. , 2016/900 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ...'ın yapılan yargılanması sırasında; İstanbul 7. Ağır Ceza Mahkemesiyle İstanbul 21. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 6. maddesi hükmüne ve İstanbul 21. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 7. Ağır Ceza Mahkemesinin 22/05/2015 gün ve 2013/387 E. 2015/261 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/01/2016 tarihinde oybirliğiyle karar verildi.
