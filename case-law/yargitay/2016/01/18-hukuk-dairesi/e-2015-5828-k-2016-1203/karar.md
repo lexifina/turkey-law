@@ -1,0 +1,13 @@
+18. Hukuk Dairesi 2015/5828 E. , 2016/1203 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, ... Mahallesi 2602 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+1-Dava konusu taşınmazın değerlendirme tarihi olan 12/03/2014 günü itibarıyla 1/1000 ölçekli uygulama imar planı içinde bulunup bulunmadığı, bu tarih itibariyle kesinleşmiş imar planı içinde olmadığının anlaşılması halinde, belediye veya mücavir alan sınırları içinde olup olmadığı, belediye ve altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma vd. gibi) yararlanıp yararlanmadığı, özellikle etrafının meskûn olup olmadığı, taşınmaz belediye nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca (nazım imar planı içinde bulunan ancak, belediye hizmetlerinden yararlanmayan ve meskûn yerler arasında yer almayan bir taşınmazın arsa olarak değerlendirilebilmesi için) bu plan kapsamına alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine uzaklığı, altyapı hizmetlerinden yararlanma ve ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma olasılıkları vs. hususlarının belediye başkanlığından,
+2-Dava konusu 11932 ada 46 parsel (eski 2602 parsel) sayılı taşınmazın 12/03/2014 olan değerlendirme, emsal olarak incelenen ... 514 ada 32, 559 ada 23 ve 512 ada 9 parsel sayılı taşınmazların değerlendirmeye esas alınan sırasıyla 19/02/2014, 05/03/2014 ve 11/03/2014 olan satış tarihleri itibariyle imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadıklarının, imar parseli iseler düzenleme ortaklık payının düşülüp düşülmediğinin, düşülmüş ise oranının belediye imar ve tapu müdürlüklerinden,
+3-Dava konusu taşınmaz ile emsal olarak incelenen yukarıda belirtilen parsellerin bulundukları cadde veya sokak itibariyle belediyece belirlenen 2014 yılındaki emlak vergisine esas asgari m² değerlerinin ilgili belediye başkanlığından,
+
+4-Dava konusu 11932 ada 46 parsel (eski 2602 parsel) sayılı taşınmaz ile emsal olarak incelenen... Mahallesi 514 ada 32, 559 ada 23 ve 512 ada 9 parsel sayılı taşınmazların ilk tesisinden itibaren tedavüllü tapu kayıtlarının tapu müdürlüğünden,
+Sorularak alınacak cevap yazılarının dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 26.01.2016 gününde oybirliğiyle karar verildi.
