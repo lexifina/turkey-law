@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2015/38885 E. , 2016/1765 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı bankadan konut kredisi kullandığını, kredinin kullanılması sırasında kendisinden toplam 3000 TL kesinti yapıldığını ileri sürerek haksız şekilde alınan toplam 3000 TL' nin mevduat hesaplarına uygulanan en yüksek yasal değişken faizi ile davalıdan tahsilini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+28.05.2014 tarihinde yürürlüğe giren 6502 Sayılı Tüketicinin Korunması Hakkında Kanunun 68.maddesine göre; "Değeri iki bin Türk Lirasının altında bulunan uyuşmazlıklarda ilçe tüketici hakem heyetlerine, üç bin Türk Lirasının altında bulunan uyuşmazlıklarda il tüketici hakem heyetlerine, büyük şehir statüsünde bulunan illerde ise iki bin Türk Lirası ile üç bin Türk Lirası arasındaki uyuşmazlıklarda il tüketici hakem heyetlerine başvuru zorunludur. 01.01.2015 tarihinden itibaren ilçe tüketici hakem heyetleri için üst parasal sınır 2200 TL, il tüketici hakem heyetleri için 3300 TL, büyükşehir statüsünde olan illerdeki il tüketici hakem heyetleri için parasal sınır 2200TL ile 3300 TL arasıdır. Bu değerlerin üzerindeki uyuşmazlıklar için tüketici hakem heyetlerine başvuru yapılamaz". Bu madde uyarınca dava tarihi 12.01.2015 olduğundan değeri 2200 Türk Lirasının altında bulunan uyuşmazlıklarda ilçe tüketici hakem heyetlerine, 3300 Türk Lirasının altında bulunan uyuşmazlıklarda il tüketici hakem heyetlerine, büyükşehir statüsünde bulunan illerde ise 2200 Türk Lirası ile 3300 Türk Lirası arasındaki uyuşmazlıklarda il tüketici hakem heyetlerine başvuru zorunludur. Bu husus dava şartı olup, Tüketici Mahkemelerince re'sen dikkate alınması gerekir. Hal böyle olunca da mahkemece, uyuşmazlığın esasına girilmeksizin dava dilekçesinin dava şartı noksanlığı nedeniyle usulden reddine karar verilmesi gerekirken, mahkemece; uyuşmazlığın tüketici mahkemesince çözümlenmesi gerektiği kabul edilerek ve davanın esasına girilerek hüküm tesisi usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan kararın davalı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 26/01/2016 gününde oybirliğiyle karar verildi.
