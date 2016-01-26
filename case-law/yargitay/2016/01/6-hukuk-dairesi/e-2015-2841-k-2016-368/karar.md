@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2015/2841 E. , 2016/368 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Kira bedelinin tespiti ve alacak
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı kira bedelinin tespiti ve alacak davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira bedelinin tespiti ve kira alacağı istemine ilişkindir. Mahkemece davanın kısmen kabulüne, 2000 yılından başlamak üzere kira sözleşmesinde yıllık olarak tespit edilen ve yıllık peşin ödenmesi kararlaştırılan 18 TL kira bedelinin 22.07.2000 tarihinden başlamak üzere dava açma tarihi olan 30.07.2000 tarihine kadar işleyecek yasal faiziyle birlikte davalıdan tahsiline, kira bedeli tespit istemi konusuz kaldığından karar verilmesine yer olmadığına karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Mahkeme kararlarında nelerin yazılacağı yürürlükten kaldırılan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 388. maddesi ile bunun karşılığı olarak düzenlenen ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 297/2. maddesinde belirtilmiştir. Buna göre hüküm, tarafların iddia ve savunmalarının özetini, anlaştıkları ve anlaşamadıkları hususları, çekişmeli vakıalar hakkında toplanan delilleri, delillerin tartışılması ve değerlendirilmesini, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebepleri kapsar. Hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir. Hüküm gerekçesi dosya içeriğine uygun olmak zorundadır. Ayrıca, hükmün gerekçesi ile sonuç kısmı birbiri ile çelişmemelidir.
+
+Yukarıda açıklandığı gibi hükümde taraflara yüklenen borç miktarı ve tanınan hakkın infazda güçlük çıkarmayacak biçimde belirtilmesi gerekir. Mahkemece bu husus gözetilmeden davalıdan tahsiline karar verilen kira alacağı miktarı belirtilmeksizin infazda tereddüt yaratacak şekilde karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
+
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 26/01/2016 tarihinde oybirliğiyle karar verildi.
