@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/35 E. , 2016/1021 K.
+
+"İçtihat Metni"Banka ve kredi kartının kötüye kullanılması suretiyle yarar sağlama suçundan sanık ...'nun yapılan yargılanması sırasında; Gebze 8. Asliye Ceza Mahkemesiyle Kocaeli 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Gebze 8. Asliye Ceza Mahkemesinin 04/11/2015 gün ve 2015/575 E. 2015/566 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2016 tarihinde oybirliğiyle karar verildi.
