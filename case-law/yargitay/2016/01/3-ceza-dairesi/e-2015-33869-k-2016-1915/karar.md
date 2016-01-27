@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2015/33869 E. , 2016/1915 K.
+
+"İçtihat Metni"Tebliğname No : 2015/352375 - Kanun Yararına Bozma
+
+Kasten yaralama suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu'nun 86/2, 86/3-e ve 62. maddeleri gereğince 5 ay hapis cezası ile cezalandırılmasına, aynı Kanun’un 58. maddesi uyarınca cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine dair Ankara ... Asliye Ceza Mahkemesinin 30/01/2015 tarihli ve 2014/256 Esas, 2015/78 sayılı Kararına karşı Adalet Bakanlığı'nın 16.10.2015 tarih ve 2015/... – ... sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 04.11.2015 tarih ve 2015/352375 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Suç tarihi 25/11/2012 olduğu halde, karar başlığında 25/11/2013 olarak yazılmasının mahallinde düzeltilebilir yazım yanlışı olduğu düşünülerek yapılan incelemede;
+Dosya kapsamına göre, sanık hakkında tekerrüre esas alınan Ankara ... Asliye Ceza Mahkemesinin 28/09/2011 tarihli ve 2011/176 Esas, 2011/895 sayılı Kararına konu 3,000,00 Türk lirası adlî para cezasının, 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un geçici 2. maddesi uyarınca kesin olması karşısında, sanık hakkında tekerrür hükümlerinin uygulanamayacağı gözetilmeden, yazılı şekilde karar verilmesinde; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; Ankara ... Asliye Ceza Mahkemesinin 30/01/2015 tarihli ve 2014/256 Esas, 2015/78 sayılı Kararının 5271 sayılı CMK'nin 309/4. maddesinin (d) bendi gereğince kanun yararına BOZULMASINA, hükümden sanık hakkında TCK'nin 58. maddesi gereğince tekerrür hükümlerinin uygulanmasına ilişkin parağrafın çıkartılmasına, infazın bu şekilde yapılmasına, diğer kısımların aynen bırakılmasına; dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 27.01.2016 gününde oybirliğiyle karar verildi.
