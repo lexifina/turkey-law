@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2015/16590 E. , 2016/1010 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ..... aleyhine 15/08/2014 gününde verilen dilekçe ile itirazın iptali ile takibin devamına karar verilmesinin istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın usulden reddi ile mahkemenin görevsizliğine dair verilen 07/04/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, idari para cezasının tahsili amacıyla başlatılan icra takibine yönelik itirazın iptali istemine ilişkindir. Mahkemece, iş mahkemesinin görevli olduğu gerekçesiyle görevsizlik kararı verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı, davalı hakkında 4857 sayılı Kanun uyarınca idari para cezası uygulandığını, idari para cezasının ödenmemesi nedeniyle başlatılan icra takibine davalının itiraz etmesi sonucu takibin durdurulduğunu belirterek, itirazın iptaline ve takibin devamına karar verilmesini istemiştir.
+Davalı ise, takibe konu idari para cezasının .... Sulh Ceza Mahkemesinin 2013/1218 Değişik İş numaralı kararı ile iptal edildiğini, bu nedenle davanın konusuz kaldığını belirterek, davanın reddi gerektiğini savunmuştur.
+Mahkemece, uyuşmazlık konusu alacağın, 4857 sayılı İş Kanunu'nun 107. maddesi gereğince verilen idari para cezasına ilişkin olması sebebiyle, uyuşmazlığa bakma görevinin 5521 sayılı Kanun uyarınca iş mahkemesine ait olduğu kabul edilerek, görevsizlik kararı verilmiştir.
+Davaya konu istem, idare tarafından davalıya verilen idari para cezasının tahsili amacıyla yapılan icra takibine itirazın iptali isteğine ilişkindir. 4904 sayılı Türkiye İş Kurumu Kanunu'nun 20/son maddesi, idari para cezalarının genel esaslara göre tahsil edileceğini düzenlemiştir. 4857 sayılı İş Kanunu’nun 108. maddesinde de aynı yönde hükme yer verilmiştir.
+Şu halde, uyuşmazlığın çözümünde genel görevli asliye hukuk mahkemeleri görevlidir. Mahkemece, yazılı gerekçe ile iş mahkemesinin görevli olduğundan bahisle görevsizlik kararı verilmesi usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre davacının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına 27/01/2016 gününde oybirliğiyle karar verildi.
