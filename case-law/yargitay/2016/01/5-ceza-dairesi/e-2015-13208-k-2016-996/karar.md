@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13208 E. , 2016/996 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'nin yapılan yargılanması sırasında; İzmir 5. Ağır Ceza Mahkemesiyle İzmir 24. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, İzmir 24. Asliye Ceza Mahkemesi kararındaki gerekçeye ve CMK'nın 6. maddesi hükmüne göre yerinde görülmeyen İzmir 5. Ağır Ceza Mahkemesinin 27/03/2013 gün ve 2010/240 E. 2013/142 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2016 tarihinde oybirliğiyle karar verildi.
