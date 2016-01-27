@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/286 E. , 2016/943 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'in yapılan yargılanması sırasında; Kırıkkale Ağır Ceza Mahkemesi, Ordu Ağır Ceza Mahkemesi ve Ünye Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kırıkkale Ağır Ceza Mahkemesi ve Ordu Ağır Ceza Mahkemesi kararlarındaki gerekçeye göre, yerinde görülmeyen Ünye Ağır Ceza Mahkemesinin 06/11/2015 gün ve 2015/252 E. 2015/244 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2016 tarihinde oybirliğiyle karar verildi.
