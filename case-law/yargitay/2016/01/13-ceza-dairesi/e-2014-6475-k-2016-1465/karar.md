@@ -1,0 +1,14 @@
+13. Ceza Dairesi 2014/6475 E. , 2016/1465 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2013/236046
+MAHKEMESİ : Ankara 19. Asliye Ceza Mahkemesi
+TARİHİ : 15/05/2013
+NUMARASI : 2012/2021 (E) ve 2013/557 (K)
+SUÇ : Karşılıksız yararlanma
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Hakkında kayıtsız olan sayaçtan su kullandığına dair tutanak düzenlenen sanığın suça konu yerde ne kadar süredir çalıştığının ve dava konusu tutanak itibariyle suça konu sayacı kullanım süresinin belirlenmesinin ardından, iş yerinde kullanılan sayacın tüketimi eksik gösterip göstermediği veya tüketim miktarının belirlenmesini engelleyecek şekilde sayaca müdahale edilip edilmediğinin tespit edilebilmesi için; keşif yapılıp, söz konusu iş yerinde suça konu dönemde normal kullanıma göre tüketilebilinecek ortalama su miktarı bilirkişiye hesaplattırıldıktan sonra bulunacak değerin suça konu sayaçtan geçirilen tüketim miktarıyla uyumlu olup olmadığı, tutanak öncesi tüketimlerle tutanak sonrası tüketimler arasında fark oluşup oluşmadığı ve usulsüz kullanım bedeli konusunda teknik bilirkişiden rapor alınıp sanığın karşılıksız yararlanma kastıyla hareket edip etmediği bu suretle tespit edildikten sonra hukuki durumunun belirlenmesi gerektiğinin gözetilmemesi,
+2-Alınan bilirkişi raporu sonucunda, sanığın karşılıksız yararlanma kastıyla hareket ettiğinin tespiti halinde, 02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı “Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki” Kanun’un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanığı hakkında ceza verilmesine yer olmadığı kararı verilerek işin esasına girilmesinin önlenmesi olduğu gözetilerek, sanığa bilirkişi tarafından normal tarifeye göre hesaplanacak olan cezasız kaçak kullanım bedelini ödeyerek şikayetçi kurumun zararını gidermesi halinde 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine dair bildirimde bulunularak sonucuna göre sanığın hukuki durumunun belirlenmesi zorunluluğu,
+3-Kabule göre de;
+Sanık hakkında verilen kısa süreli hapis cezasının ertelenmesi karşısında; 5237 sayılı TCK' nın 53/1. maddesinin uygulanmasına karar verilmesi suretiyle aynı yasanın 53/4. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ... ...'in temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 27.01.2016 gününde oybirliğiyle karar verildi.
