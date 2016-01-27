@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13169 E. , 2016/954 K.
+
+"İçtihat Metni"4733 sayılı Yasaya muhalefet suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Diyarbakır 1. Asliye Ceza Mahkemesiyle Elazığ 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Elazığ 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 1. Asliye Ceza Mahkemesinin 11/10/2013 gün ve 2013/694 E. 2013/929 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2016 tarihinde oybirliğiyle karar verildi.
