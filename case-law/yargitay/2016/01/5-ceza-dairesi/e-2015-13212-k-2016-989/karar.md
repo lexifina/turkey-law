@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13212 E. , 2016/989 K.
+
+"İçtihat Metni"Hizmet nedeniyle güveni kötüye kullanma ve suç eşyasının satın alınması suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Adana 10. Ağır Ceza Mahkemesiyle Adana 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adana 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 11. Asliye Ceza Mahkemesinin 02/07/2015 gün ve 2014/99 E. 2015/406 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2016 tarihinde oybirliğiyle karar verildi.
