@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/42 E. , 2016/1018 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanık ...'in yapılan yargılanması sırasında; Manavgat 2. Ağır Ceza Mahkemesiyle Serik 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Serik 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Manavgat 2. Ağır Ceza Mahkemesinin 09/12/2015 gün ve 2015/313 E. 2015/278 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2016 tarihinde oybirliğiyle karar verildi.
