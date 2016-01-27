@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13213 E. , 2016/992 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ...'ın yapılan yargılanması sırasında Van 2. Ağır Ceza Mahkemesiyle Doğubayazıt Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Doğubayazıt Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 2. Ağır Ceza Mahkemesinin 12/10/2015 gün ve 2015/288 E. 2015/298 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2016 tarihinde oybirliğiyle karar verildi.
