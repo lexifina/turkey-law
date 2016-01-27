@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/275 E. , 2016/951 K.
+
+"İçtihat Metni"Yağma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Hatay 1. Ağır Ceza Mahkemesiyle Kırıkhan Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kırıkhan Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hatay 1. Ağır Ceza Mahkemesinin 17/09/2015 gün ve 2015/135 E. 2015/248 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2016 tarihinde oybirliğiyle karar verildi.
