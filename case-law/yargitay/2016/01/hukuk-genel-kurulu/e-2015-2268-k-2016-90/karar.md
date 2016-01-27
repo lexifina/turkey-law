@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2015/2268 E. , 2016/90 K.
+
+"İçtihat Metni"MAHKEMESİ : Yargıtay 4. Hukuk Dairesi (İlk Derece)
+
+Taraflar arasındaki "tazminat" davasından dolayı, Yargıtay 4. Hukuk Dairesinden (İlk Derece Mahkemesi sıfatıyla) verilen 03.06.2016 gün ve 2013/108 E.- 2014/58 K. sayılı karara karşı ileri sürülen temyiz isteminin kabulü ile kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 14/01/2015 gün, 2014/4-2295 Esas, 2015/4 Karar sayılı ilamın, karar düzeltme yoluyla incelenmesi davacı vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen ilam ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Temyiz ilamında yer alan açıklamalara göre 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440.maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 261,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine; 27/01/2016 gününde oybirliğiyle karar verildi.
