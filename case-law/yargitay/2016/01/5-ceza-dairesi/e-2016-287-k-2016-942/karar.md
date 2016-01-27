@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/287 E. , 2016/942 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması ve güveni kötüye kullanma suçlarından sanık ...'nin yapılan yargılanması sırasında; Afşin Asliye Ceza Mahkemesiyle Mersin 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 11. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Afşin Asliye Ceza Mahkemesinin 28/10/2014 gün ve 2014/277 E. 2014/433 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2016 tarihinde oybirliğiyle karar verildi.
