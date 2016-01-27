@@ -1,0 +1,17 @@
+15. Hukuk Dairesi 2015/1667 E. , 2016/462 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Ticaret Mahkemesi
+.
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davalı-birleşen dosya davacıları vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı-birleşen dosya davalıları vekili Avukat ... ile davalı-birleşen dosya davacıları vekili Avukat ...geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Davacı taşeron tarafından açılan davada, ödenmemiş hakediş bedeli, fiyat farkı ve umbrella arch imalâtından doğan fark bedelin tahsili, yüklenici ortak girişim tarafından açılan ve birleştirilen davada ise ayıplı iş bedelinin tahsili talep edilmiş, mahkemece davacı taşeronun ıslah talebi de gözetilerek asıl davanın ıslah edilen miktar üzerinden kabulüne, birleşen davanın ise reddine dair verilen karar davalı ... birleşen davanın davacısı yüklenici ortak girişim tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı ... birleşen dava davacısının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Taşeron şirket tarafından açılan asıl davada fazlaya ilişkin haklar saklı tutularak şimdilik 1.000,00 TL'nin tahsili talep edilmiş, 02.09.2014 tarihinde havalandırılmak suretiyle yapılan ıslahla talep miktarı 85.177,47 TL'ye artırılmıştır. Mahkemece ıslahla artırılan miktar üzerinden dava kabul edilerek alacağın tamamı dava tarihinden itibaren faiz yürütülmüş ise de temerrüt faizine hükmedilebilmesi için alacağın muaccel olması yeterli olmayıp borçlunun ayrıca ve usulen temerrüde düşürülmesi zorunludur. Somut olayda, davalı ortak girişim ıslah tarihinden önce ihtar keşide edilerek usulen temerrüde düşürülmediğinden asıl davada talep edilen miktara dava tarihinden, ıslahla artırılan miktara ise ıslah tarihinden itibaren faiz yürütülmesi gerekirken alacağın tamamına dava tarihinden faiz yürütülmesi doğru olmamış, kararın bu yönden bozulması gerekmiş ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın 6100 sayılı HMK'nın geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nın 438/VII. maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı ... birleşen dava davacısının diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile yerel mahkeme kararının asıl dava ile ilgili hüküm fıkrası A/1. bendinde yeralan “...dava tarihinden ibaresinin” ibaresinin hüküm fıkrasından çıkartılmasına, yerine “10.000,00 TL'lik kısmına dava tarihi olan 25.12.2007 tarihinden, 75.177,47 TL'lik kısmına ıslah tarihi olan 02.09.2014 tarihinden itibaren” kelime dizelerinin yazılmasına, hükmün değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, 1.350,00 TL duruşma vekâlet ücretinin davacı ... karşı davalı taşeron şirketten alınarak Yargıtay'daki duruşmada vekille temsil olunan davalı ... karşı davacı ortak girişime verilmesine, ödediği temyiz peşin harcının istek halinde temyiz eden davalı-birleşen dosya davacılarına geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 27.01.2016 gününde oybirliğiyle karar verildi.
+
+.
