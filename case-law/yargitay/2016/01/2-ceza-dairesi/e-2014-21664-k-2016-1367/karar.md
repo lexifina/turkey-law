@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2014/21664 E. , 2016/1367 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Adli sicil kaydına göre sanık hakkında 5237 sayılı TCK'nın 58. maddesi gereğince tekerrür hükümlerinin uygulanması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma sebebi yapılmamış, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 Esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının ve hüküm tarihine kadar yapılan yargılama gideri toplamı, 5271 sayılı CMK'nın 324/4 maddesinde atıfta bulunulan 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutar olan 20 TL'den az olduğu halde yargılama giderinin sanıktan tahsiline karar verilmiş ise de, hüküm kesinleşinceye kadar yapılacak yargılama giderlerinin de toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıktan tahsili gereken yargılama giderinin yukarda açıklanan terkin edilmesi gereken miktardan az olması halinde Devlet Hazinesi üzerinde bırakılmasının infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, mahkemenin soruşturma sonuçlarına uygun oluşan kanaat ve takdirine göre diğer itirazlar yerinde görülmemiştir. Ancak;
+Dosya kapsamına göre, müştekilerin suç tarihinde gece geç saatte yattıklarını, sabah kalkınca hırsızlık olayını farkettiklerini belirtmeleri, sanığın soruşturma ve kovuşturma aşamalarında suç saatine ilişkin herhangi bir beyanda bulunmadığının anlaşılması karşısında suçların gece vakti işlendiğine dair delil bulunmadığından şüpheden sanık yararlanır ilkesi gereğince suçların gündüz vakti işlendiğinin kabulu gerektiği gözetilmeden, sanık hakkında müştekilere yönelik hırsızlık ve konut dokunulmazlığını bozma suçlarından TCK'nın 116/4 ve 143. maddeleri uygulanarak fazla ceza tayini,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı istem gibi BOZULMASINA, 27/01/2016 gününde oybirliğiyle karar verildi.
