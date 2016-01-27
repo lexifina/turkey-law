@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/36 E. , 2016/1022 K.
+
+"İçtihat Metni" Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ...'nun yapılan yargılanması sırasında; Manisa 1. Ağır Ceza Mahkemesiyle İstanbul 21. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 21. Ağır Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Manisa 1. Ağır Ceza Mahkemesinin 02/12/2015 gün ve 2015/436 E. 2015/444 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2016 tarihinde oybirliğiyle karar verildi.
