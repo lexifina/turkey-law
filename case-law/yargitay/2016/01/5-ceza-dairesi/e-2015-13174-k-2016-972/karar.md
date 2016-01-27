@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13174 E. , 2016/972 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanık ...'in yapılan yargılanması sırasında; Merzifon Asliye Ceza Mahkemesiyle Amasya Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Amasya Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Merzifon Asliye Ceza Mahkemesinin 24/09/2013 gün ve 2011/172 E. 2013/444 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2016 tarihinde oybirliğiyle karar verildi.
