@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2015/40350 E. , 2016/2013 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı emlak komisyoncusu olduğunu, davalıların sahibi oldukları iş merkezinde bulunan dükkanların satışı hususunda aracılık yapmak için davalılarla anlaştığını ve görevini yerine getirdiğini ancak ücretinin ödenmediğini ileri sürerek komisyon ücreti olarak 90.000 TL'nin tahsilini istemiştir.
+Davalılar davanın reddini dilemişlerdir.
+Mahkemece, tüketici mahkemesinin görevli olduğu gerekçesiyle davanın usulden reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+6502 Sayılı Tüketicinin Korunması Hakkında Kanunun 3. maddesine göre tüketici; ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, tüketici işlemi; mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.
+6502 sayılı yasanın 73. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür.
+Bir hukuki işlemin sadece 6502 Sayılı yasada düzenlenmiş olması tek başına o işlemden kaynaklanan uyuşmazlığın tüketici mahkemesinde görülmesini gerektirmez. Bir hukuki işlemin 6502 sayılı yasa kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir. Eldeki davada davacı emlak komisyoncusu, davalıların sahibi oldukları dükkanların satışına aracılık yaptığından bahisle ücretinin tahsilini istemiş olup, davalıların 6502 sayılı yasada tanımlanan tüketici vasfını taşımadıkları belirgindir. 6502 sayılı yasada belirtilen simsarlık sözleşmesinden kaynaklanan uyuşmazlıklarında 6502 sayılı yasa kapsamında olması için mutlak surette taraflardan en az birisinin tüketici vasfını taşıması gerekir. Somut uyuşmazlıkta davalılar, tüketici yasasında tanımı yapılan tüketici kapsamında olmadığından, taraflar arasındaki ilişkinin 6502 sayılı yasa kapsamı dışında kaldığı anlaşılmaktadır. Taraflar arasındaki uyuşmazlık, Tüketicinin Korunması Hakkındaki Kanun kapsamı dışında kaldığına göre davaya bakma hususunda genel mahkemeler görevlidir. Eldeki davada Tüketicinin Korunması Hakkındaki Kanun kapsamında bulunmadığından mahkemenin işin esasına girerek hasıl olacak sonuca uygun karar vermesi gerekir. Mahkemece, değinilen bu yön gözetilerek işin esasına girilip sonucuna uygun bir karar verilmesi gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, peşin alınan 27,70 TL harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 27/01/2016 gününde oybirliğiyle karar verildi.
