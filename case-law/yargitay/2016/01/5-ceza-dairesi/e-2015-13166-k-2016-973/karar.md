@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13166 E. , 2016/973 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanık ...'ın yapılan yargılanması sırasında; Küçükçekmece 12. Asliye Ceza Mahkemesiyle Büyükçekmece 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan Küçükçekmece 12. Asliye Mahkemesiyle Büyükçekmece 6. Asliye Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yerinin CMK'nın 17. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2016 tarihinde oybirliğiyle karar verildi.
