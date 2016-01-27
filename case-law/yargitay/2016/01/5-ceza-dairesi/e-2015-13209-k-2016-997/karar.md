@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13209 E. , 2016/997 K.
+
+"İçtihat Metni"Resmi belgenin düzenlenmesinde yalan beyan ve resmi belgede sahtecilik suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Kozan Ağır Ceza Mahkemesiyle Kozan 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kozan Ağır Ceza Mahkemesi kararındaki gerekçeye ve CMK'nın 225/1. maddesi hükmüne göre, yerinde görülmeyen Kozan 1. Asliye Ceza Mahkemesinin 24/06/2015 gün ve 2012/949 E. 2015/415 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2016 tarihinde oybirliğiyle karar verildi.
