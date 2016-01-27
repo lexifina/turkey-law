@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13211 E. , 2016/988 K.
+
+"İçtihat Metni"Rüşvet suçundan sanık ...'nun yapılan yargılanması sırasında; Kilis 3. Asliye Ceza Mahkemesiyle Kilis Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kilis 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kilis Ağır Ceza Mahkemesinin 25/06/2015 gün ve 2015/149 E. 2015/152 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2016 tarihinde oybirliğiyle karar verildi.
