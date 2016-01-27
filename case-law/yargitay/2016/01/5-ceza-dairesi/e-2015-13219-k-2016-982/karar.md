@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13219 E. , 2016/982 K.
+
+"İçtihat Metni"Dolandırıcılık ve özel belgede sahtecilik suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Mersin 6. Ağır Ceza Mahkemesiyle Mersin 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 6. Ağır Ceza Mahkemesinin 29/09/2015 gün ve 2015/67 E. 2015/10 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2016 tarihinde oybirliğiyle karar verildi.
