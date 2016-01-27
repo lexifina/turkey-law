@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/43 E. , 2016/1020 K.
+
+"İçtihat Metni" Nitelikli dolandırıcılık suçundan sanıklar ... ve ...'nin yapılan yargılanmaları sırasında; Çankırı Ağır Ceza Mahkemesiyle Bitlis Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çankırı Ağır Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Bitlis Ağır Ceza Mahkemesinin 18/09/2015 gün ve 2015/403 E. 2015/309 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2016 tarihinde oybirliğiyle karar verildi.
