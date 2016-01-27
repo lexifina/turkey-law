@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2015/3087 E. , 2016/97 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki “takibin iptali” isteminden dolayı, bozma üzerine direnme yoluyla; Mersin 1. İcra (Hukuk) Mahkemesinden verilen 30.05.2013 gün ve 2012/635 E. - 2013/290 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulu'ndan çıkan 06.05.2015 gün ve 2013/12-1686 E., 2015/1301 K. sayılı kararın, karar düzeltme yoluyla incelenmesi şikayetçi vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Bozma kararında yer alan açıklamalara göre 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 261-TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine; Harçlar Kanunu uyarınca eksik yatırılan 3,20-TL harcın karar düzeltme talep edenden alınmasına, 27.01.2016 gününde oyçokluğuyla karar verildi.
