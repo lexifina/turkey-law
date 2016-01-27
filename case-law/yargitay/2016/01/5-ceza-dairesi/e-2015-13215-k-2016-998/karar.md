@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13215 E. , 2016/998 K.
+
+"İçtihat Metni"Bilişim sistemine hukuka aykırı olarak girme ve orada kalma suçundan sanık ...'ın yapılan yargılanması sırasında; Elmalı Ağır Ceza Mahkemesiyle Kumluca 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Elmalı Ağır Ceza Mahkemesi kararındaki gerekçeye ve CMK'nın 225/1. maddesi hükmüne göre, yerinde görülmeyen Kumluca 2. Asliye Ceza Mahkemesinin 11/11/2014 gün, 2014/513 E. 2014/542 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2016 tarihinde oybirliğiyle karar verildi.
