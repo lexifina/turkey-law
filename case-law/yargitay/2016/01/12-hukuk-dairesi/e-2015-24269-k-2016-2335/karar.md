@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/24269 E. , 2016/2335 K.
+
+"İçtihat Metni"MAHKEMESİ : İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi .. tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK.nun 68/son fıkrasının ilk cümlesine göre; “itirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, talebin aynı nedenlerle reddi halinde ise alacaklı, diğer tarafın talebi üzerine tazminata mahkum edilir.” İcra mahkemesince alacaklının itirazın kaldırılması istemi sadece takip dayanağı belgenin İ.İ.K.’nun 68/1. maddesinde belirtilen belge niteliğinde olmadığından bahisle işin esası incelenmeksizin reddedildiğinden ve bu nedenle borçlu yararına tazminat verilmesi için aynı maddenin son bendinde öngörülen “talebin esasa ilişkin nedenlerle reddi” koşulu oluşmadığından alacaklının tazminatla sorumlu tutulması isabetsiz olup hükmün bu nedenle bozulması gerekmekle beraber, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile....İcra Hukuk Mahkemesi'nin 09/07/2015 tarih ve 2014/1364 Esas - 2015/828 Karar sayılı kararının tazminata ilişkin "asıl alacağın %20'si oranında tazminatın davacıdan alınıp davalıya verilmesine" şeklindeki cümlenin karar metninden çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 27/01/2016 gününde oybirliğiyle karar verildi.
+
+UE
