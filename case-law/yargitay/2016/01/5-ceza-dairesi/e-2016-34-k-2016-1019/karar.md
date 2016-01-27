@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/34 E. , 2016/1019 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ...'in yapılan yargılanması sırasında; Antalya 4. Ağır Ceza Mahkemesiyle Alanya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Alanya 1. Ağır Ceza Mahkemesinin 14/07/2015 gün ve 2015/185 E. 2015/179 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2016 tarihinde oybirliğiyle karar verildi.
