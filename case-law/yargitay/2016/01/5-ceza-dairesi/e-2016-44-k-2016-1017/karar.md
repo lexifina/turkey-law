@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/44 E. , 2016/1017 K.
+
+"İçtihat Metni"Banka ve kredi kartının kötüye kullanılması suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Adana 10. Ağır Ceza Mahkemesiyle Adana 17. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve Adana 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 17. Asliye Ceza Mahkemesinin 04/06/2015 gün ve 2015/144 E. 2015/415 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2016 tarihinde oybirliğiyle karar verildi.
