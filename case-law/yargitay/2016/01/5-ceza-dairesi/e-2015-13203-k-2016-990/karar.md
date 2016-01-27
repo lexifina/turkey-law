@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13203 E. , 2016/990 K.
+
+"İçtihat Metni"Tehdit, hakaret ve kasten yaralama suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; İstanbul Anadolu 12. Ağır Ceza Mahkemesiyle İstanbul Anadolu 14. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, İstanbul Anadolu 12. Ağır Ceza Mahkemesi kararındaki gerekçeye göre ve CMK'nın 225/1. maddesi hükmüne göre yerinde görülmeyen İstanbul Anadolu 14. Asliye Ceza Mahkemesinin 10/09/2015 gün ve 2013/300 E. 2015/461 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2016 tarihinde oybirliğiyle karar verildi.
