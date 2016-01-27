@@ -1,0 +1,14 @@
+7. Hukuk Dairesi 2015/33911 E. , 2016/1608 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalılar vekilleri tarafından istenilmekle, temyiz isteklerinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1- Dosyadaki yazılara, hükmün uyulan önceki Yargıtay bozma ilamına uygun biçimde verilmiş olmasına, bozma ile kesinleşen ve karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin yeniden incelenmesine hukukça ve yasaca cevaz bulunmamasına ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2- Davacı, iş akdinin haksız nedenle feshedildiğini iddia ederek kıdem ve ihbar tazminatı ile fazla çalışma, hafta tatili ve ulusal bayram genel tatil ücret alacaklarının davalıdan tahsilini talep etmiştir.
+Davalılar, davanın reddini istemiştir.
+Mahkemece toplanan kanıtlar ve bilirkişi raporuna dayanılarak davanın kısmen kabulüne karar verilmiş, davalı vekilinin temyizi üzerine Dairemizin 16.10.2014 tarihli ilamı ile "... davacının çalışma süresince bütün hafta tatillerde devamlı suretle aynı şekilde çalışmasının hayatın olağan akışına uygun olmadığı ve tanık beyanı ile ispatlandığı gözetilerek hesaplanan hafta tatili ücretinden uygun görülecek oranda indirim yapılmalıdır. Bu yönün gözetilmemesi usul ve yasaya aykırıdır.." gerekçesi ile bozulmuştur.
+Mahkeme bozma kararına uymuş ve karar vermiştir.
+Hükmün verildiği tarihte yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 12. maddesi “Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için Tarifenin İkinci Kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla,) Tarifenin üçüncü kısmına göre belirlenir.” şeklinde düzenlenmiştir. Dosya kapsamına göre mahkemece hakkaniyet indirimi dışında toplam reddedilen miktar 15.717,63 TL olduğundan davalılar yararına 1.886,11 TL avukatlık ücretine hükmedilmesi gerekirken 717,48 TL avukatlık ücretine hükmedilmesi bozma nedeni ise de, bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden; hüküm bozulmamalı düzeltilerek onanmalıdır.
+
+SONUÇ : Yukarıda açıklanan nedenlerle hüküm fıkrasının avukatlık ücretine ilişkin 9. bendinin çıkartılarak yerine; “9-Davalılar kendilerini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan AAÜT'ne göre 1.886,11 TL avukatlık ücretinin davacıdan alınarak davalılara verilmesine, ” rakam ve sözcüklerinin yazılmasına, hükmün düzeltilmiş bu şekli ile ONANMASINA, peşin alınan temyiz harcının istek halinde davalı ...........'ne iadesine, 27/01/2016 gününde oybirliğiyle karar verildi.
