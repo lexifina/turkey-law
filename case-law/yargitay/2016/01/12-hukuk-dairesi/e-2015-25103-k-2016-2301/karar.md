@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2015/25103 E. , 2016/2301 K.
+
+"İçtihat Metni"MAHKEMESİ : İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi....ı tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından ipoteğin paraya çevrilmesi yoluyla yapılan takip sebebiyle ipotekli taşınmazın alacağa mahsuben alacaklıya ihale edildiği ve takipsiz bırakılan dosyanın İİK 152. madde gereğince düzenlenen bir rehin açığı belgesi olmaksızın iki defa yenilenerek takibe devam edilmesinin ve borçlunun taşınmazı üzerine haciz konulmasının hukuka aykırı olduğundan kaldırılmasına ilişkin talebin reddine dair memur işleminin iptali talip edilmiş, Mahkemece, söz konusu şikayetin hak düşürücü süreye tabi olduğundan bahisle yasal süresinde yapılmayan şikayetin reddine karar verilmiştir.
+İcra memurunun işleminin yasaya veya olaya uygun bulunmaması nedeniyle icra mahkemesine başvurularak şikayet yolu ile kaldırılmasının istenmesi, İİK'nun 16/1. maddesi gereğince şikayete konu işlemin öğrenildiği günden itibaren kural olarak 7 günlük süreye tâbidir. Bu kuralın iki önemli istisnası vardır:
+1-İİK'nun 16/2. maddesi gereğince bir hakkın yerine getirilmemesinden veya sebepsiz sürüncemede bırakılmasından dolayı her zaman şikayet yoluna başvurulabilir. Bu hükmün amacı, ilgilileri icra memurunun bir hakkı yerine getirmekten kaçınmasına karşı korumaktır.
+2-Kamu düzenine aykırı olan işlemlere karşı da süresiz şikayet yoluna gidilebilir. Anılan ilke doktrinde benimsenmiş ve Yargıtay uygulamalarında da kabul edilmiştir.
+Somut olayda, ipotekli taşınmaz satılmış olup, alacağın tamamı karşılanmadığı için takibin yenilendiği görülmüştür. İİK'nun 152/2. maddesine göre, alacaklının rehin açığı belgesi alarak karşılanmayan alacağı için ayrıca yeni bir takip icra takibi yapması mümkün olup, rehin açığı belgesi alınması belli bir süreye tabi değildir. İcra dosyasında alacaklı tarafından alınan bir rehin açığı belgesi bulunmadığından borçlunun bu konudaki başvurusu bir hakkın yerine getirilmemesine ilişkin olup, İİK’nun 16/2. maddesi uyarınca süresiz şikayete tabidir.
+O halde mahkemece şikayetin süresiz olduğu gözetilerek, şikayetin açıklanan nedenlerle kabulü gerekirken, yazılı gerekçe ile süreden reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 27/01/2016 gününde oybirliğiyle karar verildi.
+
+UE
