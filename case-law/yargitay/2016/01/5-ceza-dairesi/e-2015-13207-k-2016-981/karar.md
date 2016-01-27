@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2015/13207 E. , 2016/981 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ...'un yapılan yargılanması sırasında; İstanbul 7. Ağır Ceza Mahkemesiyle İstanbul 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İstanbul 19. Ağır Ceza Mahkemesinin 12/10/2015 gün ve 2015/203 Esas, 2015/277 sayılı Kararından önce İstanbul 7. Ağır Ceza Mahkemesiyle İstanbul 9. Asliye Ceza Mahkemesinin görevsizlik kararları ile görev uyuşmazlığının doğduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, İstanbul 9. Asliye Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen İstanbul 7. Ağır Ceza Mahkemesinin 24/11/2015 gün ve 2015/304 E. 2015/506 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2016 tarihinde oybirliğiyle karar verildi.
