@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2015/2642 E. , 2016/994 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı .... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 02/10/2012 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın HMK 119/2 maddesine göre açılmamış sayılmasına dair verilen 30/10/2012 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA
+27/01/2016 gününde oybirliğiyle karar verildi.
