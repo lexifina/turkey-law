@@ -1,0 +1,11 @@
+14. Hukuk Dairesi 2015/12031 E. , 2016/1017 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 05.05.2014 gününde verilen dilekçe ile terekeye temsilci atanması istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 25.12.2014 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, terekeye temsilci atanması isteğine ilişkindir.
+Miras ortaklığı temsilcisi (TMK. md. 640) özel kayyım niteliğindedir. TMK'nın 431. maddesi uyarınca vasi tayininde usul kayyım (mümessil) içinde uygulanır. TMK'nın 422. maddesi gereğince vasinin sıfatına karşı yapılan itirazlar ve vasinin ileri sürdüğü kaçınma sebeplerini (özürleri) inceleme görevi ile ilgili yasal hükümlerin mümessile yapılan itirazın ya da kaçınma sebeplerinin inclenmesinde de gözetilmesi zorunludur. TMK'nın 422. maddesi uyarınca tereke temsilcisinin ileri sürdüğü kaçınma sebeplerini inceleme görevi öncelikle vesayet makamı olan sulh mahkemesine, onun kabul etmemesi halinde denetim makamı olan asliye mahkemesine aittir (TMK. md. 397).
+Öte yandan TMK'nın 483. maddesinde vasinin görevden alınması düzenlenmiş olup; bu hüküm tereke temsilcisi hakkında da uygulanacaktır. TMK'nın 488. maddesinde vesayet makamı kararlarına karşı on gün içerisinde denetim makamına itiraz edilebileceği hükme bağlanmıştır.
+Öyle ise yeni atanan tereke temsilcisinin şahsına yapılan itirazların öncelikle vesayet makamı tarafından incelenmesi, vesayet makamı tarafından kabul edilmemesi halinde bu hususun ve eski tereke temsilcisinin görevden alınmasına ilişkin itirazların denetim makamınca incelenmesi gerekir. Dilekçelerin açıklanan kurallar çerçevesinde değerlendirilip gereği yapılmak ve neticede denetim makamı tarafından bu konuda kesin bir karar verilmek üzere dosyanın mahalline geri çevrilmesine karar verilmesi gerekmiştir.
+SONUÇ: Açıklanan sebeplerle dilekçelerin görev yönünden reddi ile dosyanın yukarıda açıklanan doğrultuda gereği yapılmak üzere mahkemesine GERİ ÇEVRİLMESİNE, 27.01.2016 tarihinde oybirliğiyle karar verildi.
