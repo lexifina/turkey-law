@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2015/33868 E. , 2016/1912 K.
+
+"İçtihat Metni"
+
+Kasten yaralama suçundan sanık ...'un, 5237 sayılı Türk Ceza Kanunu’nun 86/2, 86/3-a, 86/3-e, 87/3 ve 62. maddeleri gereğince 2 yıl 4 ay 3 gün hapis cezası ile cezalandırılmasına dair ... Asliye Ceza Mahkemesinin 03/03/2015 tarihli ve 2013/686 Esas, 2015/59 sayılı Kararına karşı Adalet Bakanlığı'nın 19.10.2015 tarih ve 2015/21075 – 67378 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 04.11.2015 tarih ve 2015/352367 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre;
+1) Mağdurun sanığın yeğeni olması karşısında, olayda uygulama yeri bulunmayan 5237 sayılı Kanun'un 86/3-a maddesi gereğince hükmolunan cezanın arttırılmasına karar verilmesinde,
+2) Kabule göre de, 5237 sayılı Kanun'un 86. maddesinin 3. fıkrasında gösterilen kasten yaralama suçunun nitelikli hallerinin birden fazla olması durumunda bir kez arttırım yapılacağı, her bir nitelikli hal için ayrı ayrı arttırım yapılamayacağı gözetilmeden, yazılı şekilde iki kez arttırım yapılarak fazla ceza tayin edilmesinde; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; ... Asliye Ceza Mahkemesinin 03/03/2015 tarihli ve 2013/686 Esas, 2015/59 sayılı Kararının 5271 sayılı CMK'nin 309/4. maddesinin (d) bendi gereğince kanun yararına BOZULMASINA, sanığın 5237 sayılı TCK’nin 86/1. maddesi gereğince 1 yıl hapis cezası ile cezalandırılmasına, 86/3-e maddesi gereğince cezası ½ oranında artırılarak 1 yıl 6 ay hapis cezası ile cezalandırılmasına, TCK'nin 87/3. maddesi gereğince cezasında 1/4 oranında artırım yapılarak 1 yıl 10 ay 15 gün hapis cezası ile cezalandırılmasına, aynı kanunun 62/1. maddesi gereğince cezasından takdiren 1/6 oranında indirim yapılarak 1 yıl 6 ay 22 gün hapis cezası ile cezalandırılmasına, infazın bu şekilde yapılmasına, diğer kısımların aynen bırakılmasına; dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 27.01.2016 gününde oybirliğiyle karar verildi.
