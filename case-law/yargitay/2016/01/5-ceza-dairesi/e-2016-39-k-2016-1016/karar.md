@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/39 E. , 2016/1016 K.
+
+"İçtihat Metni"Hırsızlığa teşebbüs ve silahla tehdit suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Şanlıurfa 4. Ağır Ceza Mahkemesiyle Şanlıurfa 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şanlıurfa 4. Ağır Ceza Mahkemesinin 22/10/2015 gün ve 2015/148 E. 2015/27 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2016 tarihinde oybirliğiyle karar verildi.
