@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13214 E. , 2016/994 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ...'un yapılan yargılanmaları sırasında; Çanakkale 2. Ağır Ceza Mahkemesiyle İstanbul 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çanakkale 2. Ağır Ceza Mahkemesinin 30/09/2015 gün ve 2015/16 E. 2015/5 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2016 tarihinde oybirliğiyle karar verildi.
