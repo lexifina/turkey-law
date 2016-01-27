@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13178 E. , 2016/964 K.
+
+"İçtihat Metni"6136 sayılı Yasaya muhalefet suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Birecik Asliye Ceza Mahkemesiyle Şanlıurfa 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Birecik Asliye Ceza Mahkemesinin 30/01/2014 gün ve 2014/96 E. 2014/60 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2016 tarihinde oybirliğiyle karar verildi.
