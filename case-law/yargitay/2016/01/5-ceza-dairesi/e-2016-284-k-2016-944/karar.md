@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/284 E. , 2016/944 K.
+
+"İçtihat Metni"Parada sahtecilik suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; İskenderun 6. Asliye Ceza Mahkemesiyle İskenderun 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İskenderun 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İskenderun 2. Ağır Ceza Mahkemesinin 25/08/2015 gün ve 2015/196 E. 2015/161 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2016 tarihinde oybirliğiyle karar verildi.
