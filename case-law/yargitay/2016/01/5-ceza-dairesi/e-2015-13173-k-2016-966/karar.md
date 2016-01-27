@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13173 E. , 2016/966 K.
+
+"İçtihat Metni"Kasten öldürmeye teşebbüs suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Eskişehir 2. Asliye Ceza Mahkemesiyle Eskişehir 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Eskişehir 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Eskişehir 1. Ağır Ceza Mahkemesinin 10/10/2014 gün ve 2014/369 E. 2014/332 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/01/2016 tarihinde oybirliğiyle karar verildi.
