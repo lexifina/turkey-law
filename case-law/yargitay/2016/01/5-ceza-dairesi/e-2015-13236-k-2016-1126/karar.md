@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13236 E. , 2016/1126 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'un yapılan yargılanmaları sırasında; Aksaray Ağır Ceza Mahkemesiyle Aksaray 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 6. maddesi hükmüne ve Aksaray 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Aksaray Ağır Ceza Mahkemesinin 22/10/2015 gün ve 2015/69 E. 2015/490 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/01/2016 tarihinde oybirliğiyle karar verildi.
