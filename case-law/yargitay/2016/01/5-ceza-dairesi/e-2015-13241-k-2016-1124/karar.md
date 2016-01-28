@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2015/13241 E. , 2016/1124 K.
+
+"İçtihat Metni"Anayasal düzeni ortadan kaldırmaya teşebbüs suçundan sanık ...'in yapılan yargılanması sırasında; Bakırköy 2. Ağır Ceza Mahkemesiyle İstanbul Anadolu 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 2. Ağır Ceza Mahkemesinin 30/09/2015 gün ve 2015/277 E. 2015/115 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/01/2016 tarihinde oybirliğiyle karar verildi.
