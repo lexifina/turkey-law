@@ -1,0 +1,18 @@
+19. Hukuk Dairesi 2015/6369 E. , 2016/1090 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki malın ayıplı olmasından kaynaklanan misliyle değişim davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı ... Tic. Ltd. Şti. vekilince duruşmasız, diğer davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek. Av. ... ile davalılardan ... Oto. Tic. Ltd. Şti. vek. Av. ... ve .... Tic. San. A.Ş. vek. Av. ...nin gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+-K A R A R-
+
+Davacı vekili, müvekkilinin davalılardan satın aldığı aracın ayıplı olduğunu belirterek aracın yenisiyle değiştirilmesine, mümkün olmadığı takdirde araç satış bedelinin tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekilleri, davanın reddini istemiştir.
+Mahkemece, alınan bilirkişi raporu ile dava konusu aracın gizli ayıplı olduğunun tespit edildiği, aracın garanti şartları arasında garanti süresi içerisinde kalmak kaydıyla 1 yıl içinde aynı arızanın 2’den fazla tekrarlanması durumunda ücretsiz olarak değiştirme işlemi yapılacağına ilişkin düzenleme bulunduğu, aracın ayıpsız misli ile değiştirilmesi gerektiği gerekçesiyle davanın kabulüne, dava konusu aracın ayıptan ari yenisi ile değiştirilmesine karar verilmiş, hüküm davalılar vekilleri tarafından temyiz edilmiştir.
+Dava ayıplı araç iddiasına dayalı olarak terditli açılan misliyle değişim veya bedel iadesi taleplerine ilişkindir.
+Mahkemece davanın kabulü ile dava konusu aracın misliyle değişimine karar verilmiştir.
+Davacının dava konusu aracı 14.03.2011 tarihli fatura ile davalı ... San. A.Ş.'den satın aldığı, diğer davalının ise garanti belgesinde ithalatçı firma olduğu, davanın garanti süresi olan 2 yıllık süre içerisinde açıldığı dosya içeriğiyle sabittir.
+Davacı yanın iddiasına dayanak yaptığı dava konusu aracın garanti belgesindeki garanti şartları 5. maddesi “Malın; teslim tarihinden itibaren garanti süresi içinde kalmak kaydıyla bir yıl içerisinde, aynı arızayı ikiden fazla tekrarlaması veya farklı arızaların dörtten fazla ortaya çıkması sonucu, maldan yararlanamamanın süreklilik kazanması; tamiri için gereken azami sürenin aşılması; servis istasyonunun mevcut olmaması halinde sırasıyla satıcısı, bayii, acentası, temsilciliği, ithalatçısı veya imalatçısından birisinin düzenleyeceği raporla, arızanın tamirinin mümkün bulunmadığının belirlenmesi durumlarında, ücretsiz olarak değiştirme işlemi yapılacaktır.” hükmünü içermektedir. Somut olayda davacı yan dava konusu araçtaki şanzıman şikayeti nedeniyle 3. kez tamir hakkını kullanmıştır. Mahkemece hükme esas alındığı belirtilen
+
+18.09.2013 tarihli bilirkişi raporunda davacının iddia ettiği arızanın 3. kez de giderildiği, aracın keşif sırasında çalışır ve ayıpsız olduğu tespit edilmiştir. Hal böyle olunca mahkemece garanti belgesi 5. maddesindeki şartların somut olayda gerçekleşmediği, aracın halihazırda çalışır ve ayıpsız olduğu gözetilerek davanın reddine karar verilmesi gerekirken yanılgılı gerekçe ile yazılı şekilde hüküm kurulması isabetsiz olup bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenle hükmün BOZULMASINA, vekilleri Yargıtay duruşmasında hazır bulunan davalılar yararına takdir olunan 1.350,00'şer TL. duruşma vekalet ücretinin davacıdan alınıp ayrı ayrı davalılara verilmesine, peşin harcın istek halinde iadesine, 28/01/2016 gününde oybirliğiyle karar verildi.
