@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2015/7559 E. , 2016/929 K.
+
+"İçtihat Metni"
+MAHKEMESİ : FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 15.05.2014 gün ve 2013/45-2014/74 sayılı kararı onayan Daire’nin 21.01.2015 gün ve 2014/15086-2015/753 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili adına kayıtlı olup 2000 yılından bu yana kullanılan .... kök ibareli 183 adet seri markalarının etkinliğinin kırılmasına yönelik olarak davalı şirket tarafından kötüniyetli olarak “...” ibareli markaların tescilinin sağlandığını, ancak anılan markaların davalı tarafça ciddi şekilde kullanılmadığını ileri sürerek, davalı adına tescilli .... numaralı “....”, .... numaralı “........”, ... numaralı “....”, .... numaralı “....”, ... numaralı “...”, .... numaralı “....”, .... numaralı “....”, ... numaralı “.......”, .... numaralı “....”, .... numaralı “....”, .... numaralı “....” ibareli markaların 556 sayılı KHK’nın 14 ve 42/1-c maddeleri uyarınca kullanılmadığının tespiti ile tescilli olduğu tüm sınıflarda hükümsüzlüğünü ve sicilden terkinini talep ve dava etmiştir.
+Davalı vekili, davacı tarafın zararı gerçekleşmediğinden dava açma hak ve ehliyetinin bulunmadığını, seri marka şeklindeki iddiaların dayanaksız olduğunu, ... kelimesinin tanınırlığının davacı taraf markalarıyla ilgisinin bulunmadığını, davaya konu markaların müvekkilince kesintisiz olarak kullanıldığını savunarak, davanın reddini istemiştir.
+Mahkemece, davanın kabulüne dair verilen karar, davalı vekilinin temyiz istemi üzerine Dairemizce onanmıştır.
+Bu kez davalı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 03,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 265,00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 28.01.2016 tarihinde oybirliğiyle karar verildi.
