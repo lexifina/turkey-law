@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2015/9960 E. , 2016/1140 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı asıl davanın kısmen kabulüne birleştirilen davanın reddine dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, asıl davada davalıların işleteni ve sürücüsü olduğu aracın sebep olduğu kazada müvekkili ...'un yaralandığını açıklayıp ıslah ile artırılan toplam 39.603,00 TL maddi, 40.000,00 TL manevi tazminatın, birleştirilen dosyada ise davalıların işleteni, sürücüsü, zorunlu mali sorumluluk sigortacısı ve ihtiyari mali sorumluluk sigortacısı olduğu aracın sebep olduğu kazada yaralanan müvekkili ... için 27.400,00 TL iş göremezlik zararı ile 1.700,00 TL tedavi giderinin tahsiline karar verilmesini talep etmiştir.
+Davalılar davanın reddini savunmuşlardır.
+Mahkemece toplanan deliller ve benimsenen bilirkişi raporuna göre, .... aleyhine açılan birleştirilen dava dosyasının reddine, asıl davada 39.603,00 TL'nin davalı ... ve ...'ın mirasçıları ile ....'den tahsiline, 1.915,00 TL tedavi ve yol giderinin ve 5.000,00 TL manevi tazminatın ... mirasçıları ve ...'tan tahsiline karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+Dava trafik kazasından kaynaklanan maddi ve manevi tazminat talebine ilişkindir.
+1-Anayasanın 141. maddesinde, mahkeme kararlarının gerekçeli olarak yazılması öngörülmüş bulunduğu gibi, HUMK.nun 388/3. maddesinde de verilen hükümde, iddia ve savunma yönünden toplanan deliller, delillerin tartışması, varılan sonuçla ilgili hukuki nedenler, taraflara yüklenen borç ve sağlanan hakların kuşkuya yer vermeyecek şekilde açıkça yazılması gerektiği belirtilmiştir. HUMK.nun 74. maddesine göre Kanunu Medeni ile muayyen hükümler mahfuz olmak üzere hakim her iki tarafın iddia ve müdafaalariyle mukayyet olup ondan fazlasına veya başka bir şeye hüküm veremeyeceği hüküm altına alınmıştır.
+Mahkemece davacı tarafından açılan davalar arasında hukuki ve fiili irtibat bulunması nedeniyle birleştirilmesine karar verilmiş ve buna göre hüküm kurulmuş ise de birleştirilen davalar bağımsızlıklarını koruyacağından her davada talepler ayrı ayrı değerlendirilerek hüküm kurulması gerekir. Asıl ve birleştirilen davalar hakkında infazda tereddüt yaratacak şekilde hüküm kurulmamış olması doğru görülmemiştir.
+2-Bozma nedenine göre sair temyiz itirazlarının incelenmesine yer olmadığına dair karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan açıklanan nedenlerle hükmün BOZULMASINA, 2 nolu bentte açıklanan nedenlerle davacılar vekilinin sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine 28/01/2016 gününde oybirliğiyle karar verildi.
