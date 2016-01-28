@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/134 E. , 2016/1148 K.
+
+"İçtihat Metni"Parada sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında; Van 3. Ağır Ceza Mahkemesiyle Van 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Van 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 4. Asliye Ceza Mahkemesinin 08/10/2015 gün ve 2015/888 E. 2015/829 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/01/2016 tarihinde oybirliğiyle karar verildi.
