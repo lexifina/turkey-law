@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2015/24263 E. , 2016/928 K.
+
+"İçtihat Metni"
+... adına Av. .... adına Av. ... 2.... 3-.... adına Av. ... arasındaki dava hakkında .... Asliye Hukuk (İş) Mahkemesinden verilen 10.03.2015 günlü ve 2013/152 E. 2015/96 K. sayılı hükmün temyizen incelenmesi, davalı Kurum avukatı tarafından istenilmesi üzerine dosyası incelendi, gereği konulup düşünüldü:
+
+Gıyabi hükmün davacı ve davalı şirket avukatına tebliğ edilmediği anlaşıldığından, Anayasa Mahkemesi'nin 2012/1034 bireysel başvuru numaralı talep konusunda verdiği, 10 Mayıs 2014 tarihli ve 28996 sayılı Resmi Gazetede yayımlanan 20.03.2014 tarihli kararında yer alan “...başvurucuya ilk derece mahkemesi kararının gerekçesini bilerek ve bu gerekçeye karşı iddialarını sunacak şekilde temyiz başvurusu yapma imkânı verilmesinde hukuki yarar bulunduğu...” şeklindeki gerekçe de dikkate alınmak suretiyle;gerekçeli kararın davacı ve davalı ... avukatına yöntemince tebliği sağlanarak, temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesindeki düzenleme gereği, gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 28.01.2016 gününde oybirliğiyle karar verildi.
