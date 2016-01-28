@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2015/1021 E. , 2016/1108 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+1-Dairemizin önceki ilamında vekilin çekilmesi nedeniyle davalı asil ...'a gerekçeli karar ve temyiz dilekçesinin tebliğ edilmesi için dosya geri çevrilmiş olup mahkemece davalıya gerekçeli karar tebliğ edilirken davacılar vekilinin temyiz dilekçesi tebliğ edilmemiştir. Ayrıca davalı ...'ın mernis sisteminde kayıtlı olan adresi “....” olarak gösterilmiştir. Bu durumda mahkemece davalı ...'ın bildirilen son adresine, bildirilen adres yok ise mernis sisteminde kayıtlı olan adresine Tebligat Kanunu'nda yapılan değişiklikler dikkate alınmak suretiyle usulüne uygun şekilde davacılar vekilinin temyiz dilekçesinin tebliği ile temyiz süresinin beklenilmesi,
+2-Dava konusu kaza nedeniyle ... Asliye Hukuk Mahkemesi'nde görülen 2002/296 Esas sayılı dava dosyasında verilen kararın kesinleşip kesinleşmediğinin araştırılması, karar kesinleşmiş ise buna ilişkin onaylı örnekler ile dosyanın akıbeti hakkında edinilen bilginin dosya münderecatına eklenilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 28.01.2016 tarihinde oybirliğiyle karar verildi.
