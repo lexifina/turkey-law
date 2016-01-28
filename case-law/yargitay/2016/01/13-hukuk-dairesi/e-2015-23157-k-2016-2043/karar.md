@@ -1,0 +1,17 @@
+13. Hukuk Dairesi 2015/23157 E. , 2016/2043 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, 19.07.2013 tarihinde davalı şirketten .... araç satın aldığı, aracın boyalı çıktığını ve bu durumu tespit ettirdiğini, aracın ayıplı olduğunu ileri sürerek, maddi manevi tazminat hakları saklı kalmak kaydı ile aracın davalılar tarafından müştereken ve müteselsilen misli ile değiştirilmesine, mümkün olmaması halinde 44.500,00 TL'nin satış tarihinden itibaren işleyecek yasal faizi ile davalılardan tahsiline karar verilmesini istemiştir.
+Davalılar, ayrı ayrı davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulüne, .. model aracın davalılara teslimine, 67.148,74-TL'nin davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine karar verilmiş; hüküm, davacı ve davalılar tarafından ayrı ayrı temyiz edilmiştir.
+1-4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde "Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar" hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları, hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir.
+Somut uyuşmazlıkta, davaya konu aracın dosyadaki motorlu araç tescil ve trafik belgelerinden ve yine aracın ruhsat bilgilerinden kullanım amacının “yük nakli-ticari” olduğu anlaşılmaktadır. Davacı, 4077 sayılı kanunun 3. maddesinde belirtilen tüketici tanımına uymadığından, taraflar arasında 4077 sayılı yasa kapsamında kalan bir ilişkinin mevcut olmadığı anlaşılmakla uyuşmazlığın çözümü genel mahkemelerin görevi içerisindedir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında re'sen gözetilir. Buradan hareketle aracın bu haliyle ticari araç kabul edilip mahkemece görevsizlik kararı verilmesi gerekirken işin esasına girilip sonuçlandırılması usul ve yasaya aykırı olup bozma nedenidir.
+2-Bozma nedenine göre davacı ve davalıların sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ:Temyiz olunan kararın (1) nolu bentte gösterilen nedenle BOZULMASINA,(2) nolu bentte gösterilen nedenle davacı ve davalıların sair temyiz itirazlarının incelenmesine gerek olmadığına, peşin alınan 1.152,80 TL'şer harcın davalılara iadesine, 28/01/2016 gününde oybirliğiyle karar verildi.
