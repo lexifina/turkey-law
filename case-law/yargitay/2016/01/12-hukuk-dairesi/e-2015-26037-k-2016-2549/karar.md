@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/26037 E. , 2016/2549 K.
+
+"İçtihat Metni"MAHKEMESİ : İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi.... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu aleyhine yapılan adi ve hasılat kiralarına ait takipte, borçlunun borca itirazı üzerine, ..... İcra Hukuk Mahkemesi'nin 25.03.2014 tarihli, 2013/... K. sayılı kararıyla itirazın kaldırılmasına ve tahliyeye karar verildiği, tahliyenin 30.03.2015 tarihinde infaz edildiği, borçlunun icra mahkemesine başvurusunda tahliye işleminde ilama konu taşınmaz dışında ve ilam kapsamında olmayan kısma girilerek boşaltıldığı gerekçesiyle tahliye işleminin iptali ve taşınmazın iadesini istediği, mahkemece icra müdürlüğünce işlem yapılması yönünde karar verildiği anlaşılmıştır.
+Borçlunun icra mahkemesine başvurusunun İİK'nun 16. maddesi kapsamında şikayet olup, icra mahkemesince aynı yasanın 18. maddesine göre inceleme yapılarak 17. maddeye uygun bir karar vermelidir. Şikayeti inceleyecek icra mahkemesinin yetkisi dar ve sınırlı ise de, gerektiğinde mahallinde keşif yapmak suretiyle icra dairesince yapılan işlem ve infazın ilama uygun yapılıp yapılmadığını denetlemelidir.
+O halde icra mahkemesince, mahallinde keşif ve bilirkişi incelemesi yapılarak taşınmazın tahliyesinin icra müdürlüğünce mahkeme ilamına uygun olarak gerçekleştirilip gerçekleştirilmediği tespit etmek suretiyle oluşacak sonuca göre bir karar verilmesi gerekirken, yeni uyuşmazlıklara yol açacak şekilde ve mevcut uyuşmazlığa çözüm getirmeksizin yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 28.01.2016 gününde oybirliğiyle karar verildi.
+
+ZA
