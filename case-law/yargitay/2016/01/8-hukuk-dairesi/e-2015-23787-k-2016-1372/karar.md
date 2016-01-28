@@ -1,0 +1,16 @@
+8. Hukuk Dairesi 2015/23787 E. , 2016/1372 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+K A R A R
+
+Borçlu vekili, İcra Müdürlüğü'nce gönderilen muhtırada, 2942 sayılı Kamulaştırma Kanunu'nun Geçici 6. maddesine göre maktu hesaplanması gereken icra vekalet ücreti ve icra tahsil harcının nispi hesaplanması nedeniyle muhtıranın iptaline karar verilmesini talep etmiştir.
+Mahkemece; şikayet kabul edilerek İcra Müdürlüğü'nün 18/03/2015 tarihli hesabında ve 18/03/2015 tarihli muhtırada nispi harç ve vekalet ücreti hesaplanmasına ilişkin işlemin iptaline, icra müdürü tarafından maktu harç ve vekalet ücreti hesaplanmasına karar verilmiş, hüküm alacaklı vekilince temyiz edilmiştir.
+11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Yasa'nın 21. maddesi ile değişik 2942 sayılı Yasa’nın Geçici 6. maddesinin 7. fıkrasında; ''Bu madde kapsamında açılan davalarda mahkeme ve icra harçları ile her türlü vekalet ücretleri bedel tespiti davalarında öngörülen şekilde maktu olarak belirlenir.'' Yine 13. fıkrasında da; ''04.11.1983 tarihinden bu fıkranın yürürlüğe girdiği tarihe kadar kamulaştırma işlemleri tamamlanmamış veya kamulaştırması hiç yapılmamış olmasına rağmen fiilen kamu hizmetine ayrılan veya kamu yararına ilişkin bir ihtiyaca tahsis edilerek üzerinde tesis yapılan taşınmazların idare tarafından kamulaştırılması hâlinde kamulaştırma bedeli ve mahkemelerce malikleri lehine hükmedilen tazminatlar için de bu maddenin on birinci fıkrası, bu fıkra kapsamında kalan taşınmazlar hakkında açılan her türlü davalarda ise yedinci fıkra hükümleri uygulanır.'' düzenlemeleri mevcuttur.
+Ancak; 13.03.2015 gün ve 29294 sayılı Resmi Gazete'de yayınlanan Anayasa Mahkemesi'nin 13.11.2014 gün ve 2013/95-2014/176 sayılı kararı ile; 6487 sayılı Yasa'nın 21. maddesi ile 2942 sayılı Kamulaştırma Kanunu'nun başlığı ile birlikte değiştirilen Geçici 6. maddesinin on üçüncü fıkrası "09.10.1956 ile 04.11.1983 tarihlerini kapsayan dönemde
+oluşan mağduriyetlerin giderilmesi amacıyla getirilen ve malikler aleyhine bir takım hükümler içeren bu istisnai düzenlemenin 04.11.1983 tarihinden sonraki dönem için de uygulanmasının hukuk güvenliğini zedeleyeceği" gerekçesiyle Anayasa'nın 2 ve 35. maddelerine aykırı bulunarak iptal edilmiştir.
+Bu durumda; Mahkemece anılan iptal kararı gereğince icra vekalet ücretinin nispi hesaplanması gerektiği nazara alınarak, borçlunun bu yöne ilişkin şikayetinin reddine karar verilmesi yerine yazılı gerekçeyle istemin kabulüne karar verilmesi isabetsizdir
+SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca BOZULMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 27,70 TL peşin harcın temyiz edene iadesine, 28.01.2016 tarihinde oybirliğiyle karar verildi.
