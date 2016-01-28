@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/359 E. , 2016/1132 K.
+
+"İçtihat Metni"Yaralama ve tehdit suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Çanakkale 2. Ağır Ceza Mahkemesiyle Çan Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Çan Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çanakkale 2. Ağır Ceza Mahkemesinin 15/10/2015 gün ve 2015/49 E. 2015/11 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/01/2016 tarihinde oybirliğiyle karar verildi.
