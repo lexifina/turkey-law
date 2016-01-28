@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/11767 E. , 2016/776 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük, erteleme
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+14/07/2010 tarihli olay tutanağına göre, yapılan yol kontrolünde durdurulan yolcu otobüsünde bandrolsüz ve gümrük kaçağı 80 karton sigara ele geçirildiği, otobüsün muavini ...'in hazırlık aşamasındaki beyanında söz konusu kolunun ... ilinde bulunan ...firmasının yazıhane sahibi olan ... tarafından İstanbul iline götürülmek üzere teslim edildiğini ifade ettiği, bunun üzerine anılan olay tutanağına göre ...'nun araç muaviniyle yaptığı telefon görüşmesinde kolinin sanık ... tarafından kendisine verildiğini beyan ettiği hususunun tutanak altına alındığı anlaşılmakla, olay yerinde hazır bulunmayan sanık ...'ın aşamalarda değişmeyen savunmasında, atılı suçu kabul etmediğini, söz konusu kolunun kendisine ait olmadığını, otogara yolcu taşıdığını ve bu yolculardan birisine ait olabileceğini ancak kendisinin kaçak sigara teslim etmediğini ısrarla beyan etmesi karşısında, kovuşturma aşamasında dinlenmeyen ... ve ...'nun hazırlık soruşturması beyanlarına itibar edilerek, olay yerinde hazır bulunmayan, dava konusu eşya ile ilgisi kesin olarak ortaya konulamayan ve suçu kabul etmeyen sanık ...'ın mahkumiyeti için her türlü şüpheden uzak, kesin, yeterli ve inandırıcı delil bulunmadığı halde yazılı şekilde beraati yerine mahkumiyetine hükmedilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nın 321.maddesi uyarınca BOZULMASINA, 28/01/2016 gününde oybirliğiyle karar verildi.
