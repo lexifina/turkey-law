@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/124 E. , 2016/1134 K.
+
+"İçtihat Metni"6136 sayılı Kanuna aykırılık suçundan sanık ...'un yapılan yargılanması sırasında; Şanlıurfa 4. Ağır Ceza Mahkemesiyle Suruç Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Suruç Asliye Ceza Mahkemesinin 28/05/2015 gün ve 2015/112 E. 2015/327 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/01/2016 tarihinde oybirliğiyle karar verildi.
