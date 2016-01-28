@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/131 E. , 2016/1144 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ...'ün yapılan yargılanması sırasında; İstanbul 45. Asliye Ceza Mahkemesiyle Kocaeli 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 45. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kocaeli 4. Asliye Ceza Mahkemesinin 25/03/2015 gün ve 2015/256 E. 2015/130 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/01/2016 tarihinde oybirliğiyle karar verildi.
