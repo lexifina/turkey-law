@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2015/31391 E. , 2016/2591 K.
+
+"İçtihat Metni"MAHKEMESİ : İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın15.09.2015 tarih ve 2015/.... Karar sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu, icra mahkemesine başvurusunda; satışa hazırlık aşamasında ve ihalenin yapılması sırasında hatalı işlemlerin yapıldığı, haciz alacaklılarına ve taşınmazdaki hissedarlara kıymet takdir raporunun tebliğ edilmediği, tapu kaydındaki son takyidatların yeniden istenilmediği ve satışa arz şerhinin konulmadığı nedenleri ile ihalenin feshini talep etmiş, mahkemece; şikayetçi borçluya satış ilanının usulüne uygun olarak tebliğ edilmemiş olduğu gerekçesi ile şikayetin kabulüne ve ihalenin feshine karar verilmiştir.
+HMK'nun 119/1-e maddesi uyarınca şikayetçi iddiasının dayanağı olan bütün vakıaları şikayet dilekçesinde göstermek zorundadır. Aynı Yasanın 25. maddesi hükmüne göre de; hakim, şikayet dilekçesinde bildirilen vakıalarla bağlı olup; ileri sürülmeyen maddi olayları kendiliğinden gözetemez.
+Somut olayda; yukarıda içeriği özetlenen şikayet dilekçesi kapsamına göre; şikayetçi borçlu vekili satış ilanı tebligatının usulsüz olduğunu açıkça ileri sürmediği halde, mahkemece borçlunun, şikayet dilekçesinde dayandığı vakıaların dışına çıkılıp, kamu düzeniyle ilgili olmayan, re'sen dikkate alınacak hususlar kapsamında da bulunmayan; "satış ilanının usulüne uygun olarak tebliğ edilmemesi" nedenine dayalı olarak ihalenin feshine karar verilmesi doğru değildir.
+Hal böyle olunca, mahkemece, ihalenin feshini gerektirecek başkaca bir fesih sebebi de bulunmadığından, ihalenin feshi isteminin reddine karar verilmesi gerekirken; şikayetin kabulü yönünde hüküm tesisi isabetsiz olup, kararın bu nedenle bozulması gerekirken, Dairemizce onandığı anlaşıldığından alacaklının karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ : Alacaklının karar düzeltme isteminin kabulü ile Dairemizin 15.09.2015 tarih ve 2015/.... K. sayılı onama ilamının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 28.01.2016 gününde oybirliğiyle karar verildi.
+
+L.B.
