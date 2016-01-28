@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2015/16181 E. , 2016/1232 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 29/07/2015 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 18/09/2015 günlü kararın Yargıtay’ca incelenmesi taraflar vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının tüm, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davacının diğer temyiz itirazlarına gelince;
+Dava, haksız fiil nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 10/2 maddesinde ''Davanın kısmen reddi durumunda, karşı taraf vekili yararına Tarifenin üçüncü kısmına göre hükmedilecek ücret, davacı vekili lehine belirlenen ücreti geçemez.'' şeklinde düzenlenmiştir. Mahkemece bu husus göz önüne alınmaksızın davalı yararına, davacılar yararına hükmedilen vekalet ücretinden fazla olarak hükmedilmiş olması doğru değil ise de yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 438/7. maddesi gereğince kararın düzeltilmesi gerekmiştir.
+SONUÇ: Yukarıda (2) numaralı bentte açıklanan nedenlerle, temyiz edilen kararın hüküm fıkrasının davalı lehine vekalet ücretine ilişkin 6. bendinde yer alan ''1.800,00 TL''nin çıkarılarak yerine ''1.500,00 TL'' yazılmasına, davalının tüm, davacının diğer temyiz itirazlarının ilk bentte gösterilen sebeplerle reddi ile kararın düzeltilmiş bu biçiminin ONANMASINA ve aşağıda yazılı onama harcının davalıya yükletilmesine, davacıdan peşin alınan harcın istek halinde geri verilmesine 28/01/2016 gününde oybirliğiyle karar verildi.
