@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2015/17849 E. , 2016/1106 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, tehdit
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+I-Hükümlü ... hakkında hırsızlık suçundan kurulan hükmün incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, hükümlü ... müdafiinin temyiz nedeni yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümün tebliğnameye uygun olarak ONANMASINA,
+II-Hükümlü ... hakkında tehdit suçundan kurulan hükmün incelenmesine gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun hükümlü tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+Tehdit suçundan ilk hükümde 765 sayılı TCK'nın 191. maddesinin uygulanması sonucu 1 ay 20 gün hapis cezasına mahkum edildiği, bu hapis cezasının paraya çevrilip ertelendiği, ikinci hükümde ise tehdit suçundan 5 gün hapis cezası ile cezalandırıldığı, günlüğü 11,00 TL'den 55,00 TL adli para cezasına çarptırıldığı anlaşıldığından ilk hükümdeki 1 ay 20 gün hapis cezasının günlüğü 11,00 TL'den paraya çevrilerek 550,00 TL yerine 55,00 TL'ye hükmedilerek noksan ceza tayini,
+Bozmayı gerektirmiş, hükümlü ... müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak hükümlü ... hakkında kurulan hükümdeki 6, 7, 8 ve 9. maddelerinin çıkartılarak yerine “6-Sanık ...'in üzerine atılı sübut bulan ölümle tehdit suçundan eylemine uyan 765 sayılı Kanun'un 191/1. maddesi uyarınca taktiren 2 ay hapis cezası ile cezalandırılmasına, 7-Sanığın duruşmalardaki iyi hali lehine hafifletici neden kabul edilmekle 765 sayılı Kanun'un 59. maddesi uyarınca cezası taktiren 1/6 oranında eksiltilerek sanığın 1 ay 20 gün hapis cezası ile cezalandırılmasına, 8-Sanığa tayin edilen kısa süreli hürriyeti bağlayıcı cezanın suçun işleniş özellikleri ve sair haller dikkate alınarak 647 sayılı Yasa'nın 4. maddesi uyarınca günlüğü taktiren 11,00 TL'den hesaplanıp paraya çevrilerek sanığın 550,00 TL adli para cezası ile cezalandırılmasına, 9-765 sayılı Kanun'un 72. maddesi uyarınca sanığa verilen aynı türden para cezaları içtima edilerek sanığın neticeten 3.850,00 TL adli para cezası ile cezalandırılmasına, maddelerinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.01.2016 arihinde oybirliğiyle karar verildi.
