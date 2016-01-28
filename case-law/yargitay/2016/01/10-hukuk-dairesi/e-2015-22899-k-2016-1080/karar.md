@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2015/22899 E. , 2016/1080 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, yurtiçi sigortalılık kaydı bulunmayan davacının,... giriş tarihinin Türkiye’de sigorta başlangıcı olarak belirlenmesi gerektiğinin istemine ilişkindir.
+Mahkemece, uyulan bozma ilamı uyarınca davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin taktirinde bir isabetsizlik bulunmamasına ve özellikle; yurtiçi sigortalılık kaydı bulunmayan ve yargılama sırasındaki ödemeyle...’da geçen yurtdışı sürelerini 5510 sayılı Yasanın 4/1-b maddesinde öngörülen sigortalılık niteliğinde borçlanan davacının, Türkiye Cumhuriyeti ile ... arasında imzalanan Sosyal Güvenlik Sözleşmesinin konuya ilişkin 29’uncu maddesinin 4’üncü fıkrası hükmü uyarınca,.... giriş tarihinin, Türkiye’de 5510 sayılı Yasanın 4/1-b maddesinde öngörülen sigortalılığa giriş niteliğinde olmasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usûl ve kanuna uygun olan hükmün ONANMASINA, 28.01.2016 gününde oybirliğiyle karar verildi.
