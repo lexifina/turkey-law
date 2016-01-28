@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9 E. , 2016/1037 K.
+
+"İçtihat Metni"Yaralama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Gürpınar Asliye Ceza Mahkemesiyle Van 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gürpınar Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 3. Ağır Ceza Mahkemesinin 17/11/2015 gün ve 2015/289 E. 2015/304 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/01/2016 tarihinde oybirliğiyle karar verildi.
