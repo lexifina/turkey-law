@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/127 E. , 2016/1143 K.
+
+"İçtihat Metni"Hırsızlık, hakaret, iftira, kişiyi hürriyetinden yoksun bırakma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Elbistan Ağır Ceza Mahkemesiyle Elbistan 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Elbistan 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elbistan Ağır Ceza Mahkemesinin 23/11/2015 gün ve 2015/198 E. 2015/178 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/01/2016 tarihinde oybirliğiyle karar verildi.
