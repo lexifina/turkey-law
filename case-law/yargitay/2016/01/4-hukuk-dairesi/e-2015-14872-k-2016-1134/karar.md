@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2015/14872 E. , 2016/1134 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ..... vekili Avukat ... tarafından, davalı ... aleyhine 14/11/2012 gününde verilen dilekçe ile itirazın iptalinin istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 22/01/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, sulama ücretinin tahsili için başlatılan takibe yönelik itirazın iptali istemine ilişkindir. Mahkemece davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı, davalının 2009, 2010 ve 2011 yıllarına ilişkin sulama borcu bulunduğunu ancak söz konusu borcu ödemediği gibi borcun tahsili için ... İcra Müdürlüğünün 2012/14678 esas sayılı dosyası ile başlattıkları ilamsız takibe de itiraz ettiğini belirterek itirazın iptali ile icra inkar tazminatına hükmedilmesini istemiştir.
+Davalı, ... mahkemelerinin yetkili olduğunu, davacı ile aralarında herhangi bir sözleşme bulunmadığını, davacıya borcu olmadığını belirterek davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkemece, davalının belirtilen tarihlerde su kullandığına ilişkin açıkça kabulünü içeren bir belge bulunmadığı ve tanık beyanlarının da ispata yeterli görülmediği gerekçesiyle istem reddedilmiştir.
+Dosya kapsamından; davalının duruşmadaki beyanında davacıdan sulama hizmeti almadığını, sulamayı kendi imkanları ile yaptığını belirttiği anlaşılmaktadır. Ancak söz konusu taşınmazın davacının faaliyetlerinden yararlanıp yararlanmadığı araştırılmamıştır. Mahkemece bu olgu araştırılmalı ve taşınmazın davacının hizmetlerinden faydalandığının tespiti halinde 6172 sayılı Sulama Birlikleri Kanunu'nun 19. maddesi gereği davalının birlik üyesi olmasa da sulama ücretinden sorumlu olduğu gözetilerek alacağın kapsamı belirlenip hüküm altına alınmalıdır. Eksik inceleme ile hüküm kurulması doğru görülmemiş ve bu yön bozmayı gerektirmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 28/01/2016 gününde oybirliğiyle karar verildi.
