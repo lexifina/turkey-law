@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/15209 E. , 2016/994 K.
+
+"İçtihat Metni".... adına Av. ... ile davalılar 1.... adına Av. ..., 2-...... arasındaki dava hakkında ... Asliye Hukuk Mahkemesi nden (İş Mahkemesi sıfatıyla) verilen 29/04/2015 günlü ve 2014/974 Esas, 2015/227 Karar sayılı hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Dairemizin 05/11/2009 tarih 2008/7252 Esas, 2009/16385 Karar sayılı ilamıyla,.... ile.... Arasında işveren – teşeron ilişkisinin bulunduğunun belirtilerek yapılan bozma sonrası, davacı kurumca Mahkemenizin 2010/212 Esas sayılı dosyasıyla ....ye de dava açıldığı, daha sonra bu davanın iş bu dava ile birleştirildiği, ancak dairemize gönderilen dava dosyasının ekinde birleşen dava dosyanın bulunmadığı anlaşılmakla, mahkemenizin 2010/212 Esas sayılı dosayası, iş bu dosyaya eklendikten sonra, dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 28.01.2016 gününde oybirliğiyle karar verildi.
