@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2015/17567 E. , 2016/1124 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ....Başkanlığı adına Av. ... arasındaki dava hakkında.... İş Mahkemesi’nden verilen 30.06.2015 gün ve 2014/597-2015/346 E.-K. sayılı hükmün temyiz yolu ile incelenmesi davalı Kurum vekili tarafından istenilmesi üzerine dosya incelendi, gereği düşünüldü :
+
+Davacı tarafından ...’nin borçlarından dolayı üst düzey yönetici sıfatıyla davacıya gönderilen ödeme emrinin iptalinin talep edildiği belirgin olup, dava dosyasında ... yerine ...’nin ticaret sicil kayıtlarının mevcut olduğu, ayrıca bu şirketin iflasına ilişkin mahkeme kararlarının ve iflas tasfiyesine ilişkin belgelerin mevcut olmadığı anlaşılmakta olup, ...’nin davacının dönemler itibariyle şirketteki yetkilerini de gösterir şekilde ticaret sicil kayıtları ile ... hakkında yürütülen takiplerin tedbiren durdurulmasına, iflasın ertelenmesine ve iflasına ilişkin mahkeme kararları ile iflas dairesinde yürütülen iflas tasfiye işlemlerine ilişkin belgeler ilgili yerlerden celbedilerek dosyaya eklendikten sonra gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu eksiklik giderilip dosya geldikten sonra incelenmesine, 28.01.2016 gününde oybirliğiyle karar verildi.
