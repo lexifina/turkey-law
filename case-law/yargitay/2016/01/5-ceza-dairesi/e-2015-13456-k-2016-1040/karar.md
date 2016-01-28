@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2015/13456 E. , 2016/1040 K.
+
+"İçtihat Metni"6136 sayılı Yasaya muhalefet ve yaralama suçlarından sanık ...'ın yapılan yargılanması sırasında; Rize Ağır Ceza Mahkemesiyle Rize 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Rize Ağır Ceza Mahkemesinin itiraz üzerine verdiği 24/03/2014 gün ve 2014/456 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Rize 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Rize Ağır Ceza Mahkemesinin 24/03/2014 gün ve 2014/456 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/01/2016 tarihinde oybirliğiyle karar verildi.
