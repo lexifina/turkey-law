@@ -1,0 +1,12 @@
+16. Hukuk Dairesi 2015/19537 E. , 2016/409 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Dairemizin önceki tarihli geri çevirme kararı, Mahkemece usul ekonomisi ve yargılamanın sürüncemede kalacağı gerekçesi ile yerine getirilmemiş ve dosyadaki eksiklikler giderilmeden dosya yeniden temyiz incelemesi yapılması için Dairemize gönderilmiş olmakla; dosyanın tekrar geri çevrilmesine mahal vermemek ve dosyayı sürüncemede bırakmamak amacıyla;
+1- Dosyada dava konusu edilen taşınmazların, tespit malikleri olan ve yargılama sırasında davaya dahil edilen, dahili davalılar ... oğlu ..., ... (vekili Av. ...), ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... oğlu ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ...'e kararın tebliğine ilişkin tebligat parçaları bulunmamaktadır. Karar, adı geçen dahili davalılara tebliğ edilmişse, buna ilişkin tebliğ belgelerinin dosyaya eklenmesi veya kayıtlara dayanılarak tebliğ tarihlerinin açıklanması; tebliğ edilmemişse kararın adı geçen dahili davalılara 7201 sayılı Tebligat Kanunu ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek, temyiz süresinin beklenmesi,
+2- Dosyada, dava konusu edilen taşınmazların tespit malikleri olan ve kendilerine dava dilekçesi tebliğ edilmeyen ölü ... oğlu ...'un mirasçılarına ve ... kızı ...'a kararın tebliğine ilişkin tebligat parçaları bulunmamaktadır. Karar ölü tespit maliki ... oğlu ...'un mirasçılarına ve tespit maliki ... kızı ...'a tebliğ edilmişse buna ilişkin tebliğ belgelerinin dosyaya eklenmesi veya kayıtlara dayanılarak tebliğ günlerinin açıklanması; tebliğ edilmemişse ölü ... oğlu ...'un mirasçılarını gösterir verasete esas nüfus aile kayıt tablosu dosya arasına alınarak, kararın mirasçılarına ve tespit maliki ... kızı ...'a 7201 sayılı Tebligat Kanunu ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ ile temyiz süresinin beklenmesi ve geri çevirme kararının eksiksiz olarak yerine getirildiğinin yetkili hakim tarafından denetlenmesi, yargılamanın uzamasına
+neden olabilecek davranışların yasal sorumluluğu gerektirdiğinin dikkate alınması ve bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 29.01.2016 gününde oybirliğiyle karar verildi.
