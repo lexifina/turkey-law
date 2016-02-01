@@ -1,0 +1,13 @@
+23. Ceza Dairesi 2015/4851 E. , 2016/566 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 168/2, 62/1,52/1-2-3, 53/1. maddeleri uyarınca mahkumiyet, 5 ay hapis cezası ve 1.000 TL adli para cezası
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın mağdurun çalıştığı iş yerine gelerek tamir için bir başka müşterinin bıraktığı altın künyeyi kastederek, babasının tamir için bıraktığı altın künyeyi almaya geldiğini söylediği, mağdurun daha önce işyerine yaşlı bir erkek şahsın tamir amaçlı künye bıraktığını hatırlayıp sanığa henüz tamirden gelmediğini söylenmesi üzerine, bir adet çeyrek altına ihtiyacı olduğunu ve bu altının parasını künyeyi almaya geldiğinde babasının vereceğini söylediği, bir şekilde tamir için künye bırakıldığını düşünerek ve künyeyi bırakan kişinin babası olduğunu söylemesi nedeniyle mağdurda güven oluşturan sanığın bir adet çeyrek altını alıp ayrıldığı, sanığın bu şekilde dolandırıcılık suçunu işlediğine yönelik kabulde bir isabetsizlik görülmemiştir.
+TCK’nın 53 ile ilgili Anayasa Mahkemesinin 24.11.2015 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulunun 19.06.2007 tarih ve 2007/10-108 E.,2007/152 K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, yeterli ve yasal gerekçe gösterilmeksizin adli para cezasının alt sınırın üzerinde 120 gün olarak tayin edilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla "120 GÜN", 60 GÜN, "50 GÜN" ve "1000 TL." terimlerinin tamamen çıkartılarak yerine, sırasıyla "5 GÜN", "2 GÜN", 1 GÜN ve "20 TL" ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 01.02.2016 tarihinde oy birliğiyle karar verildi.
