@@ -1,0 +1,13 @@
+16. Ceza Dairesi 2015/6488 E. , 2016/1233 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+Hüküm : TCK'nın 268/1, 267/1, 269/2, 62, 53, 58. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü
+Gerekçeli karar başlığında suç adının "Başkasına ait kimlik veya kimlik bilgilerinin kullanılması" yerine "iftira" olarak gösterilmesi mahallinde düzeltilmesi mümkün yazım hatası kabul edilmiştir.
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 K. sayılı iptal kararının TCK'nın 53. maddesinin uygulanması yönünden infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenenen dosya kapsamına göre; sanığın ve o yer Cumhuriyet savcısının sair temyiz itirazlarının reddine, ancak;
+1-Parmak izi incelemesinden sonra iftirasından dönerek gerçek kimliğini açıklayan sanık hakkında koşulları oluşmadığı halde TCK'nın 269. maddesi uygulanarak cezasından indirim yapılması suretiyle eksik ceza tayini,
+2-İkinci kez mükerrir olan sanık hakkında 5237 sayılı TCK’nın 58/7. maddesi gereğince "mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" karar verilmesi ile yetinilmesi gerekirken, infazı kısıtlar şekilde 1 yıl süre ile denetimli serbestlik tedbiri uygulanmasına hükmedilmesi, 3-6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesinde belirlenen terkin edilmesi gereken tutarlardan az olan yargılama giderinin, CMK'nın 324/4. maddesi uyarınca Devlet Hazinesine yüklenmesine karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup hükmün bu nedenle BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan hükmün 1 nolu bendinden sonra gelmek üzere sanık hakkında TCK'nın 269/2 maddesi uyarınca kurulan hükmün, TCK'nın 58. maddesi uyarınca kurulan hükümdeki "somut dosya ve cezanın niteliğine göre takdiren 1 yıl süre ile" ve yargılama giderlerine ilişkin kurulan hükmün "CMK'nın 325. maddesi gereğince sanıktan tahsiline" ilişkin ibarelerin çıkarılarak yerlerine; "-5237 sayılı TCK'nın 62/1. maddesi uyarınca 1/6 oranında indirim yapılarak 1 YIL 15 GÜN HAPİS CEZASI İLE CEZALANDIRILMASINA." ve "CMK'nın 324/4. maddesi uyarınca Devlet Hazinesine yüklenmesine" fıkralarının eklenmesi; suretiyle diğer yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 01.02.2016 tarihinde oybirliğiyle karar verildi.
