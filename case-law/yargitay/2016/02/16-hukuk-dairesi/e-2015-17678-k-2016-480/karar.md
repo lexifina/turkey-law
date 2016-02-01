@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/17678 E. , 2016/480 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında .. Köyü çalışma alanında bulunan 269 ada 2 parsel sayılı 14.555.71 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 1980 tarihinden itibaren fındık bahçesi olarak ...'ün fiili kullanımında bulunduğu şerhi yazılarak bahçe vasfıyla Hazine adına tespit ve tescil edilmiştir. Davacı .. 14.555,71 metrekarelik bu taşınmazın kendi fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne çekişmeli taşınmazın tapu kaydının muhdesat bilgileri hanesinin iptali ile muhdesat bilgileri hanesinin "bu parselin 03.06.2015 tarihli fen bilirkişi raporunda (B) ile gösterilen 12.630,80 metrekarelik kısmının davalı ...'ün; (A) ile gösterilen 1.924,91 metrekarelik kısmının ise davacı ..'un kullanımındadır" şeklinde düzeltilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 01.02.2016 gününde oybirliği ile karar verildi.
