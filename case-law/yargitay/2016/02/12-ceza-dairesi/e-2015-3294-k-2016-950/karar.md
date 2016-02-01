@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/3294 E. , 2016/950 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 53/1, 58/6. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine ancak;
+Sanığa ait adli sicil kaydının incelenmesinde, ... Asliye Ceza Mahkemesi'nin 14.04.2012 tarihli, 2011/168 esas ve 2012/89 karar sayılı, 05.06.2012 tarihinde kesinleşen 1 yıl 11 ay 10 gün hapis cezasına ilişkin ilamı, tekerrüre esas alınan ... Asliye Ceza Mahkemesi'nin 2006/587 esas, 2009/91 karar sayılı 1 yıl 8 ay hapis cezasına ilişkin ilamına göre ceza miktarı açısından daha ağır nitelikte olması sebebiyle tekerrüre esas alınması gerektiğinden, hükmün 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususun aynı kanun'un 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan hükmün tekerrür uygulamasına ilişkin paragrafının hükümden çıkartılıp yerine "... Asliye Ceza Mahkemesi'nin 14.04.2012 tarihli, 2011/168 esas ve 2012/89 karar sayılı ilamı nedeniyle mükerrir olduğu tespit edildiğinden cezasının 5237 sayılı TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, 5237 sayılı Kanun'un 108/2. maddesinin uygulanmasında kazanılmış hakkı nedeniyle tekerrür oluşturmayan ilamdaki 1 yıl 8 ay hapis cezasından ibaret mahkumiyetinin esas alınmasına'' bendinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 01.02.2016 tarihinde oybirliğiyle karar verildi.
