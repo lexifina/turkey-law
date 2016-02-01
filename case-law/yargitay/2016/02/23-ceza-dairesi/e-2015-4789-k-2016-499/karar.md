@@ -1,0 +1,12 @@
+23. Ceza Dairesi 2015/4789 E. , 2016/499 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet ( TCK 157/1, 62/1, 52/2, 53/1, 58/6 maddeleri uyarıca 1 yıl 8 ay hapis ve 1500 TL adli para cezası, hak yoksunluğu, cezanın mükerrirlere özgü rejime göre infazı)
+
+Dosya incelenerek gereği düşünüldü:
+Hayvancılık işi ile uğraşan katılanın satmak istediği 11 adet koyununu pazarlık yaparak 7.850 TL'ye satın alma konusunda anlaşıp nakliyesinden sonra parasını peşin olarak ödeyeceğini belirten sanığın, kamyon ile bir depoya koyunları götürdükten sonra parasını katılana vermeyerek senet ile ödemeyi teklif ettiği, katılanın teklifi kabul etmeyerek parasını istediğinde ise sanığın yarın parasını ödeyeceğine dair yalan söyleyip katılanı bir taksiye bindirerek evine gönderdiği, ertesi gün katılan tarafından aranmasına rağmen kendisine ulaşılamayan sanığın, bu şekilde haksız menfaat temin ettiğinin iddia edildiği olayda;
+Oluşa, sanığın savunmalarına, katılanın anlatımlarına ve tüm dosya kapsamına göre; sanığın, sabit görülen eyleminin dolandırıcılık suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak ;
+5237 sayılı TCK'nın 53/1. maddesinde düzenlenen hak yoksunluklarının, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararı doğrultusunda infaz aşamasında gözetilmesi mümkün görülmekle beraber, maddenin (b) fıkrasında yer alan "ve diğer siyasi hakları kullanmaktan" şeklindeki ibarenin Anayasa Mahkemesi tarafından iptal edilmesi nedeniyle bu husus,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususların aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükümlerde TCK'nın 53/1. maddesinin (b) bendinin uygulanmasına ilişkin fıkrasında yer alan "ve diğer siyasi hakları kullanmaktan" ibaresinin tamamen çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 01.02.2016 tarihinde oybirliğiyle karar verildi.
