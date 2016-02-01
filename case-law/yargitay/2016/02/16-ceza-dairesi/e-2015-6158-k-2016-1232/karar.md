@@ -1,0 +1,11 @@
+16. Ceza Dairesi 2015/6158 E. , 2016/1232 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : İftira
+Hüküm : TCK'nın 267/1, 62, 50/1-a, 52/2. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenenen dosya kapsamına göre; aleyhe temyiz olmadığı hususu nazara alınarak, sanığın sair temyiz itirazlarının reddine, ancak;
+1-Mağdur hakkında kovuşturma başlamadan önce etkin pişmanlık göstererek iftirasından dönen sanık hakkında tayin olunan cezadan TCK'nın 269/2. maddesi uyarınca indirim yapılması gerektiği gözetilmeyerek fazla ceza tayini,
+2-28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Kanunun 81. maddesi ile değişik 106/3. maddesi uyarınca adli para cezalarının ödenmemesi halinde kamuya yararlı bir işte çalışma kararı verileceği de gözetilerek, hükümde infaz yetkisini kısıtlayacak şekilde hapisten çevrilen adli para cezasının ödenmemesi halinde 5237 sayılı TCK'nın 50/6. maddesi uyarınca kısa süreli hapis cezasının tamamen veya kısmen infaz edileceğinin sanığa ihtar edilmesine karar verilmesi,
+Kanuna aykırı olup hükmün bu nedenle BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan hükmün 1 nolu bendinden sonra gelmek üzere "Mağdur hakkında kovuşturma başlamadan önce etkin pişmanlık göstererek iftirasından dönen sanık hakkında cezasından 3/4 oranında indirim yapılarak 3 AY HAPİS CEZASI İLE CEZALANDIRILMASINA" fıkrasının eklenmesine, 2, 6, 7 nolu bentlerin ve 8 nolu bendin "ödenmeyen adli para cezasının hapis cezasına çevrileceğinin ihtarına," ilişkin bölümün karardan çıkartılarak yerlerine "2-5237 sayılı TCK'nın 62/1. maddesi uyarınca 1/6 oranında indirim yapılarak 2 AY 15 GÜN HAPİS CEZASI İLE CEZALANDIRILMASINA", 6-Sanığa hükmedilen kısa süreli hapis cezasının, 5237 sayılı TCK'nın 50/1-a maddesi uyarınca bir gün karşılığı 20 TL'den hesaplanmak suretiyle para cezasına tahvil olunarak sanığın neticeten 1.500,00 TL ADLİ PARA CEZASI İLE CEZALANDIRILMASINA" fıkralarının eklenmesi; suretiyle diğer yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 01.02.2016 tarihinde oybirliğiyle karar verildi.
