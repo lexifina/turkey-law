@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2014/30563 E. , 2016/1548 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük, erteleme ve müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın adli sicil kaydında bulunan hükmün açıklanmasının geri bırakılması kararının kasıtlı suçtan mahkumiyet sayılamayacağı yine 1918 sayılı yasa uyarınca verilen para cezasının silinme koşullarının oluştuğu dikkate alındığında, CMK'nun 231.maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine objektif koşullar bakımından engel hali bulunmayan ve KEMT varakası veya kamu zararını belirten bir belge eklenmeksizin talimat ile alınan savunmasında hükmün açıklanmasının geri bırakılmasına karar verilmesini talep eden sanığa; dava konusu eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarının tespit edilerek bu miktarın kamu zararı olduğunun sanığa bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanununun 231/9 fıkrası da gözetilerek bir karar verilmesi gerekirken kasıtlı bir suçtan mahkumiyeti bulunduğundan bahisle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+5237 sayılı TCK.nun 51/7.maddesi gereğince sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde: ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirileceğinin ihtarına karar verilmesi gerektiği halde infazı kısıtlayacak şekilde sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi halinde ertelenen cezanın tamamen infaz kurumunda çektirilmesine karar verilmesi,
+TCK.nun 51/8. maddesi gereğince denetim süresinin iyi halli olarak geçirilmesi halinde ise cezanın infaz edilmiş sayılacağının ihtaratının yapılmaması,
+5237 sayılı TCK'nun 53/4 maddesinde öngörülen "Kısa süreli hapis cezası ertelenmiş veya fiili işlediği sırada onsekiz yaşını doldurmamış olan kişiler hakkında birinci fıkra hükmü uygulanmaz" hükmüne nazaran, kısa süreli hapis cezası ertelenen sanık hakkında anılan Kanun maddesinin 1.fıkrasında düzenlenen hak yoksunluğuna hükmolunamayacağının düşünülmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi yuarınca yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 02.02.2016 günü oybirliğirliği ile karar verildi.
