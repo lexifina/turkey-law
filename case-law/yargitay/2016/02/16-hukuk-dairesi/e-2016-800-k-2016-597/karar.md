@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/800 E. , 2016/597 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 30.11.2015 tarihli geri çevirme kararı ile çekişmeli taşınmaza komşu 410 ve 412 parsel sayılı taşınmazların kadastro tespitine esas alınan dayanak tapu kayıtlarının tesisinden itibaren tüm tedavülleri ile birlikte gönderilmesi istenildiği halde; mahkemece, bahsi geçen taşınmazlara ait kadastro sonucu oluşan tapu kayıtları gönderilerek Dairemizin geri çevirme kararı gereği yerine getirtilmemiştir. Bu nedenle; Çekişmeli taşınmaza komşu 410 parsel sayılı taşınmazın kadastro tespitine esas alınan Eylül 927 tarih, 9 sıra numaralı tapu kaydı ile 412 parsel sayılı taşınmazın kadastro tespitine esas alınan Temmuz 337 tarih, 2 ve 24 sıra numaralı tapu kayıtlarının tesisinden itibaren tüm tedavülleri ile birlikte getirtilerek dosya içerisine konulması, geri çevirme kararı gereğinin bir daha geri çevirmeye meydan vermeyecek şekilde titizlikle yerine getirildiğinin yetkili hakim tarafından denetlenmesi, yargılamanın uzamasına neden olabilecek bu gibi davranışların yasal sorumluluğu gerektirdiğinin dikkate alınması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 02.02.2016 gününde oybirliğiyle karar verildi.
