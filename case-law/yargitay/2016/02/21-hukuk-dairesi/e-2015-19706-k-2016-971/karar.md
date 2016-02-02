@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2015/19706 E. , 2016/971 K.
+
+"İçtihat Metni"
+
+K A R A R
+
+Dairemizin 02.06.2015 tarihli kararı ile davalılar M.. B.. ve S.. A.. vekilleri Av. B.. B.. tarafından 22.10.2014 tarihli dilekçe ile kararın temyiz edildiği ancak temyiz dilekçesinin temyiz defterine kayıt edilip edilmediğinin anlaşılamadığı gibi, bu kararın temyizine dair harç makbuzunun da dosyada mevcut olmadığı anlaşıldığından, anılan temyiz dilekçesinin temyiz defterine kayıt edilip edilmediği, edilmişse kayıt tarihine ilişkin bilgi ve belge ile mevcut ise temyiz harç makbuzu eklendikten sonra, mevcut değilse gerekli harçlar tamamlattırıldıktan sonra temyiz incelemesi için geri gönderilmek üzere dosyanın mahalli mahkemesine geri çevrilmesine karar verildiği, Mahkemece davalılar vekiline 19.06.2015 tarihli muhtıra çıkarılarak 06.07.2015 tarihinde teblig edildiği, davalılar vekilinin 08.07.2015 tarihli dilekçe ile müvekkillerinin harç ve masrafları ödemeye ekenomik güçleri yetmediğinden temyiz isteminden vazgeçtiklerini beyan ettiği, Mahkemece 13.07.2015 tarihi ek karar ile davacı vekilinin temyiz isteminin reddine dair karar verildiği ve iş bu kararın taraf vekillerine teblig edilmediği anlaşılmaktadır.
+Şu halde, Mahkemece 13.07.2015 tarihli ek kararda hatalı şekilde davacı vekilinin temiz isteminin reddine dair karar verildiği ve bu kararın taraf vekillerine teblig edilmediği anlaşıldığından, ek kararın davacılar vekili ile davalılar M.. B.. ve S.. A.. vekillerine yöntemince teblig edilerek, tebligat parçasının eklenmek ve ek karardaki maddi hatanın gerekirse Mahkemesince düzeltilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 02.02.2016 gününde oybirliğiyle karar verildi.
