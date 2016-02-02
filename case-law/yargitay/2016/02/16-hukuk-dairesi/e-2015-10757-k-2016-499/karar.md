@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/10757 E. , 2016/499 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vs. vekili Avukat ... ile aleyhine temyiz istenilen ... vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Davacılar tarafından, asıl dava konusu edilen yer olduğu anlaşılan 1065, 1066, 1069, 1070, 1072 ve 1073 parsel sayılı taşınmazlar hakkında ... Kadastro Mahkemesinin 1991/21 Esas sayılı dava dosyası aslının (sureti değil) mahkemesinden getirtilerek eldeki dosya arasına konulması,
+2- Av. ... tarafından verilen temyiz dilekçesinde temyiz eden davacılar arasında müdahil davacı ...'in de adının gösterildiği, oysa ki adı geçen davacının dosya içinde Av. ...'a adına vermiş olduğu vekaletnamesinin bulunmadığı gibi kendisinin yargılama sırasında Av. ... tarafından, Dairemizde yapılan mürafaa sırasında ise Av. ... tarafından temsil edildiği belirlenmiştir. Hal böyle olunca, Av. ...'tan, müdahil davacı ...'in vekili olup olmadığı, vekili ise vekaletnamesi ibraz etmesinin istenilmesi, vekili değil ise başkaca bir işlem yapılmaması, dosyanın evveliyatı da dikkate alınarak eksikliklerin mümkün olan en kısa sürede yerine getirilmesi, bu işlemler tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 02.02.2016 gününde oybirliğiyle karar verildi.
