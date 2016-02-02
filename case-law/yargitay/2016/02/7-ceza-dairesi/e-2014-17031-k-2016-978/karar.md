@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2014/17031 E. , 2016/978 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Adli sicil kaydı bulunmayan ve talimat ile alınan savunmasında hükmün açıklanmasının geri bırakılmasını talep eden sanığa kaçakçılık suçlarında yasal olmayan yollardan yurda getirilen veya yurt içinde alım satıma konu edilen eşyanın, ithalinde öngörülen gümrük vergileri ile diğer eş etkili vergiler ve mali yüklerin ödenmemesi nedeniyle, yoksun kalınan miktarın kamu zararı olduğunun bilidirilmesi gerekirken Gümrüklenmiş değerin zarar olarak bildirilmesi karşısında; mahkemece kaçak eşyaların vergiler toplamının sanığa bildirilerek ve gerektiğinde bu zararın ödenmesi için süre verilerek sonucuna göre CMK'nun 231/9.maddesi de gözetilerek bir karar verilmesi gerekirken, bu husus ikmal edilmeden, sanığın yanıltılarak hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2-5237 sayılı TCK.nun 51/7.maddesi gereğince hapis cezaları ertelenen sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceği, TCK.nun 51/8.maddesi gereğince denetim süresinin iyi hali olarak geçirilmesi halinde ise cezanın infaz edilmiş sayılacağının ihtaratının yapılmaması,
+3-5237 sayılı TCK.nun 53/4.maddesinde öngörülen "Kısa süreli hapis cezası ertelenmiş veya fiili işlediği sırada onsekiz yaşını doldurmamış olan kişiler hakkında birinci fıkra hükmü uygulanmaz." hükmüne nazaran, kısa süreli hapis cezası ertelenen sanık hakkında anılan Kanun maddesinin 1.fıkrasında düzenlenen hak yoksunluğuna hükmolunamayacağının düşünülmemesi,
+Yasaya aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca hükmün BOZULMASINA, 02/02/2016 günü oybirliğiyle karar verildi.
