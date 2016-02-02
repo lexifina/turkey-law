@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2015/6122 E. , 2016/1372 K.
+
+"İçtihat Metni"Davacılar 1- ... 2-... 3-... vek. Av. ... davalı birleşen dosya davacısı .... (Eski Ünvanı:...) vek. Av. ... ile birleşen dosya davalıları 1-... 2-... 3-... 4-... arasında görülen dava hakkında .... Asliye Ticaret Mahkemesinden verilen 12/07/2013 gün ve 2011/10-2013/193 E.K. Sayılı hükmün bozulmasına ilişkin Dairemizin 10.12.2014 gün ve 2014/2788-2014/17728 E.K. sayılı ilamına karşı davacılar-birleşen dosya davalıları vekili ve davalı-birleşen dosya davacısı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davacılar-birleşen dosya davalıları vekili ve davalı-birleşen dosya davacısı vekilinin karar düzeltme isteminin REDDİNE, 3,20'şer TL harç ve takdiren 261,00'er TL. para cezasının karar düzeltme isteyenlerden alınarak hazineye gelir kaydedilmesine, 02/02/2016 gününde oybirliğiyle karar verildi.
