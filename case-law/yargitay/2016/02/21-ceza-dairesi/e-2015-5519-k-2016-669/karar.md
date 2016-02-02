@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2015/5519 E. , 2016/669 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2013/99871
+MAHKEMESİ : Antalya(Kapatılan) 9. Sulh Ceza Mahkemesi
+TARİHİ : 29/11/2012
+NUMARASI : 2012/85 (E) ve 2012/1565 (K)
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+
+Kamu görevlisinin görevi nedeniyle resmi belge düzenlediği sırada yalan beyanda bulunulması halinde TCK’nun 206. maddesinin uygulanacağı, resmi belge düzenlenmesi sırasında olmayıp da kamu görevinin gereği gibi yerine getirilebilmesi için, kamu görevlisinin göreviyle bağlantılı olarak sorması durumunda, kimliği hakkında gerçeğe aykırı beyanda bulunulması veya kimlik ve adresle ilgili bilgi vermekten kaçınılması halinde Kabahatler Kanunu'nun 40/1. maddesi uyarınca idari para cezası verileceği cihetle; sanığın, kimliği sorulduğunda kendisini .............. olarak tanıttığı, herhangi bir tutanak düzenlenmeden önce gerçek kimliğini bildirdiği ve tutanağın gerçek kimlik bilgilerine göre tanzim edildiği anlaşılmakla; eyleminin 5326 sayılı Kabahatler Kanunu’nun 40. maddesinin birinci fıkrasına uygun bulunduğu, müsnet suçun unsurlarının oluşmadığı gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak sanığın lehine bulunan ve eylemine uyan 5326 sayılı Yasanın 40/1. maddesinde öngörülen idari para cezasının miktarına göre 5326 sayılı Kabahatler Kanununun 20/2-c maddesinde yazılı soruşturma zamanaşımının eylemin gerçekleştiği 05.01.2012 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşıldığından yeniden yargılama yapılmasını gerektirmeyen bu hususta CMUK'nun 322 ve Kabahatler Kanunu'nun 24. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan Kabahatler Kanunu'nun 20/1. maddesi uyarınca sanık hakkında İDARİ PARA CEZASI VERİLMESİNE YER OLMADIĞINA, 02.02.2016 gününde oybirliğiyle karar verildi.
