@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2015/3964 E. , 2016/629 K.
+
+"İçtihat Metni"
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davalı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde taraf vekilleri yapılan tebligata rağmen gelmediklerinden incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz dilekçesnin süresi içinde verildiği anlaşıldıktan sonra dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+-K A R A R -
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle davada talep edilip hüküm altına alınan miktara, davanın 03.04.2008 tarihinde açılmasına karşılık karar başlığında 13/09/2014 tarihinin yazılması maddi hataya dayalı olup talep halinde mahkemesince düzeltilebileceğine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşmasında vekille temsil edilmediğinden davacı yararına vekâlet ücreti takdirine yer olmadığına, aşağıda yazılı bakiye 1.024,20 TL temyiz ilâm harcının temyiz eden davalıdan alınmasına, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 03.02.2016 gününde oybirliğiyle karar verildi.
