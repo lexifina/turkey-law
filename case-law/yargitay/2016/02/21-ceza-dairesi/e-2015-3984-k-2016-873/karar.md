@@ -1,0 +1,13 @@
+21. Ceza Dairesi 2015/3984 E. , 2016/873 K.
+
+"İçtihat Metni"Tebliğname No : 11 - 2012/135192
+MAHKEMESİ : Konya 6. Asliye Ceza Mahkemesi
+TARİHİ : 27/02/2012
+NUMARASI : 2011/214 (E) ve 2012/200 (K)
+SUÇ : Resmi belgeyi yok etme, hakaret
+
+I-Sanık hakkında 'hakaret' suçundan verilen beraat kararına yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+Elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II-Katılan vekilinin 'resmi belgeyi yok etmek' suçundan verilen beraat kararına yönelik temyiz itirazlarının incelenmesine gelince;
+Borca konu çeklerin ödeme tarihlerinde yapılacak yeniden yapılandırma işlemi için katılan ile bir araya gelen sanığın, suça konu çekleri ele geçirerek ödemeden kaçınmak amacıyla yırtarak imha ettiği iddiasıyla açılan kamu davasında, katılanın bir kısım çekler için sanıkla muatabakata varılarak protokol düzenlendiğini ancak yeniden yapılandırma işlemine konu 603.500 TL bedelli 24 adet çek üzerinde henüz bir anlaşmaya varılmadan sanık tarafından yırtıldığını beyan ettiği, sanığın katılanın yetkilisi olduğu şirkete verdiği gayrımenkul ipoteği ve senetler sebebiyle yapılandırma öncesi bir kısım çeklerin katılan ........ tarafından kendisine teslim edildiğini ancak bir telefon görüşmesi sonrası çeklerin ısrarla yeniden istenmesi üzerine sinirlenerek adedini ve miktarını hatırlamadığı çekleri yırttığını savunduğu, imha edilen çek parçalarına ulaşılamadığı, beraat hükmünün gerekçesine esas alınan dosyada fotokopisi mevcut 15.08.2011 tarihli ......-...... sıra no'lu bağlantı/satış sözleşmesi nakit-çek alındı bordrosunda ise sanığa iade edilecek çeklere karşılık alınan senet bedellerinin de 415.000 TL tutarında olduğu anlaşılmakla, gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından tarafların alacak ve borç ilişkisine konu tüm defter ve belgeleri üzerinde bilirkişi incelemesi yaptırılıp, dosyada fotokopisi bulunan protokoller, ipotek belgesi ve çek çıkış bordroları da dikkate alınarak yeniden yapılandırmaya ilişkin belgelerin imha edilen çekleri kapsayıp kapsamadığının belirlenmesinden sonra sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik inceleme ve yetersiz gerekçe ile yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazlarının bu nedenle yerinde olduğu anlaşıldığından, hükmün bu sebepten dolayı 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 03.02.2016 günü oybirliğiyle karar verildi.
