@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2015/3213 E. , 2016/1207 K.
+
+"İçtihat Metni"Tebliğname No : 12 - 2014/258153
+Mahkemesi : Adana 5. Ağır Ceza Mahkemesi
+Tarihi : 09/05/2014
+Numarası : 2013/346 - 2014/182
+Dava : Koruma tedbirleri nedeniyle tazminat
+
+Davacı vekilinin 19.07.2013 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan Adana 1. Asliye Ceza Mahkemesinin, 2013/444 Esas - 2013/1021 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) hırsızlık suçundan tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, hükmün temyiz edilmeksizin 03.07.2013 tarihinde kesinleştiği, tazminat davasının 19.07.2013 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmakla,
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davacı vekilinin tüm, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Tutuklandığı tarihte garson olarak çalıştığını iddia eden davacının bu dönem içerisinde maddi zararını ücret bordrosu, vergi kaydı, gelir vergisi beyannamesi gibi itibar edilebilecek bir belgeyle ispatlayamadığı nazara alınıp, davacının vasıfsız bir işçi gibi değerlendirilerek tutuklu kaldığı dönemde geçerli olan 16 yaşından büyükler için geçerli net asgari ücret üzerinden kesinti yapmadan hesaplanacak 886,66 TL’nin maddi zarar olarak ödenmesine karar verilmesi gerekirken, hesaplama hatası sonucu maddi tazminatın fazla belirlendiği bilirkişi raporu hükme esas alınarak maddi tazminatın yüksek tayini,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazı bu itibarla yerinde görüldüğünden hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün a. bendinde yer alan “bilirkişi tarafından hesap edilen 1.035,94 TL ” ibaresinin hükümden çıkartılarak yerine “886,66 TL” ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün, DÜZELTİLEREK ONANMASINA, 03.02.2016 tarihinde oybirliğiyle karar verildi.
