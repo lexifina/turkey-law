@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/5499 E. , 2016/1176 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : Beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay gecesi saat 00.14'te Trafik Denetleme Şube Müdürlüğü yetkilileri tarafından olay yerinde yapılan yol kontrolü sırasında sanığın 1.20 promil alkollü olduğunun tespit olunduğu, Ankara Ulus Devlet Hastanesi Genel Adli Raporunda ise 0.03 promil alkollü olduğunun belirlendiği, mahkemece sanığın 1.20 promil alkollü halde araç kullandığı, ancak tehlikeli araç sevk ettiği ya da sevk ve idare edemeyecek durumda olduğuna dair somut delil bulunmadığı ve ayrıca sanık hakkında alkollü araç kullanmaktan sürücü belgesinin geri alınmasına ve idari para cezası ile cezalandırılmasına karar verildiği, bir eylem için iki kez ceza tayin edilemeyeceği şeklindeki gerekçeyle sanığın üzerine atılı suçun unsurları itibariyle oluşmadığından beraatine karar verilmiş ise de, olay gecesi 00.20 ve 00.53 saatlerinde yapılan iki tespitten ilkinde sanığın 1.20 promil alkollü olduğu, ikincisinde ise 0.03 promil alkollü olduğu belirlenmiş olup alkol miktarları arasındaki açık çelişkinin bu aşamada giderilme imkanı olmadığı hususu dikkate alındığında, mahkemece verilen beraaat hükmü gerekçesi itibariyle yanlış, ancak sonucu itibariyle doğru kabul edilmekle;
+Yapılan yargılama sonunda yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan mahalli Cumhuriyet savcısının mahkumiyete ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle beraate ilişkin hükmün isteme aykırı olarak ONANMASINA, 03/02/2016 tarihinde oybirliğiyle karar verildi.
