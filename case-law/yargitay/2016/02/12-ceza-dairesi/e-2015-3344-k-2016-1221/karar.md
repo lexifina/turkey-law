@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2015/3344 E. , 2016/1221 K.
+
+"İçtihat Metni"Tebliğname No : 12 - 2014/260180
+Mahkemesi : Çorum 2. Ağır Ceza Mahkemesi
+Tarihi : 29/05/2014
+Numarası : 2013/238 - 2014/127
+Dava : Koruma tedbirleri nedeniyle tazminat
+
+Davacı vekilinin 11.12.2013 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın mahkemece kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan Çorum 1. Ağır Ceza Mahkemesinin, 2011/66 Esas - 2012/21 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) kasten öldürme suçundan tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, hükmün temyiz incelemesi sonucu onanmak suretiyle 08.10.2013 tarihinde kesinleştiği, tazminat davasının 11.12.2013 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmakla,
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davacı vekilinin tüm, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Tutuklandığı tarihte hurdacı olduğunu çalıştığını iddia eden davacının bu dönem içerisinde maddi zararını ücret bordrosu, vergi kaydı, gelir vergisi beyannamesi gibi resmi bir belgeyle ispatlayamadığı nazara alınıp, davacının vasıfsız bir işçi gibi değerlendirilerek tutuklu kaldığı dönemde geçerli olan 16 yaşından büyükler için geçerli net asgari ücret üzerinden kesinti yapmadan hesaplanacak 4.575,92 TL’nin maddi zarar olarak ödenmesine karar verilmesi gerekirken, hesaplama hatası sonucu maddi tazminatın fazla belirlendiği bilirkişi raporu hükme esas alınarak maddi tazminatın yüksek hesaplanması,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazı bu itibarla yerinde görüldüğünden hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün 1. bendinde yer alan maddi tazminat miktarının “4.575,92 TL’ye “ indirilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün, DÜZELTİLEREK ONANMASINA, 03.02.2016 tarihinde oybirliğiyle karar verildi.
