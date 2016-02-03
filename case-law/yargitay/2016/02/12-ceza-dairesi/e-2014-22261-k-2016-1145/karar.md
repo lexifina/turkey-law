@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2014/22261 E. , 2016/1145 K.
+
+"İçtihat Metni"Tebliğname No : 12 - 2014/150634
+Mahkemesi : Foça Asliye Ceza Mahkemesi
+Karar Tarihi : 13/11/2013
+Numarası : 2010/147 - 2013/422
+Suç : 2863 sayılı Kanuna aykırılık
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların mahkumiyetine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+Foça İlçe Jandarma Komutanlığı'na yapılan izinsiz kazı faaliyeti ihbarı üzerine, İzmir 2 numaralı Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu'nun 10.04.2008 tarih ve 3805 sayılı kararıyla 1. derece doğal sit alanı ilan edilen bölge içerisinde bulunan, Foça ilçesi, Yenifoça mahallesine giden kolluk görevlilerince sanıklar E.. Ü.., İ.. E.., Y.. Y.. ve O.. A..'in, orman vasfında olup Maliye Hazinesi adına kayıtlı olan 2069 sayılı parselde, hilti, balyoz, kazma, kürek gibi suç aletleriyle izinsiz kazı yaptıkları esnada yakalandıkları, olay yerinde yapılan incelemede 3x7 metre genişliğinde ve 9 metre derinliğinde kazının yapılmış olduğunun tespit edildiği, sanıkların verdikleri ifadelerinde de kültür varlığı bulabilmek amacıyla kazı yaptıkları esnada yakalandıklarını ikrar ettikleri, bu tespitler üzerine sanıklar hakkında 2863 sayılı Kanuna aykırılık suçundan davanın açıldığı, davaya konu yerde yapılan keşfe iştirak eden arkeolog ve fen bilirkişilerinden alınan 30.11.2012 tarihli raporda, izinsiz kazının yapıldığı yerin 1 .derece doğal sit alanı ilan edilen bölge içerisinde yer aldığının belirlendiği, tüm dosya kapsamından sanıkların fikir ve eylem birliği içinde, 1. derece doğal sit alanı içerisinde bulunan yerde kültür varlığı bulabilmek amacıyla kazı yaptıkları ve eylemlerinin sabit olduğu anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin sanıklar hakkında erteleme hükümlerinin uygulanmaması gerektiğine, kararın usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 03.02.2016 tarihinde oybirliği ile karar verildi.
