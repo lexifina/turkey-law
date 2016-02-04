@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/3063 E. , 2016/1383 K.
+
+"İçtihat Metni"Tebliğname No : 12 - 2014/251122
+Mahkemesi : Kepsut Asliye Ceza Mahkemesi
+Tarihi : 27/03/2014
+Numarası : 2009/58-2014/125
+Suç : Taksirle öldürme
+
+Taksirle öldürme suçundan sanıkların mahkumiyetlerine ilişkin hüküm, sanık H.. C.. ve sanık A.. K.. müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık A.. K..'ın sahibi, maden mühendisi olan sanık H.. C..'un fenni nezaretçi olduğu kömür madeni ocağında, ölenin işçi olarak çalıştığı, olaydan 1 ay önce, kömürlerin kendiliğinden kızışması sonucu yangın çıktığı ve bu yangınları önlemek için, olay tarihinde ocağın ve panoların giriş ve çıkış yollarında bekleme barajları yapmak üzere 29 işçi ile birlikte ölenin ocağa indiği ve sızan karbonmonoksit gazı nedeni ile zehirlenerek öldüğü olayda; hükme esas alınan 17.06.2013 ve 05.01.2012 tarihli bilirkişi heyet raporlarında da belirtildiği üzere, Maden ve Taşocakları İşletmelerinde ve Tünel Yapımında Alınacak İşçi Sağlığı ve İş Güvenliği Önlemlerine İlişkin Tüzük hükümlerine göre, zehirlenme olaylarının önlenmesi için, ocak içinde gaz ölçümünün devamlı olarak yapılması ve gaz oranının yükselmesi durumunda, işçilere karbonmonoksit maskesi takılarak en kısa sürede tahliye edilmeleri gerektiği, sözkonusu ölçümün yapılmadığı, karbonmonoksit maskesi adedinin yetersiz olması nedeni ile işçilere verilmediği, yangın söndürme düzeni ve yangın ekibinin bulunmadığı, fenni nezaretçi sanık Hüseyin tarafından gerekli denetimlerin yapılmadığı, eksikliklerin işverene bildirilmediği hususlarının tespit edilmesi karşısında; iş yerinde uygun ortam sağlamadan ve gerekli güvenlik önlemlerini almadan çalışma yaptıran sanıkların eylemlerinde bilinçli taksir koşullarının oluştuğunun gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık H.. C..'un ve sanık A.. K.. müdafiinin cezanın ve para miktarının günlüğünün alt sınırdan verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 04.02.2016 tarihinde oybirliğiyle karar verildi.
