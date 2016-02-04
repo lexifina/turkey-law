@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "14. Daire",
+  "chamber_as_listed": "Danıştay 14. Daire Başkanlığı",
+  "esas_no": "2014/10792",
+  "karar_no": "2016/652",
+  "decision_date": "2016-02-04",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=164449000",
+  "source_id": "164449000",
+  "source_sha256": "61080e1dbc438efbe30bf72a38e876d11a0f6e283c2d48abe89f6e465a4fe656",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:164449000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
