@@ -1,0 +1,9 @@
+21. Ceza Dairesi 2016/32 E. , 2016/904 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Mahkumiyet
+
+Yargıtay Ceza Genel Kurulunun 2012/2-1500 Esas, 2013/95 Karar nolu kararından da anlaşılacağı üzere 5237 sayılı TCK.nun 58/3. maddesinde, "Tekerrür halinde, sonraki suça ilişkin kanun maddesinde seçimlik olarak hapis cezası ile adli para cezası öngörülmüşse, hapis cezasına hükmolunur" ve ayrıca TCK.nun 50/2. maddesinde ise "suç tanımında hapis cezası ile adli para cezasının seçenek olarak öngörüldüğü hallerde; hapis cezasına hükmedilmişse; bu ceza artık adli para cezasına çevrilmez," denilmesi karşısında, dosyada mevcut adli sicil kaydına göre tekerrüre esas hükümlülüğü bulunan sanık hakkında mahkemece hükmedilen hapis cezasının adli para cezasına çevrilmesi isabetsizliği aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, tetkik olunan dosya içeriğine göre bozmaya uyularak verilen hükümde başka bir isabetsizlik görülmediğinden sanık müdafiinin, yerinde görülmeyen sair temyiz itirazlarının reddiyle;
+Anayasa Mahkemesi'nin TCK'nın 53. maddesine ilişkin olan 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; ''TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların'' hükümden çıkartılması ile yerine ''TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına'' ibaresi eklenmek suretiyle, sair yönleri eleştiri dışında usul ve yasaya uygun olan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 04.02.2016 gününde oybirliği ile karar verildi.
