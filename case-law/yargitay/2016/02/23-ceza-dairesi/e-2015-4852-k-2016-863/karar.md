@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2015/4852 E. , 2016/863 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157, 35, 50, 52, 58. maddeleri gereğince 1 yıl hapis ve 10.950 TL adli para cezası
+
+Dosya incelenerek gereği düşünüldü:
+Şikâyetçinin sahibinden.com adlı internet sitesi aracılığıyla otomobil satışı için ilan verdiği, sanığın şikâyetçinin satışa sunduğu... plakalı aracı almak üzere telefon ile görüşüp fiyatta anlaştıkları, şikâyetçinin Kuşadası’ndan, sanığın da Denizli’den Aydın İlinin Köşk İlçesine geldikleri, beraber noter işlemlerini başlatmak üzere notere gittikleri, bu arada sanığın şikâyetçiye ait kimliği alıp dışarıda fotokopisini çektirip getirdiği, belgelerin tamamlanması üzerine noterde işlemlere başlanacağı sırada şikâyetçinin sanıktan arabanın parasının peşin ödenmesini istediği sanığın da “para birazdan gelecek, bu arada aracın satışını yapalım” dediği, bunun üzerine şikâyetçinin “para almadan işlem yapmam” demesiyle tarafların noterden çıktıkları, sanığın parayı bankadan çekip almak üzere aracına bindiği, şikâyetçinin de aracıyla sanığı takip ettiği, sanığın aracıyla bir süre gittikten sonra ... İlçesi ... Köyü yoluna döndüğü, orada aracından inip “sen bekle, paranı getireceğim” diyerek ayrıldığı, uzunca süre bekleyen şikâyetçinin sanığı bu nedenle aramasına karşın sanığın telefonuna ulaşılamadığı ve sanığın bir daha geri gelmediği, böylece sanığın teşebbüs aşamasında kalan dolandırıcılık suçunu işlediği iddia ve kabul edilen somut olayda;
+Sanığın dolandırıcılık kastıyla hareket ettiğine ilişkin her türlü şüpheden uzak kesin ve inandırıcı delil elde edilemediğinden beraat kararı verilmesi gerektiği gözetilmeden dosya kapsamına uygun olmayan gerekçeyle yazılı şekilde mahkûmiyet kararı verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 04.02.2016 tarihinde oybirliği ile karar verildi.
