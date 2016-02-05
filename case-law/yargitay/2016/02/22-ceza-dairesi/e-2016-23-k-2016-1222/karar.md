@@ -1,0 +1,9 @@
+22. Ceza Dairesi 2016/23 E. , 2016/1222 K.
+
+"İçtihat Metni"
+
+Hırsızlık suçundan sanık ...'un, 5237 sayılı Türk Ceza Kanunu'nun 142/2-h,c.l maddesi uyarınca 7 yıl hapis cezası ile cezalandırılmasına dair Bakırköy 53. Asliye Ceza Mahkemesinin 16/12/2014 tarihli ve 2014/694 esas, 2014/794 sayılı kararı aleyhine Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'nün 18.11.2015 gün ve 94660652-105-34-11217-2015-E.23961/75655 sayılı yazılı istemine göre anılan kararın kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 28/12/2015 tarih ve 2015/381892 sayılı tebliğnamesiyle Dairemize gönderilmekle okundu,
+Kanun yararına bozma isteyen tebliğnamede;
+Yargıtay Ceza Genel Kurulunun 18/12/2012 tarih ve 2012/1411 esas, 2012/1852 sayılı kararında belirtildiği üzere, sanığın müştekiye ait motosikleti, kullanım gereği açıkta park halinde iken çaldığının anlaşılması karşısında, eyleminin anılan Kanun'un 142/1-e maddesi kapsamında kalmasına rağmen, yazılı şekilde karar verilmesinde isabet görülmediğinden 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın bozulması lüzumu, kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Yargıtay Kanunu'nun 14. maddesi hükmüne, Yargıtay Birinci Başkanlık Kurulunun 22.01.2015 günlü Resmi Gazete'de yayımlanarak 01.02.2015 tarihinde yürürlüğe giren 19.01.2015 tarih ve 2015/8 sayılı iş bölümü kararının ceza daireleri ortak hükümler başlıklı maddesinin “bozma veya herhangi bir nedenle daire dışına gönderdiği işlerden geri gelenlere bakarlar” düzenlemesine ve aynı dosyada, Yargıtay 17. Ceza Dairesinin 04/06/2015 tarih ve 2015/21943-3411 sayılı kararıyla hükmün onanmasına karar verildiğinin anlaşılmasına göre, kanun yararına bozma istemine ilişkin incelemenin Yüksek (17.) Ceza Dairesinin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 05.02.2016 gününde oybirliğiyle karar verildi.
