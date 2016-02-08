@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2015/22328 E. , 2016/1313 K.
+
+"İçtihat Metni"
+
+Mahkemesi : Asliye Hukuk (İş) Mahkemesi
+Tarihi : 12.05.2015
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, tüm taraflar vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun Geçici 7. maddesi uyarınca davanın yasal dayanağı 506 sayılı Kanunun 79/10. maddesidir. Anılan Kanunun 6. maddesinde ifade edildiği üzere, “sigortalı olmak hak ve yükümünden kaçınılamaz ve vazgeçilemez.” Anayasal haklar arasında yer alan sosyal güvenliğin yaşama geçirilmesindeki etkisi gözetildiğinde, sigortalı konumunda geçen çalışma sürelerinin saptanmasına ilişkin davalar, kamu düzenine ilişkin olduğundan, özel bir duyarlılık ve özenle yürütülmesi zorunludur. Bu bağlamda, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyip, gerek görüldüğünde resen araştırma yapılarak kanıt toplanabileceği de göz önünde bulundurulmalıdır.
+Somut olayda, davacı; 13.02.1995-11.10.2004 tarihleri arasında davalı işyerinde çalıştığının tespitini talep etmiş olup, Mahkemece, yazılı gerekçelerle davanın kısmen kabulü ile davacının davalı işveren yanında 11.05.2000-11.10.2004 tarihleri arasında çalıştığının tespitine karar verilmiş ise de hüküm, eksik araştırma ve incelemeye dayalıdır.
+Eldeki davada, davacının hizmet cetvelinin incelenmesinden; talep konusu dönemde dava dışı ..., ..., ... ve ... sicil numaralı işyerlerinden bildirimlerin bulunduğu anlaşılmakla, bu işyerlerinin davalı kurumdanve ticaret sicilinden işyeri dosyaları istenilmeli, davalı kurumdan bildirimin bulunduğu dönemlere ilişkin dönem bordroları getirtilip, resen belirlenen bordro tanıkları dinlenerek, bildirim yapılan bu iş yerlerinde geçen çalışmaların fiili ve gerçek olup olmadığı belirlenmeli, söz konusu bu işyerleri ile davalı işyeri ortakları arasında hukuki ve fiili bağlantı bulunup bulunmadığı araştırılmalı, bildirim yapılan dava dışı işyerlerine HMK. 124. maddesi dikkate alınmak suretiyle husumet yöneltilmesi için davacıya mehil verilmeli, dahil edilen işverenlerin göstereceği bütün deliller toplanmalı, davalı işyerinde talep konusu dönem boyunca aşçı olarak çalışan başka bir kişi olup olmadığı da araştırıldıktan sonra, yapılacak değerlendirme sonucuna göre bir karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde karar verilmiş olması, usule ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, tüm taraflar vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istem hâlinde davacıya ve davalı şirkete iadesine, 08.02.2016 gününde oybirliğiyle karar verildi.
