@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/39 E. , 2016/1251 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına Av. ... 2-.... adına Av. ... 3-... aralarındaki dava hakkında ... İş Mahkemesinden verilen 24.02.2015 günlü ve 2010/378-2015/50 sayılı hükmün, davalılardan .... Başkanlığı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Eldeki dosyada, bir önceki geri çevirme kararındaki hususlara riayet edilmediği ve gerekçeli kararın davalı ...'ye usulüne uygun bir şekilde tebliğ edilmediği anlaşılmaktadır. Davalı ....nin vekil ile temsil olunduğu gözetilerek gıyabi hükmün, .... vekiline yöntemince tebliğ edilerek,
+Temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesindeki düzenleme gereği, gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı ... Başkanlığı vekilinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 08.02.2016 gününde oybirliğiyle karar verildi.
