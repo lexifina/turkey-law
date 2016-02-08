@@ -1,0 +1,15 @@
+19. Hukuk Dairesi 2015/6532 E. , 2016/1818 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın usulden reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek. Av. ... ile davalı vek. Av. ...'ün gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+-KARAR-
+
+Davacı vekili, taraflar arasında gayrimenkul satış vaadi sözleşmesi imzalandığını, davalı taahhüt ettiği sürede taşınmazı teslim edemediği için müvekkilinin kira kaybına uğradığını, taraflar arasında imzalanan sözleşmenin hakem heyetinin kuruluşunu düzenleyen 20.1 maddesinin hukuka aykırı olup geçersiz olduğunu, kira kaybı ve yine sözleşmede yer alan gecikme cezasının tahsili için girişilen icra takibine haksız olarak itiraz edildiğini ileri sürerek, itirazın iptali ile takibin devamına, % 20 icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, sözleşmenin 20.1 maddesinde uyuşmazlığın tahkim usulü ile çözümlenemeyeceğinin düzenlendiğini, mahkemenin görevsiz/yetkisiz olması nedeniyle davanın esasa girilmeden reddi gerektiğini savunmuştur.
+Mahkemece yapılan yargılama neticesinde, her ne kadar taraflar arasında düzenlenen satış vaadi sözleşmesi resmi şekilde yapılmadığından geçerli değil ise de, uyuşmazlığın taşınmazın ayni ile ilgili olmayıp zamanında teslim edilmemesi nedeni ile kira kaybına ilişkin olduğu, tapuların davacıya devredildiği dikkate alındığında satış vaadi sözleşmesinin resmi şekilde yapılmadığı ve bu nedenle geçersiz olduğunu ileri sürmenin iyi niyet kuralları ile bağdaşmadığı, sözleşmedeki tahkim şartının geçerli olduğu gerekçeleri ile HMK'nın 413. maddesi gereğince davalının tahkim ilk itirazının kabulü ile davanın usulden reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Taraflar arasındaki uyuşmazlık, gayrimenkul satış vaadi sözleşmesinden kaynaklanmaktadır. Sözleşmenin “Anlaşmazlıkların Halli” başlıklı 21. maddesinde tahkim şartı bulunmakta ise de, tapuda kayıtlı bir taşınmazın satış vaadi sözleşmesinin geçerli olabilmesi için noterde yapılması gerektiğinden ve somut olayda sözleşme noterde yapılmadığından geçersiz olan sözleşmedeki tahkim şartının da geçersiz olduğu gözetilmeden mahkemece yazılı şekilde hüküm kurulması doğru görülmemiştir.
+
+SONUÇ : Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre davacı vekilinin diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 1.350,00.-TL. duruşma vekalet ücretinin davalıdan alınarak davacıya ödenmesine, peşin harcın istek halinde iadesine, 08/02/2016 gününde oybirliğiyle karar verildi.
