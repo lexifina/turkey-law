@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2015/2790 E. , 2016/1331 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat .. tarafından, davalılar ... ve diğeri aleyhine 03/05/2013 gününde verilen dilekçe ile 6831 sayılı Kanun'a aykırılık nedeni ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 11/12/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davacının diğer temyiz itirazlarına gelince;
+Dava, 6831 sayılı Kanun'a aykırılık nedeni ile uğranılan maddi zararın tazmini istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+6831 sayılı ... 114. madde hükmüne göre ''Her türlü orman suçları ile tahrip olunan veya yakılan sahalar için, bu Kanun'da yazılı tazminattan başka ayrıca, ağaç cinsine göre cari yıl içindeki mahalli birim saha ağaçlandırma gideri esas tutularak ağaçlandırma masrafına da hükmolunur. 112. maddenin son fıkrası hükmü bu madde için de aynen uygulanır. (Ek fıkra: 23/1/2008-5728/221 md.) Bu Kanun'un 112 ve 113. maddeleri ile bu madde hükümleri uyarınca açılacak tazminata ve ağaçlandırma giderine ilişkin davalar hukuk mahkemesinde görülür. Bu davalarda orman idaresi harçtan muaftır.''
+Mahkemece bu husus göz önüne alınmaksızın, alınması gerekli başvuru harcı ile maktu ret harcının davacıdan alınmasına şeklinde karar verilmiş olması doğru görülmemiştir. Ne var ki, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın ... 'un 438/son maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte açıklanan nedenlerle hüküm fıkrasının 2. paragrafının silinerek yerine '' .. '' şeklinde cümlenin yazılmasına, davacının diğer temyiz itirazlarının ilk bentte açıklanan nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA 08/02/2016 gününde oybirliğiyle karar verildi.
