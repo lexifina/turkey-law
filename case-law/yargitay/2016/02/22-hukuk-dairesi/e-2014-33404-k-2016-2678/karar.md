@@ -1,0 +1,21 @@
+22. Hukuk Dairesi 2014/33404 E. , 2016/2678 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA: Davacı, kıdem tazminatı ile ihbar tazminatı alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı isteminin özeti:
+Davacı vekili, müvekkilinin davalı işverenin yurt dışında bulunan şantiyesinde çalıştığını, sözleşmesinin davalı tarafından haklı sebep olmaksızın feshedildiğini beyanla kıdem tazminatı ve ihbar tazminatı alacaklarını istemiştir.
+Davalı cevabının özeti:
+Davalı vekili, davacının müvekkili şirkette iddia edilen kadar çalışmasının bulunmadığını, çalıştığı süreye ilişkin olarak tüm işçilik alacaklarının ödendiği beyanla davanın reddini savunmuştur.
+Mahkeme kararının özeti:
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Karar süresi içinde davalı vekili tarafından temyiz edilmiştir.
+Gerekçe:
+...-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Davacı ile davalı arasındaki uyuşmazlık, davacı işçinin brüt ücretinin hangi esaslara göre belirleneceği noktasında toplanmaktadır. Öncelikle davacının net çıplak ücreti sözleşme hükmüne göre belirlenmiş olup buna göre hesaplamalarda dikkate alınan net ücretin miktarında bir isabetsizlik yoktur. Davacının bilinen net ücretinden bilinmeyen brüt ücreti hesaplanırken eklenecek kesintilerin ne olduğu konusunda anlaşmazlık bulunmaktadır. Bu noktada özellikle davacı işçinin 506 sayılı Sosyal Sigortalar Kanunu’nun 86. maddesinde düzenlenen topluluk sigortasından yararlanıp yararlanmadığı ile 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu’nun geçici 6. madde hükümleri de dikkate alınarak isteğe bağlı sigortalılık durumunun ne olduğu belirleyici olacaktır. Mahkemece bu hususlar açılığa kavuşturulmadan ve davalı tarafın bu yöne ilişkin itirazları karşılanmadan davacı işçinin yurt içinde çalışan işçiler gibi brüt ücretinin tespit edilmesi hatalı olmuştur. ... halde mahkemece davacının sigortalılık durumu netleştirilmeli, buna göre de davacının ücretinden kesilmesi gereken primler tespit edildikten sonra brüt ücreti belirlenmelidir. Bundan sonra ise davacının talepleri hakkında karar verilmelidir. Eksik araştırma ve incelemeye dayalı hükmün bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen sebeplerle BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 08.02.2015 tarihinde oybirliği ile karar verildi.
