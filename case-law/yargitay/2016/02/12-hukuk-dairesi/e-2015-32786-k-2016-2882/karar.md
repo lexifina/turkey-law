@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2015/32786 E. , 2016/2882 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (İcra Hukuk)
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının temyizine ilişkin dilekçenin reddini mutazammın 06.10.2015 tarih, 2015/19474-23372 sayılı daire ilamının müddeti içinde tashihen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1) Kıymet takdirine itiraza yönelik karar düzeltme isteminin incelenmesinde;
+Düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında karar düzeltme isteği yerinde görülmediği gibi HUMK. nun 440. maddesinde yazılı dört halden hiç birine de uymadığından İİK.nun 366. ve HUMK.nun 442. maddeleri uyarınca (REDDİNE),
+2) Meskeniyet şikayetine yönelik karar düzeltme isteminin incelenmesinde;
+Borçlu ... hakkında kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı ve takip kesinleştikten sonra borçlu adına kayıtlı taşınmaz haciz konulduğu, borçlunun eşi olan şikayetçi ...'ın icra mahkemesine başvurusunda meskeniyet nedeniyle haczin kaldırılmasını talep ettiği anlaşılmıştır. Haczedilmezlik şikayeti hakkında verilen icra mahkemesi kararlarının İİK. nun 363/1-4.maddesi uyarınca temyizi kabildir. Bu nedenle şikayetçinin karar düzeltme isteminin kabulü ile maddi hataya dayalı olan Dairemizin temyiz dilekçesinin reddine dair 06.10.2015 tarih ve 2015/19474 esas, 2015/23372 karar sayılı kararının kaldırılmasına oybirliği ile karar verildikten sonra, şikayetçinin icra mahkemesi kararına yönelik temyiz itirazlarının incelenmesine geçildi:
+İİK'nun 82. maddesinin 1. fıkrasının 12. bendi gereğince, borçlunun “haline münasip” evi haczedilemez. Bu maddeye dayalı haczedilmezlik şikayetinde bulunma hakkı sadece borçluya aittir.
+Somut olayda, şikayetçinin icra takibinin borçlusu olmadığı görülmektedir. Bu nedenle İİK. nun 82/1-12.maddesine dayalı olarak haczedilen taşınmazın haline uygun meskeni olduğu gerekçesi ile icra mahkemesine başvurarak haczin kaldırılmasını isteyemez.
+O halde mahkemece, şikayetin aktif husumet yokluğu nedeni ile reddi gerekirken, yazılı gerekçe ile reddi isabetsiz ise de sonuçta istem reddedildiğinden sonucu itibariyle doğru olan mahkeme kararının onanması yoluna gidilmiştir.
+
+SONUÇ : Şikayetçinin temyiz itirazlarının reddi ile yukarıda (2).maddede yazılı nedenlerle sonucu itibariyle doğru olan mahkeme kararının İİK.'nun 366. ve HUMK.'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 29,20 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 08/02/2016 gününde oybirliğiyle karar verildi.
