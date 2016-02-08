@@ -1,0 +1,12 @@
+18. Hukuk Dairesi 2015/21251 E. , 2016/1613 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el koyma nedenine dayalı olarak ... İli ... İlçesi .. Köyü 710, 1080 ve 1363 parsel sayılı taşınmazların bedellerinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne kısmen reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+İrtifak hakkı tesis edilmek amacıyla yapılan kamulaştırmasız el koyma nedeniyle oluşan zararın tazminat bedeli, taşınmazın irtifak hakkı tesisinden önceki ile irtifak hakkı tesis edildikten sonraki değerleri arasındaki farktan ibarettir. Taşınmazın niteliğine göre Kamulaştırma Kanunu'nun 11. maddesinin 3. fıkrası gereğince, taşınmazın tamamının bir bütün olarak değeri tespit edildikten sonra aynı maddenin son fıkrası uyarınca irtifak kurulması nedeniyle taşınmazda meydana gelecek değer düşüklüğünün oran ve tutarının gerekçeleri ile belirtilmesi gerekir. İrtifak kurulması nedeniyle taşınmazda meydana gelecek değer düşüklüğünün oranı, taşınmazın cinsi, özelliği, kullanım şekli, irtifak hakkının niteliği (boru hattı, enerji nakil hattı vs.), taşınmazda kapladığı alan ve yeri, istikameti dikkate alınarak belirlenir. Yargıtay uygulamalarında, taşınmazın niteliğine uygun kullanımını önemli ölçüde etkileyen özel bir durum söz konusu olmaması halinde arsalarda irtifak nedeniyle olabilecek değer kaybının irtifaktan etkilenen alanın mülkiyet değerinin %50'sini aşmaması gerektiği kabul edilmektedir.
+Dava konusu taşınmazın ve irtifak tesis edilen bölümün yeri ve niteliği dikkate alındığında, irtifak değer kaybı oranının en fazla %18,16 alınması gerekirken, bilirkişi kurulu raporunda %16 alınması suretiyle düşük bedel belirleyen rapora göre karar verilmiş olması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, işbu kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 08.02.2016 gününde oybirliğiyle karar verildi.
