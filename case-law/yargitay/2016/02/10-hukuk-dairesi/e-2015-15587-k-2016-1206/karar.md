@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/15587 E. , 2016/1206 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ... İş Mahkemesi’nden verilen 26.05.2015 gün ve 2014/266 E. - 2015/103 K. sayılı hükmün temyiz yolu ile incelenmesi, davalı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Yeniden geri çevirmeye neden olunmayacak şekilde; davacının 1479 sayılı Yasa kapsamında 04.05.1994-01.04.2001 tarihleri arası isteğe bağlı, 02.04.2001-07.05.2014 tarihleri arası zorunlu sigortalı kabul edilmesi halinde, tahsis talep tarihi olan 07.05.2014 tarihi itibariyle prim borcu çıkıp çıkmayacağı, davalı Kurumdan sorularak ve davacının ...’de kurucu ortak veya yönetim kurulu üyesi olup olmadığına dair Ticaret Sicilinden şirket sicil dosyası getirtilip dosyaya konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklikler giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 08.02.2016 gününde oybirliğiyle karar verildi.
