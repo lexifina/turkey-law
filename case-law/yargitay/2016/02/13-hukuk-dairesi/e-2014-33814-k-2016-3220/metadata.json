@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "13. Hukuk Dairesi",
+  "chamber_as_listed": "13. Hukuk Dairesi",
+  "esas_no": "2014/33814",
+  "karar_no": "2016/3220",
+  "decision_date": "2016-02-08",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=228604300",
+  "source_id": "228604300",
+  "source_sha256": "30c90f6cc46b1445d1e0ca788a9643eeeed1772c347ea1f28dc72cb01f098f48",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:228604300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
