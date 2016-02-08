@@ -1,0 +1,20 @@
+17. Ceza Dairesi 2015/8207 E. , 2016/1209 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme, işyeri dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+I-Sanık hakkında işyeri dokunulmazlığını bozma ve mala zarar verme suçlarından kurulan hükümlerin yapılan temyiz incvelemesinde;
+Sanığın kamu malı hakkında mala zarar verme suçunu işlediğinin anlaşılması karşısında, TCK'nın 152/1-a maddesinin uygulanmaması, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+2-Yargılama gideri olarak hesaplanan 15,00 TL'nin, CMK'nın 324/4. maddesine 6352 sayılı Kanun'un 100. maddesiyle eklenen değişiklikle terkin edilecek miktar olan 20,00 TL'nin altında kaldığından hazineye yükletilmesine karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümden çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" cümlesi eklenmesi ve hükümden yargılama giderlerine ilişkin kısmın çıkartılarak yerine '' yargılama gideri olarak hesaplanan 16,10 TL'nin, CMK'nın 324/4. maddesine 6352 sayılı Kanun'un 100. maddesiyle eklenen değişiklik gözetilerek hazineye yükletilmesine'' cümlesinin eklenmesi suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA,
+II-Sanık hakkında hırsızlık suçundan kurulan hükmün yapılan temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-Hırsızlık suçunun işlendiği yerin kamu kurum ve kuruluşu niteliğindeki hizmet binası olmayıp eklenti niteliğinde olması nedeniyle eylemin TCK'nın 142/1-b maddesi kapsamında kalmasına rağmen yazılı şekilde hüküm kurulması,
+2-Sanığın, ... Lojistik Merkezine 18.04.2008 ve 10.05.2008 tarihlerinde girerek hırsızlık yaptığı, 10.05.2008 tarihli eylemi hakkında ... Asliye Ceza Mahkemesi'nin 2008/547-864 sayılı kararı ile hırsızlık suçundan 1 yıl 11 ay 10 gün hapis cezası verildiği ve bu kararın kesinleştiği, sanığın eylemlerinin TCK'nın 43/1. maddesi kapsamında olduğundan sanık hakkında hırsızlık suçundan tekrar hüküm kurularak TCK'nın 43. maddesinin uygulanması, sonuç olarak bulunan cezadan önceden verilen ve kesinleşen cezası mahsup edilerek ceza tayin edilmesi gerekirken yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 08.02.2016 tarihinde oybirliğiyle karar verildi.
