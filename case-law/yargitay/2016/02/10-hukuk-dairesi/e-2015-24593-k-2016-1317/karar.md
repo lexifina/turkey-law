@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/24593 E. , 2016/1317 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... Başkanlığı adına Av. ..., 2-... adına ... İdare Memuru ... İcra Müd. ... Dairesi arasındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesinden verilen 12.12.2014 günlü ve 2012/859 Esas 2014/588 Karar sayılı hükmün, davacı ve davalı ... Başkanlığı vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Mahkemece, ... idaresi adına yetkili Av. ...'na gıyabi hükmün tebliğ edildiği anlaşılmakla, anılan avukata ait vekâletname aslı veya onaylı örneği dosya içeriğinde bulunmadığı anlaşıldığından; anılan avukattan vekaletname ibrazı istenerek, bu konudaki işlem eksiği giderildikten sonra, vekaletname bulunmamakta ise; ... idaresinden, ... idare memurlarının müştereken mi münferiden mi temsile yetkili oldukları sorularak verilecek cevaba göre cevabi yazı dosyaya eklendikten ve tebliğ işlemleri tamamlandıktan sonra gönderilmek üzere,dosyanın mahalline GERİ ÇEVRİLMESİNE, 08.02.2016 gününde oybirliğiyle karar verildi.
