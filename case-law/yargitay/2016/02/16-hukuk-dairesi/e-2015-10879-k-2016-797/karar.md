@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2015/10879 E. , 2016/797 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucu ... Mahallesi çalışma alanında bulunan 145 ada 1 parsel sayılı 45.194,50 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine "6831 sayılı Yasa'nın 2/B maddesi uyarınca ... adına orman sınırları dışına çıkarıldığı ve 1999 yılından beri ...'nin kullanımında bulunduğu" şerhi yazılarak bahçe vasfı ile ... adına tespit ve tescil edilmiştir. Davacı ..., çekişmeli taşınmazın bir bölümünün kendi fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dava, çekişmeli taşınmazın tapu kaydının beyanlar hanesindeki kullanıcı şerhinin iptali istemine ilişkindir. Bu nitelikteki davalarda, husumetin taşınmazın maliki olan ...'ye ve beyanlar hanesinde ismi yazılı kişilere yöneltilmesi zorunludur. Somut olayda dava, sadece beyanlar hanesinde lehine zilyetlik şerhi verilen ... aleyhine açılmış taraf teşkili eksik bırakılmıştır. O halde mahkemece, davacıya davasını ...'ye de yaygınlaştırma olanağı tanınmalı, yasal hasım durumunda bulunan ... davaya dahil edilerek dava dilekçesi usulüne uygun tebliğ edilmeli, taraf teşkili sağlandıktan sonra tarafların bildirdikleri deliller toplanarak uyuşmazlık esastan çözülmelidir. Yukarıda açıklanan nedenlerle taraf teşkili sağlanmadan uyuşmazlığın esasına girilerek hüküm kurulması usul ve yasaya aykırı olup, davacı ... vekilinin temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair yönlerin incelenmesine şimdilik yer olmadığına, peşin yatırılan temyiz karar harcının talep halinde temyiz eden davacıya iadesine,
+08.02.2016 gününde oybirliğiyle karar verildi.
