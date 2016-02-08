@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/516 E. , 2016/1233 K.
+
+"İçtihat Metni"
+
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Konya 2. Ağır Ceza Mahkemesiyle Konya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine ve iddianamelerde olayın anlatılış biçimine, suç tarihlerine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Konya 1. Ağır Ceza Mahkemesinin 2015/344 Esas, 2015/402 Karar sayılı dava dosyası ile Konya 2. Ağır Ceza Mahkemesinin 2015/73 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Konya 1. Ağır Ceza Mahkemesinin 01/12/2015 tarih ve 2015/344 E. 2015/402 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/02/2016 tarihinde oybirliğiyle karar verildi.
