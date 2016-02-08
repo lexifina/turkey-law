@@ -1,0 +1,13 @@
+19. Hukuk Dairesi 2015/10101 E. , 2016/1769 K.
+
+"İçtihat Metni"
+ESAS NO : 2015/10101
+KARAR NO : 2016/1769
+
+Y A R G I T A Y İ L A M I
+
+Davacı. .. sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+
+Hükmü temyiz eden davalı vekili tarafından Harçlar Kanununa göre nisbi temyiz harcı yatırılması gerekirken, maktu temyiz harcı yatırılması nedeniyle eksik harcın tamamlanması için muhtıra çıkarılarak HUMK’un .. maddesi uyarınca işlem yapıldıktan sonra sonucuna göre gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 08/02/2016 gününde oybirliğiyle karar verildi.
