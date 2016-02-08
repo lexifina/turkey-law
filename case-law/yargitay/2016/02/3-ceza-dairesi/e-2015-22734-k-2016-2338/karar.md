@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2015/22734 E. , 2016/2338 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas-2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında tekerrür hükümleri uygulanırken, 5275 sayılı Kanunun 108/2 ve 5237 sayılı TCK'nin 58/7. maddeleri dikkate alınarak, tekerrüre esas mahkûmiyetlerden en ağır cezayı içeren ... Sulh Ceza Mahkemesinin 24.01.2013 tarihinde kesinleşmiş, 15.12.2011 tarih ve 2011/197 esas-2011/418 karar sayılı ilamı ile hakaret suçundan 5237 sayılı TCK'nin 125/1, 125/3 ve 62. maddeleri uyarınca hükmolunan 10 ay hapis cezasına ilişkin mahkumiyet hükmünün tekerrüre esas alınması gerektiği gözetilmeden, aynı ilam ile tehdit suçundan 5237 sayılı TCK'nin 106/1-1. cümlesi ve 62. maddeleri uyarınca hükmolunan 5 ay hapis cezasının tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hüküm fıkrasının sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin bendinin karar metninden çıkarılarak yerine "... Sulh Ceza Mahkemesinin 24.01.2013 tarihinde kesinleşmiş, 15.12.2011 tarih ve 2011/197 esas-2011/418 karar sayılı ilamı ile hakaret suçundan 5237 sayılı TCK'nin 125/1, 125/3 ve 62. maddeleri uyarınca 10 ay hapis cezasına ilişkin mahkûmiyet hükmünden dolayı sanığın cezasının 5237 sayılı TCK'nin
+58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra sanık hakkında denetimlik serbestlik tedbiri uygulanmasına, tekerrüre esas alınacak ceza yönünden kazanılmış hak nedeniyle, infaz aşamasında 5275 sayılı Kanunun 108/2. maddesi yönünden değerlendirme yapılırken aynı ilam ile tehdit suçundan 5237 sayılı TCK'nin 106/1-1. cümlesi ve 62. maddeleri uyarınca hükmolunan 5 ay hapis cezasının dikkate alınmasına" ibaresinin eklenmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 08.02.2016 gününde oybirliğiyle karar verildi.
