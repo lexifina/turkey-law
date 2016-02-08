@@ -1,0 +1,13 @@
+19. Ceza Dairesi 2015/12398 E. , 2016/1341 K.
+
+"İçtihat Metni"MAHKEMESİ : Fikri ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 Sayılı Kanuna Aykırılık
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1- Yargıtay Ceza Genel Kurulunun Dairemizin de benimsediği 08/04/2014 tarih ... Esas ... karar sayılı kararında açıklandığı üzere, bandrol yükümlülüğüne aykırılık suçlarında suçun mağdurunun doğrudan eser sahipleri olmayıp toplum olduğu cihetle, UYAP ortamında yapılan araştırmada benzer eylem nedeniyle sanık hakkında, Fikri ve Sınaî Haklar Ceza Mahkemesi'nin 03/05/2012 tarih ... Esas ...sayılı kararı ile verilip aynı gün incelemesi yapılan ve bozulmasına karar verilen Dairemizin ...esasında kayıtlı olan dava dosyasının da mevcut bulunduğunun anlaşılması karşısında,
+Anılan dosyanın incelenerek birleştirilmesi, suç ve iddianame tarihleri dikkate alınıp hukuki kesintinin iddianamenin düzenlenmesiyle gerçekleşeceği gözetilmek suretiyle, sanığın bir suç işleme kararının icrası kapsamında, değişik zamanlarda aynı mağdura karşı aynı suçu birden fazla işleyip işlemediğinin ve hakkında TCK'nın 43/1. maddesinin uygulanması gerekip gerekmediğinin tartışılması zorunluluğu,
+Kabule göre de;
+2- 5237 sayılı TCK'nın 44. maddesinde “işlediği bir fiil ile birden fazla farklı suçun oluşmasına sebebiyet veren kişi, bunlardan en ağır cezayı gerektiren suçtan cezalandırılır” hükmüne yer verilmesi, bir fiilden kastedilenin sanığın hareket veya hareketlerinin bir sonucu elde etmeye ( bir suçu işlemeye) yönelik olması, bu nedenle de fiilde birden fazla hareketin bulunabilmesi karşısında; 31 adet sahte bandrollü 157 adet bandrolsüz kitapları sattığı tesbit edilen sanığın eyleminin TCK'nın 44. maddesi aracılığıyla 5846 sayılı Kanun'un 81/9. maddesine uyduğu gözetilmeden, sanık hakkında 5846 sayılı Kanun'un 71/1, 81/13 ve 81/9. maddesi ve fıkraları uyarınca ayrı ayrı mahkumiyet kararı verilmesi,
+Bozmayı gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 08/02/2016 tarihinde oybirliğiyle karar verildi.
