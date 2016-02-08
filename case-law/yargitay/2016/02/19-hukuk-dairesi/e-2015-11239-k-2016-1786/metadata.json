@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "19. Hukuk Dairesi",
+  "chamber_as_listed": "19. Hukuk Dairesi",
+  "esas_no": "2015/11239",
+  "karar_no": "2016/1786",
+  "decision_date": "2016-02-08",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=229119000",
+  "source_id": "229119000",
+  "source_sha256": "67e4367fb2496803d5aebd9bd7d2bc548bbda2c93f8ecfb9c4876a74fd502892",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:229119000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
