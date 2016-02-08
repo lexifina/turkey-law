@@ -1,0 +1,9 @@
+18. Hukuk Dairesi 2015/5099 E. , 2016/1493 K.
+
+"İçtihat Metni"
+Davacı ... ile davalı ... aralarındaki eğitim ve öğretim giderlerinden kaynaklanan ve fazla ödenen 11.220,00 TL'nin davalıdan tahsili ve 29.854,64 TL den borçlu olmadığının tespiti davasına dair ... 18. Asliye Hukuk Mahkemesinden verilen 05.12.2013 günlü ve 2012/626-2013/752 sayılı hükmün bozulması hakkında Dairece verilen 08.12.2014 günlü ve 2014/7800-2014/17814 sayılı ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekilinin karar düzeltme istemi üzerine dosya ve eklerinin yeniden incelenmesi sonucunda; Dairemizce 6318 sayılı Yasanın 48.maddesi ve 926 sayılı Yasanın 113.maddesinin 1.fıkrasının (d) bendi uyarınca pilotaj eğitimini (pilot adaylarına verilen uçuş eğitimi) bitirenlerin, yükümlülüklerinin buralarda geçen sürelerin iki katı kadar uzatılacağı düzenlemesi getirildiği belirtilerek buna göre davacının mecburi hizmet süresinin ne kadar uzayacağı ve bu süreye göre ödenmesi gereken tazminatın ne olduğu yönünden bilirkişiden ek rapor alınması gerektiğinden bahisle mahkeme kararı bozulmuş ise de; davacının .... ile ilişiğinin kesildiği 15.10.2010 tarihinden sonra 03.06.2012 tarihinde 6318 sayılı Yasanın yürürlüğe girdiği ve böylece ilişik kesme tarihinden sonra yürürlüğe giren yasa hükmünün davacı aleyhine uygulanamayacağı anlaşıldığından; davacının karar düzeltme isteminin bu yönden kabulüne, Dairenin 08.12.2014 gün ve 2014/7800-2014/17814 sayılı bozma kararının (1) numaralı maddesinin tamamen metinden çıkartılmasına ve (2) numaralı maddesinin başındaki (2) rakamının metinden çıkartılmasına, bozma ilamındaki diğer hususların aynen muhafazasına, karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 08.02.2016 gününde oybirliğiyle karar verildi.
