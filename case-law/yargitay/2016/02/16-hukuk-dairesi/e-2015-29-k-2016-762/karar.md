@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/29 E. , 2016/762 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+.. Köyü hudutlarında kalan taşınmaz kadastro tespiti sırasında tescil harici olarak bırakılmış iken 01.06.2007 tarihinde kayıt dışı kalmış yerlerin tescili (ihya) işlemi ile idari yoldan 1488 parsel altında ve 42.054.39 metrekare yüzölçümü ile ham toprak vasfıyla Hazine adına tescil edilmiş ve 24.06.2010 tarihinde 1489 ve 1490 sayılı parsellere ifraz edilmiştir. 15.000 metrekare yüzölçümünde olup, arsa niteliği ile Hazine adına kayıtlı bulunan 1489 parsel sayılı taşınmaz uygulama kadastrosu sonucu 123 ada 1 parsel sayısı altında 15.000.53 metrekare yüzölçümlü olarak tespit ve tescil edilmiştir. Davacı Köy Tüzel Kişiliği, taşınmazın öncesinin köyün merası olduğu, köydeki işsizlere fabrika yapılması için Hazineye devrettiklerini ancak tescil amacına uygun kullanılmadığını ileri sürerek 1489 sayılı parselin mera olarak sınırlandırılması istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı .. Köyü Tüzel Kişiliğini temsilen köy muhtarı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 08.02.2016 gününde oybirliği ile karar verildi.
