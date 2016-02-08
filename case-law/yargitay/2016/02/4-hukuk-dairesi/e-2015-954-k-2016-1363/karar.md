@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2015/954 E. , 2016/1363 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat .. tarafından, davalılar ... ve diğeri aleyhine 09/11/2012 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 30/10/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davacının diğer temyiz itirazlarına gelince;
+Dava, kişilik haklarına saldırı nedenine dayalı maddi ve manevi tazminat istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Mahkemece, manevi tazminata ilişkin istemin kısmen kabulüne karar verilmiş, faiz talebine ilişkin olumlu veya olumsuz bir hüküm kurulmamıştır. Dava dilekçesinde faiz istenilmiş olmasına rağmen faizle ilgili bir karar verilmemiş olması usul ve yasaya uygun düşmediğinden kararın bu nedenle bozulması gerekirse de; belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, mahkeme kararının 6217 sayılı Kanun'un 30. maddesi ile 6100 sayılı .. eklenen “.. ” atfıyla uygulanmakta olan 1086 sayılı .. 438/7. maddesi gereğince düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz edilen kararın, yukarıda (2) nolu bentte gösterilen nedenle hüküm fıkrasının 4. bendinde yer alan ".. " ibaresinden sonra gelmek üzere “...” biçimindeki sözcük dizisinin yazılmasına, davacının diğer temyiz itirazlarının (1) nolu bentte açıklanan nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 08/02/2016 gününde oybirliğiyle karar verildi.
