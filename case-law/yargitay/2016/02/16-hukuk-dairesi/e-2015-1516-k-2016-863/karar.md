@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/1516 E. , 2016/863 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü/Mahallesi çalışma alanında bulunan 13689 parsel sayılı 13500 metrekare yüzölçümündeki taşınmaz tapu kaydı, satın alma, irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle 2 pay ..., 1'er pay ..., ..., ..., .... adına tespit ve 23.12.1989 tarihinde tutanağın kesinleşmesi ile tapuya tescil edilmiştir. Davacı ..., paylaşma ve hisse devri sözleşmesine dayanarak tapu iptal ve adına tescili istemiyle 05.07.2011 tarihinde dava açmıştır. Yargılama sırasında ... ve .... mirasçıları davaya dahil edilmiş, davalılardan ... ve ... dışındaki davalılar kabul beyanında bulunmuştur. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 13689 parsel sayılı taşınmazın tapusunun iptali ile 2/96 payın ..., 18/96 payın ... ve 76/96 payın ... adına tapuya tesciline, davalı ... ve dahili davalı ... adına açılan davanın hak düşürücü süre nedeniyle reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve temyiz edenin sıfatına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 08.02.2016 gününde oybirliği ile karar verildi.
