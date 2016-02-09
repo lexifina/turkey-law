@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2014/13655 E. , 2016/1706 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- 4926 sayılı Kaçakçılıkla Mücadele Kanunu'nda atılı eylemin müeyyidesi adli para cezasını, 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nda ise hürriyeti bağlayıcı cezanın yanında adli para cezasını da içermekte olduğu; hürriyeti bağlayıcı cezanın 5237 sayılı TCK'nın 50. maddesi gereğince adli para cezasına veya diğer seçenek yaptırımlara çevrilmesi halinde verilen sonuç ceza itibariyle 5607 sayılı Yasa'nın sanıklar lehine olabileceği gözetilerek;
+Olaya suç tarihinde yürürlükte bulunan 4926 sayılı Kaçakçılıkla Mücadele Kanunu ile suç tarihinden sonra 31.03.2007 tarihinde yürürlüğe giren 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun ilgili bütün hükümleri uygulanarak, elde edilecek sonuçların birbiriyle karşılaştırılması ve karar yerinde tartışılması suretiyle lehe olan yasanın belirlenmesi ve sonucuna göre hüküm kurulması gerekirken, denetime olanak verecek şekilde bu husus tartışılmadan yazılı şekilde hüküm tesisi,
+II- 4926 sayılı Yasanın 34. maddesinin son fıkrasında öngörülen "bu maddenin uygulanmasında para cezasına esas alınacak değer Gümrük İdaresince belirlenen değerdir." düzenlemesindeki "Gümrük İdaresince" ibaresinin hükümden önce 30.12.2008 gün ve 27906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Anayasa Mahkemesi’nin 18.09.2008 gün ve 2006/47 Esas, 2008/144 Karar sayılı Kararı ile Anayasaya aykırı görülerek iptal edildiği de dikkate alınmak suretiyle, kovuşturma aşamasında bağımsız bilirkişi raporu ile belirlenen Cif değer üzerinden Gümrük İdaresinin tespit ettiği gümrüklenmiş değerin sanığın lehine olduğu gözetilerek, bu değer esasa alınmak suretiyle yeniden ön ödeme önerisi tebliğ edilip sonucuna göre karar verilmesi gerektiğinin gözetilmemesi,
+III- Sanığın tazmini para cezası ile cezalandırılmasına karar verildiğinden, karar tarihinde yürürlükte bulunan Harçlar Kanunu tarifesi uyarınca, sadece hükmolunan sonuç adli para cezasının binde 59,4'ü oranında nispi harca hükmolunması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı yasanın 8/1.maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 09/02/2016 günü oybirliğiyle karar verildi.
