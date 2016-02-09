@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/335 E. , 2016/1328 K.
+
+"İçtihat Metni"
+
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ...'in yapılan yargılanması sırasında; Ankara 5. Ağır Ceza Mahkemesiyle Ankara 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanığı ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Ağır Ceza Mahkemesinin 2015/255 Esas sayılı dava dosyası ile Ankara 1. Ağır Ceza Mahkemesinin 2015/264 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, iddianame tarihi ve Ankara 1. Ağır Ceza Mahkemesinin gerekçesine göre Ağır Ceza Mahkemesinin 30/11/2015 tarih ve 2015/255 Esas, 2015/357 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Ankara 5. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/02/2016 tarihinde oybirliğiyle karar verildi.
