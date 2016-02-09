@@ -1,0 +1,9 @@
+13. Hukuk Dairesi 2015/39701 E. , 2016/3756 K.
+
+"İçtihat Metni"
+
+.... vekili avukat ... ile ... aralarındaki dava hakkında Tavas Asliye Hukuk Mahkemesinden (Tüketici Mahkemesi Sıfatıyla) verilen 15/07/2015 gün ve 2015/276-2015/439 sayılı hükmün davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+KARAR
+Dava, 1.475.00 TL'nin davalıya iadesine ilişkin Tüketici Hakam Heyeti kararının iptali isteğine ilişkin olup, mahkemece 15.7.2015 günü davanın kısmen kabulü ile Hakem heyeti kararının 1.000.01 TL yönünden iptaline karar verilmiş; hüküm davacı tarafından temyiz edilmiştir.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL, 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2015 tarihinden itibaren 2.080.00 YTL.ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Davacı tarafından temyiz edilen bölüm karar tarihi itibariyle 2.080.00 YTL yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427 maddesinin 2. fıkrası gereğince davacının temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle temyiz dilekçesinin REDDİNE, peşin alınan 27,70 TL harcın istek halinde iadesine, 09/02/2016 gününde oybirliğiyle karar verildi.
