@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2015/24724 E. , 2016/1455 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava 1479 sayılı Yasa kapsamında zorunlu Bağ-Kur sigortalılık süresinin tespiti ve yaşlılık aylığı bağlanması istemine ilişkindir.
+Mahkemece, bozmaya uyularak davanın kabulüne karar vermiştir.
+Hükmün davalı avukatı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin taktirinde bir isabetsizlik bulunmamasına ve özellikle, Dairemiz bozma ilâmından sonra yürürlüğe giren 5510 sayılı Yasa’nın geçici 54. maddesinde öngörülen; “ Mülga 4355 sayılı Ticaret ve Sanayi Odaları, Esnaf Odaları ve Ticaret Borsaları Kanunu, mülga 5373 sayılı Esnaf Dernekleri ve Esnaf Dernekleri Birlikleri Kanunu ve mülga 507 sayılı Esnaf ve Küçük Sanatkârlar Kanununa göre; esnaf ve sanatkâr siciline veya odasına ya da her ikisine birden kayıtları bulunmakla birlikte üye kayıtlarının mevzuata uygun olarak yapılmadığının tespit edilmesi üzerine, Kurum'a kayıt ve tescili yapılmakla birlikte, 4'üncü maddenin birinci fıkrasının (b) bendi kapsamındaki sigortalılık süreleri geçersiz sayılarak iptal edilen sigortalılardan 22/03/1985 tarihinden sonraki sürelere ait prim, gecikme zammı ve gecikme cezalarının 31/12/2013 tarihine kadar ödenmiş olması şartıyla 4'üncü maddenin birinci fıkrasının (b) bendi kapsamındaki sigortalılıkları başlangıç tarihinden itibaren geçerli sayılır” hükmü ve prim borçlarının maddede öngörülen süreden önce ödenmiş olduğunun anlaşılmasına göre; yerinde görülmeyen bütün temyiz itirazlarının reddiyle usûl ve kanuna uygun olan hükmün ONANMASINA, 09.02.2016 gününde oybirliğiyle karar verildi.
