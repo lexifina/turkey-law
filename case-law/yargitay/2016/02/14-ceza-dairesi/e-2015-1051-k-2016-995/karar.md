@@ -1,0 +1,18 @@
+14. Ceza Dairesi 2015/1051 E. , 2016/995 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma (tüm sanıklar), kasten yaralama (... ve ...)
+HÜKÜM : Mahkûmiyet
+DÜŞÜNCE : Onama
+
+İlk derece mahkemesince verilen hükümler temyiz edilmekle dosya incelendi.
+Sanık ... müdafiin duruşmalı inceleme talebinin hükmedilen ceza miktarı nazara alınıp 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK'nın 318. maddesi uyarınca reddiyle, incelemenin duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanıklar ... ve ... haklarında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükümlerin incelenmesinde;
+Hükümlerden sonra 5237 sayılı TCK'nın 53. maddesi ile ilgili olarak Anayasa Mahkemesinin 24.11.2015 tarihli, 29542 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 Esas, 2015/85 Karar sayılı ilamıyla verilen iptal kararının infaz aşamasında nazara alınması mümkün görülmüştür.
+Delillerle iddia ve savunma; duruşma göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanık ... ile müdafii ve sanık ...’in yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+Sanıklar ... ve ... haklarında kişiyi hürriyetinden yoksun kılma ve kasten yaralama suçlarından kurulan hükümlerin temyiz incelemesine gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+5275 sayılı Ceza ve Güvenlik İnfazı Hakkında Kanunun 108. maddesi uyarınca mükerrirler hakkında denetim süresini belirme ve gerektiğinde uzatma görevi hükmü veren mahkemeye değil, hükümlünün infaz aşamasındaki davranışlarını da değerlendirerek koşullu salıverme ile ilgili kararı verecek olan mahkemeye ait olacağı gözetilmeden, hükümlülük kararında mükerrir olan sanıklar haklarında 5237 sayılı TCK'nın 58/7. madde ve fıkrası uyarınca "mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirlerinin uygulanmasına" karar verilmesi ile yetinilmesi gerekirken, denetimli serbestlik tedbirinin süresinin de belirlenmesi suretiyle infaz yetkisinin kısıtlanması,
+Hükümlerden sonra Anayasa Mahkemesinin 24.11.2015 günlü, 29542 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 Esas, 2015/85 Karar sayılı ilamı ile 5237 sayılı TCK'nın 53. maddesi yönünden kısmi iptal kararı verildiğinden, anılan husus nazara alınarak yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Kanuna aykırı, sanıklar ... ve ...’in temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak 5237 sayılı TCK’nın 58. maddesinin uygulanmasına ilişkin hüküm fıkrasında yer alan “...1 yıl süreyle…” ibaresinin karardan çıkartılması ve hükümlerde yer alan TCK'nın 53. maddesinin uygulanması ile ilgili bölümlerin çıkartılarak yerlerine “Anayasa Mahkemesinin 08.10.2015 gün ve 2014/140 Esas, 2015/85 sayılı iptal kararı da nazara alınmak kaydıyla sanık hakkında 5237 sayılı TCK'nın 53. maddesinin birinci, ikinci ve üçüncü fıkralarının uygulanmasına” ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 09.02.2016 tarihinde oybirliğiyle karar verildi.
