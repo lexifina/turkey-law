@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/11330 E. , 2016/890 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ... geldi. Aleyhine temyiz eden taraftan gelen olmadı. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında .. Mahallesi çalışma alanında bulunan 370 ada 58 parsel sayılı 7.822,53 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar ... ve arkadaşları adına tespit edilmiştir. Davacılar ... ve arkadaşları miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak miras payları oranında adlarına tescil istemi ile dava açmış, yargılama sırasında taleplerini tereke adına tescil istemi yönünde ıslah etmişlerdir. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 370 ada 58 parsel sayılı taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacılar ... ve arkadaşları vekili, davacı mirasçısı .. vekili ile davacı mirasçıları ... ve .. vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacılardan ayrı ayrı alınmasına, 09.02.2016 gününde oybirliği ile karar verildi.
