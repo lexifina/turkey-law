@@ -1,0 +1,13 @@
+21. Ceza Dairesi 2015/5374 E. , 2016/1032 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+1-Sanık ... hakkında resmi belgede sahtecilik suçundan kurulan hükme ilişkin incelemede;
+Toplanan deliller karar yerinde incelenip sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin, yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2-Sanıklar ... ve ... hakkında nitelikli dolandırıcılık suçundan kurulan hükümlere ilişkin incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen nitelikli dolandırıcılık suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 23.09.2004 tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıkların temyiz itirazları bu itibarla yerinde görülmüş ise de; yeniden yargılamayı gerektirmeyen bu hususta CMUK'nun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen uzatmalı zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE,
+3-Sanık ... hakkında resmi belgede sahtecilik suçundan kurulan hükme ilişkin incelemede;
+Suça konu sahte çeki sanık ...'a, sanıklar ... ve ...'ın verdiğinin iddia olunması, çek arkasında birinci ciranta olarak ... ve ...'in Eskişehir'de şubesini açtıkları ... firmasının kaşesinin bulunması, hükme esas alınan 01.05.2007 tarihli bilirkişi raporunda firma kaşesi üzerinde imza incelemesi yapılmadığının anlaşılması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından, sanık ...'in imza örnekleri ile kaşe üzerindeki imzanın karşılaştırılarak sanığa ait olup olmadığının bilirkişi aracılığı ile tespit ettirilmesi ve sonucuna göre sanığın hukuki durumunun takdir edilmesi gerekirken, eksik inceleme ile yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık ... müdafii ile sanık ...'in temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca sanık ... hakkındaki hükmün isteme aykırı olarak BOZULMASINA, 09.02.2016 gününde oybirliğiyle karar verildi.
