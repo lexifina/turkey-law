@@ -1,0 +1,13 @@
+7. Hukuk Dairesi 2015/43912 E. , 2016/2207 K.
+
+"İçtihat Metni"
+
+Mahkemesi :İş Mahkemesi
+
+Dava Türü : Alacak
+
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen Direnme kararı süresi içinde davacı ve davalılardan ... ve ... vekilleri tarafından temyiz edilmekle temyiz isteğinin süresinde olduğu ve Dairemizin 6352 sayılı Kanun'un 40.maddesi ile eklenen 5521 sayılı İş Mahkemeleri Kanunu'nun geçici ikinci maddesi uyarınca öncelikle inceleme yetkisi olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü;
+Dairemiz ile yerel mahkeme arasındaki uyuşmazlık, davalılardan ... ve ... dışındaki davalıların banka zararından sorumlu olup olmadıklarına dair alınan hükme esas bilirkişi heyet raporunun yeterli olup olmadığı, eksik araştırma ve inceleme bulunup bulunmadığı noktasında toplanmaktadır.
+Dairemizin “...Dava, davalıların banka çalışanı ... ile birlikte müşteri hesaplarından bankacılık mevzuatına aykırı işlemlerle zimmete para geçirmek ve haksız menfaat temin etmek suretiyle oluşan banka zararının tazmini davasıdır. Olayla ilgili olarak ceza yargılaması da yapılmış davalılardan ... ve ...’in mahkumiyetine karar verilmiş olup karar kesinleşmiştir. Bir kısım davalılar hakkında da takipsizlik kararı verilmiştir. Banka zararının miktar olarak tespiti ve sorumluların belirlenmesi için birden fazla rapor alınmıştır. Ancak aldırılan raporların hiçbirinde davalıların yapmış oldukları işlemlerde hesaplarına kendi isimleri üzerinden para yatırılıp yatırılmadığı araştırılmamıştır. Bu nedenle mahkemece yapılacak iş tekrar alanında uzman bir heyetten rapor aldırılmak suretiyle davalıların hesabına paranın nasıl yattığını tespit etmek ve eğer bu kişilerin hesabına kendileri para yatırmış ise sorumlu olduklarının tespitine, eğer başka bir hesaptan havale yapılmışsa şimdiki gibi karar verilmesi gerekmektedir. Kabule göre ise, dava konusu alacak hakkında en yüksek mevduat faizine karar verilmesi gerekirken yasal faize karar verilmesi ve her bir davalı için dava sebebi ortak olup hepsi için tek bir avukatlık ücretine hükmedilmesi gerekirken ayrı ayrı avukatlık ücretine hükmedilmesi hatalıdır. “ gerekçesi ile verdiği bozma kararının usul ve yasaya uygun olmasına, yerleşik uygulamanın da bu yönde bulunmasına göre direnme kararının yerinde olmadığı anlaşıldığından, temyiz incelemesi yapılmak üzere dosyanın 5521 sayılı İş Mahkemeleri Kanununun geçici ek ikinci maddesi uyarınca yetkili ve görevli YARGITAY HUKUK GENEL KURULU'NA GÖNDERİLMESİNE, davalılar ... ve ... vekilinin temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, 09/02/2016 tarihinde oybirliğiyle karar verildi.
