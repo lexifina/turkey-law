@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "2. Daire",
+  "chamber_as_listed": "Danıştay 2. Daire Başkanlığı",
+  "esas_no": "2015/1468",
+  "karar_no": "2016/532",
+  "decision_date": "2016-02-09",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=173367100",
+  "source_id": "173367100",
+  "source_sha256": "c13032e618683fe1a748e78a56e247717d43298d156827814b386e2af2ff17d5",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:173367100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
