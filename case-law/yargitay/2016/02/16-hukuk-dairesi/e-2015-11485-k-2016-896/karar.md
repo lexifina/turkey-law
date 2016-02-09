@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/11485 E. , 2016/896 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ... ve ... vekili Avukat ... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında .. Merkez Mahallesi çalışma alanında bulunan 720 ada 4 parsel sayılı 7.324,21 metrekare yüzölçümündeki taşınmaz irsen intikal, paylaşma ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar Kemal ve .. adlarına paylı olarak tespit edilmiştir. Davacı Belediye Başkanlığı kazandırıcı zamanaşımı zilyetliğine dayanarak adına tescil istemi ile dava açmıştır. Yargılama sırasında ... kazandırıcı zamanaşımı zilyetliğine dayanarak adına tescil istemi ile davaya katılmıştır. Mahkemece yapılan yargılama sonunda davacı ve müdahilin davasının reddine, çekişmeli 720 ada 4 parsel sayılı taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, müdahil ... vekili ile davacı Belediye Başkanlığı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden ayrı ayrı alınmasına, 09.02.2016 gününde oybirliği ile karar verildi.
