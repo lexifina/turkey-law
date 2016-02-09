@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2014/18600 E. , 2016/1431 K.
+
+"İçtihat Metni"
+
+Mahkemesi : İş Mahkemesi
+
+Dava rücuen tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davacı vekili ve davalının vasisi tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1- Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre davacı vekilinin tüm, davalının vasisini sair temyiz itirazlarının reddi gerekir.
+07.09.2007 tarihinde darpedilen sigortalı için yapılan tedavi gideri ve geçici iş göremezlik ödemelerinin tahsili istemine ilişkin davanın yasal dayanağı 506 sayılı Yasanın 39. maddesidir.
+Dava konusu somut olayda; 1. Ağır Ceza Mahkemesi’nin 19.07.2012 tarih ve 2011/156 esas ve 2012/156 karar sayılı kararı ile sigortalıyı tahrik altında kasten adam öldürmeye teşebbüs suçundan, sanık M.M.A.’ın hapis cezasına mahkumiyetine ilişkin kararın 1. CD'nin 27.11.2013 tarih ve ..../.... esas ve ..../.... karar sayılı ilamı ile onanarak 29.06.2005 kesinleştiği, ceza mahkemesi tarafından tahrik hükümleri uygulanarak cezadan 1/3 oranında indirim yapıldığı halde, hükmolunan tazminatta ¼ oranında indirim yapılmış olması isabetsizdir.
+Ne var ki bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 Sayılı Hukuk Muhakemesi Kanunu'nun geçici 3. maddesi yollamasıyla halen yürürlükte bulunan 1080 Sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ : Hükmün fıkrasının silinerek yerine “Davanın kısmen kabulüne-kısmen reddine, 1-Tedavi gideri yönünden 5543,3 TL’nin dava tarihinden itibaren yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine, 2-)Geçici iş göremezlik ödemeleri yönünden 636,34 TL’nin dava tarihinden itibaren yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine, 3-)Asıl alacağın dava tarihine kadar işlemiş faizi olan 1.562,08 TL’nin davalıdan tahsili ile davacıya verilmesine, fazlaya ilişkin istemin reddine 4)Harçlar Kanunu uyarınca hesaplanan 528,83 TL harcın davalıdan tahsili ile hazineye irad kaydına, 4-)Davacı kendisini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunanan AAÜT’e göre hesaplanan 1,500 TL vekalet ücretinin davalıdan tahsili ile davacıya verilmesine, 5-)Bu dava nedeniyle yapılan 292,10 TL yargılama giderinden Kabul ret oranına göre hesaplanan 259,62 TL’nin davalıdan alınarak davacıya verilmesine 6-Karar kesinleştiğinde ve talep halinde bakiye gider avansının yatırana iadesine yazılmasına ve kararın bu şekilde DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, 09.02.2016 gününde oybirliğiyle karar verildi.
