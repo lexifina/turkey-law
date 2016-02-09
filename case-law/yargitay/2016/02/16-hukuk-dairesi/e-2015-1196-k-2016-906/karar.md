@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/1196 E. , 2016/906 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "bilirkişi raporunda (C) ve (D) ile gösterilen bölümlerin 112 ada 29 parsel sayılı taşınmaz malikleri arasında yapılan paylaşımda ... ve müştereklerine isabet ettiği paylaşımla mirasçılık ilişkisi sona erdiğinden tespit günü itibari ile zilyetlikle iktisap şartları taraflar yararına gerçekleştiğinden 03.10.2012 tarihli fen bilirkişi raporunda (C) ve (D) ile gösterilen bölümlerin ifrazı ile davacılar adına tapuda kayıtlı bulunan 112 ada 29 parsel sayılı taşınmaza eklenerek tescil edilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, 112 ada 25 sayılı taşınmazın fen bilirkişisinin 03.10.2012 tarihli rapor ekinde yer alan haritasında (C) ile ve 112 ada 30 sayılı taşınmazın aynı raporda (D) harfi ile gösterilen bölümlerin ifrazı ile davacılar adına tapuda kayıtlı bulunan 112 ada 29 parsel sayılı taşınmaza eklenerek davacı ve mirasçılık belgesindeki payları oranında dahili davacılar adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, 09.02.2016 gününde oybirliği ile karar verildi.
