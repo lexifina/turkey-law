@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2014/6522 E. , 2016/1394 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVACILAR : 1-... (....)
+2-...
+DAVALILAR : 1-...
+2-...
+3-...
+4-....
+
+-K A R A R-
+
+Denetime imkan sağlamak bakımından;
+Davacı .... yargılama sırasında reşit olduğundan, Av. ...'dan yeni vekaletname alınarak dosyaya ibrazı, aksi halde gerekçeli kararın davacıya tebliği ile temyiz süresinin beklenmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 09/02/2016 tarihinde oybirliğiyle karar verildi.
