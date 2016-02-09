@@ -1,0 +1,26 @@
+5. Hukuk Dairesi 2015/21547 E. , 2016/1758 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara 2. Asliye Hukuk Mahkemesi
+TARİHİ : 25/09/2014
+NUMARASI : 2013/211-2014/480
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca DÜZELTİLEREK ONANMASI hakkında Daireden çıkan kararı kapsayan 15.06.2015 gün ve 2015/2841 Esas - 2015/13573 Karar sayılı ilama karşı taraf vekillerince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+
+-K A R A R-
+
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin davanın kabulüne dair mahkemece verilen karar, Dairemizce düzeltilerek onanmış, bu karara karşı taraf vekillerince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelere, Yargıtay ilamında yazılı gerekçelere göre; davalı idare vekilinin tüm, davacı vekilinin ise aşağıdaki bent dışında kalan sair karar düzeltme istekleri HUMK.nun 440. maddesinde yazılı nedenlerden hiçbirisine uymadığından yerinde görülmemekle birlikte;
+6487 sayılı Yasanın 21. maddesi ile 2942 sayılı Kamulaştırma Kanununun başlığı ile birlikte değiştirilen geçici 6. maddesinin 13. fıkrasının Anayasa Mahkemesi’nce iptal edildiği ve dava konusu taşınmaza 04.11.1983 gününden sonra el atıldığı anlaşılmakla, nispi harç ve nispi vekâlet ücretine hükmedilmesi gerektiğinden,
+Davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 15.06.2015 tarih 2015/2841 – 13573 sayılı düzeltilerek onama ilamının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Davalı idarece dava konusu taşınmazların bulunduğu yere ilişkin kentsel dönüşüm projesi nedeniyle yapılan kamulaştırma işlemine dayanılarak davacı taraf ile davalı idare arasında Kamulaştırma Kanununun 8. maddesi gereğince tarafların uzlaşması nedeniyle yapılan Kadastro Arsa Sözleşmesinin gereği davacı tarafından ferağ verilerek taşınmazların tapusunun davalı idareye devredildiği, ancak davalı idarece sözleşmede belirtilen yükümlülüklerin yerine getirilmediği anlaşılmıştır.
+Bu sırada, Dikmen Vadisi 1, 2, 3, 4 ve 5. etaplara ilişkin Konut ve Çevre Geliştirme projesi kapsamındaki 1, 2 ve 3. Etap çalışmalarının tamamlanıp hayata geçirildiği 4 ve 5. Etap uygulaması nedeniyle dava konusu taşınmazı da kapsayan bölgede fiilen çalışmaların başladığı, bu plan kapsamında kalıp da anlaşma sağlanan şahıslara ait tüm konutların ve dava konusu taşınmazların etrafındaki yapı ve muhdesatların da yıkıldığı, bu alan içinde inşaat ve hafriyat çalışmalarının devam ettiği, muhtelif yerlerde şantiyeler kurulduğu, yapılan yıkımlar nedeniyle yolların, telefon ve elektrik hatlarının tahrip edildiği, bölgenin topografik yapısının bozulduğu, dava konusu taşınmazlardan yararlanma ve kullanma olanağının ortadan kalktığı, bu nedenle dava konusu taşınmazlara kamulaştırmasız el atma olgusunun gerçekleştiği tespit edilmiştir.
+Belirtilen nedenlerle, projenin bir bütün olduğu, davacıya ait davalı idareye devredilen taşınmazların da Dikmen Vadisi 4 ve 5. Etap Kentsel Dönüşüm alanı içerisinde kaldığı anlaşıldığından, mahallinde yapılan keşif sonucu, taşınmazların dava tarihindeki değerinin, bilirkişi kurulunca düzenlenen rapor ile tespit edilmesinde ve bu bedel ile Kadastro - Arsa sözleşmesi gereğince davacı tarafından idareye ödenen 41.973,09-TL'nin davalı idareden tahsiline karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-) 41.973,09-TL ödenmesi için davalı idarenin daha önce temerrüde düşürüldüğü davacı tarafından ispatlanmadığı halde, dava tarihinden faize hükmedilmesi gerekirken, daha önceki tarihten faiz başlatılması, doğru olmadığı gibi,
+2-) 13.03.2015 gün ve 29294 sayılı Resmi Gazete’ de yayınlanan Anayasa Mahkemesinin 13.11.2014 gün ve 2013/95-2014/176 sayılı kararı ile; 6487 saylı Yasanın 21. maddesi ile 2942 sayılı Kamulaştırma Kanununun başlığı ile birlikte değiştirilen geçici 6. maddesinin 13. fıkrası "09.10.1956 ile 04.11.1983 tarihlerini kapsayan dönemde oluşan mağduriyetlerin giderilmesi amacıyla getirilen ve malikler aleyhine bir takım hükümler içeren bu istisnai düzenlemenin 04.11.1983 tarihinden sonraki dönem içinde uygulanmasının hukuk güvenliğini zedeleyeceği" gerekçesiyle Anayasanın 2 ve 35. maddelerine aykırı bulunarak iptal edilmiştir. Dosyada bulunan delil ve belgelere göre, dava konusu taşınmaza 04.11.1983 gününden sonra el atıldığı anlaşılmakla, nispi harç ve nispi vekâlet ücretine hükmedilmesi gerektiğinden,
+Gerekçeli kararın hüküm fıkrasının;
+a)2. bendinde geçen (15/05/2009) tarihinin çıkartılmasına, yerine (15.03.2013) tarihinin yazılmasına,
+b) Harca ilişkin 4. bendin çıkartılmasına, yerine (Alınması gereken 18.851,78-TL karar harcından peşin yatırılan 4.713,50-TL’nin mahsubu ile bakiye 14.138,28-TL’nin davalı idareden alınarak Hazineye gelir kaydedilmesine) cümlesinin yazılmasına,
+c) Vekalet ücretine ilişkin 5. bendinde geçen (1.500-TL makdu) ibaresinin çıkartılmasına, yerine (21.750,00-TL nispi) ibaresinin yazılmasına,
+
+Hükmün böylece DÜZELTİLEREK ONANMASINA, taraflardan peşin alınan karar düzeltme harçları ile davalıdan peşin alınan temyiz harcının istenildiğinde iadesine davalının temyize başvurma harcının Hazineye irad kaydedilmesine, 09/02/2016 gününde oybirliğiyle karar verildi.
