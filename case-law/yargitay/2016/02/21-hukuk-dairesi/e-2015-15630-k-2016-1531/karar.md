@@ -1,0 +1,10 @@
+21. Hukuk Dairesi 2015/15630 E. , 2016/1531 K.
+
+"İçtihat Metni"
+
+KARAR
+1-1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 434. maddesi ile 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı gereğince, “Temyiz dilekçesi hangi mahkemeye verilmişse o mahkemece temyiz defterine kaydolunur ve temyiz edene ücretsiz bir alındı kâğıdı verilir. Temyiz isteği, harca tabi değilse dilekçenin temyiz defterine kaydedildiği, harca tabi ise harcın yatırıldığı tarihte yapılmış sayılır. Temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Bunların eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren hakim veya mahkeme başkanı tarafından verilecek yedi günlük kesin süre içinde tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen süre içinde harç ve giderler tamamlanmadığı takdirde, mahkeme kararın temyiz edilmemiş sayılmasına karar verir. Bu kararın da temyiz edilmesi halinde 432. maddenin son fıkrası hükmü kıyasen uygulanır.”
+Somut olayda, temyiz yoluna başvuran davacılar vekili tarafından temyiz dilekçesinin verildiği sırada ve yasal temyiz süresi içerisinde temyiz yoluna başvurma harcının yatırılmadığı, bunun üzerine yukarıda belirtilen prosedüre uygun olarak mahkemece düzenlenen uyarı yazısının yöntemince davacılar vekiline tebliğ edildiği ve buna karşın öngörülen yasal sürede eksikliğin tamamlanmadığı belirgin bulunmakla, anılan madde ile 25.01.1985 gün ve 5/1 ve 01.06.l990 Tarih ve l989/3 E. 1990/4 K. sayılı Yargıtay İçtihadı Birleştirme kararı da göz önünde tutularak davacılar vekilinin temyiz isteminden vazgeçmiş sayılmasına,
+2-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davalılar vekillerinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, temyiz harcının istek halinde temyiz edenlerden davacıya iadesine, aşağıda yazılı temyiz harcının temyiz edenlerden davalılara yükletilmesine
+
+09.02.2016 gününde oybirliğiyle karar verildi.
