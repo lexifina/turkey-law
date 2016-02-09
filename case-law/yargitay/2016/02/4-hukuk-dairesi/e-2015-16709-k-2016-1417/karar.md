@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2015/16709 E. , 2016/1417 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 11/08/2015 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; feragat nedeniyle reddine dair verilen 09/09/2015 günlü kararın Yargıtay’ca incelenmesi davalı vekili Avukat ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava haksız fiil nedenine dayalı manevi tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Mahkemece feregat nedeni ile davanın reddine karar verilmiş olmasına rağmen davacı yararına vekalet ücreti takdir edilmiştir. 6100 sayılı .. 312 maddesinde feragat veya kabul beyanında bulunan taraf, davada aleyhine hüküm verilmiş gibi yargılama giderlerini ödemeye mahkûm edilir denilmiştir. Bu nedenle davasından feregat eden davacı yararına vekalet ücreti takdiri usul ve yasaya uygun değildir. Fakat bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, 6217 sayılı Kanun'un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen " .. " atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438. maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenlerle davacı yararına vekalet ücreti takdirine ilişkin (5) nolu bendinin hüküm fıkrasından çıkarılarak kararın bu şekilde düzeltilerek ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 09/02/2016 gününde oybirliğiyle karar verildi.
