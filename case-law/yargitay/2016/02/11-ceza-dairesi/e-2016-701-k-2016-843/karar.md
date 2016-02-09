@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2016/701 E. , 2016/843 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Dairemizin ... gün ... Esas, ... Karar sayılı tevdii kararı ile "İstanbul Emniyet Genel Müdürlüğü Kriminal Polis Laboratuvarları Dairesi Başkanlığı'nca incelenip muayene sahteliği hususunda ... tarihli ekspertiz raporu hazırlanan suça konu .. plaka sayılı 1993 model araç için İstanbul/Gayrettepe Trafik Tescil Şube Müdürlüğü'nce düzenlenmiş ... seri numaralı tescil belgesi ve .... seri numaralı trafik belgesi aslının denetime olanak verecek şekilde dosya içerisine getirtilmesi" istenmesine rağmen emanetin 2010/883 sırasında kayıtlı olup ... Asliye Hukuk Mahkemesi'nin ... esas .. karar sayılı ilamı sonrasında İstanbul/Beykoz Trafik Tescil Şube Müdürlüğü'nce zayiinden verilmiş olan trafik ve tescil belgesi asıllarının gönderildiği, yeterli araştırma yapılmadığı anlaşılmakla; suça konu ...plaka sayılı ... model araç için İstanbul/Gayrettepe Trafik Tescil Şube Müdürlüğü'nce düzenlenmiş ... seri numaralı tescil belgesi ve ... seri numaralı trafik belgesi aslının İstanbul Emniyet Genel Müdürlüğü Kriminal Polis Laboratuvarından, ilgili kolluk birimlerinden, sanık hakkında tefrik edilen dosya var ise ilgili dosyalardan araştırılmak suretiyle suça konu belge aslının temini için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.02.2016 gününde oybirliğiyle karar verildi.
