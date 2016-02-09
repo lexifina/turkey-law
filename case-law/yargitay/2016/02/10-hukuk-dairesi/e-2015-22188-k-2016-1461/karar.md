@@ -1,0 +1,17 @@
+10. Hukuk Dairesi 2015/22188 E. , 2016/1461 K.
+
+"İçtihat Metni"
+Mahkemesi : İş Mahkemesi
+
+Dava, rucüan tazminat istemine ilişkindir.
+Mahkemece, hükümde belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ve davalı K.. K.. tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, iş kazası sonucu sürekli iş göremez duruma giren sigortalıya bağlanan gelirler ile yapılan ödemelerin 506 sayılı Yasanın 26. maddesi gereğince davalılardan tahsili istemine ilişkindir.
+Ancak, iş kazası sonucu sigortalıya bağlanan gelirin ilk peşin sermaye değeri, sigortalının yaşı, gelirin kesilme olasılığı ve iskonto oranı gözetilerek belirlenen tutarı ifade etmektedir. 506 sayılı Yasa'nın 92. maddesi ise, "malullük, yaşlılık ve ölüm sigortaları ile iş kazalarıyla meslek hastalıkları sigortasından hak kazanılan aylık ve gelirler birleşirse, sigortalıya veya hak sahibine bu aylık ve gelirlerden yüksek olanın tümü, eksik olanın da yarısı bağlanır. Bu aylık ve gelirler eşitse, iş kazalarıyla meslek hastalıkları sigortasından bağlanan gelirin tümü, malullük, yaşlılık ve ölüm sigortalarından bağlanan aylığın da yarısı verilir." düzenlemesini içermektedir.
+İş kazası sonucu sigortalıya bağlanan gelir, 506 sayılı Yasa'nın 92. maddesi uyarınca düşmüştür.
+Kurumun, sigortalıya bağladığı ilk peşin sermaye değerli gelirden fazlasını isteme hakkı bulunmadığı gibi; bağlanan gelirin kesildiği veya kesilmesi gereğinin, yargılama sürecinde ortaya çıktığı durumlarda; Kurumun ödemediği veya ödemeyecek olduğu gelir kesimini rücuan isteyemeyeceği yönü de, tazmine yönelik davada gözetilmesi gereken genel ilkeler arasında bulunmaktadır.
+Dava konusu edilen gelirlerin, 506 sayılı Yasanın 92. maddesi (5510 sayılı Yasa’nın 54. madde) uyarınca indirildiğinin anlaşılması halinde; davalının tazminle sorumlu olduğu ilk peşin sermaye değerli gelir miktarının; gelirin başladığı tarih itibariyle 506 sayılı Yasanın 92. maddesi (5510 sayılı Yasa’nın 54. madde) uyarınca indirilmiş hali üzerinden hesaplanan ilk peşin sermaye değerli gelir miktarına, indirme tarihine kadar yapılan fark fiili ödeme miktarının da eklenmesi suretiyle belirlenmelidir.
+Mahkemece; dava konusu edilen gelirlerin, 506 sayılı Kanunun 92. maddesi (5510 sayılı Yasa’nın 54. madde) uyarınca yarıya indirilmesi nedeniyle gelirin başlangıç tarihi itibariyle 506 sayılı Yasanın 92. madde (5510 sayılı Yasa’nın 54. madde) uygulaması gözetilerek belirlenmiş (yukarıda anlatılan şekilde hesaplanmış) miktarını gösterir ilk peşin sermaye değeri Kurumdan sorulmalı, davalının tazminle sorumlu olduğu ilk peşin sermaye değerli gelir miktarı hiçbir kuşku ve duraksamaya yer bırakmayacak şekilde belirlenmeli ve hasıl olacak sonuca göre karar verilmelidir.
+Mahkemenin, yukarıda açıklanan maddi ve hukuki esaslar doğrultusunda yargılama yaparak, elde edilecek sonuca göre karar vermesi gerekirken, eksik inceleme ve yanılgı sonucu yazılı şekilde hüküm kurması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı Kurum ve davalı K.. K..'ün bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalı K.. K..'e iadesine, 09.02.2016 gününde oy birliğiyle karar verildi.
