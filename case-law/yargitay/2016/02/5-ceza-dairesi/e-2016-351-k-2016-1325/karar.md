@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/351 E. , 2016/1325 K.
+
+"İçtihat Metni"
+
+Kasten yaralama, görevi yaptırmamak için direnme ve hakaret suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... Asliye Ceza Mahkemesinin 2012/478 Esas 2014/385 Karar sayılı görevsizlik kararına yapılan itirazı inceleyen ... Ağır Ceza Mahkemesinin itirazı yerinde bularak kaldırılmasına karar verdiği, ... ilinde birden fazla Ağır Ceza Mahkemesi bulunduğu, bu nedenle ... Ağır Ceza Mahkemesi kararının kanun yararına bozma yoluyla kaldırılmadığı sürece kesin nitelikte olduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının bulunmadığı, ... Asliye Ceza Mahkemesinin ve ... Ağır Ceza Mahkemesinin bu aşamadan sonra verdiği kararların hukuki değerden yoksun olduğu anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/02/2016 tarihinde oybirliğiyle karar verildi.
