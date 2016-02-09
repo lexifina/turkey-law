@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2015/5197 E. , 2016/1374 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalılar ve ... tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Çekişmeli (E) ve (F) harfleri ile gösterilen taşınmazlar ve geniş çevresini gösterir orijinal kadastro paftalarının,
+2) Çekişmeli taşınmazlara komşu 163 ada 2, 3, 4, 5, 6 ve 9 sayılı parsellerin kadastro tutanak suret ve eklerinin, varsa dayanak tapu ve vergi kayıt örneklerinin tüm tedavülleriyle birlikte, davalı iseler dava dosyaları asıllarının, kesinleşti ise kadastroca oluşan tapu kayıt örneklerinin,
+3) ... Asliye Hukuk Mahkemesinin 1953/42 E. - 44 K. sayılı dava dosyası aslının,
+4) Dayanak 22 Aralık 1953 tarih ve 49 cilt 62/60 ve 62/61 safya ve sıra numaralı tapu kayıtlarının, ilk tesisinden itibaren tüm gittileriyle birlikte tapu müdürlüğünden getirtilmesi; bu tapu kaydının kadastro sırasında revizyon görüp görmediği sorularak, revizyon gördüğü parseller var ise, bunlara ilişkin tutanak örnekleri ile davalı olanlara ait dava dosyaları asıllarının, kesinleştilerse tapu kayıt örneklerinin; revizyon görmemiş ise nedeninin sorularak alınacak cevabî yazının dosyaya konulması,
+5) Dava dosyasının, hükme esas alınan raporları düzenleyen fen ve orman bilirkişilerine verilerek: orijinal-renkli (renkli fotokopi) eski tarihli memleket haritası ve hava fotoğrafları ile 1980-1990'lı yıllara ait memleket haritası ve hava fotoğrafı (1/5000 ve 1/25000 ölçekli olarak ayrı ayrı) ölçeğini çekişmeli taşınmazlar ve geniş çevresini gösterir kadastro paftası ölçeğine, yine, bu kadastro paftası ölçeğinin de memleket haritası ve hava fotoğrafı ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli (E) ve (F) harfleri ile gösterilen taşınmazların konumunu çevre parsellerle birlikte eski ve yeni tarihli memleket haritası ve hava fotoğrafları üzerinde gösterecekleri ve çekişmeli (E) ve (F) harfleri ile gösterilen taşınmazlar ve çevresinin hava fotoğraflarında ne olduğu, bitki örtüsünün ne olarak göründüğü, kullanım durumunun ne olduğunun açıklanması suretiyle düzenlenecek müşterek imzalı krokili ek rapor alınıp dosyaya konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın yerel mahkemeye gönderilmesine 09/02/2016 günü oy birliğiyle karar verildi.
