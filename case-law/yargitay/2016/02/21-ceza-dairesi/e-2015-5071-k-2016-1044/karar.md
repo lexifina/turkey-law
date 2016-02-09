@@ -1,0 +1,12 @@
+21. Ceza Dairesi 2015/5071 E. , 2016/1044 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Belge sayısı, suçun işleniş biçimi, kastın yoğunluğu gözetilerek TCK'nun 61. maddesi uyarınca temel cezanın alt sınırın üzerinde tayini gerekirken, alt sınırdan tayin edilmiş olması isabetsizliği, aleyhe temyiz olmadığından bozma nedeni yapılmamış, suça konu nüfus cüzdanı ve pasaportun talep belgelerine istinaden yetkili merciler tarafından değişik zamanlarda düzenlendiği anlaşıldığından tebliğnamedeki "1" numaralı bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+1-) Sanıktan ele geçirilen suça konu belgelerin 5237 sayılı Yasanın 204/3. madde ve fıkrasında düzenlenen, kanun hükmü gereğince “sahteliği kanıtlanıncaya kadar geçerli belge” mahiyetinde olmadığı gözetilmeden aynı Yasanın 204/1-3. madde ve fıkraları uygulanmak suretiyle fazla ceza tayini, yasaya aykırı,
+2-) T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların hükümden çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına” ibaresi eklenmek ve hüküm fıkrasından TCK 204/3 madde uygulamasına ilişkin kısmın hüküm fıkrasından tamamen çıkarılarak TCK 43. madde uygulaması ile hükmolunan temel hapis cezasının 2 yıl 6 aya çıkartılması, TCK 62. madde uygulaması ile de sonuç cezanın 2 yıl 1 aya indirilmesi suretiyle, eleştiri dışında sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 09.02.2016 gününde oybirliği ile karar verildi.
