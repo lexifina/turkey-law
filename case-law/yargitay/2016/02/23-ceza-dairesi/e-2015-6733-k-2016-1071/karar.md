@@ -1,0 +1,14 @@
+23. Ceza Dairesi 2015/6733 E. , 2016/1071 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK 158/1-f-son, 62, 52, 53 maddeleri gereğince neticeten 2 yıl 6 ay hapis ve 133.333 TL adli para cezası, hak yoksunluğu.
+
+Dosya incelenerek gereği düşünüldü;
+Hükmolunan ceza miktarlarına nazaran sanık müdafiinin duruşmalı inceleme talebinin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 318. maddesi uyarınca reddine karar verilerek yapılan incelemede;
+Sanığın çalıştığı şirkete ait fakstan şirketin temsil yetkilisi katılan hesabına 80.000 TL kredi çıkarılması ve bu kredinin kendi ismine teslimini içeren kredi talimat faksını bankaya gönderdiği, daha sonra da banka veznesine giderek tahsis edilen 80.000 TL'yi parayı aldığı anlaşıldığından dolandırıcılık suçunun oluştuğuna yönelik kabulde isabetsizlik görülmemiştir.
+TCK'nın 53/1 maddesinde düzenlenen hak yoksunluklarının uygulanması bakımından Anayasa Mahkemesinin 24/11/2015 tarih, 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08/10/2015 tarih, 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiin yerinde görülmeyen diğer temyiz itirazlarının reddine,
+Ancak;
+5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f), (j) ve (k) bentlerinde belirtilen nitelikli hallerde suçtan elde edilen haksız menfaati belli ise; TCK'nın 52. madde hükmü de gözetilmek sureti ile haksız menfaatin iki katından az olmayacak şekilde temel adli para cezası aynı Kanun'un 61. maddesi uyarınca gün olarak belirlenerek artırım ve indirimler gün üzerinden yapıldıktan sonra, ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı 52/2. madde hükmü gereğince 20-100 TL arasında takdir edilecek miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerekirken doğrudan elde edilen haksız menfaatin iki katı esas alınıp artırım ve indirimlerin de bu miktar üzerinden yapılması suretiyle fazla ceza tayini,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından “160.000 TL” ve "133.000 TL" ibareleri çıkartılarak yerine sırasıyla “8000 gün” gün ve "6666” gün karşılığı “133.320 TL" cümlesinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA 09.02.2016 tarihinde oybirliği ile karar verildi.
