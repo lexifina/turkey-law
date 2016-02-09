@@ -1,0 +1,11 @@
+18. Ceza Dairesi 2015/17243 E. , 2016/2137 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığının ihlali
+HÜKÜMLER : Düşme
+KARAR
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Konut dokunulmazlığının ihlâli suçunun, birden fazla kişi tarafından birlikte işlenmesi karşısında, TCK’nın 119. maddesinde sayılan nitelikli hallerin kovuşturulmasının şikayet koşuluna bağlı olmadığı gözetilmeden, şikayetten vazgeçme nedeniyle kamu davalarının düşmesine karar verilmesi,
+Kanuna aykırı ve O Yer Cumhuriyet Savcısının temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden, başkaca yönleri incelenmeksizin HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 09/02/2016 tarihinde oy birliğiyle karar verildi.
