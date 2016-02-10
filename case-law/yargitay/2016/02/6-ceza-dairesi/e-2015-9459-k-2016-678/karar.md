@@ -1,0 +1,15 @@
+6. Ceza Dairesi 2015/9459 E. , 2016/678 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+1-Sanığın 07.05.2015 tarihli duruşmada CMK 147.ve devamı maddelerinde yazılı hakları hatırlatılmadan, hatırlatılmışsa bu husus tutanağa geçirilmeden sorgusunun yapılarak savunma hakkının kısıtlanması,
+
+2-Kabule göre de;
+
+Sanığın hapis cezalarının infazı tamamlanıncaya kadar TCK'nın 53/1-a-b-c-d-e maddesinde yazılı hakları kullanmaktan yoksun bırakılmasına; ancak, TCK'nın 53/3. maddesi uyarınca koşullu salıverildiği takdirde, kendi altsoyu üzerinde TCK'nın 53/1-c bendinde sayılan hakları kullanmaktan yoksunluğunun sona erdirilmesine karar verilmiş ise de; 24.11.2015 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 gün, 2014/140-2015/85 Esas ve Karar sayılı kararı ile TCK'nın 53/1-b maddesinde yazılı, "seçme, seçilme ve diğer siyasi hakları kullanmaktan" ibaresinin iptal edilmiş olması,
+
+Bozmayı gerektirmiş, sanık ... savunmanının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 10.02.2016 tarihinde oy birliğiyle karar verildi.
