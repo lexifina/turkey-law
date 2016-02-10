@@ -1,0 +1,19 @@
+17. Ceza Dairesi 2015/8590 E. , 2016/1417 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, işyeri dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+I-Sanık ... hakkında kurulan hükümlerin temyiz incelemesinde;
+İşyeri dokunulmazlığını ihlal suçundan kurulan hükümde maddi hata olarak TCK'nın 116/1. maddesi uygulanmış ise de, yerinde düzeltilebilir maddi hata olduğundan bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+2-Sanıkların sarfına sebebiyet verdiği 30,00 TL yargılama giderinin, sanıklardan ayrı ayrı tahsil edildiğinde 6352 sayılı Yasa'nın 100. maddesi ile CMK'nın 324. maddesinin dördüncü fıkrasına eklenen cümle gereğince, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutardan az olduğunun ve bu nedenle sanığa yargılama gideri olarak yükletilmeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedenleri bu bakımdan yerinde olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi ./...
+
+Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümden çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" ibaresi eklenmek suretiyle ve hüküm fıkrasından yargılama giderleri ile ilgili bölüm çıkarılarak yerine ''Sanıkların sarfına sebebiyet verdiği 30 TL yargılama giderinin 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan az olması nedeniyle 5271 sayılı CMK'nın 324/4. maddesi uyarınca Devlet hazinesine yüklenmesine” cümleleri yazılmak suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA,
+II-Sanıklar ..., ... ve ... hakkında kurulan hükümlerin temyiz incelemesine gelince;
+Sanıkların tüm aşamalarda suçlamayı kabul etmeyerek, sanık ...'ın mahallelerinde yapılan uyuşturucu operasyonu nedeniyle kendilerine iftira attığını söylemeleri, sanık ...'ın karar tarihinden sonra 02.03.2012 tarihinde verdiği dilekçe ile vicdanen rahatsız olduğunu, sanıklar ..., ... ve ...'nün kendisinden para karşılığında uyuşturucu aldığını söyleyip, gizli tanık olduklarını düşündüğünden onlara iftira attığını, kimsenin işlemediği suçtan dolayı ceza almasını istemediğini beyan etmesi karşısında, sanık ...'ın beyanları dışında, sanıkların yüklenen suçu işlediklerine ilişkin, hukuka uygun, her türlü kuşkudan uzak, kesin, yeterli ve inandırıcı delil bulunmadığı gözetilmeden, beraatleri yerine mahkumiyetlerine karar verilmesi,
+Bozmayı gerektirmiş, sanık ... ile sanıklar ... ve ... müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 10.02.2016 gününde oybirliğiyle karar verildi.
