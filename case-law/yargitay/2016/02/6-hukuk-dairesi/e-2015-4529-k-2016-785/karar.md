@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2015/4529 E. , 2016/785 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın iptali
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili için başlatılan icra takibine itirazın iptali istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Davacı vekili dava dilekçesinde, taraflar arasında 28/11/2010 ve 01/01/2012 tarihli kira sözleşmeleri düzenlendiğini, davalı bu sözleşmelerden doğan 14.000 TL kira bedelini ödemediği için hakkında takip başlatıldığını, haksız olarak takibe itiraz edildiğini belirterek itirazın iptaline karar verilmesini talep etmiştir. Davalı vekili, müvekkilinin taraf ehliyetinin bulunmadığını, kiralanana yapılan masrafların kira bedellerine mahsup edildiğini beyanla davanın reddini savunmuştur.
+Takipte ve davada dayanak gösterilen, hükme esas alınan 28/11/2010 başlangıç tarihli, bir yıl süreli ve 01/01/2011 başlangıç tarihli, bir yıl süreli kira sözleşmelerinin kiracı bölümünde ... Şti.nin kaşesi bulunduğu ve şirket adına şirket temsilcisi sıfatıyla ...'ın imzasının bulunduğu görülmektedir. Bu durumda imzanın şirketi temsilen davalı ... tarafından atıldığı, kiracı sıfatının ...Ltd.Şti.ne ait olduğunun kabulü gerekir. Davalının, kira sözleşmesinde kiracı sıfatı bulunmadığından davanın husumet nedeniyle reddine karar verilmesi gerekirken yazılı şekilde işin esası hakkında karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına istek halinde peşin alınan temyiz harcının temyiz edene iadesine 10.02.2016 tarihinde oybirliğiyle karar verildi.
