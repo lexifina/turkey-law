@@ -1,0 +1,9 @@
+19. Hukuk Dairesi 2015/14654 E. , 2016/1984 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı-birleşen ... vek. Av. ... ve birleşen davalı ... ile davalı-birleşen davacı ... vek.Av. ... hakkında .... Asliye Ticaret Mahkemesinden verilen 20.05.2014 gün ve 2011/280 Esas, 2014/118 karar sayılı hükmün taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu
+
+- K A R A R -
+
+Her ne kadar Dairemizin 29.06.2015 gün, 2014/19648 esas ve 2015/9588 karar sayılı ilamı ile; “Davalı ...’in vekili bulunmadığı dosya içeriğinden anlaşılmakta olup, kendisine hükmün tebliği için 7201 sayılı Tebligat Kanunu m. 21/f.II uyarınca tebligat gönderilmiş ve tebligat parçasının kapısına yapıştırılarak muhtara haber verildiği şerhedilmiş ise de, anılan yasa m. 21/f.I uyarınca önce normal yolla tebligat yapılmadan m. 21/f.II’ye göre işlem yapmak usul ve yasaya aykırı olduğundan, adı geçen davalının mernis adresine 7201 sayılı yasa m. 21/f.I uyarınca gerekçeli karar ile davalı-birleşen dosya davacısı vekili tarafından verilen temyiz dilekçesi tebliğ edildikten sonra gönderilmek üzere dosyanın yerel mahkemesine geri çevrilmesine” karar verilmiş ise de, geri çevirme kararımızdan sonra da adı geçen davalının mernis adresine 7201 sayılı yasa m. 21/f.II uyarınca tebligat yapıldığı anlaşılmıştır. Bu sebeple geri çevirme karar gereklerinin herhangi bir hak kaybına sebebiyet vermemek adına titizlikle yerine getirilmesi, adı geçen davalının mernis adresine öncelikle gerekçeli karar ile davalı-birleşen dosya davacısı vekili tarafından verilen temyiz dilekçesinin 7201 sayılı yasa 21/f.I uyarınca tebliğ edilmemesi, bila dönmesi halinde ise 21/f.II uyarınca tebliğ edilerek, yasal sürenin geçmesine müteakip gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 10.02.2016 gününde oybirliğiyle karar verildi.
