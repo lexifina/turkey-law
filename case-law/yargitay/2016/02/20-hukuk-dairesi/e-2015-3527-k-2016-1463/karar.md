@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2015/3527 E. , 2016/1463 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... vekili, Asliye Hukuk Mahkemesine sunduğu, 26/12/2008 havale tarihli dava dilekçesiyle; ... köyünde kain sınrlarını dava dilekçesinde bildirdiği beş parça taşınmazın zilyet sıfatı ile maliki olduğunu iddia ederek, kazandırıcı zamanaşımı zilyetliği nedeniyle taşınmazların adına tescilini talep etmiştir.
+Yargılama sırasında yörede 3402 sayılı Kadastro Kanununun (5831 sayılı Kanunun 9. maddesi ile eklenen) geçici 8. maddesine göre yapılan ek kadastro çalışmalarının başlaması sebebiyle mahkemece görevsizlik kararı verilmiştir.
+Kadastro Mahkemesince ise kadastro çalışmaları sırasında dava konusu parsellere ilişkin düzenlenen tutanak asılları dosyaya getirtilmiş; 314 ada 1 ve 261 ada 28 nolu parseller yönünden dava tefrik edilerek mahkemenin ... Esas sayısına kaydedilmiştir.
+Dava konusu 314 ada 1 ve 261 ada 28 nolu parseller sırasıyla 3868,38 m2 ve 4887,92 m2 yüzölçümü ve sulu tarla vasfıyla, davalı oldukları belirtlilerek malik hanesi boş şekilde tespit edilmiştir.
+Kadastro Mahkemesince yapılan yargılama sonucu ise, davanın reddi ile çekişmeli 314 ada 1 ve 261 ada 28 parsellerin tarla vasfıyla ... adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, tapusuz olan taşınmazların Medenî Kanunun 713. maddesi hükmü uyarınca tescili istemine ve kadastro tesbitine itiraza ilişkindir.
+Yörede 766 sayılı Kanuna göre yapılıp 1957 yılında kesinleşen genel arazi kadastrosu, 6831 sayılı Kanuna göre yapılıp 22.05.1991 yılında ilân edilen orman kadastrosu ve 2/B çalışması, 2859 sayılı Kanuna göre yapılıp 21.02.2005 yılında kesinleşen yenileme kadastrosu ve 4999 sayılı Kanuna göre yapılıp 24/12/2010 tarihinde ilân edilmiş fennî hataları düzeltilmiş orman kadastro haritası ile 3402 sayılı Kadastro Kanununun (5831 sayılı Kanunun 9. maddesi ile eklenen) geçici 8. maddesine göre yapılan ek kadastro çalışmaları bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından 1991 yılında kesinleşen orman kadastrosu, eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazların orman sayılmayan yerlerden olduğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının ... yükletilmesine 10/02/2016 günü oy birliği ile karar verildi.
