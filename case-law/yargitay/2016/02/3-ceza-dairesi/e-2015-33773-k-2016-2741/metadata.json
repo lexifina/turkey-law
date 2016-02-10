@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "3. Ceza Dairesi",
+  "chamber_as_listed": "3. Ceza Dairesi",
+  "esas_no": "2015/33773",
+  "karar_no": "2016/2741",
+  "decision_date": "2016-02-10",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=178276400",
+  "source_id": "178276400",
+  "source_sha256": "e9f9ec0cf0a800ea92d534cca2d7fa6cf5f9993025f0ade9d0caf8e82b5e7862",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:178276400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
