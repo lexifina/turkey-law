@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2013/32973 E. , 2016/1340 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanık ... hakkında TCK'nın 157/1, 52, 51/1-3 maddeleri gereğince mahkumiyet
+Sanık ... hakkında TCK'nın 157/1, 39/2-c, 52, 51/1-3 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanıkların mahkumiyetine ilişkin hükümler sanıklar müdafileri ile katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...’ın, katılanın firmasına gelerek, 45.000 TL bedelli borçlusu sanık ... olarak tanzim edilmiş senedi getirip bir kısmının önceki borcundan düşülmesini, kalan kısmı ile de mazot almak istediğini söylediği, katılanın telefonla arayarak sorduğunda sanık ...’ın senedin kendisine ait olduğunu beyan ettiği, sanıklara güvenen katılanın mazot sattığı ancak senet hakkında icra takibi yapıldığında imzanın sahte olduğunun ortaya çıktığı, bu suretle sanıkların dolandırıcılık suçunu işlediklerinin iddia edildiği olayda; dosya kapsamına göre, sanıkların mahkumiyetine yönelik kabulde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanıklara fazla ceza tayini,
+Kanuna aykırı olup, hükümlerin bu nedenlerle 5320 sayılı Kanunun 8.maddesi gereğince halen uygulanmakta olan1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılanmayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden sanık ...'ın mahkumiyetine ilşkin hüküm fıkrasından, adli para cezasının uygulanmasına ilişkin olarak sırasıyla “10 gün” ve “200 TL” adli para cezası terimlerinin tamamen çıkartılarak yerine, sırasıyla “5 gün” ve “100 TL” adli para cezası ibaresinin eklenmesi suretiyle, sanık ...'ın mahkumiyetine ilşkin hüküm fıkrasından, adli para cezasının uygulanmasına ilişkin olarak sırasıyla “10 gün”, “5 gün” ve “100 TL” adli para cezası terimlerinin tamamen çıkartılarak yerine, sırasıyla “5 gün”, “2 gün” ve “40 TL” adli para cezası ibaresinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 10/02/2016 tarihinde oybirliğiyle karar verildi.
