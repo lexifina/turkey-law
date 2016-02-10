@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2015/11688 E. , 2016/1488 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki rücuen tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 17/06/2015 gün ve 2014/11138-2015/8031 sayılı ilamıyla bozulmasına karar verilmiştir. Davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Tebligat Kanunu'nun 10. maddesine, 19/01/2011 tarihinde yürürlüğe giren 6099 sayılı Kanun ile eklenen 2. fıkraya göre; bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır. Yine Tebligat Kanunu'nun aynı Kanun ile değişik 35/2. maddesine göre; adresini değiştiren kimse yenisini bildirmediği "ve" adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde bu maddeye göre tebligat yapılır.
+Dosya içindeki bilgi ve belgelerden, davalılardan ... adına Dairemizin 2014/11138 esas ve 2015/8031 karar sayılı bozma ilamının tebliğine ilişkin tebliğ evrakının davalının adreste tanınmadığı gerekçesiyle iade edildiği, bunun üzerine mahkemece aynı adrese Tebligat Kanunu'nun 35. maddesine göre tebliğ yapıldığı anlaşılmaktadır.
+Bu nedenle, davalılardan ... adına yapılan Dairemiz bozma ilamının tebliğinin usulüne uygun olmadığı anlaşılmakla, yukarıda belirtilen düzenlemeler uyarınca, adı geçen davalının kayıtlı mernis adresine usulünce tebliğ edilip, karar düzeltme süresi beklendikten sonra gönderilmesi için dosyanın mahal mahkemesine geri çevrilmesi gerekmektedir.
+SONUÇ: Yukarıda açıklandığı şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra karar düzeltme incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 10/02/2016 gününde oybirliğiyle karar verildi.
