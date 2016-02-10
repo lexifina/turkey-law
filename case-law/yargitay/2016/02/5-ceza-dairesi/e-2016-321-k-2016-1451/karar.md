@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/321 E. , 2016/1451 K.
+
+"İçtihat Metni"
+
+6831 sayılı Yasaya muhalefet suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Bayat (Çorum) Asliye Ceza Mahkemesiyle Tosya Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden Bayat (Çorum) Asliye Ceza Mahkemesinin 2015/47 Esas sayılı dava dosyası ile Tosya Asliye Ceza Mahkemesinin 2014/414 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, Bayat (Çorum) Asliye Ceza Mahkemesinin 02/12/2015 gün ve 2015/47 E. 2015/136 K. sayılı birleştirme kararının kaldırılmasına, yargılamanın Bayat (Çorum) Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/02/2016 tarihinde oybirliğiyle karar verildi.
