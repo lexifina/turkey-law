@@ -1,0 +1,15 @@
+9. Ceza Dairesi 2015/1492 E. , 2016/932 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza
+Suç : Uyuşturucu madde ticareti yapma, kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+
+Sanıklar ... ve ... hakkında uyuşturucu madde ticareti yapma suçundan, sanık ... hakkında kullanmak için uyuşturucu madde bulundurma suçundan verilen hükümlere yönelik incelemede,
+a- Sanık ...'nın savunmasının aksine, evinde ele geçirilen uyuşturucu maddeyi kullanma amacı dışında satma veya başkalarına verme gibi ticari maksatla bulundurduğuna ilişkin, her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı gözetilmeden, hakkında ''kullanmak için uyuşturucu madde bulundurma'' suçu yerine suç vasfında yanılgıya düşülerek ''uyuşturucu madde ticareti'' suçundan mahkumiyet hükmü kurulması,
+b-Sanık ... Gürarslan'ın savunmasının aksine üzerine atılı uyuşturucu madde ticareti yapma suçunu işlediğine dair mahkumiyetine yeterli her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı, şüpheden sanık yararlanır ilkesi de gözetilerek yüklenen suçtan beraati yerine mahkumiyetine karar verilmesi,
+c-Sanık ... hakkında kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçundan dolayı başka dava olup olmadığı, varsa sanığın bu suçu diğer davaya konu olan suç nedeniyle verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işleyip işlemediği belirlendikten sonra;
+1- Sanık hakkında aynı suçtan açılmış başka dava yoksa veya sanık bu suçu daha önce işlediği suçtan dolayı verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş değilse, bu suç nedeniyle tedavi ve/veya denetimli serbestlik tedbiri uygulanmamış olan sanık hakkında, hükümden sonra 28.06.2014 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 68. maddesi ile değiştirilen TCK'nın 191. maddesi ve aynı Kanunun 85. maddesi ile 5320 sayılı Kanuna eklenen geçici 7. maddenin 2. fıkrası uyarınca, 191. madde hükümleri çerçevesinde "hükmün açıklanmasının geri bırakılmasına",
+2- Sanık bu suçu, daha önce işlediği suçtan dolayı yapılan kovuşturma aşamasında hükmolunan tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş ise, 6545 sayılı Kanunun 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasında öngörülen “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlâl nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz” hükmü uyarınca, ikinci suçtan açılan bu davanın kovuşturma şartının ortadan kalkması nedeniyle CMK'nın 223. maddesinin 8. fıkrası uyarınca “davanın düşmesine” karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar ... ve ... müdafileri ile sanık ...'nun temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, sanık ... bakımından diğer yönleri incelenmeksizin hükümlerin BOZULMASINA, 10.02.2016 tarihinde oybirliğiyle karar verildi.
