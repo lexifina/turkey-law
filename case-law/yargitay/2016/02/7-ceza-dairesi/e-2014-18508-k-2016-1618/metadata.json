@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "7. Ceza Dairesi",
+  "chamber_as_listed": "7. Ceza Dairesi",
+  "esas_no": "2014/18508",
+  "karar_no": "2016/1618",
+  "decision_date": "2016-02-11",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=216473800",
+  "source_id": "216473800",
+  "source_sha256": "11e5b2e9631af8b8dc1febfab8a7f5a8c0139ad5bdb43ea96f0745555bde337d",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:216473800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
