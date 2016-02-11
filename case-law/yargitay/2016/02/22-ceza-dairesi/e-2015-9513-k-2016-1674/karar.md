@@ -1,0 +1,12 @@
+22. Ceza Dairesi 2015/9513 E. , 2016/1674 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, kararın nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Anayasa Mahkemesi'nin karar tarihinden sonra 24.11.2015 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 esas, 2015/85 karar sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin kararının infazda gözetilmesi olanaklı görülmüş, diğer temyiz itirazları ise yerinde görülmemiştir.
+Ancak;
+Sanık hakkında TCK'nın 58/7. ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı hakkındaki Kanunun 108/2. maddeleri uyarınca tekerrür nedeniyle koşullu salıverme süresine eklenecek miktarın, tekerrüre esas alınan cezanın en ağırından fazla olamayacağının anlaşılması karşısında; sanığın adli sicil kaydına göre en ağır cezayı gerektiren mahkumiyetinin tekerrüre esas alınması gerektiği gözetilmeden, infazda karışıklığa sebebiyet verecek şekilde birden fazla ilamın tekerrüre esas alınması suretiyle infazda duraksamaya neden olunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılık yeniden yargılanmayı gerektirmediğinden, aynı Yasanın 322. maddesi uyarınca sanık hakkında TCK'nın 58. maddesinin uygulanmasıyla ilgili olan kısımların hüküm fıkralarından çıkartılarak, yerine "İstanbul 10. Asliye Ceza Mahkemesinin 2001/1460 Esas, 2002/1635 Karar sayılı ve 15.09.2005 tarihinde infaz edilen ilamı ile hırsızlık suçundan verilen 2 yıl 4 ay hapis cezasından dolayı 5237 sayılı TCK'nın 58. maddesinin 6. ve 7. fıkraları uyarınca sanık hakkında hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, aleyhe temyiz bulunmadığından, mükerrir olması nedeniyle koşullu
+salıverilme süresine eklenecek miktarın hesabı bakımından, yanılgılı uygulama ile TCK'nın 58. maddesi uygulamasına esas alınan İstanbul 10. Asliye Ceza Mahkemesinin 12.11.2002 tarih ve 2001/1460 esas, 2002/1635 karar sayılı ilamındaki sonuç cezayı geçemeyeceğinin infaz aşamasında dikkate alınmasına, 11.02.2016 tarihinde oybirliğiyle karar verildi.
