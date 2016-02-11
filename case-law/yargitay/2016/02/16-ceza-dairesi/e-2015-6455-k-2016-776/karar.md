@@ -1,0 +1,11 @@
+16. Ceza Dairesi 2015/6455 E. , 2016/776 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : İftira
+Hüküm : TCK'nın 267/1, 62, 53. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1-UYAP sisteminde yapılan araştırmada sanık hakkında aynı suçtan dolayı başka dava dosyasının bulunduğunun anlaşılması karşısında sanık hakkında başka soruşturma ve dava dosyası bulunup bulunmadığı, suç tarihlerinin aynı ya da birbirine yakın tarihler olup olmadığı araştırılıp, TCK'nın 43. maddesinin uygulanma ihtimali de değerlendirilerek sonucuna göre hukuki durumun tayin ve takdiri gerekirken eksik araştırma ve inceleme ile yazılı şekilde hüküm tesisi,
+2-Kabul ve uygulamaya göre de;
+TCK'nın 53. maddesinde düzenlenen hak yoksunluklarının uygulanması bakımından, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E., 2015/85 K. sayılı iptal kararının gözetilmesi lüzumu,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı BOZULMASINA, 11.02.2016 tarihinde oybirliğiyle karar verildi.
