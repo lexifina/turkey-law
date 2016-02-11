@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/31501 E. , 2016/3484 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki ihale alıcısı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı, diğer fesih nedenleri yanında satış ilanının taşınmazın hissedarı ...'e usulüne uygun tebliğ edilmediğini de ileri sürerek ihalenin feshine karar verilmesi istemi ile icra mahkemesine başvurmuş, mahkemece, şikayet dilekçesindeki öne sürülen diğer hususların ihalenin feshini gerektirip gerektirmediği irdelenmeden, taşınmaz hissedarı ...'e yapılan satış ilanı tebligatının usulsüz olduğundan bahisle ihalenin feshine karar verildiği anlaşılmıştır.
+Satış ilanı tebligatının usulsüzlüğü nedeniyle ihalenin feshini isteme hakkı, sadece kendisine tebligat yapılmayan ilgilisine aittir. İhalenin feshini isteyen şikayetçi, kendisi dışındaki diğer ilgililere satış ilanının tebliğ edilmediği hususunu ihalenin feshi sebebi olarak ileri süremez.
+O halde mahkemece, alacaklının ileri sürdüğü diğer fesih nedenleri incelenerek sonucuna göre karar verilmesi gerekirken, taşınmaz hissedarı olan ve ihalenin feshi istemine dair şikayeti de bulunmayan ...'e satış ilanının usulüne uygun tebliğ edilmediği gerekçesi ile ihalenin feshine karar verilmesi isabetsizdir.
+SONUÇ : İhale alıcısının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 11.02.2016 gününde oybirliğiyle karar verildi.
