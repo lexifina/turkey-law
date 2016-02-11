@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2015/11188 E. , 2016/839 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, yazılı taahhüde dayalı olarak başlatılan icra takibine yapılan itirazın kaldırılması istemine ilişkindir. Mahkemece davanın reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+Taraflar arasında, 26/06/2013 başlangıç tarihli iki yıl süreli yazılı kira sözleşmesi ile 20/02/2015 düzenleme tarihli, 10/03/2015 gününde tahliyenin vaat edildiği yazılı taahhütnamenin mevcudiyeti uyuşmazlık konusu değildir. Taraflarca imzalanan iş bu taahhütnamede, kiracının kiralanana ait birikmiş geçmiş aylar kira bedelleri toplamı 4.922.-TL'yi defaten 10/03/2015 tarihinde ödeyeceği, ödeme taahhüdü yerine getirilmediği takdirde tahliye tarihi olarak belirlenen 10/03/2015 tarihinde kiracının mecuru boş olarak davacıya teslim edeceği kararlaştırılmıştır. Bu durumda taahhütnamede kiralananın tahliyesi, davalı kiracı tarafından kira borcunun ödenmemesi şartına bağlanmıştır.
+Şartlı tahliye taahhüdü, eski Borçlar Kanununun 149, yeni Türk Borçlar Kanunu'nun 170.maddesi uyarınca geçerli olup tarafları bağlar. Bu takdirde taahhü,t şartın gerçekleşmesiyle güncellik kazanır. Taahhütnamedeki şarta göre her nekadar davalı icra takibine itirazında kira bedellerinin ödendiğini iddia etmiş ise de davalı bu iddiasını ödeme belgesi ile ispat edemediğinden taahhüt geçerli hale gelmiştir.
+Bu durumda, kiralananda oturulurken verilen yazılı taahhüde dayalı olarak tahliye tarihinden itibaren bir aylık yasal süre içerisinde 30/03/2015 gününde başlatılan icra takibine yapılan itirazın şartın gerçekleşmesi sebebiyle haksız olduğu anlaşıldığından, mahkemece itirazın kaldırılmasına karar verilmesi gerekirken, şartlı olarak düzenlenen taahhüdün geçersizliğinden bahisle davanın reddine karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 11/02/2016 tarihinde oybirliğiyle karar verildi.
