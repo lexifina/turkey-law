@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2013/23503 E. , 2016/1483 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıkların beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle,dosya incelenerek gereği düşünüldü:
+Sanık ...'nun ortağı ve temsilcisi olduğu ... Tekstil Limited Şirketi'nin katılan şirketten seramik satın aldığı, bunun karşılığında ise ... Şirketinde çalışan ve çek keşide etme yetkisi bulunmayan sanık ...'nin diğer sanık ...'in talimatı doğrultusunda 8 adet toplam değeri 410.000 TL tutarındaki çekleri keşideci olarak tanzim ederek katılan şirket temsilcisi tanık ...'a verdiği, daha sonra sanık ...'in suça konu çeklerin istem dışı elinden çıktığını belirterek muhatap bankaya ödemeden men talimatı verdiği, akabinde katılan şirket tarafından suça konu çeklerden 05.06.2008 keşide tarihli, 60.000 TL bedelli ve 05.05.2008 keşide tarihli, 40.000 TL bedelli çeklerin icra takibine konulması üzerine sanık ...'in imza ve borca itiraz ederek çek bedellerinin tahsil edilmesini engellediği, bu şekilde sanıkların birlikte hareket ederek atılı suçları işlediklerinin iddia edildiği olayda; katılan vekilinin dilekçesindeki çekler üzerindeki imzaları katılan temsilcisinin huzurunda imzalandığı bu şekilde kullanıldığı, taraflar arasında devam eden ticari ilişkinin olduğu ve sanıkların zarar verme bilinç ve iradesi ile hareket ettiklerine dair kesin ve somut delil bulunmadığı gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 11.02.2016 tarihinde oy birliğiyle karar verildi.
