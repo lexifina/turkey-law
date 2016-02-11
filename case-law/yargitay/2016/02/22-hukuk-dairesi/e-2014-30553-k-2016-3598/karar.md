@@ -1,0 +1,23 @@
+22. Hukuk Dairesi 2014/30553 E. , 2016/3598 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA : Davacı, verimliliği teşvik prim farkı alacağının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin davalıya işyerinde mühendisi olarak çalıştığını, Türk Harb-İş Sendikasına üye olarak işyerinde uygulanan Toplu İş Sözleşmesinin 40. maddesi gereği yüksek mühendis, yüksek mimar ve bunlardan doktora yapanlara zamlı ücret ödeneceği düzenlendiğinden bu zamlı mühendislik ücretin temel ücret olduğundan, mühendislik zammının uygulanması sebebi ile eksik ödenen verimlilik teşvik primi farklarının davalıdan tahsilini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, alacakların zamanaşımına uğradığını, yürürlükteki Toplu İş Sözleşmesi 40. maddesi gereğince kendi ihtisas dallarında çalışmaları kaydı ile mühendislerin ücretlerinin zamlı olarak ödendiğini, bu zamlı kısmın iddia edildiği gibi alacak isteklerinde dikkate alınamayacağı aynı sözleşmenin 60. maddesinden açıkça anlaşıldığından davanın reddine karar verilmesini talep etmiştir.
+Mahkeme Kararının Özeti:
+Mahkemece alınan bilirkişi raporu ve dosya kapsamına göre verimliliği teşvik primi isteğinin kabulüne karar verilmiştir.
+Temyiz:
+Karar davalı vekili tarafından temyiz edilmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Davacı verimlilik teşvik priminin, mühendis ve mimarlar için öngörülen zamlı kısmın da temel ücrete eklenerek hesap yapılması gerektiğini ancak bu husus dikkate alınmadan ödeme yapıldığını belirterek fark alacağın tahsilini istemiştir. İşyerinde uygulanmakta olan Toplu İş Sözleşmesinin 60. maddesinin c ve ç fıkralarında öngörülen farklı (zamlı) ücretler ulusal bayram, genel, hafta ve akdi tatil ücretleri ile ilave tediye ve ikramiye ödemelerinde dikkate alınacağı düzenlenmiştir.
+Taraflar arasındaki uyuşmazlık davacının alacaklarının eksik ödenip ödenmediğine ilişkindir. İstek konusu dönem içinde işyerinde uygulanmış olan Toplu İş Sözleşmesinin 40. maddesinde "39. madde esaslarına göre işe alınan 4 yıl ve daha fazla teknik öğrenim gören saat ücretli işçilerden Makina, İnşaat, Elektrik, Elektronik, Harita, Fizik, Jeofizik, Kimya, Femi, Uçak, Metalurji, Endüstri, Tekstil, Bilgisayar, İşletme, Uzay, Havacılık, Matematik, Mühendisleri ve Mimarlar kendi dalında çalışmaları kaydıyla ücretleri%25, Yüksek Mühendis ve Yüksek Mimarlar ile bunlardan doktora yapanların ücretleri %30 zamlı olarak ödenir. Bu maddede öngörülen zamlı ücretler ulusal bayram, genel, hafta, akdi tatil, ücretli izin ile ilave tediye ve ikramiye ödemelerinde de dikkate alınır." düzenlemesi yer almakta olup, zamlı ücretin hangi alacakların hesabında esas alıancağı açıkça belirtilmiştir. Yukarıda belirtilen Toplu İş Sözleşmesinin hükümleri uyarınca verimliliği teşvik primi hesabında muhendisler için öngörülen zammın dikkate alınamayacağı açıktır. Buna rağmen isteğin reddi yerine kabulü hatalı olup bozma nedenidir.
+3-Davalı idarenin harçtan muaf olduğu tartışmasızdır. Mahkemece gerekçeli kararın 4. bendinde açıkça davalının harçtan muaf olduğu beliritldiği halde bu defa hükümün 5. bendinde belirtilen tutardaki peşin harcın davalıdan tahsiline karar verilmesi çelişkili ve hatalı olmuştur.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, 11.02.2016 gününde oybirliğiyle karar verildi.
