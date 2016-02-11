@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2014/17165 E. , 2016/2247 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN
+MAHKEMESİ : ... Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Elatmanın önlenmesi
+
+H.. H.. ile ... ile ... İnş. San. Tic. Ltd. Şti. aralarındaki elatmanın önlenmesi kabulüne dair ... Asliye Hukuk Mahkemesi'nden verilen ... gün ve ... sayılı hükmün Yargıtay'ca incelenmesi davalı ... vekili tarafından süresinde istenilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller Mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına göre yerinde olmayan temyiz itirazlarının reddi ile Usul ve Kanuna uygun olan hükmün ONANMASINA, taraflarca HUMK'nun 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 3402 sayılı Kanunun 36/A maddesi gereğince harç alınmasına mahal olmadığına 11.02.2016 tarihinde oybirliğiyle karar verildi.
