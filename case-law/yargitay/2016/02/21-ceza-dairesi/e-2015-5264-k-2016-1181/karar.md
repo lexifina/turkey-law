@@ -1,0 +1,9 @@
+21. Ceza Dairesi 2015/5264 E. , 2016/1181 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Resmi belgeyi bozma ve yok etme
+
+1-Yırtıldığı iddia olunan senedin dosya arasında bulunmadığı, emanete alınmadığı, üzerinde gözlem ve inceleme yapılmadığı ve sanık ve şikayetçinin anlatımlarında senet üzerinde "bedelli araç satışında kullanılacaktır" ibaresinin bulunduğu belirtildiğinden; Türk Ticaret Kanununun 688/I-2 maddesinde de öngörüldüğü gibi bononun koşulsuz olarak, kayıtsız şartsız belirtli bir para ödeme vaadi olması gerektiği, senet bedelinin ödenmesinin koşula bağlanmış olması halinde, senedin 'bono' sayılamayacağı, bononun arkasına hangi koşullarda senet bedelinin tahsil edilebileceğinin yazılmış olmasının, senedin 'bono' niteliğini kaybetmesine neden olacağı cihetle, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi açısından suça konu senede dair parçaların temini ile dosya arasına alınmasından sonra duruşmaya getirtilip incelenmek suretiyle, özellikleri tutanağı geçirilip yasal unsurlarının bulunup bulunmadığı yöntemince tartışıldıktan sonra resmi ya da özel belge niteliğinde olup olmadığı belirlenerek sonuca göre sanığın hukuki durumunun tayin ve takdiri yerine eksik inceleme ve araştırma neticesinde resmi belgeyi bozma ve yok etme suçundan mahkumiyetine karar verilmiş olması, yasaya aykırı,
+2-Kabule göre de;
+T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 11.02.2016 gününde oybirliğiyle karar verildi.
