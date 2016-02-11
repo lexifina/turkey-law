@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2015/16277 E. , 2016/1645 K.
+
+"İçtihat Metni"
+Mahkemesi : İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Hükmün davacı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-) Dosyadaki yazılara, toplanan delilere ve hükmün dayandığı gerektirici sebeplere göre, davacı vekilinin sair temyiz itirazlarının reddi gerekir.
+2-) Davalı işverene ait diş hekimliği muayenehanesi niteliğindeki işyerinden 15.03.2004 – 01.08.2005, 23.06.2006 – 01.10.2006 tarihleri arasında davalı Kuruma tam gün üzerinden eksiksiz sigortalılık bildirimleri gerçekleştirilen davacı hakkında işe giriş bildirgesi ve 27.04.2004 tarihli İşyeri Durum Tespit Tutanağı düzenlendiği, 15.03.2004 günü çalışmaya başlandığı bilgisini içeren anılan belgelerde davacının imzasının yer aldığı anlaşılmakta olup istem, 15.03.2003 – 17.05.2008 döneminde hizmet akdine tabi olarak aralıksız geçmesine karşın bildirilmeyen çalışma sürelerinin tespitine ilişkindir.
+Davanın yasal dayanağı 506 sayılı Kanunun 79/10. maddesi olup anayasal haklar arasında yer alan sosyal güvenliğin yaşama geçirilmesindeki etkisi gözetildiğinde, sigortalı konumunda geçen çalışma sürelerinin saptanmasına ilişkin bu tür davalar kamu düzeni ile ilgili olduğundan özel bir duyarlılıkla ve özenle yürütülmeleri zorunludur. Bu bağlamda, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, tarafların gösterdiği kanıtlarla yetinilmeyip gerek görüldüğünde kendiliğinden araştırma yapılarak delil toplanabileceği açıktır.
+İmzalı işe giriş bildirgesi ve Kurum Yoklama Memuru tarafından hazırlanan İşyeri Durum Tespit Tutanağı karşısında, 15.03.2004 tarihi öncesine ait çalışma iddiasının eşdeğer yazılı belgeyle kanıtlanamadığı belirgindir. Kalan dönemler bakımından ise dosyada yer alan bilgiler ve tanık ifadeleri karar vermeye elverişsiz olduğundan, işverence aylık prim ve hizmet belgelerinin düzenlenmemiş olması da dikkate alınarak aynı çevrede faaliyet yürüten işverenler ve çalışanlar yöntemince belirlenip bilgi ve görgülerine başvurulmalı, gerektiğinde varsa muayene/tedavilere ilişkin kayıtlardan yararlanılarak hastalar saptanıp dinlenilmeli, belirdiği takdirde tanık anlatımları arasındaki çelişkiler giderilmeli ve elde edilecek sonuca göre hüküm kurulmalıdır.
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, mahkemece eksik inceleme ve araştırma sonucu davanın reddine karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının isteği durumunda davacıya geri verilmesine, 11.02.2016 gününde oybirliğiyle karar verildi.
