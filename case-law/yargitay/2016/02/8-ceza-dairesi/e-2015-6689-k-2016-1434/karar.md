@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2015/6689 E. , 2016/1434 K.
+
+"İçtihat Metni"
+
+6136 sayılı Yasaya aykırılık suçundan sanık ... Hazarcı hakkında 11.12.2013 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13. madde ve fıkrası uyarınca hükümlülüğüne ve müsadereye dair; .....Asliye Ceza Mahkemesinin 11.06.2014 gün, 2014/61 esas, 2014/270 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Sanıktan ele geçen kuru-sıkı tabanca ile ilgili olarak dosyada mevcut kriminal raporunda; namlusunun iç kısmında namlu emniyet sacı ve emniyet pimi veya emniyet çeliğinin olmadığı ancak ucuna metal bilye takılan ses fişeklerini patlatabildiği ve hedefte tahribata neden olduğu belirtilmiş ise de; namlusunda tadilat yapıldığını gösterir bir emarenin mevcut olduğuna dair tespit yapılmaması, suça konu silahın yanında sadece bir adet ses fişeği ele geçirilmiş olması ve sanığın da tüm aşamalarda suça konu silahın kuru-sıkı tabanca olduğunu savunması karşısında; ..... Laboratuvarı' ndan tabanca üzerinde mermi çekirdeği geçişine imkan verecek şekilde tadilat yapılıp yapılmadığı hususu sorularak buna ilişkin rapora göre tabancanın 6136 sayılı Yasa kapsamında kalıp kalmadığı hususu kesin olarak saptandıktan sonra sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik araştırma ile yazılı biçimde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 11.02.2016 gününde oybirliğiyle karar verildi.
