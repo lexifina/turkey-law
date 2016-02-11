@@ -1,0 +1,15 @@
+17. Ceza Dairesi 2015/7647 E. , 2016/1544 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Sanık ... hakkında kurulan hükümde, sanığın adli sicil kaydında yer alan tekerrüre esas alınabilecek mahkumiyetleri içinde en ağırı olan Sındırgı Asliye Ceza Mahkemesi'nin 18.06.2002 gün, 2002/7-208 E-K. sayılı kararına konu hırsızlık suçundan hükmedilen kesinleşme tarihi 28.06.2004, infaz tarihi 20.07.2007 olan 3 yıl hapis cezasına ilişkin hükümlülüğünün tekerrüre esas alınması gerektiğinin gözetilmemesi, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Sanıklar hakkında mala zarar verme suçundan kurulan hükümlerde TCK'nın 151/1 maddesi yerine aynı Yasa'nın 142/1-e maddesinin yazılması mahallinde düzeltilebilir yazım hatası olarak kabul edilmiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+2-Yapılan yargılama giderlerinin, sanıklardan payları oranında alınmasına karar verilmesi gerekirken müteselsilen tahsiline karar verilmesi suretiyle 5271 sayılı CMK'nın 326/2. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanıklar ... ve ...'ın temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun
+322. maddesinin verdiği yetkiye dayanılarak, T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümlerden çıkartılması ile yerlerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" ibarelerinin eklenmesi, hüküm fıkrasından yargılama giderlerinin tahsiline ilişkin bölüm çıkartılarak yerine “Mahkeme masrafı olarak yapılan toplam 148,10 TL yargılama giderinden her bir sanığın payına düşen 74,05 TL'nın sanıklardan ayrı ayrı tahsili ile hazineye irat olarak kaydına” cümlesinin eklenmesi suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 11.02.2016 tarihinde oybirliğiyle karar verildi.
