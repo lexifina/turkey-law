@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/2622 E. , 2016/1161 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ.
+Davacı ..., .... İli ... .... Köyü çalışma alanında bulunan ve 1974 yılında yapılan kadastro sırasında tespit harici bırakıldığını iddia ettiği, ancak; 263 ve 265 nolu mera parselleri içerisinde kalan taşınmaz bölümleri hakkında kazandırıcı zamanaşımı zilyetliğine dayanarak tescil istemiyle, dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere ve kadastro tespitinin kesinleştiği tarih ile dava tarihi arasında 3402 sayılı Kadastro Kanunu'nun 12/3. maddesinde yazılı 10 yıllık hak düşürücü süre geçmiş bulunduğuna göre, dava tekbir parsele karşı açılan tapu iptali ve tescil davası olup dava sebebi tektir, dolayısıyla davaların tamamına tekbir vekalet ücreti verilmesi gerektiği halde her bir davalıya ayrı ayrı vekalet ücreti verilmesi bozmayı gerektirmiş ise de bu husus yeniden yargılamayı gerektirmediğinden hükmün 4. 5. ve 6. fıkralarının çıkartılarak yerine "davalılar kendilerini vekille temsil ettirdiğinden Avukatlık Asgari Ücret Tarifesi gereğince 1500 TL vekalet ücretinin davacıdan alınarak davalılara verilmesine" şeklinde DÜZELTİLEREK ONANMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz eden davacıya iadesine, 11.02.2016 gününde oybirliğiyle karar verildi.
