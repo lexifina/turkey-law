@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/14822 E. , 2016/1581 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+
+Nitelikli dolandırıcılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, sahte yeşil kart kullanarak, sağlık harcaması yapmak suretiyle kamu zararı oluşmasına neden olduğu bu şekilde kamu kurumu zararına dolandırıcılık suçunu işlediğinin iddia edildiği olayda;
+2022, 5510, 3816 sayılı Kanun hükümleri, 3816 S.K.'nın 11/2. maddesindeki "Bu kanuna göre Yeşil Kart alacak durumda olmayanların ödeme gücünü aşan sağlık hizmetleri ile bu Kanun kapsamında olmayan sağlık hizmetleri ile bu kanun kapsamında olmayan sağlık hizmetlerinin ücret ve bedellerinin karşılanmasında 3294 sayılı Sosyal Yardımlaşma ve Dayanışma Teşvik Kanunu'nun hükümleri uygulanmaya devam edilir" şeklindeki yasal düzenleme, özel kanunlara göre ücretsiz sağlık hizmetlerinden yararlanma hakları olanlarla ilgili hükümler ve Ödeme Gücü Olmayan Vatandaşların Tedavi Giderlerinin Devlet Tarafından Karşılanması Ve Yeşil Kart Uygulaması Hakkında Yönetmelik hükümleri dikkate alındığında; suçta kullanıldığı ve sahte olduğu iddia edilen yeşil kartın ele geçmemesi, sanığın, herhangi bir sosyal güvencesinin, sağlık karnesinin olmadığının tespit edilmesi karşısında, hiçbir sosyal güvencesinin olmaması ve ödeme gücünün bulunmaması nedeniyle, Tedavi Giderlerinin Yeşil Kart Verilerek Devlet Tarafından Karşılanması Hakkında Kanun kapsamında bulunduğu bu nedenle herhangi bir zararın söz konusu olmayacağı anlaşılmakla, mahkemenin, "beraat" hükmü verilmesi gerektiğini takdir eden kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak, yapılan yargılama sonunda, yüklenen suçu işlediğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, sanık hakkında mahkumiyet hükmü verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle hükmün ONANMASINA, 15.02.2016 tarihinde oy birliğiyle karar verildi.
