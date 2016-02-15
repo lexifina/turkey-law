@@ -1,0 +1,11 @@
+21. Ceza Dairesi 2015/6314 E. , 2016/1235 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+1- Birden fazla tekerrüre esas alınabilecek hükümlülüğün bulunması halinde bunlardan en ağırının tekerrüre esas alınması gerektiği ve bu hususun kazanılmış hakka konu olamayacağı cihetle, daha ağır cezayı içeren ............... Asliye Ceza Mahkemesinin ............... Esas ............... Karar sayılı ilamının tekerrüre esas alınması gerektiği gözetilmemesi,
+2- Suça konu belgenin akıbeti konusunda bir karar verilmemesi, yasaya aykırı,
+3- T.C. Anayasa Mahkemesi'nin, TCK’nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususların 5320 sayılı Yasanın 8. maddesi uyarınca uygulanması gereken 1412 sayılı Yasanın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; hükümlerden tekerrüre esas alınan ilama ilişkin bölümlerin tümden çıkartılarak, yerlerine "................ Asliye Ceza Mahkemesinin ...............Esas, ...............Karar sayılı ilamının tekerrüre esas alınmasına" ibarelerinin eklenmesi, hükme “Adli emanete kayıtlı olan suça konu belgenin dosyada delil olarak saklanmasına” şeklinde bir fıkra eklenmesi ve yine hükümlerden "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" çıkartılması ile yerlerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" ibareleri eklenmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, aleyhe temyiz bulunmadığı gözetilerek, 1412 sayılı CMUK'nun 326/son ve 5275 sayılı Yasa'nın 108/2. maddeleri gereğince koşullu salıverilmeye eklenecek sürenin, hatalı uygulama sonucu hükümde gösterilen ilam nedeniyle koşullu salıverilmeye eklenecek süreden fazla olmayacağı hususunun infaz aşamasında gözetilmesine, 15.02.2016 gününde oybirliği ile karar verildi.
