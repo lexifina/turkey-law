@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/1325 E. , 2016/1242 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu .. Köyü çalışma alanında bulunan 118 ada 9 parsel sayılı 14.444,52 metrekare yüzölçümündeki taşınmaz, tescile tabi bulunan ve tarım alanına dönüştürülmesi ve ekonomik yarar sağlanması mümkün olan yerlerden olduğu belirtilerek ham toprak vasfıyla Hazine adına tespit ve 26.06.2009 tarihinde tescil edilmiştir. Davacı ..., irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın bir bölümüne yönelik tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 118 ada 9 parsel sayılı taşınmazın fen bilirkişilerinin 30.06.2014 tarihli raporuna ekli krokideki (A) harfi ile gösterilen 607,27 metrekarelik yüzölçümlü bölümünün tapusunun iptali ile davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi ve davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 15.02.2016 gününde oybirliği ile karar verildi.
