@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2015/27415 E. , 2016/3761 K.
+
+"İçtihat Metni"MAHKEMESİ : İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi.... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine genel haciz yoluyla ilamsız takip başlatıldığı, örnek 7 ödeme emrinin tebliği üzerine borçlunun borca itiraz ettiği, alacaklının itirazın kaldırılması istemi ile icra mahkemesine başvurduğu, mahkemece itirazın kaldırılmasına ve alacaklı yararına tazminata hükmedildiği anlaşılmaktadır.
+İİK'nun 68/1. maddesi gereğince; talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmi dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenit ise, alacaklı itirazın kaldırılmasını isteyebilir. İİK.nun 68/1. maddesinde yer alan yetkili makamların düzenledikleri belgelerin takip dayanağı yapılıp, ilamsız takibe konulabilmesi için, kanunda bu belgelerin, İİK.nun 68. maddesinde sayılanlardan olduğuna ilişkin özel hüküm bulunması gerekir (İİK'nun 143/2, 105/1,251/1, gibi).
+Somut olayda, alacaklının, borçlu tarafından 10.000$ paranın alacaklıdan tahsil edildiğine dair borçlu tarafından düzenlenmiş 02.03.2011 tarih ve 100 sıra numaralı tahsilat makbuzuna dayalı olarak takip başlatıldığı, tahsilat makbuzunun alt kısmına “Emanet olarak alınmıştır” şerhinin düşülmüş olduğu ve bu makbuzun İİK'nun 68. maddesinde yazılı mücerret borç ikrarı içeren belge niteliğinde olmadığı anlaşılmaktadır. Tarafların kabulünde olan ve haricen konut satışına ilişkin sözleşme kapsamında alacaklı tarafından yapılan ödemenin iadesinin gerekip gerekmeyeceği yargılamayı gerektirir.
+O halde mahkemece, alacağın tahsili yargılamayı gerektirdiğinden itirazın kaldırılması isteminin reddi yerine yazılı şekilde kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 15/02/2016 gününde oybirliğiyle karar verildi.
+
+GB
