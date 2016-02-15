@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/1832 E. , 2016/1295 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu .... Köyü çalışma alanında bulunan 105 ada 9, 108 ada 37, 115 ada 12 ve 130 ada 98 parsel sayılı sırasıyla 5.890.40, 6.398.79, 413,35 ve 8.700,00 metrekare yüzölçümündeki taşınmazlar irsen intikal taksim ve kazandırıcı zamanaşımı zilyetliği, 112 ada 133 parsel sayılı 34.131,35 metrekare yüzölçümündeki taşınmaz vergi kaydı, taksim ve kazandırıcı zamanaşımı zilyetliği ve 105 ada 9 parsel sayılı 5.890,40 metrekare yüzölçümündeki taşınmazın davaya konu 1/2 hissesi verasete iştiraken irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit ve tescil edilmiştir. Davacı ... ve müşterekleri, çekişmeli taşınmazların müşterek muristen intikal ettiği ve mirasçılar arasında terekenin taksim edilmediği iddiasına dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda 6100 sayılı HMK'nın 114/1-i ve 115/2 maddeleri gereğince davanın kesin hüküm nedeniyle usulden reddine karar verilmiş; hüküm, davacı ... ve müşterekleri vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 15.02.2016 gününde oybirliği ile karar verildi.
