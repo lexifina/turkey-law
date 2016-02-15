@@ -1,0 +1,9 @@
+21. Ceza Dairesi 2015/4361 E. , 2016/1207 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+
+1-Olay tarihinde, hakkında yakalama kararı bulunan sanığın yakalandığında, yapılan üst aramasında, üzerinde kendi resmi bulunan ancak .......... adına düzenlenmiş suça konu sahte nüfus cüzdanının ele geçirilmesinden ibaret olayda; ayrıntıları Ceza Genel Kurulunun 14.10.2003 gün ve 232-250 sayılı ve 09.10.2012 gün 2011/8-335 Esas 2012/1804 sayılı kararlarında da açıklandığı üzere, belgenin nesnel olarak aldatıcılık yeteneğinin bulunması ve aldatma keyfiyetinin belgeden objektif olarak anlaşılması gerektiği, muhatabın hatasından, dikkatsizlik veya özensizliğinden kaynaklanan fiili iğfalin, aldatma yeteneğinin varlığını göstermeyeceği cihetle; heyetimizce belge üzerinde yapılan gözlemde suça konu nüfus cüzdanı üzerinde soğuk mühür izinin bulunmadığı ve değişikliğin ilk bakışta kolaylıkla anlaşılabilir nitelikte olduğu belirlenmesine göre, belgenin aldatma kabiliyeti bulunmayıp resmi belgede sahtecilik suçunun oluşmadığı, ancak koşullarının varlığı halinde ek savunma hakkı tanınmak suretiyle resmi belgeyi bozma, yok etme veya gizleme suçundan hüküm kurulabileceği gözetilmeden yazılı şekilde resmi belgede sahtecilik suçundan mahkumiyetine karar verilmesi,
+2- Kabul ve uygulamaya göre de;
+T.C. Anayasa Mahkemesi'nin, TCK’nın 53. maddesine ilişkin olan, 2014/140 esas ve 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 15.02.2016 gününde oybirliği ile karar verildi.
