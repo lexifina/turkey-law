@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2015/22354 E. , 2016/1937 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, sigortalılık başlangıcının tespiti istemine ilişkindir.
+Mahkemece, bozmaya uyularak ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1- Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı avukatının sair temyiz itirazlarının reddi gerekir.
+2- 6552 sayılı Kanunun 11.09.2014 günü yürürlüğe giren 64. maddesiyle 5521 sayılı İş Mahkemeleri Kanununun 7. maddesine eklenen 4. fıkrasında yer verilen, hizmet akdine tabi çalışmaları nedeniyle zorunlu sigortalılık sürelerinin tespiti talebi ile işveren aleyhine açılan davalarda, davanın Kuruma resen ihbar edileceği, ihbar üzerine davaya davalı yanında feri müdahil olarak katılan Kurumun, yanında katıldığı taraf başvurmasa dahi kanun yoluna başvurabileceği hükmünün; işverence yasal süresinde verilmekle zorunlu sigortalılık tescilinin dayanağını oluşturan bildirgede işe giriş günü olarak yazılı tarihin kabul edilmemesi yönündeki Kurum işleminin iptali ile anılan bir günlük çalışma süresinin geçerliliğinin tespiti niteliğinde olan, dolayısıyla zorunlu sigortalı hizmetlerinin tespiti mahiyetinde olmayan eldeki davada uygulama yeri olmadığı gözetilmeksizin, yanılgılı değerlendirme ile karar başlığında davalı Kurumun fer'i müdahil olarak gösterilmesi,
+20.05.2006 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 5502 sayılı Sosyal Güvenlik Kurumu Kanununun 36. maddesine göre davalının her türlü harçtan muaf olduğu gözetilmeksizin, 18,40TL harcın yargılama giderlerine dahil edilerek yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; anılan hususların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6217 sayılı Kanunun 30'uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen Geçici 3'üncü madde atfıyla uygulanmakta olan 1086 sayılı Hukuk Muhakemeleri Kanununun 438'inci maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Karar başlığında yer alan, “Feri Müdahil” sözcüklerinin silinerek yerine, “davalı” sözcüğünün yazılmasına, hüküm fıkrasının beşinci bendinin sonuna, “(davalı harçtan muaf olduğundan 245,10 TL yargılama giderinden sorumlu olmak üzere) cümlesinin eklenmesine ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 15.02.2016 gününde oybirliği ile karar verildi.
