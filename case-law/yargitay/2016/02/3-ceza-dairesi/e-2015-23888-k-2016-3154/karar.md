@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2015/23888 E. , 2016/3154 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyetine dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayınlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki “Seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmaya” dair kısım ile “mahkum olunan hapis cezasının infazı tamamlanıncaya kadar seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmaya” ilişkin hükümleri iptal edilmiş olup bu husus infaz aşamasında gözetilebileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer itirazların reddine, ancak;
+Tekerrüre esas alınan ... Sulh Ceza Mahkemesinin 25/06/2013 tarih ve 2013/232 Esas, 2013/1115 Karar sayılı ilamından daha ağır nitelikte bulunan ...Asliye Ceza Mahkemesinin 24/10/2013 tarih ve 2013/543 Esas, 2013/635 Karar sayılı ilamının esas alınması gerekirken yazılı şekilde hatalı uygulama yapılması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeple 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, 1412 sayılı CMUK'un 322. maddesi gereğince, hüküm fıkrasındaki tekerrür hükümlerinin uygulanmasına ilişkin fıkranın hükümden çıkartılarak yerine “Sanığın sabıkasında gözüken ...Asliye Ceza Mahkemesinin 24/10/2013 tarih ve 2013/543 Esas, 2013/635 Karar ilamıyla aldığı10 ay hapis cezası 01/11/2013 tarihinde kesinleşmiş olduğundan ve tekerrüre esas olduğundan sanık hakkında TCK'nin 58/1. maddesi gereğince tekerrür hükümlerinin uygulanmasına, ancak CMUK'un 326/son maddesi uyarınca, Ceza Genel Kurulu’nun 14/06/2011 tarihli E.2011/2-60, K.2011/126 sayılı kararında
+ayrıntıları belirtildiği üzere, 5275 sayılı Yasanın 108/2 maddesi uyarınca mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın, tekerrüre esas alınmayan ... Sulh Ceza Mahkemesinin 25/06/2013 tarih ve 2013/232 Esas, 2013/1115 Karar sayılı ilamındaki ceza miktarının esas alınması suretiyle” şeklinde değiştirilmesine, sair kısımların aynen bırakılması suretiyle usul ve yasaya uygun hükmün DÜZELTİLEREK ONANMASINA, 15/02/2016 tarihinde oybirliğiyle karar verildi.
