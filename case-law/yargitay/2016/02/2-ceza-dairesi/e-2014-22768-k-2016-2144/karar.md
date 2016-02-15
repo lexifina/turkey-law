@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2014/22768 E. , 2016/2144 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın yanında temyiz dışı sanıklar ... ve ...varken, ATM cihazına yerleştirdikleri düzenekle, para çekmeye gelen şikayetçinin kartının sıkışmasını sağlayıp yardım etmek bahanesiyle şifresini öğrendikten sonra kartını alamayan şikayetçinin uzaklaşmasından sonra düzeneği ve kartı alarak olay yerinden ayrılıp, başka bir bankamatikten para çekmesi şeklinde gerçekleşen eyleminin hırsızlık suçu ile birlikte banka ve kredi kartının kötüye kullanılması suçunu oluşturduğu, bu suç yönünden de sanık hakkında Asliye Ceza Mahkemesine kamu davasının açıldığı, mahkemece yapılan yargılama sonunda da 17/04/2009 tarih, 2008/820 E 2009/257 K sayılı karar ile sanığın 5237 sayılı TCK'nın 245/1, 168/2, 43, 62 maddeleri gereğince cezalandırılmasına karar verildiği ve sanıkların temyiz üzerine Yargıtay 11. Ceza Dairesinin 28/04/2010 tarih 2009/23620 E - 2010/4833 K sayılı kararı ile hükmün onanmasına karar verildiği anlaşılmakla; tebliğnamenin bozma isteyen düşüncesine katılınmamıştır.
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının ve yine hüküm tarihine kadar yapılan yargılama gideri toplamı, 5271 sayılı CMK'nun 324/4 maddesinde atıfta bulunulan 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutar olan 20 TL'den az olduğu halde yargılama giderinin sanıktan tahsiline karar verilmiş ise de, hüküm
+kesinleşinceye kadar yapılacak yargılama giderlerinin de toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıktan tahsili gereken yargılama giderinin yukarıda açıklanan terkin miktarından az olması halinde Devlet Hazinesi üzerinde bırakılmasının infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye hâkimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün ONANMASINA, 15/02/2016 gününde oybirliğiyle karar verildi.
