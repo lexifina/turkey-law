@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2014/19037 E. , 2016/2429 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Yıkım
+
+... ile ... aralarındaki yıkım davasının kabulüne dair ... Sulh Hukuk Mahkemesi'nden verilen ... gün ve ... sayılı hükmün Yargıtay'ca incelenmesi davalı vekili tarafından süresinde istenilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Davacı, ... nolu mera parselinin bir kısmına ev ve bahçe yaparak kullandığını, davalının bu alana inşaat temeli yaptığını, davalının söz konusu tecavüzü nedeniyle açılan davada ... Sulh Hukuk Mahkemesi'nin ... sayılı kararıyla men edildiğini, men kararının Yargıtay 8.Hukuk Dairesi tarafından onanarak kesinleştiğini, ancak davalının inşaat temelini kaldırmadığını açıklayarak davalı tarafından yapılan inşaat temelinin kaldırılmasına karar verilmesini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davalının kesinleşen elatmasının önlenmesi kararı uyarınca dava konusu taşınmaza yaptığı inşaat temelini kaldırması gerekirken, karara uymayarak söz konusu temeli kaldırmadığı gerekçesiyle davanın kabulüne, davalı tarafından yaptırılan ... parsel sayılı taşınmaz üzerindeki temel imalatının masrafları davalı tarafından karşılanmak suretiyle kaldırılmasına karar verilmesi üzerine; hüküm, davalı tarafından temyiz edilmiştir.
+Zilyetliğin temeli hukuki bir durum niteliğinde olduğundan; TMK'nın 981 vd. maddeleri uyarınca açılan zilyetliğin korunması davalarıyla sadece görünüşün ve mevcut durumun korunması amaçlanır. Kal (yıkım) kararı ise, mevcut durumun korunması kapsamında olmayıp; taşınmazın aynına ilişkin bir tasarruf niteliğindedir. Dava konusu taşınmaz mera vasfında olduğuna göre; davacının zilyetliğinin herhangi bir mülkiyet hakkına dayandığı söylenemez. Bu nedenlerle davacının salt zilyetliğinin mevcut olması; ayni koruma kapsamında olan yıkım kararı verilmesini haklı kılmaz. Davacının daha önce zilyetliğin korunması istemiyle açmış olduğu davada zilyetliğin korunmasına ilişkin ilam elde etmiş olması da bu sonucu değiştirmez. Bu nedenle davanın reddine karar verilmesi gerekirken, yazılı gerekçeyle davanın kabulüne karar verilmesi isabetsiz olmuş, bozmayı gerektirmiştir.
+SONUÇ: Davalının temyiz itirazları yukarıda açıklanan nedenle yerinde olduğundan kabulü ile, usul ve yasaya aykırı bulunan hükmün 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA, HUMK'un 440/III maddesi uyarınca Yargıtay Daire ilamına karşı karar düzeltme yolunun kapalı olduğuna, 86,20 TL peşin harcın istek halinde temyiz eden davalıya iadesine, 15.02.2016 tarihinde oybirliğiyle karar verildi.
