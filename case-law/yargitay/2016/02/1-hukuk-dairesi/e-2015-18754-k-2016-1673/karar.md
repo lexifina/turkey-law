@@ -1,0 +1,15 @@
+1. Hukuk Dairesi 2015/18754 E. , 2016/1673 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU KAYDINDA DÜZELTİM
+
+Taraflar arasında görülen tapu kaydında düzeltim davası sonunda, yerel mahkemece davanın kabulüne ilişkin olarak verilen karar, davalı tarafından, yasal süre içerisinde temyiz edilmiş olmakla; dosya incelendi, Tetkik Hakimi ... 'ın raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+-KARAR-
+
+Dava, tapu kaydının muhdesat bilgileri kısmında yanlış yazılan kimlik bilgilerinin düzeltilmesi isteğine ilişkin olup, 17.8.2013 tarih ve 28738 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren yeni ... Tüzüğü'nün yürürlüğü zamanında 15.07.2014 tarihinde açılmış; mahkemece, davanın kabulüne karar verilmiştir.
+Hemen belirtilmelidir ki, yeni ...Tüzüğü hükümleri ve özelikle 75. maddesi nazara alındığında, tapu müdürlüklerine oldukça geniş yetkiler verilerek tapudaki hataların daha kısa bir sürede, idari yoldan düzeltilmesine imkân verildiği ve kayıt düzeltmeleri için öncelikle müdürlüklere başvuru yapılmasının zorunlu tutulduğu görülmektedir..
+Bu nedenle, yeni ... Tüzüğü'nün Resmi Gazete’de yayımlanarak yürürlüğe girdiği 17.8.2013 tarihten itibaren, ilgililerin mahkemeye müracaat etmeden önce, ilk olarak tapu müdürlüklerine başvurması kaçınılmaz olup, bu yola gidilmeden mahkeme önüne getirilen davanın dinlenebilme olanağı yoktur.
+Bunun yanında, ilgililerin...müdürlüklerine yaptıkları yazılı ya da sözlü düzeltim başvuruları üzerine, tapu müdürlüklerinin Tüzüğün 75. maddesinde belirtilen araştırma ve soruşturmayı yapmadan verdikleri soyut içerikli ret kararları da davayı mahkeme önünde dinlenebilir hale getirmez. Bu tür ret kararlarına karşı ilgililerin aynı tüzüğün 26. maddesine göre itiraz imkanı bulunmaktadır.
+Hâl böyle olunca, davanın usulden reddine karar verilmesi gerekirken, yazılı biçimde hüküm kurulması doğru değildir.
+Davalı ... Müdürlüğünün temyiz itirazı açıklanan nedenden ötürü yerindedir. Kabulü ile, hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, 15.02.2016 tarihinde oybirliğiyle karar verildi.
