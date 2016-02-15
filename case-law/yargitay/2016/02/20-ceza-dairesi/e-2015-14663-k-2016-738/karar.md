@@ -1,0 +1,31 @@
+20. Ceza Dairesi 2015/14663 E. , 2016/738 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suç : a)Uyuşturucu madde ticareti yapma: Sanıklar ... ... hakkında
+b)Kullanmak için uyuşturucu madde bulundurma: ... hakkında
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Gerekçeli karar başlığında suç tarihleri olarak 17.03.2010 - 07.04.2010 - 11.06.2010 -06.07.2010 yerine 2009, 07.04.2010-17.03.2010 olarak yazılması Mahkemesince düzeltilebilir yazım hatası olarak kabul edilmiştir.
+A) Sanıklar ...hakkında uyuşturucu madde ticareti yapma suçundan kurulan mahkûmiyet hükümlerinin incelenmesinde;
+TCK'nın 53. maddesinin uygulanması ile ilgili olarak Anayasa Mahkemesi'nin 08.10.2015 tarih ve E.2014/140; K.2015/85 sayılı kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlerin sanıklar tarafından gerçekleştirildiğinin saptandığı, eylemlere uyan suç tipi ile eleştiriler dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanık ... müdafii ve sanık ... ... yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA,
+B) Sanıklar ... hakkında kullanmak için uyuşturucu madde bulundurma suçundan kurulan mahkûmiyet hükümlerinin incelenmesinde;
+1-Sanıklar hakkında kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçundan dolayı başka dava olup olmadığı, varsa sanıkların bu suçu diğer davaya konu olan suç nedeniyle verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işleyip işlemediklerinin belirlendikten sonra;
+a) Sanıklar hakkında aynı suçtan açılmış başka dava yoksa veya sanık bu suçu daha önce işledikleri suçtan dolayı verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş değilseler, bu suç nedeniyle tedavi ve/veya denetimli serbestlik tedbiri uygulanmamış olan sanık hakkında, hükümden sonra 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesi ve aynı Kanun'un 85. maddesi ile 5320 sayılı Kanun'a eklenen geçici 7. maddenin 2. fıkrası uyarınca, 191. madde hükümleri çerçevesinde "hükmün açıklanmasının geri bırakılmasına",
+b) Sanıklar bu suçu, daha önce işledikleri suçtan dolayı yapılan kovuşturma aşamasında hükmolunan tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemişler ise, 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasında öngörülen “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlâl nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz” hükmü uyarınca, ikinci suçtan açılan bu davanın kovuşturma şartının ortadan kalkması nedeniyle, CMK'nın 223. maddesinin 8. fıkrası uyarınca “davanın düşmesine”
+Karar verilmesinde zorunluluk bulunması,
+2-Anayasa Mahkemesi'nin 08.10.2015 tarih ve E.2014/140; K.2015/85 sayılı kararının 24.11.2015 tarih ve 29542 sayılı Resmi Gazetede yayımlanarak yürürlüğe girmiş olması nedeniyle TCK'nın 53. maddesiyle ilgili olarak yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Kanuna aykırı, sanıklar ... ve ... müdafileri ile sanıklar... ve ... temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin hükümlerin BOZULMASINA,
+C- Sanık ... hakkında kullanmak için uyuşturucu madde bulundurma suçundan kurulan mahkûmiyet hükmünün incelenmesinde;
+Hükümden sonra UYAP sistemi üzerinden MERNİS'ten alınarak dosyasına konulan nüfus kayıt örneğinde; sanığın 24/12/2013 tarihinde öldüğünün belirtilmesi karşısında, sanığın ölüp ölmediğinin Mahkemece araştırılarak, ölmüş olduğunun tespiti halinde hakkındaki kamu davasının 5237 sayılı TCK’nın 64/1. maddesi uyarınca düşmesine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin hükmün BOZULMASINA,
+D- Sanık ... hakkında uyuşturucu madde ticareti yapma suçundan kurulan mahkûmiyet hükmünün incelenmesinde;
+Aralarında bağlantı bulunması nedeniyle, Dairemizin 2015/15143 esas sırasında kayıtlı bulunan ... 2. Ağır Ceza Mahkemesi'nin 14.03.2011 tarih, 2011/7 esas ve 2011/36 karar sayılı dosyası ile birlikte inceleme yapılmıştır.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile aşağıda belirtilen dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+A-Sanık hakkında, 11/06/2010 tarihinde işlediği uyuşturucu madde ticareti yapma suçu nedeniyle 27/12/2010 tarihli iddianame ile ... 2. Ağır Ceza Mahkemesi'ne kamu davası açıldığı, yapılan yargılama sonucunda 14.03.2011 tarih, 2011/7 esas ve 2011/36 karar sayılı ilamla mahkûmiyetine karar verildiği, bu dosyadaki suç tarihinin de 11/06/2010, iddianame tarihinin ise 14/10/2010 olduğu gözetildiğinde; suç ve iddianame tarihleri di
+alınarak sanığın eylemlerinin ayrı ya da tek suç oluşturup oluşturmayacağı veya TCK'nın 43. maddesinin uygulanması gerekip gerekmediğinin belirlenmesi bakımından, ... 2. Ağır Ceza Mahkemesi'nin 14.03.2011 tarih, 2011/7 esas ve 2011/36 karar sayılı dosyası ile bu dosya birleştirilip, tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun tayin ve takdirinde zorunluluk bulunması,
+B-Anayasa Mahkemesi'nin 08.10.2015 tarih ve E.2014/140; K.2015/85 sayılı kararının 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girmiş olması nedeniyle TCK'nın 53. maddesiyle ilgili olarak yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan hükmün CMUK’nın 321. maddesi gereğince BOZULMASINA,
+15.02.2015 tarihinde oybirliğiyle karar verildi.
