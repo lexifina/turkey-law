@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2015/11295 E. , 2016/1663 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri tarafından, davalılar ... ve diğerleri aleyhine 24/10/2010 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl ve birleşen davaların reddine dair verilen 09/04/2014 günlü kararın Yargıtay’ca incelenmesi bir kısım davacılar ile bir kısım davalılar tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacılar ile davalılardan .. temyiz itirazları reddedilmelidir.
+2- Davalılardan ... ve .. temyiz itirazlarına gelince;
+Dava, yayın yolu ile kişilik haklarına saldırı nedeniyle maddi ve manevi tazminat istemlerine ilişkindir. Mahkemece, asıl ve birleşen davaların reddine karar verilmiş; hüküm, bir kısım davacılar ile bir kısım davalılar tarafından temyiz edilmiştir..
+Davalılardan ..., dava konusu yazının yer aldığı gazetenin genel yayın yönetmeni; .. ise, sorumlu yazı işleri müdürü sıfatını taşımakta olup; 5187 sayılı Basın Kanunu'nun 13. maddesi uyarınca hukuki sorumlulukları bulunmamaktadır. Bu davalılara yönelik istemin, pasif husumet yokluğu nedeniyle reddi gerekir. Mahkemece, esastan ret kararı verilmesi yerinde görülmemiştir. Ancak, karar sonucu itibariyle yerinde görüldüğünden, gerekçesi değiştirilmek suretiyle onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenle birleşen .. 2010/551 esas sayılı dosyasındaki hüküm bölümünün, davalılardan ... ve .. yönünden gerekçesi değiştirilmek suretiyle düzeltilerek ONANMASINA; öteki temyiz itirazlarının ise ilk bentteki sebeplerle reddine ve aşağıda yazılı onama harcının .. TL'sinin temyiz eden davacılara, .. TL'sinin de davalılardan .. .'e yükletilmesine, peşin alınan harçların bundan mahsubuna 15/02/2015 gününde oybirliğiyle karar verildi.
