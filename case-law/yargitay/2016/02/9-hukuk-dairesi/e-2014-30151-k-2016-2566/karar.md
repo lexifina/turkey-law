@@ -1,0 +1,16 @@
+9. Hukuk Dairesi 2014/30151 E. , 2016/2566 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : İŞ MAHKEMESİ
+NUMARASI :
+DAVACI : ............. ADINA AVUKAT ............
+DAVALILAR : 1-.......... ADINA AVUKAT..........
+2-............ ADINA AVUKAT .........
+3-........
+İHBAR
+OLUNANLAR : 1-......... 2-.......... 3-......... 4-.....
+
+Y A R G I T A Y K A R A R I
+
+Yukarıda mahkemesi, tarihi, esas ve karar numarası yazılı kararın temyizen incelemesi sırasında; gerekçeli kararın aleyhine hüküm kurulan davalı H.. Ş..'ye tebliğ edilmediği anlaşılmakla; gerekçeli kararın adı geçen davalı şirkete tebliği ile ilgili usuli işlemler tamamlanarak ve tebliğ belgesinin eklenerek gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 15/02/2016 gününde oybirliğiyle karar verildi.
