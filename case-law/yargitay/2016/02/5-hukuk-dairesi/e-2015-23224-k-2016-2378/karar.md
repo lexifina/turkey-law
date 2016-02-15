@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2015/23224 E. , 2016/2378 K.
+
+"İçtihat Metni"
+TARİHİ : 04/11/2013
+NUMARASI : 2012/213-2013/198
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak terkini istemine ilişkindir
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Taşınmazın kapama meyve bahçesi niteliğinde kabulü ile olduğu gibi kullanılması halinde getireceği net geliri üzerinden bilimsel yolla değerinin tesbit edilmesinde bir isabetsizlik görülmemiştir.
+Bu nedenle davalı vekilinin temyiz itirazları yerinde değildir.
+Davacı vekilinin temyiz itirazlarına gelince;
+Dava konusu taşınmaz üzerindeki yapıya değer biçilirken birim fiyatın dava tarihine eskale edilmesi suretiyle fazlaya hükmedilmesi,
+Doğru görülmemiştir.
+Davacı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, davalıdan peşin alınan temyiz ve temyize başvurma harcının Hazineye irad kaydedilmesine, davacı idare harçtan bağışık olduğundan harç alınmamasına, 15/02/2016 gününde oybirliğiyle karar verildi.
