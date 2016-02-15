@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2015/9540 E. , 2016/1649 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak,
+1-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+2-Sanığın adli sicil kaydında yer alan tekerrüre esas alınabilecek mahkumiyetleri içinde en ağırı olan Konya 1. Asliye Ceza Mahkemesi'nin 2006/287 Esas 2007/57 Karar sayılı ilamına konu olan hırsızlık suçundan hükmedilen 1 yıl 2 ay hapis cezasına ilişkin hükümlülüğünün tekerrüre esas alınması gerektiğinin gözetilmeyerek, hükümde ilgili ilam ile birlikte aynı zamanda Konya 3. Asliye Ceza Mahkemesi'nin 2006/239 Esas 2007/626 Karar sayılı ilamının da yazılması,
+Bozmayı gerektirmiş, sanık ...'ün temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümden çıkartılması ile yerine "TCK'nun 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" ibaresi eklenmek suretiyle ve TCK'nın 58. maddesinin uygulanmasına ilişkin olan kısımdan ''Konya 3. Asliye Ceza Mahkemesi'nin 2006/239 Esas 2007/626 Karar sayılı ilamı'' cümlesinin çıkartılması ile diğer yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 15.02.2016 tarihinde oybirliğiyle karar verildi.
