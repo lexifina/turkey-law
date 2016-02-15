@@ -1,0 +1,23 @@
+1. Hukuk Dairesi 2014/14138 E. , 2016/1659 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL, TENKİS
+
+Taraflar arasında görülen tapu iptali ve tescil davası sonunda, yerel mahkemece davanın reddine ilişkin olarak verilen karar davacı vekilince yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hâkimi ...'ın raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+-KARAR-
+
+Dava, muris muvazaası hukuksal nedenine dayalı tapu iptali ve miras payı oranında tescil olmadığı takdirde tenkis istemine ilişkindir.
+Davacı, mirasbırakan ...'nın maliki olduğu 9 parsel sayılı taşınmazı, davalıya satış suretiyle devrettiğini ancak satış işleminin muvazaalı olduğunu ileri sürerek miras payı oranında tapu iptali ve tescile olmadığı takdirde tenkise karar verilmesini istemiştir.
+Davalı,işlemin gerçek satış olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece,satışın gerçek satış olduğu gerekçesiyle davanın reddine karar verilmiştir.
+Dosya içeriği ve toplanan delillerden;tarafların mirasbırakanı ...in kayden paydaş olduğu 9 parsel sayılı taşınmazdaki 16185/167580 payını 09.08.2000 tarihinde kızı olan davalı ...'e satış yoluyla temlik ettiği, murisin 20.11.2001 tarihinde öldüğü geriye mirasçı olarak davacı kızı ... ve davalı kızı ...'in kaldığı anlaşılmaktadır.
+Bilindiği üzere; Uygulamada ve öğretide "muris muvazaası" olarak tanımlanan muvazaa niteliği itibariyle nisbi (nitelikli-vasıflı) muvazaa türüdür. Söz konusu muvazaada miras bırakan gerçekten sözleşme yapmak ve tapulu taşınmazını devretmek istemektedir. Ancak mirasçısını miras hakkından yoksun bırakmak için esas amacını gizleyerek, gerçekte bağışlamak istediği tapulu taşınmazını, tapuda yaptığı resmi sözleşmede iradesini satış veya ölünceye kadar bakma sözleşmesi doğrultusunda açıklamak suretiyle devretmektedir.
+Bu durumda yerleşmiş Yargıtay içtihatlarında ve l.4.1974 tarih 1/2 sayılı İçtihadı Birleştirme Kararında açıklandığı üzere; görünürdeki sözleşme tarafların gerçek iradelerine uymadığından, gizli bağış sözleşmesi de 4721 s. Türk Medeni Kanununun 706, 6098 s. Türk Borçlar Kanununun 237 (818 s. Borçlar Kanunun 213) ve Tapu Kanunun 26. maddelerinde öngörülen şekil koşullarından yoksun bulunduğundan, saklı pay sahibi olsun veya olmasın miras hakkı çiğnenen tüm mirasçılar dava açarak resmi sözleşmenin muvazaa nedeni ile geçersizliğinin tespitini ve buna dayanılarak oluşturulan tapu kaydının iptalini isteyebilirler.
+
+Hemen belirtmek gerekir ki; bu tür uyuşmazlıkların sağlıklı, adil ve doğru bir çözüme ulaştırılabilmesi, davalıya yapılan temlikin gerçek yönünün diğer bir söyleyişle miras bırakanın asıl irade ve amacının duraksamaya yer bırakmayacak biçimde ortaya çıkarılmasına bağlıdır. Bir iç sorun olan ve gizlenen gerçek irade ve amacın tespiti ve aydınlığa kavuşturulması genellikle zor olduğundan bu yöndeki delillerin eksiksiz toplanılması yanında birlikte ve doğru şekilde değerlendirilmesi de büyük önem taşımaktadır. Bunun içinde ülke ve yörenin gelenek ve görenekleri, toplumsal eğilimleri, olayların olağan akışı, miras bırakanın sözleşmeyi yapmakta haklı ve makul bir nedeninin bulunup bulunmadığı, davalı yanın alış gücünün olup olmadığı, satış bedeli ile sözleşme tarihindeki gerçek değer arasındaki fark, taraflar ile miras bırakan arasındaki kişisel ilişki gibi olgulardan yararlanılmasında zorunluluk vardır.
+Esasen miras bırakan sağlığında hak dengesini gözeten kabul edilebilir ölçüde ve tüm mirasçıları kapsar biçimde bir paylaştırma yapmışsa mal kaçırmak kastından söz edilmeyeceğinden olayda 1.4.1974 tarih 1/2 sayılı Yargıtay İçtihadı Birleştirme Kararının uygulanamayacağı da kuşkusuzdur.
+Somut olaya gelince, davacının delil listesinde tanık deliline dayanmasına ve liste halinde isim ve adreslerini bildirmesine rağmen, davacı tanıklarından ..., ... ve ... haklarında vazgeçme olmadığı halde mahkemece de herhangi bir gerekçe gösterilmeden dinlenilmemişlerdir (HMK 240 - 241. md.). Ayrıca, mahkemece 28.01.2014 tarihli celsede tanıkların keşif mahallinde hazır edilmesi yönünde verilen kararda usûle uygun değildir.
+Hâl böyle olunca, mahkemece dinlenilmeyen davacı tanıklarının yukarıda açıklanan ilkeler doğrultusunda dinlenerek murisin iradesinin duraksamaya yer bırakmayacak şekilde saptanması gerekir.
+Öte yandan,davacının dava dilekçesinde tenkis isteğinin bulunmasına rağmen mahkemece tenkis konusunda olumlu olumsuz bir karar verilmemesi de doğru değildir.
+Davacı vekilinin bu yönlere değinen temyiz itirazları yerindedir. Kabulü ile hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 15.02.2016 tarihinde oybirliğiyle karar verildi.
