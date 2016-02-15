@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2015/28447 E. , 2016/2410 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-Sanığın, katılanlarla arasında benzer suçlardan dolayı birden fazla dava bulunduğunu savunması, dosya içerisinde mevcut belgelerden anlaşıldığı üzere sanık hakkında 17.12.2012 tarihli iddianame ile açılan dava sonucunda .... Asliye Ceza Mahkemesi’nin 2013/9-2014/622 E-K. sayılı kararı ile katılan ...’ye yönelik 26.7.2012-09.08.2012 tarihleri arasında mesaj göndermek suretiyle hakaret ve tehdit eylemlerinden mahkumiyet kararı verilip temyiz aşamasında olduğunun, incelemeye konu dosyada ise, katılanlara 17.07.2012-29.09.2012 tarihleri arasında gönderilen mesajlar nedeniyle sanığın mahkumiyetine karar verildiğinin anlaşılması karşısında, sanık hakkında .... Asliye Ceza Mahkemesi’nin 2013/9-2014/622 E-K. sayılı dosyasından farklı olarak katılanlara yönelik incelemeye konu suç tarihlerine yakın zamanlarda gerçekleştirdiği benzer eylemler nedeniyle başka davalar açılıp açılmadığının araştırılması, bulunması halinde getirtilip incelenmesi, yine... Asliye Ceza Mahkemesi’nin 2013/9-2014/622 E-K. sayılı dosyası ile incelemeye konu dosya arasında TCK’nın 43/1. maddesinin uygulanması ihtimali bulunduğundan birleştirilmesi, her iki dosyanın suç tarihleri ve iddianame yazım tarihlerine göre hukuki kesinti oluşmamış ise de, suç tarihlerine nazaran fiili kesinti olup olmadığının, TCK’nın 43/1. maddesinin uygulanıp uygulanmayacağının tartışılması ve sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiğinin gözetilmemesi,
+2-Sanığın, katılan ...’nin kendisini dolandırdığını, parasını ve iki adet aracını kandırarak aldığını savunması, katılanların ise bu iddiayı kabul etmemeleri karşısında, olayın çıkış nedeni ve gelişmesi üzerinde durulup, tehdit suçu yönünden TCK'nın 29. maddesinin, hakaret suçu yönünden ise TCK'nın 129. maddesinin, uygulanıp uygulanmayacağının tartışılmaması,
+3-Anayasa Mahkemesi’nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete’de yayımlanan 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı ile TCK’nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının uygulanması zorunluluğu,
+Bozmayı gerektirmiş ve sanık ...’in temyiz nedenleri yerinde görüldüğünden tebliğnamedeki onama düşüncesinin reddiyle HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 15/02/2016 tarihinde oybirliğiyle karar verildi.
