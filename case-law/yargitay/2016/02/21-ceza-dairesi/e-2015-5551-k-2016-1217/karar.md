@@ -1,0 +1,7 @@
+21. Ceza Dairesi 2015/5551 E. , 2016/1217 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan (Değişen suç vasfına göre özel belgede sahtecilik)
+
+Sanığın, .......... .......... ve .......... kendi iş yerinde fiilen çalışmadıkları halde çalışıyormuş gibi göstererek ..........İl Müdürlüğü'ne 15.05.2008 tarihli sigortalı işe giriş belgesi vermek suretiyle atılı suçu işlediği iddia olunan somut olayda, sanığın aşamalarda .......... Şirketinin ... yılında kurulduğunu, ortağının İnal soyisimli şahıs olup, şirketi esas kuranların .......... ve .......... olduğunu, işe giriş bildirgesi verilen çocukların .......... çocukları olup, ... tarihinde şirketi .......... devrettiğini savunması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenebilmesi bakımından; işe giriş bildirgesinde yer alan yazı ve imzaların sanığa ait olup olmadığının araştırılıp tanıklar .......... .......... .......... ve .......... tanık olarak ifadeleri alınmasından sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden eksik incelemeyle yazılı şekilde hüküm kurulması
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca istem gibi BOZULMASINA, 15.02.2016 gününde oybirliğiyle karar verildi.
