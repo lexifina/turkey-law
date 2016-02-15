@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2016/318 E. , 2016/1642 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU KAYDINDA DÜZELTİM
+
+Taraflar arasında görülen davada;
+Davacı, murisi ...'nün malik olduğu 119 ada 1 ve 3, 303, 307, 1171 ve 1172 sayılı parsellerin malik isminin ..., baba isminin ise ... olarak yanlış yazıldığını ileri sürerek, nüfus kayıtlarına uygun olarak...kızı ..., yine 1065, 1066, 1067 ve 1068 ve 1069 sayılı parsellerde ise baba isminin ... olarak yanlış yazıldığını belirterek, nüfus kayıtlarına uygun olarak... Kızı ... olarak düzeltilmesini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Davanın kabulüne ilişkin olarak verilen karar, Dairece;" kabul kapsamına alınan taşınmazlar bakımından mahkemece yapılan araştırma ve incelemenin hükme elverişli ve yeterli olduğunu söyleyebilme olanağı yoktur. Zira, dava konusu taşınmazların ilk tesisinden itibaren mirasbırakan adına tesciline dayanak teşkil eden (kadastro tutanakları, ifraz dosyaları, imar dağıtım cetvelleri ve varsa mahkeme veya komisyon kararları gibi) tüm kayıt ve belgeler getirtilerek inceleme konusu yapılmamış, tapu kayıtları, dayanak belgeler ve nüfus kayıtları arasındaki bağlantı irdelenmeden sonuca gidilmiştir. Hâl böyle olunca, dava konusu taşınmazlara ilişkin ilk tesisinden itibaren tüm dayanak kayıt ve belgelerin getirtilmesi, taşınmazların ada ve parsel numaralarının değiştiği de gözetilerek, yukarıda belirtilen ilkeler doğrultusunda araştırma ve inceleme yapılması ve hasıl olacak sonuca göre bir karar verilmesi gerekirken, eksik inceleme ile yetinilerek yazılı şekilde karar verilmiş olması doğru değildir." gerekçesi ile bozulmuş, mahkemece bozma ilamına uyulup soruşturma tamamlandıktan sonra iddianın kanıtlanamadığı gerekçesiyle davanın reddine karar verilmiştir.
+Karar, davacılar vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'in raporu okundu,düşüncesi alındı. Dosya incelendi,gereği görüşülüp düşünüldü: -KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacıların temyiz itirazları yerinde değildir. Reddi ile usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 1.50.-TL. bakiye onama harcının temyiz eden davacılardan alınmasına, 15.02.2016 tarihinde oybirliğiyle karar verildi.
