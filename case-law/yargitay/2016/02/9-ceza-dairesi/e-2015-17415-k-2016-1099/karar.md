@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2015/17415 E. , 2016/1099 K.
+
+"İçtihat Metni"Mahkemesi : ... Sulh Ceza
+
+Kullanmak için uyuşturucu veya uyarıcı madde satın almak suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanununun 191/1 ve 62. maddeleri uyarınca 10 ay hapis cezası ile cezalandırılmasına, aynı Kanunun 191/2. maddesi gereğince sanık hakkında tedavi ve denetimli serbestlik tedbiri uygulanmasına, 6. fıkra uyarınca infazın ertelenmesine, 7. fıkra gereğince sanığın tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması halinde cezanın infaz edilmiş sayılmasına dair ... Sulh Ceza Mahkemesinin 22.04.2008 tarihli ve 2008/795 esas, 2008/277 sayılı kararının infazını müteakip, hükümlünün denetimli serbestlik tedbirine uyduğunun anlaşılması sebebiyle açılan kamu davasının düşürülmesine dair aynı Mahkemenin 30.12.2009 tarihli ve 2009/1616 esas, 2009/2246 sayılı kararı ile ilgili olarak;
+5237 sayılı Türk Ceza Kanununun 191/7. maddesi uyarınca, sanığın tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması hâlinde mahkûm olduğu cezanın infaz edilmiş sayılacağı ve Cumhuriyet savcılığınca sadece yerine getirme fişi tanzim edilmesi gerektiği gözetilmeden, sanığın tedavi ve denetimli serbestlik tedbirine uyduğundan bahisle kamu davasının düşürülmesine karar verilmesinde isabet görülmediğinden 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Adalet Bakanlığının 26.10.2015 tarih ve 2015/22045/69857 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 25.11.2015 tarih ve 2015/364294 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdii kılınmakla;
+
+Dosya incelenerek gereği düşünüldü:
+
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran bu gerekçelerle yerinde görüldüğünden, ... Sulh Ceza Mahkemesinin 30.12.2009 tarihli ve 2009/1616 esas, 2009/2246 karar sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.02.2016 tarihinde oybirliğiyle karar verildi.
