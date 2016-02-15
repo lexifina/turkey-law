@@ -1,0 +1,16 @@
+4. Hukuk Dairesi 2015/3298 E. , 2016/1681 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 27/06/2012 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 23/10/2014 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz olunmuştur.
+Davalı .. , davacı ise aynı yerde öğretim görevlisi sıfatını taşımaktadır.
+Dava konusu olgular, davacı hakkındaki şikayetler nedeniyle soruşturma açılması konusunda yönetim kurulu toplantısı yapılması, bu durumun davacının eşine iletilmesi ve internet üzerinden dava dışı kişilerin yaptığı yorumlara ilişkindir.
+Kamu görevlilerinin yetkilerini kullanırken veya görevlerini yaparken kişilere zarar vermesi ilgili kamu kurumunun hizmet kusurunu oluşturur. Bu durumda sorumlu, kamu görevlisinin emrinde çalışmakta olduğu kamu kurumu olup dava o kurum aleyhine açılmalıdır. Bu konuda yasal düzenlemeler emredici hükümler içermektedir. Diğer yandan Sorumluluk Hukukunun temel ilkeleri açısından bakıldığında da bu şekilde düzenlemenin mevzuatta yer almış olması zarar görenin zararının karşılanması yönünde önemli bir teminattır.
+Kamu görevlisinin, görevinin ifası sırasındaki eylemleri nedeniyle tazminat isteminde bulunulmuştur. Yukarıda açıklanan ilkeler ışığında, davanın idari yargı yerinde ve idareye karşı açılması gerekir. Davalıya husumet yöneltilemez. Davanın, husumet yokluğu nedeniyle reddi gerekir. Mahkemece, kısmen kabul kararı verilmesi yerinde görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre, öteki temyiz itirazlarının ise incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 15/02/2016 gününde oyçokluğuyla karar verildi.
+
+KARŞI OY YAZISI
+
+Davacı taraf davalının kişisel kusuruna dayanarak tazminat talebinde bulunmuştur. Kamu görevlileri, görev sırasında salt kişisel kusurlarına dayanan eylemlerde kişisel olarak sorumludur. Anayasa'nın 129/5 maddesi ile 657 sayılı .. 13/1. maddesi gereğince memurlar ve diğer kamu görevlilerinin kusurlu eylemleri nedeniyle oluşan zararlardan doğan tazminat davalılarının kendilerine rücu kaydıyla idare aleyhine açılabileceğine ilişkin düzenlemeler, haksız eylemi gerçekleştiren kamu görevlisine karşı doğrudan tazminat davası açmaya engel değildir. Zarar görenlerin haksız eylem failine karşı doğrudan dava açamayacaklarını savunmak, temel haklardan olan ve Anayasa'nın 36 ve .. 13. maddesinde güvence altına alınan " .. " aykırı olacaktır. Zarar görenler isterse, doğrudan kişisel kusurlarından dolayı haksız eylemi gerçekleştiren kamu görevlisine karşı tazminat davası açabilecekleri gibi, isterlerse Devlete karşı da dava açabilirler.
+Somut olayda davacı, davalının kişisel kusuruna dayanarak dava açtığından pasif husumet yokluğu nedeniyle davanın reddine karar verilmesinin doğru olmadığı düşüncesiyle değerli çoğunluğun kararına katılmıyorum.15/02/2016
