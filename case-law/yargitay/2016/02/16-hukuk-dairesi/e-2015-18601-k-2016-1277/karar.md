@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/18601 E. , 2016/1277 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında .... Köyü çalışma alanında bulunan 138 ada 35 parsel sayılı 2402,24 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 40 yıldan beri ... evlatları ..., ..., ..., ...'in müştereken kullanımında bulunduğu şerhi yazılarak bahçe vasfıyla ... adına tespit edilmiştir. Davacı ..., taşınmazın kendi fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, 138 ada 35 parselin tespit gibi ... adına tapuya tesciline, tutanağın beyanlar hanesine "6831 sayılı Yasa'nın 2/B maddesi uyarınca ... adına orman sınırları dışına çıkarılmıştır, işbu taşınmaz bahçe olarak 40 yılı aşkın zamandır, .... oğlu ...'in fiilen kullanımındadır." şerhinin yazılmasına karar verilmiş; hüküm, davalılar ... ve ... tarafından ayrı ayrı, diğer davalılar ... ile ... tarafından ise birlikte temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenlerden ayrı ayrı alınmasına, 15.02.2016 gününde oybirliği ile karar verildi.
