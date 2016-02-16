@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2015/22180 E. , 2016/2543 K.
+
+"İçtihat Metni"
+TARİHİ : 17/04/2015
+NUMARASI : 2014/51-2015/81
+
+Taraflar arasındaki kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının tahsili istemine ilişkindir.
+Davaya konu teşkil eden arazi niteliğindeki taşınmaza gelir metoduna göre değer biçilmesinde ve irtifak hakkı karşılığının tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, aşağıda yazılı kalan harcının alınmasına, peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine, 16/02/2016 gününde oybirliğiyle karar verildi.
