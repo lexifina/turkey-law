@@ -1,0 +1,9 @@
+21. Ceza Dairesi 2015/5085 E. , 2016/1324 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+02.12.2011 tarihinde verilen hükmü 1412 sayılı CMUK’nun 310. maddesinde öngörülen bir aylık yasal süreden sonra 23.01.2012 tarihinde temyiz eden Cumhuriyet savcısının temyiz isteminin aynı Kanunun 317. maddesi uyarınca istem gibi REDDİYLE; sanık ... müdafiinin, temyizi nedeniyle sanık ... hakkında kurulan mahkumiyet hükmüne hasren yapılan incelemede;
+Gerçeğin kuşkuya yer bırakmayacak şekilde belirlenebilmesi bakımından, suça konu belgede bulunan ve sahteliği iddia olunan muayene işlemine ilişkin yazı, rakam ve imzanın sanığın eli ürünü olup olmadığı hususunda bilirkişi incelemesi yaptırılması, dosya içinde bulunan iddianame örneklerine göre, sanık hakkında benzer suçtan kamu davaları açıldığı görülmekle, varsa başkaca davalarla birlikte, bahsi geçen davaların akıbetinin araştırılması, mümkünse birleştirme hususunun düşünülmesi, değilse bu dosyayı ilgilendiren belgelerin onaylı birer örneklerinin dosya içine konulması, sanığa yüklenen fiillerin, her biri yenilenen suç işleme kararıyla işlenmiş ayrı suçları mı, yoksa bir suç işleme kararıyla, kanunun aynı hükmünün kısa zaman aralıkları içerisinde, birkaç kez ihlal edilmesi suretiyle zincirleme biçimde işlenmiş tek suçu mu oluşturduğu hususunun tartışılması ve elde edilen tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ve inceleme sonucu yazılı şekilde hüküm tesisi,
+Yasaya aykın, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 16.02.2016 gününde oybirliğiyle karra verildi.
