@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/22783 E. , 2016/1960 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... adına Av. ... 2-... arasındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesinden verilen 05.08.2014 günlü ve 2012/588-2014/603 sayılı hükmün, davalılardan ... avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalılardan ... hakkında ... Ticaret Sicil Memurluğu'nun cevabi yazısında, anılan şirketin 2013 yılında ... Tİcaret Sicil'e kaydolduğunun bildirilmesi karşısında, ... Ticaret Sicil Memurluğu'ndan şirketin son adresi belirlenerek, dosyada Tebligat Kanunun 35. maddesine göre tebliğ yapılan adresten farklı ise Ticaret Sicili'nde kayıtlı en son adresine usulüne uygun tebliğinin sağlanmasına takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 16.02.2016 günü oybirliği ile karar verildi.
