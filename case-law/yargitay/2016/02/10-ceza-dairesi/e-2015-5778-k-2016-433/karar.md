@@ -1,0 +1,15 @@
+10. Ceza Dairesi 2015/5778 E. , 2016/433 K.
+
+"İçtihat Metni"
+Suç : Uyuşturucu madde ithal etme
+Suç Tarihi : 10/06/2015
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+AİHS'nin 6. maddesinin 3. fıkrasının “e” bendi ile CMK'nın 202. maddesinde düzenlenen tercüman yardımından yararlanma hakkı, sanıkların meramını anlatabilecek ölçüde Türkçe bilmediği ya da kendisini daha iyi ifade edebileceği bir dilde savunma yapmak istemesi durumunda geçerlidir. Sanığın, müdafii huzurunda alınan benzer beyanlarına, temyiz dilekçelerine ve dosyadaki diğer bilgi ve belgelere göre, Türkçe'yi anlamak ve konuşmakta bir engelinin olmadığı ve savunmasını başka bir dilde yapmaya yönelik talebinin bulunmadığı; etkin pişmanlık nedeniyle yapılan indirim oranında bir isabetsizlik bulunmadığı anlaşıldığından, tebliğnamedeki (2) ve (3) numaralı bozma düşüncesine iştirak edilmemiştir.
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Sanığın, suç konusu uyuşturucu maddeyi İran'dan Van'a getirerek, kargo ile A... göndermesi için C...'e verdiği, C...'in de bu maddeyi kargo şubesine teslim etmesi için oğlu A...'ye verdiği, A..nin ise A..... alıcının adını ve adresini yazarak kargo şubesine verdiği kolinin bu şubede görevlilerce ele geçirildiği, uyuşturucu maddenin T...'de bırakılmayacağı anlaşıldığından; sanığın fiilinin “ticari amaçla uyuşturucu madde bulundurma” suçunu oluşturduğu gözetilmeden, “uyuşturucu madde ithal etme” suçundan mahkûmiyet hükmü kurulması,
+2- E... Kriminal Polis Laboratuvarı Müdürlüğü'nün 21/08/2015 tarihli raporunda, suç konusu maddenin "afyon sakızı" olduğunun belirtilmesi karşısında; afyon sakızının "ham afyon" olduğu, 3298 sayılı Uyuşturucu Maddelerle İlgili Kanun'un 4. maddesinin 1. fıkrasında “ham afyon, hazırlanmış afyon, tıbbî afyon ve bunların müstahzarları Türk Ceza Kanunu'nun uygulanmasında uyuşturucu maddelerden sayılır” hükmünün öngörüldüğü; ham afyonun TCK'nın 188. maddesinin 1 ve 3. fıkraları kapsamında “uyuşturucu madde” olmasına rağmen, aynı maddenin 4. fıkrası kapsamına girmediği ve bu konuda ham afyonun içerdiği etken maddenin dikkate alınamayacağı gözetilmeden; sözü edilen raporda suç konusu maddenin “morfin” içerdiğinin belirtilmesine dayanılarak sanığın cezasının TCK’nın 188. maddesinin 4. fıkrası uyarınca artırılması,
+3- Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararı ile, 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün BOZULMASINA, 16/02/2016 tarihinde oybirliğiyle karar verildi.
