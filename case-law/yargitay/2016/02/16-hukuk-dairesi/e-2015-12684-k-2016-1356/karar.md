@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/12684 E. , 2016/1356 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+3402 sayılı Kadastro Kanunu'nun Geçici 8. maddesine istinaden yapılan tescil harici yerlerin kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 1177 ada 261 parsel sayılı 2.221,57 metrekare yüzölçümündeki taşınmaz kadastro tutanağının beyanlar hanesinde taşınmaz üzerindeki zeytin ağaçlarının İsmail Kazançlı'ya ait olduğu belirtilmek suretiyle tarla vasfıyla Hazine adına tespit edilmiştir. Davacı .....ve arkadaşları miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın payları oranında adlarına tescili istemiyle, davacı Hazine ise kadastro tutanağının beyanlar hanesindeki şerhin iptali istemiyle ayrı ayrı dava açmışlardır. Yargılama sırasında ....aynı nedenlerle davaya katılmıştır. Mahkemece dava dosyaları birleştirilmek suretiyle yapılan yargılama sonunda davacı... ve arkadaşları ile müdahil ....nın davasının kabulüne, davacı Hazinenin davasının reddine, çekişmeli 1177 ada 261 parsel sayılı taşınmazın payları oranında muris ..... mirasçıları adlarına tapuya tesciline karar verilmiş; hüküm, Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 16.02.2016 gününde oybirliği ile karar verildi.
