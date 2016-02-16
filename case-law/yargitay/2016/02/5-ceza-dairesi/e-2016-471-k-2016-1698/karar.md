@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/471 E. , 2016/1698 K.
+
+"İçtihat Metni"6222 sayılı Kanuna muhalefet suçundan sanık ...'ın yapılan yargılanması sırasında; Ordu 3. Asliye Ceza Mahkemesiyle Pazar (Rize) 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Pazar (Rize) 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ordu 3. Asliye Ceza Mahkemesinin 23/02/2015 gün ve 2014/497 E. 2015/69 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/02/2016 tarihinde oybirliğiyle karar verildi.
