@@ -1,0 +1,17 @@
+22. Hukuk Dairesi 2014/31922 E. , 2016/3917 K.
+
+"İçtihat Metni"
+Y A R G I T A Y İ L A M I
+
+MAHKEMESİ : İş Mahkemesi
+
+DAVA : Davacı, iş kaybı tazminatı alacağının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde taraflar avukatları tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının tüm, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Mahkemece, hükme esas alınan bilirkişi raporunda hesaplanan iş kaybı tazminatı miktarı ile ilgili hüküm tesis edilirken yazım hatası yapılmış olması bozma sebebi ise de, bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.
+Sonuç:
+Temyiz konusu kararın hüküm fıkrasının birinci bendinin; "17.976,00 TL net iş kaybı tazminatının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine," şeklinde düzeltilmesine ve hükmün düzeltilmiş bu şekliyle ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edenlerden davacıya yükletilmesine, 16.02.2016 gününde oybirliğiyle karar verildi.
