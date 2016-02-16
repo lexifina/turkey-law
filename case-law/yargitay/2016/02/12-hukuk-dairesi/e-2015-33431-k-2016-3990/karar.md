@@ -1,0 +1,18 @@
+12. Hukuk Dairesi 2015/33431 E. , 2016/3990 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1- Borçlunun temyiz itirazlarının incelenmesinde;
+Tarafların iddia ve savunmalarına, dosya içeriğindeki bilgi ve belgelere ve kararın gerekçesine göre borçlunun temyiz itirazlarının REDDİNE;
+2- Alacaklının temyiz itirazlarının incelenmesinde;
+Sair temyiz itirazlarının reddi ile;
+Alacaklı banka tarafından kredi sözleşmesi, ipotek akit tablosu ve hesap kat ihtarına dayalı olarak borçlu hakkında ipoteğin paraya çevrilmesi yolu ile ilamlı icra takibine başlandığı, örnek (6) numaralı icra emrinin tebliği üzerine borçlunun icra mahkemesine yaptığı başvuruda; ihtarnamenin usulsüz tebliğ edildiği, dayanak belgelerin onaysız olduğu ve icra emri ekinde gönderilmediğini ileri sürerek takibin iptalini talep ettiği, mahkemece, ihtarnamenin usule uygun tebliğ edilmediği gerekçesi ile takibin iptaline karar verildiği anlaşılmıştır.
+İİK'nun 150/ı maddesinde; ''Borçlu cari hesap veya kısa, orta, uzun vadeli kredi şeklinde işleyen nakdi veya gayrinakdi bir krediyi kullandıran tarafın ibraz ettiği ipotek akit tablosu kayıtsız ve şartsız bir para borcu ikrarını ihtiva etmese dahi, krediyi kullandıran taraf, krediyi kullanan tarafa ait cari hesabın kesilmesine veya kısa, orta, uzun vadeli kredi hesabının muaccel kılınmasına ilişkin hesap özetinin veya gayrinakdi kredinin ödenmiş olması nedeniyle tazmin talebinin veya borcun ödenmesine ilişkin ihtarın noter aracılığıyla krediyi kullanan tarafa kredi sözleşmesinde yazılı ya da ipotek akit tablosunda belirtilen adrese gönderilmek suretiyle tebliğ edildiğini veya 68/b maddesi gereğince tebliğ edilmiş sayıldığını gösteren noterden tasdikli bir sureti icra müdürüne ibraz ederse icra müdürü 149 uncu madde uyarınca işlem yapar'' hükmüne yer verilmiştir.
+Anılan yasal düzenlemede, hesap özetinin noter marifetiyle krediyi kullanan tarafa (borçluya) gönderilmesi gerektiği açıklanmıştır.
+Somut olayda, borçluya gönderilen ihtarnamenin... kayıtlarına gore borçlu firmada çalışmayan birisine tebliğ edildiğinden hesap kat ihtarının usule uygun tebliğ edilmediği görülmektedir.
+Bu durumda İİK'nun 150/ı maddesi uyarınca borçlu şirkete, kredi ilişkisi nedeniyle hesap özeti-ihtarnamenin usule uygun tebliğ edilmemiş olduğundan, ipoteğin paraya çevrilmesi yolu ile ilamlı değil ilamsız takip yapılabilir ve İİK.149/b maddesine göre örnek 9
+
+ödeme emri gönderilmesi gerekir.
+Hal böyle olunca, mahkemece, yukarıda açıklanan nedenlerle yalnız icra emrinin iptaline karar verilmesi ile yetilmesi gerekirken; takibin iptali yönünde hüküm tesisi isabetsiz olup, hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Sivas İcra Hukuk Mahkemesi'nin 10.06.2015 tarih ve 2015/137-250 sayılı kararının hüküm bölümünün 1 numaralı bendinde yer alan "takibin" sözcüğünün karar metninden çıkarılmasına, yerine "icra emrinin" sözcüğünün yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 16/02/2016 gününde oybirliğiyle karar verildi.
