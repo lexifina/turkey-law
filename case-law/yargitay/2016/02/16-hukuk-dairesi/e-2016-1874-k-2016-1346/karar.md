@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2016/1874 E. , 2016/1346 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin, 30.01.2014 tarihli geri çevirme kararında çekişmeli 111 ada 122 parsel sayılı taşınmazın güneyindeki yoldan sonra gelen taşınmazların kadastro tutanakları ve dayanaklarının getirtilmesi istenilmesine rağmen Tapu Müdürlüğünün 18.03.2015 tarihli cevabında taşınmazların ada ve parsel numaralarının bildirilmesi halinde kayıtların gönderileceği bildirilmiştir. Bu nedenle;
+1- Dava konusu taşınmazın yoldan sonra gelen komşuları olan 106 ada 7, 10, 11, 12, 13 ve 19 parsel sayılı taşınmazların kadastro tutanaklarının onaylı suretleri ile varsa dayanağını oluşturan kayıt ve belgelerin tesisinden itibaren tüm tedavüllerinin, kadastro tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler bu hususta düzenlenecek dosya inceleme tutanağının, hükmen kesinleşenlere ait mahkeme kararları ile Yargıtay ilamlarının onaylı örneklerinin,
+2- Dava konusu 105 ada 175 parsel sayılı taşınmazın kadastro tutanağında belirtilen 63 ve 124 parsel numaralı taşınmazları gösterir toprak tevzi haritası, belirtmelik tutanakları ve eklerinin İl Özel İdaresi ve İl Tarım Müdürlüğünden sorularak getirtilmesi ve dosyaya konulması, eksikliklerin tam olarak giderilmesi hususunda gerekli özenin gösterilmesi,
+3- Dava konusu 111 ada 122 parsel sayılı taşınmazın sınırında bulunan aynı ada 123 parsel sayılı taşınmaza ilişkin Kadastro Mahkemesinin 2007/... Esas sayılı dosyasının (kadastro tutanağı, dava dilekçesi, keşif tutanağı, bilirkişi raporu ve dosya derdest ise duruşma tutanaklarının, kesinleşmiş ise mahkeme kararının ve varsa Yargıtay ilamının) onaylı örneğinin getirtilerek dosya içine konulması, belirtilen işlemler tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 16.02.2016 gününde oybirliğiyle karar verildi.
