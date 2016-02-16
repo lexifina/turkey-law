@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/27543 E. , 2016/3970 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından borçlu hakkında bonolara dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine başlandığı, borçlu site yönetiminin, senedi imzalayan Muhittin Korkut'un site yönetimini temsilen senet tanzim etme yetkisinin bulunmadığını ileri sürerek takibin iptali istemiyle icra mahkemesine başvurduğu, mahkemece takibin iptaline karar verildiği anlaşılmıştır.
+Borçlunun başvurusu bu hali ile İİK.'nun 168/5. maddesine dayalı borca itiraz niteliğindedir. Bu durumda, itiraz hakkında İİK.'nun 169/a maddesinin uygulanması gerekmekte olup, anılan maddenin 5. fıkrasında; “İtirazın kabulü kararı ile takip durur.” hükmüne yer verilmiştir.
+Mahkemece; borçlunun borca itirazı kabul edildiğine göre, İİK'nun 169/a-5. maddesi uyarınca takibin durdurulmasına karar verilmesi gerekirken, takibin iptali yönünde hüküm tesisi isabetsiz olup, hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile İcra Hukuk Mahkemesi'nin 15.07.2015 tarih ve 2015/238 E., 2015/316 K. sayılı kararının hüküm bölümünün (1) numaralı bendinde yer alan “takibin iptaline” sözcüklerinin karar metninden çıkartılmasına, yerine “takibin durdurulmasına” sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 16/02/2016 gününde oybirliğiyle karar verildi.
