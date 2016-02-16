@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2013/25255 E. , 2016/1674 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan verilen beraate ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılanın, sanığa arsasını satması için 24/04/2009 tarihinde vekalet verdiği, sanığın 05/05/2009 tarihinde katılandan aldığı vekalet ile arsayı ...'a sattığı, katılanın sanığa, arsanın satılıp satılmadığını sorduğunda sanığın arsanın satılmadığını beyan ederek katılanı oyaladığı ancak katılanın 18/09/2009 tarihinde tapuya gittiğinde sanığın arsayı satmış olduğunu öğrendiği, sonrasında katılanın sanığa ulaşamadığı, sanığın bu şekilde üzerine atılı suçu işlediğinin iddia edildiği olayda, sanığın alınan savunmasında arsayı taksitle sattığını paranın tamamını almadığını ve satış bedeli olarak katılana 10.000 TL bedelli bono verdiğini beyan etmekle; gerçeğin hiçbir kuşkuya yer vermeyecek şekilde tespiti bakımından sanığın arsayı sattığı ... isimli kişinin tanık sıfatıyla çağrılarak arsa satış bedelini peşin olarak sanığa ödeyip ödemediği hususunda beyanının alınması, katılanın yeniden dinlenerek sanığın kendisine sanık tarafından bono verilip verilmediği ve arsa bedelinin tahsili için sanık hakkında icra takibi yapılıp yapılmadığı hususlarının sorulup varsa ilgili takip dosyası onaylı örneği de getirttirilerek, sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik inceleme neticesinde yazılı şekilde karar verilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün BOZULMASINA, 16.02.2016 tarihinde oybirliğiyle karar verildi.
