@@ -1,0 +1,9 @@
+13. Hukuk Dairesi 2016/687 E. , 2016/4616 K.
+
+"İçtihat Metni"
+
+... vekili avukat ... ile...vekili avukat ... aralarındaki dava hakkında Çorum 4. Asliye Hukuk Mahkemesinden (Tüketici Mahkemesi Sıfatıyla) verilen 20/10/2015 gün ve 2015/3237-2015/3831 sayılı hükmün davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+
+KARAR
+Dava, 6502 Sayılı Tüketicinin Korunması Hakkında Kanun'un 70. maddesi gereğince Tüketici Hakem Heyeti tarafından verilen kararın iptali isteğine ilişkindir. Anılan Yasanın 68/1. maddesine göre; “Değeri ikibin Türk Lirasının altında bulunan uyuşmazlıklarda ilçe tüketici hakem heyetlerine, üçbin Türk Lirasının altında bulunan uyuşmazlıklarda il tüketici hakem heyetlerine, büyükşehir statüsünde bulunan illerde ise ikibin Türk Lirası ile üçbin Türk Lirası arasındaki uyuşmazlıklarda il tüketici hakem heyetlerine başvuru zorunludur. Bu değerlerin üzerindeki uyuşmazlıklar için tüketici hakem heyetlerine başvuru yapılamaz.” TGM-2014/2 sayılı tebliğ ile il tüketici hakem heyetleri için üst parasal sınır üçbin üçyüz liraya, ilçe tüketici hakem heyetlerinde ikibin ikiyüz liraya ve Büyük şehir statüsünde olan illerdeki il tüketici hakem heyetleri için parasal sınır ikibin ikiyüz Türk Lirası ile üçbin üçyüz Türk Lirası olarak belirlenmiştir. Aynı Yasanın 70/5. maddesine göre; “Tüketici hakem heyeti kararlarına karşı yapılan itiraz üzerine tüketici mahkemesinin vereceği karar kesindir.” Mahkemece yasanın 70/4. maddesi gereğince yapılan inceleme sonucu verilen karar kesin olup bu karara karşı tarafların temyiz hakkı bulunmamaktadır. Bu nedenle tarafların temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle temyiz dilekçesinin REDDİNE, peşin alınan 223,51 TL harcın istek halinde iadesine, 16/02/2016 gününde oybirliğiyle karar verildi.
