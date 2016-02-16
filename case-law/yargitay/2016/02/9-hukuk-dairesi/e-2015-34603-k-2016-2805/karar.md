@@ -1,0 +1,28 @@
+9. Hukuk Dairesi 2015/34603 E. , 2016/2805 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : . İŞ MAHKEMESİ
+
+DAVA : Davacı, kıdem tazminatı, ihbar tazminatı ile yıllık izin ücreti, fazla mesai ücreti ve genel tatil ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+A) Davacı isteminin özeti:
+Davacı vekili, davalı tarafından iş akti haksız olarak feshedilen davacının ilk işe başladığında 7 ay TMİ olarak normal çalışma saatlari olarak 12:00-20:00 saatleri arasında, haftada 2 kere ise toplantılar nedeni ile 08:00-20:00 saatleri arasında, her yeni ürün çıkınca 3 ayda bir 04:30-19:00 saatleri arasında çalıştığını, sonra 20/11/2010 tarihinden çıkışına kadar OJT olarak normal çalışma saatleri olarak 09:00-18:00 saatleri arasında çalıştığını,haftada 2 kere 08:00-18:00 saatleri arasında çalıştığını, bir kısım işçilik alacaklarının ödenmediğini ileri sürerek kıdem tazminatı, ihbar tazminatı, yıllık izin ücreti, fazla mesai ücreti, genel tatil ücreti alacaklarını istemiştir.
+B)Davalı cevabının özeti:
+Davalı vekili, davacının belirli süreli iş akti ile çalıştığını, belirli süreli iş aktinin sona ermesi nedeni ile süre sonunda 30/06/2011 tarihinde iş aktinin feshedildiğini, iş aktinin süre sonunda yenilenmeyeceğinin davacıya da diğer personele bildirildiği gibi bildirildiğini, 24/06/2011 tarihli fesih bildiriminin davacı tarafından tebellüğden imtina edildiğini, davalının British-American Tobacco ürülerinin satış tanıtımını gerçekleştiren firma olduğu yolundaki iddianın yanlış olduğunu, davalının pazarlama sektöründe ............... denen satış alanları içinde satış ünitelerinin tanzimi, ünitelere ürünlerin yerleştirilmesi, talep halinde satış noktasının ve alıcıların bilgilendirilmesi, ürünlerin sergilenmesi, perakende satış noktalarında ürünleri tanıtıcı aktivitelerin yapılması hizmeti verdiğini, çok çeşitli firmalara, firmalar tarafından belirlenen dönemlerde yine firmalar tarafından gösterilen noktalarda -market, alış-veriş merkezi gibi- bu hizmetlerin verildiğini, bu hizmetler verilirken çalıştırılan elemanların davalının sürekli elemanları olmadığını, bir firmadan aktivite talebi gelince bu firmanın belirlediği süre içinde bu süreyi kapsayan belirli süreli iş akti ile işçilerin çalıştığını, davacının da belirli süreli iş akti ile çalıştığını, iş aktinin yenilenmediğini, bir defaya mahsus sözleşme yapıldığını, belirli süreli bu sözleşmenin yenilenmediğini, davacının işin niteliği gereği iddia ettiği şekilde fazla mesaisinin, bayram çalışmasının bulunmadığını, tüm çalışmalarının bordrosunda kayıt altına alındığını, hiç bir alacağının bulunmadığını, kıdem tazminatının ve yıllık izin ücretinin davacıya ödendiğini, iddia ve taleplerin yersiz olduğunu savunarak davanın reddini istemiştir.
+C)Yerel Mahkeme kararının özeti:
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, davacının davalı şirkette belirsiz süreli iş akti ile çalıştığı, daha sonra sözleşmesinin feshedildiği, her ne kadar davalı işveren iş akdinin belirli süreli olduğunu savunmuş ise de, yapılan işin niteliği ve süreklilik gösteren işlerden olması, davacının yaptığı görevinde süreklilik arzetmesi nedeniyle belirli iş sözleşmesi için objektif koşulların bulunmadığı, feshin haksız olduğu ve davacının kıdem ve ihbar tazminatına hak kazandığı, bilirkişi raporunda davacının hak ettiği alacak miktarlarının İş hukuku ilkeleri çerçevesinde usulünce ve gerekçeleri de belirtilerek gösterildiği gerekçesi ile yıllık izin haricindeki taleplerin kabulüne karar verilmiştir.
+D)Temyiz:
+Karar süresi içinde davalı vekili tarafından temyiz edilmiştir.
+E)Gerekçe:
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalının aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Fazla çalışma ücretlerinin hesabı konusunda taraflar arasında uyuşmazlık bulunmaktadır.
+Fazla çalışmaların aylık ücret içinde ödendiğinin öngörülmesi ve buna uygun ödeme yapılması halinde, yıllık 270 saatlik fazla çalışma süresinin ispatlanan fazla çalışmalardan indirilmesi gerekir.
+Somut uyuşmazlıkta, fazla mesai ücreti açısından, dosyada mevcut taraflar arasındaki iş aktinde fazla mesai ücretinin aylık ücrete dahil olduğu yönünde hüküm bulunmaktadır. Davacının Mahkeme tarafından tespit edilen ücretin net 1000 TL. olup asgari ücretin 1,75 katıdır. Buna göre yıllık 270 saat, aylık ücrete dahil olduğu kabul edilerek sonuca gidilmelidir.
+Diğer taraftan, yıllık 270 saat fazla mesai ücretinin aylık ücrete nasıl dahil edileceği konusunda dikkat edilmesi gereken nokta, haftalık bazda hesaplama yapılması gerekliliğidir. Yıllık 270 saat haftalık 5,20 saat fazla mesai süresine denk gelmektedir. O halde, davacının her hafta için kaç saat fazla mesai yaptığı hesaplanmalı, bu haftalık fazla mesai süresinden 5,20 saat düşülerek o hafta için kalan fazla mesai süresi hesaplanarak hüküm altına alınmalıdır. Bu bağlamda, örneğin, 270 saatlik fazla mesai süresinin “takvim yılı” itibari ile değerlendirilerek işçinin haftalık fazla mesaisinin 5,20 saati aşmasına rağmen “takvim yılı” içindeki fazla mesaisinin 270 saati aşmadığından bahisle fazla mesaisi 5,20 saati aşan haftalar için hesaplama yapılmaması hatalı olacaktır.
+F)Sonuç:
+Temyiz olunan kararın yukarda yazılı sebepten BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 16/02/2016 gününde oybirliği ile karar verildi.
