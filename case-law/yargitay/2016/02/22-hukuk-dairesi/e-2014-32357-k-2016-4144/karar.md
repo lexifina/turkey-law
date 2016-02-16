@@ -1,0 +1,7 @@
+22. Hukuk Dairesi 2014/32357 E. , 2016/4144 K.
+
+"İçtihat Metni"Davacı ... adına vekili Avukat ... ile davalı ... adına vekili Avukat ... aralarındaki dava hakkında İş Mahkemesinden verilen 14.03.2014 tarihli ve 2012/1260 esas, 2014/359 karar sayılı hüküm, duruşmalı olarak davacı avukatınca temyiz edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 16.02.2016 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacı adına vekili Avukat ... ile karşı taraf adına vekili Avukat ... geldiler. Duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Hacettepe Üniversitesi'ne yazı yazılarak, davacının eşi olduğu anlaşılan Baki Söğüt'ün Hacettepe Üniversitesi işverenliğinde çalıştığı tarihlerin, görevinin, üniversiteye ait hangi işyerlerinde çalıştığının (işyeri adresleriyle birlikte), tüm çalışma süresi boyunca günlük çalışmasının hangi saatler arasında geçtiğinin, haftalık izin günü sayısının, gece vardiyasında çalışmasının olup olmadığının sorularak, nöbet çizelgesi ve sair puantaj kayıtlarının suretinin istenilmesi ile alınacak cevabi yazı ve eklerinin dosyaya eklendikten sonra gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 16.02.2016 gününde oybirliğiyle karar verildi.
