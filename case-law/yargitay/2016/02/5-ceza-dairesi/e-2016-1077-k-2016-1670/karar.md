@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/1077 E. , 2016/1670 K.
+
+"İçtihat Metni"
+
+Halkı kin ve düşmanlığa alenen tahrik etme, 2911 sayılı Kanuna muhalefet, mala zarar verme, işyeri dokunulmazlığını ihlal ve hırsızlık suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Kırşehir 3. Asliye Ceza Mahkemesiyle Kırşehir Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Kırşehir 3. Asliye Ceza Mahkemesinin 2015/1209 Esas sayılı dava dosyası ile Kırşehir Ağır Ceza Mahkemesinin 2015/154 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Kırşehir Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/02/2016 tarihinde oybirliğiyle karar verildi.
