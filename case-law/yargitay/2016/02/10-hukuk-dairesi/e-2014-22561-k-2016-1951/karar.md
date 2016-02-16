@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/22561 E. , 2016/1951 K.
+
+"İçtihat Metni"
+... Başkanlığı adına Av. ... ile 1-... 2-... 3-... 4-... aralarındaki dava hakkında ... İş Mahkemesinden verilen 27.11.2012 günlü ve 2010/383-2012/805 sayılı hükmün, davalılardan ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dairemizin 2013/ 11025 – 2014/ 4036 E-K sayılı geri çevirme kararının tümüyle yerine gelmemiş bulunduğu, zira, davacı Kurum vekilinin 16.10.2014 tarihli dilekçesiyle de dile getirildiği üzere, davalı ...ile ... arasında ne gibi bir bağ olduğu, ünvan değişikliği, devir ya da birleşme bulunup bulunmadığı, şirketlerin tescil tarihleri ilgili ticaret sicil memurluğundan sorulup ilgili belgeler istenmeli, anılan ...'nin ... şeklini aldığının (ünvan değişikliği) veya ...'nin ...'yi devraldığının ya da birleştiklerinin anlaşılması halinde, bu durum da vurgulanarak yeniden gıyabi hükmün ...'ye, Ticaret Sicil Memurluğundan bildirilen adresine yöntemince tebliğ edilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 16.02.2016 gününde oybirliğiyle karar verildi.
