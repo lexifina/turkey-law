@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "13. Hukuk Dairesi",
+  "chamber_as_listed": "13. Hukuk Dairesi",
+  "esas_no": "2016/990",
+  "karar_no": "2016/4644",
+  "decision_date": "2016-02-16",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=226457000",
+  "source_id": "226457000",
+  "source_sha256": "ff49ff78b746df96cf75e1deb1e2125e0daacf2430ee585bb1035eb6ef4a8abf",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:226457000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
