@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2014/18872 E. , 2016/2274 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Kabule göre; konut dokunulmazlığını bozma suçundan hüküm kurulurken, suçun birden fazla kişi tarafından birlikte işlendiği gerekçesi ile arttırım yapılması sırasında uygulama maddesi olan TCK'nın 119/1-c maddesinin hükümde gösterilmemesi mahallinde tamamlanması mümkün eksiklik olarak kabul edildiğinden ve adli sicil kaydına göre tekerrüre esas sabıkası bulunan sanık ... hakkında 5237 sayılı TCK'nın 58. maddesinin uygulanmaması karşı temyiz bulunmadığından bozma nedeni yapılmamış, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının sanıklar hakkındaki hapis cezasının infazı aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık ...'in aşamalarda çalıntı olduğunu bilmediği LCD televizyonun sadece satımına aracılık ettiğini, yüklenen suçları işlemediğini, sanık ...'in de aşamalarda yüklenen suçları işlemediğini, çalıntı olduğunu bilmediği LCD televizyonun satımı sırasında sanık ve tanıkların yanlarına gittiğini, olayla bir ilgisinin bulunmadığını savunmasına, sanık savunmalarının tanık beyanları ile de kısmen doğrulanması karşısında, yakınana yönelik hırsızlık, konut dokunulmazlığını bozma ve mala zarar verme suçlarını sanıkların işlediğine dair soyut iddia dışında, sanıkların savunmalarının aksine, yüklenen suçlardan mahkumiyetlerine yeterli, her türlü şüpheden uzak, kesin ve somut delil bulunmadığı gözetilmeden sanıklar ... ve ...'in beraati yerine, yazılı biçimde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanıklar ... ve ...'in temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, 16/02/2016 gününde oybirliğiyle karar verildi.
