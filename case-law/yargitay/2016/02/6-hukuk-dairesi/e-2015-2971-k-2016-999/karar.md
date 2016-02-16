@@ -1,0 +1,16 @@
+6. Hukuk Dairesi 2015/2971 E. , 2016/999 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın iptali
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir. Mahkemece davanın kabulüne karar verilmesi üzerine, hüküm davalı vekili tarafından temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına, takdirde de bir isabetsizlik bulunmamasına göre temyiz eden davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Davalı vekilinin faiz oranına ilişkin temyiz itirazlarına gelince;
+Davada dayanılan ve hükme esas alınan 01.02.2007 başlangıç tarihli ve 3 yıl süreli kira sözleşmeleri konusunda uyuşmazlık bulunmamaktadır. Davacı tarafından başlatılan icra takibinde ödenmeyen 8.988,02 TL kira alacağı ile aylık %12 oranı üzerinden 6.023,95 TL gecikme faizi alacağının tahsili istenmiştir. Mahkemece yapılan yargılama sonucunda, itirazın iptali ile toplam 15.011,97 TL üzerinden takibin devamına, asıl alacak üzerinden ve borç tamamen ödeninceye kadar aylık % 12 oranında alacaklının faiz talep edebileceğine, karar verilmiştir.
+01.07.2012 tarihinde yürürlüğe giren 6098 sayılı TBK.nun 120. maddesinde temerrüt faizi düzenlenmiştir. Anılan madde hükmüne göre; "Uygulanacak yıllık temerrüt faiz oranı, sözleşmede kararlaştırılmamışsa, faiz borcunun doğduğu tarihte yürürlükte olan mevzuat hükümlerine göre belirlenir. Sözleşme ile kararlaştırılacak yıllık temerrüt faizi oranı, birinci fıkra uyarınca belirlenen yıllık faiz oranının yüzde yüz fazlasını aşamaz. Akdi faiz oranı kararlaştırılmakla birlikte sözleşmede temerrüt faizi kararlaştırılmamışsa ve yıllık akdi faiz oranı da birinci fıkrada belirtilen faiz oranından fazla ise, temerrüt faiz oranı hakkında akdi faiz oranı geçerlidir." 6101 sayılı TBK.nın Yürürlüğü ve Uygulama Şekli Hakkında Kanunun 7. maddesinde; "TBK.nın kamu düzenine ve genel ahlaka ilişkin kuralları ile geçici ödemelere ilişkin 76. faize ilişkin 88. temerrüt faizine ilişkin 120. ve aşırı ifa güçlüğüne ilişkin 138. maddesi görülmekte olan davalara da uygulanır." hükmü öngörülmüştür.
+Bu durumda, sözleşmede aylık % 12 gecikme faizi kararlaştırılmış olup icra takibinde sözleşmede kararlaştırılan aylık % 12 oranı üzerinden talep edilen işlemiş faiz ve takip tarihinden itibaren işleyecek gecikme faizi TBK.nun 120.maddesindeki temerrüt faizinin üst sınırını aştığından, TBK.nun 120/2.maddesi gereğince mevzuat hükümlerine göre belirlenen faizin %100 fazlası olarak uygulanması gerekirken fazla oranda işlemiş faize hükmedilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ;Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine 16/02/2016 tarihinde oybirliğiyle karar verildi.
+
+.
