@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2013/16549 E. , 2016/1726 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tefecilik
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Eylemin niteliği ve meydana gelen zarar miktarı dikkate alınarak, temel ceza tayin olunurken hapis cezası alt sınırdan tayin olunduğu halde, aynı gerekçeyle adli para cezasına esas alınan birim gün sayısının alt sınırdan uzaklaşılarak belirlenmesi suretiyle çelişkiye neden olunması biçimindeki tebliğnamede düzeltilerek onama isteyen düşünceye iştirak edilmediği gibi 5237 sayılı TCK'nın 61. maddesi uyarınca temel ceza belirlenirken söz konusu maddenin 1. fıkrasında yedi bend halinde sayılan hususlar, aynı Kanunun 3. maddesinin 1. fıkrasındaki "suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur." şeklindeki yasal düzenlemeler, dosyaya yansıyan bilgi ve kanıtlar birlikte ve isabetli değerlendirilip, suç kastındaki yoğunluk, tefeciliğe konu miktar, suç konusunun önem ve değeri, meydana gelen zararın ağırlığı gözetilerek ilgili kanun maddesindeki cezanın alt ve üst sınırları arasında takdir hakkının kullanılması gerekirken yazılı şekilde hapis cezasının alt sınırdan tayini aleyhe temyiz olmadığından bozma nedeni yapılmamış, TCK'nın 53. maddesinin uygulanması ile ilgili olarak Anayasa Mahkemesi'nin 08/10/2015 tarih ve E. 2014/140; K. 2015/85 sayılı kararının da infaz aşamasında gözetilmesi mümkün görülmüştür.
+Delillerle iddia ve savunma duruşma göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA,16/02/2016 tarihinde oybirliğiyle karar verildi.
