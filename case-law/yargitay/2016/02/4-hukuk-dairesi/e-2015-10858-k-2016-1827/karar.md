@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2015/10858 E. , 2016/1827 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı .. vekili Avukat ... tarafından, davalılar ... ve diğeri aleyhine 17/08/2009 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın zamanaşımı nedeniyle reddine dair verilen 05/03/2015 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 16/02/2016 duruşma günü için yapılan tebligat üzerine temyiz eden davacı vekili Avukat ... ile karşı taraf davalılardan .. vekili Avukat ... ve ... vekili Avukat .. geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davalılar yararına takdir olunan .. TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının davacıya yükletilmesine 16/02/2016 gününde oybirliğiyle karar verildi.
