@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/470 E. , 2016/1694 K.
+
+"İçtihat Metni"Dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ...'nın yapılan yargılanması sırasında; İstanbul Anadolu 62. Asliye Ceza Mahkemesiyle İstanbul Anadolu 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 62. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 11. Ağır Ceza Mahkemesinin 23/10/2015 gün ve 2015/265 E. 2015/80 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/02/2016 tarihinde oybirliğiyle karar verildi.
