@@ -1,0 +1,9 @@
+15. Hukuk Dairesi 2015/2247 E. , 2016/981 K.
+
+"İçtihat Metni"Davacı ile davalı arasındaki davadan dolayı Asliye Ticaret Mahkemesince verilen gün ve sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Temyiz eden, davacı ... İdaresinin kapatılması nedeni ile devralan peşin temyiz karar harcının ve temyiz başvurma harcının alındığına dair dosyada herhangi bir bilgi ve belgeye rastlanmamıştır. 25.01.1985 günlü 1984/5 Esas ve 1985/1 Karar sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmemiş, harca tabi olmasına rağmen temyiz dilekçesi harç alınmadan temyiz defterine kayıt edilmiştir.
+6100 sayılı HMK'nın geçici 3. maddesinin yollamasıyla uygulanması gereken 1086 sayılı HUMK'nın 434/III. maddesinde temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamının ödeneceği, bunların eksik ödenmiş olduğu sonradan anlaşılırsa kararı veren hakim veya mahkeme başkanı tarafından verilecek 7 günlük kesin süre içinde tamamlanması gerektiği, aksi halde temyizden vazgeçmiş sayılacağı hususunun temyiz edene yazılı olarak bildirileceği, verilen süre içinde harç ve giderler tamamlanmadığı takdirde kararın temyiz edilmemiş sayılmasına karar verileceği düzenlenmiştir. Eksik harcın tamamlatılması için mahkemece HUMK’nın 434/III. maddesinde belirtilen şekilde işlem yapılması ve bundan sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle eksik alınan temyiz harcının tamamlatılması için HUMK'nın 434/III. maddesinde belirtilen şekilde işlem yapılmak üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 16.02.2016 gününde oybirliğiyle karar verildi.
