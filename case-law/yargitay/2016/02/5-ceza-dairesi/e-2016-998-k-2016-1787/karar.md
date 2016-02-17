@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/998 E. , 2016/1787 K.
+
+"İçtihat Metni"Tehdit ve mala zarar verme suçlarından sanık ...'ın yapılan yargılanması sırasında; Gebze 8. Asliye Ceza Mahkemesiyle Gebze 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 1. Ağır Ceza Mahkemesinin 14/12/2015 gün ve 2015/559 E. 2015/450 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/02/2016 tarihinde oybirliğiyle karar verildi.
