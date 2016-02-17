@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/376 E. , 2016/1770 K.
+
+"İçtihat Metni" 2911 sayılı Yasa ile 3713 sayılı Yasaya muhalefet ve görevi yaptırmamak için direnme suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 62. Asliye Ceza Mahkemesiyle İstanbul 13. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 62. Asliye Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen İstanbul 13. Ağır Ceza Mahkemesinin 08/06/2015 gün ve 2015/270 E. 2015/126 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/02/2016 tarihinde oybirliğiyle karar verildi.
