@@ -1,0 +1,15 @@
+20. Hukuk Dairesi 2015/5626 E. , 2016/1898 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalılar ... vekili, ... ve ... Belediye Başkanlığı vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Çekişmeli taşınmazın bulunduğu yerde yapılan tüm orman kadastro çalışmalarına ait işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilân tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneğinin getirtildikten sonra, dava dosyasının,
+a) Hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek, çekişmeli taşınmazın bulunduğu yerde en eski tarihli olan memleket haritası ve hava fotoğraflarının ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de memleket haritaları ve hava fotoğrafları ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunun çevre parsellerle birlikte memleket haritaları ve hava fotoğrafları üzerinde gösterildiği, hava fotoğraflarının stereskop vasıtasıyla üç boyutlu incelemesi yapılarak, taşınmaz üzerindeki bitki örtüsünü oluşturan unsurların tek tek sayı olarak tarif edildiği, ağaçların cinsi, ortalama yaşı, kapalılık oranı, hakim ağaç türü ve kullanım şeklinin detaylı olarak incelendiği,
+b) Yine değişik açı ve uzaklıklarda olan, en az 4 ya da 5 orman tahdit sınır (OTS) noktası görülecek biçimde, dava konusu taşınmaz ile komşu taşınmazların, memleket haritası, kadastro paftası, her iki köyün orman kadastro haritası ile aplikasyon ve 2/B madde uygulama haritasına göre konumu ve orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları bu haritalar ile paftaların tümü üzerinde ayrı renkli kalemlerle çizilip gösterildiği müşterek imzalı, krokili rapor alınıp dava dosyası içine konulması,
+2) Dava konusu taşınmazın bulunduğu yerde genel arazi kadastrosu çalışmalarının ne zaman yapıldığı ve dava konusu taşınmazın hangi nitelikle tescil harici bırakıldığının sorularak, alıncak cevabî yazının,
+3) Dava konusu taşınmazın geniş çevresiyle gösterildiği orijinal kadastro paftasının,
+4) Dava konusu taşınmaza komşu olan 1081, 1082, 1083, 1084, 1085 ve 1086 parsel sayılı taşınmazların kadastro tutanakları, davalı iseler dava dosyaları, kesinleşerek tapuya kaydedilmiş iseler tapu kayıtları ve dayanakları birlikte getirtilerek,
+bu dosya içine konulması; ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın yerel mahkemeye gönderilmesine 17/02/2016 günü oy birliğiyle karar verildi.
