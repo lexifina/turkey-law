@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2016/84 E. , 2016/1243 K.
+
+"İçtihat Metni"Mahkemesi : ... Asliye Ceza
+
+Kullanmak için uyuşturucu veya uyarıcı madde bulundurmak suçundan sanık ...’in, 5237 sayılı Kanunun 191/1, 191/2-6 ve 62. maddeleri gereğince 10 ay hapis cezası ile cezalandırılmasına, sanık hakkında hükmolunan cezanın infazının ertelenmesine, sanığın tam teşekküllü bir sağlık kuruluşunda tedavi altına alınmasına, denetim süresinin tedavinin tamamlanmasından sonra başlamak üzere 1 yıl olarak tespitine dair .. Sulh Ceza Mahkemesinin (kapatılan) 26.03.2008 tarihli ve 2007/16 esas, 2008/303 sayılı kararının kesinleşmesi sonrasında, hükümlünün sabıkasının silinmesine yönelik 11.08.2014 tarihli talebi üzerine, hükümlünün denetimli serbestlik tedbirinin gereklerine uygun davrandığından bahisle 5237 sayılı Kanunun 191/7 ve 5271 sayılı Ceza Muhakemesi Kanununun 223/8. maddeleri gereğince kamu davasının düşürülmesine ilişkin ... Asliye Ceza Mahkemesinin 21.08.2014 tarihli ve 2007/3 esas, 2008/2 sayılı ek kararı ile ilgili olarak;
+
+Dosya kapsamına göre, 5237 sayılı Türk Ceza Kanununun 191/7. maddesi uyarınca, sanığın tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması hâlinde mahkûm olduğu cezanın infaz edilmiş sayılacağı ve Cumhuriyet savcılığınca sadece yerine getirme fişi tanzim edilmesi gerektiği gözetilmeden sanığın tedavi ve denetimli serbestlik tedbirine uyduğundan bahisle kamu davasının düşürülmesine karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Adalet Bakanlığının 13.11.2015 tarih ve 2015/23543/74242 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 29.12.2015 tarih ve 2015/378713 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdii kılınmakla;
+
+Dosya incelenerek gereği düşünüldü:
+
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran bu gerekçelerle yerinde görüldüğünden, ... Asliye Ceza Mahkemesinin 21.08.2014 tarihli ve 2007/3 esas, 2008/2 sayılı ek kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.02.2016 tarihinde oybirliğiyle karar verildi.
