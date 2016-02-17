@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2015/7148 E. , 2016/1569 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Sanıklar hakkında TCK'nın 155/2, 62, 51 maddeleri gereğince 10 ay hapis cezasının ertelenmesi ve 80 TL adli para cezası
+
+Dosya incelenerek gereği düşünüldü:
+Sanıkların yetkilisi oldukları ... Limited Şirketi ile katılan şirket arasında, gümrük işlemlerinin yürütülmesi hususunda hizmet alım sözleşmesi imzalandığı, sanıkların katılan şirketin ..., Atatürk Havalimanı gümrüklerine teminat olarak yatırdığı parayı katılan şirket adına geri alıp iade etmedikleri ve bu suretle güveni kötüye kullanma suçunu işlediklerinin iddia edildiği olayda;
+Sanıkların yüklenen suçu işleyip işlemediklerinin tespiti amacıyla, ilgili gümrük müdürlüklerinden getirtilen teminat iadesine ilişkin tüm evrak ile sanıklar ve katılanın yetkilisi olduğu şirketlerin ticari defter ve kayıtları üzerinde bilirkişi incelemesi yaptırılması gerekirken,... Asliye Ticaret Mahkemesinde açılan taraflar arasında teminat bedellerine ilişkin 2011/28 Esas sayılı dava dosyasındaki bilirkişi raporları ile yetinildiği görülmekle; Anayasanın 141/4 maddesinde işaret edilen davaların en az giderle ve mümkün olan süratle sonuçlandırılması ilkesi de gözetilerek, öncelikle ... 23. Asliye Ticaret Mahkemesinin 2011/28 Esas sayılı davanın sonucu ve kesinleşip kesinleşmediğinin araştırılması ya da yüklenen suçun sübuta erip ermediği bakımından işaret edilen mahiyette bir bilirkişi incelemesi yaptırılması ve elde edilen sonuca göre maddi gerçeğe ulaşılıp sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ve araştırma ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanıklar müdafiilerinin ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 17/02/2016 tarihinde oybirliği ile karar verildi.
