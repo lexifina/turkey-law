@@ -1,0 +1,12 @@
+16. Ceza Dairesi 2015/7964 E. , 2016/988 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : İnfaz kurumuna veya tutukevine yasak eşya sokma
+Hüküm : TCK'nın 297/1, 297/1-2. cümle, 53, 58. maddeleri gereğince mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- TCK'nın 297/1-2. cümlesi gereğince suçun konusunu oluşturan eşyanın temin edilmesi veya bulundurulması ayrı bir suç oluşturması halinde fikri içtima hükümlerine göre yalnızca TCK'nın 297/1 maddesine göre karar verilmesi gerektiği, mahkemece uyuşturucunun TCK'nın 297/1 maddesinde yazılı suçun ağırlaştırıcı unsuru olarak kabul edildiği halde, uyuşturucu madde kullanmak suçundan dolayı karar verilmesine yer olmadığına karar verilmesi gerekirken beraat hükmü kurulması,
+2- TCK'nın 58. maddesinin uygulanması sırasında adli sicil kaydındaki hangi ilamın tekerrüre esas alındığının karar yerinde gösterilmemesi,
+3- Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı ile TCK'nın 53. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+Bozmayı gerektirmiş olup, hükmün bu nedenlerle BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, A-1 maddesindeki “5271 sayılı CMK'nın 223/2-a madde gereğince BERAATİNE” kısmının çıkarılarak “karar verilmesine yer olmadığına” ibaresinin eklenmesi suretiyle, hükmün tekerrüre ilişkin 3. bendindeki “ilamları yönünden” kısmının çıkarılarak yerine "Adana 8. Ağır Ceza Mahkemesinin, 19.10.2009 tarih ve 2006/32 esas - 2009/147 karar sayılı ilamıyla verilen ve 27.10.2011 tarihinde kesinleşen 2 yıl 2 ay 20 gün hapis cezası nedeniyle" ibaresinin eklenmesi suretiyle ve hükümdeki TCK'nın 53. maddesinin uygulanmasına ilişkin kısımlarının bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" ibaresi eklenmek suretiyle sair yönleri usul ve kanuna uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 17.02.2016 tarihinde oybirliğiyle karar verildi.
