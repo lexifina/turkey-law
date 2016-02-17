@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/454 E. , 2016/1783 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'in yapılan yargılanması sırasında; Bolu 2. Asliye Ceza Mahkemesiyle Bolu Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bolu 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bolu Ağır Ceza Mahkemesinin 30/11/2015 gün ve 2015/244 E. 2015/255 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/02/2016 tarihinde oybirliğiyle karar verildi.
