@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2015/8058 E. , 2016/1044 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Alacak
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı alacak davasına dair karar, davacılar ve davalı ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, alacak istemine ilişkindir. Mahkeme, ...Şti. hakkında açılan davanın reddine, davalı ... hakkında açılan davanın kısmen kabulüne karar verilmiş, hüküm davacılar vekili ile davalı ... vekili tarafından temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere, hükmün dayandığı gerekçelere göre davacıların, davalı ...Şti. hakkında açılan davanın reddine ilişkin temyiz itirazları yerinde değildir.
+2-Davalı ... hakkında verilen hükme yönelik temyiz itirazlarına gelince;
+Davacılar vekili dava dilekçesinde; davacılar ile davalı ...'na miras kalan dava konusu taşınmazın, davalı ... tarafından, diğer davalı şirkete kiraya verildiğini, davalı ...'nun kira bedelinden davacıların miras paylarına düşen kısmı vermeyerek sebepsiz zenginleştiğini belirterek alacak isteminde bulunmuştur. Somut olayda davalı ... hakkında açılan dava, dava dilekçesindeki iddia ve mahkemenin nitelendirmesine göre vekalet ilişkisinin kötüye kullanılmasına dayalı sebepsiz zenginleşmeden kaynaklanan alacak istemine ilişkindir. Taraflar arasında kira ilişkisi bulunmadığına göre, dava tarihi itibariyle görevli mahkeme, Asliye Hukuk Mahkemesidir. Görev konusu kamu düzenine ilişkin olup mahkemece kendiliğinden (re’sen) gözetilmesi gerekir. Mahkemece görevsizlik kararı verilmesi gerekirken, yazılı şekilde işin esası incelenerek davanın esastan sonuçlandırılması doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ: Yukarıda 1 nolu bentte yazılı nedenlerle davalı .... Şti. hakkında verilen davanın reddine ilişkin hükmün ONANMASINA, 2 nolu bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca davalı ... hakkında verilen hükmün BOZULMASINA, bozma nedenine göre sair hususların incelenmesine yer olmadığına ve aşağıda yazılı temyiz giderinin temyiz eden davacılara iadesine, davalıdan temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına 17.02.2016 tarihinde oybirliğiyle karar verildi.
