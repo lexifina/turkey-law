@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/973 E. , 2016/1762 K.
+
+"İçtihat Metni" Dolandırıcılık ve özel belgede sahtecilik suçlarından sanık ...'ün yapılan yargılanması sırasında; Kırıkkale Ağır Ceza Mahkemesiyle Kırıkkale 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kırıkkale Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırıkkale 1. Asliye Ceza Mahkemesinin 05/11/2015 gün ve 2013/140 E. 2015/561 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/02/2016 tarihinde oybirliğiyle karar verildi.
