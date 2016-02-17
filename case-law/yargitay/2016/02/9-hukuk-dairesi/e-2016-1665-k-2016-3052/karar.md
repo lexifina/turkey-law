@@ -1,0 +1,14 @@
+9. Hukuk Dairesi 2016/1665 E. , 2016/3052 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Y A R G I T A Y K A R A R I
+
+5521 sayılı İş Mahkemeleri Kanunu'nun 8 inci maddesine göre iş mahkemesinden verilen kararlar tefhim ve tebliğ tarihinden itibaren 8 gün içinde temyiz olunabilir. Bu süre içinde temyiz dilekçesinin hakime havale ettirildikten sonra temyiz defterine kaydının yaptırılması ve temyiz harç ve giderlerinin yatırılması gerekir. 6100 Sayılı HMK nun geçici 3 üncü maddesinin 1 inci fıkrasında; “Bölge adliye mahkemelerinin, 26/9/2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2 nci maddesi uyarınca Resmî Gazete’de ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanunun temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunur.” 2 nci fıkrasında ise; "Bölge adliye mahkemelerinin göreve başlama tarihinden önce aleyhine temyiz yoluna başvurulmuş olan kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26/09/2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454 üncü madde hükümlerinin uygulanmasına devam olunur." denmiştir.
+Yukarıda da belirtildiği üzere 5521 sayılı İş Mahkemeleri Kanunu'nun 8 inci maddesine göre iş mahkemesinden verilen kararlar tefhim ve tebliğ tarihinden itibaren 8 gün içinde temyiz olunabilir. Bu süre içinde temyiz dilekçesinin hakime havale ettirildikten sonra temyiz defterine kaydının yaptırılması ve temyiz harç ve giderlerinin yatırılması gerekir. Temyiz süresi içinde temyiz dilekçesi temyiz defterine kaydedilmiş, ancak temyiz harç ve giderleri yatırılmamış ise, temyiz harç ve giderlerinin yatırılması için ilgili tarafa HUMK nun 434/3. maddesi gereği 7 günlük kesin süre verilmesi gerekir. Sekiz günlük temyiz süresi içinde temyiz edilmeyen (HUMK.432/4) veya temyiz defterine kaydı yapılmayan (HUMK. 434/2) yahut verilen kesin süre içinde temyiz harç ve giderleri yatırılmayan (HUMK. 434/3) kararlar kesinleşmiş olur.
+Davalılardan... vekilinin temyiz talebi mahkemece 18/06/2015 tarih ve 2014/140 E-2014/604 K sayılı ek karar ile süreden reddedilmiştir.
+Davalı... vekili bu ek kararı da temyiz etmiştir.
+Dosyanın incelenmesinde, gerekçeli kararın söz konusu davalıya 09/04/2015 tarihinde usulüne uygun olarak tebliğ edildiği, davalının temyiz talebinin, 20/04/2015 günü süre geçtikten sonra yapıldığı temyiz defteri kaydından ve harç makbuzlarından anlaşılmıştır.
+Bu nedenle, davalı ... vekilinin temyiz talebinin süreden reddine dair ek karar isabetli olup onanması gerekmiştir.
+SONUÇ:
+Davalı... vekilinin temyiz talebinin süreden reddine ilişkin 18/06/2015 tarih ve 2014/140 E-2014/604 K sayılı EK KARARIN ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine 17/02/2016 gününde oybirliği ile karar verildi.
