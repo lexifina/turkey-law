@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/5506 E. , 2016/2370 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62, 53/1-a-b-c-d-e, 58/6-7. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın erteleme, paraya çevirme ve kamu kuruluşunda çalışarak infaz istemine ilişkin temyiz itirazlarının reddine ancak;
+Sanığın tekerrüre esas sabıkası bulunması nedeniyle cezasının 5237 sayılı TCK'nın 58/6 maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken, en ağır cezayı içeren ilamın tekerrüre esas alınması gerektiğinin nazara alınmaması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının (7) numaralı paragrafı hükümden çıkarılarak yerine “Sanığın adli sicil kaydında bulunan, ... Asliye Ceza Mahkemesinin 2007/198 – 2009/424 karar sayılı hırsızlık suçundan mahkumiyetine ilişkin ilamı tekerrüre esas olduğundan hükmolunan hapis cezasının TCK'nın 58. maddesi gereğince mükerrirlere özgü infaz rejimine göre infazına, ancak CMUK'un 326/son maddesi hükmü nazara alınarak infazda 5275 sayılı Kanunun 108/2. maddesi yönünden ... Asliye Ceza Mahkemesinin 24/03/2009 tarih ve 2007/284 E-2009/232 K sayılı ilamındaki 1 yıl 8 ay hapis cezasının dikkate alınmasına, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına” ibarelerinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 17/02/2016 tarihinde oybirliğiyle karar verildi.
