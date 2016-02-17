@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2015/29182 E. , 2016/1855 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+İddianamedeki nitelendirmeye, sevk maddesine, Yargıtay Kanunu'nun 14. maddesi ile mahkemece verilen 10/10/2012 günlü hükmün temyizi üzerine temyiz incelemesi Yargıtay 2. Ceza Dairesince yapılarak, 30/04/2013 tarih ve 2013/10980 Karar sayılı kararla muktezaya bağlandığı anlaşıldığından, iadeden sonraki hükmünde temyiz incelemesinin önceki hükmü inceleyerek görüş açıklayan Yargıtay 2. Ceza Dairesince yapılması gerekmesine göre, işin incelemesi Yüksek 2. Ceza Dairesinin görevine girdiğinden Dairemizin GÖREVSİZLİĞİNE, dosyanın adı geçen Daireye GÖNDERİLMESİNE, 17/02/2016 tarihinde oybirliğiyle karar verildi.
