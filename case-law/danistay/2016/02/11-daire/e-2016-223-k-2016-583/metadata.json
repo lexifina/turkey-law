@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "11. Daire",
+  "chamber_as_listed": "Danıştay 11. Daire Başkanlığı",
+  "esas_no": "2016/223",
+  "karar_no": "2016/583",
+  "decision_date": "2016-02-17",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=152535100",
+  "source_id": "152535100",
+  "source_sha256": "c146593d6051a008958a1de025591f18bf3aa9579f2032349e954bd573a54bbf",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:152535100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
