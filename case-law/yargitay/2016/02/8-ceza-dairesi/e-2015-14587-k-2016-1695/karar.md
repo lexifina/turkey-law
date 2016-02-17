@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2015/14587 E. , 2016/1695 K.
+
+"İçtihat Metni"MAHKEMESİ : ...Ağır Ceza Mahkemesi
+SUÇ : Bilişim suçu
+
+Gereği görüşülüp düşünüldü:
+
+... isimli firmanın sitesine, sanık ... tarafından verilen işi gereği elinde bulundurduğu "şifre ve kullanıcı adı"nı kullanmak suretiyle giriş yapan suç örgütünün, içinde kaydı bulunan Türkiye Cumhuriyeti vatandaşının adres, kimlik, telefon bilgileri, araç bilgisi, motorlu taşıt bilgilerini ele geçirip yetkili kişi dışında bu tür bilgileri sorgulanabilmesi için hazırladıkları programı ticari amaçlı sattıklarından bahisle TCK.nun 136/1 ve 243/1, 244/4. maddelerine aykırılık ve bu suçları işlemek amacıyla örgüt kurmak ve üye olmak suçlarından açılan davalarda, mahkemece eylemlerin kül halinde 243/1. maddesindeki suçu oluşturacağı kabulüyle bir kısım sanıklar hakkında mahkumiyet bir kısım sanıklar hakkında beraat kararları verildiği, verilen kararlar temyiz konusu edilmiş olup WEB sitesi üzerinde, verilerin bozulduğuna, yok edildiğine, değiştirildiğine veya erişilmez kılındığına, sisteme veri yerleştirildiğine, var olan verilerin başka bir yere gönderilip kullanılmaz hale geldiğine ilişkin bir iddia bulunmadığı gibi, buna ilişkin bir tespite de rastlanmadığı anlaşılmakla;
+
+Sanıklar TCK.nun 220/1-2, 136/1, 244/4 ve 243. maddeleri uyarınca açılan davalara ilişkin mahkumiyet ve beraat kararlarının temyiz edilmiş olması karşısında; iddianamedeki anlatıma, temyizin kapsamına göre sübutu halinde eylemlerin kül olarak "kişisel verileri hukuka aykırı olarak ele geçirmek veya yaymak" suçunun karşılığı olan TCK.nun 136. ile sevkte yer alan aynı yasanın 220/1. maddelerinin ağır olanı esas alındığında; incelemenin yetkili Daireye ait bulunmasına ve Yargıtay Büyük Genel Kurulu'nun 22.01.2015 günlü Resmi Gazete'de yayımlanan 19.01.2015 gün ve 2015/8 sayılı kararına göre temyiz inceleme görevi Yargıtay Yüksek 16. Ceza Dairesine ait olmakla Dairemizin (GÖREVSİZLİĞİNE), dosyanın görevli Daireye gönderil- mesine, 17.02.2016 gününde oybirliğiyle karar verildi.
