@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/10210 E. , 2016/2262 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 2.480,78 TL maddi ve 6.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan ... Ağır Ceza Mahkemesinin 04.07.2012 tarihli ve 2011/372 esas, 2012/252 sayılı dava dosyasının incelenmesinde; sanığın (davacının) halk arasında korku ve panik yaratmak amacıyla tehdit suçundan tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, Yargıtay 8. Ceza Dairesinin 19.01.2013 tarihli ve 2013/12200 esas, 2013/29533 karar sayılı ilamı ile onanarak kesinleştiği, tazminat davasının 18.03.2014 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemede açıldığı anlaşılmıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve uygulamaya, incelenen dosya kapsamına göre, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Davacının ... Sulh Ceza Mahkemesinin 16.05.2011 tarihli ve 2011/125 sorgu numarasına istinaden halk arasında korku ve panik yaratmak amacıyla tehdit, suç işlemek için kurulan örgüte üye olmak, kamu malına zarar vermek suçlarından tutuklandığı, adli sicil kaydına göre de davacının aynı tarihte işlediği kamu malına zarar verme suçundan ... Asliye Ceza Mahkemesinin 12.07.2013 tarihli ve 2011/1212 esas, 2013/505 sayılı kararı ile 1 yıl 6 ay 22 gün erteli hapis cezasına mahkum edildiği görülmekle, anılan dosyanın incelenerek, mahkumiyete konu kamu malına zarar verme suçunun ... Sulh Ceza Mahkemesinin 16.05.2011 tarihli ve 2011/125 sorgu sayılı tutuklama kararında geçen suç ile aynı olup olmadığının belirlenmesi, aynı suç olduğunun tespiti halinde açılan tazminat davasının reddine karar verilmesi gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince, hükmün isteme aykırı olarak BOZULMASINA, 17.02.2016 tarihinde oybirliğiyle karar verildi.
