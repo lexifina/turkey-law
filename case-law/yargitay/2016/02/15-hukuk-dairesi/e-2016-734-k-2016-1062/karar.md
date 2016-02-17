@@ -1,0 +1,9 @@
+15. Hukuk Dairesi 2016/734 E. , 2016/1062 K.
+
+"İçtihat Metni"
+
+Davacı... Şti. ile davalı... Şti. arasındaki davadan dolayı.... Asliye Ticaret Mahkemesince verilen 02.07.2015 gün ve 2014/1055-2015/529 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+6100 sayılı HMK'nın geçici 3. maddesinin yollamasıyla uygulanması gereken 1086 sayılı HUMK'nın 434/son maddesinde “Temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Bunların eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren hakim veya mahkeme başkanı tarafından verilecek yedi günlük kesin süre içinde tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen süre içinde harç ve giderler tamamlanmadığı takdirde, mahkeme kararının temyiz edilmemiş sayılmasına karar verir. Bu kararın da temyiz edilmesi halinde 432'nci maddenin son fıkrası hükmü kıyasen uygulanır.” hükmüne yer verilmiştir. Mahkemece tebliğe çıkartılan muhtırada belirlenen harçların yedi gün içerisinde mahkeme veznesine depo edilmesi, edilmediği takdirde davalının temyiz isteminden vazgeçmiş sayılacağı belirtilmiş ve sözü edilen muhtıra davalıya 29.09.2015 tarihinde tebliğ edilmiştir. Muhtırada belirtilen süreye rağmen temyiz harçlarının tamamı davalı tarafından 7 günlük kesin süre içinde mahkeme veznesine depo edilmemiştir. 05.01.1949 tarih 32/1 sayılı İçtihadı Birleştirme Kararı uyarınca, bu gibi durumlarda mahkeme kararının temyiz edilmemiş sayılmasına karar verme yetkisi mahkemesine ait olduğundan bu yönde karar vermek, verilen ek kararı davalıya tebliğ edip temyiz süresinin geçmesi beklendikten, ek kararın temyizi halinde gerekli işlemler tamamlandıktan sonra Dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 17.02.2016 gününde oybirliğiyle karar verildi.
