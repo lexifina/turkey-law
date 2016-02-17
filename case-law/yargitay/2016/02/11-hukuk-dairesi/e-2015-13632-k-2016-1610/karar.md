@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2015/13632 E. , 2016/1610 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+.
+Taraflar arasında görülen davada ...Asliye Ticaret Mahkemesi’nce verilen 12/03/2015 tarih ve 2013/708-2015/213 sayılı kararın Yargıtayca incelenmesi davalı ...A.Ş. vekili ve feri müdahil ...ve fer'i müdahil ... vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkinin ... Şubesi'nde açtırdığı hesaptaki paranın ... Ltd. şirketine aktarılmış gibi gösterildiğini, ancak paranın gerçekte... A.Ş. yönetimi tarafından ... Grubu şirketlere ve hayali şirketlere usulsüz kredi vermek suretiyle tüketildiğini ileri sürerek, 3.070,00 TL'nin 15.10.1999 tarihinden itibaren işleyecek avans faizi ile tahsiline karar verilmesi talep ve dava etmiştir
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve benimsenen bilirkişi raporu ve tüm dosya kapsamına göre,... A.Ş. yöneticileri tarafından davacı ve onun durumundaki diğer off shore hesabı açtıranların iradelerinin fesada uğratıldığı gerekçesiyle, davanın kabulü ile 3.070,00 TL'nin 15.10.1999 tarihinden itibaren avans faiziyle tahsiline karar verilmiştir.
+Kararı, davalı ...A.Ş. vekili ve feri müdahil ...ve fer'i müdahil ... temyiz etmiştir.
+1- Feri müdahil ... vekili, verdiği temyize cevap dilekçesinde kararın davalı Banka yararına bozulması isteminde bulunmuş olup, feri müdahil ... vekilinin söz konusu dilekçesi temyiz istemi mahiyetinde ise de, davalı Banka yanında feri müdahil olarak davaya katılan ...'ın HUMK'nın 433/2. maddesi uyarınca ancak karşı taraf sıfatına sahip davacı tarafın temyizine karşı katılma yoluyla temyiz hakkı bulunduğundan davalı Banka'nın temyiz dilekçesine istinaden katılma yoluyla temyiz yoluna başvurması mümkün değildir. Somut olayda da davacı vekilinin temyizi bulunmamaktadır. Bu durumda, feri müdahil ... vekilinin temyiz isteminin reddine karar vermek gerekmiştir.
+2- Davalı ...A.Ş. vekilinin ve feri müdahil ...vekilinin temyiz itirazlarının incelenmesine gelince; dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı ...A.Ş. vekilinin ve feri müdahil ...vekilinin tüm temyiz itirazlarının reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle feri müdahil ... vekilinin temyiz isteminin redine; (2) numaralı bentte açıklanan nedenlerle davalı ...A.Ş. vekilinin ve feri müdahil ...vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, fer'i müdahil...'den harç alınmasına yer olmadığına, ödediği temyiz peşin harcın isteği halinde temyiz eden davalıya iadesine, 17/02/2016 tarihinde oybirliğiyle karar verildi.
+
+.
