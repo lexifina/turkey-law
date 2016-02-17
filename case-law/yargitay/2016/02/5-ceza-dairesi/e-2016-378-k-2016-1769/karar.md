@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/378 E. , 2016/1769 K.
+
+"İçtihat Metni"Banka veya kredi kartının kötüye kullanılması suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 30. Asliye Ceza Mahkemesiyle Ankara 32. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 30. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 32. Asliye Ceza Mahkemesinin 24/04/2015 gün ve 2015/365 E. 2015/363 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/02/2016 tarihinde oybirliğiyle karar verildi.
