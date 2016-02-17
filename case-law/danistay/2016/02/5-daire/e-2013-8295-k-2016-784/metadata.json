@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "5. Daire",
+  "chamber_as_listed": "Danıştay 5. Daire Başkanlığı",
+  "esas_no": "2013/8295",
+  "karar_no": "2016/784",
+  "decision_date": "2016-02-17",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=426291300",
+  "source_id": "426291300",
+  "source_sha256": "96a8126ada7ba896901c4de6971ef44cf914409060b23c5e3191d0001821dbc3",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:426291300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
