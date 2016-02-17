@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/521 E. , 2016/1797 K.
+
+"İçtihat Metni"Hırsızlık, suç eşyasının satın alınması ve kabul edilmesi, mala zarar verme ve resmi belgede sahtecilik suçlarından sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 37. Asliye Ceza Mahkemesiyle İstanbul 21. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 21. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 37. Asliye Ceza Mahkemesinin 04/09/2015 gün ve 2013/10 E. 2015/327 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/02/2016 tarihinde oybirliğiyle karar verildi.
