@@ -1,0 +1,37 @@
+17. Hukuk Dairesi 2016/2026 E. , 2016/1866 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVACILAR : 1-...
+2-....
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden davanın reddine dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+
+Davacılar vekili, 22.03.2011 tarihinde tek taraflı kaza sonucu davalıya trafik sigortalı 68 HT 035 plakalı araç içerisinde şoför olarak bulunan müvekkillerinin desteği .....'un öldüğünü, murisin ölümü ile geriye eşi ve oğlu ....'in destekten yoksun kaldıklarını, Yargıtay Hukuk Genel Kurulunun ...., Yargıtay 11. Hukuk Dairesinin .... esas sayılı kararlarında görüleceği üzere müvekkilinin tazminat talep eden üçüncü kişi konumunda olduğunu, o nedenle davalının müvekkillerine destekten yoksun kalma tazminatı ödemesi gerektiğini belirterek gerçek zararlarının ortaya çıktığından bahisle artırılmak kaydıyla 100,00 TL müvekkili .... için, 100,00 TL ... için toplam 200,00 TL'nin kaza tarihi olan 22/03/2011 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilini talep etmiştir.
+Davalı sigorta şirketi vekili, davanın iki yıllık zamanaşımı süresi geçtikten sonra açıldığından bahisle davanın zamanaşımı yönünden reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; tek taraflı kaza olması ve murisin tam kusurlu olmasından dolayı uzamış ceza zamanaşınının uygulanamayacağı gerekçesiyle davanın zamanaşımı nedeniyle reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dava trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
+../...
+....
+
+Çekişmelerin bir an önce sonuçlandırılmayıp uzun süre askıda bırakılmasının toplumun barış ve huzurunu bozacağı düşünülerek yargı yoluyla hak aramaya konulan zaman sınırı olarak öngörülen zamanaşımı kurumu bir maddi hukuk kurumu değildir. Bir borcu doğuran, değiştiren, ortadan kaldıran bir olgu olmayıp, doğmuş ve var olan bir hakkın istenmesini ortadan kaldıran bir savunma aracıdır.
+Borçlar Kanunu'nun 41. maddesinde haksız fiil tanımlanmış, 60. maddesinde de haksız fiilden zarar görenin bundan kaynaklanan maddi ve manevi zararın tazmini istemi ile açacağı davaların bağlı olduğu zamanaşımı süreleri özel olarak düzenlenmiştir. BK'nın 60. maddesinde üç türlü zamanaşımı süresi öngörülmüş olup bunlar, zararın ve failin öğrenildiği tarihten itibaren 1 yıllık sübjektif ve nispi nitelikteki kısa zamanaşımı süresi, her halde haksız fiil tarihinden itibaren 10 yıllık objektif ve mutlak nitelikte uzun zamanaşımı süresi ile olağan üstü nitelikteki ceza zamanaşımı süresidir (...., Borçlar Hukuku Genel Hükümler, B. 9, .....
+Buna karşılık, özel bir kanun hükmünün, özel olarak zamanaşımı süresi öngördüğü tehlike sorumluluklarında BK m. 60 uygulanmaz. 2918 sayılı KTK'nın 109/I. maddesinde "Motorlu araç kazalarından doğan maddi zararların tazminine ilişkin talepler, zarar görenin zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak 2 yıl ve her halde, kaza gününden başlayarak 10 yıl içinde zamanaşımına uğrar" hükmüne, yine aynı kanunun 109/II. maddesinde ise, "dava, cezayı gerektiren bir fiilden doğar ve Ceza Kanunu bu fiil için daha uzun bir zamanaşımı süresi öngörmüş ise, bu süre maddi tazminat talepleri için de geçerlidir" hükmüne yer verilmiştir.
+Aynı fiil bazen, hem sorumluluğu gerektiren hem de ceza kanunlarına göre cezayı gerektiren bir fiil olabilir. Bu fiile göre Ceza Kanununun daha uzun bir zamanaşımı süresi öngörüldüğü hallerde, tazminat davasının daha önce zamanaşımına uğraması tutarlı bir çözüm oluşturmaz. Zira cezalandırma, müeyyide olarak tazminattan daha ağırdır. Bu sebeple, kanun koyucu uyum sağlamak amacıyla ceza davası için öngörülen zamanaşımı süresince tazminat davasının da devamını temin bakımından genel olarak BK 60/II (6098 sayılı TBK m. 72/I), özel olarak da KTK 109/II. maddesinde düzenleme yapmıştır.
+Burada üzerinde durulması gereken, 2918 sayılı KTK'nın 109. maddesinin 2. fıkrasında belirtilen, ceza kanununda öngörülen daha uzun zamanaşımı süresinin, tazminat talebi ile
+../...
+.... -3-
+...
+
+açılacak davalar için de geçerli olabilmesinin, sadece fiilin Ceza Kanununa göre cezayı gerektiren bir fiil olmasının yeterli olması koşuluna bağlanmış bulunmasıdır. Söz konusu yasa hükmü, ceza zamanaşımının uygulanabilmesi için sadece fiilin cezayı gerektiren bir eylem olmasını yeterli görmekte; bunun dışında, eylemi gerçekleştiren fail hakkında soruşturma yapılmasını, ceza davası açılmış olması veya mahkumiyet kararıyla sonuçlanmış bir ceza davasının varlığı koşulu aranmamaktadır. Dahası, söz konusu hükümde, ceza zamanaşımının uygulanması bakımından sürücü ve diğer sorumlular (örneğin işleten veya Güvence Hesabı) arasında bir ayrım da yapılmamış, böylece kuralın bunların tümü için geçerli olduğu, hepsi için aynı zamanaşımı süresinin uygulanacağı öngörülmüştür (HGK'nın 10.10.2001 gün ...., HGK'nın 16.04.2008 gün ....ve ....'nın 05.06.2015 gün .... sayılı kararları ile uzamış ceza zamanaşımı benimsenmiştir).
+Ayrıca ceza zamanaşımının uygulanması yönünden hukuk hakiminin tazminat davasını görürken, ceza hukuku kurallarıyla ve özellikle ceza mahkemesinin fail hakkında vermiş olduğu beraat veya mahkumiyet kararıyla bağlı olup olmadığı BK 53. maddesinde düzenlenmiştir. Sözkonusu maddede hukuk hakiminin ceza hukuku kurallarıyla bağlı olmadığı hükme bağlandığı gibi ceza mahkemesi kararlarıyla da bağlı olmadığı düzenlenmiştir. Bununla birlikte suçun işlendiğine veya işlenmediğine ilişkin ceza mahkemesinin kesin kararı varsa, hukuk hakimi bu kararla bağlıdır. Görüldüğü gibi ceza mahkemesince haksız eylemin suç niteliği saptanmamış ise hukuk hakimine bunu kendiliğinden ve özgürce araştırma ve sonucuna göre karar verme yetkisi tanınmıştır.
+Açıklanan ilkeler ışığında somut olay incelenecek olursa; kaza 22/03/2011 tarihinde gerçekleşmiş, davaya konu trafik kazası sonucunda davacılar desteği Yusuf vefat etmiştir. Yukarıda açıklandığı üzere, ...'nın 109/II. maddesinde öngörülen ceza zamanaşımı süresinin uygulanması için kamu davasının açılmış olması veya mahkumiyet kararı verilmiş bulunması aranmamakta olup cezayı gerektiren fiilin varlığı yeterlidir. Bir kişinin ölümüyle sonuçlanan söz konusu trafik kazası da bu anlamda cezayı gerektiren bir fiil niteliğindedir ve sürücü davacı desteğinin vefat etmiş olması sonuca etkili değildir. Yasa koyucunun amacı .... uyarınca tehlike sorumluluğunu doğuran olaylarda sorumlulara karşı daha uzun zamanaşımı süresi içerisinde yönelmeyi sağlamaktır. ....'nın 109. maddisinin 2.
+
+../...
+... -4-
+...
+
+fıkrasındaki “cezayı gerektiren fiil” ifadesinin seçilmesi zamanaşımı yönünden yukarıda da açıklandığı gibi soruşturma veya kovuşturma yapılması koşullarının aranmadığı sonucunu doğurmaktadır. Buna göre eylem için kaza tarihinde yürürlükte bulunan 5237 sayılı TCK'da öngörülen ceza zamanaşımı süresi dikkate alındığında dava tarihinde zamanaşımı süresinin dolmadığı anlaşılmaktadır. Bu hale göre zamanaşımı süresinin dolmadığı dikkate alınmak suretiyle işin esasına girilip, tarafların delilleri toplanıp, sonucuna göre bir karar vermek gerekirken yazılı şekilde eksik inceleme ile karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine 17/02/2016 gününde oybirliğiyle karar verildi.
