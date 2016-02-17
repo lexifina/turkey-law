@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/5491 E. , 2016/2369 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi gereğince açıklanmasına karar verilen TCK'nın 179/3-2, 62, 53/1. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Denetim süresi içerisinde kasten yeni bir suç işleyen sanık hakkında trafik güvenliğini tehlikeye sokma suçundan verilen 26.06.2013 tarih ve 2013/114-564 sayılı açıklanmasının geri bırakılması kararına konu hüküm CMK'nın 231/11. maddesi uyarınca açıklanmakla, sanık tarafından temyiz edilen hüküm incelendi;
+Avrupa İnsan Hakları Sözleşmesinin 6/1, Anayasanın 141/3, 5271 sayılı CMK'nın 34/1, 230/1-c, 5320 sayılı Kanun'un 8/1. maddesi uyarınca halen yürürlükte bulunan 1412 sayılı CMUK'un 308/7. maddeleri uyarınca mahkeme kararlarının, sanıkları, mağdurları, Cumhuriyet savcısını ve davanın tarafı olmayan üçüncü kişileri ikna edecek ve inandıracak ayrıca Yargıtay denetimine olanak verecek biçimde olması, Yargıtay'ın gerekçelerde tutarlılık denetimini yapması ve bu açıdan gerekçelerde disiplin işlemini yerine getirmesi için kararın dayandığı tüm delillerin, bu deliller konusunda mahkemece ulaşılan sonuçların iddia, savunma ve tanık anlatımlarına ilişkin değerlendirmelerin açık olarak gerekçeye yansıtılması, dava konusu eylemin sabit olup olmadığı, sabit ise suç olarak tanımlanıp tanımlanmayacağı konusundaki mahkeme kabulünün, duraksamaya yol açmayacak biçimde kararda gösterilmesi gerekirken, bu ilkelere uyulmadan, gerekçeden yoksun karar verilmesi,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA. 17/02/2016 tarihinde oybirliğiyle karar verildi.
