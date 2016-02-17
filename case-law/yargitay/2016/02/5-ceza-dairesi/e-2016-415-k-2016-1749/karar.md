@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/415 E. , 2016/1749 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; Tuzluca Asliye Ceza Mahkemesiyle Şanlıurfa 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tuzluca Asliye Ceza Mahkemesinin 04/11/2015 gün ve 2015/338 E. 2015/288 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/02/2016 tarihinde oybirliğiyle karar verildi.
