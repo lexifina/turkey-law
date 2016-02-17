@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/362 E. , 2016/1737 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Şebinkarahisar Ağır Ceza Mahkemesiyle Suşehri Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sebinkarahisar Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Suşehri Asliye Ceza Mahkemesinin 25/06/2015 gün ve 2009/181 E. 2015/421 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/02/2016 tarihinde oybirliğiyle karar verildi.
