@@ -1,0 +1,37 @@
+22. Hukuk Dairesi 2014/32702 E. , 2016/4269 K.
+
+"İçtihat Metni"
+Y A R G I T A Y İ L A M I
+
+MAHKEMESİ : 2. İş Mahkemesi
+
+DAVA : Davacı, kıdem tazminatı, fazla mesai ücreti ile ulusal bayram ve genel tatil ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde taraflar avukatlarınca temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili davacının davalı şirkette market görevlisi olarak çalıştığını, ücret türünden alacaklarının kanun ve sözleşme hükümlerine uygun hesaplanıp ödenmemesi sebebiyle iş sözleşmesini haklı sebeple feshettiğini iddia ederek bir kısım alacaklarının tahsilini istemiştir.
+Davalı Cevabının Özeti:
+Davalı vekili davacının iddialarının yerinde olmadığını savunarak davanın reddedilmesi gerektiğini ileri sürmüştür.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan delillere ve bilirkişi raporuna dayanılarak, davacının iş sözleşmesini haklı sebeple feshettiği, diğer taleplerine de kısmen hak kazandığı gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı davacı ve davalı vekili temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre taraf vekillerinin aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir
+2-Taraflar arasında işçiye ödenen aylık ücretin miktarı konusunda uyuşmazlık bulunmaktadır.
+4857 sayılı İş Kanunu’nun 32. maddesinin ilk fıkrasında, genel anlamda ücret, bir kimseye bir iş karşılığında işveren veya üçüncü kişiler tarafından sağlanan ve para ile ödenen tutar olarak tanımlanmıştır.
+İş sözleşmesinin tarafları, asgarî ücretin altında kalmamak kaydıyla sözleşme özgürlüğü çerçevesinde ücretin miktarını serbestçe kararlaştırabilirler. İş sözleşmesinde ücretin miktarının açıkça belirtilmemiş olması, taraflar arasında iş sözleşmesinin bulunmadığı anlamına gelmez. Böyle bir durumda dahi ücret, 6098 sayılı Türk Borçlar Kanunu’nun 401. maddesine göre tespit olunmalıdır. İş sözleşmesinde ücretin kararlaştırılmadığı hallerde ücretin miktarı, asgari ücretten az olmamak üzere emsal ücret göz önünde tutularak belirlenir.
+4857 sayılı Kanun’un 8. maddesinde, işçi ile işveren arasında yazılı iş sözleşmesi yapılmayan hallerde en geç iki ay içinde işçiye çalışma şartlarını, temel ücret ve varsa eklerini, ücret ödeme zamanını belirten bir belgenin verilmesi zorunlu tutulmuştur. Aynı Kanun’un 37. maddesinde, işçi ücretlerinin işyerinde ödenmesi ya da banka hesabına yatırılması hallerinde, ücret hesap pusulası türünde bir belgenin işçiye verilmesinin zorunlu olduğu hükme bağlanmıştır. Usulünce düzenlenmiş olan bu tür belgeler, işçinin ücreti noktasında işverenden sadır olan yazılı delil niteliğindedir. Kişi kendi muvazaasına dayanamayacağından, belgenin muvazaalı biçimde işçinin isteği üzerine verildiği iddiası işverence ileri sürülemez. Ancak böyle bir husus ileri sürülsün ya da sürülmesin, muvazaa olgusu mahkemece re'sen araştırılmalıdır.
+Çalışma hayatında daha az vergi ya da sigorta primi ödenmesi amacıyla zaman zaman, iş sözleşmesi veya ücret bordrolarında gösterilen ücretlerin gerçeği yansıtmadığı görülmektedir. Bu durumda gerçek ücretin tespiti önem kazanır. İşçinin kıdemi, meslek unvanı, fiilen yaptığı iş, işyerinin özellikleri ve emsal işçilere ödenen ücretler gibi hususlar dikkate alındığında imzalı bordrolarda yer alan ücretin gerçeği yansıtmadığı şüphesi ortaya çıktığında, bu konuda tanık beyanları gözetilmeli ve işçinin meslekte geçirdiği süre, işyerinde çalıştığı tarihler, meslek unvanı ve fiilen yaptığı iş bildirilerek, ilgili işçi ve işveren kuruluşları ile Türkiye İstatistik Kurumu Başkanlığı internet sitesinde bulunan “Kazanç bilgisi sorgulama” ekranından emsal ücretin ne olabileceği araştırılmalı ve tüm deliller birlikte değerlendirilerek bir sonuca gidilmelidir.
+Davacı 1.000,00 TL net ücret aldığını iddia ederken davalı davacının asgari ücret aldığını savunmuştur. Yukarıdaki esaslara göre ücret araştırması yapılarak davacının alabileceği ücret tüm dosya kapsamındaki delillerle belirlenmeli ve sonucuna göre davacının talepleri hüküm altına alınmalıdır. Bunun yapılmayarak eksik inceleme ile davacının asgari ücret aldığı kabul edilerek hüküm kurulması isabetsizdir.
+3-Dosya kapsamında yer alan davacının imzasını taşımayan ancak içeriği banka kanalıyla ödenen durum raporlarında değişken olarak ek kazanç adı altında ödemeler yapıldığı görülmektedir. Bu ödemelerin fazla çalışma ücreti olduğu tespiti dosya kapsamına uygundur. Mahkeme tespiti bu şekilde yaparken bu ek kazançların kıdem tazminatının hesabında dikkate alınması yerinde olmamıştır. Diğer taraftan dairemiz uygulamasına göre bordro, ücret hesap pusulası gibi davacının ücret detaylarının gösterildiği belgelerde işçinin imzasının olmaması ve bu belgelerin içeriğinin banka kanalıyla ödenmesi durumunda söz konusu belgelerdeki fazla çalışma ücreti tahakkuku olan dönemler dışlanmamalı, yapılan ödemeler hesaplanacak fazla çalışma ücretinden mahsup edilmelidir. Hükme esas alınan bilirkişi raporunda mahsup yerine tahakkuk olan dönemlerin dışlanması hatalıdır.
+4-Taraflar arasında, işçilik alacaklarının zamanaşımına uğrayıp uğramadığı konusunda uyuşmazlık bulunmaktadır.
+Zamanaşımı, alacak hakkının belli bir süre kullanılmaması yüzünden dava edilebilme niteliğinden yoksun kalmasını ifade eder. Bu tanımdan da anlaşılacağı üzere zamanaşımı, alacak hakkını sona erdirmeyip sadece onu "eksik bir borç" haline dönüştürür ve "alacağın dava edilebilme özelliği"ni ortadan kaldırır. Bu itibarla zamanaşımı savunması ileri sürüldüğünde, eğer savunma gerçekleşirse hakkın dava edilebilme niteliği ortadan kalkacağından, artık mahkemenin işin esasına girip onu incelemesi mümkün değildir.
+Uygulamada, fazlaya ilişkin hakların saklı tutulması, dava açma tekniği bakımından, tümü ihlal ya da inkâr olunan hakkın ancak bir bölümünün dava edilmesi, diğer bölümüne ait dava ve talep hakkının bazı sebeplerle geleceğe bırakılması anlamına gelir. Yargıtay Hukuk Genel Kurulunca benimsenmiş ilkeye göre, kısmi davada fazlaya ilişkin hakların saklı tutulması, saklı tutulan kesim için zamanaşımını kesmez, zamanaşımı, alacağın yalnız kısmi dava konusu yapılan miktarı için kesilir.
+Zamanaşımı, bir maddi hukuk kurumu değildir. Diğer bir anlatımla zamanaşımı, bir borcu doğuran, değiştiren ortadan kaldıran bir olgu olmayıp, salt doğmuş ve var olan bir hakkın istenmesini ortadan kaldıran bir savunma aracıdır. Bu bakımdan zamanaşımı alacağın varlığını değil, istenebilirliğini ortadan kaldırır. Bunun sonucu olarak da, yargılamayı yapan yargıç tarafından yürüttüğü görevinin bir gereği olarak kendiliğinden göz önünde tutulamaz. Borçlunun böyle bir olgunun var olduğunu, yasada öngörülen süre ve usul içinde ileri sürmesi zorunludur.
+Somut olayda davalının ıslaha karşı zamanaşımı def'ini içeren dilekçesi bulunmaktadır. Bununla beraber dosya kapsamına göre bu def'inin süresinde yapılıp yapılmadığı anlaşılamamaktadır. Eğer süresinde yapılmış ise bu def'inin dikkate alınması gerekmektedir. Mahkemece bu yönde araştırma ve inceleme yapılarak zamanaşımı def'ine ilişkin bir değerlendirme yapılmalıdır. Bunun yapılmaması doğru olmamıştır.
+Sonuç:
+Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 17.02.2016 tarihinde oybirliğiyle karar verildi.
