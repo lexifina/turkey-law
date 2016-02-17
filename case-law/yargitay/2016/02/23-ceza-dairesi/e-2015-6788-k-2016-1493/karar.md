@@ -1,0 +1,13 @@
+23. Ceza Dairesi 2015/6788 E. , 2016/1493 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanığın, 5237 sayılı Kanun'un 157/1, 62/1, 52/2 ve 53. maddelerine göre 10 ay hapis ve 2000 TL adli para cezası ile cezalandırılmasına
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın katılana ait aracı 15.000,00 TL bedelle satın almak için anlaştığı, pazar günü olması nedeniyle resmi satışın yapılamadığı, sanığın 200,00 TL kaparoyu nakit olarak katılana verdiği, borcun kalanı için 14.800,00 TL'lik bono verdiği, aracın sanığa teslim edildiği, katılanın aracın üçüncü kişilere devrine ilişkin ... Noterliğinin 12/07/2010 gün ve 4236 yevmiye nolu vekaletnameyi çıkardığı, aynı gün katılan ile sanığın buluştukları, sanığın geri kalan parayı katılana vermemesi nedeniyle vekaletname aslı ve bononun sanığa teslim edilmediği, ancak vekaletnamenin diğer sureti kullanılarak 13/07/2011 tarihinde aracın Yusuf Yıldız isimli kişiye satıldığı, böylelikle dolandırıcılık suçunu işlediği iddia ve kabul olunan somut olayda ;
+1- Soruşturma aşamasında satışın yapıldığı noterden belge asıllarının istendiği, böyle bir işleme rastlanmadığı yönünde cevap verildiği, kovuşturma aşamasında bu hususa dair bir araştırma yapılmadığı, sanığın vekaletnamenin tek suret olup kendisine teslim edildiğini ve 12.800 TL ödediğini beyan etmesi karşısında, gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından; öncelikle suça konu aracın Yusuf Yıldız'a devrine ilişkin tüm belgelerin ilgili kurumlardan getirtilerek toplanan tüm delillerin sonucuna göre sanığın hukuki durumunun tayin ve takdirinin gerektiği gözetilmeden eksik incelemeyle yazılı şekilde hüküm verilmesi,
+2- Kabule göre de;
+a) Yargıtay Ceza Genel Kurulunun 19.06.2007 tarih ve 2007/10-108 E.,2007/152 K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, yeterli ve yasal gerekçe gösterilmeksizin adli para cezasının alt sınırın üzerinde 100 gün olarak tayin edilmesi,
+B) TCK'nın 53/1. maddesinde düzenlenen hak yoksunluklarının uygulanması bakımından, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararının uygulanması zorunluluğu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 17/02/2016 tarihinde oybirliği ile karar verildi.
