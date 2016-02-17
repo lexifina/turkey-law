@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2014/21902 E. , 2016/2550 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+K A R A R
+
+Borçlu vekilinin takibe konu ilamın kesinleşmeden takibe konulamayacağından bahisle takibin iptalini istemesi üzerine Mahkemece şikayetin reddine karar verilmiş, kararın borçlu vekili tarafından temyizi üzerine Dairemizce, ilamda kişilik haklarına saldırı ve haksız rekabet hükümlerinin tartışıldığı bu hali ile infazının kesinleşmesine bağlı olduğu, şikayetin kabulü gerektiği belirtilerek bozulmuştur.
+Mahkemece, yeniden yapılan yargılama neticesinde bozma kararına uyulduğu halde, takip tarihinden sonra ilamın kesinleştiğinden bahisle konusuz kalan talep hakkında karar verilmesine yer olmadığına karar verilmiş hüküm borçlu vekili tarafından temyiz edilmiştir.
+Yargıtay bozma ilamına uyulmasına karar verilmesi halinde (HUMK 429, HMK 363 ve davamı maddeleri) mahkeme artık bu uyma kararı ile bağlıdır. Bozmaya uyma (ara) kararı, lehine bozma yapılan taraf için usule ilişkin kazanılmış hak doğurur. Aynı konuda, 04.02.1959 gün ve 1957/13 E. 1959/5 K. Sayılı Yargıtay İçtihadı Birleştirme Kararında da ( R.G. 28.04.1959 gün ve sayı:10193) usuli kazanılmaş hakkın hukukumuzdaki yeri; "Temyiz merciince bir kararın bozulması ve mahkemenin bozma kararına uyması halinde, bozulan kararın bozma sebeplerinin şümulü dışında kalmış cihetlerinin kesinleşmiş sayılması, davaların uzamasını önlemek maksadıyla kabul edilmiş çok önemli bir usuli hükümdür. Bir cihetin bozma kararının şümulü dışında kalması da iki şekilde olabilir. Ya o cihet, açıkça bir temyiz sebebi olarak ileri sürülmüş fakat dairece itiraz reddedilmiştir; yahut da onu hedef tutan bir temyiz itirazı ileri sürülmemiş olmasına rağmen dosyanın temyiz dairesince incelendiği sırada dosyada bulunan yazılardan onun bir bozma sebebi sayılması mümkün bulunduğu halde o cihet dairece bozma sebebi sayılmamıştır. Her iki halde de o konunun bozma sebebi sayılmamış ve başka sebeplere dayanan bozma kararına mahkemece uyulmuş olması, taraflardan birisi lehine usuli bir müktesep hak meydana getirir... " şeklinde açıklanmıştır.
+Ayrıca, icrası için kesinleşmesi zorunlu olan ilamların, takip tarihinde kesinleşmiş olması gerekir. Bu nedenle takipten sonra kesinleştiği gerekçesiyle yazılı şekilde karar verilmesi doğru değildir.
+
+SONUÇ: Alacaklı vekilinin temyiz ilamının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366/3. maddesi ve HUMK'nun 428. maddeleri uyarınca BOZULMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 25,20 TL peşin harcın temyiz eden davalıya iadesine, 17.02.2016 tarihinde oybirliğiyle karar verildi.
