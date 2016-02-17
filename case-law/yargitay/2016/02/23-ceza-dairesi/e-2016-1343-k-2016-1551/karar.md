@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2016/1343 E. , 2016/1551 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 5237 sayılı TCK'nın 157/1, 52, 53 gereğince 4 yıl hapis ve 400 TL adli para cezası ile mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın yüzüne karşı verilen 06.10.2015 tarihli mahkumiyet hükmüne yönelik yapmış olduğu tarihsiz temyiz dilekçesinin, mahkeme hakimi tarafından 06.10.2015 tarihli kaydı kaleme kaşesi basılarak imzalandığı, yine aynı dilekçenin de yazı işleri müdürü tarafından 05.11.2015 tarihli temyiz defterine kayıt kaşesi basıldığının anlaşılması karşısında, sanığın temyizinin mahkeme hakiminin dilekçe üzerine yazdığı tarih olarak kabulü ile süresinde olduğu değerlendirilerek yapılan incelemede,
+Sanığın suç tarihinde katılanı ev telefonundan arayarak kendisini polis memuru olarak tanıtıp, başkası tarafından katılan adına bankadan kredi çekildiğini bu nedenle eve baskın yapacaklarını söyleyerek katılandan cep telefon numarası ve ev adresini aldığı, ardından da katılanı cep telefonundan arayarak evde bulunan bütün paralarını halk ekmek bayisinin önünde bekleyen polis...'a teslim etmesini istediği, katılanında evde bulunan 25.000 TL parayı belirtilen yerde bekleyen sanığa teslim ettiği, katılanın daha sonra dolandırıldığını anlayarak şikayetçi olduğu, sanığın ertesi gün başka bir dolandırıcılık eylemi esnasında kolluk kuvvetlerince suç üstünde yakalandığı, sanığın bu surette hileli eylemlerle katılanı kandırmak suretiyle haksız menfaat temin ettiği, katılanın beyanı, sanık üzerinde yakalanan cep telefonu içerisinde mevcut mesajlar kısmında katılanın ev adresinin bulunması, teşhis ve yakalama tutanağı ile tüm dosya kapsamında anlaşıldığından dolandırıcılık suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 17/02/2016 tarihinde oybirliğiyle karar verildi.
