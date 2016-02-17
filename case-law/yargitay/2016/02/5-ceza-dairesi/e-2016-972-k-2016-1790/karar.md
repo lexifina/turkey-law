@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/972 E. , 2016/1790 K.
+
+"İçtihat Metni"Kasten yaralama, tehdit ve hakaret suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Tokat 2. Asliye Ceza Mahkemesiyle Tokat Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Tokat 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tokat Ağır Ceza Mahkemesinin 14/12/2015 gün ve 2015/377 E. 2015/348 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/02/2016 tarihinde oybirliğiyle karar verildi.
