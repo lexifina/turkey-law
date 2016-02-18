@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/1040 E. , 2016/1912 K.
+
+"İçtihat Metni"Türkiye Cumhuriyeti Devletini ve Türkiye Cumhuriyeti Hükümetini alenen aşağılama suçundan sanık ...'nın yapılan yargılanması sırasında; İstanbul 24. Asliye Ceza Mahkemesiyle Konya 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 24. Asliye Ceza Mahkemesinin 02/12/2015 gün ve 2015/536 E. 2015/550 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/02/2016 tarihinde oybirliğiyle karar verildi.
