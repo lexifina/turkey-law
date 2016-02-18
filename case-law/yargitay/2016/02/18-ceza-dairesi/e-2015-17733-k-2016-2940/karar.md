@@ -1,0 +1,12 @@
+18. Ceza Dairesi 2015/17733 E. , 2016/2940 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme
+HÜKÜM : Mahkumiyet
+KARAR
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Sanığın tüm savunmalarında suçlamayı kabul etmemesi, tanıklar ... ile ...'in anlatımlarında sanığın mağdura yönelik bir hareketinden bahsetmemeleri ve mağdurun, kendisine kimin taş attığını bilmediğine ilişkin beyanı karşısında, görevi yaptırmamak için direnme suçunun cebir veya tehdit unsurunun ne şekilde gerçekleştiği, CMK'nın 230/1,b-c maddesine uygun şekilde kanıtlara dayalı olarak açıklanıp gösterilmeden, yetersiz gerekçeyle mahkumiyet kararı verilmesi,
+Kanuna aykırı ve sanık ... müdafiinin temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 18.02.2016 tarihinde oy birliği ile karar verildi.
