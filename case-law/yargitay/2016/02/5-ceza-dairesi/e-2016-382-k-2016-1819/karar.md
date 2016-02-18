@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/382 E. , 2016/1819 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Gürgentepe Asliye Ceza Mahkemesiyle Ordu 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı ağır ceza mahkemesi yargı çevresinde bulunan Gürgentepe Asliye Ceza Mahkemesiyle Ordu 1. Asliye Ceza Mahkemesi arasında meydana gelen yetki uyuşmazlığının çözüm yerinin CMK'nın 17. maddesi uyarınca ortak yüksek görevli ağır ceza mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyasının mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/02/2016 tarihinde oybirliğiyle karar verildi.
