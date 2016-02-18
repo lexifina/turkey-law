@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2016/708 E. , 2016/2207 K.
+
+"İçtihat Metni"
+
+Suç eşyasının satın alınması suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanun'un 165/1 ve 52/2. maddeleri uyarınca 6 ay hapis ve 100,00 Türk Lirası adlî para cezası ile cezalandırılmasına dair .... Asliye Ceza Mahkemesi'nin 16/04/2015 tarihli ve .... Esas, .... sayılı Kararına karşı Yüksek Adalet Bakanlığınca verilen 04.01.2016 tarih ve 2015 Esas 28/53 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 20.01.2016 tarih ve 2016/7269 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+MEZKUR İHBARNAMEDE:
+Dosya kapsamına göre, .... Cumhuriyet Başsavcılığınca düzenlenen 10/12/2013 tarihli iddianamede, sanık hakkında suç eşyasının satın alınması suçundan cezalandırılması için kamu davası açılmadığı halde, 5271 sayılı Ceza Muhakemesi Kanunu’nun 225/1. maddesinde yer alan, "Hüküm, ancak iddianamede unsurları gösterilen suça ilişkin fiil ve faili hakkında verilir." şeklindeki düzenlemeye aykırı olarak, hakkında açılmış dava bulunmayan ve iddianamede anlatılış tarzına göre unsurları gösterilmeyen 5237 sayılı Kanun'un 165/1. maddesinde düzenlenen suç eşyasının satın alınması veya kabul edilmesi suçundan cezalandırılmasına karar verilemeyeceği gözetilmeden yazılı şekilde karar verilmesinde isabet görülmediğinden, 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumunda ihbar olunduğu anlaşılmış olmakla;
+GEREĞİ DÜŞÜNÜLDÜ:
+Sanık hakkında tanzim edilen iddianamede 5237 sayılı TCK'nın 165. maddesinin uygulanması istenmediği halde, 5271 sayılı CMK'nın 226. maddesi uyarınca ek savunma hakkı verilmeden anılan madde uygulanarak savunma hakkının kısıtlandığı hususu da belirlenmiş olup, bu yönden de kanun yararına bozma isteminde bulunulup bulunulmayacağının takdiri bakımından dosyanın Adalet Bakanlığı'na sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 18.02.2016 tarihinde oybirliğiyle karar verildi.
