@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/504 E. , 2016/1931 K.
+
+"İçtihat Metni"İnfaz kurumuna veya tutukevine yasak eşya sokma suçundan sanık ...'in yapılan yargılanması sırasında; İstanbul Anadolu 60. Asliye Ceza Mahkemesiyle İstanbul Anadolu 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 60. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 5. Ağır Ceza Mahkemesinin 10/12/2015 gün ve 2015/371 E. 2015/523 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/02/2016 tarihinde oybirliğiyle karar verildi.
