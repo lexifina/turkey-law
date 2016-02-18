@@ -1,0 +1,14 @@
+5. Ceza Dairesi 2013/17031 E. , 2016/1883 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Rüşvet vermek
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 6352 sayılı Yasa değişikliği öncesinde rüşveti tanımlayan 252/3. maddesinde "rüşvet, bir kamu görevlisinin, görevinin gereklerine aykırı olarak bir işi yapması veya yapmaması için kişiyle vardığı anlaşma çerçevesinde bir yarar sağlamasıdır" denilerek sadece nitelikli rüşvete yer verildiği, kamu görevlisinin yapması gereken işi yapması ya da yapmaması gereken işi yapmaması için yarar sağlamasının veya kişilerin bu şekildeki iş için kamu görevlisine çıkar temin etmelerinin rüşvet tanımından çıkarıldığı, bu durumda diğer koşulların varlığı halinde görevi kötüye kullanma suçunun oluşacağı anlaşılmakla;
+Rüşvet suçlarına konu paraların suç tarihinde yürürlükte bulunan TCK'nın 252/3. maddesi anlamında kamu görevlisine görevinin gereklerine aykırı olan bir işi yapması için verilip verilmediği hususunun hiçbir duraksamaya yer vermeyecek şekilde belirlenmesi ve buna bağlı olarak suç niteliğinin tayini bakımından, sanıklar hakkında suç tarihlerinde 5607 sayılı Kaçakçılık Yasasına muhalefet suçuna ilişkin olarak açılmış bir soruşturma ve dava olup olmadığının tespitiyle varsa bu evrak ile rüşvet alma suçundan ..., ... ve ... hakkında Askeri Mahkemede görülen kamu davalarının akıbetlerinin araştırılmasından, hüküm verilmişse onaylı örneklerinin bu dosya içine alınmasından sonra, bütün deliller birlikte değerlendirilmek suretiyle görevinin gereklerine aykırı hareket etmesi için kime, nasıl, ne şekilde, hangi iş ve işlemi nedeniyle hangi tarihte ne kadar para verildiği karar yerinde denetime imkan verecek biçimde gerekçeleriyle gösterilerek sanıkların hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik soruşturma ve yetersiz gerekçelerle yazılı şekilde mahkumiyet hükümleri kurulması,
+Kabule göre de; Hükmün gerekçesinde hakkında kamu davası bulunmayan ...’nin de rüşvet verdiği kabul edilerek hükmün karıştırılması,
+
+Ne surette suçta kullanıldıkları açıklanıp tartışılmadan telefon, sim kart ve Telekom kartlarının müsaderesine karar verilmesi,
+Anayasa Mahkemesinin 08/10/2015 tarih ve E. 2014/140; K. 2015/85 sayılı kararının 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girmiş olması nedeniyle TCK'nın 53. maddesiyle ilgili olarak yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Bozma gerektirmiş, sanıklar müdafiilerin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321 maddesi uyarınca BOZULMASINA, bozmanın mahiyetine göre CMUK'nın 325. maddesi gereğince kararın hükmü temyiz etmeyen sanık ...'na TEŞMİLİNE, 18/02/2016 tarihinde oybirliğiyle karar verildi.
