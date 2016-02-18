@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/367 E. , 2016/1801 K.
+
+"İçtihat Metni"4926 sayılı Kaçakçılıkla Mücadele Kanununa aykırılık suçundan sanıklar ... ile ...'nin yapılan yargılanmaları sırasında; İstanbul 1. Ağır Ceza Mahkemesiyle İstanbul 56. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK 225/1. maddesi hükmüne ve İstanbul 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 56. Asliye Ceza Mahkemesinin 19/03/2015 gün ve 2013/344 E. 2015/118 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/02/2016 tarihinde oybirliğiyle karar verildi.
