@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/409 E. , 2016/1818 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'nun yapılan yargılanması sırasında; Çanakkale 2. Ağır Ceza Mahkemesiyle Antalya 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çanakkale 2. Ağır Ceza Mahkemesinin 03/12/2015 gün ve 2015/108 E. 2015/24 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/02/2016 tarihinde oybirliğiyle karar verildi.
