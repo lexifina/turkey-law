@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/384 E. , 2016/1817 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ...'un yapılan yargılanması sırasında; Gebze 1. Ağır Ceza Mahkemesiyle Gebze 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 1. Ağır Ceza Mahkemesinin 25/11/2015 gün ve 2015/488 E. 2015/411 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/02/2016 tarihinde oybirliğiyle karar verildi.
