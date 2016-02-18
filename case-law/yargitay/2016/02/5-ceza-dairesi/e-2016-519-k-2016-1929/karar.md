@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/519 E. , 2016/1929 K.
+
+"İçtihat Metni"İhaleye fesat karıştırma suçundan sanık ...'nin yapılan yargılanması sırasında; Başkale 1. Asliye Ceza Mahkemesiyle Van 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Van 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Başkale 1. Asliye Ceza Mahkemesinin 09/09/2015 gün ve 2013/289 E. 2015/302 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/02/2016 tarihinde oybirliğiyle karar verildi.
