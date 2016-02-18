@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2015/27019 E. , 2016/4412 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+1-Borçlu .... nin temyiz itirazlarının incelenmesinde;
+Tarafların iddia ve savunmalarına, dosya içeriğindeki bilgi ve belgelere ve kararın gerekçesine göre borçlu....'nin temyiz itirazlarının REDDİNE;
+2-Borçlu ...'nun temyiz itirazlarına gelince;
+Alacaklı tarafından genel nakdi ve gayri nakdi kredi sözleşmesine dayalı olarak, ... İcra Dairesinde genel haciz yoluyla ilamsız icra takibine başlandığı, örnek 7 numaralı ödeme emrinin tebliği üzerine, borçlunun yasal sürede icra dairesine verdiği dilekçe ile, adresinin ... olup, yetkili icra dairesinin de .. olduğunu ileri sürerek yetkiye itiraz ettiği, alacaklının yetkiye itirazın kaldırılması istemi ile icra mahkemesine başvurduğu, mahkemece, HMK'nun 17. maddesi uyarınca ...İcra Dairelerinin yetkili olduğu, borçlu Ali Karslıoğlunun, borçlu.... nin müteselsil kefili olup, TTK.nun teselsül karinesini düzenleyen 7.maddesi gereği yetki anlaşmasının borçlu ...'nu bağlayacağı gerekçesiyle yetkiye itirazın kaldırılmasına karar verildiği anlaşılmaktadır.
+Somut olayda takip dayanağı genel nakdi ve gayri nakdi kredi sözleşmesinin asıl borçlusunun.... olduğu, uyuşmazlık halinde, . Mahkemelerinin ve İcra Dairelerinin yetkili olduğunun kararlaştırıldığı görülmektedir. HMK'nun 17. maddesi gereğince; düzenlenen yetki sözleşmesi, tacirler arasında geçerlidir. Kredi sözleşmesinin müteselsil kefili olan borçlu ...'nun ise tacir sıfatı bulunmadığından, HMK'nun 17. maddesi uyarınca yapılan yetki sözleşmesi kendisini bağlamaz.
+O halde mahkemece, borçlu ... yönünden yetkiye itirazın kaldırılması isteminin reddine karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlu ...'nun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 18.02.2016 gününde oybirliğiyle karar verildi.
