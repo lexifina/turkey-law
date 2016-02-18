@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/523 E. , 2016/1925 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Ceyhan 3. Asliye Ceza Mahkemesiyle Ceyhan Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 6. maddesi hükmüne ve Ceyhan 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ceyhan Ağır Ceza Mahkemesinin 07/02/2013 gün ve 2012/9 E. 2013/53 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/02/2016 tarihinde oybirliğiyle karar verildi.
