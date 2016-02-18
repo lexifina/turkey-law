@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2015/22163 E. , 2016/3958 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyetine dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1)Sanık hakkında, 26/03/2013 tarih ve 2012/557 esas - 2013/285 karar sayılı ilamla hükümlülüğüne, CMK'nin 231. maddesi gereğince hükmün açıklanmasının geri bırakılmasına ve 5 yıl süreyle denetimli serbestlik tedbirine kararı verildiği, hükmün kesinleşmesinden sonra 24/04/2014 tarihinde işlediği kasıtlı suç nedeniyle, ... Asliye Ceza Mahkemesinin 01/11/2014 tarih ve 2014/679 esas- 2014/512 karar sayılı ilamı ile hükümlülüğüne karar verilip, kararın kesinleşmesinden sonra mahkemesine yapılan ihbar üzerine, yeniden hüküm kurulmuş ise de, temyize, Yargıtay incelemesine tabi olacak ve kesinleşmesi halinde infaza verilecek hükmün, açıklanmasına karar verilecek yeni hüküm olduğu, bu nedenle kararın dayandığı tüm kanıtların, bu kanıtlara göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eylemlerinin ve yüklenen suçların unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerekirken, açıklanan ilkelere uyulmadan, önceki karara yollama yapılmak suretiyle Anayasa'nın 141/3 ve 5271 sayılı CMK'nin 34 ve 223, 230. maddelerine aykırı davranılması,
+Kabule göre de;
+2)Denetim süresi içinde kasten yeni bir suç işlediği anlaşılan sanık hakkındaki açıklanması geri bırakılan hükmün açıklanması ile yetinilmesi yerine, CMK'nin 231/11. maddesinde tanımlanan hükme uymayacak biçimde yazılı şekilde uygulama yapılarak, açıklanan hükmün, açıklanması geri bırakılan hükümden farklı bir ceza ve uygulamayı içermemesi gerektiği gözetilmeden, açıklanması geri bırakılan ilk hükümde adli para cezasına hükmedilmişken, açıklanan hükümde hükmedilen hapis cezasının paraya çevrilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 21.01.2016 gününde oybirliğiyle karar verildi.
