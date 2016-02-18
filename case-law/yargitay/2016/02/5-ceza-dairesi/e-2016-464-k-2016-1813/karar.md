@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/464 E. , 2016/1813 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'in yapılan yargılanması sırasında; Tekirdağ 1. Ağır Ceza Mahkemesiyle Malkara Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tekirdağ 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Malkara Asliye Ceza Mahkemesinin 07/10/2015 gün ve 2015/633 E. 2015/713 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/02/2016 tarihinde oybirliğiyle karar verildi.
