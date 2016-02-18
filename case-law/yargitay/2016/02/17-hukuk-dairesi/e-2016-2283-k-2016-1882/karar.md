@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2016/2283 E. , 2016/1882 K.
+
+"İçtihat Metni"Davacı ... A.Ş ile davalılar ..., ... aralarındaki dava hakkında...Asliye Ticaret Mahkemesinden verilen 05.11.2013 gün ve 2002/457 2013/370 sayılı hüküm dairemizin 13.10.2015 gün ve 2014/1191 2015/10509 sayılı kararı ile onanmasına karar verilmişti. Süresi içinde davalı ... tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK'nun geçici 3/2 maddesi delaletiyle 1086 sayılı HUMK'nun 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 265,00 TL para cezasının davalı Gülderen Bonomo'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 3,20 TL kalan tashihi karar harcının temyiz eden davalı Gülderen Bonomo'dan alınmasına davalıdan 18.2.2016 tarihinde oybirliğiyle karar verildi.
