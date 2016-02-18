@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/1028 E. , 2016/1928 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve iftira suçlarından sanık ...'in yapılan yargılanması sırasında; Eskişehir 1. Ağır Ceza Mahkemesiyle Eskişehir 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Eskişehir 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Eskişehir 1. Ağır Ceza Mahkemesinin 08/04/2015 gün ve 2015/160 E. 2015/160 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/02/2016 tarihinde oybirliğiyle karar verildi.
