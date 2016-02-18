@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/969 E. , 2016/1910 K.
+
+"İçtihat Metni"Terör örgütüne üye olma suçundan sanık ...'nin yapılan yargılanması sırasında; Yüksekova Ağır Ceza Mahkemesiyle Mersin 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yüksekova Ağır Ceza Mahkemesinin 30/11/2015 gün ve 2015/300 E. 2015/339 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/02/2016 tarihinde oybirliğiyle karar verildi.
