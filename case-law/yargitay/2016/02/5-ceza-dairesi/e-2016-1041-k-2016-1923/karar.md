@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/1041 E. , 2016/1923 K.
+
+"İçtihat Metni"Özel belgede sahtecilik ve zimmet suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Bakırköy 11. Ağır Ceza Mahkemesiyle Bakırköy 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 5. Asliye Ceza Mahkemesinin 25/09/2013 gün ve 2013/492 E. 2013/842 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/02/2016 tarihinde oybirliğiyle karar verildi.
