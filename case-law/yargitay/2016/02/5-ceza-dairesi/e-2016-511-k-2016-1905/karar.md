@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/511 E. , 2016/1905 K.
+
+"İçtihat Metni"Güveni kötüye kullanma, resmi belgede sahtecilik ve 5607 sayılı Yasaya muhalefet suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul Anadolu 1. Ağır Ceza Mahkemesiyle Kayseri 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kayseri 1. Ağır Ceza Mahkemesinin 06/11/2015 gün ve 2015/398 E. 2015/413 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/02/2016 tarihinde oybirliğiyle karar verildi.
