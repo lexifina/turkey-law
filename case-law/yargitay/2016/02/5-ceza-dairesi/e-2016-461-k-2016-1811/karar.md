@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/461 E. , 2016/1811 K.
+
+"İçtihat Metni"Yaralama, 6136 sayılı Yasaya muhalefet, genel güvenliğin kasten tehlikeye sokulması suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 3. Ağır Ceza Mahkemesiyle Gaziosmanpaşa 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gaziosmanpaşa 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 3. Ağır Ceza Mahkemesinin 07/12/2015 gün ve 2015/271 E. 2015/349 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/02/2016 tarihinde oybirliğiyle karar verildi.
