@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/1141 E. , 2016/2330 K.
+
+"İçtihat Metni" ... adına Av. ... ile ... Başkanlığı adına Av. ... arasındaki dava hakkında ... İş Mahkemesi’nden verilen 30.09.2014 gün ve 2014/228-2014/455 E.-K. sayılı hükmün temyiz yolu ile incelenmesi davacı vekili tarafından istenilmesi üzerine dosya incelendi, gereği düşünüldü :
+Davacı vekili tarafından dava dilekçesinde sözü edilen ve iptali talep edilen “16.12.2013 tarih ve 20072876 sayılı” davacının prim teşviklerinden yararlandırılamayacağına dair Kurum işlemine ait evrakın Kurumdan celbedilerek, Kurumdan olumsuz yanıt alınması halinde ise davacıdan/vekilinden dilekçesinde bahsettiği bu belgeyi sunması istenilerek evrak dosyaya eklendikten sonra gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu eksiklik giderilip dosya geldikten sonra incelenmesine, 18.02.2016 gününde oybirliğiyle karar verildi.
