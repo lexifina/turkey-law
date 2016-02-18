@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2015/6176 E. , 2016/1439 K.
+
+"İçtihat Metni"
+MAHKEMESİ :... Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+
+Sanığın suça konu Motorlu Taşıt Sürücü Sertifikası ile başvurarak Bakırköy İlçe Emniyet Müdürlüğü'nden (E) sınıfı sürücü belgesi aldığının iddia olunması karşısında; öncelikle belgede sahtecilik suçlarında, aldatma yeteneği bulunup bulunmadığının takdirinin mahkemeye ait olması nedeniyle, suça konu belge aslının dosya arasına getirtilip incelenmek suretiyle özelliklerinin duruşma tutanağına yazılması ve aldatma yeteneğinin olup olmadığının tartışılması, ayrıca Bakırköy İlçe Milli Eğitim Müdürlüğünün 12.08.2010 günlü yazısında suça konu sürücü belgesine dayanak teşkil eden Motorlu taşıt sürücü sertifikasının müdürlüklerince verilmediğinin belirtilmesi ve Ağrı Valiliği Merkez Atatürk İlköğretim Okulu Müdürlüğünün 04.04.2012 tarihli cevap yazısına göre, sanığın sürücü belgesi alınması için Emniyet Müdürlüğü'ne vermiş olduğu "orta dereceli" diploma kayıt örneğinin gerçeği yansıtmadığının belirtildiği, bu şekilde suç tarihinde "E" sınıfı sürücü belgesi alması için gerekli olan eğitim şartlarını taşımadığı anlaşılan ve bu durumun farkında olan sanığın suça konu sertifikanın sahte olduğunu bilmesi gerektiği hususu da tartışılmak suretiyle suç kastının değerlendirilmesi gerektiği düşünülmeden eksik soruşturma ve yeterli olmayan gerekçe ile yazılı şekilde beraatine karar verilmesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 18.02.2016 gününde oybirliğiyle karar verildi.
