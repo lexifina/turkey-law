@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2015/12161 E. , 2016/1976 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 02/04/2015 gün ve 2015/95-2015/4096 sayılı ilamıyla düzeltilerek onanmasına karar verilmiştir. Süresi içinde davacılar vekili ile davalılardan ..........ve ..... vekili tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’un 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Temyiz ilamında bildirilen gerektirici nedenler karşısında tarafların Hukuk Usulü Muhakemeleri Kanunu'nun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan karar düzeltme isteğinin reddine ve aynı Kanun'un 442/3. ve 4421 sayılı Kanun'un 2. ve 4/b-1. maddeleri gereğince takdiren 261,00'er TL para cezasının karar düzeltme isteyenlerden alınarak hazineye gelir kaydedilmesine ve aşağıda yazılı ret karar harcının 60,80 TL'sinin davacılara, 60,80 TL'sinin de tashihi karar talep eden davalılara davalılara yükletilmesine, peşin alınan harçların bundan mahsubuna 18/02/2016 gününde oybirliğiyle karar verildi.
