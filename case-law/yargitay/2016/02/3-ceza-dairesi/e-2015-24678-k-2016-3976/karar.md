@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2015/24678 E. , 2016/3976 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanık hakkında, TCK'nin 53. maddesinde belirtilen hak yoksunluğu açısından, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas- 2015/85 karar sayılı iptal kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmleyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında tekerrür hükümleri uygulanırken, 5275 sayılı Kanunun 108/2 ve 5237 sayılı TCK'nin 58/7. maddeleri dikkate alınarak, tekerrüre esas mahkumiyetlerden en ağır cezayı içeren ... Ağır Ceza Mahkemesinin 09.02.2010 tarihinde kesinleşmiş, 19.12.2006 tarih ve 2005/13 esas 2005/480 karar sayılı ilamıyla hükmolunan 8 yıl 4 ay hapis cezasına ilişkin mahkumiyet hükmünün tekerrüre esas alınması gerektiği gözetilmeden, ... Asliye Ceza Mahkemesinin 08.07.2009 tarihinde kesinleşmiş, 30.06.2009 tarih ve 2009/320 esas 2009/559 karar sayılı ilamıyla hükmolunan 2 yıl 1 ay hapis cezasının tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, tekerrüre ilişkin fıkrasının hükümden çıkarılarak ".... Asliye Ceza Mahkemesinin sanık hakkında 2005/13 esas- 2005/480 karar sayılı ilamındaki 8 yıl 4 ay hapis cezasının tekerrüre esas alınarak sanığa verilen hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine, TCK'nin 58/7. maddesi gereği cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" şeklinde değiştirilmesi ve tekerrüre esas alınan cezanın miktarı yönünden CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkı dikkate alınmak suretiyle hükmün DÜZELTİLEREK ONANMASINA, 19.02.2016 gününde oybirliğiyle karar verildi.
