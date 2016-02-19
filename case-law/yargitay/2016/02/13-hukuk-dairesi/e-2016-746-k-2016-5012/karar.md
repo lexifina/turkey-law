@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2016/746 E. , 2016/5012 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi(Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, dava dışı şahsın davalı ...'den satın aldığı işyerine ait hak ve borçları temliken aldığını, dava konusu işyerinin sözleşmede kararlaştırılan 30 ayık sürede teslim edilmemesi nedeniyle kendisine ait kira kaybı ödenmesi gerektiğini ileri sürerek kira kaybı olarak 3500 TL'nin tahsilini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, Tüketici Mahkemesi sıfatıyla yapılan yargılama sonunda davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-6502 Sayılı Tüketicinin Korunması Hakkında Kanunun 3. maddesine göre tüketici; ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, tüketici işlemi; mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.
+6502 sayılı yasanın 73. maddesi, bu Kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür.
+Bir hukuki işlemin sadece 6502 Sayılı yasada düzenlenmiş olması tek başına o işlemden kaynaklanan uyuşmazlığın tüketici mahkemesinde görülmesini gerektirmez. Bir hukuki işlemin 6502 sayılı yasa kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir. Eldeki davada davacı davalının sözleşmeye konu işyerini sözleşmede kararlaştırılan sürede teslim edilmediğinden bahisle oluştuğunu iddia ettiği kira kaybının tahsilini istemiştir. Davaya konu taşınmaz işyeri vasfında olduğundan davacı 6502 sayılı yasada tanımlanan tüketici sıfatını taşımamaktadır. Satım sözleşmesinden kaynaklanan uyuşmazlıkların 6502 sayılı yasa kapsamında olması için mutlak surette taraflardan en az birisinin tüketici vasfını taşıması gerekir. Somut uyuşmazlıkta davacı, Tüketicinin Korunması Hakkında Kanun'da tanımı yapılan tüketici kapsamında olmadığından, taraflar arasındaki ilişkinin 6502 sayılı yasa kapsamı dışında kaldığı anlaşılmaktadır. Taraflar arasındaki uyuşmazlık, Tüketicinin Korunması Hakkındaki Kanun kapsamı dışında kaldığına göre davaya bakma hususunda genel mahkemeler görevlidir. Eldeki dava Tüketicinin Korunması Hakkınki Kanun kapsamında bulunmadığından mahkemece genel mahkeme sıfatıyla davaya bakılarak hasıl olacak sonuca uygun karar verilmesi gerekir. Mahkemenin değinilen bu yönü gözardı ederek Tüketici Mahkemesi sıfatıyla davaya bakarak yazılı şekilde karar vermiş olması usul ve yasaya aykırıdır. Bozmayı gerektirir.
+2-Bozma nedenine göre davalının diğer temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan kararın BOZULMASINA, (2) numaralı bent uyarınca davalının diğer temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, 19.02.2016 gününde oybirliğiyle karar verildi.
