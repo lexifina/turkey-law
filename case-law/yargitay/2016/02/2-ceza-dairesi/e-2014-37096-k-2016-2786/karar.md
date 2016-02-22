@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2014/37096 E. , 2016/2786 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Mahkemenin 30/12/2008 tarih, 2006/149 E ve 2008/619 K sayılı kararına yönelik temyiz isteminin daha önce Yargıtay 13. Ceza Dairesi tarafından incelenip, 30/10/2013 gün, 2012/20529 E – 2013/30481 K sayılı ilamı ile bozulmasına karar verilmesi üzerine, temyize konu kararın verilmiş olmasına göre temyiz incelemesi, Yargıtay Kanunu'nun 14. maddesi ve Yargıtay Büyük Genel Kurulu'nun 24/01/2014 gün ve 2014/1 sayılı kararı uyarınca Yargıtay 13. Ceza Dairesinin görevi dahilinde olduğundan; Dairemizin GÖREVSİZLİĞİNE ve dosyanın ilgili Daireye gönderilmesine, 22/02/2016 gününde oybirliğiyle karar verildi.
