@@ -1,0 +1,10 @@
+23. Hukuk Dairesi 2016/629 E. , 2016/961 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : Asliye Hukuk Mahkemesi
+-KARAR-
+
+Temyiz dilekçesinin verilme usulü HUMK'nın 434. maddesinde açıklanmış olup, buna göre harca tabi ise temyiz dilekçesinin temyiz defterine kayıt ettirilip, temyiz harcının yatırılmış olması gerekmektedir. Temyiz defterine kayıt ettirilip,harcı alınmayan temyiz dilekçeleri bakımından çözüm getiren 21.05.1985 gün ve 1984/5 Esas, 1985/1 Karar sayılı Yargıtay İçtihadı Birleştirme Kararında, harca tabi olmasına rağmen hesap edilip ilgilisinden alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da HUMK'nın 434/3. maddesinde öngörülen eksik harç ödenmesi ile ilgili işlemin kıyasen uygulanması ve bu durumda temyiz isteminin, temyiz defterine kaydedildiği tarihte yapılmış sayılması gerektiği açıklanmıştır.
+Hükmü temyiz eden davacı vekili tarafından verilen temyiz dilekçesi, Hukuk Muhakemeleri Kanunu Yönetmeliği'nin 48. maddesi uyarınca temyiz defterine kaydedilmiş ise de, davacının talebinin iki ayrı takip dosyasındaki alacaklarını kapsadığı, bu sebeple her bir dosya bakımından ayrı ayrı temyiz harcı yatırılması gerekirken sadece tek dosya için temyiz harcı yatırıldığı, diğer dosyalar için temyiz başvuru ve temyiz karar harcının yatırıldığına dair bilgi ve belge bulunmadığı anlaşıldığından, davacı vekilince diğer takip dosyası için temyiz başvuru ve temyiz karar harcı yatırılmışsa buna ilişkin belgenin eklenmesi, yatırılmamışsa hangi dosya için anılan harçlar yatırıldığına ilişkin anılan taraf vekilinden yazılı açıklama alındıktan sonra anılan harçlar yatırılmayan dosya yönünden temyiz başvuru ve temyiz karar harcı yatırılması için davacı vekiline HUMK`nın 434/3. maddesi uyarınca muhtıra çıkarılması, sonucuna göre gerektiğinde aynı hüküm uyarınca mahkemece bir karar verilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 22.02.2016 tarihinde oybirliğiyle karar verildi.
