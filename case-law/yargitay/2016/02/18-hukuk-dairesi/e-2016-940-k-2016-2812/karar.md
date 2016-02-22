@@ -1,0 +1,10 @@
+18. Hukuk Dairesi 2016/940 E. , 2016/2812 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, 01.05.2011 günlü toplu yapı temsilciler kurulu kararının iptali istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Dairenin 23.11.2015 günlü geri çevirme kararında; dava konusu sitenin birden fazla parsel üzerinde kurulu olduğunun, sözü edilen sitede 5711 sayılı Yasa ile değişik 634 sayılı Kat Mülkiyeti Yasası hükümlerine göre toplu yapı yönetimine geçilip geçilmediği, geçilmiş ise tarihi, 5711 sayılı Yasa ile değişik Kat Mülkiyeti Yasasının 66 ve 67. maddeleri gereğince toplu yapıyı oluşturan imar parselleri ve ortak yerlerin tapuda birbirleriyle bağlantıları sağlanmak suretiyle irtibatlandırılıp irtibatlandırılmadığı sorularak buna ilişkin tüm maliklerini de gösterir şekilde tapu kayıtlarının ve (dosyada mevcut yönetim planında ada ve parsel numarası bulunmadığı, davacı tarafından ibraz edilen yönetim planının da bundan farklı olduğu dikkate alınarak) toplu yapı yönetim planı örneğinin, toplu yapı kurulmamış ise ilgili ada ve parsellere ait yönetim planı örneklerinin tapu müdürlüğünden getirtilmesi ve yine davacılardan ..., ..., ..., ... ve ...'ın dava konusu sitede kat maliki olup olmadığının sorularak kat maliki iseler buna ilişkin tapu kayıtlarının tapu müdürlüğünden getirtilerek dosyaya konulması istenilmiş olduğu halde, mahkemece dosyanın Yargıtay ..Hukuk Dairesince ....Hukuk Dairesine incelemesi yapılmak üzere gönderildiği, sehven mahkemeye iade edildiği biçiminde tutanak tutularak herhangi bir işlem yapılmadan dosyanın Dairemizce gönderildiği anlaşılmış olmakla bu kez mahkemece Dairemizin 23.11.2015 gün ve 2015/2740 Esas-16958 Karar sayılı geri çevirme kararının gereği yerine getirilerek istenilen bilgi ve belgelerin dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 22.02.2016 gününde oybirliğiyle karar verildi.
