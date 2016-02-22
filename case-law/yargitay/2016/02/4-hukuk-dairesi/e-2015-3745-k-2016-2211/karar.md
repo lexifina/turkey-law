@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2015/3745 E. , 2016/2211 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı .. aleyhine 17/06/2013 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 13/01/2015 günlü kararın Yargıtay’ca incelenmesi davacı ve davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, davalı .. tarafından inşa edilen set nedeniyle uğranılan maddi zararın ödetilmesi istemine ilişkindir. Mahkemece, istemin kısmen kabulüne karar verilmiş, hüküm; davacı ve davalı ... vekili tarafından temyiz edilmiştir.
+Davacı, davalı idare tarafından ... üzerinde setler yapılması nedeniyle taşınmazında bulunan çeşitli meyve ağaçlarının su altında kalarak zarar gördüğünü iddia ederek, uğranılan zararın giderilmesi isteminde bulunmuştur.
+Davalı, davanın reddi gerektiğini savunmuştur.
+Mahkemece, bilirkişi raporu esas alınarak istemin kısmen kabulüne karar verilmiştir.
+Davalı .. bir kamu tüzel kişiliği olup, kural olarak işlem ve eylemleri kamusal nitelik taşır. Somut olayda, davalının yasa ile kendisine verilmiş bulunan görevi gereği gibi yerine getirmediği ileri sürülmüştür. Görevin hiç veya gereği gibi yerine getirilmemesi hizmet kusuru niteliğindedir. İdare’nin hizmet kusurundan doğan zararlardan dolayı, İdari Yargılama Usulü Kanunu'nun 2/1-b maddesi gereğince İdare’ye karşı idari yargı yerinde tam yargı davası açılması gerekir. Görev sorunu, açıkça veya hiç ileri sürülmese de kendiliğinden (re’sen) dikkate alınır. 6100 sayılı ..'nın 114. maddesinde de yargı yolu dava şartları arasında sayılmış olup dava şartlarının mevcudiyeti mahkemece yargılamanın her aşamasında kendiliğinden gözetilecektir. Bu durumda; mahkemece dava dilekçesinin yargı yolu bakımından reddine karar verilmesi gerekirken, işin esasının incelenmesi doğru görülmemiş, kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre tarafların diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve taraflardan peşin alınan harçların istekleri halinde geri verilmesine 22/02/2016 gününde oybirliğiyle karar verildi.
