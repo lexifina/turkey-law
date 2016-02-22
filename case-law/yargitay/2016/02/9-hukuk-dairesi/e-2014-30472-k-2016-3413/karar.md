@@ -1,0 +1,43 @@
+9. Hukuk Dairesi 2014/30472 E. , 2016/3413 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İŞ MAHKEMESİ
+#
+
+DAVA : Davacı, kıdem tazminatı, ihbar tazminatı ile yıllık izin ücreti, fazla mesai ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hüküm süresi içinde davacı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+A) Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin 25.03.2011 tarihinde rahatsızlanarak taksiciler tarafından hastaneye kaldırıldığı, aynı gün telefonla şirket yetkililerine bilgi verildiği, doktor raporunu 31.03.2011 tarihinde şirkete götürdüğünde yetkililerin raporu kabul etmediklerini ve işine son verildiğinin bildirildiğini, iş sözleşmesinin böylece işverence haksız olarak feshedildiğini ileri sürerek kıdem ve ihbar tazminatları ile yıllık izin ve fazla çalışma ücretlerinin ödetilmesine karar verilmesini istemiştir.
+B) Davalı Cevabının Özeti:
+Davalı vekili, davacının 01.04.2011 tarihinde doktor raporu sona erdiği halde 12.04.2011 tarihine kadar işe gelmemesi üzerine iş akdinin 12.04.2011 tarihli ihtarname ile devamsızlık nedeniyle feshedildiğini savunarak davanın reddine karar verilmesini istemiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, raporun davalı şirket yetkililerince kabul edilmeyerek işine son verildiğinin bildirildiği iddia edilmişse de bu hususu ispata yarayacak herhangi bir delilin sunulamadığı raporun kabul edilememesi üzerine davacı tarafından herhangi bir işlemin yapılmadığı, raporun iadeli taahhütlü posta ile ya da noter marifeti ile gönderilmesi veya bölge çalışma müdürlüğüne başvuruda bulunulması gibi yöntemlerin denenmemiş olduğu, davalı şirket tarafından keşide edilen 01.04.2011 tarihli ihtarnamenin tebliğine kadar davalı şirkete yazılı bir başvurunun yapılmamış olduğu, iş akdinin tazminat kazanacak şekilde fesh edilmediği gerekçesiyle davacının kıdem ve ihbar tazminatlarının reddine, fazla mesai yapıldığı hususunun ispatlanamadığı gerekçesiyle bu istemin de reddine karar verilmiş, yıllık izin ücreti istemi ise hüküm altına alınmıştır.
+D) Temyiz:
+Kararı davacı temyiz etmiştir.
+E) Gerekçe:
+1- Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davacının aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+
+2- İş sözleşmesinin, işçinin devamsızlıkta bulunması nedeniyle işverence haklı olarak feshedilip feshedilmediği noktasında taraflar arasında uyuşmazlık söz konusudur.
+4857 sayılı İş Kanununun 25 inci maddesinin (II) numaralı bendinin (g) alt bendinde, “işçinin işverenden izin almaksızın veya haklı bir sebebe dayanmaksızın ardı ardına iki işgünü veya bir ay içinde iki defa herhangi bir tatil gününden sonraki iş günü yahut bir ayda üç işgünü işine devam etmemesi” halinde, işverenin haklı fesih imkanının bulunduğu kurala bağlanmıştır.
+İşverenin ücretli ya da ücretsiz olarak izin verdiği bir işçinin, izin süresince işyerine gitmesi beklenemeyeceğinden, bu durumda bir devamsızlıktan söz edilemez. Ancak yıllık izin zamanını belirlemek işverenin yönetim hakkı kapsamında olduğundan, işçinin kendiliğinden ayrılması söz konusu olamaz. İşçinin yıllık iznini kullandığını belirterek işyerine gelmemesi, işverence izinli sayılmadığı sürece devamsızlık halini oluşturur
+İşçinin işe devamsızlığı, her durumda işverene haklı fesih imkanı vermez. Devamsızlığın haklı bir nedene dayanması halinde, işverenin derhal ve haklı nedenle fesih imkanı bulunmamaktadır. İşçinin hastalığı, aile fertlerinden birinin ya da yakınlarının ölümü veya hastalığı, işçinin tanıklık ve bilirkişilik yapması gibi haller, işe devamsızlığı haklı kılan nedenlerdir. Mazeretin ispatı noktasında, sahteliği ileri sürülüp kanıtlanmadığı sürece özel sağlık kuruluşlarından alınan raporlara da değer verilmelidir.
+Devamsızlık süresi, ardı ardına iki işgünü veya bir ay içinde iki defa herhangi bir tatil gününden sonraki iş günü ya da bir ayda üç işgünü olmadıkça, işverenin haklı fesih imkanı yoktur. Belirtilen işgünlerinde hiç çalışmamış olunması gerekir. Devamsızlık saatlerinin toplanması suretiyle belli bir gün sayısına ulaşılmasıyla işverenin haklı fesih imkanı doğmaz.
+Devamsızlık, işçinin işine devam etmemesi halidir. İşyerine gittiği halde iş görme borcunu ifaya hiç başlamayan bir işçi devamsızlıkta bulunmuş sayılmamalıdır. İşçinin yapmakla yükümlü olduğu ödevleri hatırlatıldığı halde yapmamakta ısrar etmesi ayrı bir fesih nedeni olup, bu durumda 4857 sayılı Yasanın 25/II-h maddesi uyarınca değerlendirme yapılmalıdır.
+Maddede geçen “bir ay” ifadesi takvim ayını değil ilk devamsızlıktan sonra geçecek olan bir ayı ifade eder. İlk devamsızlığın yapıldığı gün ayın kaçıncı günüyse takip eden ayın aynı günü bir aylık süre sona erer. Son ayda ilk devamsızlığının gerçekleştiği günün bulunmaması halinde son ayın son günü bir aylık süre dolmuş olur. Sonraki devamsızlıklar ise takip eden aylık dönemler içinde değerlendirilir.
+İşgünü, işçi bakımından çalışılması gereken gün olarak anlaşılmalıdır. İş sözleşmesinde, genel tatil günlerinde çalışılacağına dair bir kural mevcutsa, bu taktirde söz konusu günlerde çalışılmaması da işverene haklı fesih imkanı tanır.
+İşyerinde Cumartesi günü iş günü ise belirtilen günde devamsızlık da diğer koşulların varlığı halinde haklı fesih nedenini oluşturabilir
+İş sözleşmesinin askıya alınması durumunda, işçinin çalışması gereken günde işe başlamaması da devamsızlık olarak değerlendirilmelidir
+Somut uyuşmazlıkta, davacının rapor akabinde işyerine gittiğinde işyeri yetkilileriyle yaşanan tartışma sonrasında işine sözlü olarak son verildiği ve böylece iş akdinin işveren tarafından haksız olarak sonlandırıldığı anlaşılmakla, davacının kıdem ve ihbar tazminatlarının kabulü gerekirken reddi hatalıdır.
+3- Davacı işçinin fazla çalışma yapıp yapmadığı konusunda taraflar arasında uyuşmazlık bulunmaktadır.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. Ücret bordrolarına ilişkin kurallar burada da geçerlidir. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları delil niteliğindedir. Ancak, fazla çalışmanın yazılı belgelerle kanıtlanamaması durumunda tarafların, tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille yapılabilir. Bordroların imzalı ve ihtirazi kayıtsız olması durumunda, işçinin bordroda belirtilenden daha fazla çalışmayı yazılı belge ile kanıtlaması gerekir. İşçiye bordro imzalatılmadığı halde, fazla çalışma ücreti tahakkuklarını da içeren her ay değişik miktarlarda ücret ödemelerinin banka kanalıyla yapılması durumunda, ihtirazi kayıt ileri sürülmemiş olması, ödenenin üzerinde fazla çalışma yapıldığının yazılı delille ispatlanması gerektiği sonucunu doğurmaktadır.
+Günlük çalışma süresinin onbir saati aşamayacağı Kanunda emredici şekilde düzenlendiğine göre, bu süreyi aşan çalışmaların denkleştirmeye tabi tutulamayacağı, zamlı ücret ödemesi veya serbest zaman kullanımının söz konusu olacağı kabul edilmelidir.
+Yine işçilerin gece çalışmaları günde yedi buçuk saati geçemez (İş Kanunu, Md. 69/3). Bu durum günlük çalışmanın, dolayısıyla fazla çalışmanın sınırını oluşturur. Gece çalışmaları yönünden, haftalık kırkbeş saat olan yasal çalışma sınırı aşılmamış olsa da günde yedibuçuk saati aşan çalışmalar için fazla çalışma ücreti ödenmelidir. Dairemizin kararları da bu yöndedir
+Somut uyuşmazlıkta, davacı tanığı Yaşar Kerem Köse'nin ve davalı tanığı İbrahim Akçay'ın beyanlarından davacının fazla mesai yaptığı anlaşılmakla anılan tanık beyanlarına göre hesaplama yapılarak sonuca gidilmesi gerekirken fazla mesai isteminin reddi hatalıdır.
+F) Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 22.02.2016 tarihinde oybirliğiyle karar verildi.
