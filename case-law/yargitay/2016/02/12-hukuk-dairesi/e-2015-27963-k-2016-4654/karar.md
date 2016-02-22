@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/27963 E. , 2016/4654 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değilse de;
+Alacaklı tarafından kredi sözleşmesine dayalı olarak genel haciz yoluyla başlatılan ilamsız takibe karşı borçlunun, sair şikayetinin yanı sıra yasal süresi içerisinde icra müdürlüğüne sunduğu itiraz dilekçesi ile borca ve ferilerine itiraz etmesine rağmen icra müdürlüğünce takip işlemlerine devam edilip haciz yapıldığını belirterek hacizlerin kaldırılması istemiyle icra mahkemesine başvurduğu, mahkemece talebin reddine karar verildiği görülmüştür.
+19.10.2005 tarih ve 5411 sayılı Bankacılık Kanunu’nun 138/4. maddesinde; “Fonun alacaklı olduğu ve 2004 sayılı İcra İflas Kanunu uyarınca yapılan takiplerde, borçlular tarafından yapılan itirazlar satış dışında takip işlemlerini durdurmaz” hükmüne yer verilmiştir. Fon alacaklarının takip ve tahsiline ilişkin olarak getirilen bu istisnai düzenlemeden, anılan Kanunun 143. maddesinde belirtilen varlık yönetim şirketleri yararlanamaz. Bu nedenle olaya 5411 sayılı Bankacılık Kanunu'nun 138/4. maddesinin uygulanması yerinde olmayıp, borçlunun takibe karşı yasal süresi içerisinde yaptığı itirazın dikkate alınarak buna göre işlem tesisi gerekmektedir.
+O halde mahkemece, yukarıda yapılan açıklamalar doğrultusunda borçlunun bu yöndeki şikayetinin kabulüne karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22/02/2016 gününde oybirliğiyle karar verildi.
