@@ -1,0 +1,14 @@
+19. Ceza Dairesi 2015/19546 E. , 2016/2217 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5846 Sayılı Kanuna Aykırılık
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+5271 sayılı CMK'nın 231. maddesinde düzenlenen "suçun işlenmesiyle mağdurun veya kamunun uğradığı zararı aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi" ve diğer objektif ve sübjektif koşulların varlığı halinde, CMK'nın 231/5. madde ve fıkrası gereğince, sanık hakkında aynı Kanun'un 231/6-c maddesi de değerlendirilerek tespit edilen söz konusu zararın giderilmesi durumunda hükmün açıklanmasının geri bırakılmasına karar verilebileceği anlaşılmaktadır.
+Yargıtay Ceza Genel Kurulunun 03.02.2009 tarih ve ... Esas, ...sayılı kararında; "hükmün açıklanmasının geri bırakılmasının objektif koşullarından biri olan zarardan kast edilen maddi zarar olup, bu zararın belirlenmesinde teknik bilgiye ihtiyaç duyulmayan hallerde hakim, kanaat verici basit bir araştırma yaparak zararı belirlemelidir." denilmektedir.
+Bu ilkeler çerçevesinde, her olaya özgü ayrı değerlendirme yapılarak, maddi zararın kanaat verici basit bir araştırma ile tespit edilebilmesi halinde zararın giderilebilmesi koşulundan bahsedilebileceği, somut olayda suçun işlenmesi ile ortaya çıkan ölçülebilir bir zarar bulunmadığı gözetilmeden "meydana gelen zararın giderilmediği" gerekçesiyle sanık hakkında CMK'nın 231. maddesinin uygulanmasına yer olmadığına karar verilmiş ise de sanığın hükmün açıklanmasının geri bırakılmasına engel kasıtlı suçtan mahkumiyetinin bulunması sonuca etkili görülmemiş ve sanık hakkında 5846 sayılı Kanun'un 71/1. maddesi uyarınca seçimlik cezalardan hapis cezası tercih edildiği halde, 5237 sayılı TCK'nın 50/2. maddesi gereğince seçimlik cezalardan hapis cezasına hükmedilmişse bu cezanın artık para cezasına çevrilemeyeceği hususu nazara alınmadan hapis cezasının adli para cezasına çevrilmesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yükletilen suçun sanık tarafından işlendiğinin kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanun'da öngörülen suç tipine uyduğu,
+Cezanın kanuni bağlamda uygulandığı,
+Anlaşıldığından, sanığın temyiz nedenleri yerinde görülmemiş olmakla, tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA, 22.02.2016 tarihinde oybirliğiyle karar verildi.
