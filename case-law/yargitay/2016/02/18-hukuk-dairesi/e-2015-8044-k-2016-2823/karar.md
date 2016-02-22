@@ -1,0 +1,9 @@
+18. Hukuk Dairesi 2015/8044 E. , 2016/2823 K.
+
+"İçtihat Metni"
+Davacılar ... vd. ile davalı ... aralarındaki ... İli ...İlçesi 75.Yıl Mahallesi 4196 ada 7 parsel sayılı taşınmazın kamulaştırmasız el koyma nedenine dayalı olarak bedelinin tahsili davasına dair ... 1. Asliye Hukuk Mahkemesinden verilen 16.07.2014 günlü ve 2014/24-2014/338 sayılı hükmün bozulması hakkında Dairece verilen 16.12.2014 günlü ve 2014/20488-18391 sayılı ilama karşı davacılar vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacılar vekilinin karar düzeltme istemi üzerine dosya ve eklerinin yeniden incelenmesi sonucunda, mahkeme kararının aşağıda eklenen 2.bentte açıklanan nedenle de bozulması gerektiği anlaşılmakla davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 16.12.2014 gün ve 2014/20488 Esas- 2014/18391 Karar sayılı ilamının "Şöyle ki;" ibaresinden sonra gelen paragraf başına (1) numarası verilmek ve bozma ilamının son paragrafından önceki satır başına 2.bent olarak "2-Ayrıca; 2942 Sayılı Kamulaştırma Kanunu'nun 6487 sayılı Kanunla değiştirilen Geçici 6.maddesinin onikinci ve onüçüncü fıkraları 13.03.2015 tarihli Resmi Gazete'de yayımlanan... Mahkemesi'nin 13.11.2014 tarih, 2013/95 Esas ve 2014/176 Karar sayılı kararıyla iptal edildiğinden; 04.11.1983 tarihinden sonra el koyulan taşınmazlar yönünden, kamulaştırmasız el koyma nedeniyle açılan davalarda, mahkeme ve icra harçları ile her türlü vekalet ücretinin nispi olarak uygulanması gerektiğinden de hükmün bozulması gerekmiştir." kısmının eklenmesi suretiyle mahkeme kararının yukarıda 2. bentte açıklanan nedenle de bozulması yönünde ilave bozma maddesi yazılmasına, davacılar vekilinin sair karar düzeltme istemlerinin reddine, karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 22.02.2016 gününde oybirliğiyle karar verildi.
