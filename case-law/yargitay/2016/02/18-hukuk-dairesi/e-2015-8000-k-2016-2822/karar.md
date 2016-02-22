@@ -1,0 +1,10 @@
+18. Hukuk Dairesi 2015/8000 E. , 2016/2822 K.
+
+"İçtihat Metni"
+Davacı ... ile davalı ... aralarındaki ... İli ... İlçesi...Mahallesi 6391 ada 20 parsel sayılı taşınmazın kamulaştırmasız el koyma nedenine dayalı olarak bedelinin tahsili davasına dair ... 2. Asliye Hukuk Mahkemesinden verilen 19.12.2013 günlü ve 2012/736-2013/745 sayılı hükmün bozulması hakkında Dairece verilen 25.11.2014 günlü ve 2014/8853-2014/16943 sayılı ilama karşı davalı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davalı vekilinin karar düzeltme istemi üzerine dosya ve eklerinin yeniden incelenmesi sonucunda, mahkeme kararının aşağıda eklenen 4.bentte açıklanan nedenle de bozulması gerektiği anlaşılmakla davalı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 25.11.2014 gün ve 2014/8853 Esas- 16943 Karar sayılı ilamının 3. bendinden sonraki satır başında yer alan "Doğru görülmemiştir" ibaresinden önceki satır başına 4.bent olarak;
+"4-2942 Sayılı Kamulaştırma Kanunu'nun 6487 sayılı Kanunla değiştirilen Geçici 6.maddesinin onikinci ve onüçüncü fıkraları 13.03.2015 tarihli Resmi Gazete'de yayımlanan ... Mahkemesi'nin 13.11.2014 tarih, 2013/95 Esas ve 2014/176 Karar sayılı kararıyla iptal edildiğinden; 04.11.1983 tarihinden sonra el koyulan taşınmazlar yönünden, kamulaştırmasız el koyma nedeniyle açılan davalarda, mahkeme ve icra harçları ile her türlü vekalet ücretinin nispi olarak uygulanması gerektiği yasal düzenlemesi karşısında nispi harç yerine maktu harç alınmasına karar verilmesi ve davalı yararına nispi vekalet ücreti yerine maktu vekalet ücreti takdiri" kısmının eklenmesi suretiyle mahkeme kararının yukarıda 4. bentte açıklanan nedenle de bozulması yönünde ilave bozma maddesi yazılmasına, davalı vekilinin sair karar düzeltme istemlerinin reddine, karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 22.02.2016 gününde oybirliğiyle karar verildi.
