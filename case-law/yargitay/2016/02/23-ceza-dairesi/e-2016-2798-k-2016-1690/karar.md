@@ -1,0 +1,8 @@
+23. Ceza Dairesi 2016/2798 E. , 2016/1690 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 168/2, 62, 52/2, 53 maddeleri uyarınca 6 ay 20 gün hapis ve 660,00 TL. adli para cezası, hak yoksunluğu,
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın üzerine atılı dolandırıcılık suçunun 20.02.2005 olan suç tarihinden temyiz inceleme gününe kadar zamanaşımı bakımından lehe olan 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık kesintili dava zamanaşımının dolduğu anlaşıldığından; 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca hükmün BOZULMASINA, ancak, bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak 5271 sayılı CMK’nın 223/8. maddesi gereğince sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 22.02.2016 tarihinde oybirliğiyle karar verildi.
