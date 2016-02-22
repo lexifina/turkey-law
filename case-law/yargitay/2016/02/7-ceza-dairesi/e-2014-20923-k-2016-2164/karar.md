@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/20923 E. , 2016/2164 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Temyiz incelemesine konu bu dosyaya ilişkin suç tarihinin 04/04/2010, iddianame düzenleme tarihinin ise 25/10/2010 olduğu, dairemizin 2013/10809 esası ile 12/02/2014 tarihinde red ve düzeltilerek onanmasına karar verilen ... Asliye Ceza Mahkemesi'nin 2010/214 Esas ve 2011/10 Karar sayılı dosyasına ilişkin suç tarihinin 05/03/2010, iddianame düzenleme tarihinin ise 28/06/2010 olduğu, dairemizin 2013/10787 esası ile 10/02/2014 tarihinde düzeltilerek onanmasına karar verilen ... Asliye Ceza Mahkemesi'nin 2010/269 Esas ve 2011/75 Karar sayılı dosyasına ilişkin suç tarihinin 14/04/2010, iddianame düzenleme tarihinin ise 09/07/2010 olduğu, yine dairemizin 2013/5364 esası ile 16/01/2014 tarihinde red ve düzeltilerek onanmasına karar verilen ... Asliye Ceza Mahkemesi'nin 2010/199 Esas ve 2010/682 Karar sayılı dosyasına ilişkin suç tarihinin 29/03/2010, iddianame düzenleme tarihinin ise 11/05/2010 olduğu, sanığın anılan dosyalardaki eylemleri ile temyiz incelemesine konu dava dosyasındaki eyleminin benzer suç vasfına yönelik olduğu gözetilerek; dairemizce karar verilen dosyalar bu dosya içine konularak incelemeye konu dosya ile birlikte TCK 43 maddesinin uygulanıp uygulanmayacağının değerlendirilmesinin gerekmesi,
+Bozmayı gerektirmiş olup sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasa'nın 8/1 maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nin 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 22/02/2016 tarihinde oybirliğiyle karar verildi.
