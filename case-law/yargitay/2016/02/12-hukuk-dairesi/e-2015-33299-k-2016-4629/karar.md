@@ -1,0 +1,16 @@
+12. Hukuk Dairesi 2015/33299 E. , 2016/4629 K.
+
+"İçtihat Metni"MAHKEMESİ : İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 31/03/2015 tarih, 2015/.....Karar sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi.... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu vekili, icra mahkemesine başvurarak ihalenin feshini talep etmiş, mahkeme; aynı konuda açılan.... 2. İcra Hukuk Mahkemesi’nin 2014/504-416 E.K. sayılı dosyasını gerekçe göstererek kesin hüküm nedeniyle istemin reddine karar vermiştir.
+İcra mahkemesi kararlarının, maddi anlamda kesin hüküm teşkil etmeseler de, kendi aralarında kesin hüküm oluşturdukları uygulamada kabul edilmektedir.
+HMK 303/1 maddesi “Bir davaya ait şeklî anlamda kesinleşmiş olan hükmün, diğer bir davada maddi anlamda kesin hüküm oluşturabilmesi için, her iki davanın taraflarının, dava sebeplerinin ve ilk davanın hüküm fıkrası ile ikinci davaya ait talep sonucunun aynı olması gerekir.” şeklinde düzenlemiştir.
+HMK 114/1-i maddesi uyarınca kesin hüküm dava şartı olup, HMK 115/2 maddesi, dava şartı noksanlığı nedeniyle davanın usulde reddedilmesini zorunlu kılmıştır.
+.... İcra Hukuk Mahkemesi’nin 2014/504-416 E.K. sayılı dosyasının incelenmesinde; iş bu dosyada ihalenin feshi talebinde bulunan... Tütün … Ltd. Şti vekili tarafından 25.08.2014 tarihinde yapılan şikayette, ipotek veren taşınmaz maliki ... Tütün … Ltd. Şti.ne kıymet takdiri ve satış ilanının usulsüz tebliğ edildiğinden bahisle usulsüz tebligatların iptali ile satışın durdurulması talep edilmiştir.
+Şikayet ve takip dosyasının incelenmesinde ise, ihalenin 17.09.2014 tarihinde yapıldığı,...Tütün … Ltd. Şti vekilince, ipotek veren taşınmaz maliki... Tütün … Ltd. Şti.ne kıymet takdiri ve satış ilanının usulsüz tebliğ edilmesi ve diğer iddialar ileri sürülerek ihalenin feshi talebinde bulunulduğu görülmüştür.
+Bu durumda, ... 2. İcra Hukuk Mahkemesi’nin 2014/504-416 E.K. sayılı dosyasındaki talep ile temyiz incelemesine konu ... 1. İcra Hukuk Mahkemesi’nin 2014/420-552 E.K. sayılı dosyasındaki taleplerin farklı olduğu gibi... 1. İcra Hukuk Mahkemesi’nin 2014/420-552 E.K. sayılı dosyasında ihalenin feshi sebepleri için öne sürülen farklı iddialarında bulunduğu anlaşıldığından.... 2. İcra Hukuk Mahkemesi’nin 2014/504-416 E.K. sayılı dosyası iş bu şikayet dosyası için kesin hüküm teşkil etmez.
+O halde, mahkemece, borçlu .... Tütün … Ltd. Şti.nin ihalenin feshine yönelik iddialarının incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken kesin hüküm nedeniyle istemin reddi isabetsiz olup, kararın bu nedenle bozulması gerekirken Dairemizce onandığı anlaşılmakla borçlunun karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ : Borçlunun karar düzeltme isteminin kabulü ile Dairemizin 31.03.2015 tarih ve 2015/... K. sayılı onama ilamının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 22/02/2016 gününde oybirliğiyle karar verildi.
+
+UE
