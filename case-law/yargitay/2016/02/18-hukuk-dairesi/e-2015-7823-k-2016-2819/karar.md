@@ -1,0 +1,9 @@
+18. Hukuk Dairesi 2015/7823 E. , 2016/2819 K.
+
+"İçtihat Metni"
+Davacılar ... vd. ile davalılar ... Büyükşehir Belediye Başkanlığı vd. aralarındaki ... İli ..... Mahallesi 632 ada 12 parsel sayılı taşınmazın kamulaştırmasız el koyma nedenine dayalı olarak bedelinin tahsili davasına dair ... 4. Asliye Hukuk Mahkemesinden verilen 15.04.2013 günlü ve 2012/7-2013/182 sayılı hükmün bozulması hakkında Dairece verilen 27.11.2014 günlü ve 2014/16893-17064 sayılı ilama karşı davalı ... Belediye Başkanlığı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davalı ... Belediye Başkanlığı vekilinin karar düzeltme istemi üzerine dosya ve eklerinin yeniden incelenmesi sonucunda; 2942 sayılı Kamulaştırma Kanunu'nun 6487 sayılı Kanunla değiştirilen Geçici 6.maddesinin onikinci ve onüçüncü fıkraları 13.03.2015 tarihli Resmi Gazete'de yayımlanan..... Mahkemesi'nin 13.11.2014 tarih ve 2013/95 Esas 2014/176 Karar sayılı kararıyla iptal edildiğinden 04.11.1983 tarihinden sonra el atılan taşınmazlar yönünden; kamulaştırmasız el koyma nedeniyle açılan davalarda mahkeme ve icra harçları ile her türlü vekalet ücretinin nispi olarak uygulanması gerektiğinden ve karar düzeltme isteyen davalının sıfatı da dikkate alınarak mahkemece nispi karar ve ilam harcına hükmedilmiş olması nedeniyle harç yönünden bozma yapılmaması gerektiği anlaşıldığından, davalı ... Belediye Başkanlığı vekilinin karar düzeltme isteminin kabulüne, Dairemizin 27.11.2014 gün ve 2014/16893 Esas 2014/17064 Karar sayılı bozma kararının 2.bendinin yedinci satırındaki "ve maktu harca hükmedilmesi" ibaresinin hükümden çıkartılmak suretiyle ilamın düzeltilmesine, ilamdaki diğer hususların ve bozma nedenlerinin aynen muhafazasına, aşağıda yazılı karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 22.02.2016 gününde oybirliğiyle karar verildi.
