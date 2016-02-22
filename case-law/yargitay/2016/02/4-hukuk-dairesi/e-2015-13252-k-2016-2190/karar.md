@@ -1,0 +1,15 @@
+4. Hukuk Dairesi 2015/13252 E. , 2016/2190 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki hukuka aykırılığın tespiti davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 04/06/2015 gün ve 2015/6149-2015/7354 sayılı ilamıyla onanmasına karar verilmiştir. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’nun 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, hukuka aykırılığın tespiti, durdurulması ve üçüncü kişilere bildirilmesi istemlerine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, temyiz istemi üzerine dairemizin 04/06/2015 gün ve 2015/6149-7354 sayılı ilamı ile onanmıştır.
+İnternet ortamında yapılan yayınlar nedeniyle açılan davada mahkemece, hukuka aykırılığın tespitinin istenilmesinde hukuki yarar bulunmadığı; yayınların kaldırılması yönünden ise, 5651 sayılı Yasa uyarınca sulh ceza mahkemesinin görevli olduğu gerekçeleriyle ret kararı verilmiştir.
+Davanın dayanağı, TMK'nın 24. ve 25. maddeleri olup; hukuka aykırılığın tespiti, ayrıca ve açıkça düzenlenmiştir. Yasanın özel düzenlemesi karşısında, tespit davalarına ilişkin genel kurallar uyarınca hukuki yarar yokluğundan söz edilemez. Mahkemenin, bu yöne ilişkin gerekçesi yerinde görülmemiştir.
+Diğer yandan, 5651 sayılı İnternet Ortamında Yapılan Yayınların Düzenlenmesi ve Bu Yayınlar Yoluyla İşlenen Suçlarla Mücadele Edilmesi Hakkında Kanun ile; yalnızca cezai sorumluluk ve yaptırımlar öngörülmüş; hukuki sorumluluk konusunda, bir düzenleme yapılmamıştır.
+Yasal düzenlemeler gözetildiğinde 5651 sayılı Kanun'un TMK'nun 24. ve 25. maddelerini ortadan kaldırdığı kabul edilemez. Davacı kişilik haklarının saldırıya uğradığı gerekçesiyle hukuki veya cezai korunma yollarının seçiminde özgür olup sadece cezai veya sadece hukuki korunma isteminde bulunabilir. Bu konudaki seçimlik hak davacıya ait olup davacı genel hükümlere göre tesbit, durdurma isteminde bulunmuştur. Davacı temyize konu bu işte hukuki himaye isteminde bulunulmuş olup; TMK'nun 24. ve 25. maddeleri hükümleri çerçevesinde istem incelenerek işin esası hakkında hüküm kurulması gerekir. Mahkemece talebe uygun olmayan gerekçelerle davanın reddi usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+SONUÇ: Davacının karar düzeltme isteminin HUMK'nun 440-442. maddeleri uyarınca kabulüne; dairemizin 04/06/2015 gün ve 2015/6149 -7354 sayılı onama ilamının kaldırılmasına ve kararın yukarıda gösterilen nedenlerle BOZULMASINA ve tashihi karar talep eden davacıdan önceki onama kararımızla alınan harç ile peşin alınan harcın istek halinde geri verilmesine 22/02/2016 gününde oyçokluğuyla karar verildi.
+
+KARŞI OY YAZISI
+
+Temyiz ilamında bildirilen gerektirici nedenler karşısında Hukuk Usulü Muhakemeleri Kanunu’nun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan karar düzeltme isteğinin kabulüne karar verilmesi gerektiğini düşündüğümüzden çoğunluk görüşüne katılmıyoruz. 22/02/2016
