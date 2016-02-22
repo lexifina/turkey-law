@@ -1,0 +1,20 @@
+17. Hukuk Dairesi 2014/5277 E. , 2016/2063 K.
+
+"İçtihat Metni"
+MAHKEMESİ :.........Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hüküm davalılar vekillerince temyiz edilmiş, davalı........ vekilince de duruşma talep edilmiş olmakla duruşma için tayin edilen 16.02.2016 Salı günü davacılar ve davalılar tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan sonra dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, davalıların işleteni ve sürücüsü olduğu aracın kaza yapması sonucu araçta yolcu olarak bulunan davacılar desteğinin vefat ettiğini belirterek fazlaya ilişkin hakları saklı kalmak üzere davacıların her biri için 1.000,00 TL destekten yoksun kalma tazminatı ile her biri için 45.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile davacı eş Dürdane yönünden destekten yoksun kalma tazminatı taleplerini 142.978,84 TL'ye yükselttiklerini bildirmiştir.
+Davalılar, davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre; açılan davanın kısmen kabulü ile davacı ...... yönünden maddi tazminat talebinin reddine, davacı ...... için 503,66 TL maddi tazminatın olay tarihinden, davacı Dürdane için 141.978,84 TL maddi tazminatın ıslah tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacılara verilmesine, davacı .....ve davacı ...... için 25.000,00'er TL, davacı ......... için 20.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacılara verilmesine
+karar verilmiş; hüküm, davalı Uzun .......... vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+1-Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı ile manevi tazminat istemine ilişkindir.
+İş Mahkemeleri, 5521 sayılı Kanun ile kurulmuş olan istisnai nitelikte özel mahkemelerdir.
+5521 Sayılı İş Mahkemeleri Kanunu’nun 1. maddesi uyarınca, İş Kanunu’na göre işçi sayılan kimselerle işveren veya işveren vekilleri arasında iş akdinden veya İş Kanunu’na dayanan her türlü hak iddialarından doğan hukuk uyuşmazlıklarının çözüm yeri İş Mahkemeleri’dir. Buna göre, bir davanın İş Mahkemesinde görülebilmesi için taraflar arasında işçi ve işveren ilişkisinin bulunması ve uyuşmazlığın bu ilişkiden kaynaklanması gerekmektedir.
+Öte yandan, İş Mahkemeleri’nin görev alanını hakim, tarafların iddia ve savunmalarına göre değil, 5521 Sayılı İş Mahkemeleri Kanunu’nun 1. maddesini esas alarak belirleyecektir.
+Görev, kamu düzenine ilişkin olup, yargılamanın her aşamasında res’en dikkate alınmalıdır.
+Somut olayda, destek, ustabaşı olarak çalıştığı işyerine ait araçta, fabrika müdürü olduğunu belirten davalı Ensar ile birlikte iş amaçlı olarak seyahat ederken meydana gelen kazada yaşamını yitirmiştir. Kazanın, hizmet akdinin yerine getirilmesi sırasında gerçekleştiği dosya kapsamından anlaşılmaktadır.
+Bu durumda, uyuşmazlığa genel mahkemelerde bakılamayacağı açık olup, görev kamu düzenine ilişkin olduğundan mahkemece bu husus res'en göz önünde tutularak dava dilekçesinin görev yönünden reddine ve dosyanın görevli iş mahkemesine gönderilmesine karar verilmesi gerekirken, işin esası incelenerek yazılı şekilde karar verilmesi usul ve yasaya aykırıdır.
+2-Bozma sebep ve şekline göre, davacılar vekilinin diğer temyiz itirazlarının incelenmesine bu aşamada gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı....... vekili ve davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, (2) numaralı bentte açıklanan nedenlerle, davalı ........vekili ve davalı ... vekilinin sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, duruşmada vekille temsil olunmayan davalılar yararına vekalet ücreti takdirine yer olmadığına,22/02/2016 gününde oybirliğiyle karar verildi.
