@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/21079 E. , 2016/2309 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı kanuna muhalefet
+HÜKÜM : Beraat, iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanıkların dava konusu eşyayı gümrük işlemlerine tabi tutmadan yurda getirdiği gerekçesiyle kamu davası açılmış olup, tüm dosya içeriğine göre ele geçen ve yolcu beraberi statüsünde getirilen eşyanın ticari mahiyette bulunmadığı, ithalinin yasak olmadığının kabul edildiği cihetle, suç ve hüküm tarihinde yürürlükte bulunan 5607 sayılı Yasa'nın 6. maddesi gereğince gümrük idarelerince gümrük vergilerinin alınmasını gerektirir yaptırıma tabi bulunduğu gözetilerek, sanıkların beraatine, suç konusu eşyanın iadesine karar verilmiş ise de; suç konusu eşya yönüyle, 5607 sayılı yasanın 6/1-2 madde-fıkrasının uygulanması gerektiği ancak bu madde, hükümden sonra 11.04.2013 tarihinde yürürlüğe giren 6455 sayılı yasanın 66.maddesi ile kaldırılmış olup; yine 6455 sayılı kanunun 12.maddesi ile değişik 4458 sayılı yasanın 235/3.maddesi gereği işlem yapılmak üzere eşyanın gümrük idaresine teslimine karar verilmesi gerektiği halde yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan ... idaresi temsilcisinin temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322.maddesi uyarınca karardan " Suça konu eşyaların sahiplerine iadesine " ibaresinin çıkarılarak yerine “6455 sayılı kanunun 12.maddesi ile değişik 4458 sayılı Yasanın 235/3.maddesi gereği işlem yapılmak üzere eşyanın Gümrük İdaresine teslimine karar verilmesi" ibaresinin eklenmesi, diğer kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 23.02.2016 tarihinde oybirliğiyle karar verildi.
