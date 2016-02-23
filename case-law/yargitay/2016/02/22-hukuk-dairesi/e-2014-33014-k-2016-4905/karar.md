@@ -1,0 +1,10 @@
+22. Hukuk Dairesi 2014/33014 E. , 2016/4905 K.
+
+"İçtihat Metni"
+Y A R G I T A Y İ L A M I
+
+MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+Yukarıda mahkemesi, tarihi, esas ve karar numarası yazılı kararın temyiz incelemesi sırasında tetkikine ihtiyaç duyulduğundan, davacıya ait Sosyal Güvenlik Kurumu hizmet dökümü cetvelinin dosyaya eklenerek gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 23.02.2016 gününde oybirliği ile karar verildi.
