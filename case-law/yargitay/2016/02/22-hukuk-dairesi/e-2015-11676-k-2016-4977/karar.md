@@ -1,0 +1,28 @@
+22. Hukuk Dairesi 2015/11676 E. , 2016/4977 K.
+
+"İçtihat Metni"Y A R G I T A Y İ L A M I
+
+MAHKEMESİ : İş Mahkemesi
+
+DAVA : Davacı, kıdem tazminatı, yıllık izin, fazla mesai ile ulusal bayram ve genel tatil ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalılar avukatları tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin iş sözleşmesinin bildirimsiz ve haksız olarak feshedildiğini belirterek, kıdem tazminatının, ihbar tazminatının, fazla mesai ücretinin, yıllık ücretli izin alacağının, ulusal bayram ve hafta tatili alacağının tahsilini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalılar davanın reddini savunmuşlardır.
+Mahkeme Kararının Özeti:
+Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalılar vekilleri temyiz etmiştir.
+Gerekçe:
+Taraf ehliyeti konusu, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 114. maddenin 1. fıkrasının (d) bendi uyarınca dava şartlarındandır, davanın her aşamasında ileri sürülebilir. Taraflarca ileri sürülmese dahi gerek mahkemece, gerekse Yargıtayca tarafların bu yönde bir savunmasının olup olmadığına bakılmaksızın kendiliğinden göz önünde tutulur.
+663 sayılı Kanun Hükmünde Kararnamenin 26, 27, 28, 29. maddelerinde Sağlık Bakanlığına bağlı kuruluşlar düzenlenmiştir. Buna göre bakanlığa bağlı kuruluşlar olan Türkiye Halk Sağlığı Kurumu, Türkiye İlaç ve Tıbbi Cihaz Kurumu Türkiye Hudut ve Sahiller Sağlık Genel Müdürlüğü, Türkiye Kamu Hastaneleri Kurumu kurulmuştur.
+Türkiye Halk Sağlığı Kurumunun görevleri arasında, birinci basamak sağlık hizmetlerini yürütmek, bu hususta gerekli düzenlemeleri yapmak yer almaktadır.
+659 sayılı Genel Bütçe Kapsamındaki Kamu İdareleri ve Özel Bütçeli İdarelerde Hukuk Hizmetlerinin Yürütülmesine İlişkin Kanun Hükmünde Kararname 6. maddesinde; “İdareler, kendi iş ve işlemleriyle ilgili olarak açılacak adli ve idari davalar ile tahkim yargılaması ve icra işlemlerinde taraf sıfatını haizdir” hükmüne yer verilmiş, 2. maddesinde de idare teriminin 10.12.2003 tarihli ve 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanununa ekli (I) ve (II) sayılı cetvellerde belirtilen kamu idarelerini ifade ettiği belirtilmiştir.
+5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu Genel Bütçeye dahil kamu idarelerine ilişkin I sayılı cetvelde Türkiye Halk Sağlığı Kurumu'nun yer aldığı görülmektedir.
+Somut olayda, dava doğrudan A.. M..ne yöneltilerek açılmıştır. Davanın, yukarıda yer alan bağlı kuruluşlara ilişkin düzenlemeler çerçevesinde, ihaleleri gerçekleştiren, dava takip ehliyeti olan müdürlüğün bağlı olduğu Türkiye Halk Sağlığı Kurumuna karşı görülmesi gerekirken A.. M..ne karşı sonuçlandırılması hatalıdır. Ancak bu durum temsilcide yanılma oluşturmakta olup, davanın Türkiye Halk Sağlığı Kurumuna yöneltilmesi için davacı tarafa mehil verilmeli, usulüne uygun bir şekilde taraf teşkili sağlanarak tarafların gösterdiği deliller toplanmalı ve dosya yeniden bir değerlendirmeye tabi tutularak sonucuna göre karar verilmelidir. Taraf teşkili sağlanmadan yazılı şekilde karar verilmesi usule aykırı olup hükmün bu yönden bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebeplerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 23.02.2016 tarihinde oybirliği ile karar verildi.
