@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/5709 E. , 2016/2778 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle öldürme
+Hüküm :TCK'nın 85/1, 62, 51/1-3. maddeleri gereğince mahkumiyet,
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığa ait ... adlı fabrikada bekçi olarak çalışan ...'ın olay günü belirlenemeyen bir saatte fabrikanın elektrik panosunu açıp, pano içindeki uçları boşta olan alçak gerilim kablosunu dip noktasından elektrikli spiral makineyle kesmeye çalıştığı esnada, başını pano içerisindeki 380 volt yük taşıyan baralara değdirmesi sonucu elektrik akımına kapılarak öldüğü olayın yargılaması sonunda, “sanığın elektrik ana kumanda pano odasını ve pano kapaklarını kilitli halde bulundurmaması, panolara yetkisiz kişilerin müdahale etmelerini önleyici tedbirleri almaması, pano kapakları üstüne yasak ikazları asmaması” nedeniyle tali kusurlu olduğunu belirten 11.06.2013 tarihli bilirkişi raporu hükme esas alınarak mahkûmiyet kararı verilmiş ise de, henüz faaliyete tam geçmemiş olan fabrikada olay günü çalışan tek kişi olup, görevi bekçilik olan ölenin fabrikadaki elektrik odası da dâhil tüm bölümlere girmesinin mümkün olması, bunun önlenmesinin mümkün bulunmaması ve pano kapakları üzerinde yasaklamayı gösterir ikaz yazı veya levhaların olup olmamasının sonuca etkili bulunmaması nazara alınarak, sanığa atfı kabil kusur bulunmadığı gözetilip sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş olup, sanık müdafinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 23/02/2016 tarihinde oybirliğiyle karar verildi.
