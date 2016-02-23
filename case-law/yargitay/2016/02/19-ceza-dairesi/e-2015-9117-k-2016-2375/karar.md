@@ -1,0 +1,7 @@
+19. Ceza Dairesi 2015/9117 E. , 2016/2375 K.
+
+"İçtihat Metni"MAHKEMESİ : Sulh Ceza Mahkemesi
+SUÇ : 6831 Sayılı Kanuna Aykırılık
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Sanık hakkında 24/07/2003 suç tarihli tarla açma eylemiyle ilgili olarak mahkemece verilen hükmün açıklanmasının geri bırakılmasına dair kararın 07.07.2009 tarihinde kesinleştiği, sanığın denetim süresi içinde 01.11.2012 tarihinde işlediği başka suçtan kurulan hükmün kesinleşmesi ve ihbar üzerine hükmün açıklandığı, CMK’nın 231/8-c maddesi uyarınca hükmün açıklanmasının geri bırakılması kararının kesinleştiği tarih ile sanığın denetim süresi içinde yeni suç işlediği tarih arasında zamanaşımının durduğu kabul edilerek yapılan incelemede, suç tarihi itibariyle sanığın lehine olan 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen zamanaşımının inceleme tarihi itibariyle gerçekleşmesi,
+Bozmayı gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye aykırı olarak 5320 Sayılı Kanun'un 8/1. maddesi gereğince yürürlükte bulunan 1412 Sayılı CMUK’nın 321. maddesi uyarınca hükmün BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, CMUK'nın 322. maddesinin verdiği yetkiyle, 5271 sayılı CMK'nın 223/8. maddesi uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 23.02.2016 tarihinde oybirliğiyle karar verildi.
