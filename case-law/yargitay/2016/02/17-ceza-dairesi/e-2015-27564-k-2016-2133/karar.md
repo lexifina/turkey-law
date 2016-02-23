@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2015/27564 E. , 2016/2133 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Yokluğunda verilen 26.12.2013 günlü kararın, sanığın adresi tespit edilemediğinden resmi gazete yoluyla ilanen tebligatın yapıldığı, ancak yapılan bu tebligat evrakında yasa yoluna başvuru başlangıcı, başvuru yapılacak merci ve başvuru şeklinin belirtilmemesi suretiyle tebliğin T.C. Anayasası’nın 40/2, 5271 sayılı CMK’nın 34/2, 231/2 ve 232/6. maddelerinde öngörülen yöntemlere uygun olarak yapılmaması nedeniyle, sanığın temyizi süresinde kabul edilerek ve temyiz talebinin reddi kararı kaldırılarak yapılan incelemede;
+Sanık hakkında, ... 17. Asliye Ceza Mahkemesi'nin 17.06.2008 gün 2007/81 Esas, 2008/280 sayılı kararla verilen “hükmün açıklanmasının geri bırakılmasına” ilişkin karar için 5271 sayılı CMK'nın 231/11. maddesi uyarınca, mahal mahkemesince ilgili mahkemesine ihbarda bulunulması mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... ...'in temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların ” çıkartılması ile yerine “TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına” ibaresi yazılmak suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 23.02.2016 tarihinde oy birliğiyle karar verildi.
