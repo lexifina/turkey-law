@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2015/7124 E. , 2016/1824 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, sahtecilik
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın eğitim ve danışmanlık organizasyon şirketi adı altında eş olan katılanlara hipnoz eğitimi sonrasında geçerli sertifika vereceğini söyleyerek katılanlardan bu eğitim karşılığında senetler alarak para tahsil ettiği, sanığın katılanlara Taksim'deki otelde bazı eğitimler verip katılanların adına sertifika düzenleyerek verdiği, dolandırıcılık, evrakta sahtecilik suçlarının oluştuğu iddia olunan olayda;
+Katılanların sertifika konusu eğitime katılmadıklarını beyan etmeleri, sanık tarafından katılanlar adına sertifikaların yabancı dilde düzenlenmiş olması, ve milli eğitim müdürlüğü tarafından yapılan incelemede sanığın resmi başvuruda bulunmaksızın faaliyet gösterdiğinin belirlenmesi ve suça konu sertifikaların sahte olduğunun iddia edilmesi karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından; katılanların eğitim programında yer alıp almadıkları konusunda dosya içerisinde yer alan CD'lerin incelenerek CD'lerdeki görüntülerin katılanlara ait olup olmadığı belirlenerek gerekirse bu konuda bilirkişiye başvurmak suretiyle denetime imkan verecek şekilde hükme yansıtılması, sanığın katılanlar adına düzenlemiş olduğu sertifiaknın geçerliliğinin bulunup bulunmadığı konusunda belgenin tercümesinin yaptırılarak tercüme sonucuna göre sertifika yer alan kurum ve kuruluşlar ile gerekli yazışmaların yapılarak sertifikanın geçerlilik durumunun tespiti sağlanması ve toplanan tüm delillerin sonucuna göre sanığın hukuki durumunun tayin ve takdirinin gerektiği gözetilmeden eksik incelemeyle yazılı şekilde hüküm verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeperden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 23.02.2016 tarihinde oybirliği ile karar verildi.
