@@ -1,0 +1,21 @@
+18. Hukuk Dairesi 2016/819 E. , 2016/2973 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, ... İli .... Köyü 103 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Mahkemece yapılan araştırma ve inceleme ile alınan bilirkişi kurulu raporu hüküm kurmaya elverişli değildir.
+Şöyle ki;
+1-Mahkemece, dava konusu taşınmazın değerlendirme tarihi olan 22/08/2011 günü itibarıyla 1/1000 ölçekli uygulama imar planı içinde bulunup bulunmadığı, bu tarih itibariyle kesinleşmiş imar planı içinde olmadığının anlaşılması halinde, belediye veya mücavir alan sınırları içinde olup olmadığı, belediye ve altyapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma vd. gibi) yararlanıp yararlanmadığı, özellikle etrafının meskûn olup olmadığı, taşınmaz belediye nazım imar planı içinde ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca (nazım imar planı içinde bulunan ancak, belediye hizmetlerinden yararlanmayan ve meskûn yerler arasında yer almayan bir taşınmazın arsa olarak değerlendirilebilmesi için) bu plan kapsamına alındığı tarih ve plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezlerine uzaklığı, altyapı hizmetlerinden yararlanma ve ulaşım olanakları, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma olasılıkları vs. hususlarının belediye başkanlığından sorularak taşınmazın arsa niteliğinde olup olmadığı tespit edilerek sonucuna göre karar verilmesi gerekirken eksik inceleme ile taşınmaz arsa kabul edilerek bedel tespit edilmesi,
+2- Kabule göre de;
+Kamulaştırma Yasası'nın 10. maddesi ile kamulaştırma bedelinin tespiti esaslarını düzenleyen 11. maddesinin (g) bendine göre; kamulaştırılacak taşınmazın arsa olarak kabulü halinde kamulaştırma (değerlendirme) gününden önceki özel amacı olmayan emsallerin satış değeri esas alınarak bedelinin tespiti
+gerekir.
+Hükme esas teşkil eden bilirkişi kurulu raporunda, somut emsal olarak alınan Belen 1458 parsel sayılı taşınmazın 04/10/2006 tarihinde 47.000,00 TL'ye satıldığı kabul edilerek değerlendirme yapılmış ve bu parsel ile dava konusu taşınmazın özellikleri karşılaştırılmak suretiyle dava konusu taşınmaza değer takdir edilmiştir. Dosya içerisinde yer alan tapu müdürlüğü yazısından; emsal taşınmazın bilirkişi kurulu raporunda belirtildiği gibi bir satışının olmadığı anlaşılmıştır.
+Bu durum karşısında; emsal alınan taşınmazın, dava konusu taşınmazın değerinin tespitinde geçerli bir emsal olmadığı anlaşıldığından; mahkemece, tarafların bildireceği ya da re'sen bulunacak emsal taşınmazlara ait tapu kayıtları getirtilip bunlara göre inceleme yapan bilirkişi kurulundan rapor alınmak suretiyle karar verilmesi gerekirken geçersiz rapor esas alınarak hüküm kurulması,
+2-Kamulaştırma Yasasının 11. maddesinin son fıkrası hükmüne göre kamulaştırma yoluyla irtifak hakkı tesisinde kamulaştırma bedeli, bu kamulaştırma nedeniyle taşınmazın tamamında oluşacak değer düşüklüğüdür. Başka bir deyişle taşınmazın kamulaştırma öncesi ile irtifakın geçmesinden sonraki değerleri arasındaki fark kamulaştırma bedelidir. Bu bedel taşınmazın büyüklüğüne, kullanma biçimine, arsa ya da tarım arazisi oluşuna, irtifakın niteliği ile geçtiği yer ve kapladığı alana göre yüzde olarak belirlenir ve irtifakın taşınmazda doğurduğu bu değer düşüklüğü oranına göre kamulaştırma bedeli bulunur.
+Bu doğrultuda taşınmazda %7 oranında değer düşüklüğü olduğu kabul edilerek irtifak bedeli hesaplandıktan sonra irtifak alanı dışında kalan kısmı için değer kaybı oluştuğu gerekçesiyle ayrıca 59.747,00 TL’nin kamulaştırma bedeline ilave edilmesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 23.02.2016 gününde oybirliğiyle karar verildi.
