@@ -1,0 +1,19 @@
+21. Hukuk Dairesi 2015/8092 E. , 2016/2644 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, 16.09.2005 tarihinden itibaren sürekli iş göremezlik gelirinin bağlanmasına, ödenmeyen gelirlerden şimdilik 500.00'er TL. En yüksek banka mevduat faiziyle tahsiline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+Dava, davacının geçirmiş olduğu iş kazası sebebi ile sürekli işgöremezlik oranının tespiti ile sürekli işgöremezlik geliri bağlanması istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+5510 sayılı Yasa’nın 19. maddesine göre iş kazası veya meslek hastalığı sonucu oluşan hastalık ve özürler nedeniyle Kurumca yetkilendirilen sağlık hizmeti sunucularının sağlık kurulları tarafından verilen raporlara istinaden Kurum sağlık kurulunca meslekte kazanma gücü en az %10 oranında azalmış bulunduğu tespit edilen sigortalının sürekli iş göremezlik gelirine hak kazanacağı, iş kazası ve meslek hastalığı sonucu sürekli iş göremezlik hallerinde meslekte kazanma gücündeki kayıp oranının belirlenmesine ve bu maddenin uygulanmasına ilişkin diğer usul ve esasların Kurum tarafından çıkarılacak yönetmelikle düzenleneceği bildirilmiştir. Bu yasal düzenleme gereğince düzenlenen Sosyal Sigorta İşlemleri Yönetmeliğinin 45. maddesinde sürekli iş göremezlik gelirinin iş kazası veya meslek hastalığı sonucu oluşan hastalık ve özürler nedeniyle Kurumca yetkilendirilen sağlık hizmeti sunucularının sağlık kurulları tarafından verilen raporlara istinaden Kurum Sağlık Kurulunca meslekte kazanma gücü en az %10 oranında azalmış bulunduğu tespit edilen sigortalıya bağlanacağı bildirilmiştir.
+Sürekli işgöremezlik oranının tespitine ilişkin davanın asıl amacı, 506 ve 5510 sayılı Yasa gereğince sigortalıya sürekli işgöremezlik geliri bağlanmasının teminine yöneliktir. Diğer yandan sürekli işgöremezlik oranının tespiti işverenin dahi hak alanını ilgilendirir. Zira işveren kusurlu ve sigortalının sürekli işgöremezlik oranı en az %10 ise, kurum sigortalının sürekli işgöremezlik oranına göre bağladığı gelirin peşin değerini işverenden isteyebilecektir.
+Dava konusu olan hukuki ilişki birden fazla kişi arasında ortak olup da, bu hukuki ilişki hakkında mahkemece bütün ilgililer için aynı şekilde ve tek bir karar verilmesi gereken hallerde, dava arkadaşlığı maddi bakımdan zorunludur. Burada dava arkadaşları arasındaki hukuki ilişki son derece sıkı olup Mahkeme, mecburi dava arkadaşlarının hepsi hakkında aynı ve bir tek karar verir.
+Sürekli işgöremezlik oranının tespiti istemine ilişkin dava sonucunda mahkemece verilecek hüküm gerek işverenin gerekse ... Kurumu'nun hak alanını etkileyeceğinden işveren ile ... Kurumu arasında mecburi dava arkadaşlığı bulunmaktadır. Davalılar arasında (pasif) mecburi dava arkadaşlığı bulunması halinde, davacı bütün davalılara karşı birlikte dava açmak zorundadır. Dava bütün mecburi dava arkadaşlarına karşı değil de bunlardan birine veya bir kaçına karşı açılmış ise bu halde, dava sıfat yokluğundan reddedilemez. Mahkemenin, davayı diğer mecburi dava arkadaşlarına da teşmil etmesi için davacıya bir süre vermesi, davacı bu süre içinde davayı diğer mecburi dava arkadaşlarına da teşmil ederse davaya devam etmesi gerekir.
+Somut olayda, hak alanını ilgilendirdiği halde işveren davaya dahil edilmeden karar verilmiş olması usul ve yasaya aykırı olup bozma nedenidir.
+Yapılacak iş, öncelikle davacıya davayı işverene yöntemince yöneltmesi için önel vermek ve sonucuna göre karar vermekten ibarettir.
+O halde, davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA,23.02.2016 gününde oybirliğiyle karar verildi.
