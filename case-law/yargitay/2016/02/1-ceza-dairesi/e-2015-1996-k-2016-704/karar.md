@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2015/1996 E. , 2016/704 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, hakaret
+HÜKÜM : 1-TCK'nun 81, 35 maddeleri uyarınca 12 yıl hapis cezası
+2-TCK'nun 125/1-4 maddesi uyarınca 3 ay 15 gün hapis cezası
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'in mağdur ...'ı kasten öldürmeye teşebbüs ve hakaret suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı bir neden bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin duruşmalı incelemede ve temyiz dilekçesinde suçun vasfına, haksız tahrikin varlığına, lehe hükümlerin uygulanmamasına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Türkiye Cumhuriyeti Anayasası'nın 90. maddesinin son fıkrası ve Avrupa İnsan Hakları Sözleşmesinin 6/3-c maddesi uyarınca, 5271 sayılı CMK'nun 150, 234 ve 239. maddeleri ile 5320 sayılı Kanunun 13. maddesine dayanılarak hazırlanan Ceza Muhakemesi Kanunu gereğince Müdafii ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usul ve Esaslarına İlişkin Yönetmeliğin 8. maddesi kapsamında baro tarafından görevlendirilen zorunlu müdafii ücretinin alınmasına hükmedilemeyeceği gözetilmeksizin, yazılı biçimde sanıktan tahsiline karar verilmesi,
+Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında bu madde ile yapılan uygulamalar kanuna aykırı ise de bu hususlar yeniden yargılama yapılmasını gerektirmediğinden CMUK'nun 322. maddesinin tanıdığı yetkiye dayanılarak hükmün yargılama giderlerinin yer aldığı fıkrasından zorunlu müdafii ücretlerinin çıkartılmasına, sanık için “1227 TL” olan yargılama giderleri toplamının “666 TL” olarak değiştirilmesine; TCK'nun 53. maddesinin uygulanmasına ilişkin bölümlerin ise "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3 maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmesi suretiyle DÜZELTİLEN, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, sanık ... hakkında hükmolunan ceza miktarları ve tutuklulukta geçen süreler gözönüne alınarak müdafiinin tahliye talebinin reddine, 23/02/2016 gününde oybirliği ile karar verildi.
+23/02/2016 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı...'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukatlar ..., ...'in yokluklarında 25/02/2016 gününde usulen ve açık olarak anlatıldı.
