@@ -1,0 +1,6 @@
+21. Hukuk Dairesi 2015/7026 E. , 2016/2662 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+KARAR
+
+Her ne kadar mahkemece davalı ... İnşaat AŞ'nin adresinin tespiti için ticaret sicil müdürlüğü ve vergi dairesine yazı yazılmış, ... ... Müdürlüğü'nden de şirketin sicil dosyası ve tüm belgeler istenilmiş, tüm bu araştırmalara şirkete rastlanılmadığı ve belge bulunamadığından bahisle olumsuz cevap verilmesi karşısında davalı şirkete ilanen tebligat yapılmışsa da; davalı Kurum tarafından sicil numarası verilerek işçi çalıştırmaya başlayan bir şirketin kayıtlarda bulunamaması mümkün olmamakla; davalı şirketin ve adresinin tespiti için davalı Kurum'dan dosyada mevcut işe giriş bildirgesi de eklenerek şirketin kayıtlı olduğu ili sormak, daha sonra; şirketin kayıtlı olduğu il ... müdürlüğünden, ... Bakanlı'ndan, T.C. ... Bakanlığı'ndan, ... ... Odası'ndan davalı şirketin adres bilgilerini sormak, davacıdan şirkete, ortaklarına, faaliyet merkezine ilişkin olarak bilgisini sormak ve davacının beyanları yönünde şirketin adresine ulaşılabilecek araştırmaları yapmak ve böylece adres tespit edilir ise davalı şirkete gerekçeli karar usulüne uygun olarak tebliğ edilerek gönderilmek üzere dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 23.02.2016 gününde oybirliğiyle karar verildi.
