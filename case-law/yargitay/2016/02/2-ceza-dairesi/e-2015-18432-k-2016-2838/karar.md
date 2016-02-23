@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2015/18432 E. , 2016/2838 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+I- Sanıklar... hakkındaki hükümlere yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının sanıklar hakkındaki hapis cezasının infazı aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+II- Sanık ... hakkındaki hükme yönelik temyiz itirazlarına gelince;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Tekerrüre esas alınan ... Sulh Ceza Mahkemesi'nin 01.11.2006 gün, 2005/714-2006/510 E-K. sayılı ilamı ile sanığın mahkum olduğu adli para cezasının infaz tarihinin 29.04.2008 olduğunun anlaşılması karşısında, TCK'nın 58/2-b maddesindeki “tekerrür hükümleri, önceden işlenen suçtan dolayı; beş yıl veya daha az süreli hapis ya da adli para cezasına mahkumiyet halinde, bu cezanın infaz edildiği tarihten itibaren üç yıl geçtikten sonra işlenen suçlar dolayısıyla uygulanmaz” hükmü gereğince, suç tarihinin 20.01.2012 olduğu, tekerrüre esas alınan ilamın infazından itibaren suç tarihine kadar üç yıllık sürenin geçtiği nazara alındığında ... Sulh Ceza Mahkemesi'nin 01.11.2006 gün, 2005/714-2006/510 E-K. Sayılı ilamının tekerrüre esas alınamayacağı, sanığın tekerrüre esas başka bir hükümlülük kaydının da bulunmadığı gözetilmeden, sanık ... hakkında verilen cezanın TCK'nın 58. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezasının infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılanmayı gerektirmediğinden, aynı yasanın 322. maddesi uyarınca hüküm fıkrasından “sanık ... hakkındaki cezanın TCK'nın 58. maddesine göre mükerrirlere özgü infaz rejimine göre çektirilmesine ve infazdan sonra denetimli serbestlik tedbirinin uygulanmasına” dair bölümün çıkarılmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 23/02/2016 tarihinde oybirliğiyle karar verildi.
