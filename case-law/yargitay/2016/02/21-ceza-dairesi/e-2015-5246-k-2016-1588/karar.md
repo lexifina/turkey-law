@@ -1,0 +1,14 @@
+21. Ceza Dairesi 2015/5246 E. , 2016/1588 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+I-Resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmüne ilişkin incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddiyle,
+1- Ayrıntıları Yargıtay Ceza Genel Kurulunun 23.02.2010 gün ve 6-230/32 Esas-Karar sayılı kararında da belirtildiği üzere, 5237 sayılı TCK’nun 51/3. maddesindeki denetim süresinin kazanılmış hakka konu olamayacağı cihetle, cezası ertelenen sanık hakkındaki denetim süresinin alt sınırının mahkum olunan ceza süresinden az olamayacağının gözetilmemesi,
+2- T.C. Anayasa Mahkemesi'nin, TCK’nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olmasından kaynaklanan zorunluluk bulunması,
+Bozmayı gerektirmiş ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususların 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların hükümden çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına' ibaresi eklenmek ve hüküm fıkrasının TCK’nun 51/3. maddesinin uygulanmasına ilişkin bölümde yer alan “1 yıl” ibaresi çıkartılıp yerine “1 yıl 8 ay” denilmek suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II- Dolandırıcılık suçundan kurulan mahkumiyet hükmüne ilişkin incelemede;
+Dolandırıcılık suçunun oluşabilmesi için failin yaptığı hileli davranışlarla gerçek bir kimseyi aldatıp hataya düşürerek, onun veya başkasının zararına olarak kendisine veya başkasına yarar sağlaması, hilenin etkisine maruz kalan gerçek kişinin iradesi fesada uğratılarak şeyin kendisine teslimini sağlamak suretiyle haksız çıkar elde edilmesi gerektiği, katılan ... ve sanığın aşamalarda değişiklik göstermeyen anlatımlarına göre, sanık ile katılanın hiç karşılaşmadığı somut olayda; ' hileli davranışların katılana ne şekilde yöneltildiği, bu davranışlar sonucunda ...'in iradesinin nasıl fesada uğratıldığı, suçun unsurlarının, ne şekilde oluştuğu karar yerinde açıklanıp tartışılmadan sanığın beraati yerine mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 23.02.2016 gününde oybirliğiyle karar verildi.
