@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2015/77 E. , 2016/731 K.
+
+"İçtihat Metni"SUÇ : Kasten öldürmeye teşebbüs, tehdit
+
+TÜRK MİLLETİ ADINA
+
+1- Mağdur sanık . hakkında tehdit suçundan CMK.nun 231/5. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar, CMK.nun 231/12. maddesi uyarınca itiraz yasa yoluna tabi olup gereği de merciince yerine getirildiğinden inceleme dışı bırakılmıştır.
+2- Mağdur sanık. hakkında kasten öldürmeye teşebbüs, mağdur sanıklar .,.,., hakkında silahla tehdit suçlarından kurulan hükümlere yönelik temyize gelince;
+Toplanan deliller karar yerinde incelenip, mağdur sanık.. mağdur .yönelik kasten öldürmeye teşebbüs, mağdur sanık .mağdur sanıklar .,., yönelik silahla tehdit, mağdur sanıklar .,., mağdur sanıklar ..,. yönelik silahla tehdit suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç nitelikleri tayin, kusurluluğu azaltan nedenlerden haksız tahrikin nitelik ve derecesi ile takdiri indirim sebebi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, mağdur sanıklar ..,. müdafiinin bir sebebe dayanmayan, mağdur sanık . müdafiinin eksik incelemeye, mağdur sanık . sübuta yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas-2015/85 sayılı kararı ile TCK'nun 53. maddesinin iptal edilen bölümleri nazara alınarak yeniden değerlendirme yapılmasında zorunluluk bulunması bozmayı gerektirmiş, ancak; bu husus yeniden yargılama yapılmasını gerektirmediğinden, 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasındaki TCK'nun 53. maddesinin uygulanmasına ilişkin bölümlerin "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 23/02/2016 gününde oybirliği ile karar verildi.
