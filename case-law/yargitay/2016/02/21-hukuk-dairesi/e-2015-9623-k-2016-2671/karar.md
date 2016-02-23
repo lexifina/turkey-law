@@ -1,0 +1,20 @@
+21. Hukuk Dairesi 2015/9623 E. , 2016/2671 K.
+
+"İçtihat Metni"
+
+Davacı, davalılardan işverene ait işyerindeki çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalılar vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+K A R A R
+
+Dava; davacının Okulu'nda 01.09.1990 – 10.06.2010 tarihleri arasında geçen çalışmalarının tespiti istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiştir.
+Dosyadaki kayıt ve belgelerden; Okulu'nda hizmetli olarak çalıştığını beyan eden davacı adına davalı işyerince düzenlenen işe giriş bildirgesi ve davalı Kurum'a bildirilen çalışma bulunmadığı, tarafından davacının talep ettiği dönemde okulda çalışanların isimlerinin bildirildiği, bu listede adı bulunan .. tarafından; yaklaşık 20 yıl nda çalıştığının, 2008 yılında emekli olduğunun, davacının okullar açıkken temizlik yaptığının, sömestr ve yaz tatillerinde çalışmadığının, badana yapılacağı zaman davacının çağrıldığının, davacının ücretinin okul aile birliği tarafından karşılandığının beyan edildiği, davacı tanığı olan B.. B.. tarafından; 1989 – 1999 yılları arasında muhtar olduğunun, davacıyı işe kendisinin aldığının, davacının okulun badanası, temizliği dahil bütün işleri yaptığının, kendisinin muhtarlığı zamanında davacının maaşının köy bütçesinden ödendiğinin beyan edildiği, davalı tanıklarının ise davacının ücretini okul aile birliğinin karşıladığının beyan edildiği anlaşılmaktadır.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/9. maddeleri bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir.
+Somut olayda ise; davacının ücretinin kimin tarafından karşılandığı hususunda tanık beyanları arasında çelişki bulunduğu göz ardı edilerek, ayrıca davacının yaz tatillerinde ve sömestr tatillerinde çalışıp çalışmadığı irdelenmeden eksik araştırma ve inceleme ile sonuca gidilmesi isabetsiz olmuştur.
+
+Mahkemece yapılacak iş; öncelikle Müdürlüğü'nden davacının talep ettiği dönemde Okulu'nun kaç öğrencisinin bulunduğunu sormak, daha sonra; 1989 – 1999 yılları arasında muhtar olduğunu beyan eden tanık tarafından davacıyı kendisinin işe aldığı ve bu dönemde davacının ücretinin köy bütçesi tarafından karşılandığının beyan edilmesi nedeni ile talep edilen döneme ait muhtarlıktaki köy defterlerini dosya arasına almak, yine davalı tanıkları tarafından davacının ücretinin okul aile birliği tarafından ödendiği beyan edildiğinden talep edilen dönemdeki 'ne ait defterleri dosya arasına almak, velilerden toplanan paraların yatırıldığı banka hesabının talep edilen dönemdeki hesap dökümünü istemek ve böylece davacıya yapılan ücret ödemelerini araştırmak, Kaymakamlık marifeti ile talep edilen dönemde muhtar ve aza olarak görev yapan kişileri, daha önce İlçe Milli Eğitim Müdürlüğü tarafından gönderilen listeden re'sen seçilecek kişileri ve zabıta marifeti ile talep edilen dönemde okulda eğitim gören öğrenciler ile bunların okul aile birliğinde görev almamış velilerini tespit ederek özellikle davacının çalışmalarının kapsamını, yaz tatillerinde ve sömestr tatillerinde çalışıp çalışmadığını, tatillerde okulun badana boyası gibi işleri yapıp yapmadığını tespite yönelik beyanlarını alarak okulun öğrenci sayısı ve fiziki durumu da dikkate alınarak davacının mesaisinin ne kadarını okula harcadığını da değerlendirmek sureti ile varılacak sonuca göre hüküm kurmaktan ibarettir.
+Mahkemece bu maddi ve hukuki olgular gözönünde tutulmaksızın eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde davalıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 23.02.2016 gününde oybirliğiyle karar verildi.
