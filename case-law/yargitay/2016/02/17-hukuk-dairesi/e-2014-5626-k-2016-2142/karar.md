@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2014/5626 E. , 2016/2142 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalı vekilince istenmiş olmakla duruşma için tayin edilen 23.02.2016 Salı günü davalı taraftan gelen olmadı. Davacı taraftan gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan sonra dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkilinin murisi ....in davalıya .... poliçesi ile sigortalı aracı kullanmakta iken gerçekleşen tek taraflı kazada vefat ettiğini ve müvekkilinin bu suretle murisinin desteğinden mahrum kaldığını ileri sürerek mahkemece belirlenecek destekten yoksun kalma tazminatının temerrüt tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, 09.10.2013 tarihli ıslah dilekçesi ile taleplerini 39.819,96 TL'ye yükselttiklerini bildirmiştir.
+Davalı vekili, davanın zamanaşımına uğradığını, ayrıca davacıların murisinin tam kusurlu sürücü olması nedeniyle tazminat talep edemeyeceklerini ileri sürerek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan delillere göre; davanın kabulü ile 39.819,96 TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, özellikle oluşa uygun olarak düzenlenen aktüerya bilirkişisi raporunda belirtilen destek tazminatına ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına, davacının ölenin salt mirasçısı sıfatıyla değil, destekten yoksun kalan üçüncü kişi sıfatıyla dava açtığına, ölüm nedeniyle doğrudan davacı üzerinde doğan destekten yoksunluk zararının oluşumundaki kusurun davacıya yansıtılamayacağına; dolayısıyla araç sürücüsünün veya
+...2
+
+işletenin tam kusurlu olmaları halinde, desteğinden yoksun kalan davacıları etkilemeyeceğine; 2918 sayılı .... Genel Şartları’na göre, aracın zorunlu mali sorumluluk sigortacısı davalı ... şirketi, işletenin üçüncü kişilere verdiği zararları teminat altına aldığına ve olayda işleten veya sürücü tam kusurlu olsalar bile, destekten yoksun kalan davacılar da zarar gören üçüncü kişi konumunda bulunduğundan, davalı ... şirketinin sorumlu olacağına (HGK'nun 15.6.2011 gün ve.... Karar sayılı ilamları uyarınca) göre davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA ve duruşmada vekille temsil olunmayan davacı yararına vekalet ücreti takdirine yer olmadığına, aşağıda dökümü yazılı 2.039,85 TL kalan onama harcının temyiz eden davalıdan alınmasına 23.2.2016 gününde oybirliğiyle karar verildi.
+
+...
