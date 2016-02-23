@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2015/5688 E. , 2016/715 K.
+
+"İçtihat Metni"
+TÜRK MİLLETİ ADINA
+
+Temyizin kapsamına göre, sanıklar .., ve .. mağdur .yönelik kasten öldürmeye teşebbüs, mağdur . yönelik kasten yaralama; sanık . çocuk mağdur . yönelik nitelikli kasten öldürmeye teşebbüs, mağdur . yönelik kasten öldürmeye teşebbüs suçlarından kurulan mahkumiyet hükümlerinin, müdafilerinin temyizlerine hasren yapılan incelemesinde,
+1- Oluşa ve dosya içeriğine göre, sanık .. çocuk mağdur .yönelik ateşli silahla karaciğer ve midede yaralanma olacak ve hayati tehlike geçirecek şekilde yaraladığı olayda, 13 yıldan 20 yıla kadar hapis cezası öngören 35. maddesinin uygulanması sırasında, makul bir ceza yerine 13 yıl hapis cezasının belirlenmesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2-Toplanan deliller karar yerinde incelenip, sanıklar ..., ... ve . mağdur . yönelik kasten öldürmeye teşebbüs, mağdur . yönelik kasten yaralama; sanık ... çocuk mağdur . yönelik nitelikli kasten öldürmeye teşebbüs suçları ile mağdur . yönelik eyleminin sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde kısmen suç vasıfları tayin, takdire ilişen cezayı azaltıcı sebep takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilerek reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde eleştiri, düzeltme ve bozma nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık .,.,., müdafilerinin
+eksik incelemeye, sübuta yönelen, sanık . müdafiinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+A-Anayasa Mahkemesinin 08.10.2015 tarih 2014/140 B- Sanıklar ..., ... ve ... mağdur .yönelik kasten yaralama; sanık ..., mağdur . yönelik kasten öldürmeye teşebbüs suçlarından kurulan hükümler yönünden ise,
+a-Oluşa uygun olan mahkemenin kabulüne göre, sanıklar .,.,., mağdur . karşı eylemlerini olası kastla gerçekleştirdikleri halde haklarında 5237 sayılı TCK.nun 21/2 maddesinin uygulanmaması suretiyle fazla ceza tayini,
+b-Mağdur ., dosya içeriğine göre suç tarihi itibariyle 18 yaşını doldurmadığı, 5237 sayılı TCK.nun 6/1-b maddesi uyarınca çocuk olduğu anlaşılmakta ise de, mağdurun nüfus kaydı getirtildikten sonra, 18 yaşını tamamlamamış olması halinde, sanık . hakkında aynı Yasanın 82/1-e, 35. maddeleri ile uygulama yapılması gerektiğinin düşünülmemesi ,
+c-Anayasa Mahkemesinin 08.10.2015 tarih 2014/140 esas ve 2015/85 sayılı C-Kabule göre de; sanıklar ..., ... ve .., mağdur . ateşli silahlarla karaciğer sol lobda ve midede yaralanma oluşacak ve hayati tehlike geçirecek şekilde yaraladıkları olayda, TCK'nun 86/1. maddesi uyarınca, aynı Yasanın 3. ve 61. maddesindeki ilkeler doğrultusunda, sonuca etkili olacak şekilde 1 ile 3 yıl arasında, makul bir temel ceza belirlenmesi gerekirken, temel cezanın yazılı şekilde 1 yıl olarak belirlenmesi suretiyle eksik ceza tayini,
+Yasaya aykırı olup, sanık müdafilerinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin Başkan . Üye
