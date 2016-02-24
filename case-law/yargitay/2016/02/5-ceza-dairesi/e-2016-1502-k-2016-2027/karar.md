@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/1502 E. , 2016/2027 K.
+
+"İçtihat Metni"Göçmen kaçakçılığı suçundan sanık ...'ın yapılan yargılanması sırasında; İstanbul 21. Ağır Ceza Mahkemesiyle İstanbul 36. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 21. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 36. Asliye Ceza Mahkemesinin 27/05/2015 gün ve 2015/256 E. 2015/253 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/02/2016 tarihinde oybirliğiyle karar verildi.
