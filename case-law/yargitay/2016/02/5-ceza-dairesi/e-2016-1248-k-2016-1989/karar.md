@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/1248 E. , 2016/1989 K.
+
+"İçtihat Metni"Suç işlemek amacıyla örgüt kurma, bu örgüte üye olma, uyuşturucu ve uyarıcı madde imal ve ticareti suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Kocaeli 3. Ağır Ceza Mahkemesiyle Kocaeli 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kocaeli 2. Ağır Ceza Mahkemesinin 18/12/2015 gün ve 2015/480 E. 2015/536 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/02/2016 tarihinde oybirliğiyle karar verildi.
