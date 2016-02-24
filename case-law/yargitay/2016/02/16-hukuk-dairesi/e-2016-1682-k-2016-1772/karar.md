@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2016/1682 E. , 2016/1772 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Dava, 3221 parsel sayılı taşınmaz dışında kalan ve hakkında kullanım kadastro tutanağı düzenlenmeyen taşınmaz bölümü hakkında 6831 sayılı Orman Kanunu'nun 2/B maddesi ile Hazine adına orman sınırı dışına çıkarılan taşınmaz niteliğinde olduğu belirtilerek fiili zilyet lehine zilyetlik şerhi verilmesi istemi ile açılmış olup, uyuşmazlığın çözümününde orman tahdit ve 2/B haritalarının uygulanması gerektiğine ve aynı yere ait komşu 3220 parsel hakkındaki benzer nitelikteki dava yönünden Yargıtay Hukuk İş Bölümü Kurulunca da temyiz inceleme görevinin Yargıtay 20. Hukuk Dairesine ait olduğunun benimsenmiş olmasına göre (H.İ.İ.K 2015/4016- 2015/13142 E-K) 2797 sayılı Yargıtay Kanunu'nun Geçici 14. maddesi ve Yargıtay Birinci Başkanlık Kurulu'nun 2015/8 sayılı iş bölümü kararı uyarınca temyiz inceleme görevinin Yargıtay 20. Hukuk Dairesine ait bulunması nedeniyle görevli Dairenin belirlenmesi bakımından dosyanın, 6644 sayılı Kanunla değişik 2797 sayılı Yargıtay Kanunu'nun 60/2. maddesi uyarınca Hukuk İş Bölümü İnceleme Kuruluna GÖNDERİLMESİNE, 24.02.2016 gününde oybirliğiyle karar verildi.
