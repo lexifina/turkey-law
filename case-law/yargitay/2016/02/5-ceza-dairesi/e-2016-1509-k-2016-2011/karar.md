@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/1509 E. , 2016/2011 K.
+
+"İçtihat Metni" Özel belgede sahtecilik suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Siirt 1. Asliye Ceza Mahkemesiyle Kırıkkale 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Siirt 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Kırıkkale 1. Asliye Ceza Mahkemesinin 05/10/2015 gün ve 2015/598 E. 2015/494 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/02/2016 tarihinde oybirliğiyle karar verildi.
