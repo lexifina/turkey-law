@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/1506 E. , 2016/2025 K.
+
+"İçtihat Metni"Nitelikli hırsızlık ve konut dokunulmazlığını ihlal etme suçlarından sanık ... yapılan yargılanması sırasında; Bursa 8. Asliye Ceza Mahkemesiyle Fethiye 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Fethiye 4. Asliye Ceza Mahkemesinin 17/04/2015 gün ve 2015/210 E. 2015/213 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/02/2016 tarihinde oybirliğiyle karar verildi.
