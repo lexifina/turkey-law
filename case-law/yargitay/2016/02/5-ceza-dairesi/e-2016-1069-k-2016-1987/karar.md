@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/1069 E. , 2016/1987 K.
+
+"İçtihat Metni"Tehdit, kasten yaralama ve hakaret suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Elbistan 2. Asliye Ceza Mahkemesiyle Elbistan Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Elbistan Ağır Ceza Mahkemesinin itiraz üzerine verdiği 11/12/2015 gün ve 2015/609 Değişik İş sayılı kararın zımni görvsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve Elbistan Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elbistan 2. Asliye Ceza Mahkemesinin 06/10/2015 gün ve 2015/55 E. 2015/492 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/02/2016 tarihinde oybirliğiyle karar verildi.
