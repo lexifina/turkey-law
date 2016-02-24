@@ -1,0 +1,19 @@
+21. Hukuk Dairesi 2015/8813 E. , 2016/2759 K.
+
+"İçtihat Metni"
+Davacı, davalılardan işverene ait işyerinde 01/10/2004-10/01/2008 tarihleri arasında geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava; davacının 01.10.2004- 10.01.2008 tarihleri arasında, davalı işyerinde kesintisiz çalıştığının tespiti istemine ilişkindir.
+Mahkemece, davanın reddine karar verilmiş ise de, bu sonuca eksik araştırma ve inceleme ile gidilmiştir.
+Davanın yasal dayanaklarından biri 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/9. maddeleri bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de, davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir.
+Bu tür davalarda öncelikle davacının çalışmasına ilişkin belgelerin işveren tarafından verilip verilmediği yöntemince araştırılmalıdır. Bu koşul oluşmuşsa işyerinin gerçekten var olup olmadığı kanun kapsamında veya kapsama alınacak nitelikte bulunup bulunmadığı eksiksiz bir şekilde belirlenmeli daha sonra çalışma olgusunun varlığı özel bir duyarlılıkla araştırılmalıdır. Çalışma olgusu her türlü delille ispat edilebilirse de çalışmanın konusu niteliği başlangıç ve bitiş tarihleri hususlarında tanık sözleri değerlendirilmeli, dinlenen tanıkların davacı ile aynı dönemlerde işyerinde çalışmış ve işverenin resmi kayıtlara geçmiş bordro tanıkları yada komşu işverenlerin aynı nitelikte işi yapan ve bordrolarına resmi kayıtlarına geçmiş çalışanlardan seçilmesine özen gösterilmelidir. Bu tanıkların ifadeleri ile çalışma olgusu hiçbir kuşku ve duraksamaya yer vermeyecek şekilde belirlenmelidir. Yargıtay Hukuk Genel Kurulunun sayılı kararları da bu doğrultudadır.
+Dosyadaki kayıt ve belgelerden; davacının ihtilaflı dönemde 22.12.2006- 01.01.2007 ve 06.09.2007- 15.02.2008 tarileri arasında davalı işyerinde sigortalı olarak çalıştığı, 22.12.2006 tarihli imzalı işe giriş bildirgesinin bulunduğu, davalı işyerinin ise 15.01.1994 tarihinden itibaren yasa kapsamında olduğu, işyeri dönem bordrolarının gönderildiği, davacı tanıkları ile komşu işyeri tanıklarının dinlendiği anlaşılmaktadır.
+Somut olayda, ihtilaflı dönemin tamamını kapsar şekilde yeteri kadar bordro ve komşu işyeri tanığı dinlemeksizin eksik inceleme ve araştırma sonucu karar verilmesi hatalı olmuştur.
+Yapılacak iş, uyuşmazlık konusu dönemin tamamını kapsar şekilde ve özellikle davacının çalıştığı bölümde çalışan kayıtlı bordo tanıklarını dinlemek, bordro tanığı bulunmadığı ya da beyanı ile yetinilmediği durumda Sosyal Güvenlik Kurumu, zabıta, maliye, meslek odası aracılığı ve muhtarlık marifetiyle işyerine o tarihte komşu olan diğer işyerlerinde uyuşmazlık konusu dönemde çalıştığı tespit edilen kayıtlı komşu işyeri çalışanları; yoksa işyeri sahipleri araştırılıp tespit edilerek davacının ihtilaflı dönemde fiili ve kesintisiz bir çalışmasının olup olmadığı hususunda yöntemince beyanlarını almak, davanın nitelikçe kamu düzenini ilgilendirdiği de nazara alınıp gerçek çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde kanıtladıktan sonra sonucuna göre karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 24.02.2016 gününde oybirliğiyle karar verildi.
