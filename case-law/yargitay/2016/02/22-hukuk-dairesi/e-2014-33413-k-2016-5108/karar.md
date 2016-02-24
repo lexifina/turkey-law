@@ -1,0 +1,5 @@
+22. Hukuk Dairesi 2014/33413 E. , 2016/5108 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Nispi harca tabi davaların kabulüne ilişkin kararların temyizi halinde, mahkemece hükmedilen miktar üzerinden hesaplanan nispi karar ve ilam harcının dörtte birinin peşin olarak yatırılması gerekirken, kararı temyiz eden davalı vekilince temyiz harcı olarak 25,20 TL yatırılmıştır. Bakiye nisbi temyiz harcının yatırıldığına dair dosya içerisinde harç tahsil makbuzu da bulunmamaktadır. Bu durumda, hesaplanan nispi temyiz harcının dörtte birinin yasada öngörülen bir haftalık kesin süre içinde tamamlanması, aksi halde temyiz başvurusundan vazgeçilmiş sayılacağı konusunda 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432., 434. maddeleri uyarınca davalı tarafa muhtıra çıkartılarak kanuni süre beklendikten sonra gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 24.02.2016 tarihinde oybirliği ile karar verildi.
