@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/1381 E. , 2016/1978 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; Balıkesir 4. Asliye Ceza Mahkemesi ve Balıkesir 2. Ağır Ceza Mahkemesiyle Kayseri 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev-yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Balıkesir 2. Ağır Ceza Mahkemesiyle Balıkesir 4. Asliye Ceza Mahkemesi kararlarındaki gerekçeye göre, yerinde görülmeyen Kayseri 3. Ağır Ceza Mahkemesinin 13/11/2015 gün ve 2015/328 E. 2015/302 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/02/2016 tarihinde oybirliğiyle karar verildi.
