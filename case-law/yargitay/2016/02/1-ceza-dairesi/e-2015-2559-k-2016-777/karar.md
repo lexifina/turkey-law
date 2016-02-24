@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2015/2559 E. , 2016/777 K.
+
+"İçtihat Metni"MAHKEMESİ : .1. Ağır Ceza Mahkemesi
+TARİHİ VE NO : 14/03/2014, 2014/24 (E) ve 2014/85 (K)
+SUÇ : Kasten öldürmeye teşebbüs ve bu suça yardım
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık . katılan . kasten öldürmeye teşebbüs, sanık . ise bu fiile yardım etme suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezaları azaltıcı haksız tahrik ve takdiri indirim sebeplerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde düzeltme nedenleri dışında bir isabetsizlik görülmediğinden, sanık .müdafiinin ceza miktarına, haksız tahrik indiriminin azami hadden yapılması gerektiğine, sanık . müdafiinin sübuta, ceza miktarına, katılan vekilinin cezaları azaltıcı haksız tahrik ve takdiri indirim sebeplerinin uygulanmaması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, 24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen
+bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulamalar ve sanık. hakkında TCK.nun 62. maddesi uyarınca yapılan indirim sırasında 7 yıl 10 gün hapis cezası yerine 7 yıl 10 ay şeklinde fazla ceza tayini yasaya aykırı ise de, bu hususlar yeniden yargılamayı gerektirmediğinden, CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasında yer alan 5237 sayılı TCK.nun 53. maddesinin uygulanmasına ilişkin bölümlerin "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine", yine sanık . ile ilgili hükmün 1/a nolu bendinin 4. Paragrafında yer alan "7 YIL 10 AY HAPİS CEZASI" ibaresinin ise "7 YIL 10 GÜN HAPİS CEZASI" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN mahkumiyet hükümlerinin tebliğnamedeki düşünceye uygun olarak ONANMASINA, 24/02/2016 tarihinde oybirliğiyle karar verildi.
