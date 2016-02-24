@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/1391 E. , 2016/2028 K.
+
+"İçtihat Metni"Taksirle ölüme neden olma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Bakırköy 8. Ağır Ceza Mahkemesiyle Bakırköy 19. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 19. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 8. Ağır Ceza Mahkemesinin 23/10/2015 gün ve 2015/365 E. 2015/301 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/02/2016 tarihinde oybirliğiyle karar verildi.
