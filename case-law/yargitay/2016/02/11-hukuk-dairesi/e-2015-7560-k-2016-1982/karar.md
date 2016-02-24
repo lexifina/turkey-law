@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2015/7560 E. , 2016/1982 K.
+
+"İçtihat Metni"MAHKEMESİ : .............. HUKUK MAHKEMESİ
+TARİHİ : 14/04/2015
+NUMARASI : 2014/193-2015/85
+
+Taraflar arasında görülen davada .............Mahkemesi’nce verilen 14/04/2015 tarih ve 2014/193-2015/85 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ......... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalının adına tescilli 2004/29706 no'lu, .........." markasını kullanmadığını, müvekkilinin 2003/38014 no'lu, "OCEAN" ibareli markası bulunduğunu, davalının markasının haksız rekabet oluşturduğunu, iltibasa sebep olduğunu, bu durumun müvekkilini zarara uğrattığını ileri sürerek, davalı adına tescilli, 2004/29706 no'lu, ............ markasının kullanmama nedeniyle hükümsüzlüğü ile sicilden terkinini talep ve dava etmiştir.
+Davalı vekili, davacının müvekkili markasının hükümsüzlüğü yönünden menfaati ve zarar gördüğüne ilişkin somut bir delilinin bulunmadığını, müvekkili markasının davacı markasına iltibas oluşturmadığını, davacının markanın tescil kapsamında bulunan 5. sınıf malları dışındaki diğer 5. sınıf mallar ve özellikle 3 ve 35. sınıf hizmetler için hiçbir zararı veya zarar görme olasılığının bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkemece iddia, savunma, toplanılan deliller ve tüm dosya kapsamına göre, 556 s. KHK'nın 14. maddesi gereğince, davalının markayı tescilli olduğu sınıflarda kullandığını gösterir fatura ve benzeri belgelerle kanıtlaması gerektiği, davalıya bu hususta ihtar yapılmasına rağmen davalı tarafından nerhangi bir delil sunulmadığı, bu itibarla, davalının iptali istenilen markayı dava tarihinden önceki beş yıllık dönemde kesintisiz olarak kullanmadığı gerekçesiyle, davanın kabulü ile, davalı adına tescilli 2004/29706 no'lu,......... ibareli markanın 556 s. KHK'nın 14.m. gereğince iptaline ve sicilden terkinine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 01,50 TL temyiz ilam harcının temyiz edenden alınmasına, 24/02/2016 tarihinde oybirliğiyle karar verildi.
