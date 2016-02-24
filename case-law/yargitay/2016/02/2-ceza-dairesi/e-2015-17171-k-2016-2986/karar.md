@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2015/17171 E. , 2016/2986 K.
+
+"İçtihat Metni"Hırsızlık suçundan hükümlü ...'ın, 765 sayılı TCK’nun 491/4, 81/2. maddeleri uyarınca 1 yıl 2 ay hapis cezası ile cezalandırılmasına ilişkin...Asliye Ceza Mahkemesinin 14/10/2005 tarih ve 2004/262 esas, 2005/295 karar sayılı kararı temyiz incelemesinden geçmeksizin kesinleşen kararına karşı Yargıtay Cumhuriyet Başsavcılığının 30/11/2015 gün ve 2015/304504 sayılı tebliğnamesi ile kanun yararına bozma isteminde bulunularak Dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosyanın yapılan incelemesinde:
+Mahkeme tarafından tekerrüre esas alınan... Asliye Ceza Mahkemesi'nin 13/05/2002 tarih ve 2001/257 esas, 2002/391 karar sayılı ilamının incelenmesinde, bu ilama ilişkin bihakkın tahliye tarihinin 21/07/2007 tarihi olup, tekerrüre esas alınan iş bu ilamın suç tarihinden sonra infaz edildiğinden 765 sayılı TCK'nun 81/2. maddesi uyarınca tekerrüre esas alınamayacağı, ancak sanığın adli sicil kaydındaki ... Asliye Ceza Mahkemesinin 16/01/2002 tarih ve 2002/1141 Esas, 2002/1934 Karar sayılı ilamına havi 379.666.800 APC'nin (karşılığı 3 gün hapis) tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Yasaya aykırı olduğundan, ...Asliye Ceza Mahkemesinin 14/10/2005 tarih ve 2004/262 esas, 2005/295 karar sayılı kararının, 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesinin 3. fıkrası uyarınca bozulması talep olunmuştur.
+
+GEREĞİ DÜŞÜNÜLDÜ:
+
+Kanun yararına bozma yasa yoluna usulüne uygun kesinleşmiş kararlara karşı başvurulması mümkün olup, bozma istemine konu ... Asliye Ceza Mahkemesinden verilen 14.10.2005 gün ve 2004/262, 2005/295 sayılı kararın sanık tarafından temyiz edilmesi üzerine ... Asliye Ceza Mahkemesinin 24.06.2015 tarih ve 262-295 sayılı ek kararı ile temyiz isteminin reddine karar verildiği ve bu ek kararın 26.06.2015 tarihinde tebliği üzerine, sanık tarafından 30.06.2015 tarihli dilekçesi ile temyiz isteminin reddine dair ek karara karşı temyiz isteminde bulunduğu belirlenmekle, temyiz yasa yolu sonuçlandırılmadan, kararın usulen kesinleştiğinden söz edilemeyeceğinden, henüz kesinleşmemiş olan karara yönelik kanun yararına bozma isteminin REDDİNE, 24.02.2016 tarihinde oybirliğiyle karar verildi.
