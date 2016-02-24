@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/1511 E. , 2016/2021 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ...'ın yapılan yargılanması sırasında; Tavşanlı Ağır Ceza Mahkemesiyle Tavşanlı 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Tavşanlı Ağır Ceza Mahkemesinin itiraz üzerine verdiği 24/12/2015 gün ve 2015/621 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tavşanlı Ağır Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Tavşanlı 2. Asliye Ceza Mahkemesinin 13/11/2015 gün ve 2014/229 E. 2015/656 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/02/2016 tarihinde oybirliğiyle karar verildi.
