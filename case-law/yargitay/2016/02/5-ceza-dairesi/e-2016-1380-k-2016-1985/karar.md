@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/1380 E. , 2016/1985 K.
+
+"İçtihat Metni"Kasten yaralama ve kişiyi hürriyetinden yoksun bırakma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Akçadağ Asliye Ceza Mahkemesiyle Malatya 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225. maddesi hükmüne ve Malatya 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akçadağ Asliye Ceza Mahkemesinin 16/06/2015 gün ve 2013/115 E. 2015/214 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/02/2016 tarihinde oybirliğiyle karar verildi.
