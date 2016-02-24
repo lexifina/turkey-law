@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/1392 E. , 2016/2008 K.
+
+"İçtihat Metni"Banka veya kredi kartının kötüye kullanılması suçundan sanıklar ... ve ... yapılan yargılanması sırasında; İstanbul 70. Asliye Ceza Mahkemesiyle Kocaeli 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 70. Asliye Ceza Mahkemesinin 05/08/2015 gün ve 2015/488 E. 2015/687 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/02/2016 tarihinde oybirliğiyle karar verildi.
