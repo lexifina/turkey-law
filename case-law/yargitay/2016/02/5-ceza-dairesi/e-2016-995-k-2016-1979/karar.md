@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/995 E. , 2016/1979 K.
+
+"İçtihat Metni"İftira ve hakaret suçlarından sanık ...'nun yapılan yargılanması sırasında; Küçükçekmece 8. Asliye Ceza Mahkemesiyle Bakırköy 14. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 14. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Küçükçekmece 8. Asliye Ceza Mahkemesinin 21/10/2015 gün ve 2015/436 E. 2015/516 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/02/2016 tarihinde oybirliğiyle karar verildi.
