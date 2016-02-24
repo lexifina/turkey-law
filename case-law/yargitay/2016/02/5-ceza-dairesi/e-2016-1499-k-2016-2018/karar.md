@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/1499 E. , 2016/2018 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; Batman 2. Ağır Ceza Mahkemesiyle Batman 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Batman 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Batman 3. Asliye Ceza Mahkemesinin 06/01/2014 gün ve 2013/264 E. 2014/5 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/02/2016 tarihinde oybirliğiyle karar verildi.
