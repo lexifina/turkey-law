@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/1501 E. , 2016/2007 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu ve uyarıcı madde bulundurmak suçundan sanık ...'ın yapılan yargılanması sırasında; Adıyaman 1. Ağır Ceza Mahkemesiyle Adıyaman 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adıyaman 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adıyaman 1. Ağır Ceza Mahkemesinin 24/12/2015 gün ve 2015/369 E. 2015/425 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/02/2016 tarihinde oybirliğiyle karar verildi.
