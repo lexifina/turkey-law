@@ -1,0 +1,16 @@
+20. Ceza Dairesi 2015/16505 E. , 2016/1066 K.
+
+"İçtihat Metni"Mahkeme :. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+1-Sanıkların açık kimlik bilgileri bilinmeyen bir şahıstan uyuşturucu madde alacakları yönünde ihbar yapılması üzerine, içinde bulundukları ticari takside ... 4. Sulh Ceza Hakimliği'nin 06.03.2015 gün ve 2015/1544 sayılı önleme arama kararına istinaden yapılan aramada suç konusu 538,72 gram eroinin ele geçirildiği anlaşılmaktadır.
+2559 sayılı PVSK'nın 9. maddesine göre "önleme araması", suç işlenmesinin veya bir tehlikenin önlenmesi için yapılan aramadır. Önleme aramasının muhatapları suç şüphesi altında olmayan kişilerdir.
+CMK'nın 116 ve 119. maddelerine göre "adli arama" ise, şüphelinin veya sanığın yakalanması ya da suç delillerinin elde edilmesi için yapılan aramadır. Somut bir suçun işlendiği şüphesi varsa önleme araması değil ancak adli arama yapılabilir.
+Yargıtay Ceza Genel Kurulu'nun 2013/610 - 2014/512, 2013/841 - 2014/513 ve 2014/166 - 514 sayılı kararlarında da belirtildiği üzere; adli arama kararı gerektiren bir olayda önleme araması kararına dayanılarak ya da koşullarına uygun olmayan arama kararı üzerine yapılan arama hukuka aykırıdır. Böyle bir arama sonucu bulunan deliller ya da suçun maddi konusu "hukuka aykırı yöntemlerle elde edilmiş" olacağından, Anayasa'nın 38. maddesinin 6. fıkrası ile CMK'nın 206. maddesinin 2. fıkrasının (a) bendi, 217. maddesinin 2. fıkrası, 230. maddesinin 1. fıkrasının (b) bendi ve 289. maddesinin 1. fıkrasının (i) bendi uyarınca hükme esas alınamaz.
+Somut olayda yapılan ihbar nedeniyle bir suçun işlendiği konusunda şüphe oluşmuştur. CMK'nın 116, 117 ve 119. maddelerine uygun şekilde "adli arama kararı" veya “yazılı adli arama emri” alınmadan, "önleme araması kararına" dayanılarak sanıkların içinde bulundukları araçta arama yapılması hukuka aykırıdır. Bu arama sonucu bulunan uyuşturucu madde ise hem "suçun maddi konusu" hem de "suçun delili" olup hukuka aykırı yöntemle elde edildiğinden hükme esas alınamayacağı gözetilerek, olayla ilgili adli arama kararı ya da yazılı adli arama emri olup olmadığının araştırılması, varsa aslı veya onaylı örneğinin getirtilmesi, sonucuna göre sanıkların hukuki durumunun belirlenmesi gerekirken, eksik araştırma ile hüküm kurulması,
+2-Anayasa Mahkemesi'nin 08.10.2015 tarih ve E.2014/140; K.2015/85 sayılı kararının 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girmiş olması nedeniyle TCK'nın 53. maddesiyle ilgili olarak yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafilerinin temyiz itirazları ile sanık ... müdafiinin duruşmadaki sözlü savunmaları bu nedenle yerinde olduğundan, resen de temyize tabi olan hükümlerin sair yönleri incelenmeksizin BOZULMASINA, tutuklama koşullarında bir değişiklik bulunmamasına ve tutuklu kaldığı süreye göre sanık ... müdafiinin tahliye talebinin reddine, 24.02.2016 tarihinde oybirliğiyle karar verildi.
+TEFHİM TUTANAĞI:24.02.2016 tarihinde verilen bu karar Yargıtay Cumhuriyet savcısı ...'ın katılımıyla ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...'ın yokluğunda 03.03.2016 tarihinde, açık olarak okunup anlatıldı.
