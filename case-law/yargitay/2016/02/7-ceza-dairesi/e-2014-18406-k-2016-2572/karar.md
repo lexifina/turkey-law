@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2014/18406 E. , 2016/2572 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, erteleme, tasfiye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Suç tarihi itibariyle sanıkların sigara bulundurma eyleminin 15/05/2008 tarihinde yürürlüğe giren 5752 sayılı kanunun 3. maddesiyle değişik 4733 sayılı kanunun 8/4 maddesinde öngörülen suçu oluşturacağı, kaçak hap bulundurma eyleminin ise 5607 sayılı kanunun 3/5 maddesi kapsamında kaldığı gözetilmeden yazılı şekilde hüküm tesisi,
+2-5271 sayılı CMK'nın 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine objektif koşullar bakımından engel hali bulunmadığı anlaşılan sanıkların savunmalarında hükmün açıklanmasının geri bırakılmasının uygulanmasına muvafakat ettiklerine dair beyanları gözetilmekle,
+Hükmün açıklanmasının geri bırakılmasının koşulları arasında sayılan ve 5271 sayılı CMK'nın 231/6-(b) bendinde düzenlenen sübjektif şarta ilişkin olumlu veya olumsuz bir değerlendirme yapılmadığı gibi, dava konusu eşyanın bilirkişi tarafından belirlenen ve sanıkların lehine olan CİF değeri esas alınarak gümrük idaresine hazırlatılacak kaçak eşyaya mahsus tespit varakasında gümrüklenmiş değere dahil olan “eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler” toplam tutarı olan miktarın kamu zararı olduğunun sanıklara bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunun 231/9. fıkrası da gözetilerek bir karar verilmesi gerekirken, yazılı şekilde sanıklar hakkında 5271 sayılı CMK'nın 231 maddesinin uygulanmasına yer olmadığına karar verilmesi,
+3-5237 sayılı TCK'nın 51/7. maddesi gereğince sanıkların denetim süresi içinde kasıtlı bir suç işlemesi halinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirileceğinin ihtarına karar verilmesi gerektiği halde, infazı kısıtlayacak şekilde sanıkların denetim süresi içerisinde kasıtlı bir suç işlemesi halinde ertelenen cezanın tamamen infaz kurumunda çektirilmesine karar verilmesi,
+4- Kısa süreli olmayan hapis cezası ertelenen sanıklar hakkında 5237 sayılı TCK’nın 53/1. maddesinde düzenlenen hak yoksunluğuna hükmedilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanıklar ve katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasa’nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 25/02/2016 gününde oybirliğiyle karar verildi.
