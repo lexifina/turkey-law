@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/1051 E. , 2016/2132 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ... ve Hilal Ersoy'un yapılan yargılanmaları sırasında; İstanbul Anadolu 64. Asliye Ceza Mahkemesiyle İstanbul Anadolu 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 64. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 6. Ağır Ceza Mahkemesinin 11/11/2015 gün ve 2015/387 E. 2015/425 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/02/2016 tarihinde oybirliğiyle karar verildi.
