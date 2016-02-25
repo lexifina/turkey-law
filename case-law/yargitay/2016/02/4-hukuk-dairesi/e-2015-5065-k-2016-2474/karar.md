@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2015/5065 E. , 2016/2474 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 05/12/2012 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 11/12/2014 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, kişilik haklarına saldırıdan dolayı uğranılan manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece, açılan davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı, olay tarihinde ... Valisi olarak görev yaptığını, davalının yerel gazeteci olduğunu, kendisine hitaben 7 sayfa dilekçe yazdığını, birde gazeteci ....'a gönderdiği yazıyı kendisine de gönderdiğini, davalının bu yazılarla kendisine iftiralar attığını, hakaret ettiğini, bu sözlerin kişilik haklarına saldırı mahiyetinde olduğunu iddia ederek uğradığı manevi zararın ödetilmesini istemiştir.
+Davalı, davacının bir makam sahibi olduğunu, taleplerinin tümünü makamdan istediğini, isteklerinin kişisel olmadığını belirterek davanın reddi gerektiğini savunmuştur.
+Yerel mahkemece, sözlerin içerik olarak davacının kişilik haklarına saldırı niteliğinde olduğu gerekçesiyle istemin kısmen kabulüne karar verilmiştir.
+Davaya konu yazıların içeriğinde kullanılan ve mahkemece tazminat verilmesine gerekçe sayılan ifadeler, eleştiri niteliğinde olup davalının değer yargısını içermektedir. Avrupa İnsan Hakları Mahkemesi kararlarında da değer yargılarının kısıtlanamayacağına vurgu yapılmaktadır. Yazıların bütünü değerlendirildiğinde kullanılan sözler, kişilik haklarına saldırı niteliğinde kabul edilemez. Mahkemece belirtilen hususlar gözetilerek istemin tümden reddedilmesi gerekirken, yerinde olmayan gerekçeyle kısmen kabulüne karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA; bozma nedenine göre davalının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 25/02/2016 gününde oybirliğiyle karar verildi.
