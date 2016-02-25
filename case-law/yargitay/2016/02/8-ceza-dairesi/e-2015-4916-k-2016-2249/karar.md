@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2015/4916 E. , 2016/2249 K.
+
+"İçtihat Metni"Kumar oynanması için yer ve imkan sağlama suçundan sanık ... hakkında 17.02.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 228/1. madde ve fıkrası uyarınca hükümlülüğüne dair; ... (kapatılan) ... Sulh Ceza Mahkemesinin 03.04.2013 gün ve 2008/996 esas, 2009/159 ek karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, savunma hakkının kısıtlandığına yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün (ONANMASINA), 25.02.2016 gününde oybirliğiyle karar verildi.
