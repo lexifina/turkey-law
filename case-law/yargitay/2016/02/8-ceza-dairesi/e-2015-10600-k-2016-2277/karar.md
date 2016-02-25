@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2015/10600 E. , 2016/2277 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük, erteleme ve müsadere
+Gereği görüşülüp düşünüldü:
+Dosya kapsamına göre, savunması yakalama ile alınan sanığın kişiliğini gözeterek edindiği kanaate göre dosya içeriğine uygun şekilde, takdirde zaafiyete düşme- den hükmün açıklanmasının geri bırakılmasına yer olmadığına karar veren mahkemenin takdirinde bir isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncesine iştirak edilmemiş, 5237 sayılı TCK.nun 53. maddesindeki hak yoksunluklarının; Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas, 2015/85 karar sayılı iptal kararı gözetilerek infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+TCK.nun 51/1. madde ve fıkrası uyarınca cezası ertelenen sanık hakkında maddenin 3. fıkrasına göre denetim süresi belirlenmesiyle yetinilmesi gerekirken, infazda yetkiyi sınırlar biçimde ''denetim süresi içinde yeniden suç işlenmesi halinde ertelenen cezanın tamamen infaz kurumunda çektirileceğine" karar verilmesi,
+Yasaya aykırı ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün TCK.nun 51/7. madde ve fıkrasının uygulanmasına ilişkin bölümündeki "ertelenen cezanın tamamen infaz kurumunda çektirileceğinin" ibaresi çıkarılarak yerine "ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirileceğinin" ibaresinin yazılması suretiyle hükmün (DÜZELTİLEREK ONANMASINA), 25.02.2016 gününde oybir- liğiyle karar verildi.
