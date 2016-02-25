@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2014/14385 E. , 2016/1572 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1. Ayrıntısı Yargıtay Ceza Genel Kurulunun 30.03.1992 gün ve 80/98 sayılı kararında da belirtildiği üzere, belgede sahtecilik suçlarında önceden verilen rıza üzerine borçlu yerine onun imzasının atılmasında zarar verme bilinç ve iradesi ile hareket edilmediğinden suç kastından söz edilemeyeceği cihetle; somut olayda, mağdur ile iş ortaklığı bulunan sanığın, 138254 numaralı çeki, Kayseri'de ... isimli şirketten malzeme alırken, mağdurun rızası ile keşide ettiğini savunması, çek aslının mahkemece incelenmemiş olması karşısında; sanığın bu çek yönünden suç kastının tayinin, savunmasının doğruluğunun ve gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından, belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri hakime ait olduğu cihetle, suça konu belge asılları incelenmek suretiyle, özelliklerinin duruşma tutanağına yazılması ve denetime olanak verecek şekilde dosya içine konulmasından sonra, çekin verildiği kişinin dinlenilerek mağdurun rızasının bulunup bulunmadığının belirlenmesi ile sonucuna göre zincirleme suç hükümlerinin uygulanıp uygulanmayacağının belirlenmesi gerekirken eksik inceleme ile yazılı şekilde uygulama yapılması,
+2. 5237 sayılı TCK’nun 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 25.02.2016 gününde oybirliğiyle karar verildi.
