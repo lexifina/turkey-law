@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2015/5840 E. , 2016/2050 K.
+
+"İçtihat Metni"MAHKEMESİ :..... MAHKEMESİ
+TARİHİ : 31/12/2013
+NUMARASI : 2013/89-2013/345
+
+Taraflar arasında görülen davada..... Mahkemesi’nce verilen 31/12/2013 gün ve 2013/89-2013/345 sayılı kararı onayan Daire’nin 10.02.2015 gün ve 2014/3534-2015/1629 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin.......'den ithal ettiği portakalları davalıya ait depoda muhafaza ettiğini, depolama koşullarının uygun olmaması nedeniyle ürünlerde zarar oluştuğunu, hasardan davalının sorumlu olduğunu ileri sürerek, 117.639 TL zarar ile 20.000 TL ardiye ücretinin davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, depolamanın uygun koşullarda yapıldığını, ürünlere ilişkin olarak yapılan analizlerin davacıya bildirildiğini, buna rağmen tedbir almadığını savunarak, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak davalıya ait depoda muhafaza edilen portakalların birinci sınıf kalitede ve birim fiyatının 0,36 TL olduğu, ardiye sahibi olan davalının ardiye sözleşmesinden doğan ihtimam ile muhafaza yükümlülüğünü tam olarak yerine getirmediği, davacının ise dava konusu ürünün amaca uygun olarak paketlenmesi ve taşınması konusunda yeterince özenli davranmadığı, üründeki bozulmanın zaman zaman davalı tarafından tespit edilerek davacıya bildirilmesine rağmen davacının gerekli tedbirleri almadığı, bu nedenle tarafların eşit oranda kusurlu oldukları gerekçesiyle, davanın kısmen kabulü ile 24.688,00 TL’nin temerrüt faizi ile birlikte davalıdan tahsiline dair verilen karar taraf vekilleri tarafından temyizi üzerine Dairemizin 10/02/2015 tarihli kararı ile onanmıştır.
+Davacı vekili, karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 3,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 265,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 25/02/2016 tarihinde oybirliğiyle karar verildi.
