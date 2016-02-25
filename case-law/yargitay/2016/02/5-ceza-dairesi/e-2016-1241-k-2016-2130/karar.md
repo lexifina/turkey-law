@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/1241 E. , 2016/2130 K.
+
+"İçtihat Metni"İhaleye fesat karıştırma, resmi belgeyi gizleme ve görevi kötüye kullanma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Mersin 2. Asliye Ceza Mahkemesiyle Mersin 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 2. Asliye Ceza Mahkemesinin 24/11/2015 gün ve 2015/751 E. 2015/632 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/02/2016 tarihinde oybirliğiyle karar verildi.
