@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2015/2683 E. , 2016/783 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Olası kastla öldürme, kasten öldürmeye teşebbüs
+
+TÜRK MİLLETİ ADINA
+
+1) Oluşa ve dosya kapsamına göre, olay günü sanık .. av tüfeği ile ateş ederek mağdur ... göğüs bölgesinden sağda hemotoraksa ve akciğer lezyonuna neden olacak şekilde yaraladığı anlaşılan olayda, teşebbüs nedeniyle 9 yıldan 15 yıla kadar hapis cezası öngören 5237 sayılı TCK'nun 35. maddesi ile yapılan uygulama sırasında meydana gelen zarar ve tehlikenin ağırlığı birlikte gözetilerek makul bir ceza tayini yerine yazılı şekilde 10 yıl hapis cezasına hükmolunması suretiyle eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2) Toplanan deliller karar yerinde incelenip, sanık ..maktul ...olası kastla öldürme ve mağdur .. kasten öldürmeye teşebbüs etme suçlarının sübutu kabul, oluşa ve soruşturma sonucuna uygun suç vasıfları tayin, kasten öldürmeye teşebbüs suçunda kusurluluğu etkileyen sebeplerden haksız tahrikin nitelik ve derecesi ile her iki suç yönünden takdiri indirim sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre hükümlerde eleştiri ve düzeltme nedenleri
+dışında bir isabetsizlik görülmediğinden, sanık ... müdafiinin temyiz dilekçesinde ve duruşmalı incelemede eksik incelemeye, sübuta, vasfa, meşru savunmanın varlığına, tahrikin derecesine, yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle,
+24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulamalar yasaya aykırı ise de, bu hususlar yeniden yargılamayı gerektirmediğinden, CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında yeralan 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümlerin "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine, karar verilmek suretiyle DÜZELTİLEN ve kısmen re'sen de temyize tabi olan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 25/02/2016 gününde oybirliği ile karar verildi.
+25/02/2016 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı . huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat . yokluğunda 03/03/2016 gününde usulen ve açık olarak anlatıldı.
