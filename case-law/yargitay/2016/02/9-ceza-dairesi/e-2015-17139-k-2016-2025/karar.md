@@ -1,0 +1,15 @@
+9. Ceza Dairesi 2015/17139 E. , 2016/2025 K.
+
+"İçtihat Metni"
+Mahkemesi : Çocuk Ağır Ceza
+Suç : Uyuşturucu madde ticareti yapma
+
+Dosya incelenerek gereği düşünüldü:
+
+Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren ve TCK'nın 53. maddesinin bazı hükümlerini iptal eden Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140-2015/85 sayılı kararının infaz aşamasında dikkate alınması mümkün görülmüştür.
+
+Yapılan yargılama sonunda aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda tartışılıp sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+
+..........Kriminal Polis Laboratuvarı müdürlüğünce suça konu uyuşturucu maddeden alınan şahit numunenin de müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+
+Kanuna aykırı olduğu olduğundan, hükmün BOZULMASINA, ancak bu aykırılığın yeniden yargılama yapılmaksızın, aynı Kanunun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının müsadere ile ilgili bölümüne ''İstanbul Kriminal Polis Laboratuvarı Müdürlüğünce suç konusu uyuşturucudan alınan şahit numunenin de müsaderesine'' ibaresinin eklenmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 25.02.2016 tarihinde oybirliğiyle karar verildi.
