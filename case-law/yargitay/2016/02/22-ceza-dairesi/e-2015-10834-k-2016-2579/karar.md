@@ -1,0 +1,12 @@
+22. Ceza Dairesi 2015/10834 E. , 2016/2579 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, kararın nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+1-Sanık ... ile hakkında hükmün açıklanmasının geri bırakılması kararı verilen sanık ...'in soruşturma ve kovuşturma aşamalarındaki beyanlarında; olay mahallinde bulunan ve içinde suça konu eşyaların bulunduğu .............plakalı araç ile herhangi bir ilgilerinin bulunmadığını belirtmeleri, sadece soruşturma aşamasında dinlenen ve söz konusu aracın zilyedi olan İpek Çağlı'nın ise; "aracın .......... isimli komşusuna ait olduğunu ve araç sahibinin 7-8 ay önce tutuklandığını, aracı zaman zaman mahallede bulunan tanıdıklarına kiraye verdiğini, ............. isimli şahsa 2-3 saatliğine kiraya verdiğini, ancak şahsın aracı vaktinde getirmediğini, kendi yapmış olduğu araştırmalar neticesinde aracın Şehremini bölgesinde bir hırsızlık olayına karıştığını, sanıklar ... ve ...'i tanımadığını beyan etmesi karşısında, öncelikle araç zilyedi ..........in aracı kiraya verdiğini bildirdiği ............ adlı kişiler ve "araç içerisine iki şahsın hurda yüklediklerinin görüldüğüne ilişkin" 22.12.2010 tarihli olay tutanağını düzenleyen güvenlik görevlileri sanıkla yüzleştirme yaptırılarak sanığın hukuki durumunun buna göre değerlendirilmesi gerekirken eksik inceleme ve yetersiz gerekçeyle yazılı şekilde karar verilmesi,
+2- Suça konu eşyaların hurda niteliğinde olduğunun ve ............Fakültesi Hastanesi bahçesinden çalınmak istendiğinin belirlenmesi karşısında bu eşyaların kamu kurum veya kuruluşundan çalınmadıklarının ve hurda olmaları nedeniyle kamu yararına veya hizmetine tahsis edilen eşya niteliğinde de olmadıklarının anlaşılması karşısında, suça konu eşyaların çalındığı yerin .............Fakültesi Hastanesi bahçesinin binanın eklentisi niteliğinde olup olmadığı belirlenerek sanığın hukuki durumunun değerlendirilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi,
+
+3- Anayasa Mahkemesinin karar tarihinden sonra 24.11.2015 günü, Resmi Gazete'de yayımlanarakyürürlüğe giren 08.10.2015 gün ve 2014/140 esas, 2015/85 karar sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin kararının gözetilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı BOZULMASINA, 25.02.2016 tarihinde oybirliğiyle karar verildi.
