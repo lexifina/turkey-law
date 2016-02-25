@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/1043 E. , 2016/2121 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ...'nun yapılan yargılanması sırasında; Çerkezköy 3. Asliye Ceza Mahkemesiyle Küçükçekmece 20. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çerkezköy 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Küçükçekmece 20. Asliye Ceza Mahkemesinin 13/05/2015 gün ve 2015/573 E. 2015/568 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/02/2016 tarihinde oybirliğiyle karar verildi.
