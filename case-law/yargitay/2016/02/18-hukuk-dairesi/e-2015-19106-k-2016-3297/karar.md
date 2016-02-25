@@ -1,0 +1,10 @@
+18. Hukuk Dairesi 2015/19106 E. , 2016/3297 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Tüketici Mahkemesi
+
+Dava ve ıslah dilekçesinde, davacının yaz okuluna kaydolması nedeniyle fazladan tahsil edilen 3.783,30 TL avans faizi ile birlikte tahsili istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+... Kurulu Başkanlığının 19.06.2012 tarihli toplantısında yıllık ve yarıyıllık sınav takvimi uygulayan tüm .... kurumlarında 2011-2012 eğitim-öğretim yılından itibaren geçerli olmak üzere bütünleme sınav hakkı tanınmasına karar verildiği de gözetilerek bu karar uyarınca belirtilen karar tarihinden sonra ve öncesinde davalı Üniversite tarafından davacının yaz okuluna katıldığı tarihler itibariyle bütünleme sınav hakkı tanınıp tanınmadığına ilişkin bilgi ve belgelerin davalı üniversiteden getirtilerek dosya içerisine konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 25.02.2016 gününde oybirliğiyle karar verildi.
