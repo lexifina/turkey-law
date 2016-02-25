@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/1058 E. , 2016/2126 K.
+
+"İçtihat Metni"İnfaz kurumuna veya tutukevine yasak eşya sokma, kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçlarından sanık ...'ın yapılan yargılanması sırasında; Silvan Asliye Ceza Mahkemesiyle Diyarbakır 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Silvan Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 3. Ağır Ceza Mahkemesinin 30/12/2015 gün ve 2015/252 E. 2015/371 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/02/2016 tarihinde oybirliğiyle karar verildi.
