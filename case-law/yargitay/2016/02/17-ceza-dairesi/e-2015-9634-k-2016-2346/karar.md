@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2015/9634 E. , 2016/2346 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-5237 sayılı TCK'nın 142/1-b ve 143. maddesine göre tayin edilen 2 yıl 4 ay hapis cezasından aynı Yasa'nın 62. maddesi ile 1/6 oranında indirim yapılırken “1 yıl 11 ay 10 gün” olarak verilmesi gereken hapis cezasının, hesap hatası sonucu, “2 yıl” olarak belirlenmesi suretiyle fazla ceza tayini,
+2-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nun 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, O yer Cumhuriyet Savcısı'nın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında hırsızlık suçundan kurulan hükümde; 5237 sayılı TCK'nın 142/1-b ve 143. maddelerine göre tayin edilen 2 yıl 4 ay hapis cezasından aynı Yasa'nın 62. maddesi ile 1/6 oranında indirim yapılırken hükmolunan hapis cezasının “1 yıl 11 ay 10 gün” olarak belirlenmesi, hüküm fıkrasının erteleme ile ilgili bölümündeki "2 yıl" olan denetim süresinin "1 yıl 11 ay 10 gün" olarak düzeltilmesi ve T.C. Anayasa Mahkemesi'nin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümden çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" ibaresi eklenmek suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 25.02.2016 tarihinde oybirliğiyle karar verildi.
