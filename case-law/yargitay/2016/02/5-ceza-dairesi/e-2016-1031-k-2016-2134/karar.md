@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/1031 E. , 2016/2134 K.
+
+"İçtihat Metni"Bedelsiz senedi kullanma suçundan sanıklar ... ve ...'nin yapılan yargılanmaları sırasında; Denizli 9. Asliye Ceza Mahkemesiyle Denizli 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve Denizli 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Denizli 9. Asliye Ceza Mahkemesinin 01/10/2015 gün ve 2015/305 E. 2015/802 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/02/2016 tarihinde oybirliğiyle karar verildi.
