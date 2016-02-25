@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/1023 E. , 2016/2114 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'ün yapılan yargılanması sırasında; Kocaeli 2. Ağır Ceza Mahkemesiyle Kozan Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kozan Ağır Ceza Mahkemesinin 13/10/2015 gün ve 2015/262 E. 2015/207 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/02/2016 tarihinde oybirliğiyle karar verildi.
