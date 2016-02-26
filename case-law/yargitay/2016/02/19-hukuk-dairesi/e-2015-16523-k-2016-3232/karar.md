@@ -1,0 +1,9 @@
+19. Hukuk Dairesi 2015/16523 E. , 2016/3232 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalı 1- ... San. ve Tic. Ltd. Şti. vek. Av. ... 2- ... vek. Av. ... aralarındaki alacak davası hakkında ... 1. Asliye Hukuk Mahkemesi'nden verilen 04/06/2014 gün ve 2009/55 E. - 2014/402 K. sayılı hükmün davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+
+Dairemiz 16.06.2015 tarihli geri çevirme kararında; davalılar vekili Av. ... tarafından verilen 06.01.2015 tarihli dilekçe ile adli yardım talebinde bulunulmuş olup mahkemece davalılar vekillerinin adli yardım taleplerinin reddine ve temyiz harçlarının bu kararın tebliğinden itibaren 7 günlük süre içinde mahkeme veznesine yatırılmaması halinde temyiz isteminden vazgeçilmiş sayılacağına dair 20.04.2015 tarihli ek karara karşı adı geçen davalılar vekilince 05.05.2015 tarihli itirazın HMK'nın 6459 sy. Yasa ile değişik 337/2. maddesi uyarınca incelenmesi için merciine gönderilmek üzere dosyanın Yerel Mahkemesine Geri Çevrilmesine karar verilmiştir.
+Dairemizin yukarıda değinilen geri çevirme kararı üzerine... 1. Asliye Hukuk Mahkemesi tarafından dava dosyasının gönderildiği ... 2. Asliye Hukuk Mahkemesi'nin 10.08.2015 tarihli kararı ile; davalılar vekili Av. ...'ün adli müzaheret taleplerinin reddine ilişkin itirazın reddine, dosyanın mahkemesine iadesine kesin olarak karar verilerek dosya Dairemize gönderilmiştir.
+Bu durumda ...2. Asliye Hukuk Mahkemesi'nce davalılar vekilinin adli yardım talebi reddedilip kesinleşmiş olmakla Mahkemece nisbi temyiz harcının yatırılması için davalılar vekiline muhtıra çıkarılarak HUMK’un 434/3 maddesi uyarınca işlem yapıldıktan sonra sonucuna göre gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 26/02/2016 gününde oybirliğiyle karar verildi.
