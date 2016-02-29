@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2014/5475 E. , 2016/2941 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Kaçakçılık suçunda kamu zararının "eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler" toplam tutarı olduğu ve sanık tarafından giderilmediği cihetle 5271 sayılı CMK'nın 231. maddesinin uygulama imkanı bulunmadığından, sanık hakkında ''yörede sigara ve akaryakıt kaçakçılığının geçim kaynağı haline gelecek derecede yaygın oluşu da gözetilerek aynı zamanda cezanın caydırıcı ve önleyici etkisini sanık üzerinde göstermesi gerekliliği yanısıra adaletin gerçek anlamda ancak bu şekilde tecelli edeceği de düşünülerek yeniden suç işlemeyeceği yönünde olumlu kanaat oluşmadığından'' şeklinde yasal olmayan gerekçe ile hükmün açıklanmasının geriye bırakılmasına yer olmadığına karar verilmesi bozma nedeni yapılmamış ise de;.
+Sanıktan 7.124 karton bandrolsüz ve kaçak sigara ele geçirilen olayda; 5237 sayılı TCK'nın 61. maddesi uyarınca alt ve üst sınırlar arasında temel ceza belirlenirken suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı ve failin kast veya taksire dayalı kusurunun ağırlığı unsurlarının dikkate alınması gerekmekte olup dosya kapsamına göre sanığın benzer olaylarla karşılaştırıldığında vehamet arz eden fiili, eylem ile ceza arasındaki denge gözetildiğinde teşdidi gerektirdiği halde, sanık hakkında hapis cezasında alt sınırdan uzaklaşılmadan ceza tayini,
+Yasaya aykırı olup, O yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 29/02/2016 tarihinde oybirliğiyle karar verildi.
