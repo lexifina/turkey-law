@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2015/29065 E. , 2016/6097 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki muaraza davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+
+Davacı, eczacı olduğunu, davalı kurum tarafından 2009 yılı protokolünün 6.3.2, 6.3.3, 6.3.10, 6.3.19 ve 6.3.24 maddelerine göre hakkında ceza-i işlem uygulandığını, uygulanan cezaların haksız olup 2 yıl fesih işleminin ve 5.9.2012 tarihli işlemin iptali ve borç bildirim belgesi ile istenen 24.617,65 TL nin ortadan kaldırılmasına karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Davacı eczacı, davalı kurum tarafından kendisine 2009 protokolünün 6.3.2, 6.3.3, 6.3.10, 6.3.19 ve 6.3.24 maddelerine göre ceza-i işlem uygulandığını, uygulanan işlemlerin hukuka uygun olmadığını beyanla işlemlerin ortadan kaldırılmasına karar verilmesini istemiş, davalı ise yürütülen soruşturma ve davacı eczanenin kullandığı araçta yapılan arama neticesinde dinlenen hasta ve hasta yakınlarının ifadeleri de gözetilmek suretiyle cezaların uygulandığını ve eczacı tarafından protokolün ilgili maddelerinin ihlal edildiğini savunmuştur. Davacı eczacı hakkında görülen ceza dosyasında davacı hakkında somut uyuşmazlıkla ilgili resmi belgede sahtecilik, suç işlemek amacıyla kurulan örgüte üye olma, kamu kurum ve kuruluşlarının zararına dolandırıcılık suçlarından yargılamanın devam ettiği, dosyanın henüz kesinleşmediği anlaşılmaktadır. Borçlar Kanununun 53.maddesi (6098 sayılı BK.nun 74.maddesi ) uyarınca hukuk mahkemesi ceza mahkemesinin beraat kararı ile bağlı değilse de, ceza mahkemesince verilecek mahkumiyet kararı ve ceza mahkemesinde kabul edilen maddi vakıalar hukuk mahkemesini bağlar. Bu nedenle açılmış bir ceza davası var ise ceza davasının sonucunun beklenmesi gerekir. Eldeki davanın davacısı hakkında Ankara 1.Ağır Ceza Mahkemesinin 2011/238 esas numarasında kayıtlı ceza davası bulunduğu görülmekte olup, BK.nun 53. (6098 sayılı BK.nun 74) maddesi uyarınca bu ceza davası sonucunun HMK.nın 165. maddesi de gözetilerek bekletici mesele yapılarak hasıl olacak sonuca uygun karar verilmesi zorunludur. Mahkemece, görülmekte olan ceza davası sonucu beklenerek hasıl olacak sonuca uygun karar verilmesi gerekirken, ceza davası sonucu beklenmeksizin yazılı şekilde karar verilmiş olması usul ve yasaya aykırıdır ve bozmayı gerektirir.
+2-Bozma nedenine göre davalının diğer temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle; temyiz olunan kararın davalı yararına BOZULMASINA, (2) numaralı bent uyarınca davalının sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, 29/02/2016 gününde oybirliğiyle karar verildi.
