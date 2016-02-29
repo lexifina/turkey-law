@@ -1,0 +1,10 @@
+15. Hukuk Dairesi 2015/4161 E. , 2016/1254 K.
+
+"İçtihat Metni"
+
+Davacı ... ile davalı ... arasındaki davadan dolayı ... Asliye Hukuk Mahkemesince verilen 05/05/2015 tarih ve 2012/451-2015/566 sayılı hüküm taraf vekillerince temyiz edilmiş, davalı vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ... ile davalı vekili Avukat ... geldi. Hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Davacı-birleşen davalı vekili tarafından sunulan temyiz dilekçesi içeriğinden hem asıl dava hakkında verilen davanın reddine dair kararın, hem de birleşen davada verilen davanın kısmen kabulüne dair kararın temyiz edildiği anlaşılmaktadır. Asıl ve birleşen dava birbirinden bağımsız davalar olup, her bir kararın temyiz incelemesinin yapılabilmesi için ayrı ayrı temyiz harçlarının yatırılması zorunludur. Asıl ve birleşen davada ayrı ayrı verilen kararları temyiz eden davacı-birleşen dosya davalısından sadece asıl davanın reddine ilişkin karar nedeniyle yatırması gereken harç tam alınmış, birleşen davanın kısmen kabulüne ilişkin verilen karar nedeniyle alınması gerekli nispi harç 1.008,00 TL olup 611,00 TL alınmış, bakiye 397,00 TL harç alınmamıştır. Bu nedenle, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 434/III. maddesinde gösterilen prosedürün uygulanması suretiyle davacı- birleşen davalı tarafından birleşen davanın kısmen kabulüne ilişkin verilen karar nedeniyle yatırılması gereken 397,00 TL harcın yatırılmasının sağlanması, ondan sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi için mahalline geri çevrilmesi gerekmiştir.
+SONUÇ: Dosyanın anılan eksikliğin ikmali amacıyla mahalline birlikte gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 29.02.2016 gününde oybirliğiyle karar verildi.
