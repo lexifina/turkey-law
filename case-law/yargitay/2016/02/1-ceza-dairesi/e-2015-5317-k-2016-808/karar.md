@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2015/5317 E. , 2016/808 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : TCK.nun 81,35/2,29,62/1,63 maddeleri uyarınca 4 yıl 7 ay hapis cezası,
+
+TÜRK MİLLETİ ADINA
+
+1)Oluşa ve dosya içeriğine göre, mağdurdan sanığa yönelen ve hakaret etmekten ibaret haksız eylemi nedeniyle sanık lehine asgari oranda haksız tahrik indirimi uygulanması gerektiğinden bahisle hükmün Dairemizce bozulmasına karar verildiği, mahkemece bozmaya uyulmasına karar verilmesine rağmen bozma ilamı kısmen etkisiz kılınacak şekilde, 1/4 ile 3/4 arasında ceza indirimi öngören TCK'nun 29. maddesi uyarınca 1/2 oranında indirim uygulanması suretiyle eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılamıştır.
+2)Toplanan deliller karar yerinde incelenip, sanık ...'un mağdur ...'e yönelik kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, eleştiri nedeni saklı kalmak kaydıyla kusurluluğu etkileyen sebeplerden haksız tahrikin nitelik ve derecesi ile takdiri indirim sebebi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde eleştiri ve düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin teşdide, haksız tahrikin derecesine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 E. ve 2015/85 K. sayılı kararı ile TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulama kanuna aykırı ise de, bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK'nun 322. maddesinin tanıdığı yetkiye dayanılarak hüküm fıkrasının mahsus bölümünde yer alan TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 29/02/2016 gününde oybirliği ile karar verildi.
