@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2015/11971 E. , 2016/2337 K.
+
+"İçtihat Metni"Genel güvenliğin taksirle tehlikeye sokulması suçundan sanık ... hakkında 23.06.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve TCK.nun 171/1-a madde ve fıkrası uyarınca hükümlüğüne dair; ... (kapatılan) ... Sulh Ceza Mahkemesi'nin 22.04.2014 gün ve 2013/617 esas, 2014/367 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcı- lığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen kanıtlara, mahkeme- nin yargılama sonuçlarına uygun olarak oluşan kanaat ve takdirine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+Taksirli suçtan mahkumiyet hükmü kurulan sanık hakkında TCK.nun 53/1. madde ve fıkrasında yazılı hak yoksunluklarına karar verilemeyeceğinin gözetilmemesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümden TCK.nun 53/1. maddesinin uygulanmasına yönelik bölümün çıkarılması suretiyle sair yönleri usul ve yasaya uygun olan hükmün (DÜZELTİLEREK ONANMASINA), 29.02.2016 gününde oybirliğiyle karar verildi.
