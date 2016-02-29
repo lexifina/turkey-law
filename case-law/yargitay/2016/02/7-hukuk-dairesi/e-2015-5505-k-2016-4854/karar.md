@@ -1,0 +1,15 @@
+7. Hukuk Dairesi 2015/5505 E. , 2016/4854 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Davacı, ... Market Paz. Ltd. Şti. ye ait Şahmar adı ile faaliyet gösteren markette çalışırken, işyerinin davalı şirket tarafından satın alındığını, iş akdinin işveren tarafından iş performansındaki düşüş gerekçesiyle haklı neden olmadan ve işçilik alacakları ödenmeden feshedildiğini iddia ederek bazı işçilik alacaklarının davalıdan tahsilini talep etmiştir.
+Davalı, kendileri ile ... Market Paz. Ltd. Şti. arasında herhangi bir devir sözleşmesinin olmadığını, davanın ... Market Paz. Ltd. Şti. Ye ihbar edilmesi gerektiğini, davacının iş akdinin performans düşüklüğü nedeniyle feshedilerek ihbar tazminatının ödendiğini ve sair taleplerinin de yerinde olmadığını belirterek davanın reddine karar verilmesini istemiştir.
+Mahkemece, davalı tarafından davacının iş akdinin haklı nedenle feshedildiğinin ispat edilemediği gerekçesiyle davacının talep ettiği işçilik alacakları ile ilgili davanın kısmen kabulüne karar verilmiştir.
+Taraflar arasında, görülmekte olan davanın davacının çalıştığı önceki işverene ihbar edilip edilmeyeceği konusunda uyuşmazlık bulunmaktadır.
+Davanın ihbarının düzenlediği 6100 sayılı HMK'nun 61'inci maddesinde “Taraflardan biri davayı kaybettiği takdirde, üçüncü kişiye veya üçüncü kişinin kendisine rücu edeceğini düşünüyorsa, tahkikat sonuçlanıncaya kadar davayı üçüncü kişiye ihbar edebilir.” hükmü getirilmiştir. İş davalarında özellikle işçinin aynı asıl işverene ait işyerinde aralıksız şekilde birden çok alt işveren nezdinde çalışması durumunda, davalı asıl veya alt işverenlerin dava sonunda ödemek durumunda kalacakları dava konusu alacakları diğer alt işverenlere rücu etme hakkı bulunduğundan ve özellikle uzun bir çalışma dönemine ilişkin davalarda birden çok alt işveren nezdinde çalışmalar mevcut olduğundan, bu çalışmalara ilişkin ödeme yapılmış olması ve bu ödemelere ilişkin evrakların bu alt işverenlerde bulunması ihtimaline karşı davanın alt işverenlere ihbarı ayrıca önem kazanmaktadır. Mahkemece davanın ihbarı talepleri, 6100 sayılı HMK'nun 62'nci maddesi gereği asıl veya alt işveren davalıların davayı ihbar taleplerinin yazılı olması, davanın ihbar edileceği kişilerin adresleri ile bildirilip bildirilmediği ve tebligat masraflarının yatırılıp yatırılmadığı hususları dikkate alınmak suretiyle değerlendirilmelidir.
+Somut olayda davalının dava dilekçesine karşı vermiş olduğu cevap dilekçesinde, davanın ihbar edileceği ... Market Paz. Ltd. Şti. nin adresini de belirterek davanın ihbarı talebinde bulunmuş olmasına rağmen mahkemece bu hususta olumlu veya olumsuz bir karar verilmemiş olması hatalı olup bozma nedenidir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenle BOZULMASINA, bozma nedenine göre davalının diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan temyiz harcının davalıya iadesine, 29.02.2016 gününde oybirliğiyle karar verildi.
