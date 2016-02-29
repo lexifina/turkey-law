@@ -1,0 +1,13 @@
+23. Ceza Dairesi 2015/5189 E. , 2016/2072 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 52/2-4, 51 maddeleri uyarınca 10 ay hapis ve 500,00 TL adli para cezası, hapis cezasının ertelenmesi, 1 yıl denetim süresi
+
+Dosya incelenerek gereği düşünüldü:
+Bursa ilinde faaliyet gösteren kamuya yararlı dernek statüsünde bulunan ...Görme Engelliler Derneğinin suç tarihlerinde yönetim kurulu başkanı olan sanığın Dernekler Kanununun 13. maddesine aykırı davranmak suretiyle genel kurul kararı alınmaksızın kendisine ve yönetim kurulu üyelerine ödeme yaptığı, dernek gelirlerini şahsi menfaatlerinde kullanmak suretiyle hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia ve kabul edilen somut olayda, bilirkişi raporu, katılan beyanları, tanık anlatımları ve tüm dosya kapsamına göre sanığın eyleminin hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğuna yönelik mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Sanığın, bir suç işleme kararının icrası kapsamında değişik zamanlarda aynı suçu birden fazla işlemesi nedeniyle TCK'nın 43/1. maddesi uyarınca zincirleme suç hükümlerinin uygulanması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine,
+Ancak ;
+Yargıtay Ceza Genel Kurulunun 19.06.2007 tarih ve 2007/10-108 E., 2007/152 K. sayılı ilamında da belirtildiği gibi kanun koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, yeterli ve yasal gerekçe gösterilmeksizin adli para cezasının alt sınırın üzerinde 30 gün olarak tayin edilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla "30 GÜN", "25 GÜN" ve "500 TL." terimlerinin tamamen çıkartılarak yerine, sırasıyla "5 GÜN", "4 GÜN" ve "80 TL" ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 29.02.2016 tarihinde oybirliğiyle karar verildi.
