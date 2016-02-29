@@ -1,0 +1,15 @@
+18. Hukuk Dairesi 2015/7834 E. , 2016/3383 K.
+
+"İçtihat Metni"
+Davacı ... ile davalılar ... Büyükşehir Belediye Başkanlığı vd. aralarındaki ... İli .... İlçesi 30 Ağustos Mahallesi 10022 ada 2 parsel sayılı taşınmazın kamulaştırmasız el atma nedenine dayalı olarak bedelinin tahsili davasına dair ... 3. Asliye Hukuk Mahkemesinden verilen 30.04.2014 günlü ve 2012/520-2014/174 sayılı hükmün onanması hakkında Dairece verilen 09.02.2015 günlü ve 2014/13030-2015/1658 sayılı ilama karşı davacı vekili ile davalı ... Belediye Başkanlığı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteklerin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+2942 Sayılı Kamulaştırma Kanununun 6487 sayılı Kanunla değiştirilen Geçici 6.maddesinin onikinci ve onüçüncü fıkraları 13.03.2015 tarihli Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 13.11.2014 tarih, 2013/95-2014/176 sayılı kararıyla iptal edildiğinden; 04.11.1983 tarihinden sonra el konulan taşınmazlar yönünden, kamulaştırmasız el koyma nedeniyle açılan davalarda, mahkeme ve icra harçları ile her türlü vekalet ücretinin nispi olarak uygulanması gerektiği halde, davacı lehine maktu vekalet ücreti takdir edilmesi ve maktu karar ve ilam harcına hükmedilmesi ve dava konusu taşınmazın mahallesinin kararda hatalı yazılması yerinde olmadığından hükmün bu nedenle bozulması gerektiği bu kez yapılan incelemeden anlaşıldığından, taraf vekillerinin karar düzeltme istemlerinin yukarıda açıklanan nedenle de kabulüne Dairemizin 09.02.2015 gün ve 2014/13030-2015/1658 sayılı onama kararının kaldırılmasına karar verilip dosyadaki tüm bilgi ve belgelerin yeniden incelenmesi sonucunda;
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Dava konusu taşınmaz.... Mahallesi'nde bulunduğu halde kararda ... Mahallesi olarak yazılması doğru görülmemiştir.
+Ayrıca;
+2-2942 Sayılı Kamulaştırma Kanununun 6487 sayılı Kanunla değiştirilen Geçici 6.maddesinin onikinci ve onüçüncü fıkraları 13.03.2015 tarihli Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 13.11.2014 tarih, 2013/95- 2014/176 sayılı kararıyla iptal edildiğinden; 04.11.1983 tarihinden sonra el konulan taşınmazlar yönünden, kamulaştırmasız el koyma nedeniyle açılan davalarda, mahkeme ve icra harçları ile her türlü vekalet ücretinin nispi olarak uygulanması gerektiği düşünülmeden maktu karar ve ilam harcı ile davacı lehine maktu vekalet ücretine hükmedilmesi de bozma nedeni yapılmıştır.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, aşağıda yazılı temyiz onama harcı ile karar düzeltme harcının istek halinde davalılardan Melikgazi Belediye Başkanlığına, karar düzeltme harcının ise davacı tarafa iadesine, 29.02.2016 gününde oybirliğiyle karar verildi.
