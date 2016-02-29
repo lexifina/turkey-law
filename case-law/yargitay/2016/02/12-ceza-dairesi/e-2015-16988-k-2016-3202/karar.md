@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/16988 E. , 2016/3202 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanun'un 67/2, 75; 5237 sayılı TCK'nın 62, 52/2, 53/1. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, yüklenen suçun yasal unsurlarının oluşmadığına ilişkin sair temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında tayin edilen adli para cezasına ilişkin olarak TCK'nın 52/4. maddesi gereğince ödenmeyen adli para cezasının hapse çevrileceğinin ihtar edilmesi ile yetinilmesi yerine, infaz aşamasında nazara alınması gereken 5275 sayılı Kanun'un 106/3. maddesi gereğince ihtarına ve ayrıca yasal olarak imkan bulunmadığı halde, doğrudan verilen adli para cezasının hapse çevrilmesi halinde, bu cezanın kamuya yararlı bir işte çalıştırılma şeklinde infaz edileceğinin, karar yerinde gösterilmesi,
+2-2863 sayılı Kanun kapsamında bulunan eserlerin Müze Müdürlüğü'ne teslimine karar verilirken uygulanan kanun maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, sanık hakkındaki hükmün 5. paragrafının “TCK'nın 52/4. maddesi uyarıca, tayin edilen adli para cezasının taksitlendirilmesine yer olmadığına ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına” şeklinde değiştirilmesi, dava konusu eserlerin müze müdürlüğüne teslimine ilişkin paragrafın başına, “2863 sayılı Kanun'un 75. maddesi uyarınca” ibaresinin eklenmesi, suretiyle, sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 29/02/2016 tarihinde oybirliğiyle karar verildi.
