@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2013/17001 E. , 2016/2184 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : İhmali davranışla görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya içeriğine göre, Kırşehir adliyesinde emanet memuru olarak görev yapan sanığın emanete kayıtlı bir adet Osmanlı dönemine ait sikkenin kaybolmasına neden olmak suretiyle ihmali davranışla görevi kötüye kullanma suçunu işlediğinin iddia edildiği, aynı olay nedeniyle diğer emanet memuru ... hakkında 05/09/2012 tarih ve 2012/1267 Esas sayılı iddianame ile ayrı bir dava açılmış olduğu, öte yandan UYAP sisteminden yapılan sorguda sanık ve ... hakkında Kırşehir Ağır Ceza Mahkemesinin 02/05/2013 gün 2013/28 Esas, 2013/89 sayılı Kararı ile birlikte görevli oldukları sırada işledikleri görevi kötüye kullanma ve zimmet suçlarından mahkumiyet kararı verildiğinin ve dosyanın temyiz incelemesi için Yargıtay'a gönderildiğinin anlaşılması karşısında, anılan bu dosyalar arasında suçun sübutunun değerlendirilmesi, nitelemesi, zincirleme suç hükümlerinin uygulanma koşullarının bulunup bulunmadığının belirlenmesi bakımından CMK'nın 8/1. maddesinde yer aldığı şekilde hukuki ve fiili bağlantı bulunması nedeniyle akıbetlerinin araştırılması, hüküm kurulan dosyanın sonucunun beklenilmesi, bozularak derdest duruma gelmesi durumunda birleştirilmesi, onanarak kesinleşmesi veya birleştirme olanağının kalkması halinde ise asılları veya onaylı örnekleri bu dosya arasına konularak birlikte değerlendirilmesi ve sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik araştırma ile yazılı şekilde mahkumiyet hükmü kurulması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 29/02/2016 tarihinde oybirliğiyle karar verildi.
