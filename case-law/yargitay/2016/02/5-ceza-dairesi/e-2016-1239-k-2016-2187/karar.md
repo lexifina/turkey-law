@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/1239 E. , 2016/2187 K.
+
+"İçtihat Metni"Özel belgede sahtecilik, sahte banka veya kredi kartı kullanmak suretiyle yarar sağlama ve 5464 sayılı Kanuna aykırılık suçlarından sanık ...'nın yapılan yargılanması sırasında; Muğla 1. Ağır Ceza Mahkemesiyle Muğla 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Muğla 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muğla 1. Asliye Ceza Mahkemesinin 12/09/2012 gün ve 2010/61 E. 2012/423 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/02/2016 tarihinde oybirliğiyle karar verildi.
