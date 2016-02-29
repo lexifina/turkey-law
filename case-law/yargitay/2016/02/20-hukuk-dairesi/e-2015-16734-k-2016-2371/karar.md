@@ -1,0 +1,18 @@
+20. Hukuk Dairesi 2015/16734 E. , 2016/2371 K.
+
+"İçtihat Metni"
+İNCELENEN KARARIN
+MAHKEMESİ : Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasında Mersin 5. İş Mahkemesi ve Mersin 1. Asliye Ticaret Mahkemesince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Dava, işçilik alacaklarının davalıdan tahsili istemine ilişkindir.
+Mersin 5. İş Mahkemesince, davalı şirket hakkında iflas kararı verildiği, davanın kayıt kabul davası niteliğinde olduğu gerekçesiyle görevsizlik kararı verilmiştir.
+Mersin 1. Asliye Ticaret Mahkemesi ise, dava tarihi itibariyle davacının iflas masasına yapmış olduğu bir başvuru ve itiraz bulunmadığı gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
+İİK’nın 194. maddesinde, iflas açılması ile kural olarak müflisin taraf olduğu hukuk davalarının duracağı ve ancak ikinci alacaklılar toplantısından on gün sonra devam olunabileceği hususu düzenlenmiştir. İkinci alacaklılar toplantısında dava konusu alacağın masaya kabul edilmemesi halinde davaya kayıt kabul davası olarak devam edilerek bir karar verilmesi gerekir.
+İflas tarihinden sonra doğan bir alacağın masa borcu olup olmadığı yönündeki inceleme, alacağın dayandığı hukuksal ilişkiye göre genel hükümler doğrultusunda genel mahkemelerce tespit edilecektir. (Yargıtay 23. Hukuk Dairesinin 02.02.2012 tarih ve ... E. - ... K. sayılı ilâmı da bu yöndedir.) İİK'da masa borçları için İİK'nın 235/1. maddesindeki gibi kayıt kabul ve 154/3. maddesindeki gibi iflas davaları için Ticaret Mahkemelerinin görevli olduğu yolundaki açık bir düzenleme bulunmadığından bu mahkemenin davanın açıldığı tarih itibariyle yürürlükte olan HMK'ya göre belirlenmesi gerekir.
+İflas masasının bu safi (net) mevcudu (masaya giren mal, alacak ve haklar), "alacakların ödenmesine tahsis olunur" (İİK m.184,I,c.1). Buradaki "alacaklar" teriminden maksat, aslında yalnız "iflas alacaklarıdır." İflas alacağı, iflas açıldığı anda müflise karşı hukuken mevcut olan alacaklar yani müflisin iflasın açıldığı andaki borçları olup, iflas masasından istenebilirken (masaya yazdırılabilirken), müflisin iflas açılmasından sonra doğan alacakları, iflas alacağı olmadığından, iflas masasından talep edilemez. İflas masasından istenebilecek (hatta, iflas alacaklarından daha önce ödenecek) olan, bir başka alacak çeşidi de masa alacaklarıdır. Bunun masa bakımından adı "masa borcudur." Masa borçları müflisin değil, (çünkü, müflisin iflas açıldıktan sonra masayı bağlayıcı nitelikte borçlanmasına imkân yoktur.) iflas masasının yaptığı borçlardır. Masa borçları, iflasın açılmasından iflas tasfiyesinin sonuçlanmasına kadar, iflas masası (masa adına iflas dairesi veya iflas idaresi) tarafından yapılan borçlardır. (İİK. m. 248, 303/2) Kayıt kabul davaları, iflasından önce müflisten alacaklı olanların, bir diğer ifade ile iflas alacaklılarının alacaklarını iflas masasına kaydettirmek için açtıkları ve dayanağını İİK’nın 235. maddesinden alan davalardır.
+Somut olayda, Mersin 1. Asliye Ticaret Mahkemesince ... Esas - ... Karar sayılı, 14.02.2012 tarihli karar ile davalı şirketin iflasına karar verildiği, kararın 05.03.2013 tarihinde kesinleştiği, davacı ise işçilik alacağı istemli iş bu davayı 04.11.2013 tarihinde açmıştır. Davanın kayıt kabul davası niteliğinde olmadığı anlaşıldığından İş Mahkemesince davaya devam edilerek bir karar verilmelidir. Bu nedenle, uyuşmazlığın Mersin 5. İş Mahkemesinde görülerek sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince Mersin 5. İş Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 29/02/2016 gününde oy birliğiyle karar verildi.
