@@ -1,0 +1,19 @@
+11. Ceza Dairesi 2014/2853 E. , 2016/1666 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilk
+HÜKÜM : Sanıklar ... ve ... hakkında mahkumiyet
+Sanık ... hakkında beraat
+
+I) Sanık ... hakkında resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmünün incelenmesinde;
+Sanığın tayin olunan cezaların türü ve tutarı karşısında koşulları bulunmadığından, duruşmalı inceleme isteminin 5320 sayılı Kanunun 8/1. maddesi uyarınca uygulanan CMUK'nun 318. maddesi gereğince reddine karar verilerek yapılan incelemede;
+5237 sayılı TCK’nın 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin niteliği takdir kılınmış ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II) Sanık ... Yılmaz müdafiinin temyiz talebinin incelenmesinde;
+Sanık müdafiinin, beraat hükmü nedeniyle vekalet ücreti verilmesi gerektiğine ilişkin temyiz istemiyle sınırlı olarak yapılan incelemede gereği görüşüldü:
+1136 sayılı Kanun'un 168 ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13. maddesinin 5. fıkrası uyarınca, beraat eden ve kendisini vekil ile temsil ettiren sanık lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı; sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. madesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına "Sanığın kendisini vekil ile temsil ettirdiği anlaşıldığından hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 1.200 TL vekalet ücretinin hazineden alınıp sanığa verilmesine" ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+III) Sanık ... hakkında resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmünün incelenmesinde;
+1) Sahte araç muayenesi yaptığı iddia ve kabul olunan sanık hakkında, UYAP sisteminde yapılan araştırmada, benzer eyleminden dolayı Aliağa Asliye Ceza Mahkemesi'nin 08.07.2010 tarihli 2008/ 428 Esas ve 2010/661 sayılı Kararı ile resmi belgede sahtecilik suçundan yargılandığı anlaşılmakla; Yargıtay Ceza Genel Kurulu'nun 22.04.2014 gün, 2013/11-397 E., 2014/202 K. sayılı kararında da belirtildiği üzere, “resmi belgede sahtecilik” suçunun hukuki konusunun kamu güveni olduğu gözetilerek, sanığın fiillerinin her biri yenilenen kastla işlenmiş ayrı suçları mı, yoksa bir suç işleme kararının yerine getirilmesi amacıyla kanunun aynı hükmünü, kısa zaman aralıkları içerisinde, birkaç kez ihlal etmek suretiyle zincirleme tek suçu mu oluşturduğunun değerlendirilmesi açısından, Aliağa Asliye Ceza Mahkemesi'nin 08.07.2010 tarihli 2008/ 428 Esas ve 2010/661 Karar sayılı dosyasının bu davayı ilgilendiren onaylı örneklerinin intikal ettirilerek sonucuna göre hukuki durumunun tayin ve takdiri gerektiğinin gözetilmemesi, yasaya aykırı,
+2) Kabule göre; 5237 sayılı TCK’nun 53. maddesinin, Anayasa Mahkemesi' nin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 29.02.2016 gününde oybirliğiyle karar verildi.
