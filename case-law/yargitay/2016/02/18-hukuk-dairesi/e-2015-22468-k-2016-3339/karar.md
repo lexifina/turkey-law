@@ -1,0 +1,13 @@
+18. Hukuk Dairesi 2015/22468 E. , 2016/3339 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, ... İli .... Köyü 103 ada 103 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+2942 Sayılı Yasanın 4650 Sayılı Yasa ile değişik 11. maddesinin 1. fıkrasının (f) bendi uyarınca bilirkişi kurulu, arazi niteliğindeki taşınmazın kamulaştırma tarihindeki mevki ve şartlarına göre ve olduğu gibi kullanılması halinde getireceği net gelirini esas tutarak bedelin tespitinde etkili olacak bütün nitelik ve unsurların ayrı ayrı değerini belirtmek suretiyle ve ilgililerin de beyanını dikkate alarak gerekçeli bir değerlendirme raporuna dayalı olarak taşınmazın değerini tespit etmelidir. Yargıtay’ın yerleşmiş uygulamalarında ise özel ve dikkate alınması gereken haklı bir neden bulunmadıkça tarım arazilerinin olduğu gibi kullanılması halinde getireceği net gelir üzerinden bilimsel yöntemle yapılacak değerlendirmede münavebeye alınacak ürünler için aynı yasanın 4650 Sayılı Yasa ile değişik 15. maddesinin son fıkrasına göre, kamulaştırma belgelerinin mahkemeye verildiği gün itibarıyla dekar başına elde edilecek ortalama verim, üretim gideri ve toptan satış fiyatına ilişkin olarak ciddi istatistiki bilgilere dayalı olduğu bilinen o yerdeki gıda, tarım ve hayvancılık müdürlüğü verilerinin esas alınması aranmaktadır.
+Dosyada mevcut gıda, tarım ve hayvancılık ilçe müdürlüğü verilerine göre; 2013 yılı itibariyle sulu şartlarda değerlendirmeye alınan buğday samanı verimi 160 kg, buğday masrafı 280 TL/da, taze fasulye fiyatı 2 TL üretim masrafı ise 670 TL olduğu halde sırasıyla 300 kg, 230 TL, 2 TL ve 703,50 TL/da alınması ve değerlendirmeye alınan çileğin ilk yıl üretim masrafı 3387,16 ve dört yıl üretim masrafı 1244,16 TL/da olduğu halde hükme esas alınan bilirkişi raporunda çileğin ekildiği ilk yıl 3624,26 TL/da dört yıl 1331,25 TL/da alınması suretiyle bedel tespit edilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 29.02.2016 gününde oybirliğiyle karar verildi.
