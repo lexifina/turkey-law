@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/1015 E. , 2016/2188 K.
+
+"İçtihat Metni"Antalya C.Başsavcılığı tarafından yürütülen soruşturma kapsamında el koyma talebi üzerine yapılan yargılama sırasında; Antalya 2. Ağır Ceza Mahkemesiyle Antalya 5. Sulh Ceza Hakimliği arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Antalya 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 5. Sulh Ceza Hakimliğinin 08/12/2015 tarih ve 2015/931 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/02/2016 tarihinde oybirliğiyle karar verildi.
