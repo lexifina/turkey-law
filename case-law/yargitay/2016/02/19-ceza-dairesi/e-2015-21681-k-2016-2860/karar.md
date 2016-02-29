@@ -1,0 +1,9 @@
+19. Ceza Dairesi 2015/21681 E. , 2016/2860 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm sanık tarafından temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Sanığın üzerine atılı “alacaklısını zarara uğratmak için mevcudu eksiltmek” suçunun takibi şikayete bağlı olup, suça konu aracın 27.07.2007 tarihinde satılmasına rağmen, şikayetçi vekilinin 19/10/2009 tarihli şikayetinin İİK'nın 347. maddesinde öngörülen sürelerden sonra olduğunun anlaşılması karşısında, şikayetçinin şikayet hakkının düşürülmesine karar verilmesi gerekirken yazılı şekilde sanığın mahkumiyetine karar verilmesi,
+Kanuna aykırı ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün BOZULMASINA, bozma sebebi 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 322. maddesi uyarınca yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte bulunduğundan, tebliğnameye uygun olarak İİK'nın 347. maddesi uyarınca şikayet hakkının DÜŞMESİNE, 29.02.2016 tarihinde oybirliğiyle karar verildi.
