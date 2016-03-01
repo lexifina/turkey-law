@@ -1,0 +1,12 @@
+18. Hukuk Dairesi 2016/1358 E. , 2016/3568 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Dava dilekçesinde, kamulaştırmasız el koyma nedenine dayalı olarak ... İli ... İlçesi ... Köyü 147 ada 2 ve 3 parsel sayılı taşınmazların bedelinin ve ecrimisilin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Yargıtay'ın yerleşmiş uygulamalarına göre özel ve dikkate alınması gereken haklı bir neden bulunmadıkça tarım arazilerinin olduğu gibi kullanılması halinde getireceği net gelir üzerinden bilimsel yöntemle yapılacak değerlendirmede münavebeye alınacak ürünler için dekar başına elde edilecek ortalama verim, üretim gideri ve toptan satış fiyatına ilişkin olarak ciddi istatistiki bilgilere dayalı olduğu bilinen o yerdeki gıda, tarım ve hayvancılık müdürlüğü verilerinin esas alınması gerekir. Bilirkişi kurulunca münavebeye alınan ürünlerden karpuz dışındaki diğer ürünler hakkında ilçe tarım müdürlüğünce bildirilen verilerin ortalaması alınmışken, karpuzun üretim masrafı asgari 377,00 TL- azami 491,00 TL olarak bildirilmesine rağmen raporda karpuzun üretim masrafı 594,00 TL kabul edilmek suretiyle bedel belirlenmesi,
+2-2942 Sayılı Kamulaştırma Kanununun 6487 sayılı Kanunla değiştirilen geçici 6.maddesinin onikinci ve onüçüncü fıkraları 13.03.2015 tarihli Resmi Gazetede yayımlanan Anayasa Mahkemesinin 13.11.2014 tarih ve 2013/95 Esas, 2014/176 Karar sayılı kararıyla iptal edildiğinden; 04.11.1983 tarihinden sonra el konulan taşınmazlar yönünden, kamulaştırmasız el koyma nedeniyle açılan davalarda, mahkeme ve icra harçları ile her türlü vekalet ücretinin nispi olarak uygulanması gerekmekte olup davacı lehine nispi vekalet ücretine karar verilmesi gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edenlerden davacı tarafa iadesine, 01.03.2016 gününde oybirliğiyle karar verildi.
