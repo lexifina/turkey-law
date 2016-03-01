@@ -1,0 +1,15 @@
+5. Ceza Dairesi 2013/16782 E. , 2016/2221 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhaleye fesat karıştırma, özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Özel belgede sahtecilik suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+TCK'nın 53. maddesinin uygulanması ile ilgili olarak Anayasa Mahkemesi'nin 08/10/2015 tarih ve E.2014/140; K. 2015/85 sayılı kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Delillerle iddia ve savunma duruşma göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafii ve katılan vekilinin temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA,
+İhaleye fesat karıştırma suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde ise;
+TCK'nın 235. maddesinde ihaleye fesat karıştırma halleri yasa koyucu tarafından tahdidi olarak sayılmış olup, maddede sayılan seçimlik hareketlerin ya da faillik durumunun genişletilmesinin anılan Yasanın 2. maddesindeki kanunilik ilkesine aykırılık teşkil edeceğinde bir kuşku bulunmadığı, her ne kadar bir kısım öğretide özgü suç olarak kabul edilmese de madde metni gerekçesiyle birlikte incelendiğinde; 2. fıkranın "a" ve "b" bentlerinde sayılan hallerde ihale sürecinde görev alan ilgili görevlilerin, "d" bendinde belirtilen halde ise ihaleye katılan ya da katılmak isteyen kişilerin suçun faili olabileceği, dolayısıyla söz konusu suçun özel faillik niteliği taşıyan kimselerce işlenebileceğinde bir tereddüt bulunmadığının kabulü gerektiği, bu itibarla 5237 sayılı TCK'nın 40/2. maddesine göre özgü suç niteliğinde olan ve TCK'nın 235/2-(a-2) maddesi uyarınca ihale sürecinde görev alan kamu görevlisi tarafından işlenebilen ihaleye fesat karıştırma suçuna iştirak eden diğer kişilerin azmettiren veya yardım eden olarak sorumlu tutulabilecekleri dikkate alındığında, kamu görevlileri hakkında açılmış bir kamu davası bulunmaması, faili bulunmayan suça şerikliğin mümkün olmaması ve suça konu sahte belgenin ihale yetkilisine verilmesi eylemiyle ilgili olarak özel belgede sahtecilik suçundan ayrıca hüküm kurulduğu da gözetilerek unsurları oluşmayan atılı ihaleye fesat karıştırma suçundan beraatine karar verilmesi gerektiği halde yanılgılı değerlendirmeyle mahkumiyet hükmü tesisi,
+Kabule göre de;
+Hükümden sonra 30/04/2013 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 6459 sayılı Yasanın 12. maddesi ile TCK'nın 235. maddesinde değişiklik yapılması karşısında, TCK'nın 7/2. madde-fıkrasındaki "Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur." hükmü nazara alınarak sanığın hukuki durumunun yeniden değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, katılan vekili ve sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 01/03/2016 tarihinde oybirliğiyle karar verildi.
