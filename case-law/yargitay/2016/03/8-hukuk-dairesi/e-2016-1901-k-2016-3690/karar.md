@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2016/1901 E. , 2016/3690 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+K A R A R
+
+Borçlu vekili icra emrinin tebliği üzerine, alacaklının icra takibi yapma hakkının bulunmadığı ve öncelikle alacaklı daini mürtehin hakkı sahibi ...'ne ödeme yapmak zorunda olunduğu bu nedenle takibin iptal edilmesini talep etmiştir. İcra Mahkemesi'nce alacaklı tarafın daini mürtehin bankanın alacaklarını devralan Girişim Varlık Yönetim A.Ş'den muvafakat almaksızın icra takibinde bulunduğu gerekçesiyle, davanın kabulü ile takibin iptaline karar verilmiştir.
+İlamların infaz edilecek kısmı, hüküm bölümü olup, hükmün içeriğinin aynen infazı zorunludur. Gerek icra dairesi ve gerekse sınırlı yetkili icra mahkemesi ilamın infaz edilecek kısmını yorum yolu ile belirleme yetkisine sahip değildir. (Yargıtay Hukuk Genel Kurulu'nun 08.10.1997 tarih ve 1997/12-517 E.-1997/776 K.; 22.03.2006 gün ve 2006/12-92 E.-2006/85 K.; 25.06.2008 gün ve 2008/12-451 E.-2008/453 K. sayılı ilamları)
+Somut olayda, takip dayanağı ilamın davacısı ... olup, ...'nin ilamda davaya muvafakat veren sıfatıyla yer aldığı, hüküm fıkrasında ise “davacı lehine hükmedilen tazminat bedeli üzerinden davaya muvafakat veren ... Şubesi'nin daini mürtehin hakkı devam etmek üzere 9.390,00 TL tazminatın 23.10.2009 tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya verilmesine” karar verilmiştir. Anılan ilamın hüküm fıkrasına göre alacaklı sıfatı bulunan ...'ün ilamı takibe koymasında bir engel bulunmamaktadır. İlamın hüküm kısmında saklı tutulan rehin hakkı ise icra dosyasına giren paranın paylaştırılması aşamasında (sıra cetvelinde) nazara alınabilir. Mahkemece takibin iptali yönündeki talebin bu nedenle reddi gerekirken yazılı şekilde hüküm kurulması isabetsizdir.
+SONUÇ: Alacaklı vekilinin temyiz itirazının kabulü ile mahkeme kararının yukarıda açıklanan nedenlerle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, taraflarca İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 24,30 TL peşin harcın istek halinde temyiz eden davalıya iadesine, 01.03.2016 tarihinde karar verildi.
