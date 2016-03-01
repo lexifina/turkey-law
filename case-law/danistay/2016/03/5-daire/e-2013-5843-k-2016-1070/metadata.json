@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "5. Daire",
+  "chamber_as_listed": "Danıştay 5. Daire Başkanlığı",
+  "esas_no": "2013/5843",
+  "karar_no": "2016/1070",
+  "decision_date": "2016-03-01",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=426356200",
+  "source_id": "426356200",
+  "source_sha256": "92b1b1742d48f410e54b539c53dbf4ca26015d169595b2127a20599b14421b4f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:426356200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
