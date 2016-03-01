@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2015/13867 E. , 2016/2419 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 14.06.2011 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne ve müsadereye dair; (...-...) ... Asliye Ceza Mahkemesinin 04.03.2014 gün, 2013/112 esas, 2014/483 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık vasisi ... tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+... Sulh Hukuk Mahkemesinin 16.06.2015 gün 2012/34 esas, 2015/417 karar sayılı ilamı ile ...'in açmış olduğu vesayet davasının reddine karar verildiği ve bu hükmün 27.08.2015 tarihinde kesinleştirildiği, ...'in sanığa vasi olarak atanmadığı ve sanık hakkında kurulan hükmü temyize hak ve yetkisi bulunmadığı anlaşılmakla, ...'in kurulan hükme yönelik temyiz isteminin CMUK.nun 317. maddesi gereğince (REDDİNE), 01.03.2016 gününde oybirliğiyle karar verildi.
