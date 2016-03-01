@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2015/28872 E. , 2016/5712 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Borçlunun icra mahkemesine başvurusunda, sair iddiaları ile birlikte haczedilen mahcuzların taşınmaz rehni kapsamında kaldığından, mütemmim cüz ve teferruat olması sebebiyle taşınmazdan ayrı haczedilemeyeceği iddiasıyla haczin kaldırılmasını talep ettiği, borçlunun bu yöndeki başvurusunun İİK’nun 83/c maddesine dayalı haczedilmezlik şikayeti niteliğinde olduğu anlaşılmıştır.
+TMK'nun 684. maddesi; taşınmaz ipoteğinin, taşınmazın bütünleyici parçalarını, aynı Kanun'un 686. maddesi ise eklentilerini de kapsadığını hüküm altına almıştır. Buna göre, mütemmim cüz niteliğindeki şeyler, taşınmazdan ayrı haczedilemez.
+Eklentinin ise, kural olarak taşınmazdan ayrı olarak haczi mümkündür. Zira, eklentinin taşınmaz yok edilmeden, zarara uğratılmadan veya yapısı değiştirilmeden ondan ayrılması mümkündür. Ancak İİK'nun 83/c maddesi gereğince; taşınmaz üzerinde ipotek bulunması halinde, teferruatın, taşınmazdan ayrı haczi mümkün değildir. Bu maddenin uygulanabilmesi için, mahcuzun ipotek akit tablosunda yazılı olması yetmez. TMK'nun 686. maddesinde tarif edilen şekilde eklenti niteliğini taşıması zorunludur.
+Türk Medeni Kanunu'nun 686. maddesine göre; teferruat niteliğinde olduğu anlaşılan mahcuzlar rehin kapsamında kaldığından, ipotek akit tablosunda yazılı olmasalar dahi İİK'nun 83/c hükmü uyarınca taşınmazdan ayrı haczedilemezler.
+O halde mahkemece, yukarda belirtilen ilkeler ışığında, İİK'nun 83/c maddesi kapsamında, mahallinde keşif ve bilirkişi incelemesi yapılarak, oluşacak sonuca göre karar verilmesi gerekirken, eksik inceleme ve yazılı gerekçe ile istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 01.03.2016 gününde oybirliğiyle karar verildi.
