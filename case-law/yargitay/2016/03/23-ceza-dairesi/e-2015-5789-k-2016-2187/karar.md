@@ -1,0 +1,13 @@
+23. Ceza Dairesi 2015/5789 E. , 2016/2187 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet (TCK 157/1, 53, 52 uyarınca sanıklar hakkında ayrı ayrı 1 yıl hapis cezası ve 600 TL adli para cezası)
+
+Dosya incelenerek gereği düşünüldü:
+Sanık ...’ın katılanın komşusu olduğu, katılanın araba almak istediğini öğrenince eşi olduğunu söylediği galericilik yapan sanık ...’ın kendisine araç bulma konusunda yardımcı olabileceğini ifade ettiği, sanıkların katılana komşuluklarının getirmiş olduğu güveni kullanarak herhangi bir sorun olmayacağı telkininde bulundukları ve bu şekilde katılanın altınlarını sattırmak suretiyle 11.500 TL’sini aldıkları, katılana ... marka bir aracı getirdikleri ancak bu aracın devrini üzerine yapmadıkları gibi bir müddet sonra geri götürdükleri ve katılandan aldıkları parayı da iade etmedikleri iddia ve kabul olunan olayda;
+1- Sanık ...'un eyleminin galericilik yapmakta olan eşi ile katılanı bir araya getirmekten ibaret olduğu, hileli davranışa iştirak ettiği yönünde mahkumiyetine yeter, kesin ve inandırıcı delil elde edilemediğinden beraat kararı verilmesi gerekirken yazılı şekilde ve eksik incelemeyle mahkumiyetine karar verilmesi,
+2-Sanık ...'ın savunması ve temyiz dilekçesinde bahse konu aracın katılan tarafından eşi ile aralarında geçen tartışma sebeiyle kendisine iade edildiğini, bu iade sebebiyle katılana senet verdiğini ve bu senet kapsamında senet borçlusu olan ... hakkında icra takibi yapıldığını iddia etmesi karşısında; gerçeğin kuşkuya yer bırakılmayacak şekilde tespiti ve sanığın savunmasında belirttiği hususların doğruluğunun araştırılması bakımından,katılanın eşinin ve...isimli kişinin tanık sıfatıyla ifadelerine başvurulması, eğer varsa bahse konu icra takip dosyasının celbedilerek incelenmesi ve toplanan tüm delillerin sonucuna göre sanığın hukuki durumunun tespit ve tayini gerekirken yazılı şekilde eksik incelemeyle mahkumiyetine karar verilmesi,
+3-Kabule göre de;
+Yargıtay Ceza Genel Kurulunun 19.06.2007 tarih ve 2007/10-108 E.,2007/152 K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, yeterli ve yasal gerekçe gösterilmeksizin adli para cezasının alt sınırın üzerinde 30 gün olarak tayin edilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 01/03/2016 tarihinde oybirliği ile karar verildi.
