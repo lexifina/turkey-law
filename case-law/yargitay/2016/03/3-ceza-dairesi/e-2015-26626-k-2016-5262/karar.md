@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2015/26626 E. , 2016/5262 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+5237 sayılı TCK'nin 50/1. maddesinde kısa süreli hapis cezasının, suçlunun kişiliğine, sosyal ve ekonomik durumuna, yargılama sürecinde duyduğu pişmanlığa ve suçun işlenmesindeki özelliklere göre aynı maddedeki seçenek yaptırım ya da tedbirlerden birisine çevrilebileceğinin hüküm altına alındığı, 18.04.2007 tarih ve 26497 sayılı Resmi Gazete'de yayımlanan Denetimli Serbestlik ve Yardım Merkezleri ile Koruma Kurulları Yönetmeliğinin 38/3. maddesinde ise 5237 sayılı TCK'nin 50/1-d maddesinde öngörülen gidilmesi yasaklanabilecek yerler ve yapılması yasaklanabilecek etkinliklerin, "...sanık veya hükümlünün suç işlemesinde, suça yönelmesinde ya da zararlı alışkanlıklar edinmesinde veya bağımlılık yapan maddeler kullanmasında; çevresel, psikolojik, sosyal veya ekonomik etkisi bulunan ya da sanık veya hükümlünün yeniden suç işlemesine yol açan etkenleri tetikleyecek yerler veya etkinlikler" olarak tarif edildiği, bu kapsamda mahkemece sanığın kişiliği, sosyal ve ekonomik durumu dikkate alınarak suça yönelmesine, zararlı alışkanlıklar edinmesine, bağımlılık yapan maddeler kullanmasına etki edebilecek ya da yeniden suç işlemesine yol açacak etkenleri tetikleme ihtimali bulunan "içkili hizmet veren, alkol tüketilen yerlere" gitmekten yasaklanmasına karar verilmesinde bir isabetsizlik bulunmadığından tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın temyiz itirazlarının reddiyle hükmün ONANMASINA, 01/03/2016 gününde oybirliğiyle karar verildi.
