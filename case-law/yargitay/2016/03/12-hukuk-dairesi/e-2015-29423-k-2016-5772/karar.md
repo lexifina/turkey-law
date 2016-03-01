@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/29423 E. , 2016/5772 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bonoya dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yolu ile takipte borçlunun icra mahkemesine yaptığı başvuruda imzaya itiraz ettiği, mahkemece ödeme emrinin hangi tarihte borçluya tebliğ edildiği anlaşılamadığından itirazın süresinde kabul edilmesi gerektiğinden bahisle işin esasına girilerek takibin durdurulmasına ve tazminata hükmedildiği anlaşılmıştır.
+İİK.nun 168/4. maddesi gereğince borçlu imzaya itirazını ödeme emri tebliğinden itibaren beş gün içinde icra mahkemesine bildirmek zorundadır. Bu süre hak düşürücü nitelikte olup mahkemece re'sen gözetilmelidir.
+O halde mahkemece öncelikle itirazın süresinde olup olmadığının tespiti için ödeme emri tebligat mazbatasının icra müdürlüğünden temini, tebligatın bulunamaması halinde akibetinin ... müdürlüğünden sorulup itirazın süresinde olduğunun anlaşılması halinde itirazın esasının incelenmesi, aksi taktirde istemin süreden reddi gerekirken anılan husus gözardı edilerek eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 01/03/2016 gününde oybirliğiyle karar verildi.
