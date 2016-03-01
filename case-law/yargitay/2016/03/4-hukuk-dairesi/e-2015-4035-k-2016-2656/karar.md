@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2015/4035 E. , 2016/2656 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 28/01/2011 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 02/12/2014 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davalının diğer temyizlerine gelince;
+Dava, manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz olunmuştur.
+Yargılama giderlerinden sorumluluk başlıklı 6100 sayılı HMK 326. maddesi uyarınca yargılama giderleri aleyhinde hüküm verilen taraftan alınır, davada iki taraftan her biri kısmen haklı çıkarsa, mahkeme, yargılama giderlerini tarafların haklılık oranına göre paylaştırır. Mahkemece davanın kısmen kabulüne karar verildiği halde tüm yargılama giderlerinin davalıdan tahsiline karar verilmesi doğru değilse de, anılan yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK'un 438/son maddesi uyarınca kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda 2 no'lu bentte gösterilen nedenlerle, hüküm fıkrasının yargılama giderleri ile ilgili 5. bendinin silinerek yerine “5- 169,80 TLyargılama giderin kabul ve red oranına göre 67,92 TL'sinin davalıdan alınarak davacıya ödenmesine, kalan kısmın davacı üzerinde bırakılmasına,” sözcük dizisinin yazılmasına, davalının diğer temyiz itirazlarının ilk bentte açıklanan sebeplerle reddiyle kararın düzeltilen bu biçimi ile ONANMASINA, peşin alınan harcın istek halinde geri verilmesine 01/03/2016 gününde oybirliğiyle karar verildi.
