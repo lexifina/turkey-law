@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2015/1809 E. , 2016/2810 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasa'ya Muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+24/11/2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08/10/2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nin 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması, kısa süreli olmayan hapis cezası ertelenen sanık hakkında TCK'nin 53/1 maddesinde düzenlenen hak yoksunluğuna hükmedilirken 53/1-e bendinin cezanın infazının tamamlanmasına kadar uygulanmasına karar verildikten sonra aynı bendin uygulanmamasına karar verilmek suretiyle çelişkiye düşülmesi,
+Sanık hakkında doğrudan hükmolunan adli para cezasının taksitlendirilmesine karar verilirken "ödemelerin birbirini takip eden her ayın l'inde yapılmasına" denilmek suretiyle 5275 sayılı Yasa'nın 106/2 maddesine muhalefet edilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasa'nın 8/1 maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nin 322. maddesi uyarınca, hükümden TCK'nin 53. maddesinin uygulanmasına ilişkin bölümün çıkarılması, yerine “24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08/10/2015 tarih ve 2014/140 E. , 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek 5237 sayılı TCK’nin 53/1-2-3 madde fıkralarının (“e” bendi dışında) tatbikine,” ifadesinin eklenmesi, yine hükümden, adli para cezasının taksitlendirilmesine ilişkin bendinde yer alan "ödemelerin birbirini takip eden her ayın = l'inde yapılmasına" ibaresinin çıkartılarak yerine "ödemelerin 1'er ay arayla yapılmasına" ibaresinin eklenmesi ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 01/03/2016 günü oybirliğiyle karar verildi.
