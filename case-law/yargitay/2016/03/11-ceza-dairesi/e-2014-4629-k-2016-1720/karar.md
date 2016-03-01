@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2014/4629 E. , 2016/1720 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+I- Sanıklar hakkında sahte çek düzenleyip kullanarak resmi belgede sahtecilik suçunu işlediklerinden bahisle açılan kamu davasında; belgelerde sahtecilik suçlarında aldatma niteliği bulunup bulunmadığının takdiri mahkemeye ait olduğu cihetle, öncelikle sahte olduğu iddia edilen çek aslının duruşmaya getirtilip incelenmek suretiyle özelliklerinin duruşma tutanağına yazılması, aldatma yeteneği bulunup bulunmadığının kararda tartışılması, denetime imkan verecek şekilde dosya içine konulması, aldatma yeteneğinin bulunduğunun anlaşılması halinde ise maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından sanıkların ve lehdar şirket ortağı ... 'in yazı ve imza örnekleri alınıp, tatbike medar yazı ve imza örneklerini içerir belge asılları da bulundukları yerlerden getirtilerek, suça konu çek aslının ön yüzündeki tüm yazı, rakam ve imzaların sanıklara ve ... 'e aidiyeti yönünden usulünce bilirkişi incelemesi yaptırılması, ... ile soruşturma aşamasında ifadesi alınan ... 'in tanık sıfatıyla celpleri ile ayrıntılı ifadelerinin alınması, beyanlar arasında çelişki bulunması halinde giderilmesi, çeki getirenin kim olduğuna dair usule uygun teşhis işlemlerinin yaptırılması sonrasında toplanan tüm deliller birlikte değerlendirilip sonucuna göre sanıkların hukuki durumlarının takdir ve tayini gerekirken eksik araştırma ve inceleme ile yazılı şekilde karar verilmesi,
+Kabule göre de;
+II-5237 sayılı TCK’nun 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 01.03.2016 gününde oybirliği ile karar verildi.
