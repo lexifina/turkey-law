@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2015/11491 E. , 2016/2455 K.
+
+"İçtihat Metni" Parada sahtecilik suçundan sanık ... hakkında 27.05.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 197/1. madde ve fıkrası uyarınca hükümlülüğüne dair; ... Ağır Ceza Mahkemesinin 07.05.2014 gün ve 2014/132 esas, 2014/129 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+İhbara konu ilam, hükmün açıklanmasının geri bırakılması kararına ilişkin olup mahkumiyet hükmü niteliğinde bulunmadığı ve bu ilama dayanarak, denetim süresi içerisinde kasten suç işlediği gerekçesiyle, sanık hakkında hükmün açıklanmasının geri bırakılması kararının kaldırılmasına karar verilemeyeceği gözetilmeden, yazılı şekilde hükmün açıklanmasına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 01.03.2016 gününde oybirliğiyle karar verildi.
