@@ -1,0 +1,17 @@
+8. Hukuk Dairesi 2015/810 E. , 2016/3651 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+K A R A R
+
+5393 sayılı Belediye Kanunu'nun 15/son maddesinde; “Belediyenin proje karşılığı borçlanma yoluyla elde ettiği gelirleri, şartlı bağışlar ve kamu hizmetinde fiilen kullanılan malları ile belediye tarafından tahsil edilen vergi, resim ve harç gelirleri haczedilemez.” hükmüne yer verilmiştir. Öte yandan, yine bu maddeye göre haczedilmezlik şikayetinin kabul edilebilmesi için mahcuzların kamu hizmetinde fiilen kullanılması gerekli olup, kamuya tahsis kararı alınmasının sonuca etkisi bulunmamaktadır.
+O halde borçlu belediyeye ait, taşınır ya da taşınmaz bir malın haczedilmezliği için o malın fiilen kamu hizmetinde kullanılmasının gerektiği tartışmasızdır. Ancak bir malın fiilen kamu hizmetinde kullanıldığının kabulü için, o malın kamu hizmetinin yürütülebilmesi amacına uygun bulunması gerekir.
+Bir aracın, makam aracı olarak kullanılması, onun fiilen kamu hizmetinde kullanıldığı anlamına gelmeyeceği gibi, kamu hizmetinin yürütülebilmesi için belediye başkanının makam aracının bulunması da gerekmez. Zira belediyelerin görevleri 5393 sayılı Yasa'nın 14.maddesinde açıklanmış olup, bu görevlerin yerine getirilebilmesi için belediye başkanının makam aracının bulunması zorunlu değildir. Kaldı ki belde sakinlerinin müşterek nitelikteki ihtiyaçlarını karşılamak üzere kurulan, idari ve mali özerkliğe sahip kamu tüzel kişisi olan belediyenin borcu var iken belediye başkanının makam aracı kullanması başta Anayasa'ya ve Avrupa İnsan Hakları Sözleşmesi'ne aykırılık oluşturabileceği gibi kamu vicdanını da rahatsız edecektir.
+Öte yandan 237 sayılı Taşıt Kanunu'nun 4.maddesinde kimlere makam aracı verileceği düzenlenmiş olup, belediye başkanı anılan yasa uyarınca kendisine makam aracı tahsis edilecekler arasında yer almamaktadır.
+
+.//..
+
+SONUÇ: Bütün bu açıklamalar ışığında, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz sebeplerinin reddiyle usul ve kanuna uygun Mahkeme kararının İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca ONANMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 25,20 TL peşin harcın onama harcına mahsubu ile kalan 4,00 TL'nin temyiz edenden alınmasına, 01.03.2016 tarihinde oybirliğiyle karar verildi.
