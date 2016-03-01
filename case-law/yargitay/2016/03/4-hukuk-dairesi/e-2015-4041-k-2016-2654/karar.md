@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2015/4041 E. , 2016/2654 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ...tarafından, davalılar ... ve diğeri aleyhine 19/12/2013 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 18/11/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, basın yoluyla kişilik haklarının ihlalinden kaynaklanan manevi tazminat istemine ilişkindir. Mahkemece davanın reddine karar verilmiş hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğinden; davaya esas gazete haberiyle ilgili, haberi yazan davalı ... hakkında...Cumhuriyet Başsavcılığının 2013/169688 soruşturma 2014/19152 esas ve 2014/6185 iddianame nolu iddianamesiyle “yazılı basın yoluyla hakaret, iftira” suçlarından kamu davası açıldığı anlaşılmaktadır.
+Olay ve dava tarihinde yürürlükte bulunan 6098 sayılı TBK'nın 74. maddesi uyarınca hukuk hakimi, ceza mahkemesinin beraat kararı ile bağlı değil ise de hem ilmi, hem de kökleşmiş yargı kararlarında ceza mahkemesince belirlenen maddi olgunun hukuk hakimini bağlayacağı kabul olunmaktadır. Dava konusu olayın özelliği nedeniyle ceza mahkemesindeki davanın sonucu beklenilmeli ve tüm deliller birlikte değerlendirilerek ulaşılacak sonuca göre bir karar verilmelidir. Mahkemece açıklanan yönler gözetilmeyerek yazılı biçimde karar verilmiş olması, usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenle BOZULMASINA, bozma nedenine göre davacının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 01/03/2016 gününde oybirliğiyle karar verildi.
