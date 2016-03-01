@@ -1,0 +1,19 @@
+20. Hukuk Dairesi 2015/10296 E. , 2016/2520 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki davada ....... Asliye Hukuk ve ...(Kapatılan) .... Asliye Ticaret Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeniyle yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dava, trafik kazasından kaynaklı maddi ve manevi tazminat istemine ilişkindir.
+....... Asliye Hukuk Mahkemesi tarafından, uyuşmazlığa ilişkin olarak sigorta hukukunun uygulanması gerektiği ve TTK'nın ... ve .... maddeleri gereğince davada asliye ticaret mahkemesinin görevli olduğu gerekçesiyle görevsizlik kararı verilmiştir.
+...(Kapatılan) .... Asliye Ticaret Mahkemesince, sigorta şirketi ve davalı gerçek kişiye karşı birlikte açılan davada, sigorta şirketine karşı açılan dava elde tutularak davalı sürücü yönünden ayırma kararı verilip, yeni esasa kayıt edilerek, davanın, haksız fiilden kaynaklandığı, TTK'dan kaynaklanmadığı gerekçesi ile karşı görevsizlik kararı verilmiştir.
+Dava tarihi itibariyle yürürlükte bulunan 6102 sayılı Türk Ticaret Kanununun 1483/.... maddesinde, sigortacıların diğer kanunlardaki hükümler saklı kalmak üzere faaliyet gösterdikleri dalların kapsamında bulunan zorunlu sigortaları yapmaktan kaçınamayacakları belirtilmiş; aynı Kanunun .../...-a maddesinde, tarafların tacir olup olmadıklarına bakılmaksızın, TTK'da öngörülen hususlardan doğan hukuk davalarının ticari dava sayılacağı düzenlenmiştir. TTK'nın .... maddesi ise aksine hüküm bulunmadıkça, dava olunan şeyin değerine veya tutarına bakılmaksızın asliye ticaret mahkemelerinin, tüm ticari davalar ile ticari nitelikteki çekişmesiz yargı işlerine bakmakla görevli olduğu hükmüne yer verilmiştir.
+Somut olayda dava, haksız fiil teşkil eden trafik kazasından kaynaklı araçta meydana gelen hasar ve değer kaybına ilişkin maddi tazminat talebine ilişkin olarak, araç sürücüsü olan davalı ile ZMMS sigortacısı olan sigorta şirketine karşı birlikte açılmıştır.
+Haksız fiilden kaynaklanan tazminat davalarında görevli mahkeme genel hukuk mahkemesi olan asliye hukuk mahkemesi ise de; dava, gerçek kişi ile birlikte karşı tarafın ZMMS yaptırdığı sigorta şirketine karşı da açılmıştır. Davalı sigorta şirketi, sigorta poliçesi nedeniyle sorumlu tutulmuş olup, zorunlu sigortalar, TTK'nın 1483 vd maddelerinde düzenlenmiştir. TTK'nın .../...-a ve .... maddesi hükümleri karşısında, mutlak ticari nitelikteki bu davada asliye ticaret mahkemesi görevli bulunmaktadır.
+Aynı davada, bir kısım davalılar hakkında genel mahkemenin, diğer davalılar hakkında ise uzman olan özel mahkemenin görevli bulunması halinde, uyuşmazlık aynı olaydan kaynaklanıyor ve zarar tek ise ya da, taleplerden birisi yönünden verilecek karar diğerini doğrudan ilgilendirecek nitelikte bulunuyorsa; sözkonusu özel mahkeme ile genel mahkeme arasında “yargılama usûlüne” ilişkin esaslı farklılıklar bulunmaması kaydıyla, bütün taraflar ve talepler yönünden uzman olan özel yetkili mahkemece yargılama yaparak uyuşmazlığın
+
+çözülmesi gerekir. Bu husus, hukukun öngörülebilir olmasının, usûl ekonomisinin ve davaların makul süre içinde bitirilmesi yükümlülüğünün de gereğidir.
+O halde, gerek davalı araç sürücüsü ve gerekse de davalı sigorta şirketinin sorumluluğu aynı maddî olaydan kaynaklanmış ve zarar tek olduğundan, davaların birlikte görülmesi zorunludur. Mahkemece, birlikte görülmesi gereken davaların sonradan tefrik edilmesi, göreve ilişkin kuralları değiştirmez. Bütün talepler yönünden ihtilafın özel mahkeme olan asliye ticaret mahkemesince çözüme kavuşturulması gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın ... ve .... maddeleri gereğince ...(Kapatılan) .... Asliye Ticaret Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 01/03/2016 gününde oy birliğiyle karar verildi.
