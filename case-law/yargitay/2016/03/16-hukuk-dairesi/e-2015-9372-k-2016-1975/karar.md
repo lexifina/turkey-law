@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/9372 E. , 2016/1975 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+3402 sayılı Kadastro Kanunu'nun Geçici 8. maddesine istinaden yapılan tescil harici yerlerin kadastrosu sırasında ...Mahallesi çalışma alanında bulunan 169 ada 10 parsel sayılı 254,28 metrekare yüzölçümündeki taşınmaz kadastro tutanağının beyanlar hanesinde taşınmaz üzerindeki evin ... oğlu ...'e ait olduğu belirtilmek suretiyle içinde ev olan tarla vasfıyla Hazine adına tespit edilmiş, dava dışı ... ile Hazine'nin itirazı üzerine Kadastro Komisyonunca taşınmaz tutanağının beyanlar hanesine taşınmaz üzerindeki evin ... oğlu ...'e ait olduğu belirtilmek suretiyle Hazine adına tespitine karar verilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın adına tescili istemiyle, davacı Hazine ise taşınmazın kadastro tutanağının beyanlar hanesindeki şerhin iptali istemiyle, ayrı ayrı dava açmışlardır. Yargılama sırasında ...'in ölümü nedeniyle mirasçıları davaya dahil edilmiştir. Mahkemece dava dosyaları birleştirilmek suretiyle yapılan yargılama sonunda davacı ...'in davasının kabulüne, davacı Hazine davasının reddine, çekişmeli 169 ada 10 parsel sayılı taşınmazın payları oranında ... mirasçıları adlarına tapuya tesciline karar verilmiş; hüküm, Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 01.03.2016 gününde oybirliği ile karar verildi.
