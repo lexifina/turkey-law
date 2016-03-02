@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/1379 E. , 2016/2295 K.
+
+"İçtihat Metni"
+Dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 8. Asliye Ceza Mahkemesiyle ... 15. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ... 8. Asliye Ceza Mahkemesinin 2014/38 Esas sayılı dosyası ile ... 15. Ağır Ceza Mahkemesinin 2015/315 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, yargılamanın ... 15. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/03/2016 tarihinde oybirliğiyle karar verildi.
