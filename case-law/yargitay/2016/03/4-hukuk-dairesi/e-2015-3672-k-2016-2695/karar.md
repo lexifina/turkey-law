@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2015/3672 E. , 2016/2695 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili ... tarafından, davalı ... aleyhine 13/01/2012 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 02/07/2014 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, maddi ve manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı, askerlik görevini yaptığı dönemde sakatlandığını ve askere elverişli değildir raporu verilerek terhis edildiğini, terhis edildikten sonra rahatsızlığının devam ettiğini ve iş gücü kaybı meydana geldiğini belirterek, maddi ve manevi zararın karşılanmasını istemiştir.
+Davalı ise, görev yönünden davanın reddine karar verilmesini istemiştir.
+Mahkemece, istemin kısmen kabulüne karar verilmiştir.
+Davalı ... kamu tüzel kişidir. Anılan tüzel kişiliğin eylem ve işlemleri de kamusal nitelikte olup kamu hizmeti kavramı çerçevesindedir. Davacının .. askerlik görevini yapmakta iken spor eğitimi sırasında sakatlanması nedeniyle zarara uğranıldığı iddia edildiğine göre; 1602 sayılı .. 20. maddesi uyarınca istemin idare hukuku kuralları çerçevesinde ve idari yargı yerinde değerlendirilmesi gerekmektedir. İdare’nin hizmet kusuru niteliğindeki eylemi sonucu meydana gelen zararlardan dolayı; .. 2/1-b maddesi gereğince İdare’ye karşı, idari yargı yerinde tam yargı davası açılması gerekir. Yerel mahkemece davalı yönünden uyuşmazlığın çözümünde idari yargı yerinin (Askeri Yüksek İdare Mahkemesi) görevli olduğu benimsenerek yargı yolu bakımından mahkemenin görevsizliği nedeni ile dava dilekçesinin reddine karar verilmesi gerekirken, işin esasının incelenmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre davalının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına 02/03/2016 gününde oybirliğiyle karar verildi.
