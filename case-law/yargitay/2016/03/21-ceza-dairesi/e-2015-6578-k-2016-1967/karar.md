@@ -1,0 +1,11 @@
+21. Ceza Dairesi 2015/6578 E. , 2016/1967 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1- Ayrıntıları Yargıtay Ceza Genel Kurulunun 14.10.2003 gün ve 232-250 sayılı, 09.10.2012 gün 2011/8-335 Esas, 2012/1804 sayılı kararlarında da açıklandığı üzere, belgenin nesnel olarak aldatıcılık yeteneğinin bulunması ve aldatma keyfiyetinin belgeden objektif olarak anlaşılması gerektiği, muhatabın hatasından, dikkatsizlik veya özensizliğinden kaynaklanan fiili iğfalin, aldatma yeteneğinin varlığını göstermeyeceği ve belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri hakime ait olduğu cihetle, mahkemece fotokopisi üzerinden inceleme yapılan suça konu sahte belge aslının duruşmaya getirtilip incelenmek suretiyle, özelliklerinin duruşma tutanağına yazılması, aldatıcı nitelikte olup olmadığının kararda tartışılması, denetime imkan verecek şekilde aslının dosya içine konulmasından sonra hukuki durumunun tayin ve takdiri yerine yazılı şekilde eksik inceleme ile hüküm kurulması,
+2- Kabule göre de;
+a- Sanığın, hakkında hükmün açıklanmasının geri bırakılması kararı verilen temyiz dışı sanık ... adına suça konu 08.09.2008 tarihli ...... nolu Özürlü Sağlık Kurulu Raporunu sahte bir şekilde tanzim ettiği iddiasıyla açılan kamu davasında, sanığın suçlamaları kabul etmediğini, suça konu rapor ile bir ilgisinin bulunmadığını, bu raporun kendisi tarafından sanık ......... ve ...'e verilmediğini savunması karşısında, yüklenen suçu işlediğine ilişkin temyiz dışı sanıklar ... ve ...'in soyut beyanları dışında somut delillerin nelerden ibaret olduğu karar yerinde açıklanıp tartışılmadan yazılı şekilde eksik inceleme ve yetersiz gerekçe ile sanığın mahkumiyetine karar verilmesi, yasaya aykırı,
+b- T.C. Anayasa Mahkemesi'nin, TCK’nın 53. maddesine ilişkin olan, 2014/140 esas ve 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 02.03.2016 gününde oybirliği ile karar verildi.
