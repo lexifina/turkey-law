@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2015/34427 E. , 2016/5928 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK'nun 134/8. maddesinde; "İhalenin feshini şikayet yolu ile talep eden ilgili, vaki yolsuzluk neticesinde kendi menfaatlerinin muhtel olduğunu ispata mecburdur" düzenlemesi yer almaktadır.
+Somut olayda ihale konusu taşınmazın muhammen bedelinin 16.131,00 TL olmasına rağmen ikinci artırmada muhammen bedelin üzerinde bir rakam olan 22.000,00 TL'ye satıldığı ve dolayısıyla satış bedelinin, taşınmazın muhammen bedelinin üzerinde olduğu şikayet dilekçesinde kıymet takdirine usulunce yapılmış bir şikayetinde bulunmadığı anlaşılmaktadır. Dolayısıyla zarar unsuru gerçekleşmemiş olup, borçlunun ihalenin feshini istemekte hukuki yararı yoktur. Mahkemece istemin bu nedenle reddi yerine işin esasının incelenerek süreden reddine karar verilmesi yerinde değil ise de sonuçta istem reddedildiğinden sonucu doğru kararın onanması gerekmiştir.
+SONUÇ: Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 29,20 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 02/03/2016 gününde oybirliğiyle karar verildi.
