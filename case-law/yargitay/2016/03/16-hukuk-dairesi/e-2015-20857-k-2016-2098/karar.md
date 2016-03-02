@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2015/20857 E. , 2016/2098 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVACILAR : ... VE DİĞERLERİ
+DAVALILAR : ... VE DİĞERLERİ
+DAVA TÜRÜ : KADASTRO
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 121 ada 26, 27, 28, 122 ada 26, 145 ada 26, 172 ada 10, 27, 28, 175 ada 22, 27, 176 ada 1, 189 ada 11, 12 ve 13 parsel sayılı sırasıyla 1.152.47, 1.429.87, 798.26, 4.323.78, 120.37, 3.054.11, 5.210.52, 1.204.61, 5.315.96, 3.451,82, 8.050.03, 2.475.94, 2.336.88, 2.704.87 metrekare yüzölçümündeki taşınmazlardan 176 ada 1 parsel tapu kaydı, diğer taşınmazlar ise irsen intikal, paylaşma ve kazandırıcı zamanaşımı zilyetliği nedeniyle; 121 ada 26 ve 189 ada 13 parseller ..., 121 ada 27 parsel ..., 121 ada 28 ve 189 ada 11 parseller ..., 122 ada 26, 172 ada 10 ve 28 parseller ..., 145 ada 26 parsel ..., ... ve ... adlarına paylı, 172 ada 27 ve 175 ada 22 parseller ..., 175 ada 27 parsel ..., 176 ada 1 parsel ..., 189 ada 12 parsel ise ... adlarına tespit edilmiştir. Davacı ... ve arkadaşları miras yoluyla gelen hakka dayanarak miras payları oranında adlarına tescil istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 121 ada 26, 27, 28, 122 ada 26, 172 ada 10, 27, 28, 175 ada 22, 27, 176 ada 1, 189 ada 11, 12 ve 13 parsel sayılı taşınmazların tespit gibi, 145 ada 26 parsel sayılı taşınmazın ise 3 pay kabul edilerek 1 payının ..., 1 payının ..., 1 payının ise ... mirasçıları ...., ..., ...., ..., .., .., ... ve ... adlarına verasete iştirak olarak tapuya tesciline karar verilmiş; hüküm, davacılar ..., ....ve ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacılardan alınmasına, 02.03.2016 gününde oybirliği ile karar verildi.
