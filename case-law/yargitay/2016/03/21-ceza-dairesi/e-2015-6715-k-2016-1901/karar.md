@@ -1,0 +1,11 @@
+21. Ceza Dairesi 2015/6715 E. , 2016/1901 K.
+
+"İçtihat Metni"MAHKEMESİ : .... Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+
+I-Tüm sanıklar hakkında dolandırıcılık, sanıklar .... ve ...... hakkında ise resmi belgede sahtecilik suçundan kurulan hükümlere yönelik incelemede;
+Tüm sanıklar hakkında yüklenen dolandırıcılık suçunun yasal unsurları itibariyle oluşmadığı, sanıklar .... ve .... hakkında ise, resmi belgede sahtecilik suçu yönünden elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II-Sanık ...... hakkında resmi belgede sahtecilik suçundan kurulan hükme yönelik incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddiyle;
+Suça konu senedin dosyada delil olarak saklanmasına karar verilmesi ile yetinilmesi gerekirken, yazılı şekilde iadesine karar verilmesi,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan (9) nolu bendin hükümden çıkartılarak, yerine ''Suça konu senedin dosyada delil olarak saklanmasına'' ibaresi ile aynı zamanda T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olmasından kaynaklanan zorunluluk da gözetilmek suretiyle, hüküm fıkrasından TCK'nun 53. maddesinin uygulanmasına ilişkin kısım çıkartılarak, yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" cümlesi eklenmek suretiyle, sair yönleri usul ve yasaya uygun olan hükmün kısmen isteme uygun olarak DÜZELTİLEREK ONANMASINA, 02.03.2016 gününde oybirliği ile karar verildi.
