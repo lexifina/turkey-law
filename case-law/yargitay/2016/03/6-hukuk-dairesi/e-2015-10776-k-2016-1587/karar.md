@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2015/10776 E. , 2016/1587 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı ... davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından, davalı borçlu hakkında, kira alacağının tahsili amacıyla tahliye istekli olarak başlatılmış olan icra takibine davalı borçlunun itirazı üzerine davacı alacaklı İcra Mahkemesine başvurarak itirazın kaldırılması ve icra inkar tazminatına hükmedilmesini istemiştir. Mahkemece, itirazın kaldırılması talebinin kısmen kabulüne, tahliye isteminin reddine karar verilmesi üzerine, karar davalı ... davacı vekili tarafından süresi içinde temyiz edilmiştir.
+Alacaklı kiralayan, borçlunun itirazı üzerine, yasal 30 günlük ödeme süresi geçtikten sonra borçlunun itiraz dilekçesinin kendisine tebliğinden itibaren hak düşürücü süre olan 6 ay içerisinde icra mahkemesine başvurarak itirazın kaldırılması ve tahliye isteminde bulunabilir. Altı aylık hak düşürücü süre borçlunun itiraz dilekçesinin alacaklıya tebliğinden itibaren başlar.
+Olayımıza gelince; Tahliye ihtarlı ödeme emri borçluya 03.12.2012 tarihinde tebliğ edilmiş olup davanın 12.09.2013 tarihinde açıldığı anlaşılmaktadır. Bu durumda mahkemece davanın açılma tarihi dikkate alınarak itiraz dilekçesinin alacaklıya tebliğ edilip edilmediği araştırılmak suretiyle davanın süresinde açılıp açılmadığı üzerinde durularak sonucuna göre karar verilmesi gerekirken yazılı gerekçe ile karar verilmesi doğru değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, bozma nedenine göre tarafların diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 02.03.2016 tarihinde oybirliğiyle karar verildi
