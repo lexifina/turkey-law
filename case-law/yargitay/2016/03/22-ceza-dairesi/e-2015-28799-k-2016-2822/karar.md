@@ -1,0 +1,16 @@
+22. Ceza Dairesi 2015/28799 E. , 2016/2822 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız Yararlanma, Mühür Bozma
+HÜKÜM : Ceza verilmesine yer olmadığına, beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, kararların niteliği ve suç tarihine göre dosya görüşüldü:
+I-Mühür bozma suçundan kurulan beraat hükümlerinin incelenmesinde:
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre katılan ... AŞ. vekilinin temyiz itirazları yerinde olmadığından reddiyle, hükümlerin istem gibi ONANMASINA,
+II-Karşılıksız yararlanma suçundan kurulan ceza verilmesine yer olmadığına dair hükümlerin incelenmesine gelince:
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+5237 sayılı TCK'nın 168. maddesine 02/07/2012 tarihinde kabul edilip 28344 sayılı Resmi Gazete'de yayımlanan ve 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı "Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki" Kanun'un 84. maddesi ile eklenen 5. fıkrası ile "karşılıksız yararlanma suçunda, fail, azmettiren veya yardım edenin pişmanlık göstererek mağdurun, kamunun veya özel hukuk tüzel kişisinin uğradığı zararı, soruşturma tamamlanmadan önce tamamen tazmin etmesi halinde kamu davası açılmaz..." hükmü getirilmiştir.
+6352 sayılı Kanun'un geçici 2/2. maddesi ise, "Abonelik esasına göre yararlanılabilen elektrik enerjisinin, suyun ve doğal gazın sahibinin rızası olmaksızın ve tüketim miktarının belirlenmesini engelleyecek şekilde tüketilmesi dolayısıyla bu Kanun'un yürürlüğe girdiği tarih itibarıyla hakkında hırsızlık suçundan dolayı kovuşturma yapılan veya kesinleşmiş olup olmadığına bakılmaksızın hakkında hüküm verilen kişinin, bu Kanun yürürlüğe girdiği tarihten itibaren altı ay içinde, zararı tamamen tazmin etmesi halinde, hakkında cezaya hükmolunmaz, verilen ceza tüm sonuçlarıyla ortadan kalkar" şeklinde düzenlenmiş olup, 6352 sayılı Kanun'un geçici 2/2. maddesinin, yürürlüğe girdiği 05/07/2012 tarihine kadar işlenen suçlar hakkında uygulanacağı, Kanun'un yürürlüğe girdiği tarihten sonra işlenen suçlarda ise 5237 sayılı TCK'nın 163/3 ve 168/5. maddelerine göre uygulama yapılması gerekmektedir.
+Somut olayda, katılan kurumun 28.05.2014 tarihli yazısında, kaçak elektrik bedelinin 04.09.2013 tarihinde kamu davası açılmadan önce ödendiğinin belirtilmesine göre, katılan kurumun zararını soruşturma aşamasında tazmin eden sanıklar hakkında kamu davası açılamayacağından, CMK'nın 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle kamu davasının düşürülmesine karar verilmesi gerekirken, kovuşturmaya devamla yazılı şekilde beraat kararı verilmesi,
+Bozmayı gerektirmiş, katılan ... AŞ. vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, pişmanlık göstererek katılan kurumun uğradığı zararı, soruşturma tamamlanmadan önce tamamen tazmin ettiği anlaşılan sanıklar hakkındaki kamu davasının 5271 sayılı CMK'nın 223/8. maddesi uyarınca DÜŞÜRÜLMESİNE, 02/03/2016 tarihinde oybirliğiyle karar verildi.
