@@ -1,0 +1,38 @@
+20. Ceza Dairesi 2015/14210 E. , 2016/1226 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Bozulmuş veya değiştirilmiş gıda ticareti yapma
+Hüküm : Mahkûmiyet
+
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Hükümden sonra, ...Asliye Hukuk Mahkemesi'nin kesinleşen 2011/121 esas ve 2011/174 karar sayılı ilamı ile sanığın adının ... olarak düzeltildiği anlaşılmıştır.
+1-... ve ... Bakanlığı ... İl Kontrol Labaratuvar Müdürlüğü'nün ve ... Gıda Kontrol Laboratuvarı'nın İhracat Muayene ve Analiz Raporlarına göre zirai ilaç kalıntısı değerlerinin fazlalığı nedeniyle, ... ihraç edilemeyen suç konusu yaş sebzelerin, sanık tarafından iç piyasada tüketime sunulduğuna ya da satıldığına ilişkin sanığın savunmalarının aksine kuşku sınırlarını aşan mahkûmiyetine yeterli kesin ve inandırıcı delil bulunmadığı gözetilmeden beraati yerine mahkûmiyetine karar verilmesi.
+2-Kabule göre;
+a-5179 sayılı Kanun'un 29. maddesinde 08.02.2008 tarih, 26781 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 5728 sayılı Kanun'la yapılan değişiklik ile; 5179 sayılı Kanun'un 18. maddesinde belirtilen sağlığın korunması ile ilgili yasakları ihlal eden kişilerin, 5237 sayılı TCK'nın Kamu Sağlığına Karşı Suçlar başlıklı bölümünde yer alan hükümlere göre cezalandırılacağı belirtilmiş olması karşısında; suç tarihinde yürürlükte bulunan 5179 sayılı Kanun'un 29. maddesinin (ı) bendinde öngörülen ceza ile 5237 sayılı TCK'nın 186. maddesinde öngörülen ceza karşılaştırılıp lehe Kanun saptanmadan 5237 sayılı TCK'nın 186. maddesi hükümleri ile uygulama yapılması,
+... ve ... Bakanlığı .. İl Kontrol Laboratuvar Müdürlüğü'nün ve ... Gıda Kontrol Laboratuvarı'nın ihracat muayene ve analiz raporlarında belirtilen bulgular dikkate alınarak suç konusu yaş sebzelerin "kişilerin hayatını ve sağlığını tehlikeye sokacak biçimde bozulmuş veya değiştirilmiş" nitelikte olup olmadığı hususunda uzman
+kurum yada kuruluştan rapor alındıktan sonra sanığın hukuki durumunun tayin ve takdiri gerekeceğinin gözetilmemesi,
+C-... Gıda Sanayi ve Ticaret Limited Şirketi'ni temsile yetkili şube
+müdürü olan sanığın bu suçu resmi izne dayalı olarak yürütülen bir meslek ve sanatın icrası kapsamında işlemediği gözetilmeden TCK'nın 186. maddesinin 2. fıkrası gereğince artırılması,
+d-Suç tarihi 30.11.2007, 08.12.2007, 12.12.2007 ve 15.12.2007 olduğu halde gerekçeli karar başlığında 30.11.2007 olarak gösterilmesi,
+e-Suçtan doğrudan zarar görmeyen ve davaya katılma hakkı bulunmayan müşteki kurum lehine, sanık aleyhine vekalet ücretine hükmedilmesi,
+f- Hapis cezasına mahkûmiyetin kanuni sonucu olarak TCK'nın 53. maddesinin uygulanmasına ilişkin bir karar verilmemesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, CMUK'nın 321. maddesi gereğince hükmün BOZULMASINA, 02.03.2016 tarihinde ... ve ...'ın karşı oyları ve oyçokluğuyla karar verildi.
+
+KARŞI OY
+
+Sanık ... sahibi olduğu... Şirketler Gıda Sanayi Ticaret Limited Şirketi iş yerinde ... Kontrol ve Denetim elemanlarınca;
+29.11.2007 tarihinde yapılan kontroller sonucu 39.000 kilogram hıyar,
+07.12.2007 tarihinde yapılan kontroller sonucu 39.000 kilogram domates,
+11.12.2007 tarihinde yapılan kontroller sonucu 38.800 kilogram hıyar,
+12.12.2007 tarihinde yapılan kontroller sonucu 38.800 kilogram hıyardan alınan numuneler üzerinde ... ve ... Bakanlığı ... İl Kontrol Laboratuvar Müdürlüğünce yapılan analiz sonucu ... maksimum limitleri ve Türk Gıda Kodeksi (TGK) maksimum rezüdü limitleri üzerinde pestisit kalıntısı (zirai ilaç kalıntısı) tespit edilmiştir.
+Antalya İl Tarım Müdürlüğünce sanığın sahibi olduğu ... Gıda San.Tic.Ltd. Şirketine gönderilen yazılarda, hıyar ve domateslerde limitlerin üzerinde zirai ilaç kalıntısı bulunduğundan ... ihracatının yapılamayacağı iç piyasaya da tüketime sunulamayacağından ancak 3'üncü bir ülkeye ihracatının yapılabileceği bildirilerek, ürünler Firma yetkilisine yediemin olarak teslim edilmiştir. Firmaya gönderilen yazılarda "ihracatın gerçekleştiğine dair Bitki Sağlık Sertifikası ve Gümrük çıkış evraklarının bazı ürünlerde 10 gün bazı ürünlerde 15 gün içinde İl Tarım Müdürlüğüne ibraz etmeleri gerektiği, süresi içinde ihracatı gerçekleştiremez ve gerekli evrakları ibraz etmemeleri durumunda hakkında 5179 sayılı Kanun gereğince işlem yapılacağı tebliğ edilmiştir.
+... İl ... Müdürlüğünce ... Gıda San.Tic.Ltd. Şirketine yediemin olarak teslim edilen ürünlerin, limitlerin üzerinde zirai ilaç (pestist) kalıntısı olması nedeniyle insan sağlığı açısından tüketilmesinin sakıncalı olduğu, 3'üncü bir ülkeye ihracının gerçekleşmediği ve ürünlerin akıbeti bilinmediğinden firma hakkında ... Cumhuriyet Başsavcılığına suç duyurusunda bulunulmuştur.
+Suç tarihinde yürürlükte bulunan 5179 sayılı Gıdaların Üretimi, Tüketimi ve Denetlenmesine Dair Kanun Hükmünde Kararnamenin Değiştirilerek Kabulü Hakkında Kanunun 18. maddesinde;
+"İnsan sağlığının korunması amacıyla, gıda maddelerini ve gıda ile temas eden madde ve malzemeleri üreten ve/veya satan işyerleri;
+a) Bakanlıkça çıkarılacak ilgili yönetmeliklerde belirtilen asgarî teknik, hijyenik ve güvenlik şartlarını taşımak zorundadır.
+b) Gıda kodeksine uyulmaksızın gıda maddelerini imal edemez, mübadele konusu yapamaz ve muameleye tâbi tutamaz.
+c) İnsan sağlığına zarar verecek muhteviyatta gıda maddeleri üretemez, içerisine zararlı bir madde katamaz, böyle bir maddenin kalıntısını bulunduramaz ve gıdaya zararlı özelliğe yol açacak herhangi bir işlem uygulayamaz." hükümlerini içermektedir.
+Aynı Kanunun 29/a maddesinin (ı) fıkrasında; Bu Kanunun 18. maddesinde belirtilen sağlığın korunması ile ilgili yasakları ihlal eden gerçek kişiler veya tüzel kişiliğin yasal temsilcilerinin üç aydan altı aya kadar hapis ve beş milyar liradan yirmi milyar liraya kadar ağır para cezası ile cezalandırılacağını ve malların müsaderesine hükmolunacağını düzenlemiştir.
+Yurt dışına ihracat da yapan firma sahibi ve yetkilisi olan sanık ..., .... Cumhuriyet Başsavcılığınca alınan 21.05.2008 tarihli savunmasında "numune alınan ürünlerde limitin üstünde ilaç kalıntısı çıktığını, deposunda bulunan bu ürünlerin kendilerine yediemin olarak teslim edildiğini, ancak 3'üncü bir ülkeye ihraç edilemediği için çürüdüğünü beyan etmiş, ancak ürünlerin imha edildiğine ilişkin herhangi bir savunmada bulunmamıştır. Depoda bulunan ürünlerle ilgili olarak, 20.12.2008 tarihinde tutulduğu iddia edilen sanığın şirketinde çalışan kişilerin imzasını taşıyan imha tutanağı, sanık müdafii tarafından 06.03.2009 tarihinde mahkemeye ibraz edilmiştir. Sanık, soruşturma aşamasındaki savunmasında imha edildiğini belirtmediği dikkate alındığında, bu tutanağın suçtan kurtulmaya yönelik olduğu ve sonradan düzenlendiği anlaşılmaktadır.
+Bu ürünler, yediemin olarak firmaya teslim edildiği ve bu ürünlerle ilgili yapılması gereken işlemler ... İl ... Müdürlüğünce yazılı olarak firmaya tebliğ edildiğine göre; sanık, limitlerin üzerinde zirai ilaç kalıntısı bulunan ürünlerle ilgili hangi işlemlerin yapılacağını bilecek durumdadır. Kendisine tebliğ edilen yazılarda belirtilen sürelerde ihracat evraklarını, ihracat yapılmamış ise gerekli evrakları İl Tarım Müdürlüğüne ibraz etmesi gerektiği halde bu işlemlerden hiç birini yerine getirmemiştir.
+SONUÇ OLARAK; sanık ...'ın yurt dışına ihraç etmek üzere depoladığı 39.000 kilogram domates ile toplam 116.600 kilogram hıyarda limitlerin üzerinde zirai ilaç kalıntısı bulunan bu ürünlerin akıbetinin ne olduğu, iç piyasaya sürülüp sürülmediği, imha edilmiş ise imha işlemlerinin usulüne uygun olarak yapılıp yapılmadığı araştırılarak, sonucuna göre sanığın hukuki durumun belirlenmesi için eksik araştırmaya dayalı olarak hükmün bozulmasına karar verilmesi düşüncesinde bulunduğumuzdan, Sayın çoğunluğun sanığın beraatine ilişkin görüşüne katılmıyoruz. 02.03.2016
