@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/1406 E. , 2016/2285 K.
+
+"İçtihat Metni"
+Devletin birliğini ve bütünlüğünü bozma, kişilerin hayatı, sağlığı ve malvarlığı bakımından tehlikeli olacak biçimde ya da kişilerde korku, kaygı veya panik yaratabilecek tarzda patlayıcı madde kullanma, tehlikeli maddeleri izinsiz bulundurma suçlarından sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; .... Ağır Ceza Mahkemesiyle ...Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ...Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen .... Ağır Ceza Mahkemesinin 10/06/2014 gün ve 2014/82 E. 2014/56 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/03/2016 tarihinde oybirliğiyle karar verildi.
