@@ -1,0 +1,20 @@
+23. Hukuk Dairesi 2016/1530 E. , 2016/1292 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu kaydındaki şerhin terkini davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacılar vekili, müvekkilleri ile davalı şirket arasında arsa payı karşılığı inşaat sözleşmesi düzenlendiğini, davalının aradan uzun zaman geçmesine rağmen inşaata başlamadığını ileri sürerek, taraflar arasında düzenlenen arsa payı karşılığı inşaat sözleşmelerinin feshine, taşınmazların tapu kayıtalrı üzerindeki arsa payı karşılığı inşaat sözleşmesi şerhlerinin terkinine karar verilmesini istemiştir.
+Mahkemece, 6100 sayılı HMK'nın 114/1-c maddesinde düzenlenen “mahkemenin görevli olması” dava şartı bulunmadığından aynı yasanın 115/2. maddesi gereğince davanın usulden reddine, karar kesinleştiğinde iki haftalık kesin süre içinde talep halinde dosyanın görevli Tüketici Mahkemesi'ne gönderilmesine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava, taraflar arasındaki kat karşılığı inşaat sözleşmesinden kaynaklıdır.
+28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Kanun'un 3. maddesi (L) bendinde "gerçek veya tüzel kişilerle tüketiciler arasında kurulan eser sözleşmelerini tüketici işlemi kapsamına almıştır. Kanun'un 73/1. maddesi ise tüketici işlemlerinden doğan davalarda tüketici mahkemelerinin görevli olduğu belirlenmiştir.
+6502 sayılı Kanun'un 3. maddesi gerekçesinde eser sözleşmelerinin kanun kapsamına alınmasına herhangi bir açıklama getirilmemiştir. Ancak, Kanun'un sistematiği nazara alındığında kanunda zikredilen eser sözleşmelerinden kastın; ticari ve mesleki olmayan amaçlarla, salt kişisel ihtiyaçları için kullanma ve tüketme amacıyla gerçek ve tüzel kişi ile tüketici arasında yapılan eser sözleşmeleri olduğu anlaşılmaktadır. Arsa payı karşılığı inşaat sözleşmeleri 818 sayılı Mülga Borçlar Kanunu'nun 355 vd., 6098 sayılı Türk Borçlar Kanunu'nun 470 vd. maddelerinde düzenlenen eser sözleşmelerinin kendine özgü bir türüdür. Bu sözleşmelerin bir tarafı arsa sahibi; diğer tarafı yüklenicidir. Bu tür sözleşmelerde arsa sahibinin Tüketici Kanununda 3/k maddesindeki tüketici tanımına uymadığı açıktır.
+Arsa payı karşılığı inşaat sözleşmelerinde arsa sahibi açısından güdülen amaç, arsasını değerlendirmektir. Bu nedenle arsa sahibinin arsa payı karşılığı inşaat sözleşmesi imzalarken güttüğü saikin 6502 sayılı Yasada tanımlanan tüketicinin saikinden farklı olduğu gözden kaçırılmamalıdır. Arsa payı karşılığı inşaat sözleşmelerine konu işin üst düzey teknolojiyi
+gerektirmesi, sözleşme kapsamında taşınmaz satış vaadi ve inşaat sözleşmelerinin de bulunduğu nazara alındığında 6502 sayılı Kanunda kanun koyucunun salt kullanma ve tüketme amacına yönelik mutfak, dolap yaptırmak, araç tamiri yapmak gibi dar kapsamlı eser sözleşmelerini kastettiği, arsa payı karşılığı inşaat sözleşmelerinin ise bu kapsamda olmadığının kabulü gerekir.
+Öte yandan, somut uyuşmazlığın 6502 sayılı Yasa ise kapsamında bir uyuşmazlık olmadığı, davalı yüklenici tacir ise de, davacı arsa sahipleri tacir olmadığından davanın nispi ticari dava niteliğinde bulunmayıp, 6102 sayılı TTK'nın 4/1.maddesinde TBK'nın 470 vd. maddelerine atıf yapılmadığından davanın mutlak ticari dava niteliğinin de bulunmadığı anlaşılmaktadır.
+Bu durumda, mahkemece, uyuşmazlığın esasına girilerek, tarafların delilleri toplanıp sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde yanılgılı gerekçeyle uyuşmazlığın Tüketici Mahkemesi'nin görevi kapsamında kaldığının kabulü ile davanın görev yönünden usulden reddine karar verilmesi doğru olmamıştır.
+Açıklanan nedenlerle, kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, hükmün temyiz eden davalı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, karar düzeltme yolu kapalı olmak üzere, 02.03.2016 tarihinde oybirliğiyle karar verildi.
