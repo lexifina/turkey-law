@@ -1,0 +1,18 @@
+13. Hukuk Dairesi 2015/28052 E. , 2016/6420 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı; 5510 sayılı Kanunun 81.maddesine göre, hazine tarafından ödenen %5 ... priminin hak edişlerinden kesildiğini belirterek 231.209,94 TL.nin tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulü ile 231.209,94 TL kesintinin kesinti tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş,hüküm davalı tarafından temyiz edilmiştir.
+Yargıtay Hukuk Genel Kurulu' nun 2009/19-109 Esas ve 2009/123 Karar sayılı ilamında değinildiği üzere, 10.04.1992 tarih, 1991-7 Esas 1992-4 Karar Sayılı İçtihadı Birleştirme Kararı, hâkimin tefhim etmiş olduğu kısa kararla gerekçeli kararın uyum içinde olması gerektiğini öngörmektedir. Yargı erkinin görev ve yetkisi, Anayasa ile yasaları amaçlarına uygun olarak yorumlayıp uygulamak, keza İçtihadı Birleştirme Kararlarının bağlayıcılığını gözetmekten ibarettir. Kısa kararla gerekçeli karar arasındaki çelişkiye cevaz verilmemesinin amacı, kamunun mahkemelere olan güveninin sarsılmamasına yöneliktir. Tefhim edilen hüküm başka, gerekçeli karardaki hüküm başka ise bu durumun mahkemelere olan güveni sarsacağı tartışmasızdır.
+Öyle ki, İçtihadı Birleştirme Kararında bu konuya çok büyük bir önem verilmiş, çelişkinin varlığı tespit edildiği takdirde, başka hiçbir incelemeye gerek görülmeksizin ve tarafların bu konuyu temyiz sebebi yapıp yapmadıklarına bakılmaksızın kararın salt bu nedenle bozulması gerektiğine işaret edilmiştir. Ayrıca 6100 sayılı HMK'nın 297. maddesinde; hükmün, tarafların iddia ve savunmalarının özetini, anlaştıkları ve anlaşamadıkları hususları, çekişmeli vakıalar hakkında toplanan delilleri, delillerin tartışılması ve değerlendirilmesini, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebepleri kapsayacağı, hükmün sonuç kısmında ise, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesinin gerektiği düzenlenmiştir.
+Somut uyuşmazlıkta,Mahkemece verilen kararın gerekçe kısmında “231.209,94 Tl tutarında kesintinin haklı ve yerinde olmadığı ,bu tutarın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesi gerektiği anlaşıldığından ,ıslah dilekçesi doğrultusunda davanın kabulüne "karar verildiği halde hüküm kısmında "davanın kabulüne 231.209,94 TL kesintinin kesinti tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine "şeklinde hüküm kurulduğu anlaşılmıştır. Bu suretle hükmün gerekçe kısmı ile hüküm kısmı arasında çelişki yaratılmıştır. Mahkemece, kısa karar ile bağlı kalınmaksızın, ancak gerekçe ile hüküm arasındaki çelişki giderilecek şekilde yeniden bir karar verilebilmesi için usul ve yasaya aykırı olan kararın bozulması gerekir.
+2-Bozma nedenine göre davalının sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentlerde açıklanan nedenlerle hükmün BOZULMASINA, (2) nolu bentte açıklanan nedenlerle davalının sair temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan 3.948,48 TL harcın istek halinde iadesine, 02/03/2016 gününde oybirliğiyle karar verildi.
