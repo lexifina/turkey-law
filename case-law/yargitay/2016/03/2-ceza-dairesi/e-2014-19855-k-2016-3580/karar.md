@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2014/19855 E. , 2016/3580 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlığa teşebbüs
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Müştekiye ait kamyonun kilitli olan yakıt deposu kapağı açılarak mazot çalınması şeklinde gerçekleşen eylemin, 5237 sayılı TCK'nın 142/1-b maddesinde düzenlenen suçu oluşturduğu gözetilmeden aynı Kanun'un 142/1-e maddesi uyarınca ceza tayini, her iki madde ve fıkrada aynı tür ve miktar yaptırım öngörülmesi karşısında, sonuca etkili görülmemiş, dosya içeriğine göre suça konu yakıtın bir kısmının yere dökülmesi nedeniyle müştekinin tasarruf olanağının kaybolması sonucu eylemin tamamlandığının anlaşılmasına karşın, eylemin teşebbüs aşamasında kaldığı belirtilerek TCK'nın 35. maddesi uygulanmak suretiyle eksik ceza tayini karşı temyiz olmadığından bozma sebebi yapılmamış, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 Esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+1-Sanıklar ... ve .... hakkında hırsızlığa teşebbüs suçundan kurulan hükmün yapılan incelemesinde;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+2-Sanık ... hakkında hırsızlığa teşebbüs suçundan kurulan hükmün yapılan incelemesinde;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydına konu olan ve tekerrüre esas alınan... Sulh Ceza Mahkemesinin 27.12.2011 tarih, 2011/867 Esas - 2010/980 Karar sayılı ilamıyla sanık hakkında hakaret suçundan doğrudan verilen 2500 TL adli para cezasının hüküm tarihinde miktarı itibariyle 1412 sayılı CMUK'nın 5320 sayılı Kanun'un 8/1. maddesi gereğince yürürlükte bulunan 305. maddesi gereğince kesin nitelikte olduğu ve aynı Kanun'un 305/son maddesi gereğince tekerrüre esas olmayacağı, sanığın suç tarihi itibari ile de adli sicil kaydında başkaca bir mahkumiyet kaydının bulunmadığı gözetilmeden, 5237 sayılı TCK'nın 58/6. maddesi gereğince sanık hakkında mükerrirlere özgü infaz rejiminin ve buna bağlı olarak denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 1412 sayılı CMUK'nın 321. maddesi uyarınca bu sebepten dolayı BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin bölümlerin çıkartılmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02/03/2016 gününde oybirliğiyle karar verildi.
