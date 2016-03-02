@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2015/34384 E. , 2016/5929 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+1- İcra mahkemesinin ihalenin feshi isteminin reddine yönelik kararı yönünden;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK. 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA),
+2- İİK'nun 134/8. maddesinde; "İhalenin feshini şikayet yolu ile talep eden ilgili, vaki yolsuzluk neticesinde kendi menfaatlerinin muhtel olduğunu ispata mecburdur" düzenlemesi yer almaktadır.
+Yerleşik Yargıtay uygulamalarında satış bedelinin muhammen bedelin yüzde yüzünün üstünde olması halinde zarar unsurunun oluşmayacağı kabul edilmektedir.
+Somut olayda, 510.000,00 TL muhammen bedelli taşınmazın 448.300,00 TL'ye satıldığı, satış bedelinin taşınmazın muhammen bedelinin üzerinde olmadığı, dolayısıyla İİK'nun 134. maddesi kapsamıda ihalenin feshi şikayetinde bulunulmasının mümkün olduğu anlaşılmıştır.
+Bu durumda, İİK'nun 134/2. maddesi uyarınca, ihalenin feshi talebinin reddine karar verilmesi halinde mahkeme davacıyı feshi istenilen ihale bedelinin yüzde onu oranında para cezasına mahkum eder. Yasanın bu hükmü emredici nitelikte olup, kamu düzenine ilişkin bulunduğundan mahkemece re’sen uygulanmalıdır. Hukuk Genel Kurulu'nun 06.10.2004 tarih ve 2004/1-433 Esas sayılı kararında da benimsendiği üzere kamu düzenine aykırılıkta aleyhe bozma ilkesi nazara alınamayacağından, mahkemece ihalenin feshi istemi esastan reddedilen borçlu aleyhine para cezasına hükmedilmesi gerekirken, muhammen bedele yakın satış gerçekleştiğinden zarar unsuru oluşmadığı gerekçesi ile para cezasına karar verilmemesi yasaya aykırı bulunmuştur.
+SONUÇ : Mahkeme kararının yukarıda (2). maddede yazılı nedenlerle para cezasına hasren İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 02.03.2016 gününde oybirliğiyle karar verildi.
