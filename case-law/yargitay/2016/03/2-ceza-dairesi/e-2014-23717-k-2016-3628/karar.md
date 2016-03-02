@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2014/23717 E. , 2016/3628 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Hüküm tarihine kadar yapılan yargılama gideri toplamı, 5271 sayılı CMK'nın 324/4 maddesinde atıfta bulunulan 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutar olan 20 TL'den az olduğu halde yargılama giderinin sanıktan tahsiline karar verilmiş ise de, hüküm kesinleşinceye kadar yapılacak yargılama giderlerinin de toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıktan tahsili gereken yargılama giderinin yukarda açıklanan terkin miktarından az olması halinde Devlet Hazinesi üzerinde bırakılmasının infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Yargıtay Ceza Genel Kurulu'nun 22/01/2013 tarih ve 2012/6-1431 E ve 2013/18 K sayılı kararı ile 2012/13-1444 E ve 2013/305 K sayılı kararında kabul edildiği üzere, hükümde sanığın mükerrir olduğunun belirtilmesinin yeterli olduğu, ayrıca tekerrüre esas alınan ilamın gösterilmesine gerek olmadığı, bu nedenle mahkemece sanık hakkında tekerrür hükümlerinin uygulanmasına karar verilmesine rağmen tekerrüre esas alınan ilamın kararda gösterilmemiş ise de, bu hususun infaz aşamasında gözetilmesi olanaklı bulunduğundan ve kolluk görevlilerince düzenlenen 20.03.2013 tarihli tutanak içeriğine göre müşteki tarafından bildirilen eşgal bilgilerine göre sanığın çevrede arandığını ve bir araç arkasında saklandığının tespit olunduğunun bildirildiğinin anlaşılması karşısında hırsızlık suçunun tamamlandığı anlaşıldığından tebliğnamedeki 1 ve 2 numaralı bozma düşüncelerine katılınmamıştır.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün ONANMASINA, 02.03.2016 tarihinde oybirliğiyle karar verildi.
