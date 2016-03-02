@@ -1,0 +1,19 @@
+18. Hukuk Dairesi 2015/7929 E. , 2016/3653 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı dava dilekçesinde, kat irtifakının sona erdirilmesini istemiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde; 20 adet bağımsız bölümlü ve kat irtifakı kurulu anataşınmazın 1999 depreminde yıkıldığını, 1999 depreminden sonra değişen yasal mevzuat gereği dört katlı yapıya izin verildiği ve altı katlı 20 bağımsız bölümlü yapı yapılmasının imkansız hale geldiğini beyanla kat irtifakının sona erdirilmesini ve müşterek mülkiyete dönüştürülmesine karar verilmesini istemiştir. Mahkemece tensiple, konunun tapu müdürlüğüne başvuru yapılarak çözülebileceğinden hukuki yarar bulunmadığı gerekçesiyle davanın usulden reddine karar verilmiştir.
+6100 sayılı HMK 27. maddesinde, davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahiptirler. Bu hak; yargılama ile ilgili olarak bilgi sahibi olunmasını, açıklama ve ispat hakkını, mahkemenin, açıklamaları dikkate alarak değerlendirmesini ve kararların somut ve açık olarak gerekçelendirilmesini, 317. maddesinde ise, davalıya tebligat yapılması gerektiği, 320/1 maddesinde, mahkeme, mümkün olan hallerde tarafları duruşmaya davet etmeden dosya üzerinden karar verir hükümleri öngörülmüştür.
+Mahkemece, dosya üzerinden karar verilmişse de, varılan sonucun maddenin yanlış yorumlanmasından kaynaklandığı anlaşılmıştır.
+Öncelikle belirtmek gerekir ki; anılan maddeye göre, duruşma yapmadan karar verilebilmesi için, hukuken bunun mümkün olması gerekir. Başka bir anlatımla, ancak hukukun cevaz verdiği hallerde duruşma açmadan dosya üzerinden karar verilebilir. (Örneğin ihtiyati tedbir ve ihtiyati haciz kararları gibi) veya kanunun duruşma açılmadan dosya üzerinden karar verilmesinde hakime takdir hakkı tanındığı hallerde dosya üzerinden karar verilebilir. (Örneğin İİK.nun 17-18. maddelerinde öngörülen şikayet davası gibi) Kanunun açıkça duruşma açılarak yargılama yapılmasını emrettiği hallerde dosya üzerinden karar verilemez.
+Bilindiği üzere HMK.nun Hukuki Dinlenme Hakkı başlıklı 27. maddesi uyarınca davanın tarafları, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahip olup, bu hak yargılama ile ilgili bilgi sahibi olunmasını da içerir.
+Hukuki dinlenme hakkının gereği olarak, taraflar duruşmaya çağrılmadan hüküm verilememesi, Anayasanın 36. maddesi ile düzenlenen iddia ve savunma hakkının kullanılmasına olanak tanınması ilkesinin doğal bir sonucudur. Aynı zamanda Avrupa İnsan Hakları Sözleşmesinin 6. maddesinde düzenlenen adil yargılama hakkının da en önemli unsurudur.
+Gerçekten savunma hakkını güvence altına alan T.C.Anayasa’nın 36. maddesi ile 6100 Sayılı HMK.nun 27. maddesinde açıkça belirtildiği üzere, mahkemece taraflar dinlenmek ve savunması alınmak üzere kanuni şekillere uygun olarak davet edilmedikçe hüküm verilmesi mümkün bulunmamaktadır.
+Yukarıda gösterilen yasal düzenlemeler ve yapılan açıklamalar dikkate alındığında, kat irtifakının sona erdirilmesi davasında duruşma açılarak tarafların tüm delilleri toplanıp, mahallinde keşif suretiyle bilirkişi incelemesi yaptırılarak alınacak rapor diğer deliller ile birlikte değerlendirilip oluşacak sonuca göre karar verilmesi gerekirken, dosya üzerinden inceleme yapılarak yazılı şekilde karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, işbu kararın tebliğinden itibaren onbeş gün içinde karar düzeltme yolu açık olmak üzere 02.03.2016 gününde oybirliğiyle karar verildi.
