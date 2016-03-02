@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2015/4359 E. , 2016/2685 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... aleyhine 22/10/2013 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabullüne dair verilen 11/12/2014 günlü kararın Yargıtay’ca incelenmesi davacı ve davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine, özellikle davacının .. tarihli ön inceleme duruşmasındaki ve 17/04/2014 tarihli duruşmadaki beyanlarına ve dosyaya ibraz ettiği tarihsiz dilekçe içeriğinden tedavi gideri ve işgöremezlik zararının istenmemiş olmasına göre, tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının ... TL'sinin davacıya, .. TL'sininde davalıya yükletilmesine, peşin alınan harçların bundan mahsubuna 02/03/2016 gününde oybirliğiyle karar verildi.
