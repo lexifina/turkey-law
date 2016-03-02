@@ -1,0 +1,19 @@
+8. Ceza Dairesi 2015/12244 E. , 2016/2520 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması, hırsızlık ve konut dokunulmazlığının ihlali
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+
+1- Hükümden sonra, Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı kararı ile bir kısım ibareleri iptal edilerek, 24.11.2015 tarihinde Resmi Gazete'de yayımlanıp yürürlüğe giren, 5237 sayılı TCK.nun 53. maddesinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, konut dokunulmazlığını ihlal suçunun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, sübuta yönelik temyiz itirazı yerinde görülmediğinden reddiyle hükmün oybirliğiyle (ONANMASINA),
+2- Sanık müdafiinin kredi kartının kötüye kullanılması suçundan kurulan hükme yönelik temyizine gelince:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+Sanık hakkında temel hapis cezası alt sınırdan tayin edildiği halde, aynı gerekçelerle adli para cezasına esas birim gün sayısının alt sınırın üstünde belirlenmesi suretiyle hükümde çelişkiye neden olunması ve hesap hatası sonucu fazla ceza tayini,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, sanık hakkında TCK.nun 245/1. madde ve fıkrası uyarınca hapis cezası yanında tayin olunan adli para cezasına esas alınan 80 birim gün sayısının 5 güne, TCK.nun 43. maddesinin uygulanması ile belirlenen 120 günün 6 güne, TCK.nun 62. maddesinin uygulanması ile belirlenen 100 günün 5 güne ve 52. maddesi uyarınca tayin olunan 2000 lira adli para cezasının ise 100 liraya indirilmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün oybirliğiyle (DÜZELTİLEREK ONANMASINA),
+3- Sanık müdafiinin hırsızlık suçundan kurulan hükme karşı temyizinin incelenmesinde:
+Hırsızlık suçu yönünden, karar tarihinden sonra yürürlüğe giren 6545 sayılı Yasa ile TCK.nun 142/1-b maddesi yürürlükten kaldırılıp aynı maddenin 2/h fıkra ve bendinde yapılan düzenlemenin açıkça sanık aleyhine bulunması nedeniyle; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+a) Sanık hakkında temel hapis cezası alt sınırdan tayin edilmesine karşın, TCK.nun 143. maddesi ile artırım uygulanırken farklı bir gerekçe gösterilmeksizin alt sınırdan uzaklaşılarak tayin edilmesi,
+b) Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 karar sayılı ilamı ile bir kısım ibareleri iptal edilerek Resmi Gazete'de 24.11.2015 tarihinde yayımlanıp yürürlüğe giren 5237 sayılı TCK.nun 53. maddesinde yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. madde ve fıkrası gereğince (BOZULMASINA), 02.03.2016 gününde oybirliğiyle karar verildi.
