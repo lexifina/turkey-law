@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2015/7690 E. , 2016/2293 K.
+
+"İçtihat Metni"MAHKEMESİ : ... ... FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+TARİHİ : 03/02/2015
+NUMARASI : 2014/500-2015/45
+
+Taraflar arasında görülen davada ... ... Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce bozmaya uyularak verilen 03/02/2015 tarih ve 2014/500-2015/45 sayılı kararın Yargıtayca incelenmesi davalılar vekilleri tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekilinin ... ... ... şekil ibareli marka tescil başvurusunda bulunduğunu, davalının ... şekil, ... ... ... şekil ibareli markaları nedeniyle başvurularından çaylar, buzlu çaylar, bitki çayları mallarının çıkarıldığını, oysa davalı markasındaki sarı, kırmızı renk ve çay yaprağının ayırt edici unsur olarak kullanılmadığını, markalar arasında iltibas tehlikesi olmadığını ileri sürerek, YİDK kararının iptalini talep ve dava etmiştir.
+Davalılar vekilleri, markalar arasında iltibasa neden olacak şekilde benzerlik bulunduğunu savunarak, davanın reddini istemiştir.
+Mahkemece Dairemiz bozma ilamına uyularak yapılan yargılamaya göre; başvuru ve kısmi redde dayanak davalı markalarının kapsamlarında yer alan çekişmeli malların aynı veya aynı tür olduğu, tarafların ambalajlarındaki işaretlerin temel sarı rengi dışında diğer kompozisyon unsurları bakımından ve yerleşim tarzı itibariyle herhangi bir karışıklığa yol açacak derecede benzerliğinin bulunmadığı, taraf markalarındaki ... ve ... sözcüklerinin yeterince ayırt edicilik sağladığı, ambalaj, renk ve tasarımdaki benzerliklerin sektörde yaygın kullanımı bulunan renk ve tasarım kombinasyonlarına karşılık geldiği, ortalama tüketicinin salt bu benzerlikten dolayı işaretleri karıştırmayacağının anlaşıldığı gerekçesiyle davanın kısmen kabulü ile TPE YİDK'nın 2011-M-2178 sayılı kararının iptaline, başvurunun tesciline ilişkin fazlaya ilişkin istemlerin reddine karar verilmiştir.
+Kararı, davalılar vekilleri temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılar vekillerinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekillerinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 01,50 TL temyiz ilam harcının temyiz eden davalılardan ayrı ayrı alınmasına, 02/03/2016 tarihinde oybirliğiyle karar verildi.
