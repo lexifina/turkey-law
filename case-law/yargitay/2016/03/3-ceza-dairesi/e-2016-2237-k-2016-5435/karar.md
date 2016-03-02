@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2016/2237 E. , 2016/5435 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan sanık ...’nin, 5237 sayılı Türk Ceza Kanunu’nun 86/1, 87/1 -c, 87/3 ve 62. maddeleri uyarınca 2 yıl 11 ay hapis cezası ile cezalandırılmasına dair ... Asliye Ceza Mahkemesinin 23/10/2014 tarihli ve 2013/101 esas, 2014/112 sayılı kararına karşı Adalet Bakanlığı'nın 06.11.2015 tarih ve 2015/22970 – 72454 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 23.12.2015 tarih ve 2015/377189 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre, sanığın yaralama eylemi sonucunda müştekinin yüzünde kalıcı ize neden olduğu ve hafif derecede kırık meydana geldiği anlaşılmakla, 5237 sayılı Türk Ceza Kanunu’nun 87. maddesinde yer alan birden fazla ağırlaştırıcı nedenin gerçekleşmiş olması durumunda alt sınırdan uzaklaşılarak cezası ağır olan artırım maddesinden ceza tayini yerine birden fazla artırım maddesine dayanılarak fazla ceza tayininde, isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; ... Asliye Ceza Mahkemesinin 23/10/2014 tarihli ve 2013/101 esas, 2014/112 sayılı kararının 5271 sayılı CMK'nin 309/4.maddesi gereğince kanun yararına BOZULMASINA; müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 02.03.2016 gününde oybirliğiyle karar verildi.
