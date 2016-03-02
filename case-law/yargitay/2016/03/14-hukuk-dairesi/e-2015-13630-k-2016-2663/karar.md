@@ -1,0 +1,12 @@
+14. Hukuk Dairesi 2015/13630 E. , 2016/2663 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 24.02.2014 gününde verilen dilekçe ile mirasın hükmen reddi istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 22.05.2014 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, mirasın hükmen reddi isteğine ilişkindir.
+Mahkemece, terekenin borca batık olmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Hükmü, davalı vekili temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve dosya kapsamına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Müteveffanın vefatı anında terekenin borca batık olduğunun tespiti isteği, bir eda davası niteliğinde olmayıp, mirasçıların bir irade açıklamasında bulunmalarına gerek kalmaksızın, kanundan dolayı mirasın reddedilmiş sayılması (TMK m. 605/2) sonucunu hasıl eden, "mirasçılar, mirasbırakanın ölümü ile mirası bir bütün olarak, kanun gereğince kazanırlar" yönündeki (TMK m. 599/1) yasal kuralın istisnasını oluşturan bir hukuki durumun saptanmasına yönelik dava türüdür. Bu niteliği gereğince maktu harca tabidir. Kabul veya reddi halinde de maktu vekalet ücretine hükmedilir. Dava reddedildiğine göre, davalı yararına maktu vekalet ücretine hükmedilmesi gerektiğinin gözetilmemiş olması doğru olmamıştır. Ne var ki; bu yanlışlığın giderilmesi kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hüküm sonucunun HUMK'nın 438/7 maddesi gereğince aşağıdaki şekilde düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle hükme dört numaralı bent olarak "Davalı kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince 1.500,00 TL maktu vekalet ücretinin davacıdan alınarak, davalıya verilmesine." cümlesinin eklenmesi suretiyle düzeltilmesine, hükmün DÜZELTİLMİŞ ve DEĞİŞTİRİLMİŞ bu şekli ile ONANMASINA, peşin harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere 02.03.2016 tarihinde oybirliği ile karar verildi.
