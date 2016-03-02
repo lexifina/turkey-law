@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2015/22950 E. , 2016/3734 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+K A R A R
+
+Borçlu vekili, müvekkili Kurum aleyhine ilamlı takip yapıldığını, 5502 sayılı Kanun'un 36. maddesinde yapılan değişiklik nedeniyle, Kurumun taraf olduğu her türlü davalarda, Kurum aleyhine hükmedilen asıl alacak ile vekalet ücreti ve yargılama giderlerinin ödenmesi için, alacaklı veya vekilinin Kuruma ödemeye dayanak makbuz ve belgelerle birlikte yazılı şekilde müracaat etmesi gerektiğini, alacaklı vekilince bu başvurunun yapıldığını, ancak vekalet ücreti ve yargılama giderlerinin ödenebilmesi için serbest meslek makbuzunun ibrazı gerektiğini makbuz kesilmeksizin Kuruma icra emri gönderilmesinin usul ve yasaya aykırı olduğunu belirterek takibin iptalini istemiştir.
+Mahkemece, şikayetin kabulüne karar verilmiş, hüküm alacaklı vekili tarafından temyiz edilmiştir.
+''11.09.2014 tarih ve 29116 (mükerrer) sayılı Resmi Gazete'de yayınlanarak yürürlüğe giren 6552 sayılı İş Kanunu ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılması ile Bazı Alacakların Yeniden Yapılandırılmasına Dair Kanun'un 38. maddesiyle değişik 5502 sayılı Kanun'un 36. Maddesi " Kurumun taraf olduğu her türlü davalarda, Kurum aleyhine hükmedilen asıl alacak ile vekalet ücreti ve yargılama giderleri, alacaklı veya vekilinin kuruma ödemeye dayanak makbuz ve belgelerle birlikte yazılı şekilde yapacağı müracaat üzerine bildireceği banka hesap numarasına, müracaat tarihinden itibaren otuz gün içinde ödenir. Bu süre geçmeden Kurum aleyhine cebri icra yoluna başvurulamaz. Belirtilen sürede ödeme yapılmaması halinde, söz konusu alacaklar genel hükümler dairesinde tahsil olunur" hükmünü içermektedir.
+Anılan maddede, vekalet ücreti ve yargılama giderlerinin ödenebilmesi için serbest meslek makbuzunun ibrazına ilişkin bir hüküm bulunmamaktadır. Kuruma başvuru yapıldığı yönünde ise yanlar arasında bir ihtilaf söz konusu değildir. Bu durumda, şikayetin reddine karar verilmesi gerekirken, yazılı gerekçe ile kabul kararı verilmesi doğru değildir.
+SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle 6100 sayılı HMK'nun Geçici 3. maddesinin yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 27,70 TL peşin harcın temyiz edene iadesine, 02.03.2016 tarihinde oybirliğiyle karar verildi.
