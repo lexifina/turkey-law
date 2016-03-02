@@ -1,0 +1,22 @@
+17. Ceza Dairesi 2015/9886 E. , 2016/2605 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme, konut dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+1)Sanık ... ve müdafiinin temyiz isteminin incelenmesinde;
+Sanık ... ile ilgili olarak gerekçeli karar tebligatının müdafii yerine, yetkili olarak duruşmaya katılan avukata veya kendisine gönderilmesi nedeniyle usulüne uygun olmadığı, bu nedenle temyizinin süresinde olduğu kabul edilerek yapılan incelemede;
+Sanığın adli sicil kaydında yer alan tekerrüre esas alınabilecek mahkumiyetleri içinde en ağırı olan... Asliye Ceza Mahkemesi'nin 27.12.2005 gün 2005/704 Esas 2005/881 Karar sayılı kararına konu 6136 sayılı yasaya muhalefet suçundan hükmedilen kesinleşme tarihi 03.11.2010 olan 1 yıl 4 ay hapis cezasına ilişkin hükümlülüğünün tekerrüre esas alınması gerektiğinin gözetilmemesi, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış,diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+2-Yargılama giderlerinin tahsil şeklinin gösterilmemesi suretiyle, 5271 sayılı CMK’nın 326/2. maddesine aykırı davranılması,
+3-Bu dava sebebiyle yapılan toplam 32,00 TL yargılama giderinden her bir sanığın ayrı ayrı sarfına neden olduğu miktarın 6352 sayılı Yasa'nın 100. maddesi ile CMK'nın 324. maddesinin dördüncü fıkrasına eklenen cümle gereğince, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutardan az olduğunun ve bu nedenle sanığa yargılama gideri olarak yükletilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... ve müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nın 322. maddesinin verdiği yetkiye dayanılarak, T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümlerden çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" ibaresi eklenmesi ile hüküm fıkrasından yargılama gideri ile ilgili bölüm çıkarılarak yerine '' ''6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutardan az olması nedeniyle 5271 sayılı CMK'nın 324/4. maddesi uyarınca Devlet Hazinesine yüklenmesine” ibaresinin” yazılmak suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA,
+2)Sanık ...'in temyiz isteminin incelenmesinde;
+1-Başka suçtan aynı yargı çevresinde ... Kapalı Ceza İnfaz Kurumu'nda hükümlü olduğu UYAP kayıtlarından anlaşılan sanığın, hükmün tefhim olunduğu 08.06.2012 günlü oturumda hazır edilmeden hükümlülüğüne karar verilmesi suretiyle, 5271 sayılı CMK'nın 196. maddesine aykırı olarak savunma haklarının kısıtlanması,
+Uygulamaya göre de;
+2- T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+3-Yargılama giderlerinin tahsil şeklinin gösterilmemesi suretiyle, 5271 sayılı CMK’nın 326/2. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ...'in temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 02.03.2016 tarihinde oybirliğiyle karar verildi.
