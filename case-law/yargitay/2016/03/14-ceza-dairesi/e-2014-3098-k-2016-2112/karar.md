@@ -1,0 +1,11 @@
+14. Ceza Dairesi 2014/3098 E. , 2016/2112 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+( . Asliye Ceza Mahkemesi)
+SUÇ : Kasten yaralama, kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Sanık ...'ın atılı suçlardan beraatine; sanıklar ... ile ...'ın kasten yaralama suçundan mahkûmiyetleri ile kişiyi hürriyetinden yoksun kılma suçundan beraatlerine
+
+İlk derece mahkemesince verilen hükümler temyiz edilmekle dosya incelendi.
+Mağdur ...'in 04.04.2012 tarihli celsede sanık ...'dan şikayetçi olmadığını belirtmesi karşısında, bu sanık yönünden kamu davasına katılma hakkı bulunmadığı, usulsüz olarak müdahilliğine karar verilmesi de hükmü temyiz hakkı vermeyeceğinden, vekilinin bu sanık yönünden temyiz isteminin 5320 Sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK'nın 317. maddesi uyarınca REDDİNE, incelemenin sanıklar ... ve ... haklarında kişiyi hürriyetinden yoksun kılma suçundan verilen beraat kararları ile kasten yaralama suçundan kurulan mahkûmiyet hükümleri ile sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Kasıtlı bir suçtan sanıklar haklarında hapis cezası verildiği halde TCK'nın 53/1. maddesinin uygulanmaması, Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 03.06.2008 gün ve 2008/5-56 Esas, 2008/156 sayılı kararında açıklandığı üzere 53. maddede belirtilen hak yoksunluklarının, mahkumiyetin kanuni sonucu olması nedeniyle infaz sırasında dikkate alınması gerekeceğinden, 53. madde ile ilgili olarak Anayasa Mahkemesinin 24.11.2015 tarihli, 29542 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 Esas, 2015/85 Karar sayılı ilamıyla verilen iptal kararı da nazara alınarak bu hususun infaz aşamasında gözetilmesi mümkün görülmüştür.
+Delillerle iddia ve savunma; duruşma göz önünde tutularak tahlil ve takdir edilmiş, beraatleri ve sübutu kabul olunan fiillerin eleştiri dışında unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanık ... müdafii, sanık ... ve katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, kişiyi hürriyetinden yoksun kılma suçundan kurulan beraat kararları ile kasten yaralama suçundan kurulan mahkûmiyet hükümlerinin ONANMASINA, 03.03.2016 tarihinde oybirliğiyle karar verildi.
