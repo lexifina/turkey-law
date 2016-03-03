@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2015/890 E. , 2016/1302 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı asil, dava dilekçesinde kendisinin davalı kooperatifin üyesi olduğunu ve üyelikten kaynaklanan tüm edimlerini yerine getirdiğini, kendisinin ve eşinin çeşitli hastalıkları olduğunu, davalı kooperatifçe kendi aleyhinde olumsuz ve karalayıcı hareketler ve davranışlarda bulunulduğunu, 17.12.2011 tarihli olağan üstü genel kurulda üyelikten ihracına karar verildiğini, açılan dava sonunda ihraç kararının iptal edildiğini, yaşanan bu olayların kendisini maddi ve manevi zarara uğrattığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere 5.000,00 TL maddi, 10.000,00 TL manevi tazminatın faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davacının genel kurul toplantılarına sehven katılmadığı, karşı dava dış...'in vekili olarak toplantılara katıldığını ve toplantıların huzurunu bozan davranışlada bulunduğunu ve yetkililere hakarette bulunduğunu, bu nedenle mahkemece cezalandırıldığını, tazminata hükkmedildiğini, davacının ihraç nedeninin davacının kızı adı geçen dava dışı kişinin turizm komisyonculuğu yapması nedeni ile anasözleşmenin 10/2. maddesine dayalı olduğunu savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya içeriğine göre; davacının davalı kooperatifin üyesi olduğu hakkında alınan ihraç kararının mahkemece iptal edildiği ve kararın yargıtay denetiminden geçip kesinleştiği, davacının kişisel haklarına TMK'nın 24. maddesi kapsamında bir saldırının bulunmadığı, davacının maddi tazminata ilişkin talebine ilişkin iddialarını kanıtlayamadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 03.03.2016 tarihinde oybirliğiyle karar verildi.
