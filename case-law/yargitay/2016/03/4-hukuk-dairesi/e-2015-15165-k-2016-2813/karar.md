@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2015/15165 E. , 2016/2813 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Asıl davada davacı .. vekili Avukat ... tarafından, davalı .. aleyhine 30/05/2007 gününde verilen dilekçe ile itirazın iptalinin, birleşen davada davacı .. vekili Avukat ... tarafından, davalı .. ve diğeri aleyhine 14/11/2007 gününde verilen dilekçe ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl ve birleşen davanın reddine dair verilen 22/09/2014 günlü kararın Yargıtay’ca incelenmesi asıl davanın davacısı .. ile birleşen davanın davacısı ... tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının .. TL'sinin asıl davanın davacısına, .. TL'sinin de birleşen davanın davacısına yükletilmesine, peşin alınan harçların bundan mahsubuna 03/03/2016 gününde oybirliğiyle karar verildi.
