@@ -1,0 +1,13 @@
+19. Hukuk Dairesi 2015/10064 E. , 2016/3710 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tic.Mah.Sıf.)
+
+Taraflar arasındaki birleşen menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı-birleşen davacılar vekilince duruşmalı davalı-birleşen davalı vekilince de duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacılar vek. Av. ........ ile davalı vekili Av. ... gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+-K A R A R-
+
+Davacılar-birleşen dava davalılar vekili, müvekkili şirket ile grup firmaları olan davalı şirket ve dava dışı şirketler arasındaki doğmuş ve doğacak olan cari hesaba dayalı borç ilişkisinden dolayı, davacı şirket adına kayıtlı taşınmazların davalı ile kardeş şirketleri lehine ipotekler tesis ettiğini, verilen ipoteklerle aleyhe icra takibine başlanması üzerine davacıların davalı şirkete 03.05.2010 tarihli senetler verdiğini, borcunun ödenerek ipoteklerin çek edildiğini, ödemelerden sonra davalı yanın bedelsiz kalan bir kısım senetlerle icra takiplerine başladığını belirterek, senetler nedeniyle davalıya borçlu olunmadığının tespitine, tazminata karar verilmesini talep ve dava etmiştir.
+Davalı-birleşen dava davalı şirket vekili, ipotekle temin edilen borç ile senetli borcun ayrı borçlar olduklarını bildirerek davanın reddi ile % 20'den aşağı olmamak üzere tazminata karar verilmesini istemiştir.
+Mahkemece yapılan yargılama sonunda toplanan delillere göre, davacı yanın senetlerden dolayı borçlu olmadığını kanıtlayamadığı gerekçeleriyle davaların reddine, % 20 oranında tazminatın davacı yandan alınarak davalı yana verilmesine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle dava konusu senetlerin teminat senedi olduğu yolundaki iddianın yazılı delille kanıtlamamış olması ve davalının cevap dilekçesindeki talebi gözetilerek tazminat oranı yönünden yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmamasına göre taraf vekillerinin bütün temyiz itirazlarının reddi ile hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan taraflar yararına takdir edilen 1.350,00' ler TL. duruşma vekalet ücretinin bir diğerinden alınarak bir diğerine ödenmesine, aşağıda yazılı onama harçlarının temyiz edenlerden alınmasına, 03/03/2016 gününde oybirliğiyle karar verildi.
