@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2016/455 E. , 2016/2049 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Özel belgede sahtecilik eyleminin; noter onayında bir sahtecilik bulunmaması ve noter onayının belgeleri resmi evrak haline dönüştürmeyeceği cihetle 765 sayılı TCK.nun 345 (5237 sayılı TCK.nun 207/1. maddesinde) düzenlenen suçu oluşturacağı nazara alındığında; 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9.maddeleri hükmü uyarınca; değişen suç vasfına göre yüklenen "özel belgede sahtecilik" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği ...... tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden kamu davasının düşürülmesi yerine, sanığın mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri gereğince istem gibi DÜŞÜRÜLMESİNE, 03.03.2016 gününde oybirliğiyle karar verildi.
