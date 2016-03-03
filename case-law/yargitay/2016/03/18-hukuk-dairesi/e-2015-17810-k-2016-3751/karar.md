@@ -1,0 +1,11 @@
+18. Hukuk Dairesi 2015/17810 E. , 2016/3751 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Asıl dava dilekçesinde, kamulaştırmasız el koyma nedenine dayalı olarak ... İli ... İlçesi ... Mahallesi 7181 ada 3 parsel sayılı taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili, birleşen davada ise Kamulaştırma Kanunu uyarınca kamulaştırma bedelinin tespiti ve tescili istenilmiştir. Mahkemece asıl davanın kabulüne, birleşen davanın reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Asıl davada davacı vekilince dava konusu taşınmazın imar planında belediye hizmet alanında kalmasından bahisle kamulaştırmasız el koymadan kaynaklanan tazminat talebinde bulunulmuş, birleşen davada ise davacı idare vekilince dava konusu taşınmazın Kamulaştırma Kanunu uyarınca kamulaştırma bedelinin tespiti ile idare adına tesciline karar verilmesi talep edilmiş, mahkemece tazminat davasının kabulüne, idare tarafından açılan kamulaştırma bedelinin tespiti ve tescil davasının ise reddine karar verilmiştir.
+Kamulaştırmasız el koymadan kaynaklanan tazminat davasının yargılamasına devam edilirken davacı idare tarafından dava konusu taşınmazla ilgili olarak kamulaştırma bedelinin tespiti ve idare adına tescili istemli dava açıldığına göre, mahkemece, 2942 sayılı Kamulaştırma Kanununun 10. maddesi hükümleri uyarınca açılan bedel tespiti ve tescil davasına devam edilip sonuca bağlanması, davanın kabulü halinde ise kamulaştırmasız el koymadan kaynaklanan tazminat davasıyla ilgili olarak dava konusuz kalacağından karar verilmesine yer olmadığına ilişkin hüküm kurulması gerekirken tazminat davasının kabul edilip bedel tespiti ve tescil davasının reddine karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, işbu kararın tebliğinden itibaren onbeş gün içinde karar düzeltme yolu açık olmak üzere 03.03.2016 gününde oybirliğiyle karar verildi.
