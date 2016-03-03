@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2015/3396 E. , 2016/974 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme
+HÜKÜM : TCK'nun 81/1, 29/1, 62/1 maddeleri uyarınca 12 yıl 6 ay hapis cezası
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...’in maktül ...’i kasten öldürme suçunun sübutu kabul, oluşa ve soruşturma sonucuna uygun şekilde suç vasfı tayin, takdiri indirim sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümde bozma nedenleri dışında bir isabetsizlik görülmediğinden, katılanlar vekilinin vasfa, tahrik hükümlerinin uygulanmaması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddine;
+1) Oluşa ve tüm dosya kapsamına göre maktül ile sanığın eşi arasında rızaya dayalı gönül ilişkisi olduğu, sanığın aksi kanıtlanamayan savunmasına ve telefon kayıtlarına göre de olay anında maktulün sanığın eşi ile telefonda konuştuğu ve sanığa hakaret ettiği anlaşıldığından, haksız tahrik oluşturan söz ve davranışların ulaştığı boyuta göre tahrik nedeniyle 12 yıldan 18 yıla kadar hapis cezası öngören 5237 sayılı TCK'nun 29. maddesi ile yapılan uygulama sırasında asgari oranda indirim yapılması gerektiği gözetilmeden yazılı şekilde 15 yıl hapis cezasına hükmolunması suretiyle eksik ceza tayini,
+2) Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri doğrultusunda sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün CMUK'nun 321. maddesi uyarınca kısmen tebliğnamedeki düşünce gibi BOZULMASINA, 03/03/2016 günü oybirliği ile karar verildi.
