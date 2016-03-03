@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2016/501 E. , 2016/2665 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık ve genel güvenliği tehlikeye sokacak şekilde silahla kasten ateş etme suçlarından sanık ... hakkında 24.09.2008 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. ve 5237 sayılı TCK.nun 170/1-c maddeleri ve fıkraları uyarınca hükümlülüğüne dair; (...) Ağır Ceza Mahkemesinin 04.07.2014 gün ve 2014/171 esas, 2014/204 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığı'ndan tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+I- 6136 sayılı Yasaya muhalefet suçundan verilen hükmün temyiz incelemesinde;
+5237 sayılı TCK.nun 53. maddesindeki hak yoksunluklarının; Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 esas, 2015/85 karar sayılı iptal kararı gözetilerek infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, bir sebebe dayanmayan temyiz itirazları yerinde görülmediğinden reddiyle hükmün oybirliğiyle (ONANMASINA),
+II- Genel güvenliğin kasten tehlikeye sokulması suçundan verilen hükmün temyiz incelemesine gelince;
+Yerinde görülmeyen sair temyiz itirazlarının reddine ancak;
+1- Sanığın kavga sırasında korkutmak amacıyla silahla ateş etmesi şeklinde gerçekleşen eyleminin TCK.nun 106/2-a maddesinde düzenlenen silahla tehdit suçunu oluşturduğu gözetilmeden, suç vasfında yanılgıya düşülerek yazılı şekilde TCK.nun 170/1-c maddesi uyarınca cezalandırılmasına karar verilmesi,
+2- Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararının Resmi Gazetenin 24.11.2015 gün ve 29542 sayısında yayımlanarak yürürlüğe girmiş olması nedeniyle TCK.nun 53. maddesiyle ilgili olarak yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. ve 326/son maddeleri uyarınca (BOZULMASINA), 03.03.2016 gününde oybirliğiyle karar verildi.
