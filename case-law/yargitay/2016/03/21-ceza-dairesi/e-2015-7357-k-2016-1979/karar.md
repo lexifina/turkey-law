@@ -1,0 +1,7 @@
+21. Ceza Dairesi 2015/7357 E. , 2016/1979 K.
+
+"İçtihat Metni"MAHKEMESİ : .... Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+
+Sanığın, müştekiye ait çek yaprağını boş olarak ele geçirip, 05.06.2005 keşide tarihli, 7.250 lira bedeli olarak doldurup, kullanmak suretiyle resmi belgede sahtecilik suçunu işlediği iddiasıyla açılan kamu davasında; sanığın, çeki kendisine verdiğini savunduğu ...... isimli kişinin, sanık müdafinin 24.09.2010 tarihli duruşmada bildirdiği adresten çağrılarak dinlenilmesinden, sanık tarafından ...... aleyhine yürütülen hukuk davaları ve icra takiplerinin akıbetleri araştırılıp, onaylı suretlerinin dosya içerisine alınmasından, suça konu çekte ciranta olarak görünen kişilerin tanık olarak dinlenilmesinden, incelemeye esas yazı ve imza örnekleri alınıp, kurum ve kuruluşlardan uygulamaya elverişli yazı ve imzaları da toplanmak suretiyle, suça konu senetteki yazı ve imzaların aidiyeti konusunda bilirkişi incelemesi yaptırılmasından, suça konu çekin denetime olanak verecek şekilde dosyada bulundurulmasından sonra sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılanın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 03.03.2016 gününde oybirliğiyle karar verildi.
