@@ -1,0 +1,11 @@
+23. Ceza Dairesi 2015/7846 E. , 2016/2329 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 52/2, 58/6, 53/1-3 maddeleri uyarınca 1 yıl hapis ve 30 gün karşılığı 600 TL adli para cezası
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın, kendisine ait bir iş yeri olmadığı ve duşa kabin ve mutfak dolabı işi yapmadığı halde bastırmış olduğu ya da temin ettiği kartvizit ve broşürlerle duşakabin işi yaptığını söyleyerek katılandan evine takılacak duşakabin için 380 TL'yi alıp kaçma şeklindeki eylemiyle dolandırıcılık suçunu işlediğinin iddia olunduğu olayda; sanığın, söz ve davranışlarıyla katılanda güven tesis ettikten sonra hileli ve aldatıcı hareketlerle haksız yarar sağladığından eyleminin dolandırıcılık suçunu oluşturduğuna yönelik kabulde isabetsizlik görülmemiştir.
+TCK'nın 53/1. maddesinde düzenlenen ve Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargıtay Ceza Genel Kurulunun 19.06.2007 tarih ve 2007/10-108 E., 2007/152 K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamasına rağmen, yeterli ve yasal gerekçe gösterilmeksizin adli para cezasının alt sınırın üzerinde 30 gün olarak tayin edilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle, 5320 sayılı Kanun’un 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkralarından adli para cezasının uygulanmasına ilişkin olarak sırasıyla ''30 gün'' ve ''600 TL'' adli para cezası terimlerinin tamamen çıkartılarak yerine, sırasıyla ''5 gün'' ve ''100 TL'' adli para cezası ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 03/03/2016 tarihinde oybirliğiyle karar verildi.
