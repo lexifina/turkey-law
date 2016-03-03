@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/29115 E. , 2016/6295 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bir adet bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, örnek 10 numaralı ödeme emrinin tebliği üzerine borçlunun yasal sürede icra mahkemesine yaptığı başvuruda imzaya itirazda bulunduğu, mahkemece yaptırılan bilirkişi incelemesi neticesinde davanın kabulüne karar verildiği görülmüştür.
+İİK'nun 170/a-2 maddesi gereğince hakim, yasal sürede yapılan itiraz veya şikayet nedeniyle icra mahkemesine intikal eden işlerde, öncelikle, takip dayanağı senedin kambiyo vasfında olup olmadığını ve alacaklının kambiyo senetlerine özgü haciz yolu ile takip hakkının bulunup bulunmadığını re’sen inceleyerek, takibin iptaline karar verir.
+Takip dayanağı senedin düzenlenme tarihi itibariyle yürürlükte bulunan 6102 sayılı TTK'nun 778. maddesinin göndermesi ile bonolar hakkında da uygulanması gereken aynı Kanun'un 703. maddesine göre, çift vadeli olarak düzenlenen senetler, bono vasfında sayılamaz.
+Somut olayda, takip dayanağı 24.08.2013 düzenlenme tarihli bonoda “ödeme günü” kısmında 24.11.2013 tarihinin yazılı olduğu, senet metninde ise vadenin “24 Kasım 2014” olarak gösterildiği, bu haliyle bonoda çift vade olduğu anlaşılmakta olup, bu hususun mahkemece re’sen gözetilerek takibin iptaline karar verilmesi gerekir.
+O halde mahkemece, İİK'nun 170/a-2 maddesi uyarınca borçlu hakkındaki takibin re'sen iptaline karar verilmesi gerekirken, yazılı şekilde sonuca gidilmesi isabetsizdir.
+SONUÇ : Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca re'sen (BOZULMASINA), bozma nedenine göre borçlunun temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 03/03/2016 gününde oybirliğiyle karar verildi.
