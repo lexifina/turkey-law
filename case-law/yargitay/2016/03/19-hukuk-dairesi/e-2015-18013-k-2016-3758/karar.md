@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2015/18013 E. , 2016/3758 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalının müvekkili aleyhine kambiyo senedine dayalı takip yaptığını, takip dayanağı bononun müvekkili tarafından teminat amacıyla düzenlenen bono olup, lehtar olarak ismi sonradan doldurulan ...'a emaneten verildiğini, ...'ın lehtar olarak kendi ismini doldurarak davalıya ciro ettiğini ileri sürerek, bono nedeniyle müvekkilinin davalıya borçlu olmadığının tespitini, kötüniyet tazminatının davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davacının iddialarını yazılı delil ile kanıtlayabileceğini savunarak davanın reddini, inkar tazminatının tahsilini istemiştir.
+Mahkemece, davacının takip konusu bononun teminat olarak verildiği iddiasını kanıtlayamadığı, alınan bilirkişi raporuna göre takip konusu bonoda tanzim tarihi yıl olarak 2007 iken tahrifat ile 2005 olarak değiştirildiği, bu düzeltmenin keşideci tarafından yapılmadığı, düzeltmenin veya tahrifatın keşideciye ait olmadığının mutlak def’i olduğu, davalı hamilin lehtar ...'ın yeğeni olduğu, tahrifatı bildiğinin kabulü gerektiği gerekçesiyle davanın kabulüne, bono miktarının % 40'ı oranında kötüniyet tazminatının davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dava bonodan dolayı borçlu olunmadığının tespiti istemine ilişkindir. Mahkemece, bononun düzenleme tarihinin 05.02.2007 iken 05.02.2005 olarak tahrif edildiğinden kambiyo vasfının yitirilmesi nedeniyle davanın kabulüne karar verilmiş ise de, tahrifattan önceki keşide tarihinin vade tarihinden önce olduğu ve bononun tahrifattan önce unsurlarının tam olduğu, buna göre davacının bonodan dolayı borçlu bulunmadığını yazılı delille ispatlaması gerektiği gözetilmeksizin yanılgılı gerekçeyle yazılı şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, bozma nedenine göre davalı vekilinin sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin harcın istek halinde iadesine, 03.03.2016 gününde oybirliğiyle karar verildi.
