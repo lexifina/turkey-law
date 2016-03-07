@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2015/5849 E. , 2016/2792 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro...Mahkemesi
+
+Taraflar...arasındaki...davanın...yapılan...duruşması...sonunda...kurulan...hükmün...Yargıtayca...incelenmesi...birleştirilen...dosya...davacıları ..., ..., ..., davalı.........temsilcisi...ve...davalı.........Yönetimi...vekili...tarafından...istenilmekle, süresinde...olduğu...anlaşılan...temyiz...dilekçesinin...kabulüne...karar...verildikten...sonra...dosya...incelendi, gereği...düşünüldü:
+K...A R...A R
+
+Temyiz...incelemesi...yapılabilmesi...için;
+Dosya...arasında...bulunan...ve...fen...bilirkişileri... ... ... .... ...ve... ... ...tarafından...hazırlanan...01.07.2014...tarihli...rapora...ekli...kroki...kadastro...müdürlüğüne...gönderilerek, çekişmeli...taşınmazlara...komşu...olan.. .... ..ve... ... ...köylerine...ait...kadastro...paftası...ile...çekişmeli...taşınmazların...bulunduğu......dalı...köyünün...kenarlaştırılmış...ve...bu...köyler...çalışma...içindeki...taşınmazların...ada...ve...parsel...sayılarını...gösterir...geniş...kadastro...paftası...dosyaya...getirildikten...sonra...davaya...konu...ve...bilirkişi...raporuna...ekli...krokide (A5), (A6), (A7), (A8), (A11), (A19), (A20), (A21) ve (A22) ile...gösterilen...taşınmazlara...komşu...olan...taşınmazların...kadastro...parsel...sayıları (ada...ve...parsel...numaraları) tespit...edilerek, bunların...kadastro...tutanak...ve...ekleri...davalı...ise, dava...dosyaları, kesinleşmiş...iseler...tapu...kayıtlarının...dosya...içine...konulması,
+İade...kararı...ile...ilgili...kurumun...cevabî...yazısı...ve...ekindeki...belgeler...bizzat...mahkeme...hâkimi...tarafından...titizlikle...incelenerek...dava...ekonomisine...aykırı...düşecek...şekilde...yeniden...yazışma...ve...yargılama...giderlerine...meydan...verilmeksizin...eksikliklerin...bütünü...ile...yerine...getirilmesi,
+Ayrıca, dava...dosyasının, 6100...sayılı...Kanunun...geçici...3. maddesi...atfıyla...HUMK’nın...433/3. ve...Bölge...Adliye...ve...Adlî...Yargı...İlk...Derece...Mahkemeleri...İle...Cumhuriyet...Başsavcılıkları...İdarî...ve...Yazı...İşleri...Hizmetlerinin...Yürütülmesine...Dair...Yönetmeliğin...203. maddeleri...uyarınca...tarih...ve...işlem...sırasına...göre...düzenlenip, dizi...listesine...bağlandıktan...sonra...gönderilmesi...gerekmektedir.
+SONUÇ: Yukarıda...değinilen...eksikliklerin...giderilmesi...için...dosyanın...yerel...mahkemeye...gönderilmesine...07/03/2016 günü...oy...birliğiyle...karar...verildi.
