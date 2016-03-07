@@ -1,0 +1,17 @@
+10. Hukuk Dairesi 2015/15460 E. , 2016/2550 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, iş kazası nedeniyle yapılan tedavi giderinin 506 sayılı Yasanın 26. maddesi kapsamında tahsiline yönelik icra takibine vaki itirazın iptali ile %40 icra inkâr tazminatı, birleşen dava, rucüan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde asıl ve birleşen davanın kısmen kabulüne karar vermiştir.
+Hükmün, davacı Kurum ile davalılardan ...... avukatları tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1- Asıl dava yönünden;
+21.07.2004 gün ve 25529 sayılı Resmi Gazete’de yayımlanarak, öngördüğü istisnalar dışındaki hükümleri yayım tarihinde yürürlüğe giren, 14.07.2004 tarih ve 5219 sayılı “Çeşitli Kanunlarda Değişiklik Yapılmasına Dair Kanun” ve ayrıca 5236 sayılı Kanun; katsayı artışı da uygulanmak suretiyle bu kanunların yürürlük tarihinden sonra yerel mahkemelerce verilen hükümler yönünden 2015 yılı için 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 427. maddesindeki temyiz(kesinlik) sınırını 2080 TL olarak değiştirmiştir.
+Alacağın bir kısmının dava edilmiş olması halinde temyiz (kesinlik) sınırının alacağın tamamı gözetilmesi; tamamı dava edilen bir alacağın kısmen kabulünde ise temyiz(kesinlik) sınırının belirlenmesinde kabul ve reddedilen miktarların esas alınması, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3. maddesi gereğince 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 427. maddesi hükmü gereğidir.
+Somut olayda davacı yönünden reddine karar verilen 368.61TL alacak tutarı ve davalı aleyhine karar verilen faiz dahil 1474,39TL miktar yukarıda değinilen temyiz (kesinlik) sınırının altında bulunduğundan, anılan karara karşı temyiz yoluna başvurulması hükmolunan miktar itibariyle mümkün bulunmadığından davacı vekili ve davalı ...... vekilinin temyiz dilekçesinin miktar itibarıyla kesinlik nedeniyle REDDİNE,
+2- Birleşen dava yönünden;
+Somut olayda, sigortalının, 4x125 mm kesitinde enerji kablosu topunun 7-8 metre yükseklikten başına çarpması sonucu zararlandırıcı sigorta olayına maruz kaldığı ve eldeki davada kusur raporları dikkate alınarak %80 kusur oranın göre davalı ...... yönünden davanın kısmen kabulune karar verilmiştir.
+Mahkemece, birleşen dava davalıları olan şahıslara birleştirme karararı, dava dilekçesi tebliğ edilmeksizin, sadece davalı ...... hakkında hüküm kurulması hatalıdır. Bu bağlamda, kararın infazı kabil bir hüküm içermediği yönü gözetilerek, birleşen dava davalılarının karar başlığında gösterilerek, usulune uygun taraf teşkili sağlanılarak, Hukuk Muhakemeleri Kanununun 297. maddesinde belirtilen unsurları içeren, tarafların hak ve yükümlülüklerini açıkça gösterir, infazda tereddüde yol açmayacak bir hüküm oluşturularak karar verilmesi gerekir.
+Mahkemece, yukarıda açıklanan maddi ve hukuki olgular gözetilmeksizin, yazılı biçimde hüküm tesis edilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davacı Kurum ile davalılardan ...... avukatlarının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, temyiz harcının istek halinde davalılardan ......'ye iadesine, 07.03.2016 gününde oy birliğiyle karar verildi.
