@@ -1,0 +1,21 @@
+17. Hukuk Dairesi 2015/15637 E. , 2016/2796 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki rücuen tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili; davacı şirket tarafından kasko sigorta poliçesiyle sigortalanan aracın geçitin olması gerekenden daha alçak yapılmasından dolayı çarparak hasara uğradığını, davalı belediyenin olayın meydana gelmesinde %100 kusurlu olduğunu ileri sürerek sigortalısına 10/07/2014 tarihinde ödediği 8.500,00 TL'nin ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili; davanın idari yargıda çözümlenmesi gerektiğini, sigortalı aracın kusurlu olduğunu, talep edilen miktarın fahiş olduğunu ve faiz talebini de kabul etmediklerini belirterek davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, davanın ispat edilemediği gerekçesiyle reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+1-Dava, trafik kazası nedeniyle ödenen tazminatın hizmet kusuru nedeniyle sorumlu belediyeden rücuen tahsili istemine ilişkindir.
+Davacı, davalı ...'nı hizmet kusuru nedeniyle dava etmiştir. Kamu hizmeti görmekle yükümlü olan idareler, kamu hizmeti sırasında verdikleri zararlardan dolayı özel hukuk hükümlerine tabi değildirler. Kamu tüzelkişilerinin yasalar tarafından kendilerine verilen görev ve yetkilerin kullanılması sırasında oluşan zararlar, niteliği itibariyle hizmet kusurundan kaynaklanan zararlar olup, bu zararların tazmini amacıyla hizmet kusurlarına dayalı olarak İdari Yargılama Usulü Hakkındaki Kanun’un 2. maddesi hükmü uyarınca idari yargı yerinde tam yargı davası ikame edilmesi gerekmektedir. Hukuk Genel Kurulu'nun 04/11/2015 tarih 2015/17-86 Esas, 2015/2364 Karar sayılı kararı da bu yöndedir.
+Görev kuralları kamu düzenine ilişkin olup, mahkemece kendiliğinden (re'sen) dikkate alınması zorunludur. Esasen 2918 sayılı KTK.nun hukuki sorumluluğa ilişkin 85 ve onu izleyen maddelerinde araç işletenin sorumluluğu düzenlenmiş olup idarenin kusurundan kaynaklanan sorumluluğu bu yasa kapsamı dışında tutulmuştur.
+2247 sayılı Uyuşmazlık Mahkemesinin Kuruluş ve İşleyişi Hakkında Kanunun 19. maddesinde, "Adli, idari, askeri yargı mercilerinden birisinin kesin veya kesinleşmiş görevsizlik kararı üzerine kendisine gelen bir davayı incelemeye başlayan veya incelemekte olan bir yargı mercii davada görevsizlik kararı veren merciin görevli olduğu kanısına varırsa, gerekçeli bir karar ile görevli merciin belirtilmesi için Uyuşmazlık Mahkemesine başvurur ve elindeki işin incelenmesini Uyuşmazlık Mahkemesinin karar vermesine değin erteler.
+(Değişik ikinci fıkra: 23/7/2008 – 5791/9 md.) Yargı merciince, önceki görevsizlik kararına ilişkin dava dosyası da temin edilerek, gerekçeli başvuru kararı ile birlikte dava dosyaları Uyuşmazlık Mahkemesine gönderilir." şeklinde düzenlenmiştir.
+Dosya kapsamına göre, davacı tarafından aynı istemli davanın ... .İdare Mahkemesi'nde 2014/1176 esas sayısı ile açılan davada adli yargı yolunun görevli olduğu gerekçesi ile davanın görev yönünden reddine karar verildiği görülmüş ise de, bu kararının kesinleşip kesinleşmediği dosya kapsamından belli değildir.
+Bu durumda eldeki davada, mahkemece ...İdare Mahkemesinin belirtilen dosyasının bulunduğu yerden getirtilerek görevsizlik kararının kesinleşip kesinleşmediğinin araştırılması, .... İdare Mahkemesinin kararının kesinleşmiş olması halinde elinde derdest bulunan dava dosyasındaki yargılamayı durdurmak suretiyle (UMK m. 19/I), dosyayı kül halinde yargı yolu uyuşmazlığının çözümlenmesi açısından Uyuşmazlık Mahkemesine göndermesi, verilecek kararı bekleyerek sonucuna göre karar vermesi gerekirken eksik inceleme ile yazılı olduğu şekilde karar vermiş olması bozmayı gerektirmiştir.
+
+2-Bozma neden ve şekline göre, davacı vekilinin temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle hükmün BOZULMASINA, (2) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 07/03/2016 gününde oybirliğiyle karar verildi.
