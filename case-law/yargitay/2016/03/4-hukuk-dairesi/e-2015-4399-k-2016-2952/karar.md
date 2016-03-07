@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2015/4399 E. , 2016/2952 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 09/01/2014 gününde verilen dilekçe ile haksız fiil nedeni ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 07/01/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davacının diğer temyiz itirazlarına gelince;
+Dava, haksız fiil nedeni ile manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 10/2 maddesinde ''Davanın kısmen reddi durumunda, karşı taraf vekili yararına Tarifenin üçüncü kısmına göre hükmedilecek ücret, davacı vekili lehine belirlenen ücreti geçemez.'' şeklinde düzenleme bulunmaktadır. Mahkemece bu husus gözönüne alınmaksızın davalı yararına davacı yararına hükmedilenden daha fazla vekalet ücretine hükmedilmiş olması doğru görülmemiştir. Ne var ki, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın HUMK'un 438/son maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte açıklanan nedenlerle hüküm fıkrasının 4. paragrafında yer alan ''2.400,00'' sayısının çıkarılarak yerine ''1.500,00'' sayısının yazılmasına, kararın düzeltilmiş bu biçiminin ONANMASINA ve davacının diğer temyiz itirazlarının (1) numaralı bentte açıklanan nedenlerle reddiyle peşin alınan harcın istek halinde geri verilmesine 07/03/2016 gününde oybirliğiyle karar verildi.
