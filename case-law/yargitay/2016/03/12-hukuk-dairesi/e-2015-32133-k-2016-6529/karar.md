@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/32133 E. , 2016/6529 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takibe karşı borçlunun, senetteki imzanın kendisine ait olmadığını ileri sürerek takibin iptali istemi ile icra mahkemesine başvurduğu, mahkemece, itirazın kabulü ile takibin iptaline ve tazminat talebinin reddine karar verildiği anlaşılmaktadır.
+İİK'nun 170/3. maddesi gereğince imzaya itirazın kabulü halinde takibin durdurulmasına karar verilmesi gerekirken, iptali doğru değil ise de, temyiz edenin sıfatı nedeniyle belirtilen husus aleyhe bozma nedeni yapılmamıştır.
+Ancak; İİK'nun 170/4. maddesinde; icra mahkemesince imzaya itirazın kabulüne karar verilmesi halinde, senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu takdirde, alacaklının, takip konusu alacağın %20’sinden aşağı olmamak üzere tazminat ve %10’u oranında para cezasından sorumlu tutulacağı hüküm altına alınmıştır.
+Somut olayda, takip dayanağı bonoda, alacaklının lehtar, borçlunun ise düzenleyen olduğu görülmektedir. Bu durumda, alacaklı lehtar, imzaya itiraz eden düzenleyenin imzasının sıhhatini bilebilecek durumdadır. İmzanın, düzenleyenin eli ürünü olduğunu kontrol etmeden ya da imzanın huzurunda atılmasını sağlamadan bonoyu alan alacaklı, imzaya itirazı kabul edilene karşı başlattığı takipte, en azından ağır kusurlu kabul edileceğinden tazminat ile sorumlu tutulması gerekir.
+O halde mahkemece, alacaklı aleyhine tazminata hükmedilmesi gerekirken, yazılı gerekçe ile bu yöndeki istemin reddine karar verilmesi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 07/03/2016 gününde oybirliğiyle karar verildi.
