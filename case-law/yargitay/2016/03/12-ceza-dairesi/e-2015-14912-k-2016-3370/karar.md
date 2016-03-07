@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2015/14912 E. , 2016/3370 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+... Eserler ve Anıtlar Yüksek Kurulu'nun 08/04/1983 tarih, A-4436 sayılı kararı ile tescil edilen kentsel sit alanı sınırları dahilinde, ... 1 Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 04/04/1991 tarih, 2821 sayılı kararı ile onaylanan koruma amaçlı imar planı kapsamında yer alan,...ilçesi, ... mahallesi,... caddesi, 4454 parsel üzerine, sanık tarafından izinsiz olarak 4,5x6 m2 lik alana, tek katlı betonarme nitelikte bir yapı inşa edildiğinin tespit edildiği, dava konusu taşınmaza ait tapu kaydının beyanlar hanesinde, kentsel sit alanında bulunduğuna dair herhangi bir ibarenin yer almayıp, ilgili tescil kararlarının dava konusu taşınmazın bulunduğu bölgede usulüne uygun bir şekilde ilan edilip edilmediği hususunun açıklığa kavuşturulamamış olması karşısında, sanığın, izinsiz inşai müdahalelerde bulunduğu bölgenin kentsel sit alanında kaldığını bilmediğine dair beyanının aksine, dosya kapsamı itibariyle bir delilin bulunmadığı, bu kapsamda, yapılan yargılama sonunda, yüklenen suçun yasal unsurlarının oluşmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, hükmün usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, beraata ilişkin hükmün isteme uygun olarak ONANMASINA, 07/03/2016 tarihinde oybirliğiyle karar verildi.
