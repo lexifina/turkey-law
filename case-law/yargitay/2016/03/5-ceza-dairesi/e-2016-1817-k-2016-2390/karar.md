@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2016/1817 E. , 2016/2390 K.
+
+"İçtihat Metni"
+
+Marka hakkına tecavüz etme suçundan sanık ...'in yapılan yargılanması sırasında; ... Fikri ve Sınai Haklar Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+.... Asliye Ceza Mahkemesinin tefrikten sonraki 03/07/2015 gün ve 2015/390 Esas, 2015/472 Karar sayılı yetkisizlik kararının mahiyeti itibariyle birleştirme uyuşmazlığı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamelerde olayların anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında olayları, suç tarihleri ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, .... Asliye Ceza Mahkemesinin 2013/210 Esas sayılı dava dosyası ile ... Fikri ve Sınai Haklar Ceza Mahkemesinin 2014/763 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, ... Asliye Ceza Mahkemesinin 03/07/2015 gün ve 2015/390 Esas, 2015/472 Karar sayılı YETKİSİZLİK KARARININ KALDIRILMASINA, davanın.... Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/03/2016 tarihinde oybirliğiyle karar verildi.
