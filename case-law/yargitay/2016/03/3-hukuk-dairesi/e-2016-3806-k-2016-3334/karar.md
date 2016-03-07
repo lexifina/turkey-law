@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2016/3806 E. , 2016/3334 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Uyuşmazlık... arazilerinin devrine ilişkin şartlı bağış senedinin ve kullanımına ilişkin vasiyetnamesinin ihlal edildiğinin tespiti ile el atmanın önlenmesi istemine ilişkin olup, mahkemece; 11/06/1937 tarihli Başvekalete hitaben yazılan bağış senedinin şartlı bağış niteliğinde olmadığı, ayrıca Atatürk'e ait...Noterliğince düzenlenenn 06/08/1938 tarih ve 7061 yevmiye nolu vasiyetnamede ...ile ilgili herhangi bir hüküm bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Yargıtay Birinci Başkanlık Kurulunun 19.01.2015 tarihli ve 8 sayılı kararı ile kabul edilen Yargıtay İş Bölümü Kararına göre; "Vasiyetname" hükümlerinden (TMK. md. 520-526, 542-544, 550-556, 557-559, 600-604 ve 595-597) kaynaklanan davalar sonucu verilen hüküm ve kararların temyiz incelemesi Dairemize aittir.
+Buna göre, uyuşmazlığı doğuran hukuki ilişki;... arazilerinin devrine ilişkin şartlı bağış senedinin ihlal edildiğinin tespiti ve el atmanın önlenmesi istemine ilişkindir. Diğer bir anlatımla, yukarıda maddeler halinde belirtilen vasiyetneme hükümlerinden kaynaklanan bir dava ve hüküm bulunmamaktadır. Davanın açıklanan bu niteliğine göre temyiz inceleme görevi Yüksek Yargıtay 14. Hukuk Dairesinindir.
+Bu itibarla, 11.04.2015 tarihinde yürürlüğe giren 6644 Sayılı Yasanın 2. maddesi ile değiştirilen 2797 Sayılı Yargıtay Kanununun 60. maddesi uyarınca temyiz incelemesini yapacak daire belirtilmek üzere dosyanın Hukuk İş Bölümü İnceleme Kuruluna gönderilmesine, 07.03.2016 gününde oybirliğiyle karar verildi.
