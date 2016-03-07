@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2014/18017 E. , 2016/1972 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yargıtay Ceza Genel Kurulu’nun 30.03.1992 gün ve 80/98 sayılı kararında açıklandığı ve Dairemizin benzer birçok kararında vurgulandığı üzere: belgelerde sahtecilik suçlarında kast, zarar vermek bilinci ve iradesi olarak kabul edilmelidir. Mağdurun önceden verdiği rıza üzerine onun imzasını taklit ederek kullanan veya onun yerine imza atan failde mağdura zarar vermek bilinci bulunmayacağından kastın varlığı ileri sürülemez. Ancak doğal olarak, rıza üzerine başkasının imzasını taklit eden failin, mağdura herhangi bir zarar vermeyeceği kanısı ile hareket ettiği sabit olmalıdır. Mağdurun rızasının kastı ortadan kaldırabilmesi için fiilin işlenmesinden önce açıklanması zorunludur. Mağdurun rızası açık olabileceği gibi zımni de olabilir. Özellikle iki kişi arasındaki ilişkiler, böyle bir rızanın varlığını ciddi olarak kabule elverişli olduğu takdirde, bu rızaya dayanarak başkasının imzasını atan kimsede suç kastının varlığı kabul olunamaz.
+Bu açıklamalar ışığında somut olay değerlendirildiğinde; sanığın suça konu çekleri katılanın rızası ve bilgisi dahilinde kendisinin düzenlediğini savunması, katılanın çek hesabı açarak aldığı çek koçanlarını sanığa vermesi ve 22.12.2015 günlü dilekçesinde suça konu çeklerin bilgisi ve rızası dahilinde imzalandığını beyan etmesi karşısında; sanığın zarar verme bilinciyle hareket etmediği anlaşılmakla, manevi unsuru oluşmayan suçtan beraatine karar verilmesi gerektiği gözetilmeden yazılı şekilde mahkûmiyetine hükmolunması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 07.03.2016 gününde oybirliğiyle karar verildi.
