@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2014/16819 E. , 2016/1940 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanık müdafinin duruşmalı inceleme isteminin, hükmolunan cezanın türü ve süresine göre koşulları bulunmadığından 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 318. maddesi uyarınca reddine oybirliğiyle karar verildikten sonra gereği görüşüldü:
+Sanığın farklı kişiler adına fotoğraf değişikliği yapılmış sahte nüfus cüzdanları bulundurması eylemi nedeniyle zincirleme suç hükümleri uygulanmayarak eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamış, 5237 sayılı TCK’nun 53. maddesinin uygulanmasında, Anayasa Mahkemesi'nin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+5237 sayılı TCK'nun 51/7. maddesinde "hükümlünün deneme süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hâkimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin" belirtilmesi karşısında; mahkemece "denetim süresi içinde kasıtlı bir suç işlemesi halinde sanığın ertelenen cezasının aynen infaz kurumunda çektirilmesine" karar verilerek infazı kısıtlayacak şekilde hüküm tesisi,
+Yasaya aykırı; sanık müdafinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından “cezanın aynen infaz edileceği” ibaresi çıkartılıp yerine “cezanın kısmen veya tamamen infaz kurumunda çektirilmesine" ibaresi yazılmak suretiyle eleştiri haricinde sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 07.03.2016 gününde oybirliğiyle karar verildi.
