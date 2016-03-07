@@ -1,0 +1,18 @@
+7. Hukuk Dairesi 2015/6023 E. , 2016/5504 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalılar vekilleri tarafından istenilmekle, temyiz isteklerinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine.
+2-Davacı, işe iade kararının kesinleşmesi üzerine süresi içerisinde davalılara başvurmasına rağmen işe başlatılmadığını ileri sürerek dört aylık boşta geçen süre ücreti ve diğer haklar, işe başlatmama tazminatı, ihbar ve kıdem tazminatı ile yıllık izin ücreti alacaklarının tahsilini talep etmiştir.
+Davalılar, davanın reddine karar verilmesi gerektiğini savunmuşlardır.
+Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+4857 sayılı İş Kanunu'nun 21. maddesinin 5. fıkrasına göre, işçi kesinleşen mahkeme kararının kendisine tebliğinden itibaren 10 iş günü içinde işe başlamak için işverene başvuruda bulunmak zorundadır. Aksi halde işverence yapılan fesih geçerli bir feshin sonuçlarını doğurur.
+İşveren işe iade için başvuran işçiyi bir ay içinde işe başlatmak zorundadır. Aksi halde en az dört, en çok sekiz aylık ücret tutarında belirlenen iş güvencesi tazminatı ile boşta geçen süreye ait en çok dört aya kadar ücret ve diğer hakları ödenmelidir.
+İşçinin işe iade yönündeki başvurusu samimi olmalıdır. İşçinin gerçekte işe başlamak niyeti olmadığı halde, işe iade davasının sonuçlarından yararlanmak için yapmış olduğu başvuru geçerli bir işe iade başvurusu olarak değerlendirilemez. İşçinin süresi içinde işe iade yönünde başvurusunun ardından, işverenin daveti üzerine işe başlamamış olması halinde, işçinin gerçek amacının işe başlamak olmadığı kabul edilmelidir. Başka bir anlatımla, işçi işverene hiç başvurmamış gibi sonuca gidilmelidir. Bu durumda işverence yapılan fesih, 4857 sayılı Kanun'un 21/5. maddesine göre geçerli bir feshin sonuçlarını doğurur. Bunun sonucu olarak da, işe iade davasında karara bağlanan işe başlatmama tazminatı ile boşta geçen süreye ait ücret ve diğer hakların talebi mümkün olmaz. Ancak, geçerli sayılan feshe bağlı olarak işçiye ihbar ve koşulları oluşmuşsa kıdem tazminatı ödenmelidir
+Dosyadaki bilgi ve belgelerden, davacının işveren tarafından işe davet edilmesine rağmen, işe başlamadığı anlaşılmaktadır. Bu durumda, işçinin süresi içinde işe iade yönünde başvurusunun ardından, işverenin daveti üzerine işe başlamamış olması halinde, işçinin gerçek amacının işe başlamamak olduğu kabul edilmelidir. Başka bir anlatımla, işçi işverene hiç başvurmamış gibi sonuca gidilmelidir. Bu durumda, işverence yapılan fesih, 4857 sayılı Kanun'un 21/5. maddesine göre geçerli bir feshin sonuçlarını doğurur. Bunun sonucu olarak da, işe iade davasında karara bağlanan işe başlatmama tazminatı ile boşta geçen süreye ait ücret ve diğer hakların talebi mümkün olmaz. Ancak, geçerli sayılan feshe bağlı olarak işçiye ihbar ve koşulları oluşmuşsa kıdem tazminatı ile yıllık izin alacakları ödenmelidir.
+Mahkemece, bu maddi ve hukuki olgular dikkate alınmaksızın, davacının işe başlatmama tazminatı ile boşta geçen süreye ait ücret ve diğer haklara ilişkin taleplerinin reddi yerine, yazılı şekilde kabulüne karar verilmesi usul ve kanuna aykırı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenle BOZULMASINA, peşin alınan temyiz harcının istek halinde davalılara iadesine, 07/03/2016 gününde oybirliğiyle karar verildi.
