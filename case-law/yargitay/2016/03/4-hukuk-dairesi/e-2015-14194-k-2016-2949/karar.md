@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2015/14194 E. , 2016/2949 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki maddi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 15/04/2015 gün ve 2014/7958-2015-4775 sayılı ilamıyla onanmasına karar verilmiştir. Davalı .. vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, maddi tazminat istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş, hüküm davalı tarafın temyizi sonucu Dairemizce onanmıştır. Davalı .. 6360 sayılı Kanun kapsamında kendilerine devredildiğini belirtilen .. tarafından karar düzeltme talebinde bulunulmuştur.
+6360 sayılı Kanun'un geçici 1/1. maddesi uyarınca devir, tasfiye ve paylaştırma işlemlerini yürütmek üzere vali tarafından, bir vali yardımcısının başkanlığında, valinin uygun göreceği kurum ve kuruluş temsilcilerinin ve ilgili belediye başkanlarının katılımıyla .. kurulacağı ifade edilmiştir. Bu nedenle, mahkemece öncelikle Valilik bünyesinde kurulan .. eldeki davanın hangi kuruma devredildiğinin sorulması, buna göre mahkemece bu kurumun muhatap alınması gereklidir. İlgili kurumun .. olması halinde, bu kurumun işi hazine avukatı tarafından takip edildiğinden avukatının muhatap alınması, aksi bir durumda işin devredildiği ilgili kurumun doğrudan muhatap alınması söz konusu olacaktır.
+Bu durumda, yukarıda belirtilen husus araştırıldıktan sonra işin devredildiği kurumun .. dışında bir kurum olması halinde ilgili kuruma Dairemizin onama kararı tebliğ edilerek, karar düzeltme başvurusu için gerekli süre beklenilip talep durumuna göre işlem yapılmak üzere dosyanın mahalline geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahalline GERİ ÇEVRİLMESİNE 07/03/2016 gününde oybirliğiyle karar verildi.
