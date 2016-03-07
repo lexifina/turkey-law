@@ -1,0 +1,13 @@
+18. Ceza Dairesi 2015/32788 E. , 2016/4216 K.
+
+"İçtihat Metni" KARAR
+Konut dokunulmazlığını ihlal etme suçundan sanık ...'nın, 5237 sayılı Türk Ceza Kanunu'nun 116/1, 31/2, 62 ve 52/2. maddeleri gereğince 1.500 Türk Lirası adlî para cezası ile cezalandırılmasına dair Urla Asliye Ceza Mahkemesinin 17/06/2009 tarihli ve 2008/993 esas. 2009/476 sayılı kararının, Adalet Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığı'nın 27.01.2015 tarih ve 23898 sayılı istem yazısıyla dava dosyası Dairemize gönderilmekle incelendi:
+İstem yazısında “Dosya kapsamına göre; 5271 sayılı Ceza Muhakemesi Kanunu'nun 225/1. maddesi gereğince, hükmün ancak iddianamede unsurları gösterilen suça ilişkin fiil ve fail hakkında verilebileceği cihetle, sanık hakkında konut dokunulmazlığını ihlal etme suçundan cezalandırılma talebini içerir bir iddianame bulunmadığı gözetilmeden yazılı şekilde karar verilmesinde isabet görülmemiştir.” denilmektedir.
+Hukuksal Değerlendirme:
+CMK'nın 225. maddesindeki; "Hüküm ancak iddianamede unsurları gösterilen suça ilişkin fiil ve faili hakkında verilir. Mahkeme fiilin nitelendirilmesinde iddia ve savunmalarla bağlı değildir" şeklindeki düzenleme gereğince de, hangi fail ve fiili hakkında dava açılmış ise, ancak o fail ve fiili hakkında yargılama yapılarak hüküm verilebilecektir.
+İddianamede anlatılan olayın dışında bir fail ve fiilin yargılanması söz konusu olduğunda ise, suç duyurusunda bulunulması ve iddianame ile dava açılması halinde de gerekli görüldüğünde her iki iddianame ile açılan davaların birleştirilmesi yoluna gidebilecektir.
+Yargıtay Ceza Genel Kurulu'nun 16.04.2013 gün, 2012/6-1307 Esas, 2013/151 Karar sayılı kararında da açıklandığı üzere, iddianamedeki olayın anlatım biçimi ve uygulanması istenen yasa maddelerine göre; sanık hakkında, konut dokunulmazlığını ihlal etme suçundan 5271 sayılı CMK'nın 170. maddesine uygun olarak açılmış bir dava bulunmadığı gibi, iddianame de düzenlenmediğinin anlaşılması karşısında; hükmün konusunun iddianamede gösterilen eylemle sınırlı olduğu gözetilmeden dava konusu dışına çıkılarak 5271 sayılı CMK'nın 225/1. maddesine aykırı davranılması hukuka aykırı bulunmuştur.
+Sonuç ve Karar:
+Yargıtay Cumhuriyet Başsavcılığı'nın, düzenlediği tebliğnamedeki düşünce yerinde görüldüğünden,
+1- Konut dokunulmazlığının ihlali suçundan sanık ... hakkında, Urla Asliye Ceza Mahkemesinin 17/06/2009 tarihli ve 2008/993 esas. 2009/476 sayılı kararının, CMK’nın 309. maddesi uyarınca kanun yararına BOZULMASINA,
+2-CMK'nın 309/4-b maddesi gereğince, sonraki işlemlerin mahallinde tamamlanmasına, 07.03.2016 tarihinde oy birliğiyle karar verildi.
