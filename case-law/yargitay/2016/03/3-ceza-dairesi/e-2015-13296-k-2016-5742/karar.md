@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2015/13296 E. , 2016/5742 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) 5271 sayılı CMK'nin 231/5. maddesi uyarınca açıklanması geri bırakılan hükmün, 5271 sayılı CMK'nin 231/11. maddesi gereğince denetim süresi içerisinde kasten yeni bir suç işlenmesi halinde açıklanabilmesi için, sanığa gelmediği takdirde yokluğunda karar verilebileceği ihtarını içerir duruşma gününü bildirir çağrı kağıdının 7201 sayılı Tebligat Kanununun 10/1. maddesi uyarınca öncelikle muhatabın bilinen son adresine tebliğe çıkarılması, aynı Kanunun 10/2. maddesi uyarınca bilinen son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresinin bilinen son adresi olarak kabul edilip tebligatın bu adrese yapılması gerektiği gözetilmeden, sanığın 09.06.2009 tarihli celsede bildirdiği, bilinen son adresi olan "... Mahallesi ... Cadde ... ... Apt. .../ANKARA" adresi yerine "... Mah. ... Cad. No:.../... .../ANKARA" adresine Tebligat Kanununun 35. maddesine göre yapılan 31.01.2014 tarihli usulsüz tebligat ile yetinilerek sanık duruşmadan haberdar edilmeden ve sanığa kendisini savunma imkanı tanınmadan yazılı şekilde hüküm kurulması,
+2) Olayın başlangıç aşamasına ilişkin kolluk tarafından düzenlenen soruşturma evrakının ve mağdur ile sanığın adli raporlarının fiziki dosya içerisinde ve uyap ortamında mevcut olmadığı da dikkate alınarak, olayla ilgili tutulan tutanaklar, kolluk tarafından alınan ifadelere ilişkin tutanaklar, doktor ve adli tıp raporları, varsa tarafların verdiği dilekçeler vb. soruşturma aşamasına ilişkin evrakın onaylı bir örneği dosya içerisine getirtilmeden eksik kovuşturmayla hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca kısmen istem gibi BOZULMASINA, 07.03.2016 gününde oybirliğiyle karar verildi.
