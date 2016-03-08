@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2015/21135 E. , 2016/2624 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece,ilamında belirtilen gerekçelerle, davanın kabulüne karar verilmiştir.
+Hükmün, davalılar avukatları tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Somut olay incelendiğinde; davacı davalı işveren ... nezdindeki işyerinde şoför olarak 01.08.2000 - 01.03.2006 tarihleri arasında çalıştığının tespitini ve bu süreler içerisinde yatırılması gereken primlerin davalı işveren tarafından yatırılması gerektiğinin tespitini talep etmiş ,mahkemece , davanın kabulü ile davacının 01.08.2000-01.03.2006 tarihleri arasında kuruma bildirilen süreler dışında kalan dönemde sözleşmede belirtilen şekilde aylık (maaş: 303 $ + geçim yardımı: 170$ + sağlık yardımı:75$ olmak üzere toplam=548 $ ) ücretle şoför olarak çalıştığının tespitine karar verildiği görülmüştür.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerekçelere göre, davalı taraf vekillerinin sair temyiz itirazlarının reddi gerekir.
+2-Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/9. maddeleri bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir.
+4857 sayılı İş Kanunun 32.maddesinin 2.fıkrası irdelendiğinde;" (Değişik fıkra: 17/04/2008-5754 S.K./85.mad.) Ücret, prim, ikramiye ve bu nitelikteki her çeşit istihkak kural olarak, Türk parası ile işyerinde veya özel olarak açılan bir banka hesabına ödenir. Ücret, prim, ikramiye ve bu nitelikteki her çeşit istihkak, yabancı para olarak kararlaştırılmış ise ödeme günündeki rayice göre Türk parası ile ödeme yapılabilir." düzenlemesi getirilmiştir.Mahkemece ; davacının ve davalı işverenlik arasında yapılan sözleşme gereği aylık 548 Dolar ücretle çalıştığının tespitine karar verilmiştir.
+Ne var ki; mahkemece davacının aylık ücretinin ödeme günündeki rayice göre Türk Lirası üzerinden belirlenmesi gerekmektedir. Dikkat edilmesi gereken diğer bir husus ise döviz üzerinden ücret tespiti yapılırken, 506 sayılı Kanunun 78/son kapsamında o dönemdeki prime esas kazanç tavanı göz önüne alınarak belirleme yapılacağı ve tavan sınırının aşılamayacağıdır.
+Mahkemece yukarıda belirtilen hususlar gözetilmeksizin yazılı şekilde karar tesis edilmiş olması, usul ve yasaya aykırı olup, bozma nedeni sayılmıştır.
+O hâlde, davalılar vekillerinin, bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan Birleşik Arap Emirlikler Büyükelçiliği'ne iadesine, 08.03.2016 gününde oybirliğiyle karar verildi.
