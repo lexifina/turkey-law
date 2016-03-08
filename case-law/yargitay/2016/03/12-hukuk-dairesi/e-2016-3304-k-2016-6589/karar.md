@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/3304 E. , 2016/6589 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 30/11/2015 tarih, 2015/18404 Esas - 2015/29797 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu hakkında çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan takibin alacaklının talebiyle İİK'nun 43. maddesi uyarınca iflas yoluyla takibe dönüştürüldüğü, borçlunun takip konusu çekin zamanaşımına uğradığını ileri sürerek icra mahkemesine başvurduğu, mahkemece şikayetin kabulü ile icranın geri bırakılmasına karar verildiği görülmektedir.
+İflas yolu ile takipte, itiraz ve şikayeti düzenleyen İİK'nun 172. maddesi uyarınca, ödeme emrine itiraz veya şikayet etmek isteyen borçlu, ödeme emrinin tebliğinden itibaren beş gün içinde her türlü itiraz veya şikayetini sebepleri ile birlikte diğer tarafa tebliğ edilecek nüshadan bir fazla dilekçe ile icra dairesine bildirmeye mecburdur.
+Bu durumda, takibin şekline göre uygulanması gerekli olan İİK'nun 172. maddesi uyarınca, borçlunun zamanaşımı şikayetini icra dairesine bildirmesi gerekmekle icra mahkemesine yapılan başvuru fuzuli bir işlem olup hukuki sonuç doğurmaz.
+Bu durumda mahkemece İİK'nun 172. maddesi gereğince talebin reddine karar vermek gerekirken, yazılı şekilde şikayetin kabulüne ilişkin hüküm kurulması isabetsiz olup, mahkeme kararının bu nedenle bozulması gerekirken, Dairemizce maddi hataya dayalı olarak onandığı anlaşılmakla alacaklının karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ : Alacaklının karar düzeltme isteminin kabulü ile Dairemizin 30.11.2015 tarih ve 2015/18404 E. - 29797 K. sayılı onama ilâmının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 08/03/2016 gününde oybirliğiyle karar verildi.
