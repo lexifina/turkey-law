@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2015/2659 E. , 2016/1077 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, 6136 sayılı Yasaya aykırılık.
+
+TÜRK MİLLETİ ADINA
+
+1- Temyiz edenlerin sıfatları ve dilekçelerinin içeriklerine göre temyiz incelemesi, sanıklar hakkında ''kasten öldürmeye teşebbüs'' ve ''6136 sayılı Kanuna muhalefet'' suçlarından verilen mahkumiyet kararlarına karşı müdafilerinin lehe temyiz istemleri üzerine yapılmıştır.
+2- Adli sicil kaydına göre; sanık . hakkında, . Asliye Ceza Mahkemesi'nin 27/06/2007 tarih, 2007/417 karar sayılı ilamı ile 6136 sayılı Kanuna Muhalefet suçundan verilen 10 ay hapis ve 375.TL adli para cezasının 12/10/2011 tarihinde kesinleştiği, 375.TL adli para cezasının 14/09/2012 tarihinde
+infaz edildiği anlaşılmasına rağmen bu sanık hakkında TCK'nun 58. maddesinin uygulanmaması, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+3- Toplanan deliller karar yerinde incelenip, sanıklar .,., birbirlerine karşılıklı olarak kasten öldürmeye teşebbüs ile 6136 sayılı Kanuna muhalefet suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, kasten öldürmeye teşebbüs suçları yönünden tahrike ilişen cezaları azaltıcı sebeplerin nitelik ve derecesi ile 6136 sayılı Kanuna muhalefet suçları yönünden cezaları azaltıcı bir sebebin bulunmadığı takdir kılınmış, savunmaları değerlendirilip inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri ve düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık . müdafiinin her iki suç yönünden sübuta, kasten öldürmeye teşebbüs suçu yönünden meşru savunmanın varlığına, tahrikte ceza miktarına, sanık . müdafiinin sübuta, eksik incelemeye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin sanıklar hakkında bu madde ile yaptığı uygulamalar yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkralarında yer alan 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümlerin "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 08/03/2016 gününde oybirliğiyle karar verildi.
