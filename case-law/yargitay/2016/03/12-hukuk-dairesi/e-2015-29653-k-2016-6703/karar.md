@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/29653 E. , 2016/6703 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından 28.04.2015 tarihli takip talebi ile 16.03.2015 vade tarihli senede dayalı olarak, borçlu hakkında kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı ve adı geçen borçluya örnek 10 nolu ödeme emrinin 30.04.2015 tarihinde tebliğ edildiği, borçlu vekilinin ise icra mahkemesine başvurusunda, ödeme emri tebliğ işleminin usulsüz olduğunu ileri sürerek 24/08/2015 tarihinde imzaya ve borca itirazda bulunduğu görülmüştür.
+İİK'nun 168/4-5. maddesine göre borçlu, ödeme emrinin tebliğinden itibaren 5 gün içinde icra mahkemesine imzaya ve borca itirazda bulunabilir. Bu süre geçirildikten sonra yapılan itiraz geçersizdir.
+Bu durumda, mahkemece, öncelikle borçlunun ödeme emri tebliğ işlemine yönelik şikayeti konusunda inceleme yapılıp, talebin yerinde görülmesi ve buna göre başvurunun süresinde olması halinde işin esasının incelenmesi gerekirken, tebligatın usule uygun olup olmadığı saptanmadan, senette tanzim yerinin yazılı olmadığı gerekçesiyle sonuca gidilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre alacaklının sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 08/03/2016 gününde oybirliğiyle karar verildi.
