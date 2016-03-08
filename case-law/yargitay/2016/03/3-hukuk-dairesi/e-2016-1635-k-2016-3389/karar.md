@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2016/1635 E. , 2016/3389 K.
+
+"İçtihat Metni"MAHKEMESİ :TÜKETİCİ MAHKEMESİ
+Taraflar arasındaki uyuşmazlık davalı yüklenicinin temliken davacıya sattığı taşınmazı için ödenen satış bedelinden kaynaklanmaktadır.
+Davanın niteliğine göre, inceleme görevi Yargıtay 13.Hukuk Dairesinindir. 11.04.2015 tarihinde yürürlüğe giren 6644 sayılı Yasanın 2.maddesi ile değiştirilen 2797 sayılı Yargıtay Kanununun 60.maddesi uyarınca temyiz incelemesini yapacak daire belirtilmek üzere dosyanın Hukuk İşbölümü İnceleme Kuruluna gönderilmesine, 08.03.2016 gününde oybirliğiyle karar verildi.
