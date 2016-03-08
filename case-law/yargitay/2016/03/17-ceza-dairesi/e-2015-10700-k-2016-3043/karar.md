@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2015/10700 E. , 2016/3043 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Mahkemenin 18.12.2009 tarihinde işlenen suç için 25.02.2010 tarihinde 5271 sayılı CMK'nın 231/6-son cümlesi hükmü uyarınca hükmün açıklanmasının geri bırakılmasına karar verdiği ve bu kararın 05.03.2010 tarihinde kesinleştiği, hükmün açıklanmasının geri bırakılmasına dair kararın kesinleşmesinden itibaren ve denetim süresi içinde işlenen kasıtlı suçtan dolayı verilen ve 09.09.2011 tarihinde kesinleşen mahkumiyet hükmü nedeniyle 15.11.2011 tarihinde hükmün açıklandığı; böylelikle hükmün açıklanmasının geri bırakılması kararının kesinleştiği 05.03.2010 ila deneme süresi içinde ikinci suçu işlediği 24.07.2010 tarihleri arasında dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+Suç tarihinin karar başlığında 18.12.2009 yerine 11.01.2010 olarak gösterilmesi, maddi hata kabul edilerek yerinde düzeltilmesi olanaklı görülmüştür.
+5271 sayılı CMK'nın 231/11. maddesinde düzenlenen "Denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde, mahkeme hükmü açıklar. Ancak mahkeme, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkûmiyet hükmü kurabilir" şeklindeki hüküm karşısında; sanığın denetim süresi içinde yeniden kasıtlı bir suç işlemesi nedeniyle mahkemenin hükmü açıklamakla yetinmesi gerekirken, sanık hakkında kurulan hükümlerde verilen hapis cezalarının 5237 sayılı TCK’nın 50. maddesi uyarınca adli para cezasına çevrilmesi, karşı temyiz bulunmadığından, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...'ın temyiz nedeni yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 08.03.2016 tarihinde oybirliğiyle karar verildi.
