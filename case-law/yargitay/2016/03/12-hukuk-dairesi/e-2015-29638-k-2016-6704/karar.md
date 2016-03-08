@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/29638 E. , 2016/6704 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Borçlu hakkında bonolara dayalı olarak yapılan kambiyo senetlerine mahsus haciz yoluyla takipte, borçlunun, senetteki keşideci imzasına yaptığı itiraz mahkemece kabul edilerek takibin iptaline karar verilmiştir.
+Borçlu derneğin çift imza ile temsil ve ilzam olunmasına karşılık takibe konu bonolarda tek imza bulunduğu iddiası borca itiraz olduğundan İİK'nun 169-a/5. maddesine göre; itirazın kabulü kararı ile takip durur. Mahkemece anılan hüküm gereği takibin durdurulmasına karar verilmesi gerekirken, takibin iptali yönünde hüküm tesisi isabetsiz olup, kararın bu nedenle bozulması gerekir ise de; yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile.... İcra Hukuk Mahkemesinin 11.06.2015 tarih ve 2014/1216 E.-2015/384 K. sayılı kararının hüküm bölümünün 2. maddesinde yazılı "icra takibinin iptaline" sözcüklerinin karar metninden çıkarılarak, yerine "icra takibinin durdurulmasına" sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 08/03/2016 gününde oybirliğiyle karar verildi.
