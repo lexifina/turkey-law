@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/29583 E. , 2016/6719 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibine karşı borçlunun icra mahkemesine başvurusunda, takibe dayanak bononun teminat senedi olduğunu ileri sürerek takibin iptalini talep ettiği, mahkemece, davanın kabulü ile takibin iptaline karar verildiği görülmektedir.
+Senedin teminat senedi olduğu iddiası, İcra ve İflas Kanunu'nun 169/a maddesi kapsamında borca itirazdır. Tarafların beyanına göre, takibe konu borç şifahi sözleşmeden kaynaklandığından alacağın varlığı yargılamayı gerektirir. Bu sebeple aynı Kanunun 169/a-5. maddesi uyarınca itirazın kabulü halinde takibin durdurulmasına karar verilir.
+Bu durumda, mahkemece, ''takibin durdurulması'' yerine ''takibin iptaline'' karar verilmesi isabetsiz ise de; yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararının düzelterek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... İcra Hukuk Mahkemesi’nin 24.06.2015 tarih ve 2015/86 E. - 2015/264 K. sayılı kararının hüküm bölümünün 1. maddesinde yazılı "takibin İPTALİNE" sözcüklerinin karar metninden çıkartılmasına, yerine "takibin DURDURULMASINA" sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK.nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 08.03.2016 gününde oybirliğiyle karar verildi.
