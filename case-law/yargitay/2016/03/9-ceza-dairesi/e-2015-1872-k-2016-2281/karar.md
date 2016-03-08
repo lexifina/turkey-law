@@ -1,0 +1,25 @@
+9. Ceza Dairesi 2015/1872 E. , 2016/2281 K.
+
+"İçtihat Metni"
+Mahkemesi : ... Ağır Ceza
+Suç : Uyuşturucu madde ticareti yapma, kullanmak için uyuşturucu madde bulundurma
+
+Dosya incelenerek gereği düşünüldü:
+
+1-Sanık ... hakkında kurulan hükme yönelik yapılan incelemede;
+
+Sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar 5271 sayılı CMK'nın 231/12. maddesi gereğince itiraza tabi olup temyiz kabiliyeti bulunmadığından, temyiz incelemesine yer olmadığına, gereğinin merciince yerine getirilmesine,
+
+2-Sanık .... hakkında uyuşturucu madde ticareti yapma suçundan kurulan hükme yönelik yapılan incelemede;
+
+Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren ve TCK'nın 53. maddesinin bazı hükümlerini iptal eden Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140-2015/85 sayılı kararının infaz aşamasında dikkate alınması mümkün görülmüştür.
+Yapılan yargılama sonunda aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda tartışılıp sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+... Kriminal Polis Laboratuvarı Müdürlüğü’nce suç konusu uyuşturucudan alınan numunelerin de müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün müsadereye ilişkin bölümüne “suça konu uyuşturucuların” ibaresinden sonra gelmek üzere “ve ... Kriminal Polis Laboratuvarı Müdürlüğü’nce alınan numunelerin” ibaresinin eklenmesi suretiyle diğer yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA,
+3-Sanık ..... hakkında kullanmak için uyuşturucu madde bulundurma suçundan kurulan hükme yönelik yapılan incelemede;
+Sanık hakkında kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçundan dolayı başka dava olup olmadığı, varsa sanığın bu suçu diğer davaya konu olan suç nedeniyle verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işleyip işlemediği belirlendikten sonra;
+a)Sanık hakkında aynı suçtan açılmış başka dava yoksa veya sanık bu suçu daha önce işlediği suçtan dolayı verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş değilse, bu suç nedeniyle tedavi ve/veya denetimli serbestlik tedbiri uygulanmamış olan sanık hakkında, hükümden sonra 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 68. maddesi ile değiştirilen TCK'nın 191. maddesi ve aynı Kanun'un 85. maddesi ile 5320 sayılı Kanuna eklenen geçici 7. maddenin 2. fıkrası uyarınca, 191. madde hükümleri çerçevesinde "hükmün açıklanmasının geri bırakılmasına",
+b)Sanık bu suçu, daha önce işlediği suçtan dolayı yapılan kovuşturma aşamasında hükmolunan tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş ise, 6545 sayılı Kanunun 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasında öngörülen “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlâl nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz” hükmü uyarınca, ikinci suçtan açılan bu davanın kovuşturma şartının ortadan kalkması nedeniyle CMK'nın 223. maddesinin 8. fıkrası uyarınca “davanın düşmesine”, karar verilmesinde zorunluluk bulunması,
+4-Sanık ... hakkında uyuşturucu madde ticareti yapma ve kullanmak için uyuşturucu madde bulundurma suçlarından, sanık .... hakkında uyuşturucu madde ticareti yapma suçundan kurulan hükümlere yönelik yapılan temyize gelince;
+CMK'nın 170. maddesinin 4. fıkrasında düzenlenen "İddianamede yüklenen suçu oluşturan olaylar, mevcut delillerle ilişkilendirilerek açıklanır" ve aynı Kanunun 225. maddesinin 1. fıkrasında yer alan "Hüküm ancak iddianamede unsurları gösterilen suça ilişkin fiil ve faili hakkında verilir" hükümlerine aykırı olarak, gerekçeli kararda sanık ... kullanmak için uyuşturucu madde bulundurma suçundan cezalandırılmasına esas alınan 14.04.2008 tarihli olay ve uyuşturucu madde ticareti yapma suçundan cezalandırılmasına esas alınan 07.05.2008 tarihli olay ile sanık ... uyuşturucu madde ticareti yapma suçundan cezalandırılmasına esas alınan 11.05.2008 tarihli olayın Kırıkkale Cumhuriyet Başsavcılığı'nın 04.02.2009 tarih, 2008/1815 soruşturma ve 2009/468 esas sayılı iddianamesinde gösterilmediğinin anlaşılması karşısında; sanıklar hakkında yargılamaya devam edilerek hüküm kurulması,
+Bozmayı gerektirmiş, sanık .... müdafii ile sanıklar ... ve .... temyiz itirazları bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin bu sebepten dolayı BOZULMASINA, 08.03.2016 tarihinde oybirliğiyle karar verildi.
