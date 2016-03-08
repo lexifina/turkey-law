@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/3588 E. , 2016/6769 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 16/06/2015 tarih, 2015/5256 Esas - 2015/16879 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki davalı ... tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair karar düzeltme nedenleri yerinde değil ise de;
+Alacaklı tarafından, üçüncü kişi konumunda bulunan davalının, İİK'nun 89/1. maddesi uyarınca gönderilen haciz ihbarnamesine karşı süresinde yapmış olduğu itirazın gerçeğe aykırı olduğu ileri sürülerek, İİK'nun 89/4. maddesi gereğince tazminat talep edildiği, mahkemece, alınan bilirkişi raporu doğrultusunda istemin kabulüne karar verildiği görülmektedir.
+Somut olayda, tazminat talebine konu itirazın dayanağı olan 09.08.2012 tarihli 1. haciz ihbarnamesinde alacak miktarı 32.070,20 TL olarak bildirilmiş, mahkemece alınan 24.04.2014 ve 04.07.2014 tarihli bilirkişi raporlarında ise, haciz ihbarnamesine itiraz tarihi olan 17.08.2012 tarihi itibari ile 3. kişinin, takip borçlusuna 39.329 TL borçlu bulunduğu tespit edilmiş olup, mahkemece bu miktar üzerinden tazminata hükmedilmiştir.
+İİK'nun 89/4. maddesine dayalı tazminat talebi haksız fiile dayandığından, hükmedilecek tazminat miktarı da alacaklının uğradığı zarar kadar olmalıdır. Bu nedenle tazminat miktarı, haciz ihbarnamesi ile 3. kişiden istenen miktarı aşmamalıdır.
+Bu durumda, mahkemece, 09.08.2012 tarihli haciz ihbarnamesinde yazılı miktarı aşar şekilde tazminata hükmedilmesi isabetsiz olup, hükmün bu nedenle bozulması gerekirken, Dairemizce onandığı anlaşılmakla 3. kişinin karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ : Davalı.... Ltd. Şti.'nin karar düzeltme isteminin kısmen kabulü ile Dairemizin 16.06.2015 tarih, 2015/5256 – 16879 sayılı onama ilamının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 08/03/2016 gününde oybirliğiyle karar verildi.
