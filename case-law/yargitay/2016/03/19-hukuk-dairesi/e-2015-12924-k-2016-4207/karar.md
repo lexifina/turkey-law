@@ -1,0 +1,16 @@
+19. Hukuk Dairesi 2015/12924 E. , 2016/4207 K.
+
+"İçtihat Metni"
+Y A R G I T A Y İ L A M I
+MAHKEMESİ : ...Asliye Ticaret Mahkemesi
+TARİHİ : 02/07/2015
+NUMARASI : 2014/214-2015/531
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili banka ile dava dışı asıl borçlu arasında imzalanan kredi sözleşmesine davalının kefil olduğunu ve borcun ödenmemesi üzerine yapılan icra takibine itiraz ettiğini belirterek, itirazın iptaline ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkiline ihtarnamenin tebliğ edilmediğini, takipte talep edilen business kart alacağı ile ilgili sözleşmede hüküm bulunmadığını, faizin fahiş olduğunu savunarak davanın reddini istemiştir.
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, borcun 12.448,06 TL olduğu, davacının takipte 12.438,72 TL talep ettiği gerekçesiyle taleple bağlı kalınarak davanın kabulüne ve icra inkar tazminatına karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan ve yerinde görülmeyen diğer temyiz itirazlarının reddi gerekmiştir.
+2-Davacı banka ile dava dışı asıl borçlu şirket arasında imzalanan genel kredi sözleşmesine davalı müteselsil kefil olmuştur. Kredi sözleşmesinden kaynaklı borcun ödenmemesi üzerine davacı banka tarafından borçlulara gönderilen hesap kat ihtarı davalıya tebliğ edilememiştir. İİK'nun 68/b maddesi “Borçlu cari hesap veya kısa, orta ve uzun vadeli kredi şeklinde işleyen kredilerde krediyi kullandıran taraf, krediyi kullanan tarafın kredi sözleşmesinde belirttiği adresine, borçlu cari hesap sözleşmesinde belirtilen dönemleri veya kısa, orta, uzun vadeli kredi sözleşmelerinde yazılı faiz tahakkuk dönemlerini takip eden onbeş gün içinde bir hesap özetini noter aracılığı ile göndermek zorundadır. Sözleşmede gösterilen adresin değiştirilmesi, yurt içinde bir adresin noter aracılığıyla krediyi kullandıran tarafa bildirilmesi halinde sonuç doğurur; yeni adresin bu şekilde bildirilmemesi halinde hesap özetinin eski adrese ulaştığı tarih tebliğ tarihi sayılır.” hükmünü içermektedir. İİK'nun 68/b maddesi sadece sözleşmedeki asıl borçlu yönünden uygulanabilir, davalı kefil yönünden uygulanamaz. Bu nedenle davalıya gönderilen hesap kat ihtarının iade edildiği tarihe göre temerrüt tarihinin tespiti yerinde değildir. Davalıya davacının hesap kat ihtarı usulüne uygun olarak tebliğ edilemediğinden davalının temerrüdünün icra takip tarihi itibariyle oluştuğunun kabul edilerek borç miktarının hesaplanması gerekirken mahkemece yazılı şekilde karar verilmesi doğru görülmemiş, hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 08/03/2016 gününde oybirliğiyle karar verildi.
