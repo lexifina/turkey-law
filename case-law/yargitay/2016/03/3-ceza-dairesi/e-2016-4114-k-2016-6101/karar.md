@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2016/4114 E. , 2016/6101 K.
+
+"İçtihat Metni"
+Silahla yaralama suçundan sanık ...’ın, 5237 sayılı Türk Ceza Kanunu’nun 86/2 ve 86/3-e maddeleri uyarınca 6 ay hapis cezası ile cezalandırılmasına dair ... Asliye Ceza Mahkemesinin 07/11/2014 tarihli ve 2014/579 esas, 2014/104 sayılı kararına karşı Adalet Bakanlığı'nın 07.12.2015 tarih ve 2015/25632 – 80626 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 22.01.2016 tarih ve 2015/406273 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+5271 sayılı Ceza Muhakemesi Kanunu’nun 193. maddesinde yer alan, “(1) Kanunun ayrık tuttuğu hâller saklı kalmak üzere, hazır bulunmayan sanık hakkında duruşma yapılmaz. Gelmemesinin geçerli nedeni olmayan sanığın zorla getirilmesine karar verilir. (2) Sanık hakkında, toplanan delillere göre mahkûmiyet dışında bir karar verilmesi gerektiği kanısına varılırsa, sorgusu yapılmamış olsa da dava yokluğunda bitirilebilir.” şeklindeki düzenlemeye aykırı biçimde, sanığın savunması alınmadan mahkumiyet kararı verilmesinde; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; ... Asliye Ceza Mahkemesinin 07/11/2014 tarihli ve 2014/579 esas, 2014/104 sayılı kararının 5271 sayılı CMK'nin 309/4.maddesi gereğince kanun yararına BOZULMASINA; müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 08.03.2016 gününde oybirliğiyle karar verildi.
