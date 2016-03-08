@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2016/4670 E. , 2016/6695 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 02/04/2015 tarih, 2014/32929-2015/445 sayılı daire ilamının müddeti içinde tashihen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Dairemizin 10.11.2015 tarih ve 2015/22876 Esas, 2015/27620 Karar sayılı geri çevirme kararı ile, borçlu vekilinin karar düzeltmeye cevap dilekçesindeki, alacaklının karar düzeltme tarihinde ölü olduğu beyanı karşısında, alacaklının nüfus kaydı ve veraset ilamına dair bilgi ve belgelerin mirasçılarına ait vekaletnamelerle birlikte gönderilmesi için mahkeme dosyası mahalline geri çevrilmiş, ancak mahkemece geri çevirme kararının alacaklı vekiline tebliği ile yetinilerek Dairemizin geri çevirme kararının gereği yerine getirilmemiştir.
+Borçlu vekilinin karar düzeltmeye cevap dilekçesi ve alacaklı vekilinin 01.02.2016 havale tarihli dilekçesi kapsamına göre; alacaklının karar düzeltme dilekçesinin verildiği tarihte ölü olduğu ve alacaklı vekiline mirasçılarca verilmiş bir vekaletname bulunmadığı anlaşıldığından, mahkemece Dairemizin 02.4.2015 tarih ve 2014/32929 Esas, 2015/8214 Karar sayılı onama ilamının alacaklı ... mirasçılarına tebliğ edilip karar düzeltme süresi geçtikten sonra gönderilmesi için dosyanın mahalline ikinci kez GERİ ÇEVRİLMESİNE, 08.03.2016 gününde oybirliğiyle karar verildi.
