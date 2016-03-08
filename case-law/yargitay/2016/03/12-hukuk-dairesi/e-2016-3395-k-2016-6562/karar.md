@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/3395 E. , 2016/6562 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 27.10.2015 tarih ve 2015/22799-25987 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair karar düzeltme nedenleri yerinde değil ise de;
+İİK'nun 134/8. maddesinde; "İhalenin feshini şikayet yolu ile talep eden ilgili, vaki yolsuzluk neticesinde kendi menfaatlerinin muhtel olduğunu ispata mecburdur" düzenlemesi yer almaktadır.
+Somut olayda, 321.708.- TL muhammen bedelli taşınmazın 345.000.- TL'ye satıldığı ve dolayısıyla satış bedelinin, taşınmazın muhammen bedelinin üzerinde olduğu, mahkemece de Dairemiz bozma ilamına uyularak bu nedenden şikayetin reddine karar verildiği anlaşılmaktadır.
+Ancak, ihalenin feshi isteminin İİK'nun 134/8. maddesi uyarınca şikayetçinin menfaatinin muhtel olmaması nedeniyle reddi halinde işin esasına girilmemiş olacağından aynı maddenin 2. fıkrasında öngörülen para cezasının tatbik imkanı bulunmamaktadır. Bu durumda mahkemece, borçlunun para cezasına mahkum edilmesi isabetsiz olup, kararın belirtilen nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, Dairemizce mahkeme kararının düzeltilerek onanması yerine doğrudan onandığı anlaşılmakla, borçlunun karar düzeltme isteminin kısmen kabulü gerekmiştir.
+SONUÇ : Borçlunun karar düzeltme isteminin kısmen kabulü ile Dairemizin 27.10.2015 tarih ve 2015/22799 E.- 2015/25987 K. sayılı onama ilamının kaldırılmasına.... İcra Hukuk Mahkemesi'nin 10.06.2015 tarih ve 2015/45 E.- 69 K. sayılı kararının hüküm bölümünün para cezasına ilişkin 2. bendinin tamamının karar metninden çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), 08.03.2016 gününde oybirliğiyle karar verildi.
