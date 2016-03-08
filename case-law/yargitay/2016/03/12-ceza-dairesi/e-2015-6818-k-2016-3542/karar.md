@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/6818 E. , 2016/3542 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 50/1-a, 52/2-4. maddeleri gereğince mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine ancak,
+1-5271 sayılı CMK’nın 5728 sayılı Kanunun 562. maddesiyle değişik 231. maddesindeki “hükmün açıklanmasının geri bırakılması”na ilişkin düzenlemenin sanık hakkında uygulanıp uygulanmamasına karar verilirken, dosyaya yansıyan bilgi ve kanıtlar birlikte ve isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle takdir hakkının kullanılması gerektiği; somut olayda, pişmanlığını ve üzüntüsünü dile getiren, atılı suçu ikrar eden, sabıkası bulunmayan, dava konusu olay haricinde dosyaya olumsuz bir hali yansımayan ve lehe olan yasa hükümlerinin uygulanmasını talep eden sanık hakkında, “suçun işlenmesi ve yargılama sürecindeki davranışlarından anlaşılan eğilimleri gözetilerek hükmün açıklanmasının geri bırakılması halinde ileride suç işlemekten çekineceği yönünde kanaat oluşmadığı” şeklindeki yetersiz gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2-Sanık hakkında tayin edilen adli para cezasının taksitlerinden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtaratı ile yetinilmesi gerekirken, “taksitlerden birinin süresinde ödenmemesi halinde kalan cezasının tamamının toptan tahsiline, ödenmeyen para cezası bulunduğunda hapis cezası olarak infazına” karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 08.03.2016 tarihinde oybirliğiyle karar verildi.
