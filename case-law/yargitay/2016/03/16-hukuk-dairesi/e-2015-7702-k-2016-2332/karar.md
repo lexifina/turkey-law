@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/7702 E. , 2016/2332 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında...Köyü çalışma alanında ve davacıya ait 134 ada 6 parsel sayılı taşınmazın sınırında bulunan taşınmaz, paftasında yol olarak gösterilerek tespit harici bırakılmıştır. Davacı ..., taşınmazın bir bölümünün gerçekte yol olmadığı, kendisine ait 134 ada 6 parsel sayılı taşınmazın devamı niteliğinde olduğu iddiasıyla ve adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve fen bilirkişi raporunda (A) harfi ile gösterilen 38,97 metrekarelik bölüm ile (B) harfi ile gösterilen 19,65 metrekarelik bölümün fındık bahçesi niteliği ile davacı adına tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dava, tespit harici yol olarak bırakılan taşınmazın kazandırıcı zamanaşımı zilyetliği sebebiyle tescili istemine ilişkindir. Kadastro sırasında tescil harici bırakılan dava konusu yerler hakkında 4721 sayılı TMK'nın 713/4-5 maddeleri gereğince gerekli yerel ve gazete ilanlarının yapılması gerekmekte olup, somut olayda mahkemece bu ilanların yapılmadığı anlaşılmaktadır. O halde TMK 713/4-5 maddeleri gereğince yasal ilanlar yapılarak itiraz süresi beklenmeli, bundan sonra tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmelidir. Belirtilen hususlar göz ardı edilerek yazılı şekilde hüküm kurulması isabetsiz olup, temyiz itirazları açıklanan nedenlerle yerinde bulunduğundan kabulüyle hükmün BOZULMASINA, bozma nedenine göre diğer hususların şimdilik incelenmesine yer olmadığına, 08.03.2016 gününde oybirliğiyle karar verildi.
