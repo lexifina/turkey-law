@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/2036 E. , 2016/2294 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 379 ada 2 parsel sayılı 1.719,14 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit edilmiştir. Davacı ..., hibe ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazın adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 379 ada 2 parsel sayılı taşınmazın davalı adına yapılan tespitinin iptali ile, miras payları oranında muris ... mirasçıları adına tesciline, beyanlar hanesine 17.05.2014 tarihli fen raporunda gösterilen 1 nolu zeytin ağacının ...'a, 3 nolu zeytin ağacının ....'a, 4 nolu zeytin ağacının..... mirasçılarına, 5 nolu zeytin ağacının ...'a, 6 nolu zeytin ağacının ....e, 5-6 yaşlarındaki zeytin ağaçlarının ...'a ait olduğunun şerh verilmesine karar verilmiş; hüküm, davalı ... vekili ve davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye ve nispi temyiz karar harçlarının temyiz edenlerden alınmasına, 07.03.2016 gününde oybirliği ile karar verildi.
