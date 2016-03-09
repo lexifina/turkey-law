@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2015/1923 E. , 2016/7370 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı ile 02.05.2011 tarihli ücret sözleşmesi imzaladığını, ... İş Mahkemesinde işe iade davası açtığını, davanın aleyhe sonuçlandığını, mahkemeye süre tutum dilekçesi verdiğini ve temyiz dilekçesini de davalının onayına sunduğunu ancak 31.05.2012 tarihinde davalının kendisini azlettiğini ve vekalet ücretini de ödemediğini bu nedenle icra takibibi başlattığını, davalının takibe haksız olarak itiraz ettiğini ileri sürerek, itirazın iptali ile icra inkar tazminatına hükmedilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulü ile; davalının .... İcra Müdürlüğünün 2012/14120 takip sayılı dosyasına yaptığı itirazın kısmen iptali ile 1.320,00 TL asıl alacak yönünden ve bu miktara yıllık % 9 oranını aşmamak üzere yasal faiz uygulanmak üzere takibin devamına, fazlaya ilişkin isteğin reddine, takdiren % 20 oranında 264,00 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine, davalının kötü niyet tazminatı isteğinin koşulları oluşmadığından reddine karar verilmiş, hüküm taraflarca temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının temyiz itirazlarının reddine karar vermek gerekmiştir.
+2- 14.7.2004 günlü ve 5219 sayılı yasa ile HUMK.nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL, 5236 sayılı yasanın 19. maddesi uyarınca karar tarihi itibariyle 1.1.2014 tarihinden itibaren 1.890,00 TL.ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Davalı tarafından temyiz edilen bölüm karar tarihi itibariyle 1.890,00 TL.yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427.maddesinin 2.fıkrası gereğince davalının temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin davalı temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+3-Yukarıda 1.bentte açıklanan nedenlere göre davacının tüm temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, ikinci bentte açıklanan nedenlerle davalının temyiz dilekçesinin REDDİNE, aşağıda dökümü yazılı 4,00 TL kalan harcın temyiz eden davacıdan alınmasına, peşin alınan 25,20 TL harcın istek halinde temyiz eden davalıya iadesine, 09/03/2016 gününde oybirliğiyle karar verildi.
