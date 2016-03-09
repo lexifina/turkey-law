@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2015/5573 E. , 2016/3445 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK (AİLE) MAHKEMESİ
+Taraflar arasında görülen eşya alacağı davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hükmün, süresi içinde davalı vasisi tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 1.649.70 TL bakiye temyiz harcının temyiz edene yükletilmesine, 09.03.2016 günü oybirliğiyle karar verildi.
