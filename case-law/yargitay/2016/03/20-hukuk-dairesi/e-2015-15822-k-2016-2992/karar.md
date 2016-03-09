@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2015/15822 E. , 2016/2992 K.
+
+"İçtihat Metni"MAHKEMESİ : ... ... İcra Mahkemesi
+Taraflar arasındaki davada ... ... İcra Mahkemesi ve ......İcra Mahkemesince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dava, icra memur muamelesini şikayet istemine ilişkindir.
+... ... İcra Mahkemesince, ....... İcra Müdürlüğünün 2013/587 talimat sayılı dosyasının talimat dosyası olduğu, satışın durdurulmasına ilişkin şikayetlerin asıl takibin yapıldığı icra dairesinin bağlı olduğu icra mahkemesinden istenebileceği, talimat icra dairesinin bağlı olduğu icra mahkemesinden istenmesinin usûl ve kanuna aykırı olduğu gerekçesiyle yetkisizlik kararı vermiştir.
+......İcra Mahkemesi ise, talimat icrası olan dosyada ... .... İcra Müdürlüğünün bağlı bulunduğu ... .. İcra Mahkemesinin yetkili olduğundan bahisle yetkisizlik kararı vermiştir
+İİK'nın 4. maddesi gereğince, takip hangi icra dairesinden başlamış ise bu takiple ilgili itiraz ve şikayetler, takibin yapıldığı yer icra müdürlüğünün bağlı olduğu icra mahkemesinde çözümlenir. Bu husus, kamu düzenine ilişkin, kesin yetki niteliğindedir. Kanunda, koşulları oluşması halinde İİK'nın 79 ve 360. maddeleri bu husustaki (yetki ile ilgili) istisnaları düzenler.
+İİK'nın 79. maddesi gereğince haczolunacak malların başka bir yerde bulunması halinde icra dairesi, malların bulunduğu yer icra dairesine talimat yazarak haczin yapılmasını ister. Bu halde, hacizle ilgili şikayetler kendisine talimat yazılan icra dairesinin bağlı bulunduğu icra mahkemesince çözümlenir. Anılan husus, kesin yetki kuralı olup mahkemece re'sen uygulanmalıdır. Ancak, talimat yazısı (borçluya ait menkul ve gayrimenkul malları ile 3. kişilerdeki hak ve alacakların) haczi yönünde ve (genel nitelikli) olmayıp da belli bir malın haczini isteyen (nokta haczi) biçiminde yazılmış ise, bu halde anılan hacizle ilgili şikayet, talimatı yazan icra dairesinin bağlı olduğu icra mahkemesince incelenir. Bir başka deyişle böyle hallerde İİK'nın 79. maddesi uygulanamaz.
+Somut olayda ... ...İcra Dairesi tarafından ......İcra Dairesine yazılan borçluya ait taşınır ve taşınmaz mallar ile üçüncü kişiler üzerindeki hak ve alacakların haczi yönünde genel nitelikli olup, belli bir malın haczini isteyen nokta haczi biçiminde yazılmış bir talimat değildir. Sözkonusu şikayeti inceleme yetkisi İİK'nın 79. maddesi gereğince talimat icra dairesinin bağlı olduğu ... ...İcra Mahkemesine aittir. O halde uyuşmazlığın ......İcra Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ:Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince ......İcra Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 09/03/2016 gününde oy birliğiyle karar verildi.
