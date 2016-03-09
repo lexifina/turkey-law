@@ -1,0 +1,7 @@
+21. Ceza Dairesi 2016/1397 E. , 2016/2181 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik suçundan sanık hakkında yapılan yargılama sonucunda; atılı suçtan sanığın mahkumiyetine ilişkin ....... Ağır Ceza Mahkemesince verilen .....tarih ve ...... Esas-Karar sayılı hükmün sanık müdafiinin temyizi üzerine Dairemizin ..... gün, ..... Esas ve .....Karar sayılı ilamıyla verilen onama kararına karşı Yargıtay Cumhuriyet Başsavcılığı’nın yaptığı itiraz üzerine, 05.07.2012 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 6352 sayılı Yasa’nın 99. maddesi ile değişik 5271 sayılı CMK'nun 308. maddesi uyarınca dosya dairemize gönderilmekle gereği görüşüldü:
+Dosya içeriği ve Dairemizin kararındaki gerekçeye göre Yargıtay Cumhuriyet Başsavcılığı’nın itirazları yerinde görülmediğinden KARARIN DÜZELTİLMESİNE YER OLMADIĞINA, 6352 sayılı Yasa ile değişik 5271 sayılı CMK'nun 308/3. maddesi uyarınca itiraz konusunda karar verilmek üzere dosyanın Yargıtay Ceza Genel Kurulu’na gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 09.03.2016 gününde ........ karşıoyu nedeniyle oyçokluğuyla karar verildi
+
+Dairemizin ..... gün ...... Esas, ..... Karar sayılı kararının muhalefet gerekçesinde ayrıntılı olarak bildirdiğim nedenlerle Yargıtay Cumhuriyet Başsavcılığı'nın itirazlarının kabulü ile sanık hakkındaki mahkumiyet hükmünün onanması gerektiği düşüncesiyle sayın çoğunluğun kararın düzeltilmesine yer olmadığına ilişkin kararına katılamıyorum.
