@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/31076 E. , 2016/6879 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte, borçluların yasal süre içerisinde icra mahkemesine yaptıkları başvuruda, İİK'nun 168/5. maddesine dayalı olarak borca itiraz ettikleri, mahkemece, itirazın reddine karar verildiği görülmektedir.
+Borca itiraz hakkında uygulanması gereken İİK.'nun 169/a maddesinin 6. fıkrasında borca itirazın esasa ilişkin nedenlerle reddi halinde takibin muvakkaten durdurulmuş olması koşuluyla alacaklının isteği üzerine borçlunun takip konusu alacağın yüzde yirmisinden aşağı olmamak üzere tazminata mahkum edileceği hükme bağlanmıştır.
+Somut olayda, takibin muvakkaten durdurulmasına karar verilmediği halde, mahkemece, itirazı reddedilen borçluların yukarıda açıklanan yasal düzenlemeye aykırı şekilde tazminatla sorumlu tutulmaları isabetsiz olup; hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Borçluların temyiz itirazlarının kısmen kabulü ile...İcra Hukuk Mahkemesi'nin 04/06/2015 tarih ve 2015/20 E.-396 K. sayılı kararının hüküm bölümünde yer alan ''tazminata'' ilişkin 2. bendinin karar metninden tamamen çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 09.03.2016 gününde oybirliğiyle karar verildi.
