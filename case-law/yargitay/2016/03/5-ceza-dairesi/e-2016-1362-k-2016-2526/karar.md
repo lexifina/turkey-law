@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/1362 E. , 2016/2526 K.
+
+"İçtihat Metni"
+
+Kasten yaralama suçundan sanık ....'nın yapılan yargılanması sırasında; ... Ağır Ceza Mahkemesiyle ..... Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamelerde olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmakla birlikte, .....Ağır Ceza Mahkemesindeki dava dosyasının karara bağlanmış olması, bu dosyadaki bilgi ve belgelerden de yararlanarak ayrı yargılama yaparak hüküm verme olanağının bulunması karşısında, davaların birlikte yürütülmesinde zorunluluk görülmediğinden,.... Ağır Ceza Mahkemesinin 2014/125 Esas sayılı dava dosyası ile .... Asliye Ceza Mahkemesinin 2014/446 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine,... Asliye Ceza Mahkemesinin 2014/446 Esas sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/03/2016 tarihinde oybirliğiyle karar verildi.
