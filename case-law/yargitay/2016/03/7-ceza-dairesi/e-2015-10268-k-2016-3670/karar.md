@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2015/10268 E. , 2016/3670 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasa'ya Muhalefet
+HÜKÜM : Beraat, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Suçun niteliğine göre, suçtan doğrudan zarar görmeyen gümrük idaresinin hükmü temyize hakkı bulunmadığından, gümrük idaresi vekilinin temyiz isteğinin 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 317.maddesi uyarınca REDDİNE,
+II-Katılan ... vekilinin temyiz itirazlarının incelenmesinde ise,
+Arama kararına istinaden kargo aktarma merkezinde yapılan aramada, alıcısı sanık ... olan ve içerisinde 21 karton bandrolsüz ve kaçak sigara bulunan kolinin ele geçirildiği, kargo görevlisi olan sanık ...'in ise bu koliyi bilerek kabul ettiği, bu suretle sanıkların 4733 sayılı Yasa'ya muhalefet suçunu işledikleri iddiası ile açılan davanın yargılaması sonucunda, sanıkların beraatine karar verilmiş ise de,
+UYAP kayıtları da dikkate alınarak yapılan incelemede, kargo şubesi görevlisi olan sanık ... hakkında, temyiz incelemesine esas bu davaya konu suç ile benzer mahiyette başka dosyaların da bulunduğu anlaşılmakla;
+Sanık ...'in içerisinde dava konusu bandrolsüz ve kaçak sigaraların bulunduğu kargonun bu özelliğini bilerek kargoyu kabul edip etmediğinin ve her iki sanığın suç kastı ile hareket edip etmediklerinin belirlenmesi ile delillerin birlikte değerlendirilmesi ve maddi gerçeğin ortaya çıkartılması bakımından fayda ve gerek bulunduğundan, sanık ... hakkında temyiz incelemesine esas bu davaya konu suç ile benzer mahiyette başka dosyaların bulunup bulunmadığının araştırılması, var ise adı geçen sanık ve sanık ... haklarındaki diğer dosyalar getirtilip incelenerek özetlerinin duruşma tutanağına geçirilmesi, icap etmekte ise dosyaların birleştirilmesi;
+4925 sayılı Karayolu Taşıma Kanunu'nun "kargo" ve "kargo işletmecisi" kavramlarının tanımlarına yer veren 3. maddesi; Karayolu Taşıma Yönetmeliğinin "kargo tasnif ve aktarma merkezi", "mesleki yeterlilik", "mesleki yeterlilik belgesi", "mesleki yeterlilik eğitimi", "sevk irsaliyesi" ve "taşıma senedi" kavramlarının tanımlarına yer veren
+4. maddesi, "Taşıma işlerinde istihdam edilenlerin hakları ve sorumlulukları" başlıklı 34. maddesinin 1 ve 2. fıkraları, "Gönderenin, yolcunun, şoför ve diğer personelin sorumluluğu" başlıklı 45. maddesinin 2, 3 ve 4. fıkraları hükümleri de gözetilerek, kargo şubesince, dava konusu eşyanın içerisinde bulunduğu kolinin teslim alınması ve gönderilmesi işlemlerinin mevzuata uygun ve denetime imkan verir şekilde yapılıp yapılmadığının araştırılması ve karar yerinde tartışılması;
+Ortaya çıkacak duruma göre gerektiğinde TCK'nun 43. maddesi hükmü de gözetilerek sanıkların hukuki durumunun tayin ve takdiri yerine, eksik araştırma sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan ... vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 09/03/2016 gününde oybirliğiyle karar verildi.
