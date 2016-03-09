@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2015/6985 E. , 2016/2208 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında, mağdur ...'a ait nüfus cüzdanında bulunan fotoğrafı sökerek kendi fotoğrafını yapıştırdığı, bu şekilde resmi belgede sahtecilik suçunu işlediği iddiasıyla açılan kamu davasında; UYAP üzerinde yapılan araştırmada, sanık hakkında resmi belgede sahtecilik suçundan, suç tarihi 13.11.2009 olan...Asliye Ceza Mahkemesi'nin 2014/648 Esas ve ... Asliye Ceza Mahkemesi'nin 2011/324 Esas sayılı dosyalarında da yargılamaların devam ettiği anlaşıldığından, mükerrer yargılamanın önlenmesi açısından, bahsi geçen kamu davaları ile ilgili dosyaların getirtilip, incelenerek özetinin duruşma tutanağına geçirilmesi, birleştirme olanağının bulunması halinde kamu davalarının birleştirilmesi, aksi takdirde bu davayı ilgilendiren delillerin onaylı örneklerinin dosyaya intikalinin sağlanması, denetime olanak verecek şekilde dosya arasında bulundurulması ve belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri hakime ait olduğu cihetle, suça konu sahte belge aslının duruşmaya getirtilip incelenmek suretiyle özelliklerinin duruşma tutanağına yazılması, aldatıcı nitelikte olup olmadığının kararda tartışılması ve denetime imkan verecek şekilde dosya içine konulması, toplanan tüm deliller birlikte değerlendirilip sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik incelemeye dayanarak yazılı şekilde resmi belgede sahtecilik suçundan hüküm kurulması,
+Kabule göre de;
+T.C. Anayasa Mahkemesi'nin, TCK’nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 09.03.2016 gününde oybirliği ile karar verildi.
