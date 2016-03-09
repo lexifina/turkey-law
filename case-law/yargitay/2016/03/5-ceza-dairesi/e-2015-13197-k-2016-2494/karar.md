@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2015/13197 E. , 2016/2494 K.
+
+"İçtihat Metni"
+Banka veya kredi kartının kötüye kullanılması suçundan sanık ...'in yapılan yargılanması sırasında; ... Asliye Ceza Mahkemesiyle .... Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamelerde olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, .... Asliye Ceza Mahkemesinin 2010/464 Esas sayılı dava dosyası ile .... Asliye Ceza Mahkemesinin 2014/569 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın .... Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/03/2016 tarihinde oybirliğiyle karar verildi.
