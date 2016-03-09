@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/530 E. , 2016/2496 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma, resmi belgede sahtecilik ve terörizmin finansmanının önlenmesi hakkındaki kanununa muhalefet suçlarından sanıklar ... ve suç ortaklarının yapılan yargılanmaları sırasında;... Ağır Ceza Mahkemesiyle....Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamelerde olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden,... Ağır Ceza Mahkemesinin 2015/263 Esas sayılı dava dosyası ile ... Ağır Ceza Mahkemesinin 2014/215 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE,... Ağır Ceza Mahkemesinin 2015/263 Esas sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın ... Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/03/2016 tarihinde oybirliğiyle karar verildi.
