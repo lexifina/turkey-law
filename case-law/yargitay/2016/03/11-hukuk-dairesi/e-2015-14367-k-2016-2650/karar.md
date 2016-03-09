@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2015/14367 E. , 2016/2650 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada.... Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 10/03/2014 tarih ve 2013/138-2014/82 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakim... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili şirkette çalışan dava dışı işçi....’ın iş yerinde geçirdiği iş kazası sonucunda malul kaldığını, müvekkili şirket iş yerinin davalı şirket nezdinde işveren mali sorumluluk sigorta poliçesiyle sigortalı olduğunu, işçinin tüm tedavi giderlerinin müvekkili tarafından karşılandığını, ancak davalı şirketin ödeme yapmadığını ileri sürerek, şimdilik 7.500,00 TL’nin avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiş; ıslahla talebini 8.386,00 TL yükseltmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, tüm dosya kapsamı ve uyulan bozma ilamı doğrultusunda, meydana gelen kazada işverenin %70 oranında kusurlu olduğu, kazanın işverenin sorumluluk sigortası genel şartlarının 1.maddesi kapsamında bulunduğu, işveren tarafından yapılan ödemenin 8.386,73 TL'lik kesimi yönünden davalı ... şirketinin davacı şirkete karşı sorumlu olduğu, davacının 5 günlük süre içerisinde ihbarda bulunmamasının zararın artmasına bir sebebiyet vermediği gerekçesi ile davanın kabulüne, 8.386,00 TL'nin 24/02/2010 temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 429,59 TL temyiz ilam harcının temyiz edenden alınmasına, 09/03/2016 tarihinde oybirliğiyle karar verildi.
