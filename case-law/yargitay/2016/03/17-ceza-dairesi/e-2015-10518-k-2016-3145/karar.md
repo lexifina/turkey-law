@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2015/10518 E. , 2016/3145 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+1-Anayasa'nın 141 ve 5271 sayılı CMK'nın 34, 230 ve 289. maddeleri uyarınca mahkeme kararlarının denetimine imkan verecek şekilde açık ve gerekçeli olması, gerekçe bölümünde mevcut delillerin tartışılması, değerlendirilmesi, reddedilen veya kanıtlama yönünden üstün tutulan delillerin neler olduğu ve nedenlerinin gösterilmesi, delillerle sonuç arasında bağ kurulması, bir başka deyişle eldeki delillerle neden bu sonuca varıldığının anlatılması gerektiği, tüm bunların ışığında ulaşılan kanaat, sanığın suç oluşturduğu kabul edilen eylemi, bunun yasal unsurları ve nitelendirmesi, uygulanacak kanun maddesi ve CMK’nın 230 maddesinde belirtilen diğer unsurların bulunması gerektiği gözetilmeden 02/07/2009 günlü hükmün açıklanmasının geriye bırakılmasına dair karara atıfta bulunularak gerekçesiz hüküm kurulması,
+2-Hakkındaki hükmün açıklanması geri bırakılan sanığın, denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülükleri yerine getirmemesi halinde, CMK’nın 231/11. maddesi uyarınca, hakkındaki hüküm ilk şekliyle açıklanır. Açıklanan bu hükümdeki hukuka aykırılıklar, temyiz veya kanun yararına bozma yoluyla Yargıtayca yapılacak inceleme sonucunda giderilir.
+Denetim süresi içinde kasten yeni bir suç işleyen veya denetimli serbestlik tedbirine ilişkin yükümlülükleri yerine getirmeyen sanık hakkındaki açıklanması geri bırakılan hükümde kural olarak mahkemece bir değişiklik yapma imkanı bulunmamaktadır.
+Hakkındaki hükmün açıklanması geri bırakılan ve denetimli serbestlik tedbirine ilişkin yükümlülükleri yerine getiremeyen sanık bakımından ise, yerine getirememe sebebi başta olmak üzere durumu değerlendirilip cezanın bir kısmının infaz edilmemesine, hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine ilişkin yeni bir hüküm kurulabilir.
+Somut olayda, denetim süresi içerisinde kasten yeni bir suç işlediği anlaşılan sanık hakkındaki hükmün açıklanması ile yetinilmesi yerine, CMK'nın 231/11. maddesine aykırılık oluşturacak şekilde TCK'nın 168/1. maddesi uygulanmamak suretiyle hükmün değiştirilmesi,
+3-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'ün temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 09.03.2016 tarihinde oybirliğiyle karar verildi.
