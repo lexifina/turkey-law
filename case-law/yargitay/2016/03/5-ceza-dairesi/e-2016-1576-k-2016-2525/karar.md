@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/1576 E. , 2016/2525 K.
+
+"İçtihat Metni"
+
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanıklar .... ve ....'in yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmakla birlikte, ... Ağır Ceza Mahkemesindeki dava dosyasının karara bağlanmış olması, bu dosyadaki bilgi ve belgelerden de yararlanarak ayrı yargılama yaparak hüküm verme olanağının bulunması karşısında, davaların birlikte yürütülmesinde zorunluluk görülmediğinden, ... Ağır Ceza Mahkemesinin 2014/318 Esas sayılı dava dosyası ile ... Ağır Ceza Mahkemesinin 2012/81 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, ...Ağır Ceza Mahkemesinin 2014/318 Esas, 2015/312 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/03/2016 tarihinde oybirliğiyle karar verildi.
