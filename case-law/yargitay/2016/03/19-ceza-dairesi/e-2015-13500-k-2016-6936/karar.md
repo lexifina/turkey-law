@@ -1,0 +1,12 @@
+19. Ceza Dairesi 2015/13500 E. , 2016/6936 K.
+
+"İçtihat Metni"MAHKEMESİ : Sulh Ceza Mahkemesi
+SUÇ : 6222 Sayılı Kanuna Aykırılık
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-CMK'nın 195. maddesine uygun şekilde ihtarda bulunulmadan sanığın yokluğunda karar verilmesi,
+2-Kabule göre de;
+a) 6222 sayılı Sporda Şiddet ve Düzensizliğinin Önlenmesine Dair Kanun’un 18.maddesinin 3,4,5,8,9. fıkraları ile Sporda Şiddet ve Düzensizliğin Önlenmesine Dair Kanunun Uygulanmasına İlişkin Yönetmeliğin 22/1-b maddesinde yer alan " (1) Müsabakaları seyirden yasaklanma tedbirine ilişkin usul ve esaslar şunlardır: .....b) Kanun kapsamında haklarında soruşturma başlatılan kişilerle ilgili gerekli işlemler yapıldıktan sonra ilgililer hakkında genel kolluk tarafından resen müsabakaları seyirden yasaklanma tedbiri uygulanarak düzenlenen form ilgili spor güvenlik birimine gönderilir." hükmü ile Anayasa Mahkemesi'nin 18/02/2015 tarih ... E. ... K. sayılı, 13/11/2014 tarih ... E. ... K. sayılı,11/09/2014 tarih ... E. ... K. sayılı kararları karşısında, 08/12/2012 tarihinde ... – ... futbol takımları arasında yapılan spor müsabakası sırasında sanığın stadyum içerisinde 6222 sayılı Kanun'un 14/1 maddesi kapsamında hakaret içeren tezahürat eylemi sonrası başlatılan soruşturma gereğince kolluk tarafından spor müsabakalarını seyirden yasaklama tedbiri uygulanmasında hukuka aykırılık bulunmadığı ve bu tedbirin gereklerine uymayan sanığın eyleminin isnat olunan suçu oluşturduğu gözetilmeden; sanığın mahkumiyeti yerine yasal olmayan ve yerinde görülmeyen gerekçeyle yazılı şekilde beraat kararı verilmesi,
+b)Gerekçeli karar başlığında suç tarihinin son müsabaka tarihi olan "24.03.2013" yerine "10.03.2013" olarak gösterilmesi,
+Kanuna aykırı ve O Yer Cumhuriyet Savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye aykırı olarak HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 09/03/2016 tarihinde oybirliğiyle karar verildi.
