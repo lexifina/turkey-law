@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2015/15365 E. , 2016/2991 K.
+
+"İçtihat Metni"
+MAHKEMESİ :..........Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı ......... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, 09.09.2014 tarihinde davalı ...’ye ait, sürücü ... idaresindeki araç ile kırmızı ışıkta bekleyen müvekkiline ait araca arkadan çarparak hasar verdiğini, fazlaya ilişkin haklarını saklı tuttuğunu belirterek, araç değer kaybı için 750,00 TL, ikame araç bedeli için 250,00 TL olmak üzere toplam 1.000,00 maddi tazminatın kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müteselsilen tahsilini istemiş, 07.04.2015 ıslah dilekçesi ile istemini araç değer kaybı için 3.500,00 TL, ikame araç bedeli için 1.500,00 TL’ye ıslah etmiştir.
+Davalılar vekilleri, davanın reddini istemiştir.
+Mahkemece iddia, savunma ve toplanan kanıtlara göre; davanın kabulü ile araç değer kaybı için 3.500,00 TL, ikame araç bedeli için 1.500,00 TL olmak üzere toplam 5.000,00 TL‘nin 09.09.2014 kaza tarihten itibaren işleyecek yasal faiziyle birlikte davalılardan müteselsilen tahsiline karar verilmiş; hüküm, davalı ...... vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı ......... vekilinin yerinde görülmeyen aşağıdaki bendin dışında kalan diğer temyiz itirazları reddedilmiştir.
+2-Dava, trafik kazası nedeniyle araçta meydana gelen değer kaybı ve ikame araç bedelinin tazmini istemine ilişkindir.
+Hükme esas alınan 23.03.2015 havale tarihli bilirkişi raporunda, araç hasar miktarı, marka, model, kilometresi gibi kriterlere göre araçtaki değer kaybının 3.500,00 TL olduğu belirtilmiştir. Oysa davacının talep ettiği değer kaybı zararı belirlenirken yapılması gereken, aracın kaza tarihi itibariyle serbest piyasa koşullarına göre hasarsız haldeki 2. el değerinin belirlenmesi ve aracın tamir edilmesinden sonra, aracın yaşı, hasar miktarı ve hasarlı kısımların özelliği dikkate alındığında yine serbest piyasa koşullarında 2. el değerinde ne kadarlık bir azalma olacağının belirlenmesinden ibarettir. Bu durumda mahkemece, yukarıda açıklanan ilkeler ışığında araçtaki değer kaybının tespiti hususunda yeniden bilirkişi raporu alınarak sonucuna göre karar verilmesi gerekirken yetersiz bilirkişi raporu benimsenerek yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Davalı ......vekilinin yukarıda (1) numaralı bentte açıklanan nedenlerle diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 09.03.2016 tarihinde oybirliğiyle karar verildi.
