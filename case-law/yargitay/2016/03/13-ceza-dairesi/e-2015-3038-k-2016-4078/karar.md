@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2015/3038 E. , 2016/4078 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Gerekçeli kararın, yokluğunda karar verilen sanık ...'nın 13/09/2011 tarihli duruşmada alınan savunması sırasında bildirdiği bu son adrese tebliği için gönderilmemesi nedeniyle yapılan sözkonusu tebliğ işleminin usulsüz ve bu suretle sanığın öğrenme üzerine verdiği temyiz dilekçesinin süresinde olduğu anlaşılmakla; mahkemenin sanığın temyiz talebinin reddine dair 07/05/2013 tarihli ek kararının kaldırılarak 13/07/2012 tarihli hükme yönelik yapılan incelemede;
+1- 6352 sayılı yasa ile yapılan değişiklikle suç tarihinde yürürlükte bulunan ve sanığın eylemine uyan 5237 sayılı TCK'nın 142/1-f maddesinin yürürlükten kaldırılıp, eylemin aynı Yasanın 163/3. maddesi kapsamında karşılıksız yararlanma suçuna dönüştürülmüş olmasına karşın, mahkemece suç tarihinde yürürlükte bulunan TCK' nın 142/1-f maddesi ile daha sonra yürürlüğe giren 163/3. maddesi arasında gerekli karşılaştırmayı özellikle hırsızlık konusunu oluşturan malın değerinin az olması nedeniyle TCK'nın 145. maddesinin uygulanıp, uygulanmayacağı hususunda denetime imkan sağlayacak şekilde yapıp, sonucuna göre sanık lehine olan düzenlemeye göre hüküm kurulması gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+2-Kabule göre,
+02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkındaki Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği hususu gözetilerek, sanığa “bilirkişi tarafından hesaplanan 8,62 TL değerindeki tüketim bedeline ilişkin zarar miktarını gidermesi halinde 6352 sayılı Yasının Geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ...' nın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle BOZULMASINA, 09.03.2016 gününde oybirliğiyle karar verildi.
