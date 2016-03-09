@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2014/6807 E. , 2016/4098 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Ceza verilmesine yer olmadığına
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+1-Katılan kurumun 02/01/2013 tarihli cevabi yazısında, sanığın kaçak su kullanım bedellerini ödemediğinin bildirilmesine karşın, mahkemece dosya içeriğine uygun düşmeyen gerekçe ile yazılı şekilde karar verilmesi,
+2-Sanık hakkında 13/12/2004 ile 16/07/2008 tarihli tutanaklar hakkında da dava açılmasına karşın bilirkişi raporunun sadece 26/07/2008 tarihli tutanağa yönelik olarak hazırlandığının anlaşılması karşısında; söz konusu tutanaklar yönünden de bilirkişi incelemesi yaptırılarak bilirkişiden normal tarifeye göre (vergiler dahil cezasız) kurum zararının belirlenmesine esas olmak üzere rapor aldırılıp ardından sanığa “bilirkişi tarafından tespit edilecek vergiler dahil cezasız kaçak kullanım bedeline ilişkin zarar miktarını gidermesi halinde 6352 sayılı Yasının Geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+3-Kabule göre de;
+Dosya içeriğinden anlaşılan başkaca tutanaklar gözetildiğinde, gerçeğin şüpheye yer vermeyecek şekilde açığa çıkartılması, zincirleme suç hükümlerinin uygulama yerinin tespiti ile varsa mükerrer cezalandırılmanın önüne geçilmesi, 6352 sayılı Kanun'un geçici 2. maddesi ile getirilen düzenleme yönünden haksız yere hak kaybına uğranmasının önlenmesi bakımından, sanık hakkında açılan her bir dava dosyasının suç ve iddianame tarihleri, kesinleşip kesinleşmedikleri tereddüte mahal bırakmayacak şekilde belirlenip, tutanaklar arasındaki süre dikkate alındığında sanık hakkında 5237 sayılı TCK'nın 43. maddesinin uygulanması gerekebileceği nazara alınarak öncelikle sözkonusu tutanak(larla)ilgili olarak açılmış dava varsa dosyalar birleştirilerek, birleştirme olanağı mümkün olmadığı taktirde dava dosyalarının bu davayı ilgilendiren delillerin onaylı örneklerinin dosya içine konulması sağlanarak TCK'nın 43. maddesinin uygulanması koşulları tartışılıp değerlendirilerek, sonucuna göre sanığın hukuki durumunun tayin ve tespiti yerine eksik araştırma sonucu yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 09.03.2016 gününde oybirliğiyle karar verildi.
