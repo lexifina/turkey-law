@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/10439 E. , 2016/3002 K.
+
+"İçtihat Metni"Davacılar ... ve diğerleri ile davalılar... A.Ş ve diğerleri arasındaki dava hakkında ... Asliye Hukuk Mahkemesi'nce verilen 06.03.2013 gün ve 2013/5 Esas 2013/93 Karar sayılı hükmün, Dairemizin 24.10.2013 gün ve 2013/9012–2013/14290 sayılı ilamı ile onanmasına karar verilmiş olup, süresi içinde davacılar vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R –
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK.nin geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 265,00 TL para cezasının davacılardan alınarak Hazineye gelir kaydettirilmesine, aşağıda dökümü yazılı 8,40 TL kalan red harcının karar düzeltme isteyen davacılardan alınmasına 9.3.2016 tarihinde oybirliğiyle karar verildi.
