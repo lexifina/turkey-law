@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/1850 E. , 2016/2468 K.
+
+"İçtihat Metni"
+
+Suç işlemek amacıyla örgüt kurmak, suç işlemek amacıyla kurulan örgüte üye olmak ve parada sahtecilik suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Mersin 2. Ağır Ceza Mahkemesiyle Mersin 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamelerde olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında olayları, suç tarihleri ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Mersin 2. Ağır Ceza Mahkemesinin 2014/317 Esas sayılı dava dosyası ile Mersin 5. Ağır Ceza Mahkemesinin 2015/453 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Mersin 2. Ağır Ceza Mahkemesinin 2014/317 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/03/2016 tarihinde oybirliğiyle karar verildi.
