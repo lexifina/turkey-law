@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/30181 E. , 2016/6915 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu vekili icra mahkemesine başvurarak bonolara dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yolu ile takibin kesinleşmesinden sonraki devrede oluşan zamanaşımı nedeniyle takibin iptaline karar verilmesini talep etmiş, mahkemece şikayetin 7 günlük hakdüşürücü süre geçtikten sonra yapıldığı belirterek İİK 16/1 ve 128/a maddeleri gereğince davanın usulden reddine karar verildiği görülmüştür.
+Takip dayanağı belgeler kambiyo senedi niteliğinde bono olduğundan davaya konu olayda takip dayanağı senetlerin tanzim ve takip tarihi itibarı ile yürürlükte bulunan 6762 sayılı TTK.’nun 661, 662. ve 663. maddelerinin uygulanması gerekir. TTK.nun 661. maddesi uyarınca bonolar için 3 yıllık zamanaşımı öngörülmüştür.
+Bonolarda takibin kesinleşmesinden önceki zamanaşımı itirazı İİK.nun 168/3. maddesine göre 5 günlük süreye tabi ise de, takibin kesinleşmesinden sonraki devrede İİK.nun 71. maddesi göndermesi ile İİK.nun 33/a maddesi gereğince süreye tabi değildir (HGK.nun 4.11.1998 tarih ve 1998/12-763 E. - 1998/797 K.).
+O halde, takip sonrası zamanaşımı itirazı süresiz olarak ileri sürülebileceğinden itirazın TTK.nun 749. maddesi koşullarında esasının incelenerek oluşacak sonuca göre karar verilmesi gerekirken, yazılı gerekçeyle karar verilmesi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 09/03/2016 gününde oybirliğiyle karar verildi.
