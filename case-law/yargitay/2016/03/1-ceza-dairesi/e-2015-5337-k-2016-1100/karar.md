@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2015/5337 E. , 2016/1100 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme
+HÜKÜM : TCK.nun 81/1, 29/1, 62/1, 53/1,2,3. maddeleri uyarınca 15 yıl hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+1-) Sanığın, müdafiinin bir haftalık yasal süre içindeki temyizinden sonra 02.02.2016 günlü dilekçesiyle cezasının onaylanmasını istediği anlaşılmakla, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 05.02.2008 gün ve 2008/1-9-15 sayılı kararı uyarınca bu mahiyetteki isteğin temyiz isteminden feragat niteliği taşıdığı anlaşılmakla, müdafiinin temyiz isteminin CMUK'nun 317. maddesi uyarınca reddine karar verilerek temyiz incelemesi, katılanlar vekillerinin temyiz dilekçesi içeriğine göre ve hükmün re’sen de temyize tabi olması yönüyle inceleme yapılmıştır.
+2-) Toplanan deliller karar yerinde incelenip, sanık ...'ın, maktul ...'ı "kasten öldürme" suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, kusurluluğu etkileyen nedenlerden haksız tahrikin nitelik ve derecesi ile takdir indirim sebebi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma ilamına uyularak verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmediğinden, katılanlar vekillerinin suç vasfında hataya düşüldüğüne, eksik ceza tayin edildiğine, olayda tahrik bulunmadığına, kararın usul ve yasaya aykırı olduğuna, lehe hükümlerin uygulanmaması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında, mahkemenin sanık hakkında bu madde ile yaptığı uygulama yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasında yer alan 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün ise "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek, 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, re'sen de temyize tabi olan mahkumiyet hükmünün tebliğnamedeki düşünceye uygun olarak ONANMASINA, 09.03.2016 tarihinde oybirliği ile karar verildi.
