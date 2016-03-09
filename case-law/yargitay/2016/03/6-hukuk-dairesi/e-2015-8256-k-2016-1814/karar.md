@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2015/8256 E. , 2016/1814 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın tahliyesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, yeniden inşaat sebebiyle tahliye istemine ilişkindir. Mahkemece davacının taşınmaza inşaat yapmak için ihtiyacı bulunduğu gerekçesi ile davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Türk Borçlar Kanun'unun 350/2. maddesi hükmüne göre kiralananın yeniden inşa veya imar amacıyla esaslı onarımı, genişletilmesi ya da değiştirilmesi için açılacak davaların belirli süreli sözleşmelerde sürenin sonunda, belirsiz süreli sözleşmelerde bu kanunun 328. maddesinde fesih bildirimi için öngörülen sürelere uyularak belirlenecek tarihten başlayarak bir ay içinde açılması gerekir. TBK.’nun 353. maddesi uyarınca kiraya veren daha önce veya en geç davanın açılması için öngörülen sürede dava açacağını kiracıya yazılı olarak bildirmişse, dava, bildirimi takip eden uzayan bir kira yılı sonuna kadar açılabilir. Dava açma süresi kamu düzenine ilişkin olup davalı ileri sürmese bile mahkemece kendiliğinden gözönünde bulundurulması gerekir.
+Davanın süresinde açılıp açılmadığının belirlenebilmesi için öncelikle kira sözleşmesinin başlangıç tarihinin ve süresinin bilinmesi zorunludur. Davacının bildirdiği bu tarihlere davalı karşı çıkarsa uyuşmazlığın tarafların gösterecekleri tanık dahil bütün deliller toplanarak bir hadise olarak çözüme kavuşturulması gerekir.
+Mahkemece yukarıda belirtilen ilkeler doğrultusunda araştırma yapılarak öncelikle davanın süresinde açılıp açılmadığının tespiti süresinde açıldığının anlaşılması halinde davacı tarafın inşaata ilişkin projesinin getirtilmesi, bu projenin mahalline uygulanabilirliği hususunda keşif yapılarak bilirkişiye projenin uygulamasının yaptırılması gerekirken eksik inceleme ve araştırma sonucu yazılı gerekçe ile hüküm tesisi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 09/03/2016 tarihinde oybirliğiyle karar verildi.
