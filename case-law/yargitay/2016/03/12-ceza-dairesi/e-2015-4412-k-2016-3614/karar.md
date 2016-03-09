@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2015/4412 E. , 2016/3614 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Verileri hukuka aykırı olarak verme veya ele geçirme
+Hüküm : TCK'nın 136/1, 53/1-3. maddeleri gereğince mahkumiyet
+
+Verileri hukuka aykırı olarak verme veya ele geçirme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+1- Sanığın kolluk görevlilerince alınan ifadesine ve dosya kapsamına göre, 07.01.2014 olan suçun işlendiği tarihin, gerekçeli karar başlığında “2013” olarak gösterilmesi suretiyle CMK'nın 232/2-c maddesine aykırı hareket edilmesi,
+2- Oluşa ve dosya kapsamına göre; temyiz dışı sanık ...'ün gayri resmi birliktelik yaşadığı katılan mağdur ... ile sanık ...'ın gayri resmi birliktelik yaşadığı katılan mağdur ... arasındaki ilişkinin varlığını ortaya çıkaran resimlerden ve katılan mağdur ...'e ait çıplak videolardan oluşan görüntüleri, katılan mağdur ...'in cep telefonuna takılı hafıza kartından gizlice ele geçiren temyiz dışı sanık ...'ün, bu görüntüleri, sanık ...'a gönderdiği olayda,
+Gerek sanıkların savunmalarına gerek katılan mağdurların beyanlarına göre, katılan mağdurlar arasındaki ilişkinin boyutunu gösteren resimlerin ve katılan mağdur ...'ün fiziksel mahremiyetine ilişkin videoların, katılan mağdurların özel yaşam alanları içerisinde bulunduğu ve sanık ...'ın telefonla görüştüğü temyiz dışı sanık ...'den bu görüntüleri kendisine göndermesini istemek suretiyle adı geçen sanığı katılan mağdurların özel görüntülerini hukuka aykırı olarak ifşa etmeye azmettirdiği gözetilerek, sanık ...'ın sübut bulan eylemine uyan özel hayatın gizliliğini ihlal suçundan dolayı TCK'nın 38/1. maddesi yollamasıyla aynı Kanun'un 134/2. maddesi gereğince mahkumiyetine karar verilmesi gerekirken, yazılı şekilde TCK'nın 136/1. maddesinde düzenlenen verileri hukuka aykırı olarak verme veya ele geçirme suçundan dolayı mahkumiyet hükmü kurulması, kanuna aykırı,
+3- Sanık hakkında TCK'nın 53. maddesi tatbik edilirken, Anayasa Mahkemesinin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının gözetilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 09.03.2016 tarihinde oybirliğiyle karar verildi.
