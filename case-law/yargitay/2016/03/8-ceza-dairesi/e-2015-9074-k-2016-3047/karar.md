@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2015/9074 E. , 2016/3047 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 05.05.2010 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; ... Asliye Ceza Mahkeme- sinin 18.12.2013 gün, 2013/155 esas, 2013/563 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında açıklanan hükümde, CMK.nun 231/11. madde ve fıkrasına aykırı olarak, hapis cezasının paraya çevrilip taksitlendirilmesine karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabule, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir sebebe dayanmayan temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK.nda cezaların içtimaına dair bir düzenleme bulunmadığı gözetilmeden, hapisten çevrilen para cezası ile doğrudan verilen para cezasının toplanması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümden ''325 gün adli para cezasının'' ibareleri çıkarılarak yerine ''300 ve 25 gün adli para cezalarının'' ibarelerinin eklenmesi ve ''20*325=6.500 TL adli para cezası'' ibareleri çıka-
+rılarak yerine '' 6.000 TL ve 500 TL adli para cezaları'' ibarelerinin eklenmesi suretiyle hükmün (DÜZELTİLEREK ONANMASINA), 09.03.2016 gününde oybirliğiyle karar verildi.
