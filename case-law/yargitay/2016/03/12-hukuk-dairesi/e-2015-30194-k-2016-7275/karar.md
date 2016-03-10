@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/30194 E. , 2016/7275 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takibe karşı borçlunun, ödeme emrinin usulsüz tebliğ edildiğini, alacaklıya borcu olmadığını, işletilen yıllık % 27 ticari faizin hatalı ve fahiş olduğunu, bonoda çift vade bulunduğunu ileri sürerek ödeme emri tebliğ tarihinin düzeltilmesi, takibin ve ödeme emrinin iptali istemi ile icra mahkemesine başvurduğu, mahkemece, ödeme emrinin usulsüz tebliğ edildiği, ancak beyan edilen öğrenme tarihine göre süresinde yapılan borca itirazın ise ispatlanamadığı gerekçesiyle davanın reddine karar verildiği anlaşılmaktadır.
+Somut olayda, borçlu, sair itirazları yanında işletilen faizin hatalı ve fahiş olduğunu ve kambiyo vasfı şikayetini ileri sürdüğü halde, mahkemenin bu yöndeki itiraz ve şikayeti değerlendirmediği görülmektedir.
+O halde, mahkemece, ödeme emrinin usulsüz tebliğ edildiğine ilişkin şikayet kabul edildiğine göre, borçlunun süresinde yapmış olduğu kambiyo vasfı şikayeti ve faize itirazı konusunda inceleme yapılarak bir karar verilmesi gerekirken, bu konuda olumlu veya olumsuz bir karar verilmemesi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10/03/2016 gününde oybirliğiyle karar verildi.
