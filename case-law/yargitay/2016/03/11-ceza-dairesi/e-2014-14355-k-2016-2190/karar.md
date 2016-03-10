@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/14355 E. , 2016/2190 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Katılan adına 50.000,00 TL bedelli sahte senet düzenlediği iddia olunan sanığın, atılı suça konu bonoyu, galericilik yapan katılana verdiği borç karşılığında aldığını savunmasına rağmen, katılanın sanığı hiç tanımadığını, herhangi bir alışverişi olmadığını, sanığın kovuşturma aşamasında gösterdiği tanıkların, 50.000,00 TL tutarında altın karşılığında senedin verildiğini, tanıklardan ...'in ise ayrıca, konuşmalar esnasında katılanın senedi değiştirmiş olabileceğini beyan etmesi, ...Polis Labaratuvarı'nca düzenlenen uzmanlık raporuna göre senet üzerindeki yazı ve imzaların katılana ait olmadığının tespit edilmesi, yazı ve imzaların sanığa aidiyeti konusunda ise bilirkişi incelemesi yaptırılmamış olması karşısında, gerçeğin kuşkuya yer vermeyecek bir biçimde belirlenebilmesi açısından, senedin keşide edildiği tarih ve öncesinde sanık ile katılanın ekonomik durumları araştırılarak, sanığın katılana bu miktarda borç vermesinin hayatın olağan akışına uygun olup olmadığı belirlendikten sonra, senet üzerindeki yazı ve imzaların sanığa ait olup olmadığı yönünde bilirkişi incelemesi de yaptırılarak sonucuna göre, toplanan deliller bir bütün halinde değerlendirildilerek, sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden eksik soruşturmayla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 10.03.2016 gününde oybirliğiyle karar verildi.
