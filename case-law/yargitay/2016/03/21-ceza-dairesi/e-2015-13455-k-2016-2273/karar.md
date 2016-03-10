@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2015/13455 E. , 2016/2273 K.
+
+"İçtihat Metni"MAHKEMESİ : .... Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+
+Temyiz dilekçelerinin kapsamına göre; Sanıklar ..... ve .... hakkında resmi belgede sahtecilik suçundan kurulan mahkumiyet hükümleri ile sanıklar ...., ....., ...., ...., ....., ....., ...., ...., ......, ......, ....., ...., ....., ......, ......, ......, ....., ......, ......,....., .....hakkında resmi belgede sahtecilik suçundan kurulan beraat hükümlerine hasren yapılan incelemede;
+Sanıklar ...... hakkında resmi belgede sahtecilik suçundan kurulan beraat hükümlerine ve sanık ..... hakkında kurulan mahkumiyet hükmüne yönelik incelemede;
+Sanıklara yüklenen resmi belgede sahtecilik suçundan Maliye Hazinesinin doğrudan zarar görmediği, usulsüz olarak verilen ve hukuken geçerliliği bulunmayan katılma kararının da hükmü temyiz yetkisi vermeyeceği cihetle, Hazine vekilinin vaki temyiz isteminin 5320 sayılı Kanun'un 8. maddesi uyarınca uygulanması gerekli 1412 sayılı CMUK.nun 317. maddesi uyarınca istem gibi olarak REDDİYLE, sanık ...... hakkında resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelik olarak sanık müdafiinin temyizi nedeniyle yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle;
+T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların hükümlerden çıkartılması ile yerlerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına” ibaresi eklenmek suretiyle, sair yönleri usul ve yasaya uygun olan hükmün istem gibi DÜZELTİLEREK ONANMASINA, 10.03.2016 gününde oybirliği ile karar verildi.
