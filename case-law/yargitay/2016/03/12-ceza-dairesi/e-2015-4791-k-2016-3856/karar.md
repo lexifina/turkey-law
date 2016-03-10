@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/4791 E. , 2016/3856 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 50/1-a-4, 52/2-4, 53/6, 63. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kusura, sanığın beraatine karar verilmesi gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+1-05.07.2012 günü saat 14.00 sıralarında sanık sürücü ...'nın yönetimindeki kargo şirketine ait kamyonetle çıkmaz sokak olan Cezaevi Sokak üzerinden Baş Sokak istikametine doğru geri manevra yaptığı sırada, 2008 doğumlu yaya ...'a kaplama üzerinde çarpması sonucu yayanın vefat ettiği ve sanığın asli kusurlu olduğunun mahkemece de kabul edildiği somut olayda, sanığın taksirinin yoğunluğu ve bir kişinin öldüğü gözetilerek, alt sınır aşılarak hak ve nasafete uygun bir ceza tayini yerine, asgari hadden ceza tayin edilmesi,
+2-TCK'nın 50/6. maddesinde bulunan “yaptırımın” ibaresinin 01/03/2008 tarihli Resmi Gazete'de yayımlanan 26/02/2008 tarih 5739 sayılı Kanunun 4. maddesi ile “tedbirin” olarak değiştirilmesi, maddenin birinci fıkrasının “a” bendi uyarınca hapis cezasının paraya çevrilmesi seçenek yaptırım, diğer bentlerde düzenlenen hususların ise seçenek tedbir niteliğinde olması, TCK'nın 50/6. maddesinde hüküm kesinleştikten sonra Cumhuriyet savcılığınca yapılan tebligata rağmen otuz gün içinde seçenek tedbirin gereklerinin yerine getirilmesine başlanmaması veya başlanıp da devam edilmemesinin sonuçlarının düzenlenmesi karşısında, sanık hakkında hükmolunan hapis cezasının adli para cezasına çevrilmesi esnasında TCK'nın 50/6. maddesine yer verilmesi,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 10/03/2016 tarihinde oybirliğiyle karar verildi.
