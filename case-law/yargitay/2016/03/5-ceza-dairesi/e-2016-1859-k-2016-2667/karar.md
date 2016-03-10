@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/1859 E. , 2016/2667 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma suçundan sanık ...'ın yapılan yargılanması sırasında; Hınıs Ağır Ceza Mahkemesiyle Erzurum 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Erzurum 2. Ağır Ceza Mahkemesinin 2013/260 Esas sayılı dava dosyasının yargılamanın yenilenmesine ilişkin olması karşısında, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmakla birlikte, davaların birlikte yürütülmesinde zorunluluk görülmediğinden, Hınıs Ağır Ceza Mahkemesinin 2015/80 Esas sayılı dava dosyası ile Erzurum 2. Ağır Ceza Mahkemesinin 2013/260 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Hınıs Ağır Ceza Mahkemesinin 24/12/2015 gün ve 2015/80 Esas, 2015/145 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/03/2016 tarihinde oybirliğiyle karar verildi.
