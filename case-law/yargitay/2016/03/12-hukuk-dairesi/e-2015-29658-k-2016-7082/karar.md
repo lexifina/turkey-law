@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/29658 E. , 2016/7082 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+İcra mahkemesince verilen kararlar (istihkak davalarında verilen kararlar ile ihalenin feshi isteminin reddi kararları hariç), kural olarak maddi anlamda kesin hüküm teşkil etmediğinden, bu kararlara karşı yargılamanın yenilenmesi yoluna başvurulamaz. HMK'nun 375. maddesine göre yargılamanın iadesi istenebilecek kararlar, aynı Kanun'un 303. maddesi anlamında kesin hüküm niteliği taşıyanlardır.
+Somut olayda, yargılamanın yenilenmesi talep edilen ... İcra Hukuk Mahkemesi'nin 13/11/2014 gün ve 2014/881 E- 1077 K sayılı kararı, genel haciz yolu ile takipte borçlunun geçerli bir itirazı bulunmadığından, takibin durdurulmasına ilişkin memur işleminin iptali takibin devamına ilişkin olup, bu karar hakkında yargılamanın yenilenmesi yoluna başvurulması mümkün değildir.
+O halde, mahkemece başvurunun bu nedenle reddi gerekirken, yazılı gerekçe ile reddi doğru değil ise de, sonuçta istem reddedildiğinden sonucu itibariyle doğru kararın onanması gerekmiştir.
+SONUÇ: Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 29,20 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10.03.2016 gününde oybirliğiyle karar verildi.
