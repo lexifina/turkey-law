@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "21. Hukuk Dairesi",
+  "chamber_as_listed": "21. Hukuk Dairesi",
+  "esas_no": "2016/898",
+  "karar_no": "2016/4105",
+  "decision_date": "2016-03-10",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=178914700",
+  "source_id": "178914700",
+  "source_sha256": "8afef1f2a8f1c317bbfc59c30978ec5bd25444b3c3dd8596a6b4a6c33076f581",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:178914700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
