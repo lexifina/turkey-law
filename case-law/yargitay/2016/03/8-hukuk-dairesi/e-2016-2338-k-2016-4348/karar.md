@@ -1,0 +1,16 @@
+8. Hukuk Dairesi 2016/2338 E. , 2016/4348 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki temyiz eden tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+KARAR
+
+Davacı alacaklı 28.05.2015 tarihinde haczedilen menkullerin, davalı 3. kişiye ait olmadığını, borçlu şirket ile 3.kişi arasında organik bağ bulunduğunu ileri sürerek, İİK'nun 99. maddesine dayalı olarak 3. kişinin istihkak iddiasının reddine karar verilmesini talep ve dava etmiştir.
+Mahkemece, dava dilekçesi ile incelenen icra dosyası birlikte ele alınıp değerlendirildiğinde; dava tarihinin 20/07/2015 olduğu, dava dilekçesinde; İİK'nun 99.maddesi uyarınca verilen kararın, davacı alacaklıya 09/07/2015 tarihinde tebliğ edildiğine ilişkin açıklama bulunduğu, bu durumda 7 günlük yasal ve kesin dava açma süresinin 16/07/2015 tarihinde sona erdiğinden süresinde açılmayan davanın reddine karar verilmiş; hüküm, davacı alacaklı vekili tarafından temyiz edilmiştir.
+Dava, alacaklının İİK’nun 99. maddesine dayalı olarak açtığı 3. kişinin istihkak iddiasının reddi talebine ilişkindir.
+Haczin İİK'nun 97. maddeye göre yapılması halinde; istihkak iddiası üzerine icra müdürlüğü'nce İİK'nun 97/1. maddesindeki prosedürün işletilmesi gerekir. Prosedür işletilmemişse, dava açma süresi henüz başlamış olamayacağından 3. kişi davasını hacizli mal satılarak bedeli alacaklıya ödeninceye kadar açabilir. Prosedür işletilmişse, icra mahkemesince verilecek kararın tefhimi veya tebliğinden itibaren 7 gün içinde istihkak davası açılabilir.
+Haczin İİK'nun 99. maddesine göre yapılması halinde ise; icra müdürlüğünce alacaklıya üçüncü kişiye karşı dava açması için 7 günlük süre verilir. Dava açma süresi, verilen bu kararın alacaklıya tefhim veya tebliği ile başlar.
+Somut olayda, Bakırköy 8. İcra Müdürlüğü'nce 25.06.2015 tarihinde İİK 99. maddesi uyarınca dava açmak üzere 7 günlük süre verilmesine ilişkin karar, alacaklı vekiline 09.07.2015 tarihinde tebliğ edilmekle beraber, anılan kararda 7 günlük süre içinde istihkak davası açılmaması durumunda nasıl bir hukuki sonuç doğacağına dair herhangi bir ihtarata yer verilmemiştir.
+Hal böyle olunca, İcra Müdürlüğü'nce alacaklıya dava açması için 7 gün süre verilmesine ilişkin kararda, dava açılmaması halinde doğacak hukuki sonuçlar bakımından gerekli ihtaratın yapılmadığı gözetilerek, temyize konu davanın süresinde açıldığının kabulü gerekir. Bu doğrultuda; tarafların iddia ve savunmaları değerlendirilerek, gösterdikleri deliller toplanarak davanın esası hakkında hüküm vermek gerekirken, yazılı şekilde davanın süre yönünden reddine karar verilmesi doğru görülmemiş, hükmün bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile, hükmün BOZULMASINA,taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 27,70 TL peşin harcın temyiz edene iadesine10.03.2016 tarihinde oybirliğiyle karar verildi.
