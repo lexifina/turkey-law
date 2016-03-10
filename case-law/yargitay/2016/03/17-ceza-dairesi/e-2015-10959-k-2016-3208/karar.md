@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2015/10959 E. , 2016/3208 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Suça konu cep telefonunun aynı gün dosyası yaş küçüklüğü nedeniyle ayrılan ...'ın üzerinden hafıza kartı ve sim kartı olmaksızın ele geçirildiği ve bu haliyle müştekiye teslim edildiği, kaybolan hafıza kartı ve sim kartının bedelinin ise soruşturma aşamasında sanığın ailesi arafından müştekiye ödendiği ve böylelikle müştekinin tüm zararının giderildiği olayda, cep telefonunun yerini sanığın kendisi göstermeyip kolluk görevlilerince yapılan araştırmada bulunduğuna göre, kısmi iade sağlanmış olması nedeniyle müştekinin kısmi iade nedeniyle ceza indirimine muvafakat edip etmeyeceği sorulduktan sonra sanık hakkında TCK'nın 168. maddesinin uygulanıp uygulanmayacağının tartışılıp değerlendirilmesi gerektiği gözetilmeden eksik kovuşturma ile yazılı şekilde hüküm kurulması, karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabul ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Yargılama giderinin “0” TL olarak hesaplanması karşısında, bu konuda karar verilmesine yer olmadığına dair karar verilmesi gerekirken sanıktan tahsiline karar verilmesi,
+Bozmayı gerektirmiş, sanık ...'nın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından yargılama giderlerine ilişkin kısmın çıkartılarak yerine ''yapılan yargılama gideri bulunmadığından bu konuda karar verilmesine yer olmadığına'' cümlesinin eklenmesi suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 10.03.2016 gününde oybirliğiyle karar verildi.
