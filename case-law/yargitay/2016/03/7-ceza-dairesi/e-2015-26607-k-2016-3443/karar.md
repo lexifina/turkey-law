@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2015/26607 E. , 2016/3443 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I. Katılan ... İdaresi vekilinin temyiz talebine yönelik yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliğine göre suçtan doğrudan zarar görmeyen Gümrük İdaresinin davaya katılma ve hükmü temyize yetkisi bulunmadığından Gümrük İdaresi adına hazine vekilinin vaki temyiz talebinin 5320 sayılı Yasa'nın 8/1.maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nın 317.maddesi gereğince REDDİNE,
+II.Sanıkların temyiz talebine yönelik yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliğine göre, sanıkların 5752 sayılı Yasa ile değişik 4733 sayılı Yasanın 8/4 fıkrası uyarınca cezalandırılmaları gerektiği gözetilmeksizin yazılı şekilde hüküm tesisi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+1.Hükümden önce 01.03.2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK'nın 50/6 madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasanın 106. maddesinin 4. ve 9. fıkralarının yeniden düzenlenip, 10.fıkrasının da yürürlükten kaldırılması karşısında, hükümde infaz yetkisini kısıtlayacak şekilde adli para cezasının ödenmemesi halinde, ödenmeyen adli para cezasının hapse çevrilmesine karar verilmesi,
+2.5237 sayılı TCK'nın 51/7. maddesi gereğince sanıkların denetim süresi içinde kasıtlı bir suç işlemeleri halinde ertelenen cezalarının kısmen veya tamamen infaz kurumunda çektirilmesine karar verilmesi gerektiği halde infazı kısıtlayacak şekilde sanıkların denetim süresi içerisinde kasıtlı bir suç işlemeleri halinde ertelenen cezalarının tamamen infaz kurumunda çektirilmesine karar verilmesi,
+3.Dava konusu ele geçen eşyanın nakilde kullanılan aracın taşıma yüküne göre miktar veya hacim bakımından tamamını veya ağırlıklı bölümünü oluşturmadığının anlaşılması karşısında aracın sahibine iadesi yerine yazılı şekilde müsaderesine hükmolunması,
+4.Açılan davanın niteliğine göre, suçtan zarar görmeyen ve davaya katılma hakkı olmayan gümrük idaresi lehine vekalet ücretine hükmedilmesi,
+Yasaya aykırı olup, sanıkların temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 322.maddesi uyarınca; hükümden ödenmeyen adli para cezalarının hapse çevrileceğinin ihtarına ilişkin kısımların ve gümrük lehine vekalet ücreti takdir edilmesine ilişkin fıkranın çıkartılması, TCK 51/7. maddenin uygulanmasına ilişkin fıkralardaki "tamamen" kelimesinden önce gelmek üzere "kısmen veya" ibaresinin eklenmesi ile hükümden nakil vasıtasının müsaderesine ilişkin kısmın çıkarılması yerine "Müsadere şartları oluşmayan nakil vasıtasının ruhsat sahibine iadesine, üzerindeki şerhin kaldırılmasına," ibaresinin eklenmesi, diğer kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 10.03.2016 günü oy birliğiyle karar verildi.
