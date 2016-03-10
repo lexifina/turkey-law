@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/1762 E. , 2016/2658 K.
+
+"İçtihat Metni"
+
+Uluslararası Çocuk Kaçırmanın Hukuki Veçhelerine ...Sözleşmesi uyarınca İsviçreye iadesi talep edilen mağdur çocuk ... hakkında gerekli koruma tedbirlerinin alınması istemi üzerine yapılan yargılama sırasında; .... Çocuk Mahkemesiyle ... Aile Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Yargıtay İçtihadı Birleştirme Kurulunun 20/06/1960 tarih ve 1960/14 sayılı kararıyla; "Hukuk ve ceza mahkemeleri arasında selbi vazife uyuşmazlığı çıktığı takdirde, dava konusu işin hukuka ait olması halinde hukuk dairesinin, cezaya ilişkin olduğu takdirde de ceza dairesinin mercii tayinine vazifeli olacağına" karar verilmiş olmasına, uyuşmazlık konusu olayda herhangi bir suç soruşturması bulunmaksızın mağdur çocuk hakkında gerekli koruma tedbirlerinin alınması yönünde talepte bulunulmasına göre; ... Çocuk Mahkemesiyle ... Aile Mahkemesi arasında meydana gelen görev uyuşmazlığını çözme görevi 6100 sayılı HMK'nın 21, 22 ve 23. maddeleri gereğince Yüksek 20. Hukuk Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye GÖNDERİLMESİNE, 10/03/2016 tarihinde oybirliğiyle karar verildi.
