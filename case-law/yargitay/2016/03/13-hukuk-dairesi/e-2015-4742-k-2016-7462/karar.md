@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2015/4742 E. , 2016/7462 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, yedieminlik görevini ifa eden davalı hesabına icra müdürlüğünce satışa çıkarılacak bir evin satın alınabilmesi için 43.050,00TL gönderdiğini ancak evin satın alınamaması üzerine gönderdiği paranın karşılıksız kaldığını, davalı aleyhine başlattığı icra takibine ise davalının haksız itiraz ettiğini ileri sürerek, vaki itirazın iptali ile %20 oranında icra inkar tazminatına hükmedilmesini istemiştir.
+Davalı, davacının gönderdiği havale ile borcunu ödediğini savunmuş; %20 oranında kötüniyet tazminatına hükmedilmesini dilemiştir.
+Mahkemece, davanın reddine ve davacının takip konusu alacağın % 20 si oranında icra inkar tazminatına mahkum edilmesine, karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-İİK 67/2 maddesi takibin haksız ve kötü niyetli olması halinde alacaklı aleyhine tazminata hükmedileceğini hükme bağlamaktadır. Anılan kanun hükmü uyarınca alacaklı-davacı aleyhine tazminata hükmedilebilmesi için davacı alacaklı tarafından yapılan icra takibinin haksız olmasının yanı sıra takibin kötü niyetle yapılması da şarttır. Eldeki davada davacı icra inkar tazminatı adı altında, kötüniyet tazminatına mahkum edilmiş ise de, kötüniyetli olduğunun ispat edilemediği anlaşılmaktadır. Hal böyle olunca davacının kötü niyetinden söz edilemez ve onun aleyhine kötüniyet tazminatına hükmedilemez. Mahkemece değinilen bu yön gözardı edilerek davacı aleyhine kötü niyet tazminatına hükmedilmiş olması usul ve yasaya aykırı olmakla bozmayı gerektirir ancak bu yanlışlık yeniden yargılamayı gerektirmediğinden kararın düzeltilerek onanması HUMK'un 438/7 maddesi hükmü gereğidir.
+SONUÇ: Yukarıda 1.bentte açıklanan nedenle davacının sair temyiz itirazlarının reddine, 2.bentte açıklanan nedenle kararın hüküm fıkrasında “2-Davacının takip konusu alacağın %20'si oranında icra inkar tazminatına mahkûm edilmesine,” ilişkin cümlenin hüküm fıkrasından çıkarılarak yerine “Koşulları oluşmadığından davalının kötüniyet tazminatı talebinin reddine” cümlesi yazılarak kararın düzeltilmesine, kararın düzeltilmiş bu şekliyle ONANMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 10.03.2016 gününde oybirliğiyle karar verildi.
