@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2016/1450 E. , 2016/2935 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, 1479 sayılı Kanun kapsamında sigortalılık süresinin tespiti istemine ilişkindir.
+Mahkemece, bozmaya uyularak ilâmında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+6552 sayılı Yasa'nın 58. maddesi ile 5510 sayılı Yasa'ya eklenen Geçici 54. maddesinde; “Mülga 4355 sayılı Ticaret ve Sanayi Odaları, Esnaf Odaları ve Ticaret Borsaları Kanunu, mülga 5373 sayılı Esnaf Dernekleri ve Esnaf Dernekleri Birlikleri Kanunu ve mülga 507 sayılı Esnaf ve Küçük Sanatkârlar Kanununa göre; esnaf ve sanatkâr siciline veya odasına ya da her ikisine birden kayıtları bulunmakla birlikte üye kayıtlarının mevzuata uygun olarak yapılmadığının tespit edilmesi üzerine, Kuruma kayıt ve tescili yapılmakla birlikte, 4'üncü maddenin birinci fıkrasının (b) bendi kapsamındaki sigortalılık süreleri geçersiz sayılarak iptal edilen sigortalılardan 22.03.1985 tarihinden sonraki sürelere ait prim, gecikme zammı ve gecikme cezalarının 31.12.2013 tarihine kadar ödenmiş olması şartıyla 4'üncü maddenin birinci fıkrasının (b) bendi kapsamındaki sigortalılıkları başlangıç tarihinden itibaren geçerli sayılır.
+4'üncü ve 7'nci maddeler ile 2926 sayılı Kanunun 2'nci, 5'inci ve 9'uncu maddelerine göre kayıt ve tescili yapılanların, sigortalılık tescil ve sürelerine esas tarımsal faaliyetleri ile ilgili kurum ve kuruluş üye kayıtlarının mevzuata uygun olarak yapılmadığının tespit edilmesi üzerine sigortalılıkları geçersiz sayılarak iptal edilenlerin, tescillerinin yapıldığı tarihten 31.12.2010 tarihine kadar geçen sürelere ait prim, gecikme zammı ve gecikme cezalarının 31.12.2013 tarihine kadar ödenmiş olması şartıyla, 4'üncü maddenin birinci fıkrasının (b) bendinin (4) numaralı alt bendi kapsamındaki sigortalılıkları başlangıç tarihinden itibaren geçerli sayılır. Ancak, tevkifat kesintisine binaen geriye dönük yapılan tescillerden, tevkifatın yapıldığı tarihte ziraat odası kaydı bulunmayan, daha sonra geriye dönük tesis edilen kayıtlar geçerli kabul edilmez.
+Bu maddenin yürürlüğe girdiği tarihten sonra birinci ve ikinci fıkralar uyarınca hizmet iptali yapılmaz.
+Bu maddenin uygulanmasına ilişkin usul ve esaslar Kurum tarafından belirlenir.” düzenlemesine yer verilmiş olup; Mahkemece, anılan yasal düzenlemenin davaya konu uyuşmazlık yönünden uygulanabilirliği ile anılan düzenleme kapsamında Kurumca uyuşmazlığın sürdürülüp sürdürülmediği hususları araştırılıp varılacak sonuca göre karar verilmelidir.
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, eksik inceleme ve araştırmayla yazılı şekilde karar tesisi, usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 10.03.2016 gününde oybirliğiyle karar verildi.
