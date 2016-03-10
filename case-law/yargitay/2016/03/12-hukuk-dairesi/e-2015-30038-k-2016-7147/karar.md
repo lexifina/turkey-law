@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/30038 E. , 2016/7147 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklının, borçlu ... hakkında başlattığı kambiyo senetlerine mahsus haciz yolu ile icra takibinde; şikayetçi ... Adi Ortaklığının, adı geçen takip borçlusunun doğmuş ve doğacak hak ve alacakları için kendilerine gönderilen haciz müzekkeresinin yasal olmadığını ileri sürerek haczin kaldırılmasına karar verilmesi isteği ile icra mahkemesine başvurduğu, mahkemece istemin kabulüne karar verildiği anlaşılmıştır.
+Dava ehliyeti, kamu düzeninden olup mahkemece kendiliğinden göz önüne alınmalıdır. İki veya daha fazla işletmenin belli bir amaca ulaşmak için katkılarını birleştirdikleri adi ortaklığın tüzel kişiliği olmadığından aktif ve pasif dava ehliyeti yoktur. Bu nedenle, adi ortaklığa karşı açılacak davalarda adi ortaklığı oluşturan kişilerin ayrı ayrı davalı olarak gösterilmeleri ve taraf olarak hep birlikte haraket etmeleri gerekir. Adi ortaklık tarafından açılacak davaların da elbirliği mülkiyeti kuralları (BK m.534, TMK 702) gereğince bütün ortaklar tarafından mecburi dava arkadaşı olarak birlikte açılması ve adi ortaklığa mensup şirketlerin dava veya şikayet dilekçesinde ayrı ayrı davacı gösterilmeleri gerekmektedir.
+O halde mahkemece, adi ortaklığın dava ehliyeti bulunmadığı gözetilerek şikayetin reddine karar verilmesi gerekirken, yazılı şekilde kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10/03/2016 gününde oybirliğiyle karar verildi.
