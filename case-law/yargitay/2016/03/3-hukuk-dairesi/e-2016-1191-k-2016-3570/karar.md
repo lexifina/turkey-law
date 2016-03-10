@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2016/1191 E. , 2016/3570 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+...Taraflar arasındaki vasiyetnamenin tenfizi davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine; dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Başkanlığımızın 03.12.2015 Tarih 2015/12024 Esas 2015/19550 Karar Sayılı geri çevirme ilamıyla ... Sulh Hukuk Mahkemesinin 2003/241 Esas 2003/330 Karar Sayılı yargılama dosyası ve ...uriyet Başsavcılığının 2011/1008 Soruşturma dosyası istenmiş, Başkanlığımıza geri çevirme ilamı sonrası gönderilen dosyada; geri çevirme gereklerinin tam olarak yerine getirilmediği;...Sulh Hukuk Mahkemesinin 2003/241 Esas 2003/330 Karar sayılı yargılama dosyasının fotokopilerinin gönderildiği, tebligat dönüş mazbatalarının ve ilam arka sayfasının sözkonusu fotokopilerde yer almadığı anlaşılmakla; İlgi nedeniyle...Sulh Hukuk Mahkemesinin 2003/241 Esas 2003/330 Karar Sayılı yargılama dosyası aslının iş bu dava dosyası içerisine celbi sağlanarak dosyanın kül halinde temyiz incelemesine esas olmak üzere Başkanlığımıza gönderilmesi için mahkemesine GERİ ÇEVRİLMESİNE, 10.03.2016 gününde oybirliğiyle karar verildi.
