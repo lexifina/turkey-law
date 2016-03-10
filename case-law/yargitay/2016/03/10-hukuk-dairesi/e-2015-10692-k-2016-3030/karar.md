@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/10692 E. , 2016/3030 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ..... İş Mahkemesinden verilen 04.02.2015 günlü ve 2010/625 – 2015/63 sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya kapsamındaki bir kısım belgelerde davacıya yaşlılık aylığının 2008 yılında bağlandığı, bir kısım belgelerde ise 2009 yılında bağlandığı belirtildiği anlaşılmakla; davacıya hangi tarihte yaşlılık aylığı bağlandığı Kurumdan çelişkiyi giderecek şekilde sorulup, davacının 1479 sayılı Kanuna tabi sigortalılığına esas şahsi dosyası ile tahsis dosyası ve aylık bağlama kararının celbedilip, dosya içerisine alındıktan sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 10.03.2016 gününde oybirliğiyle karar verildi.
