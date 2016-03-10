@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/19806 E. , 2016/3380 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Yasa'ya muhalefet
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Olay tarihinde yapılan telefon ihbarı sonucunda yol kontrolünde durdurulan ve sanığın sevkettiği tankerde ele geçirilen petrol ürününün yapılan analizi sonucunda yağ asidi (bitkisel yağ) ile ince bir hidrokarbonat (gaz yağı, white sprint vb) karıştırılmış olduğunun rapor edildiği, sanığın da savunmasında babası olan ....’ın çalıştığı işyerine ait tankeri İstanbul’a götürmek üzere Ankara’dan teslim aldığını, tankerdeki eşyanın ne olduğunu bilmediğini beyan ettiği gözetilmekle; sanığın babası olan .... hakkında Ağır Ceza Mahkemesi'nin 2006/249 Esas sayılı dosyasında teşekkül halinde gümrük kaçakçılığı suçundan açılan kamu davasının 16/06/2006 tarih ve 2005/55017 soruşturma numaralı iddianamesinin 12. sayfasında 19/07/2005 tarihli yakalamadan söz edilerek bu sevkiyatla ilgili ...., ...., .... ve ...’ın yoğun şekilde telefon görüşmesi yaptıklarından bahsedilmesi karşısında, her iki dava dosyası arasında bağlantı bulunduğu anlaşıldığından, söz konusu dava dosyasının getirtilerek incelenmesi ve gerekli görülmesi durumunda her iki dosyanın birleştirilmesinin ardından tüm deliller birlikte değerlendirilmek suretiyle sanığın hukuki durumunun tayin ve takdiri yerine eksik araştırma sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasa’nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 10/03/2016 gününde oybirliğiyle karar verildi.
