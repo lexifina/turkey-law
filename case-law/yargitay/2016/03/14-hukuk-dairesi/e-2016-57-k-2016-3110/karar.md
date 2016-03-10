@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2016/57 E. , 2016/3110 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 17.06.2011 gününde verilen dilekçe ile geçit hakkı kurulması istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 23.10.2013 günlü hükmün Yargıtayca incelenmesi bir kısım davalılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, TMK'nın 747. maddesi gereğince geçit hakkı kurulması isteğine ilişkindir.
+Bir kısım davalılar, davanın reddini savunmuşlardır.
+Mahkemece, davanın kabulü ile 281 parsel sayılı taşınmaz yararına 284, 288 (yeni 208 ada 12 parsel) ve 294 (yeni 208 ada 13 parsel) parsel sayılı taşınmazlar üzerinde, bilirkişi raporunda birinci alternatif olarak gösterilen güzergahtan geçit hakkı kurulmasına karar verilmiştir.
+Hükmü, davalı ..., ... ve ... vekili temyiz etmiştir.
+Bu tür davalar ülkemizde arazi düzenlenmesinin sağlıklı bir yapıya kavuşmamış olması ve her taşınmazın yol ihtiyacına cevap verilmemesi nedeniyle zorunlu olarak açılmaktadır. Geçit hakkı verilmesiyle genel yola bağlantısı olmayan veya yolu bulunsa bile bu yol ile ihtiyacı karşılanamayan taşınmazın genel yolla kesintisiz bağlantısı sağlanır. Uygulama ve doktrinde genellikle bunlardan ilkine "mutlak geçit ihtiyacı" veya "geçit yoksunluğu", ikincisine de "nispi geçit ihtiyacı" ya da "geçit yetersizliği" denilmektedir.
+Geçit hakkı verilmesine ilişkin davalarda, bu hak taşınmaz leh ve aleyhine kurulacağından leh ve aleyhine geçit istenen taşınmaz maliklerinin tamamının davada yer alması zorunludur. Ancak, yararına geçit istenen taşınmaz paylı mülkiyete konu ise dava paydaşlardan biri veya birkaçı tarafından açılabilir.
+Geçit tesisi davalarında başlangıçta davacı tarafından öngörülemediğinden dava dilekçesinde talep edilen yer dışındaki güzergahlardan da geçit kurulması gerekebilir. Bu güzergah üzerindeki taşınmazların maliklerine dava dilekçesi ile husumet yöneltilmemiş olması kabul edilebilir bir yanılgıya dayandığından 6100 sayılı HMK'nın 124. maddesi gereğince dürüstlük kuralına aykırı olmayan bu taraf değişikliği talebi kabul edilerek davacının bu kişilerin harçsız olarak davaya katılmalarını sağlamasına imkan verilmelidir.
+Somut olaya gelince; getirtilen tapu kayıtlarına göre aleyhine geçit kurulması istenen 208 ada 12 parsel (eski 288 parsel) sayılı taşınmazın maliklerinden İrfan Kanat ve 208 ada 13 parsel (eski 294 parsel) sayılı taşınmazın maliki ....'ye husumet yöneltilmediği, bu nedenle taraf teşkilinin sağlanmadığı görülmektedir.
+Ayrıca, yenileme çalışmaları sonucu oluşan anılan parsellerin, davada taraf olmayan maliklerinin davaya katılmalarının sağlanması daha sonra işin esası hakkında bir karar verilmesi gerekirken, belirtilen husus gözetilmeden yazılı şekilde hüküm kurulması doğru görülmemiş, bu nedenle hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin yatırılan temyiz harcının istek halinde yatıran taraflara iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 10.03.2016 gününde oybirliği ile karar verildi.
