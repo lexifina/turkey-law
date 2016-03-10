@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/1847 E. , 2016/2655 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında;...Ağır Ceza Mahkemesiyle ...Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamelerde olayların anlatılış biçimine, dava dosyalarının geldikleri aşamaya ve dosyanın onaylı örneği getirtilip ayrı ayrı yargılama yaparak hüküm verme olanağının bulunmasına göre, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmakla birlikte, davaların birlikte yürütülmesinde zorunluluk görülmediğinden, ... Ağır Ceza Mahkemesinin 2014/94 Esas sayılı dava dosyası ile ... Ağır Ceza Mahkemesinin 2015/299 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, ...Ağır Ceza Mahkemesinin 12/11/2015 gün, 2015/299 Esas, 2015/367 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/03/2016 tarihinde oybirliğiyle karar verildi.
