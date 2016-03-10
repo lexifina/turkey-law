@@ -1,0 +1,13 @@
+15. Hukuk Dairesi 2015/2545 E. , 2016/1568 K.
+
+"İçtihat Metni"
+
+Davacı-birleşen dosya davalısı ... ile davalı-birleşen dosya davacısı ...
+arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 05/03/2015 gün ve .... sayılı hükmün Yargıtayca incelenmesi davacı-birleşen dosya davalısı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+
+Mahkemece, asıl davanın kabulü ile 3.306,00 TL'nin tahsiline; birleşen davanın kısmen kabulü ile .... Müdürlüğü'nün.... sayılı icra takip dosyasında 9.000,00 TL asıl alacak miktarı üzerinden devamına karar verilmiş, karar, asıl davada davacı-birleşen davada davalı ... vekilince temyiz edilmiştir.
+Davacı-karşı davalı vekilince temyiz dilekçesi verilirken 136,00 TL temyiz yoluna başvurma harcı ve 210,15 TL temyiz karar harcı olmak üzere toplam 346,15 TL harç yatırılmıştır.
+Davacı-karşı davalı vekilinin temyiz dilekçesi içeriğinden hem asıl dava hem de birleşen davada verilen hükmü temyiz ettiği anlaşılmaktadır. Asıl ve birleşen davaların birlikte görülmesi, bu davaların bağımsızlıklarını yitirdikleri anlamına gelmez. Bu kural gereği anılan tarafça hem asıl hem de birleşen davada kurulan hüküm yönünden ayrı ayrı temyiz harçlarının yatırılması zorunludur. Oysa davacı-karşı davalı yanca birleşen dava yönünden nispi harç yatırılmış olmakla birlikte 1 adet temyiz yoluna başvurma harcı yatırdığı görülmüştür. Buna göre davacı-karşı davalının,..... Asliye Hukuk Mahkemesi'nin ... Esas sayılı davanın kısmen kabulüne dair verilen kararın temyizine yönelik olarak yatırması gereken 136,00 TL temyiz yoluna başvunna harcını eksik yatırdığı anlaşılmaktadır.
+6100 sayılı HMK'nın geçici 3. maddesinin yollamasıyla uygulanması gereken 1086 sayılı HUMK'nm 434/III. maddesinde temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamının ödeneceği, bunların eksik ödenmiş olduğu sonradan anlaşılırsa kararı veren hakim veya mahkeme başkanı tarafından verilecek 7 günlük kesin süre içinde tamamlanması gerektiği, aksi halde temyizden vazgeçmiş sayılacağı hususunun temyiz edene yazılı olarak bildirileceği, verilen süre içinde harç ve giderler tamamlanmadığı takdirde kararın temyiz edilmemiş sayılmasına karar verileceği düzenlenmiştir. Eksik harcın tamamlatılması için mahkemece HUMK'nm 434/III. maddesinde belirtilen şekilde işlem yapılması ve bundan sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi gerekmektedir.
+SONUÇ:Yukarıda açıklanan nedenlerle eksik alınan temyiz harcının tamamlatılması için HUMK'nın 434/III. maddesinde belirtilen şekilde işlem yapılmak üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 10.03.2016 gününde oybirliğiyle karar verildi.
