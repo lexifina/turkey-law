@@ -1,0 +1,5 @@
+21. Ceza Dairesi 2016/1093 E. , 2016/2305 K.
+
+"İçtihat Metni"
+Mühür bozma suçundan sanık ... hakkında yapılan yargılama sonucunda; sanığın beraatine ilişkin ..... Asliye Ceza Mahkemesinin 13.02.2014 tarih, ... Esas, ....Karar sayılı kararıyla kurulan hükmün katılan vekili tarafından temyizi üzerine Dairemizce verilen 19.01.2016 tarih, ... Esas, ... Karar sayılı ilam ile mühür bozma suçundan kurulan beraat hükmünün onanması kararına karşı Yargıtay Cumhuriyet Başsavcılığının 11.02.2016 tarihli vaki itirazı üzerine dosya Dairemize gönderilmekle incelenerek gereği düşünüldü:
+Dosya içeriği ve Dairemizin kararındaki gerekçeye göre Yargıtay Cumhuriyet Başsavcılığının itirazları yerinde görülmediğinden KARARIN DÜZELTİLMESİNE YER OLMADIĞINA, 6352 sayılı Yasa ile değişik 5271 sayılı CMK'nun 308/3. Maddesi uyarınca itiraz konusunda karar verilmek üzere dosyanın YARGITAY CEZA GENEL KURULUNA gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.03.2016 gününde oybirliğiyle karar verildi.
