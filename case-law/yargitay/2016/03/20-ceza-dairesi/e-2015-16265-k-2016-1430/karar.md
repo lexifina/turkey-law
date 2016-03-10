@@ -1,0 +1,14 @@
+20. Ceza Dairesi 2015/16265 E. , 2016/1430 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Temyiz incelemesi; sanık müdafiinin isteği üzerine duruşmalı olarak yapıldı.
+Yargıtay Ceza Genel Kurulu'nun 2013/610-2014/512-2013/841-2014/513 ve 2014/166-514 sayılı kararlarında da belirtildiği üzere; adli arama kararı alınmasını gerektiren olayda arama kararı alınmadan arama yapılması hukuka aykırıdır. Böyle bir arama sonucu bulunan ve suçun maddi konusunu oluşturan deliller ya da suçun maddi konusu "hukuka aykırı yöntemlerle elde edilmiş" olacağından, ikrar bulunsa bile Anayasa'nın 38. maddesinin 6. fıkrası ile CMK'nın 206. maddesinin 2. fıkrasının (a) bendi, 217. maddesinin 2. fıkrası, 230. maddesinin 1. fıkrasının (b) bendi uyarınca hükme esas alınamaz.
+Oluşa ve tüm dosya kapsamına göre; olay tarihinde yapılan çalışmalarda İhsaniye Mahallesinde faaliyet gösteren Şeref Kıraathanesinde Derviş isimli bir şahsın eroin sattığı bilgisinin alınması üzerine söz konusu adresin takibe alındığı, 04/06/2015 günü saat 18.00 sıralarında ... isimli şahsın kıraathaneye girdiği, bir süre sonra çıktığının görüldüğü, şahsın durdurulup yapılan üst aramasında cüzdan içerisinde 3 paket 0,5 gram eroin maddesi ele geçirildiği, aynı gün saat 19.25 sıralarında ... isimli şahsın söz konusu kıraathaneye girdiği, bir süre içeride kaldığı, çıktıktan sonra yapılan üst aramasında pantolon cebinde iki paket halinde 0,3 gram gelen eroin maddesi ele geçirildiği, ayın gün kıraathane içerisinde bulunan sanık ...'ın yakalandığı, yapılan üst aramasında 5 paket toplamı ağırlığı 0,8 gram gelen eroin maddesi ele geçirildiği anlaşılmakla, CMK’nın 116, 117 ve 119. maddelerine uygun şekilde "adli arama kararı'' veya ''yazılı adli arama emri'' alınmadan şahısların üstlerinde ve işyerinde Konya 1. Sulh Ceza mahkemesinin 01.06.2015 tarihinde verilen önleme arama kararına dayanılarak yapılan aramalarda uyuşturucu maddelerin ele geçirildiği daha sonra Cumhuriyet savcısına haber verildiği anlaşılmakla, arama yapılmadan önce usulüne uygun arama kararı ya da yazılı arama emri alınıp alınmadığı araştırılarak sonucuna göre sanığın hukuki durumunun takdir ve değerlendirilmesi gerektiğinin düşünülmemesi,
+2-Anayasa Mahkemesi'nin 08.10.2015 tarih ve E.2014/140; K.2015/85 sayılı kararının 24.11.2015 tarih ve 29542 sayılı Resmi Gazetede yayımlanarak yürürlüğe girmiş olması nedeniyle TCK'nın 53. maddesiyle ilgili olarak yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, CMUK'nın 321. maddesi gereğince hükmün BOZULMASINA, 10.03.2016 tarihinde oybirliğiyle karar verildi.
+
+TEFHİM TUTANAĞI: 10.03.2016 tarihinde verilen bu karar Yargıtay Cumhuriyet savcısı ... katılımıyla ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Av. ...'ın yokluğunda 17.03.2016 tarihinde, açık olarak okunup anlatıldı.
