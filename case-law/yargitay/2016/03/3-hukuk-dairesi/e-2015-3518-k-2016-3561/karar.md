@@ -1,0 +1,15 @@
+3. Hukuk Dairesi 2015/3518 E. , 2016/3561 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK(TÜKETİCİ) MAHKEMESİ
+
+Taraflar arasındaki kayıp kaçak bedelinin iadesine yönelik Tüketici Hakem Heyeti Kararının İptali davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+Davacı vekili dilekçesi ile; İskenderun Kaymakamlığı Tüketici Sorunları Hakem Heyeti Başkanlığı tarafından verilen 30.04.2013 tarih 2013/410 no.lu kayıp kaçak, perakende satış hizmet bedeli, sayaç okuma bedeli, iletim sistemi kullanım bedeli ,ve dağıtım bedelinin iadesine yönelik kararın iptalini talep ve dava etmiştir.
+Davalı davanın reddini istemiştir.
+Mahkemece; hakem heyeti kararının usul ve yasaya uygun olduğu gerekçesiyle davanın reddine kesin olarak karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava; elektrik faturasına yansıtılan kayıp kaçak bedelinin iadesine ilişkin tüketici hakem heyeti kararının iptali istemine ilişkindir.
+Öncelikle mahkeme kararının kesin olup olmadığı hususunun belirlenmesi gerekmektedir.
+Somut olayda davalı tüketici, adı geçen hakem heyetinden, davacının haksız tahsil ettiği kayıp kaçak bedellerinin tarafına iade edilmesi yönünde karar verilmesini talep etmiş, İskenderun Kaymakamlığı Tüketici Sorunları Hakem Heyeti Başkanlığınca da tüketicinin talebi kabul edilerek; ''...2011/4 dönemden 2012/11 döneme kadar olan toplam 315,88 tl kesilme tarihinden itibaren sağlayıcı tarafından tüketiciye iadesine; şeklinde karar verilmiştir.
+İptali istenen Tüketici Sorunları Hakem Heyeti Başkanlığı kararında, ileriki yıllara da yönelik hüküm kurulduğu, dolayısıyla yaratılan çekişme ve verilen hükmün bir yıla mahsus olmadığı anlaşıldığından, söz konusu hakem heyeti kararının iptali isteminin reddine dair
+temyiz incelemesine konu mahkeme kararının; HUMK.nun 5219 sayılı Kanunla Değişik 427.maddesi uyarınca 1.820 TL'nin altında kaldığından bahisle ve 4077 sayılı yasanın 22/5 maddesi gereğince kesin olduğundan söz edilemeyecektir. Nitekim Hukuk Genel Kurulunun 13/05/2009 Tarih ve 2009/13-122 E, 2009/189 K., 13/10/2010 Tarih 2010/13-406 E.-2010/503 K. sayılı kararlarında da aynı hususlara değinilmiştir.
+Kesin olmayan bir karara ilişkin olarak mahkemece kararın kesin olduğunun yazılması yok hükmünde olup hukuki sonuç doğurmaz. Bu itibarla; bu kararın miktar yönünden temyizi kabil olmadığından temyiz talebinin reddine dair mahkemece verilen ek kararın usul ve yasaya aykırı olduğu anlaşılmakla;...Asliye Hukuk Mahkemesinin (Tüketici Mahkemesi Sıfatıyla) 13.09.2013 tarihli hükmündeki kesin ibaresinin kaldırılarak, işin esasının incelenmesine geçildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 1,50 TL bakiye temyiz harcının temyiz edene yükletilmesine, 10.03.2016 günü oybirliğiyle karar verildi.
