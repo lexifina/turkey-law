@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2015/2056 E. , 2016/2359 K.
+
+"İçtihat Metni"
+
+Mahkemesi : Ağır Ceza
+
+Suç : Uyuşturucu madde ticareti yapma
+
+Dosya incelenerek gereği düşünüldü:
+
+Mahkeme kararındaki nitelendirmeye, dosya içeriğindeki bozma ilamına, 6572 sayılı Kanun ile değişik Yargıtay Kanununun 27. maddesi hükmü ile 26.02.2016 tarih ve 29636 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Yargıtay Büyük Genel Kurulunun 12.02.2016 tarih ve 2016/1 sayılı kararında Yargıtay Ceza Daireleri İş Bölümü Ortak Hükümler 11/A(4)'de yer alan "Ceza daireleri yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun Daire dışına gönderilen işleri sonuçlandırır." hükmüne göre, işin incelenmesi Yargıtay 10. Ceza Dairesine ait olmakla Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 10.03.2016 tarihinde oybirliğiyle karar verildi.
