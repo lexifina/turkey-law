@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2013/16553 E. , 2016/4436 K.
+
+"İçtihat Metni"MAHKEMESİ :....Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Sanık ... temyiz isteminin incelenmesinde;
+Suç tarihinde 12-15 yaş grubunda olduğu anlaşılan sanık ... eylemine uyan suç için öngörülen cezanın türü ve yukarı sınırına göre, dava zamanaşımı süresinin 5237 sayılı TCK.nun 66/1-e maddesi gereğince 8 yıl olduğu, TCK.nun 66/2.maddesi gereğince bu sürenin 4 yıla düştüğü gözetilerek, zamanaşımını kesen mahkumiyet hükmünün kurulduğu 01.02.2011 tarihi itibariyle temyiz inceleme gününde, 5237 sayılı TCK.nun 66/1-e ve 66/2.maddeleri gereğince 4 yıllık asli zamanaşımı tamamlanmış bulunduğundan, hükmün 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, anılan maddeler ve 5271 sayılı CMK.nun 223/8.maddesi uyarınca sanık ... hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE,
+II) Sanık ... temyiz isteminin incelenmesinde ise;
+Olay günü kolluk görevlilerince ... plakalı yolcu otobüsünde yapılan aramada dava konusu eşyalar ele geçirilmiş olup, otobüste yolcu olarak bulunan sanıklar ... ve ... yönünden yaş küçüklüğü sebebiyle soruşturma evresinde tefrik kararı verilerek haklarında yürütülen soruşturma neticesinde temyiz incelemesine konu işbu kamu davasının açıldığı, otobüste yolcu olarak bulunan yabancı uyruklu dört şahıs yönünden yine soruşturma evresinde tefrik kararı verilerek haklarındaki soruşturmanın ... Cumhuriyet Başsavcılığının ... sayılı dosyası üzerinden yürütüldüğü, yolcu olarak bulunan diğer altı sanık hakkında ise .... Cumhuriyet Başsavcılığının 12.02.2010 tarihli iddianamesiyle açılan kamu davası neticesinde .... Asliye Ceza Mahkemesince verilen ... E-.... K sayılı hükmün Dairemizin .... Esas numarasında kayıtlı olduğunun anlaşılması karşısında, yabancı uyruklu dört şahıs hakkında açılmış veya kesinleşmiş dava bulunup bulunmadığı araştırılıp varsa bu dosyanın ve ... Asliye Ceza Mahkemesinin ... E-.... K sayılı dosyasının getirtilerek incelenmesi, gerektiğinde her üç davanın birleştirilerek delillerin birlikte değerlendirilip sonucuna göre sanığın hukuki durumunun tayin ve takdir edilmesi gerektiği gözetilmeden eksik araştırma ile yazılı şekilde hüküm tesisi,
+
+Yasaya aykırı, sanık ... temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün sair yönleri incelenmeksizin 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 10.03.2016 günü oybirliğiyle karar verildi.
