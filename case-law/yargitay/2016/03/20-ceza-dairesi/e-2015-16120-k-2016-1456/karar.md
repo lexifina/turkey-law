@@ -1,0 +1,14 @@
+20. Ceza Dairesi 2015/16120 E. , 2016/1456 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararı ile, 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+2- Sanığın adli sicil kaydında yer alan ve tekerrüre esas olduğu anlaşılan sabıkalarından en ağır cezayı içeren ... Asliye Ceza Mahkemesi’nce 2008/452 esas ve 2008/804 karar sayı ile verilen 6 yıl hapis cezası yerine, daha az cezayı içeren, ... Asliye Ceza Mahkemesi’nce 2004/804 esas ve 2009/185 karar sayı ile ruhsatsız silah taşıma ve tehdit suçlarından verilen mahkûmiyetlere ilişkin cezaları nedeniyle sanık hakkında tekerrür hükümlerinin uygulanması suretiyle, TCK’nın 58 ve 5275 sayılı Kanun'un 108/2. maddelerine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün CMUK’nın 321. maddesi gereğince BOZULMASINA; ancak bu aykırılıkların yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan;
+1- TCK'nın 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ve yerine “Anayasa Mahkemesi'nin 08.10.2015 tarihli iptal kararından sonra oluşan durumuna göre, sanık hakkında, TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin yazılması,
+2- Hüküm fıkrasından tekerrürle ilgili bölümün çıkarılması ve yerine " ... Asliye Ceza Mahkemesi’nin 13.11.2008 tarihinde 2008/452 esas ve 2008/804 karar sayılı ilamı ile verilen 6 yıl hapis cezası nedeniyle, hükmolunan cezanın TCK’nın 58. maddesinin 6 ve 7. fıkraları uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezasının infazından sonra sanık hakkında denetimli serbestlik tedbirinin uygulanmasına; ancak sanığın kazanılmış hakkı nedeniyle infaz sırasında tekerrüre esas alınan ceza miktarının 1 yıl hapis ve 440 TL adli para cezası olarak dikkate alınmasına” ibaresinin yazılması,
+Suretiyle, hükmün DÜZELTİLEREK ONANMASINA, hükmolunan hapis cezasının miktarı ile tutuklama tarihine göre, sanık hakkındaki salıverme isteğinin reddine, 14.03.2016 tarihinde oybirliğiyle karar verildi.
