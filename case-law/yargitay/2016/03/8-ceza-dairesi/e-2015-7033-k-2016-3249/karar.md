@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2015/7033 E. , 2016/3249 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+Gereği görüşülüp düşünüldü:
+1- Dosyadaki ekspertiz raporlarında; namlusu içerisinde ateşli silah fişek- lerini istimalini engelleyen parçasının bulunmadığı ve çapına uygun metal bilyeli fişekleri de atabilecek boşluğun olduğu belirtildiğinden, dava konusu tabancanın marka, model ve üretim yılı tespit olunup Bilim, Sanayi ve Teknoloji Bakanlığından marka, model ve üretim yılı itibariyle bu silahların mevcut haliyle üretilmesine izin verilip verilmediği sorulup, bu silahların üretim şeması getirtilip üretim şemasının Bakanlık veya TSE Kurumundan temin edilememesi halinde ise suça konu silahın gaz ayırıcı parçasını da gösteren fotoğraflar, ekspertiz raporu eklenerek suça konu tabancanın gaz ayırıcı parçasında üretim sonrası tadilat yapılıp yapılmadığı sorulup dosya kül halinde Adli Tıp Kurumu'na gönderilerek silahın üretim izni verilen orijinal haline göre bilye geçişine imkan verecek şekilde gaz ayırıcı parçasının tadil edilip edilmediğine dair rapor alınması, gerektiğinde silahın imal edilen firmaya gönderilerek bu haliyle imal edilip edilmediğinin sorulması ve sonucuna göre 6136 sayılı Yasa kapsamında kalıp kalmadığı hususu kesin olarak saptanarak sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik inceleme ile yazılı biçimde mahkumiyet kararı verilmesi,
+2- Kabul ve uygulamaya göre de;
+Hükümden sonra 01.03.2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı
+Yasanın 106. maddesinin 4. ve 9. fıkralarının yeniden düzenlenip, 10. fıkrasının da yürürlükten kaldırılması karşısında, infaz yetkisini kısıtlayacak şekilde hapisten çevrilen adli para cezasının ödenmemesi halinde 5237 sayılı TCK.nun 50/6. maddesi uyarınca kısa süreli hapis cezasının tamamen veya kısmen infazına karar verile- meyeceğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş ol- duğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 321. maddesi uyarınca (BOZULMASINA), 14.03.2016 gününde oybirliğiyle karar verildi.
