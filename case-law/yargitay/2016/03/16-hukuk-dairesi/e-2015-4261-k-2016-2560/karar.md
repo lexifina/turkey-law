@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/4261 E. , 2016/2560 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "mahallinde yaşlı, tarafsız, yöreyi iyi bilen, davada yararı bulunmayan şahıslar arasından seçilecek yerel bilirkişilerce taraf tanıkları ile önceki keşiflerde dinlenen mahalli bilirkişiler, tespit bilirkişileri huzuruyla keşif yapılması, keşif sırasında dinlenecek yerel bilirkişi ve taraf tanıklarından taşınmazlar arasındaki ortak sınırın gösterilmesi istenilip, maddi olaylara dayalı olarak açıklattırılması, alınan beyanlar ile önceki keşiflerde dinlenen mahalli bilirkişi ve tespit bilirkişilerin beyanları arasında çelişki ortaya çıktığı takdirde giderilmeye çalışması, fen bilirkişiden keşfi takibe imkan verir rapor alınması, bundan sonra toplanan tüm deliller ile birlikte değerlendirilerek karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı nispi temyiz karar harcının temyiz eden davalıdan alınmasına, 14.03.2016 gününde oybirliği ile karar verildi.
