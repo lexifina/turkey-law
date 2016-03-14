@@ -1,0 +1,12 @@
+21. Ceza Dairesi 2015/6928 E. , 2016/2324 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1- Sanığın, Kelkit ilçesinde faaliyet gösteren... Rehabilitasyon Merkezi Müdürlüğü'ne 18.07.2010 tarihinde sahte noter onaylı diploma örneği ile iş başvurusunda bulunduğunun iddia ve kabul olunduğu somut olayda; sanığın savunması ve tüm dosya kapsamından, aynı sahte diploma ile Gökçebey'de faaliyet gösteren ... İlköğretim Okuluna'da iş başvurusunda bulunduğunun ve bu okulda 23.07.2010 tarihinde göreve başladığının, adli sicil kaydından ise ...Asliye Ceza Mahkemesince sanık hakkında hükmün açıklanmasının geri bırakılmasına ilişkin karar verildiğinin ve bu kararın 08.02.2012 tarihinde kesinleştiğinin anlaşılması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi ve mükerrer cezalandırmanın önlenmesi bakımından, anılan dava dosyası getirtilip incelenerek özetinin duruşma tutanağına geçirilmesi, bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, sanığın ...ilçesindeki okulda 23.07.2010 tarihinde göreve başlaması, somut dosyamıza konu suç tarihinin ise 18.07.2010 olması, aynı diploma örneği ile birbirine çok yakın tarihlerde farklı okullara iş başvurusunda bulunduğunun sübut bulması halinde eyleminin “zincirleme biçimde resmi belgede sahtecilik” suçunu oluşturacağı, zincirleme suç ilişkisi içindeki eylemlerden bazılarının kesinleşmiş mahkumiyet hükmüne konu olmasının diğer eylemlerin dava konusu yapılmasına engel olmayacağı, ancak bu kapsamda sonradan sübutu kabul edilen eylemler nedeniyle münhasıran önceki cezada zincirleme suç hükümlerinin uygulanabilecek olması nedeniyle, hükmün açıklanmasının geri bırakılması kararının açıklanması durumunun ortaya çıkması halinde ilave cezaya hükmolunabileceği gözetilerek sonucuna göre hüküm kurulması gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı,
+2- Kabul ve uygulamaya göre de;
+T.C. Anayasa Mahkemesi'nin TCK'nın 53. maddesine ilişkin olan 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk,
+
+Bozmayı gerektirmiş olup sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 14.03.2016 gününde oybirliğiyle karar verildi.
