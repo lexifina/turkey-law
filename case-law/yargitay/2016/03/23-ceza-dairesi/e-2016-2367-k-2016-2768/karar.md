@@ -1,0 +1,12 @@
+23. Ceza Dairesi 2016/2367 E. , 2016/2768 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet (TCK 157/1, 168/1, 62/1 maddeleri uyarınca 3 ay 10 gün hapis ve 40 TL adli para cezası)
+
+Dosya incelenerek gereği düşünüldü:
+Olay tarihinde bağırsak hastalığından dolayı...Hastanesi’nde yatmakta olan dedesinin yanında refakatçi olarak bulunan mağdurun, odadaki telefonun çalması üzerine cevap verdiği, telefon ile arayan sanığın mağdur nezdinde kendisini hastane personeli imiş gibi kanaat uyandırarak, mağdura dedesi için yapılması gereken bir tahlilden ötürü 150 TL ödeme yapılması gerektiğini ifade ettiği, mağdurun daha sonra geleceğini söylemesi karşısında “o zaman ben birisini gönderiyorum ödemeyi ona yaparsınız” biçiminde cevap verdiği ve kendisinin ödeme için gelen kişi olarak odaya elinde bir takım kağıtlar bulunduğu halde girdiği, mağdura hastaya ait bilgileri söyleyip doktorun da adını doğru olarak ifade etmek suretiyle itimat kazandığı ve bu şekilde 150 TL’yi alarak ortadan kaybolduğu anlaşılan olayda;
+Sanığın eyleminin dolandırıcılık suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak ;
+Sanık hakkında 5237 sayılı TCK’nın etkin pişmanlık hükümlerini düzenleyen 168/1. maddesi hükümleri uyarınca ceza indirimi uygulanırken neticeten 1 gün karşılığı adli para cezasına hükmolunması gerekirken sehven 3 gün olarak yazılmış olması suretiyle fazla ceza tayini,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla "3 gün", "2 gün" ve "2 gün sayısı ile çarpımına göre sonuç olarak 40,00 TL" terimlerinin tamamen çıkartılarak yerine, sırasıyla "1 gün", "1 gün" ve "1 gün sayısı ile çarpımına göre sonuç olarak 20,00 TL " ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 14.03.2016 tarihinde oybirliğiyle karar verildi.
