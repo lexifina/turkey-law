@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/1853 E. , 2016/2706 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanıklar ... ve ...'un yapılan yargılanmaları sırasında;... Ağır Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ... Ağır Ceza Mahkemesinin 2015/67 Esas sayılı dosyası ile ... Ağır Ceza Mahkemesinin 2015/97 Esas sayılı dosyalarının BİRLEŞTİRİLMESİNE, davanın ... Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/03/2016 tarihinde oybirliğiyle karar verildi.
