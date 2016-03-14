@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2015/4966 E. , 2016/1584 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetvelindeki sıraya itiraz davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin kabulüne yönelik olarak verilen hükmün süresi içinde şikayet olunan Vergi Dairesi vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Şikayetçi vekili, müvekkilinin borçludan ilama bağlı alacağı olduğunu, bu alacak ile ilgili yapılan takibin kesinleştiğini ve dosya borçlusuna ait taşınmazın icra müdürlüğünce ihale yolu ile satışa çıkarıldığında, 05.02.2013 tarihli ihalede, taşınmazı müvekkilinin aldığını ve bu tarihten sonra mülkiyet müvekkiline geçmesine rağmen davalı ... dairesinin 31.05.2013 tarihinde eski malik borçlunun borcu nedeni ile haciz koyduğunu ve icra müdürlüğünce düzenlenen sıra cetvelinde geçersiz haczine rağmen garame hesabına dahil edildiğini ileri sürerek sıra cetvelinin iptalini talep ve dava etmiştir.
+Davalı ... vekili borcun kaynağının 2010 yılına ilişkin borçlu aleyhine hükmolunan karar ve ilam harcı olduğunu, taşınmazın mülkiyetinin tapuda halen borçlu ... adına kayıtlı olduğunu, borçlunun ihale sonucu ihalenin feshi davası açtığını, haciz işleminin tapu siciline işlendiği tarihte ihalenin henüz kesinleşmediğini savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, taşınmazın ihalesinin 05.03.2013 tarihinde yapıldığı, vergi dairesinin haciz tarihinin ise 31.05.2013 olduğu, ihalede tescil bir bildirim niteliğinde olduğundan taşınmaz kendisine ihale edilen alıcı ihale anında mülkiyeti iktisap edeceği, mülkiyetin alıcıya geçmesi için tapu siciline tescilinin gerekli olmadığı, ihalenin kesinleşmiş olması gerektiği, davalı ...'nün haciz tarihinde yapılan ihale sonucu taşınmazın mülkiyeti davacıya geçtiğinden ...'nün geçerli bir haczi bulunmadığı ve garame hesabına dahil edilemeyeceği gerekçesi ile şikayetin reddine karar verilmiştir.
+Kararı, şikayet olunan vergi dairesi vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, şikayet olunan Vergi Dairesi vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayet olunan Vergi Dairesi vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan İcra Mahkemesi kararının İİK’nın 366. maddesi uyarınca ONANMASINA, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere, 14.03.2016 tarihinde oybirliğiyle karar verildi.
