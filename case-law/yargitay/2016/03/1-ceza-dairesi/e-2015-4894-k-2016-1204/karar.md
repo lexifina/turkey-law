@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2015/4894 E. , 2016/1204 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : TCK'nun 81, 35, 62 ve 1412 sayılı CMUK'un 326/son maddeleri uyarınca 5 yıl hapis cezası
+
+TÜRK MİLLETİ ADINA
+
+1- Sanık ...'in, mağdur ...'in sol koltukaltı ve sırt bölgelerine her biri toraksa nafiz olan iki bıçak darbesi vurarak hemopnömotoraksa ve yaşamsal tehlike geçirmesine neden olacak şekilde yaraladığı olayda; TCK'nun 9 yıldan 15 yıla kadar hapis cezası öngören 35. maddesinin uygulanması sırasında tehlike ve meydana gelen zararın ağırlığı birlikte dikkate alınarak alt ve üst sınırlar arasında makul bir ceza verilmesi yerine, hiç isabet olmaması durumunda uygulanması mümkün olan alt sınırdan uygulama yapılarak eksik ceza tayini, aleyhe temyiz bulunmadığından ve CMUK'nun 326/son maddesi de göz önüne alınarak bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanık ...'in, mağdur ...'i kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde eleştiri ve düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin meşru savunmaya, öldürme veya yaralama kastının bulunmadığına, haksız tahrikin varlığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 E-2015/85 K sayılı kararı ile TCK'nun 53. maddesinin iptal edilen bölümleri nazara alınarak yeniden değerlendirme yapılmasında zorunluluk bulunması bozmayı gerektirmiş, ancak; bu husus yeniden yargılama yapılmasını gerektirmediğinden, 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasındaki TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 14/03/2016 gününde oybirliği ile karar verildi.
