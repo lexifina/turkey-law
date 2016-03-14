@@ -1,0 +1,11 @@
+9. Hukuk Dairesi 2014/34762 E. , 2016/5883 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+İHBAR OLUNAN :................
+
+Y A R G I T A Y K A R A R I
+
+........... veri giriş elemanı hizmet alım ihalelerini üstlenen firmalardan; ...........ne, .............ne, ...........ne yazı yazılarak;
+1-Davacı ile 2009-2013 tarihleri arasında bireysel iş sözleşmelerinin,
+2-2009 Ağustos'tan itibaren yol ücreti yerine akbil bileti verilmesi uygulamasına geçilmiş ise buna dair belgeler ve davacıya verilen akbil biletin teslim tutanaklarının,
+istenilerek yazı cevabı ile birlikte Dairemize gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 14/03/2016 tarihinde oybirliğiyle karar verildi.
