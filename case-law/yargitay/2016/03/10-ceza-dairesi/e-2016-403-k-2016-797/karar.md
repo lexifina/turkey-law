@@ -1,0 +1,16 @@
+10. Ceza Dairesi 2016/403 E. , 2016/797 K.
+
+"İçtihat Metni"
+Suç : Uyuşturucu madde ticareti yapma
+Suç Tarihleri : 1- 10/08/2007 ( Sanık E... yönünden)
+2- 02/02/2008 ( Sanıklar F...ve A... yönünden)
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+A) Sanık A... hakkında uyuşturucu madde ticareti yapma suçundan verilen mahkûmiyet hükmüne yönelik temyiz isteğinin incelenmesi:
+Yargıtay Ceza Genel Kurulu'nun ...tarih, ...esas ve ... karar sayılı ilamında da açıklandığı üzere; bozmanın sirayetinin, hükmü temyiz etmeyenlerin veya temyiz isteği reddedilenlerin, temyiz edenlerden daha ağır bir ceza ile cezalandırılmaları adaletsizliğini gidermek amacıyla 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlülükte bulunan 1412 sayılı CMUK’nın 325 ve 5271 sayılı CMK'nın 306. maddelerinde düzenlendiği, bu suretle temyiz edenler lehine oluşacak durumdan temyiz etmeyenlerin de yararlandırıldığı, ancak bozmanın sirayetinde yerel mahkeme hükmünün, temyiz etmeyen sanık yönünden bozulmadığı, anılan maddeler uyarınca sanığın bozma kararının sonucundan yararlandırıldığı ve lehe bozmadan yararlanan sanığın, bozmadan sonra yeniden kurulan hükmü temyize yetkisi bulunmadığı gözetilerek; Dairemizin .... tarihli ..... esas ve ..... karar sayılı ilamı ile hakkındaki mahkûmiyet hükmünün, temyiz isteğinden vazgeçmesi nedeniyle CMK'nın 266. maddesi gereğince incelenmesine yer olmadığına karar verilen, ancak diğer sanıklar E..., A... ve F... hakkındaki bozmadan CMUK'nın 325. maddesi uyarınca yararlandırılan sanık hakkında Mahkemenin Dairemizin bozma kararına uyarak verdiği 06/03/2012 tarihli hükmü sanık müdafiinin temyiz yetkisi bulunmadığından, CMUK'nın 317. maddesi gereğince temyiz isteğinin REDDİNE,
+B) Sanıklar E...ve F...hakkında uyuşturucu madde ticareti yapma suçundan verilen mahkûmiyet hükümlerinin incelenmesi:
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemlerin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlere uyan suç tipinin doğru olarak belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararı ile, 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanıkların durumlarının yeniden belirlenmesinde zorunluluk bulunması
+Bozmayı gerektirmiş, sanıkların müdafileri ile sanık E...'un temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin BOZULMASINA; ancak bu durumun yeniden yargılama yapılmaksızın CMUK'nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, TCK'nın 53. maddesinin uygulanması ile ilgili bölümlerin hüküm fıkrasından çıkarılması ve yerlerine “Anayasa Mahkemesi'nin 08.10.2015 tarihli iptal kararından sonra oluşan durumuna göre, sanık hakkında, TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin yazılması suretiyle, hükümlerin DÜZELTİLEREK ONANMASINA,
+14/03/2016 tarihinde oybirliğiyle karar verildi.
