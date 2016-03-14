@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/558 E. , 2016/3194 K.
+
+"İçtihat Metni"Davacılar ..., ..., ... ve ... ile davalı ... ve dahili davalılar ... ve ...Sigorta A.Ş. arasındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 06.09.2012 gün ve 2006/111 Esas ve 2012/312 Karar sayılı hükmün Dairenin 08.04.2014 gün ve 2013/4254 Esas ve 2014/5285 Karar sayılı ilamı ile bozulmasına karar verilmiş olup, süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında belirtilen gerektirici sebeplere göre 6100 sayılı HMK.nun geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK.nun 440. maddesinde sayılan hallerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 265,00 TL para cezasının davalı ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 8,40 TL kalan red harcının karar düzeltme isteyen davalı davalı ...'den alınmasına 14/03/2016 tarihinde oybirliğiyle karar verildi.
