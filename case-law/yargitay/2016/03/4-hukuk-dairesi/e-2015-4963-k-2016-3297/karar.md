@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2015/4963 E. , 2016/3297 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı .. vekili Avukat ... tarafından, davalı ... aleyhine 06/03/2012 gününde verilen dilekçe ile 6831 sayılı Kanuna aykırılık nedeni ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair karar verilmiş, davalının eski haline getirme talebine verilen 08/11/2012 günlü kararın Yargıtay’ca incelenmesi davalı tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, 6831 sayılı Kanuna aykırılık nedeni ile maddi tazminat istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; davalı temyiz süresini kaçırdığını belirterek eski hale getirme talebinde bulunmuştur.
+Davalı eski hale getirme dilekçesinde, temyiz nedenlerini açıklamaksızın karar tebliğinin kendisine yapılmadığını, tebliğ işleminin Tebligat Kanunu'na aykırı olduğunu belirterek eski hale getirme talebinin kabulüne karar verilmesini talep etmiştir.
+Eski hale getirme talebi .. 95 ve devam eden maddelerinde düzenlenmiştir. Bu na göre; elde olmayan bir sebeple, yani kusur olmaksızın gerçekleşen bir sebepten dolayı, kanunda belirtilen kesin süre içinde yapılması gereken işlem yapılamazsa, eski hale getirme yoluna başvurulabilecek olup, talep dilekçesinde de talebin dayandığı sebepler ile bunların delil ve emarelerinin gösterilmesi gerekmektedir.
+Dosya içindeki bilgi ve belgelere göre, mahkeme ilamı, tebligat üzerindeki şerhe göre .. tarihinde bizzat davalıya yapılmış olup davalı eski hale getirme dilekçesindeki iddialarını kanıtlamak için delil sunmamıştır. Davalıya yapılan tebligatın 7201 sayılı Tebligat Kanunu'na göre usulüne uygun olarak yapıldığı ve temyiz süresini geçirdikten sonra eski haline getirme talebinde bulunduğu anlaşılmakla davalının yasal ve haklı nedenlere dayanmayan eski hale getirme isteminin .. 95. ve devamı maddeleri hükümleri uyarınca reddedilmesi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalının eski hale getirme dilekçesinin reddine ve peşin alınan harcın istek halinde geri verilmesine 14/03/2016 gününde oybirliğiyle karar verildi.
