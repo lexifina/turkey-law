@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2014/980 E. , 2016/2716 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında zimmet suçundan iddianame yerine geçen görevsizlik kararı ile kamu davası açıldığı, 3628 sayılı Yasanın 17 ve 18. maddelerine göre Hazine ile ilgili kamu kurum ve kuruluşlarının bu suçun zarar göreni olduğu, bu sıfatlarının gereği olarak CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip oldukları davaya katılma ve öteki haklarını kullanabilmeleri için ilgili kamu kurum ve kuruluşlarının duruşmadan haberdar edilmelerinin gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre de kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak dosyada ... Köyü tüzel kişiliği ve İçişleri Bakanlığının duruşmadan haberdar edildiğine ve temyiz hakkını kullanabilmeleri için hükmün tebliğ edildiğine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; davanın .... Köyü tüzel kişiliği ile İçişleri Bakanlığına haber verildiğini ve hükmün tebliğ edildiğini gösteren bilgi ve belgeler var ise dosyasına eklenilmesi, aksi halde anılan tebligat noksanlığının giderilerek tebellüğ belgelerinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlendikten sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14/03/2016 tarihinde oybirliğiyle karar verildi.
