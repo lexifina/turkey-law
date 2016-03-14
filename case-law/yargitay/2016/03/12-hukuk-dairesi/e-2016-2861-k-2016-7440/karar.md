@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/2861 E. , 2016/7440 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçiler tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Satış ilanı şikayetçi vekiline 29.05.2015'te tebliğ edilmiş, ihale 04.08.2015 tarihinde tamamlanmış ve şikayetçi vekili 14.08.2015 tarihinde ihalenin feshi isteminde bulunmuş, dava harcını da aynı tarihte yatırmıştır.
+Şikayetçi ihalenin feshi için İİK.nun 134/2. madde gereğince ihaleden itibaren yedi gün içinde şikayette bulunmadığından, ihalenin feshi isteminin süre yönünden reddine karar verilmesi ve İİK.nun 134/2. maddesine göre işin esasına girilmemesi nedeniyle borçlu aleyhine para cezasına hükmedilmemesi gerekirken borçlunun para cezası ile sorumlu tutulması isabetsiz olup hükmün bu nedenle bozulması gerekmekle beraber anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Şikayetçilerin temyiz itirazlarının kısmen kabulü ile ... İcra Hukuk Mahkemesi’nin 03.11.2015 tarih ve 2015/852 Esas, 2015/1013 Karar sayılı kararının para cezası ile ilgili (3). maddesinin tümünün silinerek karar metninden çıkarılmasına, kararın düzeltilmiş bu şekli ile İİK.nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 14.03.2016 gününde oybirliğiyle karar verildi.
