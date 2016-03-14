@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/28840 E. , 2016/7305 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından borçlu ... aleyhine başlatılan kambiyo senetlerine özgü haciz yoluyla icra takibinde, borçlunun ....'den olan alacağının haczi için 1. haciz ihbarnamesinin gönderildiği, üçüncü kişi ....'nce ....'de mevcut alacağın kendilerine temlik edildiği belirtilerek haczin kaldırılmasının talep edildiği, mahkemece istemin istihkak iddiası olduğu gerekçesiyle reddine karar verildiği anlaşılmaktadır.
+Şikayete konu 1. haciz ihbarnamesinin gönderildiği takip dosyasında taraf olmayan şikayetçinin, haczi talep edilen menkul niteliğindeki alacağın temlik alınmak suretiyle kendisine ait olduğunu ileri sürmesi istihkak iddiası niteliğinde olup, dilekçede şikayetten söz edilmesi, HMK'nun 33. maddesinde yer alan “hukuki tavsifin hakime ait olduğu” kuralını değiştirmez. Kaldı ki, mahkeme hakimince talebin şikayet değil istihkak iddiası olduğuna ilişkin hukuki değerlendirme yapılmış, ancak hukuki değerlendirmenin sonucuna göre istihkak davası prosedürüne göre inceleme yapılmamıştır.
+O halde mahkemece, öncelikle varsa noksan harç tamamlattırılarak, tarafların delilleri toplanmak suretiyle çekişmenin istihkak davası prosedürüne göre çözümlenmesi ve sonucuna göre bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 14.03.2016 gününde oybirliğiyle karar verildi.
