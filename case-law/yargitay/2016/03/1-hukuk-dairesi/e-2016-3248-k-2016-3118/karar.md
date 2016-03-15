@@ -1,0 +1,19 @@
+1. Hukuk Dairesi 2016/3248 E. , 2016/3118 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : ELATMANIN ÖNLENMESİ VE ECRİMİSİL
+
+Taraflar arasında görülen elatmanın önlenmesi ve ecrimisil davası sonunda, yerel mahkemece görevsizliğe ilişkin olarak verilen karar davalı tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi ... 'in raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+-KARAR-
+
+Dava, mülkiyet hakkına dayalı el atmanın önlenmesi ve ecrimisil isteklerine ilişkindir.
+Davacı şirket, davalı Şirketin taşınmazının bir bölümünü haksız olarak kullandığını ileri sürerek eldeki davayı açmıştır.
+Mahkemece, davaya Asliye Ticaret Mahkemesinde bakılması gerektiği belirtilerek görevsizlik kararı verilmiştir.
+Bilindiği üzere, 01.07.2012 tarihinde yürürlüğe giren 6102 sayılı Türk Ticaret Kanunu'nun (TTK) 6335 sayılı Kanun ile değişik 4. maddesinde ticari davalar tanımlanmıştır. Buna göre, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile maddenin devamı fıkralarında belirtilen davalar ticari dava olarak nitelendirilmiştir. Yine aynı Kanunu'un 5/3. maddesinde “Asliye ticaret mahkemesi ile asliye hukuk mahkemesi ve diğer hukuk mahkemeleri arasındaki ilişki görev ilişkisi olup, bu durumda göreve ilişkin usul hükümleri uygulanır” hükmüne yer verilmiştir.
+Anılan yasal düzenlemeler karşısında, Asliye Ticaret Mahkemelerinin özel mahkeme niteliğinde bulunduğu, bu niteliği gereği görev alanının 6102 sayılı Türk Ticaret Kanunu hükümlerine göre belirleneceği ve genel mahkemeler ile arasındaki ilişkinin önceki kanunun aksine görev ilişkisi olduğu açıktır. Asliye Ticaret Mahkemelerinin çekişmeli yargıdaki görev alanının TTK’nda ve diğer özel kanunlarda ticari dava olduğu belirtilen davalarla sınırlı olduğu kuşkusuzdur.
+Öte yandan, 6102 sayılı Türk Ticaret Kanunu'nun 6335 sayılı Kanun ile değişik 4. maddesinde ticari davaların; mutlak ticari davalar ve nispi ticari davalar olarak iki gruba ayrıldığı anlaşılmaktadır. Mutlak ticari davalar, tarafların sıfatına veya bir ticari işletme ile ilgili olup olmamasına bakılmaksızın kanun gereği ticari sayılan davalar olup TTK’nun 4/1. maddesinin b, c, d, e, f fıkralarında ve özel kanunlarda düzenlenmiştir. Nispi ticari davalar ise, tarafların tacir sıfatına haiz olduğu ve her iki tarafın da ticari işletmesiyle ilgili uyuşmazlıklardan doğan davalardır. Bir başka ifade ile, bu davalar ya bir ticari işletmeyi ilgilendirmeli ya da iki taraf için de ticari sayılan hususlardan doğmaları halinde ticari dava olarak nitelendirilebilirler.
+Gerek mutlak ve gerekse nispi ticari davaların Asliye Ticaret Mahkemelerinde görüleceği açıktır.
+Yukarıda değinilen hususlar çerçevesinde somut olaya bakıldığında; eldeki davada istenen el atmanın önlenmesi ve ecrimisilin, 4721 sayılı Türk Medeni Kanunu'nun(TMK) 683. ve 995. maddelerine dayandırıldığı; her ne kadar taraflar tacir olsalar dahi, uyuşmazlığın tarafların ticari işletmesiyle ilgisinin bulunmadığı, esasen dava dilekçesinde de bu yönde bir iddiaya yer verilmediği, davanın bu özelliği itibariyle mutlak ve nispi ticari dava olarak nitelendirilemeyeceği ve TTK hükümlerinin veya özel kanun hükümlerinin uygulanmasını gerektirir ticari bir uyuşmazlıktan söz edilemeyeceği, uyuşmazlığın çözümünün genel mahkemelerin görev kapsamında kaldığı sonucuna ulaşılmaktadır. Aksi uygulama, Asliye Ticaret Mahkemelerinin kuruluş amacına ve niteliğine aykırı düşecektir.
+Hâl böyle olunca; işin esasının incelenmesi ve sonucuna göre bir hüküm kurulması gerekirken, görevsizlik kararı verilmesi doğru değildir.
+Davalının temyiz itirazı açıklanan nedenle yerindedir. Kabulü ile, hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 15.03.2016 tarihinde oybirliğiyle karar verildi.
