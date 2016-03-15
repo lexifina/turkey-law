@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2014/868 E. , 2016/2737 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tefecilik
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+TCK'nın 241. maddesinde tanımlanan tefecilik suçunun oluşabilmesi için kazanç elde etmek amacıyla başkasına ödünç para verilmesinin yeterli oluşu, ayrıca birden fazla kişiye sistemli olarak faiz karşılığı ödünç para verilmesinin suçun unsuru olarak aranmaması ve aralarında yakın akrabalık bağı veya iş ilişkisi bulunmayan kişiler arasında günün ekonomik koşulları nazara alındığında yüksek sayılabilecek miktarda paranın karşılıksız verilmesinin hayatın olağan akışına uygun olmaması, bu bağlamda mağdurlar ... ve ...'in soruşturma aşamasındaki birbirleriyle tutarlı anlatımlarına göre mağdur ...'ın kendisinin, mağdur ...'in ise oğlu olduğu belirtilen ....'in sanıktan kazanç karşılığında ödünç para almaları, sanığın ödünç verdiği borç miktarlarının fazla oluşu, ödünç verilen paralar karşılığında senetler aldığının ve icra takiplerinde bulunduğunun sanık tarafından da doğrulanması, mağdurların şikayetlerinden vazgeçerek yargılama aşamasında verdikleri ifadelerin sanığı suçtan kurtarmaya yönelik olduğu gözetilerek maddi gerçeğin tereddüte yer bırakmayacak şekilde ortaya çıkarılması açısından sanığın alacaklı olduğu başkaca icra takip dosyalarının bulunup bulunmadığı araştırılarak bulunması halinde getirtilip incelenmesinden, faiz karşılığı ödünç para verme işi ile uğraşıp uğraşmadığı hususunda kolluk marifetiyle araştırma yaptırılmasından,
+mağdur ...'in ifadelerinde geçen ve oğlu olduğu ifade edilen ....'in usulüne uygun olarak beyanının alınmasından sonra sonucuna göre hukuki durumunun tayin ve takdir edilmesi gerekirken eksik inceleme ve yetersiz gerekçelerle yazılı şekilde beraat hükmü kurulması,
+Kanuna aykırı, katılan Hazine vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 15/03/2016 tarihinde oybirliğiyle karar verildi.
