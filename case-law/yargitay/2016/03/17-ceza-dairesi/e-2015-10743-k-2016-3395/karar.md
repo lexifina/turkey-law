@@ -1,0 +1,16 @@
+17. Ceza Dairesi 2015/10743 E. , 2016/3395 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını ihlal, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Sanık ... hakkında, ....Ağır Ceza Mahkemesi'nin 08.03.2011 gün 2008/201 Esas, 2011/97 sayılı ve 16.06.2010 gün 2008/284 Esas, 2010/200 sayılı kararlarla verilen “hükmün açıklanmasının geri bırakılmasına” ilişkin kararlar için 5271 sayılı CMK'nın 231/11. maddesi uyarınca, mahal mahkemesince ilgili mahkemesine ihbarda bulunulması mümkün görülmüştür.
+Müştekinin çalınan eşyaların kolluk tarafından bulunup, soruşturma aşamasında teslim edildiği, sanıkların müştekinin kapısına verdikleri zararın ise yargılama aşamasında giderildiğinin anlaşılması karşısında; hırsızlık suçu için koşulları oluşmadığı halde 5237 sayılı TCK'nın 168/2. maddesinin uygulanması, karşı temyiz bulunmadığından, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Suç tarihinin karar başlığında 12.08.2011 yerine 10.08.2011 olarak gösterilmesi,
+2-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+3-6183 sayılı Kanun'un 106/1. maddesinde belirlenen 20 TL’den az gerçekleşen yargılama masrafının, 6352 sayılı Kanun'un 100. maddesi ile eklenen 5271 sayılı CMK'nın 324/4. maddesi gereğince Devlet Hazinesine yüklenmesine karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanıklar ... ve ...'nun temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, mahkeme karar başlığına suç tarihinin 12.08.2011 olarak yazılarak, hüküm fıkrasından “T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine
+ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların ve yargılama giderlerine ilişkin bölümün” çıkartılması ile yerlerine “TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar saydı iptal kararı da gözetilmek suretiyle uygulanmasına ve sanıkların ayrı ayrı payına düşen 3,00 TL yargılama giderinin 6183 sayılı Kanun'un 106/1. maddesinde belirlenen 20,00 TL’den az olması nedeniyle 6352 sayılı Kanun'un 100. maddesi ile eklenen 5271 sayılı CMK'nın 324/4. maddesi gereğince Devlet Hâzinesine yüklenmesine” ibaresi yazılmak suretiyle,eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 15.03.2016 tarihinde oy birliğiyle karar verildi.
