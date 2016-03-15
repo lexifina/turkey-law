@@ -1,0 +1,12 @@
+14. Ceza Dairesi 2014/3152 E. , 2016/2491 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma (üçer kez)
+HÜKÜM : Sanıkların zincirleme şekilde kişiyi hürriyetinden yoksun kılma ve ulaşım araçlarının kaçırılması ve alıkonulması suçlarından mahkûmiyetlerine
+DÜŞÜNCE : Bozma
+
+İlk derece mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Tüm dosya kapsamına göre, sanıkların mağdure ... ile mağdur ...’ı zorla araca bindirerek yaklaşık bir kilometre ileride bulunan petrol istasyonu yakınına kadar götürdükten sonra burada olayı ihbar alan jandarma görevlilerince yakalandıkları ve mevcut haliyle sanıkların her iki mağdura yönelik icra hareketlerini tamamladıkları anlaşıldığından, tebliğnamedeki, mağdure ...’ye yönelik eylemin teşebbüs aşamasında kaldığından bahisle bozma isteyen düşünceye iştirak edilmemiş; 5237 sayılı TCK’nın 109/2 ve 109/3-b maddelerinin tatbiki ile tayin edilen 4 yıl hapis cezası, aynı Kanunun 109/5. maddesi uyarıca yarı oranında arttırıldığında cezanın 6 yıl yerine 5 yıl hapis olarak belirlenmesi suretiyle eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Oluş ve tüm dosya kapsamına göre, mağdure ...’ın aracıyla olay yerinden kaçması nedeniyle icra hareketlerini tamamlayamayan sanıkların ...’a yönelik eylemlerinin teşebbüs aşamasında kaldığı ve her bir mağdura yönelik kişiyi hürriyetten yoksun kılma suçunu ayrı fiillerle işleyen sanıkların mağdur sayısı nazara alınarak atılı suçtan üçer kez mahkûmiyetlerine karar verilmesi gerekirken yazılı şekilde hükümler kurulması,
+Sanıklar haklarında ulaşım araçlarının kaçırılması ve alıkonulması suçundan açılmış bir kamu davası bulunmadığı gözetilmeden, bu suçtan da mahkûmiyetlerine karar verilmesi suretiyle 5271 sayılı CMK’nın 225/1. maddesine aykırı davranılması,
+Kanuna aykırı, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi yollamasıyla yürürlükte olan 1412 sayılı CMUK’nın 326/son maddesi uyarınca lehe temyiz üzerine cezanın aleyhe değiştirilemeyeceğine ilişkin hüküm de göz önünde bulundurularak 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, anılan bozma kararının sanıklarla aynı hukuki durumda olup hakkında kurulan hükümler temyiz edilmeksizin kesinleşen sanık ...'a aynı Kanunun 325. maddesi gereğince TEŞMİLİNE, 15.03.2016 tarihinde oybirliğiyle karar verildi.
