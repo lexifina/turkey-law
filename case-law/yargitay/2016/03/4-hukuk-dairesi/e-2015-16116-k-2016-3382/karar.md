@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2015/16116 E. , 2016/3382 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ...vekili Avukat .... tarafından, davalı Türkiye Emekliler Derneği Genel Başkanlığı aleyhine 20/12/2011 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 11/06/2015 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 15/03/2016 duruşma günü için yapılan tebligat üzerine temyiz eden davacı asil ..... ve vekili Avukat ...ile karşı taraftan davalı vekili Avukat... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara ve mahkemece uyulan bozma gereğince karar verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davalı yararına takdir olunan 1.350,00 TL duruşma avukatlık ücretinin ve aşağıda yazılı onama harcının davacıya yükletilmesine 15/03/2016 gününde oybirliğiyle karar verildi.
