@@ -1,0 +1,22 @@
+21. Hukuk Dairesi 2015/11277 E. , 2016/4290 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, eşinden dul aylığı almakta iken babasından da yetim aylığı almaya hak kazandığına karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, taraf vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+...Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere ve temyiz kapsam ve nedenlerine göre davacının temyiz itirazlarının reddine,
+...Davalının temyiz itirazlarının kabulüne,
+Dava, ....01.1990 tarihinde ölen eşinden dolayı ölüm aylığı alan davacının, aynı zamanda, ....06.1995 tarihinde ölen babasından dolayı da ölüm aylığı almaya hak kazandığının tespiti istemine ilişkindir.
+Mahkemece davanın kısmen kabulü ile, davacının babasından dolayı ölüm aylığı bağlanmasına ilişkin talebinin reddine dair Kurum işleminin kısmen iptaline ve davacıya babasından dolayı 01.06.2009 tarihinden itibaren ölüm aylığı bağlanması gerektiğinin tespitine karar verilmiştir.
+Dosyada ki kayıt ve belgelerden ....04.1958 doğumlu olan davacının ........1978 tarihinde evlendiği, davacının babası olan ve ....06.1995 tarihinde vefat eden ...'ın 01.04.1950 – ....04.1974 tarihleri arasında 506 sayılı Kanun kapsamında sigortalı olduğu, davacının eşi olan ve ....01.1990 tarihinde vefat eden ...'ın ise ....02.1976 – ....01.1990 tarihleri arasında 506 sayılı Kanun kapsamında sigortalı olduğu, davacıya ....02.1990 tarihinden itibaren ölen eşinden dolayı 506 sayılı Kanun uyarınca ölüm aylığı bağlandığı, davacının 07.05.2014 tarihinde Kuruma müracaat ederek babasından dolayı da ölüm aylığı talep ettiği, ancak Kurumun davacının bu talebini reddettiği görülmüştür.
+Uyuşmazlık; 506 sayılı Kanun uyarınca, ölen koca ve babadan dolayı ayrı ayrı ölüm aylığı bağlanıp bağlanamayacağı noktasında toplanmaktadır.
+Davanın yasal dayanağını oluşturan ....06.1973 tarihli 1753 sayılı Kanunun 2. maddesi ile değişik, 506 sayılı Yasanın 68/VI. maddesi hükmüne göre, babasından dolayı hak sahibi olarak ölüm aylığı almaya hak kazanan kız çocuğunun, evliliğin son bulması ile kocasından da aylık almaya hak kazanması halinde bu aylıklardan fazla olanı ödenecektir. Buna göre ....06.1973 tarihinden sonra ilk defa hem babasından hem de kocasından dolayı ölüm aylığına hak kazanan kişiye bu aylıklardan fazla olanı ödenecektir. Ancak ....06.1973 tarihinden önce yasal engel olmadığından dolayı hem babasından hem de kocasından dolayı ölüm aylığına hak kazanan kişiye her iki aylığında bağlanması mümkündür.
+506 sayılı Yasaya 02.07.2005 tarih ve 5386 sayılı Yasayla eklenen geçici 91. madde hükmü ise, kız çocuklarına 06.08.2003 tarihinden önce bağlanan gelir ve aylıkların kendi çalışmaları dışında sosyal güvenlik kuruluşlarından gelir veya aylık almaları halinde kesilmeyeceği yönündedir. 506 sayılı Yasanın geçici 91. maddesi 506 sayılı Yasa'nın 68. maddesini yürürlükten kaldırmamıştır. 06.08.2003 tarihinden önce de yasal engel nedeniyle kız çocuklarına her iki aylığın bağlanmasının mümkün olmadığı haller varlığını devam ettirecektir. İşte 506 sayılı Kanunun ....06.1973 tarihli 1753 sayılı Kanunun 2. maddesi ile değişik, 68/VI. maddesi bu hallerden birisidir. Geçici 91. maddede sözü edilen gelir ve aylıklar daha önce yasal engel bulunmaması nedeniyle iki ayrı sosyal güvenlik yasası kapsamında bağlanan aylıklardır.
+Somut olayda, davacının; babasının öldüğü ....06.1995 tarihinde, -hem babasından hem de kocasından dolayı ölüm aylığı almaya hak kazanan kişiye bu aylıklardan yüksek olanın ödeneceğini- belirten 506 sayılı Kanunun 68/VI. maddesinin ....06.1973 tarihli 1753 sayılı Kanunun 2. maddesi ile değişik halinin yürürlükte olduğu, sonradan buna imkân tanıyan herhangi bir yasal düzenlemenin de yapılmadığı, davacının ....02.1990 tarihinden itibaren eşinden ölüm aylığı aldığı, buna göre ....06.1995 tarihinde vefat eden babasından dolayı ölüm aylığına hak kazanamadığı anlaşılmasına rağmen davanın reddi yerine yazılı şekilde hüküm kurması isabetsiz olup bozma nedenidir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, aşağıda yazılı temyiz harcının temyiz edelerden davacıya yükletilmesine,
+....03.2016 gününde oybirliğiyle karar verildi.
