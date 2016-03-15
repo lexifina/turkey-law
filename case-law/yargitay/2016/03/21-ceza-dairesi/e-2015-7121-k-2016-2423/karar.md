@@ -1,0 +1,13 @@
+21. Ceza Dairesi 2015/7121 E. , 2016/2423 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : Mahkumiyet
+
+1)Sanık hakkında resmi belgede sahtecilik suçundan kurulan hükme yönelik incelemede;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya içeriğine göre sanığın, yerinde görülmeyen temyiz itirazlarının reddiyle,
+T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların hükümden çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına'' ibaresi eklenmek suretiyle, sair yönleri usul ve yasaya uygun olan hükmün kısmen istem gibi DÜZELTİLEREK ONANMASINA,
+2-)Sanık hakkında başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan kurulan hükme yönelik incelemede;
+a) İftira suçunun özel bir halini düzenleyen TCK.nun 268. maddesindeki "başkasına ait kimlik veya kimlik bilgilerinin kullanılması" suçunun oluşabilmesi için; failin işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla, başkasına ait kimlik bilgilerini kullanması koşulunun aranması,kabahatler ve disiplin eylemlerinin madde kapsamında bulunmaması karşısında; ehliyetsiz ve alkollü araç kullanma eylemleri sonucunda kolluk görevlisine, katılan ...'nın bilgilerini içeren sahte sürücü belgesini vererek katılanın kimlik bilgilerini kullanan sanığın, katılanın ehliyetinin geri alınması ve hakkında alkollü araç kullanmaktan idari yaptırım kararı uygulanmasına sebebiyet verme eyleminin, iftira suçunun yasal unsurlarını oluşturmadığı, eylemin bir bütün halinde 5237 sayılı TCK'nun 206. maddesinde düzenlenen “Resmi belgenin düzenlenmesinde yalan beyan” suçunu oluşturduğu gözetilmeden, yazılı şekilde iftira suçundan mahkumiyet hükmü kurulması,
+b) Kabule göre de; T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 15.03.2016 gününde oybirliğiyle karar verildi.
