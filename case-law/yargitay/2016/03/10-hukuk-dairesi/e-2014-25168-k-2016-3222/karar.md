@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2014/25168 E. , 2016/3222 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, yersiz ödenen primin tahsili istemine ilişkindir.
+Mahkeme, bozmaya uyduktan sonra yaptığı yargılama sonucu davanın kabulüne karar vermiştir.
+Hükmü, davalının avukatının temyiz etmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+09.05.1960 gün ve 21/9 sayılı Yargıtay İçtihadı Birleştirme kararında da açıkça vurgulandığı üzere, bir Mahkemenin Yargıtay Dairesince verilen bozma kararına uyması sonunda; Mahkeme yönünden o kararda gösterilen şekilde inceleme ve araştırma yaparak, yine bozma kararında açıklanan hukuki esaslar çerçevesinde hüküm kurmak yükümlülüğü doğar. Bu hukuki aşama "usuli kazanılmış hak" olarak adlandırılır. Bu hukuki müessese Mahkemeye; hükmüne uyduğu Yargıtay bozma kararındaki esaslar ve istenilenler kapsamında işlem yapmak ve hüküm kurma zorunluluğunu getirir.
+Uzun yıllardan beri Yargıtay’ın kökleşmiş, sapma göstermeyen uygulamaları ve öğretide benimsenen usuli kazanılmış hak müessesesi, usul hukukunun dayandığı vazgeçilmez ana temellerinden biridir.
+Bu hukuki kuralın ancak iki istisnası bulunmaktadır. Bunlardan biri, Mahkemece Yargıtay bozma kararına uyulduktan sonra görülmekte olan davaya uygulama imkanı olan yeni bir içtihadı birleştirme kararı çıkması; diğeri de, 4.2.1959 gün ve 13/5 sayılı İçtihadı Birleştirme Kararında belirlendiği üzere, hükmüne uyulan bozma kararından sonra görevle ilgili yeni bir yasal düzenlemenin getirilmiş olmasıdır. Olayda, Dairemizin bozma kararına uyulmakla, meydana gelen usuli kazanılmış hakkın sonuç doğurmayacağı haller söz konusu değildir.
+Yapılan açıklamalar çerçevesinde mahkemenin uyma kararı verdiği Dairemizin bozma ilamında açıklanan "21.08.1986 – 31.12.1991 tarihleri arasında 1479 sayılı Kanun kapsamında sigortalı olduğu anlaşılan davacının; prim ödemesi ve basamak
+farkları da gözetilmek suretiyle, prim ödemesi yaptığı dönemde yürürlükte olan ve değerlendirme için sigortalının halen aktif sigortalı olması gibi bir şart öngörülmeyen 1479 sayılı Kanuna 4956 sayılı Kanunun 47 nci maddesiyle eklenen geçici 18 inci maddesi başta olmak üzere diğer ilgili madde (49. ve devamı ile, ek 15. maddeler) hükümleri” esas alınarak hesaplanması gereken dava konusu dönem prim ve gecikme zammı borçları miktarlarına göre; yersiz prim ödemesi olmadığı belirgin olmakla davanın reddine karar verilmesi gerekirken, yanılgılı değerlendirme sonucu yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 15.03.2016 gününde oybirliğiyle karar verildi.
