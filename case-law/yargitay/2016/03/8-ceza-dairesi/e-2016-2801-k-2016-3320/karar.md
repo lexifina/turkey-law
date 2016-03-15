@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2016/2801 E. , 2016/3320 K.
+
+"İçtihat Metni"
+6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 18.03.2008 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne ve müsadereye dair; ... Asliye Ceza Mahkemesinin 15.12.2015 gün, 2015/548 esas, 2015/540 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+5237 sayılı Türk Ceza Kanunu'nun 7, 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddeleri karşısında; sanığa yüklenen suçun yasa maddesinde öngörülen cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık dava zamanaşımının hükmün açıklanmasının geri bırakılmasına karar verilen dönemdeki durma süresi de belirtilen olağanüstü zamanaşımı süresine eklendikten sonra suç tarihinden hüküm tarihine kadar gerçekleştiği gözetil- meden yargılamaya devamla yazılı şekilde mahkumiyet hükmü kurulması,
+Yasaya aykırı sanık müdafinin temyiz itirazları bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca (BOZULMASINA), ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle, 765 sayılı TCK.nun 102/4, 104/2 ve CMK.nun 223. maddeleri gözetilerek (DÜŞÜRÜLMESİNE), emanete kayıtlı tabanca ve eklerinin 765 sayılı TCK.nun 36. maddesi uyarınca müsaderesine, 15.03.2016 gününde oybirliğiyle karar verildi.
