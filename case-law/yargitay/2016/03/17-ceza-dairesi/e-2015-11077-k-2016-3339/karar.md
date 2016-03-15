@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2015/11077 E. , 2016/3339 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; atılı suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+2-Sanık hakkında mahkumiyet hükmü kurulurken tekerrüre esas alınan ...Asliye Ceza Mahkemesi'nin 2008/40-587 sayılı ilamının kesin nitelikte olduğu ve 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla halen yürürlükte bulunan 1412 sayılı CMUK'nun 305/son maddesi uyarınca tekerrüre esas olamayacağı, sanığın tekerrüre esas alınabilecek başka sabıkasının da bulunmadığının anlaşılması karşısında, koşulları oluşmadığı halde sanık hakkında 5237 sayılı Yasa'nın 58. maddesinin uygulanmasına karar verilmesi
+Bozmayı gerektirmiş, sanık ...'in temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hüküm fıkralarından çıkartılması ile yerlerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" ibarelerinin eklenmesi ile hüküm fıkrasından 5237 sayılı TCK'nın 58. maddesinin uygulanmasi ile ilgili kısımlar çıkartılmak suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 15.03.2016 gününde oybirliğiyle karar verildi.
