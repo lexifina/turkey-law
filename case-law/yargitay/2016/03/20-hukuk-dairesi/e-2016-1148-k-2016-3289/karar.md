@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2016/1148 E. , 2016/3289 K.
+
+"İçtihat Metni"İNCELENEN KARARIN
+MAHKEMESİ: ... Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davada, Kuşadası 1. Asliye Hukuk ve Kuşadası Sulh Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, menfi tespit davasıdır.
+Kuşadası 1. Asliye Hukuk Mahkemesince, uyuşmazlığın kira sözleşmesinden kaynaklandığı gerekçesiyle karşı görevsizlik kararı verilmiştir.
+Kuşadası Sulh Hukuk Mahkemesince ise, uyuşmazlığın ticari dava olduğu, ticaret mahkemesi sıfatıyla asliye hukuk mahkemesince görülmesi gerektiği gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
+6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmış, maddenin (a) bendinde bu kanunda öngörülen hususlardan doğan hukuk davaları ile çekişmesiz yargı işlerinin ticari dava ve çekişmesiz yargı işi sayılacağı belirtilmiştir. Diğer yandan, aynı Kanunun 776 ve devamı maddelerinde "Bono ve emre yazılı senetler" konusu düzenlenmiş olup, 30.06.2012 tarihinde yayımlanarak yürürlüğe giren ve 6102 sayılı TTK'nın 4 ve 5. maddelerinde değişiklik öngören 6335 sayılı Kanun gereğince açıkça bu tür işlerde Ticaret Mahkemesi yetkili kılınmıştır.
+Somut olayda, davacı vekilinin, davalı ile aralarında kira sözleşmesi düzenlendiği, bu sözleşme dolayısıyla teminat amaçlı olarak davalıya bono verildiği, verilen bononun protesto edileceğine dair ihbarname gönderildiği, ancak teminat amaçlı verilen bonodan dolayı davacının bir borcu bulunmadığı, iddiasıyla menfi tespit davası açtığı ve kira sözleşmesi, teminat olarak bono düzenlendiğine dair belge ibraz edildiği anlaşılmaktadır.
+Dosya kapsamından, davacı ve davalının kira sözleşmesinin tarafları olduğu, uyuşmazlığın bu haliyle kambiyo senedinden kaynaklanmayıp temel ilişki olan kira ilişkisinden kaynaklandığı, dava tarihinde yürürlükte bulunan 6100 sayılı HMK'nın 4/1. maddesi gereğince sulh hukuk mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın; kiralanan taşınmazların, 09/06/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalara bakmakla görevli oduğundan, davanın sulh hukuk mahkemesi tarafından görülüp, sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince Kuşadası Sulh Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 15/03/2016 gününde oy birliğiyle karar verildi.
