@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2015/10528 E. , 2016/2485 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : Mahkumiyet
+
+Polis memuru sanık tarafından sahte olarak düzenlendiği iddia edilen kaza tespit tutanağı ve alkol raporunun düzenlendiği tarihin suç tarihi olması nedeniyle, gerekçeli karar başlığına "26.05.2005" olarak yanlış yazılan suç tarihinin "03.01.2000" olarak mahallinde düzeltilmesi mümkün görülmüştür.
+5237 sayılı Türk Ceza Kanunu'nun 7 ve 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddeleri hükümleri karşısında; sanığa yüklenen "kamu görevlisinin resmi belgede sahteciliği" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nın 102/3 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihi olan “03.01.2000” tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık ve müdafinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasa'nın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK' un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında kamu görevlisinin resmi belgede sahteciliği suçundan açılan kamu davasının 765 sayılı TCK'nın 102/3, 104/2 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 16.03.2016 gününde oybirliği ile karar verildi.
