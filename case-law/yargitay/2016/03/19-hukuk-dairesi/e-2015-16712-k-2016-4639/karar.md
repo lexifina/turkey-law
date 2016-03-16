@@ -1,0 +1,13 @@
+19. Hukuk Dairesi 2015/16712 E. , 2016/4639 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit ve istirdat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik olarak verilen hükmün davalı vekilince süresi içerisinde temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, davalı tarafından müvekkili hakkında yapılan ...... İcra Müdürlüğünün 2013/797 sayılı takip dosyasında davalıya olan borcunun yalnızca 804,61 TL olduğunu, yapılan takipte haciz esnasında icra tehdidi altında davalıya 2.000 TL ödendiğini ileri sürerek müvekkilinin ...... İcra Müdürlüğünün 2013/797 sayılı takip dosyasında davalıya borçlu olmadığının tespitini, müvekkilinin davalıya ödediği 2.000 TL nin dava tarihinden itibaren ticari faizi ile birlikte iadesini talep ve dava etmiş, yargılama sırasında takip dosyasındaki borcun ödendiğini belirterek 804,61 TL nin düşülmesinden sonra 9.565,39 TL nin davalıdan istirdadını talep etmiştir.
+Davalı vekili, davacının borcu haciz esnasında kabul ederek ödeme yaptığını, borç miktarının daha az olduğunu davacının ispatlaması gerektiği savunarak davanın reddini istemiştir.
+Mahkemece yapılan yargılama sonunda; ilamsız takibin dayanağı olan irsaliyeli faturada teslime ilişkin imza bulunmadığı ve bu faturanın davacı defterlerinde kayıtlı olmadığı, davalının kendi defter kayıtlarına göre davacıdan takip tarihi itibariyle 804,61 TL alacaklı olduğu, bu miktar alacak için yapılan takip giderleri ve faizi ile birlikte davalının davacıdan 1.102,30 TL talep edebileceği, davacının toplamda icra dosyasına 10.370 TL ödediği, davacının borçlu olmadığı halde ödediği 9.267,70 TL nin davalıdan istirdadının gerektiği gerekçesi ile davanın kısmen kabulüne, bu miktarın davalıdan tahsiline karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dava itiraz edilmeksizin kesinleşen ilamsız icra takibine karşı açılan menfi tespit davasıdır. Uyuşmazlık konusu takibini dayanağı 29.04.2010 tarih 5.732,59 TL lik fatura olup, kural olarak ispat külfeti davalıdadır. Alınan bilirkişi raporunda, uyuşmazlık konusu faturanın davacının ticari defterlerinde kayıtlı olduğu raporunun dördüncü sayfasında gösterilen tablodan anlaşılmaktadır. Bu durumda ispat külfeti davacıya geçmiş olup, faturanın ticari defterlerinde kayıtlı olması malın teslim alındığı anlamına geldiğinden, ödemenin davacı tarafından kanıtlanması gerektiği düşünülmeden dosya içeriğine uygun olmayan gerekçeyle yazılı şekilde hüküm kurulması isabetsizdir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin harcın istek halinde iadesine,16/03/2016 gününde oybirliğiyle karar verildi.
