@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/7100 E. , 2016/4252 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi uyarınca hüküm açıklanarak, TCK'nın 179/3-2, 62, 53/1. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Denetim süresi içerisinde kasten yeni bir suç işleyen sanık hakkında, trafik güvenliğini tehlikeye sokma suçundan verilen 20.12.2011 tarih ve 2011/343-2011/402 sayılı hükmün açıklanmasının geri bırakılması kararına konu hüküm CMK'nın 231/11. maddesi uyarınca açıklanmakla sanık tarafından temyiz edilen hüküm incelendi:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Temel ceza belirlenirken, TCK'nın 61/1. maddesinde yer alan ölçütler nazara alınarak, dosyaya yansıyan bilgi ve kanıtlar birlikte ve isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle, aynı Kanun'un 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerektiği gözetilmeden, idaresindeki araçla seyri sırasında yol kenarında beklemekte olan araca sürtünerek geçerek maddi hasarlı kazaya neden olan güvenli sürüş yeteneğini ortadan kaldıracak şekilde 210 promil alkollü olarak araç kullandığı tespit edilen sanık hakkında, TCK'nın 179/3. maddesi yollamasıyla aynı Kanun'un 179/2. ve 49/1. maddeleri gereğince, 1 ay ile 2 yıl arasında hapis cezası tayin ve takdir etmek durumunda olan yerel mahkemece, temel cezanın 1 ay hapis cezası olarak belirlenmesi suretiyle adalet ve hakkaniyete uygun olmayacak şekilde sanığa az ceza tayini, aleyhe temyiz bulunmadığından, bozma nedeni olarak kabul edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 16/03/2016 tarihinde oybirliğiyle karar verildi.
