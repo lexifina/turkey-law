@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2015/7918 E. , 2016/3393 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalı ... vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Dava konusu taşınmaza komşu 727 parsel sayılı taşınmaza ilişkin ... ... tarafından aynı nedenle açılan dava bulunup bulunmadığı var ise dava dosyasının ve taşınmaza ait güncel tapu kaydının,
+2) Dava konusu taşınmazın bulunduğu yörede 1983 yılında yapılan ilk orman kadastrosu ve 1744 sayılı Kanuna göre yapılan 2. madde uygulamalarına ve yine 1990 yılında 3302 sayılı kanuna göre yapılan orman kadastrosu, aplikasyon ve 2/B madde uygulamaları ile 4999 sayılı Kanunla değişik 6831 sayılı Kanunun 9. maddesine göre yapılan fennî hataları düzeltme çalışmasına ilişkin ayrı ayrı işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilân tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı ilk orman tahdit haritası ile aplikasyon ve 2/B madde harita örneğinin dosyaya getirtildikten sonra;
+Dava dosyasının, raporları hükme dayanak yapılan orman ve fen bilirkişilerine verilerek; kesinleşmiş 3116 sayılı Kanuna göre 1942 yılında yapılan ilk orman kadastrosu, aplikasyon ve 2/B madde haritaları ile tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek değişik açı ve uzaklıklarda olan, en az 7 ya da 8 orman tahdit sınır (OTS) noktası görülecek biçimde dava konusu taşınmazın ve komşu taşınmazların ilk orman kadastrosu ve aplikasyon hattına ve 2/B'ye göre konumu, orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon ve fennî hataları düzeltme çalışmalarına ait haritalardaki sınır noktaları, kadastro paftası üzerinde ayrı ayrı renkli kalemlerle çizilmek suretiyle kendilerinden müşterek imzalı krokili ek rapor alınıp dosyaya konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın yerel mahkemeye gönderilmesine 16/03/2016 günü oy birliğiyle karar verildi.
