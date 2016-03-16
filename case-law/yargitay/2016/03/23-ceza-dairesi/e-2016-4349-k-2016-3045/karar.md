@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2016/4349 E. , 2016/3045 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet, beraat, düşme
+
+Dosya incelenerek gereği düşünüldü:
+Yargıtay Ceza Daireleri Başkanlar Kurulunun 19/01/2015 tarih ve 2015/8 sayılı kararının Yargıtay Ceza Daireleri İşbölümünü düzenleyen II numaralı bölümün ortak hükümler başlığının 3. bendinde, "Daireler arasındaki işbölümünün belirlenmesinde, 28/06/2014 tarihinden önce düzenlenen tebliğnameler bakımından iddianame veya iddianame yerine geçen belgedeki nitelendirmeye göre görevli daire belirlenir. Bu tarihten sonra düzenlenen tebliğnameler bakımından ise mahkumiyet kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda da iddianame veya iddianame yerine geçen belgedeki nitelendirme esas alınır.” hükmüne yer verilmiştir.
+Çeşitli suçlara ilişkin açılan davalardan en ağırı saptanırken, hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır kabul edilmeli, üst sınırların eşit olması halinde bu kez alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu sonucuna varılmalıdır. Hapis cezası ile birlikte öngörülen adli para cezaları ise, her iki suça ilişkin hapis cezalarının alt ve üst sınırlarının eşit olması halinde dikkate alınmalıdır.
+Asliye Ceza Mehkemesinin görevsizlik kararında sevk maddelerinde 5237 sayılı Kanun'un 204/1, 158/1-h maddeleri gösterilmiş ise de; incelenen dosya içeriğine göre; temyiz incelemesine konu suçlardan resmi belgede sahtecilik (evrakta sahtekarlık) suçunun cezası, suç tarihi itibarıyla yürürlükte bulunan 765 sayılı TCK'nın 342/1 maddesinde iki yıldan sekiz yıla kadar hapis; nitelikli dolandırıcılık suçunun ise 5237 sayılı Kanun'un 158/1-h maddesi uyarınca ise iki yıldan yedi yıla kadar hapis cezasından ibaret olduğu gözetildiğinde; İddianame anlatımı ve Yargıtay Kanunu'nun Değişik 14. maddesi gereğince temyiz incelemesinin (11.) Ceza Dairesi'nin görevi dahilinde olduğundan dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye gönderilmesine, 16/03/2016 tarihinde oybirliğiyle karar verildi.
