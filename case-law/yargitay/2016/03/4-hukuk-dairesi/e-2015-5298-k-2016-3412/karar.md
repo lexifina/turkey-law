@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2015/5298 E. , 2016/3412 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 06/01/2014 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 10/02/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Diğer temyiz itirazlarına gelince;
+Dava, kişilik haklarına saldırı nedeni ile manevi tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 10. maddesinde manevi tazminat talepleri için vekalet ücretinin ne şekilde takdir ve tayin edileceği düzenlenmiştir. Yerel mahkemece yapılan yargılama sonucu davanın reddine karar verildiğine göre anılan Tarife'nin 10/3. maddesi uyarınca davalı yararına maktu avukatlık ücretine hükmedilmesi gerekirken nisbi vekalet ücretine karar verilmiş olması usul ve yasaya aykırı olup bozmayı gerektirir ise de yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden HMK'nın 438/son maddesi uyarınca hükmün düzeltilmesi gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) sayılı bentte gösterilen nedenlerle hüküm fıkrasının vekalet ücretine ilişkin 4 numaralı bendinde yer alan “3.600,00 TL” rakamının çıkarılarak yerine “1.500,00 TL maktu” ifadesinin yazılmasına, diğer temyiz itirazlarının ilk bentteki sebeplerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 16/03/2016 gününde oybirliğiyle karar verildi.
