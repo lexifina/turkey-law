@@ -1,0 +1,11 @@
+4. Ceza Dairesi 2016/1757 E. , 2016/5072 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Sanığın, denetim süresi içerisinde kasten yeni bir suç işlediği gerekçesiyle hükmün açıklanmasına karar verilmiş ise de, kasten yeni bir suç işlendiğinden bahsedebilmek için bu suçtan yapılan yargılama sonunda verilen kesinleşmiş bir mahkumiyetin bulunması gerekmektedir. Denetim süresi içerisinde kasten yeni bir suç işlendiği ihbarında bulunan .... Sulh Ceza Mahkemesi'nin 2013/1080 Esas, 2014/234 Karar sayılı dosyasının incelenmesinde; sanık hakkında uyuşturucu madde kullanma suçundan. TCK'nın 191/2. maddesine göre tedavi ve denetimli serbestlik tedbirine hükmedildiği, tedavi ve denetimli serbestlik tedbirinin gereklerine uyulması halinde ise açılmış olan davanın düşürülmesine aksi takdirde davaya devam olunarak karar verileceğinin belirtildiği, aynı Kanunun 191/2 maddesi son cümlesine göre, bu kararın durma kararının hukuki sonuçlarını doğurduğu, verildiği tarih itibariyle yürürlükte bulunan TCK'nın 191/2. maddesi uyarınca sanık hakkında uygulanan tedavi ve denetimli serbestlik kararının, CMK'nın 223. maddesinde sayılan davayı sonuçlandıran ve uyuşmazlığı çözen hükümlerden olmadığı, dolayısıyla daha önce verilen hükmün açıklanmasının geri bırakılması kararının denetim süresi içerisinde işlenmiş bir suç nedeniyle kesinleşmiş bir mahkumiyetten söz edilemeyeceği, bu nedenlerle hükmün açıklanmasının geri bırakılması kararının kaldırılmasına karar verilmesinin hukuka aykırı olduğu gözetilmeden, CMK'nın 231/11. maddesine aykırı şekilde karar verilmesi,
+Kanuna aykırı ve sanık ...'nün temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 16/03/2016 tarihinde oybirliğiyle karar verildi.
