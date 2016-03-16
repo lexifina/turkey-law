@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/2368 E. , 2016/2762 K.
+
+"İçtihat Metni"
+Silahla tehdit, korku, kaygı panik yaratacak tarzda silahla ateş etme, tehlikeli maddeleri izinsiz olarak bulundurma ve el değiştirme, suç işlemek amacıyla kurulan örgüte üye olma, mala zarar verme ve 6136 sayılı Yasaya muhalefet suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen ... Ağır Ceza Mahkemesinin 15/07/2015 gün ve 2015/294 E. 2015/277 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/03/2016 tarihinde oybirliğiyle karar verildi.
