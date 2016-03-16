@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2015/8249 E. , 2016/2912 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Ticaret Mahkemesi’nce verilen 13/04/2015 tarih ve 2014/40-2015/264 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Dava, icra takibine vaki itirazın iptali ve icra takibinin devamına karar verilmesi istemine ilişkin olup, dosya içerisinde bulunan icra takip dosyası taraflar.... ve... olan.... İcra Müdürlüğü'nün 2007/5639 Esas sayılı icra takip dosyasıdır. Oysa ki, davaya konu icra takibinin .... İcra Müdürlüğü'nün 2013/9568 Esas sayılı dosyası üzerinden yürütüldüğü anlaşılmakta olup, dosya içerisinde bu icra takip dosyası aslına veya onaylı suretine rastlanmamıştır. Bu itibarla, davaya konu icra takibinin yürütüldüğü icra takip dosyasının dosyaya temininin sağlanması ve bu eksikliğin tamamlanmasını müteakiben davalı vekilinin temyiz itirazlarının incelenmesi amacıyla Dairemize gönderilmek üzere dosyanın mahalline iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan eksikliğin giderilmesi için dosyanın mahalline iadesine, 16/03/2016 tarihinde oybirliğiyle karar verildi.
