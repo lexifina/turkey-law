@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2015/26780 E. , 2016/6921 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyetlerine dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanık hakkında katılan ...'i kasten yaralamak suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Sanık hakkında, 5237 sayılı TCK'nin 53. maddesi uyarınca hak yoksunluklarına karar verilirken, 5237 sayılı TCK'nin 53/1-c maddesinde belirtilen hakları kendi altsoyu üzerinde koşullu salıverilme tarihine kadar, kendi altsoyu dışındakiler bakımından hapis cezasının infazı tamamlanıncaya kadar kullanamayacağına karar verilmesi gerektiği gözetilmemiş ise de, bu husus Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı resmi gazetede yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas- 2015/85 karar sayılı iptal kararı ile oluşan yeni hukuki durum da gözetilerek infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık ve katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA
+2) Sanık hakkında iftira suçlarından kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Sanığın üyesi olduğu kooperatifin katılanın müdürlüğünü yaptığı ... Orman İşletme Şefliğinden alacağı olduğu gerekçesiyle sanık ile katılan arasında çıkan tartışmada sanığın attığı taşla katılanın başından yaralanması ile ilgili olarak sanığın soruşturma aşamasında verdiği ifadede, "mağdur ... ve katılanın kendisine vurması nedeniyle yerden aldığı taşı katılan ...'e doğru fırlattığını" beyan ettiği, buna göre sanığın savunma bağlamında olayın cereyan tarzı ile ilgili olarak öne sürdüğü hususların doğruluğunun diğer deliller ve dosya kapsamına göre adli makamlarca takdir edileceği, TCK'nın 267/1. maddesinde düzenlendiği haliyle, "Yetkili makamlara ihbar veya şikayette bulunarak ya da basın ve yayın yoluyla, işlemediğini bildiği halde, hakkında soruşturma ve kovuşturma başlatılmasını ya da idari bir yaptırım uygulanmasını sağlamak için bir kimseye hukuka aykırı bir fiil isnat edilmesi" hali söz konusu olmadığından iftira suçunun unsurlarının oluşmadığı gözetilmeden yazılı şekilde mahkumiyet kararı verilmesi,
+Bozmayı gerektirmiş, sanık ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 16/03/2016 gününde oy birliğiyle karar verildi.
