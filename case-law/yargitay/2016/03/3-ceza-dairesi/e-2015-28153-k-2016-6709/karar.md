@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2015/28153 E. , 2016/6709 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas-2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+6352 sayılı Kanun'un 100. maddesi ile değişik 5271 sayılı CMK'nin 324/4 maddesi gereğince terkin tutarı altında kalan yargılama giderlerinin hazine üzerinde bırakılması gerektiği gözetilmemiş ise de; bu husus karar sonrası giderlerde eklenerek kararın infaza aşamasında mahkemesince dikkate alınabileceğinden tebliğnamenin (2) nolu bozma görüşüne iştirak edilmemiştir.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanığın adli sicil kaydında daha ağır cezayı içeren ...Asliye Ceza Mahkemesinin 25/02/2010 tarih 2009/722 Esas ve 2010/132 Karar sayılı ilamının tekerrüre esas alınması gerektiği gözetilmeden, daha hafif cezayı içeren ...Asliye Ceza Mahkemesinin 14/03/2013 tarih ve 2012/8 Esas, 2013/3 Karar sayılı ilamının tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK’un 322. maddesi gereğince, hüküm fıkrasında tekerrür hükümlerinin uygulanmasına ilişkin kısmının “...Asliye Ceza Mahkemesinin 25/02/2010 tarih 2009/722 Esas ve 2010/132 Karar sayılı ilamı ile verilen 1 yıl 4 ay hapis cezasına ilişkin mahkumiyet hükmünün tekerrüre esas alınmasına, sanık hakkında 5237 sayılı TCK'nin 58/6.maddesi uyarınca mükerrirlere özgü infaz rejimi ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına, 1412 sayılı CMUK'un 326/son maddesi uyarınca aleyhe değiştirmeme ilkesi gözetilerek 5275 sayılı Yasanın 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın, ...Asliye Ceza Mahkemesinin 14/03/2013 tarih ve 2012/8 Esas, 2013/3 Karar sayılı ilamının esas alınarak belirlenmesine" şeklinde değiştirilmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 16/03/2016 gününde oybirliğiyle karar verildi.
