@@ -1,0 +1,8 @@
+23. Ceza Dairesi 2016/4589 E. , 2016/2973 K.
+
+"İçtihat Metni"
+Dosya incelenerek gereği düşünüldü:
+Kamu kurum ve kuruluşlarının zararına dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ...’ün, beraat; resmi belgede sahtecilik suçundan sanık ...’ün ise TCK’nın 210/2 delaletiyle 204/1, 43/1, 62/1, 53. maddeleri uyarınca 2 yıl 7 ay 7 gün hapis cezası ile cezalandırılmasına dair.... Ağır Ceza Mahkemesi'nin 14/03/2013 tarihli ve 2011/80 Esas, 2013/128 sayılı karar lehine vaki temyiz istemi üzerine her iki hükme yönelik onama talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 27/01/2014 tarih ve 15-2012/66662 sayılı tebliğnamesiyle dairemize gönderilmiş, Dairemizin 19/01/2016 tarih ve 2015/17975 Esas, 2016/413 sayılı kararıyla sanık ... hakkındaki mahkumiyet hükmünün onanmasına, sanık ... hakkındaki beraat hükmünün ise bozulmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un yürürlüğe girmesi üzerine anılan Kanun'un 99. maddesiyle değişik 5271 sayılı CMK'nın 308. maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığı'ndan yapılan itiraz üzerine Dosya incelenerek gereği görüşülüp düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığı'nın itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 27/01/2014 tarih ve 2015/17975 Esas, 2016/413 sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurulu Başkanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığı'na GÖNDERİLMESİNE, 16.03.2016 tarihinde oybirliğiyle karar verildi.
