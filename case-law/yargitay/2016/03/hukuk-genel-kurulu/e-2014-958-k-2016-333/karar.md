@@ -1,0 +1,31 @@
+Hukuk Genel Kurulu 2014/958 E. , 2016/333 K.
+
+"İçtihat Metni"##########
+MAHKEMESİ :##########İcra Hukuk Mahkemesi
+##########
+##########
+DAVACILAR-Borçlular :... ve diğeri vekilleri Av. ...
+DAVALI-Alacaklı :... vekili Av. ...
+Taraflar arasındaki “takibin iptali” davasından dolayı yapılan yargılama sonunda; ...İcra Hukuk Mahkemesince davanın kabulüne dair verilen 21.09.2011 gün ve 2009/3413 Esas, 2011/999 Karar sayılı kararın incelenmesi davalı (alacaklı) vekili tarafından istenilmesi üzerine, Yargıtay .... Hukuk Dairesinin 10.05.2012 gün ve 2011/32220 E. 2012/16242 K. sayılı ilamı ile bozularak dosya yerine geri çevrilmekle, yeniden yapılan yargılama sonunda, mahkemece önceki kararda direnilmiştir.
+
+##########
+
+HUKUK GENEL KURULU KARARI
+
+Hukuk Genel Kurulunca incelenerek direnme kararının süresinde temyiz edildiği anlaşıldıktan ve dosyadaki kağıtlar okunduktan sonra gereği görüşüldü:
+Dava, takibin iptali istemine ilişkindir.
+Yerel mahkemece, davanın kabulüne dair verilen karar davalı (alacaklı) vekilinin temyizi üzerine bozulmuş; mahkemece önceki kararda direnilmiştir.
+Direnme kararını alacağı davalı-alacaklıdan temlik alan vekili temyize getirmiştir. Hukuk Genel Kurulundaki görüşmeler esnasında uyuşmazlığın esasının incelenmesinden önce, mahkemenin bozulan ilk kararının “davacı yanın şikayetinin kabulüne, M.K. 625.madde uyarınca takibin iptaline, (dosyada satış işlemlerine helal gelmemek kaydıyla)”, direnme olarak adlandırılan kararının ise “davacı yanın şikayetinin kabulüne,TMK 625 madde uyarınca takibin iptaline ” şeklinde olduğu dikkate alındığında, yerel mahkemece usulüne uygun direnme kararı oluşturulup oluşturulmadığı hususu ön sorun olarak incelenmiştir.
+Mahkeme kararlarında nelerin yazılacağı 6100 sayılı Hukuk Muhakemeleri Kanunu (HMK)’nun 297. maddesinde belirtilmiştir. Buna göre, hüküm sonucu kısmında gerekçeye ait herhangi bir söz tekrar edilmeksizin isteklerin her biri hakkında verilen hükümler, taraflara yüklenen borç ve tanınan hakların sıra numarası altında açık şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gerekir.
+HMK’nun 294. maddesinin 3. fıkrasında ise “Hükmün tefhimi herhalde hüküm sonucunun duruşma tutanağına geçirilerek okunması suretiyle olur” hükmüne yer verilmiştir.
+Bu biçim yargıda açıklık ve netlik prensibinin gereğidir. Aksi hal, yeni tereddüt ve ihtilaflar yaratır. Hatta giderek denebilir ki, dava içinden davalar doğar, hükmün hedefine ulaşılmasını engeller, kamu düzeni ve barışı oluşturulamaz.
+Diğer taraftan, yasanın aradığı anlamda oluşturulacak kısa ve gerekçeli kararların hüküm fıkralarının açık, anlaşılır, çelişkisiz, uygulanabilir olmasının gerekliliği kadar; kararın gerekçesinin de, sonucu ile tam bir uyum içinde, o davaya konu maddi olguların mahkemece nasıl nitelendirildiğini, kurulan hükmün hangi nedenlere ve hukuksal düzenlemelere dayandırıldığını ortaya koyacak; kısaca, maddi olgular ile hüküm arasındaki mantıksal bağlantıyı gösterecek nitelikte olması gerekir.
+Zira tarafların o dava yönünden, hukuk düzenince hangi nedenle haklı veya haksız görüldüklerini anlayıp değerlendirebilmeleri ve Yargıtayın hukuka uygunluk denetimini yapabilmesi için ortada, usulüne uygun şekilde oluşturulmuş; hükmün hangi nedenle o içerik ve kapsamda verildiğini ayrıntılarıyla gösteren, ifadeleri özenle seçilmiş ve kuşkuya yer vermeyecek açıklıktaki bir gerekçe bölümünün ve buna uyumlu hüküm fıkralarının bulunması, zorunludur.
+Bütün mahkemelerin her türlü kararlarının gerekçeli olarak yazılması gerektiğini öngören Anayasanın 141/3. maddesi ile bu yönde düzenleme içeren HMK hükümleri, işte bu amacı gerçekleştirmeye yöneliktir.
+Öte yandan, mahkeme kararlarının taraflar, bazen de ilgili olabilecekleri başka hukuki ihtilaflar yönünden etkili ve bağlayıcı kabul edilebilmeleri, bu kararların yukarıda açıklanan nitelikte bir gerekçeyi içermesiyle ve kısa karar ile gerekçeli karar arasında tereddüde yol açacak çelişkiler taşımaması ile mümkündür.
+Mahkemece düzenlenecek kısa ve gerekçeli kararlara ilişkin hüküm fıkralarında, Özel Daire bozma ilamına hangi açılardan uyulup hangi açılardan uyulmadığının hüküm fıkrasını oluşturacak kalemler yönünden tek tek ve anlaşılır biçimde kaleme alınması, varsa hükmedilen miktarların doğru ve çelişki oluşturmayacak biçimde ortaya konulması; kararın gerekçe bölümünde de bunların nedenlerinin ne olduğu ve bozmanın niçin yerinde bulunmadığı ve dolayısıyla mahkemenin bozulan önceki kararının hangi yönleriyle hukuka uygun olduğunun açıklanması, kararın yargısal denetimi açısından aranan ön koşullardır.
+Nihayet, direnme kararları, yapıları gereği, kanunun hukuka uygunluk denetimi yapmakla görevli kıldığı Yargıtay dairesinin denetimi sonucunda hukuka aykırı bularak, gerekçesini açıklamak suretiyle bozduğu bir yerel mahkeme kararının aslında hukuka uygun bulunduğuna, dolayısıyla bozmanın yerinde olmadığına ilişkin iddiaları içerdiklerinden, o iddiayı yasal ve mantıksal gerekçeleriyle birlikte ortaya koymak zorunda olduğu gibi, direnilen ve uyulan kısımları da kalem kalem net ve birbirine uygun bir biçimde olmalıdır.
+Nitekim aynı ilkeler Yargıtay Hukuk Genel Kurulunun 19.03.2008 gün ve 2008/15-278 Esas, 2008/254 Karar; 21.10.2009 gün ve 2009/9-397 Esas, 2009/453 Karar; 07.05.2014 gün ve 2013/4-1121 Esas, 2014/626 Karar sayılı kararlarında da vurgulanmıştır.
+Bu genel açıklamaların ışığında somut olaya gelince, yerel mahkemece bozulan ilk kararda “ davacı yanın şikayetinin kabulüne, M.K. 625.Madde uyarınca takibin iptaline,( dosyada satış işlemlerine helal gelmemek kaydıyla)” şeklinde karar verilmesine karşılık, direnme kararında “davacı yanın şikayetinin kabulüne,TMK 625 madde uyarınca takibin iptaline” karar verildiği, satış işlemleri hakkında karar verilmediği anlaşılmaktadır.
+Bu itibarla, bozulan ilk karar ile direnme kararı arasında çelişki bulunduğundan yerel mahkemece usule uygun direnme hükmü kurulması için, işin esasına yönelik temyiz itirazları incelenmeksizin kararın usulden bozulması gerekmiştir.
+S O N U Ç: Alacağı temlik alan vekilinin temyiz itirazlarının kabulüyle direnme kararının yukarıda açıklanan gerekçelerle usulden BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına, istek halinde temyiz peşin harcının yatırana geri verilmesine, 16.03.2016 gününde oybirliği ile karar verildi.
