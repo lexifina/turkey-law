@@ -1,0 +1,9 @@
+23. Ceza Dairesi 2015/7279 E. , 2016/2964 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 62, 50/1-a ve 52/2-4. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Olay tarihinde sanığın katılan ...'a medyum olduğunu, fal baktığını, her şeye çare bulduğunu söyleyip katılan ...'un falına bakmak ve üzerinde büyü olduğunu, kısmetinin kapalı olduğunu, bu durumu çözebileceğini beyan ederek katılandan önce 2.000,00 TL para ve daha sonra da 320 gram altın aldığı ve altınları katılanın atletine sarıp çeyiz sandığına koyup, sandığı açmamalarını söylediği, iki ay kadar sonra da katılanın sandığı açacağını beyan etmesi üzerine de, sandığı açmamasını, sandığı açması halinde altınların kül olacağını, bunun için kendisine para yatırması gerektiğini söyleyip 1.500,00 TL para aldığı, yine sanığın katılan ...'a üzerinde muska olduğunu muskanın çözümü için domuz kanına ihtiyacı olduğunu ve domuz almak için de 600,00 TL para vermesi gerektiğini, vermez ise muskanın bozulmayacağını söyleyerek katılan ...'dan 600,00 TL para almak suretiyle, sanığın üzerine atılı dolandırıcılık suçunu işlediğinin iddia ve kabul olunması karşısında, sanığın eylemlerinin, TCK’nın 158/1-a maddesinde düzenlenen dinî inanç ve duyguların istismar edilmesi suretiyle nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delilleri takdir ve tartışmanın Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken duruşmaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 16.03.2016 tarihinde oybirliğiyle karar verildi.
