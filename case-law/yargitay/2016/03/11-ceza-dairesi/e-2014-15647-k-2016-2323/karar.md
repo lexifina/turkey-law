@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/15647 E. , 2016/2323 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, iftira
+HÜKÜM : Mahkumiyet
+
+Başka bir soruşturma nedeniyle şüpheli olarak aranan sanığın Rize İline geldiğinin haber alınması üzerine yapılan araştırmada eşgal bilgileri sanığa benzeyen bir şahsın otelde kaldığının tespit edilmesi üzerine kaldığı odaya çıkıldığında üzerinde kendi fotoğrafı bulunan ağabeyi ...'e ait nüfus cüzdanını görevlilere ibraz ettiği,üzerinde soğuk mühür izi bulunmayan nüfus cüzdanının sahteliğinin görevlilerce anlaşıldığı ve bütün adli işlemlerin eşgali görevlilerce bilinen sanığın kendi ismiyle yapıldığı,böylece sanığın gerçeğe aykırı bir tutanağın düzenlenmesine sebebiyet vermediği gibi başkasının kimliğini ya da kimlik bilgilerini kullanarak kendisini suçsuz, kimlik bilgilerini kullandığı ...'i ise işlemediği bir suçun faili olarak göstermediği cihetle olayda TCK'nun 268. maddesinde düzenlenen "başkasına ait kimlik veya kimlik bilgilerinin kullanılması" suçunun unsurlarının bulunmadığı gibi dosya kapsamında bulunan suça konu nüfus cüzdanı üzerinde heyetimizce yapılan gözlemde de, nüfus cüzdanında bulunması zorunlu olan soğuk mühür izinin fotoğraf üzerinde bulunmadığının tespit edilmesi nedeniyle belgenin aldatma kabiliyeti bulunmayıp yüklenen “resmi belgede sahtecilik” suçunun unsurlarının da oluşmadığı gözetilmeden, sanığın yüklenen suçlardan beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 16.03.2016 gününde oybirliğiyle karar verildi.
