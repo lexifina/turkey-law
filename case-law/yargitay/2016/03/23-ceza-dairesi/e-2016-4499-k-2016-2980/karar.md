@@ -1,0 +1,11 @@
+23. Ceza Dairesi 2016/4499 E. , 2016/2980 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : 5237 sayılı TCK'nın 157/1, 62, 52/2 maddeleri gereğince erteli 10 ay hapis cezası ve 80 TL adli para cezası, 5237 sayılı TCK'nın 204/1, 62 maddeleri gereğince erteli 1 yıl 8 ay hapis cezası ile mahkumiyetine
+
+Dosya incelenerek gereği düşünüldü:
+Yargıtay Ceza Daireleri Başkanlar Kurulunun 19/01/2015 tarih ve 2015/8 sayılı kararının Yargıtay Ceza Daireleri İşbölümünü düzenleyen II numaralı bölümün ortak hükümler başlığının 3. bendinde, "daireler arasındaki işbölümünün belirlenmesinde, 28/06/2014 tarihinden önce düzenlenen tebliğnameler bakımından iddianame veya iddianame yerine geçen belgedeki nitelendirmeye göre görevli daire belirlenir. Bu tarihten sonra düzenlenen tebliğnameler bakımından ise mahkumiyet kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda da iddianame veya iddianame yerine geçen belgedeki nitelendirme esas alınır.” hükmüne yer verilmiştir.
+Çeşitli suçlara ilişkin açılan davalardan en ağırı saptanırken, hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır kabul edilmeli, üst sınırların eşit olması halinde bu kez alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu sonucuna varılmalıdır. Hapis cezası ile birlikte öngörülen adli para cezaları ise, her iki suça ilişkin hapis cezalarının alt ve üst sınırlarının eşit olması halinde dikkate alınmalıdır.
+İncelenen dosya içeriğine göre; tebliğnamenin 28.06.2014 tarihinden sonra düzenlenmiş olması karşısında, görev hususunda mahkumiyet kararındaki nitelendirmenin dikkate alınacağının belirtildiğinden mahkumiyet hükmünde sanığın "dolandırıcılık" suçunun cezası TCK'nın 157/1 maddesinde bir yıldan beş yıla kadar hapis; “resmi belgede sahtecilik” suçunun cezası TCK'nın 204/1 maddesinde iki yıldan beş yıla kadar hapis cezasından ibaret olduğu gözetildiğinde;
+Mahkumiyet kararındaki nitelendirme ve Yargıtay Kanunu'nun Değişik 14. maddesi gereğince temyiz incelemesi 21. Ceza Dairesi'nin görevi dahilinde olduğundan dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye gönderilmesine, 16/03/2016 tarihinde oybirliği ile karar verildi.
