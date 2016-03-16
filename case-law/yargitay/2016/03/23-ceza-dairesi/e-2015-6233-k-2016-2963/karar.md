@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2015/6233 E. , 2016/2963 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 52/2, 53/1. maddeleri uyarınca 1 yıl 6 ay hapsine ve 6.000 TL adli para cezası
+
+Dosya incelenerek gereği düşünüldü:
+Sanık ...,,, ile tefrik edilen dosyanın sanığı ...'un müştekiyi dolandırmak konusunda anlaştıkları,...'dan...'a getirdiği tekstil malzemesi ile Iğdır ,,,, karşısında beklerken müştekinin yanına gelen sanık ...'nın kendisini ... ismi ile tanıtıp ne sattığını sorarak kendisinin de tekstil işiyle uğraştığını ve mal alabileceğini söyleyip telefonunu aldığı, daha sonradan müştekiyi sanık ...'la görüştürüp 25.000 TL bedeli peşin ödenmesi karşısında malı satmak hususunda anlaşmaya vardıkları, sanık ...'ın müştekiden malı kendisine ait depoya indirmesini istediği, sayım sonrası parayı ödemeyi taahhüt ettiği, birlikte depoya gidip malı indirdikleri, para gelinceye kadar bir lokantada yemek yedikleri, akabinde şehir merkezine döndükleri, sanık ...'ın bir iş merkezinden para alma bahanesi ile müştekinin yanından ayrıldığı geri dönmemesi üzerine müştekinin sanığı telefonla aradığı, ancak ulaşamadığı akabinde malı indirdikleri depoya gittiğinde malın depoda olmadığını gördüğü, sanık...'nın olayın başından itibaren sanık ... ile ortak hareket ettiği ve önceden vardıkları anlaşma çerçevesinde müştekide güven tesis ederek hileli davranışlarla satın alma bahanesi ile müştekiyi dolandırdıkları anlaşıldığından, dolandırıcılık suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+TCK'nın 53. maddesi ile ilgili Anayasa Mahkemesinin 24.11.2015 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 16.03.2016 tarihinde oybirliğiyle karar verildi.
