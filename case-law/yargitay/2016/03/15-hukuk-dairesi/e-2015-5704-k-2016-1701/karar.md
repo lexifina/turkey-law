@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2015/5704 E. , 2016/1701 K.
+
+"İçtihat Metni"Davacı ile davalılar birleşen Esas sayılı davada davacı ile davalı arasındaki davadan dolayı .. 18. Asliye .. Hakimliğince verilen .. gün ve ..-..sayılı hükmü onayan Dairemizin .. gün ve .. sayılı ilâmı aleyhinde asıl ve birleşen dosya davacısı ve asıl dosya davalıları ile birleşen dosya davalısı vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış, eksiklik nedeniyle mahalline iade edilen dosya ikmâl edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre asıl ve birleşen dosya davacısı ve asıl dosya davalıları ile birleşen dosya davalısı HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 248,00 TL para cezası ile bakiye 3,20 TL red harcının karar düzeltme isteyen asıl dosya davalılarına, 248,00 TL para cezası ile bakiye 3,20 TL red harcının karar düzeltme isteyen birleşen dosya davalısına yükletilmesine, 248,00 TL para cezasının karar düzeltme isteyen asıl ve birleşen dosya davacısına yükletilmesine, 492 sayılı Harçlar Kanunu'nun 13/j maddesi gereğince asıl ve birleşen dosya davacısından harç alınmasına yer olmadığına, 16.03.2016 gününde oybirliğiyle karar verildi.
