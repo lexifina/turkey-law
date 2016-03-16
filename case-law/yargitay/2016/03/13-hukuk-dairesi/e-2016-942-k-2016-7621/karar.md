@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2016/942 E. , 2016/7621 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, üyeleri olan davalıya konut kredisi kullandırdıklarını, ödenmeyen kredi taksitlerinin tahsili için başlattıkları icra takibine davalının haksız olarak itiraz ettiğini ileri sürerek, davalının icra takibine vaki itirazının iptali ile icra inkar tazminatına hükmedilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, dava dilekçesinin görev yönünden reddine, kararın kesinleşmesinden sonra başvuru halinde dosyanın görevli ve yetkili Tüketici Mahkemesine gönderilmesine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dava, davalıya kullandırılan kredi taksitlerinin ödenmemesi üzerine başlatılan icra takibine vaki itirazın iptali isteğine ilişkindir. Davacının ...'tan konut kredisi aldığı çekişmesiz olup göreve ilişkin uyuşmazlığın yasal mevzuat kapsamında giderilmesi gerekmektedir. 205 Sayılı ... Kanunu'nun 1.maddesinde: "...na bağlı olmak ve ... mensuplarına bu konuda yazılı sosyal yardımları sağlamak ve merkezi Ankara'da bulunmak üzere (...) teşkil edilmiştir..." hükmü yer almaktadır. Yine aynı Kanunun 37.Maddesinde: "Kurumun her çeşit malları ile gelir ve alacakları, Devlet malları hak ve rüçhanlığını haizdir. Bunlara karşı suç işleyenler, Devlet Mallarına suç işleyenler gibi takibata tabi tutulurlar." düzenlemesi mevcuttur. Tüketici Mahkemelerinin görevini tayin eden 6502 Sayılı TKHK'nun 3. maddesinde Satıcı:"Kamu tüzel kişileri de dahil olmak üzere, ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek ya da tüzel kişileri ifade eder." biçiminde tanımlanmıştır. Yukarıda belirtilen mevzuat hükümleri birlikte değerlendirildiğinde; ...'ın, 6502 sayılı TKHK kapsamındaki "satıcı" sıfatında bulunmayan özel kanunla kurulmuş, ...na bağlı ve ... mensuplarına bu kanunda yazılı sosyal yardımları sağlamak amacı güden, ticari kazanç maksadı olmayan ve Tüketici Yasası ile 5411 sayılı yasa kapsamında banka veya finans kuruluşu olmayan bir kuruluş olduğu anlaşılmaktadır.
+Keza, davacının da; bir ordu mensubu olduğu, bulunduğu mesleki statü gereği anılan özel yasa uyarınca sosyal yardımdan yararlandığı, "tüketici" sıfatının bulunmadığı anlaşılmaktadır. Bu bağlamda; taraflar arasındaki çekişmenin 6502 sayılı kanun kapsamına dahil olmadığı, ihtilafın genel hükümler uyarınca genel mahkemelerde çözülmesi gerektiği sonucuna varılarak işin esasına girilip sonucuna göre hüküm tesisi gerekirken aksine düşüncelerle ve yazılı şekilde Tüketici Mahkemesinin görevli olduğundan bahisle görevsizlik kararı verilmesi usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin alınan 27,70 TL harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 16/03/2016 gününde oybirliğiyle karar verildi.
