@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2016/38 E. , 2016/3346 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada ... Sulh Hukuk ve ... Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, kendisinin ölü olduğu sanılan ...'nın ölüm kaydının düşülmesi veya gaipliğine karar verilmesi istemine ilişkindir.
+... ...Hukuk Mahkemesi; " ...6100 sayılı Hukuk Muhakemeleri Kanunu 2. maddeye göre iş bu davalarda görevli mahkeme Asliye Hukuk Mahkemesi olduğundan ve görülen dava aynı yasanın 4. maddesinde sayılan Sulh Hukuk Mahkemesinin görevinde olan davalardan olmadığı..." gerekçesiyle görevsizlik kararı vermiş, karar temyiz edilmeksizin kesinleşmiştir.
+.... Asliye Hukuk Mahkemesi ise; "...Gaipliğe karar verilmesi davası 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı HMK'nın 382. maddesinde belirtilen çekişmesiz yargı işlerinden sayıldığından davaya bakma görevinin sulh hukuk mahkemesine ait olduğu..." gerekçesiyle görevsizlik kararı verilmiş, karar temyiz edilmeksizin kesinleşmiştir.
+Davacı vekili 08.09.2014 tarihli dilekçe ile; 08/08/2013 tarihinde vefat eden ...'in müvekkili ile birlikte mirasçısı görünen ancak 1998-2000 yılları arasında kimliksiz ve kimsesiz olarak vefat edip kimsesizler mezarlığına defnedilen ...'nın ölümünün tespiti ile ölüm kaydının düşürülmesine karar verilmesini talep etmiş, 04.06.2015 tarihinde verdiği ıslah dilekçesi ile de, dava konusunu ...'nın ölüm kaydının düşülmesi veya gaipliğine karar verilmesi şeklinde ıslah etmiştir.
+Gaiplik kararı verilmesi istemine ilişkin davada, davacı taraf 4721 sayılı TMK'nın 32. maddesi gereğince hakları bu ölüme bağlı olanlardır. Bu kişilerin başvurusu üzerine sözkonusu maddede belirtilen haller nedeni ile gaipliğe karar verilmesi talep edilmekte olup bu tür davalarda davacılar ile herhangi bir kişi ya da kurum arasında bir uyuşmazlık olmaması nedeni ile hasım yer almamaktadır.
+Bu değerlendirmelere göre, 6100 sayılı HMK'nın 382/II-a-4. maddesinde gaiplik kararı verilmesine ilişkin davanın çekişmesiz yargıya ilişkin olduğu düzenlenmiş, aynı Kanunun 383. maddesinde de çekişmesiz yargıda aksine bir düzenleme bulunmadığı sürece sulh hukuk mahkemesinin görevli olduğu belirlenmiştir. Bu durumda uyuşmazlığın sulh hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince; ... .Sulh Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 16/03/2016 gününde oy birliği ile karar verildi.
