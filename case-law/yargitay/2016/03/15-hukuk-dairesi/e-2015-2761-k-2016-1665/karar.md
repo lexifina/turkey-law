@@ -1,0 +1,12 @@
+15. Hukuk Dairesi 2015/2761 E. , 2016/1665 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki taraf vekillerince istenmiş ve temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesi ilişkisinden kaynaklanan alacak istemine ilişkindir. Mahkemece davanın kısmen kabulüne dair verilen karar, taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı vekilinin tüm, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Davacı vekili, tespit dosyasındaki masrafların açık taleplerine rağmen mahkemece yargılama giderlerine katılmadığını ileri sürerek kararı bu yönden de temyiz etmiştir. Dosya kapsamından davacının 834,65 TL tespit dosyası gideri yaptığı anlaşılmaktadır. Davadan önce yaptırılan delil tespiti dosyası asıl dava dosyasının içine konulmakla o dosyanın bir parçası haline geleceğinden yapılan tespit giderlerinin yargılama giderlerine katılarak davanın kazanılma ve kaybedilme oranlarına göre taraflar arasında paylaştırılması gerekir. Mahkemece tespit giderinin yargılama giderine katılmaksızın karar verilmesi nedeniyle kararın bozulması gerekirse de yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden 6100 sayılı HMK'nın geçici 3. maddesinin yollamasıyla 1086 sayılı HUMK'nın 438/VII. maddesi uyarınca kararın düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davalı vekilinin tüm, davacı vekilinin sair temyiz itirazlarının reddine, 2. bentte yazılı nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile, kararın hüküm fıkrasının 4. bendinin karardan çıkartılarak yerine "Davacı tarafından yapılan 1.293,40 TL yargılama gideri ve 834,65 TL tespit dosyası gideri olmak üzere toplam 2.128,05 TL yargılama giderinden tarafların haklılık oranına göre 1.907,58 TL'nin davalıdan alınarak davacıya verilmesine, bakiye 220,47 TL'nin davacı üzerinde bırakılmasına" rakam ve kelimelerinin eklenmesine, kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı bakiye 509,70 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, karar düzeltme yolu kapalı olmak üzere 16.03.2016 gününde oybirliğiyle karar verildi.
