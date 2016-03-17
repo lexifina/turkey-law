@@ -1,0 +1,20 @@
+21. Hukuk Dairesi 2015/6824 E. , 2016/4657 K.
+
+"İçtihat Metni"
+
+Davacı, davalılardan işverene ait işyerinde 05/05/1998-05/10/2004 tarihleri arasında geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davalılar vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+K A R A R
+
+Dava, davacının davalı işyerinde 05.05.1998-05.10.2010 tarihleri arasında çalıştığının tespiti istemine ilişkindir.
+Mahkemece istemin kabulü ile hükümde yazılı şekilde karar verilmiştir.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/9. maddeleri bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de, davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir.
+Dosyadaki kayıt ve belgelerden, ile alt işverenlere devrettiği, davacının bu işyerinde ve ihaleyi alan şirketler bünyesinde işçi olarak çalıştığının iddia edildiği, davacıya ait hizmet cetvelinde nizalı dönem içerisinde 05.05.1998-14.09.2008 tarihleri arasında giriş-çıkışlı olarak dava dışı farklı işyerlerince hizmet bildiriminde bulunulduğu, davalı şirket ile davacı hakkında hizmet bildiriminde bulunan dava dışı şirketler arasında yapılan ihale sözleşmelerin dosyaya sunulduğu, davacı ve bir kısım bordro tanıklarının beyanlarının alındığı anlaşılmaktadır.
+Somut olayda, davalı şirketin ihale ile alt işverenlere devrettiği, davacının da Kuruma bildirilen çalışmalarının ihale alan işyerlerinden bildirildiği, davacının bildirilmeyen çalışmaların da alt işverenlere bağlı olarak davalı şirkette geçtiğinin iddia olunduğu, buna rağmen davacının çalışmalarının geçtiği iddia olunan dönemde davalı şirketten ihale ile iş alan şirketlerin davaya dahil edilmediği, davacının iş yaparken kime bağlı olarak ve kimden talimat alarak çalıştığının ve ücretinin kimden aldığının
+
+araştırılmadığı, ihtilaflı döneme ilişkin çalışmaların geçtiği işyerlerine ilişkin dönem bordrolarının getirtilmediği, resen tanık seçilerek çalışma olup olmadığı varsa ne şekilde olduğunun açıklattırılmadığı, buna göre gerek hizmet tespti gerekse sigorta primine esas kazanç tespiti yönünden eksik inceleme ve araştırma ile hüküm kurulduğu görülmüştür.
+Yapılacak iş, ihtilaflı dönemde davacının maaşının kim tarafından ödendiğini araştırmak, ayrıca ihtilaflı dönemin tümünde davalı şirketin ihale ile iş verdiği şirketleri Kurumdan sormak suretiyle tespit etmek, dava dışı şirketler tarafından iş alındığının ve davacının ücretinin de bu şirketler tarafından ödendiğinin anlaşılması halinde bu şirketlerin işveren olarak kabulü ile usulüne uygun şekilde davaya dahil etmesi için davacıya süre vermek, bu şekilde taraf teşkili sağlandıktan sonra tarafların gösterdiği delilleri toplamak, bu kapsamda ihtilaflı döneme ilişkin çalışmaların geçtiği işyerlerinin ihtilaflı döneme ilişkin dönem ve ücret ödeme bordroları ile puantaj kayıtlarını getirtmek, ücret bordrolarının imzalı olup olmadığı üzerinde durmak, bu bordrolarda ihtilaflı dönemin tamamında kayıtlı ve tarafsız tanıklar saptayarak bunların bilgilerine başvurmak, bordrolarda adı geçen kişilerin adreslerinin tespit edilememesi veya beyanları ile yetinilmediği takdirde, davalı Kurumdan davacı ile ilgili olan yetkili kişilerini tespit ederek bu kişilerin beyanlarını almak, gerçek çalışma olgusunun somut ve inandırıcı bilgilere dayalı şekilde ortaya konulmasından sonra davacının alt işverene bağlı olarak çalıştığının tespiti halinde alt işveren aleyhine aksi halde davalı şirket aleyhine hüküm kurmaktan ibarettir.
+O halde davalıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 17/03/2016 gününde oybirliğiyle karar verildi.
