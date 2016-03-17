@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2016/1191 E. , 2016/3449 K.
+
+"İçtihat Metni"
+... adına Av. ... ile SGK Başkanlığı adına Av. ... arasındaki dava hakkında ..... İş Mahkemesinden verilen 16.09.2014 günlü ve 2013/993-2014/298 karar sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacının 1479 sayılı Kanun kapsamında Bağ-Kur (5510 sayılı Kanunun 4/1-b maddesi) sigorta sicil dosyasının okunaklı ve onaylı bir suretinin sigorta giriş bildirgesini de içerecek şekilde davalı Kurumdan celbedilmesi amacıyla dava dosyasının Dairemizin 05.10.2015 gün, 23636 / 16833 sayılı ilamı ile mahalline geri çevrildiği; ancak davacının Bağ-Kur kaydının bulunmadığının bildirildiği anlaşılmaktadır.
+Yeni bir geri çevirme kararına imkan verilmeksizin; davacının dosya içerisindeki 14.11.2012 tarihli hesap özetinin sureti müzekkereye eklenerek ..... Bağ Numaralı 1479 sayılı Kanun kapsamında Bağ-Kur (5510 sayılı Kanunun 4/1-b maddesi) sigorta sicil dosyasının okunaklı ve onaylı bir suretinin sigorta giriş bildirgesini de içerecek şekilde davalı Kurumdan temin edildikten ve böylece Dairemizin anılan ilamına konu eksikliklerin titizlikle tamamlanmasının ardından gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 17.03.2016 gününde oybirliğiyle karar verildi.
