@@ -1,0 +1,18 @@
+17. Ceza Dairesi 2015/8665 E. , 2016/3574 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığını ihlal,
+mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+1-Sanık hakkında mala zarar verme suçundan kurulan hükmün temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre sanık ... müdafiinin temyiz nedeni yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+2-Sanık hakkında hırsızlık ve işyeri dokunulmazlığını ihlal suçlarından kurulan hükümlerin temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; hırsızlık suçunun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+a)5271 sayılı CMK’nın 225/1. maddesine göre, hükmün konusunun iddianamede gösterilen eylemden ibaret olduğu; sanık hakkında iddianame ile hırsızlık ve mala zarar verme suçlarından kamu davası açılırken kapıları kilitli konteynıra girildiğinden bahsedilmesi işyeri dokunulmazlığını ihlal suçundan da dava açıldığını göstermeyeceği, dava konusu yapılan eylemin açıkça ve bağımsız olarak gösterilmesi gerekeceğinden sanık hakkında işyeri dokunulmazlığını ihlal suçundan iddianame ile açılmış bir dava bulunmadığı gözetilmeden ek bir savunma ile yetinilerek bu suçtan da mahkumiyet hükmü kurulması,
+b)Kabule göre de; Yargıtay Ceza Genel Kurulu'nun 03.02.2009 tarih ve 2008/11-250, 2009/13 sayılı kararında da belirtildiği üzere hükmün açıklanmasının geri bırakılmasına karar verilmesinin objektif koşullarından birisi de suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tamamen giderilmesi olduğu ancak herhangi bir zararın doğmadığı veya zarar doğurmaya elverişli bulunmayan suçlar yönünden bu koşulun aranmayacağı ve işyeri dokunulmazlığını ihlal suçunun zarar doğurmaya elverişli suçlardan olmadığı gözetilmeden, suç tarihi itibari ile kasıtlı bir suçtan engel sabıkası bulunmayan sanığın “kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurulup yeniden suç işleyip işlemeyeceği hususundaki kanaat” ile hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendirilmesi gerekirken “zarar giderilmediğinden” şeklindeki gerekçe ile işyeri dokunulmazlığını ihlal suçundan 5271 sayılı CMK’nın 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılmasının uygulanmasına yer olmadığına karar verilmesi,
+c)Sanık yakalandığında çaldığı kaynak makinesini rızası ile iade ettiğinin anlaşılması karşısında, kısmi iade bulunduğundan, kısmi iade sebebiyle sanık hakkında 5237 sayılı TCK’nın 168/4. maddesi gereğince aynı maddenin 1. fıkrasının uygulanmasına muvafakat edip etmediği müştekiden sorularak, sonucuna göre uygulama yapılması gerektiğinin gözetilmemesi,
+d)Hırsızlık suçundan kurulan hüküm yönünden T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 17.03.2016 gününde oybirliğiyle karar verildi.
