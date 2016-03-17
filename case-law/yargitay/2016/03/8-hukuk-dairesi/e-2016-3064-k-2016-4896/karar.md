@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2016/3064 E. , 2016/4896 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Muhdesat Aidiyetinin Tespiti
+
+Davacı-karşı davalı ... ile davalı-karşı davacı ... aralarındaki muhdesatın tespiti dava hakkında ...Asliye Hukuk Mahkemesi'nden verilen 25.12.2013 tarih ve 422/766 sayılı hükmün Daire'nin 15.12.2015 gün ve 2015/9469 Esas, 2015/22583 Karar sayılı ilamıyla onanmasına karar verilmişti. Davacı-karşı davalı vekili tarafından süresinde kararın düzeltilmesi istenilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı-karşı davalı ... tarafından, davalı-karşı davacı ... aleyhine açılan muhdesatın tespiti davasının yapılan açık yargılaması sonunda, Mahkemece; davacı-karşı davalı ile davalı-karşı davacının taleplerinin ayrı ayrı kabulüne karar verilmiş, hükmün davacı-karşı davalı ... vekili tarafından temyiz edilmesi üzerine Dairenin 15.12.2015 tarihli 2015/9469 Esas, 2015/22583 Karar sayılı ilamı ile onanmasına karar verilmiştir. Bu sefer davacı-karşı davalı ... tarafından süresinde karar düzeltme talebinde bulunulmuştur.
+Ne var ki, davacı-karşı davalı ... vekili ve davalı-karşı davalı ... vekili tarafından, 29.02.2016 havale tarihli usulüne uygun kimlik bilgileri de tespit edilmiş dilekçe ile davadan feragat ettiklerini, feragat nedeniyle birbirlerinden karşılıklı olarak yargılama gideri ve avukatlık ücreti talepleri olmadığını açıkladıkları, taraf vekillerinin vekaletnamelerinde davadan feragat yetkisi bulunduğu görülmüştür.
+HMK'nun 310. maddesine göre davadan feragat, hüküm kesinleşmeye kadar her zaman yapılabilir. HMK'nın 311. maddesine ise feragat kesin hüküm gibi hukuki sonuç doğurur. Karar kesinleşinceye kadar davadan feragat mümkün olduğuna, Mahkemece bir karar verilip, davadan el çekildikten sonra karar düzeltme aşamasında davacı-karşı davalı ve davalı-karşı davacı tarafından davadan feragat edildiğinden, bu aşamada feragat hakkında karar verme yetkisi Yerel Mahkemeye aittir. Hal böyle olunca, karar düzeltme itirazının kabulüyle Dairemizin 15.12.2015 tarihli 2015/9469 Esas, 2015/22583 Karar sayılı onama kararı kaldırılarak, tarafların davadan feragatı hakkında bir karar verilmek üzere Mahkeme kararının bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle Dairemizin 15.12.2015 tarihli 2015/9569 Esas, 2015/22583 Karar sayılı onama kararının kaldırılmasına, tarafların davadan feragati dikkate alınmak suretiyle davadan feragat ile ilgili hüküm kurulmak üzere Yerel Mahkeme kararının 6100 sayılı HMK'nun Geçici 3. Maddesi yollamısayla 1086 sayılı HUMK'nun 428. Maddesi uyarınca BOZULMASINA, taraflarca HUMK'nun 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine,
+60,80, TL peşin harcın istek halinde temyiz eden davacı-karşı davalıya iadesine, 17.03.2016 tarihinde oybirliğiyle karar verildi.
