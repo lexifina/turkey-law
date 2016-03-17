@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2016/2071 E. , 2016/2413 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet, Banka Kartları ve Kredi Kartları Kanununa aykırılık, tefecilik
+
+Ayrıntısı Ceza Daireleri Başkanlar Kurulu'nun 14.05.2013 tarih ve 20-26 E,K sayılı ve bu konudaki benzer kararlarında belirtildiği üzere; CMK'nun 231. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına karar verilen 213 sayılı Kanuna muhalefet suçunun, CMK'nun 231/12. maddesi uyarınca itiraza tabi olup katılan vekilinin itirazı üzerine ..... Ağır Ceza Mahkemesinin ..... gün ve .../...... D.iş sayılı kararı ile kesin olarak karara bağlanması nedeniyle temyizinin mümkün olamayacağı, diğer yandan 2797 sayılı Yargıtay Yasası'nın 6545 sayılı Yasa ile değişik 14. maddesindeki “Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır” hükmü uyarınca; tebliğname tarihine, temyizin kapsamına göre temyiz inceleme görevi Yargıtay Yüksek 8. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 17.03.2016 gününde oybirliğiyle karar verildi.
