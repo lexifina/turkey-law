@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2015/4436 E. , 2016/3516 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğeri vekili Avukat ... tarafından, davalılar İçişleri Bakanlığı ve diğeri aleyhine 31/10/2012 gününde verilen dilekçe ile manevi tazminat ve kararın yayınlanmasının istenmesi üzerine mahkemece yapılan yargılama sonunda; davalılardan ... yönünden davanın husumet nedeniyle reddine, İçişleri Bakanlığı yönünden esastan reddine dair verilen 12/06/2014 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava basın yoluyla kişilik haklarına saldırı iddiasına dayalı manevi tazminat istemine ilişkindir. Mahkemece davalılardan ... yönünden davanın husumet nedeniyle reddine, İçişleri Bakanlığı bakımından esastan reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+Yanlar arasındaki yapılan yargılamanın son oturumunda hüküm olarak; ''1) Davanın ... yönünden reddine, b) Davanın İçişleri Bakanlığı yönünden husumet yokluğundan reddine,'' şeklinde karar verilmişken, daha sonra yazılan gerekçeli kararda; ''1-Davanın ... yönünden husumet yokluğundan reddine, 2-Davanın İçişleri Bakanlığı yönünden reddine'' karar verilmiş, böylece kısa kararla gerekçeli karar arasında açık bir çelişki ortaya konmuştur.
+6100 sayılı HMK' nın 298/2. maddesi uyarınca; gerekçeli karar tefhim edilen hüküm sonucuna aykırı olamaz. Böyle bir durumun bozma nedeni oluşturacağına ve bozmadan sonra mahkemenin önceki kısa kararla bağlı olmaksızın çelişkiyi giderme koşuluyla vicdani kanaatine göre karar verebileceğine, Yargıtay İçtihadı Birleştirme Kurulu’nca 10/04/1992 gün ve 7/4 sayıyla karar verilmiştir.
+Öyleyse karar belirtilen nedenle bozulmalıdır.
+SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının bu aşamada incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 17/03/2016 gününde oybirliğiyle karar verildi.
