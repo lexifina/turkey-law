@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/4788 E. , 2016/4349 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 51/1-3-6-7, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanıkların mahkumiyetine ilişkin hüküm, sanıklar müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafinin kusura ve sair temyiz itirazlarının reddine, ancak;
+1-Cezası ertelenen sanık hakkında 5237 sayılı TCK'nın 51/8. maddesi uyarınca denetim süresini iyi halli olarak geçirdiği taktirde cezanın infaz edilmiş sayılacağının kararda belirtilmemesi,
+2-TCK'nın 53/6. maddesinde "belirli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkumiyet halinde 3 aydan 3 yıla kadar bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebileceğinin düzenlendiği, bir mesleğin icrasının yasaklanabilmesi için ruhsatnameye bağlı olarak yürütülmesi gerekmekte olup, limited şirket ortaklığı ve yetkilisinin ruhsatnameye bağlı olarak yürütülen bir meslek olmadığı gözetilmeden, sanıkların 3 ay süreyle meslekten yasaklanmasına karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; (2) olarak numaralandırılan bölümün 7. bendinin devamına “TCK'nın 51/8. maddesi gereğince sanıkların denetim süresini iyi halli olarak geçirmeleri halinde cezalarının infaz edilmiş sayılacağının sanıklara ihtarına” ibaresinin eklenmesine, yine (2) olarak numaralandırılan bölümün hak yoksunluğuna ilişkin 8. fıkrasının hükümden çıkarılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 17/03/2016 tarihinde oybirliğiyle karar verildi.
