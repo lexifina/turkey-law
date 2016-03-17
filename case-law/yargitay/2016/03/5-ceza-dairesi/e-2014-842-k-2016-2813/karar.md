@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2014/842 E. , 2016/2813 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : İcrai davranışla görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Belde belediye başkanı olarak görev yapan sanığın, idare mahkemesi kararını yasal 30 günlük süre içerisinde yerine getirmeyerek katılanın mağduriyetine neden olması şeklinde gerçekleşen eyleminin, TCK'nın 257/2. maddesinde düzenlenen ihmali davranışla görevi kötüye kullanma suçunu oluşturduğu gözetilmeden aynı Kanunun 257/1. maddesi uyarınca hüküm kurulması,
+5271 sayılı CMK'nın 231/5. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması kararının verilebilmesi için, aynı maddenin 6. fıkrasında zararın ödenmesi koşulu öngörülmüş ise de, bu koşulun aranabilmesi için suçun niteliği veya işleniş biçimine ve doğurduğu sonuçlarına göre ortada maddi bir zararın bulunmasının zorunlu olduğu, Yargıtay Ceza Genel Kurulunun, Dairemizce de benimsenen 03/02/2009 tarih ve 2008/11-250 Esas, 2009/13 sayılı Kararında da açıklandığı üzere, CMK'nın 231/6-c maddesinde düzenlenen "giderilmesi gereken zarar" kavramının, somut, belirlenebilir maddi zarar olduğu, buna karşın somut olayda giderilmesi gereken somut ve maddi bir zarar bulunmadığı gözetilerek, adli sicil kaydında suç tarihi itibarıyla hukuki sonuç doğurmayan hükmün açıklanmasının geri bırakılmasına ilişkin karar bulunan sanığın kişilik özellikleri ve duruşmadaki tutum ve davranışları irdelenerek yeniden suç işleyip işlemeyeceği hususunda ulaşılacak kanaate göre, hükmün açıklanmasının geri bırakılmasının gerekip gerekmediğine karar verilmesi gerekirken, 231/6. maddedeki objektif ve subjektif koşullar değerlendirilmeksizin, "zararın karşılanmamış olması" şeklindeki yasal ve yeterli olmayan gerekçeyle CMK'nın 231/5. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Yüklenen suçu TCK'nın 53/1-a maddesindeki hak ve yetkiyi kötüye kullanmak suretiyle işleyen ve hapis cezası ile cezalandırılmasına karar verilen sanık hakkında aynı Kanunun 53/5. maddesi gereğince hükmolunan hapis cezasının yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321 ve 326/son maddeleri uyarınca BOZULMASINA, 17/03/2016 tarihinde oybirliğiyle karar verildi.
