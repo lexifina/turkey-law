@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2015/4594 E. , 2016/3536 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 30/12/2013 gününde verilen dilekçe ile itirazın iptali ve icra inkar tazminatı istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 11/12/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının tüm, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davacının diğer temyiz itirazlarına gelince;
+Dava, itirazın iptali ve icra inkar tazminatı istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; karar davacı ve davalı tarafından temyiz edilmiştir.
+Yargılama giderleri arasında bulunan avukatlık ücreti, haklılık durumuna göre vekille temsil edilen taraf yararına hesap ve takdir edilir. Konusu belli bir değerle ilgili bulunan davalarda vekalet ücreti, nispi tarifeye göre belirlenir. Mahkemece itirazın iptali istemi kabul edildiğine göre, dava değeri üzerinden davacı lehine nispi vekalet ücretine karar verilmesi gerekirken maktu vekalet ücretine hükmedilmesi doğru değil ise de anılan yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, HUMK’un 438/7. maddesi gereğince kararın düzeltilmesi gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle, hüküm kısmının 3 no'lu bendinde yer alan “...1.500,00 TL...” ibaresinin hüküm fıkrasından çıkarılarak yerine “...1.586,00 TL...” ibaresinin eklenmesine; davalının tüm ve davacının ise diğer temyiz itirazlarının ilk bentte gösterilen reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA 17/03/2016 gününde oybirliğiyle karar verildi.
