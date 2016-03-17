@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2015/7332 E. , 2016/3006 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada... Asliye Ticaret Mahkemesi’nce verilen 26/09/2012 gün ve 2011/193-2012/203 sayılı kararı düzeltilerek onayan Daire’nin 30/09/2014 gün ve 2014/4669-2014/14921 sayılı kararı aleyhinde davalı banka vekili ve... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin davalı bankanın devraldığı....’nin ... Şubesi’ne 04.10.1999 tarihinde 46.682,00 USD para yatırdığını, anılan paranın banka çalışanlarının yönlendirmesi ile ...’ye gönderildiğini, talep edilmesine rağmen davalı tarafından paranın ödenmediğini ileri sürerek, anılan bedelin temerrüt faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı banka ile... vekili, davanın reddini istemiştir.
+Mahkemece, davacı tarafından davalı bankaya yatırılan paranın banka çalışanlarının yönlendirmesi ile... hesabına aktarıldığı, bu paranın davalı bankanın hakim ortakları tarafından kendi şirketlerine aktarıldığı, paranın tahsil edilemediği, oluşan zarardan davalının sorumlu olduğu gerekçesiyle, davanın kabulüne dair verilen karar davalı banka ve borcu üstlenen... vekili ve fer'i müdahale talebinde bulunan vekili tarafından temyizi üzerine Dairemizin 30.09.2014 tarihli kararı ile düzeltilerek onanmıştır.
+Davalı banka vekili ve... vekili, karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı banka vekili ve... vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı banka vekili ve... vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalı bankaya iadesine, karar düzeltme isteyen...'den harç ve ceza alınmasına mahal olmadığına, 17/03/2016 tarihinde oybirliğiyle karar verildi.
