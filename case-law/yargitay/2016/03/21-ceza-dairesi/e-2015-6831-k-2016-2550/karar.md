@@ -1,0 +1,9 @@
+21. Ceza Dairesi 2015/6831 E. , 2016/2550 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1- Sanığın savunmalarında suça konu çeki birinci ciranta olarak gözüken...Taah. Ltd. Şti adına gelen pazarlamacı ...'ten aldığını beyan etmesi, ... şirketi yetkilisi olan ...'ın ifadesinde ise cironun sahte olduğu ve imzanın kendisine ait olmadığının iddia olunması karşısında, sanığın savunmalarının doğruluğu ve çelişkinin giderilmesi bakımından, çekte birinci ciranta olarak gözüken şirkette suç tarihinde ... isimli çalışan olup olmadığının şirketten sorulup, gerekirse geçmiş yıllardan beri çalışanların tanıklığına başvurularak ... adında çalışan olduğunun tespit edilmesi halinde duruşmada dinlenilerek imza incelemesine esas olacak şekilde ve yeteri kadar yazı ve imza örnekleri alınması, cirodaki kaşenin sahte olduğu iddia edildiğinden şirketin kaşe örneklerinin bulunduğu belgeler ilgili banka ve kurumlardan getirtilip, şirketten kaşe aslı istenilerek suça konu çek üzerindeki kaşe izinin karşılaştırılması ve de çekteki yazı ve imzaların sanığa ve ilgililerine aidiyeti hususunda bilirkişi incelemesi yaptırıldıktan sonra, sonucuna göre hukuki durumunun belirlenmesi gerektiği gözetilmeden, beyanlarla yetinilerek yazılı şekilde eksik araştırma sonucu mahkumiyet kararı verilmesi,
+2- Kabule göre de; T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmekle hükmün bu sebeplerden dolayı 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 17.03.2016 gününde oybirliğiyle karar verildi.
