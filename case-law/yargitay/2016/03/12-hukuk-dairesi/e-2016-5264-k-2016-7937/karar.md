@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2016/5264 E. , 2016/7937 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+Şikayetçi vekilinin diğer fesih nedenleri ile birlikte şikayetçi vekiline yapılan satış ilanı tebliğ işleminin usulsüz olduğunu ileri sürerek ihalenin feshi istemiyle icra mahkemesine başvurduğu, mahkemece istemin reddine karar verildiği görülmektedir.
+Şikayetçi vekili Av. ...'a gönderilen satış ilânının; "daimi işçisi/memuru/amiri ... imzasına tebliği yapıldı" açıklaması ile 03.02.2015 tarihinde tebliğ edilmek istendiği, vekile yapılan bu tebligatta, tebligatın muhatabı olan avukatın belirtilen adreste olup olmadığı ve tebligatın niçin kendisine yapılamadığının açıklanmadığı, tebliğ memuru tarafından, muhatabın adreste bulunup bulunmadığının araştırılıp tespit edilmediği görülmekte olup, bu durumda tebliğ işlemi, 7201 Sayılı Tebligat Kanunu'nun 17. maddesi hükümlerine uygun yapılmadığından usulsüzdür(HGK'nun 30.01.2013 Tarih, 2012/6-644 E.- 2013/164 K. sayılı ilamı).
+HMK.nun 322/2. maddesi gereğince ortaklığın satış yolu ile giderilmesine karar verilen hallerde taşınmaz ihalelerinin İİK.nun hükümlerine göre yapılması, İİK.nun 127. maddesi gereğince taşınmaz satışlarında, satış ilanının bir örneğinin tapu sicilindeki ilgililere tebliğ edilmesi gerekir. Ortaklığın giderilmesi ilamının tarafı ve ihale konusu taşınmazın (miras sebebi ile ilgilisi ve) olan şikayetçiye satış ilanının usulsüz tebliğ edilmesi başlı başına ihalenin feshi sebebi olup, şikayetçi vekiline satış ilanının tebliğ edilmemesi veya usulsüz tebliğ edilmesi de aynı hukuki sonuçları doğurur.
+
+O halde, şikayetçi vekiline yapılan satış ilanı tebliğ işlemi usulsüz olduğundan mahkemece şikayetin kabulü ile ihalenin feshine karar verilmesi gerekirken yazılı gerekçe ile istemin reddi isabetsizdir. Diğer taraftan satış ilanın yapıldığı “...” gazetesinin tirajı araştırılmadan sonuca gidilmemesi de doğru bulunmamıştır.
+
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre sair temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17.03.2016 gününde oybirliğiyle karar verildi.
