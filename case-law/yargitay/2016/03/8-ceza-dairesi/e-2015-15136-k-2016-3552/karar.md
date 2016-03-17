@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2015/15136 E. , 2016/3552 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Tehlikeli maddelerin izinsiz olarak bulundurulması veya el değiştirmesi, genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme, mala zarar verme ve görevi yaptırmamak için direnme
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+
+Sanık ... müdafii avukat ...'e yoklukta verilen hükmün tebliğ edildiğine ilişkin bir belgeye rastlanılmadığından, varsa dosyasına konulması, aksi halde gıyabi hükmün yöntemine uygun olarak sanık müdafiine tebliği sağlanarak tebellüğ belgesi ve temyiz edilmesi halinde dilekçesi de eklenip ek tebliğname düzenlendikten sonra, ayrıca sanıkların üzerine atılı kamu malına zarar verme suçundan zarar görme ihtimali bulunan ve duruşmadan haberdar edilmeyen Maliye Hazinesinin yokluğunda verilen hükmün tebliğ edildiğine ilişkin herhangi bir belgeye rastlanıl- madığından, varsa dosyasına konulması, aksi halde tevdi kararı ile birlikte gıyabi hükmün CMK.nun 34/2. madde ve fıkrasında belirtilen başvurulabilecek kanun yolu, süresi, mercii ve şekli de belirtilmek suretiyle yöntemine uygun olarak Maliye Hazinesi'ne tebliği sağlanarak tebellüğ belgesi ve temyiz edilmesi halinde dilekçesi de eklenip ek tebliğname düzenlendikten sonra, sanık ... müdafii avukat ...'ün 23.07.2013 tarihli süre tutum dilekçesi ile gerekçeli kararın tebliğini talep ettiği ancak gerekçeli kararın CD olarak tebliğ edildiği anlaşılmakla, adı geçen sanık müdafiine tevdi kararı ile birlikte CMK.nun 35. maddesi uyarınca usulüne uygun olarak kararın tebliğ ile alındı belgesi ve verilmesi halinde gerekçeli temyiz dilekçesi de eklendikten sonra Dairemize gönderilmesi kaydıyla iadesi, temyiz edilmemesi halinde ise bir kısım sanık ve müdafiilerinin temyizlerine hasren inceleme yapılmak üzere dosyanın geri gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 17.03.2016 gününde oybirliğiyle karar verildi.
