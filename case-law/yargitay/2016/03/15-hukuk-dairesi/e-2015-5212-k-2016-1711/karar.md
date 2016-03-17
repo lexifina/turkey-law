@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2015/5212 E. , 2016/1711 K.
+
+"İçtihat Metni"Davacı ile davalılar vs., birleşen Esas sayılı davada davacı ile davalı birleşen Esas sayılı davada davacı ile davalı arasındaki davadan dolayı Mahkemesince verilen .. tarih ve .. sayılı hüküm asıl ve birleşen dosyalar davacıları tarafından temyiz edilmiş, birleşen dosya davacısı vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ... ile davalı ... vekili Avukat .. .. geldi. Diğer davacılar ile davalılar vekilleri gelmedi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dairemizin 04.06.2015 tarihli geri çevirme kararında, inşaat bilirkişisi Muammer Kesici'nin 28.11.2008 tarihli raporuna ek olarak sunulduğu anlaşılan “Davacıdan temin edilen 1 adet klasör” ile bilirkişiler .. .., .. .. ve .. .. tarafından düzenlendiği anlaşılan bilirkişi raporunun dosya içinde ve ekleri arasında bulunmadığı belirtilerek anılan belgelerin dosyaya eklenmesi istenmişse de, sadece geri çevrilme kararında yazılı delil listesi klasörünün eklenerek gönderildiği görüldüğünden yukarıda anılan klasör ile bilirkişi raporunun eklenerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 17.03.2016 gününde oybirliğiyle karar verildi.
