@@ -1,0 +1,22 @@
+18. Ceza Dairesi 2015/22384 E. , 2016/5233 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Görevi yaptırmamak için direnme, hakaret
+HÜKÜM : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; CMK'nın 231/11. maddesi uyarınca, sanığın deneme süresinde yeniden suç işlemesi karşısında açıklanması geri bırakılan hükmün yalnızca açıklanmasına karar verilmekle yetinilmesi gerekeceği hususu gözönünde bulundurulduğunda, tebliğnamedeki bozma düşüncesi benimsenmemiş ve başkaca nedenler yerinde görülmemiştir.
+1- Sanığa yükletilen hakaret eylemiylele ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu,
+Ancak,
+Hakkındaki hükmün açıklanması geri bırakılan sanığın, denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülükleri yerine getirmemesi halinde, 5271 sayılı CMK'nın 231/11. maddesi uyarınca, hakkındaki hüküm ilk şekliyle açıklanır. Açıklanan bu hükümdeki hukuka aykırılıklar, temyiz veya kanun yararına bozma yoluyla Yargıtay tarafından yapılacak inceleme sonucunda giderilir. Denetim süresi içinde kasten yeni bir suç işleyen veya denetimli serbestlik tedbirine ilişkin yükümlülükleri yerine getirmeyen sanık hakkındaki açıklanması geri bırakılan hükümde prensip olarak mahkemece bir değişiklik yapma imkanı bulunmamaktadır. Hakkındaki hükmün açıklanması geri bırakılan ve denetimli serbestlik tedbirine ilişkin yükümlülükleri yerine getirmeyen sanık bakımından ise, yerine getirmeyiş sebebi başta olmak üzere, durumu değerlendirilip cezanın bir kısmının infaz edilmemesine, hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine ilişkin yeni bir hüküm kurulabilir.
+Somut olayda, sanık hakkında daha önce, 23.03.2007 tarihinde işlediği hakaret suçundan 5237 sayılı TCK'nın TCK'nın 125/3-a. maddesi uyarınca 1 yıl 5 ay 15 gün hapis cezasına hükmedildikten sonra hükmün açıklanmasının geri bırakılmasına karar verildiği sanığın deneme süresinde yeniden suç işlemesi karşısında açıklanması geri bırakılan hükmün yalnızca açıklanmasına karar verilmekle yetinileceği, ancak 5271 sayılı CMK'nın 231/11. maddesi uyarınca kendisine yüklenen yükümlülükleri yerine getiremeyen sanık hakkında koşullarının varlığı halinde ve yasal zorunluluk olan hallerde cezanın seçenek yaptırımlara çevrilmesine karar verilerek yeni bir mahkumiyet hükmü kurabileceği, sanığın tekrar suç işlemesi durumunda hükmün açıklanması ile yetinileceği yerde; bu kez sanık hakkında erteleme hükümlerinin uygulanması aleyhe temyiz olmadığından bozma sebebi yapılamayacağı,
+Anlaşıldığından sanığın ileri sürdüğü nedenler yerinde görülmemiş olmakla, tebliğnameye aykırı olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA,
+2-Sanık hakkında görevi yaptırmamak için direnme suçundan kurulan mahkumiyet hükmünün temyizine gelince;
+Başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Sanığın, kullanmış olduğu araçla ters yönde seyretmesi nedeniyle durdurulduğunda, trafikten men cezasının olduğunun tespit edilmesi üzerine yediemin otoparkına götürülüp işlem yapılacağı sırada müşteki polislere "Sizi sürdüreceğim, benim tanıklarım var, kendimi yaralayıp beni darp ettiler diye şikayet edeceğim" biçiminde sözler söylediğinin anlaşılması karşısında, sanığın polis memurlarının görev yerini değiştirme konusunda herhangi bir yetki ve gücü bulunmayıp, “sürdürürüm ve şikayet ederim” biçimindeki ifadenin tartışmanın bütünü ve söylendiği bağlam içinde değerlendirildiğinde tehdit niteliğinde olmadığı ve yüklenen suçu oluşturmadığı gözetilmeden, yasal olmayan gerekçe ile mahkumiyet kararı verilmesi,
+Kanuna aykırı ve sanığın temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 17.03.2016 tarihinde oy birliğiyle karar verildi.
