@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/19052 E. , 2016/3491 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2-..... adına Av. ... 3-... (Ölü) Mirasçıları A)... B)... C)...... (Ölü) Mirasçıları aa)... bb)... cc)... aralarındaki dava hakkında ..... İş Mahkemesinden verilen 02.04.2015 günlü ve 2014/635 E. - 2015/416 K. sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün, ..... T.C. Kimlik Numaralı davalı ...'a yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun geçici 3. maddesi yollaması ile Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra dosyanın Yargıtay incelemesine gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, davalı Kurum vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 17.03.2016 gününde oybirliğiyle karar verildi.
