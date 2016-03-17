@@ -1,0 +1,15 @@
+17. Ceza Dairesi 2015/11021 E. , 2016/3611 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+1-Sanık hakkında mala zarar verme suçundan kurulan hükmün temyiz incelemesinde;
+Dosya içeriğine ve gerekçeye göre, hükmolunan cezanın tür ve miktarı bakımından, 14.04.2011 tarihinde yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanun'un 26. maddesiyle 5320 sayılı Kanunu'na eklenen geçici 2. madde uyarınca kesin nitelikte olduğu anlaşıldığından, sanık ... temyiz talebinin 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 317. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+2- Sanık hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesinde;
+Sanık hakkında, ... Ağır Ceza Mahkemesi'nin 2000/136-157 E-K. sayılı kararıyla yağma suçundan verilen, 06.07.2005 tarihinde kesinleşen ve henüz infaz edilmeyen tekerrüre esas eski hükümlülüğü bulunduğu ve koşulları oluştuğu halde 5237 sayılı TCK'nın 58. maddesinin uygulanmaması, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Sanık hakkında hüküm kurulurken TCK'nın 62. maddesinin uygulanması ile belirlenen sonuç ceza “2 yıl 5ay 5 gün” olması gerekirken, “2 yıl 5 ay 7 gün” hapis cezası verilmek suretiyle fazla cezaya hükmedilmesi,
+2-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık .... temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında hırsızlık suçlarından kurulan hüküm fıkrasından “2 yıl 5 ay 7 gün hapis” ibaresinin çıkarılarak yerine sonuç ceza olarak “2 yıl 5 ay 5 gün hapis” ibaresinin yazılması, T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümden çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" ibaresinin eklenmesi suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 17.03.2016 gününde oybirliğiyle karar verildi.
