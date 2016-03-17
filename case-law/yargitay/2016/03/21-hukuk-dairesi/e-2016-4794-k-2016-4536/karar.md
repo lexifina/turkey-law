@@ -1,0 +1,9 @@
+21. Hukuk Dairesi 2016/4794 E. , 2016/4536 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+KARAR
+
+Dairemizin .../01/2015 tarih 2014/18282 Esas ve 2015/1630 Karar sayılı ilamı ile “dava konusu ödeme emirlerinin davacıya tebliğine ilişkin tebligat parçası ile ödeme emrine konu idari para cezalarının tahakkuk evraklarının, idari para cezalarının davacıya tebliğ edilip edilmediğinin, edilmiş ise tebligat evrakının, idari para cezalarına karşı davacı tarafından komisyona itiraz edilip edilmediğinin, edilmiş ise komisyon kararının, komisyon kararının davacıya tebliğ edilip edilmediğinin, edilmiş ise İdare Mahkemesinde dava açılıp açılmadığının ve acılmış ise sonucunun ne olduğunun Kurumdan sorularak ve buna ilişkin gerekli evraklar getirtilerek cevabı dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline geri çevrilmesine” karar verilmiş olup Kurum tarafından gönderilen evraklar arasında ödeme emirlerinin davacıya tebliğine ilişkin tebliğ alındısının bulunduğu ancak ödeme emirlerine konu idari para cezalarına ilişkin olarak istenen diğer evrakların getirtilmediği, bu durumda karar gereğinin tam olarak yerine getirilmediği anlaşılmaktadır.
+Yargıtay kararlarının gereğinin yerine getirilmemesinin dosyanın temyiz incelemesini geciktirdiği gibi ilgililerin sorumluluğuna da yol açacağı açıktır.
+Dava konusu ödeme emirlerine konu idari para cezalarının tahakkuk evraklarının, idari para cezalarının davacıya tebliğ edilip edilmediğinin, edilmiş ise tebligat evrakının, idari para cezalarına karşı davacı tarafından komisyona itiraz edilip edilmediğinin, edilmiş ise komisyon kararının, komisyon kararının davacıya tebliğ edilip edilmediğinin, edilmiş ise İdare Mahkemesinde dava açılıp açılmadığının ve acılmış ise sonucunun ne olduğunun Kurumdan sorularak ve buna ilişkin gerekli evraklar getirtilerek cevabı dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, .../03/2016 gününde oybirliğiyle karar verildi.
