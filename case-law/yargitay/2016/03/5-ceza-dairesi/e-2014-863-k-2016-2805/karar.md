@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2014/863 E. , 2016/2805 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhaleye fesat karıştırma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+İhaleye fesat karıştırma suçundan zarar gören Maliye Hazinesinin vekili tarafından 15/11/2013 havale tarihli dilekçeyle sanıklar hakkında verilen hükümlerin temyiz edildiğinin anlaşılması karşısında, 3628 sayılı Kanunun 17 ve 18. maddeleri ile CMK'nın 237/2. maddesinin verdiği yetkiye dayanılarak Hazinenin davaya katılmasına karar verildikten sonra gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Avukatlık Asgari Ücret Tarifesinin 13/5. maddesinde yer alan "Beraat eden ve kendisini vekil ile temsil ettiren sanıklar yararına ... aleyhine maktu avukatlık ücretine hükmedilir." biçimindeki düzenleme ile Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 16/10/1978-2/324-350 sayılı Kararında belirtilen "Avukatlık Asgari Ücret Tarifesi, vekalet ücretinin tayininde esas ilke olarak sanıkların adedi ya da sanığın birden çok suç işlemiş olmasını değil, usulünce açılan ve avukat tarafından takip edilen davaların adedini esas almış ve taraflara yükletilecek avukatlık parasının her dava için ayrı ayrı tayinini öngörmüş olması karşısında; ayrı ayrı dava açılmadıkça ücreti vekaletin de ayrı ayrı tayin ve takdiri mümkün bulunmadığı" hususu nazara alınarak kendilerini aynı vekille temsil ettiren ve beraatlerine karar verilen sanıklar yararına tek vekalet ücretine hükmedilmesi gerektiği gözetilmeden yazılı şekilde uygulama yapılması,
+Kanuna aykırı, katılan ... vekili ve O yer C.Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan,hüküm fıkrasının vekalet ücretine ilişkin bölümünün çıkarılıp yerine “hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince hesaplanan 2.400,00 TL maktu vekalet ücretinin Hazineden alınarak beraat eden ve kendilerini tek bir vekille temsil ettiren sanıklara verilmesine" ibaresi eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 17/03/2016 tarihinde oybirliğiyle karar verildi.
