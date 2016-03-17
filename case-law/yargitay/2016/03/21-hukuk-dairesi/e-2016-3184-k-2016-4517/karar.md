@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2016/3184 E. , 2016/4517 K.
+
+"İçtihat Metni"
+
+K A R A R
+
+5521 sayılı İş Mahkemeleri Kanunu’nun 8. maddesinin son fıkrası hükmüne göre İş Mahkemelerinden verilen kararlara karşı karar düzeltme yoluna başvurulamaz. Kaldı ki, ilgili Yargıtay İlamında maddi hata da bulunmamaktadır. Davanın yasal dayanağını oluşturan 506 sayılı Yasanın 120/2 maddesi, “Malullük, Yaşlılık ve Ölüm Sigortalarına ilişkin yaş ile ilgili hükümlerin uygulanmasında, sigortalıların ve hak sahibi çocuklarının, sigortalının yürürlükten kaldırılmış 5417 ve 6900 sayılı kanunlara veya bu kanuna tabi olarak ilk defa çalışmaya başladığı tarihte nüfus kütüğünde kayıtlı bulunan doğum tarihleri, sigortalının sigortaya tabi olarak ilk defa çalışmaya başladığı tarihten sonra doğan çocuklarının da nüfus kütüğüne ilk olarak yazılan doğum tarihleri esas tutulur.” şeklindedir. Ayrıca 1479 sayılı Bağ-Kur Kanununun 66, 5434 sayılı Emekli Sandığı Kanununun 105 ve 5510 sayılı Sosyal Sigortalar Ve Genel Sağlık Sigortası Kanununun 57. maddesi "yaşlılık aylığının bağlanmasında; sigortalının ilk defa çalışmaya başladığı tarihteki yaşının esas alınacağı" şeklinde birbirine paralel düzenlemeler içermektedir. Hiçbir yoruma yer vermeyecek şekilde yapılan bu düzenlemeler karşısında sigortaya ilk tescil tarihinden sonra yapılan yaş tashihinin yaşlılık aylığı bağlanmasında nazara alınamayacağı açıktır. Bu bakımdan, davacının karar düzeltme isteği niteliğini taşıyan başvurusunun reddi gerekir.
+SONUÇ: Yukarıda yazılı nedenlerle davacının karar düzeltme isteminin REDDİNE, karar düzeltme harcının istek halinde davacıya iadesine, 17.03.2016 gününde oy birliğiyle karar verildi
