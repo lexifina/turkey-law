@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2015/16092 E. , 2016/3557 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması, hırsızlık ve mala zarar verme
+HÜKÜM : Hükümlülük
+Gereği görüşülüp düşünüldü:
+Suç tarihinden önce 19.12.2006 tarihinde yürürlüğe giren 5560 sayılı Kanun ile değişik 5237 sayılı TCK.nun 142/4. maddesine göre hırsızlık suçunun işlenmesi amacıyla mala zarar verme suçunun işlenmesi halinde, bu suçtan dolayı soruşturma ve kovuşturma yapılabilmesi için şikayet koşulu aranmayacağından mala zarar verme suçundan kurulan hükümde mahkemenin kabul ve uygulamasında bir isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncesine iştirak edilmemiş, 6545 sayılı Yasa ile TCK.nun 142/1-b maddesi yürürlükten kaldırılmış ise de, anılan suçun 142/2-h mad- desinde düzenlenmiş olması ve bu düzenlenenin açıkça sanık aleyhine bulunması nedeniyle bu husus bozma nedeni yapılmamış, 5237 sayılı TCK.nun 53. maddesindeki hak yoksunluklarının; Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas, 2015/85 karar sayılı iptal kararı gözetilerek infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonu- cunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygula- masına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir nede- ne dayanmayan temyiz itirazları yerinde görülmediğinden reddiyle hükümlerin (ONANMASINA), 17.03.2016 gününde oybirliğiyle karar verildi.
