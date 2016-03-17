@@ -1,0 +1,15 @@
+9. Ceza Dairesi 2015/8894 E. , 2016/2502 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkumiyet
+
+Dosya, Dairemizin 2015/14048 esas sırasında kayıtlı ... Ağır Ceza Mahkemesinin 2011/107 esas, 2011/232 karar sayılı dosyası ile birlikte incelenerek gereği düşünüldü:
+A) Sanık ... hakkında kurulan mahkûmiyet hükmünün incelenmesinde:
+1-... Kriminal Polis Laboratuvarı Müdürlüğü'nce suça konu maddelerden alınan numuneler hakkında mahkemesince her zaman müsadere kararı verilmesi,
+2- Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren ve TCK'nın 53. maddesinin bazı hükümlerini iptal eden Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140-2015/85 sayılı kararının infaz aşamasında dikkate alınması mümkün görülmüştür.
+Yapılan yargılama sonunda aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda tartışılıp, sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+B) Sanık ... hakkında kurulan mahkûmiyet hükmünün incelenmesinde:
+1- Sanık ...'ın soyut beyanı dışında aleyhinde delil olmadığı aşamada ikrarıyla kendi suçunun ortaya çıkmasına hizmet ve yardım eden sanık hakkında TCK'nın 192. maddesinin 3. fıkrasında öngörülen etkin pişmanlık hükmü gereğince cezasından indirim yapılması gerektiğinin gözetilmemesi,
+2- İncelenen dosya içeriklerine göre; olay tarihinde hakkında kullanmak için uyuşturucu madde bulundurma suçundan soruşturma açılan tanık...'e 2 paketcik içinde esrar satan ve evinde yapılan aramada da 22 paketcik içinde esrar ele geçirilen diğer sanık ...'ın, suça konu maddeleri sanık ...'dan aldığını beyan ederek, sanığı fotoğrafından teşhis ettiği, ... Cumhuriyet Başsavcılığınca yürütülen 2010/1122 sayılı soruşturma kapsamında uyuşturucu madde ticareti yaptığından bahisle ...'nun yakalanması amacıyla 15.03.2011 tarihinde yapılan operasyonda adı geçenle birlikte sanık ...'ın da yakalandığı ve yakalandıkları evde yapılan aramada evin değişik yerlerinde toplam 22,36 gram esrar ele geçirildiği, sanık ... hakkında 11.03.2011 tarihli olayla ilgili olarak 15.04.2011 tarihinde; 15.03.2011 tarihli olayla ilgili olarak da 17.05.2011 tarihinde ayrı ayrı dava açıldığı anlaşılmakla; her iki davanın birleştirilerek, sanığın fiillerinin tek veya iki ayrı suç oluşturup oluşturmadığının ya da sanığın bu suçları bir suç işleme kararının icrası kapsmında işleyip işlemediğinin ve buna bağlı olarak hakkında zincirleme suç nedeniyle TCK'nın 43. maddesinin uygulanması gerekip gerekmediğinin tartışılması, sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ile yazılı biçimde karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA, 17.03.2016 tarihinde oybirliğiyle karar verildi.
