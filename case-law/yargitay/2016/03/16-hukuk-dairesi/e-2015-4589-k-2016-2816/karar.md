@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/4589 E. , 2016/2816 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 161 ada 1 parsel sayılı 13.962,16 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 2001 tarihinden itibaren 1/2 hissesinin davacı ..., 1/2 hissesinin davalı ... ve müştereklerinin fiili kullanımında bulunduğu şerhi yazılarak zeytinlik vasfıyla Hazine adına tespit edilmiştir. Davacı ..., taşınmazı satın aldığı ve yalnızca kendi fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 161 ada 1 parsel sayılı taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir. Mahkemece verilen ek kararla davacı vekilinin temyiz talebi temyiz masraflarının yatırılmadığı gerekçesiyle reddedilmiş, ek karar, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 17.03.2016 gününde oybirliği ile karar verildi.
