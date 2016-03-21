@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2015/7034 E. , 2016/3683 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+Gereği görüşülüp düşünüldü:
+5237 sayılı TCK.nun 53. maddesindeki hak yoksunluklarının; Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 esas, 2015/85 karar sayılı iptal kararı gözetilerek infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Yerinde görülmeyen sair itirazların reddine, ancak:
+1- Mahkemece sanığın ruhsatsız tabancayı taşıdığı kabul edildiği halde, uygulama maddesinin 6136 sayılı Yasanın 13/1. maddesi yerine, aynı Yasanın 13/3. madde ve fıkrası olarak gösterilmesi,
+2- Sanığın adli sicil kaydında yer alan ... Sulh Ceza Mah- kemesinin 2011/1025-2012/618 sayılı ilamıyla verilen 3000 ve 2240 TL adli para cezalarının kesin nitelikte olduğundan 1412 sayılı CMUK.nun 305/1-son madde ve fıkra- ları uyarınca tekerrüre esas alınamayacağı, sanık hakkında ... Asliye Ceza Mahke- mesinin 2009/37 esas, 2009/259 sayılı ilamıyla verilen mahkumiyeti nedeniyle mükerrir- lere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanması gerektiği gözetilmeden yazılı biçimde uygulama yapılması,
+3- Adli emanette kayıtlı olan ve dosya içeriğine göre 6136 sayılı Yasa kapsamında olmadığı anlaşılan 9 mm çaplı iki adet ses fişeğinin 5729 sayılı Yasanın 4.
+maddesi uyarınca işlem yapılmak üzere idareye teslimi gerektiği gözetilmeden, yazılı şekilde müsaderesine karar verilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususların, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, sanık ... hakkındaki hükmün 1. fıkrasındaki “13/3” ibaresinin çıkarılarak yerine “13/1”; hükmün devamındaki 16. parağrafta yer alan "... Sulh Ceza Mahkeme- sinin 2011/1025 esas, 2011/618 kararı" ibaresinin çıkarılarak yerine “.... Asliye Ceza Mahkemesinin 2009/37 esas, 2009/259 sayılı kararı" ibaresi ve aynı cümlenin devamına “cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” ibaresinin eklenmek suretiyle ve müsadereye ilişkin bölümden “iki adet 8 mm. çapında ses fişeği- nin" ibaresinin çıkarılarak, aynı cümlenin devamına “iki adet 9 mm çapında ses fişeğinin 5729 sayılı Yasanın 4. maddesi uyarınca işlem yapılmak üzere idareye teslimine” ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün (DÜZELTİLEREK ONANMASINA), 5275 sayılı Kanun'un 108/2. maddesindeki infaza eklenecek süre yönünden aleyhe değiştirmeme ilkesinin gözetilmesine, 21.03.2016 gününde oybirliğiyle karar verildi.
