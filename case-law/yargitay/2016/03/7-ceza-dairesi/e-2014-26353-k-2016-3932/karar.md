@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2014/26353 E. , 2016/3932 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya Muhalefet
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık müdafiinin temyizi hükmün gerekçesine yönelik olmayıp, beraat kararını temyizde hukuki yararı bulunmadığından temyiz inceleme isteğinin 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 317.maddesi uyarınca REDDİNE, 21.03.2016 günü oybiriliğiyle karar verildi.
