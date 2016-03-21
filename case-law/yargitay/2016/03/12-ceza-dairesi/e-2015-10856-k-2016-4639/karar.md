@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/10856 E. , 2016/4639 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Hükümlü : ...
+Suç : Taksirle yaralama
+Hüküm : TCK’nın 191/1, CMK’nın 223/8. maddeleri gereğince kamu davasının düşmesi.
+
+TCK’nın 191/1, CMK’nın 223/8. maddeleri gereğince kamu davasının düşmesine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosyanın incelenmesinden temyize konu Alanya 1. Sulh Ceza Mahkemesinin 29.05.2014 tarih 2014/451-2014/752 sayılı kararı içeriğinden, Alanya C. Başsavcılığının 15.01.2008 tarih ve 2013/516 sayılı yazısı ekinden hükümlü hakkındaki denetim evraklarının infazen gönderilmesi üzerine yapılan incelemede mahkemenin 09.03.2010 tarih ve 2008/60 Esas, 2010/283 sayılı ilamı ile sanık hakkında 5237 sayılı TCK'nın 191/2-3-4. maddeleri uyarınca denetimli serbestlik tedbirine karar verildiği ve sanığın Denetimli Serbestlik ve Yardım Merkezi Şube Müdürlüğünün yazısı ile hakkındaki denetimli serbestlik kararına ilişkin tedbirin yasak gereklerine uygun olarak davranması sonucunda evrakın infazen kapatılarak mahkemeye iade edildiğinden söz edilmişse de, belirtilen 09.03.2010 tarih, 2008/60 esas ve 2010/ 283 karar sayılı ilamın sanık hakkında taksirle yaralama suçundan TCK'nın 89/1-2-b, 62, 53/6, 51/1-3. maddeleri gereğince mahkumiyetine ait olup, temyize konu kararda yazıldığı gibi sanığın uyuşturucu madde kullanma suçundan mahkumiyeti ile bir ilgisinin bulunmadığı gönderilen dosyadaki bilgi ve belgelerin de uyuşturucu kullanma suçu ile ilgisi bulunmayıp, taksirle yaralama suçuna ilişkin bulunduğu, bir başka dosyanın kararının bu dosyaya konulduğu ihtimali bulunduğu gibi dosyaların karışmış olacağı ihtimalinin de bulunduğu anlaşılmakla;
+TCK'nın 191 ve CMK'nın 223/8. maddesi gereğince verilen düşme kararının temyize, TCK'nın 51/7, 5275 sayılı Kanunun 98 ve 101. maddelerine göre verilen kararların ise itiraza tabi olduğu da gözetilerek, temyize konu karardaki bu çelişkinin giderilmesinden sonra gereğinin yapılması için dosyanın Yargıtay C. Başsavcılığna TEVDİİNE, 21.03.2016 tarihinde oybirliği ile karar verildi.
