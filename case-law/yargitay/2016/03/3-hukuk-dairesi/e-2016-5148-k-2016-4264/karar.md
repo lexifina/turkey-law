@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2016/5148 E. , 2016/4264 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Uyuşmazlık; mülkiyet hakkına dayalı haksız işgal tazminatının (ecrimisil) tahsili istemine ilişkin olup, mahkemece davanın kısmen kabulüne dair verilen hükmün davalı vekili tarafından temyiz edilmesi üzerine, Hukuk işbölümü İnceleme Kurulunun 01.12.2015 günlü ve 2015/30847 E. 2015/21902 K. sayılı ilamı ile temyiz itirazlarının incelenmesi için dava dosyası dairemize gönderilmiştir.
+Dairemizce yapılan ön inceleme sonucunda 28.12.2015 günlü ve 2015/17937 E. 2015/21191 K sayılı ilam ile eksikliklerin giderilmesi için dava dosyası yerel mahkemeye geri çevrilmiş, eksiklikliklerin giderilmesinden sonra gelen dava dosyası Dairemizin 2016/5148 E. sırasına kaydedilmiştir.
+Yargıtay Büyük Genel Kurulunun 12.12.2016 tarih ve 1 sayılı kararı ile kabul edilen İş Bölümü Kararının "Ortak Hükümler" başlıklı bölümünün 2. maddesinde: "Dosyanın, eksiklikleri nedeniyle geri çevrilmiş olması, temyiz inceleme görevinin benimsendiği anlamına gelmez. Ancak geri çevirme kararını veren daire, dosyanın Yargıtay’a ilk geliş tarihinde ya da geri çevirme sonrası geldiği tarihte temyiz incelemesi ile görevli daire ise, görevsizlik kararı veremez." hükmü düzenlenmiştir.
+Buna göre, uyuşmazlığı doğuran hukuki ilişki; mülkiyet hakkına dayalı haksız işgal tazminatı (ecrimisil) istemine ilişkin olup, yukarıda da açıklandığı üzere dairemizin dosyanın Yargıtay'a ilk geliş tarihinde ya da geri çevirme sonrası geldiği tarihte temyiz incelemesi ile görevli olmadığı da gözetildiğinde, temyiz inceleme görevi Yüksek Yargıtay 1. Hukuk Dairesinindir.
+Bu itibarla, 11.04.2015 tarihinde yürürlüğe giren 6644 Sayılı Yasanın 2. maddesi ile değiştirilen 2797 Sayılı Yargıtay Kanununun 60. maddesi uyarınca temyiz incelemesini yapacak daire belirtilmek üzere dosyanın Hukuk İşbölümü İnceleme Kuruluna gönderilmesine, 21.03.2016 gününde oybirliğiyle karar verildi.
