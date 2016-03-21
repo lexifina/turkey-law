@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2016/2798 E. , 2016/3147 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+..... Asliye Hukuk Mahkemesi’nce verilen 04/02/2016 tarih ve 2016/40-2016/41 D.İ.ş. sayılı kararın Yargıtayca incelenmesi ihtiyati haciz talep eden alacaklı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+İhtiyati haciz talep eden Banka vekili, müvekkili tarafından borçluya kullandırılan kredilerden dolayı hesabın kat edildiğini, borçlu tarafından borcun ödenmesi amacıyla borçlunun 05.11.2012 tanzim, 01.02.2016 vade tarihli bonoyu verdiğini ancak borcunu gününde ödemediğini ileri sürerek, borçluların taşınır ve taşınmaz malları ile üçüncü şahıslardaki hak ve alacaklarının ihtiyaten haczine karar verilmesini talep etmiştir.
+Mahkemece, davalıların kredi kullandığına dair dosyada herhangi bir belge bulunmadığı gibi, borçlarını ödemeleri için düzenlenen protesto ve hesap kat ihtarının tebliğine ilişkin tebligat evraklarının tebliğ edildiğine dair bir belgenin de bulunmadığı gerekçesiyle yasal şartları oluşmayan ihtiyati haciz talebinin reddine karar verilmiştir.
+Kararı, ihtiyati haciz talep eden vekili temyiz etmiştir.
+Talep, ihtiyati haciz istemine ilişkindir.
+2004 sayılı İİK’nın 257/1. maddesine göre, ihtiyati haciz kararı verilebilmesi için, rehinle temin edilmemiş alacağın, nakit ve muaccel olması ve alacağın varlığı konusunda mahkemede kanaat oluşması yeterlidir.
+Somut olayda, alacaklı Banka, keşideci ve cirantalar hakkında ihtiyati haciz talebinde bulunmuş olup, keşideciye karşı ihtiyati haciz istenebilmesi için hamilin ödememe protestosu çekmesine gerek olmadığı, ancak 6102 sayılı TTK'nın 730/2. maddesi gereği ciranta aleyhine ihtiyati haciz istenebilmesi için keşideciye ödememe protestosu çekilmesi ve protestonun talep dilekçesine eklenmesinin gerekli ve yeterli olduğu, protestonun tebliğine ise gerek olmadığı gözönüne alınarak, talebin kabulüne karar vermek gerekirken, yazılı gerekçe ile reddi hatalı olup kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, ihtiyati haciz talep eden (alacaklı) vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 21.03.2016 tarihinde oybirliğiyle karar verildi.
