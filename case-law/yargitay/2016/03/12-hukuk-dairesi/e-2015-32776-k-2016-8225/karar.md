@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2015/32776 E. , 2016/8225 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+
+Borçlu koltuk takımına konan haczin kaldırılmasını talep etmiş, mahkeme, haczin borçlunun vasisi huzurunda yapıldığı buna göre de şikayetin süresinden sonra olduğundan istemin reddine karar verdiği görülmüştür.
+Şikayet ve takip dosyasının incelenmesinde, borçlunun kısıtlı olduğuna yönelik herhangi bir bilgi yada belgeye rastlanılmamış olup, şikayete konu menkul haczinin yapıldığı 24.07.2015 tarihli “haciz tutanağı”nın incelenmesinde de borçlunun hazır olmadığı görülmüştür.
+Bu durumda, şikayetin süreden reddi doğru değildir.
+HMK'nun 20. maddesi gereğince; görevsizlik veya yetkisizlik kararı verilmesi halinde, taraflardan birinin, bu karar verildiği anda kesin ise bu tarihten, süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten, kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren iki hafta içinde kararı veren mahkemeye başvurarak, dava dosyasının görevli ya da yetkili mahkemeye gönderilmesini talep etmesi gerekir. Aksi takdirde, bu mahkemece davanın açılmamış sayılmasına karar verilir. Aynı kural takip hukukunda da geçerlidir.
+Somut olayda, alacaklı tarafından yetkisiz .... İcra Müdürlüğü’nde takibe başlandığı, borçlunun yetki itirazında bulunması üzerine, ... İcra Hukuk Mahkemesinin 2015/171 Esas 2015/242 Karar sayılı ilamı ile ... İcra Daireleri’nin yetkisizliğine, ... İcra Daireleri’nin yetkili olduğuna, yasal süresi içinde talep halinde dosyanın yetkili ... İcra Dairelerine gönderilmesine karar verildiği, alacaklı vekilince dosyanın 10.06.2015 tarihinde ...’ne gönderilmesi talebinde bulunulduğu görülmüştür.
+O halde, mahkemece, öncelikle yetki itirazının kabulünden sonra dosyanın süresinde ...’ne gönderilmesi talebinde bulunulup bulunulmadığının denetlenerek, süresinde ...’ne gönderilmesi talebinde bulunulmamış ise takibin açılmamış sayılması gerekeceğinden şikayetin kabulüne karar verilmesi, süresinde ...’ne gönderilmesi talebinde bulunulmuş ise şikayetin esasının incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 21/03/2016 gününde oybirliğiyle karar verildi.
