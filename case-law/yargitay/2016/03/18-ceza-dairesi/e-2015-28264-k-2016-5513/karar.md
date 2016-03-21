@@ -1,0 +1,14 @@
+18. Ceza Dairesi 2015/28264 E. , 2016/5513 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Mahkumiyet
+KARAR
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanığa yükletilen hakaret eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemin sanık tarafından işlendiğinin, Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu anlaşılmış ve ileri sürülen başkaca temyiz nedenleri yerinde görülmediği gibi hükmü etkileyecek oranda hukuka aykırılığa da rastlanmamıştır.
+Ancak;
+6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan az olan 16 TL yargılama giderinin, CMK'nın 324/4. maddesi uyarınca Devlet Hazinesine yüklenmesine karar verilmesi gerekirken, sanıktan tahsiline karar verilmesi,
+Kanuna aykırı ve sanık ...'in temyiz iddiaları bu nedenle yerinde görüldüğünden HÜKMÜN BOZULMASINA, ancak bu husus yeniden duruşma yapılmasına gerek olmaksızın düzeltilebilir bir yanılgı olduğundan, 5320 sayılı Kanunun 8/1. maddesi delaletiyle 1412 sayılı kanunun 322. maddesi uyarınca, hükümde yargılama giderine ilişkin kısımda yer alan "sanıktan alınmasına" ibaresinin çıkarılarak "CMK'nın 324/4. maddesi uyarınca hazine üzerinde bırakılmasına" ibaresinin eklenmesi suretyle, tebliğnameye uygun olarak HÜKMÜN DÜZELTİLEREK ONANMASINA, 21/03/2016 tarihinde oy birliği ile karar verildi.
