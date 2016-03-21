@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2015/3908 E. , 2016/3553 K.
+
+"İçtihat Metni"
+MAHKEMESİ :.......Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davacılar vekilince istenmiş olmakla duruşma için tayin edilen 15.03.2016 Salı günü davacılar vekili Av. ........ geldi. Davalı tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacılar vekili dinlendikten sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, davalıya trafik sigortalı aracın, davacı ......'in sürücüsü olduğu, eşi olan ......'nin yolcu olarak bulunduğu motosikletle çarpışması sonucu davacının eşinin vefat ettiğini belirterek ıslahla birlikte davacı eş .... için 121.364,25 TL, desteğin babası ...... için 12.494 TL, desteğin annesi ...... için 13.138,49 TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve dosya kapsamına göre; davacıların zararının davalı sigorta şirketi tarafından karşılandığının anlaşıldığı gerekçesiyle konusuz kalan dava hakkında hüküm kurulmasına yer olmadığına karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacılar vekilinin aşağıdaki bendin kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
+Mahkemece hükme esas alınan aktüerya raporunda, davacı eşin evlenme ihtimali %50 olarak belirlenmiş ve indirim bu oran üzerinden yapılarak davacı eşin destekten yoksun kalma zararı hesaplanmış, davalı sigorta şirketinin yaptığı ödemenin hesaplanan zararı karşıladığı gerekçesiyle davanın konusuz kaldığı belirtilerek yazılı şekilde hüküm kurulmuştur. Oysa, Yargıtay'ın yerleşmiş uygulamaları ile benimsenen ilkeleri uyarınca, sağ kalan eşin evlenme ihtimalinin belirlenmesinde AYİM tarafından hazırlanan tablolara itibar edilmekte ve uygulamada yeknesaklık sağlanmaktadır. Buna göre, davacı eşin evlenme ihtimali olay tarihi itibariyle %15 olup indirimin bu oran üzerinden yapılması ve sonucuna göre karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacılar vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 21/03/2016 tarihinde oybirliğiyle karar verildi.
