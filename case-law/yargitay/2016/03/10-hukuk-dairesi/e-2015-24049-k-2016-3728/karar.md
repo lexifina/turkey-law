@@ -1,0 +1,22 @@
+10. Hukuk Dairesi 2015/24049 E. , 2016/3728 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Davacı, davalı şirket nezdinde 29.10.2003-02.02.2006 tarihleri arasında aralıksız geçen ve davalı işveren tarafından kuruma bildirilmeyen çalışmalarının sigortalı çalışma olarak tespitini istemiştir.
+Mahkemece, bozmaya uyularak, davanın kısmen kabulü ile davacının davalı işveren yanında 02.04.2004(dâhil)-01.02.2006 (dâhil) tarihler arasında hizmet akdi ve asgari ücret ile çalıştığının tespitine, fazlaya ilişkin istemin reddine karar verilmiştir.
+Hükmün, davalı kurum ile davalı şirket avukatları tarafından temyiz edilmesi üzerine, Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-)Davalı .... avukatının temyizi bakımından;
+Hüküm İş Mahkemesinden verilmiştir. 5521 sayılı İş Mahkemeleri Kanununun 8. maddesi hükmüne göre, iş mahkemelerinden verilmiş bulunan nihai kararların 8 gün içinde temyiz olunması gerekir.
+Davada da, tefhim edilen karar 05.05.2015 tarihinde temyiz eden davalı şirket avukatına yöntemince tefhim edilmiş sayılmasa da, gerekçeli kararın 25.06.2015 tarihinde davalı şirket avukatına yöntemince tebliğ edildiği, temyizin ise 07.08.2015 tarihinde gerçekleştiği anlaşılmaktadır. Şu duruma göre davada 8 günlük temyiz süresi geçtiğinden 01.06.1990 gün ve 1989/3 E. 1990/4 K. sayılı Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu Kararı da göz önünde tutularak davalı şirket avukatının temyiz dilekçesinin süre aşımı yönünden reddine;
+2-)Davalı Kurum temyizi bakımından;
+a-)Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre sair temyiz itirazlarının reddi gerekir.
+b-)Eldeki davada mahkemece verilen kararda davacının hizmet süresinin başlangıç tarihinin belirlenmesi yöntemi doğru ise de, dosya kapsamına göre davacının işten çıkartılan diğer arkadaşları ile birlikte davalı işverene gönderdikleri ..... Noterliğinin 09.12.2005 tarihli ve 23121 sayılı ihtarnamede kendi beyanları ile 07.12.2005 tarihinde işten çıkartıldıklarını belirtmeleri karşısında, davacının hizmet süresinin bu tarih itibari ile sonlandığının kabulü gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+c-)5502 sayılı Sosyal Güvenlik Kurumu Kanununun 36. maddesi gereğince, ilgili kanunlarda yer verilmemiş olsa dahi, Kurumun taraf olduğu davalar, icra kovuşturmaları ile ilâmların harçlardan bağışık olduğu göz önünde bulundurulmaksızın, mahkemece infazda tereddüt yaratacak şekilde davalıdan ibaresi kullanarak Kurumun harç tutarından sorumluluğu yönünde karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+d-) Mahkemece verilen hüküm kısmen kabul niteliğinde olmasına rağmen, avukatla temsil edilen davalı Kurum lehine vekâlet ücreti vermeksizin 2 kez davacı lehine avukatlık ücretine hükmedilmesi ile 6100 sayılı HMK.'nun 312 ve 323. maddelerine uygun şekilde, tarafların haklı çıktıkları oranda yargılama giderlerinin paylaştırılarak karar verilmesi gerekirken mahkemece yanılgılı değerlendirme sonucu tüm yargılama giderlerinin davalılar üzerinde bırakılması ile yazılı şekilde hüküm tesisi isabetsizdir.
+Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanununun Geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç : Hüküm fıkrasının tamamen silinmesi ile yerine;
+“1-Davanın kısmen kabulü ile davacı ...’in davalı .. şirketine ait iş yerinde 02.04.2004-07.12.2005 tarihleri arasında asgari ücret ile geçen çalışmalarının sigortalı çalışma olarak tespitine,
+2-Fazlaya ilişkin talebin reddine,
+3-Harçlar Kanunu gereğince alınması gereken bakiye 39,90 TL harcın, davalılardan Kurum harçtan muaf olduğundan davalı ..........’den tahsiline;
+4-Davacı tarafça yapılan toplam 747,20 TL yargılama giderinin kısmen kabule göre 560,40 TL’sinin davalılardan tahsili ile davacıya verilmesine kalan kısmın davacı üzerinde bırakılmasına,
+5-Kendisini avukatla temsil ettiren davacı lehine AAÜT gereğince 1.500,00 TL Vekalet Ücretinin davalıdan alınarak davacıya verilmesine, kısmen kabule göre avukatla temsil edilen davalı kurum lehine 1.500,00 TL vekalet ücretinin davacıdan alınarak davalı Kuruma verilmesine” hükmünün yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalılardan ............'nden alınmasına, 21.03.2016 gününde oybirliği ile karar verildi.
