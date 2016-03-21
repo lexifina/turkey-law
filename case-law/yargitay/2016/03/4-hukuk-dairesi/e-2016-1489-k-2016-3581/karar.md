@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2016/1489 E. , 2016/3581 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalı ... aleyhine 21/04/2011 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 25/11/2013 günlü kararın Yargıtay’ca incelenmesi davacılar vekili ve davalı tarafından istenilmekle süresinde olduğu anlaşılan davalının temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Davacıların temyiz itirazları yönünden, İlam, temyiz eden tarafa 30.01.2014 gününde tebliğ edilmiş, temyiz dilekçesi ise 21/04/2014‘te verilmiştir. ... 432/1. maddesi uyarınca temyiz süresi onbeş gündür. Kararın tebliğ tarihi ile temyiz edildiği gün gözetildiğinde onbeş günlük yasal süresinin geçtiği anlaşılmaktadır. Bu nedenle temyiz dilekçesinin reddedilmesi gerekmiştir.
+2-Davalının temyiz itirazları yönünden, Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın onanması gerekmiştir.
+SONUÇ: Temyiz edilen kararın (2) sayılı bentte gösterilen nedenle davalının temyiz itirazlarının reddiyle ONANMASINA; (1) sayılı bentte gösterilen nedenle davacıların temyiz istemleri yönünden temyiz dilekçelerinin reddine ve aşağıda yazılı onama harcının davalıya yükletilmesine, peşin alınan harcın bundan mahsubuna, davacılardan peşin alınan harcın istek halinde geri verilmesine 21/03/2016 gününde oybirliğiyle karar verildi.
