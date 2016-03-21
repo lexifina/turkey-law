@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2014/5103 E. , 2016/2601 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Suç işlemek amacıyla örgüt kurma ve üye olma, nitelikli dolandırıcılık
+
+Nitelikli dolandırıcılık suçundan sanıklar ....., .......'un mahkumiyetine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yargıtay Ceza Daireleri Başkanlar Kurulu'nun 19/01/2015 tarih ve 2015/8 sayılı kararının Yargıtay Ceza Daireleri İşbölümünü düzenleyen II nolu bölümün, ortak hükümler başlığının 3. bendinde "Daireler arasındaki işbölümünün belirlenmesinde, 28/06/2014 tarihinden önce düzenlenen tebliğnameler bakımından iddianame veya iddianame yerine geçen belgedeki nitelendirmeye göre görevli daire belirlenir. Bu tarihten sonra düzenlenen tebliğnameler bakımından ise mahkeme kararındaki nitelendirme, mahkumiyet dışındaki kararlarda da iddianame veya iddianame yerine geçen belgedeki nitelendirme esas alınır." ve 2797 sayılı Yargıtay Kanunu'nun dairelerinin görevlerini düzenlen 14. Maddesinin 3. fıkrasının (a) bendinde; "Daireler arasında iş bölümünün belirlenmesinde dava açılan belgedeki nitelendirme esas alınır. Açıklama ile sevk maddelerinin uyumsuz olduğu durumlarda, açıklamaya itibar edilir," hükmüne yer verilmiştir.
+İncelenen dosya içeriğine göre;
+Sanıkların ekonomik çıkar amaçlı kurdukları ve üye oldukları örgüt faaliyeti kapsamında .... ili geneli ve çevresinde dijital ve analog elektrik sayaçlarına elle veya yaptıkları bilgisayar programı ile müdahalede bulunarak endekslerini düşürüp daha az elektrik sarfiyatı göstermek suretiyle abone ve kendilerine yarar sağladıklarının iddia ve kabul edildiği olayda, eylemin suç tarihinde yürürlükte bulunan TCK'nın 142/1-f nitelikli hırsızlık veya 6352 sayılı kanunun 83. Maddesi ile değişik TCK'nın 163/son maddesinde düzenlenen karşılıksız yararlanma suçları kapsamında kaldığı gözetilerek,
+Görevsizlik kararındaki anlatım ve nitelendirmeye göre, Yargıtay Kanunu'nun değişik 14. Maddesi Yargıtay Büyük Genel Kurulu'nun 2015/8 sayılı kararı gereğince temyiz incelemesi Yargıtay 2. Ceza Dairesi'nin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daire'ye gönderilmesine, 21/03/2016 tarihinde oybirliğiyle karar verildi.
