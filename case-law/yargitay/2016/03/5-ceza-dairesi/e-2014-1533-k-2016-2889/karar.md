@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2014/1533 E. , 2016/2889 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+KİT rejimine tabi bulunan ...Genel Müdürlüğünde 233 ve 399 sayılı Kanun Hükmünde Kararnameler kapsamında istihdam edilen personelin 399 sayılı Kanun Hükmünde Kararnamenin 11/b maddesi uyarınca, “ifa ettikleri görevlerinden doğan suçlardan dolayı” kamu görevlisi sayıldıkları, TCK'nın 6/1-c maddesinin gerekçesinde kamusal faaliyetin Anayasa ve kanunlarda belirlenmiş olan usullere göre verilmiş olan bir siyasal kararla, bir hizmetin kamu adına yürütülmesi olduğu, kamusal faaliyetin yürütülmesinin ihaleye dayalı olarak özel hukuk kişilerince üstlenilmesi durumunda ise bu kişilerin kamu görevlisi sayılamayacağı, sanığın ...personeli olmayıp yüklenici firma elemanı olarak istihdam edildiği ve kamu görevlisi tarafından işlenebilen görevi kötüye kullanma suçunun faili olamayacağının anlaşılması, ayrıca zilyetliği kendisine devredilen mal üzerinde kendisinin veya başkasının yararına olarak zilyetliğin devri amacı dışında tasarrufta bulunma veya devir olgusunu inkar etme öğelerinin gerçekleştiğine, bu suretle güveni kötüye kullanma suçunu işlediğine ilişkin mahkumiyete yeterli her türlü şüpheden uzak kesin ve inandırıcı delil bulunmaması karşısında tebliğnamedeki bozma isteyen düşünceye iştirak edilmediği gibi katılan vekilinin temyiz itirazları da yerinde görülmediğinden reddiyle gerekçesi yerinde olmamakla birlikte sonucu itibariyle usul ve yasaya uygun olan beraat hükmünün ONANMASINA, 21/03/2016 tarihinde oybirliğiyle karar verildi.
