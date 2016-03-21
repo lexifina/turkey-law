@@ -1,0 +1,14 @@
+8. Ceza Dairesi 2015/14189 E. , 2016/3649 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık, trafik güvenliğini tehlikeye sokma
+HÜKÜM : Hükümlülük ve müsadere
+Gereği görüşülüp düşünüldü:
+1- Sanık hakkında trafik güvenliğini tehlikeye sokma suçundan kurulan hükmün incelenmesinde;
+5237 sayılı TCK.nun 53. maddesindeki hak yoksunluklarının; Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 esas, 2015/85 karar sayılı iptal kararı gözetilerek infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suçun sabit olmadığına yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün oybirliğiyle (ONANMASINA),
+2- 6136 sayılı Yasaya aykırılık suçundan kurulan hükmün ince- lenmesinde;
+Suça konu tabanca ile ilgili olarak düzenlenen raporlarda, 9 mm. çapında ses ve gaz fişeği ile bilye, saçma tanesi vb. maddeleri ihtiva eden özel nitelikteki fişekleri de istimal edebilen, yarı otomatik bir tabanca olup, namlusunda namlu emniyet pimi, sacı veya emniyet çeliğinin bulunmadığı, bu nedenle bilye, saçma tanesi vb maddeleri ihtiva
+eden özel nitelikteki fişekleri de istimal edebileceğinin belirtilmesi ve tabanca ile birlikte tadil edilmiş fişek ele geçmemesi karşısında; davaya konu tabancanın marka, model ve üretim yılı tespit edilerek Bilim, Sanayi ve Teknoloji Bakanlığı'ndan marka, model ve üretim yılı itibariyle bu silahın mevcut haliyle üretilmesine izin verilip verilmediği sorulup, bu silahların üretim şeması getirtilip, üretim şemasının temin edilememesi halinde fotoğrafları, varsa faturası ve dosyadaki ekspertiz raporu eklenip üretici firmadan tabancanın mevcut şekli ile imal edilip edilmediği, izne uygun imalattan mermi çekirdeği geçişine imkan verecek şekilde tadilat yapılıp yapılmadığı sorulup, dosya kül halinde Adli Tıp Kurumu'na gönderilerek silahın üretim izni verilen orjinal haline uygun şekilde bilye geçişine imkan verecek nitelikte tadil edilip edilmediğine dair alınacak bir rapor ile 6136 sayılı Yasa kapsamında kalıp kalmadığı hususu kesin olarak saptandıktan sonra sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik araştırma ile yazılı biçimde hüküm kurulması,
+
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 21.03.2016 gününde oybirliğiyle karar verildi.
