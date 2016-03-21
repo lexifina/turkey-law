@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/6699 E. , 2016/4610 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : Beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gece saatlerinde, sanığın idaresindeki motorsiklet ile 5 metre genişliğindeki sokak üzerinde seyir halinde iken, istikametine göre yolun solunda ve yolun 80 cm içinde bulunacak şekilde park halinde bulunan mağdur ...'ye ait kamyonetin sol arka kısmına çarpması sonucu maddi hasarlı trafik kazasına neden olduğu, motorsikletini bırakarak olay yerinden ayrıldığı, 2,5 saat sonra kolluk görevlilerinin ikametine gitmiş olmalarına rağmen sanığı uyandıramamaları nedeni ile sanığın alkol raporunun alınamadığı olayda; sanık kolluktaki ifadesinde alkol aldığını belirtmiş ise de, kollukda freninin patlaması sonucu kaza yaptığını, kovuşturma aşamasında ayrıca alkollü olmadığını savunduğu, tanık ... kovuşturma aşamasında sanığın sallana sallana olay yerinden ayrıldığını beyan etmiş ise de, devamında sanığın çarpmadan sonra yerde yattığını, alkol kokusunun gelmediğini ve sanığın ambulans çağrılmasına gerek olmadan olay yerinden kendiliğinden ayrıldığını bildirmesi, olay sonrası alkol ölçümü yapılamamış olması nedeni ile sanığın alkollü olduğuna ilişkin bir tespitin bulunmaması karşısında, sanığın yüklenen suçu işlediğinin sabit olmadığına ilişkin mahkemenin kabulünde isabetsizlik bulunmadığından, tebliğnamedeki bozma düşüncelerine iştirak edilmemiştir.
+Yapılan yargılama sonunda, sanığın atılı suçu işlediğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, mahalli Cumhuriyet savcısının sübuta ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 21/03/2016 tarihinde oybirliğiyle karar verildi.
