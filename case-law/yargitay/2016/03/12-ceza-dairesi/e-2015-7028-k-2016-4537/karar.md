@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/7028 E. , 2016/4537 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62/1, 50/1-a, 52/1-2-4. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan yol kontrolünde saat 21:27'de yapılan ölçümde sanığın 1,56 promil alkollü olduğunun tespit edildiği, sanığın itirazı üzerine Aksaray Devlet Hastanesi'nde saat 21:55'te alınan doktor raporunda sanığın 0,50 promil, saat 22:47'de ise 0,37 promil alkollü olduğunun tespit edildiği olayda, sanığın aşamalardaki tüm savunmalarında olaydan önce bir adet bira içtiğini belirtmesi, olaydan 28 dakika sonra alınan alkol raporunda, yapılan ilk ölçüme göre 1,06 promil farkın ortaya çıktığı ve yerleşik Adli Tıp Kurumu 5. İhtisas Dairesi uygulamalarına göre vücuttaki alkol oranının her saat ortalama 15-20 promil düştüğü hususları dikkate alındığında, alkolmetre ile yapılan ölçüme itibar edilemeyeceği, sanığın 1,56 promil alkollü olduğu hususunda şüphede kalındığı, şüphenin sanık lehine yorumlanacağı, 0,50 promil alkollü olduğunun kabul edilmesi halinde de, sanığın güvenli araç kullanamayacağına ilişkin her hangi bir tespit bulunmadığı gözetildiğinde, sanığın sadece alkol kullanmış olmasının trafik güvenliğini tehlikeye sokma suçundan mahkumiyeti için yeterli olmadığı ve sanığın unsurları oluşmayan suçtan beraati yerine yazılı gerekçeyle mahkumiyetine hükmedilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 21.03.2016 tarihinde oybirliğiyle karar verildi.
