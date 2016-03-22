@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2015/27800 E. , 2016/7153 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanığın adli sicil kaydında tekerrüre esas mahkumiyet hükmü olduğu halde, sanık hakkında 5237 sayılı TCK'nin 58/6. maddesi gereğince tayin olunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, Mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 22.03.2016 gününde oybirliğiyle karar verildi.
