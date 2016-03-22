@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2016/1291 E. , 2016/4705 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/2, 50/4-1, 52/2-4. maddeleri gereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında hükmedilen 1 yıl 8 ay hapis cezasının adli para cezasına çevrilmesi sırasında 12.100 TL yerine hesap hatası sonucu 12.000 TL adli para cezasına hükmedilerek sanık hakkında eksik ceza tayini, aleyhe temyiz olmadığından bozma konusu yapılmamıştır.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, kusura ilişkin sair temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında hükmolunan adli para cezasının taksitlendirilmesi sırasında TCK'nın 52/4. maddesi gereğince taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceği hususuna hükümde yer verilmemesi,
+2-Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (b) bendinde yer alan ''suçun işlenmesinde kullanılan araçlar'', gerekçelerine dayanılamayacağının gözetilmemesi,
+İsabetsiz olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; sanığa verilen temel cezanın belirlenmesinde gösterilen diğer gerekçeler yasal ve yeterli olduğundan, hüküm fıkrasının temel cezanın belirlenmesine ilişkin ilk bendindeki ''suçun işlenmesinde kullanılan araçlar" ibarelerinin çıkartılması ve taksitlendirme ile ilgili 5. bendin devamına “Taksitlerden biri zamanında ödenmediği takdirde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceği hususunun sanığa ihtarına” şeklindeki cümlenin eklenmesi suretiyle, suretiyle, eleştirilen husus dışında sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 22.03.2016 tarihinde oybirliğiyle karar verildi.
