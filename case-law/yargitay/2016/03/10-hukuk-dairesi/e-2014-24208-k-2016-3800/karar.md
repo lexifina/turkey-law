@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2014/24208 E. , 2016/3800 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-... adına Av. ... 2-......... adına Av. ...... arasındaki dava hakkında ..... İş Mahkemesinden verilen 07.05.2014 günlü ve 2009/83-2014/245 sayılı hükmün, davacı Kurum ve davalılardan ... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalılardan ...... vekili olarak ıslah dilekçesinin ve gerekçeli kararın tebliğ edildiği Av....'nın anılan davalı vekili olduğunu gösterir vekaletname veya yetki belgesinin aslı ya da onaylı örneğinin olmadığı anlaşılmakla;
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun 77. maddesi gereğince, anılan vekile vekaletname ibrazı, aksi takdirde adı geçen davalı asile yapılan işlemleri kabul ettiğini dilekçe ile bildirmesi için kesin süre içerir muhtıra tebliğ edilip, ibrazı halinde dosyanın aynen, aksi halinde hükmün, davalıya yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi gereğince, Hukuk Usulü Muhakemeleri Kanununun 432. maddesinde ki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 22.03.2016 gününde oybirliğiyle karar verildi.
