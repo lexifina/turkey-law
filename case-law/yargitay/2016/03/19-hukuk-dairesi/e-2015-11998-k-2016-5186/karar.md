@@ -1,0 +1,13 @@
+19. Hukuk Dairesi 2015/11998 E. , 2016/5186 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalılardan ... vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalı ...'in, kısıtlı ... aleyhine 4 adet toplam 175.000,00 TL bedelli bonolara dayalı olarak icra takibi yaptığını, 89 yaşında okuma yazma bilmeyen, bankada parası bulunan ve aklı gidip gelen kısıtlının kandırıldığını, kendisine içeriğini bilmediği senetlerin imzalatılmış olduğunu iddia ederek, borçlu olmadıklarının tespiti ile davalıların tazminata mahkum edilmelerini talep ve dava etmiştir.
+Davalı ... vekili cevabında, müvekkilinin takibe konu bonoları ciro yoluyla edinen iyiniyetli hamil olup, borçlu ile alacaklı arasındaki ilişkiyi bilmesinin mümkün olmadığını, davacının iddiasını yazılı delille ispat etmesi gerektiğini savunarak, davanın reddi ile lehlerine tazminata karar verilmesini istemiştir.
+Davalı ..., davanın reddini savunmuştur.
+Yargılama sırasında ...'nın vefat etmesi üzerine mirasçıları davaya dahil olmuşlardır.
+Mahkemece, menfi tespit davasında ispat yükü kural olarak davalı alacaklıya ait olup, ancak borçlunun alacaklı ile aralarındaki hukuki ilişkiyi ve bonodan kaynaklanan borcun olduğunu kabul edip, bu borcun herhangi bir sebeple son bulduğunu ileri sürmesi halinde ispat yükünün borçluya geçeceği, somut olayda böyle bir durumun olmadığı, davacı kısıtlının dava konusu bonoları düzenlemesinin bir dayanağının bulunmadığı, davalı ...'nun davacının okuma yazmasının zayıf olması, saffeti ve tecrübesizliğinden yararlandığı, bir şekilde yine sebepsiz olarak bonoları diğer davalıya devrettiği, davacının borcu reddetmesine karşın her iki davalının da alacağın kaynağını açıklayamadıkları ve ispat edemedikleri, davacı yanın tazminat isteminin koşullarının bulunmadığı gerekçesiyle davanın ve menfi tespit isteminin kabulü ile takibin davacılar yönünden iptaline, tazminat isteminin reddine karar verilmiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
+Dava konusu senetlerin tanzim tarihleri itibariyle davacıların murisi ...'nın medeni haklarını kullanma ehliyetinin bulunduğu ... Kurulu raporu ile saptanmış olduğundan kazanılmış haklar gözetilerek temyiz eden davalı yönünden davanın reddi gerekirken somut olaya uygun düşmeyen gerekçelerle yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı ... yararına BOZULMASINA, peşin harcın istek halinde iadesine, 22.03.2016 gününde oybirliğiyle karar verildi.
