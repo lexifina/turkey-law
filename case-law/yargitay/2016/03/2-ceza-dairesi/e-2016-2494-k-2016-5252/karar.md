@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2016/2494 E. , 2016/5252 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Mahkeminin 26.12.2013 tarih, 2013/100-191 E-K sayılı kararının sanık müdafii tarafından 06.01.2014 tarihli dilekçe ile temyizi üzerine Dairemizin 19.01.2015 tarih, 36083-59 E-K sayılı kararı ile sanık ... hakkındaki mağdurlar ... ve ...'e yönelik hırsızlık ve konut dokunulmazlığını bozma ve mağdur ...'a yönelik hırsızlık, konut dokunulmazlığını bozma ve mala zarar verme, mağdur ...'e yönelik hırsızlığa teşebbüs suçlarından verilen hükümlerin onanmasına, mağdur ...'e yönelik konut dokunulmazlığını bozma ve mala zarar verme suçlarından verilen hükümlerin ise bozulmasına karar verilmesinin ardından, Yargıtay Cumhuriyet Başsavcılığı'nın 22.04.2015 tarih, 2015/137262 sayılı itirazı üzerine, Dairemizce yapılan inceleme sonucunda Yargıtay Cumhuriyet Başsavcılığının itirazının kabulüne ve sanık ... hakkındaki mağdurlar ... ve ...'e yönelik hırsızlık suçundan mahkemece verilen hükümlerin onanmasına dair Dairemizin 19.01.2015 tarihli onama kararının kaldırılmasına karar verildiğinin ve bu aşamada 26.12.2013 tarihli mahkeme hükmüne yönelik temyiz başvuru incelemesinin tamamlandığının, onanan hükümlerin kesinleştiğinin, bozulan hükümler ile ilgili yargılamaya mahal mahkemesince devam olunduğunun anlaşılması karşısında, sanığın yasal dayanağı bulunmayan 08.07.2015 tarihli istemi ile ilgili Dairemizce bu aşamada yapılacak işlem bulunmadığından dosyanın tetkiksiz mahalline iade olunmak üzere Yargıtay Cumhuriyet Başsavcılığına gönderilmesine, 22/03/2016 gününde oybirliğiyle karar verildi.
