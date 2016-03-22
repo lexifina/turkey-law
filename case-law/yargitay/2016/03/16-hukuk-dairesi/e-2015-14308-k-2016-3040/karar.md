@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/14308 E. , 2016/3040 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ... ile aleyhine temyiz istenilen Hazine vekili ..... ... vekili Avukat ... geldiler. Gelenlerin yüzüne karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+6831 sayılı Yasa'nın 2/B maddesi uyarınca yapılan kadastro çalışması sonucunda Çavdır Köyü çalışma alanında bulunan 113 ada 173 parsel sayılı 4.799,70 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Kanun'un 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarılmıştır, taşınmaz 1985 yılından beri ....'nun kullanımında olup üzerinde bulunan zeytin ağaçları da .....na aittir şerhi verilerek davalı Hazine adına tespit edilmiştir. Davacı ..... öncesinde adına tespit edilen taşınmazın kendi kullanımında olduğunu öne sürerek adının kullanıcı olarak beyanlar hanesine şerh edilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 113 ada 173 parsel sayılı taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 1.350.00 TL vekalet ücretinin davacıdan alınarak duruşmada kendisini vekil ile temsil ettiren davalılara verilmesine,
+aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 22.03.2016 gününde oybirliği ile karar verildi.
