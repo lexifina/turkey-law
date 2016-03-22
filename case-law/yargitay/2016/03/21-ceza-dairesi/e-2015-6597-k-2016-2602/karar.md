@@ -1,0 +1,9 @@
+21. Ceza Dairesi 2015/6597 E. , 2016/2602 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1- Sanığın, suça konu çeki ...'dan aldığını savunması ve dosya kapsamında mevcut bilirkişi raporlarında mukayese olarak ifade tutanaklarındaki imzalar ile huzurda alınmış yazı ve imzalarının esas alındığının anlaşılması karşısında, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından, suça konu çekin düzenleme tarihine yakın ve tercihen bu tarihten önce olmak üzere sanığa ve ...'a ait imza ve yazı örneklerinin muhtarlıklar, noterlikler, bankalar, seçim kurulları, nüfus müdürlükleri, evlendirme dairesi vb. gibi çeşitli kurum ve kuruluşlardan temin edilerek çekin ön yüzündeki yazı/rakam ve keşideci imzası ile arka kısmında ... adına atılı bulunan ciro imzası ve yazı/rakamların sanık ya da ...'a aidiyeti konusunda yeniden bilirkişi incelemesi yaptırılması ve belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri hakime ait olduğu cihetle, suça konu sahte belge aslının duruşmaya getirtilip incelenmek suretiyle, özelliklerinin duruşma tutanağına yazılması, aldatıcı nitelikte olup olmadığının kararda tartışılması ve denetime imkan verecek şekilde aslının dosya içine konulmasından sonra sonucuna göre hukuki durumunun takdir ve tayini yerine eksik inceleme ile yazılı şekilde hüküm kurulması, yasaya aykırı,
+2- Kabule göre de; T.C. Anayasa Mahkemesi'nin, TCK’nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk bulunması,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 22.03.2016 gününde oybirliği ile karar verildi.
