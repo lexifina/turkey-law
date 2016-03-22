@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/1115 E. , 2016/2579 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : Mahkumiyet
+
+Hükümlünün ve müdafiinin öğrenme üzerine hükmü yasal süresi içerisinde temyiz ettiği kabul edilerek yapılan incelemede; hükümlünün eylemine uyan 765 Sayılı TCK'nun 350/1-3 maddesi ile 5237 Sayılı TCK'nun 204/1. madde ve fıkralarını karşılaştırıp, 5237 Sayılı TCK hükümlerinin açıkça aleyhe sonuç doğurduğunu değerlendirerek buna göre dosya üzerinde hüküm kuran mahkemenin kabul ve takdirinde bir isabetsizlik görülmediğinden tebliğnamedeki uyarlamanın duruşmalı yapılması gerektiğine ilişen düşünceye iştirak edilmemiştir.
+Uyaptan alınan güncel adli sicil kaydına göre engel oluşturucak biçimde kasıtlı suçtan mahkumiyeti bulunması nedeniyle CMUK'nun 231. maddesinin uygulanması mümkün olmayan hükümlü hakkında yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine göre önceki mahkumiyet hükmünün kesinleşmesinden sonra 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü uyarınca mahkemece, önceki hükmolunan ceza ile olaya uygulanması gereken 5237 sayılı TCK hükümlerinin denetime olanak verecek şekilde uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle lehe Yasa belirlenip sonucuna göre karar verilmiş, incelenen dosyaya göre verilen kararda bir isabetsizlik görülmemiş olduğundan hükümlü ve müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 22.03.2016 gününde oybirliğiyle karar verildi.
