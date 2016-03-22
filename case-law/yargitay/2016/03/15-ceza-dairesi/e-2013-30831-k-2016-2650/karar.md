@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/30831 E. , 2016/2650 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın beraatına ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın ...Merkezi'nin mesul müdürü olduğu, tıp merkezi ile Sosyal Güvenlik Kurumu arasında kurum sigortalılarına hizmet vermesi için sözleşme imzalandığı, 08/09/2010-19/02/2011 tarihleri arasındaki dönemde, acil olarak muayene edilen hastalardan hasta katkı payı alınmaması gerekirken hasta katkı payı alındığı, acil olarak başvurup acil muayenesi yapılan hasta bilgilerinin vaka başı muayene olarak kaydedilip, kurumdan vaka başı muayene olarak ücret tahsil edildiği, normal poliklinik hizmetlerinin verilmediği resmi tatil ve dini bayramlar veya hafta sonları Pazar günlerinde yapılmış acil muayenelerin de vaka başı muayene olarak gösterildiği, bu eylemin gerçekleştirilebilmesi için belgelerde sahtecilik yapıldığı, sahtecilik yapılan belgelerin, hasta muayene kayıtları ve hasta muayene bedellerinin Sosyal Güvenlik Kurumu'na fatura edilmesine ilişkin fatura ve belgeler olduğu, böylece sanığın nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda,
+Temyiz incelemesine konu suçlardan, doktor olan sanığa atılı resmi belgede sahtecilik suçunun 5237 sayılı TCK'nın 210/2. maddesi atfıyla 204/2. maddesi kapsamında kalacağı ve anılan madde uyarınca bu suç için 3 yıldan 8 yıla kadar hapis cezası öngörüldüğü, nitelikli dolandırıcılık suçunun cezasının ise aynı kanunun 158/1-e maddesi uyarınca 3 yıldan 7 yıla kadar hapis cezasından ibaret olduğu gözetildiğinde;
+İddianamedeki anlatım ve nitelendirmeye göre, Yargıtay Kanunu'nun Değişik 14. maddesi gereğince temyiz incelemesi Yüksek ( 11.) Ceza Dairesi'nin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 22/03/2016 tarihinde oy birliğiyle karar verildi.
