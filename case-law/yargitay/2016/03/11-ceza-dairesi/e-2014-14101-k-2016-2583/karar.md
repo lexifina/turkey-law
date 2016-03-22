@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2014/14101 E. , 2016/2583 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1-Suç tarihinde ... Konut Yapı Kooperatifinin yönetim kurulu başkanı olan mağdur ...'nin, yönetim kurulu üyesi olan sanık ... tarafından düzenlenmiş 24.08.2009 tarihli sahte istifa dilekçesinin kooperatif toplantısına sunulması üzerine başkanlıktan çıkarıldığı, beraat eden diğer sanık ...'ın başkan seçildiği ve noterde sanık ... adına imza sirküleri çıkartıldığının iddia ve kabul edildiği olayda; mağdurun 07.03.2013 tarihli celsede; 2009 yılında yönetimden istifa ettiğine dair bir dilekçeyi muhasebeciye bıraktığını daha sonra daktilo ile yazılmış dava konusu başka bir dilekçenin işleme konulduğunu, bu dilekçedeki imzanın kendisine ait olmadığı için şikayette bulunduğunu, ancak muhasebecinin gerçek dilekçeyi bulması nedeniyle şikayetinden vazgeçtiğini ve kooperatifte benzer durumlarda herkesin birbirinin yerine imza attığını beyan ettiği görülmekle; mağdurun kendi imzasını taşıdığını beyan ettiği dilekçenin kooperatif defter veya belgelerinde kayıt altına alınıp alınmadığının araştırılmasından ve gerçek dilekçenin kendisine verildiği beyan edilen muhasebeci ...'in tanık sıfatıyla dinlenmesinden sonra sanığa yüklenen eyleminin “faydasız sahtecilik” veya 5237 sayılı TCK'nun 211. maddesinde öngörülen "bir hukuki ilişkiye dayanan alacağın ispatı veya gerçek bir durumun belgelenmesi amacıyla belgede sahtecilik" suçunu oluşturup oluşturmayacağı tartışılmadan yazılı şekilde eksik inceleme sonucu mahkumiyet hükmü kurulması,
+2-Kabule göre de;
+Beraat eden sanık ... adına noterde çıkartılan imza sirkülerinin Noterlik Kanunu uyarınca düzenleme veya onaylama şeklinde yapılıp yapılmadığı araştırılıp sonucuna göre hüküm kurulması,
+3-5237 sayılı TCK’nun 53. maddesine ilişkin uygulamanın, Anayasa Mahkemesi'nin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 22.03.2016 gününde oybirliğiyle karar verildi.
