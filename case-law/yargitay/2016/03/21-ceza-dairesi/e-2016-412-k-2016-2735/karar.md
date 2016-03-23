@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2016/412 E. , 2016/2735 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine;
+Ancak;
+Mühür bozma suçlarında sanık hakkında düzenlenen aynı mühür bozma tutanağından dolayı birden çok dava açılmış ise davanın mükerrer açıldığının kabulünün gerekeceği, ancak aynı sanık hakkında birden çok mühür bozma tutanağı düzenlenmiş ise, hukuki kesinti iddianame tarihi itibariyle oluşacağından, bu tarihten önce düzenlenen birden fazla mühür bozma eylemi varsa zincirleme suç hükümlerinin uygulanması gerekeceği, zincirleme suç ilişkisi içindeki eylemlerden bazılarının kesinleşmiş mahkumiyet hükmüne konu olmasının diğer eylemlerin dava konusu yapılmasına engel olmayacağı cihetle, sanık hakkında açılmış davaların bulunup bulunmadığı, açılmış ise dava dosyalarının araştırılıp celbi sağlanarak, derdest olması ve muvafakat verilmesi halinde davaların birleştirilmesi, aksi takdirde ilgili dosyaların bu davayı ilgilendiren kısımlarının onaylı örnekleri dosya içerisine konulduktan sonra, suç ve iddianame tarihleri de nazara alınarak zincirleme suç ve mükerrer dava hükümlerinin uygulanıp uygulanmayacağının karar yerinde tartışılması ve zincirleme biçimde işlenmiş tek bir mühür bozma suçunu oluşturduğunun kabulü halinde, sonradan sübutu kabul edilen eylem nedeniyle tayin olunan cezadan kesinleşmiş ise önceki cezanın mahsup edilmesi gerektiği dikkate alınmadan eksik inceleme ve değerlendirme sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 23.03.2016 gününde oybirliği ile karar verildi.
