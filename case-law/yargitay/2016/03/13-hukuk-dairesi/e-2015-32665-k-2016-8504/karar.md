@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2015/32665 E. , 2016/8504 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, davalının avukat olduğunu, davadan dolayı 27.05.2010 tarihinde 15.000.00.TL avans ödemesi yaptıklarını ancak davalı avukatın işlem yapmamasına rağmen aldığı avansı da iade etmediğini bunun tahsili için yaptıkları icra takibine de davalının haksız olarak itiraz ettiğini ileri sürerek icra takibine vaki itirazının iptali ile icra inkar tazminatına hükmedilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, mahkemenin görevsizliği nedeniyle dava dilekçesinin görev yönünden reddine, İzmir Tüketici Mahkemelerinin görevli olduğuna karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+6502 Sayılı Tüketicinin Korunması Hakkında Kanunun 3. maddesine göre tüketici; ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, tüketici işlemi; mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.
+6502 sayılı Yasa' nın 73. maddesi, bu kanunun uygulanması ile ilgili her türlü ihtilafa Tüketici Mahkemelerinde bakılacağını öngörmüştür.
+Bir hukuki işlemin sadece 6502 sayılı Yasada düzenlenmiş olması tek başına o işlemden kaynaklanan uyuşmazlığın Tüketici Mahkemesinde görülmesini gerektirmez. Bir hukuki işlemin 6502 sayılı Yasa kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir. Eldeki davada, davacı ... Klubü derneği, davalı avukata karşı, iade edilmeyen avans ödemesinin tahsili için başlattığı icra takibine vaki itirazın iptalini istemiştir. Davacı, Spor Klubü Derneği mesleki faaliyeti kapsamındaki işleminden dolayı 6502 sayılı Yasada tanımlanan tüketici vasfını taşımamaktadır. Vekalet sözleşmesinden kaynaklanan uyuşmazlıkların 6502 sayılı Yasa kapsamında olması için mutlak surette taraflardan en az birisinin tüketici vasfını taşıması gerekir. Somut uyuşmazlıkta davacı, tüketici Yasasında tanımı yapılan tüketici kapsamında olmadığından, taraflar arasındaki ilişki, 6502 sayılı Yasa kapsamı dışında kaldığına göre davaya bakma hususunda genel mahkemeler görevlidir. Öyle olunca mahkemece, işin esasına girilerek, taraf delilleri sorulup toplandıktan sonra hasıl olacak sonuca göre bir karar verilmesi gerekirken yanlış değerlendirme ile yazılı şekilde görevsizlik kararı verilmiş olması usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 23.03.2016 gününde oybirliğiyle karar verildi.
