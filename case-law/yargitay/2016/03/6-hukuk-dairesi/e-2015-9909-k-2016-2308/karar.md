@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2015/9909 E. , 2016/2308 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Tahliye
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, yeni malikin işyeri ihtiyacı nedeni ile kiralananın tahliyesi istemine ilişkindir. Mahkemece davanın reddine karar verilmesi üzerine hüküm, davacı vekili tarafından temyiz edilmiştir.
+Davacı vekili dava dilekçesinde;dava konusu taşınmazın müvekkilinin ihtiyacı için satın alındığını, iş hanında tekstil ürünleri satışı yapılacağını, satın alma ve fesih iradesinin ihtar ile davalılara bildirildiğini ileri sürerek, ihtiyaç nedeniyle kiralananın tahliyesine karar verilmesini talep etmiş, davalı taraf ise ihtiyaç iddiasının gerçek ve samimi olmadığını belirterek davanın reddine karar verilmesini istemiştir. Mahkemece; şirketin kar arttırma amacının kira işinde yasal düzenlemedeki zorunlu ihtiyaç açık düzenlemesi karşısında zorunlu değil genel anlamda ihtiyari bir amaç olduğunu ve iddia olunan ihtiyacın zorunlu bir ihtiyaç olmadığı gerekçesiyle davanın reddine karar verilmiş ise de, yapılan araştırma ve inceleme hüküm kurmaya yeterli değildir. Öncelikle deliller toplanmak suretiyle, taraflarca bildirilen tanıkların dinlenmesi, şirketin iştigal alanının saptanması, mahallinde uzman bilirkişiler aracılığıyla keşif yapılarak davacı tarafça yapılacağı iddia edilen işin dava konusu yerde yapılmasının mümkün olup olmadığı, Yargıtay denetimine açık ve hüküm kurmaya elverişli rapor alınmak suretiyle belirtilen tüm deliller toplandıktan sonra oluşacak sonuca göre karar vermek gerekirken eksik inceleme ve araştırmaya dayalı yazılı gerekçeyle hüküm tesisi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 23/03/2016 tarihinde oybirliğiyle karar verildi.
