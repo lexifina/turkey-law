@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2014/23873 E. , 2016/5284 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+K A R A R
+
+Borçlu vekili, Asliye Hukuk Mahkemesi'ne yaptığı başvurusunda; alacaklıların mirasbırakanı tarafından .... İcra Müdürlüğü'nün 2009/10938 Esas sayılı takip dosyası ile aleyhine ilamlı icra takibi başlatıldıktan sonra, aynı ilamın bu kez Kadıköy 7. İcra Müdürlüğü'nün 2010/14599 Esas sayılı dosyası ile aleyhine takibe konu edildiğini, ikinci takibin mükerrer olduğunu beyanla iptalini talep etmiştir.
+Mahkemece, şikayetin kabulü ile, eski .... İcra Müdürlüğü'nün 2010/14599 Esas sayılı takibin iptaline karar verilmesi üzerine; hüküm, alacaklı vekilince temyiz edilmiştir.
+İİK'nun "İcra Mahkemesi" başlıklı 4. maddesinde " İcra ve iflâs dairelerinin muamelelerine karşı yapılan şikâyetlerle itirazların incelenmesi icra mahkemesi hâkimi yahut kanun gereğince bu görev kendisine verilmiş olan hâkim tarafından yapılır. İş durumunun gerekli kıldığı yerlerde ...nun olumlu görüşü ile ...nca icra mahkemesinin birden fazla dairesi kurulabilir. Bu durumda icra mahkemesi daireleri numaralandırılır. İcra mahkemesinin birden fazla dairesi bulunan yerlerde iş dağılımı ve buna ilişkin esaslar, ...nca belirlenir. Her icra mahkemesi hâkimi, kendisine Adlî Yargı Adalet Komisyonu Başkanlığınca dönüşümlü olarak bağlanan icra ve iflâs dairelerinin muamelelerine yönelik şikâyetleri ve itirazları inceler, bu dairelerin gözetim ve denetimlerini yapar, idarî işlerine bakar." hükmü düzenlenmiş, aynı kanunun 16. maddesinde "Kanunun hallini mahkemeye bıraktığı hususlar müstesna olmak üzere İcra ve İflas dairelerinin yaptığı muameleler hakkında kanuna muhalif olmasından veya hadiseye uygun bulunmamasından dolayı icra mahkemesine şikayet olunabilir." düzenlemesi mevcuttur.
+Açıklanan yasa hükümleri çerçevesinde, borçlunun, aleyhine başlatılan takibin iptaline ilişkin bahse konu şikayeti hakkında inceleme ve karar verme görevi İcra Mahkemeleri'ne aittir. Mahkemece, şikayet dilekçesinin görev yönünden reddine karar verilmesi gerekirken işin esası incelenerek sonuca gidilmesi isabetsizdir.
+SONUÇ: Alacaklı vekilinin temyiz itirazının kabulü ile Mahkeme kararının yukarıda açıklanan nedenle HUMK'nun 428. maddesi uyarınca BOZULMASINA, taraflarca HUMK'nun 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 24,30 TL peşin harcın istek halinde temyiz eden davalıya iadesine, 23.03.2016 tarihinde oybirliğiyle karar verildi.
