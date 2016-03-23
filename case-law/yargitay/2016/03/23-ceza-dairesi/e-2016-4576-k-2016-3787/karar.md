@@ -1,0 +1,7 @@
+23. Ceza Dairesi 2016/4576 E. , 2016/3787 K.
+
+"İçtihat Metni"
+“Basın ve yayın araçlarının sağladığı kolaylıktan yaralanmak suretiyle” nitelikli dolandırıcılık suçundan sanık ... hakkında, TCK’nın 158/1-g, 62, 52/2-4, 53 maddeleri gereğince 1 yıl 8 ay hapis ve 1.000 TL adli para cezası ile cezalandırılmasına dair... Ağır Ceza Mahkemesinin 15/09/2010 tarihli ve 2010/161 E. ve 2010/254 K. sayılı karar aleyhine vaki temyiz istemi üzerine düzelterek onama talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 20/03/2013 tarih ve 2011/140174 sayılı tebliğnamesi ile dairemize gönderilmiş, Dairemizin 27/05/2015 tarih ve 2015/420 Esas, 2015/1913 sayılı kararıyla hükmün düzeltilerek onanmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un yürürlüğe girmesi üzerine anılan Kanun'un 99. maddesiyle değişik 5271 sayılı CMK 'nın 308. maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığı'ndan yapılan itiraz üzerine dosya incelenerek gereği görüşülüp düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığı'nın itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 27/05/2015 tarih ve 2015/420 Esas, 2015/1913 sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurulu Başkanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığı'na GÖNDERİLMESİNE, 30/03/2016 tarihinde oybirliğiyle karar verildi.
