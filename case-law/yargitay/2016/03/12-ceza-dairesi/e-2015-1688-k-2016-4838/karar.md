@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2015/1688 E. , 2016/4838 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 1-Sanık ... hakkında, 2863 sayılı Kanunun74/1, TCK'nın 53/1. maddeleri uyarınca mahkumiyet.
+2-Sanık ... hakkında, 2863 sayılı Kanunun 74/1, TCK'nın 62, 53/1. maddeleri uyarınca mahkumiyet.
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların mahkumiyetine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+... İlçe Emniyet Müdürlüğü görevlilerince yapılan devriye görevi esnasında,... ilçesi, ...mahallesinde bulunan ... Mezarlığında sanıklar ... ve ... ile haklarında verilen hükmün açıklanmasının geri bırakılması kararı temyiz incelemesine gelmeyen ... ve ...'ın kazma, kürek gibi suç aletleriyle, izinsiz kazı yaptıkları esnada kolluk görevlilerince yakalandıkları, sanıkların verdikleri ifadelerinde, mezarlıkta altın gömülü olduğunu duymaları nedeniyle kazı yapmaya karar verdiklerini ve kazı esnasında da yakalandıklarını ikrar ettikleri, olay yerinde yapılan incelemede, 1 metre çapında ve 1,5 metre derinliğinde kazının yapılmış olduğunun tespit edildiği, tüm dosya kapsamından sanıkların kültür varlığı bulabilmek amacıyla, fikir ve eylem birliği ile izinsiz kazı yaptıkları ve eylemlerinin sabit olduğu anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların, eksik inceleme ile karar verildiğine ilişkin sair temyiz itirazlarının reddine, ancak;
+1-Olay yerinde yapılan keşiften sonra arkeolog bilirkişi tarafından düzenlenen 22/01/2014 tarihli raporda; kazı mahallinde, 2863 sayılı Kanun kapsamında değerlendirilebilecek korunması gerekli taşınır veya taşınmaz kültür varlığına rastlanmadığının ve kazı yerinin sit alanı ilan edilmiş bir bölge içerisinde de yer almadığının belirtilmesi karşısında, sanıklar hakkında aynı Kanunun 74/1-1. cümlesine göre tayin edilen temel cezadan, 74/1-2. cümlesi uyarınca indirim yapılması gerektiğinin gözetilmemesi,
+2-Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının gözetilmesinin gerekmesi,
+Kanuna aykırı olup, sanıkların temyiz itirazları bu nedenlerle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, mahkumiyete ilişkin hükmün isteme aykırı olarak BOZULMASINA, 23/03/2016 tarihinde oybirliğiyle karar verildi.
