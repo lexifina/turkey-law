@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/4488 E. , 2016/4813 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddi
+
+Davacı vekilinin 04.03.2014 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle gözaltına alındığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan incelemeye, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre, davacı vekilinin sair temyiz itirazının reddine, ancak;
+Ceza Muhakemesi Kanun’un 141/1-e maddesi ile “Kanuna uygun olarak yakalandıktan sonra hakkında kovuşturmaya yer olmadığına veya beraatlerine karar verilenler için tazminat” ödenmesi kabul edilmiş olup, davacının kişiyi hürriyetinden yoksun kılma suçlaması nedeniyle şüpheli sıfatıyla 23.10.2011 günü saat 15:30 sıralarında yakalandığı ve akabinde karakola götürüldüğü, davacının şüpheli sıfatıyla kolluk tarafından ifadesi alındıktan sonra gözaltına alındığı ve ertesi gün serbest bırakıldığı, yapılan soruşturma sonunda davacı hakkında, gözaltına alındığı suç nedeniyle İstanbul 25. Asliye Ceza Mahkemesi’nin 2011/577 Esas – 2014/51 Karar sayılı 13.02.2014 tarihli ilamıyla beraatine hükmedilmesi nedeniyle bu gözaltının hukuka aykırı olduğu ve bunun sonucu olarak hak ve nasafet kurallarına göre belirlenecek bir miktar maddi ve manevi tazminatın ödenmesine karar verilmesi gerekirken, yazılı gerekçeyle tazminat talebinin reddine karar verilmesi,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazı bu itibarla yerinde görüldüğünden hükmün bu sebepten 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince, isteme uygun olarak BOZULMASINA, 23.03.2016 tarihinde oy birliğiyle karar verildi.
