@@ -1,0 +1,11 @@
+23. Ceza Dairesi 2015/6159 E. , 2016/3295 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bankanın araç olarak kullanılması suretiyle dolandırıcılığa teşebbüs, resmi belgede sahtecilik
+HÜKÜM : Bankanın araç olarak kullanılması suretiyle dolandırıcılığa teşebbüs suçu nedeniyle: 5237 sayılı TCK'nın 158/1-f-son, 35/2, 62, 52, 53, 52/4, 58/7 maddeleri gereğince sanığın 7 ay 15 gün hapis cezası ve 3.420 TL adli para cezası ile cezalandırılmasına.
+Resmi belgede sahtecilik suçu nedeniyle: 5237 sayılı TCK'nın 204/1, 62, 53, 58/7 maddeleri gereğince sanığın 1 yıl 8 ay hapis cezası ile cezalandırılmasına.
+
+Dosya incelenerek gereği düşünüldü:
+Sanık ...'ın kardeşinin trafik kazası geçirmesi nedeniyle onu ziyarete gelen temyiz dışı sanık ...'a suça konu ve ekspertiz raporuna göre tamamen sahte olarak imzalanıp tanzim edilen 20.01.2010 tarih 8.250 TL bedelli çeki, ağabeyinin hastanede yatalak bulunması ve acilen paraya ihtiyaçları olduğunu bankaya gidecek vaktinin bulunmadığını beyanla bedelinin tahsili için ...'a verdiği, onun da ...... şubesine 25.01.2010 tarihinde çeki ibraz ettiği, banka görevlilerinin yaptıkları incelemede keşidecinin imzasının açıkca bankada mevcut imzalarla örtüşmemesi üzerine güvenlik görevlilerine haber verdikleri, temyiz dışı sanık ...'ın yakalandığı, sanık ... savunmalarında suça konu çeki ...'a verdiğini kabul ettiği ve ... adındaki birine iş elbisesi diktiklerini ve karşılığında çeki aldıklarını sahte olduğunu bilmediğini savunduğu ancak ifadesinde bahsi geçen kişinin adres bilgilerini veremediği anlaşıldığından dolandırıcılık ve sahtecilik suçlarının oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+TCK'nın 53/1. maddesinde düzenlenen hak yoksunluklarının uygulanması bakımından, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ve müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 23/03/2016 tarihinde oybirliği ile karar verildi.
