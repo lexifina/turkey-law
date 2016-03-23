@@ -1,0 +1,14 @@
+13. Ceza Dairesi 2015/1403 E. , 2016/5057 K.
+
+"İçtihat Metni"Tebliğname No : 13 - 2014/43604
+MAHKEMESİ : Küçükçekmece 4. Asliye Ceza Mahkemesi
+TARİHİ : 25/09/2013
+NUMARASI : 2012/463 (E) ve 2013/1139 (K)
+SUÇ : Hırsızlık
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Anayasa Mahkemesi'nin 08.10.2015 günlü, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayınlanan kısmi iptal kararı uyarınca, 5237 sayılı TCK 53. madde 1.fıkra b. bendinde düzenlenen “seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına” hükmünün iptal edilmesi nedeniyle uygulanamayacağının gözetilmesi zorunluluğu,
+2-Sanığın tekerrüre esas alınan Küçükçekmece 1. Sulh Ceza Mahkemesi'nin 06.09.2011 gün ve 2007/616 esas, 2011/1282 karar sayılı mahkumiyet hükmündeki 5237 sayılı TCK'nın 86/2. maddesi uyarınca hükmolunan 3.000 TL adli para cezasının, 5237 sayılı TCK’nın 50/5. maddesinde öngörülen düzenlemeye göre, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 5219 sayılı Yasa ile değişik 305/1. maddesi gereğince kesin olduğu ve bu nedenle tekerrüre esas alınmayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... ...'in temyiz talebi bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye kısmen aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “TCK'nın 53. maddesinin uygulanmasına ilişkin bölümden “b” bendinin çıkartılması, yine hüküm fıkrasından sanık hakkında “TCK'nın 58. maddelerinin uygulanmasına” ilişkin bölüm çıkarılarak, yerine “5237 sayılı TCK’nın 58/6-7. maddesi gereğince, sanık hakkında hükmolunan cezanın, İstanbul 12. Asliye Ceza Mahkemesi’nin 21.05.2003 tarih ve 2002/132 Esas, 2003/88 karar sayılı ilamı uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, infazdan sonra denetimli serbestlik tedbirinin uygulanmasına” cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 5320 sayılı yasanın 8/1. maddesi aracılığı ile sanığın şartlı tahliye süresi bakımından da 5237 sayılı yasanın TCK'nın 58 maddesinin uygulanması sırasında mahkemece tekerrüre esas alınan ilâmdaki ceza süresi dikkate alınmak suretiyle 1412 sayılı CMUK’un 326/son maddesi uyarınca kazanılmış hakkın korunmasına, 23.03.2016 tarihinde oybirliğiyle karar verildi.
