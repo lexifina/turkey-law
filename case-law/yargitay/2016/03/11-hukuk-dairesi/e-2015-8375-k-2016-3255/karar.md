@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2015/8375 E. , 2016/3255 K.
+
+"İçtihat Metni"MAHKEMESİ : FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada... Fikri Sınai Haklar Hukuk Mahkemesi’nce verilen 16/04/2015 tarih ve 2013/24-2015/47 sayılı kararın Yargıtayca incelenmesi davalı vekili ve katılma yolu ile davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Mahkemece verilen kararın davalı vekili tarafından temyizi üzerine dosya Dairemize gönderilmiş olup, yapılan ilk incelemesinde, davalı vekilinin temyiz dilekçesinin davacı vekiline tebliğinden sonra davacı vekili tarafından katılma yolu ile temyiz süresi içerisinde temyize cevap dilekçesi ibraz edildiği ve işbu dilekçede temyize cevapların yanı sıra temyiz istemleri de belirtilmek suretiyle kararın bozulmasının talep edildiği, katılma yoluyla temyiz süresi içerisinde ibraz edilen ve havalesi yapılan bu dilekçesinin katılma yoluyla temyiz dilekçesi olarak kabul edilmesi gerektiği ancak, temyiz harcının yatırılmamış olduğu anlaşılmıştır.
+Bu durumda, temyiz incelemesi yapılabilmesi için, temyiz harç ve giderlerinin yatırılması hususunda ve HUMK'nın 434/son maddesi gereğinin yerine getirilmesi için mümeyyiz davacı vekiline usulüne uygun süre verilmesi ve her halükarda davalı vekilinin temyiz itirazlarının incelenmek üzere Dairemize gönderilmesi için dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, anılan eksikliğin ikmali için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 23/03/2016 tarihinde oybirliğiyle karar verildi.
