@@ -1,0 +1,14 @@
+22. Ceza Dairesi 2015/11193 E. , 2016/4313 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma, mala
+zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, kararların nitelik, cezaların türü, süresi ve suç tarihine göre dosya görüşüldü:
+Anayasa Mahkemesi'nin karar tarihinden sonra 24.11.2015 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 Esas, 2015/85 Karar sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin kararının infazda gözetilmesi olanaklı görülmüştür.
+Yapılan duruşmaya, toplanan delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı hakkındaki Yasa'nın 108/2. maddesi uyarınca tekerrür nedeniyle koşullu salıverme süresine eklenecek miktarın, tekerrüre esas alınan cezanın en ağırından fazla olamayacağının anlaşılması karşısında; sanığın adli sicil kaydına ve getirtilen mahkeme ilamlarına göre, önceki suçların içinde tekerrüre esas alınabilecek en ağır mahkumiyetin ...a 4. Asliye Ceza Mahkemesi'nin 25.02.2009 kesinleşme tarihli, ...karar sayılı kararına konu hırsızlık suçundan hükmedilen 2 yıl hapis cezası olduğu ve bu hükümlülüğün tekerrüre esas alınması gerektiği gözetilmeden, daha az cezayı içeren ... Asliye Ceza Mahkemesi'nin 30.12.2009 yerine getirme tarihli,... karar sayılı ilamının tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebepten dolayı 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, ancak bu aykırılığın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün olduğundan, TCK'nın 58. maddesinin uygulanmasıyla ilgili olan kısımların hüküm fıkrasından çıkartılarak yerine, “.. 4. Asliye Ceza Mahkemesi'nin ... karar sayılı kararına konu hırsızlık suçundan hükmedilen 2 yıl hapis cezası ile mahkumiyetine ilişkin 25.02.2009
+
+kesinleşme tarihli hükümlülüğünden dolayı 5237 sayılı TCK'nın 58. maddesinin 6. ve 7. fıkraları uyarınca sanık hakkında hükmolunan cezanın, mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” ibaresinin eklenmesi suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 5320 sayılı Kanunun 8/1. maddesi gereğince halen yürürlükte bulunan 1412 sayılı CMUK'nun 326/son maddesi gözetilerek, 5275 sayılı Kanunun 108/2. maddesine göre koşullu salıverilmeye eklenecek sürenin, yanılgılı uygulama sonucu hükümde tekerrüre esas gösterilen ilam nedeniyle koşullu salıverilmeye eklenecek süreden fazla olamayacağının gözetilmesine, 23/03/2016 tarihinde oybirliğiyle karar verildi.
