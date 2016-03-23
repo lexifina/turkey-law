@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2015/8067 E. , 2016/3823 K.
+
+"İçtihat Metni"Genel güvenliği tehlikeye sokacak şekilde kasten silahla ateş etme suçundan sanık ... hakkında 13.03.2012 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve TCK.nun 170/1-c madde ve fıkrası uyarınca hükümlülüğüne dair; ... Asliye Ceza Mahkemesinin 15.04.2014 gün, 2013/578 esas ve 2014/199 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Kasıtlı suçtan hapis cezasına mahkumiyetin yasal sonucu olan TCK.nun 53/1. maddesinde düzenlenen hak yoksunluğunun infazda gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın eksik inceleme yapılarak karar verildiğine yönelik temyiz itirazlarının reddiyle hükmün (ONANMASINA), 23.03.2016 gününde oybirliğiyle karar verildi.
