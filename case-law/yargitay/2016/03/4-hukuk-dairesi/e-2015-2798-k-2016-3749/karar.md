@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2015/2798 E. , 2016/3749 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+01/04/2015 tarihinde kabul edilip 11/04/2015 günlü .. yayımlanarak yürürlüğe giren 6644 sayılı Yasa'nın 2. maddesi ile 2797 sayılı Yargıtay Kanunu'nun 60. maddesi başlığı ile birlikte değiştirilmiştir. Bu düzenlemeye göre, dosya kendisine gönderilen ilgili hukuk dairesi bir ay içinde yapacağı ön inceleme sonucunda işbölümü bakımından kendisini görevli görmez ise gerekçeleri ile birlikte dosyayı Hukuk İşbölümü İnceleme Kuruluna gönderecektir. Dosya içeriğine, temyizin kapsamına, uyuşmazlık ve temyiz davalıya fazla ödenen döner sermaye bedelinin istemine (yersiz ödeme) (emsal Yargıtay 3. Hukuk Dairesi 2015/11241 esas, 2015//19224 karar – Yargıtay 3. Hukuk Dairesi 2015/17137 esas, 2015/19102 karar) ilişkin bulunmasına göre, temyiz inceleme görevi Yargıtay Kanunu'nun 14. maddesi ve Başkanlar Kurulu kararı uyarınca Yargıtay 3. Hukuk Dairesine aittir. Yukarıdaki yasal düzenleme de dikkate alındığında dosyanın görevli Daire belirlenmek üzere Hukuk İşbölümü İnceleme Kuruluna gönderilmesine 23/03/2016 gününde oybirliğiyle karar verildi.
