@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2015/2392 E. , 2016/1462 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kardeşini öldürme, 6136 sayılı Yasaya aykırılık
+HÜKÜM : TCK.nun 82/1-d, 29, 53. 58. maddeleri uyarınca 24 yıl hapis cezası,
+6136 sayılı Kanunun 13/1, TCK.nun 52, 53, 58. maddeleri uyarınca 1 yıl hapis ve 600.TL. adli para cezası.
+
+1) Maktul ...'in kardeşi olan sanık ...'e ve ailesinin diğer fertlerine kötü davrandığı, olaydan bir gün önce de diğer kardeşi ...'i dövdüğü anlaşılmakla, haksız tahrik oluşturan eylemler nedeniyle sanık hakkında TCK'nun 29. maddesinin uygulanmasında bir isabetsizlik görülmediğinden, tebliğnamedeki eleştiri düşüncesine iştirak edilmemiştir.
+2) Toplanan deliller karar yerinde incelenip, sanık ...’in kardeşi maktul ...’i nitelikli kasten öldürme ve 6136 sayılı Kanuna muhalefet suçlarının sübutu kabul, oluşa ve soruşturma sonucuna uygun şekilde suçların vasıfları tayin, kusurluluğu etkileyen sebeplerden haksız tahrikin nitelik ve derecesi takdir kılınmış, takdiri indirim sebebi bulunmadığı kabul edilmiş, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmediğinden, sanık müdafiinin eksik incelemeye, vasfa, takdire yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle,
+24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulamalar yasaya aykırı ise de, bu hususlar yeniden yargılamayı gerektirmediğinden, CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkralarında yeralan 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümlerin "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine, karar verilmek suretiyle DÜZELTİLEN ve kısmen re'sen de temyize tabi olan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 24/03/2016 gününde oybirliği ile karar verildi.
