@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2016/2360 E. , 2016/3066 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle .. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+...Ağır Ceza Mahkemesinin tefrikten sonraki 29/12/2015 gün ve 2015/188 Esas, 2015/182 Karar sayılı yetkisizlik kararının mahiyeti itibariyle birleştirme uyuşmazlığı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ... Ağır Ceza Mahkemesinin 2015/9 Esas sayılı dava dosyası ile ...Ağır Ceza Mahkemesinin 2014/79 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, ... Ağır Ceza Mahkemesinin 29/12/2015 gün ve 2015/188 E. 2015/182 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, davanın ...Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/03/2016 tarihinde oybirliğiyle karar verildi.
