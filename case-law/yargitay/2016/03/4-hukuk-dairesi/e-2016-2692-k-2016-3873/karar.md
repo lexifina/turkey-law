@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2016/2692 E. , 2016/3873 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalı ... aleyhine 26/11/2015 gününde verilen dilekçe ile ihtiyati haciz istenmesi üzerine mahkemece yapılan yargılama sonunda; ihtiyati haciz talebinin reddine dair verilen 01/12/2015 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, kasten adam öldürme eylemi nedeniyle maddi ve manevi tazminat istemine ilişkin olup; davacıların ihtiyati haciz istemi, mahkemenin 01/12/2015 günlü ara kararı ile reddedilmiş; bu karara karşı davacılar temyiz isteminde bulunmuşlardır.
+Davalının, davacıların yakını ve aynı zamanda kendi eşi olan .. kasten öldürdüğü, bu nedenle manevi zarara uğradıkları ve bir kısım davacıların da adı geçenin desteğinden yoksun kaldıkları belirtilerek eldeki dava açılmıştır.
+Zarar haksız eylemden kaynaklandığından, tazminat haksız eylemin gerçekleştiği tarihte muaccel hale gelmektedir. Buradaki " .. " kavramı, tazminatın alacaklı tarafından talep ve dava edilebilir hale gelmiş olması anlamındadır.
+26/11/2015 havale tarihli dilekçe ile ihtiyati haciz isteminde bulunulmuş olup; bu aşamada, zarar miktarının tam olarak belirlenmesini beklemek hakkaniyet ile bağdaşmaz. Mahkemenin, zararın tespitinin yargılamayı gerektirdiğine, alacağın likit ve muaccel olmadığına dair gerekçesi yerinde görülmemiştir. Diğer yandan, ileri sürülen alacaklar rehin ile temin edilmemiş olduğuna göre, makul seviyedeki miktar üzerinden istemin kabul edilmesi gerekir. (İİK m. 257). İhtiyati haciz isteminin reddi kararı gösterilen nedenlerle yerinde bulunmamış ve bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 24/03/2016 gününde oybirliğiyle karar verildi.
