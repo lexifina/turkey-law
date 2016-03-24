@@ -1,0 +1,4 @@
+21. Ceza Dairesi 2016/886 E. , 2016/2758 K.
+
+"İçtihat Metni"Mühür Bozma suçundan sanık hakkında yapılan yargılama sonucunda; beraatine ilişkin ...Asliye Ceza Mahkemesince verilen 12.12.2013 gün 2013/396 Esas, 2013/957 Karar sayılı hükmün katılan vekili tarafından temyizi üzerine Dairemizin 30.12.2015 gün 2015/13247 Esas, 2015/6872 Karar sayılı onama kararına karşı Yargıtay Cumhuriyet Başsavcılığının 01.02.2016 tarihli vaki itirazı üzerine dosya Dairemize gönderilmekle incelenerek gereği görüşüldü:
+Dosya içeriği ve Dairemizin kararındaki gerekçeye göre Yargıtay Cumhuriyet Başsavcılığının itirazları yerinde görülmediğinden KARARIN DÜZELTİLMESİNE YER OLMADIĞINA, 6352 sayılı Yasa ile değişik 5271 sayılı CMK.nun 308/3. maddesi uyarınca itiraz konusunda karar verilmek üzere dosyanın YARGITAY CEZA GENEL KURULUNA gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.03.2016 gününde oybirliğiyle karar verildi.
