@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/3382 E. , 2016/8833 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+
+Borçlu icra mahkemesine yaptığı başvuruda; 15/09/2015 tarihli satış isteminin yasal iki yıllık süreden sonra olduğunu, bu durumda düşen hacze dayalı olarak yapılan ihalenin usulsüzlüğü nedeniyle feshi gerektiğini bildirmiş, mahkemece, şikayetin reddine yönelik karar borçlunun temyizi üzerine, Dairemizin 2015/9567 E. - 2015/14519 K. sayılı ilamı ile "İİK'nun 106. ve 110. maddeleri kapsamında inceleme ve değerlendirme yapılmak suretiyle oluşacak sonuca göre bir karar verilmesi" gerektiğinden bahisle bozulmuş, bozmaya uyan mahkemece, satış isteme süresinin dolduğu, bu nedenle haczin kalktığı gerekçesiyle ihalenin feshine istemin kabulüne karar verildiği anlaşılmıştır.
+Somut olayın incelenmesinde; ihaleye konu taşınmaz üzerine, 25.04.2012 günü konulan hacizden itibaren yasal 2 yıllık süre içerisinde 21.04.2014 günü satış talebinde bulunulduğu, bu satış isteminin 12.09.2014 tarihinde geri alınması üzerine satışın düşürüldüğü, bu tarihten itibaren yeniden işlemeye başlayan 2 yıllık satış isteme süresi içerisinde 15.09.2014 tarihinde yeniden satış talebinde bulunulduğu görülmekle süresinde satış istenildiği ve haczin kalkmadığı anlaşılmaktadır.
+Başka bir fesih sebebi de bulunmadığına göre mahkemece ihalenin feshi isteminin reddine karar verilmesi gerekirken yazılı gerekçe ile kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 24/03/2016 gününde oybirliğiyle karar verildi.
