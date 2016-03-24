@@ -1,0 +1,20 @@
+10. Hukuk Dairesi 2016/2089 E. , 2016/4012 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+.
+
+Davacı, dava dışı... Tur. Gıda San.Tic.Ltd.Şti de %5 oranında hisse sahibi olduğunu, şirketin kuruma olan prim borcu nedeniyle emekli aylığından ¼ oranında kesinti yapıldığını, oysa şirketin davalı Kuruma olan prim borçlarından kendi hissesi oranında sorumlu olduğunun tespitini istemiştir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+6183 sayılı Kanunun “Ödeme emri” başlıklı 55. maddesinin ilk fıkrasında; kamu alacağını vadesinde ödemeyenlere, yedi gün içinde borçlarını ödemeleri veya mal bildiriminde bulunmaları gereğinin bir ödeme emri ile tebliğ olunacağı; “Ödeme emrine itiraz” başlığını taşıyan 58. maddesinin birinci fıkrasında; kendisine ödeme emri tebliğ olunan kişinin, böyle bir borcu olmadığı veya kısmen ödediği veya zamanaşımına uğradığı hakkında tebliğ tarihinden itibaren yedi gün içinde itirazda bulunabileceği belirtilmiştir.
+Diğer taraftan 6183 sayılı Kanunun 54. maddesi hükmü uyarınca da süresinde ödenmeyen amme alacağı tahsil dairesince cebren tahsil olunur. Amme borçlusunun borcuna yetecek miktarda mallarının haczedilerek paraya çevrilmesi de maddede belirtilen cebren tahsil şekillerinden birisidir. Bu bağlamda, borçtan dolayı cebren tahsile geçmeden önce anılan Kanunun 55. maddesi hükmünde öngörülen bilgilerin tümünü içeren bir ödemeye çağrı yazısının “ödeme emri” nin tebliğ edilmesi yasal zorunluluktur. Bir başka ifade ile kamu alacağı için “ödeme emri” çıkarılmadan ve icra takibi kesinleştirilmeden haciz uygulanması ve diğer cebren tahsil yollarına başvurulması kanuna aykırıdır.
+506 sayılı Kanunun 80/12 maddesi, "Sigorta primlerini haklı sebepleri olmaksızın, birinci fıkrada belirtilen süre içerisinde tahakkuk ve tediye etmeyen kamu kurum ve kuruluşların tahakkuk ve tediye ile görevli kamu görevlileri mesul muhasip,
+sayman ile tüzelkişiliği haiz diğer işverenlerin üst düzeydeki yönetici veya yetkilileri kuruma karşı, işverenleri ile birlikte müştereken ve müteselsilen sorumludur." hükmünü öngörmüş, 5510 sayılı Kanunun 88/20 maddesi de bazı farklar dışında anılan maddeye paralel düzenleme getirmiş olup, "Kurumun sigorta primleri ve diğer alacakları haklı bir sebep olmaksızın bu Kanunda belirtilen sürelerde ödenmez ise kamu idarelerinin tahakkuk ve tediye ile görevli kamu görevlileri, tüzel kişiliği haiz diğer işverenlerin şirket yönetim kurulu üyeleri de dahil olmak üzere üst düzeydeki yönetici veya yetkilileri ile kanuni temsilcileri Kuruma karşı işverenleri ile birlikte müştereken ve müteselsilen sorumludur. " hükmünü öngörmüştür.
+Dava dosyası incelendiğinde, davacının aylıklarından yapılan kesintilere ilişkin herhangi bir bilgi ve belgenin bulunmadığı, davacının dava dışı şirketin hangi dönemlere ilişkin prim borçlarından sorumlu olduğunun dosya kapsamından anlaşılamadığı, davacının söz konusu şirkette 1995 yılından itibaren yetkili temsilci ve müdür olduğu, 12.06.2000 tarihinde hisselerini devrettiği ve şirket müdürlüğüne dava dışı ... atandığı anlaşılmaktadır.
+Mahkemece, söz konusu kesintilere dayanak ödeme emirleri getirtilip, prim borcu dönemleri tespit edilerek, davacının yetkili temsilci olduğu dönem içerisinde kalan kısım yönünden 506 sayılı Kanunun 80/12 maddesi gereği sorumlu olduğu dikkate alınıp sonucuna göre karar verilmesi, müdürlük dönemine rastlamayan kısım yönünden ise şimdiki gibi karar verilmesi gerekmektedir.
+Mahkemenin, bu maddi ve hukuki olguları gözetmeksizin eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde karar vermiş olması, usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davalı avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 24.03.2016 gününde oybirliğiyle karar verildi.
+
+.
