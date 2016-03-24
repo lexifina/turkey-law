@@ -1,0 +1,17 @@
+7. Ceza Dairesi 2014/26266 E. , 2016/4307 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı kanuna muhalefet
+HÜKÜM : Sanık ...hakkında beraat, diğer sanık ... hakkında hükümlülük ve müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Katılan ... İdaresi adına hazine vekilinin beraat eden sanık ... hakkındaki temyizine göre yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliği itibariyle, sanığın eyleminin 5752 sayılı Yasa ile değişik 4733 sayılı Yasa kapsamında kaldığı cihetle, suçtan doğrudan zarar görmeyen gümrük idaresinin davaya katılma ve hükmü temyize yetkisi bulunmadığı gibi katılmasına karar verilmesi de hükmü temyiz yetkisi vermeyeceğinden, gümrük idaresi adına hazine vekilinin vaki temyiz talebinin 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 317. maddesi gereğince REDDİNE,
+II- Sanık ...'nın temyizine göre yapılan incelemede;
+1- Sanıktan 1696 karton bandrolsüz ve kaçak sigara ele geçirilen olayda; 5237 sayılı TCK.nın 3/1.madde fıkrasındaki “Suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur.” düzenlemesi ile aynı yasanın 61.maddesi uyarınca alt ve üst sınırlar arasında temel ceza belirlenirken suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı ve failin kast veya taksire dayalı kusurunun ağırlığı unsurlarının dikkate alınması gerekmekte olup dosya kapsamına göre sanığın benzer olaylarla karşılaştırıldığında vehamet arz eden fiili, eylem ile ceza arasındaki denge gözetildiğinde teşdidi gerektirdiği halde, sanık hakkında hapis cezasında alt sınırdan uzaklaşılmadan ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2- Tekerrüre esas sabıka kaydı bulunan sanık hakkında 5237 sayılı TCK.'nun 58. maddesinin uygulanmaması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+3- Anayasa Mahkemesi'nin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli ve 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+4- Mahkemece 28/03/2012 günlü ara karar ile nakil aracının tasfiyesine karar verildiği cihetle, tasfiye edilmiş ise tasfiye bedelinin hazine adına irad kaydına, tasfiye edilmemiş ise müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+5- Atılı suçun niteliğine göre, suçtan zarar görmediği halde davaya katılmasına karar verilen gümrük idaresi lehine vekalet ücreti hükmedilmesi,
+Yasaya aykırı sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı yasanın 8/1 maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi uyarınca, hüküm fıkrasından gümrük idaresi lehine hükmedilen vekalet ücreti kısmının çıkarılması, hükmün nakil aracının müsaderesine ilişkin kısmın çıkarılarak yerine “Dava konusu 31 ... plakalı nakil aracı tasfiye edilmiş ise tasfiye bedelinin hazine adına irad kaydına, tasfiye edilmemiş ise 5607 sayılı Yasa'nın 13. maddesi yollamasıyla 5237 sayılı TCK.'nın 54. maddesi uyarınca müsaderesine” ifadesinin eklenmesi ve diğer kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 24.03.2016 günü oybirliğiyle karar verildi.
