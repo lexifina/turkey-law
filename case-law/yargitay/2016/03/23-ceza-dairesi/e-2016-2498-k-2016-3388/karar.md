@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2016/2498 E. , 2016/3388 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 52 ve 53 maddeleri uyarınca 2 yıl hapis ve 20.000,00 TL adli para cezası
+
+Dosya incelenerek gereği düşünüldü:
+Dosya üzerinden yapılan denetimde, gerekçeli kararın sanığın 12.03.2013 tarihinde savunmasında belirttiği ikametgah adresi yerine mernis adresine Tebligat Kanunu'nun 21/2. maddesi gereğince tebliğ edildiği saptanmakla, tebliğnamedeki temyiz dilekçesinin süresinde verilmemesi nedeniyle temyiz isteminin reddi görüşüne iştirak edilmeyerek, usulsüz tebligat işlemi nedeniyle sanığın temyiz istemi süresinde kabul edilerek yapılan incelemede gereği düşünüldü:
+Sanıkla katılan şirket arasında, 13.05.2008 tarihinde Finansal Kiralama Sözleşmesi akdedildiği, bu sözleşme gereği, katılan şirketin, kiracı sanığa sözleşmede belirtilen makineleri teslim ettiği, sözleşme gereği yerine getirmesi gereken edimlerini yerine getirmeyince kendisine 02.07.2009 tarihli ihtarname gönderildiği, ihtarnamenin 20/07/2008 tarihinde tebliğ edildiği, buna göre, birikmiş tüm borçların temerrüt faiziyle birlikte ödenmesi ve kiralanan malların belirtilen süre içinde katılan şirkete teslim etmesi istendiği, ancak sanığın sürenin sonunda ihtarnameye konu borçlarını ödemediği gibi finansal kiralamaya konu makineleri de de iade etmeyerek hizmet nedeniyle güveni kötüye kullanma suçunu işlediği anlaşıldığından mahkemenin kabulünde bir isabetsizlik görülmemiştir.TCK'nın 53/1. maddesinde düzenlenen ve dairece düzeltilen husus dışındaki hak yoksunluklarının uygulanması bakımından, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 24.03.2016 tarihinde oybirliği ile karar verildi.
