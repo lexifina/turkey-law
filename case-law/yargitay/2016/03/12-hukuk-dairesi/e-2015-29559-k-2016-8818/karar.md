@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/29559 E. , 2016/8818 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+Alacaklı tarafından genel haciz yolu ile başlatılan ilamsız takipte borçlunun 08/05/2015 havale tarihli şikayet dilekçesi ile icra mahkemesine başvurusunda; 10/04/2015 günü yapılan ödeme emrine ilişkin tebliğ işleminin usulsüz olduğunu ileri sürerek, tebliğ tarihinin öğrenme tarihi olan 15/04/2015 olarak düzeltilmesini talep ettiği, mahkemece tebligatın usulüne uygun yapıldığı gerekçesi ile istemin reddine karar verildiği anlaşılmaktadır.
+Usulsüz tebliğe ilişkin şikayetin, İİK.nun 16/1. maddesi uyarınca, borçlunun, tebligatın usulsüzlüğünden haberdar olduğu tarihten itibaren 7 günlük süre içerisinde icra mahkemesine bildirilmesi gerekir (HGK. 05.06.1991 tarih ve 1991/12-258 E., 1991/344 K.).
+Somut olayda, takip dosyasının incelenmesinde, ödeme emrinin, şikayetçi borçluya 10/04/2015 tarihinde tebliğ edildiği, şikayetçi borçlunun icra mahkemesine sunduğu dilekçesinde, usulsüz tebliğ işlemine 15/04/2015 tarihinde muttali olduğunu bildirdiği, icra mahkemesine ise bu tarihten itibaren yasal (7) günlük süreyi geçirdikten sonra 08/05/2015 tarihinde şikayette bulunduğu görülmektedir.
+O halde, mahkemece, usulsüz tebligat şikayetinin süre aşımı nedeniyle reddine karar verilmesi gerekirken, işin esası incelenerek sonuca gidilmesi doğru değil ise de, sonuçta istem reddedildiğinden sonucu itibariyle doğru kararın onanması gerekmiştir.
+SONUÇ: Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 29,20 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 24.03.2016 gününde oybirliğiyle karar verildi.
