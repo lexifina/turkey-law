@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2015/9755 E. , 2016/3355 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada .... Asliye Ticaret Mahkemesi'nce verilen 22/05/2014 gün ve 2013/265 - 2014/160 sayılı kararı onayan Daire'nin 08/04/2015 gün ve 2015/352 - 2015/4882 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkili kurumdan yaşlılık aylığı almakta iken, 30.07.1995 tarihinde vefat eden....'ın 21.07.1995-17.06.2003 tarihleri arasındaki aylıkları toplamı olan 10.439,48 TL'nin, müteveffanın hesabından haksız olarak çekildiğini, davacı kurum ile davalı banka arasında akdedilen 24.09.1984 ve 15.12.2000 tarihli protokollere aykırı olarak ....'a süresiz bankomat kartı verildiğini, bu nedenle sigortalının ölümünden sonra da davalı bankadan emekli aylığı, vergi iadesi ödemeleri gibi ödemelerin çekilmeye devam edilmesi sonucunda davacı kurumun uğradığı zarardan davalı bankanın sorumlu olduğunu ileri sürerek, 10.439,48 TL'nin yasal faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne dair verilen karar taraf vekillerinin temyizi üzerine Dairemizce onanmıştır.
+Davacı vekili bu kez karar düzeltme isteminde bulunmuştur.
+1- Mahkemece verilen karar davacı vekilince 01.10.2014 tarihli dilekçe ile usulüne uygun biçimde temyiz edilmiş olmasına karşı Dairemizin 2015/352-4882 sayılı ilamında değerlendirilmediği anlaşılmakla, bu hususta davacı vekilinin karar düzeltme isteminin kabulü ile davacı vekilinin temyiz itirazlarının incelenmesine karar vermek gerekmiştir.
+2- Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları reddi ile usul ve yasaya uygun olan hükmün onanması gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin karar düzeltme isteminin kabulü ile davacı vekilinin temyiz itirazlarının incelenmesine, (2) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, davacı onama harcından muaf olduğundan harç alınmasına yer olmadığına, 24/03/2016 tarihinde oybirliğiyle karar verildi.
