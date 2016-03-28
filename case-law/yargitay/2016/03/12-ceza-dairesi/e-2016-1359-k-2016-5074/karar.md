@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/1359 E. , 2016/5074 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : CMK'nın 231/11. maddesi uyarınca 02/07/2010 tarihli hüküm açıklanarak, sanık hakkında TCK'nın 85/1, 62, 53/6, 63 maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Denetim süresi içerisinde kasten yeni bir suç işleyen sanık hakkında taksirle öldürme suçundan verilen... Asliye Ceza Mahkemesi'nin 02/07/2010 tarih, 2010/227-2010/589 sayılı hükmün açıklanmasının geri bırakılmasına konu hüküm CMK'nın 231/11. maddesi uyarınca açıklanmakla, sanık tarafından temyiz edilen hüküm incelendi;
+Suç tarihinde, saat 18:30 sıralarında, gece vakti, aydınlanmanın bulunduğu bölünmüş yol üzerinde, sevk ve idaresindeki kamyon ile ... istikametine doğru seyreden sanığın, olay mahallinde bulunan ışık kontrollü kavşağa geldiğinde, kendisine hitaben kırmızı ışık yanmasına rağmen seyrini sürdürüp, bu sırada sağ taraftan yolun karşısına geçmeye çalışan ölene çarpıp, yaklaşık 39 metre sonra durabildiği olayda, sanığın bilinçli taksirle hareket ettiği ve bu kapsamda TCK'nın 22/3. maddesi gereğince tayin edilecek ceza üzerinden artırım yapılması gerektiği, yine meydana gelen olayda asli kusurlu olan sanık hakkında temel ceza belirlenirken suçun işleniş şekli, meydana gelen zararın ağırlığı, sanığın taksire dayalı kusurunun ağırlığı nazara alınmak suretiyle adalet ve hakkaniyet kurallarına uygun bir cezaya hükmedilmesi gerektiği nazara alınıp, asgari hadden uzaklaşılması gerektiği gözetilmeksizin, yazılı şekilde hüküm tesisi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, suçlamaları kabul etmediğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 28/03/2016 tarihinde oybirliğiyle karar verildi.
