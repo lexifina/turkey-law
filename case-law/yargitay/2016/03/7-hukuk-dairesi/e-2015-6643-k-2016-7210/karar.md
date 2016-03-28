@@ -1,0 +1,29 @@
+7. Hukuk Dairesi 2015/6643 E. , 2016/7210 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+YARGITAY İLAMI
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalılar vekilleri tarafından istenilmekle, temyiz isteklerinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davalıların aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazlarının reddine,
+2- Davacı, iş akdinin işverence haksız nedenle feshedildiğini iddia ederek kıdem ve ihbar tazminatı ile bir kısım işçilik alacaklarının davalılardan tahsilini talep etmiştir.
+Davalılar, davacının iş akdinin haklı olarak feshedildiğini savunarak davanın reddini istemişlerdir.
+Mahkemece davanın kısmen kabulüne karar verilmiştir.
+Davacı işçinin fazla çalışma yapıp yapmadığı konusunda taraflar arasında uyuşmazlık bulunmaktadır.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. Ücret bordrolarına ilişkin kurallar burada da geçerlidir. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları delil niteliğindedir. Ancak, fazla çalışmanın yazılı belgelerle kanıtlanamaması durumunda tarafların, tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille yapılabilir. Bordroların imzalı ve ihtirazi kayıtsız olması durumunda, işçinin bordroda belirtilenden daha fazla çalışmayı yazılı belge ile kanıtlaması gerekir. İşçiye bordro imzalatılmadığı halde, fazla çalışma ücreti tahakkuklarını da içeren her ay değişik miktarlarda ücret ödemelerinin banka kanalıyla yapılması durumunda, ihtirazi kayıt ileri sürülmemiş olması, ödenenin üzerinde fazla çalışma yapıldığının yazılı delille ispatlanması gerektiği sonucunu doğurmaktadır.
+İş sözleşmelerinde fazla çalışma ücretinin aylık ücrete dahil olduğu yönünde kurallara sınırlı olarak değer verilmelidir. Dairemiz, 270 saatle sınırlı olarak söz konusu hükümlerin geçerli olduğunu kabul etmektedir. Fazla çalışmaların aylık ücret içinde ödendiğinin öngörülmesi ve buna uygun ödeme yapılması halinde, yıllık 270 saatlik fazla çalışma süresinin ispatlanan fazla çalışmalardan indirilmesi gerekir.
+Günlük çalışma süresinin onbir saati aşamayacağı Kanunda emredici şekilde düzenlendiğine göre, bu süreyi aşan çalışmaların denkleştirmeye tabi tutulamayacağı, zamlı ücret ödemesi veya serbest zaman kullanımının söz konusu olacağı kabul edilmelidir.
+Yine işçilerin gece çalışmaları günde yedibuçuk saati geçemez (İş Kanunu, Md. 69/3). Bu durum günlük çalışmanın, dolayısıyla fazla çalışmanın sınırını oluşturur. Gece çalışmaları yönünden, haftalık kırkbeş saat olan yasal çalışma sınırı aşılmamış olsa da günde yedibuçuk saati aşan çalışmalar için fazla çalışma ücreti ödenmelidir. Dairemizin kararları da bu yöndedir.
+Fazla çalışma yönünden diğer bir yasal sınırlama da, İş Kanununun 41 inci maddesindeki, fazla çalışma süresinin toplamının bir yılda ikiyüzyetmiş saatten fazla olamayacağı şeklindeki hükümdür. Ancak bu sınırlamaya rağmen işçinin daha fazla çalıştırılması halinde, bu çalışmalarının karşılığı olan fazla mesai ücretinin de ödenmesi gerektiği açıktır. Yasadaki sınırlama esasen işçiyi korumaya yöneliktir.
+Fazla çalışmanın belirlenmesinde, 4857 sayılı Yasanın 68 inci maddesi uyarınca ara dinlenme sürelerinin de dikkate alınması gerekir.
+Fazla çalışmaların uzun bir süre için hesaplanması ve miktarın yüksek çıkması halinde Yargıtay’ca takdiri indirim yapılması gerektiği istikrarlı uygulama halini almıştır. Ancak fazla çalışmanın tanık anlatımları yerine yazılı belgelere ve işveren kayıtlarına dayanması durumunda böyle bir indirime gidilmemektedir. Yapılacak indirim, işçinin çalışma şekline ve işin düzenlenmesine ve hesaplanan fazla çalışma miktarına göre taktir edilmelidir. Hakkın özünü ortadan kaldıracak oranda bir indirime gidilmemelidir.
+Somut olayda hükme esas alınan bilirkişi raporunda fazla mesai hesabı denetime elverişli değildir. davacının hangi saatler arasında kaç saat çalıştığı, kaç saat ara dinlenme düşüldüğü belirtilmeden haftanın 5 günü günde 1,5 saat, haftada 7,5 saat fazla mesai yaptığı kabul edilerek hesaplama yapılmıştır.
+Mahkemece bu hususlar gözetilmeksizin denetime elverişli olmayan bilirkişi raporu hükme esas alınmak suretiyle karar verilmiş olması hatalı olup bozma nedenidir.
+3-Taraflar arasındaki uyuşmazlık, ıslah dilekçesinin davalılara tebliğ edilip edilmediği noktasında toplanmaktadır.
+Mahkemece bilirkişi incelemesi yaptırıldıktan sonra davacı talep ettiği alacak miktarlarını ıslah dilekçesi ile artırmıştır. HMK 177 maddesi gereğince mahkemece ıslah dilekçesi davalılardan .... ‘ye tebliğ edilmeden karar verilmesi isabetsiz olup bozma nedenidir.
+O halde davalıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenlerle BOZULMASINA, peşin alınan temyiz harcının istek halinde davalılara iadesine, 28/03/2016 gününde oybirliğiyle karar verildi.
+
+BY
