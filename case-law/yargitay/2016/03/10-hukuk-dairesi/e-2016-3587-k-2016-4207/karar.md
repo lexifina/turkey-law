@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2016/3587 E. , 2016/4207 K.
+
+"İçtihat Metni"
+... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2- ... 3- ... arasındaki dava hakkında ..... İş Mahkemesinden verilen 22.12.2015 günlü ve 2013/493-2015/701 sayılı hükmün, davalı SGK Başkanlığı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün, aleyhine dava açılarak hüküm kurulan davalı ...'a tebliğ edilmeden, davacının dava açarken davalının işyeri olarak gösterdiği ve herhangi bir tüzel kişiliği bulunmayan bir işyeri adresine Tebligat Kanunu 35. madde uyarınca tebliğ edilmesi nedeniyle gıyabi hüküm tebliğinin usulüne uygun olmadığı anlaşılmıştır.
+Mahkemece; yeni bir geri çevirmeye mahal vermeksizin, gıyabi hükmün, aleyhine hüküm kurulan davalıya, Tebligat Kanunu hükümlerine göre yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra, gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı Kurum vekilinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 28.03.2016 gününde oybirliğiyle karar verildi.
