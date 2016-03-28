@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/32036 E. , 2016/8997 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu aleyhine bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takip başlatıldığı, örnek 10 ödeme emrinin tebliği üzerine borçlunun yasal 5 günlük süre içerisinde icra mahkemesine başvurarak imza itirazında bulunduğu, mahkemece, imza itirazının reddine karar verildiği anlaşılmaktadır.
+Takibe konu senedin düzenlenme tarihi itibariyle uygulanması gereken 6102 sayılı TTK'nun 776/1-f maddesinde; düzenlenme yerinin bononun zorunlu unsuru olduğu, aynı Kanunun 777/4. maddesinde ise; düzenlendiği yer gösterilmeyen bir bononun, düzenleyenin adı ve soyadı yanında yazılı olan yerde düzenlenmiş sayılacağı hüküm altına alınmıştır.
+Hukuk Genel Kurulu'nun 02.10.1996 gün ve 1996/12-590 sayılı kararında da benimsendiği üzere, tanzim yeri olarak idari birim adının (kent, ilçe, bucak, köy gibi) yazılması zorunlu ve yeterlidir (6762 Sayılı TTK'nun 688/6-689/son maddeleri).
+Somut olayda, takip dayanağı senet üzerinde düzenlenme yerinin açıkça gösterilmemiş olduğu, senedin keşidecisinin adının yanında ise “...” şeklinde adresin yer aldığı ve bu adresin bir idari birim adını içermediği, dolayısıyla senedin, düzenlenme yerinin bulunmaması nedeniyle kambiyo senedi vasfını haiz olmadığı anlaşılmaktadır.
+Mahkemece anılan husus re’sen göz önüne alınarak, İİK.nun 170/a maddesi uyarınca takibin iptaline karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz isteminin kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre borçlunun temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 28.03.2016 gününde oybirliğiyle karar verildi.
