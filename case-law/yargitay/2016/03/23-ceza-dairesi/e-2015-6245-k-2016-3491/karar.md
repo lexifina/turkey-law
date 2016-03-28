@@ -1,0 +1,9 @@
+23. Ceza Dairesi 2015/6245 E. , 2016/3491 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanmak
+HÜKÜM : TCK'nın155/2, 61/2, 52/2. maddeleri uyarınca 1 yıl 3 ay hapsine, 820 TL adli para cezası ile cezalandırılmasına, hak yoksunluğuna, hapsin seçenek yaptırıma çevrilmesine,
+
+Dosya incelenerek gereği düşünüldü:
+Katılan ...'nin ... ilinde madeni yağ satan işyeri bulunduğu, olay tarihinde sanık ...'in yanında temyiz dışı sanık ... olduğu halde ...'ye ait ... plaka sayılı kamyonetle katılanın iş yerine geldikleri, temyiz dışı sanık ...'nin kendisini... olarak tanıttığı ve bu şahıs adına tanzim edilmiş ehliyete kendi fotoğrafını yapıştırmak suretiyle oluşturduğu sahte sürücü belgesinin bir suretini katılana vererek 45.000 TL değerindeki madeni yağların götürülmesi için katılanla anlaşmaya vardıkları, ancak malları ....'a götürmek yerine piyasada satmak suretiyle hizmet nedeniyle güveni kötüye kullanma suçunu işledikleri iddia ve kabul edilen olayda; suça konu eylemin kamu kurumlarından olan Trafik Tescil Şube Müdürlüğünden tanzim edilmiş sahte sürücü belgesi kullanılmak suretiyle gerçekleştirildiğinin kabul edilmesi karşısında eylemin temas ettiği TCK’nın 158/1-d,son maddesinde düzenlenen kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delilleri takdir ve tartışmanın Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken duruşmaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafisinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 28.03.2016 tarihinde oybirliği ile karar verildi.
