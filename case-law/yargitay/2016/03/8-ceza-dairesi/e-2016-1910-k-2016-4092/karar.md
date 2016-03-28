@@ -1,0 +1,16 @@
+8. Ceza Dairesi 2016/1910 E. , 2016/4092 K.
+
+"İçtihat Metni"İhbarname No : KYB - 2015/349979
+
+Kasten yaralama ve 6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun'a muhalefet suçundan sanık ...'nın, 6136 sayılı Kanun'un 13/1, 5237 sayılı Türk Ceza Kanunu'nun 86/2, 86/3-e ve 62. maddeleri gereğince 5 ay hapis, 10 ay hapis ve 500,00 Türk lirası adli para cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi gereğince hükümlerin açıklanmasının geri bırakılmasına dair, ... Asliye Ceza Mahkemesinin 11.09.2012 tarihli ve 2008/33 esas, 2012/758 sayılı kararının infazı sırasında, sanığın denetim süresi içerisinde suç işlediğinin ihbar edilmesi üzerine, hükmün açıklanması ile 6136 sayılı Kanun'un 13/1, 5237 sayılı Türk Ceza Kanunu'nun 86/2, 86/3-e ve 62. maddeleri gereğince 5 ay hapis, 10 ay hapis ve 500,00 Türk lirası adli para cezası ile cezalandırılmasına, hapis cezalarının 5237 sayılı Kanun'un 51/1. maddesi gereğince ertelenmesine dair aynı Mahkemenin 27.02.2015 tarihli ve 2014/247 esas, 2015/77 sayılı kararını kapsayan dosyası ile ilgili olarak;
+
+Dosya kapsamına göre; sanık hakkında eylemine uyan 6136 sayılı Kanun'un 13/1. maddesine aykırılıktan dolayı hükmedilen adli para cezasının, suç tarihinde yürürlükte bulunan 6136 sayılı Kanun'un 13/1. maddesi ile 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 4 ve 5/2. maddeleri gereğince 450 Türk lirası olarak belirlenmesi gerekirken, suç tarihinden sonra yürürlüğe giren 5728 sayılı Kanun'un 156. maddesi ile değişik 6136 sayılı Kanun'un 13/1. maddesi gereğince gün üzerinden 500,00 Türk lirası olarak belirlenmek suretiyle, yazılı şekilde fazla ceza tayininde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 15.10.2015 gün ve 66046 sayılı Kanun Yararına Bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 25.11.2015 gün ve KYB/2015-349979 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+
+Suç tarihinde yürürlükte bulunan 6136 sayılı Yasanın 13/1. maddesinde öngörülen temel adli para cezasının 5252 sayılı Yasanın 4, 5/2. maddesi uyarınca 450 TL
+olduğu gözetilmeden, hükümlünün aleyhine olacak şekilde suç tarihinde yürürlükte olmayan 5728 sayılı Yasa ile değişik 6136 sayılı Yasanın 13/1. maddesi uyarınca fazla adli para cezası tayini,
+
+Yasaya aykırı ve Adalet Bakanlığı'nın Kanun Yararına Bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığı'nın ihbarname içeriği bu itibarla yerinde görüldüğünden, ... Asliye Ceza Mahkemesi'nin 27.02.2015 gün, 2014/274 esas, 2015/77 sayılı 6136 sayılı Yasaya aykırılık suçundan mahkumiyetine ilişkin kararının CMK.nun 309. maddesi uyarınca (BOZULMASINA), 6136 sayılı Yasanın 13/1. maddesi uyarınca hapis cezası yanında hükmedilen “30 gün karşılığı” ibaresinin “450 TL” ile, TCK.nun 62/1 maddesinin uygulanması sonucu belirlenen “25 gün karşılığı” ibaresinin “375 TL” ibaresiyle değiştirilmesine ve hükmedilen 25 gün adli para cezasının 500 TL'ye çevrilmesine ilişkin bölümün hükümden çıkarılmasına, infazın bu şekilde yapılmasına, dosyanın Adalet Bakanlığı'na gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na tevdiine, 28.03.2016 gününde oybirliğiyle karar verildi.
