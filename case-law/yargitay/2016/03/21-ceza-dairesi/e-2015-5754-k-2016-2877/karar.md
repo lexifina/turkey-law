@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2015/5754 E. , 2016/2877 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgenin düzelenmesinde yalan beyan
+HÜKÜM : Mahkumiyet
+
+5271 sayılı CMK.nun 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup iddianamade açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak, hakkında dava bulunmayan bir olaydan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı, ......... Cumhuriyet Başsavcılığının 20.09.2012 günlü iddianamesiyle, şüphelinin ......... önünde annesi tarafından asker kaçağı olduğunun ihbar edildiği, ihbar edilmesi üzerine şüphelinin yakalandığı, şüphelinin asker firarisi olduğu, ayrıca hırsızlık ve yağma suçlarından arandığının anlaşıldığı, şüphelinin hakkında soruşturma ve kovuşturma yapılmasını engellemek için arkadaşı ...'ın kimlik bilgilerini kullanarak "başkasına ait kimlik veya kimlik bilgilerinin kullanılması" suçunu işlediği iddiasıyla sınırlı olarak ......... Asliye Ceza Mahkemesinde kamu davası açıldığı, ancak sanığın polis memurlarına kendisini ... olarak tanıtmak suretiyle görevli polis memuruna yalan beyanda bulunmak suçunu işlediği kabul edilerek sanık hakkında iddianameye konu edilen olay dışına çıkılmak suretiyle başka bir eylemden yargılama yapılıp karar verilmesi,
+Usul ve yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 28.03.2016 gününde oybirliğiyle karar verildi.
