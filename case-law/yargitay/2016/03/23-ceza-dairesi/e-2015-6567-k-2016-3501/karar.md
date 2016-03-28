@@ -1,0 +1,9 @@
+23. Ceza Dairesi 2015/6567 E. , 2016/3501 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157, 168/1, 52/2,4, 53, 58. maddeleri gereğince 6 ay hapis ve 3.600 TL adli para cezası ile cezalandırılmasına, taksitlendirmeye, hak yoksunluklarına ve mükerrirlere özgü infaz rejimine ilişkin.
+
+Dosya incelenerek gereği düşünüldü:
+Olay tarihinde sanığın, katılanın ikamet ettiği ...İlçesi'nin ...Köyü'ne geldiği ve katılana adres sorma bahanesi ile iletişim kurduğu, katılana yardım dağıttığını beyan ettiği, katılanın da yardıma muhtaç olduğunu beyan etmesi üzerine sanığın katılana yardım edeceğini, ancak yanında Türk Lirası bulunmadığını, bu nedenle dolar vereceğini, yanında 200 USD olduğunu, 100 TL vermesi durumunda bu parayı kendisine vereceğini söylediği, bunun üzerine katılanın sanığa 100 TL verdiği, sanığın da katılana yanında bulunan 1 USD'yi katılana 100 USD olarak verdiği, katılanın sanığa bu paranın üzerinde 1 yazdığını söylemesi üzerine, para üzerinde bulunan 2 rakamını göstererek verdiği banknotun 200 USD olduğunu söylediği ve olay yerinden ayrıldığı, bu şekilde sanığın dolandırıcılık suçunu işlediği iddia ve kabul edilen olan olayda, ikrar, katılan beyanı ve tüm dosya kapsamına göre sanığın eyleminin dolandırıcılık suçunu oluşturduğuna yönelik mahkemenin kabülünde bir isabetsizlik görülmemiştir.
+TCK 53 ile ilgili Anayasa Mahkemesinin 24.11.2015 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 28.03.2016 tarihinde oybirliği ile karar verildi.
