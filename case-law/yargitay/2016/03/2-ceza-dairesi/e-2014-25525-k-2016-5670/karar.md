@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2014/25525 E. , 2016/5670 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1) Türkiye Cumhuriyeti Anayasası'nın 141, CMK'nın 34/1., 230. maddeleri uyarınca mahkeme kararlarının Yargıtay denetimine olanak verecek biçimde açık ve gerekçeli olması ve Yargıtay'ın bu işlevini yerine getirmesi için gerekçe bölümünde iddia ve savunmada ileri sürülen görüşlerin belirtilmesi, mevcut delillerin tartışılması ve değerlendirilmesi, hükme esas alınan ve reddedilen delillerin açıkça gösterilmesi ve ulaşılan kanaat, sanığın suç oluşturduğu sabit görülen fiili ve bunun nitelendirilmesinin belirtilmesi, delillerle sonuç arasında bağ kurulması gerektiği gözetilmeden, sanık hakkında açıklanması geri bırakılan hükmün neden açıklandığına ilişkin gerekçeyle yetinilip yazılı şekilde gerekçesiz hüküm kurulması,
+2) Sanığın savunmasında suçun işlendiği tarihte ... ilinde olduğunu beyan ederek yolculuğa ilişkin otobüs bileti ibraz etmesi, sanığın kardeşi tanık ...’ın belirtilen tarihte birlikte İzmit’te olduklarını doğrulaması, soruşturma aşamasında sanığı teşhis eden müşteki ...’in yargılama aşamasında sanığın evine giren kişiye benzediğini ancak emin olamadığını beyan etmesi, yine soruşturma aşamasında sanığı teşhis eden tanık ...’in yargılama aşamasında huzurdaki sanığın eve giren kişiye benzemediğini beyan etmesi karşısında, sanığın kollukta bildirdiği 5442324625 numaralı hattı ile varsa suç tarihinde kullandığı diğer hatların suç tarihini kapsayan ve görüşmenin yapıldığı baz istasyonunu içeren görüşme dökümleri getirtildikten sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+
+3) Kabule göre de;
+Hakkındaki hükmün açıklanması geri bırakılan sanığın, denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülükleri yerine getirmemesi halinde, CMK’nın 231/11. maddesi uyarınca, hakkındaki hüküm ilk şekliyle açıklanır. Açıklanan bu hükümdeki hukuka aykırılıklar, temyiz veya kanun yararına bozma yoluyla Yargıtayca yapılacak inceleme sonucunda giderilir.
+Denetim süresi içinde kasten yeni bir suç işleyen veya denetimli serbestlik tedbirine ilişkin yükümlülükleri yerine getirmeyen sanık hakkındaki açıklanması geri bırakılan hükümde, yasal zorunluluklar dışında, mahkemece bir değişiklik yapma imkanı bulunmamaktadır.
+Hakkındaki hükmün açıklanması geri bırakılan ve denetimli serbestlik tedbirine ilişkin yükümlülükleri yerine getiremeyen sanık bakımından ise, yerine getirememe sebebi başta olmak üzere durumu değerlendirilip cezanın bir kısmının infaz edilmemesine, hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine ilişkin yeni bir hüküm kurulabilir.
+Somut olayda, denetim süresi içerisinde kasten yeni bir suç işlediği anlaşılan sanık hakkındaki hükmün CMK'nın 231/11. maddesi uyarınca ilk şekliyle aynen açıklanması gerekirken TCK'nın 51. maddesi uyarınca hapis cezasının ertelenmesine karar verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı kısmen istem gibi BOZULMASINA, 28/03/2016 gününde oybirliğiyle karar verildi.
