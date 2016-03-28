@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2016/2452 E. , 2016/5674 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Hakkındaki hükmün açıklanması geri bırakılan sanığın, denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülükleri yerine getirmemesi halinde, CMK'nın 231/11. maddesi uyarınca, hakkındaki hüküm ilk şekliyle açıklanır. Açıklanan bu hükümdeki hukuka aykırılıklar, temyiz veya kanun yararına bozma yoluyla Yargıtay tarafından yapılacak inceleme sonucunda giderilir. Denetim süresi içinde kasten yeni bir suç işleyen veya denetimli serbestlik tedbirine ilişkin yükümlülükleri yerine getirmeyen sanık hakkındaki açıklanması geri bırakılan hükümde prensip olarak mahkemece bir değişiklik yapmak imkanı bulunmamaktadır. Hakkındaki hükmün açıklanması geri bırakılan ve denetimli serbestlik tedbirine ilişkin yükümlülükleri yerine getiremeyen sanık bakımından ise, yerine getiremeyiş sebebi başta olmak üzere, durumu değerlendirilip cezanın bir kısmının infaz edilmemesine, hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine ilişkin yeni bir hüküm kurulabilir.
+Somut olayda, denetim süresi içerisinde kasten yeni bir suç işlediği anlaşılan sanık hakkındaki hükmün CMK'nın 231/11. maddesi uyarınca ilk şekliyle aynen açıklanması gerekirken; açıklanan hükümde, hırsızlık suçundan hükmolunan hapis cezasının TCK'nın 50. maddesi gereğince adli para cezasına çevrilmesi ve işyeri dokunulmazlığının ihlali suçundan hükmolunan hapis cezasının ertelenmesi karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+İşyeri dokunulmazlığının ihlali suçu ile ilgili olarak, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA, 28.03.2016 gününde oybirliğiyle karar verildi.
