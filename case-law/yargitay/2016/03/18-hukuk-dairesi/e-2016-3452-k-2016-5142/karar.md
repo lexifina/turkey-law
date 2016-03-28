@@ -1,0 +1,14 @@
+18. Hukuk Dairesi 2016/3452 E. , 2016/5142 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, ... İli ... İlçesi ... Mahallesi 101 ada 4 ve 5 parsel sayılı taşınmazların kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesi taraf vekillerince, incelemenin duruşmalı olarak yapılması ise davalılar vekili tarafından yasal süresi içinde verilen temyiz dilekçeleri ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan 16.06.2015 gününde temyiz edenlerden davalılar vekili Av..... ile davacı vekili Av.... geldiler. Gelen vekillerin sözlü açıklamaları dinlendikten sonra dosya eksiklik nedeniyle mahkemesine geri çevrilmiş, bu kez iade edilmekle dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Mahkemece yapılan araştırma ve inceleme ile alınan bilirkişi raporu hükme yeterli değildir.
+Şöyle ki;
+Dosya içerisinde bulunan ve Dairenin geri çevirme kararlarıyla dosyaya getirtilen ... ...'nın 22.07.2015 tarihli yazılarından dava konusu taşınmazların değerlendirme tarihi (dava tarihi) itibariyle planlı saha içerisinde olmadığı, yerleşim yerine 6 km mesafede olduğu belediye hizmetlerinden kısmen yararlandıkları anlaşılmaktadır. Bakanlar Kurulunun Yargıtay'ca da kısmen benimsenen 28.02.1983 gün ve 1983/6122 sayılı Kararı uyarınca, imar planında yer almayan bir taşınmazın arsa sayılabilmesi için belediye veya mücavir alan sınırları içinde olmakla beraber, belediye hizmetlerinden (belediyece meskûn olduğu için veya meskûn hale getirileceği için sunulan yol, su, elektrik, ulaşım, çöp toplama, kanalizasyon, aydınlatma vd.) yararlanan ve meskûn yerler arasında yer alması gerekir. Dava konusu taşınmazlarıın, Bakanlar Kurulu Kararının 1. maddesi (b) bendinde de belirtildiği gibi imar planı içerisinde bulunmadığı, fiilen meskûn alanda kaldığı belirtilmişse de alt yapı hizmetlerinin tamamından faydalanmadığı anlaşıldığından "arsa" niteliğinde kabullerine olanak yoktur.
+Yukarıda açıklanan nedenlerle taşınmazların arazi olarak değerlendirilmesi gerekirken arsa niteliğine göre değerlendirme yapılarak buna göre bedel belirlenmiş olması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, Yargıtay duruşmasında vekille temsil edilen davacı yararına takdir edilen 1.350,00 TL vekalet ücretinin davalıdan alınarak davacı tarafa verilmesine, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, işbu kararın tebliğinden itibaren onbeş gün içinde karar düzeltme yolu açık olmak üzere 28.03.2016 gününde oybirliğiyle karar verildi.
