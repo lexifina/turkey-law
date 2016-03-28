@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2015/7348 E. , 2016/5616 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş,dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-Oluşa ve dosya içeriğine göre sanıkların 23.05.2011, 11.06.2011 , 14.06.2011 ve 16.06.2011 tarihlerinde katılan kuruma ait kabloları çaldıkları ve bu eylemleriyle ilgili iddianamenin 24.08.2011 tarihinde düzenlenmiş olması nedeniyle sanıkların eylemleri arasında hukuki bir kesintinin bulunmadığının anlaşılması karşısında ,sanıkların eylemlerinin TCK’nın 43. maddesinde düzenlenen zincirleme şekilde hırsızlık suçunu oluşturduğu gözetilmeden yazılı şekilde ayrı ayrı mahkumiyet hükmü kurulmak suretiyle fazla cezaya hükmolunması,
+2-Kabule göre de;
+a)-Cezası ertelenen sanık ... hakkında denetim süresi belirlenirken, TCK'nın 51/3. maddesi uyarınca bu sürenin alt sınırının mahkum olunan ceza süresinden az olamayacağının gözetilmemesi,
+b)-Hırsızlık suçundan hükmolunan 1 yıl 8 ay hapis cezası ile 1 yıl 11 ay 10 gün hapis cezası ertelenen sanık ... hakkında, belirlenen cezanın uzun süreli olması nedeniyle TCK'nın 53. maddesinin 1. fıkrasındaki hak yoksunluklarının uygulanması hususunda bir karar verilmesi gerektiğinin gözetilmemesi,
+c)-Sanık ... ile ilgili olarak,mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbirinin ne şekilde uygulanacağı, süresi ve bu hususta karar verecek merci 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Kanun'un 108. maddesinde düzenlenmiş olup, aynı maddenin 5. fıkrası ile tekerrür dolayısıyla belirlenen denetim süresinde koşullu salıvermeye ilişkin hükümlerin uygulanacağı belirtilmiştir. Bu nedenlerle denetimli serbestlik tedbirinin süresinin infaz aşamasında 5275 sayılı Kanun hükümleri uyarınca belirlenmesinin gerektiği gözetilerek 5237 sayılı TCK'nın 58. maddesinin 7. fıkrası gereğince hükümlü hakkında mükerrilere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağının belirtilmesiyle yetinilmesi gerekirken infazı kısıtlar biçimde bir yıl süreyle denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+d)-CMK'nın 324/4. maddesi uyarınca Devlete ait yargılama giderlerinin 21/07/1953 tarihli ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutarlardan (20 TL dahil) az olması halinde, bu giderin Devlet Hazinesine yüklenmesine karar verilmesi gerekirken, 6,05 TL tutarındaki yargılama giderinin sanıklardan tahsiline karar verilmesi,
+Bozmayı gerektirmiş, sanıklar müdafiilerinin ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepden dolayı istem gibi BOZULMASINA, 28/03/2016 gününde oybirliğiyle karar verildi.
