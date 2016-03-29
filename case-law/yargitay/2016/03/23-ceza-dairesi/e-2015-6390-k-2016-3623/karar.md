@@ -1,0 +1,11 @@
+23. Ceza Dairesi 2015/6390 E. , 2016/3623 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Eczacı olarak görev yapan sanığın 2009 yılı Eylül, Ekim ve Kasım aylarında 45 adet sahte kupürün bulunduğu toplam 15 reçeteyi katılan kuruma fatura etmek suretiyle nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediği iddia olunan somut olayda;
+15 adet reçetede bulunan toplam 45 ilaca ait kupürün sahte olduğunun iddia edilmesi, ilaç firmalarının kupürlerin sahte olduğunu belirtmeleri, sanığın suça konu ilaçları ecza depolarından aldığını savunması karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından; adlarına reçete düzenlenen kişilerin duruşmaya davet edilerek reçete tarihi itibariyle ilgili hastaneye giderek muayene olup olmadıkları, yazılan ilaçları sanığa ait eczaneden alıp almadıklarının sorulması, bu hususta reçete sahiplerinin tanı ve tedavilerine ilişkin hastane kayıtları ile karşılaştırma yapılması, yine reçetede adı bulunan hekimlerin reçetenin kendileri tarafından düzenlenip düzenlenmediği, imzaların kendilerine ait olup olmadığı hususlarında beyanlarının alınması, sanığın ibraz ettiği faturaların asıllarının temin edilerek ilgili faturaların sahte kupüre ilişkin ilaçlara ait olup olmadığı hususunda bilirkişi raporu aldırılması, ilgili ilaç firmalarından getirtilecek orijinal kupürlerle suça konu kupürler üzerinde bilirkişi incelemesi yaptırılarak sahte olup olmadıklarının; sahte iseler iğfal kabiliyetlerinin bulunup bulunmadığı hususunda rapor aldırılması, suç tarihi itibariyle reçeteler üzerinde işlem yapan
+eczane çalışanlarının tespit edilerek beyanlarının alınması, gerekli görülmesi halinde bu kişiler yönünden de imza ve yazı incelemesi yaptırılması ve toplanan tüm delillerin sonucuna göre sanığın hukuki durumunun tayin ve takdirinin gerektiği gözetilmeden eksik incelemeyle yazılı şekilde beraat kararı verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 29/03/2016 tarihinde oybirliği ile karar verildi.
