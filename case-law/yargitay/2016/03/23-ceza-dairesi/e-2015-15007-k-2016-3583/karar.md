@@ -1,0 +1,11 @@
+23. Ceza Dairesi 2015/15007 E. , 2016/3583 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, trafik güvenliğini tehlikeye sokma
+HÜKÜM : TCK'nın 151/1, 62, 53/1, 58. maddeleri gereğince 3 ay 10 gün hapis cezası, TCK'nın 179/2, 62, 53/1, 58. maddeleri gereğince 1 ay 20 gün hapis cezası
+
+Dosya incelenerek gereği düşünüldü:
+Olay günü gece vakti sanığın kullandığı aracın plakasının olmadığını ve arka bagaj kapısının açık olduğunu gören polis ekibinin dur ihtarına uymadığı ve kaçmaya başladığı, yol kenarında park halinde duran şikayetçi ...'nın aracına çarparak zarar verdiği ve kaçmaya devam ettiği, aracın yoldan çıkıp lastiğinin patlaması üzerine yaya olarak kaçmak isteyen sanığın polis ekibinin havaya ateş etmesi ile yakalandığı anlaşıldığından mala zarar verme ve trafik güvenliğini tehlikeye sokma suçlarının oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 53/1. maddesinde düzenlenen hak yoksunluklarının, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararı doğrultusunda infaz aşamasında gözetilmesi mümkün görülmekle beraber, maddenin (b) fıkrasında yer alan “ve diğer siyasi hakları kullanmaktan” şeklindeki ibarenin Anayasa Mahkemesi tarafından iptal edilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, TCK'nın 53/1. maddesinin (b) bendinin uygulanmasına ilişkin hüküm fıkralarında yer alan “ve diğer siyasi hakları kullanmaktan” ibarelerinin tamamen çıkartılması, suretiyle sair yönleri usul ve kanuna uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 29/03/2016 tarihinde oybirliği ile karar verildi.
