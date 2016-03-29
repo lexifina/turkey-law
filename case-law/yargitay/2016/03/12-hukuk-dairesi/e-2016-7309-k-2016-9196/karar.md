@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/7309 E. , 2016/9196 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki üçüncü kişi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+İİK'nun 4. maddesinde düzenlenmiş olan icra mahkemeleri, icra ve iflas dairelerinin muamelelerine karşı yapılan şikayetlerle itirazları incelemekle görevlidir. İcra mahkemesi bu şikayet ve itirazlar dışında hacizde ve iflasta istihkak davalarına da bakar (İİK m. 97-99,228).
+
+Somut olayda, davacı ... icra mahkemesine başvurusunda, ....'nda bulunan maaş hesabının tamamının adı geçen bankaca kendi alacakları için bloke edilmesi nedeniyle, davacı hakkında başlatılmış olan ... İcra Müdürlüğü'nün 2014/1447 ve 2014/1473 Esas sayılı takip dosyalarına olan borcunu ödeyemediğini ileri sürerek, banka tarafından maaş hesabına konan blokenin kaldırılması ve blokeli olan 2.327,44 TL tutarındaki Nisan 2014 maaşının hesabına geçirilmesini talep etmiştir. Şikayet dilekçesinde davalı banka tarafından davacı hakkında yapılan bir takipten söz edilmeyip talep, haksız banka uygulamasının tespiti ve blokenin iptali davasına ilişkindir. Ortada bir icra takibi ve icra müdürlüğünce yapılmış bir haciz ya da icra takip işlemi bulunmadığından, icra mahkemesi görevsizdir. Bu iddia ancak, genel mahkemelerde açılacak bir davada ileri sürülebilir.
+O halde mahkemece istemin reddine karar verilmesi gerekirken kabulü ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Üçüncü kişinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 29.03.2016 gününde oybirliğiyle karar verildi.
