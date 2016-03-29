@@ -1,0 +1,14 @@
+18. Hukuk Dairesi 2015/9828 E. , 2016/5302 K.
+
+"İçtihat Metni"
+Davacılar ... vd. ile davalı ... aralarındaki ... ili ... İlçesi ... Köyü 3965 parsel sayılı taşınmazın kamulaştırmasız el koyma nedenine dayalı olarak bedelinin tahsili davasına dair ... Asliye Hukuk Mahkemesinden verilen 06.05.2014 günlü ve 2014/41-242 sayılı hükmün onanması hakkında Dairece verilen 15.01.2015 günlü ve 2014/21629-2015/485 sayılı ilama karşı davalı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davalı vekilinin karar düzeltme istemi üzerine yeniden yapılan incelenme sonucunda; kamulaştırmasız el koyma nedeniyle bedelinin ödenmesine karar verilen taşınmazın tapu kaydının iptali ile tescil ve terkinine ilişkin karar verilmemesi ve el koyma tarihinin 04/11/1983 den sonra olması nedeniyle nispi harç alınması gerekirken maktu harç alınması hususları dikkate alındığında hükmün onanmasının yerinde olmadığı anlaşıldığından davalı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 15/01/2015 gün ve 2014/21629 Esas, 2015/485 Karar sayılı onama kararının kaldırılmasına karar verildikten sonra dosyadaki tüm bilgi ve belgeler incelendi:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-16/05/1956 tarihli ve 1956/1-6 sayılı İBK uyarınca; taşınmazına fiilen el konulan malik, ilgili idareye karşı müdahalenin önlenmesi davası açabileceği gibi dilerse bu fiili durumu kabul ederek, mülkiyet hakkının idareye devrine karşılık taşınmaz bedelinin tahsilini de isteyebilir. Taşınmaz bedelinin dava edilmesi halinde zımnen mülkiyetin devri de kabul edilmiş sayılır. Mahkemece taşınmaza yol ve park olarak el konulması nedeniyle bedelinin tahsiline karar verildiğine göre, bedeline hükmedilen taşınmaz bölümleri hakkında tescil ve terkine ilişkin hüküm kurulmaması doğru görülmemiştir.
+2-Ayrıca 2942 sayılı Kamulaştırma Kanunu'nun 6487 sayılı Kanunla değiştirilen Geçici 6.maddesinin onikinci ve onüçüncü fıkraları 13.03.2015 tarihli Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 13.11.2014 tarih, 2013/95 Esas ve 2014/176 Karar sayılı kararıyla iptal edildiğinden; 04.11.1983 tarihinden sonra el konulan taşınmazlar yönünden, kamulaştırmasız el koyma nedeniyle açılan davalarda, mahkeme ve icra harçlarının nispi olarak uygulanması için de mahkeme kararının bozulması gerekmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz onama harcı ile karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 29.03.2016 gününde oybirliğiyle karar verildi.
