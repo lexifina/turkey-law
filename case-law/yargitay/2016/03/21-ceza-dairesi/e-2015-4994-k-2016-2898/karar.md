@@ -1,0 +1,7 @@
+21. Ceza Dairesi 2015/4994 E. , 2016/2898 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+7201 sayılı Tebligat Kanunu'nun 11. maddesi uyarınca, vekille takip edilen işlerde tebligatın vekile yapılması gerektiği cihetle, vekaletnameli avukatı ... tarafından savunulan sanık ... hakkındaki hükmün, Av. ...'a tebliğ edildiğine ilişkin tebligat parçasına dosya içerisinde rastlanılmadığından, varsa dosya içine konulması, yoksa ve vekalet ilişkisi devam ediyorsa, hükmün usulüne uygun olarak Av. ...'a tebliği ile buna ilişkin belge ve verilmesi halinde temyiz dilekçesinin de dosyaya eklenmesi, hükmün sanık müdafii tarafından temyizi halinde, sanık ... hakkındaki mahkumiyet hükmü ile ilgili olarak, hem sanık müdafiinin, hem de halihazırda katılan vekili tarafından zaten sanık ... hakkındaki mahkumiyet hükmü temyiz edilmiş olup, bu hususta ve hükmü bizzat temyiz etmiş olan sanık ...'in kendisi hakkındaki hükme yönelik olarak tebliğnamede görüş bulunmadığından, katılan vekilinin sanık ... hakkındaki sanık ...'in ise kendisi hakkındaki hükümlere yönelik temyizleri ile ilgili olarak ek tebliğname düzenlenmesi, sanık ...'e ilişkin hükmün sanık müdafii tarafından temyiz edilmemesi halinde ise, katılan vekilinin sanık ... hakkındaki mahkumiyet hükmüne yönelik temyizi ile ilgili olarak ek tebliğname düzenlendikten sonra iadesinin temini için, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.03.2016 gününde oybirliği ile karar verildi
