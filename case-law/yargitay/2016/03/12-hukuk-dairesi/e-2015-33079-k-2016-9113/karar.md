@@ -1,0 +1,21 @@
+12. Hukuk Dairesi 2015/33079 E. , 2016/9113 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, örnek 10 numaralı ödeme emrinin tebliği üzerine borçlu vekilinin icra mahkemesine yaptığı başvuruda, bonodaki imzanın borçlu şirket temsilcisine ait olmadığını ileri sürerek imzaya itirazda bulunduğu, mahkemece itirazın reddine karar verildiği görülmektedir.
+
+6098 Sayılı Türk Borçlar Kanunu'nun 504/3. maddesinde; "Vekil, özel olarak yetkili kılınmadıkça dava açamaz, sulh olamaz, hakeme başvuramaz, iflas, iflasın ertelenmesi ve konkordato talep edemez, kambiyo taahhüdünde bulunamaz, bağışlama yapamaz, kefil olamaz, taşınmazı devredemez ve bir hak ile sınırlandıramaz" hükmüne yer verilmiştir. Buna göre vekilin vekaletnamesinde kambiyo taahhüdünde bulunma yetkisi varsa asil adına kambiyo senedi düzenleyebilir.
+Ticaret şirketleri organları aracılığıyla idare ve temsil edildiğinden, ticari mümessil tayin etme yetkisi de organlarına aittir.
+Ticaret şirketlerinde idare ve temsil yetkisine sahip organlar, her ticaret şirketinin türüne göre değişiklik gösterir. Ancak şu hususu belirtmek gerekir ki, ticaret şirketlerinin tümünde ticari mümessil şirket ana sözleşmesiyle de tayin edilebilir.
+Mülga 6762 sayılı TTK 539/II (6102 sayılı TTK 616/1-b) ve 545. (6102 sayılı TTK 631/1) maddelerine göre, limitet şirketlerde, şirket sözleşmesinde aksine hüküm olmadıkça, ticari mümessil tayinine genel kurul yetkilidir. Buradan anlaşılacağı üzere, ticari mümessil doğrudan şirket sözleşmesiyle tayin edilebileceği gibi, şirket sözleşmesinde kararlaştırılması şartıyla bu yetkinin şirketi idare ve temsile yetkili müdürlere bırakılması da mümkündür.
+İşletme sahibinin, ticari mümessil dışında, duruma göre başka yardımcılardan da yararlanması mümkündür. Bu yardımcılardan, konumu ve yetkileri bakımından, ticari mümessile en çok benzeyeni ticari vekildir
+Ticari mümessillik gibi ticari vekalet de, BK’nun 32 vd. (TBK 40 vd.) maddelerinde düzenlenmiş temsilin ticari hayatın ihtiyaçlarına uydurulmuş bir türüdür. Dolayısıyla ticari vekalet, ticari mümessillik gibi tek taraflı hukuki işlemle verilen bir temsil yetkisini içerir.
+BK 453/lve II'ye göre, “Ticari vekil, ticari mümessil sıfatını haiz olmaksızın bir ticarethane veya fabrika veya ticari şekilde işletilen diğer bir müessese sahibi tarafından müessesenin bütün işleri veya muayyen bazı muameleleri için temsile memur edilen kimsedir.
+
+Bu salahiyet, müessesenin mutad olan muamelelerinin cümlesine şamildir. Şu kadar ki ticari vekil kendisine sarih mezuniyet verilmedikçe istikraz edemez ve kambiyo taahhütlerinde ve muhakeme ve murafaada bulunamaz.”
+Somut olayda, alacaklı vekilinin cevap dilekçesi ile imzanın borçlu şirket adına şirket yetkilisi olan ...'in babası olan ... tarafından atıldığını, borçlu şirket temsilcisinin, babası ...'e imza atma yetkisi verdiğini ileri sürdükleri görülmektedir. Mahkemece alınan bilirkişi raporunda imzanın şirket yetkilisi ...'e ait olmadığı tespit edilmiştir.
+Bonoyu şirket adına imzaladığı iddia edilen ...'in mahkemeye sunulan vekaletnamede, kambiyo taahhüdünde bulunma yetkisi yoktur. Limited şirketlerde, ticari mümessilin ortaklar kurulu kararıyla atanması zorunlu olup, şirket yetkilisi tarafından yetkilendirilen vekilin ticari vekil olarak kabulü gerekir. Vekaletnamede kambiyo taahüdünde bulunması için özel yetkisi olmalıdır.
+Bu nedenle vekaletnamesinde kambiyo taahhüdünde bulunma yetkisi olmayan ticari vekilin düzenlediği bonodan dolayı şirket sorumlu olmayacağından, mahkemece itirazın kabulü yerine reddine karar verilmesi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 29.03.2016 gününde oybirliğiyle karar verildi.
