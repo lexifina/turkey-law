@@ -1,0 +1,12 @@
+15. Hukuk Dairesi 2015/5669 E. , 2016/1978 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı bozmaya uyularak verilen hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan iş bedeli alacağının tahsili için yapılan icra takibine itirazın iptâli, takibin devamı ve icra inkâr tazminatı istemine ilişkin olup, mahkemece davanın kısmen kabulüne dair verilen karar, davalı vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara ve mahkemece uyulan bozma kararı gereğince inceleme yapılarak hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve bozmanın şümulü dışında kalarak kesinleşen cihetlere ait temyiz itirazlarının incelenmesi artık mümkün olmamasına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2- Davalı vekili Av.... tarafından 24.02.2012 tarihinde seri no:...., sıra no: .., özel no:.... sayılı tahsilat makbuzu ile 750,00 TL bilirkişi ücreti yatırıldığı ve yargılamada kullanıldığı sabit olmasına rağmen söz konusu miktarın yargılama giderleri hesabında yer almaması doğru olmamıştır. Kararın bu nedenle bozulması gerekirse de, yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün 6100 sayılı HMK'nın geçici 3. maddesinin yollamasıyla uygulanması gereken mülga 1086 sayılı HUMK'nın 438/VII. maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2. bent uyarınca kabulüyle kararın 3 nolu bendinin 6. satırında başlayan "Davalı tarafından sarfedilen 649,82 TL keşif, 6,40 TL müzekkere, 25,85 TL temyiz posta masrafı olmak üzere toplam 682,07 TL yargılama giderinin, haklı çıkma oranına göre 398,78 TL' si" cümlesinin karardan çıkarılarak yerine "Davalı tarafından sarfedilen 750,00 TL bilirkişi ücreti, 649,82 TL keşif, 6,40 TL müzekkere, 25,85 TL temyiz posta masrafı olmak üzere toplam 1.432,07 TL yargılama giderinin, haklı çıkma oranına göre 837,28 TL' si" cümlesinin yazılmasına, kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 29.03.2016 gününde oybirliğiyle karar verildi.
