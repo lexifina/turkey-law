@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/6156 E. , 2016/9127 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 24/11/2015 tarih, 2015/18201 Esas - 2015/29219 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+
+Alacaklı tarafından borçlu aleyhine genel haciz yolu ile ilamsız takip başlatıldığı, borçlunun usulsüz tebligat şikayetiyle icra mahkemesine başvurduğu, mahkemece tebliğ işleminin usulüne uygun olduğu gerekçesiyle şikayetin reddine karar verildiği anlaşılmıştır.
+Ödeme emri tebliğ işleminin usulsüzlüğü iddiasının yasal dayanağı İİK'nun 16. maddesi olup, bu yöndeki şikayetin, aynı maddenin 1. fıkrası uyarınca usulsüz tebliğ işleminin öğrenildiği tarihten itibaren 7 günlük süre içinde yapılması zorunludur.
+Somut olayda, borçlu vekili 07.04.2015 tarihli şikayet dilekçesinde ödeme emri tebliğ işleminden 25.03.2015 tarihinde haberdar olduğunu bildirdiğine göre, usulsüz tebligat şikayetini de bu tarihten itibaren en geç 7 gün içinde icra mahkemesinde ileri sürmesi gerekmektedir.
+Bu durumda, borçlunun bildirdiği öğrenme tarihine göre, 07/04/2015 tarihinde icra mahkemesine yaptığı başvuru, İİK'nun 16/1. maddesinde öngörülen yasal yedi günlük süreden sonra olup, mahkemece, şikayetin süre aşımı nedeniyle reddine karar verilmesi gerekirken, işin esası incelenerek istemin reddi kararı isabetsiz olup mahkeme kararının bu nedenle bozulması gerekir ise de anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından sonucu doğru kararın bu gerekçe ile onanması yoluna gidilmesi gerekirken Dairemizce maddi hataya dayalı olarak doğrudan onandığı anlaşılmakla mahkeme kararının yukarıda yazılı gerekçe ile onanmasına karar vermek gerekmiştir.
+SONUÇ : Borçlunun karar düzeltme isteminin kısmen kabulü ile Dairemizin 24.11.2015 tarih ve 2015/ 18201 E., 2015/ 29219 K. sayılı ilamının kaldırılmasına, sonucu doğru mahkeme kararının yukarıdaki yazılı gerekçe ile İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), 29/03/2016 gününde oybirliğiyle karar verildi.
