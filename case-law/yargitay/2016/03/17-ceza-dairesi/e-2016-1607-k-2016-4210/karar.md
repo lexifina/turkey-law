@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2016/1607 E. , 2016/4210 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+I-Sanık hakkında konut dokunulmazlığını ihlal suçundan kurulan hükmün temyiz incelemesinde;
+Müştekilerin soruşturma aşamasında dinlenmelerinde, ikamet ettikleri dairenin işyeri olarak kullandıkları odasının penceresinden kaçmaya çalışırken yakaladıkları sanığın üstünden, kendilerine ait bulunan ve içinde 25,00 TL bozuk para bulunan poşeti ele geçirdikleri, ancak bunun dışında 600,00 TL para, çay ve helva gibi malzemelerinin de çalındığı, ilk yakaladıklarında sanığın, yanında 2 kişi daha olduğunu söylediği yolunda beyanda bulundukları, sanığın ise atılı eylemi tek başına gerçekleştirdiği ve 25,00 TL'nin kendisine ait olduğu yolunda savunma geliştirdiğinin anlaşılması karşısında, sanığı tanımayan ve iftira atmaları için haklı bir nedenleri olmayan müştekilerin beyanlarına itibar edilmesi gerektiği değerlendirilmekle, sanık hakkında atılı suçtan kurulan hükümde TCK'nın 119/1-c maddesinin uygulanması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamış; 5237 sayılı TCK'nın 53. maddesinin uygulanması sırasında aynı maddenin birinci, ikinci ve dördüncü fıkralarındaki bazı sözcüklerin iptaline ilişkin Anayasa Mahkemesi'nin 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayınlanarak yürürlüğe giren 08.10.2015 gün, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, anılan Kanun maddesinin 1. fıkrasındaki ''hapis cezasına mahkumiyetin kanuni sonucu olarak'' hükmü gereğince infaz aşamasında gözetilmesi mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...'ın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükmün tebliğnameye aykırı olarak ONANMASINA,
+II-Sanık hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesine gelince;
+Sanığa atılı bulunan TCK'nın 142/2-h ve 143. maddelerinde öngörülen hürriyeti bağlayıcı cezanın alt sınırının 5 yıldan fazla hapis cezasını gerektirmesi karşısında, 5271 sayılı CMK'nın 150/3. maddesi uyarınca isteminin bulunup bulunmadığına bakılmaksızın sanığa zorunlu müdafii atanması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 29.3.2016 gününde oybirliğiyle karar verildi.
