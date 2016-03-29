@@ -1,0 +1,12 @@
+14. Hukuk Dairesi 2014/16787 E. , 2016/3738 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 15.08.2014 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 21.08.2014 günlü hükmün Yargıtayca incelenmesi taraf vekillerince istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, tapu iptal ve tescil isteğine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, taraf vekilleri temyiz etmiştir.
+1-Mahkeme kararı ve dayandığı gerekçeler, yapılan yargılamaya, toplanan delillere ve dosya içeriğine uygun olduğunun anlaşılmasına göre davalı vekilinin tüm temyiz itirazlarının reddi gerekmiştir.
+2-Davacı vekilinin temyiz itirazlarına gelince; dava, davalı tarafından ön inceleme duruşmasında zabıt imzalanmadan kabul edildiğine göre kendisini vekil ile temsil ettiren davacı yararına hüküm tarihinde yürürlükte bulunan A.A.Ü.T. uyarınca vekalet ücretine hükmedilmesi ve yargılama giderlerinin de davalıya yüklenmesi gerekirken, davalı yararına vekalet ücretine hükmedilmesi ve yargılama giderlerinin de davacı üzerinde bırakılması doğru görülmemiş ise de bu husus kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK'nın 438/7 maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzelterek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenlerle davalı vekilinin tüm temyiz itrazlarının reddine, (2) no'lu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hüküm sonucunun 3. bendinin "Alınması gereken harç peşin alındığından yeniden alınmasına yer olmadığına" şeklinde, 4. bendinin "Davacı tarafından yatırılan 25,20 TL peşin harç, 4 adet tebligat gideri 36,00 TL olmak üzere toplam 61,20 TL'nin davalıdan alınarak davacıya verilmesine, gider avansından arta kalan miktarın talep halinde davacıya iadesine" şeklinde, 5. bendinin ''Kendisini vekille temsil ettiren davacı yararına karar tarihinde yürürlükte bulunan A.A.Ü.T. uyarınca verilmesi gereken 500,00 TL vekalet ücretinin davalıdan tahsili ile davacıya verilmesine" şeklinde değiştirilmesine, hükmün DÜZELTİLMİŞ ve değiştirilmiş bu şekli ile ONANMASINA, peşin yatırılan harcın istek halinde davacı tarafa iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 29.03.2016 tarihinde oybirliği ile karar verildi.
