@@ -1,0 +1,4 @@
+1. Ceza Dairesi 2016/1833 E. , 2016/1596 K.
+
+"İçtihat Metni"Kanun yararına bozmaya konu edilen uyuşmazlığın kapsamının, "213 sayılı Vergi Usul Kanununun 359/1-b maddesi uyarınca açılmış ve durmasına karar verilmiş davada, vergi dairesi başkanlığı denetim grup müdür vekilinin vergi dairesi başkanı adına imzaladığı suç ihbar yazısının 213 sayılı Kanunun 359. maddesine göre alınmış komisyon mütalaası yerine geçip geçmeyeceği" hususuna ilişkin olduğu anlaşılmakla;
+Yargıtay Büyük Genel Kurulu’nun kararları ile Yargıtay Kanununun 6545 sayılı Kanunun 31. maddesiyle değişik 14. maddesi uyarınca; sanık hakkında yapılan yargılama ilgili olarak inceleme görevi, Yargıtay Yüksek 11. Ceza Dairesinin görevine girdiğinden, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Yargıtay 11. Ceza Dairesine GÖNDERİLMESİNE, 29/03/2016 gününde oybirliğiyle karar verildi.
