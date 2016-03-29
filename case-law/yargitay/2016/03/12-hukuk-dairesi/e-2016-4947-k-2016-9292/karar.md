@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/4947 E. , 2016/9292 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 07/12/2015 tarih, 2015/20739 Esas - 2015/30554 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+
+Sair karar düzeltme nedenleri yerinde değil ise de;
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte, borçlunun, dayanak senedin teminat senedi olduğunu iddia ederek takibin iptalini talep ettiği, mahkemece itirazın kabulü ile takibin iptaline karar verildiği görülmüştür.
+Borçlunun, takip dayanağı bononun teminat senedi olarak verildiğine ilişkin iddiası, İİK'nun l69. maddesi kapsamında borca itiraz niteliğinde olup, bu iddianın kabulü halinde aynı Kanun'un 169/a-5. maddesi gereğince takibin durdurulmasına karar verilmesi yerine takibin iptali yönünde hüküm tesisi isabetsiz olup, mahkeme kararının bu nedenle bozulması gerekir ise de, yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekirken, Dairemizce doğrudan onandığı anlaşılmakla, alacaklının karar düzeltme isteminin kısmen kabulüne karar vermek gerekmiştir.
+SONUÇ : Alacaklının karar düzeltme isteminin kısmen kabulü ile Dairemizin 07/12/2015 tarih ve 2015/20739 Esas - 2015/30554 Karar sayılı onama ilâmının kaldırılmasına, ... İcra Hukuk Mahkemesi'nin 07/04/2015 tarih ve 2014/1235 E- 2015/318 K. sayılı kararının hüküm bölümünün ikinci paragrafında yer alan “takibin iptaline” sözcüklerinin karar metninden çıkartılmasına, yerine “takibin durdurulmasına” sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), 29/03/2016 gününde oybirliğiyle karar verildi.
