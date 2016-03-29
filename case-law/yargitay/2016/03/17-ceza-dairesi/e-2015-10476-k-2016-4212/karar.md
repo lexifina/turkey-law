@@ -1,0 +1,24 @@
+17. Ceza Dairesi 2015/10476 E. , 2016/4212 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığını ihlal,
+mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+I-Sanık hakkında konut dokunulmazlığını ihlal suçundan kurulan hükmün temyiz incelemesinde;
+Sanık hakkında atılı suçtan hüküm kurulurken TCK'nın 116/1. maddesi uyarınca 6 ay olarak belirlenen temel cezadan aynı Yasa'nın 119/1-c maddesi uyarınca ceza arttırımına gidildiği sırada 12 ay yerine 1 yıl hapis cezasına hükmedilmiş ise de, devamında tatbik edilen aynı Yasa'nın 62. maddesine göre netice cezanın 10 ay hapis cezası şeklinde doğru olarak belirlenmesi karşısında bu husus bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...'ın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+II-Sanık hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; atılı suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Sanığın tekerrüre esas alınan ... Asliye Ceza Mahkemesi'nin 2009/581 Esas, 2009/592 Karar sayılı ilamı ile verilen 2.000,00 TL adli para cezasına ilişkin ilamın 11.12.2009 olan karar tarihi itibariyle kesin nitelikte olup bu ilam yönünden tekerrür hükümlerinin uygulanamayacağı, sanığın adli sicil kaydında tekerrüre esas başkaca da ilamının bulunmadığının gözetilmemesi,
+2-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından tekerrür hükümleri ile ilgili bölümün tamamen çıkarılmasına; T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hüküm fıkrasından çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" cümlelerinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+III-Sanık hakkında mala zarar verme suçundan kurulan hükmün temyiz incelemesine gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; atılı suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Sanığın tekerrüre esas alınan ... Asliye Ceza Mahkemesi'nin 2009/581 Esas, 2009/592 Karar sayılı ilamı ile verilen 2.000,00 TL adli para cezasına ilişkin ilamın 11.12.2009 olan karar tarihi itibariyle kesin nitelikte olup bu ilam yönünden tekerrür hükümlerinin uygulanamayacağı, sanığın adli sicil kaydında tekerrüre esas başkaca da ilamının bulunmadığının gözetilmemesi,
+2-(1) numaralı bozma sebebi dikkate alındığında, sanık hakkında atılı suçtan hüküm kurulurken, sanığın tekerrüre esas sabıkasının bulunması nedeniyle kanuni tanımda yer alan seçimlik cezalardan, zorunlu olarak hapis cezasının tercih edilmesine ilişkin yasal olmayan gerekçe ile yazılı şekilde karar verilmesi,
+3-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye kısmen uygun BOZULMASINA, 29.03.2016 gününde oybirliğiyle karar verildi.
