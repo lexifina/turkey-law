@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2016/6193 E. , 2016/9176 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 24/11/2015 tarih, 2015/20866-29331 sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+Alacaklı tarafından başlatılan kambiyo senetlerine mahsus haciz yolu ile takipte borçlunun meskeniyet şikayeti ile icra mahkemesine başvurduğu, mahkemece, şikayete konu taşınmaz üzerinde .... lehine 29.08.2012 tarihinde tesis edilen ipoteğin halen devam etmesi nedeniyle istemin reddine karar verildiği, kararın borçlu tarafça temyizi üzerine Dairemizce borçluya 103 davet kağıdının 26/02/2015 tarihinde tebliğ edildiği, 31/03/2015 tarihinde yapılan şikayetin süresinde olmadığı, şikayetin süre aşımı nedeniyle reddine karar verilmesi gerektiği belirtilerek sonuçta istem reddedildiğinden sonucu doğru kararın onanmasına karar verildiği görülmüştür.
+
+İcra dosyasının incelenmesinden borçlu asile 26/02/2015 tarihinde tebliğ edilen 103 davet kağıdına karşı borçlunun şikayeti üzerine .... İcra Hukuk Mahkemesi' nin 04/03/2015 tarih, 2015/ 215 E. 252 K. sayılı kararı ile borçlunun vekili olduğundan asile yapılan tebligatın geçersiz olduğu gerekçesiyle iptaline karar verildiği, mahkemenin bu iptal kararı sonrasında 103 davet kağıdının borçlunun vekiline 30/03/2015 tarihinde tebliğ edildiği, buna göre 31/03/2015 tarihinde yapılan meskeniyet şikayetinin süresinde olduğu anlaşılmıştır.
+
+Bu durumda, borçlunun 3. kişi şirket lehine taşınmaz üzerinde 29/08/2012 tarihinde ipotek tesis ettirdiği ve ipotek borcunun halen devam ettiği anlaşılmakla mahkemenin bu gerekçe ile şikayeti ret kararı doğru olup mahkeme kararının doğrudan onanmasına karar verilmesi gerekirken Dairemizce maddi yanılgıya dayalı olarak sonucu doğru kararın onandığı anlaşılmakla borçlunun karar düzeltme isteminin kısmen kabulü ile mahkeme kararının doğrudan onanmasına karar vermek gerekmiştir.
+SONUÇ : Borçlunun karar düzeltme isteminin kısmen kabulü ile Dairemizin 24.11.2015 tarih ve 2015/ 20866 Esas – 2015/ 29331 Karar sayılı ilamının kaldırılmasına, mahkeme kararının yukarıda açıklanan nedenlerle İİK.'nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), 29.03.2016 gününde oybirliğiyle karar verildi.
