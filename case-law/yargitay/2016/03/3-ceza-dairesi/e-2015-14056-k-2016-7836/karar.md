@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2015/14056 E. , 2016/7836 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Beraat, mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanık ... hakkında, katılana karşı kasten yaralama suçundan kurulan beraat hükmüne yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2) Sanık ... hakkında, katılana karşı kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik sanığın, katılan vekilinin ve üst Cumhuriyet savcısının temyiz itirazlarının incelenmesinde;
+a) Katılanın yaralanmasına ilişkin, ... Hastanesi tarafından düzenlenen kesin raporun, denetime imkan verecek açıklıkta ve hükme esas alınacak yeterlilikte bulunmadığı gözetilmeden, katılanın geçici ve kesin raporları ile yaralanmasına ilişkin tüm tıbbi evrakları en yakın Adli Tıp Kurumuna gönderilmek suretiyle 5237 sayılı TCK'nin 86. ve 87. maddelerinde belirlenen ölçütlere göre rapor alınması gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması,
+b) Kabule göre de; sanığın eylemi neticesinde, katılanın hayati tehlike geçirecek ve vücudunda kemik kırığına neden olacak şekilde yaralandığı olayda, fikri içtima kuralları gereğince sanık hakkında hüküm kurulurken yalnızca TCK'nin 87/1-d maddesi gereğince artırım yapılması gerektiği, birden fazla nitelikli halin birlikte gerçekleşmesinin temel cezanın belirlenmesi sırasında dikkate alınabileceği gözetilmeden, TCK'nin 87/3. maddesi gereğince ayrıca artırım yapılması suretiyle sanık hakkında fazla ceza tayini,
+c) Sanığın adli sicil kaydında yer alan ve tekerrüre esas olduğu kabul edilen ...Asliye Ceza Mahkemesi'nin 11.10.2011 tarih, 2011/40 Esas - 2011/363 Karar sayılı ilamı ile TCK'nin 151/1, 52/2 maddeleri gereğince doğrudan hükmolunan 2.400 TL adli para cezasının, CMUK'un 305/1. maddesi gereğince kesin nitelikte olduğu ve aynı maddenin son fıkrası uyarınca tekerrüre esas alınamayacağı ve sanığın adli sicil kaydına konu diğer ilamların da tekerrüre esas olmadığı gözetilmeksizin, mükerrir kabul edilerek sanık hakkında TCK'nin 58. maddesinin uygulanması,
+d) Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın, katılan vekilinin ve üst Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden 5320 sayılı Yasa'nın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, 29.03.2016 gününde oybirliğiyle karar verildi.
