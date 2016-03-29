@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2015/16190 E. , 2016/3645 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki davada, Germencik İcra ve Karşıyaka 2. İcra Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, icra memur muamelesini şikayete ilişkindir.
+Germencik İcra Mahkemesince, esas icra dosyasının ... İcra Müdürlüğüne ait olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+Karşıyaka 2. İcra Mahkemesince ise şikayet olunan kararı veren icra dairesinin, ... İcra Dairesi olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+İİK'nın 4. maddesi gereğince, takip hangi icra dairesinden başlamış ise bu takiple ilgili itiraz ve şikiyatler, takibin yapıldığı yer icra müdürlüğünün bağlı olduğu icra mahkemesinde çözümlenir. Bu husus, kamu düzenine ilişkin kesin yetki niteliğindedir. Kanunî koşulların oluşması halinde, İİK'nın 79 ve 360. maddeleri yetki ile ilgili istisnaları düzenler.
+İİK'nın 79. maddesi gereğince haczolunacak malların başka bir yerde bulunması halinde icra dairesi, malların bulunduğu yer icra dairesine talimat yazarak haczin yapılmasını ister. Bu halde, hacizle ilgili şikayetler, kendisine talimat yazılan icra dairesinin bağlı bulunduğu icra mahkemesince çözümlenir. Anılan husus, kesin yetki kuralı olup mahkemece re'sen uygulanmalıdır. Ancak, talimat yazısı, borçluya ait menkul ve gayrimenkul mallar ile 3. kişilerdeki hak ve alacakların haczi yönünde ve genel nitelikli olmayıp da belli bir malın haczini isteyen "nokta haczi" biçiminde yazılmış ise, bu halde anılan hacizle ilgili şikayet talimatı yazan icra dairesinin bağlı olduğu icra mahkemesince incelenir. Bir başka deyişle, böyle hallerde İİK'nın 79. maddesi hükmü uygulanamaz.
+Somut olayda; davacı vekilinin, davacıya ait taşınmazın ihale ile satıldığı ancak taşınmazın alıcı adına tescil edilmediği, bu nedenle müvekkili tarafından taşınmazın alıcısı adına tesciline karar verilmesinin icra müdürlüğünden talep edildiği, talebin ... İcra Müdürlüğünce rededildiğini ileri sürerek ret kararının iptali ve şikayetlerinin kabulünü talep ettiği anlaşılmıştır.
+Dosya kapsamından, alacaklı tarafından ... İcra Müdürlüğünün ... sayılı dosyası ile borçlu davalılara karşı takip yapıldığı, davalılara ait taşınmazın haczi ve satışı amacıyla ... İcra Dairesine talimat yazıldığı, ... sayılı talimat dosyasında taşınmazın satışı sonucunda tescil işleminin yapılması için davacı ...'in talebinin ... İcra Müdürlüğü tarafından reddedildiği, davacı tarafından bu icra memur muamelesine karşı şikayette bulunulduğu anlaşıldığından, uyuşmazlığın ... İcra Mahkemesince görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince Germencik İcra Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 29/03/2016 gününde oy birliğiyle karar verildi.
