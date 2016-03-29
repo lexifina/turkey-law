@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2015/4046 E. , 2016/1559 K.
+
+"İçtihat Metni"MAHKEMESİ :. Ağır Ceza Mahkemesi (CMK 250. Madde ile görevli)
+SUÇ : Suç işlemek amacıyla örgüt kurma ve üye olma
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık . suç işlemek amacıyla örgüt kurma; sanıklar .,.,.,.,., suç işlemek amacıyla kurulan örgüte üye olma suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezaları azaltıcı sebeplerin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş,incelenen dosyaya göre bozmaya uyularak verilen hükümlerde düzeltme nedenleri dışında bir isabetsizlik görülmediğinden,sanıklar .,., müdafiilerinin bir sebebe dayanmayan,sanık . müdafiinin hükmün usul ve yasaya aykırı olduğuna, vesaireye; sanık . müdafiinin sübuta, lehe hükümlerin uygulanması gerektiğine, vesaireye; sanık . müdafiinin sübuta, vesaireye; sanık .müdafiinin delillerin hatalı değerlendirildiğine, sübuta, suç unsarlarının oluşmadığına, silahlı örgüt kabul edilemeyeceğine, vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri dikkate alındığında, mahkemenin bu madde ile yaptığı uygulamalar yasaya aykırı ise de, CMUK'nun 322. maddesi gereğince bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkralarında yer alan 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümlerin “Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek, 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine” şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 29/03/2016 gününde oybirliği ile karar verildi.
