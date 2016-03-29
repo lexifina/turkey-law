@@ -1,0 +1,11 @@
+18. Hukuk Dairesi 2015/21330 E. , 2016/5280 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davaname ile, davalı derneğin 15.10.2012 tarihli genel kurul kararının iptali talep edilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm asli müdahil vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve yasaya uygun olan hükmün ONANMASINA, işbu kararın tebliğinden itibaren onbeş gün içinde karar düzeltme yolu açık olmak üzere 29.03.2016 gününde oybirliğiyle karar verildi.
