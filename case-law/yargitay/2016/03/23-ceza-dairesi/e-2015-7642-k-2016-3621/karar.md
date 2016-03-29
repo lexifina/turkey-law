@@ -1,0 +1,14 @@
+23. Ceza Dairesi 2015/7642 E. , 2016/3621 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : 1- TCK'nın 204/1, 62/1, 53/1, CMK'nın 231/5 maddelerine göre 1 yıl 8 ay hapis cezası, hak yoksunluğu, hükmün açıklanmasının geri bırakılmasına
+2- TCK'nın 158/1-f, son, 62/1, 53/1 maddelerine göre 2 yıl 6 ay hapis, 15.500 TL adli para cezası, hak yoksunluğu, hükmün açıklanmasının geri bırakılmasına yer olmadığına, emanete kayıtlı çekin dosyada saklanmasına
+
+Dosya incelenerek gereği düşünüldü;
+Sanık ...'ın yanında temyize gelmeyen diğer sanık ile birlikte ellerinde bulunan sahte çeki, temyize gelmeyen sanığın cirolayarak sanık ...'ın ise ismini ve telefon numarasını yazıp imzasını atmadan katılanla yapmış oldukları ticari iş kapsamında katılana vererek karşılığında mal aldıkları, bu şekilde resmi belgede sahtecilik, nitelikli dolandırıcılık suçlarını işlediği iddia olunan olayda;
+1-Sanık hakkında resmi belgede sahtecilik suçundan verilen hükmün açıklanmasının geri bırakılması kararına yönelik temyiz incelemesinde;
+5271 sayılı CMK'nın 231. maddesine göre verilen ve davayı sonuçlandırıcı nitelikte olmayan "hükmün açıklanmasının geri bırakılmasına" ilişkin karara karşı aynı kanunun 231/12. maddesine göre itiraz yolu açık olup temyiz olanağı bulunmadığından 5271 sayılı CMK'un 264. maddesi uyarınca kabul edilebilir bir başvuruda kanun yolunda merciin belirlenmesinde yanılma, başvuran sanığın haklarını ortadan kaldırmayacağından temyiz dilekçesinin itiraz dilekçesi olarak kabulü ile görevli ve yetkili ilk derece mahkemesince itiraz konusunda inceleme yapılması için, dosyanın incelenmeksizin iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE,
+2-Sanık hakkında nitelikli dolandırıcılık suçundan kurulan mahkumiyet hükmüne yönelik temyiz incelemesinde;
+5237 Sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f), (j) ve (k) bentlerinde belirtilen nitelikli hallerde suçtan elde edilen haksız menfaati belli ise; TCK'nın 52. madde hükmü de gözetilmek sureti ile haksız menfaatin iki katından az olmayacak şekilde temel adli para cezası aynı Kanun'un 61. maddesi uyarınca gün olarak belirlenerek artırım ve indirimler gün üzerinden yapıldıktan sonra, ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı 52/2. madde hükmü gereğince 20-100 TL arasında takdir edilecek miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerekirken doğrudan elde edilen haksız menfaatin iki katı esas alınmak suretiyle uygulama yapılması sonuç ceza değişmediğinden bozma nedeni yapılmamış olup,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın ve müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 29/03/2016 tarihinde oybirliği ile karar verildi.
