@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2015/3276 E. , 2016/1608 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli öldürme, kasten öldürme
+HÜKÜM : Sanık ... hakkında;
+Ölen ...'e yönelik eylemi nedeniyle, TCK.nun 81/1, 62/1, 53/1.maddeleri uyarınca 25 yıl hapis cezası, Ölen ...'ye yönelik eylemi nedeniyle, TCK.nun 82/1-d, 62/1, 53/1.maddeleri uyarınca müebbet hapis cezası,
+Sanık ... hakkında: Ölen ...'e yönelik eylemi nedeniyle, TCK.nun 81/1, 62/1, 53/1.maddeleri uyarınca 25 yıl hapis cezası, Ölen ...'ye yönelik eylemi nedeniyle, TCK.nun 81/1, 62/1, 53/1.maddeleri uyarınca 25 yıl hapis cezası,
+
+Duruşmalı inceleme talebinde bulunan sanıklar ... müdafiinin, duruşmaya gelmediğinden, dosya üzerinden yapılan temyiz incelemesinde;
+Toplanan deliller karar yerinde incelenip, sanık ...'ın kardeşi maktül ...'ye yönelik nitelikli öldürme, sanıklar ...'in maktül ...'e yönelik kasten öldürme, sanık ...'in maktül ...'ye yönelik kasten öldürme suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdiri indirim sebebi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanıklar müdafiilerinin sübuta, haksız tahrik indirimi uygulanması gerektiğine yönelen, katılan ... vekilinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında, mahkemenin sanıklar hakkında bu maddeyle yaptığı uygulamaların kanuna aykırı olduğu anlaşılmakta ise de; Bu husus yeniden yargılamayı gerektirmediğinden, 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkralarında yer alan 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümlerin, “Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine” şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN ve re'sen de temyize tabi olan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, sanık ... hakkında tayin olunan ceza miktarı ile tutuklu kaldığı süre dikkate alınarak sanığın tahliye talebinin reddine, 30/03/2016 gününde oybirliği ile karar verildi.
