@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/22025 E. , 2016/2926 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+"Resmi belgede sahtecilik" ile "karşılıksız çek keşide etmek" suçlarının birbirlerinden ayrı ve bağımsız suçlar olduğu, karar tarihinde yürürlükte bulunan 5271 sayılı CMK'nun 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiilden ibaret olup, bunun dışına çıkılarak dava konusu edilmeyen eylem esas alınarak hüküm kurulamayacağı cihetle; ... Cumhuriyet Başsavcılığının 18.01.2010 tarihli iddianamesi ile kamu davasının “karşılıksız çek düzenlemek” suçundan açıldığı, ... Sulh Ceza Mahkemesi eylemin nitelikli dolandırıcılık suçu olduğu gerekçesi ile 13.12.2011 tarihinde görevsizlik kararı ile dosyayı ... Ağır Ceza Mahkemesine gönderdiği, bu mahkeme de eylemin 5237 sayılı TCK'nın 204/1. maddesinde düzenlenen resmi belgede sahtecilik suçunu oluşturduğundan bahisle dosyayı ... Asliye Ceza Mahkemesine gönderdiği, mahkemece 25.04.2013 tarihli incelemeye konu karar ile sanığın eylemi resmi belgede sahtecilik kabul edilerek mahkumiyet hükmü tesis edildiği anlaşılmakla; iddianamede anlatılan eylem karşılıksız çek keşide etme suçu olup, bu suç resmi belgede sahtecilik suçuna dönüşmeyeceği gözetilmeden, iddianame dışına çıkılarak dava konusu yapılmayan “resmi belgede sahtecilik” suçundan hüküm kurmak suretiyle 5271 sayılı CMK’nun 225. maddesine aykırı davranılması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 30.03.2016 gününde oybirliğiyle karar verildi.
