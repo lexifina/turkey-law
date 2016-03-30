@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/2032 E. , 2016/9454 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İİK'nun 134/8. maddesinde; "İhalenin feshini şikayet yolu ile talep eden ilgili, vaki yolsuzluk neticesinde kendi menfaatlerinin muhtel olduğunu ispata mecburdur" düzenlemesi yer almaktadır.
+Somut olayda, feshi istenilen ihaleye konu ... plaka sayılı 30.000 TL muhammen bedelli aracın 32.500 TL'ye satıldığı ve dolayısıyla satış bedelinin, taşınırın muhammen bedelinin üzerinde olduğu anlaşılmaktadır. Dolayısıyla zarar unsuru gerçekleşmemiş olup, borçlunun ihalenin feshini istemekte hukuki yararı yoktur. Mahkemece istemin bu nedenle reddi yerine işin esasının incelenerek sonuca gidilmesi yerinde değil ise de, sonuçta istem reddedildiğinden mahkeme kararı sonuç itibariyle doğrudur.
+Ancak bu durumda İİK'nun 134/2. maddesi uyarınca işin esasına girilmemiş olacağından borçlu aleyhine para cezasına hükmedilmesi doğru değil ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Borçlunun temyiz itirazlarının kısmen kabulü ile .... İcra Hukuk Mahkemesi'nin 07/04/2015 tarih ve 2014/620 E. - 2015/222 K. sayılı kararının para cezasıyla ilgili 2. fıkrasından "Davacının İİK'nun 134. maddesi gereğince ihale bedelinin %10'u oranında hesaplanan 3.300,00 TL para cezası ile cezalandırılmasına" ilişkin kısmının karar metninden çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 30/03/2016 gününde oybirliğiyle karar verildi.
