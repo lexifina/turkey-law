@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2016/6856 E. , 2016/9466 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+İcra mahkemesi kararının borçlu vekiline 18.05.2015 tarihinde tebliğ edildiği, borçlu vekilinin ise 28.05.2015 tarihinde temyiz harcı yatırmak suretiyle icra mahkemesi kararını temyiz ettiği ve temyizin İİK. nun 363.maddede öngörülen yasal sürede olduğu anlaşılmakla, temyiz dilekçesinin reddine dair ... İcra Hukuk Mahkemesi'nin 10/09/2015 tarihli ek kararın oybirliğiyle kaldırılmasına karar verildikten sonra mahkemenin aynı sayılı 07.05.2015 tarihli asıl kararına yönelik temyiz isteminin incelenmesine geçildi:
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 29,20 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 30.03.2016 gününde oybirliğiyle karar verildi.
