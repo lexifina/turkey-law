@@ -1,0 +1,8 @@
+22. Ceza Dairesi 2015/14182 E. , 2016/4916 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, kararın nitelik, cezanın türü, süresi ve suç tarihine göre dosya görüşüldü:
+Talimat mahkemesi aracılığıyla kovuşturma aşamasında müşteki adına duruşma gün ve saatini bildirir şekilde çıkarılan davetiyenin adreste tanınmadığı, adresin yetersiz olduğu gerekçesi ile iadesi üzerine mahkemece başkaca bir işlem yapılmadan yokluğunda hüküm kurulan müştekiye gerekçeli kararın soruşturma aşamasında şikayet dilekçesinde bildirdiği adresine tebliğe çıkarıldığı ve 17.07.2010 tarihinde adresin boş olup tanınmadığından bahisle tebligatın iade edildiği, müştekinin mernis adresine gerekçeli karar tebliğine ilişkin başkaca bir işlem yapılmadığı, sanık müdafii tarafından temyiz dilekçesi verilmesinden sonra müştekinin soruşturma aşamasında şikayet dilekçesinde bildirdiği adresine çıkarılan temyiz dilekçesini içerir tebligatın 17.09.2010 tarihinde müşteki ile birlikte çalıştığını beyan eden Zeylan Yılmazer'e tebliğ edildiğinin anlaşılması karşısında; yokluğunda kurulan hükme ilişkin gerekçeli karar tebliğinin yapılmaması sebebiyle duruşmadan haberdar olmayan müştekiye hükmü temyiz etme yetkisi olduğu, nereye, nasıl ve ne şekilde başvurabileceği ve temyiz süresi de gösterilmek suretiyle, açıklamalı davetiye ile gerekçeli kararın müştekiye mernis adresine usulüne uygun şekilde tebliğ edilerek tebellüğ belgesinin ve vermesi halinde temyiz dilekçesi de eklendikten sonra Dairemize gönderilmesinin sağlanması amacıyla dosyanın mahalline iadesinin temini için Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 30/03/2016 tarihinde oybirliğiyle karar verildi.
