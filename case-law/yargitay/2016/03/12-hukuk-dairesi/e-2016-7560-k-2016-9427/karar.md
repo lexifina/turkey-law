@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2016/7560 E. , 2016/9427 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takibe karşı borçlunun, icra müdürlüğünün yetkisine itiraz ederek icra mahkemesine başvurduğu, mahkemece, yetki itirazının kabulüne karar verildiği, kısa kararda vekalet ücreti yönünden hüküm kurulmadığı, gerekçeli kararda ise, yine vekalet ücretine ilişkin bir hüküm bulunmadığı anlaşılmaktadır.
+Borçlu şirketin vekalet ücretine yönelik temyiz istemi, mahkemece tefhim tarihi nazara alınarak süresinde olmadığı gerekçesiyle reddedilmiştir.
+HGK'nun 24.06.2006 tarih ve 2006/21-198 E.-2006/249 K. sayılı ilamında; "Mahkeme kararına karşı yapılan davacı temyizi kısa kararın tefhiminden itibaren süresi içinde yapılmamış ise de, kısa kararın, HUMK'nun 388. maddesinde belirtilen hususların hepsini kapsamadığı görülmektedir. Bu nedenle mahkemece tesis edilen temyiz dilekçesinin reddine dair kararın kaldırılması gerekmiştir" şeklinde karar verildiği görülmektedir.
+Somut olayda, borçlu vekiline gerekçeli karar 04/01/2016 tarihinde tebliğ edilmiştir. Lehine vekalet ücretine hükmedilmediğini gerekçeli kararın tebliği ile öğrendiğinden borçlu vekilinin vekalet ücretine yönelik 08/01/2016 tarihli temyizinin süresinde olduğu anlaşılmakla, mahkemenin, 13/01/2016 tarih ve 2015/ 374 E.-651 K. sayılı temyiz dilekçesinin süre aşımı bakımından reddine ilişkin kararının oybirliğiyle kaldırılmasına karar verildikten sonra, borçlunun temyiz itirazlarının incelemesine geçildi:
+Temyiz dilekçesi içeriğine, İİK.nun 4949 Sayılı Kanunla değiştirilen 363/1. maddesinin son cümlesindeki kesinlik sınırının aynı kanunun ek 1. maddesinin 1.fıkrası uyarınca 01.01.2015 tarihinden itibaren artırılan miktarı dikkate alındığında uyuşmazlık konusu değerin 5.980,00 TL.yi geçmediği anlaşıldığından mahkeme kararının temyiz kabiliyeti yoktur.
+Temyiz dilekçesinin (REDDİNE), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 30.03.2016 gününde oybirliğiyle karar verildi.
