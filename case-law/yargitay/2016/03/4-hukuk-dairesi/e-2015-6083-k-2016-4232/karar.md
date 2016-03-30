@@ -1,0 +1,22 @@
+4. Hukuk Dairesi 2015/6083 E. , 2016/4232 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 31/03/2014 gününde verilen dilekçe ile kişilik haklarının ihlaline dayalı manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 21/10/2014 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, kişilik haklarının ihlali nedeniyle manevi tazminat istemine ilişkindir.
+Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Davacı vekili, müvekkilinin halen Tunceli Milletvekili olarak TBMM'de görev yaptığını, davalının 04/06/2013 tarihinde ... isimli bir kanalda katıldığı programda müvekkiline yönelik hakaret içeren ifadeler kullandığını, kullanılan ifadelerin davacının kişilik haklarını ihlal eder nitelikte olduğunu belirterek manevi tazminata karar verilmesini istemiştir.
+Davalı vekili ise; davaya konu sözlerin A.İ.H.S.'nin 10. maddesinde düzenlenen ifade özgürlüğü kapsamında kaldığını belirterek davanın reddi gerektiğini savunmuştur.
+Mahkemece; davalının davacıyı kastederek söylediği bir kısım ifadelerin kişilik haklarını ihlal ettiği gerekçesiyle manevi tazminat isteminin kısmen kabulüne karar verilmiştir.
+Dava konusu TV programı içeriği bir bütün olarak incelendiğinde; her iki tarafın da milletvekili oldukları, programda söylenen sözlerin genel olarak siyasi eleştiri niteliğinde olduğu, davaya konu ifadelerin davacıya yönelik ağır eleştiriler içerse de davacıyı aşağılama ve küçültme kastıyla söylenmediği, ifade özgürlüğü kapsamında kaldığı, eleştiri sınırlarının aşılmadığı anlaşılmaktadır. Bu durumda, mahkemece açıklanan olgular gözetilerek, istemin reddi gerekirken, yerinde olmayan yazılı gerekçe ile davalının manevi tazminat ile sorumlu tutulmuş olması doğru görülmemiş ve kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre davalının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 30/03/2016 gününde oyçokluğuyla karar verildi.
+KARŞI OY YAZISI
+
+Dava, yayın yoluyla kişilik hakkının zedelenmesine dayalı manevi tazminat istemine ilişkindir. Mahkemece, talebin bir bölümünün kabulüne karar verilmiş; davalı vekili tarafından temyiz edilen hüküm, Dairemiz çoğunluğu tarafından, sözlerin eleştiri sınırlarını aşmadığı, davcının kişilik haklarına saldırı oluşturmadığı bildirilerek reddedilmek üzere bozulmuştur.
+Çoğunluk ile aramdaki uyuşmazlık, davalının anlatımında geçen ifadelerin davacının kişilik hakkını zedeleyip zedelemiyeceği, saldırı vardır dediğimiz takdirde, 6098 sayılı Türk Borçlar Kanunu'nun 58. maddesinin 2. Fıkrasında öngörüldüğü gibi, tazminatın ödenmesi yerine diğer bir giderim biçimi kararlaştırılıp kararlaştırılamıyacağı, diğer bir ifadeyle, saldırıyı kınayan bir karar verilmesinin olaya daha uygun düşüp düşmeyeceği noktasında toplanmaktadır.
+Davacı, 02/06/2013 tarihinde twitter adlı sosyal paylaşım sitesindeki yazılarında dönemin Başbakanına karşı hakaretamiz ve kişilik hakkına saldırı mahiyetinde ifadeler kullanmıştır. Davalı da 04/06/2013 günü ... deki 1'e bir isimli programda, davacının twitlerine cevaben, davacının kişilik hakkına saldırı teşkil eden beyanlarda bulunmuştur. Bu durumda, hakim kişilik hakkı zedelenen davacının, manevi kişilik değerlerinde sebep olduğu eksilmeyi gözönünde tutarak en uygun düşecek gidirim biçimine karar vermelidir. Somut olayımızda da, davacının iki gün önce attığı twitlerle bu konuşmaya sebebiyet verdiği anlaşıldığından, bir miktar para tazminatı ödenmesi yerine, saldırıyı kınayan bir karar vermekle yetinmelidir.
+Tüm bu nedenlerle; mahkeme kararının bahsettiğim gerekçelerle bozulması gerektiğini düşündüğümden, Dairemiz çoğunluğunun davanın tümden reddi gerektiğine dair bozma kararına katılmıyorum. 30/03/2016
+
+KARŞI OY YAZISI
+
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün onanması görüşünde olduğumdan sayın çoğunluğun bozma kararına katılmıyorum. 30/03/2016
