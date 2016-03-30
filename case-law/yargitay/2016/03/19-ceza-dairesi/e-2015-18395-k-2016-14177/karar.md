@@ -1,0 +1,14 @@
+19. Ceza Dairesi 2015/18395 E. , 2016/14177 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 2499 Sayılı Kanuna Aykırılık
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1- Sanıklar ... ve ... hakkında ''bilgiye dayalı manipülasyon'' suçundan kurulan hükümlere yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+Eyleme ve yükletilen suça yönelik katılan vekilinin temyiz nedenleri yerinde görülmediğinden tebliğnameye uygun olarak TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKÜMLERİN ONANMASINA,
+2- Sanık ... hakkında ''işleme dayalı manipülasyon'' suçundan kurulan hükme yönelik O Yer Cumhuriyet Savcısı ile katılan vekilinin temyiz itirazlarına gelince;
+Sanığın, haklarında hükmün açıklanmasının geri bırakılmasına karar verilen diğer sanıklar ..., ..., ..., ..., ... ve ... ile birlikte İMKB'de işlem gören... Meyve ve Gıda San. A.Ş. hisse senedinde gerçekleştirdikleri manipülatif işlemlerle yapay fiyat ve piyasa oluşumuna neden olduğunun iddia edildiği olayda; 31.10.2007 tarihli SPK Denetleme Raporuna göre işlem yasaklısı sanığın anılan şirketin yönetim kurulu başkan yardımcısı, diğer sanıklardan ... ve ...'ın yönetim kurulu üyesi olup ..., ... ve ...'ın ... grubu şirketlerinde çalıştıkları, yine ...'ın şirket genel müdürü ...'ın oğlu olduğu, alım satım işlemlerinin yapıldığı ... ve ...'a ait iş yatırım hesaplarının müşteri temsilcisi ...'un 09.03.2007 ve 08.10.2007 tarihli beyanlarında hesapların sanık tarafından açıldığını belirttiği, ... ve ...'a ait hesaplardaki adres bilgilerinin ... grubu şirketlerine ait olduğu, yatırımcı grubu adına açılmış hesaplardan gerçekleştirilen işlemlerin finansmanının ... Ankara Ticari şubesi nezdinde diğer sanıklar adına açılmış hesaplara nakit olarak yatırılan tutarlarla sağlandığı ve kasa hareketlerinin incelenmesi sonucunda finansmanın aralarında ... Meyve ve Gıda San. A.Ş.'nin de bulunduğu ... Grubu şirketlerinden sağlandığının anlaşıldığı, soruşturma ve yargılama sırasında aldırılan 25.06.2008 ve 06.03.2014 tarihli bilirkişi raporlara göre sanığın TCK'nın 37/1. maddesi kapsamında diğer sanıkların eylemlerinden sorumlu olduğu gözetilerek atılı suçtan mahkumiyetine karar verilmesi gerekirken yazılı şekilde karar verilmesi,
+Kanuna aykırı ve katılan vekili ile O Yer Cumhuriyet Savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye uygun olarak HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 30.03.2016 tarihinde oybirliğiyle karar verildi.
