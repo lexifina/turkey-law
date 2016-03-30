@@ -1,0 +1,13 @@
+21. Ceza Dairesi 2016/2399 E. , 2016/2984 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+I- Sanık hakkında resmi belgede sahtecilik suçundan verilen hükme yönelik incelemede;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddiyle;
+T.C. Anayasa Mahkemesi'nin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olması,
+Bozmayı gerekirmiş olup, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından TCK'nun 53. maddesinin uygulanmasına ilişkin tüm kısımların çıkarılması ile yerine “TCK'nun 53. maddesinin Anayasa Mahkemesinin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına” ibaresi eklenmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün kısmen istem gibi DÜZELTİLEREK ONANMASINA,
+II- Sanık hakkında dolandırıcılık suçundan verilen hükme yönelik incelemede;
+1- Sanığın, suça konu senette adını borçlu hanesine yazdığı müşteki ...'e karşı dolandırıcılığı oluşturan herhangi bir eyleminin bulunmadığı, suça konu senedi ciro ederek mağdur ...'ye vermekten ibaret eyleminde ise, Yargıtay Ceza Genel Kurulunun 03.03.1998 gün, 8/69 sayılı kararı ile buna uyumlu Daire kararlarında da açıklandığı üzere, önceden doğan bir borç veya önceden doğan bir zarar nedeniyle sonradan senet düzenlenip verilmesi halinde, borç daha önce oluştuğundan senet ile arasında nedensellik bağı bulunmayacağı, zarar veya borç kandırıcı nitelikteki davranışlar sonucu doğmayacağından dolandırıcılık suçunun unsurlarının oluşmayacağı cihetle; mağdur ... Kenderci'nin duruşmaya çağrılarak suça konu senedin borcun doğumundan önce mi yoksa sonraki bir zamanda önceden doğan borç nedeniyle mi verildiği konusunda beyanı alınıp varsa bu konudaki deliller de araştırılıp sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Yasa'nın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 30.03.2016 gününde oybirliğiyle karar verildi.
