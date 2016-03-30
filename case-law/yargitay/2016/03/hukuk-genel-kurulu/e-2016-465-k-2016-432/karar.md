@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2016/465 E. , 2016/432 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki “tazminat” davasından dolayı verilen kararın bozulması üzerine direnme yoluyla; Ankara 1. Asliye Ticaret Mahkemesinden verilen 14.11.2013 gün ve 2013/369 Esas 2013/723 Karar sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 16.09.2015 gün ve 2014/11-2057 Esas 2015/1767 Karar sayılı ilamın, karar düzeltilmesi yoluyla incelenmesi davalılardan ... vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen ilam ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Temyiz ilamında yer alan açıklamalara göre 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 261.00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine; 30.03.2016 gününde oyçokluğu ile karar verildi.
