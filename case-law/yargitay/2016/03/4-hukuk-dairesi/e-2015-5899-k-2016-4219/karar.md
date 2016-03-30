@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2015/5899 E. , 2016/4219 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 13/02/2014 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 25/11/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+6098 sayılı .. 74. maddesi uyarınca hukuk hakimi, ceza mahkemesi ilamının, maddi olguya ilişkin tespitleriyle bağlıdır. Dosya kapsamından, dava konusu uyuşmazlıklardan kişilerin huzur ve sukununu bozmaktan dolayı davalının sanık sıfatıyla .. 2013/397 esas, 2014/452 karar sayılı dosyasıyla yargılandığı ve mahkum olduğu ancak mahkumiyet kararının henüz kesinleşmediği anlaşılmıştır. Ceza davası sonucunun eldeki davayı etkilemesi söz konusudur. Açıklanan nedenle, ceza davasının sonucunun bekletici mesele yapılarak; sonucuna göre bir karar verilmesi gerekirken, eksik incelemeye dayalı olarak karar verilmesi doğru görülmemiş; hükmün, bu nedenle bozulması gerektirmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre davacının diğer temyiz itirazlarının incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 30/03/2016 gününde oybirliğiyle karar verildi.
