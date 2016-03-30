@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2015/7432 E. , 2016/3736 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+... ilçesi, ...Mah/Köyü, 557 parsel sayılı 9168,98 m² yüzölçümlü taşınmaz, 3402 sayılı Kanuna 5831 sayılı Kanunla eklenen Ek 4. maddesi gereğince yapılan kadastro çalışmalarında, ham toprak niteliğiyle Hazine adına tesbit edilmiştir.
+Davacı ... Yönetimi, dava konusu taşınmazın eylemli orman olduğu ve ...B parsel sınır noktalarının yanlış aplike edildiği iddiasıyla, tespitin iptali ile, taşınmazın beyanlar hanesindeki şerhlerin silinmesi, müdahalenin men'i ve taşınmazın orman niteliğiyle Hazine adına tescili istemiyle dava açmıştır.
+Mahkemece; davanın kabulüne, 557 sayılı parselin kadastro tespitinin iptaline, taşınmazın orman vasfıyla Hazine adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kullanım kadastrosuna itiraza ilişkindir.
+Yörede, 3116 sayılı Kanun uyarınca 1948 yılında kesinleşen orman kadastrosu ile 6831 sayılı Kanun hükümlerine göre yapılıp 05/06/1996 tarihinde ilân edilen orman kadastrosu ve ...B madde uygulaması ile 3402 sayılı Kanuna 5831 sayılı Kanunla eklenen Ek 4. maddesi gereğince yapılıp .../09/2012 - 30/.../2012 tarihleri arasında ilân edilen kullanım kadastro çalışması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman orman bilirkişi raporuna göre, mahkemece dava konusu taşınmazın eylemli orman olduğu belirlenerek tespitin iptali ve orman vasfıyla Hazine adına kayıt ve tescili yönünde kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak, davacı ... Yönetimi; çekişmeli taşınmazın beyanlar hanesindeki şerhlerinin silinmesini de istediği ve ormanların korunmasına ilişkin Anayasanın 169 ve 6831 sayılı Kanunun 93. maddeleri karşısında ormanlar üzerinde herhangi bir şerh konulamayacağı halde, mahkemece orman olduğu belirlenen bölümlerin tapu kaydı üzerindeki şerhlerin silinmesine karar verilmemiş olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür.Bu sebeple; hüküm fıkrasının bir numaralı bendinde yer alan “kayıt ve tesciline” ibaresinden sonra gelmek üzere “tapu kaydının beyanlar hanesindeki şerhlerin silinmesine” ibaresi yazılmak suretiyle hükmün düzeltilmesine ve hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK'nın 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA 30/03/2016 günü oy birliği ile karar verildi.
