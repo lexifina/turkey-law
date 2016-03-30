@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/25105 E. , 2016/9460 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklılar ..., ... ve ... tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İİK'nun 170/3.maddesine göre tetkik mercii aynı kanunun 68/a maddesine göre yapacağı inceleme sonunda inkar edilen imzanın borçluya ait olmadığı kanaatine varırsa, itirazın kabulü ile birlikte takibin durdurulmasına ve 4. fıkra uyarınca şartların oluşması halinde borçlu yararına tazminata ve para cezasına karar verir.
+Somut olayda, mahkemece borçlunun imzaya itirazı hakkında bilirkişi incelemesi yapılmaksızın ... Cumhuriyet Başsavcılığı'nın hazırlık soruşturması sırasında Adli Tıp Kurumu’ndan alınan 26.11.2013 tarihli rapora dayalı olarak itiraz kabul edildiğine göre alacaklı aleyhine tazminata hükmedilmesi isabetsiz olup, hükmün bu nedenlerle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Alacaklılar ..., ... ve ...'ın temyiz itirazlarının kısmen kabulü ile ... İcra Hukuk Mahkemesi'nin 14.01.2015 tarih ve 2012/44 E.-2015/1 K. sayılı kararının hüküm bölümünün tazminata ilişkin 2 no'lu bendinin karar metninden tamamen çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 30.03.2016 gününde oybirliğiyle karar verildi.
