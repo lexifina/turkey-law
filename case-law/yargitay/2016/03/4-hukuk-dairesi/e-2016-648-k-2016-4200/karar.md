@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2016/648 E. , 2016/4200 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı .. vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 20/04/2010 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 12/02/2014 günlü kararın Yargıtay’ca incelenmesi bir kısım davalılar tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davalıların diğer temyiz itirazlarına gelince;
+Dava, haksız eylem nedeniyle uğranılan maddi zararın giderilmesi istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalılardan ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... tarafından temyiz edilmiştir.
+Dosya kapsamına göre, dava konusu tazminat davalıların haksız eyleminden kaynaklanmakta olup, yasal faiz yürütülmesi gerekir. Mahkemece, bu husus gözetilmeksizin avans faizine hükmedilmesi doğru görülmemiştir. Ancak, bu yanılgının giderilmesi yeniden yargılama yapılmasını da gerektirmediğinden; kararın, HUMK’un 438/son maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasının birinci paragrafında yer alan "... Bankasınca kısa vadeli kredilere uygulanan değişir oranlarda avans" ifadesinin çıkarılarak yerine "yasal" ifadesinin yazılmasına, davalıların diğer temyiz itirazlarının (1) nolu bentte açıklanan nedenlerle reddi ile kararın temyiz eden davalılar ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... yararına düzeltilmiş bu biçiminin ONANMASINA ve temyiz eden davalılardan peşin alınan harcın istek halinde geri verilmesine 30/03/2016 gününde oybirliğiyle karar verildi.
