@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2016/4304 E. , 2016/2977 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 4926 sayılı Yasaya aykırılık
+HÜKÜM : Müsadere talebinin reddi
+
+Sanık hakkında resmi belgede sahtecilik suçundan açılan kamu davasında verilen zamanaşımından düşme kararının onanarak kesinleştiği ve bu hükmün temyize gelmediği, temyizin kapsamının ise, resmi belgede sahtecilik suçu ile ilgisi bulunmayan ancak soruşturma aşamasında kaçakçılık olayı ile ilgili olarak müsadere davasına konu olmak üzere evrakı tefrik edildikten sonra, ... Asliye Ceza Mahkemesinin 28.12.2006 tarih ve 2004/329 esas, 2006/840 karar sayılı dosyasında açılan müsadere davası sonucunda ele geçirilememiş olmasından dolayı talep reddedilip Yargıtay 7. Ceza Dairesinin 20.12.2010 gün ve 2008/5812 esas 2010/16987 sayılı onama kararının verildiği kaçakçılığa konu ve hakkında 22.12.1998 tarihli Tespit-Teslim ve Tesellüm tutanağı düzenlenmiş aracın Gümrük İdaresince yeniden müsadere talebi üzerine Gebze 1. Ağır Ceza Mahkemesinin 21.02.2013 gün ve 2013/96 D. İş sayılı ret kararı olduğu anlaşılmakla; hükmün konusuna, temyizin kapsamına göre Yargıtay Büyük Genel Kurulu'nun iş bölümüne ilişkin 24.01.2014 tarih ve 2014/1 sayılı kararı uyarınca temyiz inceleme görevinin Yüksek 7. Ceza Dairesine ait olduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, Dairemiz ile 7. Ceza Dairesi arasında doğan görev uyuşmazlığının giderilmesi için dosyanın Ceza Daireleri Başkanlar Kuruluna gönderilmesine, 31.03.2016 tarihinde oybirliğiyle karar verildi.
