@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2015/7633 E. , 2016/2989 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanmak
+HÜKÜM : Mahkumiyet
+
+1. Irak Ülkesi'ne götürmek üzere, ... -Oil petrol dolum tesislerinden teslim aldığı 27.500 kg motorinde, Habur Gümrük Sahasında yapılan tespite göre 630 kg eksiklik olduğu iddia edilen sanığın, yetkililerin isteği üzerine yükün bir başka araca aktarımı sırasında mazotun zayi olduğunu, ancak tutanağa zayi olan miktarın eksik olarak yansıtıldığını savunması, 04.10.2005 tarihli kaçak olay tespit ve zaptetme tutanağına göre aracın ... Gümrük Müdürlüğü'nden çıkışında, ... Oil Dolum tesisine ait 16.09.2005 tarih ve 37 sevk nolu kantar fişine göre brüt 42.360 kg; Habur Gümrüğüne gelişine müteakip ise 24.09.2005 gün ve 88522 tartım nolu kantar fişine göre 42.380 kg olarak tartıldığının; 30.09.2005 tarihli tutanağa göre de aktarımdan dolayı 100-150 lt zayinin bulunduğunun tespit edilmesi, alınan bilirkişi raporuna göre ise, araçta gizli bölme ve sızıntının tespit edilmediğinin anlaşılması karşısında, gerçeğin kuşkuya yer vermeyecek bir biçimde belirlenebilmesi için, aracın İskenderun ve Habur Gümrüklerinde tartımlarının birbirine çok yakın olmasına ve araçta zula ya da sızıntı olmamasına rağmen, 630 kg'lik bir eksikliğin ne surette gerçekleşmiş olabileceği ilgili gümrük müdürlüğünden açıklattırılarak, elde edilecek somut verilere göre hüküm kurulması gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+2. 5237 sayılı TCK’nun 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 31.03.2016 gününde oybirliğiyle karar verildi.
