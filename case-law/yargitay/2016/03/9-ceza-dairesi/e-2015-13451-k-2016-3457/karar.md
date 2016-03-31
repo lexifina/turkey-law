@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2015/13451 E. , 2016/3457 K.
+
+"İçtihat Metni"
+İNCELENEN KARARIN;
+Mahkemesi : . Sulh Ceza
+Suç : Kullanmak için uyuşturucu madde bulundurma
+
+Dosya incelenerek gereği düşünüldü:
+
+Hükmün infazı aşamasında; tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranılmaması nedeniyle verilen "hükmolunan cezanın infazına ilişkin" karar, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 98. maddesi uyarınca verilen bir karar niteliğinde olup; bu kararlara karşı aynı Kanunun 101/3. maddesi uyarınca itiraz yoluna başvurulmasının olanaklı olması nedeniyle 5271 sayılı CMK’nın 267 ve devamı maddeleri uyarınca hükümlünün isteğinin itiraz merciince incelenmek üzere dosyanın incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 31.03.2016 tarihinde oybirliğiyle karar verildi.
