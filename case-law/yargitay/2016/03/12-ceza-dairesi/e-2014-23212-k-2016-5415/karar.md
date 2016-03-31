@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2014/23212 E. , 2016/5415 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Karar Tarihi : 04/07/2013
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Söke Cumhuriyet Başsavcılığı'nın 21/04/2011 tarih ve 2011/738 Esas no'lu iddianamesi ile İzmir II Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 30/06/1993 tarih ve 3394 sayılı kararıyla tescilli kentsel sit alanı ve Milli Park sınırları içerisinde kalan parselde inşai ve fiziki müdahalede bulunduğundan bahisle, sanık ... hakkında 2863 ve 2873 sayılı Kanunlara aykırılık suçlarından dava açıldığı, hazine vekili tarafından Çevre ve Orman Bakanlığı İl Çevre ve Orman Müdürlüğü adına yalnızca 2873 sayılı Kanuna aykırılık suçundan davaya katılma talebinde bulunulup, bu talebe istinaden İl Çevre ve Orman Müdürlüğü'nün davaya katılmasına karar verildiği, mahkemece yapılan yargılama sonunda 2863 sayılı Kanuna aykırılık suçundan sanığın beraatine hükmedildiği, katılan vekilinin Kültür ve Turizm Bakanlığı adına anılan hükmü temyiz ettiği; hazine vekilinin, 2863 sayılı Kanuna aykırılık suçundan zarar gören Kültür ve Turizm Bakanlığı adına davaya katılma talebinde bulunması ve anılan kurumun katılan olarak kabulüne karar verilmesi gerektiği gözetilmeksizin, 2863 sayılı Kanuna aykırılık suçundan açılan kamu davasına katılma talebinde bulunmayan hazine vekilinin, 2873 sayılı Kanuna aykırılık suçuna yönelik davaya katılmasına karar verilmesinin, hükmü temyiz etme hak ve yetkisi vermeyeceği anlaşılmakla, katılan İl Çevre ve Orman Müdürlüğü vekilinin temyiz isteminin 1412 sayılı CMUK'un 317. maddesi uyarınca REDDİNE, 31/03/2016 tarihinde oybirliğiyle karar verildi.
