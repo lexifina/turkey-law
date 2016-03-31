@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2015/4653 E. , 2016/3754 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+... ilçesi, İstasyon mahallesi, 240 ada 57 parsel sayılı 6.864,00 m2 yüzölçümlü taşınmaz tarla vasfıyla ... adına tapuya tescil edilmiştir.
+Davacı vekili dava dilekçesi ile, dava konusu ... ilçesi, İstasyon mahallesi 240 ada 57 parsel sayılı taşınmazın tamamının...Kadastro Komisyon Başkanlığının 15/09/2008 tarih ve 724 sayılı yazısı ile ... sınırı içine alındığını, 6831 sayılı Kanun gereğince itiraz süresini kaçıranların 10 yıl içerisinde genel mahkemelerde dava açma hakkına sahip olduklarını, taşınmazın toprak yapısının ve bitki örtüsünün ... vasfında olmayıp tarla vasfında olduğunu, taşınmazın uzun yıllar tarla vasfıyla ve tapulu olarak müvekkili tarafından kullanıldığını beyan ederek, taşınmazın ... tahdit sınırlarının dışına çıkarılmasını ve tapu kütüğünden ... olduğuna dair şerhin kaldırılmasını talep ve dava etmiştir.
+Mahkemece yapılan yargılama sonucunda, davanın kabulü ile ... ilçesi, İstasyon Mah. 240 ada 57 parsel sayılı taşınmaza yönelik 59 nolu...Kadastro Komisyonu işleminin iptaline ve taşınmazın ... tahdit sınırları dışarısına çıkartılmasına, taşınmazın tapu hanesindeki beyanlar hanesine işlenen 15/09/2008 tarihli ''kısmen devlet ...ı sınırları içerisinde kalmaktadır'' şerhinin kaldırılmasına karar verilmiş, hüküm davalı ... Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre, dava on yıllık sürede açılan ... kadastrosuna itiraz davasıdır.
+Çekişmeli taşınmazın bulunduğu yerde ... kadastrosu 19.11.2007 tarihinde ilân edilmiş, genel arazi kadastrosu 05.03.1985 tarihinde kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman ... bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırma sonucunda çekişmeli taşınmazın ... sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 31/03/2016 gününde oy birliği ile karar verildi.
