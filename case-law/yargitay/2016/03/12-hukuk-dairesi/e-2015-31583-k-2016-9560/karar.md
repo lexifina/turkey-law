@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/31583 E. , 2016/9560 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+Dairemizin 13.04.2015 tarih ve 2014/34820 E.-2015/9454 K. sayılı ilamı ile; ... İcra Hukuk Mahkemesi'nin 16.06.2014 tarih ve 2014/635 E.- 2014/691 K. sayılı kararının, itiraz tarihinden sonra borcun ödenmiş olduğunun bildirilmesinin, borçlunun usulsüz tebligata ilişkin şikayetini ve borca itirazını konusuz bırakmayacağı gerekçesiyle bozulduğu, icra mahkemesince, bozma ilamına uyularak yapılan yargılama sonucunda, ödeme emrinin, borçlu şirkete, 7201 sayılı Tebligat Kanunu'nun 13. maddesi hükmüne uygun olarak tebliğ edildiği gerekçesiyle istemin reddine karar verildiği görülmektedir.
+Somut olayda, alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine özgü haciz yoluyla icra takibi yapıldığı, ödeme emrinin borçlu şirkete 29.05.2014 tarihinde tebliğ edildiği, borçlu şirketin ise, yasal süresi içerisinde 02.06.2014 tarihinde icra mahkemesine başvurduğu görülmektedir. Bu haliyle, borçlunun usulsüz tebligata ilişkin şikayetinin incelenmesinin sonuca etkisi bulunmadığı anlaşılmaktadır.
+O halde, mahkemece, borçlunun usulsüz tebligata ilişkin şikayeti dışında kalan borca itirazının incelenerek sonucuna göre karar verilmesi gerekirken, Yargıtay bozma ilamına uyulduğu halde, bozmanın gerekleri yerine getirilmeden sadece usulsüz tebligat şikayetinin irdelenerek yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz isteminin kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 31.03.2016 gününde oybirliğiyle karar verildi.
