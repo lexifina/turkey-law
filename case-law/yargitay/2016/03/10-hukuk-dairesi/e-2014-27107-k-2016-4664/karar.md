@@ -1,0 +1,17 @@
+10. Hukuk Dairesi 2014/27107 E. , 2016/4664 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Davacı, 01.06.2010-14.02.2012 ve 01.06.2013-dava tarihi arası dönemde Tarım Bağ-Kur sigortalılığının tespitini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, ilk dönemin kabulüne, ikinci dönemin ise reddine karar vermiştir.
+Hükmün, davacı ile davalı Kurum vekileri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre tarafların aşağıdaki bendin kapsamı dışındaki sair temyiz itirazlarının reddi gerekir.
+Mahkemenin, 01.06.2013-dava tarihi arası döneme ilişkin isteminin reddine dair hükmü eksik inceleme ve araştırmaya dayalıdır.
+01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nun 4/1-(b) bendinin 4.alt bendinde "tarımsal faaliyette bulunanların" bu Kanunun kısa ve uzun vadeli sigorta kolları uygulaması bakımından sigortalı sayılacakları açıklanmıştır.
+Kanun'un "Tanımlar" başlıklı 3.maddesinin 1.fıkrasının 19. bendine göre tarımsal faaliyet "Kendi mülkünde, ortaklık veya kiralamak suretiyle başkalarının mülkünde veya kamuya mahsus mahallerde; ekim, dikim, bakım, üretme, yetiştirme ve ıslah yoluyla yahut doğrudan doğruya tabiattan istifade etmek suretiyle bitki, orman, hayvan ve su ürünleri elde edilmesini ve/veya bu ürünlerin yetiştiricileri tarafından; muhafazasını, taşınmasını veya pazarlanmasını" ifade etmektedir.
+Kanun'un 7/b maddesine sigortalılık tarımda kendi adına ve hesabına bağımsız çalışanlar için tarımsal faaliyetlerinin kanunla kurulu ilgili meslek kuruluşlarınca veya kendilerince, bir yıl içinde bildirilmesi halinde kaydedildiği tarihten, bu süre içinde bildirilmemesi halinde ise bildirimin Kuruma yapıldığı tarihten itibaren başlar, tarımsal faaliyetlerinin sona erdiği veya 6 ncı maddenin birinci fıkrasının (ı) bendi kapsamına girdiği tarihten itibaren sona erer.
+Anılan Kanun'un 6/ı bendine göre "...tarımda kendi adına ve hesabına bağımsız çalışanlardan; tarımsal faaliyette bulunan ve yıllık tarımsal faaliyet gelirlerinden, bu faaliyete ilişkin masraflar düşüldükten sonra kalan tutarın aylık ortalamasının, bu Kanunda tanımlanan prime esas günlük kazanç alt sınırının otuz katından az olduğunu belgeleyenler ile 65 yaşını dolduranlardan talepte bulunanlar" Yasa'nın 4.maddesine göre sigortalı sayılmazlar.
+İnceleme konusu olayda; 12.05.2012 günlü sigortalılık muafiyet belgesinin varlığı nedeniyle davalı kurumca 14.02.2012 günlü Tarım sigortalılık tescili aynı tarih itibarıyla sonlandırılmış ise de, sigortalılık muafiyet belgeleri yıllık olup; reddine karar verilen 01.06.2013 - dava tarihi arası dönem için yukarıda belirtilen 5510 sayılı Yasanın 6 ıncı maddesinin birinci fıkrasının (ı) bendi uyarınca muafiyet durumu yeniden ve usulünce araştırılarak varılacak sonuca göre karar verilmesi gerekir.
+Yukarıda açıklanan maddi ve hukuki olgular göz önünde bulundurulmaksızın, eksik inceleme ve araştırmayla yazılı şekilde karar tesisi, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, taraf vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 31.03.2016 gününde oybirliğiyle karar verildi.
