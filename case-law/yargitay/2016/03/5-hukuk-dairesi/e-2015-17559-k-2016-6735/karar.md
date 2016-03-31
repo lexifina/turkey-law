@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2015/17559 E. , 2016/6735 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :zurumliyekukhkemesi
+TARİHİ :/05/2015
+NUMARASI :14/337-2015/402
+
+Taraflarasındaki50yılınunlağişik42yılımulaştırmanununun.ddesineyananmulaştırmadelininspitimulaştırılanşınmazınvacıareınascilivasındanlayıpılanrgılamanunda:vanınbulüneirrilenkarıdanyılarızılıkmünrgıtay'cacelenmesivacıarekilincerilenlekçeetenilmişmaklasyadakilgelerunupuşmazlıklaşıldıktannrareğirüşülüpşünüldü:
+
+4650yılınunlağişik42yılımulaştırmanunu'nun/3.ddesiarıncamulaştırmavalarındaydaşlarasındarunluvakadaşlığıktur.
+Kararrihinderürlüktelunan19yılınunlağişikMK’nun7.ddesiarınca,080,00-TL'denanşınırlacakvalarınaişkinkümlersindir.
+BudenlevacıarekilininmyizlekçesininDDİNE,/03/2016nündebirliğiylerarrildi.
