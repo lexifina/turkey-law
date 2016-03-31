@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/4362 E. , 2016/9533 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+Borçlu-müflis şirket ve ... tarafından, İİK'nun 134. maddesindeki nedenlere dayalı olarak yapılan taşınmaz ihalesinin feshi istemi ile icra mahkemesine başvurulduğu, mahkemece, ... İcra Mahkemesi'nin 2015/202 Esas sayılı dava dosyasında, aynı icra dosyasındaki satış yönünden ihalenin feshine karar verildiği gerekçesi ile bu dava yönünden de aynı kararın geçerli olduğundan bahisle hüküm kurulmasına yer olmadığına karar verildiği görülmektedir.
+
+Her dava ve şikayet, açıldığı tarihteki hukuki durum gözetilerek hükme bağlanır (28.11.1956 tarih, 15/15 sayılı İ.B.K. ve HGK'nun 17.03.1954 tarih, 3/40-49 sayılı kararları). Aynı ihale ile ilgili mahkemenin başka bir dosyasından açılan ihalenin feshi isteminin kabul edilmiş olması, mahkemece yukarıda adı geçen şikayetçilerin başvurusunun esasının incelemesine engel teşkil etmez. Çünkü her iki dosyanın şikayetçileri, ihalenin feshi sebepleri farklı olup, taraflar açısından ayrı ayrı hukuki sonuçlar doğuracaktır. Öte yandan, aynı ihaleye ilişkin olarak birden fazla ihalenin feshine ilişkin şikayette bulunulması halinde, mahkeme, birbirinden bağımsız olan bu talepleri ayrı ayrı incelemek zorundadır.
+O halde mahkemece, şikayetçilerin ihalenin feshi isteminin esası incelenerek oluşacak sonuca göre karar verilmesi gerekirken, başka dava dosyasında ihalenin feshine karar verildiği gerekçesiyle "hüküm kurulmasına yer olmadığına" yönelik hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre sair temyiz nedenlerinin bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 31.03.2016 gününde oybirliğiyle karar verildi.
