@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/4518 E. , 2016/5366 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/1, 62/1, 50/1-a, 52/2-4. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın idaresindeki araç ile gündüz vakti, meskun mahal, 7 metre genişliğindeki iki yönlü yolda sağ şeritte seyir halinde iken, sol taraftan kaplamaya giren 68 yaşındaki yayaya, sağ şeritte çarptığı, ... Eğitim ve Araştırma Hastanesi acil polikliniğine getirilen yaralının, sağ posterior kotlarda fraktür ve beyinde epidural kanama nedeni ile Cerrahi Yoğun Bakım Ünitesine yatırıldığı, hastane yoğun bakım servisinde 21.03.2013 tarihinde öldüğü olayda, ceset üzerinde ölü muayenesi yapılmayarak kesin ölüm nedeni tespit edilmemiş ise de; ölenin hasta öyküsünde, her ne kadar serebro vasküler (beyin damar tıkanıklığı) hastası, görme ve işitme kaybı şikayetleri hususları var ise de; olay nedeni ile hastanenin yoğun bakım ünitesine sağ ve sol temporal loblarda hematom nedeni ile yatırıldığı ve epidural hematom (beyin kanaması) nedeni ile tedavi devam ederken hastanede ölmesi şeklindeki tespitler karşısında, ölende var olan önceki hastalıklarının ölümün meydana gelmesinde etken olmadığı, ölümün trafik kazasından kaynaklandığı anlaşılmakla, kaza ile ölüm arasında illiyet bağı bulunup bulunmadığı hususunda Adli Tıp İhtisas Dairesinden sorularak sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği yönünde bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin eksik incelemeye ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 31.03. 2016 tarihinde oybirliğiyle karar verildi.
