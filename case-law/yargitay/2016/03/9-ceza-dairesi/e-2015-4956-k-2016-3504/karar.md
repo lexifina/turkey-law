@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2015/4956 E. , 2016/3504 K.
+
+"İçtihat Metni"Mahkemesi : Çocuk
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın yasal süreden sonra olan temyiz isteğinin CMUK'nın 317. maddesi gereğince REDDİNE, 31.03.2016 tarihinde oybirliğiyle karar verildi.
