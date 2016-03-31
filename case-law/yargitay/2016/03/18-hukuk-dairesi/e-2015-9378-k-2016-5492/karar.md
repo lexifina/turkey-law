@@ -1,0 +1,17 @@
+18. Hukuk Dairesi 2015/9378 E. , 2016/5492 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, ... İli ... İlçesi ... Mahallesi 4961 ada 1 parsel sayılı taşınmazın kamulaştırmasız el koyma nedenine dayalı olarak bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+1-Mahkemece yapılan araştırma ve inceleme ile alınan bilirkişi raporu hüküm kurmaya yeterli değildir.
+Şöyle ki;
+Kamulaştırmasız el atma davalarında da uygulanan Kamulaştırma Yasası'nın 11. maddenin (g) bendine göre; kamulaştırılacak taşınmazın arsa olarak kabulü halinde, kamulaştırma (değerlendirme) gününden önceki özel amacı olmayan emsallerin satış değerleri esas alınarak kamulaştırma bedeli tespit edilmelidir.
+Bu esaslara göre gerçekçi ve doğru sonuçlara ulaşılabilmesi için; emsal alınan taşınmazın satış tarihinin değerlendirme tarihinden önce ve değerlendirme tarihine yakın olması, dava konusu taşınmaza örnek teşkil edebilecek nitelikte, dava konusu taşınmaz ile aynı veya yakın semtlerde bulunması, topografik yapısı, manzarası, konumu, üzerinde yapılabilecek inşaat ve katlar için izin ve ruhsat sınırları, yüzölçümleri, imar uygulamasına konu edilmiş olup olmadıkları, sokak, cadde veya şehir alanlarına cepheleri ve mesafeleri gibi yönlerden benzer ya da yakın özelliklere sahip bulunması gereklidir.
+Dairemizce daha önce temyiz incelemesi yapılan ...Asliye Hukuk Mahkemesinin 2013/517E-2014/103K( Dairenin 2015/12054E-2015/12099K) sayılı dosyası içerisinde yer alan dava konusu taşınmazın imar durumu ile ilgili belgelerden; dava konusu taşınmazın dava tarihi itibariyle imar uygulaması görmüş ve %35 oranında düzenleme ortaklık payı kesilmiş imar parseli, emsal alınarak incelenen ... Mahallesi 6400 ada 176 taşınmazın ise kadastro parseli niteliğinde olduğu anlaşılmaktadır. ... gibi büyük şehirlerde yukarıda açıklanan bu özellikler itibarıyla dava konusu taşınmaza benzer nitelikte taşınmaz satışlarının bulunması mümkün olduğu halde, hükme esas alınan bilirkişi kurulu raporunda dava konusu taşınmaz ile yukarıda açıklanan özellikler itibarıyla benzer nitelikleri taşımayan 6400 ada 176 parselin somut emsal alınması ve böylece dava konusu taşınmazın belirlenen m² değerine %35 düzenleme ortaklık payı ilave edilmesi doğru görülmemiştir.
+2-Bundan ayrı olarak; 2942 sayılı Kamulaştırma Kanunu'nun 6487 Sayılı Kanunla değiştirilen Geçici 6. maddesinin onikinci ve onüçüncü fıkraları 13.03.2015 tarihli Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 13.11.2014 tarih, 2013/95 Esas ve 2014/176 Karar sayılı kararıyla iptal edildiğinden; 04.11.1983 tarihinden sonra el atılan taşınmazlar yönünden kamulaştırmasız el atma nedeniyle açılan davalarda, mahkeme ve icra harçları ile her türlü vekalet ücretinin nispi olarak uygulanması gerektiğindende kararın bozulması gerekmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, işbu kararın tebliğinden itibaren onbeş gün içinde karar düzeltme yolu açık olmak üzere 31.03.2016 gününde oybirliğiyle karar verildi.
