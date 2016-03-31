@@ -1,0 +1,10 @@
+18. Ceza Dairesi 2016/462 E. , 2016/6509 K.
+
+"İçtihat Metni" KARAR
+Yargıtay Cumhuriyet Başsavcılığının 11.02.2016 gün ve 15584 sayılı maddi hatanın düzeltilmesi istemli yazısında;
+“Yüksek Dairenizin 12.11.2015 gün ve 2015/18224 esas, 2015/10971 sayılı kararının incelenmesinde; sanık ... hakkındaki sonuç cezanın 2340 TL yerine 2390 TL olara belirtildiği görülmüştür. 5560 Sayılı Yasanın 29. maddesi ile eklenen, 5320 Sayılı Yasanın 8. maddesinin 1. fıkrasının 2. cümlesi uyarınca, Yüksek Dairenizin 2015/18224 Esas, 2015/10971 Karar sayılı ilamındaki yazıma ait maddi hatanın, sonuç cezanın 2390 TL yerine 2340 TL olarak değiştirilmek suretiyle düzeltilmesi arz ve talep olunur.” denilmektedir.
+Gereği görüşüldü;
+5320 sayılı Ceza Muhakemesi Kanunu’nun Yürürlük ve Uygulama Şekli Hakkında Kanun’un 8/1. maddesine 5560 sayılı Kanun ile eklenen son cümlesinde "Yargıtay ceza daireleri ile Ceza Genel Kurulu kararlarındaki yazıma ilişkin maddi hataların düzeltilmesi için Yargıtay Cumhuriyet Başsavcısı, ilgili ceza dairesi veya Ceza Genel Kuruluna başvurabilir." hükmü yer almaktadır.
+İncelenen somut olayda, Yargıtay Cumhuriyet Başsavcılığının 2013/340104 sayılı tebliğnamesiyle temyiz incelemesi için Dairemize gönderilen, Kayseri 1. Asliye Ceza Mahkemesinin 17.09.2013 gün ve 2008/656 esas, 2008/802 karar sayılı dosyasında, tebliğnamedeki istek yerinde görülerek, Dairemizin 12.11.2015 gün ve 2015/18224 esas, 2015/10971 sayılı kararı ile düzeltilerek onama kararı verildiği, dosyanın UYAP kaydının da 24.12.2015 tarihinde kapatıldığı, ancak kararda maddi hata sonucu, sonuç cezanın 2340 TL yerine 2390 TL olarak yanlış yazılmış olduğu anlaşılmıştır.
+Yargıtay Cumhuriyet Başsavcılığının düzenlediği tebliğnamedeki düşünce yukarıda açıklanan nedenlerle yerinde görüldüğünden, 5320 sayılı Yasanın 8/1. maddesi uyarınca,
+Dairemizin 12.11.2015 gün ve 2015/18224 esas, 2015/10971 karar sayılı ilamındaki karar sonuç cezaya ilişkin yazım hatasının, 2390 TL yerine, 2340 TL olarak DÜZELTİLMESİNE, kararın diğer yönlerinin olduğu gibi bırakılmasına, 31.03.2016 tarihinde oy birliğiyle karar verildi.
