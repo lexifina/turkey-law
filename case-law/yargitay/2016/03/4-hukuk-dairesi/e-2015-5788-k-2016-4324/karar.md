@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2015/5788 E. , 2016/4324 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 30/09/2013 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 19/11/2014 günlü kararın Yargıtay’ca incelenmesi davalı temsilcisi tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, maddi tazminat istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı, narenciye yetiştirdiği bahçesinin yanından, bakımı davalı birliğe ait olan sulama kanalının geçtiğini, olay tarihinde kanala su verildiğini, yeterli bakım yapılmadığından taşma olduğunu ve taşınmazındaki ürünün zarar gördüğünü belirterek maddi tazminat talebinde bulunmuştur.
+Davalı, davanın reddedilmesi gerektiğini savunmuştur.
+Mahkemece, davalının bakımından sorumlu olduğu sulama kanalına bakım yapmaması nedeniyle meydana gelen taşkın olayında davacının ürünlerinin zarar gördüğü, zararın davalının haksız fiili neticesinde meydana geldiği ve zarar ile sulama kanalına bakım yapılmaması arasında illiyet bağı bulunduğu gerekçesi ile davanın kabulüne karar verilmiştir.
+Bakanlar Kurulu kararı ile kurulan sulama birlikleri, 6200 sayılı ... Umum Müdürlüğü Teşkilat ve Vazifeleri Hakkında Kanun, 1580 sayılı Belediyeler Kanunun, 442 sayılı Köy Kanunu ve 5442 sayılı İl İdaresi Kanunu'nda yer alan düzenlemelerle yönetilmektedir. Belirtilen yasal düzenlemeler uyarınca sulama birlikleri kamu kurumu niteliğindedir. Davalı Birliğin eylem ve işlemleri de kamu hizmeti kavramı çerçevesindedir. Davada ileri sürülüş ve olayın gerçekleşme biçimine göre, davanın anılan davalıya yöneltilmesinin nedeni de hizmet kusurudur. Kamu hizmetinin görülmesi sırasında ve hizmet kusurundan doğan zararların gideriminde idari yargı görevlidir. (2577 sayılı İYUY. m.2)
+Görev kamu düzenine ilişkin olup yargılamanın her aşamasında, resen ve öncelikli olarak gözetilir. Mahkemece, yargı yolu bakımından görevsizlik kararı verilmesi gerekirken bu yön üzerinde durulmadan hüküm kurulmuş olması bozmayı gerektirmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenlerle BOZULMASINA, bozma nedenine göre davalının diğer temyiz itirazlarının bu aşamada incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 31/03/2016 gününde oybirliğiyle karar verildi.
