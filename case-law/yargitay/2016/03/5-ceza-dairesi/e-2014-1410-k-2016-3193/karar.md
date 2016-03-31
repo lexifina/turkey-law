@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2014/1410 E. , 2016/3193 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Rüşvet, irtikap
+HÜKÜM : Dolandırıcılık (2 kez) ve yetkili olmadığı bir iş için yarar sağlama suçlarından mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında rüşvet ve irtikap suçlarından kamu davası açıldığı, 3628 sayılı Yasanın 17 ve 18. maddelerine göre Hazinenin bu suçların zarar göreni olduğu, bu sıfatının gereği olarak CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için .....Bakanlığı ile ..... Hukuk Müşavirliği ve Muhakemat Genel Müdürlüğünün duruşmadan haberdar edilmesi gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre de kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek; hükmün bildirilmesinin gerektiği, ancak dosyada İçişleri Bakanlığının ve Hazinenin duruşmadan haberdar edildiğine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; davanın haber verildiğini ve hükmün tebliğ edildiğini gösteren bilgi ve belgeler var ise dosya içine konulması, aksi halde anılan tebligat noksanlığının giderilmesi, ayrıca Yargıtay C.Başsavcılığı tarafından düzenlenen 13/01/2014 gün ve 15-2012/217721 sayılı tebliğnamenin katılan ...’e tebliği ile tebellüğ belgelerinin eklenmesi, yeni temyiz vaki olması durumunda bu konuda ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31/03/2016 tarihinde oybirliğiyle karar verildi.
