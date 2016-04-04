@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2016/1023 E. , 2016/1680 K.
+
+"İçtihat Metni"MAHKEMESİ :.Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+
+TÜRK MİLLETİ ADINA
+
+1)Oluşa ve dosya içeriğine göre, sanık . kardeşi olan mağdur . yönelik kasten yaralama suçundan mahkumiyetine dair mahkemenin 27.03.2012 tarihli hükmünde sanık hakkında TCK'nın 29. maddesi uyarınca haksız tahrik nedeniyle indirim uygulanması ve yapılan indirimin niteliği ile derecesinin Dairemizin 18.06.2014 tarihli bozma ilamı ile kabul edilmesi karşısında; mahkemece, bozma ilamına uyularak kurulan ve sanığın nitelikli kasten öldürmeye teşebbüs suçundan mahkumiyetine dair 23.10.2014 tarihli hükümde haksız tahrik hükümlerinin uygulanmaması, CMUK'un 326/son maddesinin uygulanması ile sonuç cezayı değiştirmeyeceğinden, bozma nedeni yapılmamıştır.
+2)Toplanan deliller karar yerinde incelenip, sanık . kardeşi olan mağdur yönelik kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde eleştiri ve düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin meşru savunmaya yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 E. ve 2015/85 K. sayılı kararı ile TCK'nın 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulama kanuna aykırı ise de, bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK'un 322. maddesinin
+tanıdığı yetkiye dayanılarak hüküm fıkrasının mahsus bölümünde yer alan TCK'nın 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek TCK'nın 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, 04/04/2016 gününde oybirliği ile karar verildi.
