@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2015/8547 E. , 2016/3611 K.
+
+"İçtihat Metni"MAHKEMESİ : FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... Fikri ve Sınai Haklar Hukuk Mahkemesi’nce verilen 10/03/2015 gün ve 2012/192-2015/48 sayılı hükmün Yargıtayca incelenmesi davalılar vekilleri tarafından istenilmekle dava, 6100 sayılı Kanun'un geçici 3/2. maddesi delaletiyle uygulanması gereken HUMK'nın 3156 sayılı Kanun ile değişik 438/1 maddesi hükmü gereğince miktar veya değer söz konusu olmaksızın duruşmalı olarak incelenmesi gereken dava ve işlerin dışında bulunduğundan duruşma isteğinin reddiyle incelemenin dosya üzerinde yapılmasına karar verildikten sonra dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dosyanın heyetçe incelenmesinde uyuşmazlık kanunu ve taraflara dava dosyasına sunularak emanete alınan davacı vekilinin ibraz ettiği 8 adet kitap ile davalı vekilinin ibraz ettiği 2 adet kitabın dava dosyasında bulunmadığı anlaşılmıştır. Bu durumda mahkemece 29/09/2015 tarihli tutanakla emanete alınan söz konusu kitapların eklenerek tenfiz incelemesinde nazara alınmak üzere Dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 04/04/2016 tarihinde oybirliğiyle karar verildi.
