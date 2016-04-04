@@ -1,0 +1,15 @@
+20. Hukuk Dairesi 2016/1399 E. , 2016/3936 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Taraflar arasındaki alacak davasında...17. İş ile... 8. İş Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-K A R A R-
+Dava, işçi alacaklarının tahsili istemine ilişkindir.
+...17. İş Mahkemesince; ... ilçesine ait iş davalarında yargılama yetkisinin... mahkemelerine ait olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+... 23. İş Mahkemesi tarafından ise ... ilçesinin yargısal açıdan...Adliyesine bağlı olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+5521 sayılı İş Mahkemeleri Kanununun 5. maddesinde iş uyuşmazlıklarında yer itibari ile yetkili iş mahkemelerini belirlemiştir. Buna göre, “iş mahkemelerinde açılacak her dava, açıldığı tarihte dava olunanın Türk Medenî Kanunu gereğince ikametgâhı sayılan yer mahkemesinde bakılabileceği gibi, işçinin işini yaptığı işyeri için yetkili mahkemede de bakılabilir. Bunlara aykırı sözleşme muteber sayılmaz.”
+İş mahkemelerinde yetki kuralı, Hukuk Usûlü Muhakemeleri Kanununun yetki kurallarına uygun olup buna ek olarak işin yapıldığı yer, yani işyeri mahkemelerini de yetkili kılmaktadır.
+İş mahkemesine açılan dava, dava tarihinde davalının ikametgâhının bulunduğu veya işçinin işini yaptığı yerdeki iş mahkemesi veya iş davalarına bakmakla görevli asliye hukuk mahkemesinde açılmalıdır.
+Somut uyuşmazlıkta, davalının yerleşim yerinin ve işin görüldüğü yerin ... olduğu, ...'nın adli yargı çevresi olarak ...'e bağlı olduğu anlaşılmaktadır. Hâkimler ve Savcılar Yüksek Kurulunun 04/10/2007 tarih ve 416 sayılı kararı ile "1-... Ağır Ceza mahkemeleri ile ... İş Mahkemelerinin 25 Ekim 2007 tarihinden itibaren kaldırılması ve ... ilçesi ve mülhakatı olan ... ilçesi adliyelerinin ağır ceza yargı alanı olarak... Adliyesi yargı alanına bağlanmasına, 2. ... Ağır Ceza Mahkemesi ile iş mahkemelerinde bulunan dosyaların herhangi bir karara gerek kalmaksızın bulunduğu safhadan devam edilmek üzere Yüksek Kurulca yetkilendirilecek... Ağır Ceza ve İş Mahkemelerine gönderilmesine" karar verilmiş, ancak yine Hakimler ve Savcılar Yüksek Kurulunun 12/07/2011 tarih ve 233 sayılı kararı ile de... Ağır Ceza Merkezine bağlı olarak faaliyet gösteren ... Adliyesinin...Adliyesi ile birleştirilmesine karar verilmiştir.
+Bu durumda, uyuşmazlığın...17. İş Mahkemesinde görülüp çözümlenmesi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince...17. İş Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 04.04.2016 gününde oybirliğiyle karar verildi.
