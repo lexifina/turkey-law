@@ -1,0 +1,15 @@
+15. Ceza Dairesi 2013/24753 E. , 2016/2987 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, sahtecilik
+
+Nitelikli dolandırıcılık ve sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü.
+Sanığın,......’dan almış olduğu inşaat malzemesi karşılığında 8.700,00 TL meblağlı sahte olarak düzenlenmiş ve iğfal kabiliyetine haiz suça konu çeki verdiğinin iddia edildiği olayda;
+1-Resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelik yapılan temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2-Dolandırıcılık suçundan kurulan mahkumiyet hükmüne yönelik yapılan temyiz itirazlarının incelenmesinde;
+Ayrıntıları Yargıtay Ceza Genel Kurulu'nun 03.03.1998 gün ve 6/8-69 sayılı kararında açıklandığı üzere, önceden doğmuş bir zarar veya borç için hileli davranışlarda bulunulması halinde zarar veya borç kandırıcı nitelikteki davranışlar sonucu doğmayacağından ve.....şirketi yetkilisi olan ....... tarafından sunulan 2009 yılı son mizan durumuna göre sanığın borçlu olarak göründüğünün anlaşılması karşısında; maddi gerçeğin hiçbir kuşkuya yer vermeksizin ortaya çıkarılması bakımından, sanık ile tanık......’ın yeniden beyanlarına başvurularak, suça konu çeki ticari kayıtlarına işleyip işlemedikleri, çekin önceden doğan borç karşılığında mı yoksa o sırada aralarında yaptıkları alışveriş sonucunda mı verildiği, alışverişin yapıldığı anda çek verilmesi konusunda anlaşıp anlaşmadıkları, aralarında daha öncesine dayanan ticari ilişki ve açık hesap bulunup bulunmadığı ile buna ilişkin ticari belgelerinin olup olmadığı (fatura, ticari defter, belge, muhasebe kayıtları gibi) ile varsa buna ilişkin belgelerin getirtilip incelenmesi ve sanığın savunmasında belirttiği şekilde çek bedelini ödemek suretiyle zararı karşılayıp karşılamadığının araştırılmasından sonra sanığın hukuki durumunun tayin ve takdiri yerine, eksik incelemeyle yazılı şekilde hüküm kurulması,
+Kabule göre de;
+Sanık hakkında nitelikli dolandırıcılık suçundan hüküm kurulurken, TCK’nın 158/1-f-son maddesine göre adli para cezasının, aynı kanunun 52. maddesi uyarınca, elde edilen haksız menfaatin iki katından az olmayacak şekilde temel gün birim sayısı üzerinden belirlenip, artırım ve indirimlerin yapılmasından sonra elde edilen sonuç gün birim sayısının, 20-100 TL arasında tespit edilecek bir gün karşılığı para miktarı ile çarpılması suretiyle tayin edilmesi gerekirken, infazda tereddüde yol açacak şekilde 5 gün olarak belirlenmesinden sonra, doğrudan elde edilen menfaatin iki katına yükseltilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesine istinaden halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün BOZULMASINA, 04.04.2016 tarihinde oybirliğiyle karar verildi.
