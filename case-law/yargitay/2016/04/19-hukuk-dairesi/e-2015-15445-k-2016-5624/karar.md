@@ -1,0 +1,15 @@
+19. Hukuk Dairesi 2015/15445 E. , 2016/5624 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, davalının müvekkili hakkında kambiyo senetlerine özgü icra takibi başlattığını, ancak takibe konu bonolardaki imzaların ve yazıların müvekkili eli ürünü olmadığını, imza ve yazı sahteliğine ilişkin olarak savcılığa suç duyurusunda bulunulduğunu ileri sürerek müvekkilinin davalıya borçlu olmadığının tespitine ve %20 kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının daha önce takibe konu bonolara ilişkin olarak açmış olduğu davanın reddedildiğini, bu kararın kesin hüküm niteliğinde olduğunu, kaldı ki o dava sırasında davacı vekilinin bonoların davacı tarafından kredi temini amacıyla iyiniyetli olarak imzalandığı yönünde beyanları olduğunu, bu ikrarın kesin delil niteliğinde bulunduğunu savunarak davanın reddini istemiştir.
+Mahkemece toplanan delillere göre; davacının daha önce dava konusu bonolar nedeniyle borçlu olmadığının tespiti talebiyle dava açtığı, mahkemenin 17/05/2006 tarih ve 2005/529 E., 2006/152 K.sayılı kararı ile davanın reddine karar verildiği, hükmün temyiz incelemesi sonucu onanarak kesinleştiği, önceki davada senetlerin hatır için verildiğinden bahisle menfi tespit talebinde bulunulduğu, iş bu davada ise senetteki imzaların davacıya ait olmadığı ileri sürülerek menfi tespit talebinde bulunulduğu, 6100 sayılı HMK’nun 114/1-i maddesi uyarınca tarafları, dava konusu ve dava sebebi aynı olan kesinleşmiş kararın, sonradan açılan dava için kesin hüküm teşkil edeceği, bu davada da kesin hükmün mevcut olduğu gerekçesiyle davanın reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dava, davacı aleyhine bonolara dayalı olarak 150.000,00 TL asıl alacak olmak üzere toplam 198.631,89 TL üzerinden başlatılan icra takibi nedeniyle borçlu olunmadığının tespiti istemine ilişkindir. Dava dilekçesinde harca esas değer 15.000,00 TL olarak gösterilmiş, bu miktar üzerinden harç yatırılmış ve dava sonuçlandırılmıştır. Mahkemece harç eksikliği tamamlatılmadan yazılı şekilde karar verilmesi isabetsiz olup bozmayı gerektirmiştir.
+Kabule göre ise, mahkemenin 2005/529 esas sayılı dosyasında davacının bedelsizlik iddiasına dayalı olarak menfi tespit isteminde bulunduğu, bu davada ise imza sahteliği ve faize itiraz nedeniyle menfi tespit isteminde bulunduğu, her iki davada dava sebeplerinin farklı olduğu, dolayısıyla mahkemenin 17/05/2006 tarih ve 2005/529 E., 2006/152 K. sayılı kararının bu davada kesin hüküm teşkil etmeyeceği gözetilmeden karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, bozma nedenine göre taraf vekillerinin sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin harcın istek halinde iadesine, 04/04/2016 gününde oybirliğiyle karar verildi.
