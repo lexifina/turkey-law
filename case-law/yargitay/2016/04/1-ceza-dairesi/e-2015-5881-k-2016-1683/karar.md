@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2015/5881 E. , 2016/1683 K.
+
+"İçtihat Metni"MAHKEMESİ : . Ağır Ceza Mahkemesi
+SUÇ : Kişinin yerine getirdiği kamu görevi nedeniyle öldürmeye teşebbüs
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık . mağdur . yönelik "kişinin yerine getirdiği kamu görevi nedeniyle kasten öldürmeye teşebbüs" suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye, lehe olan kanun hükümlerinin uygulanması gerektiğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulama ile suçta kullanılan bıçağın sanığa ait olmadığı, olay sırasında mağdurun işyerinden alındığı anlaşılmakla, sahibine iadesi yerine yazılı şekilde müsaderesine karar verilmesi kanuna aykırı ise de bu hususlar yeniden yargılama yapılmasını gerektirmediğinden, CMUK'nun 322. maddesinin tanıdığı yetkiye dayanılarak, hüküm fıkrasının mahsus bölümünde yer alan TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde ve müsadere
+uygulamasına ilişkin bölümde yer alan "suçta kullanılmış olması nedeniyle TCK'nun 54/1. maddesi gereğince müsaderesine" ibaresinin ise "sahibine iadesine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, 04/04/2016 gününde oybirliği ile karar verildi.
