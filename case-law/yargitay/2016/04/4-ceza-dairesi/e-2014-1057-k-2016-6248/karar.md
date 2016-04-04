@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2014/1057 E. , 2016/6248 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet, temyiz isteğinin reddi
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, yokluğunda verilen kararın annesine tebliği sırasında cezaevinde bulunduğu anlaşılan sanığın öğrenme üzerine kararı temyiz ettiği kabul edilerek, temyiz isteminin süreden reddine ilişkin 20/11/2013 tarihli ek kararın kaldırılmasına karar verilerek yapılan incelemede;
+Sanığa yükletilen tehdit eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tiplerine uyduğu,
+Sanığın adli sicil kaydında yer alan ... Asliye Ceza Mahkemesinin 2004/379 E. 2005/8 K. sayılı ilamı ile hırsızlık suçundan 765 sayılı TCK'nın 493/2. maddesi gereğince verilen 4 yıl hapis cezası yerine, ... Asliye Ceza Mahkemesinin 2005/1 E. 2008/58 K. sayılı ilamında belirtilen hırsızlık suçundan 765 sayılı TCK'nın 493/1 maddesiyle verilen 1 yıl 3 ay hapis cezası tekerrüre esas alınmış ise de, karşı temyiz olmadığından bozma yapılamayacağı,
+Anlaşılmış ve ileri sürülen başkaca temyiz nedenleri yerinde görülmediği gibi hükmü etkileyecek oranda hukuka aykırılığa da rastlanmamıştır.
+Ancak,
+Anayasa Mahkemesi’nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazetede yayımlanan 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı ile TCK’nın 53. maddesinin (1) numaralı fıkrasının (b) bendinde yer alan “ve diğer siyasi hakları kullanmaktan” ibaresinin iptaline karar verilmiş, ayrıca aynı bentte yer alan “seçme ve seçilme” ehliyetleri ile ilgili olarak da, hükümlünün, hapis cezasına mahkumiyetin kanuni sonucu olarak bu hak ve ehliyetlerden yoksun bırakılması uygulamasını engelleyici nitelikte iptal kararları verilmiş olması ve doğan boşluk nedeniyle bu hususta yeni bir yasal düzenleme yapılması ihtiyacının ortaya çıkması karşısında, yerel mahkeme hükmünde bu hak ve ehliyetlerden yoksun bırakmaya ilişkin uygulamanın dayanaksız kalması,
+Bozmayı gerektirmiş ve sanık ...'in temyiz iddiaları bu nedenle yerinde ise de, bu aykırılık, yeniden duruşma yapılmasına gerek olmaksızın düzeltilebilir nitelikte bir yanılgı olduğundan, temyiz edilen kararın açıklanan noktası tebliğnameye kısmen uygun olarak, TCK’nın 53. maddesinin uygulanmasına ilişkin kısımdan “seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan” ibareleri çıkartılarak DÜZELTİLMEK ve başkaca yönleri Kanuna uygun bulunan hüküm, bu bağlamda ONANMAK suretiyle 5320 sayılı Kanunun 8/1. madde ve fıkrası aracılığıyla 1412 sayılı CMUK'nın 322. maddesi uyarınca davanın esasına, 04/04/2016 tarihinde oybirliğiyle karar verildi.
