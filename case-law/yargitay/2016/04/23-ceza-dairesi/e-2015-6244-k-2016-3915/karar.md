@@ -1,0 +1,12 @@
+23. Ceza Dairesi 2015/6244 E. , 2016/3915 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanıklar hakkında TCK'nın 157/1, 43/1, 52.maddeleri uyarınca 1 yıl 3 ay hapis cezası ve 300 TL adli para cezası, TCK'nın 51. maddesi uyarınca hapis cezasının ertelenmesi
+
+Dosya incelenerek gereği düşünüldü:
+Şikayetçi ...'in, sanık ... tarafından aranarak, yanında çalışan... isimli şahsın köyde gömü bulduğunu, kendisinin biraz saf olduğunu bunu paraya çevirmek istediğini beyan ettiği, bunun üzerine şikayetçi ...'un Sakarya'dan Denizli'ye gelerek verilen numune altının kontrolünü yaptırdığı, almış olduğu numunenin gerçek altın olduğunu anlayınca, katılan ... ile birlikte diğer sanık ... ile buluştukları, sanık ...'nın sahte altınları vererek parayı aldığı, şikayetçi ve katılanın havanın karanlık olması nedeni ile ilk başta altınların sahte olduğunu anlamadıkları, aracın ışığında baktıklarında ise durumu farkettikleri anlaşıldığından, dolandırıcılık suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulunun 19.06.2007 tarih ve 2007/10-108 E.,2007/152 K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde
+mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, yeterli ve yasal gerekçe gösterilmeksizin adli para cezasının alt sınırın üzerinde 12 gün olarak tayin edilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla "12 GÜN", "15 GÜN" ve "300TL." terimlerinin tamamen çıkartılarak yerine, sırasıyla "5 GÜN", "6 GÜN" ve "120 TL" ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 04.04.2016 tarihinde oybirliğiyle karar verildi.
