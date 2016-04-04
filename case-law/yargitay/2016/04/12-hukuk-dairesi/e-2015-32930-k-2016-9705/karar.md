@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/32930 E. , 2016/9705 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlunun şikayet yoluyla icra mahkemesine yaptığı başvuruda, satışdan 05.03.2015 tarihinde haberdar olduğunu, kıymet taktiri ve satış ilanı tebliğinin usulsüz olması nedeniyle ihalenin iptaline istediği, mahkemece, kıymet taktiri ve satış ilanı tebliğ tarihinin düzeltilmesine karar verildiği anlaşılmaktadır.
+Borçlunun icra mahkemesine başvurusunun bu hali ile İİK'nun 134. maddesine dayalı ihalenin feshi istemidir. İcra mahkemesince anılan madde kapsamında inceleme yapılarak ihalenin feshi isteminin kabulüne ya da reddine karar verilir. HMK'nun 33. maddesi gereğince de, hukuki nitelendirme hakime ait olmakla; iddianın yukarıda özetlenen içeriği ve ileri sürülüş biçimi itibariyle ihalenin feshi davası olarak kabulü gerekir.
+O halde mahkemece, şikayetçinin isteminin ihalenin feshi davası olarak vasıflandırılıp, alacaklı ve ihale alıcısı yönünden taraf teşkili sağlanılarak şikayet nedenleri değerlendirilmek suretiyle oluşacak sonuca göre karar verilmesi gerekirken yanılgılı değerlendirme ve eksik inceleme ile yazılı şekilde şikayetin kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 04/04/2016 gününde oybirliğiyle karar verildi.
