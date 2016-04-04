@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2014/2389 E. , 2016/4234 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacı vekili, müvekkiline ticari risk sigorta poliçesi ile sigortalı dava dışı şirkete ait işyerinde indiksiyon ocağından çıkan yangın sonucu sigortalı işyeri ve işyerindeki emtialar için sigortalısına 29.02.2012 tarihinde ödediği 13.173 TL hasar tazminatının fazlaya ilişkin hakları saklı kalmak kaydıyla indiksiyon ocağını hatalı imal eden davalı şirketten ödeme tarihinden işleyecek yasal faizi ile tahsilini talep etmiştir.
+Davalı vekili, müvekkilinin ocak kurulumunu bizzat gerçekleştirdiğini, çalıştırılmasında yer aldığını, gerekli teknik bilgileri gerek kurulum aşamasında gerekse kullanım aşamasında davacıya sigortalı şirkete verdiğini, sorunun tamamen sigortalı şirketin kullanım hatasından kaynaklandığını beyanla davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre, davanın kısmen kabulüne; hasar bedeli olan 13.173,00 TL'den davalının kusur oranına tekabül eden 9.879,75 TL'nin ödeme tarihi olan 29/02/2012 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, davacının fazlaya ilişkin isteminin reddine karar verilmiş; hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, özellikle oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının hükme esas alınmasında bir usulsüzlük bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 506,00 TL kalan onama harcının temyiz eden davalıdan alınmasına 04/04/2016 gününde oybirliğiyle karar verildi.
