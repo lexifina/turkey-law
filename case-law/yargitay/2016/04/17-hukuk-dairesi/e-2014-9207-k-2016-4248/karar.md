@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2014/9207 E. , 2016/4248 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davacılar vekili ve davalı vekilince istenmiş davacı vekilince duruşma talep edilmiş olmakla duruşma için tayin edilen 29.03.2016 Salı günü davalı taraftan gelen olmadı davacılar tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan sonra karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü.
+-K A R A R-
+Davacılar vekili, davalıya trafik sigortalı aracın, tek taraflı kaza yapması sonucu, araç sürücüsü olan davacılar desteğinin vefat ettiğini belirterek fazlaya ilişkin hakları saklı kalmak üzere toplam 1.000,00 TL destekten yoksun kalma tazminatının dava tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile talep edilen tazminat miktarını artırmıştır.
+Davalı vekili, davacılar desteğinin sigortalı aracın işleteni ve sürücüsü olduğunu, kazanın oluşumunda tamamen kusurlu olduğunu, bu nedenle davacıların tazminat talep edemeyeceğini ileri sürerek davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre; davanın kabulü ile davacı eş ... için 144.628,59 TL, çocuk Fedakar için 16.322,47 TL, çocuk ... için 11.532,57 TL destekten yoksun kalma tazminatının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; hüküm, davacılar vekili ve davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacılar vekili ve davalı vekili vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 4,00 TL kalan onama harcının temyiz eden davacılardan, 8.836,76 TL kalan onama harcının temyiz eden davalıdan alınmasına, 04/04/2016 tarihinde oybirliğiyle karar verildi.
