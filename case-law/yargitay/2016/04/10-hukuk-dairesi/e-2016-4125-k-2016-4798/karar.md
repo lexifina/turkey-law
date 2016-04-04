@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2016/4125 E. , 2016/4798 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... adına Av. ..., 2- ... adına Av. ..., 3-... aralarındaki dava hakkında... İş Mahkemesi tarafından verilen 12.03.2015 günlü ve 2013/461 Esas, 2015/144 Karar sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Dairemizin 09.11.2015 tarihli geri çevirme kararı gereği, gıyabi hüküm davalı ...'ın... adresine tebliğ edilmiş ise de, dosya kapsamından bu adresin davalılardan ... adresi olduğu anlaşılmakla, yeni bir geri çevirmeye ve temyiz incelemesinin geciktirilmesine mahal bırakılmaksızın; davalı ... Bayramın adresi, davacı vekilinden sorularak tespit edilmeli, gerekirse davalı ...'ın vergi kaydı nüfus bilgileri ile istenmeli ve mernis adresine ulaşılarak, hükmün davalıya yöntemince tebliği sağlanarak, temyiz süresi geçtikten ve gerektiğinde Hukuk Muhakemeleri Kanununun geçici 3.maddesi gereği, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı Kurumun temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 04.04.2016 gününde oybirliğiyle karar verildi.
