@@ -1,0 +1,12 @@
+18. Hukuk Dairesi 2016/4849 E. , 2016/5599 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Asıl dava ve birleşen dava dilekçesinde, kamulaştırmasız el koyma nedenine dayalı olarak ... İli ... İlçesi ... Mahallesi 1037 ada 33 parsel sayılı taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın ... yönünden kısmen kabulüne, ... yönünden kabulüne, ... yönünden ise pasif husumet yokluğundan usulden reddine karar verilmiş, hüküm birleşen dosya davalısı ... vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+2942 Sayılı Kamulaştırma Kanununun 6487 sayılı Kanunla değiştirilen Geçici 6. maddesinin onikinci ve onüçüncü fıkraları 13.03.2015 tarihli Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 13.11.2014 tarih, 2013/95 Esas ve 2014/176 Karar sayılı kararıyla iptal edildiğinden; 04.11.1983 tarihinden sonra elkoyulan taşınmazlar yönünden, kamulaştırmasız elkoyma nedeniyle açılan davalarda, mahkeme ve icra harçlarının nispi olarak uygulanması gerektiğinin düşünülmemesi doğru değil ise de bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, gerekçeli kararın hüküm fıkrasının 5 numaralı bendinin hükümden çıkarılarak yerine “Davalı ... yönünden alınması gereken 677,58 TL harçtan birleşen dosyada peşin alınan 341,55 TL nin mahsubu ile kalan 336,03 TL nin davalı ... Başkanlığından tahsili ile Hazineye irat kaydına, birleşen dosya davalısı ... harçtan muaf olduğundan bu davalı yönünden harç alınmasına yer olmadığına, birleşen davada davacı tarafça yatırılan harcın talebi halinde iadesine” ibaresi yazılmak, hüküm fıkrasının 5 numaralı bendinde yer alan “45,45 TL harç gideri” ibaresi hükümden çıkarılmak ve aynı bendin son cümlesinde yer alan “2.894,65 TL” ibaresi hükümden çıkarılarak yerine “2.849,20 TL“ ibaresi yazılmak suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, işbu kararın tebliğinden itibaren onbeş gün içinde karar düzeltme yolu açık olmak üzere 04.04.2016 gününde oybirliğiyle karar verildi.
