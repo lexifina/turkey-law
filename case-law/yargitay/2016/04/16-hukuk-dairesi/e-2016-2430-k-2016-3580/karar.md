@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/2430 E. , 2016/3580 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 133 ada 91 parsel sayılı 26.705,69 metrekare yüzölçümündeki taşınmaz irsen ve taksimen intikal ile kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı Hazine, taşınmazın kaçak ve yitik kişilerden kaldığı, 1936 yılı umumi tahririnde Hazine adına kayıtlı bulunduğu ve Hazine'ye ait yerlerden olduğu iddiası ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişme konusu 133 ada 91 sayılı parselin mera olarak sınırlandırılmasına ve özel siciline yazılmasına karar verilmiş; hüküm, davacı Hazine vekili ve davalı tarafından temyiz edilmiştir.
+Taraf teşkili dava koşulu olup, usulen taraf teşkili sağlanmadan davanın esasına girilerek hüküm kurulamaz. Somut olayda dava dilekçesi ve duruşma gününün davalı ...'e tebliğ edilemediği anlaşılmaktadır. Bu halde duruşmaya başlanmadan önce taraf teşkilinin sağlandığından söz edilemeyeceği kuşkusuzdur. Hal böyle olunca davalıya dava dilekçesi ve duruşma günü yöntemine uygun şekilde tebliğ edilerek taraf teşkili sağlandıktan sonra tarafların iddia ve savunmalarına ilişkin tüm deliller toplanıp değerlendirilerek sonucuna göre bir karar verilmelidir. Mahkemece bu yön göz ardı edilmek suretiyle duruşmaya başlanarak, davanın esasına ilişkin hüküm kurulması isabetsiz, temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz eden davalıya ayrı ayrı iadesine, 04.04.2016 gününde oybirliğiyle karar verildi.
