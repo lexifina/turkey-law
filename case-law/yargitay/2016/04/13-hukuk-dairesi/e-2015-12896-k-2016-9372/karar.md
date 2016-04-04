@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2015/12896 E. , 2016/9372 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, eczacı olduğunu, kuruma fatura edilen 2010 ve 2011 yılı reçetelerinde, reçete muhteviyatı ilaçların reçete sahibi ya da yakınına teslim edildiğine dair imzanın bu kişilere ait olmadığı gerekçesi ile 2009 yılı protokolünün 6.3.3. maddesi gereğince 47.609,35 TL cezai şart ve 9.479,34 TL reçete bedeli olmak üzere 57.109,09 TL nın alacaklarından mahsubuna karar verildiğini, hiçbir aşamada eczaneden ilacını almadığını iddia eden kimse olmadığını, işleme konu tüm reçetelerdeki imzaların hasta ya da yakınına ait olduğunu ileri sürerek, 31.3.2003 tarihli 4 adet fatura bedelleri (ki toplam 57.109,09 TL) üzerindeki muarazanın giderilmesi ve 30.05.2013 tarihli kurum işlemi nedeniyle borçlu olmadığının tespiti ile işlemin iptaline karar verilmesini istemiştir. Cevaba cevap dilekçesinde ise haksız işlem nedeniyle tahakkuk ettirilen ve halihazırda alacaklarından mahsup edilmiş dava konusu miktar nedeniyle borçlu olmadığının tespitine, dava konusu 57.109,09 TL nın faizi ile istirdadına karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne; davalı kurum tarafından uygulanan 31.03.2013 tarihli (7930,7931,7933 no'lu faturalar) reçete ve cezai şart bedeli 57.109,09 TL nedeniyle davacının davalıya borçlu bulunmadığının tespiti ile, işlemin iptaline karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+1-Davacı, her ne kadar dava dilekçesi ile davaya konu dört adet fatura bedelleri üzerindeki muarazanın giderilmesi ve 30.05.2013 tarihli kurum işlemi nedeniyle borçlu olmadığının tespiti ile işlemin iptaline karar verilmesini istemiş ise de, cevaba cevap dilekçesinde haksız işlem nedeniyle tahakkuk ettirilen ve halihazırda alacaklarından mahsup edilmiş dava konusu miktar nedeniyle borçlu olmadığının tespitine, dava konusu 57.109,09 TL nın faizi ile istirdadına karar verilmesini istemiştir. Hal böyle olunca mahkemece, davacının ıslah dilekçesi doğrultusunda ıslah harcı tamamlattırılarak sonucuna uygun bir karar verilmek üzere, hükmün bozulmasına karar vermek gerekmiştir.
+2-Bozma nedenine göre, tarafların diğer temyiz itirazlarının incelenmesine bu aşamada gerek görülmemiştir.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle temyiz olunan kararın BOZULMASINA, 2 nolu bentte açıklanan nedenlerle tarafların temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde davaıya iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 04.047.2016 gününde oybirliğiyle karar verildi.
