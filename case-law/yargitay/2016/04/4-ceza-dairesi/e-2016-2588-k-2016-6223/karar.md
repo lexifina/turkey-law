@@ -1,0 +1,8 @@
+4. Ceza Dairesi 2016/2588 E. , 2016/6223 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, sanık ... ... hakkında yaralama, sanık ... ... hakkında yaralama ve tehdit eylemlerinden kurulan beraat hükümleri ile sanık ... ... hakkında yaralama eyleminden kurulan beraat ve tehdit eyleminden kurulan mahkumiyet hükümlerinin, sanık ... ... ve katılan ... vekili tarafından temyiz edilmesi üzerine, Dairemizin 2013/26844 E.-2015/37783 K. sayılı ve 16.11.2015 tarihli ilamı ile sanık ... ... hakkında yaralama ve tehdit eylemlerinden, sanık ... ... ile sanık ... ... hakkında yaralama eylemlerinden kurulan beraat hükümlerinin onanmasına, sanık ... ... hakkında tehdit eyleminden kurulan mahkumiyet hükmünün ise bozulmasına karar verildiği, Yerel Mahkeme tarafından sanık ... ... hakkında tehdit eyleminden kurulan beraat hükmü yönünden herhangi bir karar verilmediğinden bahisle eksik kalan hususta karar verilmesi için dosyanın yeniden Dairemize gönderildiği, ancak; katılan ... vekilinin 17.08.2011 havale tarihli temyiz davası isteğinin, sanıklar ... hakkında yaralama, sanık ... ... hakkında tehdit eylemlerinden kurulan beraat hükümleri ile sanık ... ... hakkında tehdit eyleminden kurulan mahkumiyet hükümlerine yönelik olduğu belirlenerek dosya görüşüldü:
+Katılan ... vekilinin temyiz davası isteğinin, sanık ... ... hakkında tehdit eyleminden kurulan beraat hükmüne yönelik olmadığı anlaşıldığından, bu hususta KARAR VERMEYE YER OLMADIĞINA ve dosyanın incelenmeksizin karar mahkemesine GERİ GÖNDERİLMESİNE, 04/04/2016 tarihinde oybirliğiyle karar verildi.
