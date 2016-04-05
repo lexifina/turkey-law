@@ -1,0 +1,10 @@
+15. Hukuk Dairesi 2015/5074 E. , 2016/2114 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... arasındaki davadan dolayı .... Asliye Hukuk Hakimliğince verilen 03.03.2015 gün ve 2012/491-2015/91 sayılı hükmün Yargıtayca incelenmesi taraf vekillerince istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Mahkemece asıl davanın reddine, birleşen karşı davanın kısmen kabulüne, 5.500,00 TL alacağın karşı davalıdan tahsiline karar verilmiş, karar davacı-karşı davalı vekili tarafından temyiz edilmiştir.
+Davacı iş sahibi hem asıl davayı hem de kısmen kabul edilen birleşen davayı temyiz ettiği halde temyiz dilekçesi verirken 45,60 TL tehir-i icra harcı, 27,70 TL temyiz karar harcı, 136,00 TL temyiz yoluna başvurma harcı olmak üzere toplam 209,30 TL harç yatırmıştır. 27,70 TL temyiz karar harcı, 136,00 TL temyiz yoluna başvurma harcı asıl dava yönünden yatırılması gereken harçları karşılamakta ise de birleşen dava yönünden 93,92 TL nispi temyiz karar harcı ile 136,00 TL temyiz yoluna başvurma harcı eksiktir.
+6100 sayılı HMK'nın geçici 3. maddesinin yollamasıyla uygulanması gereken 1086 sayılı HUMK'nın 434/III. maddesinde temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamının ödeneceği, bunların eksik ödenmiş olduğu sonradan anlaşılırsa kararı veren hakim veya mahkeme başkanı tarafından verilecek 7 günlük kesin süre içinde tamamlanması gerektiği, aksi halde temyizden vazgeçmiş sayılacağı hususunun temyiz edene yazılı olarak bildirileceği, verilen süre içinde harç ve giderler tamamlanmadığı takdirde kararın temyiz edilmemiş sayılmasına karar verileceği düzenlenmiştir. Eksik harcın tamamlatılması için mahkemece HUMK’nın 434/III. maddesinde belirtilen şekilde işlem yapılması ve bundan sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle eksik alınan temyiz harcının tamamlatılması için HUMK'nın 434/III. maddesinde belirtilen şekilde işlem yapılmak üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 05.04.2016 gününde oybirliğiyle karar verildi.
