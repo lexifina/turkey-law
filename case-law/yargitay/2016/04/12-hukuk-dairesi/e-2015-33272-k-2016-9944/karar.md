@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2015/33272 E. , 2016/9944 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (İcra Hukuk)
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İİK'nun 170/3. maddesi uyarınca, borçlunun imzaya itirazının kabulü halinde takibin "durması" yerine "iptaline" karar verilmesinin yanı sıra menfi tespit davasının konusunu oluşturan “borçlu olmadığının tespitine“ karar verilmesi isabetsiz olup, kararın bu nedenle bozulması gerekir ise de; yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ..... Asliye Hukuk (İcra Hukuk) Mahkemesi'nin 17.09.2015 tarih ve 2015/16 E. 2015/116 K. sayılı kararının hüküm bölümünün 1. maddesinin 2. cümlesinde yazılı "takibin İPTALİNE, ilgili takip nedeni ile davacının borçlu olmadığının TESPİTİNE" sözcüklerinin karar metninden çıkarılarak, yerine "takibin DURDURULMASINA" sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 05/04/2016 gününde oybirliğiyle karar verildi.
