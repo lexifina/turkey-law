@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2015/9652 E. , 2016/4479 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+Gereği görüşülüp düşünüldü:
+Dairemiz 15.05.2012 tarihli bozma kararı doğrultusunda getirtilen evrakın noksan ve onaysız fotokopiden ibaret olması karşısında, dosyamızın sanıkları ile birlikte soruşturulan ancak bilahare soruşturma evrakı tefrik edilerek ... Cumhuriyet Başsavcılığı'nın 01.08.2011 gün 2011/714 soruşturma sayılı yetkisizlik kararı ile ... Cumhuriyet Başsavcılığına gönderilen ve ... Cumhuriyet Başsavcılığı'nın 2011/3711 sayılı evrakında soruşturmaları yürütülen şüpheliler hakkında verilecek kovuşturmaya yer olmadığına ilişkin karar veya açılacak davanın sonucu, incelemeye konu dosyadaki sanıkların hukuki durumunu esaslı suretle etkileyeceği cihetle; tefrik edilerek gönderilen ... Cumhuriyet Başsavcılığı'nın 2011/3711 soruşturma sayılı evrakının akıbeti araştırılıp, dava açılmışsa birleştirilmesi, dava açılmamış ise soruşturma evrakının tümünün aslı veya onaylı örneği getirilerek ve suça konu mermilerin tamamı da patlatılarak atışa elverişli olup olmadıkları ve 6136 Sayılı Yasa kapsamında kalıp kalmadıkları kesin biçimde saptandıktan sonra sonucuna göre tüm deliller birlikte değerlendirilerek sanıkların hukuki durumunun buna göre takdir ve tayini gerektiği gözetilmeden, eksik incelemeyle yazılı biçimde hüküm kurulması,
+Yasaya aykırı, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi uyarınca (BOZULMASINA), 05.04.2016 gününde oybirliğiyle karar verildi.
