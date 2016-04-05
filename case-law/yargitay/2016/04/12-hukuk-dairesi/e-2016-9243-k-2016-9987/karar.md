@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2016/9243 E. , 2016/9987 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 12.01.2016 tarih, 2015/23369 E., 2016/450 K. sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu şirketin, icra mahkemesine başvurusunda, ödeme emri tebliğ işleminin usulsüz olduğunu ileri sürerek tebliğ tarihinin düzeltilmesi ile hacizlerin kaldırılmasını istediği, mahkemece, şikayetin reddine hükmedildiği görülmektedir.
+7201 sayılı Tebligat Kanunu’nun 35/4. maddesi uyarınca; daha önce tebligat yapılmamış olsa bile, tüzel kişiler bakımından resmî kayıtlardaki adresleri esas alınır ve bu madde hükümleri uygulanır. Bu durumda anılan maddeye göre tebligat yapılabilmesi için, tebligat yapılan adresin, tebliğ tarihi itibariyle muhatabın ticaret sicilinde kayıtlı adresi olması zorunludur.
+Somut olayda, alacaklı tarafından genel haciz yolu ile başlatılan ilamsız icra takibinde, borçlu şirketin, takip talebinde bildirilen “... .... Mah. ..... Sk. No: 4 ..../.....” adresine çıkarılan ödeme emri tebligatının 11.08.2014 tarihinde adreste tanınmadığından bahisle tebliğ edilemeden iade edildiği görülmektedir.
+20.11.2014 tarihli İstanbul Ticaret Sicil Müdürlüğü yazısının incelenmesinde; borçlu şirketin adresinin “.... Mah. .... Cad. No: 107/1 ...../...” olarak değiştirildiği belirlenmiştir.
+Bu durumda borçlu şirketin, "tebliğ işleminin yapıldığı tarih itibariyle" ticaret sicilinde kayıtlı adresi; “... Mah. .... Cad. No: 107/1 ....../.....” olduğuna göre, ticaret siciline kayıtlı adresine herhangi bir tebligat çıkarılmaksızın, doğrudan ticaret sicilinde kayıtlı olan adrese Tebligat Kanunu’nun 35. maddesine göre yapılan tebliğ işlemi, aynı maddenin 4. fıkrası hükmüne aykırı olmakla usulsüzdür.
+Öte yandan, usule aykırı tebliğin hükmü, Tebligat Kanunu'nun 32. ve Tebligat Yönetmeliği'nin 53. maddelerinde düzenlenmiş olup, sözü edilen maddelerde, tebliğ usulüne aykırı yapılmış olsa bile, muhatap tebliğe muttali olmuş ise, muhatabın beyan ettiği tarihin tebliğ tarihi olarak kabul edileceği belirtilmiştir.
+O halde mahkemece, borçlunun usulsüz tebligat şikayetinin kabulü ile Tebligat Kanunu'nun 32. maddesi gereğince ödeme emri tebliğ tarihinin düzeltilmesi gerekirken, yazılı gerekçe ile istemin reddi yönünde hüküm tesisi isabetsiz olup, mahkeme kararının bu nedenle bozulması gerekirken, Dairemizce onandığı anlaşılmakla borçlunun karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ : Borçlunun karar düzeltme isteminin kabulü ile Dairemizin 12/01/2016 tarih ve 2015/23369 E., 2016/450 K. sayılı onama ilamının kaldırılmasına, ....... İcra Hukuk Mahkemesi'nin 05/05/2015 tarih ve 2015/109 Esas, 2015/300 Karar sayılı kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 05/04/2016 gününde oybirliğiyle karar verildi.
+
+GB
