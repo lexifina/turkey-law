@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/5070 E. , 2016/5650 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi uyarınca hüküm açıklanarak TCK’nın 179/3-2, 62/1, 53/1. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 179/2-3, 62, 53. maddeleri gereğince 1 ay 20 gün hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair ... Sulh Ceza Mahkemesi'nin 2012/964 -2013/63 sayılı 23.01.2013 tarihli kararının 25.02.2013 tarihinde kesinleşmesini müteakip denetim süresi içinde 15.05.2014 tarihinde işlediği trafik güvenliğini tehlikeye sokma suçu nedeniyle ... Sulh Ceza Mahkemesi'nin 2014/342 -2014/638 sayılı 18.07.2014 tarihli ilamı 3.750 TL adli para cezası ile cezalandırılmasına karar verilmiş olup hükmün 04.09.2014 tarihinde kesinleştiği ve ihbar üzerine duruşma açılarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair ... Asliye Ceza Mahkemenin 17.12.2014 tarihli ve 2014/512-2014/264 karar sayılı kararını kapsayan dosya incelendi:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 05.04.2016 tarihinde oybirliği ile karar verildi.
