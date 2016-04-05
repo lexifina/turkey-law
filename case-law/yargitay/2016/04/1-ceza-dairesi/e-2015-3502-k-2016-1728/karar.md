@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2015/3502 E. , 2016/1728 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, tehdit
+HÜKÜM : Kasten öldürmeye teşebbüs suçundan beraat,
+Tehdit suçundan TCK'nun 106/1, 43, 53/1-2-3. maddeleri uyarınca 7 ay 15 gün hapis cezası
+
+Temyizin kapsamına göre,sanık ... hakkında,mağdur ...'ye karşı tehdit suçundan verilen mahkumiyet hükmünü müdafiinin,kasten öldürmeye teşebbüs suçundan kurulan beraat hükmünü ise katılan vekili ve Cumhuriyet Savcısının temyizlerine hasren yapılan incelemesinde,
+Toplanan deliller karar yerinde incelenip, sanık ... hakkında,mağdur ...'ye karşı tehdit suçunun sübutu kabul,oluşa ve soruşturma sonuçlarına uygun şekilde suç vasfı tayin edilmiş,savunması inandırıcı gerekçelerle değerlendirilerek reddedilmiş,sanık ... hakkında,mağdur ...'ye karşı kasten öldürmeye teşebbüs suçlarından elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta, lehe yasa hükümlerinin uygulanması gerektiğine yönelen, katılan vekili ve Cumhuriyet Savcısının sübuta ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Anayasa Mahkemesinin 08.10.2015 tarih 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı Yasanın TCK'nın 53. maddesindeki iptal edilen bölümleri nazara alındığında,mahkemenin bu madde ile yaptığı uygulama, Yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK'nun 322. maddesindeki yetkiye dayanılarak hüküm fıkrasındaki 5237 sayılı Yasanın TCK'nın 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek, 5237 sayılı TCK'nın 53/1-2-3 maddelerinin tatbikine"şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, sanık ... hakkında, mağdur ...'ye karşı tehdit suçundan verilen mahkumiyet hükmü ile sanık ... hakkında, mağdur ...'ye karşı kasten öldürmeye teşebbüs suçundan kurulan beraat hükmünün tebliğnamedeki düşünceye uygun olarak ONANMASINA, 05/04/2016 gününde oybirliği ile karar verildi.
