@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2014/24574 E. , 2016/4894 K.
+
+"İçtihat Metni"
+1-... (Davacı-Karşı Davalı) adına Av. ..., 2-...adına ... ile ... adına Av. ... aralarındaki dava hakkında ... İş Mahkemesinden verilen 25.09.2014 günlü ve 2013/251-2014/371 sayılı hükmün, temyizen incelenmesi davacı-karşı davalı ... San. Tic. A.Ş. ile davalı Kurum Avukatları tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Davalı/karşı davacı ... San Tic AŞ hakkında, ...Asliye Ticaret Mahkemesi'nin 2013/202 esas sayılı dava dosyası ile iflas kararı verildiğinden, iflas kararının kesinleşip kesinleşmediği ve davayı davalı vekili olarak takip eden ...'nin, kararın tebliğ edildiği 17.01.2014 tarihinde vekillik görevinin devam edip etmediği ... İflas Müdürlüğü'nden sorularak, şayet vekillik görevi sona ermişse, gerekçeli karar yöntemince tebliğ edilerek, Av Nihal Dönmez Gençali tarafından 30.09.2014 tarihinde verilen temyiz dilekçesine muvafakat verilip verilmediği sorularak, buna ilişkin belgeler dosya içine konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 05.04.2016 gününde oybirliğiyle karar verildi.
