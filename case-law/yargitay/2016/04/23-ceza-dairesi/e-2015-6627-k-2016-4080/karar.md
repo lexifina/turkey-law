@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2015/6627 E. , 2016/4080 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 62, 52, 58/6, 53 maddeleri uyarınca 10 ay hapis ve 500 TL adli para cezası, hak yoksunluğu ve mükerrirlere özgü infaz rejimi
+
+Dosya incelenerek gereği düşünüldü:
+Katılanın, olay tarihinde sanığı askeri bir üniforma ile yolda gördüğü ve kullandığı araca aldığı, araç içerisinde seyahat ederken sanığın kendisini farklı bir isimle askeri savcı olarak tanıttığı, katılanın sohbet sırasında astsubaylık sınavına girecek olan oğlundan bahsettiği, bunun üzerine sanığın bu konuda yardım edebileceğini söyleyerek güven telkin etmeye çalıştığı, yolda giderken sanığın telefonda birilerine kartını kaybettiğini beyan ederek para istediği, bunu duyan katılanın sanığa güvenerek para teklif ettiği, katılanın sanığa 100 TL verdiği, sanığın katılandan 100 TL daha para istediği, katılanın sanığa güvenerek 100 TL parayı da sanığa verdiği, ertesi gün sanığın katılanı arayarak yeniden para istediği, katılanın istenen 200 TL parayı da gönderdiği, ancak paranın önceki isimden farklı bir isme gönderilmesinden şüphelenen katılanın olayla ilgili şikâyette bulunduğu, bu şekilde sanığın dolandırıcılık suçunu işlediği iddia edilen olayda,
+Sanığın, katılana kendisini askeri savcı olarak tanıtması ve üzerinde de askeri kıyafet olduğunun iddia edilmesi karşısında eylemin temas ettiği TCK'nın 158/1-d-son maddesinde düzenlenen nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delileri takdir ve tartışmanın Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken duruşmaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz istemleri bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 05.04.2016 tarihinde oybirliği ile karar verildi.
