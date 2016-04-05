@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2015/21526 E. , 2016/4925 K.
+
+"İçtihat Metni"MAHKEMESİ ................ 1. Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı yasaya muhalefet
+HÜKÜM : Hükümlülük ve müsadere
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında dairemizde aynı gün incelenerek Reddine karar verilen ........ Asliye Ceza Mahkemesinin ........... esas ve .......... karar sayılı dosyasına ilişkin suç tarihinin 03.11.2011, iddianame düzenleme tarihinin ise 03.01.2012 olduğu yine Dairemizde aynı gün incelemesi bulunan ....... Esas sayılı dosyada, 21/10/2011 tarihinde sigara kaçakçılığı suçundan 20/12/2011 tarihli iddianameyle açılan davada ........ Asliye Ceza Mahkemesinin .......... esas, ........ karar sayılı ve 08/05/2013 günlü kararı ile mahkumiyet kararı verildiği görülmekle sanığın üzerine atılı eylemlerin benzer mahiyette olduğu dikkate alınarak, suç tarihine ve işlenen suçun niteliğine göre sanığın eylemlerinin TCK 43. madde kapsamında zincirleme biçimde kaçakçılık suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından dosyaların incelenmesi, gerektiğinde aynı gün incelenen dosyaların birleştirilmesi, reddine karar verilen dosyanın bu dosya içine konularak ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün, 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 05.04.2016 tarihinde oybirliğiyle karar verildi.
