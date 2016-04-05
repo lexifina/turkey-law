@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2016/3485 E. , 2016/4262 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı mahkemenin görevsizliğine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı borçlu ...'in alacaklılarından mal kaçırmak amacıyla adına kayıtlı taşınmazlarını diğer davalı kardeşi ...'ye sattığını belirterek tasarrufların iptalini talep etmiştir.
+Davalılar 26 10 2015 tarihli dilekçeleri ile ayrı ayrı yetki itirazında bulunmuşlardır.
+Mahkemece, davalıların yerleşim yerlerinin ... olduğu, yetki itirazının ilk oturuma kadar ileri sürebileceklerinden bahisle dosyanın görevli ve yetkili ... Nöbetçi Asliye Hukuk Mahkemesine gönderilmesine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava İİK 277 ve devamı maddeleri gereğince açılmış tasarrufun İptali istemine ilişkindir. İptal davaları için yasada özel bir düzenleme öngörülmediğinden davanın HMK'nun 6.maddesi gereğince davalının davanın açıldığı tarihteki yerleşim yeri mahkemesinde açılması gerekir. Aynı Yasanın 7/1 maddesi gereğince de davalı birden fazla ise dava bunlardan birinin yerleşim yeri mahkemesinde açılabilir. İptal davaları ayni hakka değil kişisel hakka dayanan davalardan olduğundan davanın konusu taşınmaz bile olsa HMK'nun 12.maddesinin uygulanma imkanı yoktur.
+Öte yandan HMK'nun 19/2 maddesine göre bu yetki kesin yetki kuralı olmadığından taraflarca süresi içerisinde usulüne uygun olarak itiraz halinde mahkemece dikkate alınır. Yine aynı madde de yetki itirazının cevap dilekçesi ile ileri sürülmesi gerektiği belirtilmiştir. Yetki itirazı ilk itirazlardan olup (HMK.md.116/1-a) davalıların, yetki itirazlarını dava dilekçesinin tebliğ tarihinden itibaren iki haftalık cevap süresi içerisinde ileri sürmeleri gerekir. (HMK.md.117,317-319).
+Somut olayda, dava dilekçesi davalılara 02.07.2015 ve 03.07.2015 tarihlerinde tebliğ edilmiş davalılar ayrı ayrı 20.07.2015 tarihinde cevap dilekçesi vermiş bu dilekçelerinde de yetki itirazında bulunmamış, bundan sonra 26.10.2015 tarihli dilekçelerinde yetki itirazında bulunmuşladır.Bu durumda yetki itirazı iki haftalık cevap süresinden sonra yapıldığından, mahkemece dikkate alınmaması gerekirken hatalı değerlendirme ile yazılı şekilde yetkisizlik kararı verilmesi usul ve yasaya aykırı olmuştur.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 5.4.2016 gününde oybirliğiyle karar verildi.
