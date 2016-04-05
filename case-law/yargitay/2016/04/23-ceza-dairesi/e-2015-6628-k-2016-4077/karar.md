@@ -1,0 +1,14 @@
+23. Ceza Dairesi 2015/6628 E. , 2016/4077 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 43/1, 62, 53/1-2-3, 51, 63 maddeleri uayrınca 1 yıl 15 gün hapis ve 1.240 TL adli para cezası, hak yoksunluğu, erteleme, 1 yıl denetim
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın, olay tarihinde yeğeni ile evli olan katılana ait işyerinin çalışanı olduğu, hizmet ilişkisi nedeniyle çalıştığı bu işyerinde bulunan ve katılana ait kumaşları ayrı tarihlerde işyeri kayıtlarına işlemeden faturasız olarak ve piyasa fiyatının altında hakkında beraat kararı verilen diğer sanık ...’a satmak suretiyle zincirleme şekilde hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen olayda,
+Sanığın savunmaları, katılan beyanı ve tüm dosya kapsamına göre; sanığın atılı suçtan mahkûmiyetine yönelik kabulde herhangi bir isabetsizlik görülmemiştir.
+Sanık hakkında belirlenen denetim süresinin alt sınırının, TCK'nın 51/3 maddesi uyarınca mahkum olunan ceza süresinden az olamayacağının gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+5237 sayılı TCK'nın 53/1. maddesinde düzenlenen hak yoksunluklarının, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararı doğrultusunda infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine inceleme dosya kapsamına göre sanığın müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulunun 19.06.2007 tarih ve 2007/10-108 E., 2007/152 K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamasına rağmen, yeterli ve yasal gerekçe gösterilmeksizin adli para cezasının alt sınırın üzerinde 60 gün olarak tayin edilmesi,
+Bozmayı gerektirmiş, sanık müdafinin temyiz istemleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkralarından adli para cezasına ilişkin sırasıyla "60 gün", "75 gün", "62 gün", ve "1240" TL" terimlerinin tamamen çıkartılarak yerlerine, sırasıyla "5 gün", "6 gün", "5 gün" ve "100 TL" ibarelerinin eklenmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 05/04/2016 tarihinde oybirliği ile karar verildi.
