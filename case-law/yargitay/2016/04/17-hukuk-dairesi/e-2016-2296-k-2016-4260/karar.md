@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2016/2296 E. , 2016/4260 K.
+
+"İçtihat Metni"Davacı ... ... ile davalılar ... ve ... arasındaki dava hakkında ... 1.Asliye Hukuk Mahkemesinde verilen 06.11.2012 gün ve 2011/139 Esas ve 2012/496 Karar sayılı hüküm, Dairemizin 10.11.2014 gün ve 2013/6095 Esas -2014/15498 sayılı kararı ile Bozulmuş, süresi içinde davalılar ... ve ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+1-Davalı ...'nın tarafından kararın düzeltilmesi istenilmiş ise de süresi içerisinde karar düzeltme harcının yatırılmamış olduğu anlaşıldığından, anılan davalının karar düzeltme dilekçesinin reddine karar verilmiştir.
+2-Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı Hukuk Muhakemeleri Kanunu(HMK'nin)nun geçici 3.maddesi 2.fıkrası delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu(HUMK’nın)nun 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan davalı ... vekilinin karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 265,00 TL para cezasının davalı ...'ndan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 3,20 TL kalan red harcının karar düzeltme isteyen davalı ...'ndan alınmasına 05/04/2016 tarihinde oybirliğiyle karar verildi.
