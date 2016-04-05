@@ -1,0 +1,10 @@
+13. Hukuk Dairesi 2016/5890 E. , 2016/9659 K.
+
+"İçtihat Metni"
+... vekili avukat ... ile... Bankası AŞ vekili avukat ... aralarındaki dava hakkında Ankara 4. Tüketici Mahkemesinden verilen 23.12.2015 gün ve 1643-2894 sayılı hükmün davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+KARAR
+Davacı, kullandığı konut kredisi dolayısıyla çeşitli adlar altında toplam 5.733,60 TL haksız kesinti yapıldığını ileri sürerek alacağının tahsili istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulü ile 4.879,90 TL'nin dava tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmiş; hüküm, davacı tarafça temyiz edilmiştir.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK.nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL, 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2015 tarihinden itibaren 2.080,00 YTL.ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Davacı tarafından temyiz edilen miktar bir kısım masraf kesintisinden sonra hesabına iade edilen 853,70 Tl 'lik ücret ile birlikte asıl alacağın feri niteliğindeki vekalet ücreti ile yargılama giderlerine yönelik olup, karar tarihi (23.12.2015) itibariyle asıl alacak miktarı 2.080,00 TL’yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427.maddesinin 2.fıkrası gereğince davacının temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin davacının temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarda açıklanan nedenlerle davacının TEMYİZ DİLEKÇESİNİN REDDİNE, 05/04/2016 gününde oybirliğiyle karar verildi.
