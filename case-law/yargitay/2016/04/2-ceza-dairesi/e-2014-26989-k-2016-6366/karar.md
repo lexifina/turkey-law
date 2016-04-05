@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2014/26989 E. , 2016/6366 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, olayın meydana geldiği saatin 19.00 civarı olup eylemin gece vakti işlendiğinin anlaşılması karşısında 5237 sayılı TCK'nın 143 ve 116/4. maddeleri uyarınca uygulama yapılması gerektiğinin gözetilmemesi karşı temyiz olmadığından bozma nedeni yapılmamış, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+... Asliye Ceza Mahkemesinin 2005/1168 E., 2005/1360 K. sayılı ve 12.07.2007 kesinleşme tarihli ilamında birden fazla mahkumiyet hükmü bulunduğundan, 5275 sayılı Kanun'un 108/2. maddesi uyarınca daha ağır cezayı içeren hırsızlık suçundan verilen mahkumiyet hükmünden dolayı sanık hakkında tekerrür hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılık yeniden yargılamayı gerektirmediğinden, aynı Kanun'un 322. maddesi uyarınca sanık ile ilgili hüküm fıkrasından TCK'nın 58. maddesinin uygulanmasıyla ilgili bölüm çıkartılarak “... Asliye Ceza Mahkemesinin 2005/1168 E., 2005/1360 K. sayılı ve 12.07.2007 kesinleşme tarihli ilamı ile hırsızlık suçundan verilen 2 yıl 6 ay hapis cezasından dolayı TCK'nın 58. maddesinin 6. ve 7. fıkraları uyarınca sanık hakkında hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezaların infazından sonra denetimli serbestlik tedbirinin uygulanmasına” karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 05/04/2016 tarihinde oybirliğiyle karar verildi.
