@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2016/515 E. , 2016/4978 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, hak sahibi konumundaki davalıya yersiz olarak ödenen ölüm aylıklarının yasal faiziyle birlikte tahsili istemine ilişkindir.
+Mahkemece, ilamda belirtildiği üzere davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Karar tarihinde yürürlükte bulunan AAÜT' nin 13. maddesinde; Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için Tarifenin İkinci Kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla,) Tarifenin üçüncü kısmına göre belirlenir; hükmü öngörülmüş olup, anılan Tarifenin üçüncü kısmında ise ilk otuz bin (30.000,00 TL) Türk Lirası için avukatlık ücreti % 12 olarak belirlenmiş olduğundan, konusu para ile değerlendirilen iş bu davada, davacı lehine hesap edilen nispi vekalet ücretinin tarifede belirlenen oranda hesap edilmemesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu aykırılığın düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ : Hüküm fıkrasının vekalet ücretine ilişkin (4) nolu bendinin silinerek, yerine “Davacı Kurum vekil ile temsil olunduğundan, hüküm tarihindeki Avukatlık Asgari Ücret Tarifesi gereği hesaplanan 2.094,19 TL nispi vekalet ücretinin davalıdan alınarak davacıya verilmesine” sözcüklerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 05.04.2016 gününde oybirliğiyle karar verildi
