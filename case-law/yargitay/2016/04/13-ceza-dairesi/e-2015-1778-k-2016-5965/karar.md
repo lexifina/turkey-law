@@ -1,0 +1,14 @@
+13. Ceza Dairesi 2015/1778 E. , 2016/5965 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Katılanın hazırlık aşamasında alınan ifadesinde kamera görüntülerini incelediklerinde hırsızlığın saat 21:16’da sıralarında olduğunu söylediği, dosyadaki CD görüntülerine göre olay saatinin 20:19 olduğu, mahkemenin de olayın 20:00-20:30 arasında olduğunu kabul ettiği, ancak suç tarihinde güneşin 19:40’da battığı ve TCK'nın 6/1-e maddesi uyarınca gecenin 20:40'da başladığının anlaşılması karşısında, olay anını gösteren kamera saatinin doğru olup olmadığının araştırılarak eylemin gece ya da gündüz zaman dilimlerinden hangisinde işlendiği duraksamaya yer vermeyecek şekilde tespit edilerek sonucuna göre hırsızlık suçundan dolayı TCK'nın 143/1. maddesindeki artırım hükmü ile işyeri dokunulmazlığının ihlali suçundan dolayı TCK'nın 116/4. maddesinin uygulanıp uygulanamayacağının denetime olanak sağlayacak şekilde açıklanması gerekirken, eylemin gece işlendiğine dair bilgiye nasıl ulaşıldığı karar yerinde denetime olanak sağlayacak şekilde açıklanmadan sanık aleyhine yazılı şekilde karar verilmesi,
+2-Hırsızlık suçundan kurulan hükümde neticeten 3 yıl 1 ay 15 gün hapis cezası yerine 2 yıl 13 ay 15 gün hapis cezasına hükmolunması suretiyle eksik ceza tayini,
+3-... Mahkemesi'nin 08.10.2015 günlü, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan kısmi iptal kararı uyarınca, 5237 sayılı TCK 53. madde 1. fıkra b. bendinde düzenlenen “seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına” hükmünün iptal edilmesi nedeniyle uygulanamayacağının gözetilmesi zorunluluğu,
+4-Sanıktan tahsiline karar verilen toplam 14 TL yargılama giderinin inceleme tarihi itibariyle 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan daha az olması nedeniyle 5271 sayılı CMK'nın 324/4. maddesi gereğince Devlet hazinesine yüklenilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... ... ve müdafiinin temyiz istemleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 1412 sayılı CMUK'un 326/son maddesi uyarınca sonuç ceza bakımından kazanılmış hakkın gözetilmesine, 05.04.2016 gününde oy birliğiyle karar verildi.
