@@ -1,0 +1,10 @@
+13. Ceza Dairesi 2016/3629 E. , 2016/5958 K.
+
+"İçtihat Metni"
+KANUN YARARINA BOZMA
+
+Hırsızlık suçundan sanık ...’ın 5237 sayılı TCK'nın 142/1-b ve 143/1. maddeleri gereğince 4 yıl 6 ay hapis cezası ile cezalandırılmasına ve 53/1. maddesinde sayılan haklardan yoksun bırakılmasına dair ... Asliye Ceza Mahkemesinin 28.05.2015 tarih ve 2014/865 esas, 2015/615 karar sayılı kararına karşı, Adalet Bakanlığı'nın 21.01.2016 gün ve 94660652-105-81-12190-2015-1799/6380 sayılı yazısı ile kanun yararına bozma ihbarında bulunulduğundan Yargıtay Cumhuriyet Başsavcılığı'nın 04.03.2016 gün ve 2016/39016 sayılı ihbarnamesiyle Dairemize gönderildiği,
+MEZKUR İHBARNAMEDE;
+Dosya kapsamına göre; suç tarihi itibariyle 28.06.2014 tarihli ve 29044 sayılı Resmi Gazetede yayınlanarak yürürlüğe giren 6545 sayılı Kanun’un 63. madde değişikliği öncesi hali ile 5237 sayılı TCK'nın 143. maddesinin sanık lehine olduğu gözetilmeden, sanık aleyhine sonuç doğuracak şekilde karar verilmesinde isabet görülmediğinden, anılan kararın bozulması gerektiğinin ihbar olunduğu anlaşılmıştır.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Kanun yararına bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığı'nın ihbar yazısı incelenen dosya içeriğine göre yerinde görülmüş olduğundan kabulü ile hırsızlık suçundan sanık ... hakkında... Asliye Ceza Mahkemesinin 28.05.2015 tarih ve 2014/865 esas, 2015/615 karar sayılı hükmün 5271 sayılı CMK'nın 309. maddesi gereğince BOZULMASINA, bozma uygulamaya yönelik olduğundan aynı maddenin 4. fıkrasının (d) bendi gereğince, hüküm fıkrasının (1) numaralı bendinde sanığın hırsızlık suçundan 5237 sayılı TCK'nın 142/1-b maddesi gereğince 3 yıl hapis cezası ile cezalandırılmasına dair hüküm fıkrasından sonra gelmek üzere TCK'nın 143. maddesinin uygulanmasına ilişkin paragrafın çıkartılarak yerine “Suçun gece vakti işlenmesi nedeniyle TCK'nın 143/1. maddesi uyarınca takdiren 1/6 oranında artırım yapılarak 3 yıl 6 ay hapis cezası ile cezalandırılmasına,” cümlesinin hükme ilavesine ve karardaki diğer hususların aynen yerinde bırakılmasına, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 05.04.2016 tarihinde oy birliğiyle karar verildi.
