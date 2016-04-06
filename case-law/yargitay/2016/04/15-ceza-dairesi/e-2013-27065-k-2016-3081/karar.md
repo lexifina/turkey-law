@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2013/27065 E. , 2016/3081 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+
+Sanığın dolandırıcılık suçundan mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılanın hurda alüminyum sattığı, sanığın katılanın iş yerini telefonla arayarak kendisini başka bir isimle tanıtıp ....'de hurda alım satım işi yaptığını söylediği, hurda malzeme satın almak istediğini söylediği, katılan ile sanığın alışveriş konusunda anlaştıkları, sanığın aldığı malzemeyi ....'de bulunan iş yerine götüreceğini söyleyerek nakliye aracı gönderdiği, malzemeler kamyona yüklenerek ...'ye götürülürken katılanın iş yerinde çalışan tanık .....'in de araçla birlikte gittiği, nakliye aracının Kurtköy civarında durarak araç şoförünün, tanığı sanığın kullandığı otomobiline bindirerek yoluna devam ettiği, sanığın ise aracı ile tanığı biraz dolaştırarak otobüs duraklarının yanına bıraktığı olayda,
+Tekerrüre esas mahkumiyeti bulunan sanık hakkında 5237 sayılı TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmemesi, aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın temyiz itirazlarının reddine, ancak;
+a-Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+b-Hapisten çevrilen gün para cezasının adli para cezasına çevrilmesi sırasında, uygulama maddesi olan TCK'nın 50/1-a maddesinin gösterilmemesi suretiyle 5271 sayılı CMK’nın 232. maddesine aykırı hareket edilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8. maddesi uyarınca uygulanması gereken CMUK'un 321. maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan adli para cezasının uygulanmasına ilişkin olarak sırasıyla “200 gün” ve “4000 TL” adli para cezası terimlerinin tamamen çıkartılarak yerine, sırasıyla “5 gün” ve “80 TL” adli para cezası ve hapisten çevrilen gün para cezasının günlüğü 20 TL'den adli para cezasına çevrilmesine ilişkin kısımda yer alan bölüme “TCK'nın 50/1-a maddesi gereğince” ibarelerinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 06/04/2016 tarihinde oybirliğiyle karar verildi.
