@@ -1,0 +1,16 @@
+20. Hukuk Dairesi 2015/7987 E. , 2016/4143 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+... ilçesi, ... köyü 1036 parsel sayılı 8829,50 m² yüzölçümlü taşınmaz, 3402 sayılı Kanuna 5831 sayılı Kanunla eklenen Ek 4. maddesi gereğince yapılan kadastro çalışmalarında, tarla niteliğiyle, beyanlar hanesine"6831 sayılı Kanunun 2/B maddesi gereğince ... adına orman sınırı dışına çıkarılmıştır" ve "2002 yılından beri ...'ın kullanımındadır" şerhi verilerek ... adına tesbit edilmiştir.
+Davacı ... ..., dava konusu taşınmazın eylemli orman olduğu ve 2/B parsel sınır noktalarının yanlış aplike edildiği iddiasıyla, tespitin iptali ile, taşınmazın beyanlar hanesindeki şerhlerin silinmesi, müdahalenin men'i ve taşınmazın orman niteliğiyle ... adına tescili istemiyle dava açmıştır.
+Mahkemece, davanın kısmen kabulü ile 1036 sayılı parselin kadastro tespitinin iptaline, 1036 nolu parselin harita bilirkişisi ... ...'ın 24.10.2014 havale tarihli rapor ve krokisinde (B) harfi ile işaretli 2609,23 m2'lik kısmının ifrazı ile yeni parsel numarası verilerek orman vasfıyla ... adına tapuya kayıt ve tesciline, (A) harfi ile işaretli 6220,27 m2'lik kısmının tespit gibi tapuya kayıt ve tesciline karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kullanım kadastrosuna itiraza ilişkindir.
+Yörede, 3302 sayılı Kanunla değişik 6831 sayılı Kanun hükümlerine göre yapılıp 25/06/1998 tarihinde kesinleşen 2/B madde uygulaması ile 3402 sayılı Kanuna 5831 sayılı Kanunla eklenen Ek 4. maddesi gereğince yapılıp 17/11/2012-17/12/2012 tarihleri arasında ilân edilen kullanım kadastro çalışması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman orman bilirkişi raporuna göre, mahkemece dava konusu taşınmazın (B) harfi ile gösterilen bölümünün eylemli orman olduğu belirlenerek bu kısım yönünden tespitin iptali ve orman vasfı ile ... adına kayıt ve tescili, (A) harfi ile gösterilen bölümün ise eylemli orman olmadığı tespit edilerek tespit gibi tescili yönünde kurulan hükümde bir isabetsizlik bulunmamaktadır.
+Ancak, davacı ... ..., çekişmeli taşınmazın beyanlar hanesindeki şerhlerinin silinmesini de istediği ve ormanların korunmasına ilişkin Anayasanın 169 ve 6831 sayılı Kanunun 93. maddeleri karşısında ormanlar üzerinde herhangi bir şerh konulamayacağı halde, mahkemece orman olduğu belirlenen bölümlerin tapu kaydı üzerindeki şerhlerin silinmesine karar verilmemiş olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden
+yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hüküm fıkrasının bir numaralı bendinin (a) harfi ile ayrılan paragrafında yer alan “kayıt ve tesciline” ibaresinden sonra gelmek üzerine “Bu bölümün tapu kaydının beyanlar hanesindeki şerhlerin silinmesine” ibaresinin yazılması suretiyle hükmün düzeltilmesine ve hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK'nın 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA 06/04/2016 günü oy birliği ile karar verildi.
