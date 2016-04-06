@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/20161 E. , 2016/3172 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Gerekçeli karar başlığına yanlış yazılan suç tarihlerinin suç eşyasının satın alınması suçu bakımından 30.08.2007, resmi belgede sahtecilik suçu bakımından ise sahte belgelerle yakalanma tarihi olan 08.01.2008 olarak mahallinde düzeltilmesi, suç eşyasının satın alınması suçunda mahkum olduğu uzun süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK'nun 53. maddesinin 3. fıkrası uyarınca aynı maddenin 1. fıkrasındaki yazılı hak yoksunluklarına hükmedilmesi gerektiğinin gözetilmemesi isabetsizliğinin ve resmi belgede sahtecilik suçunda hükmedilen 53. maddesinin yeniden uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte infaz aşamasında yeniden değerlendirilmesi mümkün görülmüştür.
+Yapılan yargılama sonucu, toplanan deliller karar yerinde incelenip, yüklenen suçların sübutu kabul, oluş ve soruşturma sonucuna uygun şekilde vasfı tayin, resmi belgede sahtecilik suçu yönünde cezayı artırıcı, her iki suç yönünden ise cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, suç eşyasının satın alınması suçunda hükmün açıklanmasının geri bırakılmama nedenleri gösterilmiş, incelenen dosyaya göre hükümlerde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA, 06.04.2016 gününde oybirliği ile karar verildi.
