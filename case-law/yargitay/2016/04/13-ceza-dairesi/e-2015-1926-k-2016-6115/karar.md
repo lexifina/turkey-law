@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2015/1926 E. , 2016/6115 K.
+
+"İçtihat Metni"MAHKEMESİ : ...Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya kapsamına göre; katılanın ...@hotmail.com e-mail adresiyle kayıtlı olduğu ... ... isimli bilgisayar oyunundaki hesabının ve bu e-mail adresinin şifrelerini ele geçiren bir kişinin adres ve hesabına girerek şifrelerini değiştirdiğini ve oyunda kendisinin geliştirdiği geliştirdiği “...” isimli sanal oyun karakterinin çalınıp başkalarına satıldığını yaptığı araştırmada sanığı tespit ettiğini ve buna ilişkin facebook yazışmalarını delil olarak sunduğunu belirterek şikayetçi olduğu, bunun üzerine sanık hakkında bilişim sistemlerinin kullanılması suretiyle hırsızlık suçundan dava açıldığı olayda; sanık suçlamayı kabul etmeyerek, ... ... isimli sitede “...” isimli oyun karakterini oyun içerisinde “...” takma adlı kişiden oyun içi 100 TL karşılığı sanal ödeme ile satın aldığını, sonradan bu karakteri 200 TL’ ye sattığını, ancak sattığı kişiyi tanımadığını, kendisine ödeme yapan kişinin parayı banka havalesi ile gönderdiğini savunması karşısında; ilgili oyun sitesinden; katılanın kendisine ait olduğunu belirttiği oyun hesabının hangi tarihte oluşturulduğu ve kapandığı, yeniden açılım yapılıp yapılmadığı, sisteme hangi IP numaraları ile giriş yapıldığı, çalındığı iddia edilen oyun karakterinin suç tarihinden itibaren kimin kullanımında olduğunun tespitinin istenilerek tüm deliller birlikte değerlendirilip sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik incelemeye dayanarak yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 06.04.2016 gününde oybirliğiyle karar verildi.
