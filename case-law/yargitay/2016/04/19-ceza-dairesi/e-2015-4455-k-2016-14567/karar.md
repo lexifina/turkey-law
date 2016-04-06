@@ -1,0 +1,10 @@
+19. Ceza Dairesi 2015/4455 E. , 2016/14567 K.
+
+"İçtihat Metni"MAHKEMESİ : Sulh Ceza Mahkemesi
+SUÇ : 7201 Sayılı Kanuna Aykırılık
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi,
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Ayrıntıları Yargıtay Ceza Genel Kurulu’nun 03.02.2009 gün ve.... sayılı kararında açıklandığı üzere, hükmün açıklanmasının geri bırakılmasına ilişkin 5271 sayılı CMK'nın 231/6-c madde ve bendinde işaret olunan zarar kavramının kanaat verici basit bir araştırma ile belirlenebilir, ölçülebilir maddi zararlara ilişkin olduğu, manevi zararların bu kapsama dahil edilmemesi gerektiği, zarar koşulunun ancak zarar suçlarında dikkate alınması gereken bir unsur olduğu, suça konu tebligat evrakının muhataba 7201 sayılı Kanun'un 21. maddesine göre tebliğ edildiği dikkate alındığında sanığa atılı 7201 sayılı Kanun'a Aykırılık suçunda somut bir zarardan söz edilemeyeceği cihetle, adli sicil kaydındaki 3167 sayılı Kanun'un 16/1. maddesi uyarınca verilen mahkumiyete ilişkin sabıka ilamlarının 31.01.2012 tarih ve .... sayılı Resmi Gazete’de yayımlanarak 03.02.2012 tarihinde yürürlüğe giren 6273 sayılı Çek Kanunu'nda Değişiklik Yapılmasına Dair Kanun gereğince idari yaptırıma dönüşmesi nedeniyle engel sabıkası bulunmayan sanık hakkında, sabıkalı olduğundan bahisle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kanuna aykırı ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye aykırı olarak HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 06.04.2016 tarihinde oybirliğiyle karar verildi.
