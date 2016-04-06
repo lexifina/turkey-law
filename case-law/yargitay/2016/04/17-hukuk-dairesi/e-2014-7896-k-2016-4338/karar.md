@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2014/7896 E. , 2016/4338 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+.
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+Davacılar vekili, 08.06.2010 tarihinde davalı ... Genel Sigorta AŞ’ye zorunlu mali sorumluluk sigorta poliçesi ile sigortalı araç ile davalı ... AŞ’ye zorunlu mali sorumluluk sigorta poliçesi ile sigortalı aracın karıştığı kazada müvekkillerin murisi ...AŞ’ye sigortalı araçta yolcu iken vefat ettiğini, fazlaya ilişkin haklarını saklı tutarak 12.000,00 TL destekten yoksun kalma tazminatını kaza tarihinden itibaren avans faiziyle birlikte davalılardan müteselsilen tahsilini istemiştir.
+Davalılar vekilleri, davanın redini istemiştir.
+Mahkemece iddia, savunma ve toplanan kanıtlara göre; davanın kabulü ile davacıların her biri için 2.400,00‘er TL nin 26.01.2011 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... Genel Sigorta AŞ’de tahsiline, davacıların fazlaya ilişkin haklarının saklı tutulmasına, davalı ... AŞ aleyhindeki davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, özellikle oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranlarının ve maddi tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre, davacılar vekilinin aşağıdaki bendin kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
+2918 sayılı Karayolları Trafik Kanununun 99/1 maddesi ile Zorunlu Mali Mesuliyet Sigortasının Genel Şartlarının B-2 maddelerinde sigortacının zarar giderim yükümlülüğü, zararın ihbarı ve gerekli belgelerin sigortacıya bildirildiği tarihten itibaren 8 iş günü içinde zorunlu mali sorumluluk sigortasının poliçe limiti dâhilinde tazminatı ödemekle yükümlü olup, bu sürenin sonunda ödeme yapılmadığı takdirde temerrüt gerçekleşeceği öngörülmüştür. Somut olayda, davalı ... şirketi davacılara 06.01.2011 tarihinde ödeme yapmıştır. Davalı ... şirketi temerrüde ödeme tarihinde düşmüş olup, faiz başlangıç tarihinin ödeme tarihi olarak kabul edilmesi gerekir. Bu durumda mahkemece ödeme tarihinden itibaren faize hükmetmek gerekirken, yazılı şekilde hüküm kurulması doğru olmayıp bozma sebebi ise de; bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden, hükmün 6100 sayılı HMK'nin geçici 3/II. maddesi delaletiyle 1086 sayılı HUMK’nin 438/7. maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Davacılar vekilinin yukarıda (1) numaralı bentte açıklanan nedenlerle sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün 1.bendinde yer alan “26.01.211” ibaresinin hükümden çıkarılarak, yerine “06.01.2011” ibaresinin eklenmesine ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine 06/04/2016 gününde oybirliğiyle karar verildi.
