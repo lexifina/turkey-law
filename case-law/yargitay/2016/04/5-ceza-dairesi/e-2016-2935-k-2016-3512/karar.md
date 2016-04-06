@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/2935 E. , 2016/3512 K.
+
+"İçtihat Metni"
+
+Dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; İstanbul 61.Asliye Ceza Mahkemesi, İstanbul Anadolu 60. Asliye Ceza Mahkemesi ve Şanlıurfa 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 61. Asliye Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Şanlıurfa 9. Asliye Ceza Mahkemesinin 02/10/2015 gün ve 2015/911 E. 2015/1155 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, 5271 sayılı CMK'nın 102. maddesinde öngörülen tutuklama sürelerindeki sınırların aşılmadığı, sürdürülen tutuklama tedbirinin orantılı olduğu, tutuklama koşullarında bir değişiklik bulunmadığı ve bu aşamada bir mağduriyet ile hak ihlalinin söz konusu olmadığı anlaşılmakla, sanığın tahliye istemlerinin REDDİNE, karardan bir suretin istemde bulunana tebliğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/04/2016 tarihinde oybirliğiyle karar verildi.
