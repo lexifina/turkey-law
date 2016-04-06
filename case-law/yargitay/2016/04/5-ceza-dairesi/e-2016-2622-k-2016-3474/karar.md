@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/2622 E. , 2016/3474 K.
+
+"İçtihat Metni"
+
+Uyuşturucu veya uyarıcı madde imal ve ticareti suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Ankara 11. Ağır Ceza Mahkemesiyle Ankara 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Ankara 11. Ağır Ceza Mahkemesinin 2015/198 Esas sayılı dava dosyası ile Ankara 6. Ağır Ceza Mahkemesinin 2015/478 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Ankara 6. Ağır Ceza Mahkemesinin 29/12/2015 gün ve 2015/478 Esas, 2015/472 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/04/2016 tarihinde oybirliğiyle karar verildi.
