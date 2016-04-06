@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/2997 E. , 2016/3481 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık, tefecilik, suç işlemek amacıyla örgüt kurma ve kurulan örgüte üye olma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Konya 5. Ağır Ceza Mahkemesiyle Mersin 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Konya 5. Ağır Ceza Mahkemesinin 2015/288 Esas sayılı dava dosyası ile Mersin 3. Ağır Ceza Mahkemesinin 2015/389 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Mersin 3. Ağır Ceza Mahkemesinin 12/01/2016 gün ve 2015/389 Esas, 2016/11 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/04/2016 tarihinde oybirliğiyle karar verildi.
