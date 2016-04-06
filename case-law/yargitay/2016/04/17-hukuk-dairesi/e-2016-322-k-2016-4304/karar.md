@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2016/322 E. , 2016/4304 K.
+
+"İçtihat Metni"Davacı ..., ... ve ... ile davalı ..., birleşen davalılar ... ... Sigorta AŞ, ...( Türkiye ...) Sigorta AŞ ile dahili davalı ... Başkanlığı arasındaki dava hakkında ... 3. Asliye Hukuk Mahkemesi'nce verilen 12/02/2014 gün ve 2013/88 Esas 2014/74 Karar sayılı hükmün, Dairemizin 18/09/2012 gün ve 2011/10305-2012/9536 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalılar ... ve ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nın geçici 3. maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 265,00 TL para cezasının davalı ... ve ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 3,20 TL kalan red harcının karar düzeltme isteyen davalılar ... ve ...'den alınmasına 06/04/2016 tarihinde oybirliğiyle karar verildi.
