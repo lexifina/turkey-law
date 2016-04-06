@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2015/7118 E. , 2016/5742 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma, Taksirle yaralama
+Hüküm : TCK'nın 89/1, 22/3, 89/2-b, 62, 52/2-4, 179/3-2, 62, 50/3, 52/2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma ve taksirle yaralama suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1) Sanık hakkında taksirle yaralama suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin eksik incelemeye, kusura, ertelemeye, bilinçli taksire ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA,
+2-Sanık hakkında trafik güvenliğini tehlikeye sokma suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesine gelince;
+Yönetimindeki otomobille olaydan yaklaşık 18 dakika sonra yapılan ölçüme göre 2.33 promil alkollü sanığın alkolün etkisiyle zemini ıslak yolda direksiyon hakimiyetini kaybederek yolun seyrine göre ters istikametinde yürüyen yayaya çarparak katılanın vücudunda ağır (5) derecede kırık oluşacak şekilde yaralanmasına sebebiyet verdiği ve güvenli sürüş yeteneğini kaybettiği, dolayısıyla atılı trafik güvenliğini tehlikeye sokma ve taksirle yaralama suçlarının oluştuğu, trafik güvenliğini tehlikeye sokma suçunun tehlike, taksirle yaralama suçunun zarar suçu olduğu, bir fiil ile birden fazla farklı suçun oluşmasına neden olan sanık hakkında taksirle yaralama suçundan mahkumiyetine karar verildiği ve bu suçtan cezalandırılması ile yetinilmesi, trafik güvenliğini tehlikeye sokma suçundan hüküm kurulmasına yer olmadığına karar verilmesi gerektiği gözetilmeden, sanığın ayrıca trafik güvenliğini tehlikeye sokma suçundan da mahkumiyetine karar verilmesi,
+
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, B numaralı bendinin hükümden tümüyle çıkartılarak yerine "sanık hakkında trafik güvenliğini tehlikeye sokma suçundan hüküm kurulmasına yer olmadığına" ilişkin bendin ilave edilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 06/04/2016 tarihinde oybirliğiyle karar verildi.
