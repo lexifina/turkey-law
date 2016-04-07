@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/8338 E. , 2016/5867 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62, 50/1-a, 52/4, 5275 sayılı Kanunun 106/3. maddeleri gereğince mahkumiyet.
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kararın usul ve yasaya aykırı olduğuna, hakkında hükmün açıklanmasının geri bırakılması gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+TCK'nın 52. maddesi 4.fıkrası, son cümlesi uyarınca taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceği ve aynı cümle uyarınca ödenmeyen adli para cezasının hapse çevirileceğinin ihtarı yerine, 5275 sayılı Kanunun 106/3. maddesi uyarınca ödenmeyen adli para cezasının hapse çevrilmesine karar verilmesi;
+Kanuna aykırı olup hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, maddenin verdiği yetkiye istinaden hükmün 4. paragrafındaki ''Taksitlerden birinin zamanında ödenmemesi halinde 5275 sayılı Yasanın 106. maddesine göre infaz edilmesine'' ibaresinin ''Taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmının tamamının tahsil edileceğine ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına'' şeklinde değiştirilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 07/04/2016 tarihinde oybirliğiyle karar verildi.
