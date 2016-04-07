@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2015/8010 E. , 2016/2832 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı menfi tespit davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava başlatılan icra takibi nedeniyle borçlu olmadığının tespiti ve ödenen kira parasının istirdadına ilişkindir. Mahkemece davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Davacı dava dilekçesi ile, davalı tarafından kira alacağının tahsili amacı ile başlatılan Bakırköy 12. İcra Müdürlüğü 2010/25767 sayılı icra takibi nedeniyle haciz baskısı altında takip masrafları ile birlikte ödenen 5.913,00 TL kira parasının tahsilini ve yine Bakırköy 11. İcra Müdürlüğü 2012/13952 sayılı icra takip dosyası nedeniyle borçlu olmadığının tespitini istemiştir. Mahkemece her ne kadar Bakırköy 12. İcra Müdürlüğü 2010/25767 sayılı dosyası ile başlatılan icra takip alacağının dava açılmadan önce ödendiğinden menfi tespit davası açılamayacağı ancak istirdat davası açılabileceği gerekçesi ile davanın reddine karar verilmiş ise de davacı birinci takip nedeniyle istirdat davası açmış, ikinci takip nedeniyle menfi tespit davası açmıştır. Bu durumda açılan davada bir usulsüzlük bulunmamaktadır. Mahkemece işin esasının incelenerek sonucuna göre karar verilmesi gerekirken yazılı gerekçe ile davanın reddine karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 07.04.2016 tarihinde oybirliğiyle karar verildi.
