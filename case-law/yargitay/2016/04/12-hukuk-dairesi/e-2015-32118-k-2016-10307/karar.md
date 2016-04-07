@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/32118 E. , 2016/10307 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından genel haciz yoluyla ilamsız icra takibine başlandığı, borçlunun, takibin kesinleşmesinden sonra icra mahkemesine yaptığı başvuruda borcun tamamen ödendiğini ileri sürerek takibin iptalini talep ettiği; mahkemece yapılan inceleme sonucunda, genel haciz yolu ile takiplarde itirazın icra dairesine yapılması gerektiğinden bahisle istemin reddine karar verildiği anlaşılmıştır.
+Borçlunun talebi; İİK'nun 71. maddesi gereğince takibin kesinleşmesinden sonraki döneme ilişkin itfa itirazına ilişkindir.
+İİK'nun 71/1. maddesine göre, borçlu, takibin kesinleşmesinden sonraki devrede borcun ve fer'ilerinin itfa edildiğini yahut alacaklının kendisine bir mühlet verdiğini noterden tasdikli veya imzası ikrar edilmiş bir belge ile ispat ederse, takibin iptal veya talikini her zaman icra mahkemesinden isteyebilir. Bir diğer anlatımla takibin kesinleşmesinden sonraki döneme ilişkin itfa itirazı süreye tabi değildir.
+O halde, mahkemece, takip borçlusunca icra dairesine yapılan ödemeler değerlendirilerek, itfa itirazı yönünden, 6098 sayılı Türk Borçlar Kanunu’nun 100. maddesi dikkate alınmak suretiyle, gerektiğinde bilirkişi incelemesi de yaptırılıp Yargıtay denetimine elverişli rapor aldırılarak oluşacak sonuca göre karar verilmesi gerekirken, yazılı gerekçe ile istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 07/04/2016 gününde oybirliğiyle karar verildi.
