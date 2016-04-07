@@ -1,0 +1,19 @@
+3. Hukuk Dairesi 2015/6472 E. , 2016/5405 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki itirazın iptali davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hükmün, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, dava dilekçesinde; davalı şirketin, müvekkil kurumun atık su abonesi olmadan su tüketimi gerçekleştirdiğini, tahakkuk ettirilen bedelin tahsili için başlatılan takibe davalının haksız olarak itiraz ettiğini ileri sürerek; itirazın iptali ile takibin devamına, davalının %20 den aşağı olmamak üzere icra inkar tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevap dilekçesinde; davanın reddine karar verilmesini istemiştir.
+Mahkemece, dosya kapsamına göre; davanın kısmen kabulü ile; icra takibinin 15.932,53 TL asıl alacak, 396,78 TL işlemiş faiz yönünden kaldığı yerden devamına karar verilmiştir.
+Hükmü, davalı vekili temyiz etmiştir.
+Dava, 6102 Sayılı Türk Ticaret Kanunu’nun yürürlüğe girdiği 01.07.2012 tarihinden sonra, 29/05/2013 tarihinde açılmıştır.
+6102 Sayılı Türk Ticaret Kanunu’nun 4.maddesine göre, bir davanın ticari dava sayılması için uyuşmazlık konusu işin taraflarının her ikisinin birden ticari işletmesiyle ilgili olmalı ya da tarafların tacir olup olmadıklarına veya işin tarafların ticari işletmesiyle ilgili olup olmamasına bakılmaksızın Türk Ticaret Kanunu veya diğer kanunlarda o davaya Asliye Ticaret Mahkemesi'nin bakacağı yönünde düzenleme olmalıdır.
+Yine, 6102 Sayılı Türk Ticaret Kanunu'nun 19/II. maddesi uyarınca, taraflardan biri için ticari iş sayılan bir işin diğeri için de ticari iş sayılması, davanın niteliğini ticari hale getirmeyecektir. Zira, Türk Ticaret Kanunu, kanun gereği ticari dava sayılan davalar haricinde, ticari davayı ticari iş esasına göre değil, ticari işletme esasına göre belirlemiştir. Hal böyle olunca, işin ticari nitelikte olması davayı ticari dava haline getirmez.
+6335 Sayılı Kanun'un 2.maddesi ile değişik 6102 Sayılı Türk Ticaret Kanunu'nun 5. maddesi uyarınca, ticari davalar Asliye Ticaret Mahkemelerince görülerek karara bağlanır. Diğer taraftan aynı düzenleme gereğince, Asliye Ticaret Mahkemeleri ile diğer hukuk mahkemeleri arasındaki ilişki, 6762 Sayılı Türk Ticaret Kanunu’ndan ve 6102 Sayılı Türk Ticaret Kanunu’nun 6335 sayılı Kanunla yapılan değişiklikten önceki halinden farklı olarak iş bölümü ilişkisi değil, görev ilişkisidir. Göreve ilişkin düzenlemeler, 6100 Sayılı Hukuk Muhakemesi Kanununun 1.maddesi uyarınca kamu düzenine ilişkin olduğundan mahkemelerce ve temyiz incelemesi aşamasında Yargıtay’ca re'sen incelenir.
+Yapılan bu açıklamalar ışığında somut olay değerlendirildiğinde; dava, davalı şirketin atık su aboneliği olmaksızın su kullanımına dayalı alacak istemine ilişkin icra takibine yapılan itirazın iptali davasıdır. Bu doğrultuda, görevli mahkemenin Asliye Ticaret Mahkemesi olduğu kuşkusuzdur.
+Hal böyle olunca, mahkemece; davanın ticari dava olarak kabulü ile uyuşmazlığın çözümünde Asliye Ticaret Mahkemesinin görevli olduğu gözetilerek, görevsizlik kararı verilmesi gerekirken, Asliye Hukuk Mahkemesi sıfatıyla işin esası hakkında yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup, doğru görülmemiş ve bozmayı gerektirmiştir. Bozma nedenine göre, davalı vekilinin sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 07.04.2016 tarihinde oybirliğiyle karar verildi.
