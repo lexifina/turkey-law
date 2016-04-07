@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/2425 E. , 2016/10318 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, borçlunun 08/04/2014 havale tarihli şikayet dilekçesi ile 28/03/2014 günü yapılan ödeme emrine ilişkin tebliğ işleminin usulsüz olduğunu ileri sürerek, tebliğ tarihinin öğrenme tarihi olan 03/04/2014 olarak düzeltilmesini talep ettiği, mahkemece ödeme emri tebliğ tarihinin 03.04.2014 olarak düzeltilmesine, borca itirazın kabulü ile takibin durdurulmasına karar verildiği anlaşılmaktadır.
+Usulsüz tebliğe ilişkin şikayetin, İİK'nun 16/1. maddesi uyarınca, borçlunun, tebligatın usulsüzlüğünden haberdar olduğu tarihten itibaren 7 günlük süre içerisinde icra mahkemesine bildirilmesi gerekir (HGK. 05.06.1991 tarih ve 1991/12-258 E., 1991/344 K.).
+Somut olayda, takip dosyasının yapılan incelemesinde ödeme emrinin şikayetçi borçluya 28/03/2014 tarihinde tebliğ edildiği, şikayetçi borçlunun icra mahkemesine sunduğu dilekçesinde, 03/04/2014 tarihinde muttali olunan usulsüz tebliğ işlemlerine ilişkin 15/04/2014 tarihinde yapılan şikayet, yukarıda açıklanan Yasa hükmünde öngörülen 7 günlük şikayet süresinden sonradır.
+O halde, mahkemece, usulsüz tebligat şikayetinin süre aşımı nedeniyle reddine karar verilmesi gerekirken, işin esası incelenerek sonuca gidilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 07.04.2016 gününde oybirliğiyle karar verildi.
