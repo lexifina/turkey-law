@@ -1,0 +1,31 @@
+9. Hukuk Dairesi 2014/37956 E. , 2016/8727 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA : Davacı, kıdem tazminatı ile fazla mesai ücreti, genel tatil ücreti, yıllık izin ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hüküm süresi içinde taraflar avukatlarınca temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+A) Davacı İsteminin Özeti:
+Davacı vekili, davacının18/01/2005-03/07/2012 tarihleri arasında asıl işveren .... ile alt işveren ... bünyesine beton transmixer operatörü olarak çalıştığını, karşılığında aylık net 1.400,00 TL ücret aldığını, maaşların bir kısmının (sigortaya bildirilen kısım) bankaya yatırıldığını, diğer kısmının elden ödendiğini, emekliliği hak etmesi nedeniyle ihbar öneline uyarak iş akdini feshettiğini ileri sürerek, kıdem tazminatı, fazla mesai ücreti, genel tatil ücreti ve yıllık izin ücreti alacaklarının davalılardan tahsilini istemiştir.
+B) Davalı Cevabının Özeti:
+Davalı .... vekili, husumet itirazında bulunarak davacının hiç bir zaman müvekkili şirkette çalışmadığını, diğer davalı şirket ile müvekkili şirket arasında imzalanan sözleşmeler uyarınca işin ve işçilerin sevk ve idaresinin diğer davalı şirkete ait olduğunu savunarak, davanın reddini istemiştir.
+Davalı ... vekili, davacının 01/07/2006-03/07/2012 tarihleri arasında formen olarak çalıştığını, iş akdinin kendisinin ve müvekkili şirketin karşılıklı anlaşmaları neticesinde ikale sözleşmesi ile son bulduğunu, sözleşmede yazılı olan 15.497,14 TL bedelin kendisine ödenmesi üzerine 12/07/2012 tarihinde kendi el yazısı ile ibraname imzaladığını, davacının tüm işçilik haklarını alarak müvekkili şirketi ibra ettiğini ve dava haklarından da feragat ettiğini, daha sonra emekli olmak üzere iş yerinden ayrıldığını savunarak, davanın reddini istemiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, toplanan delillere ve bilirkişi raporuna dayanılarak, davacının emeklilik nedeni ile iş akdini sonlandırdığından kıdem tazminatına hak kazandığı, ücret bordrolarında fazla mesai ücret tahakkukun bulunduğu ve bordrolar imzalı olduğundan davacının fazla mesai ücreti ve resmi tatil alacağı talep edemeyeceği gerekçesiyle, davanın kısmen kabulüne karar verilmiştir.
+D) Temyiz:
+Kararı taraflar temyiz etmiştir.
+E) Gerekçe:
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalıların tüm, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Uyuşmazlık davalıya ait işyerinde fazla mesai ve genel tatillerde çalıştığı anlaşılan davacının bu ücretinin ödenip ödenmediği, imzalı bordrolar nedeni ile davacının fark talep edemeyeceği noktasında toplanmaktadır.
+Fazla çalışma yaptığını, genel tatillerde çalıştığını iddia eden işçi bu iddiasını ispatla yükümlüdür. Ücret bordrolarına ilişkin kurallar burada da geçerlidir. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla ve tatillerde çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları delil niteliğindedir. Ancak, çalışmanın yazılı belgelerle kanıtlanamaması durumunda tarafların, tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma veya tatil ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yapıldığı ileri sürebilir. Ancak, bordroların imzalı ve ihtirazi kayıtsız olması durumunda, işçinin bordroda belirtilenden daha fazla çalışmayı yazılı belge ile kanıtlaması gerekir. İşçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille yapılabilir.
+Bordro imzalı olsa da bordroda fazla mesai ve tatil çalışmaları karşılığı ücret göstermelik ve sembolik olarak gösterilmiş ise bu durumda da işçi tanıkla daha fazla mesai ve tatillerde çalıştığını kanıtlarsa, bu durumda fark ücretleri hesaplanmalıdır.
+Yukarıda ispat ile ilgili olarak bahsedilen ilkeler; ulusal bayram genel tatil alacakları için de geçerlidir.
+Dosya içeriğine göre, davacı taraf fazla mesai ve genel tatil alacaklarının ödenmediğini iddia etmiştir. Davalı ise ödendiğini savunmuştur. Mahkemece davacının ücret bordrolarında tahakkuk bulunduğu, bordrolarında imzalı oluşu ve ihtirazi kayıt içermeyişi gerekçe gösterilerek bu taleplerin reddine karar verilmiştir.
+Ancak dosyada mevcut bordroların incelenmesinden; davacı işçiye her ay 4 saat ile 16 saat arasında değişen sürelerle fazla mesai karşılığı ücret tahakkuk ettirildiği, ayrıca genel tatil tahakkukların zamlı olmadığı ve çalışılmadan ödenecek genel tatil karşılığı ücret tahakkuk ettirildiği görülmektedir. Dairemiz incelemesinden geçen emsal dava dosyaları ile davacı tanıklarının birbiri ile tutarlı beyanları dikkate alındığında işyerinde yapılan fazla mesainin tahakkuk ettirilenden çok daha fazla olduğu, sembolik gösterildiği ve davacının genel tatillerde çalıştığı anlaşılmaktadır. Gerçek durumu yansıtmadığı açık olan ücret bordrolarındaki kısmi tahakkuklara itibar edilerek tüm fazla mesai ve genel tatil alacaklarının işçiye ödendiği düşünülemez. Mahkemece tanık beyanlarının birlikte değerlendirmeye tabi tutulması, davacının fazla mesai süresi ve çalıştığı genel tatillerin tespit edilmesi, imzalı olan ve ihtirazi kayıt içermeyen bordrolarda tahakkuk ettirildiği anlaşılan süreler ve ödemeler hesaptan mahsup edilmesi, oluşacak sonuca göre davacının alacaklarının hüküm altına alınması gerekir. Yazılı şekilde hüküm kurulması hatalıdır.
+
+F) Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 07.04.2016 tarihinde oybirliğiyle karar verildi.
