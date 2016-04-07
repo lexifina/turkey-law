@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2016/192 E. , 2016/5119 K.
+
+"İçtihat Metni"
+S... Başkanlığı adına Av. ... ile 1-A... Müh. İnş. San. Tic. A.Ş. adına Av. ... 2-A... San. Tes. ve Tic. A.Ş. adına Av. ... 3-... aralarındaki dava hakkında Asliye Hukuk (İş) Mahkemesinden verilen 10.06.2015 günlü ve .../...-.../... sayılı hükmün, davacı Kurum ve davalılardan A... Müh. İnş. San. Tic. A.Ş. vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosyanın incelenmesinden davalılardan R... J...’ye gerekçeli kararın Tebligat Kanunu'nun 35. maddesine göre tebliğ edildiği görülmüştür. Ancak, R... J...’nin yabancı uyruklu bir şirket olduğu anlaşıldığından, mahkemece öncelikle bu şirketin Türkiye'de merkez ya da şubesinin bulunulup bulunmadığı araştırılarak varsa bu adrese, yoksa A... aracılığıyla davalının yurtdışındaki adresine tebligat yapılması, temyiz süresinin beklenmesi ve daha sonra her halükarda davacı Kurum vekilinin temyiz itirazlarının incelenmesi için yeniden gönderilmek üzere dosyanın yerel mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 07.04.2016 tarihinde oybirliğiyle karar verildi.
