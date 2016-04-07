@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2014/26250 E. , 2016/6635 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında hısızlık suçundan kurulan hükümde TCK 146. maddesinin uygulama koşullarının bulunmadığının gözetilmemesi ve TCK'nın 51/2. maddesinde yer alan "Cezanın ertelenmesi, mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi koşuluna bağlı tutulabilir. Bu durumda koşul gerçekleşinceye kadar cezanın infaz kurumunda çektirilmesine devam edilir. Koşulun yerine getirilmesi halinde, hakim kararıyla hükümlü infaz kurumundan derhal salıverilir" hükmünün, aynı zamanda etkin pişmanlık başlığı altında, TCK'nın 168. maddesi gereğince cezadan indirim nedeni olduğu, yasal bir indirim nedeninin aynı zamanda hapis cezasının infaz edilmiş sayılmasını gerektirecek şekilde erteleme koşulu olarak belirlenmesinin mümkün bulunmadığı, aksine uygulamanın soruşturma sırasında zararı tamamen ve rızaen tazmin eden sanık aleyhine sonuç doğuracağı dolayısıyla kanuna uygun olmadığı gözetilmeden sanık hakkında belirlenen hapis cezasının tazmin koşulu ile ertelenmesine karar verilmesi karşı temyiz olmadığından bozma nedeni yapılmamış, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+TCK’nın 53/4. maddesi uyarınca hırsızlık suçundan hükmolunan kısa süreli hapis cezası ertelenmiş olan sanık hakkında aynı maddenin birinci fıkra hükmünün uygulanamayacağı gözetilmeden, sanığın TCK’nın 53/1. maddesinde öngörülen hakları kullanmaktan yoksun bırakılmasına karar verilmesi,
+Bozmayı gerektirmiş sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün bu sebepten dolayı BOZULMASINA, ancak bu aykırılık yeniden yargılanmayı gerektirmediğinden, aynı Kanun'un 322. maddesi uyarınca hüküm fıkrasından TCK'nın 53. maddesinin uygulanmasına ilişkin bölümün çıkartılmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 07/04/2016 gününde oybirliğiyle karar verildi.
