@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2016/1991 E. , 2016/4712 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... aleyhine 04/12/2013 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 24/12/2015 günlü kararın Yargıtay’ca incelenmesi davacı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, hizmet kusuruna dayalı maddi tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm davacı tarafından temyiz edilmiştir.
+Davacı, davalı ...'nin temizlik işçilerinin kaldırımları tankerle yıkadıkları sırada işlettiği tuhafiye dükkanının içerisinin su ile dolduğunu ve eşyalarının zarara uğradığını belirterek maddi zararının tahsilini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Yerel mahkemece, davalı tarafın kusurlu eylemi neticesinde davacının eşyalarının zarara uğradığı ispatlanamadığı gerekçesiyle davanın reddine karar verilmiştir.
+Anayasa’nın 125/son maddesine göre; “İdare, kendi eylem ve işlemlerinden doğan zararı ödemekle yükümlüdür”. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 2/b maddesinde ise, idari eylem ve işlemlerden dolayı kişisel hakları doğrudan zarar görenler tarafından açılan tam yargı davasının idari yargı yerinde açılacağı düzenlenmiştir.
+Somut olayda, davalı ... bir kamu tüzel kişisi olup, kamusal kurallar çerçevesinde faaliyet göstermektedir. Kural olarak eylem ve işlemleri de kamusal niteliktedir ve kamu hizmeti kavramı çerçevesindedir. Zararın, .... Belediyesi'nin temizlik işçileri tarafından gerçekleştiği iddia edilerek talepte bulunulduğuna göre, hizmet kusuru nedeniyle oluşan zarardan kaynaklanan bu davanın idari yargı yerinde tam yargı davası olarak açılması gerekmektedir. Yargı yolu, 6100 Sayılı HMK'nın 114/1-b ve 115. maddelerinde düzenlenen ve yargılamanın her aşamasında re'sen gözetilecek olan dava şartıdır. Şu durumda, mahkemece yargı yolu bakımından dava dilekçesinin reddine karar verilmesi gerekirken işin esasının incelenerek karar verilmiş olması usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre davacının diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 07/04/2016 gününde oybirliğiyle karar verildi.
