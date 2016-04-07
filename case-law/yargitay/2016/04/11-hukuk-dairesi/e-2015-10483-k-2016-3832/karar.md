@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2015/10483 E. , 2016/3832 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ..........FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+TARİHİ : 29/05/2014
+NUMARASI : 2012/22-2014/122
+
+Taraflar arasında görülen davada ...........Fikrî ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 29/05/2014 gün ve 2012/22 - 2014/122 sayılı kararı onayan Daire'nin 06/05/2015 gün ve 2014/18752 - 2015/6454 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin İtalya’da yerleşik bir şirket olup .......markaları ile tanınmış olduğunu, Türkiye’de de........ markasını 30.11.1988 ve ........ markasını 30.11.1988 tarihinde tescil ettirdiğini, yine müvekkilinin .....markasının tanınmış marka olduğuna dair mahkeme kararı olduğunu, müvekkilinin ........Ltd. Şti. tarafından tescil ettirildiği ve davalıya devir edildiğini 2003 yılında öğrendiğini, markanın terkin ettirilmesi için ihtarname gönderildiğini, ancak ihtarnamenin sonuçsuz kaldığını, müvekkilinin markasının tanınmış bir marka olduğunu, davalının müvekkili markası ile aynı ve ayırtedileyemecek derecede benzer ve müvekkili markası ile iltibas yaratacak şekilde olan yine aynı sınıfı kapsayan markasını tescil ettirmesinin doğru olmadığını ileri sürerek, davalıya ait 2000/09712 sayılı ........ markasının hükümsüzlüğü ile sicilden terkinine, davalının.......... markasını havi ürün ve ürün ambalajlarının imalinin satışa sunulmasının, ithal ve ihracının önlenmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, tüm dosya kapsamı ve uyulan bozma ilamı nazara alınarak, davanın kısmen kabulüne, davalıya ait ............ ibareli 2000/09712 no'lu markanın hükümsüzlüğüne, ..... sicilinden terkinine, sair tüm taleplerin reddine dair verilen kararın davalı vekilince temyizi üzerine karar Dairemizce onanmıştır.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 3,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 265,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 07/04/2016 tarihinde oybirliğiyle karar verildi.
