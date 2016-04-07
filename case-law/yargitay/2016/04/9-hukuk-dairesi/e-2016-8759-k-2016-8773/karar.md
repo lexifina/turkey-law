@@ -1,0 +1,10 @@
+9. Hukuk Dairesi 2016/8759 E. , 2016/8773 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+DAVA :Yerel mahkeme kararının taraflarca temyizi üzerine, Dairemizin 30.04.2015 gün ve 2014/25984 Esas, 2015/16006 Karar sayılı kararı ile hükmün bozulmasına karar verilmiştir.
+Mahkemece, davalı tarafın ıslah suretiyle zamanaşımı defini ileri sürebileceği gerekçesi ile bozmaya karşı direnme kararı verilmiştir.
+Direnme kararının süresi içinde davacı tarafından temyiz edilmiş olup, Dairemizin 6352 sayılı kanunun 40. maddesi ile eklenen 5521 sayılı İş Mahkemeleri Kanunu’nun geçici ikinci maddesi uyarınca öncelikle inceleme yetkisi olduğu anlaşılmakla dosya incelendi, gereği konuşulup düşünüldü.
+Y A R G I T A Y K A R A R I
+Dairemizin “Somut olayda, davalı vekili cevap dilekçesinde zamanaşımı def’ini ileri sürmemiş, ıslaha karşı da süresinde zamanaşımı itirazında bulunmamıştır. Cevap dilekçesinde zamanaşımı defi ileri sürülmemiş ya da süresi içince cevap dilekçesi verilmemişse ilerleyen aşamalarda 6100 Sayılı ...’nun 141/2 maddesi uyarınca zamanaşımı defi davacının açık muvafakati ile yapılabilir. Bu nedenle davacının açık muvafakati yokken ilerleyen aşamada davalının zamanaşımı itirazının dinlenmesi ve yazılı şekilde hüküm kurulması hatalıdır” gerekçesi ile verilen kararına karşı yerel mahkemece “Yüksek Dairenin de süresinde cevap dilekçesi verilmesi şartına bağlı olarak ıslah suretiyle davalı tarafın zamanaşımı defini ileri sürülebileceğinin kabul edildiği görülmektedir.... emsal niteliğindeki kararlarında belirtilen görüşün aksine süresi içerisinde cevap dilekçesi verilmiş olup olmamasına bakılmaksızın davalı tarafın ıslah suretiyle zamanaşımı defini ileri sürebileceği mahkememizce kabul edilmiştir” gerekçesi ile verdiği bozma kararı usul ve yasaya uygun olup, yasal süresi içinde cevap dilekçesi verilmediğinden daha sonra olmayan cevabın ıslahının mümkün görülmemesine göre direnmenin yerinde olmadığı anlaşıldığından, temyiz incelemesinin yapılmak üzere dosyanın 5521 sayılı ...’nun geçici ek ikinci maddesi uyarınca yetkili ve görevli ...na GÖNDERİLMESİNE, 07/04/2016 tarihinde oy birliği ile karar verildi.
+
+...
