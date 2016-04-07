@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/2755 E. , 2016/3630 K.
+
+"İçtihat Metni"
+
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 11. Ağır Ceza Mahkemesiyle İstanbul 19. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İstanbul 11. Ağır Ceza Mahkemesinin 2015/199 Esas sayılı dava dosyası ile İstanbul 19. Ağır Ceza Mahkemesinin 2015/222 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, İstanbul 19. Ağır Ceza Mahkemesinin 29/12/2015 gün ve 2015/222 Esas, 2015/393 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın İstanbul 19. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/04/2016 tarihinde oybirliğiyle karar verildi.
