@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/8429 E. , 2016/3916 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Birleşen dosya davacısı ...'ya, Tebligat Kanunu'nun 35/1. maddesinde öngörüldüğü üzere bildirdiği adrese önceden usulünce yapılmış tebligat olmadığı halde gerekçeli karar, ilgilinin yerleşim yeri adresi yöntemince araştırılmadan Tebligat Kanunu'nun 35. maddesine göre tebliğ edilmiş olup, bu şekildeki tebliğ usulsüz olduğundan adı geçen davacının yerleşim yerini gösterir nüfus kaydının temininden sonra gerekçeli kararın 7201 sayılı Tebligat Kanunu ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi,
+2- Dava konusu 119 ada 2 parsel sayılı taşınmaz ...Mahallesinde yer aldığı halde dosyaya dava ile ilgisi olmayan ... Mahallesi 119 ada 2 parsel sayılı taşınmaza ilişkin tutanak aslı gönderilmiştir. Kadastro davalarında tutanak aslının dosyada bulunması zorunludur. Bu nedenle, ...Mahallesi 119 ada 2 parsel sayılı taşınmaza ait tutanak aslının bulunduğu yerden getirtilerek dosya içine konulması; aynı parsel hakkında açılmış başka bir dava olup olmadığı araştırılarak, var ise dava dosyalarının da getirtilmesi,
+3- Bir kısım tarafların ortak miras bırakanı olduğu bildirilen ...'a ait veraset ilamı veya tüm mirasçılarını ve ölmüş olanların ölüm tarihlerini gösterir şekilde (kapalı kayıtlar açtırılarak) verasete esas tam aile nüfus kayıt tablolarının getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 08.04.2016 gününde oybirliğiyle karar verildi.
