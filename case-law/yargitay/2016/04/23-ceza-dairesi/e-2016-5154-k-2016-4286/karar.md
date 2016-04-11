@@ -1,0 +1,14 @@
+23. Ceza Dairesi 2016/5154 E. , 2016/4286 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet (5237 sayılı TCK'nın 157/1, 52/2, 53 maddeleri uyarınca 2 yıl hapis ve 200 TL adli para cezası ile cezalandırılmasına)
+
+Dosya incelenerek gereği düşünüldü:
+Şikayetçinin satış danışmanı olarak çalıştığı işyerine gelen sanıkların, şikayetçiye, anılan işyerinin sahibi tarafından sözde sipariş verilen kaşeleri getirdiklerine dair yalan söyleyerek bu duruma inanan şikayetçiden 480 TL parayı alıp, olay yerinden ayrılmalarından sonra böyle bir siparişin verilmediğinin anlaşılması üzerine ihbarda bulunulması neticesinde yakalandıkları ve bu şekilde haksız menfaat temin etmek suretiyle dolandırıcılık suçunu işlediklerinin iddia edildiği olayda;
+Oluşa, sanıkların savunmalarına, katılan ve tanıkların beyanlarına, kamera görüntülerine, teşhis tutanağına ve tüm dosya kapsamına göre; sanıkların, sabit görülen eylemlerinin dolandırıcılık suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Sanık ... hakkında, ... Asliye Ceza Mahkemesinin, 2009/1120 Esas, 2011/653 Karar sayılı ilamı ile kasten yaralama suçundan verilen ve 25.01.2012 tarihinde kesinleşen 7.000 TL para cezasına ilişkin tekerrüre esas sabıkası bulunan sanık hakkında, 5237 sayılı TCK'nın 58/6-7. maddeleri gereğince mükerrirler hakkındaki infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların yerinde görülmeyen diğer temyiz itirazlarının reddine,
+Ancak ;
+5237 sayılı TCK'nın 53/1. maddesinde düzenlenen hak yoksunluklarının, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararı doğrultusunda infaz aşamasında gözetilmesi mümkün görülmekle beraber, maddenin (b) fıkrasında yer alan "ve diğer siyasi hakları kullanmaktan" şeklindeki ibarenin Anayasa Mahkemesi tarafından iptal edilmesi nedeniyle bu husus,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükümlerde TCK'nın 53/1. maddesinin (b) bendinin uygulanmasına ilişkin fıkrasında yer alan "ve diğer siyasi hakları kullanmaktan" ibaresinin tamamen çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 11/04/2016 tarihinde oybirliğiyle karar verildi.
