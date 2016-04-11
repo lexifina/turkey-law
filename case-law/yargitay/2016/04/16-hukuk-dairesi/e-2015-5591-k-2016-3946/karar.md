@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/5591 E. , 2016/3946 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ...... Köyü çalışma alanında bulunan 119 ada 31 parsel sayılı 32.327,88 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle tarla vasfıyla davalı ... adına tespit edilmiştir. Davacı Hazine temsilcisi, davalı lehine zilyetlikle kazanım koşullarının gerçekleşmediği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 119 ada 31 parsel sayılı taşınmazın davalı ... adına yapılan tespitinin iptali ile fen bilirkişilerinin 27.06.2014 tarihli raporunda (A) harfi ile gösterilen 7.106,82 metrekare ve (B) harfi ile gösterilen 8.935,74 metrekare yüzölçümündeki kısımların aynı adanın son parsel numaraları verilmek sureti ile davalı ... adına tespit gibi tesciline, taşınmazın geriye kalan ve (C) harfi ile gösterilen 16.285,32 metrekare yüzölçümündeki kısmın ise davacı Hazine adına ham toprak vasfı ile tespit ve tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,
+11.04.2016 gününde oybirliği ile karar verildi.
