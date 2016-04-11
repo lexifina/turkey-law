@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/3837 E. , 2016/10592 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayetçi, icra mahkemesine başvurarak kendisine satış ilanı tebliğ edilmediğinden bahisle ihalenin feshini talep etmiş, mahkemece, menkul ihalelerinde satış ilanı tebliğ zorunluluğu bulunmadığı gerekçesiyle şikayetin reddine karar verilmiştir.
+İİK.nun 114. maddesi uyarınca, menkul ihalelerinde satış ilanının ilgililere tebliği zorunlu değil ise de, satış kararında satış ilanının ilgililere tebliğine karar verilmesi halinde, tebliğ edilmemesi Dairemizin süregelen içtihatlarına göre ihalenin feshi sebebidir.
+Somut olayda; satışı yapan talimat icra dairesi 20.08.2015 tarihli satış kararında; yeteri kadar satış ilanının hazırlanarak ilgililere tebliğine karar vermiş olup tebligat yapılamaması halinde satışın yapılmasına şeklinde bir hüküm de bulunmadığından, İİK'nun 134/2. maddesi uyarınca ihalenin feshini isteyen borçlu tüzel kişi .......'ne satış ilanının usulüne uygun olarak tebliği zorunlu olacaktır.
+O halde mahkemece icra müdürlüğünce hazırlanan satış kararı doğrultusunda şikayetçiye satış ilanı tebliği zorunlu olduğundan ve dosyada şikayetçiye yapılmış bir tebligat bulunmadığından şikayetin kabulü ile ihalenin feshine karar vermek gerekirken yazılı şekilde şikayetin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 11/04/2016 gününde oybirliğiyle karar verildi.
