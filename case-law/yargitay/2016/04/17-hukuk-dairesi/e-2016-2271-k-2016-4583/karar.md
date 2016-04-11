@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2016/2271 E. , 2016/4583 K.
+
+"İçtihat Metni"
+MAHKEMESİ :.......Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacı vekili ve davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacı vekili, davalıların sürücüsü ve trafik sigortacısı olduğu aracın, müvekkilinin kullandığı motosiklete çarparak yaralanmasına neden olduğunu, çalışma gücü kaybına uğradığını, kırtasiye işi yapan davacının işini yapamaması nedeniyle kazanç kaybına uğradığını, bu nedenle kazanç kaybı, geçici ve daimi iş görmezlik nedeniyle 30.000,00 TL maddi tazminat ile 30.000,00 TL manevi tazminatın faizi ile birlikte davalılardan müteselsilen tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile maddi tazminat taleplerini 71.782,00 TL'ye yükselttiklerini bildirmiştir.
+Davalılar, davanın reddini savunmuştur.
+Yapılan yargılama sonucu, davanın kısmen kabulüne dair verilen hüküm, davalı ... vekili tarafından temyiz edilmiş, Dairemizce hükmün bozulmasına karar verilmiştir.
+Mahkemece, uyulmasına karar verilen bozma ilamı, toplanan deliller ve benimsenen bilirkişi raporuna göre; davacının maddi tazminat talebinin kısmen kabulü ile 49.546,08 TL maddi tazminatın davalı ... için olay tarihi olan 01.07.2007 tarihinden itibaren, davalı ...... için dava tarihi olan 30.06.2009 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine, davacının manevi tazminat talebinin kısmen kabulü ile 3.750,00 TL manevi tazminatın olay tarihi olan 01.07.2007 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'den alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine, karar verilmiş; hüküm, davacı vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, özellikle oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranlarının hükme esas alınmasında bir usulsüzlük bulunmamasına göre, davalı ... vekilinin tüm, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi ve manevi tazminat istemine ilişkindir.
+Davalı ..., bozulmasına karar verilen önceki hükmü temyiz etmediğinden anılan davalı yönünden önceki hüküm kesinleşmiş olup bozma sonrası hükmün sadece lehine bozma kararı verilen davalı ... yönünden kurulması, davalı ... yönünden yeniden bir karar verilmemesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı ... vekilinin tüm, davacı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA 11.4.2016 gününde oybirliğiyle karar verildi.
