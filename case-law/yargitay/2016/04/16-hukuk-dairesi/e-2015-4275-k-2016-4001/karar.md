@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/4275 E. , 2016/4001 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Yargıtay bozma ilamında özetle; "hüküm tarihi olan 13.09.2011 tarihinden sonra 26.04.2012 tarihli 28275 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6292 sayılı Kanun'un 9. maddesinin 2. bendinde yer olan "Hazine tarafından kişiler aleyhine açılan davaların durdurulacağı" hükmü uyarınca işlem yapılmasının zorunlu olduğuna" değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davacı ... tarafından davalı aleyhine açılan davanın 6292 sayılı Kanun'un 9/2 maddesi uyarınca durdurulmasına; çekişmeli taşınmazın tapu kaydına "taşınmazın kadastro tutanağı beyanlar hanesinde yer alan kullanıcı şerhine yönelik olarak ... tarafından açılmış bir dava olup bu dava 6292 sayılı Kanun'un 9. madde uyarınca durdurulmuştur." şerhinin yazılmasına karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 11.04.2016 gününde oybirliği ile karar verildi.
