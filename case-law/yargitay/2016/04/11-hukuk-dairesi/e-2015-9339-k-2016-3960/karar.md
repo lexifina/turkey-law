@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2015/9339 E. , 2016/3960 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 1. ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 13/03/2015 tarih ve 2014/572-2015/74 sayılı kararın Yargıtayca incelenmesi davalı ... vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, 2008/55526 sayı ile "..." markasının müvekkili adına tescil edildiğini, bu tescile rağmen davalıların "..." isimli gazeteyi çıkarmaya devam ettiğini, bu şekilde marka hakkına tecavüz ve haksız rekabet fiillerini işlediklerini ileri sürerek, marka hakkına tecavüzün ve haksız rekabetin tespiti ile önlenmesini, markaya tecavüz nedeniyle 556 sayılı KHK'nın 61 vd. maddeleri uyarınca 1.000,00 TL maddi, 1.000,00 TL manevi, haksız rekabet nedeniyle 6762 sayılı TTK'nın 58 vd. maddeleri uyarınca 1.500,00 TL maddi, 1.500,00 TL manevi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar, çıkardıkları gazetenin isminin "..." değil, "... ..." olduğunu, gazete isimlerinin birbirlerine benzemediğini, karışıklığa sebep olamayacaklarını savunarak, davanın reddini istemiştir.
+Mahkemece, uyulmasına karar verilen bozma ilamına göre; davanın kısmen kabulü ile davalı tarafından davacının marka hakkına tecavüz edildiğinin tespiti ile tecavüzün durdurulmasına, davalının marka hakkına tecavüz nedeniyle 1.000,00 TL maddi tazminatın davalı ...'den alınarak davacıya verilmesine, manevi tazminat talebinin reddine karar verilmiştir.
+Karar, davalı ... vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı ... vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 40,61 TL temyiz ilam harcının temyiz edenden alınmasına, 11/04/2016 tarihinde oybirliğiyle karar verildi.
