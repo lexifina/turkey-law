@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/16149 E. , 2016/5991 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanun'un 65/1, 5237 sayılı TCK'nın 62, 52/2,53/1, 51/1-3. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, eksik araştırma ile karar verildiğine, mahkumiyetine ilişkin kararın usul ve yasaya aykırı olduğuna dair temyiz itirazlarının reddine;
+Dairemizin 04/02/2014 tarih, 2013/17567-2014/2481 sayılı ilamı ile bozulmasına karar verilen Gökçeada Asliye Ceza Mahkemesinin 17/05/2012 tarih, 2012/10-2012/61 sayılı hükmüne karşı sadece sanık müdafii tarafından temyiz isteminde bulunulduğundan, 1412 sayılı CMUK'nın 326/son maddesi uyarınca 17/05/2012 tarihli hükümle tayin edilen 3750 TL adli para cezası ile sınırlı olarak sanık yararına kazanılmış hak oluşacağı gözetilmeksizin, yazılı şekilde hüküm tesis edilerek, sanık hakkında fazla ceza belirlenmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK' un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasının 9. paragrafından sonra gelmek üzere, “Gökçeada Asliye Ceza Mahkemesinin 17/05/2012 tarih, 2012/10-2012/61 sayılı hükmüne karşı sadece sanık müdafii tarafından temyiz isteminde bulunulduğundan, 1412 sayılı CMUK'nın 326/son maddesi uyarınca 17/05/2012 tarihli hükümle tayin edilen 3750 TL adli para cezasının infazda gözetilmesine” şeklindeki ibaresinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 11/04/2016 tarihinde oybirliğiyle karar verildi.
