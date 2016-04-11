@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2014/27340 E. , 2016/5363 K.
+
+"İçtihat Metni"
+SGK Başkanlığı adına Av. ... ile.... adına Av. ..., İhbar Olunan;... adına Av. ... arasındaki dava hakkında...ş Mahkemesinden verilen 06.11.2014 günlü ve 2012/901E. 2014/613 K. sayılı hükmün, davacı ve davalı ....avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya kapsamında, Kurum sigortalısına bağlanan peşin değerli gelire ilişkin gelir bağlama kararı ve peşin değerli gelir tablosunun onaylı ve okunaklı bir örneği ile iş kazasına maruz kalan sigortalının sürekli iş göremezlik derecesi tespit kararında 01.08.2012 tarihli kontrol kaydının bulunduğu görülmekle, kontrol sonucunda iş göremezlik derecesinin kesinleşip kesinleşmediği araştırılarak sürekli iş göremezlik derecesi tespit kararının Kurum'dan sorularak, cevabi yazılar dosya içine konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 11.04.2016 gününde oybirliğiyle karar verildi.
