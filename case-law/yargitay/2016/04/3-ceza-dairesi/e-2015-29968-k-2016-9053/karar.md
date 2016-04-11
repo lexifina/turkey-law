@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2015/29968 E. , 2016/9053 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanık hakkında 5237 sayılı TCK'nin 53. maddesi uyarınca hak yoksunluklarına karar verilmemiş ise de, bu husus Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı resmi gazetede yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas- 2015/85 karar sayılı iptal kararı da gözetilerek infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında, 5237 sayılı TCK'nin 86/1 ve 86/3-a maddeleri uyarınca belirlenen 1 yıl 6 ay hapis cezası, 5237 sayılı TCK'nin 87/3. maddesi uyarınca onikide bir oranında artırıldığında 1 yıl 7 ay 15 gün hapis cezasına hükmolunması gerekirken hesap hatası yapılarak 1 yıl 9 ay hapis cezasına hükmolunması ve buna bağlı olarak sonuç cezanın 1 yıl 5 gün hapis cezası yerine 1 yıl 1 ay 3 gün hapis cezası olarak belirlenmesi suretiyle sanık hakkında fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hüküm fıkrasının 5237 sayılı TCK'nin 87/3. maddesinin uygulanmasına ilişkin kısmındaki "1 yıl 9 ay hapis cezası ile cezalandırılmasına" ibaresinin karar metninden çıkarılarak yerine "1 yıl 7 ay 15 gün hapis cezası ile cezalandırılmasına" ibaresinin eklenmesi, 5237 sayılı TCK'nin 29. maddesinin uygulanmasına ilişkin kısmındaki "1 yıl 3 ay 22 gün hapis cezası ile cezalandırılmasına" ibaresinin karar metninden çıkarılarak yerine "1 yıl 2 ay 18 gün hapis cezası ile cezalandırılmasına" ibaresinin eklenmesi, yine 5237 sayılı TCK'nin 62. maddesinin uygulanmasına ilişkin kısmındaki "1 yıl 1 ay 3 gün hapis cezası ile cezalandırılmasına" ibaresinin karar metninden çıkarılarak yerine "1 yıl 5 gün hapis cezası ile cezalandırılmasına" ibaresinin eklenmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 11.04.2016 gününde oybirliğiyle karar verildi.
