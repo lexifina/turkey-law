@@ -1,0 +1,30 @@
+3. Hukuk Dairesi 2015/10811 E. , 2016/5475 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki vasiyetnamenin tenfizi davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde davacı tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı dava dilekçesinde;davacının murisi ...i'nin 13.08.2014 tarihli vasiyetname ile mal varlığını davacı ve davalılara vasiyet ettiğini, vasiyetnamenin... Sulh Hukuk Mahkemesinin 2014/685 esas 2014/921 karar sayılı ilamı ile açılıp okunduğunun tespitine karar verildiğini belirterek 13.08.2014 tarihli vasiyetnamenin tenfizine karar verilmesini talep ve dava etmiştir.
+Davalılar, davaya cevap vermemiştir.
+Mahkemece ;6100 Sayılı HMK m 114/1 h maddesi uyarınca davanın hukuki yarar yokluğundan reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava, vasiyetnamenin tenfizi istemine ilişkindir.
+Kural olarak hakim tarafları dinlemeden veya iddia ve savunmalarını bildirmeleri için kanuna uygun biçimde davet etmeden hüküm veremez (HUMK md.73, HMK md.27).
+Yasanın bu hükmü yargılamanın sağlıklı bir şekilde yürütülmesi ve davanın sonuçlandırılabilmesi için konulmuştur. Bu nedenle, taraf teşkilinin sağlanması ve davalının savunma hakkını kullanması kamu düzeni ile ilgili olmakla mahkemece kendiliğinden dikkate alınması gerekir.
+Yargılamanın sağlıklı bir biçimde sürdürülebilmesi, iddia ve savunma ile ilgili delillerin eksiksiz toplanıp tartışılabilmesi, itirazların yapılabilmesi, davanın süratle sonuçlandırılabilmesi öncelikle tarafların duruşma gününden usulünce haberdar edilmesi ve böylece taraf teşkilinin sağlanması ile mümkündür. Bu yolla kişi, hangi yargı merciinde duruşması bulunduğuna, hakkındaki iddia ve isnatların nelerden ibaret olduğuna, yargılamanın safahatına, duruşmanın hangi tarihte yapılacağına, verilen kararın ne olduğuna, Tebligat Kanununda açıklanan usule uygun tebligat yapılması ile vakıf olabilecektir.
+Taraf teşkili sadece davanın açılması aşamasında değil, yargılamanın diğer aşamalarında da önem taşımaktadır. (...23.11.2011 gün ve 11-554 Esas-684 Karar)
+6100 Sayılı Hukuk Muhakemeleri Kanunu'nun “Hukuki Dinlenilme Hakkı” başlığı adı altındaki 27.maddesinde ise; “(1) Davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahiptirler.
+(2) Bu hak;
+a) Yargılama ile ilgili olarak bilgi sahibi olunmasını,
+b) Açıklama ve ispat hakkını,
+c) Mahkemenin, açıklamaları dikkate alarak değerlendirmesini ve kararların somut ve açık olarak gerekçelendirilmesini içerir.” şeklinde düzenleme yapılmıştır.
+...nun 27.maddesinde düzenlenen “Hukuki dinlenilme hakkı” iddia ve savunmada bulunma hakkından daha geniş olarak ve Anayasanın 36.maddesine uygun bir düzenlemedir. Buna göre davanın taraflarının yargılama ile ilgili bilgi sahibi olma, açıklama ve ispat hakkı bulunmaktadır. Maddenin gerekçesinde açıklandığı üzere bu hak Anayasanın 36.maddesinde ve Avrupa İnsan Hakları Sözleşmesinin 6.maddesinde düzenlenen adil yargılanma hakkının en önemli unsurudur. İddia ve savunma hakkı olarak da bilinen bu hak, tarafların yargılama konusunda tam bilgi sahibi olmalarını, açıklama ve ispat hakkını tam ve eşit olarak kullanabilmelerini, yargı organlarının da bu açıklamaları dikkate alarak gereği gibi değerlendirme yapıp karar vermelerini zorunlu kılmaktadır. Hakim tarafları dinlemeden veya açıklama ve ispat hakkını kullanmaları için kanunauygun biçimde davet etmeden hükmünü veremez. (YHGK.'nun 2009/52 Esas, 2009/105 Karar sayılı kararı)
+...nun 138/1.maddesinde de, “Mahkeme, öncelikle dava şartları ve ilk itirazlar hakkında dosya üzerinden karar verir; gerektiği takdirde kararını vermeden önce, bu konuda tarafları ön inceleme duruşmasında dinleyebilir.” hükmü ile dava şartları ve ilk itirazlar hakkında mahkemece verilecek karara ilişkin vurgulama yapılmıştır.
+Hakim, dilekçeler tamamlandıktan sonra, öncelikle dosyayı bu haliyle incelemeli ve mümkünse gerekli kararı vermelidir. Dosya üzerinden karar verilmesi mümkün olan ön inceleme işlemleri, dava şartları ve ilk itirazlardır. (HMK 138) Dava şartları ve ilk itirazlarda eksiklik yoksa diğer ön inceleme işlemleri için duruşma açılmalıdır. (Prof.Dr.Hakan Pekcanıtez, Prof.Dr.Oğuz Atalay, Prof.Dr.Muhammet Özekes, Medeni Usul Hukuku, 2013 14.Baskı, sayfa 572 vd.)
+Somut olayda; mahkemece, dava dilekçesi ve tensip tutanağının davalılara tebliğ edilmediği ve ön inceleme duruşması yapılmadan, duruşma günü için taraflara davetiye çıkartılmadan, dosya üzerinden davanın reddine yönelik karar verildiği anlaşılmıştır.
+O halde, mahkemece; dava dilekçesi ve tensip tutanağının davalılara usulüne uygun tebliğ edilmeden ve bu şekilde taraf teşkili sağlanmadan, taraflara duruşmaya katılma ve savunma hakkını kullanma imkanı tanınmadan, 6100 sayılı ...nun 27.maddesine aykırı olarak, hukuki dinlenilme hakkının kullanılmasına imkan verilmeden, dosya üzerinden, karar verilmesi doğru görülmemiştir.
+Ayrıca, kabule göre de,davada, 13.08.2014 tarihli muayyen mal vasiyetinin yerine getirilmesi (tenfizi) istenilmektedir.
+TMK.nun 600.maddesi; “Vasiyet alacaklısı, vasiyeti yerine getirme görevlisi varsa ona; yoksa yasal veya atanmış mirasçılara karşı kişisel bir istem hakkına sahip olur.”
+O halde mahkemece, kendisine belirli bir mal vasiyet edilen kimseler hakkında yukarıda açıklanan yasal düzenleme nedeniyle değerlendirme yapılarak, davanın esasına girilerek taraf delillerinin usulünce toplanılıp değerlendirilmesi ve ortaya çıkacak sonuca göre bir karar verilmesi gerekirken, davacının tenfiz davası açmakta hukuki yararının bulunmadığı gerekçesi ile davanın reddine karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 11.04.2016 tarihinde oybirliğiyle karar verildi.
