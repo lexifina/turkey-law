@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2015/16394 E. , 2016/4341 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 17.12.2012 gününde verilen dilekçe ile mirasın hükmen reddi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 18.12.2014 günlü hükmün Yargıtayca incelenmesi davalılar tarafından istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı, terekenin borca batık olduğu gerekçesiyle mirasın hükmen reddini talep etmiştir.
+Davalılar, davanın süre yönünden reddini savunmuşlar ve miras bırakanın terekesinin araştırılmasını istemişlerdir.
+Mahkeme, davanın kabulüne, davacının kendisini avukatla temsil ettirdiğinden Avukatlık Asgari Ücret Tarifesine göre belirlenen vekâlet ücretinin davalılardan alınarak Hazineye irat kaydına karar vermiştir.
+Hüküm, davalı vekillerince temyiz edilmiştir.
+1-6100 sayılı HMK'nın 93. maddesinde, resmî tatil günlerinin süreye dâhil olduğu; sürenin son gününün resmî tatil gününe rastlaması hâlinde, sürenin tatili takip eden ilk iş günü çalışma saati sonunda biteceği; 104. maddesinde, adli tatile tabi olan dava ve işlerde, bu Kanunun tayin ettiği sürelerin bitmesi tatil zamanına rastlarsa, bu sürelerin ayrıca bir karara gerek olmaksızın adli tatilin bittiği günden itibaren bir hafta uzatılmış sayılacağı hükmüne yer verilmiştir.
+Gerekçeli kararın, davalı ... Dairesine 14.08.2015 tarihinde tebliğ edildiği, ancak kararın, bir haftalık uzatılmış temyiz süresi geçirildikten sonra 09.09.2015 tarihinde temyiz edildiği anlaşılmıştır. Bu nedenle temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+2-Davalı Orman Genel Müdürlüğü, aleyhine vekalet ücreti hükmedilmesi nedeniyle kararı temyiz etmiştir. Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, davalı Orman işletme Genel Müdürlüğüne yöneltilen davanın husumet yönünden reddine karar verilmiştir. Davalılardan sadece Hazineden vekalet ücreti alınmasına karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiş ise de bu husus kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK'nın 438/7 maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: 1-Davalı ... vekiline gerekçeli kararın 14.08.2015 tarihinde tebliğ edildiği ancak kararın, adli tatilin bittiği günden itibaren bir hafta uzatılmış temyiz süresi geçirilerek 09.09.2015 tarihinde temyiz edildiği anlaşıldığından davalı ... vekilinin temyiz dilekçesinin REDDİNE,
+2-Hüküm sonucunun 6. maddesinin tamamen çıkarılarak yerine ''Davacı kendisini vekille temsil ettirdiğinden Avukatlık Asgari Ücret Tarifesi gereğince 1.500,00 TL vekalet ücretinin davalı Hazineden alınarak davacıya verilmesine'' cümlesinin yazılmasına, DEĞİŞTİRİLMİŞ ve DÜZELTİLMİŞ bu şekliyle ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 11.04.2016 tarihinde oybirliği ile karar verildi.
