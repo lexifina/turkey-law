@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2015/5549 E. , 2016/1842 K.
+
+"İçtihat Metni"MAHKEMESİ : . Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, kasten yaralama, konut dokunulmazlığını ihlal, mala zarar verme
+
+TÜRK MİLLETİ ADINA
+
+1) Sanıklar .,., konut dokunulmazlığını ihlal suçlarını ., yine sanık . mala zarar verme suçunu adı geçene karşı işledikleri kabul edilmesine rağmen, adı geçenden kaynaklanan ve haksız fiil teşkil eden herhangi bir davranışın bulunmadığı nazara alınmadan TCK'nun 29. maddesi uyarınca indirimler yapılması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2) Toplanan deliller karar yerinde incelenip, sanık . katılan .yönelik kasten öldürmeye teşebbüs, sanıklar.,., konut dokunulmazlığını birlikte nitelikli olarak ihlal, sanık . ayrıca iki ayrı kasten yaralama ve mala zarar verme suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına göre suçların nitelikleri tayin, . karşı kasten öldürmeye teşebbüs ve kasten yaralama suçları yönünden haksız tahrike ilişen cezaları azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri ve düzeltme nedenleri dışında bir isabetsizlik görülmediğinden sanık . müdafiinin yetersiz gerekçeye, meşru müdafaaya, sanık . müdafiinin eksik incelemeye, yetersiz gerekçeye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+24.11.2015 günlü Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu maddeyle yaptığı uygulamaların hukuka aykırı olduğu anlaşılmakta ise de, bu husus yeniden yargılamayı gerektirmediğinden, 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkralarında yer alan, 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümlerin "Anayasa Mahkemesi'nin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine", şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 11.04.2016 gününde oybirliği ile karar verildi.
