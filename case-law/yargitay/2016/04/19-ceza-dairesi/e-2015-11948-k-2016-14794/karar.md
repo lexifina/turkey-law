@@ -1,0 +1,13 @@
+19. Ceza Dairesi 2015/11948 E. , 2016/14794 K.
+
+"İçtihat Metni"MAHKEMESİ :Fikri ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Yargıtay Ceza Genel Kurulunun dairemizin de benimsediği 08/04/2014 tarih 2013/7-591 Esas 2014/171 karar sayılı kararında açıklandığı üzere, bandrol yükümlülüğüne aykırılık suçlarında suçun mağdurunun doğrudan eser sahipleri olmayıp toplum olduğu ve bandrolsüz eserlerle ilgili olarak şikayet bulunmasının da durumu değiştirmeyeceği cihetle; UYAP ortamında yapılan araştırmada benzer eylemler nedeniyle sanık hakkında, ...1. Fikri ve Sınaî Haklar Ceza Mahkemesi'nin 23/05/2012 tarih 2011/472 Esas 2012/383 sayılı kararı ile verilip aynı gün incelemesi yapılan ve bozulmasına karar verilen dairemizin 2015/7855 esasında, ...2. Fikri ve Sınaî Haklar Ceza Mahkemesi'nin 01/10/2013 tarih 2011/472 Esas 2013/708 sayılı kararı ile verilip aynı gün incelemesi yapılan ve bozulmasına karar verilen dairemizin 2015/19748 esasında, ...1. Fikri ve Sınaî Haklar Ceza Mahkemesi'nin 14/05/2013 tarih 2013/135 Esas 2013/230 sayılı kararı ile verilip aynı gün incelemesi yapılan ve bozulmasına karar verilen Dairemizin 2015/13117 esasında, ...1. Fikri ve Sınaî Haklar Ceza Mahkemesi'nin 22/05/2012 tarih 2012/4 Esas 2012/382 sayılı kararı ile verilip aynı gün incelemesi yapılan ve bozulmasına karar verilen dairemizin 2015/7853 esasında kayıtlı olan dava dosyalarının da mevcut bulunduğunun anlaşılması karşısında,
+Anılan dosyaların getirtilip incelenerek mümkün olanların birleştirilmesi, suç ve iddianame tarihleri dikkate alınıp hukuki kesintinin iddianamenin düzenlenmesiyle gerçekleşeceği gözetilmek suretiyle, sanığın bir suç işleme kararının icrası kapsamında, değişik zamanlarda aynı mağdura karşı aynı suçu birden fazla işleyip işlemediğinin ve hakkında TCK'nın 43/1. maddesinin uygulanması gerekip gerekmediğinin tartışılması zorunluluğu,
+Bozmayı gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 11/04/2016 tarihinde oybirliğiyle karar verildi.
