@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2015/8642 E. , 2016/4319 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... ile birleştirilen dosya davacısı ... ... vekilleri tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+2299 ada 9 sayılı .... Devlet Ormanının tapu kayıt örneği (Kullanım kadastrosu sırasında ada ve parsel sayısı değişmiş ise yeni ada ve parsel sayısıyla oluşan tapu kaydının) ile 2299 ada 9 sayılı parselin orijinal pafta örneği getirdikten sonra dava dosyasının hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek; kesinleşmiş orman kadastroları, aplikasyon ve 2/B madde haritaları ile tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek değişik açı ve uzaklıklarda olan, en az 5 ya da 6 orman tahdit sınır (OTS) noktası görülecek biçimde orijinal-renkli (renkli fotokopi) orman kadastro haritalarının ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de orman kadastro haritalarının ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunu çevre parsellerle birlikte orijinal renkli orman kadastro haritaları üzerinde gösterecekleri ve davacının 103 ada 1 sayılı parselin eksik ölçüldüğünü iddia ettiği bölümler ile davacıya ait binanın 2/B madde alanında kalıp kalmadığı, yine 2299 ada 9 sayılı tapulu orman parselinin çapı içinde kalıp kalmadığını açıklayacak şekilde müşterek imzalı, açıklamalı ve krokili ek rapor alınıp dosyaya konulması,
+İade kararı ile ilgili kurumun cevabî yazısı ve ekindeki belgeler ile bilirkişiler tarafından hazırlanacak ek rapor bizzat mahkeme hâkimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin bütünü ile yerine getirilmesi,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın yerel mahkemeye gönderilmesine 11/04/2016 günü oy birliğiyle karar verildi.
