@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2015/33617 E. , 2016/10649 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Takibe dayanak yapılan bonoların tanzim tarihleri itibariyle yürürlükte olan 6762 sayılı TTK'nun 690. maddesi göndermesi ile uygulanması gereken aynı Kanun'un 661/2. maddesi uyarınca zamanaşımı süresinin 1 yıl olduğunun ve mahkeme kararının borçlu ... yönünden hüküm doğuracağının tabii bulunmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 29,20 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 11.04.2016 gününde oybirliğiyle karar verildi.
