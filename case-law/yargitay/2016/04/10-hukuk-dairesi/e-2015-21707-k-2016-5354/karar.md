@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2015/21707 E. , 2016/5354 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1... temsilcis..., 2-... aralarındaki dava hakkında...ş Mahkemesinden verilen 15.10.2014 günlü ve 2013/772Esas 2014/303 Karar sayılı hükmün, Dairemizin 04.05.2015 tarih ve 2015/7353 E. 2015/8481 K. sayılı ilamı ile onanmasına karar verilmiştir. Davalılardan...nin temyizinin bulunmadığından bahisle Av. ... tarafından harcın iadesi istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+Av. ...’nin Dairemiz onama ilamı ile davalılardan İflas eden ... aleyhine onama harcı verilmesinden sonra bu davalının iflas etmesi nedeniyle vekalet ilişkisinin sona erdiği ve temyizinin bulunmadığı gerekçesi ile yaptığı başvuruda aslen bu harcın iadesi talep edilmiş ise de, harcın İflas eden .... aleyhine verilmiş olması ve talep eden Av. ...’nin Dairemizin inceleme ve talep tarihi itibari ile başvuruya esas olacak şekilde iflas eden ...’den usulüne uygun şekilde aldığı herhangi bir vekaletnamesinin olmadığı anlaşılmış olmakla, buna göre talep hakkının da bulunmayışı nedenleriyle Av....’nin başvurusunun reddi gerekir.
+SONUÇ : Yukarıda yazılı sebepten ötürü talebin REDDİNE, 11.04.2016 gününde oybirliğiyle karar verildi.
