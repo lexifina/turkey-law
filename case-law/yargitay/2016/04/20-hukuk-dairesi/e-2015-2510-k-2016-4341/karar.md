@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2015/2510 E. , 2016/4341 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı vekili ve davalı ... vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı 01.06.2012 tarihli dilekçe ile; ... tarafından aleyhine açılan dava sonucu ... 2. Asliye Hukuk Mahkemesinin 06.04.2004 tarih ve ... sayılı kararıyla ... ilçesi, ... mahallesinde bulunan 947 ada 31 parsel sayılı 15.840,97 m² yüzölçümlü taşımazının tapu kaydının iptal edilip orman niteliği ile ... adına tescil edildiklerini, kararın temyiz incelemesinden geçerek 17.02.2012 tarihinde kesinleştiğini, tapu sicilinin yanlış tutulmasından kaynaklı maddi ve manevi zararının karşılanması gerektiğini ileri sürerek fazlaya ilişkin haklarını saklı tutup 10.000.-TL maddi, 50.000.-TL manevi tazminat istemleriyle dava açmıştır. Daha sonra 11.02.2014 havale tarihli ıslah dilekçesiyle toplam 731.454,88.-TL tazminat isteğinde bulunmuştur..
+Davalı ...; davanın idare mahkemesinde açılması gerektiğini, çekişmeli taşınmazın orman sayılan yerlerden olduğundan tazminat istenemeyeceğini belirterek davanın reddini savunmuştur.
+Mahkemece; tapunun iptal edilmesinde davalının kusuru bulunmadığından manevi tazminat isteminin reddine, maddi tazminat istemi yönünden ise, ...nin kusursuz sorumluğunun olduğu gerekçesiyle davanın kısmen kabulüne 238.238,88.-TL tazminatın 10.000.-TL'sinin dava tarihinden, kalan 228.238,88.-TL'nin ıslah tarihinden itibaren işleyecek faiziyle birlikte davalılardan alınarak davacıya verilmesine karar verilmiş, hüküm davacı vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+Dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın, 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının gerçek kişiye yükletilmesine, ...den harç alınmasına yer olmadığına 12/04/2016 gününde oy birliği ile karar verildi.
