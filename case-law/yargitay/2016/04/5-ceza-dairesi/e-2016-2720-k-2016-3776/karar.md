@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/2720 E. , 2016/3776 K.
+
+"İçtihat Metni"
+
+Suç işlemek amacıyla kurulan örgüte üye olma, örgüte bilerek isteyerek yardım etme, kamu görevlisinin resmi belgede sahteciliği ve görevi kötüye kullanma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul Anadolu 8. Ağır Ceza Mahkemesiyle İstanbul Anadolu 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İstanbul Anadolu 8. Ağır Ceza Mahkemesinin 2015/304 Esas sayılı dava dosyası ile İstanbul Anadolu 3. Ağır Ceza Mahkemesinin 2015/22 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İstanbul Anadolu 3. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/04/2016 tarihinde oybirliğiyle karar verildi.
