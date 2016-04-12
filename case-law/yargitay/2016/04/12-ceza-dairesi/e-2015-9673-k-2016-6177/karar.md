@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2015/9673 E. , 2016/6177 K.
+
+"İçtihat Metni"
+İNCELENEN KARARIN;
+Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : CMK'nın 223/2-c maddesi gereğince beraat
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan ...'in sol kasığında ağrı ve şişlik şikayeti ile 31/05/2007 tarihinde İstinye Devlet Hastanesi'ne başvurduğu, hastanede görevli operatör doktor Mustafa Yenigün tarafından muayene edilerek inguinal herni tanısı ile ameliyat edilmek üzere hastaneye yatırıldığı, katılanın aynı gün hastanede anestezi uzmanı olarak görev yapan sanık doktor ... tarafından da muayene edilerek gerekli tetkiklerinin yapıldığı ve hastanın anestezi almasında engel bir durumun olmadığının tespit edildiği, 01/06/2007 tarihinde kasık fıtığının tedavisi için ameliyata alınan katılanın, uygulanan spinal anestezi ve sedasyon ile ameliyatının gerçekleştirildiği ve akabinde servise gönderildiği, 05/06/2014 tarihinde de hastaneden taburcu edildiği; ameliyat sonrası idrar ve gaita tutamama, bacaklarda çekilme hissi yakınmaları nedeniyle hastaneye başvuran katılanın, yapılan tetkikleri sonucunda, ameliyat sonrası ortaya çıkan sorunun spinal anestezi uygulanması sonrası meydana gelen “Cauda Equina Sendromu'na” bağlı olduğunun tespit edildiği, katılanın da rahatsızlığınından dolayı anestezi uzmanı doktor ...'dan şikayetçi olduğu olayda; 3. Adli Tıp İhtisas Kurulu'nun 25/08/2010 tarihli raporu, Adli Tıp Genel Kurulu'nun 01/11/2012 tarihli raporu, Yüksek Sağlık Şurasının 19-20 Eylül 2013 tarihli raporu ile İstanbul Üniversitesi Cerrahpaşa Tıp Fakültesi'nden alınan 12/05/2014 tarihli bilirkişi raporunda belirtildiği üzere, katılanda ameliyat sonrası ortaya çıkan “ Cauda Equina Sendromu'nun” her türlü özene rağmen önlenemeyecek bir anestezi komplikasyonu olarak değerlendirildiği, herhangi bir tıbbi ihmal yada kusurdan kaynaklanmadığı, sanığın olayda kusurunun bulunmadığı anlaşıldığından, kusuru olmayan sanık hakkında mahkemece verilen beraat kararında herhangi bir isabetsizlik görülmediğinden;
+
+Yapılan yargılama sonunda yüklenen suç açısından, sanığın kusuru bulunmadığı gerekçesi gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, eksik incelemeye ve sanığın kusurlu olduğuna ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 12/04/2016 tarihinde oybirliğiyle karar verildi.
