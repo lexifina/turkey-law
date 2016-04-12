@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/3181 E. , 2016/3747 K.
+
+"İçtihat Metni"
+
+Uyuşturucu madde ticareti yapmak suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Diyarbakır 1. Ağır Ceza Mahkemesiyle Diyarbakır 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında sanıklar ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Diyarbakır 7. Ağır Ceza Mahkemesinin 2015/367 Esas ve 2015/285 Esas sayılı dava dosyaları ile Diyarbakır 1. Ağır Ceza Mahkemesinin 2016/24 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, Diyarbakır 7. Ağır Ceza Mahkemesinin 01/02/2016 gün 2015/285 E. 2016/36 K. ve 01/02/2016 gün 2015/367 E. 2016/35 K. sayılı birleştirme kararının kaldırılmasına, davaların Diyarbakır 7. Ağır Ceza Mahkemesinin 2015/367 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/04/2016 tarihinde oybirliğiyle karar verildi.
