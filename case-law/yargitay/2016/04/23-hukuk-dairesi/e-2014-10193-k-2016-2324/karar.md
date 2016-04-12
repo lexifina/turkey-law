@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2014/10193 E. , 2016/2324 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVACILAR : 1- ...
+Vek. Av. ...
+DAVALILAR : 1- ... 2- ... Vekilleri Av. ...
+3- ... 4- ...
+
+-KARAR-
+
+Heyetçe incelenmesine gerek görülen, dava konusu.... numaralı taşınmaza ilişkin ilk tesis tarihinden bu yana tüm tedavülleri içerir tapu kayıtlarının celbi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 12.04.2016 tarihinde oybirliğiyle karar verildi.
