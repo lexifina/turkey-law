@@ -1,0 +1,13 @@
+9. Hukuk Dairesi 2016/5297 E. , 2016/9011 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+DAVALILAR :1-... ADINA AVUKAT ...
+2-...
+3-...
+4-...
+
+Y A R G I T A Y K A R A R I
+
+Davalılar vekilinin kararı temyizinden sonra davacı vekili 04.04.2016 havale tarihli dilekçe ile davadan feragat ettiğinden, feragat konusunda bir karar verilmek üzere hükmün BOZULMASINA karar vermek gerekmiştir.
+SONUÇ:
+Temyiz edilen kararın yukarıda gösterilen sebeple BOZULMASINA, nisbi temyiz harcının istek halinde temyiz edene iadesine 12.04.2016 tarihinde oybirliğiyle karar verildi.
