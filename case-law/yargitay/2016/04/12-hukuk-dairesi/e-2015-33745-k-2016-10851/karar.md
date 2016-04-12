@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/33745 E. , 2016/10851 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu hakkında çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile yapılan takipte, borçlunun, icra mahkemesine başvurusunda, sair şikayetleri ile birlikte icra dairesinin yetkisine ve borca itirazda bulunduğu, mahkemece, dosya üzerinden yapılan inceleme ile tüm itiraz ve şikayetlerin reddine karar verildiği görülmektedir.
+İİK.'nun 169/a/1. maddesinde; "İcra mahkemesi hâkimi, itiraz sebeplerinin tahkiki için iki tarafı en geç otuz gün içinde duruşmaya çağırır. Hâkim, duruşma sonucunda borcun olmadığının veya itfa veya imhal edildiğinin resmî veya imzası ikrar edilmiş bir belge ile ispatı hâlinde itirazı kabul eder. İcra mahkemesi hâkimi yetki itirazının incelenmesinde taraflar gelmese de gereken kararı verir" hükmüne yer verilmiştir.
+Somut olayda, borçlu, şikayetlerinin yanı sıra icra dairesinin yetkisine ve borca da itiraz etmiş olup, İİK.'nun 169/a/1. maddesi gereğince itirazın duruşmalı olarak incelenmesi zorunludur.
+O halde mahkemece, duruşma açılıp varsa tarafların delilleri toplanarak oluşacak sonuca göre karar verilmesi gerekirken, dosya üzerinde inceleme yapılarak yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre borçlunun sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12.04.2016 gününde oybirliğiyle karar verildi.
