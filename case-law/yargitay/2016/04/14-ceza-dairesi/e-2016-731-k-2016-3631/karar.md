@@ -1,0 +1,12 @@
+14. Ceza Dairesi 2016/731 E. , 2016/3631 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Mahkûmiyet
+
+İlk derece mahkemesince bozma üzerine verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+5271 sayılı CMUK'nın 326/son maddesine göre, aleyhe değiştirme yasağı kapsamının yalnızca sonuç ceza miktarı ile sınırlı olduğu, uygulanan kanun maddeleri ile suç niteliğinin kazanılmış hak oluşturmayacağı gözetilerek, bozmaya uygun şekilde yapılan uygulama sonucu belirlenen 6 yıl hapis cezasının 2 yıla indirilmesi ile yetinilmesi gerekirken, kazanılmış haktan bahisle bozma ilamından önceki hükmün aynen kurulması suretiyle infazda tereddüte yol açacak şekilde karar verilmesi,
+Hükümden sonra Anayasa Mahkemesinin 24.11.2015 günlü, 29542 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 Esas, 2015/85 Karar sayılı ilamı ile 5237 sayılı TCK'nın 53. maddesi yönünden kısmi iptal kararı verildiğinden, anılan husus nazara alınarak yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu hususların yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan, hükmün ikinci bendinde yer alan, TCK'nın 109/1, 3/a-b, 110 ve 53. maddelerinin uygulanması ile verilen 2 yıl hapis cezası ve hak yoksunluğuna ilişkin bölümlerin hüküm fıkrasından çıkartılarak, birinci bende dördüncü fıkra olarak "1412 sayılı CMUK'nın 326/son. maddesi uyarınca sanık hakkında tayin olunan 6 yıl hapis cezasının kazanılmış hak nedeni ile 2 yıla indirilerek infazın bu miktar üzerineden yapılmasına ibaresinin eklenmesi ve izleyen fıkranın karardan çıkartılarak yerine "Anayasa Mahkemesinin 08.10.2015 gün ve 2014/140 Esas, 2015/85 sayılı iptal kararı da nazara alınmak kaydıyla sanık hakkında 5237 sayılı TCK'nın 53. maddesinin birinci, ikinci ve üçüncü fıkralarının uygulanmasına” ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 12.04.2016 tarihinde oybirliğiyle karar verildi.
