@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/4837 E. , 2016/4033 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kullanım kadastrosu sırasında ... çalışma alanında bulunan 1718 ada 12 parsel sayılı 384,39 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı, şerhi yazılarak orman vasfıyla adına tespit edilmiştir. Davacı ..., adına kullanım şerhi verilen 1718 ada 11 parsel sayılı taşınmazın yüzölçümünün eksik belirlendiği ve eksikliğin dava konusu 1718 ada 12 parsel sayılı taşınmazdan kaynaklandığı iddiası ile dava açmıştır. Yargılama sırasında ... ve arkadaşları taşınmazın müşterek muristen intikal ettiği ve tüm mirasçıların hak sahibi olduğu iddiasına dayanarak davaya katılmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 1718 ada 12 parsel sayılı taşınmaz ile 1718 ada 11 parsel sayılı taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, katılan ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 12.04.2016 gününde oybirliği ile karar verildi.
