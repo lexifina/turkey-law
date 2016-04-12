@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2015/4007 E. , 2016/4397 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 27.09.2012 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 20.11.2014 günlü hükmün Yargıtayca incelenmesi bir kısım davalılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, ortaklığın giderilmesine ilişkindir.
+Davacılar vekili, davacılar ile bir kısım davalıların murisi olan ....... ve davalılardan ..... ile ... adına tapuda kayıtlı olan ..... İli, ..... İlçesi, ..... Mahallesinde bulunan 3617 parsel sayılı taşınmaz üzerindeki ortaklığın genel açık artırma yolu ile satışının yapılarak giderilmesine karar verilmesini talep ve dava etmiştir.
+Davalılar davaya cevap vermemişler, duruşmalarda ise davanın reddini savunmuşlardır.
+Mahkemece, davanın kabulü ile ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Hükmü, bir kısım davalılar vekili temyiz etmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları, paylı mülkiyet veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan, iki taraflı, tarafları için benzer sonuçlar doğuran davalardır.
+Paydaşlığın (ortaklığın) satış suretiyle giderilmesine ilişkin davalarda taşınmaz üzerinde bulunan bina, ağaç v.s. gibi bütünleyici parçaların (muhdesat) kime ait olduğu konusunda uyuşmazlık olup da bunlar üzerinde bazı paydaşların (ortaklar) hak iddia etmeleri ve öncelikle bu uyuşmazlığın giderilmesini istemeleri halinde o paydaşa görevli mahkemede dava açmak üzere HMK'nın 165. maddesi uyarınca uygun bir süre verilmelidir. Mahkemece verilen süre içerisinde dava açıldığı takdirde sonucunun beklenmesi, açılmadığı takdirde o konuda uyuşmazlık yokmuş gibi davaya devam edilmesi gerekir.
+Somut olaya gelince; mahkemece muhdesat hususunda taraflar arasında uyuşmazlık bulunmadığı belirtilmekle birlikte oran kurulmaksızın satış bedelinin dağıtılmasına karar verilmiştir. Dava konusu 3617 parsel sayılı taşınmaz üzerindeki yapıların aidiyetine ilişkin tapuda şerh bulunmamaktadır. Davacılar vekili taşınmaz üzerindeki yapıların murise ait olduğunu, davalılardan ... ile hükmü temyiz eden davalılar ise taşınmaz üzerindeki yapıların bir kısmının kendilerine ait olduğunu savunmuştur. Muhdesatın aidiyetine ilişkin olarak taraflar arasında çekişme bulunduğundan mahkemece, HMK'nın 165. maddesi gereğince muhdesatın aidiyeti konusunda iddiası olan taraf ya da taraflara dava açmak üzere uygun bir süre verilmesi gerekirken bu husus gözardı edilerek yazılı şekilde hüküm kurulması doğru görülmemiş, bu nedenle kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatıranlara iadesine 12.04.2016 tarihinde oybirliği ile karar verildi.
