@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/33731 E. , 2016/10856 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu hakkında genel haciz yolu ile ilamsız icra takibine başlandığı, örnek (7) numaralı ödeme emrinin tebliği üzerine borçlunun yasal sürede icra müdürlüğüne verdiği dilekçe ile borca itirazı üzerine, duran takibin devamını sağlamak amacıyla alacaklının itirazın kaldırılması istemiyle icra mahkemesine yaptığı başvurunun mahkemece evrak üzerinde incelenerek şikayetin kabulüne karar verildiği görülmektedir.
+Alacaklının icra mahkemesine başvurusu, icra müdürlüğü işlemini şikayet niteliğinde olmayıp, İİK'nun 68. maddesine dayalı itirazın kesin kaldırılması talebine ilişkindir. Hal böyle olunca İİK'nun 70. maddesi uyarınca icra mahkemesince incelemenin mutlaka duruşmalı olarak yapılması zorunludur.
+O halde mahkemece duruşma açılıp taraf teşkili sağlanarak, tarafların iddia ve delilleri toplandıktan sonra oluşacak sonuca göre karar verilmesi gerekirken, istemin şikayet olarak değerlendirilip evrak üzerinde yapılan inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz isteminin kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca re'sen (BOZULMASINA), bozma nedenine göre borçlunun temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12/04/2016 gününde oybirliğiyle karar verildi.
