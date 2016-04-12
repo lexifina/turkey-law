@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2015/14287 E. , 2016/4903 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bilişim suçu
+HÜKÜM : Hükümlülük
+Gereği görüşülüp düşünüldü:
+Sanığın, katılanın e-mail ve Facebook hesabına izinsiz girip hesapların şifrelerini değiştirmek suretiyle bilişim sistemine görmesini engellediğinden bahisle açılan davada; bilişim sistemine hukuka aykırı olarak girme ve orada kalmaya devam etme ile bilişim sistemindeki verileri bozma, yok etme, erişilmez kılma, var olan verileri başka bir yere gönderme suçlarında, gerçekleşen eylemlerin bir bütün olarak TCK.nun 244/2. maddesinde düzenlenen suçu oluşturacağı, katılanın, hesanına girişinin engellediğini iddia etmesine rağmen şikayet tarihinden sonra katılana ait IP numarası ile hesaba giriş yapıldığının belirlenmesi ve sanık tarafından katılanın hesabına ait e-mail şifresinin değiştirildiğine dair dosya içerisinde bir tespitin bulunmaması karşısında, suç tarihinden şikayet tarihine kadar olan dönemde, bu adresin faal olup olmadığı, şikayetçi tarafından kendi adresine erişim sağlanıp sağlanmadığı, sanık tarafından adrese ait şifrenin değiştirilip değiştirilmediği, değiştirilmişse hangi tarihte ve hangi IP numarası ile erişim sağlandığı ilgili internet sağlayıcısından sorulup, sonucuna göre tüm deliller birlikte değerlendirilip gerektiğinde bilirkişiden de görüş alınarak sanığın hukuki durumunun takdir ve tayini gerekirken, eksik araştırmayla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygu- lanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 12.04.2016 gününde oybirliğiyle karar verildi.
