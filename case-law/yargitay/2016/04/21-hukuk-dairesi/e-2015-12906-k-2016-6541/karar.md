@@ -1,0 +1,11 @@
+21. Hukuk Dairesi 2015/12906 E. , 2016/6541 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+1- Davalılar arasında zorunlu dava arkadaşlığı bulunmadığından, her bir davalı adına ayrı ayrı başvurma ve nispi temyiz harcının yatırılması gerekirken, kararı temyiz eden davalı ..... adına nisbi harç yatırılmaması nedeniyle temyiz harcının eksik yatırıldığı anlaşılmaktadır.
+"Hukuk Usulü Muhakemeleri Kanununun 434. maddesi ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, karar veren Hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.”
+İncelem konusu dosyada ise, yukarıda sözü edilen yasa ve İçtihadı Birleştirme Kararı hükmüne aykırı olarak hükmü temyiz eden davalılardan ... Güvenlik Hizmetleri A.Ş. tarafından temyiz dilekçesinin verildiği sırada gerekli nisbi harç gideri ödenmemiş bulunmakladır. Böyle olunca da;
+(a)Hukuk Usulü Muhakemeleri Kanununun anılan maddesinde öngörülen prosedür işletildikten,
+(b)Davalı ...Ş. adına nispi temyiz harcının yatırılmaması halinde anılan davalı yönünden temyiz dilekçesinin reddi yönüne gidilirse ilgili ek kararın davalı vekiline tebliğ edilerek temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan iade edilmek üzere,
+
+2- Davalı ...Ş. adına sunulan .... Noterliği'nin 13.05.2011 tarih 21009 yevmiye numaralı vekaletnamesindeki yetki süresinin 31.12.2011 tarihinde kadar geçerli olduğu ve sürenin dolmuş olmasına rağmen vekaletname eksikliğinin tamamlanmamış olduğu anlaşıldığından, vekaletname eksikliğinin tamamlanmak üzere, tamamlanmadığı takdirde gerekçeli kararın yöntemince davalı asile teblig edilerek, teblig mazbatasının eklenmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 12.04.2016 gününde oybirliğiyle karar verildi.Başkan
