@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/1069 E. , 2016/4022 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+3402 sayılı Kadastro Kanunu'nun Geçici 8. maddesine istinaden yapılan tescil harici yerlerin kadastrosu sırasında ... Köyü çalışma alanında bulunan 138 ada 17 parsel sayılı 3.101,49 metrekare yüzölçümündeki taşınmaz Menderes Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı ... tarafından davalı Hazine ve ... aleyhine açılan tescil davası davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde, çekişmeli parsel tutanağı, aktarılan dava dosyası birleştirilerek yapılan yargılama sonunda davacı ... davasının kabulüne; çekişmeli 138 ada 17 parsel sayılı taşınmazın davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine vekili, davalı ... vekili ile davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, peşin yatırılan temyiz karar harcının talep halinde temyiz edenlere iadesine, 12.04.2016 gününde oybirliği ile karar verildi.
