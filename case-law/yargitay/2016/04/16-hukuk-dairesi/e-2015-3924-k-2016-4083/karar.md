@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2015/3924 E. , 2016/4083 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Davacılar ... ve ... vekili tarafından temyize cevap dilekçesi ile birlikte, çekişmeli 132 ada 4 parsel sayılı taşınmaza ilişkin kararın yerinde bulunmadığı, 132 ada 14 parsel sayılı taşınmaz yününden ise müvekkillerine 1/3'er hisse verilmesi gerekirken tüm Sabit mirasçılarına hisse verilmesinin isabetsiz olduğu ileri sürülerek kararın bozulması talep edildiğine göre, temyiz mahiyetinde olan bu talebin değerlendirilebilmesi için temyiz defterine kaydedilip temyiz harcının yatırılması zorunludur. Bu nedenle davacı tarafın dilekçesinin temyiz defterine kaydının yapılıp yapılmadığının ve temyiz harcının yatırılıp yatırılmadığının araştırılarak bu hususlar yerine getirilmiş ise belgelendirilmesi, aksi halde davacı tarafa temyiz harcını yatırması için önel verilmesi; harç ödenmediği takdirde davacının talebi yönünden 1086 sayılı HUMK'nın 434/3. maddesi gereğince işlem yapılması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 12.04.2016 gününde oybirliği ile karar verildi.
