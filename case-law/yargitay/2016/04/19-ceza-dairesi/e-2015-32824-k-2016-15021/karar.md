@@ -1,0 +1,13 @@
+19. Ceza Dairesi 2015/32824 E. , 2016/15021 K.
+
+"İçtihat Metni"MAHKEMESİ : Fikri ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 Sayılı Kanuna Aykırılık
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-Yargıtay Ceza Genel Kurulunun Dairemizin de benimsediği 08/04/2014 tarih ... Esas... karar sayılı kararında açıklandığı üzere, bandrol yükümlülüğüne aykırılık suçlarında suçun mağdurunun doğrudan eser sahipleri olmayıp toplum olduğu ve ve suça konu eserlerle ilgili olarak şikayet bulunmasının da durumu değiştirmeyeceği cihetle; UYAP ortamında yapılan araştırmada benzer eylem nedeniyle sanık hakkında ...Fikri ve Sınai Haklar Ceza Mahkemesinin 25/02/2009 tarih ve ... esas, ...sayılı kararı ile verilip kesinleşen dava dosyasının da mevcut bulunduğunun anlaşılması karşısında;
+Anılan dosyanın getirtilip incelenerek, suç ve iddianame tarihleri dikkate alınıp hukuki kesintinin iddianamenin düzenlenmesiyle gerçekleşeceği gözetilmek suretiyle,sanığın bir suç işleme kararının icrası kapsamında, değişik zamanlarda aynı mağdura karşı aynı suçu birden fazla işleyip işlemediğinin ve hakkında TCK'nın 43/1. maddesinin uygulanması gerekip gerekmediğinin tartışılması zorunluluğu,
+2-Dava konusu CD'lerin iş yerinde ele geçmesi,katılanların şikayetçi olup hak sahipliğine ilişkin belgeleri ibraz etmeleri karşısında lehe yasanın belirlenmesi bakımından 5846 sayılı Kanun'un suç tarihinde yürürlükte bulunan 5101 sayılı Kanun ile değişik 81/9-1-b maddesi ile 5728 sayılı Kanun ile değişik 81/13. maddesi ve aynı Kanun'un 71/1. maddesi hükümleri karşılaştırılarak sonucuna göre uygulama yapılması gerekirken yazılı şekilde hüküm kurulması,
+3-... ve ... ve ...haricindeki şirketilerin hak sahipliği belgelerini ibraz etmedikleri gözetilmeden katılmalarına karar verilerek gerekçeli karar başlığında katılan olarak gösterilmesi,
+Bozmayı gerektirmiş ve sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı Kanun'un 326/son fıkrası uyarınca kazanılmış hakkın korunmasına yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 12/04/2016 tarihinde oybirliğiyle karar verildi.
