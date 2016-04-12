@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/6383 E. , 2016/4051 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sırasında ... çalışma alanında bulunan 200 parsel sayılı 7.500,00 metrekare yüzölçümündeki taşınmaz, iskan kaydı ve ...'ın zilyetliğinde olmasına rağmen zilyetlikle iktisap şartlarının gerçekleşmediği belirtilerek adına tespit edilmiştir. Davalının itirazı kadastro komisyonunca kabul edilerek taşınmazın ... adına tesciline karar verilmiştir. Davacı , çekişmeli taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazın davalı ...'ın Iğdır Sulh Hukuk Mahkemesine ait 29.03.2013 tarih ve 2013/59-273 Esas, Karar sayılı ilamdaki mirasçıları adına, miras payları oranında tapuya tesciline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve temyiz edenin sıfatına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, harçtan muaf olduğundan harç alınmasına yer olmadığına, 12.04.2016 gününde oybirliği ile karar verildi.
