@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/4164 E. , 2016/10769 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından başlatılan genel haciz yolu ile ilamsız takipte borçlunun ödeme emrinin usulsüz tebliğ edildiğine yönelik şikayeti ile icra mahkmesine başvurduğu, mahkemece şikayetin kabulü ile tebligatın iptaline karar verildiği görülmektedir.
+Somut olayda borçlu adına çıkartılan ödeme emrine ilişkin tebligat, borçlunun “il dışında olduğu” tespiti 30/05/2015 tarihinde yapılmış olup, muhatabın tevziat saatlerinden sonra dönüp dönmeyeceği belirlenmediğinden Tebligat Kanunu'nun 21/1.maddesine göre usulsüz olduğundan alacaklının sair temyiz itirazları yerinde değil ise de;
+Usule aykırı tebliğin hükmü, 7201 sayılı Tebligat Kanunu'nun 32.maddesinde ve Tebligat Yönetmeliği'nin 53.maddesinde düzenlenmiştir. Buna göre, tebliğ usulüne aykırı yapılmış olsa bile, muhatap tebliğe muttali olmuş ise geçerli sayılıp, muhatabın beyan ettiği tarihin tebliğ tarihi olarak kabul edileceği belirtilmiştir. Muhatabın beyan ettiği öğrenme tarihinin aksi ise, ancak resmi veya borçlu tarafından ikrar edilmiş bir belge ile kanıtlanabilir.
+O halde mahkemece, yukarıda belirtilen nedenlerle ödeme emrinin tebliğinin usulsüz olduğuna karar verilerek, tebliğ tarihinin borçlunun öğrenme tarihi olarak beyan ettiği tarih olarak düzeltilmesi gerekirken bu hususlar gözardı edilerek tebligatın iptali yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12/04/2016 gününde oybirliğiyle karar verildi.
