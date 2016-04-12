@@ -1,0 +1,8 @@
+22. Hukuk Dairesi 2015/4961 E. , 2016/10590 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+Yukarıda mahkemesi, tarihi, esas ve karar numarası yazılı kararın temyiz incelemesi sırasında tetkikine ihtiyaç duyulduğundan; bilirkişi tarafından değerlendirildiği belirtilen ancak dosyada bulunmadığı anlaşılan davalı ... ile dava dışı şirketler arasındaki hizmet alım sözleşmeleri ile davacıya ait ücret bodrolarının eklenerek gönderilmesi için dosyasının mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 12.04.2016 gününde oybirliğiyle karar verildi.
