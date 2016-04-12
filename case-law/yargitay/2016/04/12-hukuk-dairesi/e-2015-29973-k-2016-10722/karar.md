@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2015/29973 E. , 2016/10722 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine 2 adet çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takip başlatıldığı, borçlunun icra mahkemesine başvurarak, yetki itirazı ile birlikte çeklerin zamanaşımına uğradığını ileri sürdüğü, mahkemece, dosya üzerinde yapılan inceleme sonucu çekin zamanaşımına uğradığı gerekçesi ile takibin iptaline karar verildiği anlaşılmaktadır.
+İİK'nun 169. maddesine göre, borçlu, aynı Kanun'un 168/5. maddesi kapsamında, borçlu olmadığı, borcun itfa edildiği, mehil verildiği, alacağın zamanaşımına uğradığı veya yetki itirazlarını sebepleri ile birlikte ödeme emrinin tebliğinden itibaren beş gün içinde icra mahkemesine bildirir.
+Borçlunun bu başvurusu üzerine, icra mahkemesi, İİK.nun 169/a-1. maddesi gereğince itiraz sebeplerinin tahkiki için iki tarafı en geç otuz gün içinde duruşmaya çağırır. Hakim duruşma sonucunda borcun olmadığının veya itfa veya imhal edildiğinin resmi veya imzası ikrar edilmiş belge ile ispatı halinde itirazı kabul eder.
+Somut olayda başvuru, takibin kesinleşmesinden önceki zamanaşımı itirazı niteliğinde olup, anılan madde gereğince mahkemece mutlaka duruşma açılmalı ve itiraz duruşmalı olarak incelenmelidir. Dosya üzerinde yapılan inceleme ile sonuca gidilemez.
+O halde mahkemece duruşma açılarak ve tarafların gösterecekleri deliller toplanarak oluşacak sonuca göre karar verilmesi gerekirken, dosya üzerinde inceleme yapılarak yazılı şekilde hüküm tesisi isabetsizdir.
+Kabule göre de, zamanaşımı itirazının kabulü halinde, İİK'nun 169/a-5. maddesi uyarınca takibin durdurulması yerine iptaline karar verilmesi de doğru görülmemiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12/04/2016 gününde oybirliğiyle karar verildi.
