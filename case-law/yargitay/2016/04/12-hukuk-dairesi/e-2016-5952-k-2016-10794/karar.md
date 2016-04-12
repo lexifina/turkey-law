@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/5952 E. , 2016/10794 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+İİK'nun 128/a-2. maddesinde; "Kesinleşen kıymet takdirinin yapıldığı tarihten itibaren iki yıl geçmedikçe yeniden kıymet takdiri istenemez." hükmüne yer verilmiştir. Hukuk Genel Kurulu'nun 26.02.1992 tarih ve 1992/4-70 Esas, 1992/130 Karar sayılı kararında da vurgulandığı üzere, İİK'nun 128. maddesinde öngörülen iki yıllık sürenin başlangıcı, sonradan kesinleşmesi koşulu ile kıymet takdirinin fiilen yapıldığı (keşif) tarihidir. Bu husus kamu düzenine ilişkin olup, mahkemece re'sen nazara alınmalıdır.
+Somut olayda, ihaleye konu 4657 ada 2 parsel sayılı taşınmazın kıymet takdiri işleminin 12/12/2012 tarihinde yapıldığı, alacaklının Kahramanmaraş İcra Hukuk Mahkemesi'nin 15/04/2014 tarih ve 2013/526 E.-2014/184 K.sayılı dosyasındaki kıymet takdirine itirazının şikayete konu 4657 ada 2 parsel sayılı taşınmaz yönünden reddine karar verildiği, ihalenin ise 15/05/2015 tarihinde yapıldığı görülmüştür. Buna göre kıymet taktirine itirazın reddedildiği 4657 ada 2 parsel sayılı taşınmaz yönünden, iki yıllık süre kıymet taktirinin yapıldığı 12/12/2012 tarihinden başlayacağından, satış tarihi itibari ile anılan taşınmaz için İİK'nun 128/a maddesinde öngörülen 2 yıllık süre geçmiştir.
+O halde mahkemece, 4657 ada 2 parsel sayılı taşınmaz ihalesinin feshine karar verilmesi gerekirken, yazılı gerekçe ile istemin reddi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12.04.2016 gününde oybirliğiyle karar verildi.
