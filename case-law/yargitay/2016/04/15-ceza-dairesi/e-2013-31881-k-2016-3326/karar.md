@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2013/31881 E. , 2016/3326 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Sanık hakkında ...nın 155/1,62,52/2,50/1-a,52/4 maddeleri gereğince mahkumiyet
+
+Güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılandan kısa süreliğine aldığı araç ile kaçak OGS geçişleri yapıp katılana ceza gelmesine sebep olması ve araç ile kaza yapıp araçta hasar meydana getirmesi nedeniyle katılanın aracı iade etmesini istemesine rağmen iade etmediği,aracın haczi nedeniyle kolluk kuvvetleri marifetiyle yakananıp katılana iade edildiği şeklinde gerçekleşen eyleminin güveni kötüye kullanma suçunu oluşturduğuna dair mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+5237 sayılı Türk Ceza Kanununda cezaların içtimaının düzenlenmediği gözetilmeden, sanığa sonuç olarak tayin edilen 5 ay hapis ve 75 gün karşılığı adli para cezalarının TCK'nın 50/1-a ve 52/2. maddeleri gereğince 225 gün üzerinden hesap edilerek 4.500 TL adli para cezasına çevrilmesine hükmedilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8.maddesi gereğince halen uygulanmakta olan1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak, yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından adli para cezasına ilişkin sırasıyla “90 gün”, ”75 gün” ve “1500 TL” adli para cezası terimlerinin tamamen çıkartılarak yerlerine, sırasıyla “5 gün“, ”4 gün” ve “80 TL“ adli para cezası ibarelerinin eklenmesi ve hüküm fıkralarının 5 numaralı bendinin çıkartılarak, yerine “5237 sayılı TCK'nın 50/1-a, 52/2-3. maddeleri gereğince 5 ay hapis cezasının günlüğü 20 TL'den 3.000 TL seçenek yaptırım adli para cezasına denilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 12/04/2016 tarihinde oybirliğiyle karar verildi.
