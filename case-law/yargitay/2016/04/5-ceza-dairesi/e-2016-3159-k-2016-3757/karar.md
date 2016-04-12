@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3159 E. , 2016/3757 K.
+
+"İçtihat Metni"Dolandırıcılık ve başkasına ait banka veya kredi kartını izinsiz kullanarak yarar sağlama suçlarından sanık... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 11. Asliye Ceza Mahkemesiyle Adana 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adana 7. Asliye Ceza Mahkemesinin yetkisizlik kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 11. Asliye Ceza Mahkemesinin 01/12/2015 gün ve 2015/356 E. 2015/565 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/04/2016 tarihinde oybirliğiyle karar verildi.
