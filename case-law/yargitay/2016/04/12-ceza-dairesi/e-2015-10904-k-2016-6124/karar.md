@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/10904 E. , 2016/6124 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : Sanıklar hakkında; TCK'nın 89/4, 62, 50/1-a, 52/2-4, 53/6. maddeleri gereğince mahkumiyet.
+
+Taksirle yaralama suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü saat 23.30 sıralarında sanık ...'ın idaresindeki otobüs ile 7 metre genişliğinde, meskun mahal dışı, bölünmüş, tek yönlü, iki şeritli yolda Adana istikametinden Kayseri istikametine seyir halinde iken direksiyon hakimiyetini kaybetmesi sonucu, otobüsün sağ yanına devrilerek sürüklendiği, araç dışına savrulan yaralılara yardım çalışmaları devam ederken, aynı yönden gelen sanık ...'ın kullanmakta olduğu kamyonet ile yapılan uyarılara rağmen aracını durduramadığı ve yolda sağ yanına devrilmiş halde bulunan otobüsün tavan kısmından çarptığı, sanık ...'ın alınan savunmasında "yan yatmış otobüsü gördüğünde sollamayı düşündüğünü fakat yerde yatmış haldeki yaralıları görmesi üzerine aracını sağa yönelterek otobüse çarptığını" beyan ettiği, tanıkların ve mağdurların anlatımlarına göre de sanık ...'ın araç dışındaki yayalara çarpmadığı ancak araç içerisinde bulunan ve sanıktan şikayetçi olan ... nitelikli ve ... basit tıbbi müdahale ile giderilebilir şekilde yaralanmaları bakımından tali kusurlu olarak soumlu olduğu tüm dosya kapsamından anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ...'ın eksik incelemeye, kusura, ehliyetine el konulmasına ve lehe hükümlerin uygulanmamasına ilişkin, sanık ...'ın ise ödeme gücünün bulunmadığına ilişkin temyiz itirazlarının reddiyle, hükümlerin isteme uygun olarak ONANMASINA, 12.04.2016 tarihinde oybirliğiyle karar verildi.
