@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2013/30635 E. , 2016/3402 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nun 155/2, 62/1, 52/1, 51/1 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Dosya kapsamına göre, olaydan önce sanığın katılanın şirketinde satış uzmanı olarak çalışmaya başladığı, daha sonra işten çıkarıldığı, çalıştığı dönem içerisinde kendisine telefon, laptop ve bir araç teslim edildiği, işten çıktıktan sonra aracın kendisinden alındığı ancak laptop ve telefonu sanığın iade etmediği ve sattığı, böylece üzerine atılı suçun sübuta erdiği gerekçesine dayanan kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre,sanığın yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Sanık hakkında hüküm kurulurken, Yargıtay Ceza Genel Kurulunun 2007/10-108 E. 2007/152 K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamasına rağmen, yeterli ve yasal gerekçe gösterilmeksizin, adli para cezasının alt sınırın üzerinde tayini,
+Cezası ertelenen sanığın, denetim süresinin iyi hâlli olarak geçirilmesi halinde, cezanın infaz edilmiş sayılacağının bildirilmemesi suretiyle TCK'nın 51/8. maddesine aykırı davranılması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan ”6 gün", ”5 gün” ve ”100 TL" terimlerinin çıkartılarak yerine, sırasıyla "5 gün", ”4 gün” "80 TL” ibareleri ile “TCK nın 51/8. maddesi gereğince, denetim süresinin iyi hâlli olarak geçirildiği takdirde, cezanın infaz edilmiş sayılayacağına” cümleleri eklenmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13.04.2016 tarihinde oybirliğiyle karar verildi.
