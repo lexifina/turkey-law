@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/2778 E. , 2016/3867 K.
+
+"İçtihat Metni"
+Özel belgede sahtecilik ve dolandırıcılık suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Bakırköy 43. Asliye Ceza Mahkemesiyle Bakırköy 16. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme niteliğindeki uyuşmazlığın giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçların niteliğine, iddianamelerde olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Bakırköy 43. Asliye Ceza Mahkemesinin 2015/257 Esas sayılı dava dosyası ile Bakırköy 16. Ağır Ceza Mahkemesinin 2012/140 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Bakırköy 16. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/04/2016 tarihinde oybirliğiyle karar verildi.
