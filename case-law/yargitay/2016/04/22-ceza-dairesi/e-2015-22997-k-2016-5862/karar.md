@@ -1,0 +1,9 @@
+22. Ceza Dairesi 2015/22997 E. , 2016/5862 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, kararın nitelik ve suç tarihine göre dosya görüşüldü:
+... Asliye Ceza Mahkemesi'nin 31/12/2010 tarihli 2010/242 Esas, 2010/1416 Karar sayılı kararıyla sanık hakkında elektrik enerjisi hakkında hırsızlık ve mühür bozma suçlarından beraat kararı verildiği, anılan kararın katılan vekili tarafından temyizi üzerine Yargıtay Cumhuriyet Başsavcılığı'nın 19.07.2012 tarihli yazısı ile 6352 sayılı Yasanın geçici madde 2/1-2 fıkraları gereği yeniden değerlendirme yapılmak üzere dosyanın iadesi sonrası yapılan yargılama sonucu ... Asliye Ceza Mahkemesi'nin 14/02/2013 tarihli 2012/486 Esas, 2013/158 Karar sayılı kararıyla sanık hakkında elektrik hırsızlığı yönünden yeniden değerlendirme yapılması amacıyla dosyanın iade edildiğinden mühür bozma suçundan yeniden hüküm kurulmasına yer olmadığına, elektrik enerjisi hakkında hırsızlık suçundan ise ceza verilmesine yer olmadığına kararı verildiği, bu kararın temyiz edilmemesi üzerine mahkemece sanık hakkında Antalya 2 . Asliye Ceza Mahkemesi'nin 31/12/2010 tarihli 2010/242 Esas, 2010/1416 Karar sayılı kararıyla mühür bozma suçundan verilen ve katılan vekili tarafından 12/04/2011 havale tarihli dilekçe ile temyiz edilen beraat kararının incelenmesi amacıyla dosyanın Yargıtay'a gönderildiği gözetilerek yapılan incelemede;
+İddianamede açıklanan eyleme, hükmün konusuna, temyizin kapsamına, Yargıtay Kanununun 14. maddesi ile Yargıtay Birinci Başkanlık Kurulunun 29.01.2014 tarihinde yürürlüğe giren ve tebliğname tarihine göre uygulanması gereken 24.01.2014 gün ve 1 sayılı iş bölümü kararına göre, işin incelenmesi Yüksek 11. Ceza Dairesinin görevine girdiğinden, Dairemizin GÖREVSİZLİĞİNE, 13/04/2016 tarihinde oybirliğiyle karar verildi.
