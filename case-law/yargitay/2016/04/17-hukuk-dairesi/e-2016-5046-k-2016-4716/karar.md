@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2016/5046 E. , 2016/4716 K.
+
+"İçtihat Metni"Davacılar ... mirasçıları ... ile davalılar ... ve ... arasındaki dava hakkında ... 2.Asliye Hukuk Mahkemesinden verilen 24.03.2015 tarih ve 2015/55– 2015/110 sayılı hüküm Dairemizin 15.12.2015 gün, 2015/9909 - 14111 sayılı Kararı ile onanmasına karar verilmiş olup bu kez süresi içinde davalılar ... ve ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK.nun geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 265,00 TL para cezasının davalılar ... ve ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 60,80 TL peşin harcın karar düzeltme harcına mahsubuna 13/04/2016 tarihinde oybirliğiyle karar verildi.
