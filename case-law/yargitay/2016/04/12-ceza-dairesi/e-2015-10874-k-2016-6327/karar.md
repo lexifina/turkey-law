@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/10874 E. , 2016/6327 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : Sanık ... hakkında: TCK'nın 89/4, 62/1, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet.
+Sanık ... hakkında: TCK'nın 89/4, 62/1, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanıkların mahkumiyetine ilişkin hükümler, sanıklar müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerektiği, sanık ...'ın asli kusurlu olduğunun mahkemece de kabul edildiği olayda iki kişinin vücut fonksiyonlarını 6. derecede etkileyecek kemik kırığı meydana gelecek, bir kişinin ise basit tıbbi müdahale ile giderilemeyecek şekilde yaralandıkları ve sanığın taksirinin yoğunluğu gözetilerek temel ceza tayininde, alt sınırdan daha fazla uzaklaşılması gerektiğinin gözetilmemesi ve meydana gelen olayda her ne kadar sanık ... tali kusurlu ise de mağdurların yaralanma dereceleri nazara alındığında sanık hakkında temel ceza tayin edilirken alt sınırdan uzaklaşılması gerektiğinin gözetelmemesi aleyhe temyiz bulunmadığından bozma sebebi sayılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ... müdafinin kusura, ceza miktarına, hükmün açıklanmasının geri bırakılması gerektiğine, sanık ... müdafinin ise sanığın kusursuz olduğuna, ceza miktarına ve erteleme hükümlerinin uygulanması gerektiğine ilişkin temyiz itirazlarının reddiyle, eleştirilen hususlar dışında sair yönleri usul ve kanuna uygun olan hükümlerin isteme uygun olarak ONANMASINA, 13/04/2016 tarihinde oybirliğiyle karar verildi.
