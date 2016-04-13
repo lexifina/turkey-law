@@ -1,0 +1,9 @@
+16. Ceza Dairesi 2015/8802 E. , 2016/2293 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : İnfaz kurumuna veya tutukevine yasak eşya sokma
+Hüküm : TCK'nın 297/1, 62, 53/1, 58/6 maddeleri gereğince mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+... Kapalı Ceza İnfaz Kurumunda olay öncesinde cezaevinde telefon bulunması ve infaz koruma memurları ile bazı hükümlülerin cezaevine telefon soktuklarının tespit edilmesi nedeniyle hassasiyetin artmış olduğu, üç gün önce sanığın ziyaretine gelen kız arkadaşı olan ....'ın üzerinde cezaevine simkart sokmaya çalışırken yakalandığı, olay tarihinde nöbetçi infaz koruma memurunun sanığın yatağında olmamasından şüphelenerek koğuşa girdiği, sanığın tuvalette olduğu, tuvaletten konuşma sesinin geldiğini duyduğu, tuvalet kapısını açarak içeri girdiği ve sanığın elinde cep telefonu gördüğü, sanığın elindeki cep telefonunu tuvalet deliğine attığı, infaz koruma memurunun bu beyanına karşılık, sanığın savunmasında yanında cep telefonu olmadığını, telefonla konuşmadığını, kendi kendine konuştuğunu ve şarkı söylediğini belirttiği, Cumhuriyet savcısının nezaretinde tuvaletin deliği kırılarak yapılan aramaya rağmen telefon bulunamadığı somut olayda, sanığın cezaevinde bulundurduğu iddia edilen telefonun bulunamamış olması ve Yargıtay bozma ilamı doğrultusunda .... İletişim Başkanlığı ile yapılan yazışmalar sonucunda hedef numaralarla görüşme yaptığına dair herhangi bir kaydın tespit edilememiş olması karşısında; atılı suçu işlediğine dair her türlü şüpheden uzak, kesin, somut, inandırıcı bir delil bulunmadığı gözetilmeden beraati yerine yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı BOZULMASINA, 13.04.2016 tarihinde oybirliğiyle karar verildi.
