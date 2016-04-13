@@ -1,0 +1,9 @@
+19. Ceza Dairesi 2015/25068 E. , 2016/15122 K.
+
+"İçtihat Metni"
+
+Ticareti usulüne aykırı terk etmek suçundan sanık ...’un, 2004 sayılı İcra ve İflas Kanunu’nun 337/a maddesi uyarınca 3 ay hapis cezası ile cezalandırılmasına dair...4. İcra Ceza Mahkemesinin 19/11/2009 tarihli ve 2008/4524 esas, 2009/2348 sayılı kararı aleyhine Adalet Bakanlığının 28/11/2014 gün ve 71811 sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası Yargıtay Cumhuriyet Başsavcılığının 08/12/2014 gün ve KYB. 2014-392370 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Anılan ihbarnamede;
+1- Yargıtay 11. Ceza Dairesinin 18/04/2013 tarihli ve 2012/12983 esas, 2013/6600 karar sayılı ilamında da belirtildiği üzere, sanığın terk ettiği ileri sürülen adresine dava dilekçesi ve duruşma günü tebliğe çıkarılarak sanığın davadan haberdar edilmediği, bu suretle savunma hakkının kısıtlanarak hakkında yazılı şekilde mahkumiyet kararı verilmesinde,
+2- Sanığın....4. İcra Ceza Mahkemesinin 2008/4525 esas sayılı dosyasında 2004 sayılı Kanun'un 337/a maddesi uyarınca yargılandığı ve hapis ceza aldığı, sanığın eyleminin tek suç olması sebebiyle söz konusu davaların birleştirilmesi ve tek ceza verilmesi gerekirken her dosya için ayrı ayrı mahkûmiyet hükmü kurulmasında isabet görülmediği gerekçesiyle 5271 sayılı Ceza Muhakemesi Kanunu'nun 309. maddesi uyarınca anılan kararların kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden...4. İcra Ceza Mahkemesinin 19/11/2009 tarihli ve 2008/4524 esas, 2009/2348 sayılı kararının CMK’nın 309/4. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına, 13/04/2016 tarihinde oybirliğiyle karar verildi.
