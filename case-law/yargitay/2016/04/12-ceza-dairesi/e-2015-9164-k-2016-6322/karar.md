@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/9164 E. , 2016/6322 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 688,41 TL maddi ve 2.500 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacı vekilinin 16.01.2014 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek CMK’nın 141. ve devamı maddeleri gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan ... Asliye Ceza Mahkemesinin, 2013/420 Esas - 2013/762 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) hırsızlık suçundan tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, hükmün temyiz edilmeksizin 06.01.2014 tarihinde kesinleştiği, tazminat davasının 16.01.2014 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmış, manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun vasıf, mahiyet ve niteliği, gözaltına alınmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre, tazminat davasının kesinleştiği tarihe kadar davacının elde edeceği parasal değer ve benzeri hususlar da gözetilmek suretiyle, hakkaniyet ölçüsünü aşmayacak bir şekilde, hak ve nasafet kurallarına uygun makul bir miktar olarak tayin ve tespit edilmesi nedeniyle tebliğnamede yer alan bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin temyiz itirazlarının reddiyle hükmün, isteme aykırı olarak ONANMASINA, 13.04.2016 tarihinde oy birliğiyle karar verildi
