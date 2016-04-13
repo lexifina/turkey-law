@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2015/15061 E. , 2016/4061 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Hukuk Mahkemesi’nce verilen 05/05/2015 tarih ve 2014/1131-2015/494 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı bankadan kredi kullandığını, her bir kredi kullanımı sırasında davalı banka tarafından davacıdan masraf, komisyon vb adı altında kesinti yapıldığını, bu kesintilerin haksız ve hukuka aykırı olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydı ile 100,00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsilini talep etmiş, yargılama aşamasında talebini 3.045,00 TL' ye yükseltmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, kredi sözleşmesinin taraflarca ve özellikle de krediyi kullanan davacı tarafça müzakere edilmeden imza altına alındığı, davacının herhangi bir tasarrufunun bulunmadığı, tümüyle bankanın inisiyatifinde olduğu ,sözleşmede yer almayan ücretlerin haksız şart kapsamına girdiği ve tüketiciyi bağlayıcı olmadığı, davalı bankanın masraf adı altında aldığı ücrete ilişkin belgelerini sunmadığı, alınan ücretin makul ve zorunlu da olmadığı gerekçesi ile davanın davanın kabulüne, 3.045,00 TL alacağın 100,00 TL'sinin dava tarihinden itibaren, 2.945,00 TL'sinin 05/05/2015 ıslah tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+Kararı davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 13/04/2016 tarihinde oybirliğiyle karar verildi.
