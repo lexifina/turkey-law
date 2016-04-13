@@ -1,0 +1,13 @@
+22. Ceza Dairesi 2015/17264 E. , 2016/5803 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet, temyiz isteminin reddi
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, kararların nitelik, cezaların türü, süresi ve suç tarihine göre dosya görüşüldü:
+I-)Sanık ... müdafiinin temyiz talebi yönünden yapılan incelemede:
+11/10/2013 tarihli kararın sanık müdafiine usulüne uygun olarak 19.11.2013 tarihinde tebliğ edilmiş olmasına rağmen bir haftalık yasal süre geçtikten sonra 27.11.2013 tarihinde temyiz edildiği anlaşılmakla; temyiz isteminin reddine dair 29.11.2013 tarihli ek kararda bir isabetsizlik görülmediğinden, bu karara yönelik sanık ... müdafiinin itirazlarının reddiyle, temyiz isteminin reddine dair ek kararın istem gibi ONANMASINA,
+II- Sanıklar ..., ..., ... müdafiinin temyiz talebi yönünden yapılan incelemede:
+5252 sayılı Yasanın 9/3. maddesi uyarınca, sanık yararına olan hüküm, önceki ve sonraki kanunların ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle bulunacağından, dosya içeriğine göre, katılanın işyerine kapısını kırmak sureti ile girerek suça konu eşyanın çalınması şeklinde gerçekleşen eylemde, sanığın eylemine uyan, 765 sayılı TCK’nın 493/1 522. (Pek fahiş) ve 61. maddeleriyle, 5237 sayılı TCK’nın 142/1-b, 143, 35, 116/1-4, 119/1-c, 151/1. maddeleri uyarınca, uygulama yapılıp ( mala zarar verme suçu açısından uzlaşma koşulları da değerlendirilerek) her iki Yasaya göre denetime olanak sağlayacak şekilde uygulanan Yasa maddeleriyle, verilmesi gereken cezalar ayrı ayrı tespit edilip, sonuç cezalar karşılaştırılarak lehe olan yasa belirlenerek uygulama yapılması gerekirken, 5237 sayılı TCK değerlendirmesi sırasında 35. madde nedeni ile indirim oranını en az 1/4 belirlemek gerekirken 1/5 olarak hesap edilerek yazılı şekilde hüküm kurulmuş ise de; 765 sayılı Yasa hükümleri ile yapılan uygulamanın sonuç ceza olarak her durumda sanıkların lehine olduğunun anlaşılması karşısında; sonuca etkili olmadığından ve karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Anayasa Mahkemesi'nin karar tarihinden sonra 24.11.2015 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 08.10.2015 gün, 2014/140 Esas ve 2015/85 Karar sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin kararının infazda gözetilmesi olanaklı görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre sanıklar ..., ... ve ... müdafiinin temyiz itirazları yerinde olmadığından reddiyle hükümlerin isteme uygun olarak ONANMASINA, 13/04/2016 gününde oybirliğiyle karar verildi.
