@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2014/22150 E. , 2016/7206 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma, mala zarar verme, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+I-Sanıklar ... ve ... (...) hakkında hırsızlık, konut dokunulmazlığını bozma ve mala zarar verme suçlarından verilen mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA,
+II-Sanıklar ... ve... hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan verilen mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde ;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere mahkemenin soruşturma sonuçlarına uygun oluşan kanaat ve takdirine göre diğer itirazlar yerinde görülmemiştir. Ancak;
+Suç eşyasının satın alınması veya kabul edilmesi suçu için 5237 sayılı TCK'nın 165/1. maddesinde “altı aydan üç yıla kadar hapis ve onbin güne kadar adli para cezası” yaptırımlarının her ikisinin de birlikte öngörüldüğü, yasada hapisle birlikte öngörülen adli para cezasının gün sayısının alt sınırının gösterilmediği hallerde aynı Kanun'un 52/1.maddesi gereğince alt sınırın 5 gün olduğu; somut olayda sanık hakkında atılı suçun kanuni tanımında öngörülen hapis cezası alt sınırdan belirlendiği halde, adli para cezasının gün biriminin alt sınırının 5 gün olduğu gözetilmeden 120 gün olarak belirlenmesi suretiyle TCK'nın 165/1 ve 52/1. maddelerine açıkça aykırı davranılması sonucu, fazla adli para cezasına hükmedilmesi,
+Bozmayı gerektirmiş, Sanıklar ... ve ... müdafiilerinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; “TCK'nın 165/1. maddesi uyarınca hükmolunan temel adli para cezasının 5 gün olarak belirlenmesine, TCK'nın 62. maddesi gereği 1/6 oranında indirim ile belirlenen 4 gün adli para cezasının aynı Kanun'un 52/2. maddesi uyarınca mahkemenin takdiri gözetilerek bir gün karşılığı 20 TL kabul edilerek sonuç adli para cezasının 80 TL olarak belirlenmesine” karar verilmek suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 14/04/2016 gününde oybirliğiyle karar verildi.
