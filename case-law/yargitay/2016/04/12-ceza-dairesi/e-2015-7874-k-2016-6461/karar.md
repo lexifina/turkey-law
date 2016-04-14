@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/7874 E. , 2016/6461 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/2, 62, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Olay günü Hassa İlçe Emniyet Müdürlüğü görevlilerinin ... plaka sayılı aracı takip ettiğinin ve aracın dur ikazlarına uymayarak kaçtığının bildirilmesi üzerine, ekipler olarak belirtilen aracın durdurulmak istendiği, araç sürücüsünün yol üzerinde dur ikazlarına uymayarak aracı görevlilerin üzerine sürmek suretiyle kaçmaya devam ettiği, araç sürücüsüne defalarca sesli ve ışıklı uyarı cihazları ile durması yönünde ikazlar yapılmasına rağmen sürücünün ikazlara uymayıp trafiği tehlikeye düşürerek kaçtığı, kavşak üzerinde durdurulmak istendiği sırada, sürücünün takibi yapan ekip otosunun üzerine aracı sürerek ekip otosunu kaza yapmaya zorladığı, aracın takip sırasında ön tekerinin patlaması sonucu durdurulduğu, sanığın aracını trafik güvenliğini tehlikeye sokacak şekilde sevk ve idare ettiği ve bu suretle eyleminin TCK’nın 179/2 maddesinde yazılı suçu oluşturduğu anlaşılmakla tebliğnamedeki bozma düşüncesine iştirak edilmemiş, yukarıda anlatılan oluş karşısında temel ceza tayininde alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın atılı suçu işlemediğine ve lehe hükümlerin uygulanması gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA; 14.04.2016 tarihinde oybirliğiyle karar verildi.
