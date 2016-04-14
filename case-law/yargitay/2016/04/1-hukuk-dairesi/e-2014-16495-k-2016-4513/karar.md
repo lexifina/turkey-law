@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2014/16495 E. , 2016/4513 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada;
+Davacı, davalı ile sınır komşusu olduklarını, kendi kadastral parsel sınırı içinde yaptığı "ihata duvarı boyunca" davalı tarafından yapılan kazı çalışması sonucunda duvarının yıkıldığını ve yenisinin yapılmasının da engellendiğini ileri sürerek, muarazının giderilmesine ve bedelin davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davanın reddine dair verilen karar Dairece "... dosya kapsamı ve yapılan araştırma ile komşuluk hukuku açısından davalı eyleminden dolayı bir zararın oluşup -oluşmadığı anlaşılamadığı gibi HMK'nun 26. maddesi (HUMK'nun 74.) gözardı edilerek talep sonucu dışına çıkıldığı, 971 ada, 6 ve 9 parsel sayılı taşınmazlar arasındaki sınırı teşkil eden duvarın, kadastral sınırlara uygun olduğu, tecavüzün bulunmadığı yönünde yapılan saptamaya dayalı olarak sonuca gidildiği görülmektedir. Hal böyle olunca; mahallinde konunun uzmanı üç kişiden oluşan bilirkişi kurulu aracılığıyla keşif yapılması, yukarıda açıklanan ilke ve olgular doğrultusunda ihata duvarının davalının eyleminden kaynaklı yıkılıp-yıkılmadığının, davacının bir zararının doğup doğmadığının ortaya konulması, istinat duvarının yapılmasının zorunlu olup -olmadığının saptanması, muarazanın ne şekilde giderileceğinin duraksamaya yer bırakmayacak şekilde belirlenmesi, varılacak sonuca göre bir karar verilmesi gerekirken eksik araştırma ile yetinilerek yazılı olduğu üzere hüküm kurulmuş olması doğru değildir.Duvarın yapılmasının zorunlu olduğu sonucuna varıldığı taktirde; komşuluk hukukundan doğan uyuşmazlıkların çözümünde, gerekli işlere ve bunların giderilmesine tarafların yararlanma oranları gözetilerek özverinin (fedakarlığın) olaya en uygun düşecek şekilde denkleştirilmesi gerektiği kuşkusuzdur. O halde, hak ve nesafet kuralları çerçevesinde giderlerine tarafların ne şekilde katkı sağlayacağının belirlenmesi gerektiğinin de gözardı edilmemesi.." gerektiği gerekçesiyle bozulmuş mahkemece bozma ilamına uyularak yapılan yargılama sonucunda davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'nun raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+
+-KARAR-
+
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacının temyiz itirazı yerinde değildir. Reddi ile usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 4.00.-TL. bakiye onama harcının temyiz edenden alınmasına, 14.04.2016 tarihinde oybirliğiyle karar verildi.
