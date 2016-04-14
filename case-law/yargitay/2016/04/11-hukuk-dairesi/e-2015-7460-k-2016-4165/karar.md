@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2015/7460 E. , 2016/4165 K.
+
+"İçtihat Metni"MAHKEMESİ : ... ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 31/10/2013
+NUMARASI : 2010/259-2013/336
+
+Taraflar arasında görülen davada .. Asliye Ticaret Mahkemesi'nce verilen 31/10/2013 gün ve 2010/259 - 2013/336 sayılı kararı onayan Daire'nin 05/03/2015 gün ve 2014/4811 - 2015/2951 sayılı kararı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkili şirket yetkilileri ile şirketi devreden davalılar arasında imzalanan hisse devir sözleşmesi uyarınca şirketin, müvekkili şirket ortaklarına devredildiğini, davalıların şirket yetkilisi olduğu döneme tekabül eden 2009 yılı Şubat-Haziran aylarına ilişkin işçi alacakları ihbar tazminatları için değişik icra dosyalarıyla takibe geçildiğini, söz konusu takibe ilişkin alacakların müvekkili şirket yetkilileri tarafından ödendiğini, aynı şekilde 25.12.2009 tarihinde işçi ...'a 11.254,97 TL ödendiğini, ayrıca davalıların şirket yetkilisi olduğu döneme ilişkin SGK borcu için icra takibine geçildiğini ve müvekkili şirketin 20.01.2010 tarihli hakedişi olan 47.971,41 TL'nin SGK tarafından borç karşılığı çekildiğini, müvekkili şirketin 4857 Sayılı Kanun'un 6. maddesinin 3. fıkrası gereğince ödeme yapmak zorunda kaldığını, ancak davalıların sorumluluğunun devam ettiği döneme ilişkin alacaklarının tahsili için başlatılan takibin itiraz üzerine durduğunu ileri sürerek, itirazın iptaline, icra inkar tazminatının tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini savunmuştur.
+Mahkemece, davanın kısmen kabulüne dair verilen karar, davalılar vekilinin temyiz istemi üzerine Dairemizce onanmıştır.
+Bu kez davalılar vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalılar vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 3,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 265,00 TL para cezasının karar düzeltilmesini isteyenlerden alınarak Hazine'ye gelir kaydedilmesine, 14/04/2016 tarihinde oybirliğiyle karar verildi.
