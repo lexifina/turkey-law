@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/4656 E. , 2016/4191 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sonucu ... çalışma alanında bulunan temyize konu 134 ada 10 parsel sayılı 501.88 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ..., yasal süresi içerisinde, irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak tereke adına dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın 04.11.2014 havale tarihli bilirkişi raporunda (A) harfi ile gösterilen 149.22 metrekarelik kısmının ifraz edilerek aynı ada son parsel numarası verilmek suretiyle arsa vasfıyla miras payları oranında ... mirasçıları adına, ifrazdan geriye kalan 352.66 metrekarelik kısmın arsa vasfıyla tespit maliki ... adına tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davalıdan alınmasına, 14.04.2016 gününde oybirliği ile karar verildi.
