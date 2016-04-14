@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/10229 E. , 2016/6408 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/2, 62, 50/4-1a, 52/2-4, 53/6, 63. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihinde gece vakti, saat 02:30 sıralarında sanığın yönetimindeki otobüs ile yerleşim yeri dışında, aydınlatma bulunmayan 10,5 metre genişliğinde, refüjle bölünmüş tek yönlü, eğimsiz, düz, kuru, asfalt kaplama yolda ön ilerisinde aynı yönde seyreden kamyonun sol arka kısmına, aracının sağ ön kısmı ile çarpması sonucu otobüs muavininin öldüğü, yolculardan 5 kişinin basit tıbbi müdahale ile giderilebilir, 3 kişinin ise nitelikli şekilde yaralandığı olayda; kaza tespit tutanağı, trafik bilirkişi raporları ve Adli Tıp Raporu ile tam kusurlu olarak kazaya sebebiyet verdiği belirlenen sanık hakkında, kusur durumu, meydana gelen zararın ağırlığı dikkate alınarak, iki sınır arasında temel ceza belirlenirken suçun işleniş biçimi, failin taksire dayalı kusurunun yoğunluğu, maddede öngörülen cezanın üst sınırı nazara alınmak suretiyle, adalet ve hakkaniyet kurallarına uygun şekilde TCK'nın 3/1. maddesi uyarınca asgari hadden daha fazla uzaklaşmak suretiyle ceza tayini gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin eksik inceleme ile hüküm kurulduğuna ve hükmün açıklanmasının geri bırakılması kararı verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 14.04.2016 tarihinde oybirliğiyle karar verildi.
