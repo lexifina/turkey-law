@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2015/7642 E. , 2016/4189 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada .... Asliye Ticaret Mahkemesi’nce verilen 29.11.2013 gün ve 2013/159-2013/110 sayılı kararı bozan Daire’nin 19.02.2015 gün ve 2014/4460-2015/2218 sayılı kararı aleyhinde davacı vekili, davalı banka vekili ile fer'i müdahil ... vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin ... 'nin ... Şubesi'ne 23.11.1999 tarihinde 31.000 TL parasını %86 faizle yatırdığını, vade tarihinin 28.12.1999 olduğunu, müvekkiline .... yazılı banka cüzdanı verildiğini, yatırılan paranın Devlet güvencesi altında olmadığı hususunun açıklanmadığını, bu şekilde müvekkilinin iradesinin banka çalışanları tarafından fesada uğratıldığını ileri sürerek, anılan meblağın 23.11.1999 tarihinden itibaren avans faizi ile birlikte davalılardan müteselsilen tahsilini talep ve dava etmiştir.
+Davalılar vekilleri ile fer'i müdahil vekili davanın reddini istemişlerdir.
+Mahkemece, davanın kabulüne, 31.000 TL'nin 23.11.1999 tarihinden itibaren avans faizi ile birlikte davalılar ... ve ....'den müteselsilen tahsiline dair verilen kararın davalılar ... .... vekili ile ... vekili ve fer'i müdahil ... vekilince temyizi üzerine Dairemizce fer'i müdahil ... vekilinin ve davalı ... .... vekilinin temyiz istemlerinin reddine, davalı ... vekilinin temyiz itirazının kabulüyle hükmün bozulmasına karar verilmiştir.
+Davacı vekili, davalı banka vekili ile fer'i müdahil ... vekili bu kez karar düzeltme isteminde bulunmuşlardır.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekili, davalı banka vekili ile fer'i müdahil ... vekillerinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekili, davalı banka vekili ile fer'i müdahil ... vekillerinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 3,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 265,00 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalı bankaya iadesine, fer'i müdahil ...'dan harç ve ceza alınmasına mahal olmadığına, 14.04.2016 tarihinde oybirliğiyle karar verildi.
