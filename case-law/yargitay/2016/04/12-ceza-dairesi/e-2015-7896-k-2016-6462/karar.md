@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/7896 E. , 2016/6462 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62, 53/1, 58/6. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+Olay gecesi yapılan tespitte 2,19 promil alkollü araç kullandığı anlaşılan ve tekerrüre esas sabıkası da trafik güvenliğini tehlikeye sokma suçuna ilişkin bulunan sanık hakkında, kastın yoğunlğu, tehlikenin ağırlığı, suçun işleniş biçimi nazara alınarak TCK'nın 61/1. maddesi uyarınca, temel cezanın alt sınırdan uzaklaşılarak belirlenmesi gerektiğinin gözetilmemesi ve 5275 sayılı Kanunun 108/3. maddesi hükmü uyarınca ikinci kez tekerrür hükümlerinin uygulanması durumunda hükümlünün koşullu salıvermeden yararlanamayacağı gözönüne alınarak, sanığa ait tekerrüre esas alınan ... Sulh Ceza Mahkemesi'nin 23/11/2010 tarih, 2009/132-2010/905 sayılı 5 ay hapis cezası ile mahkumiyetine ilişkin ilamında TCK'nın 58. maddesinin uygulandığı anlaşılmakla, ikinci kez mükerrir olan sanık hakkında hükmedilen cezanın, ikinci kez mükerrir olduğu ve bu nedenle denetimli serbestlik hükümlerinden yararlanamayacağı belirtilmeksizin, mükerrirlere özgü infaz rejimine göre çektirilmesine ve denetimli serbestlik hükümlerinden yararlanmasına karar verilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın lehe hükümlerin uygulanmadığına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA; 14.04.2016 tarihinde oybirliğiyle karar verildi.
