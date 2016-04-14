@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2015/20654 E. , 2016/6812 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının bozulmasına dair 22.04.2015 tarih, 2014/7783 Esas, 2015/9075 Karar sayılı Daire ilâmının müddeti içinde tashihen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü:
+
+K A R A R
+
+Borçlu Belediye vekili, İcra Mahkemesi'ne başvurusunda; ... Defterdarlığı'nda bulunan ve 4706 sayılı Yasa'nın 5. maddesi gereğince Hazine arazilerinin satışından elde edilen gelirlerden Belediyelerine aktarılan %10'luk payın haczine ilişkin işlemin iptalini talep etmiş, Mahkemece, bilirkişi vasıtasıyla adı geçen Defterdarlık hesapları incelenerek, havuz hesabı olduğu gerekçesiyle istemin reddine karar verilmiş, borçlu Belediye vekilince hüküm temyiz edilmiştir.
+5393 sayılı Belediye Kanunu'nun 15/son maddesinde; "Belediyenin proje karşılığı borçlanma yoluyla elde ettiği gelirleri, şartlı bağışlar ve kamu hizmetlerinde fiilen kullanılan mallar ile belediye tarafından tahsil edilen vergi, resim ve harç gelirleri haczedilemez." düzenlemesine yer verilmiştir.
+Ayrıca, 5779 sayılı İl Özel İdarelerine ve Belediyelere Genel Bütçe Vergi Gelirlerinden Pay Verilmesi Hakkında Kanun'un 7. maddesinde; bu Kanunda belediyelere genel bütçe vergi gelirleri tahsilatından ayrılacak paylar ile diğer kanunlarda verilmesi öngörülen payların vergi hükmünde olduğu belirtilmiştir.
+Somut olayda dosya içinde bulunan... Defterdarlığı Muhakemat Müdürlüğü'nün 09.12.2013 tarihli yazısında; şikayete konu haczedilen paranın 4706 sayılı Yasa'nın 5. maddesine istinaden Hazine taşınmazlarının satışından elde edilen paralardan olduğu bildirilmiş ise de Mahkemece aldırılan bilirkişi raporunda şikayete konu banka hesabının hesap hareketlerinde 27/07/2007 tarihinde 85,50.-TL ilaç katılım bedeli, 28/08/2007 tarihinde 105,75.TL %20 Eczane, 13/11/2007 tarihinde 3.159,84.-TL ... ortakları 09/06/2008 tarihinde 1.037,43.-TL Temsil Heyeti Yolluğu adı altında hesaba yatırılan paralar bulunduğu tespit edilerek, hesabın havuz hesabı olduğu belirtmiştir. Bu durum karşısında bilirkişice tespit edilen ve hesaba alacak kaydı olarak giren bu paraların niteliğinin ve kaynağının araştırılarak ve yukarıda açıklanan Yasa hükümleri de dikkate alınarak sonuca gidilmesi gerektiğinden bahisle kararın bozulması gerekirken, değişik gerekçe ile bozulduğu anlaşılmakla karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ: Borçlu vekilinin karar düzeltme isteminin kabulü ile Dairemiz'in 22.04.2015 tarih 2014/7783 Esas 2015/9075 Karar sayılı bozma ilamının kaldırılmasına, Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca BOZULMASINA ve 57,60 TL peşin harcın karar düzeltme isteyene iadesine, 14.04.2015 tarihinde oybirliğiyle karar verildi.
