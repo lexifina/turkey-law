@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/5289 E. , 2016/4234 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 153 ada 2 parsel sayılı 4.984,03 metrekare yüzölçümündeki taşınmaz Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek ham toprak vasfıyla malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı ... tarafından davalı ... Belediyesi (yargılama sırasında köy statüsüne dönmekle ...) aleyhine Asliye Hukuk Mahkemesinde açılan elatmanın önlenmesi davası, davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Yargılama sırasında Hazine, taşınmazın ham toprak vasfında olduğu iddiasına dayanarak Hazine adına tescili istemiyle davaya katılmıştır. Kadastro Mahkemesinde, çekişmeli parsel tutanağı ile aktarılan dava dosyası birleştirilerek yapılan yargılama sonunda davacının davasının reddine, katılan Hazinenin davasının kabulü ile çekişmeli 153 ada 2 parsel sayılı taşınmazın Hazine adına tescile karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 14.04.2016 gününde oybirliği ile karar verildi.
