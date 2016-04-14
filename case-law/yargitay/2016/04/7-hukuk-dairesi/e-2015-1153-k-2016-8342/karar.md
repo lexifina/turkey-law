@@ -1,0 +1,14 @@
+7. Hukuk Dairesi 2015/1153 E. , 2016/8342 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine,
+2-Davacı, iş sözleşmesini emeklilik nedeniyle feshettiğini ileri sürerek, kıdem tazminatı ile yıllık izin ücreti alacağının davalıdan tahsilini istemiştir.
+Davalı vekili, ihale makamı olmaları nedeniyle davacının işçilik alacaklarından sorumlu tutulamayacaklarını, asıl işveren olmadıklarını, davacının işçilik alacaklarından taşeron şirketlerin sorumlu olduğunu, en son çalıştığı ..... ile diğer firmalara davanın ihbarı gerektiğini savunarak davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davalının ihbar talebi değerlendirilmeden davanın kabulüne karar verilmiştir.
+6100 sayılı HMK’nun davanın ihbarını ve şartlarını düzenleyen 61. maddesinin ilk fıkrasında taraflardan biri davayı kaybettiği takdirde, üçüncü kişiye veya üçüncü kişinin kendisine rücu edeceğini düşünüyorsa, tahkikat sonuçlanıncaya kadar davayı üçüncü kişiye ihbar edebileceği, ihbarın şeklini düzenleyen 62. maddesinde ihbarın yazılı olarak yapılacağı, ihbar sebebinin gerekçeleriyle birlikte açıklanması ve yargılamanın hangi aşamada bulunduğunun belirtilmesi gerektiği bildirilmiştir.
+Davalı vekili mahkemeye sunduğu cevap dilekçesiyle davacının işçilik alacaklarının ödenmesini talep ettiği 01.01.2003- 31.12.2013 tarihleri arasında sigorta hizmet cetvelinde çalışması gözüken dava dışı alt işveren şirketlere davanın ihbarını istemiştir. Gerçekten, davanın davacının çalıştığı alt işveren şirketlere ihbar edilmesi ve ihbar olunan alt işveren şirketlerin davacının çalışma şartları ve ödemeler konusunda belgeler ibraz etmesi halinde talep edilen işçilik alacaklarının hesaplanmasında bu belgelerin dikkate alınacağı düşünüldüğünde davanın alt işveren şirketlere ihbarında zorunluluk bulunmaktadır. Davalının bu talebini HMK’nun 61. maddesinde öngörülen sürede, tahkikat sonuçlanmadan, mahkemeye ilettiğinin anlaşılması karşısında; mahkemece, davanın ihbarı hakkında olumlu ya da olumsuz bir karar verilmeden yargılamaya devamla hüküm kurulması hatalıdır.
+O halde, davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenle BOZULMASINA, bozma nedenine göre davalının diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, 14.04.2016 tarihinde oybirliğiyle karar verildi.
