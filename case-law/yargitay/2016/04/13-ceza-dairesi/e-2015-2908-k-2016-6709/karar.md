@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2015/2908 E. , 2016/6709 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında açılan kamu davasında, sanığın 6.971 tl ödediğini ileri sürmesi ve dekont sunması karşısında; 02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığın yaptığı ödemenin suç tutanağı ile ilgili olup olmadığının ilgili kurumdan tereddüte mahal vermeyecek şekilde sorulması, sanığın yaptığı ödeme suç tutanağına ilişkin ise kurumun bildirdiği vergisiz ve cezasız zarar miktarının 172.81 lira olması ve karşıladığının gözetilerek sanık hakkında ceza verilmesine yer olmadığına karar verilmesi, aksi takdirde “kurumun belirlediği cezasız ve vergisiz miktar olan 172.81 TL'den peşin ödenen bedel mahsup edildikten sonra bâkiye zararın, duruşmada bizzat sanığa açıklanmak , duruşmaya gelmemesi halinde ise gönderilecek “ihtarname” ye yazılmak suretiyle geriye kalan kurum zararını tazmin etmesi durumunda 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerekirken eksik araştırma ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık ... ...'ın temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 14.04.2016 gününde oy birliğiyle karar verildi.
