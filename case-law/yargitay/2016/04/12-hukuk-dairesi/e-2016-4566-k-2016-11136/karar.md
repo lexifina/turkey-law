@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/4566 E. , 2016/11136 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Şikayetçinin, kendisine İİK.'nun 89.maddesine göre gönderilen birinci, ikinci ve üçüncü haciz ihbarnamesi tebligatlarının usulüne uygun yapılmadığını ileri sürerek tebligatların iptalini talep ettiği, mahkemece şikayetin kabulü ile şikayetçiye gönderilen ikinci ve üçüncü haciz ihbarnamelerine ilişkin tebligatların iptaline, 89/1 haciz ihbarnamesinin 13/07/2015 tarihinde tebliğ edildiğinin tespitine karar verildiği anlaşılmaktadır.
+Somut olayda, icra mahkemesine sunulan şikayetçi vekili tarafından imzalı şikayet dilekçesinin 10/07/2015 tarihli olduğu görülmektedir.
+Bu durumda, ıttıla tarihinin, şikayet dilekçesinde yer alan 10/07/2015 tarihinden sonraya ait bir tarih olduğu düşünülemeyeceğine göre borçlunun usulsüz tebligatı öğrenme tarihinin şikayet dilekçesi tarihi olan 10/07/2015 olduğu kabul edilmelidir.
+O halde, mahkemece 7201 Sayılı Tebligat Kanunu'nun 32. maddesi uyarınca 89/1 haciz ihbarnamesinin tebligat tarihinin 10/07/2015 olarak düzeltilmesine karar verilmesi gerekirken 13/07/2015 tarihi olarak düzeltilmesi isabetsiz ve kararın bu nedenle bozulması gerekir ise de; yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından mahkeme kararının düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ: Alacaklının temyiz itirazının kısmen kabulü ile Bakırköy 6. İcra Hukuk Mahkemesi'nin 05/10/2015 tarih ve 2015/990 E. ve 2015/1122 K. sayılı kararının hüküm bölümünün (2) numaralı bendinde yazılı "...13/07/2015..." tarihinin karar metninden silinerek çıkartılmasına, yerine “...10/07/2015...” tarihinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK.nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 14.04.2016 gününde oybirliğiyle karar verildi.
