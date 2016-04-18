@@ -1,0 +1,12 @@
+18. Hukuk Dairesi 2016/2193 E. , 2016/6049 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, ortak gider borcunun ödenmemesi nedeni ile yapılan takibe itirazın iptali ve %40 icra inkar tazminatının faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+1-Temyiz eden davalı tarafın ödemesi gereken nisbi temyiz harcının alındığına ilişkin bilgi ve belgeye dosya içerisinde rastlanılmamıştır. Davalıdan harç alınmış ise belgesinin dosya içerisine konulması, alınmamış ise davalı vekiline usulüne uygun muhtıra çıkarılarak ödemesi gereken 25,20 TL maktu harcın HUMK.nun 2494 Sayılı Kanunla değişik 434. maddesinin 3. fıkrası uyarınca tamamlattırılması, süresi içinde harcın tamamlanmasından ve buna dair evrakın dosya içerisine konulmasından,
+2-Dava konusu anataşınmazın birden fazla parsel üzerinde kurulu olup olmadığı, kurulu ise diğer parsellerin ada ve parsel numarası tarafların açıklamalarına başvurulmak suretiyle düzenlenecek tutanakla tespit edilip sözü edilen anayapının üzerinde kurulduğu parsel ya da parsellerde kat mülkiyeti veya kat irtifakı kurulup kurulmadığı, birden fazla parselde kurulu ise 5711 sayılı Yasa ile değişik 634 sayılı Kat Mülkiyeti Yasası hükümlerine göre toplu yapı yönetimine geçilip geçilmediği, geçilmiş ise tarihi, 5711 sayılı Yasa ile değişik Kat Mülkiyeti Yasasının 66 ve 67. maddeleri gereğince toplu yapıyı oluşturan imar parselleri ve ortak yerlerin tapuda birbirleriyle bağlantıları sağlanmak suretiyle irtibatlandırılıp irtibatlandırılmadığı sorularak buna ilişkin tapu kayıtlarının ve toplu yapı yönetim planı örneğinin, toplu yapı kurulmamış ise dava konusu taşınmaza ilişkin tapu kayıtları ile yönetim planı örneğinin tapu müdürlüğünden,
+3-Davaya konu alacaklarla ilgili kararların alındığı ve aidatların belirlendiği kat malikleri kurulu kararlarını içeren karar defterinin ilgili yönetimden,
+4-Davaya konu aidatların belirlendiği kat malikleri kurulu toplantılarına davalının katılıp katılmadığı, katılmamış ise bu kararların davalıya tebliğ edilip edilmediği, edilmiş ise buna ilişkin belgelerin varsa bu dönemlere ilişkin işletme projesinin aslı veya onaylı örneği ile işletme projesinin varsa davalıya tebliğine ilişkin belgelerin davacı yönetimden,
+Sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 18.04.2016 gününde oybirliğiyle karar verildi.
