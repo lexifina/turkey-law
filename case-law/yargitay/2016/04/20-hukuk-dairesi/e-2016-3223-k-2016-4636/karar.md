@@ -1,0 +1,17 @@
+20. Hukuk Dairesi 2016/3223 E. , 2016/4636 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki taşınmaz davasında ... ve ...Asliye Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeniyle yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi vekili 17/01/2013 havale tarihli dilekçesinde özetle; kadastro sırasında davalı adına tesbit gören ... köyü 157 ada 12 parsel sayılı taşınmazın tespitinin iptali ile ... niteliğiyle ... adına tescili istemiyle 18/01/2013 tarihinde harcını yatırmak suretiyle dava açmıştır.
+... Kadastro Mahkemesince, kadastro mahkemesine 30 günlük ilân süresi içerisinde dava açılabileceği, ilân süresinin 19/12/2012 - 17/01/2013 tarihleri olduğu, süresi içerisinde dava açılmadığı gerekçesiyle dava dilekçesinin görev yönünden reddine, dosyanın görevli ve yetkili ... Asliye Hukuk Mahkemesine gönderilmesine karar verilmiş, hüküm davacı vekilince temyiz edilmekle, Yargıtay 20. Hukuk Dairesinin 25/11/2014 gün ve 5936 - 9775 sayılı kararıyla bozulmuştur.
+Bozma kararı özetle; "dosya içinde bulunan kadastro tesbit tutanağı örneklerinden, kadastro sonuçlarının, 19/12/2012 ilâ 17/01/2013 tarihleri arasında 29 gün süreyle ilân edildiği anlaşılmaktadır.
+3402 sayılı Kanunun 11. maddesi ve Kadastro İlânları Hakkındaki Yönetmelik Hükümlerine göre, kadastro müdürünün, askı ilân cetvellerini düzenleyeceği, bu cetvelleri ve pafta örneklerini müdüriyette ve ayrıca muhtarın çalışma yerinde 30 gün süreyle ilân ettireceği, itirazı olanların bu süre içinde Kadastro Mahkemesinde dava açabileceği, 30 günlük askı süresinin, ilânın yapıldığı günün ertesi gününden itibaren işlemeye başlayacağı, askı ilânının 30 günden daha az süreyle yapılmasının, kanunun tanıdığı 30 günlük dava açma süresini etkilemeyeceği anlaşılmaktadır.
+Somut olayda, kadastro tesbit tutanağının 19/12/2012 ilâ 17/01/2013 tarihleri arasında 29 gün süreyle ilan edildiği, o halde, davacı yönetim tarafından 30. gün olan 18/01/2013 tarihinde harçlandırılan dilekçe ile açılan davaya bakma görevinin kadastro mahkemesinin olduğu" açıklanmıştır.
+... Kadastro Mahkemesince, dosyaya getirtilen askı ilan cetveline göre, tutanakların 18/12/2012 günü ile 17/01/2013 arasında ilana çıkarıldığı, kesinleştikten sonra kadastro mahkemesinde dava açıldığı gerekçesiyle önceki kararda direnilerek tekrar görevsizlik kararı verilmiş, direnme kararı temyizsiz kesinleşmiştir.
+... Asliye Hukuk Mahkemesi ise ilânın 18/12/2012 günü asıldığı, 30 günlük sürenin 19/12/2012 tarihinde başlayacağı, 18/01/2013 günü, yani 30. gün açılan davada kadastro mahkemesinin görevli olacağı gerekçesiyle, görevsizlik kararı verilmiştir.
+Her ne kadar çekişmeli taşınmazın kadastro tutanağının arkasına 19/12/2012 ilâ 17/01/2013 tarihleri arasında ilân edildiği yazılmış ise de; kadastro müdürlüğünden gelen askı ilân cetvelinden, tutanakların 18/12/2012 tarihinde askı ilânına çıkarıldığı anlaşılmaktadır. Bu durumda dairenin bozma kararı maddi hatadan kaynaklanmakta olup; dava, tutanağın kesinleştiği 17/01/2013 tarihinden sonra 18/01/2013 günü açılmış olduğuna göre davaya bakma görevi Asliye Hukuk Mahkemesinindir. Maddi hataya dayalı olduğu anlaşılan bozma ilâmı bağlayıcı kabul edilemez.
+SONUÇ: Yukarıda açıklanan nedenlerle; ... Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 18/04/2016 gününde oy birliğiyle karar verildi.
