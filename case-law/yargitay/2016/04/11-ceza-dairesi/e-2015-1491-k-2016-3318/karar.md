@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2015/1491 E. , 2016/3318 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+SUÇ : Demiryolları ve amme şirketlerinin biletlerini taklit etmek
+HÜKÜM : Düşme
+
+5271 sayılı CMK’nun 231/8-son cümlesi hükmü uyarınca suçun işlendiği tarihten hükmün açıklanmasının geri bırakılmasına dair kararın kesinleştiği 12.04.2007 tarihine kadar dava zamanaşımı süresinin işlediği, bu tarihten sonra ve denetim süresi içinde işlenen kasıtlı suçtan dolayı verilen ve 09.06.2010 tarihinde kesinleşen mahkumiyet hükmü nedeniyle, 24.10.2013 günü hükmün açıklandığı; böylelikle hükmün açıklanmasının geri bırakılması kararının kesinleştiği 12.04.2007'den itibaren deneme süresi içinde işlenen ikinci suçun suç tarihi olan 12.05.2007 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü uyarınca; sanığa yüklenen "Demiryolları ve Amme şirketlerinin biletlerini taklit etmek" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 22.07.2002 tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının vaki zamanaşımı nedeniyle düşürülmesinin gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle sonuç itibari ile isabetli olan hükmün istem gibi ONANMASINA, 18.04.2016 gününde oybirliği ile karar verildi.
