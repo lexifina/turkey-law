@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2016/11399 E. , 2016/8482 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+Taraflar arasında görülen dava sonucunda verilen Direnme kararı süresi içinde taraflarca temyiz edilmekle, temyiz isteğinin süresinde olduğu ve Dairemizin 6352 sayılı Kanun'un 40.maddesi ile eklenen 5521 sayılı İş Mahkemeleri Kanunu'nun geçici ikinci maddesi uyarınca, öncelikle inceleme yetkisi olduğu anlaşılmakla dosya incelendi, gereği konuşulup düşünüldü.
+Dairemiz ile yerel mahkeme arasındaki uyuşmazlık, ulusal bayram ve genel tatil alacağında yapılan takdiri indirimin oranı noktasında toplanmaktadır.
+Dairemizin “..Somut olayda, mahkeme hafta tatili ile milli bayram ve genel tatil ücretlerinde %50 oranında hakkaniyet indirimi yapılmasına karar verdiğini belirtmiştir. Hüküm kısmında ise hafta tatili ücretinden %50 oranında hakkaniyet indirimi yapıldığı anlaşılmakta ise de, milli bayram ve genel tatil çalışma ücretinde yapılan indirim %25 oranına tekabül etmekte olup, bu şekilde gerekçe ile hüküm arasında çelişki yaratılmıştır. Yapılacak iş; bu aykırılığın giderilmesi suretiyle gerçeğe ve hukuka uygun bir karar vermektir. Mahkemece bu maddi ve hukuki olgular gözetilmeksizin yazılı biçimde karar verilmiş olması usul ve yasaya aykırı olup bozma nedenidir. ” gerekçesi ile verdiği bozma kararının usul ve yasaya uygun olmasına ve yerleşik uygulamanın da bu yönde bulunmasına göre direnme kararının yerinde olmadığı anlaşıldığından, temyiz incelemesi yapılmak üzere dosyanın 5521 sayılı İş Mahkemeleri Kanununun geçici ek ikinci maddesi uyarınca yetkili ve görevli YARGITAY HUKUK GENEL KURULU'NA GÖNDERİLMESİNE, 18.04.2016 tarihinde oybirliğiyle karar verildi.
