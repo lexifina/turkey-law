@@ -1,0 +1,14 @@
+18. Hukuk Dairesi 2015/10024 E. , 2016/6078 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el koyma nedenine dayalı olarak ... İli ... İlçesi ... Mahallesi 4961 ada 1 parsel sayılı taşınmazın bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+1-Dava konusu taşınmaza ne zaman el atıldığının gün, ay ve yıl olarak taraflardan sorulup tespit edildikten sonra 09.10.1956 tarihi ile 04.11.1983 tarihi arasında el atıldığının anlaşılması halinde el atma tarihi itibariyle, 04.11.1983 tarihinden sonra el atıldığının tespiti halinde ise değerlendirme tarihi itibarıyla 1/1000 ölçekli uygulama imar planı içinde bulunup bulunmadığının, bu tarih itibariyle kesinleşmiş imar planı içinde olmadığının anlaşılması halinde belediye veya mücavir alan sınırları içinde olmakla beraber belediye ve altyapı hizmetlerinden (yol, su, elektrik, çöptoplama, kanalizasyon, aydınlatma vd. gibi) yararlanıp yararlanmadığının, özellikle etrafının meskûn olup olmadığının, taşınmaz belediye nazım imar planı içinde ise, Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 17.04.1998 gün ve 1996/3-1998/1 sayılı kararı uyarınca bu plan kapsamına alındığı tarih ve plandaki konumunun, hangi amaçla plan kapsamına alındığının, yerleşim merkezlerine uzaklığının, altyapı hizmetlerinden yararlanma ve ulaşım olanaklarının, kullanma biçimi itibariyle iskan amacına yönelik yapılaşma olasılıklarının belediye başkanlığından,
+2-Davaya konu taşınmaz ile emsal taşınmazın ilk tesis tarihinden itibaren tüm tedavülleri ile birlikte tapu kaydının tapu müdürlüğünden,
+3-Dava konusu 4961 ada 1 parsel sayılı taşınmazın kamulaştırma (değerlendirme) tarihi olan 12.08.2014 değerlendirme, 6390 ada 172 parsel sayılı taşınmazın satış tarihi olan 07.07.2010 tarihi itibariyle imar düzenlemesi sonucu meydana gelen imar parseli olup olmadığının, imar parseli ise düzenleme ortaklık payının düşülüp düşülmediğinin, düşülmüş ise oranının belediye imar ve tapu müdürlüklerinden,
+4-Dava konusu 4961 ada 1 parsel sayılı taşınmaz ile somut emsal alınarak incelenen 6390 ada 172 parsel sayılı taşınmazın bulundukları cadde veya sokak itibariyle belediyece belirlenen 2014 yılı emlak vergisine esas asgari m² değerlerinin belediye başkanlığından,
+5-Dava konusu taşınmaza emsal alınarak incelenen 6390 ada 172 parsel sayılı taşınmazın 07.07.2010 tarihli satışına ilişkin alıcı, satıcı, satış bedeli ve miktarını gösterir tapu kaydı ve akit tablosunun ilgili tapu müdürlüğünden,
+Sorularak alınacak cevap yazılarının dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 18.04.2016 gününde oybirliğiyle karar verildi.
