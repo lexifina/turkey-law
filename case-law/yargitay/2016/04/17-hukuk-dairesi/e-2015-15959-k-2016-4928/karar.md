@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2015/15959 E. , 2016/4928 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... Boya Plastik Profil Yalıtım Malz. San. ve Tic. Ltd. Şti. vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacı vekili, müvekkiline kasko sigortalı araca davalıların maliki ve zorunlu trafik sigortacısı olduğu aracın kusurlu olarak çarpması sonucu sigortalısına ödenen 45.364,00 TL (ödeme tarihi 05/10/2010) ve 8.165,00 TL (ödeme tarihi 28/10/2010) olmak üzere toplam 53.529,00 TL hasar tazminatının fazlaya ilişkin hakları saklı kalmak kaydıyla ödeme tarihlerinden işleyecek Merkez Bankası avans faizi ile birlikte davalılardan müştereken ve müteselsilen rücuen tahsilini talep etmiştir.
+Davalı ... Boya Plastik Profil Yalıtım Malz. San. ve Tic. Ltd. Şti. vekili, hasardan diğer davalı ... şirketinin sorumlu olduğunu, kusur oranını ve hasarı kabul etmediklerini beyanla davanın reddini savunmuştur.
+Davalı ... vekili, müvekkilinin sigortalısının kusuru oranında ve poliçe limitiyle sınırlı sorumlu olduğunu beyanla davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre, davanın kısmen kabulüyle; teknik raporda da açıklanan 44.327,36 TL'nin ödeme tarihi 28/10/2010 tarihinden itibaren işleyecek (davalı ... açısından zorunlu mali mesuliyet ve kasko sigortası poliçe limiti ile sorumlu olacak şekli ile ve dava tarihinden itibaren işleyecek) yasal
+faiziyle birlikte davalılardan müşterek ve müteselsilen tahsili ile davacıya verilmesine, fazlaya ilişkin isteğin reddine karar verilmiş; hüküm davalı ... Boya Plastik Profil Yalıtım Malz. San. ve Tic. Ltd. Şti. vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, özellikle oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının hükme esas alınmasında bir usulsüzlük bulunmamasına göre, ... Boya Plastik Profil Yalıtım Malz. San. ve Tic. Ltd. Şti. vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 2.271,00 TL kalan onama harcının temyiz eden davalı ... Boya Plastik ...Tic.Ltd.Şti.'den alınmasına 18/04/2016 gününde oybirliğiyle karar verildi.
