@@ -1,0 +1,13 @@
+7. Hukuk Dairesi 2016/11822 E. , 2016/8494 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi taraf vekillerince istenilmekle, temyiz isteklerinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün uyulan önceki Yargıtay bozma ilamına uygun biçimde verilmiş olmasına, bozma ile kesinleşen ve karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin yeniden incelenmesine hukukça ve yasaca cevaz bulunmamasına göre davalının tüm, davacının aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine.
+2-Davacı, davalı ..... Müdürlüğünde kadroya geçmeden önceki dönem mevsimlik işçi olarak çalıştığı hizmetlerinin kıdemine sayılmadığını, 2011-2013 yıllarını kapsayacak 3. Dönem TİS’in geçici 4. maddesi gereği önceki işyerlerinde geçen çalışmaların da davalı işyerinde geçmiş gibi kabul edileceğine dair düzenleme gereği derece ve kademesinin tespiti ile yeni derece ve kademesi dikkate alınarak ilk kadroya geçişinden itibaren TİS’den kaynaklanan ücret farkı, yıpranma primi, ilave tediye farkı ve ikramiye farkı alacaklarının ödetilmesini istemiştir.
+Davalı, davacıya sözkonusu hakların 2011-2013 yıllarını kapsayan TİS ile tanındığını, bu nedenle taleplerin geçmişe yönelik olarak talebinin yerinde olmadığını, derece ve kademe tespitinde hata olmadığını, gerekli ödemelerin TİS’lere göre yapıldığını savunarak, davanın reddini talep etmiştir.
+Mahkemece, davacının bilirkişi tarafından hesaplanan mevsimlik işçi olarak çalıştığı dönem yönünden hak ettiği derece ve kademenin tespitine, yeni derece ve kademeye göre 5 yıllık zamanaşımı süresi dikkate alınarak alması gereken ücret farklarının davacıya ödenmesine karar verilmiştir.
+Davacının pozisyonu, kayıtlara göre iş makinesi yağcısı ancak fiilen sürücü operatörüdür. Davacının fiilen sürücü operatörü olarak çalıştığı davalı işveren belgeleri ile sabittir. İşyerinde uygulanan TİS gereği iş makinesi yağcısı pozisyonun derece sınırı “ 2-9”, sürücü operatörünün “4-13” dür . Bu durum karşısında davalının da açıkça kabul ettiği üzere davacının fiilen yaptığı iş gözetilerek derece ve kademesinin tespiti gerekirken sadece belge üzerinde yazılı pozisyonuna göre belirlenen derece ve kademe tespitine göre yapılan hesaplamaya itibarla hüküm kurulması isabetsizdir.
+O halde davacının bu yönleri amaçlayan temyiz itirazı kabul edilmeli ve karar bozulmalıdır.
+SONUÇ : Temyiz olunan kararın, yukarıda yazılı nedenlerle BOZULMASINA, peşin alınan temyiz harcının istek halinde davacıya iadesine, aşağıda yazılı temyiz harcının davalıya yükletilmesine, 18.04.2016 gününde oybirliğiyle karar verildi.
