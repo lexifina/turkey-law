@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2016/6062 E. , 2016/7090 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+K A R A R
+
+Dairemize ait 25.01.2016 gün, 2014/10635 Esas, 2016/1148 Karar sayılı geri çevirme kararı ile davalı vekilinin, hükmü katılma yoluyla temyiz etmesi nedeniyle temyiz karar harcı ile temyiz başvuru harcına yönelik eksikliğin giderilmesi istenmiş ise de; gereğinin yerine getirilmediği anlaşıldığından, bu kez bizzat hakim denetiminde gerekli dikkat ve özenin gösterilerek yeni bir iade kararına mahal verilmeden;
+Davalı vekili mahkemenin davanın reddine ilişkin kararını vekalet ücreti yönünden katılma yoluyla temyiz etmiştir.Ancak temyiz karar harcı ile temyiz başvuru harcının yatırıldığına ilişkin herhangi bir tahsilat ya da para makbuzu dosya arasında bulunmamaktadır. Bu nedenle,hükmü katılma yoluyla temyiz eden davalı vekili temyiz karar harcı ile temyiz başvuru harcını yatırmışsa; buna ait tahsilat, saymanlık ya da para makbuzunun bulunarak dosya arasına konulması, temyiz karar harcı yatırılmamışsa; HUMK'nun 434/3. maddesi gereğince temyiz karar harcını yatırması için muhtıra çıkarılması, verilecek 7 günlük kesin süre içerisinde temyiz karar harcının yatırılması, aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi; verilen kesin süre içinde istenen temyiz harcı tamamlanmadığı taktirde, Mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde muhtırada uyarı yapılması, tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenmesi; verilen kesin süre içinde harcın yatırılması halinde, dosyanın temyiz incelemesi için gönderilmesi; harcın yatırılmaması, halinde Mahkemece, kararın temyiz edilmemiş sayılmasına karar verilerek 7 günlük temyiz süresinin beklenilmesi ve bu kararın kararın temyiz edilmesi halinde temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel Mahkemesi'ne GERİ ÇEVRİLMESİNE, 18.04.2016 tarihinde oybirliğiyle karar verildi.
