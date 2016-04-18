@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/14498 E. , 2016/6540 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Manevi tazminat talebinin reddi ile 16.975 TL maddi tazminatın davalı Hazinede alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davalı vekilinin tüm, davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulunun dairemizce de benimsenen 20.09.2005 gün, 2005/1-88 esas, 2005/98 sayılı kararında belirtildiği üzere; davayı vekil ile takip eden davacı lehine karar tarihinde yürürlükte bulunan avukatlık asgari ücret tarifesinin 13/4. maddesi ve tarifenin üçüncü kısmı gereğince, ikinci kısmın ikinci bölümünün onuncu sırasındaki ücretten az olmamak üzere vekalet ücretine hükmedilmesi gerektiği gözetilmeden ve yine ayrıntıları Yargıtay Ceza Genel Kurulunun 13.03.2007 gün ve 2-63 sayılı kararında açıklandığı üzere; ancak davanın tamamen reddi halinde davalı hazine lehine vekalet ücretine hükmolunabileceğinin belirtilmiş olması ve davanın kısmen kabul edilmiş olması karşısında, davalı hazine lehine vekalet ücretine hükmedilemeyeceğinin gözetilmemesi,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılama yapmayı gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 3. bendi hükümden çıkartılarak yerine ''Kendisini vekil ile temsil ettiren davacı lehine karar tarihindeki Avukatlık Asgari Ücret Tarifesine göre belirlenmiş olan "3.000'' TL maktu vekalet ücretinin davalıdan alınarak davacıya verilmesine" ibarelerinin yazılması suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 18.04.2016 tarihinde oybirliğiyle karar verildi.
