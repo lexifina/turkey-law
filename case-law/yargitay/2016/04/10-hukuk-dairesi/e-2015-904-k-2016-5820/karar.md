@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2015/904 E. , 2016/5820 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-...adına Av. ... 2-... adına Av. ... 3... 4-... adlarına Av. ... aralarındaki dava hakkında ...Mahkemesinden verilen 21.10.2014 günlü ve 2014/74-2014/997 sayılı hükmün, davacı Kurum ve davalılardan ... haricindeki diğer davalılar avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalılardan ...’ın temyizi olup olmadığının belirlenemediği, şayet davalı ...’ın süresinde temyizi var ise nisbi temyiz karar harcı ve temyiz başvuru harcı yatırılması gerekmektedir.
+6100 Sayılı Hukuk Muhakemesi Kanununun geçici 3. maddesi gereğince halen uygulanmakta olan, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 434. maddesi ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, karar veren Hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.
+Hukuk Usulü Muhakemeleri Kanununun anılan maddesinde öngörülen prosedür işletildikten, harcın davalı ... yönünden yatırıldığı tespit edilerek, yatırılmazsa temyiz dilekçesinin reddi yönüne gidilirse davalı avukatına tebliğ edilerek temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan iade edilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 18.04.2016 gününde oybirliğiyle karar verildi.
+
+.
