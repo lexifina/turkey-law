@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2016/5485 E. , 2016/7114 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu İptali ve Tescil
+
+KARAR
+
+Dairenin 27.10.2014 tarih, 2014/21980 esas ve 2014/19283 karar sayılı geri çevirme yazısında, dava konusu 1173 ada 6 parsel sayılı taşınmazın geldi kaydı olan 27.04.1973 tarihli paylı mülkiyet şeklinde oluşan 2165/36036 payı içeren,... parsel sayılı taşınmazın ilk oluşturulduğu günden itibaren intikal, ifraz ya da imar affı sonucu işlem görmüş ise, bunları ve tüm paydaşları ile maliklerini gösterir biçimde intikal, ifraz veya imar uygulamasına esas alınan belgelerin onaylı ve okunaklı örnekleri ile birlikte tapu kayıtlarının ilgili Tapu Müdürlüğü'nden getirilerek dosya arasına konulması istenilmiş, ancak yapılan incelemede; parsel numaralarının aynı olması nedeniyle hatalı değerlendirme sonucu 1173 ada 5 parsel sayılı taşınmaza ilişkin kayıtların gönderildiği, istenilen tapu kayıtlarının getirtilmediği anlaşılmıştır. Bu nedenle dava konusu ....parsel sayılı taşınmazın geldi kaydı olan 27.04.1973 tarihli paylı mülkiyet şeklinde oluşan 2165/36036 payı içeren, ... parsel sayılı taşınmazın ilk oluşturulduğu günden itibaren intikal, ifraz ya da imar affı sonucu işlem görmüş ise, bunları ve tüm paydaşları ile maliklerini gösterir biçimde intikal, ifraz veya imar uygulamasına esas alınan belgelerin onaylı ve okunaklı örnekleri ile birlikte tapu kayıtlarının ilgili Tapu Müdürlüğü'nden getirilerek dosya arasına konulması, yeni bir yazışmaya neden olunmaması için getirtilen kayıtların mahkeme hakiminin denetiminden geçtikten sonra sonra temyiz incelemesi yapılmak üzere dosyanın gönderilmesi için Yerel Mahkeme'ye GERİ ÇEVRİLMESİNE, 18.04.2016 tarihinde oybirliğiyle karar verildi.
