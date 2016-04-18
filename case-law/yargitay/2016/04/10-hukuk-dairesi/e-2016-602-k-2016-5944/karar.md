@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2016/602 E. , 2016/5944 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, davacının prime esas kazanç tutarının tespiti istemine ilişkindir.
+Mahkemece, Hukuk Muhakemeleri Kanununun 150. maddesi gereği davanın açılmamış sayılmasına karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+31.12.2014 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren...’nin 7. maddesinin 1. fıkrasında “Görevsizlik veya yetkisizlik nedeniyle dava dilekçesinin reddine, davanın nakline veya davanın açılmamış sayılmasına ön inceleme tutanağı imzalanıncaya kadar karar verilmesi durumunda Tarifede yazılı ücretin yarısına, ön inceleme tutanağı imzalandıktan sonra karar verilmesi durumunda tamamına hükmolunur. Şu kadar ki, davanın görüldüğü mahkemeye göre hükmolunacak avukatlık ücreti, ikinci kısmın ikinci bölümünde yazılı miktarları geçemez.” hükmüne yer verilmiş olup, incelemesi yapılan ve taraflarca takip edilmediği için açılmamış sayılmasına karar verilen davada, ön inceleme aşamasının geçildiği, kanıtların toplanmasına ilişkin ara kararlarının gereğinin yerine getirildiği, bozma sonrası davanın takip edilmediği gözetilerek, vekil ile temsil olunan davalı Kurum yararına Tarife’de yazılı maktu avukatlık ücretinin tamamına hükmedilmesi gerekirken, hatalı değerlendirme sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ:Hüküm fıkrasına 3. bentten sonra gelmek üzere, “Hüküm tarihindeki Avukatlık Asgari Ücret Tarifesi hükümleri gözetilerek 1500,00 TL vekalet ücretinin davacıdan alınarak davalı Kuruma verilmesine” cümlesinin eklenmesine ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 18.04.2016 gününde oybirliğiyle karar verildi.
