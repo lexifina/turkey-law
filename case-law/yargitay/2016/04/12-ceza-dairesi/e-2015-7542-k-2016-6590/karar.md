@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2015/7542 E. , 2016/6590 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 53/1. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre; sanığın sair sair temyiz itirazlarının reddine, ancak;
+1- Temel ceza belirlenirken, TCK'nın 61/1. madde ve fıkrasında yer alan ölçütler nazara alınarak, dosyaya yansıyan bilgi ve kanıtlar birlikte ve isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle, aynı Kanun'un 3/1. madde ve fıkrası uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerektiği gözetilmeden, güvenli sürüş yeteneğini ortadan kaldıracak şekilde 2.39 promil alkollü olarak araç kullandığı tespit edilen sanık hakkında, almış olduğu alkol miktarına nazaran, suçun işleniş biçimi, meydana gelen tehlikenin ağırlığı ve sanığın kastının yoğunluğu dikkate alınarak, alt sınır aşılıp hak ve nasafete uygun bir ceza hükmedilmesi yerine, asgari hadden ceza tayini,
+2- TCK'nın 50/3. madde ve fıkrası gereğince, daha önce hapis cezasına mahkum edilmemiş bulunan onsekiz yaşını doldurmamış veya altmışbeş yaşını bitirmiş sanıkların kısa süreli, diğer sanıkların ise otuz gün ve daha az süreli hapis cezalarının aynı maddenin birinci fıkrasında yazılı yaptırımlara çevrilmesi zorunlu olup, hapis cezası mahkumiyetini içeren adli sicil kaydı bulunmayan sanık hakkında hükmedilen 25 gün hapis cezasının, TCK'nın 50. maddesinin 1. fıkrasında yazılı seçenek yaptırımlardan birine çevrilmesi gerektiğinin gözetilmemesi,
+3- Sanık hakkında TCK'nın 53. maddesi tatbik edilirken, Anayasa Mahkemesinin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının gözetilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, aynı Kanun'un 326/son maddesi uyarınca ceza miktarı yönünden sanığın kazanılmış hakkının saklı tutulmasına,18/04/2016 tarihinde oybirliğiyle karar verildi.
