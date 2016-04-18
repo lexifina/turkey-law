@@ -1,0 +1,17 @@
+1. Ceza Dairesi 2016/935 E. , 2016/1973 K.
+
+"İçtihat Metni"MAHKEMESİ : .Ağır Ceza Mahkemesi
+SUÇLAR : Kasten öldürmeye teşebbüs, tehdit, hakaret, 6136 sayılı Yasaya muhalefet
+
+TÜRK MİLLETİ ADINA
+
+1- Sanık . müdafiinin süresinden sonra gerçekleşen ve hükmolunan ceza miktarı yönünden yerinde görülmeyen duruşmalı inceleme talebinin CMUK'nun 318. maddesi uyarınca reddine karar verilmiştir.
+2- Sanık .mağdur. mezarlık önünde hakaret etmesi karşısında atılı suçun alenen işlendiğinin anlaşılmasına rağmen, sanık hakkında TCK'nun 125/4. maddesinin uygulanmaması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+3- Toplanan deliller karar yerinde incelenip, sanık. mağdur . kasten öldürmeye teşebbüs, kasten yaralama, mağdurlar.,., zincirleme şekilde silahla tehdit ve hakaret, sanık .mağdurlar .,., zincirleme şekilde silahla tehdit ve hakaret, sanıklar .,.,mağdurlar .,.,' zincirleme şekilde silahla tehdit suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç vasıfları tayin edilmiş, tüm sanıklar hakkında cezayı azaltıcı bir neden bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri ve düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık . müdafilerinin, suç vasfına, eksik araştırmaya, haksız tahrikin varlığına, sanıklar .,.,.,sübuta yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında bu madde ile yapılan uygulamalar kanuna aykırı ise de bu husus yeniden yargılama yapılmasını gerektirmediğinden CMUK'nun 322. maddesinin tanıdığı yetkiye dayanılarak hüküm fıkralarında TCK'nun 53. maddesinin uygulanmasına ilişkin bölümlerin "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmesi suretiyle DÜZELTİLEN hükümlerin tebliğnamedeki düşünce gibi ONANMASINA,
+4- Sanık . 6136 sayılı Kanun'a muhalefet suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanık .6136 sayılı Kanuna muhalefet suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç vasfı tayin edilmiş, cezayı azaltıcı bir neden bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bozma nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık. müdafilerinin, suç vasfına, eksik araştırmaya, haksız tahrikin varlığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddine,
+
+Ancak;
+1- Sanık hakkında suç tarihi itibariyle 5728 sayılı Yasa ile değişik 6136 sayılı Yasanın 13/1. maddesi uyarınca hapis cezası yanında 30 günden 100 güne kadar adli para cezası tayini gerektiği gözetilmeden, temel adli para cezasının 5252 sayılı Yasanın 5/2. maddesi uyarınca 450.TL olarak eksik tayini,
+2- Anayasa Mahkemesinin 08.10.2015 tarih ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş olup, sanık . müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün CMUK'nun 326/son maddesi saklı kalmak kaydıyla, tebliğnamedeki düşünceye aykırı olarak BOZULMASINA, 18/04/2016 gününde oybirliği ile karar verildi.
