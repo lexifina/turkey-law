@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/8214 E. , 2016/11425 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlular aleyhine kambiyo senetlerine mahsus haciz yoluyla başlatılan icra takibi üzerine, borçlular icra mahkemesine başvurularında; alacaklı ile aralarında mevcut protokolde muacceliyet şartı bulunmamasına rağmen vadesi gelmeyen senetlerin takibe konulduğunu, takibe dayanak bonolara ilişkin kısmi ödeme yapıldığını ileri sürerek takibin iptalini talep ettiği, mahkemece, şikayetin kısmen kabulü ile takibin iptaline karar verildiği anlaşılmaktadır.
+İİK'nun 168/5. maddesi gereğince kambiyo senetlerine mahsus haciz yolu ile icra takibinde, borca itirazın yasal 5 günlük süre içerisinde icra mahkemesine yapılması zorunludur. Bu süre, hak düşürücü nitelikte olup, mahkemece re'sen gözetilmelidir.
+Somut olayda, borçlular ... ile ..............'ne ödeme emrinin 15.06.2015 tarihinde tebliğ edildiği, yasal 5 günlük itiraz ve şikayet süresi 22.06.2015 pazartesi günü sona erdiği halde, borçluların süresinden sonra 03.07.2015 tarihinde icra mahkemesine müracaatla itirazda bulundukları, başvurularında tebligatın usulsüzlüğüne yönelik bir şikayetlerinin de bulunmadığı anlaşılmıştır.
+Bu durumda mahkemece İİK'nun 168/5. maddesi uyarınca talebin süre aşımından reddi gerekirken yazılı şekilde kısmen kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 18.04.2016 gününde oybirliğiyle karar verildi.
