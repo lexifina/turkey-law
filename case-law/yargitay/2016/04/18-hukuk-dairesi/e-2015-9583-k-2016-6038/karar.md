@@ -1,0 +1,3 @@
+18. Hukuk Dairesi 2015/9583 E. , 2016/6038 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... vd. aralarındaki ... İlçesi Cumhuriyet Mahallesi 9238 ada 7 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili davasına dair .... Asliye Hukuk Mahkemesinden verilen 26.03.2014 günlü ve 2013/203-2014/179 sayılı hüküm Dairece verilen 19.03.2015 günlü ve 2014/16127-2015/3955 sayılı ilam ile düzeltilerek onanmak suretiyle mahkemesine gönderilmesine rağmen taraf vekillerinin karar düzeltme talebi de bulunmadığı halde dosya Dairemize gönderilmiş ise de bu aşamada Dairemizce yapılacak bir işlem bulunmadığından dosyanın mahkemesine İADESİNE, 18.04.2016 gününde oybirliğiyle karar verildi.
