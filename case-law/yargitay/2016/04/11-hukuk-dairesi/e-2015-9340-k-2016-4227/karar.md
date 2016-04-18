@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2015/9340 E. , 2016/4227 K.
+
+"İçtihat Metni"MAHKEMESİ : .... ASLİYE TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı .... Asliye Ticaret Mahkemesi’nce verilen 01/07/2014 gün ve 2013/38-2014/263 sayılı hükmün Yargıtayca incelenmesi taraf vekilleri tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Asıl ve karşı dava taraflar arasındaki bayilik sözleşmesinin feshi sonrasında tarafların uhdelerinde kaldığı iddia edilen sözleşmeye konu tüplerin aynen bu olmadığı taktirde bedellerinin iadesi ile sözleşme uyarınca verilen teminatların iadesi istemine ilişkindir. Mahkemece verilen karar davacı-karşı davalı vekilince temyiz edilmiş temyiz dilekçesi davalı-karşı davacı vekiline 7.5.2015 tarihinde tebliğ edilmiştir. Davalı-karşı davacı vekilince temyiz dilekçesine karşı 15.5.2015 tarihli dilekçe sunulmuş olmakla söz konusu dilekçe içeriğinden mahkeme kararının, yargılama giderine ilişkin bölümü ile olumlu ya da olumsuz hüküm tesis edilmeyen taleplere ilişkin bölümünün temyiz edildiği anlaşılmaktadır. Söz konusu dilekçenin katılma yoluyla temyiz süresi dahilinde verildiği anlaşılmakta olup, bu talebinin incelenebilmesi için davalı-karşı davacıdan temyiz harç ve giderlerinin tahsil edilerek, buna ilişkin evrakların dosyaya eklenilmesi için dosyanın mahal mahkemesine geri çevrilmesine karar vermek gerekmiştir
+SONUÇ:Yukarıda açıklanan nedenlerle dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 18/04/2016 tarihinde oybirliğiyle karar verildi.
