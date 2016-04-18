@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2016/2930 E. , 2016/7291 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+I- Sanık hakkında 05/09/2013 tarihli iddianame ile "03/03/2006 tarihinde mahkeme tarafından yapılan keşif sırasında sanığın hala kaçak elektrik kullandığından bahisle" kamu davasının açıldığı, UYAP üzerinden yapılan incelemede; sanık hakkında 16/08/2006 tarihli iddianame ile de sanığın aynı eylemi nedeniyle kamu davasının açıldığı, açılan davanın ... Asliye Ceza Mahkemesinin 2006/45 E sırasında kaydedildiği anlaşılmakla; ilgili dava dosyası mahkemesinden getirtilip incelenerek, sanık hakkında mükerrer dava açıldığının kesin olarak tespit edilmesi halinde, 5271 sayılı CMK'nın 223/7. maddesi uyarınca bu davanın reddine karar verilmesi gerektiği gözetilmeden eksik inceleme sonucu yazılı şekilde sanık hakkında mahkumiyet hükmü kurulması,
+II- Kabule göre de;
+1- Onaysız fotokopiden oluşan soruşturma belgelerinin aslı ya da onaylı suretleri dosya içerisinde bulundurulmadan onaysız fotokopi niteliğindeki suretleri ile yetinilerek 5271 sayılı CMK'nın 169. maddesine aykırı davranılması,
+2- 02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Kanun'un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde, "yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanık ya da sanıkları hakkında ceza verilmesine yer olmadığı kararı verilerek işin esasına girilmesinin önlenmesi" olduğu değerlendirilip, katılan kurumun cezasız ve vergisiz gerçek zararı bilirkişiye hesaplattırılıp, sanığa miktar da belirtilmek suretiyle "bilirkişinin hesapladığı kurumun cezasız ve vergisiz gerçek zararını gidermesi durumunda 6352 sayılı Kanun'un geçici 2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine" ilişkin bildirimde bulunulduktan sonra yasal sürenin geçmesi nedeni ile sanığa makul bir süre de tanınıp bu süre beklenilerek, sonucuna göre sanığın hukuki durumunun takdir ve tayininin gerekli olduğu gözetilmeden, ödeme ihtarında bulunmaksızın yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, 18/04/2016 gününde oybirliğiyle karar verildi.
