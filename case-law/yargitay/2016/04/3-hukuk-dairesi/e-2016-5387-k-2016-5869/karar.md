@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2016/5387 E. , 2016/5869 K.
+
+"İçtihat Metni"MAHKEMESİ :TÜKETİCİ MAHKEMESİ
+
+Uyuşmazlık; davalılardan...n (yüklenicinin), dava dışı arsa sahipleri ile yapmış olduğu .... Noterliğinin 02.07.2007 tarih ve 43159 yevmiye nolu Kat Karşılığı İnşaat Sözleşmesinden doğan şahsi hakkını 27.06.2008 tarihli sözleşme ile 4077 Sayılı Tüketicinin Korunması Hakkındaki Kanun'un 6/A maddesi uyarınca taksitli satışla davacıya temellük etmesine ve davacının temellük sözleşmesiyle devir aldığı bu şahsi hakkın ifa edilmemesi nedeniyle taksitli satış nedeniyle vermiş olduğu senetlerin iptali ile bu senetler nedeniyle yapmış olduğu ödemelerin davalılardan tahsili istemine ilişkindir.
+Davanın, yukarıda açıklyanan geçerli sözleşmeden kaynaklanmış olmasına göre; temyiz inceleme görevi Yüksek Yargıtay ..Hukuk Dairesinindir(Aynı mahiyetteki dava dosyalarının temyiz incelemesi Yargıtay ... Hukuk Dairesinin 2013/858 E. 2013/8092 K.), 2013/2550 E. 2013/5194 K. 2013/18523 E. 2013/ 27920 K., 2014/3827 E. 2014/8119 K., 2014/6489 E. 2015/122 K., 2014/22224 E. 2015/18852 K. sayılı ilamları ile gerçekleştirilmiştir.).
+Bu itibarla, 11.04.2015 tarihinde yürürlüğe giren 6644 Sayılı Yasanın 2. maddesi ile değiştirilen 2797 Sayılı Yargıtay Kanununun 60. maddesi uyarınca temyiz incelemesini yapacak daire belirtilmek üzere dosyanın Hukuk İşbölümü İnceleme Kuruluna gönderilmesine, 18.04.2016 gününde oybirliğiyle karar verildi.
