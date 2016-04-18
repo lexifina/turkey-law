@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2016/1828 E. , 2016/4209 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı .... Asliye Ticaret Mahkemesi’nce verilen 14.12.2015 gün ve 2014/476 Esas sayılı hükmün Yargıtayca incelenmesi karşı taraf ... adına vasi vekili, ...,... ... ve ... vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Mahkemenin tedbiren şirkete yönetim kayyımı atanmasına dair kararı, mahiyeti itibariyle 6100 sayılı HMK'nın 389 vd. maddelerinde düzenlenen ihtiyati tedbir kararı niteliğinde olup, bu karar aynı Yasa'nın 394. maddesi çerçevesinde verilmiş bir karardır. Yargıtay İçtihatları Birleştirme Hukuk Genel Kurulu'nun 21.02.2014 tarih ve 2013/1 Esas, 2014/1 Karar sayılı ilamında; ilk derece mahkemelerince verilen ihtiyati tedbir taleplerinin reddi veya bu taleplerin kabulü halinde itiraz üzerine verilen kararların bölge adliye mahkemelerinin göreve başlama tarihine kadar istinaf yolu yerine temyiz yoluyla incelenemeyeceği öngörülmüştür. Temyizi kabil olmayan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün ve 1989/3 Esas, 1990/4 Karar sayılı İçtihadı Birleştirme Kararı uyarınca, Yargıtay tarafından da karar verilebileceğinden davacı vekilinin, mahkeme'nin 11.12.2015 günü verilen ve gerekçesi 14/12/2015 tarihinde yazılan ara kararına yönelik temyiz isteminin HUMK'nın 432/4. madde hükmü uyarınca reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle mümeyyiz taraf vekillerinin temyiz istemlerinin REDDİNE, ödedikleri temyiz peşin harcın istekleri halinde temyiz edenlere iadesine, 25.04.2016 tarihinde oybirliğiyle karar verildi.
