@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3272 E. , 2016/3954 K.
+
+"İçtihat Metni"Banka veya kredi kartının kötüye kullanılması suçundan sanık ...'un yapılan yargılanması sırasında; Menemen 3. Asliye Ceza Mahkemesiyle Bakırköy 53. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Bakırköy 53. Asliye Ceza Mahkemesinin yetkisizlik kararına karşı itiraz edilmiş olduğu, bu itirazın itiraz mercii olan Bakırköy Ağır Ceza Mahkemesince usulünce incelenerek kararın kesinleşmesi sağlanmadan, karar verilmesine yer olmadığına şeklinde karar verilerek dosyanın Yargıtay'a gönderildiği, bu haliyle henüz yetki ihtilafı oluşmadığı anlaşıldığından, gereği için incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/04/2016 tarihinde oybirliğiyle karar verildi.
