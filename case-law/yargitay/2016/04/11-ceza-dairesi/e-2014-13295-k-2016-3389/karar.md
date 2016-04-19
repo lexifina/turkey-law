@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2014/13295 E. , 2016/3389 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Kamu davasına katılma hakkı bulunan şikayetçinin katılma talebi konusunda herhangi bir karar verilmemiş ise de; 5271 sayılı CMK'nun 260/1. maddesi gereğince, hükmü temyiz yetkisi bulunan şikayetçinin aynı Kanunun 237/2. maddesi uyarınca davaya katılmasına karar verilerek yapılan incelemede;
+Cep telefonu bayii işleten sanığın, şikayetçi ... adına sahte abonelik sözleşmesi ile GSM hattı çıkartıp yüklenen özel belgede sahtecilik suçunu işlediği iddia edilen olayda, sözleşmede şikayetçi adına atılan imzanın şikayetçinin eli ürünü olmadığının tespit edildiği ve dava konusu sözleşmenin sanığın yetkilisi olduğu .... İletişim tarafından düzenlendiği ve eylemden doğan menfaaten sanığa ait olduğu anlaşılmakla sanığın üzerine atılı suçun unsurları itibariyle oluştuğu gözetilerek,
+Hükümden sonra 19.02.2014 tarih ve 28918 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 6518 sayılı Kanunun 104 ve 105. maddeleri ile değişik 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 4. fıkrasındaki "Kişinin bilgisi ve rızası dışında işletmeci veya adına iş yapan temsilcisi tarafından abonelik tesisi, işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz ve yaptırılamaz, bu amaçla gerçeğe aykırı evrak düzenlenemez, evrakta değişiklik yapılamaz ve bunlar kullanılamaz" ve 5. fıkrasındaki "Gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükmü karşısında; özel hüküm niteliğinde bulunan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki düzenleme de gözetilip, sonucuna göre sanığın hukuki durumunun takdir ve tayininde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 19.04.2016 gününde oybirliği ile karar verildi.
