@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/16559 E. , 2016/6758 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1-3(b), 22/3, 62/1, 51/1-(3), 53/6, 63. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamı sonrası duruşmadan haberdar edilen ve 17.09.2013 tarihli ikinci duruşmada hazır bulunan sanık önceki beyanlarını tekrar ettiğini ifade etmiş, aynı duruşmada hazır bulunan müdafii de olayda bilinçli taksir koşullarının bulunmadığını ve bozma kararına uyulmaması yönünde talepte bulunduğundan, tebliğnamede sanığın aleyhine olan bozma ilamına karşı diyecekleri sorulmadan hüküm tesis edildiği yönündeki bozma öneren 1. no.lu görüşe iştirak edilmemiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin sair temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (b) bendinde yer alan ''suçun işlenmesinde kullanılan araçlar'', (f) bendinde yer alan ''failin kasta dayalı kusurunun ağırlığı'' ve (g) bendinde yer alan "failin güttüğü amaç ve saik" gerekçelerine dayanılamayacağının gözetilmemesi,
+İsabetsiz olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; sanığa verilen temel cezanın belirlenmesinde gösterilen diğer gerekçeler yasal ve yeterli olduğundan, hüküm fıkrasının temel cezanın belirlenmesine ilişkin ilk bendindeki “işlenişinde kullanılan araç”, “kastın yoğunluğu, suç sebepleri ve saikleri sanığın amacı” ibarelerinin çıkartılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19.04.2016 tarihinde oybirliğiyle karar verildi.
