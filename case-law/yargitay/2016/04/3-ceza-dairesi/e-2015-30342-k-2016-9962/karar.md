@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2015/30342 E. , 2016/9962 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Mağdurun soruşturma ve ihbar öncesi yargılama aşamasında alınan beyanları ile uyumlu adli rapor içeriğine göre, sanığın eylemini silahtan sayılan sert bir cisimle gerçekleştirdiği sabit olduğu halde, sanık hakkında 5237 sayılı TCK'nin 86/3-e maddesinin ve bununla bağlantılı olarak TCK'nin 87/1-c-son maddesinin uygulanmaması ve TCK’nin 29. maddesi haksız bir fiilin meydana getirdiği hiddet veya şiddetli elemin etkisi altında suç işleyen kimse için verilecek cezanın dörtte birinden dörtte üçüne kadar indirim öngördüğü, bu oranlar arasındaki indiriminin fiilin işleniş biçimine, sanığın hal ve davranışlarına, mağdurun eyleminin haksızlık içeriğinin niteliğine, adalet duygularına ve tüm dosya kapsamına uygun olarak belirlenmesi gerektiği nazara alınmadan yasada belirtilen en üst oranda indirim yapılması suretiyle sanık hakkında eksik cezaya hükmolunması, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Sanık hakkında, TCK'nin 53. maddesi uyarınca hak yoksunluklarına karar verilirken, TCK'nin 53/1-c maddesinde belirtilen hakları kendi altsoyu üzerinde koşullu salıverilme tarihine kadar, kendi altsoyu dışındakiler bakımından hapis cezasının infazı tamamlanıncaya kadar kullanamayacağına karar verilmesi gerektiği gözetilmemiş ise de, bu husus Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı iptal kararı ile oluşan yeni hukuki durum da gözetilerek infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, Mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 19.04.2016 gününde oybirliğiyle karar verildi.
