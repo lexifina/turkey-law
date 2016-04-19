@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/3159 E. , 2016/4357 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sırasında ... çalışma alanında bulunan 101 ada 8 parsel sayılı 5.359,84 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altında bulunan yerlerden olması nedeni ile ham toprak vasfı ile adına, 102 ada 15 parsel sayılı 49.618,84 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeni ile ... adına, 103 ada 10 parsel sayılı 36.140,18 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeni ile ... adına tespit edilmiştir. Davacı, iskan kaydı ve kazandırıcı zamanaşımına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne çekişmeli 103 ada 10 parsel sayılı taşınmazın tespitinin iptali ile davacı adına tesciline, diğer parseller bakımından davanın reddine karar verilmiş; hüküm, davacı ve davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden ayrı ayrı alınmasına, 19.04.2016 gününde oybirliği ile karar verildi.
