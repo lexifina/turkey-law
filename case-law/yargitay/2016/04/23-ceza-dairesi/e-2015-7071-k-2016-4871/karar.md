@@ -1,0 +1,9 @@
+23. Ceza Dairesi 2015/7071 E. , 2016/4871 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 52/1. maddeleri uyarınca 1 yıl 6 ay hapsine ve 2.000 TL adli para cezası ile cezalandırılmasına, hak yoksunluğuna, ertelemeye ve hükmün açıklanmasının geri bırakılmasına yer olmadığına, CD'lerin delil olarak dosyada saklanmasına.
+
+Dosya incelenerek gereği düşünüldü;
+Sanık ...'ın katılanın yanına gelerek elinde 3000 TL değerinde fotoğraf makinesi olduğunu, az önce bilgisayarcıya satmak istediğini ancak bilgisayarcıya kızması üzerine satmadığını söylediği, bu sırada yanlarına temyize gelmeyen sanık ...'ın geldiği, katılana dönerek sanık ...'ın babasına kızdığı için elindeki fotoğraf makinesini satmadığını söyleyip cebinden çıkardığı ellilik ve yirmilik deste parayı gösterip, katılana uzatarak sanık ...'a vermesini fotoğraf makinesini almasını istediği, bu sırada sanık ...'ın ısrarla temyize gelmeyen sanık ...'a satmayacağını söylediği, sanık ...'ın katılana dönerek “Senin üzerinde para varsa sen satın al, daha sonra benim tarif ettiğim yerdeki babamın dükkanına fotoğraf makinesini götür, o sana parayı versin.” şeklinde konuştuğunu, katılanın üzerinde bulunan iki adet cumhuriyet altını ve bir adet çeyrek altını sanık ...'a verip fotoğraf makinesini aldığı, temyize gelmeyen sanık ...'ın tarif ettiği adresi arayıp bulamayarak döndüğünde sanıklar bulamadığı bu şekilde sanıkların eyleminin dolandırıcılık suçunu oluşturduğuna yönelik kabulde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 19.04.2016 tarihinde oybirliği ile karar verildi.
