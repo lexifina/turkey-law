@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2015/13907 E. , 2016/5970 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, 1479 sayılı Yasa kapsamında ölüm aylığı ödenmesi, menfi tespit ve aksi Kurum işleminin iptali istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde yetkisizlik kararı verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+01.10.2011 tarihinde yürürlüğe giren 6100 sayılı HMK’nın Yetki itirazının ileri sürülmesi başlıklı 19. maddesinde, "Yetkinin kesin olduğu davalarda, mahkeme yetkili olup olmadığını, davanın sonuna kadar kendiliğinden araştırmak zorundadır; taraflar da mahkemenin yetkisiz olduğunu her zaman ileri sürebilir. Yetkinin kesin olmadığı davalarda, yetki itirazının, cevap dilekçesinde ileri sürülmesi gerekir. Yetki itirazında bulunan taraf, yetkili mahkemeyi; birden fazla yetkili mahkeme varsa seçtiği mahkemeyi bildirir. Aksi takdirde yetki itirazı dikkate alınmaz. Mahkeme, yetkisizlik kararında yetkili mahkemeyi de gösterir. Yetkinin kesin olmadığı davalarda, davalı, süresi içinde ve usulüne uygun olarak yetki itirazında bulunmazsa, davanın açıldığı mahkeme yetkili hâle gelir." denilmektedir.
+HMK’nın 127. maddesinde, cevap dilekçesini verme süresinin, dava dilekçesinin davalıya tebliğinden itibaren iki hafta olduğu, 116/1-a maddesinde kesin yetki kuralının bulunmadığı hallerde yetki itirazının ilk itirazlar içinde sayıldığı ve 117/1. maddesinde de ilk itirazların hepsinin cevap dilekçesinde ileri sürülmek zorunda olduğu belirtilmiştir.
+Eldeki menfi tespit, ölüm aylığı bağlanması ve aksine olan Kurum işleminin iptali istemli davada, kesin yetkinin sözkonusu olmadığı belirgindir. Yetki itirazında bulunan davalıya ihtarlı dava dilekçesinin tebliğ tarihi 17.12.2014 olup, cevap dilekçesinin tarihi ise 07.01.2015 olduğu görülmekle, yasal süre içerisinde yetki itirazında bulunulmadığı ve mahkeenin yetkili hale geldiği gözetilmeksizin yazılı şekilde yetkisizlik kararı verilmiş olması, usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 19.04.2016 gününde oybirliğiyle karar verildi.
