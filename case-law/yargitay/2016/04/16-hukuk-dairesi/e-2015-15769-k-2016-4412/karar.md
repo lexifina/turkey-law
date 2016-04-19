@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/15769 E. , 2016/4412 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 02.06.2015 tarih ve 2014/4572-2015/7174 sayılı geri çevirme kararının gerekleri tam olarak yerine getirilmemiştir. Geri çevirme kararının 3. bendinde istenen yazışmalar hakkında konu ile ilgisi olmayan hususlara ilişkin cevap verilmiştir. Bu nedenle; davalı Hazine vekilinin dosya içindeki cevap dilekçesi ekinde yer alan ve delilleri arasında bulunan;...konulu, Hazine Avukatı ... tarafından .. Defterdarlık Makamına (... Emlak Müdürlüğüne) hitaben yazılan ve 05.08.1975 tarih, 173/337 sayılı yazılarını ilgi tutan yazı gereğince ne tür bir işlem yapıldığı hususunun merciinden sorularak alınacak cevabi yazının ve söz konusu yazıda ilgi tutulan önceki yazının neye ilişkin olduğu hususunun da ayrıca araştırılarak neticede...hakkındaki ilgili mahkeme kararı ve Yargıtay ilamları sonucunda ne tür bir işlem yapıldığı hususlarının detaylı olarak araştırılıp bu kapsamda ilgili kayıt ve belgelerin getirtilerek dosyasına konulması, geri çevirme kararı gereğinin yerine getirilip getirilmediğinin bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliğin tamamlanması ve bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 19.04.2016 gününde oybirliğiyle karar verildi.
