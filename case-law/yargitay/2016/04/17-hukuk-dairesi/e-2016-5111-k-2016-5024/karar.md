@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2016/5111 E. , 2016/5024 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ..., ... aralarındaki dava hakkında ... Asliye Ticaret Mahkemesinden verilen 25.4.2008 gün ve 2007/416 Esas 2008/131 Karar sayılı hüküm Dairemizin 12.11.2015 gün, 2014/6243 Esas ve 2015/12023 sayılı Kararı ile onanmasına karar verilmişti. Süresi içinde davacı ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında belirtilen gerektirici sebeplere göre, 6100 sayılı HMK'nın geçici 3/2 maddesi delaletiyle 1086 sayılı HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme istemlerinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 265,00-TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve 19.12.2005 gün ve 5411 Sayılı Bankacılık Kanunu'nun 140.maddesi gereğince davacıdan harç alınmamasına, tashihi karar peşin karar düzeltme isteyen davacıya geri verilmesine 19/04/2016 tarihinde oybirliğiyle karar verildi.
