@@ -1,0 +1,33 @@
+Ceza Daireleri Başkanlar Kurulu 2016/129 E. , 2016/129 K.
+
+"İçtihat Metni"Yargıtay Daireleri : 15 ve 17. Ceza Daireleri
+Mahkemesi :Asliye Ceza
+
+Sanık hakkında hırsızlık ve mala zarar verme suçlarından açılan kamu davasının yapılan yargılaması sonucunda her iki suçtan mahkumiyetine karar verilmiş,
+Hükmün sanık müdafii tarafından temyiz edilmesi üzerine Yargıtay Cumhuriyet Başsavcılığının 01.01.2013 tarihli tebliğnamesiyle dosyanın gönderildiği Yargıtay 2. Ceza Dairesince 10.03.2015 gün ve 3384-4906 sayı ile;
+"İddianamedeki sevk ve nitelendirme ile tebliğname tarihine, 2797 sayılı Yargıtay Kanunu'nun 6110 sayılı Kanun'un 8.maddesi ile değişik 14.maddesi, 6110 sayılı Kanun'un geçici 1. maddesinin 2. fıkrası ve 26.01.2013 gün ve 28540 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Yargıtay Büyük Genel Kurulu'nun 21.01.2013 gün ve 2013/1 sayılı iş bölümü kararına, temyizin kapsamına göre sanığa atılı suçlardan en ağır cezayı içeren ve 5237 sayılı TCK'nun 152/1-a maddesine uyan kamu malına zarar verme suçundan kurulan hükme yönelik temyizi inceleme görevi yüksek 15. Ceza Dairesine ait olduğu",
+Dosyanın gönderildiği Yargıtay 15. Ceza Dairesince 19.10.2015 gün ve 5976-30228 sayı ile ;
+"6545 sayılı Kanun'un 31. maddesiyle, 04.02.1983 tarih ve 2797 sayılı Yargıtay Kanunu'nun 14. maddesinde yapılan değişikliğin, 28.06.2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girdiği dikkate alınarak ve söz konusu Kanun değişikliğine göre, “Ceza dairelerinde, daireler arasındaki işbölümünün belirlenmesinde; mahkeme kararındaki nitelendirme, mahkumiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen Belgedeki nitelendirme esas alınır, çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” hükmüne yer verildiği,
+Çeşitli suçlara ilişkin açılan davalardan en ağırı saptanırken, hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır kabul edilmeli, üst sınırların eşit olması halinde bu kez alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu sonucuna varılmalıdır. Hapis cezası ile birlikte öngörülen adli para cezaları ise, her iki suça ilişkin hapis cezalarının alt ve üst sınırlarının eşit olması halinde dikkate alınmalıdır.
+22.02.2012 tarihli kararda, sanığın, 5237 sayılı TCK'nun 142/1-b, 151/1. ve 152/1-a maddeleri gereğince mahkumiyetine karar verilmiş olmakla,
+İncelenen dosya içeriğine göre; temyiz incelemesine konu suçlardan nitelikli hırsızlık suçunun cezası, 6545 sayılı Kanun'la değişik 5237 sayılı TCK'nun 142/2-h maddesinde beş yıldan on yıla kadar hapis; kamu malına zarar verme suçunun cezası ise aynı Kanun'un 152/1-a. maddesi uyarınca bir yıldan dört yıla kadar hapis cezasından ibaret olduğu gözetildiğinde;
+Mahkumiyet kararındaki nitelendirme ve Yargıtay Kanunu'nun değişik 14. maddesi gereğince temyiz incelemesi Yüksek 17. Ceza Dairesi'nin görevi dahilinde olduğu"
+Dosyanın gönderildiği Yargıtay 17. Ceza Dairesince de 27.01.2016 gün ve 26722-1006 sayı ile ;
+"Sanığın 5237 sayılı TCK'nun 142/1-b, 143, 152/1-a, 62 maddeleri gereğince yargılanması için açılan davada, mahkemenin 22.02.2012 gün, 2011/265 Esas, 2012/64 Karar sayılı hırsızlık ve kamu malına zarar verme suçlarından mahkumiyetine ilişkin hükmün temyizi üzerine, Yargıtay 2. Ceza Dairesi'ne geldiği, 10/03/2015 tarih, 2014/3384 Esas ve 2015/4906 Karar sayılı görevsizlik kararı ile Yargıtay Yüksek 15. Ceza Dairesi'ne gönderil-mekle başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+6545 sayılı Kanun'un 31. maddesiyle, 04.02.1983 tarih ve 2797 sayılı Yargıtay Kanunu'nun 14. maddesinde yapılan değişikliğin, 28.06.2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girdiği dikkate alınarak ve söz konusu Kanun değişikliğine göre, “Ceza dairelerinde, daireler arasındaki işbölümünün belirlenmesinde; mahkeme kararındaki nitelendirme, mahkumiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır, çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” hükmüne yer verilmiştir.
+5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un 14. maddesininde yer alan, "Mahkemelerin görevlerinin belirlenmesinde ağırlaştırıcı veya hafifletici nedenler gözetilmeksizin kanunda yer alan suçun cezasının üst sınırı göz önünde bulundurulur." hükmü ile iddianamedeki nitelendirmeye, sevk maddelerine, uygulamaya, temyizin kapsamına, tebliğname tarihine, Yargıtay Kanunu'nun 14. maddesine göre, işin incelenmesi Yargıtay Yüksek 15. Ceza Dairesi’nin görevine girdiği"
+Gerekçesiyle karşılıklı görevsizlik kararları verilmiştir.
+Oluşan olumsuz görev uyuşmazlığının çözülmesi için Yargıtay Birinci Başkanlığına gönderilen dosya, Ceza Daireleri Başkanlar Kurulunca değerlendirilmiş ve açıklanan gerekçe ile karara bağlanmıştır.
+TÜRK MİLLETİ ADINA
+CEZA DAİRELERİ BAŞKANLAR KURULU KARARI
+Yargıtay 15. ve 17. Ceza Daireleri arasındaki uyuşmazlık, temyiz incelemesinin hangi Özel Dairece yapılması gerektiğinin belirlenmesine ilişkindir.
+Temyiz incelemesine konu olan suçların yaptırım miktarlarında suç tarihinden sonra değişiklik yapılması halinde, görevli ceza dairesinin belirlenmesinde hangi aşamadaki ceza miktarlarının esas alınması gerektiği hususu öncelikle ele alınıp değerlendirilmelidir.
+İlkeleri Yargıtay Ceza Daireleri Başkanlar Kurulunun 13.11.2014 gün ve 295-331 sayılı kararı başta olmak üzere diğer birçok kararında açıklandığı üzere; temyiz incelemesine konu suçların yaptırım miktarlarında suç tarihinden sonra, tebliğname tarihine kadar yapılan değişikliklerin dikkate alınması ve tebliğname tarihindeki yaptırım miktarları gözönüne alınarak görevli ceza dairesinin belirlenmesi gerekmektedir.
+Temyiz incelemesine konu olan suçların tebliğname tarihindeki yaptırım miktarları nazara alınarak yapılan değerlendirmede bir yıldan altı yıla kadar hapis cezasını gerektiren kamu malına zarar verme suçunun müeyyidesi daha ağır olduğundan, temyiz incelemesinin 2797 sayılı Yargıtay Kanununun 14. maddesi uyarınca bu suça ilişkin temyiz davalarına bakmakla yetkili ve görevli olan Yargıtay 15. Ceza Dairesince yapılması gerekmektedir.
+Bu itibarla, Yargıtay 17. Ceza Dairesince verilen görevsizlik kararı isabetli bulunup, Yargıtay 15. Ceza Dairesinin görevsizlik kararının kaldırılmasına karar verilmelidir.
+SONUÇ:
+Açıklanan nedenlerle,
+1- Yargıtay 15. Ceza Dairesinin 19.10.2015 gün ve 5976-30228 sayılı görevsizlik kararının KALDIRILMASINA,
+2- Dosyanın, temyiz incelemesi yapılması için Yargıtay 15. Ceza Dairesine GÖNDERİLMESİNE, 19.04.2016 tarihinde oybirliğiyle karar verildi.
+
+.
