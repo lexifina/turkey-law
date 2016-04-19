@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2015/1370 E. , 2016/10916 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kurum işleminin iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı asıl davada, ... Eczanesinin sahibi ve mesul müdürü olduğunu,... ile imzaladığı sözleşme gereği ... kapsamındaki hastalara ilaç hizmeti verdiğini, yapılan teftiş sonucunda davalı kurum tarafından sözleşmenin 6 ay süreyle feshedildiğini ve 30.784,40TL tutarında cezai işlem uyguladığını ileri sürerek kurum tarafından uygulanan cezai işlemin iptali 6 ay süre ile sözleşmenin feshi cezasının iptalini, birleşen davada ise, 2009 yılı protokolünün 6.3.24, 6.3.3, 6.3.10, 6.3.19 maddesine aykırılıklar olduğu iddia edilerek idari işlemler yönünden 6.9 maddesi gereğince sözleşmenin 2 yıl süreyle feshedildiğini ve mali işlemler yönünden 69.738,21 TL cezai işlem uygulandığını ileri sürerek 2 yıl süreyle sözleşmenin feshi cezasının ve cezai işlemin iptaline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafça temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddi gerekir.
+2-Dosya kapsamında; davacının diyaliz merkezi çalışanları ile işbirliği içinde reçete topladığı, hasta beyanları ile sabit görülmekle birlikte, 01.01.2016 tarihinde yürürlüğe giren 2016 yılı protokolünün, davaya konu 6.3.24 maddesinin protokolün yürürlüğe girdiği 01.01.2016 tarihinden itibaren yürürlükten kaldırıldığı sabit olmakla beraber 6.12 maddesinde" Bu protokolün yürürlük tarihinden önce herhangi bir nedenle Kurumca veya Kuruma devredilen kurumlarca sözleşmesi feshedilen eczacının yazılı talebi halinde; Kurumca tespit edilen ve sözleşmesinin feshedilmesine neden olan fiil/fiiler için bu protokolün (5) ve (6) numaralı maddelerinde yer alan hükümler uygulanır. 01.02.2012 tarihinde imzalanan protokolden önceki protokollerde sözleşmenin feshi ve cezai şart gerektiren maddelerden bu protokolde kaldırılmış olanlar nedeniyle sözleşme feshi ve/veya cesai şart uygulanmış olan işlemler, konusu kalmadığından durdurulur ve işlem yapılmaz.Bu protokolün yürürlük tarihinden önce (5.3) numaralı maddede sayılan fiilerden dolayı sözleşmesi feshedilen eczanelerin yazılı talebi üzerine bu protokoldeki cezai şart ve fesih hükümleri uygulanır." hükmü düzenlenmiştir. Hal böyle olunca; 2016 yılı protokolü mahkemece değerlendirilip sonucuna uygun karar verilmesi gerekirken yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle temyiz edilen hükmün davalı yararına BOZULMASINA, 19/04/2016 gününde oybirliğiyle karar verildi.
