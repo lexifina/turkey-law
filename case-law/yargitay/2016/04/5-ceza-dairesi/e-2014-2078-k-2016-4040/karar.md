@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2014/2078 E. , 2016/4040 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Rüşvet alma, resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanıklar ... ve ... hakkında rüşvet alma suçundan kamu davası açıldığı, 3628 sayılı Kanunun 17. maddesinin 1. fıkrasında yapılan değişiklik ve 18. maddesinin birinci fıkrasından sonra gelmek üzere eklenen fıkralarda yer alan" ...rüşvet... suçlarından veya bu suçlara iştirak etmekten sanık olanlar hakkında, yapılan ihbar veya takipsizlik kararı ve iddianame Cumhuriyet Başsavcılığınca, ... Bakanlığı Başhukuk Müşavirliği ve ...Genel Müdürlüğü ile varsa diğer ilgili kamu kurum veya kuruluşlarına bildirilir. Hazine avukatının yazılı başvuruda bulunması halinde ... Bakanlığı, başvuru tarihinde müdahil sıfatını kazanır" şeklindeki düzenleme karşısında; CMK'nın 260/1. maddesi uyarınca kamu davasından haberdar edilmemiş olup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak dosyada ... ve ... Bakanlığının duruşmadan haberdar edildiğine ve temyiz haklarını kullanabilmesi için hükmün tebliğ edildiğine ilişkin bilgi ve belgeye rastlanmadığı anlaşılmakla, davanın ilgili Bakanlığa haber verildiğini ve hükmün tebliğ edildiğini gösteren bilgi ve belgeler var ise dosya içine konulması, aksi halde anılan tebligat noksanlığının giderilmesi, yeni temyiz vaki olması durumunda bu konuda ek tebliğname düzenlendikten sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19/04/2016 tarihinde oybirliğiyle karar verildi.
