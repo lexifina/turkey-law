@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2015/7492 E. , 2016/3541 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın suça konu sahte imzayla oluşturulmuş ....keşide tarihli..... bedelli suça konu çeki katılana vermek suretiyle resmi belgede sahtecilik suçunu işlediği iddia ve kabul edilen olayda; Suça konu çekin sahibi olan ..... San. Yem. Güv. Hiz. Tic. Ltd.Şirketinin yetkili temsilcisi ...'ın dava konusu çekle ilgili olarak karşılıksız çek keşide etmek suçundan yargılandığı...... Asliye Ceza Mahkemesi'nin .... Esasında kayıtlı davanın soruşturma ve yargılama aşamalarında yapmış olduğu savunmalarında suça konu çekin kendisine ve şirketine ait olduğunu, katılan şireketle borç konusunda anlaşma sağlandığını söyleyerek borcu inkar etmemesi, temyiz incelemesine konu iş bu davanın soruşturma aşamasında tanık olarak beyanına başvurulan ...'ın ..... San. Yem. Güv. Hiz. Tic. Ltd.Şirketi ve sanığın ortağı olduğu .... isimli şirketin Askeriye'nin ihalesini aldıklarını ve kendisinin de onlara ekmek sattığını, karşılığında sanıktan suça konu çeki aldığını söylemiş olması, sanığın savunmasında suça konu çekin müşteri çeki olduğunu ve kendisiyle birlikte iş yaptıkları firmaya ait olduğunu savunmuş olması karşısında, sanığın suça konu çekin sahte keşideci imzasıyla düzenlendiğini bildiğine ilişkin mahkumiyetine yeterli delillerin neler olduğu karar yerinde açıklanıp gösterilmeden hüküm kurulması,
+Yasaya aykırı, sanığın ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepden dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 19.04.2016 gününde oybirliği ile karar verildi.
