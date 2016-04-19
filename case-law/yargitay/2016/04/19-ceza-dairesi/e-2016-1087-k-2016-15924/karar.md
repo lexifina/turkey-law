@@ -1,0 +1,18 @@
+19. Ceza Dairesi 2016/1087 E. , 2016/15924 K.
+
+"İçtihat Metni"MAHKEMESİ :Fikri ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : Marka Hakkına Tecavüz
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+Ceza Muhakemesinin amacı; sosyal düzenin korunması ile kişilerin hak ve özgürlüklerine saygı arasında bir denge kurulması suretiyle hukuken geçerli kanıtlarla hiçbir duraksamaya yer vermeden maddi gerçeğin ortaya çıkarılmasıdır.
+Ceza Muhakemesi hukukumuz ''delil serbestliği'' ilkesini benimsemiş, delilleri değerlendirmede de hakime tam bir serbestlik tanınmıştır. Delillerin hukuka uygun yöntemlerle toplanması zorunludur.
+Delillerin bir ya da bir kaçının hukuka aykırı yöntemlerle elde edilmesi hukuka uygun yöntemle elde edilen diğer delillerin yok sayılmasını gerektirecek midir?
+Avrupa İnsan Hakları Sözleşmesinde sunulan kanıtların kabul edilebilir olup olmadığına karar verme usulünü gösteren ve hangi kanıtların kabul edilebilir olduğunu, hangilerinin kabul edilemez olduğunu belirleyen bir kural olmadığı gibi, Avrupa İnsan Hakları Mahkemesi de “İç hukukta yeterli hukuki temeli bulunmadan veya hukuka aykırı vasıtalar kullanılarak elde edilmiş materyallerin yargılamada kanıt olarak kullanılması kural olarak, başvurucuya gerekli usulü güvencelerin sağlanmış olması ve materyelin baskı, zorlama ve tuzak gibi yargılamayı lekeleyebilecek nitelikli ve kaynaklı olmaması şartıyla, sözleşmenin 6. maddesinin (1) numaralı fıkrasındaki adil yargılanma standartlarına aykırılık oluşturmaz ” (Chalkley/ Birleşik Krallık [kk] B.No: 6383/100, 26.09.2002)
+Bir delilin, diğer yan delillerle desteklenmemiş olması, mutlak suretle adil yargılanma hakkı bakımından sorun oluşturmaz. Mahkemece hükme esas alınan bir delilin çok kuvvetli olması ve güvenilirliği konusunda herhangi bir risk bulunmaması, destekleyici delillere olan ihtiyacın yoğunluğunu azaltır. Buna karşılık gücü ve güvenilirliği konusunda birtakım şüpheler bulunan bir delilin, suçun sübutu konusunda ulaşılan vicdani kanaat bakımından
+belirleyici olması halinde, bu durum hakkaniyete uygun yargılanma hakkı bakımından sorun oluşturabilir ” (Güllüzar Erman, B. No: 2012/542 04.11.2014) şeklinde kararlar vermiştir.
+5271 sayılı Ceza Muhakemesi Kanunu'nun 230. madde 1. fıkra (b) bendinde ''mahkumiyet hükmünün gerekçesinde dosya içerisinde bulunan ve hukuka aykırı yöntemlerle elde edilen deliller ayrıca ve açıkça'' gösterilir denilmek suretiyle hukuka uygun yöntemlerle elde edilen diğer delillerin geçerliliğini koruyacağı benimsenmiştir.
+Temyiz davasına konu olayda, maliye bakanlığı yoklama görevlilerinin ihbar üzerine sanığın deposunda yaptıkları denetimde davaya konu taklit deterjanların ele geçtiği, her ne kadar sanık denetime itirazı olduğunu beyan etmiş ise de, yapılan işlemin içeriğine herhangi bir itirazının bulunmaması, mahkeme huzurundaki beyanı ve tüm dosya kapsamına göre, davaya konu ürünlerin hukuka uygun olarak ele geçtiğinin kabulü ile yargılamaya devamla bir karar verilmesi gerekirken yazılı şekilde hüküm tesisi,
+Kanuna aykırı ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye uygun olarak HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 19/04/2016 tarihinde oybirliğiyle karar verildi.
