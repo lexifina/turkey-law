@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2015/20575 E. , 2016/8134 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Sakarya 1. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesi uyarınca kamulaştırma bedelinin tespiti ile kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş, davalı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 19/04/2016 günü temyiz eden davacı idare vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davalı vekilinin yokluğunda duruşmaya başlanarak davacı idare vekilinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesi uyarınca kamulaştırma bedelinin tespiti ile kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor ve yapılan inceleme hüküm kurmaya elverişli değildir. Şöyle ki;
+Dosyada mevcut 06.08.2014 tarihli bilirkişi kurulu raporunda, taşınmazın meskun saha dışında kaldığı ve belediye hizmetlerinden yararlanmadığı belirtilerek tarım arazisi olarak değer biçildiği halde, hükme esasa alınan 28.11.2014 tarihli bilirkişi kurulu raporunda taşınmazın etrafında yapılaşma bulunduğu ve belediye hizmetlerinden yaralandığı belirtilerek arsa olarak değer biçilmiştir.
+Bu durumda, mahkemece öncelikle taşınmazın vasfı ile ilgili olarak raporlar arasındaki çelişki giderilip, arsa mı yoksa arazi mi vasfında olduğu kesin olarak belirlendikten sonra;
+Taşınmazın arazi vasfında olduğunun tespiti halinde gelir metoduna göre belirlenen değerine hükmedilmemesi,
+
+Arsa vasfında olduğunun tespiti halinde ise, taraflara dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü, özel amaçlı olmayan satışları bildirmeleri için imkan tanınması, lüzumu halinde resen emsal celbi yoluna gidilmesi, dava konusu taşınmazın, değerlendirme tarihi itibariyle, emsal alınacak taşınmazın ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün yukarıda açıklanan nedenlerle HUMK’nun 428.maddesi gereğince BOZULMASINA, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine, temyiz eden davacı idare yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 1.350,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 19/04/2016 gününde oybirliğiyle karar verildi.
