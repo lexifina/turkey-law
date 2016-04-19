@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2016/5953 E. , 2016/11581 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Borçlu şirket vekili icra mahkemesine başvurusunda, sair şikayetleri ile birlikte müvekkiline satış ilanı tebliğ edilmediğini ileri sürerek ihalenin feshini talep etmiştir.
+7201 sayılı Tebligat Kanunu'nun 12. maddesine göre, hükmi şahıslara tebligat selahiyetli mümessillerine, bunlar birden ziyade ise yalnız birine yapılır. Aynı Kanun'un 13. maddesine göre de, tebliğ yapılacak bu kişiler herhangi bir sebeple mutad iş saatlerinde iş yerinde bulunmadıkları veya o sırada evrakı bizzat alamayacakları bir halde oldukları takdirde ancak o zaman, tebliğ orada hazır bulunan memur veya müstahdemlerinden birisine yapılır. Tebligat Tüzüğü'nün 18. maddesinde selahiyetli kişilerin bulunmadığının tebligat belgesinde gösterilip bunun açıklanması lüzumu hüküm altına alınmıştır.
+Somut olayda borçlu şirket adına çıkarılan satış ilanı tebligatının "şirket yetkilisi olduğunu beyan eden ehil ve reşit görünümlü........" ye tebliğ edildiği, dosya içinde mevcut imza sirkülerinde ise şirket yetkilisinin ...... olduğu görülmektedir.
+İİK'nun 127. maddesi gereğince taşınmaz satışlarında, satış ilanının bir örneği borçluya tebliğ edilmelidir. Borçluya satış ilanının tebliğ edilmemiş olması veya usulsüz tebliğ edilmesi başlı başına ihalenin feshi sebebidir.
+O halde mahkemece tebliğ tarihi itibarı ile borçlu şirketin yetkilileri araştırılarak, tebligatı alan ......'nün tebliğ tarihi itibariyle şirket yetkilisi olduğunun tespiti halinde tebligat usule uygun yapılmış olacağından ihalenin feshi istemin reddine, aksi halde ise şikayetin kabulü ile ihalenin feshine karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19/04/2016 gününde oybirliğiyle karar verildi.
