@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2014/10245 E. , 2016/4982 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+-K A R A R-
+İncelenmesine gerek görülen dava konusu trafik kazasına ilişkin ceza dosyası aslı veya onaylı bir sureti ile , trafikte ... adına kayıtlı ... plakalı ... marka aracın kaza tarihinde geçerli zorunlu taşımacılık mali sorumluluk sigorta poliçesinin bulunup bulunmadığının araştırılarak var ise poliçe aslının dosyaya eklenerek gönderilmesi gerekmektedir.
+Ayrıca nisbi harca tabi davalarda, hükmü temyiz eden davalının temyiz ilam harcının 1/4'ünü peşin olarak yatırması gerekmektedir. (10.05.1965 gün ve 1/1 Sayılı İçtihadı Birleştirme Kararı) Temyiz eden davalı ... ve davalı ... Türk Sigorta Şirketi'nin süresinde verdikleri temyiz dilekçelerinin temyiz defterine kaydı yapılmış olmasına rağmen, peşin temyiz harcını eksik yatırdıkları anlaşılmaktadır. Bu durumda 25.01.1985 gün ve 5/1 sayılı İ.B.K. gözönünde tutularak, davalı ...Ş. vekili ve davalı ... Türk Sigorta Şirketi vekiline harcı ikmal etmeleri için 6100 Sayılı HMK'nun geçici 3/2 maddesi delaletiyle, 1086 Sayılı HUMK'nun 434. maddesi gereğince süre verilmesi, süresi içerisinde harç yatırılmadığı takdirde kararın temyiz edilmemiş sayılmasına karar verilmesi, süresi içerisinde harç yatırıldığı takdirde, temyiz incelemesi yapılması için dosyanın gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 19.4.2016 tarihinde oybirliğiyle karar verildi.
