@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2015/11329 E. , 2016/5337 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalılar .. ve diğerleri aleyhine 14/08/2012 gününde verilen dilekçe ile tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 18/06/2015 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı ... vekili, duruşmasız olarak incelenmesi de davalı ... vekili ile davacı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 19/04/2016 duruşma günü için yapılan tebligat üzerine temyiz eden davalı ... Belediye Başkanlığı vekili Avukat ... geldi, karşı taraftan davacılar adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının .. TL'sinin davacılara, .. TL'sinin de temyiz eden davalılara sorumlulukları oranında yükletilmesine, peşin alınan haçların bundan mahsubuna 19/04/2016 gününde oybirliğiyle karar verildi.
