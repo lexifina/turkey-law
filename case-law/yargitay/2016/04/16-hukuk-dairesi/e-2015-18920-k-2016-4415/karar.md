@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/18920 E. , 2016/4415 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kullanım kadastrosu sırasında ... çalışma alanında bulunan 170 ada 2 parsel sayılı 6.660,23 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine; 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı, üzerindeki iki adet ağılla birlikte 2008 yılından beri ... ve Hasan ...'ın müştereken kullanımında olduğu, yine üzerindeki ahır ve samanlığın 2009 yılında ... tarafından yapıldığı şerhi yazılarak tarla niteliğiyle adına tespit edilmiştir. Davacı ..., miras yoluyla gelen hakka dayanarak kendisi adına da kullanım şerhi verilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı ...'nın mirasçıları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 19.04.2016 gününde oybirliği ile karar verildi.
