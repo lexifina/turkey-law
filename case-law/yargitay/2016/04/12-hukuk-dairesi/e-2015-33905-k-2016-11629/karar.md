@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/33905 E. , 2016/11629 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından borçlu aleyhine bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takip başlatıldığı, örnek 10 ödeme emrinin tebliği üzerine borçlunun yasal 5 günlük süre içerisinde icra mahkemesine başvurarak imza itirazında bulunduğu, mahkemece, bilirkişi raporu hükme esas alınarak imzaya itirazın kabulüne karar verildiği anlaşılmaktadır.
+İtiraza konu imza üzerinde yapılan incelemeye ilişkin olarak ...... Kriminal Polis Laboratuarı Müdürlüğü Grafoloji ve Sahtecilik Uzmanı bilirkişi tarafından düzenlenen 06.5.2015 tarihli raporda; inceleme konusu senetteki imzanın borçlunun eli ürünü olup olmadığı hususunda kati bir netice beyanında bulunulabilmesinin mümkün olmadığının belirtildiği, alacaklı vekilinin 02.7.2015 tarihli celsede, adli tıp kurumundan rapor alınması talebini ileri sürerek rapora itiraz ettiği görülmüştür.
+Mahkemece hükme esas alınan raporda, imzanın borçlunun eli ürünü olup olmadığı hususunda net bir görüş bildirilmemiş, ispat külfeti kendisinde olan alacaklı ise yeni bir bilirkişi incelemesi yapılmasını talep etmiştir.
+Bu durumda, mahkemece, ispat yükünün alacaklıda olduğu kuralı gözetilerek, uzman bilirkişilerden oluşturulacak bir kuruldan yeniden rapor alınarak sonucuna göre karar verilmesi gerekirken, alacaklı vekilinin yeniden bilirkişi incelemesi yapılması yolundaki talebi göz ardı edilerek, kesin kanaat içermeyen mevcut rapor hükme esas alınarak, borçlunun imzaya itirazının kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19/04/2016 gününde oybirliğiyle karar verildi.
