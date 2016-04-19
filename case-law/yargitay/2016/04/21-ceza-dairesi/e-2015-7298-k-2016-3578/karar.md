@@ -1,0 +1,13 @@
+21. Ceza Dairesi 2015/7298 E. , 2016/3578 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+1-TCK'nun 51/7. maddesinde "hükümlünün deneme süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hâkimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceği"nin belirtilmesi karşısında; mahkemece sanık hakkında "erteleme süresi içinde kasıtlı bir suç işlenmesi durumunda ertelenen 1. fıkradaki cezasının aynen çektirilmesine" karar verilerek infazı kısıtlayacak şekilde hüküm tesisi,
+2-Yargılama giderinin miktarı dikkate alındığında, 5271 sayılı CMK’nun 324/4-ek cümle gereğince, hazine üzerinde bırakılması gerektiğinin gözetilmemesi,
+Yasaya aykırı,
+3-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 esas ve 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların hükümden çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 esas ve 2015/85 karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına” ibaresi eklenmek suretiyle ve hüküm fıkrasında TCK 51. maddesinin uygulanıldığı kısımda "erteleme süresi içinde kasıtlı bir suç işlenmesi durumunda ertelenen 1. fıkradaki cezasının aynen çektirilmesine" ibaresinin çıkartılarak yerine "hükümlünün deneme süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hâkimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine " ibaresinin eklenmesi ve yine hükümde yargılama giderleri ile ilgili olan tüm kısımların çıkarılarak yargılama giderlerinin Hazine üzerinde bırakılmasına ibaresi eklenmesi suretiyle, eleştiri dışında sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 19.04.2016 gününde oybirliği ile karar verildi.
