@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/34623 E. , 2016/11667 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu şirket hakkında genel kredi sözleşmesine dayalı olarak genel haciz yolu ile başlatılan ilamsız icra takibinde, borçlu, 10.04.2015 tarihinde icra mahkemesine başvurusunda, kendisine gönderilen ödeme emri tebliğ işleminin usulsüz olduğunu ileri sürerek tebliğ tarihinin öğrenme tarihi olan 02.04.2015 olarak düzeltilmesini talep etmiş, mahkemece tebligatın usulüne uygun olduğu gerekçesiyle davanın reddine karar verilmiştir.
+Her ne kadar borçlu icra mahkemesine gecikmiş itiraz olarak başvurmuş ise de, itiraz dilekçesi içeriğine ve talebin ileri sürülüş şekline göre başvurunun usulsüz tebligat şikayeti niteliğinde olduğu anlaşılmaktadır.
+Usulsüz tebliğe ilişkin şikayetin, İİK.nun 16/1. maddesi uyarınca; borçlunun, tebligatın usulsüzlüğünden haberdar olduğu tarihten itibaren yedi gün içerisinde icra mahkemesine bildirilmesi gerekir.
+Borçlu şikayet dilekçesinde; öğrenme tarihinin 02.04.2015 tarihi olduğunu, bir başka anlatımla tebligattan anılan tarihte haberdar olduğunu bildirmiş, icra mahkemesine ise bu tarihten itibaren İİK.nun 16/ 1. maddesinde belirtilen yasal 7 günlük süreyi geçirdikten sonra 10.04.2015 tarihinde başvurmuştur.
+Bu durumda, mahkemece, şikayetin süre aşımından reddine karar verilmesi gerekirken, işin esasının incelenerek yazılı gerekçe ile istemin reddi doğru değil ise de, sonuçta istem reddedildiğinden sonucu itibariyle doğru olan mahkeme kararının onanması gerekmiştir.
+SONUÇ: Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 29,20 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19.04.2016 gününde oybirliğiyle karar verildi.
