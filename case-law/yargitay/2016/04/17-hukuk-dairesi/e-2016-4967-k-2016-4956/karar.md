@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2016/4967 E. , 2016/4956 K.
+
+"İçtihat Metni"Davacı ... İdaresi ile davalılar ... ve ... arasındaki dava hakkında ... (...) 2.Asliye Hukuk Mahkemesinden verilen 14.11.2013 gün ve 2012/359 Esas ve 2013/424 Karar sayılı hüküm, Dairemizin 10.11.2015 gün ve 2014/5288 Esas -2015/11882 sayılı kararı ile Düzeltilerek Onanmış,süresi içinde davacı ... İdaresi vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı Hukuk Muhakemeleri Kanunu(HMK'nin)nun geçici 3.maddesi 2.fıkrası delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu(HUMK’nın)nun 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 265,00 TL para cezasının davacı ... İdaresinden alınarak Hazineye gelir kaydettirilmesine ve 492 Sayılı Harçlar Yasasının 13/J maddesi uyarınca davacı ... İdaresinden harç alınmamasına, 19/04/2016 tarihinde oybirliğiyle karar verildi.
