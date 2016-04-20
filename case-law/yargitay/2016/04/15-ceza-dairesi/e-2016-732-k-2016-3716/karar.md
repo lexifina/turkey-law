@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2016/732 E. , 2016/3716 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık hakkında CMK'nın 223/2-a maddesi gereğince beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler, katılan kurum vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın usulsüz şekilde temin ettiği yeşil kartı tedavide ve ilaç alımında kullanarak 696,26 TL eczane giderine sebep olduğu ve bu suretle katılan kurumu zarara uğrattığı iddia edilen olayda; yerel Mahkeme'nin 21/05/2013 tarih 2013/255-2013/355 sayılı kararıyla sanığın beraatına yönelik hükmün, Dairemizin 29/04/2015 tarih ve 2015/6180 esas, 2015/24553 sayılı kararıyla suç tarihinde sanığın ekonomik ve mali durumuna göre yasal olarak yeşil kart almasına engel bir durumun bulunup bulunmadığı araştırılarak, suça konu yeşil kart ile yapılan tedavi belgelerinin ve varsa yeşil kart dosyasının onaylı suretlerinin getirtilip, katılan vekilinin temyiz dilekçesinde belirttiği ... isimli şahıs hakkında soruşturma veya kovuşturma bulunup bulunmadığı araştırılarak sonucuna göre hüküm kurulması gerekçeleriyle bozulmasına karar verildiği anlaşılmakla; mahkemece yapılan yargılama sonucunda yüklenen fiilin kanunda suç olarak tanımlanmamış olduğu gerekçesine dayanan nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin kararın usul ve yasaya aykırı olduğuna dair yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 20/04/2016 tarihinde oybirliğiyle karar verildi.
