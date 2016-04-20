@@ -1,0 +1,13 @@
+15. Hukuk Dairesi 2015/5445 E. , 2016/2394 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davacı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ... ile davalı vekili Avukat ... geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanmış olup iş bedelinin kur farkından kaynaklanan kısmının tahsili istemine ilişkindir. Mahkemece davanın reddine dair verilen karar, davacı vekilince temyiz edilmiştir.
+Yanlar arasında imzalanan 10.05.2011 tarihli sözleşmenin 4. maddesinde yapılacak işlerin bedeli euro cinsinden gösterilmiştir. Sözleşmede ödeme takvimi gösterilmiş olup hangi para cinsinden yapılacağına dair hüküm bulunmamaktadır. Yapılan işlerle ilgili faturaların Türk Lirası cinsinden düzenlendiği ve davalı tarafça gecikmeli de olsa ödendiği anlaşılmaktadır.
+Sözleşme tarihinde yürürlükte bulunan 818 sayılı Borçlar Kanunu'nun 83. ve dava tarihi itibariyle yürürlüğe girmiş bulunan 6098 sayılı Türk Borçlar Kanunu'nun 99. maddesi hükmü uyarınca kural olarak konusu para olan borç ülke parası ile ödenir ise de; bedelin yabancı para cinsinden kararlaştırılmış olması halinde alacaklı yabancı para cinsinden olan alacağının aynen, vade ya da fiili ödeme tarihindeki rayiç üzerinden ülke parası ile ödenmesini isteyebilir. Faturaların Türk Lirası cinsinden düzenlenmiş olması Vergi Usul Kanunu gereği zorunlu olduğundan sözleşme bedelinin cinsinin değiştirildiği anlamına gelmez.
+Bu durumda mahkemece iş bedeli yabancı para cinsinden kararlaştırıldığından davacının kural olarak kur farkını talep etmesinin mümkün olması sebebi ile tarafların delilleri toplanıp ödeme tarihindeki kurlara göre davacının kur farkından kaynaklanan alacağı olup olmadığı hesaplattırılıp sonucuna uygun bir karar verilmesi gerekirken eksik inceleme ve yanlış değerlendirme ile davanın tümden reddi doğru olmamış, kararın bozulması uygun görülmüştür.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA, 1.350,00 TL duruşma vekâlet ücretinin davalıdan alınarak Yargıtay'daki duruşmada vekille temsil olunan davacıya verilmesine, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 20.04.2016 gününde oybirliğiyle karar verildi.
