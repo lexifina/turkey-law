@@ -1,0 +1,12 @@
+23. Ceza Dairesi 2015/20236 E. , 2016/4949 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarındaki eşya hakkında hırsızlık, kamu malına zarar verme
+HÜKÜM : TCK'nın 142/1-b, 143/1, 35/1, 62, 53, 63 maddeleri uyarınca 2'şer yıl 1'er ay hapis cezası ile mahkumiyetlerine,
+TCK'nın 152/1-a, 62, 53, 63 maddeleri gereğince 10'ar ay hapis cezası ile mahkumiyetlerine
+
+Dosya incelenerek gereği düşünüldü:
+Sanıkların geceleyin saat 00:00 sıralarında açık kimlik bilgileri belirlenemediği için haklarındaki evrak ayrılan Bilgin ve ... isimli kişilerle birlikte ... Tren Garı'na geldikleri, hep birlikte garı çevreleyen tel örgüyü kesmek suretiyle zarar verdikleri, daha sonra sanıkların kesilen tel örgüden birlikte geçerek, gar alanında rulo halinde bulunan alüminyum telleri ve kesik boruları aldıkları, bu sırada tanık ...'ın kendilerini gördüğünü fark etmeleri üzerine çalmaya çalıştıkları malzemeleri alamadan olay yerinden kaçtıkları, bu şekilde atılı suçları işledikleri iddia edilen olayda;
+1-Sanık ...’in aşamalarda değişmeyen savunmaları karşısında; sanık ...’un tek taraflı ve soyut beyanlarından başka sanığın atılı suçu işlediğine dair her türlü şüpheden uzak kesin ve inandırıcı deliller elde edilemediğinden sanık hakkında beraat kararı verilmesi gerektiği gözetilmeden dosya kapsamına uygun olmayan yetersiz gerekçeyle yazılı şekilde mahkumiyet kararı verilmesi,
+2-Sanık ... müdafıinin temyiz incelemesinde değerlendirilmek üzere gönderdiği Sağlık Bakanlığı ...Devlet Hastanesinde düzenlenen 10/05/2011 günlü "Özürlü Sağlık Kurulu Raporu" içeriğinde sanık ... hakkında "... Piskoz, Tedavi ile Çalışma Olanağı Vermeyen %80 Donuk Zeka" şeklinde rapor sunması karşısında; sanığın, 5271 sayılı CMK'nın 74. maddesi uyarınca Adli Tıp Kurumuna sevkinin sağlanarak, suç tarihinde 5237 sayılı TCK'nın 32. maddesi anlamında “işlediği fiilin hukuki anlam ve sonuçlarını algılama veya bu fiille ilgili olarak davranışlarını yönlendirme yeteneğini önemli derecede azalmış” olup olmadığı araştırılıp, sonucuna göre hukuki durumunun takdir ve tayini gerekirken eksik soruşturma sonucu hırsızlığa teşebbüs ve kamu malına zarar verme suçlarından yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ... ve sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 20/04/2016 tarihinde oybirliğiyle karar verildi.
