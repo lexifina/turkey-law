@@ -1,0 +1,13 @@
+22. Hukuk Dairesi 2016/8408 E. , 2016/11737 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+AVUKAT ...
+
+DAVA : Davacı, kıdem, ihbar tazminatı, fazla mesai, yıllık izin, asgari geçim indirimi ile üniforma alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, bozmaya uyarak isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davacı ve davalı ... avukatlarıı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, iki tarafın yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz giderinden 1.50 TL'nin davacıya arta kalanının davalıya yükletilmesine, 20.04.2016 gününde oybirliği ile karar verildi.
