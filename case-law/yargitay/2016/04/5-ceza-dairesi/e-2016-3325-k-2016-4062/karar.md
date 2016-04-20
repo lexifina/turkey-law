@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3325 E. , 2016/4062 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Tekirdağ 4. Asliye Ceza Mahkemesiyle Tekirdağ 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tekirdağ 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tekirdağ 4. Asliye Ceza Mahkemesinin 28/09/2015 gün ve 2015/917 E. 2015/1055 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/04/2016 tarihinde oybirliğiyle karar verildi.
