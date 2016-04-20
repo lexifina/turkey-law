@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2016/3677 E. , 2016/5087 K.
+
+"İçtihat Metni"
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+Davacılar vekili, 01.06.2012 tarihinde davalının malik ve sürücüsü olduğu ... plakalı motorsikleti ile davacılar murisi ...'a çarparak ölümüne neden olduğunu, eşi ve babalarını kaybeden müvekkillerinin manevi zarara uğradıklarını belirterek her bir davacı için 20.000,00'er TL olmak üzere toplam 60.000,00 TL manevi tazminatın haksız fiil tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini istemiştir.
+Davalı vekili, davalıya tali kusur izafe edildiğini davacılar murisinin ağır kusuruyla kazanın meydana geldiğinden bahisle kusur durumu da dikkate alınarak davanın reddini savunmuştur.
+Yapılan yargılama sonucu davanın kısmen kabulüne dair verilen hüküm, Dairemizin 08/06/2015 tarih 2014/2780 Esas 2015/8347 Karar sayılı ilamı ile bozulmuştur. Mahkemece, uyulmasına karar verilen bozma ilamı, toplanan delillere göre; davanın kısmen kabulü ile, davacı ... için 15.000,00 TL, davacı ... için 15.000 TL, davacı ... için 15.000 TL olmak üzere toplam 45.000 TL manevi tazminatın olay tarihi olan 01/06/2012 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacılara verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan manevi tazminat istemine ilişkindir.
+Hakim, manevi tazminata Borçlar Kanunu’nun 47. maddesi hükmüne göre, özel durumları göz önünde tutarak adalete uygun olarak hükmeder. Manevi tazminat, zarara uğrayanda, manevi huzuru gerçekleştirecek ve tazminata benzer bir fonksiyonu da olan özgün bir nitelik taşır. Manevi tazminat bir ceza olmadığı gibi, mamelek hukukuna ilişkin zararın karşılanmasını da amaç edinmemiştir. Zarar görenin zenginleşmemesi, zarar sorumlusunun da fakirleşmemesi gerekmektedir. Takdir edilecek miktar, mevcut halde elde edilmek istenen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. Bu durumda hükmedilen manevi tazminat miktarı, somut olayın özellikleri, kaza tarihi, davalı sürücünün ve müteveffanın kusur oranları, tarafların ekonomik ve sosyal durumları, olayın meydana gelmesindeki etkiler gibi hususlar bir arada değerlendirilerek belirlenmelidir. Somut olayda; olayın oluş şekli, kaza tarihi bir arada değerlendirildiğinde hükmedilen manevi tazminat miktarı bir miktar fazladır.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA, 20/04/2016 gününde oybirliğiyle karar verildi.
