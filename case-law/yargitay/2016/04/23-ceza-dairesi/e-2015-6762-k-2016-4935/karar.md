@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2015/6762 E. , 2016/4935 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılığa teşebbüs
+HÜKÜM : Sanığın nitelikli dolandırıcılık suçundan beraatına, resmi belgede sahtecilik suçundan 5237 sayılı TCK'nın 204/1 ve 53 maddeleri gereğince 3 yıl hapis cezası ile mahkumiyetine
+
+Dosya incelenerek gereği düşünüldü:
+Sanık ...'un, temyiz dışı sanık ...'dan satın aldığı pet şişe sular karşılığında, katılanın şirketi adına tamamen sahte olarak oluşturulmuş suça konu ... Aksoy Şubesine ait 09.04.2011 keşide tarihli 30.000 TL bedelli, 25.04.2011 keşide tarihli 36.750 TL bedelli ve 20.04.2011 keşide tarihli 25.000 TL bedelli üç adet çeki vermek suretiyle katılana karşı nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediği iddia olunan somut olayda,
+Temyiz dışı sanık ...'ın suça konu çekleri sattığı sular karşılığında sanık ...'tan aldığına yönelik istikrarlı savunması, suça konu çekleri satın aldığı su karşılığında sanık ...'un verdiğine ilişkin dinlenen tanık beyanları, satılan sulara ilişkin kesilmiş faturalar ve sanık ...'ın suça konu çekleri aldıktan sonra kendi adına çektiği krediye karşılık bankaya teminat olarak vermek suretiyle kullanmış olması karşısında, sanık ...'un resmi belgede sahtecilik suçundan mahkumiyetine yönelik kabulde, ayrıca Sanık ...'un, katılan ... ile her hangi bir irtibatının olmadığı, dolayısıyla katılan ...'a karşı her hangi bir hileli eylemde bulunmadığı, sanık hakkında, ...'a yönelik eylemleri nedeniyle de nitelikli dolandırıcılık suçundan açılmış bir dava da bulunmaması karşısında, sanık hakkında katılan ...'a yönelik olarak unsurları itibariyle oluşmayan nitelikli dolandırıcılığa teşebbüs suçundan verilen beraat kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, Cumhuriyet savcısı ve sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 20/04/2016 tarihinde oybirliğiyle karar verildi.
