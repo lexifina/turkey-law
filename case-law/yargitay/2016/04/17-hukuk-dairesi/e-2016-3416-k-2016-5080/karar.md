@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2016/3416 E. , 2016/5080 K.
+
+"İçtihat Metni"Davacı ... Oto. Kiralama Tur.San. ve Tic.Ltd.Şti. ile davalılar ... Sigorta A.Ş, ..., ... ve ... arasındaki dava hakkında ... 8. Asliye Hukuk Mahkemesi'nce verilen 31/12/2013 gün ve 2012/49 Esas 2013/640 Karar sayılı hükmün, Dairemizin 19/11/2015 gün ve 2015/12810- 2015/12420 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalı ... Sigorta A.Ş. vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nın geçici 3. maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 265,00 TL para cezasının davalı ... Sigorta A.Ş'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 60,80 TL peşin harcın karar düzeltme harcına mahsubuna 20/04/2016 tarihinde oybirliğiyle karar verildi.
