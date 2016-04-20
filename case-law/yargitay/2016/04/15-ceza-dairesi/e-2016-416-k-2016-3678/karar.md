@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2016/416 E. , 2016/3678 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK'nın 158/1-f-son, 62, 52, 53/1-3, 58/6-7 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın sahibinden.com isimli sitede ... ismiyle satılık araç ilanı verdiği, ilanı gören katılanın sanığı arayarak görüştüğü ve aracı almak hususunda anlaştıkları, katılanın sanığın belirttiği hesaba 150 TL kapora gönderdiği ancak sanığın yakınının umreye gideceğini ve acil para ihtiyacını olduğunu söyleyerek 1.000 TL daha istediği, katılanın aynı tarihte 1.000 TL parayı da sanığın istediği hesaba gönderdiği ancak daha sonra sanığa ulaşamadığı, bu suretle sanığın nitelikli dolandırıcılık suçunu işlediğinin iddia edildiği olayda; dosya kapsamına göre, sanığın mahkumiyetine yönelik kabulde isabetsizlik görülmemiştir.
+5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f) (j) ve (k) bentlerinde sayılan hallerde adli para cezasının tayininde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari ve bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı kanunun 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerektiği gözetilmeksizin TCK'nın 158/1-f son maddesi gereğince temel ceza belirlenirken doğrudan haksız elde olunan yararın iki katının esas alınması eksik adli para cezası tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın suçun kanuni unsurlarının oluşmadığına ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 20/04/2016 tarihinde oybirliğiyle karar verildi.
