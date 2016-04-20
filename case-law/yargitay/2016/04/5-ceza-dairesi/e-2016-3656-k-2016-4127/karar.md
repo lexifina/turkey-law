@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3656 E. , 2016/4127 K.
+
+"İçtihat Metni"213 sayılı Vergi Usul Kanununa muhalefet ve resmi belgede sahtecilik suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; İstanbul Anadolu 3. Asliye Ceza Mahkemesiyle Bursa 16. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 16. Asliye Ceza Mahkemesinin 27/10/2015 gün ve 2015/1700 E. 2015/1304 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/04/2016 tarihinde oybirliğiyle karar verildi.
