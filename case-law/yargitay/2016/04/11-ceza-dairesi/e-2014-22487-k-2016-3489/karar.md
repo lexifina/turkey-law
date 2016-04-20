@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2014/22487 E. , 2016/3489 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1-Sanık ...'in katılan ... adına 3 adet gsm hattı abonelik sözleşmesini sahte olarak düzenlemek sureti ile özel belgede sahtecilik suçunu işlediği iddia olunan kamu davasında, sanığın kollukta suça konu sözleşmelerin daha öncesinde yanında çalışan Mesut Budak isimli kişi tarafından düzenlendiğini savunması, dosya kapsamından sanık ve .... ....... isimli şahsın benzer suçlar nedeni ile birlikte yargılandığının anlaşılması karşısında, gerçeğin kuşkuya yer bırakmayacak biçimde ortaya çıkarılması bakımından ..... ......'ın CMK'nun 48. maddesi de hatırlatılarak iddianame konusu olaya ilişkin olarak dinlenmesi, belgelerdeki imza ve yazıların ..... .... ait olup olmadığı hususunda rapor aldırılması ve sonucuna göre sanığın hukuki durumunun tayini gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+2- Suça konu belgeler hakkında bir karar verilmemesi, yasaya aykırı,
+3-Kabule göre de;
+Hükümden sonra 19/02/2014 tarih ve 28918 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 6518 sayılı Kanunun 104 ve 105. maddeleri ile değişik 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 4. fıkrasındaki "Kişinin bilgisi ve rızası dışında işletmeci veya adına iş yapan temsilcisi tarafından abonelik tesisi, işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz ve yaptırılamaz, bu amaçla gerçeğe aykırı evrak düzenlenemez, evrakta değişiklik yapılamaz ve bunlar kullanılamaz" ve 5. fıkrasındaki "Gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükmü karşısında; özel hüküm niteliğinde bulunan ve lehe olan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki düzenleme de gözetilerek, sanığa önödeme önerisinde bulunulmasından sonra sonucuna göre hukuki durumunun takdirinde zorunluluk bulunması,
+Bozmayı gerektirmiş ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 20/04/2016 gününde oybirliğiyle karar verildi.
