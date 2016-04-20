@@ -1,0 +1,21 @@
+7. Hukuk Dairesi 2015/6396 E. , 2016/8813 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Asliye Hukuk Mahkemesi
+(İş Mahkemesi Sıfatıyla)
+Dava Türü : Alacak
+
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davalının aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine.
+2-Davacı, davalı işyerinde çalışırken emekli olduğunu ödenmeyen alacaklarının ödenmediğinden bahisle yıllık izin ve ikramiye alacakları ile bazı işçilik alacaklarının hüküm altına alınmasını istemiştir.
+Davalı, davacının tüm haklarının ödendiğini hiçbir alacağı olmadığını savunarak, davanın reddini talep etmiştir.
+Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+4857 sayılı Kanunun 53 üncü maddesinin üçüncü fıkrası uyarınca, mevsimlik işlerde yıllık ücretli izinlere ilişkin hükümler uygulanamaz. Bir başka anlatımla, mevsimlik işçi İş Kanununun yıllık ücretli izin hükümlerine dayanarak, yıllık ücretli izin kullanma veya buna dayanarak ücret alacağı isteminde bulunamaz. Hemen belirtmek gerekir ki, bu kural nispi emredici nitelikte olup, işçi lehine bireysel ya da toplu iş sözleşmesi ile yıllık ücretli izne ilişkin hükümler düzenlenebilir. Bu durumda sözleşmedeki izinle ilgili hükümler uygulanacaktır. Diğer taraftan, bir işyerinde mevsimlik olarak çalıştırılan işçi, mevsim bitiminde, mevsimlik iş dışında askı süresi içinde işverenin diğer işyerlerinde çalıştırılıyorsa, devamlı bir çalışma olgusu söz konusu olduğundan, bu durumda işçinin yıllık ücretli izin hükümlerinden yararlandırılması gerekir. Aynı işverene ait yazlık ve kışlık tesislerde, sezonluk işlerde fakat tam yıl çalışan işçiler de, 4857 sayılı Yasanın 53/3 maddesi ve Yıllık Ücretli İzin Yönetmeliğinin 12 nci maddesi uyarınca yıllık ücretli izne hak kazanacaklardır.
+Bir işyerinde başlangıçta mevsimlik olarak çalıştırılan ve daha sonra devamlılık arz eden işte çalıştırılan işçinin, mevsimlik dönemdeki çalışması kıdeminde dikkate alınmasına rağmen, yıllık ücretli iznin hesabında dikkate alınmaz. Ancak bu olgu için işçinin mevsimlik çalıştığı belirtilen dönemde yapılan işin gerçekten mevsime bağlı olarak yapılması gerekir. Yapılan iş mevsimlik olmayıp, işçi aralıklı olarak çalıştırılmış ise, mevsimlik işten söz edilemeyeceğinden, bu sürenin de izin hesabında dikkate alınması gerekir. Uygulamada tam yıl çalışılması gereken ve devamlılığı olan bir işte, işçilerin işlerine 1-2 ay ara vererek mevsimlik olarak çalıştıkları birçok olayda gözlemlenmektedir. Tam bir yıldan daha az sürmüş olan bu tür çalışmalarda, mevsimlik iş kriterlerinin bulunup bulunmadığı araştırılmadan, sırf bir yıldan az çalışma olduğu gerekçesiyle çalışmanın mevsimlik olduğunu kabul etmek doğru değildir. Bir işyerinde iş kolundaki faaliyeti yılın her dönemi yapılıyor, ancak bazı işçiler yılın belirli bir zamanında çalıştırılmakta ise, bu işçilerin aralıklı çalıştıkları kabul edilmelidir. Zira bu durumda yapılan işin mevsimlik iş olarak kabulü mümkün değildir. Böyle bir durumda, işçi iş sözleşmesi devam ederken, işin mevsimlik iş olmadığı ve yıllık ücretli iznin kullandırılması gerektiği yönünde tespit davası açabilir. Zira yıllık ücretli izin, iş sözleşmesinin feshi ile ücret alacağına dönüşeceğinden, eda davası açma olanağı bulunmayan işçinin tespitte hukuki yararı vardır.
+Somut olayda, davacının yılda 330 günü aşan çalışması bulunmadığı halde yıllık izin alacağı talebinin kabulüne karar verilmesi hatalı olup bozma nedenidir.
+5-Davacı, dava ve ıslah dilekçesinde ilave tediye ve ikramiye alacağına yasal faiz talepte ettiğinden talep dikkate alınarak her iki alacağı da yasal faiz işletilmesi gerekirken en yüksek işletme kredisi faizi yürütülmüş olması hatalıdır.
+O halde davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve karar bozulmalıdır.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenlerle BOZULMASINA, peşin alınan temyiz harcının istek halinde davalıya iadesine, 20.04.2016 tarihinde oybirliğiyle karar verildi.
