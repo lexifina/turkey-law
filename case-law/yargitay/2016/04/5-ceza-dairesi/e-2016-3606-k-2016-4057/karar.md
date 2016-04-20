@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3606 E. , 2016/4057 K.
+
+"İçtihat Metni"Kasten yaralama, mala zarar verme, tehdit, kasten öldürmeye teşebbüs ve 6136 sayılı Yasaya aykırılık suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Büyükçekmece 11. Asliye Ceza Mahkemesiyle Bakırköy 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Büyükçekmece 11. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 9. Ağır Ceza Mahkemesinin 22/12/2015 gün ve 2015/491 E. 2015/466 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/04/2016 tarihinde oybirliğiyle karar verildi.
