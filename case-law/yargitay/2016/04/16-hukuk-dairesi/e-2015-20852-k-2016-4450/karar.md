@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/20852 E. , 2016/4450 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ..., vs. vekili Avukat ... ile aleyhine temyiz istenilen Hazine vekili Avukat ..., ... vs. vekili Avukat ....geldiler. Gelenlerin yüzüne karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında .....Köyü çalışma alanında bulunan 147 ada 1, 5, 7 parsel sayılı 10.463.90, 1.773.83, 8.866,81 metrekare yüzölçümündeki taşınmazlardan 1 parsel davalı ..., 5 parsel ..., 7 parsel davalılar ..., ...ve.... adına tesbit edilmiştir. Davacılar ... ve arkadaşları kazandırıcı zamanaşımı zilyetliği ve tapu kaydına dayanarak taşınmazların adlarına tescili istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların tespit gibi tapuya tesciline karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 1.350.00 TL vekalet ücretinin davacılardan alınarak, duruşmada kendisini vekil ile temsil ettiren aleyhine temyiz olunan tarafa verilmesine, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacılardan alınmasına, 20.04.2016 gününde oybirliği ile karar verildi.
