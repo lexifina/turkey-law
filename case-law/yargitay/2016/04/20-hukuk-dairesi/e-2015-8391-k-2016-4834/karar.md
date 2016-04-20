@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2015/8391 E. , 2016/4834 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı Orman Yönetimi, ... köyünde 3402 sayılı Kanunun 5304 sayılı Kanunla değişik 4. maddesi hükümlerine göre yapılan orman kadastrosunda davalı olarak gösterilen alanların orman sayılan yerlerden olduğu halde orman sınırları dışında bırakıldığını belirterek, bu alanların orman sınırları içine alınması ve orman niteliğiyle ... adına tescili isteğiyle ... ve köy tüzel kişiliğine husumet yönelterek dava açmıştır.
+Daha sonra yapılan kültür arazilerinin kadastrosu sırasında dava konusu taşınmazların tespit tutanakları düzenlenmiş ve kesinleştirilmiş, mahkemece hakkında ayırma kararı verilen, 103 ada 50 ve 63 parsel sayılı sırasıyla 4211,07 m² ve 6021,32 m2 yüzölçümleriyle senetsizden tarla olarak tespit edilen taşınmaz ve diğer dava konusu parsellere ait kadastro tutanakları getirtilerek, bu yerlere ilişkin olarak kısmî ilân süresinde dava açılması nedeniyle davalı oldukları belirtilerek davalı hale getirilmiş, asıl dava dosyası olan 2008/20 E. sayılı dosyada tespit malikleri dahili davalı yapılarak taraf teşkili sağlanmış ve tespit maliki sayısınca dosyanın tefrikine karar verilerek, yeni esasa kayıt edilmek sureti ile yargılamaya devam olunmuş ve davanın kabulüyle dava konusu ... köyü 103 ada 50 ve 63 sayılı parsellerin kadastro tespitlerinin iptaliyle orman vasfıyla ... adına tespit ve tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, orman kadastrosuna ve kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu, 3402 sayılı Kanunun 5304 sayılı Kanunla değişik 4. maddesi hükümlerine göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırma sonucunda çekişmeli 103 ada 50 ve 63 parsel sayılı taşınmazların orman sayılan yerlerden olduğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır.
+Ancak, karar başlığında, ... ve Belediye Başkanlığının davalı olarak gösterilmemiş olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; gerekçeli kararın başlık bölümünde davalı olarak ''... ve ...'' ibarelerinin yazılması suretiyle düzeltilmesine ve hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA 20/04/2016 tarihinde oy birliği ile karar verildi.
