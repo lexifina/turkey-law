@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2016/1733 E. , 2016/2066 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM :TCK.nun 81/1, 35/2, 29 maddeleri uyarınca 6 yıl hapis cezası
+
+TÜRK MİLLETİ ADINA
+
+1) Oluşa, tüm dosya kapsamına, mağdur ... ve kardeşi...'nın beyanlarına, yaralanmaya ilişkin kesin rapora, sanığın yanında bulunan...adlı kişinin yardım etmeye çalışanları engellemesine göre; 3.63 promil alkollü olan sanığın, oradan geçmekte olan mağduru durdurup konuştukları sırada aniden elindeki bira şişesini kırmak suretiyle kesici hale getirip saldırdığı, arter kesisi, kas yaralanması ve yüzde sabit eser meydana getirecek ve hayati tehlike oluşacak şekilde mağduru boynundan yaraladığı anlaşılan olayda;
+a) Mahkemenin kasten öldürmeye teşebbüs yönündeki nitelendirmesine dair kabul ve gerekçelerinde bir isabetsizlik görülmediğinden, tebliğnamedeki (1) nolu bozma düşüncesine iştirak edilmemiş,
+b) Mağdur ...'tan sanığa yönelen haksız fiil olarak nitelendirilebilecek herhangi bir söz ve davranış bulunmadığı gözetilmeden TCK'nun 29. maddesinin uygulanması, kabule göre de “ilk haksız hareketin kimden kaynaklandığının kesin olarak tespit edilememiş olması” şeklindeki gerekçeye rağmen alt sınırdan indirim yapılmasının yeterli olduğu gözetilmeden 2/4 oranında indirim tatbiki ise karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2) Toplanan deliller karar yerinde incelenip, sanık ...'ın mağdur ...'a karşı kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, eleştiri nedeni saklı kalmak kaydıyla tahrike ilişen cezayı azaltıcı sebebin derecesi takdir kılınmış, savunmaları değerlendirilip inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri ve düzeltme nedenleri dışında bir isabetsizlik görülmediğinden, sanık müdafiinin meşru savunmaya, tahrikin derecesine, takdiri indirimin uygulanması gerektiğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle,
+24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri dikkate alındığında, mahkemenin bu madde ile yaptığı uygulama yasaya aykırı ise de, CMUK'nun 322. maddesi gereğince bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasında yer alan 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün “Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek, 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine” şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünceye aykırı olarak ONANMASINA, 20/04/2016 gününde oybirliğiyle karar verildi.
