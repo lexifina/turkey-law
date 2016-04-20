@@ -1,0 +1,17 @@
+7. Hukuk Dairesi 2015/6461 E. , 2016/8822 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı ... vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davalı ...'ın aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine.
+2-Davacı, davalı işyerinde aşçı olarak çalışırken iş akdinin işveren tarafından haksız olarak feshedildiğinden bahisle kıdem ve ihbar tazminatı ile bazı işçilik alacaklarının hüküm altına alınmasını istemiştir.
+Davalı ... vekili davacının işverenin .... olduğunu, davacının müvekkili kurumla bir iş ilişkisinin bulunmadığını, bu nedenle husumet itirazında bulunduklarını bildirerek davanın reddini talep etmiştir.
+Davalı şirket tarafından herhangi bir cevap ve savunma verilmemiştir.
+Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Somut olayda, davacının iş akdi işe başlatılmak üzere müracaat ettiği tarihten itibaren 1 ay içinde işe başlatılmadığından 02.05.2012 tarihinde feshedilmiş sayılacağından kıdem tazminatına bu tarihten itibaren faiz işletilmek gerekirken 29.11.2012 tarihinden itibaren faiz yürütülmüş olması ayrıca davacı dava ve ıslah dilekçesinde kıdem tazminatı, fazla çalışma ve ulusal bayram ve genel tatil alacaklarına yasal faiz talep ettiğinden en yüksek banka mevduat faizini geçmemek üzere yasal faize hükmedilmesi gerekirken doğrudan en yüksek mevduat faizine hükmedilmesi hatalı olup bozma nedenidir.
+Ne var ki; bu yanlışlıkların giderilmesi yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, kararı diğer davalının temyiz etmediği de gözetilerek düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenle, temyiz olunan kararın hüküm fıkrasının 1., 4., ve 5. maddelerinin çıkarılarak yerine,
+"1-Net 5.265,82 TL kıdem tazminatının 29.06.2011 fesih tarihinden itibaren en yüksek banka mevduat faizi ile birlikte davalı ...'ın faiz yönünden sorumluluğu 02.05.2012 fesih tarihinden itibaren işleyecek en yüksek mevduat faiz oranını geçmemek üzere yasal faiz ile sınırlı olmak üzere davalılardan tahsili ile davacıya ödenmesine,
+4-Net 1.100,00 TL ulusal bayram ve genel tatil alacağının 100,00 TL'sına 15.04.2013 dava tarihihden 100,00 TL'sına 22.04.2014 ıslah tarihinden itiaren en yüksek banka mevduat faiziyle birlikte davalı ...'ın faiz yönünden sorumluluğu 100,00 TL'sine 15.04.2013 dava tarihinden itibaren, bakiye miktara 22/04/2014 ıslah tarihinden itibaren işleyecek en yüksek mevduat faiz oranını geçmemek üzere yasal faiz ile sınırlı olmak üzere davalılardan tahsili ile davacıya ödenmesine,
+5-Net 2.600,00 TL fazla çalışma ücreti alacağının 100,00 TL'sına 15.04.2013 dava tarihinden 2.500,00 TL'sına. 22.04.2014 ıslah tarihinden itibaren en yüksek banka mevduat faiziyle birlikte davalı ...'ın faiz yönünden sorumluluğu 100,00 TL'sine 15.04.2013 dava tarihinden itibaren, bakiye miktara 22/04/2014 ıslah tarihinden itibaren işleyecek en yüksek mevduat faiz oranını geçmemek üzere yasal faiz ile sınırlı olmak üzere davalılardan tahsili ile davacıya ödenmesine," rakam ve sözcüklerinin yazılmasına hükmün düzeltilmiş bu şekliyle ONANMASINA, temyiz harcının istek halinde davalı ...'a iadesine, 20/04/2016 tarihinde oybirliğiyle karar verildi.
