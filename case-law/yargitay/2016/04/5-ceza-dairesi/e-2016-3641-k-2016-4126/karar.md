@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3641 E. , 2016/4126 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Ağrı Ağır Ceza Mahkemesiyle Ağrı 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ağrı 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ağrı Ağır Ceza Mahkemesinin 26/01/2016 gün ve 2016/24 E. 2016/16 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/04/2016 tarihinde oybirliğiyle karar verildi.
