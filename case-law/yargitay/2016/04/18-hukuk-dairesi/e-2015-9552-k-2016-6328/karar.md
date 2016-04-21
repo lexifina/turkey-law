@@ -1,0 +1,8 @@
+18. Hukuk Dairesi 2015/9552 E. , 2016/6328 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, ... İli ... İlçesi ... Köyü 228 ada 176 (eski 1587) parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+Dava konusu kamulaştırılan 1587 (yenileme sonucu 228 ada 176) parsel sayılı taşınmaz ... ili ... ilçesi ... beldesine (köyü) ait ... mevkiinde bulunmakta olup maliki olan davalı ..., ... beldesinde bulunmaktadır. Buna göre adına çıkartılacak davetiyenin öncelikle ... ilçesi ... beldesi (köyü) belirtilmek suretiyle yapılması, adresinin tespit edilmemesi halinde mahkemece ilgili yerlerden (seçim kurulu, vergi dairesi, tapu daireleri vs.) zabıta vasıtasıyla araştırma yapılıp adresinin tespit edilememesi halinde adına ilanen tebligat yapılması gerekir. Dosyada davalı adına yapılan tebligat ... köyü adresine yapılmış, böyle bir köy olmadığı gerekçesiyle tebligat iade edilmiştir. ..., köy olmayıp ... beldesinin bir mevkii olduğundan tebligatın geçerliliğinden bahsedilemez. Mahkemece yukarıda açıklanan şekilde davalı adına tebligat yapılıp, bulunmaması halinde gerekli araştırma yapılıp bunların da dosyaya konulması, adresin tespiti halinde davalı adına mahkeme kararı ve temyiz dilekçesi tebliği yapılarak temyiz süresinin beklenmesi, adres tespitinin yapılamaması halinde tutulan zabıtlarla beraber dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 21.04.2016 gününde oybirliğiyle karar verildi.
