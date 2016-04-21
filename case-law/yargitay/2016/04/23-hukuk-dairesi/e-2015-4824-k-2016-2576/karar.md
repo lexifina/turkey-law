@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2015/4824 E. , 2016/2576 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVALILAR : 1- ... Vek. Av. ...
+2- ...
+3- ...
+Vekilleri Av. ...
+
+-KARAR-
+
+Heyetçe incelenmesine gerek görülen davacının alacaklısı olduğu ve dava konusu sıra cetvelinin düzenlendiği .... sayılı icra takip dosyasının 05.11.2011 tarihli sıra cetveli ve cetvelin davacıya tebliğine ilişkin belgeleri içeren şekilde aslının ya da düzenli dizi pusulasına bağlanmış onaylı bir suretinini dava dosyasına eklenerek birlikte gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 21.04.2016 tarihinde oybirliğiyle karar verildi.
