@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2014/27385 E. , 2016/5951 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı kanuna aykırılık
+HÜKÜM : Hükümlülük, erteleme ve müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- 5237 sayılı TCK'nun 62. maddesinde takdiri indirim nedeni olarak "failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri gibi" hususların düzenlenmesi karşısında, suç tarihinde düzenlenen adli sicil kaydına göre taksirli suç kaydı ile CMK 231. madde uyarınca hükmün açıklanmasının geri bırakılması ilamı dışında kaydı bulunmayan sanık hakkında sabıkalı geçmişi gözetilerek olumlu kanaat oluşmadığından bahisle TCK 62/1 maddesinin uygulanmasına yer olmadığına karar verilmesi,
+2- Sanığın adli sicil bilgilerinde taksirli suç kaydı ile hükmün açıklanmasının geri bırakılmasına ilişkin kaydın bulunduğu, bu kararların hükmün açıklanmasının geri bırakılmasına engel teşkil etmediği halde, yakalama üzerine ... Asliye Ceza Mahkemesinde alınan savunmasında hükmün açıklanmasının geri bırakılması müessesesinin uygulanmasını talep ettiğini, zararı gidermek istediğini beyan eden ancak zarardan haberdar edilmeyen sanığa, dava konusu eşyanın gümrük idaresince hesaplanacak "eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarı” olan miktarın kamu zararı olduğunun bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunun 231/9 fıkrası da gözetilerek bir karar verilmesi gerekirken, sanık hakkında kasıtlı suçtan mahkumiyetinin bulunması gerekçe gösterilerek 5271 sayılı Yasa'nın 231. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+3- 5237 sayılı TCK'nun 51/7 maddesi gereğince sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verilmesi gerektiği halde infazı kısıtlayacak şekilde ertelenen cezanın tamamen infaz kurumunda çektirilmesine karar verilmesi,
+4- Kendisini vekil ile temsil ettiren katılan kurum lehine maktu vekalet ücreti yerine dilekçe yazım ücretine hükmolunması,
+Yasaya aykırı, katılan EPDK vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün, 5320 sayılı Yasa'nın 8/1 maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 21/04/2016 tarihinde oybirliğiyle karar verildi.
