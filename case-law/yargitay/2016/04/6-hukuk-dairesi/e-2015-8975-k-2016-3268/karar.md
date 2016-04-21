@@ -1,0 +1,13 @@
+6. Hukuk Dairesi 2015/8975 E. , 2016/3268 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, TBK 347. maddesine dayalı on yıllık uzama süresinin dolması nedeniyle tahliye istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+6098 Sayılı Türk Borçlar Kanunu'nun 347/1.maddesi hükmüne göre konut ve çatılı işyeri kiralarında kiraya veren sözleşme süresinin bitimine dayanarak sözleşmeyi sona erdiremez. Ancak, on yıllık uzama süresi sonunda kiraya veren, bu süreyi izleyen her uzama yılının bitiminde en az üç ay önce bildirimde bulunmak koşuluyla herhangi bir sebep göstermeksizin sözleşemeye son verebilir.
+6101 Sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanunun Geçici 2.maddesi uyarınca, bu Kanunun yürürlüğe girmesinden önce TBK.nun 347.maddesinin birinci fıkrasının son cümlesinde öngörülen kira sözleşmelerinden 10 yıllık uzama süresi dolmamış olmakla birlikte geri kalan süre beş yıldan daha kısa olanlar hakkında yürürlüğe girdiği tarihten itibaren beş yıl, on yıllık uzama süresi dolmuş olanlar hakkında da yürürlüğe girdiği tarihten itibaren 2 yıl sonra uygulanacağı öngörülmüştür.
+Davacı vekili, dava dilekçesinde 1993 yılından itibaren kiracı olduğunu iddia ettiği davalının, taşınmazın kiraya verilmesinden itibaren on yıl geçtiğinden bahisle kiralanandan tahliyesini istemiştir. Davalı vekili, kiralanana ait taraflar arasında 01.01.2011 tarihli 1 yıl süreli kira sözleşmesi bulunduğunu belirterek, yasal süre dolmadan açılan davanın reddini savunmuştur. Kiralanan TBK.nun konut ve çatılı işyeri kirası hükümlerine tabi olup, davacıların murisi ile davalı arasında 01.01.2011 başlangıç tarihli ve 1 yıl süreli kira sözleşmesi mevcut olup, önceki sözleşmelerin feshedilerek sözleşmenin yenilenmiş olduğu anlaşılmaktadır. Bu durumda taraflar arasında geçerli olan sözleşmenin son sözleşme olan 01.01.2011 başlangıç tarihli ve 1 yıl süreli kira sözleşmesi olduğunun kabulü gerekir. Bu durumda henüz 10 yıllık uzama süresinin dolmadığı anlaşılmaktadır. Mahkemece koşulları gerçekleşmeden açılan davanın reddine karar verilmesi gerekirken, yazılı şekilde davanın kabulüne karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+./..
+
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 21.04.2016 tarihinde oybirliğiyle karar verildi.
