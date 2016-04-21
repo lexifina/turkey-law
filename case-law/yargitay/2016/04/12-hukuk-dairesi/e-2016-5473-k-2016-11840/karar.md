@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/5473 E. , 2016/11840 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı ... ve ihale alıcısı ... tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+1-... İcra Hukuk Mahkemesi'nin 2014/210 E. sayılı dosyasında temyiz itirazlarının incelenmesinde;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA),
+2-Birleşen ... İcra Hukuk Mahkemesi'nin 2014/212 E. sayılı dosyasında temyiz itirazlarına gelince;
+İİK'nun 134/8. maddesinde; "İhalenin feshini şikayet yolu ile talep eden ilgili, vaki yolsuzluk neticesinde kendi menfaatlerinin muhtel olduğunu ispata mecburdur" düzenlemesi yer almaktadır.
+Somut olayda, 81.150 TL muhammen bedelli taşınmazın 90.000 TL'ye satıldığı ve dolayısıyla satış bedelinin taşınmazın muhammen bedelinin üzerinde olduğu anlaşılmaktadır. Yerleşik Yargıtay uygulamasına göre satış bedelinin muhammen bedelin yüzde yüzünün üstünde olması halinde zarar unsuru oluşmayacağından, ihalede zarar unsurunun gerçekleşmediğinin kabulü gerekir. Bu durumda şikayetçinin ihalenin feshini istemekte hukuki yararı yoktur. Mahkemece istemin bu nedenle reddi yerine işin esasının incelenerek sonuca gidilmesi yerinde değil ise de sonuçta istem reddedildiğinden, sonucu doğru mahkeme kararının onanması gerekmiştir.
+SONUÇ: Alacaklının ve ihale alıcısının temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 29,20'şer TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenlerden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 21.04.2016 gününde oybirliğiyle karar verildi.
