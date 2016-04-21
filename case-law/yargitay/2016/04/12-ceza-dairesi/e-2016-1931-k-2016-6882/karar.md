@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2016/1931 E. , 2016/6882 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 67/1, 5237 sayılı TCK'nın 62/1-2, 50/1-a-3, 52/1-2-4. maddeleri uyarınca mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, savunmalarına hiçbir aşamada itibar edilmediğine ilişkin temyiz itirazlarının reddine, ancak;
+1- Suç tarihi itibariyle altmış beş yaşını bitirmemiş olan sanığın mahkum edildiği 5 ay hapis cezasının adli para cezasına çevrilmesine karar verilirken, 5237 sayılı TCK'nın 50/3. maddesinin dayanak gösterilmesi,
+2- Dosya içerisinde mevcut 17/12/2014 tarihli bilirkişi raporunda, dolandırıcılığa yönelik olarak kullanılabileceklerinden iadelerinin uygun olmadığı belirtilen 11 adet sahte gümüş sikke ile 1 adet sahte figürin başının da 2863 sayılı Kanunun 75. maddesi uyarınca müzeye teslimine karar verilmesi gerektiği gözetilmeksizin, 5237 sayılı TCK'nın 54/1. maddesi gereğince müsaderesine hükmedilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının üçüncü paragrafında, “50/1.a-3” şeklinde gösterilen kanun maddesinin, “50/1-a” şeklinde düzeltilmesi, altıncı paragrafı, “Dosya içerisinde mevcut 17/12/2014 tarihli bilirkişi raporunda, 2863 sayılı Kanun kapsamında, müzelik değerde ve etütlük mahiyette olduğu belirtilen 2 adet Roma dönemine ait bronz sikke, 2 adet Roma dönemine ait gümüş sikke, 1 adet Ermeni bronz
+sikke ve bir adet bronz ok ucu ile sahte olup, dolandırıcılığa yönelik olarak kullanılabilecekleri belirtilen 11 adet gümüş sikke ve 1 adet figürin başının, 2863 sayılı Kanunun 75. maddesi uyarınca Müze Müdürlüğü'ne teslimine” şeklinde düzeltilip, yedinci paragrafının hükümden çıkartılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 21/04/2016 tarihinde oybirliğiyle karar verildi.
