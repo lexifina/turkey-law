@@ -1,0 +1,9 @@
+17. Hukuk Dairesi 2014/8328 E. , 2016/5151 K.
+
+"İçtihat Metni"
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabul, kısmen reddine dair verilen hükmün süresi içinde davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacılar vekili, davalıların maliki ve sürücüsü olduğu araç ile davacıların babası ...'in sürücüsü olduğu aracın kazası sonucu ...'in vefat ettiğini, davalı sürücünün olayda asli kusurlu olduğunu belirterek davacılar için ayrı ayrı 8.000,00 TL olmak üzere toplam 32.000,00 TL manevi tazminatın 23/03/2010 tarihinden itibaren faizi ile davalılardan tahsilini talep etmiştir.
+Davalılar vekili, davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre, davanın kısmen kabul, kısmen reddi ile her bir davacı için 4.000,00 TL olmak üzere toplam 16.000,00 TL manevi tazminatın olay tarihi olan 23/03/2010 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen alınarak davacılara verilmesine karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının hükme esas alınmasında bir usulsüzlük bulunmamasına ve özellikle manevi tazminat talebi ile ilgili olarak hüküm kurulurken olayın meydana geliş şekli, tarafların ekonomik ve sosyal durumları, olay nedeniyle duyulan acı ve elemin derecesi ve 818 sayılı Borçlar Kanunu’nun 47.maddesindeki özel haller dikkate alınmış bulunduğuna göre, davalılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA 21.4.2016 gününde oybirliğiyle karar verildi.
