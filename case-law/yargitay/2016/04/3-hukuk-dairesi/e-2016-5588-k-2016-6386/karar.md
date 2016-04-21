@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2016/5588 E. , 2016/6386 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Uyuşmazlık; haksız fiilden doğan alacak istemine ilişkin olup,yapılan yargılama neticesinde; “Davacıların davalılar ...'ye ilişkin davalarının HMK 307 maddesi uyarınca feragat nedeniyle reddine, davacıların ...'ye yönelik davalarının esastan reddine,” dair verilen hüküm, davacı vekili tarafından (duruşma istemli) temyiz edilmesi üzerine, Hukuk işbölümü İnceleme Kurulunun 03.07.2015 günlü ve 2015/1768 E. 2015/2800 K. sayılı ilamı ile temyiz itirazlarının incelenmesi için dairemize gönderilmiştir.
+Dairemizce yapılan ön inceleme sonucunda 24.12.2015 günlü ve 2015/11077 E. 2015/21142 K. sayılı ilam ile eksikliklerin giderilmesi için dava dosyası yerel mahkemeye geri çevrilmiş, eksiklikliklerin giderilmesinden sonra gelen dava dosyası Dairemizin 2016/5588 E. sırasına kaydedilmiştir.
+Yargıtay Birinci Başkanlık Kurulunun 19.01.2015 tarih ve 8 sayılı kararı ile kabul edilen İş Bölümü Kararının "Ortak Hükümler" başlıklı bölümünün 3. maddesinde: "Dosyanın, eksiklikleri nedeniyle geri çevrilmiş olması, temyiz inceleme görevinin benimsendiği anlamına gelmez. Ancak geri çevirme kararını veren daire, dosyanın Yargıtay'a ilk geliş tarihinde ya da geri çevirme sonrası geldiği tarihte temyiz incelemesi ile görevli daire ise, görevsizlik kararı veremez." hükmü düzenlenmiştir.
+Buna göre, uyuşmazlığı doğuran hukuki ilişki; haksız fiile ilişkin olup, yukarıda da açıklandığı üzere dairemizce verilen geri çevirme kararı da gözetildiğinde,temyiz inceleme görevi Yüksek Yargıtay..Hukuk Dairesinindir.
+Bu itibarla, 11.04.2015 tarihinde yürürlüğe giren 6644 Sayılı Yasanın 2. maddesi ile değiştirilen 2797 Sayılı Yargıtay Kanununun 60. maddesi uyarınca temyiz incelemesini yapacak daire belirtilmek üzere dosyanın Hukuk İşbölümü İnceleme Kuruluna gönderilmesine, 21.04.2016 gününde oybirliğiyle karar verildi.
