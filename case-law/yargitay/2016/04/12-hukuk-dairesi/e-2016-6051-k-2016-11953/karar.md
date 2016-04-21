@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2016/6051 E. , 2016/11953 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Şikayetçi borçlunun, sair nedenlerin yanı sıra satış ilanı tebliğ işleminin usulsüz olduğunu ileri sürerek, ihalenin feshi istemiyle icra mahkemesine başvurduğu, mahkemece ileri sürülen iddiaların yerinde olmadığı gerekçesi ile şikayetin reddine karar verildiği anlaşılmıştır.
+7201 Sayılı Tebligat Kanunu'nun “Aynı konutta oturan kişilere veya hizmetçiye tebligat” başlıklı 16. maddesine göre; “Kendisine tebliğ yapılacak şahıs adresinde bulunmazsa tebliğ, kendisi ile aynı konutta oturan kişilere veya hizmetçilerinden birine yapılır.”
+Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 25. maddesinde ise “Kendisine tebligat yapılacak kişi adresinde bulunmazsa tebliğ, kendisi ile aynı konutta oturan kişilere veya hizmetçilerinden birine yapılır” hükmüne yer verilmiştir.
+Yukarıda anılan hükümlere göre, yapılan tebligatın geçerli olabilmesi için, tebliğin yapıldığı kişinin, bu adresi, kendi adresi olarak seçmiş olması, sürekli olarak o adreste oturması zorunludur.
+Somut olayda, şikayetçi borçluya, satış ilanının, 22.06.2015 tarihinde “muhatabın o anda işte olması sebebiyle muhatap yerine aynı evde ikamet eden görünüşe göre 18 yaşını bitirmiş ve ehliyetli olan kızı Hatice Karabudak imzasına tebliğ edildi” açıklaması ile Tebligat Kanunu'nun 16. maddesine göre tebliğ edildiği görülmekte ise de, tebliğ yapılan şahsın başka adreste ikamet ettiği, tebliğ tarihinde hasta olan babasına bakmak amacıyla o adreste bulunduğu, yapılan zabıta araştırması ile sabit olup, bu durumda yapılan tebligat usulsüzdür.
+İİK'nun 127. maddesi gereğince taşınmaz satışlarında, satış ilanının bir örneği borçluya tebliğ edilmelidir. Borçluya satış ilanının tebliğ edilmemiş olması veya usulsüz tebliğ edilmesi başlı başına ihalenin feshi sebebidir.
+O halde mahkemece ihalenin feshine karar verilmesi gerekirken, yazılı gerekçe ile istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 21.04.2016 gününde oybirliğiyle karar verildi.
