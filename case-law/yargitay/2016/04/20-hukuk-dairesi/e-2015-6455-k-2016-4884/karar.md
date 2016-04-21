@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2015/6455 E. , 2016/4884 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı gerçek kişiler vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacılar, Asliye Hukuk Mahkemesine verdikleri dava dilekçelerinde sınırlarını bildirdikleri ...köyü, ... mevkiinde bulunan 60.000 m2 taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararlarına oluştuğunu iddia ederek Medenî Kanunun 713. maddesi hükmüne göre adlarına tescilini istemişlerdir.
+Yargılama sırasında, yörede ... kadastro çalışması yapılması nedeniyle mahkemece tescil davası elde tutularak, ... tahdidine itiraz davası yönünden görevsizlik kararı ile dosya Kadastro Mahkemesine aktarılmış; Kadastro Mahkemesince, davanın reddine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+Temyiz incelemesi üzerine yerel mahkeme hükmü, dava edilen taşınmazın kesinleşen tahdit içinde kalan yerlerden olduğu anlaşıldığından bahisle, Yargıtay 20. Hukuk Dairesinin 14.12.2007 tarih ve 2007/12972 E. - 15780 K. sayılı ilâmı ile onanarak kesinleşmiştir.
+Tescil istemine ilişkin tefrik edilen dosya mahkemenin 2002/40 Esasına kaydı yapılarak, yargılamaya devam olunmuş ve ... kadastrosuna itiraz davasında verilen ve Yargıtayca onanarak kesinleşen hüküm gerekçe gösterilerek, mahkemece davacının tescil talebi yönünden davanın reddine karar verilmiş, hüküm davacı gerçek kişiler vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, ... tahdidine itiraz ile Medenî Kanununun 713. maddesi gereğince tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde Karatepe köyünde 25.05.1985 tarihinde, Şefkatiye (Arslanbey) köyünde 13.05.1991 tarihinde ilân edilip kesinleşen ... kadastrosu bulunmaktadır. Genel arazi kadastrosu işlemi ise, 1982 yılında yapılmış ve çekişmeli taşınmaz tesbit harici bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre ve ...Kadastro Mahkemesinin ... kadastrosuna itiraza ilişkin 2002/138 E. - 2007/12 K. sayılı dosyasının Yargıtay 20. Hukuk Dairesinin 14.12.2007 tarih ve 2007/12972 E. - 15780 K. sayılı ilâmı ile onanarak kesinleştiği, çekişmeli taşınmazın ... sayılan yerlerden olduğu anılan kesinleşmiş hükümle belirlendiğine göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 21/04/2016 gününde oy birliği ile karar verildi.
