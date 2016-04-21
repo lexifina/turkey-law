@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2015/15594 E. , 2016/6172 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, maluliyet tespiti ve tahsis istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde yetkisizlik kararı vermiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Maluliyet tespiti ve tahsis istemli davada, Mahkemece; davaya konu işlemin... tarafından yerine getirildiği, davacının dosyasının söz konusu şubede bulunduğu, ...Merkez Şubesinin aracı olarak evrak akışını sağladığı ve dolayısıyla davalı şubesinin bulunduğu Devrek mahkemelerinin yetkili olduğundan bahisle yetkisizlik kararı verilmiştir.
+5521 sayılı İş Mahkemeleri Kanununun 5. maddesi gereğince, davaya, dava olunanların ikametgahı mahkemesinde bakılabileceği gibi, işçinin işini yaptığı işyeri için yetkili mahkemede de bakılabileceği, 15. maddesinde ise, bu Kanunda açıklık bulunmayan durumlarda Hukuk Muhakemeleri Usûlü Kanunu hükümlerinin uygulanacağı belirtilmiş, ayrıca 01.10.2011 günü yürürlüğe girerek 1086 sayılı Kanunu yürürlükten kaldıran 6100 sayılı Hukuk Muhakemeleri Kanunu'nun “Genel Yetkili Mahkeme” başlığını taşıyan 6. maddesi ile “...” başlıklı 14. maddesinde de aynı yetki hükümlerine yer verilmiştir.
+Tüm davalar için uygulanan yetki kuralına genel yetki kuralı denilmekte olup, 1086 ve 6100 sayılı Kanun hükümlerine göre genel yetkili mahkeme, davalının ikametgahının bulunduğu yer mahkemesidir. Başka bir anlatımla, her dava, Kanunda aksine hüküm öngörülmediği takdirde, açıldığı tarih itibarıyla davalının yerleşim yeri sayılan yer mahkemesinde görülür. Anılan genel yetki kuralının yanında, bazı davalar için başka yer mahkemeleri de yetkili kılınmış olup, istisna niteliğindeki bu düzenlemelere özel yetki kuralları denilmektedir. Özel yetki kurallarının kamu düzenine ilişkin olmadığı, özel yetkinin genel yetkiyi kaldırmayıp her iki kuralın beraber uygulandığı, davacının her iki yetki düzenlemesi arasında seçim hakkı
+bulunup davasını, öngörülen iki mahkemeden birinde açabileceği temel ilke olmakla birlikte, bazı davaların mutlak surette belli bir yer mahkemesinde açılması benimsenmiştir ki, bu durumda kesin yetki söz konusudur. Diğer taraftan, tüzel kişilere karşı açılacak davalarda genel yetkili mahkeme, tüzel kişilerin yerleşim yeri sayılan merkezinin bulunduğu yer mahkemesi olmakla birlikte, şube işlemleri nedeniyle açılacak dava, taraf olarak bağlı bulunulan merkez davalı gösterilerek, şubenin bulunduğu yerde de açılabilir.
+Somut olaya bakıldığında,... “birim” i olduğu belirgin bulunduğundan, davanın birimin merkezi olan... il merkezinde de açılabileceği hususunun gözetilmemesi usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 21.04.2016 gününde oybirliğiyle karar verildi.
