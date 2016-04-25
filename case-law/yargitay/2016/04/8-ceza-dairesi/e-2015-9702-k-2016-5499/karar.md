@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2015/9702 E. , 2016/5499 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Genel güvenliği taksirle tehlikeye sokacak şekilde orman yangınına neden olma
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+
+2797 sayılı Yargıtay Kanunu'nun 6545 sayılı Kanun'la değişik 14 ve eklenen geçici 13. maddeleri uyarınca; iddianamedeki anlatım ve sevk maddelerine, temyizin kapsamına ve Yargıtay Birinci Başkanlık Kurulu'nun 22.01.2015 günlü Resmi Gazete'de yayımlanan 19.01.2015 gün ve 2015/8 sayılı kararının Ceza Daireleri İşbölümü Ortak Hükümlerinin 3. fıkrası uyarınca, tebliğnamenin düzenlendiği tarihe göre temyiz inceleme görevi Yargıtay Yüksek (19.) Ceza Dairesine ait olmakla Dairemizin (GÖREV- SİZLİĞİNE), dosyanın görevli Daireye gönderilmesine, 25.04.2016 gününde oybirli- ğiyle karar verildi.
