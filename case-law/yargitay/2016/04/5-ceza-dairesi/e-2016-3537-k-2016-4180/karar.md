@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3537 E. , 2016/4180 K.
+
+"İçtihat Metni"Hukuki alacağın tahsili için yağma ve hakaret suçlarından sanık ...'nun yapılan yargılanması sırasında; Mersin 2. Asliye Ceza Mahkemesiyle Mersin 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 2. Asliye Ceza Mahkemesinin 30/12/2015 gün ve 2015/875 E. 2015/765 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2016 tarihinde oybirliğiyle karar verildi.
