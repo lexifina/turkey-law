@@ -1,0 +1,45 @@
+9. Hukuk Dairesi 2015/30077 E. , 2016/10271 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :İŞ MAHKEMESİ
+DAVALILAR :1-ADINA AVUKAT ...
+2- ADINA AVUKAT ...
+
+DAVA : Davacı, feshin geçersizliğine ve işe iadesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın reddine karar verilmiştir.
+Hüküm süresi içinde davacı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+A) Davacı İsteminin Özeti:
+Davacı vekili, davacının 06/03/2014-06/03/2015 tarihler arasında 1 nolu alt işveren davalı Şirketi bünyesinde ve 2 nolu diğer davalı asıl işveren ünvanlı Stant görevlisi olarak aralıksız ve kesintisiz çalıştığını, bizzat asıl işveren tarafından işe alındığını, bir nolu alt işveren bünyesinde ve 2 nolu asıl işveren nezdinde üstlendiği tüm görevleri bütün bir özveri ile ifa ettiğini ve iş akdinin 06/03/2015 tarihinde herhangi bir haklı ve geçerli bir neden gösterilmeksizin ve yazılı bir bildirimde bulunulmaksızın feshedildiğini iddia ederek feshin geçersizliğine, davacının işe iadesine karar verilmesini talep etmiştir.
+B) Davalı Cevabının Özeti:
+Davalılar, davacının iş sözleşmesinin belirli süreli iş sözleşmesi olduğunu, belirli süreli iş sözleşmesinin bir yılın sonunda ihbar ve ihtara gerek kalmaksızın kendiliğinden sona erdiğini, iş güvencesi hükümlerinin dava konusu uyuşmazlıkta uygulama alanı bulamayacağını savunarak davanın reddini talep etmişlerdir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, davacının iş sözleşmesinin belirli süreli olması, iş güvencesinden yararlandırılmasının mümkün olmadığı gerekçesiyle davanın reddine karar verilmiştir.
+D) Temyiz:
+Kararı davacı vekili temyiz etmiştir.
+E) Gerekçe:
+4857 sayılı İş Kanunu'nun 18. maddesi uyarınca işçinin iş güvencesi hükümlerinden yararlanabilmesi için belirsiz süreli iş sözleşmesi ile çalışması gerekir.
+Aynı Kanununun 11. maddesinde, “İş ilişkisinin bir süreye bağlı olarak yapılmadığı halde sözleşme belirsiz süreli sayılır. Belirli süreli işlerde veya belli bir işin tamamlanması veya belirli bir olgunun ortaya çıkması gibi objektif koşullara bağlı olarak işveren ile işçi arasında yazılı şekilde yapılan iş sözleşmesi belirli süreli iş sözleşmesidir. Belirli süreli iş sözleşmesi, esaslı bir neden olmadıkça, birden fazla üst üste (zincirleme) yapılamaz. Aksi halde iş sözleşmesi başlangıçtan itibaren belirsiz süreli kabul edilir. Esaslı nedene dayalı zincirleme iş sözleşmeleri, belirli süreli olma özelliğini korurlar” şeklinde düzenleme ile bu konudaki esaslar belirlenmiştir.
+Borçlar Kanunundaki düzenlemenin aksine iş ilişkisinin süreye bağlı olarak yapılmadığı hallerde sözleşmenin belirsiz süreli sayılacağı vurgulanarak ana kural ortaya konulmuştur. İş sözleşmelerinin belirsiz süreli olması asıl, belirli süreli olması istisnadır. Yasada belirli süreli işlerle, belirli bir işin tamamlanması veya belli bir olgunun ortaya çıkması gibi objektif koşullara bağlı olarak belirli süreli iş sözleşmesi yapılabilecektir. İşçinin iş güvencesi dışında kalması için başvurulan kötüniyetli uygulamalar korunmamalıdır.
+Belirli süreli iş sözleşmesinden bahsedilebilmesi için, sözleşmenin süreye bağlanmış olması ve belirli süreli iş sözleşmesinin yapılması için objektif nedenlerin bulunması gerekir. Objektif neden olsa bile, sözleşmenin akdedildiği tarihte, iş ilişkisinin sona ereceği tarih belli değil veya belirlenebilir de değil ise, belirsiz süreli iş sözleşmesi söz konusu olur. İş sözleşmesi taraflarca açık olarak belirli bir süreye bağlanmasa bile, işin amacından belirli süreli olduğu anlaşılıyorsa, sözleşmenin örtülü olarak süreye bağlanması söz konusu olur (BK mad. 338/I).
+Salt süreye bağlı bir iş sözleşmesinin mevcut olması hemen işe iade davasının reddi sonucuna götürmemelidir. Zira, 11’inci madde, belirli süreli iş akdini yapma serbestisini sınırlandırmış ve bu tür sözleşmelerin yapılabilmesi, söz konusu hükümde belirtilen objektif koşulların varlığına bağlanmıştır. Dolayısıyla iş sözleşmesini belirli süreye bağladıklarında, hakim, objektif ve esaslı koşulların var olup olmadığını incelemelidir. İş sözleşmelerinin belirsiz süreli olmasının asıl olmasının sonucu olarak, belirli iş sözleşmesinin varlığını ileri süren taraf bunu ispatla yükümlüdür.
+Belirli iş sözleşmesinin varlığının kabulü için hangi durumların objektif neden olarak kabul edilebileceği İş Kanunu’nun 11’inci maddesinde örnek kabilinden sayılmıştır: İşin niteliği gereği belirli bir süre devam etmesi, belirli bir işin tamamlanması veya belirli bir olgunun ortaya çıkması. Kanun’da gösterilen bu nedenler tahdidi olarak değil; örnek kabilinden verilmiş; benzer hallerde belirli iş sözleşmesi kurulması imkanı açık tutulmuştur. Zira, söz konusu hükümde açık olarak “..gibi objektif koşullara bağlı olarak” ifadesine yer verilmiştir.
+Türk hukuk mevzuatında, belirli iş sözleşmelerinin yapılmasını zorunlu kılan veya buna imkan sağlayan düzenlemeler de bulunmaktadır. Örneğin, 5580 sayılı Özel Öğretim Kurumları Kanunu’nun 9. maddesinin 1’nci fıkrasına göre, Kurumlarda çalışan yönetici, öğretmen, uzman öğretici ve usta öğreticiler ile kurucu veya kurucu temsilcisi arasında yapılacak iş sözleşmesi, en az bir takvim yılı süreli olmak üzere yönetmelikle belirtilen esaslara göre yazılı olmak üzere belirli süreli yapılır. Böylece, iş sözleşmesinin özel okul öğretmenler, müdür ve diğer yöneticileri ile yapılacak iş sözleşmelerinin belirli süreli olması ve bir yıldan az süreli olmaması zorunludur.
+İş Kanunu’nun 11’nci maddesinin 2 ve 3’üncü fıkralarında zincirleme yapılan belirli süreli iş sözleşmelerinin esaslı bir nedene dayanması halinde belirli süreli olma özelliğini koruyacağı; aksi takdirde belirsiz süreli iş sözleşmesi sayılacağı düzenlenmiştir. Belirli süreli iş aktinin yapılmasının objektif nedeni varsa ve bu neden devam ediyorsa veya yeni bir neden ortaya çıkmışsa belirli süreli iş sözleşmeleri yenilenebilir şeklinde değerlendirilmelidir. Zincirleme iş sözleşmelerini belirli süreli niteliğini koruyabilmeleri için her birinde aranan objektif nedenlerin aynı olması da şart değildir.
+Taraflar arasında, İş Kanunu’nun 11’nci maddesinin 1 ve 2’nci fıkraları anlamında esaslı neden olmadan akdedilen belirli süreli sözleşme, belirsiz süreli sayılacağından, işveren, sürenin sona ermesiyle sözleşmenin sona erdiğini bildirdiğinde, işçi, sözleşmenin belirsiz süreliye dönüştüğünü, işverenin bildirim şartına uymadan iş sözleşmesini feshettiği gibi geçerli bir sebep gösterilmeden feshedildiğini ileri sürerek bir aylık hak düşürücü süre içerisinde dava açabilecektir. Bir aylık hak düşürücü sürenin başlangıcı işverenin belirli süreli sözleşmeli gibi kabul ederek sürenin geçmesiyle sözleşmenin sona erdiğini bildirdiği, belirsiz süreli sözleşmeye dönüştüğü için işverence bildirim süresine uyulmadan yapılan bir fesih anlamı kazanan bildirimin yapıldığı tarihtir.
+Dosya içeriğine göre, mahkemece davacının belirli süreli iş sözleşmesi kapsamında çalıştığı kabul edilmiş ise de, davacının temizlik personeli olduğu, taraflar arasındaki ilişkinin belirli süreli olmasını gerektiren objektif koşulların davalı tarafça ispat edilemediği, taraf arasında düzenlenen sözleşmenin “belirli süreli” olarak nitelendirilerek, sözleşme süresinin tayin edilmesinin “objektif koşulu” ispata yeterli olmadığı, temizlik işinin niteliği gereği devamlılık arz ettiği hususları bir arada değerlendirildiğinde, davacının başından beri belirsiz süreli hizmet akti ile çalıştığı, feshin geçersiz olduğu anlaşılmakla davanın kabulü yerine reddine karar verilmesi hatalıdır.
+Belirtilen sebeplerle, 4857 sayılı Kanun’un 20. maddesinin 3. fıkrası uyarınca, hükmün bozulmak suretiyle ortadan kaldırılması ve aşağıdaki gibi karar verilmesi gerekmiştir.
+F) SONUÇ: Yukarıda belirtilen sebeplerle;
+1-Mahkemenin yukarıda tarih ve sayısı belirtilen kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2- Davanın KABULÜ ile,
+İşverence yapılan FESHİN GEÇERSİZLİĞİNE, davacının davalı Şirketindeki İŞİNE İADESİNE,
+3- Davacının yasal süre içinde başvurusuna rağmen davalı alt işverence süresi içinde işe başlatılmaması halinde ödenmesi gereken tazminattan her iki davalının birlikte sorumlu olması kaydı ile miktarının davacının kıdemi, fesih nedeni dikkate alınarak taktiren davacının 4 aylık brüt ücreti tutarında BELİRLENMESİNE,
+4- Davacı işçinin işe iadesi için davalı alt işverene süresi içinde müracaatı halinde hak kazanılacak olan ve kararın kesinleşmesine kadar en çok 4 aya kadar ücret ve diğer haklarının davalılardan müştereken ve müteselsilen tahsilinin GEREKTİĞİNE,
+5- Harç peşin alındığından yeniden alınmasına yer olmadığına,
+6- Davacı vekille temsil edildiğinden, karar tarihinde yürürlükte olan tarifeye göre belirlenen 1.500,00 TL. vekâlet ücretinin davalılardan müştereken ve müteselsilen alınıp davacıya verilmesine,
+7- Davacı tarafından yapılan 527,00 TL. yargılama giderinin davalılardan müştereken ve müteselsilen alınıp davacıya verilmesine, davalının yaptığı yargılama giderinin üzerinde bırakılmasına,
+8. Peşin alınan temyiz harcının isteği halinde davacıya iadesine,
+Kesin olarak 25.04.2016 tarihinde oybirliği ile karar verildi.
