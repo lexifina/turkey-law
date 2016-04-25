@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3519 E. , 2016/4256 K.
+
+"İçtihat Metni"Bozulmuş veya değiştirilmiş gıda veya ilaç ticareti yapma suçundan sanık ...'nun yapılan yargılanması sırasında; İstanbul Anadolu 1. Asliye Ceza Mahkemesiyle İstanbul Anadolu 32. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan İstanbul Anadolu 1. Asliye Ceza Mahkemesi ile İstanbul Anadolu 32. Asliye Ceza Mahkemesi arasında meydana gelen olumsuz görev uyuşmazlığının çözüm yerinin CMK'nın 4/2. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2016 tarihinde oybirliğiyle karar verildi.
