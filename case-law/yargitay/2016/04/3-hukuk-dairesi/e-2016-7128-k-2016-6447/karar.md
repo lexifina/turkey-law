@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2016/7128 E. , 2016/6447 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Uyuşmazlık; dairemizin 07.03.2012 günlü ve 2011/22513 E.-2012/6045 K.sayılı bozma ilamında da belirtildiği üzere ecrimisil istemine ilişkin olup, mahkemece bozma ilamına uyularak verilen hükmün temyiz edilmesi üzerine, Hukuk İşbölümü İnceleme Kurulunun 14.07.2015 günlü ve 2015/12134 E.-2015/10608 K.sayılı ilamı ile temyiz itirazlarının incelenmesi için dairemize gönderilmiştir.
+Dairemizce yapılan ön inceleme sonucunda 16.12.2015 günlü ve 2015/12046 E. 20397 K. sayılı ilam ile eksikliklerin giderilmesi için dava dosyası yerel mahkemeye geri çevrilmiş, eksiklikliklerin giderilmesinden sonra gelen dava dosyası Dairemizin 2016/7128 E. sırasına kaydedilmiştir.
+Yargıtay Büyük Genel Kurulunun 12.12.2016 tarih ve 1 sayılı kararı ile kabul edilen İş Bölümü Kararının "Ortak Hükümler" başlıklı bölümünün 2. maddesi; "Dosyanın, eksiklikleri nedeniyle geri çevrilmiş olması, temyiz inceleme görevinin benimsendiği anlamına gelmez. Ancak geri çevirme kararını veren daire, dosyanın Yargıtay'a ilk geliş tarihinde ya da geri çevirme sonrası geldiği tarihte temyiz incelemesi ile görevli daire ise, görevsizlik kararı veremez." hükmünü düzenlenmiştir.
+Buna göre, uyuşmazlığı doğuran hukuki ilişki; ecrimisil istemine ilişkindir. Bu bağlamda dosyanın Yargıtay'a ilk geliş tarihinde ya da geri çevirme sonrası geldiği tarihte temyiz incelemesi ile dairemizin görevli olmamasına göre; temyiz inceleme görevi Yüksek Yargıtay 1. Hukuk Dairesinindir.
+Bu itibarla, 11.04.2015 tarihinde yürürlüğe giren 6644 Sayılı Yasanın 2. maddesi ile değiştirilen 2797 Sayılı Yargıtay Kanununun 60. maddesi uyarınca temyiz incelemesini yapacak daire belirtilmek üzere dosyanın Hukuk İşbölümü İnceleme Kuruluna gönderilmesine, 25.04.2016 gününde oybirliğiyle karar verildi.
