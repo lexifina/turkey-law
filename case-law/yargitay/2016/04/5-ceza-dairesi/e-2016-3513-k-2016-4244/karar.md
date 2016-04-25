@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3513 E. , 2016/4244 K.
+
+"İçtihat Metni"Başkasına ait kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ...'un yapılan yargılanması sırasında; İstanbul 42. Asliye Ceza Mahkemesiyle İzmir 20. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 20. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 42. Asliye Ceza Mahkemesinin 16/02/2016 gün ve 2016/67 E. 2016/49 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2016 tarihinde oybirliğiyle karar verildi.
