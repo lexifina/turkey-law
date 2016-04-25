@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3546 E. , 2016/4187 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'in yapılan yargılanması sırasında; Çanakkale 2. Ağır Ceza Mahkemesiyle İstanbul Anadolu 12. Ağır Ceza Mahkemesi arasında oluşan yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çanakkale 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen İstanbul Anadolu 12. Ağır Ceza Mahkemesinin 22/12/2015 gün ve 2015/468 E. 2015/212 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2016 tarihinde oybirliğiyle karar verildi.
