@@ -1,0 +1,32 @@
+9. Hukuk Dairesi 2015/1320 E. , 2016/10320 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA : Davacı, ücret alacağının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kabulüne karar verilmiştir.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+A) Davacı İsteminin Özeti:
+Davacı vekili, davacının Eylül 2012 tarihinden itibaren davalı işyerinde rehber öğretmen olarak 2.077,00 TL aylık net ücretle çalıştığını, sözleşme gereği iş akdinin 31/08/2014 tarihinde sona ermesi gerekirken iş akdinin 30/06/2014 tarihinde davalı tarafça tek taraflı olarak feshedildiğini belirterek, bakiye 2 aylık ücretinin tahsilini talep etmiştir.
+B) Davalı Cevabının Özeti:
+Davalı vekili, davalının kendi talebi üzerine iş akdinin feshedildiğini, davanın reddi gerektiğini savunmuştur.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece yapılan yargılama sonunda, davacının 01/09/2012 tarihinden itibaren belirli süreli sözleşme ile davalıya ait işyerinde rehber öğretmen olarak çalıştığı, davalı tarafından iş akdinin belirli süreli iş sözleşmesi süresi sona ermeden haklı sebep olmaksızın 30/06/2014 tarihi itibariyle sone erdirildiği, böylece davacının 4.154,00TL ücret alacağı bulunduğu gerekçesi ile davanın kabulüne karar verilmiştir.
+D) Temyiz:
+Kararı davacı vekili temyiz etmiştir.
+E) Gerekçe:
+Taraflar arasındaki hizmet akdinin niteliği ve buna göre davacı işçinin bakiye süreye ait ücrete hak kazanıp kazanmayacağı hususunda uyuşmazlık bulunmaktadır.
+Belirtmek gerekir ki eğitim ve öğretimin süreklilik arzetmesi, 4857 sayılı İş Kanunu’nun 11. Maddesinde belirli süreli iş sözleşmesinin gerek ilk kurulmasında ve gerekse yenilenmesinde esaslı unsur aranması karşısında 5580 sayılı Özel Öğretim Kurumları Kanunu’na göre çalışan yöneticiler ile öğretmenlerin, kısaca eğitim personelinin sözleşmelerinin belirli veya asgari süreli olup olmadıklarının değerlendirilmesi gerekmektedir. Zira bir eğitim personeli bu kapsamda eğitim faaliyeti devam ettiği sürece çalıştırılmakta ve emekli olsa da iş sözleşmesi devam etmektedir. Bu çalışma 10 yılı aşan bir süreyi de kapsamaktadır.
+
+Gerçekten eğitim personeli ile ilgili yazılı sözleşme yapılması hükmü değerlendirildiğinde bu sözleşmenin belirli süreli olmaktan çok asgari süreli iş sözleşmesi olarak değerlendirilmesi gerekir. Zira kanunun 9. maddesine göre “Kurumlarda çalışan yönetici, öğretmen, uzman öğretici ve usta öğreticiler ile özel öğretim kurumunu temsil eden kurucu veya kurucu temsilcisi arasında yapılacak iş sözleşmesi, en az bir takvim yılı süreli (Eğitim ve Öğretim yılı) olmak üzere yönetmelikteki esaslara göre yazılı olarak yapılmalıdır”. Buradaki en az bir takvim yılı ibaresinden açıkça bir asgari süre öngörüldüğü açıktır. Eğitim ve öğretim devam eden bir faaliyet olduğuna göre asgari süre iki yılda, üç yılda olabilir. O halde eğitim personeli ile yapılan sözleşmenin yasadan kaynaklanan asgari süreli iş sözleşmesi olduğunun kabulü gerekir.
+5580 sayılı Özel Öğretim Kanunu’ndan önce yürürlükte olan 625 sayılı kanunun 32/son maddesindeki hüküm olan “Süresi öğretim yılı içinde sona, eren sözleşmeler öğretim yılı sonuna kadar kendiliğinden yenilenmiş sayılır” hükmü 5580 sayılı kanununda yer almamıştır. Bu hüküm 5580 sayılı yasa döneminde eğitim elemanı ile yapılacak iş sözleşmesinin asgari süreli olduğunu ve ilk asgari süreli sözleşme düzenlenmesinden sonra, yeniden yapılmasının belirli süreli sayılmasını gerektirmediği gibi tekrar asgari sürenin kabul edilmediğini göstermektedir.
+Asgari süreli sözleşmeler, tarafların bildirimli fesih haklarını asgari bir süre için ortadan kaldırdıkları belirsiz süreli sözleşmelerdir. Tarafların öngördükleri asgari sürenin bitimi ile sözleşme kendiliğinden sona ermemekte, sözleşme belirsiz süreli olarak devam etmektedir. Bu özelliği nedeniyle asgari süreli sözleşmeler belirli süreli olarak kabul edilmemektedir. Belirsiz süreli olarak kabul edilmelerinin nedeni tarafların sözleşmenin sona erme zamanını belirlememiş olmalarıdır. Belirsiz süreli kabul edildikleri için asgari süreli sözleşmenin işveren tarafından sona erdirilmesi halinde işçi şartları varsa iş güvencesi hükümlerinden yararlanabilecektir(MOLLAMAHMUTOĞLU, H; İş Hukuku, 3.Bası, Ankara, 2008, s.318).
+5580 sayılı yasa kapsamındaki eğitim personeli için en az bir takvim yılı içi yazılı sözleşme imzalanmaktadır. Eğitim yılı devam ettiğinde eğitim personeli ile yasadan kaynaklanan yeni bir asgari süreli sözleşme imzalanmaktadır. Eğitim ve öğretim devam ederken, takvim yılı içinde ayrılan öğretmen yerine kalan süre için belirli süreli iş sözleşme yapılması olanağı vardır. Bu bir objektif neden kabul edilebilir. Ancak eğitim ve öğretim başına asgari süreli sözleşme yapıldıktan sonra eğitim ve öğretim devam ettiği için belirli süreli iş sözleşmesi yapılması için esaslı ve yenilenmesi içinde objektif neden olmadığı sürece eğitim personeli ile yapılan ilk sözleşmenin asgari süreli olarak kabulü gerekir.
+Somut uyuşmazlıkta; beden eğitimi öğretmeni olan davacı işçinin, davalı işyerinde 01.09.2012-30.06.2014 tarihleri arasında yenilenen 1 yıl süreli sözleşmeler ile çalıştığı sabittir. Buna göre ilk sözleşme asgari süreli olup, sonradan imzalanan sözleşme iş sözleşmesini belirli hale getirmeyecektir. Taraflar arasında iş sözleşmesi belirsiz süreli hale gelmiştir.
+Diğer taraftan ise davacı tarafından davalı işverene yaş hariç emeklilik koşullarını taşıdığına dair kurumdan aldığı 03.06.2014 tarihli yazıyı ibraz etmiştir. Davacı bunu ibraz ederken de iş sözleşmesinin bitim tarihinden itibaren iş sözleşmesini yenilemeyeceğini belirtmiştir. Davalı işveren bunun üzerine yaş hariç emeklilik koşulları taşıyan davacının iş sözleşmesini sözleşmenin yenilenmeyeceğini, iş sözleşmesinin 30.06.2014 tarihinde sonlandırıldığını belirterek, işten çıkışını vermiş ve kıdem tazminatı da ödemiştir.
+Somut bu maddi ve hukuki olgulara göre davacı belirsiz süreli iş sözleşmesi ile çalıştığından bakiye süre ücretine kazanamadığı gibi, iş sözleşmesini emeklilik koşuları ile feshini isteyen davacıdır. Bu durumda davalının süre bitimini beklemesine gerek olmadığı gibi bir zorunluluğu da bulunmamaktadır. Davacının bakiye süre ücret alacağının reddi gerekirken, kabulü hatalıdır.
+F) Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 25.04.2016 tarihinde oybirliğiyle karar verildi.
