@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3507 E. , 2016/4238 K.
+
+"İçtihat Metni"Tehdit, hakaret, mala zarar verme ve kişilerin huzur ve sükununu bozma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Konya 1. Ağır Ceza Mahkemesiyle Konya 14. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Konya 14. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 1. Ağır Ceza Mahkemesinin 10/02/2016 gün ve 2016/70 E. 2016/39 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2016 tarihinde oy birliğiyle karar verildi.
