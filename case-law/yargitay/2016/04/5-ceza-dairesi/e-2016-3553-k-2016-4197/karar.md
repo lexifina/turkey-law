@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/3553 E. , 2016/4197 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Adıyaman 3. Asliye Ceza Mahkemesiyle Adıyaman 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmalığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Adıyaman 1. Ağır Ceza Mahkemesinin itiraz üzerine verdiği 11/02/2016 tarih ve 2016/426 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adıyaman 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adıyaman 3. Asliye Ceza Mahkemesinin 29/12/2015 gün ve 2015/120 E. 2015/909 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2016 tarihinde oybirliğiyle karar verildi.
