@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3531 E. , 2016/4198 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Alanya 2. Ağır Ceza Mahkemesiyle Alanya 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamede dolandırıcılık suçunun bilişim sistemlerinin araç olarak kullanılması suretiyle işlendiğinin ileri sürülmesine göre, yerinde görülmeyen Alanya 2. Ağır Ceza Mahkemesinin 17/11/2015 gün ve 2015/261 E. 2015/229 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2016 tarihinde oybirliğiyle karar verildi.
