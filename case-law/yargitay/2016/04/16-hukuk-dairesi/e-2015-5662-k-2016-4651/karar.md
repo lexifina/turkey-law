@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/5662 E. , 2016/4651 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sonucu ... çalışma alanında bulunan 141 ada 19, 148 ada 35, 36, 46 ve 314 ada 13 parsel sayılı sırasıyla 1.939.04, 1.544.97, 2.222.22, 2.976,73 ve 1.025,85 metrekare yüzölçümündeki taşınmazlar irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle tarla vasfıyla davalı ... adına tespit ve tescil edilmiştir. Davacı vekili, çekişmeli taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğuna dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulü ile çekişmeli 141 ada 19, 148 ada 35, 36, 46 ve 314 ada 13 parsel sayılı taşınmazların davalı ... adına olan tapu kayıtlarının iptali ile davacı adına tapuya tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz eden davalıya iadesine, 25.04.2016 gününde oybirliği ile karar verildi.
