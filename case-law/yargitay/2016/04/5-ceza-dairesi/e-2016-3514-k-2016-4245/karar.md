@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3514 E. , 2016/4245 K.
+
+"İçtihat Metni"Hükümlü veya tutuklunun kaçması suçundan sanık ...'ın yapılan yargılanması sırasında; Burdur 3. Asliye Ceza Mahkemesiyle Hakkari Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hakkari Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Burdur 3. Asliye Ceza Mahkemesinin 11/02/2016 gün ve 2016/123 E. 2016/120 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2016 tarihinde oybirliğiyle karar verildi.
