@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2016/57 E. , 2016/2119 K.
+
+"İçtihat Metni"MAHKEMESİ : .Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, kasten yaralama
+
+TÜRK MİLLETİ ADINA
+
+1)a)7201 sayılı Tebligat Kanununun 11/1. maddesi uyarınca vekil ile takip edilen işlerde tebligatın vekile yapılacağına ilişkin düzenleme karşısında; katılan .ve vekilinin yokluğunda verilen 07.05.2015 tarihli hükmün, 17.06.2015 tarihinde katılan vekiline tebliğ edildiği, katılanın ise CMUK'un 310. maddesinde öngörülen 1 haftalık süreden sonra 06.11.2015 tarihinde hükmü temyiz ettiği anlaşılmakla, katılanın süresinden sonraki;
+b)Sanık .hakkında maktul . yönelik kasten öldürme suçundan meşru savunma nedeniyle sanığın TCK'nın 25/1 ve CMK'nın 223/2-d maddeleri uyarınca beraatine dair hükme yönelik olarak gerekçeye yönelmeyen ve bu nedenle sanığın hukuki yararı bulunmadığından, müdafiinin;
+Temyiz talebinin CMUK'un 317. maddesi gereğince reddine karar verilmiş, sanık müdafiinin temyizi üzerine sanık .hakkında mağdurlar .ve . yönelik kasten yaralama suçlarından kurulan mahkumiyet hükümleri ile sınırlı olarak inceleme yapılmıştır.
+2)Toplanan deliller karar yerinde incelenip, sanık . mağdurlar .,.,yönelik kasten yaralama suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, kusurluluğu etkileyen sebeplerden haksız tahrikin nitelik ve derecesi ile takdiri indirim sebebi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir nedene dayanmayan temyiz itirazının reddiyle, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 E. ve 2015/85 K. sayılı kararı ile TCK'nın 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulamalar kanuna aykırı ise de, bu hususlar yeniden yargılama yapılmasını gerektirmediğinden, CMUK'nun 322. maddesinin tanıdığı yetkiye dayanılarak hüküm fıkrasının mahsus bölümlerinde yer alan TCK'nın 53. maddesinin uygulanmasına ilişkin bölümlerin "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek TCK'nın 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, mahkumiyet hükümlerinin tebliğnamedeki düşünce gibi ONANMASINA, 25/04/2016 gününde oybirliği ile karar verildi.
