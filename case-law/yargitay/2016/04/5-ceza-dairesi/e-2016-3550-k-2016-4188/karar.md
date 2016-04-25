@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3550 E. , 2016/4188 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve banka veya kredi kartının kötüye kullanılması suçlarından sanık ...'un yapılan yargılanması sırasında; Bakırköy 3. Ağır Ceza Mahkemesiyle Bakırköy 17. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 17. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 3. Ağır Ceza Mahkemesinin 17/06/2015 gün ve 2015/216 E. 2015/211 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2016 tarihinde oybirliğiyle karar verildi.
