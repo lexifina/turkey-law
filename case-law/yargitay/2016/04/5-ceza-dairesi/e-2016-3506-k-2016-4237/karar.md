@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3506 E. , 2016/4237 K.
+
+"İçtihat Metni"Dolandırıcılık, özel belgede sahtecilik, iftira ve başkalarına ait kimlik veya kimlik bilgilerini kullanma suçlarından sanık ...'in yapılan yargılanması sırasında Kayseri 3. Ağır Ceza Mahkemesiyle Kayseri 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kayseri 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kayseri 3. Ağır Ceza Mahkemesinin 09/02/2016 gün ve 2016/53 E. 2016/37 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2016 tarihinde oy birliğiyle karar verildi.
