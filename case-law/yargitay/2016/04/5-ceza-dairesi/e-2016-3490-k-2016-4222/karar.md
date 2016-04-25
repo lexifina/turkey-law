@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3490 E. , 2016/4222 K.
+
+"İçtihat Metni"Bilişim sistemleri, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan sanık ...'un yapılan yargılanması sırasında; İstanbul Anadolu 5. Asliye Ceza Mahkemesiyle İstanbul Anadolu 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 5. Asliye Ceza Mahkemesinin 11/12/2015 gün ve 2015/631 E. 2015/697 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2016 tarihinde oybirliğiyle karar verildi.
