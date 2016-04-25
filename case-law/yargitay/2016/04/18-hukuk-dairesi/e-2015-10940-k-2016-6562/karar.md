@@ -1,0 +1,13 @@
+18. Hukuk Dairesi 2015/10940 E. , 2016/6562 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, ... İli ... İlçesi ... Köyü 2872 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+1-Dosyada mevcut ... Gıda, Tarım ve Hayvancılık İlçe Müdürlüğüne ait 2013 yılına ait veri cetvelinde, bilirkişi kurulu tarafından değerlendirilen zeytinin üretim masrafı 730 TL, 2014 yılına ait veri cetvelinde ise 585,50TL olarak bildirildiği anlaşılmaktadır. Bir yıl sonraki üretim masrafının düşmesi hayatın olağan akışına aykırı olup ayrıntılı olarak gerekçelerinin ... Gıda, Tarım ve Hayvancılık İlçe Müdürlüğünden sorularak araştırılması ve sonucuna göre karar verilmesi gerekirken eksik incelemeye dayalı bilirkişi raporuna göre karar verilmesi,
+2-Aynı kamulaştırma kapsamında kalan ve dava konusu taşınmazla aynı bölgeden gelip Dairemizce incelenen (2014/13112 E. 2015/1723K. , 2014/15113 E. 2015/1791 K. 2014/13387E. 2015/2438 K. 2014/4310 E. 2015/6321 K. 2014/18597 E.2015/7403 K.) tespit ve tescil davalarında, %30 oranında objektif değer artışı verilmesi benimsenerek bu yönü ile mahkeme kararları bozulmuş olup, dava konusu taşınmazın konumu, bilirkişi raporlarında yazılı özellikleri gözönüne alındığında, objektif değer artırıcı unsur oranının % 30 olacağı gözetilmeden %20 alınmak suretiyle kamulaştırma bedeli tespit eden bilirkişi kurulu raporuna göre karar verilmesi,
+3-Kamulaştırma Yasası'nın 4650 sayılı Yasayla değişik 10.maddesinin onbirinci fıkrasına göre kamulaştırması yapılan taşınmaz mal tahsis edildiği kamu hizmeti itibariyle sicile kaydı gerekmeyen bir niteliğe dönüşmüş ise, istek halinde mahkemece sicil kaydının terkinine karar verilir. Dava dilekçesinde dava konusu taşınmazın kamulaştırma bedelinin tespiti ile Karayolları adına tescili istendiğine göre, mahkemece sadece dava konusu taşınmazın tapu kaydının iptali ile Hazine adına tesciline karar verilmesi gerekirken, talebi aşacak şekilde dava konusu taşınmazın TMK.nun 999 ve 3402 sayılı Kadastro Kanununun 16/c maddeleri gereğince tapudan terkinine de karar verilmesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edenlerden davalı tarafa iadesine, 25.04.2016 gününde oybirliğiyle karar verildi.
