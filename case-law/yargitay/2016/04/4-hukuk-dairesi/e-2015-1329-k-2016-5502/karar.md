@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2015/1329 E. , 2016/5502 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 23/11/2007 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 30/10/2013 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazına gelince;
+Dava, orman yangını nedeni ile uğranılan maddi zararın tazmini istemine ilişkindir. Mahkemece, istemin kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı idare, davalının orman alanına yakın arazisinde yakılan ateşten çıkan kıvılcımların orman yangınına neden olduğunu ve ceza mahkemesinde yargılanarak ceza aldığını da iddia ederek, maddi tazminat isteminde bulunmuştur.
+Davalı, davanın reddi gerektiğini savunmuştur.
+Mahkemece, orman yangınından davalının sorumlu olduğu gerekçesiyle istemin kabulüne karar verilmiştir.
+Davacının davalıdan istediği tazminat miktarı, orman yangınına müdahale eden helikoptere ilişkin gideri de kapsamaktadır. İdarenin sadece dava konusu yangın nedeniyle helikopter kullanım bedeli ödeyip ödemediği ise dosya kapsamından anlaşılmamaktadır. Şu durumda mahkemece; davacı idare tarafından helikopter kiralanmasına ilişkin bir sözleşme yapılıp yapılmadığı, böyle bir sözleşme varsa; helikopter kullanım ücretinin ne şekilde belirlendiği, helikopter hiç kullanılmasa bile kira bedelinin ödenip ödenmeyeceği, bu sözleşmenin kapsadığı süre boyunca kaç orman yangını çıktığı, fiilen kullanımın kira ücretine etkisi araştırılmalıdır. Bu şekilde davacının dava konusu yangın nedeniyle helikopter kullanımından kaynaklanan gerçek bir zararı olup olmadığı, varsa bu zararın miktarı tespit edilmelidir. Anılan hususlarda araştırma yapılıp gerekirse ek bilirkişi raporu alındıktan sonra sonucuna göre karar verilmesi gerekirken; yanılgılı değerlendirme ile istemin kabulüne karar verilmesi usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte açıklanan nedenlerle davalı yararına BOZULMASINA, davalının diğer temyiz itirazlarının ilk bentte açıklanan nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 25/04/2016 gününde oybirliğiyle karar verildi.
