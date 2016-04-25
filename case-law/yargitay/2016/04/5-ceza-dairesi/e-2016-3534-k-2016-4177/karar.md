@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3534 E. , 2016/4177 K.
+
+"İçtihat Metni"Yaralama ve silahla tehdit suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Niğde 1. Asliye Ceza Mahkemesiyle Niğde Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Niğde 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Niğde Ağır Ceza Mahkemesinin 02/12/2015 gün ve 2015/351 E. 2015/470 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2016 tarihinde oybirliğiyle karar verildi.
