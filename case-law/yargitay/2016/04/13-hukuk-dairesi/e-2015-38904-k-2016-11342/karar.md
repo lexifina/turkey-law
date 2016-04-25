@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2015/38904 E. , 2016/11342 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, davalı bankadan konut kredisi kullandığını, komisyon, dosya masrafı ve erken ödeme adı altında kendisinden haksız tahsilat yapıldığını ileri sürerek, 6.506,68-TL’nin davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulü ile 4.695,12-TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2- Davacı eldeki dava ile davalı banka ile imzaladığı konut kredisi sözleşmesi nedeniyle kendisinden farklı isimler altında tahsil edilen bedellerin iadesini istemektedir. Dairemizin yerleşik içtihatlarında da vurgulandığı üzere, davalı banka tacir olup, yaptığı masrafları tüketiciden isteme hakkı bulunduğu anlaşılmakta ise de, somut uyuşmazlığın tüketici hukukundan kaynaklandığı da gözetildiğinde, bankanın ancak davaya konu kredinin verilmesi için zorunlu, makul ve belgeli dosya masraflarını tüketiciden isteyebileceğinin kabulü gerekir.
+4077 sayılı Kanunun 10/B maddesinde, “Tüketici, konut finansmanı kuruluşuna borçlandığı toplam miktarı önceden ödeyebileceği gibi aynı zamanda bir ya da birden çok ödemeyi vadesinden önce yapabilir. Faiz oranının sabit olarak belirlenmesi halinde, sözleşmede yer verilmek suretiyle, bir ya da birden fazla ödemenin vadesinden önce yapılması durumunda konut finansmanı kuruluşu tarafından tüketiciden erken ödeme ücreti talep edilebilir. Erken ödeme ücreti gerekli faiz indirimi yapılarak hesaplanan ve tüketici tarafından konut finansmanı kuruluşuna erken ödenen tutarın yüzde ikisini geçemez. Oranların değişken olarak belirlenmesi halinde tüketiciden erken ödeme ücreti talep edilemez” hükmü yer almaktadır.
+Dosyanın incelenmesinde davacı tüketicinin birden fazla ara ödeme yaptığı bu nedenle erken ödeme ücreti alındığı görülmüştür. Buna göre taraflar arasındaki kredi sözleşmesinin sabit faizli olmasına göre, davacının bir ya da birden çok ödemeyi vadesinden önce yapması halinde erken ödeme ücretinin tahsilinde hukuka aykırılık bulunmamaktadır. Hal böyle olunca, davacıdan tahsil edilen toplam 3.750,12-TL erken ödeme komisyonunun davacıya iadesine karar verilemez. Mahkemece, bu yön gözetilmeksizin eksik inceleme ve yanlış değerlendirme ile yazılı şekilde karar verilmesi usul ve yasaya aykırıdır ve bozmayı gerektirir.
+SONUÇ: Yukarıda birinici bentte açıklanan nedenlerle sair temyiz itirazların reddine, ikinci bentde açıklanan nedenlerle hükmün temyiz eden davalı yararına BOZULMASINA,peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 25/04/2016 gününde oybirliğiyle karar verildi.
