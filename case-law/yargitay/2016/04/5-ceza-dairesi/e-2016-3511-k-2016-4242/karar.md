@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3511 E. , 2016/4242 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu veya uyarıcı madde satın alma, kabul etme, bulundurma ve kullanmak suçundan sanık ...'ın yapılan yargılanması sırasında; Balıkesir 1. Ağır Ceza Mahkemesiyle Balıkesir 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Balıkesir 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Balıkesir 1. Ağır Ceza Mahkemesinin 28/01/2016 gün ve 2016/35 E. 2016/8 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2016 tarihinde oybirliğiyle karar verildi.
