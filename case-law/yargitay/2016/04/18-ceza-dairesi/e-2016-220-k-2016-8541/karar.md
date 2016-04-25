@@ -1,0 +1,15 @@
+18. Ceza Dairesi 2016/220 E. , 2016/8541 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+KARAR
+İmar kirliliğine neden olma ve mühür bozma suçlarından sanık ...'ün, 5237 sayılı Türk Ceza Kanunu'nun 184/1, 203/1, 62 ve 52/2. maddeleri gereğince 10 ay hapis ve 3.000.00 Türk lirası adli para cezaları ile cezalandırılmasına dair Kaş Asliye Ceza Mahkemesinin 14/04/2015 tarihli ve 2015/66 esas, 2015/391 sayılı kararının, Adalet Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığı'nın 02.12.2014 tarih ve 387339 sayılı istem yazısıyla dava dosyası Dairemize gönderilmekle incelendi:
+İstem yazısında “5271 sayılı Ceza Muhakemesi Kanunu'nun 195. maddesindeki istisnai durumlar dışında sanığın savunması alınmadan mahkûmiyet hükmü kurulmasının mümkün olmadığı gözetilmeden, savunma hakkı kısıtlanmak suretiyle yazılı şekilde karar verilmesinde isabet görülmemiştir.” denilmektedir.
+Hukuksal Değerlendirme:
+5271 sayılı CMK’nın 191. maddesinde duruşmaya başlanmasına ilişkin kurallar ile sanığın sorgusunun nasıl icra edileceğine ilişkin hükümlere yer verilmiş, anılan Kanunun 193/1. maddesinde ise, kanunun ayrık tuttuğu haller saklı kalmak üzere, hazır bulunmayan sanık hakkında duruşma yapılamayacağı belirtilmiştir. Kanunun ayrık tuttuğu hallere ise 5271 sayılı Kanun’un 193/2 ve 195. maddelerinde yer verilmiştir.
+CMK’nın 195. maddesindeki düzenlemeye göre, suçun yalnız veya birlikte adli para cezasını veya müsadereyi gerektirmesi halinde, sanık gelmese de duruşma yapılabilecektir, ancak maddenin uygulanabilmesi için iki koşulun bir arada bulunması gerekmektedir. Bunlardan ilki, suçun yaptırımın adli para cezası veya müsadereden ibaret bulunması, ikinci koşul ise, sanığa gönderilecek davetiyeye gelmese de duruşmanın yapılacağı ihtarının yazılmış olmasıdır.
+193. maddenin 2. fıkrasında ise, “Sanık hakkında, toplanan delillere göre mahkûmiyet dışında bir karar verilmesi gerektiği kanısına varılırsa, sorgusu yapılmamış olsa da dava yokluğunda bitirilebilir” hükmüne yer verilmiştir. Bu hükümler yüz yüze yargılama ilkesinin istisnasını oluşturmakta ise de, somut olayda uygulanma imkanı bulunmamaktadır.
+Somut olayda; imar kirliliğine neden olma ve mühür bozma suçlarından sanık ... hakkında yapılan yargılama sırasında savunma alınmadan mahkumiyet hükmü kurulmuştur.
+Bu itibarla, CMK’nın 193/1. maddesinde yazılı olup, savunma hakkı yanında yargılama yönteminin temel ilkelerinden olan “doğrudan doğruyalık, vasıtasızlık ve yüzyüzelik” ilkelerinin gerçekleştirilmesi amaçlarına da yönelik bulunan; "hazır bulunmayan sanık hakkında duruşma yapılamaz" hükmüne uyulmayarak, mahkumiyet hükmü kurulması hukuka aykırıdır.
+Sonuç ve Karar:
+Yargıtay Cumhuriyet Başsavcılığı'nın, düzenlediği tebliğnamedeki düşünce yerinde görüldüğünden,
+Kaş Asliye Ceza Mahkemesinin 14/04/2015 tarihli ve 2015/66 esas, 2015/391 sayılı kararının, CMK’nın 309. maddesi uyarınca kanun yararına BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yerine getirilmesine, 25.04.2016 tarihinde oy birliğiyle karar verildi.
