@@ -1,0 +1,6 @@
+14. Ceza Dairesi 2016/4408 E. , 2016/4173 K.
+
+"İçtihat Metni"
+
+Sanıklar ..., ... ve ... haklarında kişiyi hürriyetinden yoksun kılma suçundan yapılan yargılama sonunda; atılı suçtan mahkûmiyetlerine dair ... 2. Asliye Ceza Mahkemesinden verilen 20.10.2011 gün ve 2009/222 Esas, 2011/437 Karar sayılı hükümlerin katılan, sanık ... ile sanıklar ... ve ... müdafii tarafından temyizi üzerine, Dairemizin 07.12.2015 gün ve 2015/7074 Esas, 2015/11359 Karar sayılı ilamı ile onama yönündeki kararına karşı, Yargıtay Cumhuriyet Başsavcılığının 14.03.2016 gün ve KD – 2016/40770 sayılı itiraznamesi ile 5271 sayılı CMK'nın 308. maddesinin iki ve üçüncü fıkraları gereğince itiraz etmesi üzerine dosya Daireye gönderilmekle incelendi.
+Dairemizin 07.12.2015 gün ve 2015/7074 Esas, 2015/11359 Karar sayılı ilamı ile onama yönündeki kararı usul ve kanuna uygun bulunduğundan, yerinde görülmeyen itirazın Reddine, 6352 sayılı Kanunun 99. maddesiyle 5271 sayılı CMK'nın 308. maddesine eklenen 2 ve 3. fıkralar uyarınca itirazın Yargıtay Ceza Genel Kurulunca incelenmesi için dosyanın Yargıtay Birinci Başkanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.04.2016 tarihinde oybirliğiyle karar verildi.
