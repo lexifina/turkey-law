@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3494 E. , 2016/4226 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ün yapılan yargılanması sırasında; Ankara 12. Ağır Ceza Mahkemesiyle Ankara 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 12. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 4. Asliye Ceza Mahkemesinin 22/12/2015 gün ve 2015/1909 E. 2015/1577 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2016 tarihinde oybirliğiyle karar verildi.
