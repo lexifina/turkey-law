@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3547 E. , 2016/4166 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'nin yapılan yargılanması sırasında; İstanbul 7. Ağır Ceza Mahkemesiyle Aydın 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; İstanbul 7. Ağır Ceza Mahkemesinin yetkisizlik kararına karşı yapılan itirazın inceleme mercii olan İstanbul 8. Ağır Ceza Mahkemesince usulünce karara bağlanarak kesinleşmesi sağlanmadan, karar verilmesine yer olmadığına şeklinde karar verilerek dosyanın Yargıtay'a gönderildiği, bu haliyle henüz yetki ihtilafı oluşmadığı anlaşıldığından, gereği için incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2016 tarihinde oybirliğiyle karar verildi.
