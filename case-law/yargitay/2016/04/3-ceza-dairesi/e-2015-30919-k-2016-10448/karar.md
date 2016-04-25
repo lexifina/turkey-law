@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2015/30919 E. , 2016/10448 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Suç tarihi 26/03/2005 ile inceleme tarihi arasında lehe olan 765 sayılı TCK'nin 102/4. ve 104/2. maddelerinde öngörülen zamanaşımına dair süreler ile 5271 sayılı CMK'nin 231/8. maddesindeki zamanaşımının durduğu sürenin hesaplanması sonucu dava zamanaşımının gerçekleşmiş bulunduğunun anlaşılması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, gerçekleşen zamanaşımı nedeniyle sanık hakkında açılan kamu davasının 5271 sayılı CMK'nin 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 25/04/2016 gününde oybirliğiyle karar verildi.
