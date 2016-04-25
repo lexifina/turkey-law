@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2015/7024 E. , 2016/3616 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği, görevi kötüye kullanmak
+HÜKÜM : Sanıklar ..., ... ve ... haklarında kamu görevlisinin resmi belgede sahteciliği suçundan: Mahkumiyet Sanıklar ..., ... ve ... haklarında görevi kötüye kullanmak suçundan: Hükmün açıklanmasının geri bırakılmasına
+
+I- Sanıklar ... ve ... hakkında görevi kötüye kullanma suçundan verilen karara yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararların 5560 sayılı Yasa ile değişik 5271 sayılı CMK’nun 231/12. maddesi uyarınca temyizinin mümkün olmayıp, itiraz yasa yoluna tabi olduğu cihetle, katılan vekilinin vaki temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 317. maddesi uyarınca REDDİNE,
+II- Sanıklar ...,... ve ... hakkında kamu görevlisinin resmi belgede sahteciliği ve sanık ... hakkında ayrıca görevi kötüye kullanma suçlarından kurulan hükümlere yönelik temyiz itirazlarına gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+a- Suç tarihinde,... İcra Müdürlüğü' nde icra müdürü olarak görev yapan ... ve zabıt katibi olarak görev yapan ...ile ...' ın, sanık ...' ın hacze gitmemesine rağmen hacze gitmiş gibi farklı tarihlerde adına haciz tutanakları düzenlenmesine iştirak ederek haksız yere yol tazminatı almasına neden olmaları eylemlerinde; haciz işlemlerinin gerçekten yapıldığı, haciz tutanaklarının içeriklerine yönelik sahtecilik iddiasının da bulunmadığı, aynı dairede görev yapan sanıkların eşit oranda yol tazminatı almak için söz konusu eylemi gerçekleştirdiklerinin dolayısıyla sahtecilik ve dolandırıcılık kastıyla hareket etmediklerinin, eylemlerinin kül halinde zincirleme şekilde görevi kötüye kullanma suçunu oluşturacağı gözetilmeden, suç vasfında yanılgıya düşülerek yazılı şekilde hüküm kurulması yasaya aykırı,
+b- 5237 sayılı TCK’nun 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ..., ..., ... ve müdafiileri ile katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 25.04.2016 gününde oybirliğiyle karar verildi.
