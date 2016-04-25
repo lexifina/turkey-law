@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3501 E. , 2016/4233 K.
+
+"İçtihat Metni"Kasten yaralama ve hakaret suçlarından sanık ...'ın yapılan yargılanması sırasında; İzmir 10. Ağır Ceza Mahkemesiyle İzmir 39. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 39. Asliye Ceza Mahkemesinin 24/12/2015 gün ve 2015/533 E. 2015/898 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2016 tarihinde oybirliğiyle karar verildi.
