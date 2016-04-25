@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3515 E. , 2016/4246 K.
+
+"İçtihat Metni"Dolandırıcılık ve özel belgede sahtecilik suçlarından sanık ...'ın yapılan yargılanması sırasında; Merzifon Asliye Ceza Mahkemesiyle Çorum 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Merzifon Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorum 4. Asliye Ceza Mahkemesinin 22/07/2015 gün ve 2015/639 E. 2015/754 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2016 tarihinde oybirliğiyle karar verildi.
