@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3505 E. , 2016/4236 K.
+
+"İçtihat Metni"Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan sanık ...'nun yapılan yargılanması sırasında; Kayseri 3. Ağır Ceza Mahkemesiyle Develi Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kayseri 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Develi Asliye Ceza Mahkemesinin 30/11/2015 gün ve 2015/767 E. 2015/789 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2016 tarihinde oybirliğiyle karar verildi.
