@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3558 E. , 2016/4167 K.
+
+"İçtihat Metni"Terör örgütünün propagandasını yapmak ve halkı kin ve düşmanlığa alenen tahrik etme suçlarından sanık ...'ın yapılan yargılanması sırasında; Sakarya 2. Ağır Ceza Mahkemesiyle Mardin 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Sakarya 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mardin 2. Ağır Ceza Mahkemesinin 14/12/2015 gün ve 2015/679 E. 2015/564 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2016 tarihinde oybirliğiyle karar verildi.
