@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/3528 E. , 2016/4172 K.
+
+"İçtihat Metni"Basit yaralama ve nitelikli tehdit suçlarından sanıklar ... ve...'in yapılan yargılanmaları sırasında; Bodrum 4. Asliye Ceza Mahkemesiyle Bodrum Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Bodrum Ağır Ceza Mahkemesinin itiraz üzerine verdiği 01/02/2016 gün ve 2016/60 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bodrum Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bodrum 4. Asliye Ceza Mahkemesinin 09/10/2015 gün ve 2015/405 E. 2015/523 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2016 tarihinde oybirliğiyle karar verildi.
