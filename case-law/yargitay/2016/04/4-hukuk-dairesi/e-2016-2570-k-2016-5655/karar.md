@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2016/2570 E. , 2016/5655 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar .. ve diğerleri aleyhine 25/11/2011-29/11/2012 gününde verilen dilekçeler ile tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davalı .. yönünden asıl ve birleşen davanın yargı yolu nedeniyle reddine, diğer davalılar yönünden asıl davanın kısmen kabulüne, birleşen davanın reddine dair verilen 01/12/2015 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 26/04/2016 duruşma günü için yapılan tebligat üzerine temyiz eden davacı vekili Avukat ... ile karşı taraftan davalılardan .. ve diğerleri vekili Avukat .. geldiler, diğer davalı .. adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davalı .. ve diğerleri yararına takdir olunan ... TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının davacıya yükletilmesine, peşin alınan harcın bundan mahsubuna 26/04/2016 gününde oybirliğiyle karar verildi.
