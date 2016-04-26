@@ -1,0 +1,11 @@
+18. Hukuk Dairesi 2015/16190 E. , 2016/6660 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, ortak yere el atmanın önlenmesi ile eski hale getirme ve ecrimisil istenilmiştir. Mahkemece davanın reddine karar verilmiş, hükmün temyiz incelemesinin duruşmalı olarak yapılması davacı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan 26.04.2016 gününde temyiz eden davacı vekili Av. ... ile aleyhine temyiz olunan davalı vekili Av.... geldiler. Gelen vekillerin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+1-Dava konusu anataşınmazın ada ve parsel numaraları taraf vekillerinin bilgisine başvurularak tespit edilip sözü edilen kooperatifin üzerinde kurulduğu parsel ya da parsellerde kat mülkiyeti veya kat irtifakı kurulup kurulmadığı, bir ya da birden fazla parsel üzerinde olup olmadığı, birden fazla parsel üzerinde bulunuyorsa 5711 sayılı Yasa ile değişik Kat Mülkiyeti Yasası'nın 66 ve 67. maddeleri gereğince toplu yapıyı oluşturan imar parselleri ve ortak yerlerin tapuda birbirleriyle bağlantılarını sağlamak suretiyle irtibatlandırılıp irtibatlandırılmadığı sorularak buna ilişkin tapu kayıtlarının ve toplu yapı yönetim planı örneğinin, toplu yapı kurulmamış ise ilgili ada ve parsellere ait tapu kaydı ve yönetim planı örneklerinin tapu müdürlüğünden,
+2-Davaya konu taşınmazda kat mülkiyeti kurulmasına esas mimari proje ve bu projede sonradan değişiklik yapılan 1988 tarihli ve 1990 tarihli tadilat projeleri (onay tarihlerini ay gün yıl olarak gösterir şekilde) ile tadilat projelerinin onay tarihi olan 1988 ve 1990 tarihi itibariyle tüm kat maliklerinin ya da kat irtifakı sahiplerinin rızasına ilişkin belge ve bilgilerin belediye başkanlığı ve tapu müdürlüğünden,
+3-1988 ve 1990 tarihli tadilat projelerinin onay tarihindeki tüm bağımsız bölüm ve tapu maliklerini gösteren tapu kayıtlarının tapu müdürlüğünden,
+Getirtilerek dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 26.04.2016 gününde oybirliğiyle karar verildi.
