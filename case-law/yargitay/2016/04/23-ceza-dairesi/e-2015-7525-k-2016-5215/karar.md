@@ -1,0 +1,20 @@
+23. Ceza Dairesi 2015/7525 E. , 2016/5215 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : TCK'nın 204/1, 62, 53 maddeleri gereğince 1 yıl 8 ay hapis,
+TCK'nın 158/1-f-son, 62, 52/4, 53 maddeleri gereğince 2 yıl 6 ay hapis ve 6.666 TL adli para cezası
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın ...Ltd. Şti.'nin ortağı olduğu, şirketi temsile yetkisinin olmamasına rağmen katılan ile yaptığı ticari alışveriş neticesinde şirkete ait 20/04/2008 Antalya keşide tarih ve yerli, hamiline yazılı, 4.000 TL bedelli çeki katılana verdiği, bu suretle bankanın araç olarak kullanılması suretiyle dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediği iddia olunan somut olayda;
+1- Sanık hakkında resmi belgede sahtecilik suçundan kurulan hükme yönelik temyiz talebinin incelenmesinde;
+Sanığın yargılama aşamasında alınan beyanında tevilli ikrarda bulunması, çekteki imzanın sanığa ve şirket yetkilisine ait olmaması, sanığın suç tarihinde şirket temsilcisi olmaması sebepleri ile atılı resmi belgede sahtecilik suçunu işlediği anlaşıldığından mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+TCK'nın 53/1. maddesinde düzenlenen hak yoksunluklarıyla ilgili, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararı doğrultusunda uygulamanın infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2- Sanık hakkında nitelikli dolandırıcılık suçundan kurulan hükme yönelik temyiz talebinin incelenmesinde;
+Sanığın yargılama aşamasında alınan beyanında tevilli ikrarda bulunması, çekteki imzanın sanığa ve şirket yetkilisine ait olmaması, sanığın suç tarihinde şirket temsilcisi olmaması sebepleri ile atılı nitelikli dolandırıcılık suçunu işlediği anlaşıldığından mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+TCK'nın 53/1. maddesinde düzenlenen hak yoksunluklarıyla ilgili, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararı doğrultusunda uygulamanın infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine,
+Ancak ;
+5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f), (j) ve (k) bentlerinde belirtilen nitelikli hallerde suçtan elde edilen haksız menfaati belli ise; TCK'nın 52. madde hükmü de gözetilmek sureti ile haksız menfaatin iki katından az olmayacak şekilde temel adli para cezası aynı Kanun'un 61. maddesi uyarınca gün olarak belirlenerek artırım ve indirimler gün üzerinden yapıldıktan sonra, ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı 52/2. madde hükmü gereğince 20-100 TL arasında takdir edilecek miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerekirken doğrudan elde edilen haksız menfaatin iki katı esas alınmak suretiyle fazla ceza tayini,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından “120 gün”, “2.400 TL”, “8.000 TL” ve “6.666 TL” ibarelerinin çıkartılması yerine “400 gün”, “333 gün” ve “6.660 TL” terimlerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 26/04/2016 tarihinde oybirliği ile karar verildi.
