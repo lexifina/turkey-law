@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/801 E. , 2016/4703 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kullanım kadastrosu sırasında ... çalışma alanında bulunan 146 ada 11 ve 17 parsel sayılı sırasıyla 8.479,77 ve 2.449,87 metrekare yüzölçümündeki taşınmazlar, ayrı ayrı kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ..., ... ve ...'ın fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla adına tespit edilmiştir. Davacı ..., taşınmazın kendi fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazların tarla vasfıyla adına tapuya tesciline, tapu kaydının beyanlar hanesine, taşınmazların 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ...'ın fiili kullanımında bulunduğu şerhinin yazılmasına karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, harçtan muaf olduğundan harç alınmasına yer olmadığına, 26.04.2016 gününde oybirliği ile karar verildi.
