@@ -1,0 +1,12 @@
+23. Ceza Dairesi 2015/14959 E. , 2016/5256 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit, hakaret, mala zarar verme
+HÜKÜM : Tehdit suçundan; TCK'nın 106/1-1, 43/2, 62, 53, 58 maddeleri uyarınca 6 ay 7 gün hapis cezası, hakaret suçundan; TCK'nın 125/1-4, 43/2, 62/1, 53, 58 maddeleri uyarınca 3 ay 19 gün hapis cezası, mala zarar verme suçundan; TCK'nın 151/1, 62/1, 53, 58 maddeleri uyarınca 3 ay 10 gün hapis cezası
+
+Dosya incelenerek gereği düşünüldü:
+Katılan ...'nin sahibi, katılan ...'in ise çalışanı olduğu işyerine gelen sanığın içki istediği, kendisini daha önceden tanıyan katılan ...'nın sanıktan dışarı çıkmasını istemesi üzerine sanığın “ben gidiyorum bir saat sonra gelip sizi vuracağım” diyerek katılanları tehdit ederek ayrıldığı, bir süre sonra geri dönen sanığın sinkaflı sözlerle katılanlara hakaret ettiği ve katılan ...'ı “senin ayağına sıkarım, seni esir alırım, seni öldürürüm” diyerek tehdit ettiği, işyerinin camını ve fiyat tabelasını kırdığı anlaşıldığından mala zarar verme, tehdit ve hakaret suçlarının oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine,
+Ancak ;
+TCK'nın 53/1. maddesinde düzenlenen hak yoksunluklarının Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararı doğrultusunda uygulanmasının infaz aşamasında gözetilmesi mümkün görülmekle beraber, maddenin (b) fıkrasında yer alan "ve diğer siyasi hakları kullanmaktan" şeklindeki ibarenin Anayasa Mahkemesi tarafından iptal edilmesi nedeniyle bu husus,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, TCK'nın 53/1. maddesinin (b) bendinin uygulanmasına ilişkin kısımdaki "ve diğer siyasi hakları kullanmaktan" ibaresinin tamamen çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 26/04/2016 tarihinde oybirliği ile karar verildi.
