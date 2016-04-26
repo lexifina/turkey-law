@@ -1,0 +1,15 @@
+17. Ceza Dairesi 2015/13423 E. , 2016/6093 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+I-Sanık hakkında mala zarar verme suçundan kurulan hükmün temyiz incelemesinde;
+Hükmolunan cezanın miktar ve türüne göre; 21/07/2004 tarihinde yürürlüğe giren 5219 sayılı Kanun'un 3-B maddesiyle değişik 1412 sayılı CMUK'nun 305/1. maddesi gereğince hüküm tarihine göre temyizi olanaklı olmadığından sanık ... ve müdafiinin temyiz isteğinin 5320 sayılı Yasanın 8/1.maddesi yollamasıyla 1412 sayılı CMUK'nun 317. maddesi gereğince tebliğnameye uygun olarak REDDİNE,
+II-Sanık hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesine gelince,
+Müştekinin yargılama aşamasında dinlenmesinde, suçtan doğan zararının sanık tarafından giderilmediği yolunda beyanda bulunması üzerine, mahkemece, zararın giderilmemesi gerekçe kılınarak, sanık hakkında CMK'nın 231. maddesinin uygulanmaması yönünde değerlendirme yapıldığının anlaşılması karşısında, bu yönde bozma talep eden tebliğnamedeki düşünceye iştirak edilmemiştir.
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; atılı suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+Atılı hırsızlık suçundan neticeten hükmedilen 1 yıl 11 ay 10 gün hapis cezasının 5237 sayılı TCK'nın 51. maddesi uyarınca ertelenmesine karar verildiği, aynı Yasa'nın 53/4. maddesi gereğince "kısa süreli hapis cezası ertelenmiş olan kişiler hakkında aynı maddenin 1. fıkra hükmünün uygulanamayacağı" öngörüldüğünden, bu haliyle uzun süreli hapis cezası ertelenenler hakkında, TCK 53/1-c maddesinde yazılı bulunan haklar dışında kalan diğer haklardan yoksun kılınma kararı verilmesi gerektiğinin gözetilmemesi ile ayrıca T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... ve müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hüküm fıkrasından çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle “c” bendi dışında uygulanmasına" ibarelerinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 26.4.2016 tarihinde oybirliğiyle karar verildi.
