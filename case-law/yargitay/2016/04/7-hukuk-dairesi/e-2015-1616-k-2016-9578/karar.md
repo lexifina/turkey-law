@@ -1,0 +1,14 @@
+7. Hukuk Dairesi 2015/1616 E. , 2016/9578 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalılar vekilleri tarafından istenilmekle, temyiz isteklerinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1- Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle temyiz edenin sıfatına göre, davalıların aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine,
+2-Davacı, davalı işyerinde çalışırken iş akdini evlenip ....'e yerleşmesi nedeniyle haklı olarak feshettiğinden bahisle kıdem tazminatı, fazla çalışma ve ulusal bayram genel tatil alacaklarının hüküm altına alınmasını talep etmiştir.
+Davalı, davacının kıdem tazminatının ödendiğini ve evlilik nedeniyle haklı feshe ilişkin şartaların yerine getirilmediğini, hiçbir alacağı olmadığını savunarak, davanın reddini istemiştir.
+Davalı ... ise, taşeronda çalıştığını ve sorumluluklarının bulunmadığını savmuştur.
+Mahkemece, davacının, davalı Belediyeye bağlı değişen taşeron firmalarda aralıksız olarak çalıştığı, İş Kanunundan, iş sözleşmesinden veya alt işverenin taraf olduğu toplu iş sözleşmesinden doğan yükümlülüklerinden alt işveren ile birlikte sorumlu olmakla 4857 sayılı İş Kanununun 6. maddesindeki işyeri devri hükümlerine göre son işveren işçiye karşı işyerinde geçen tüm çalışma dönemlerindeki haklarının tamamından sorumlu olduğu, davacının nüfus kaydının incelenmesinde 18/03/2013 tarihinde evlendiği, tanık beyanları da nazara alındığında davacının iş akdini evlilik sebebiyle haklı nedenle feshedildiği ve talep edilen kıdem tazminatı dışındaki alacaklara hak kazanmadığı gerekçesi ile davanın kısmen kabulüne karar verilmiştir.
+Somut olayda, davacı dava dilekçesinde talep ettiği kıdem tazminatına dava tarihinden itibaren en yüksek banka mevduat faizi talep etmiş olup talep gözetilerek kıdem tazminatına dava dilekçesi ile talep edilip hüküm altına alınan bölümüne dava tarihinden itibaren en yüksek banka mevduat faizi yürütülmesi gerekirken fesih tarihinden itibaren faiz yürütülmesi hatalı olup bozma nedenidir.
+Ne var ki; bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenle, temyiz olunan kararın hüküm fıkrasının 1-a bendinin silinerek yerine, "a- 6.368,71 TL brüt kıdem tazminatının 500,00 TL'lık bölümünün 29/08/2013 dava tarihinden, 5.863,7 TL 'lık bölümünün 06/05/2013 fesih tarihinden itibaren en yüksek banka mevduat faizi ile birlikte davalılardan müteselsilen alınarak davacıya verilmesine," rakam ve sözcüklerinin yazılmasına hükmün düzeltilmiş bu şekliyle ONANMASINA, peşin alınan temyiz harçlarını istek halinde davalılara iadesine, 27/04/2016 tarihinde oybirliğiyle karar verildi.
