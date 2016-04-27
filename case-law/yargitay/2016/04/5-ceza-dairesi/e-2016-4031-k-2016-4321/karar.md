@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4031 E. , 2016/4321 K.
+
+"İçtihat Metni"Hırsızlık, banka veya kredi kartının kötüye kullanılması suretiyle yarar sağlama suçlarından sanık ...'in yapılan yargılanması sırasında; İstanbul Anadolu 19. Asliye Ceza Mahkemesiyle İzmir 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 19. Asliye Ceza Mahkemesinin 29/01/2016 gün ve 2016/52 E. 2016/28 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/04/2016 tarihinde oybirliğiyle karar verildi.
