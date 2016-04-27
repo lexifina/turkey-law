@@ -1,0 +1,14 @@
+23. Ceza Dairesi 2015/15121 E. , 2016/5331 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret, görevi yaptırmamak için direnme, mala zarar verme
+HÜKÜM : 1) Tüm sanıklar hakkında ayrı ayrı,
+a) TCK'nın 125/3-a, 4, 43, 53. maddeleri gereğince 1 yıl 5 ay 15 gün hapis, hak yoksunluğu,
+b) TCK'nın 265/1, 3, 53. maddeleri gereğince 8 ay hapis, hak yoksunluğu,
+2) Sanık ... hakkında ilaveten, TCK'nın 151/1, 53. maddeleri gereğince 4 ay hapis, hak yoksunluğu
+
+Dosya incelenerek gereği düşünüldü:
+Sanıkların önleyici kolluk görevi bağlamında devriye halinde olan polis memurları katılanlar ... ile ...’ün, aldıkları alkolün etkisi ile kavga eden ve kendilerini görmeleri üzerine kavgayı sonlandıran sanıklara kimlik sordukları, kimliklerini vermek istemediklerini söylemeleri üzerine sanıkları polis merkezine götürmek zorunda olduklarını söyledikleri, bunun üzerine sanıklardan ...’ın katılanlara hitaben "adi herifler, şerefsizler, bizleri götüremezsiniz, esnafız, tanıdıklarımız var, sizinle görüşeceğiz, iş görecek adamlarımız var, v.s.” diye tehdit ve hakaret ettiği, katılanların takviye ekip istemesi üzerine katılan ...’i iteklemeye başladığı, akabinde diğer sanıkların da polis memurlarına saldırarak yumruk vurmaya kalkıştıkları, biber gazı sıkılarak ve gelen takviye ekiplerin yardımı ile etkisiz hale getirilen sanıkların, polis merkezine götürülmek için polis aracına bindirilirken ve araç içinde polis memurlarına sanıkların hepsinin “şerefsizler, adi herifler, yapacağımızı biliyoruz, sizi tanıyoruz, görüşeceğiz, v.s.” diyerek tehdit ve hakaretlerini sürdürdükleri, götürüldükleri Bahçelievler Polis merkezinde de taşkın hareketlerini devam ettirdikleri, bu bağlamda sanık ...’nin oturması istenen sandalyeye tekme atarak kırdığı anlaşıldığından direnme hakaret ve mala zarar verme suçlarının oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Sanık ...'ın mala zarar verme eylemi kamu malına karşı olması nedeniyle TCK'nın 152/1-a maddesine uyduğu halde yazılı şekilde karar verilmesi ile sanıkların görevliye direnme suçunu birden fazla polis memuruna karşı işlemelerine karşın, TCK'nın 43/2. maddesindeki zincirleme suç hükmü uyarınca cezalarında artırım yapılmamış olması, karşı temyiz bulunmadığından bozma nedenleri yapılmamıştır.
+TCK'nın 53/1. maddesinde düzenlenen hak yoksunluklarının, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararı doğrultusunda uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 27/04/2016 tarihinde oybirliği ile karar verildi.
