@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4010 E. , 2016/4317 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; Çanakkale 2. Ağır Ceza Mahkemesiyle Bandırma Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çanakkale 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bandırma Ağır Ceza Mahkemesinin 23/12/2015 gün ve 2015/458 E. 2015/387 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/04/2016 tarihinde oybirliğiyle karar verildi.
