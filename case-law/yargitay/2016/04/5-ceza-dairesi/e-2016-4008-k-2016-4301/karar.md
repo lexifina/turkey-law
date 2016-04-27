@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4008 E. , 2016/4301 K.
+
+"İçtihat Metni" Banka veya kredi kartının kötüye kullanılması suretiyle yarar sağlama suçundan sanık ...'ın yapılan yargılanması sırasında; İstanbul Anadolu 3. Ağır Ceza Mahkemesiyle İstanbul Anadolu 34. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 34. Asliye Ceza Mahkemesinin 21/12/2015 gün ve 2015/621 E. 2015/852 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/04/2016 tarihinde oybirliğiyle karar verildi.
