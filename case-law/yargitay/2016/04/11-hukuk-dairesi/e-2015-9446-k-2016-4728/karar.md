@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2015/9446 E. , 2016/4728 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ....... ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 14/04/2015
+NUMARASI : 2014/299-2015/242
+
+Taraflar arasında görülen davada......Asliye Ticaret Mahkemesi’nce verilen 14/04/2015 tarih ve 2014/299-2015/242 sayılı kararın Yargıtayca incelenmesi davalı ....... A.Ş, fer'i müdahil ...... ve fer'i müdahil ......... vekilleri tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ........ tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin ..... A.Ş. ....... Şubesi'nde hesap açtırdığını, banka görevlilerince tüm hesapların ...... hesaplara yönlendirildiğini, bu şekilde ..... hesapta gözüken paraların ......A.Ş'nin mevduat hesaplarında toplanarak buradan Balkaner grubuna aktarıldığını ileri sürerek, 5.827,56 TL'nin 07.12.1999 tarihinden itibaren avans faiziyle tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalı bankanın sorumlu olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Kararı, davalı ..... A.Ş, fer'i müdahil........ ve fer'i müdahil ....... vekilleri temyiz etmişlerdir.
+1-Dava, ......... hesaba yatırılan paranın istirdadı istemine ilişkindir. Dava tarihi olan 15.09.2014 tarihinde yürürlükte bulunan 6502 sayılı Tüketicinin Korunması Hakkında Kanun'un 3/1-k maddesinde tüketicinin; “ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi” ifade edeceği, 3/1-l maddesinde ise tüketici işleminin; “mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi” ifade edeceği düzenlenmiş, aynı kanunun 73/1 maddesinde de; tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğabilecek uyuşmazlıklara ilişkin davalara bakmaya tüketici mahkemelerinin görevli olduğu hüküm altına alınmıştır. Buna göre, mahkemece, tüketici konumundaki davacı tarafından açılan işbu davada tüketici mahkemesinin görevli olduğu gerekçesiyle görevsizlik kararı verilmesi gerekirken, yazılı şekilde davanın esası hakkında kararı verilmesi doğru olmamış, kararın bozulması gerekmiştir.
+2-Bozma sebep ve şekline göre, davalı ........ A.Ş, fer'i müdahil .... ve fer'i müdahil ..... vekillerinin temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle kararın resen BOZULMASINA, (2) nolu bentte açıklanan nedenlerle davalı ......A.Ş, fer'i müdahil ...... ve fer'i müdahil ........ vekillerinin temyiz itirazlarının incelenmesine yer olmadığına, ödediği temyiz peşin harcın isteği halinde temyiz eden davalıya iadesine, 27/04/2016 tarihinde oybirliğiyle karar verildi.
