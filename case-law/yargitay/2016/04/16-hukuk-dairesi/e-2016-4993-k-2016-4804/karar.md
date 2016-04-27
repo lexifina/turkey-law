@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/4993 E. , 2016/4804 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kullanım kadastrosu sırasında ... çalışma alanında bulunan 125 ada 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95 parsel sayılı, yüzölçümleri tutanaklarında yazılı taşınmazlar kadastro tutanaklarının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 125 ada 85, 90 ve 95 parseller ... 86, 89 parseller ..., 87, 91, 94 parseller ... 88, 92 ve 93 parseller ...'nin fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla ... adına tespit edilmiştir. Davacılar ... ve müşterekleri taşınmazın müşterek muristen intikal ettiği ve tüm mirasçıların hak sahibi olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın hak düşürücü süre nedeni ile reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve davacılar şerh sahiplerinden satın alma iddiasında da bulunmadığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacılardan alınmasına, 27.04.2016 gününde oybirliği ile karar verildi.
