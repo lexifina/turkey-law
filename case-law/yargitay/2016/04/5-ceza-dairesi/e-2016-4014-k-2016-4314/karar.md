@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4014 E. , 2016/4314 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanık ...'in yapılan yargılanması sırasında; İstanbul 18. Ağır Ceza Mahkemesiyle İstanbul 36. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 18. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 36. Asliye Ceza Mahkemesinin 01/12/2015 gün ve 2015/583 E. 2015/508 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/04/2016 tarihinde oybirliğiyle karar verildi.
