@@ -1,0 +1,13 @@
+9. Hukuk Dairesi 2016/12456 E. , 2016/10531 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İŞ MAHKEMESİ
+DAVALILAR :1-...
+2- ADINA AVUKAT ...
+3-... 4-... 5-... 6-... 7-... 8-... 9-... 10-... 11-... 12-... ADLARINA AVUKAT ... 13-...
+DAHİLİ
+DAVALILAR :1-... 2-... 3-... 4-... 5-... 6-... 7-... ADLARINA AVUKAT ...
+
+Y A R G I T A Y K A R A R I
+
+Davalılar ve ... avukatının vekaletnamesinde özel yetkisi bulunduğu ve feragat etmesi nedeniyle davalılar ve ...’nın temyiz talebinin REDDİNE, 27.04.2016 gününde oybirliği ile karar verildi.
