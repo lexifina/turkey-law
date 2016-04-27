@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3936 E. , 2016/4279 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında;.... Ağır Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve .... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen.... Ağır Ceza Mahkemesinin 22/12/2015 gün ve 2015/140 E. 2015/423 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/04/2016 tarihinde oybirliğiyle karar verildi.
