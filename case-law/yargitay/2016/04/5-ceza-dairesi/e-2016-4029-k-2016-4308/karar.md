@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4029 E. , 2016/4308 K.
+
+"İçtihat Metni"Sıvı veya gaz enerjinin nakline ait tesislerde hırsızlık ve mala zarar verme suçlarından sanıklar ... ve ...'in yapılan yargılanması sırasında; Diyarbakır 3. Ağır Ceza Mahkemesiyle Eğil Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Eğil Asliye Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Diyarbakır 3. Ağır Ceza Mahkemesinin 12/11/2015 gün ve 2015/102 E. 2015/296 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/04/2016 tarihinde oybirliğiyle karar verildi.
