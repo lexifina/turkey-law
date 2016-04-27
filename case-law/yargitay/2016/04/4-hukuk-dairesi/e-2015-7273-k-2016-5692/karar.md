@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2015/7273 E. , 2016/5692 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 25/06/2014 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 12/02/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeni ile manevi tazminat istemine ilişkindir. Mahkemece, istemin kısmen kabulüne karar verilmiş; hüküm, davacı ve davalı tarafından temyiz edilmiştir.
+Davacı, davalının arsa maliki olduğu sitede kapıcılık yaptığını, daire sahiplerinin satılık veya kiralık daireleri gelen müşterilere göstermesi için kendisine anahtar verdiklerini, davalının ise olay tarihinde kendisini tehdit ettiğini, ayrıca hakkında şikayetçi olduğunu belirterek, davalının tehdit ve haksız şikayet eylemi nedeni ile uğradığı manevi zararın giderilmesi isteminde bulunmuştur.
+Davalı davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkemece, davalının tehdit eylemi nedeni ile istemin kısmen kabulüne karar verilmiştir.
+6100 sayılı HMK 297. maddesi uyarınca hükmün “Tarafların iddia ve savunmalarının özetini, anlaştıkları ve anlaşamadıkları hususları, çekişmeli vakıalar hakkında toplanan delilleri, delillerin tartışılması ve değerlendirilmesini, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebepleri” göstermesi gerekir.
+Dava dilekçesinde, davacı davalının tehdit ve haksız şikayete ilişkin eylemleri nedeni ile ayrı ayrı tazminat isteminde bulunmuş, mahkemece davalının tehdit eylemi nedeniyle davacı lehine manevi tazminata hükmedilmiş ise de haksız şikayet nedeniyle istenilen manevi tazminat istemi yönünden olumu yada olumsuz bir karar verilmemiştir. Şu durumda, iki ayrı sebebe dayanılarak manevi tazminat isteminde bulunulmuş olmasına rağmen haksız şikayete ilişkin talep değerlendirilmeden yukarıda anılan yasal düzenlemeye aykırı olarak karar verilmiş olması nedeni ile kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle davacı yararına BOZULMASINA, bozma nedenine göre davalının temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve davacıdan peşin alınan harcın istek halinde geri verilmesine 27/04/2016 gününde oybirliğiyle karar verildi.
