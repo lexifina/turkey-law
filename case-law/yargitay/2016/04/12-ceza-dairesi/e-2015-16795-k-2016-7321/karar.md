@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/16795 E. , 2016/7321 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanun gereğince tazminat
+Hüküm : 190,96 TL maddi ve 630 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacı vekilinin 17.01.2007 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek 466 sayılı Kanun gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağını oluşturan Van Devlet Güvenlik Mahkemesinin, 2001/20 Esas - 2001/100 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) terör örgütüne yardım ve yataklık etme suçundan tutuklu kaldığı ve yapılan yargılama sonunda beraatine hükmedildiği, hükmün temyiz edilmeksizin 09.03.2001 tarihinde kesinleştiği, tazminat davasının 17.01.2007 tarihinde işlem tarihi itibariyle yürürlükte bulunan 466 sayılı Kanun gereğince öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, dava için kanunda öngörülen yasal şartların oluştuğu anlaşılmış, davacı yararına karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13/3. maddesi uyarınca 3.000 TL maktu vekalet ücreti hükmedilmesinde bir isabetsizlik bulunmadığının anlaşılması karşısında, tebliğnamede yer alan görüşe iştirak edilmemiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin ve davalı vekilinin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 27.04.2016 tarihinde oy birliğiyle karar verildi.
