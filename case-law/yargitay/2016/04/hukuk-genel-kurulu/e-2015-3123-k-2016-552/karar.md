@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2015/3123 E. , 2016/552 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki “kadastro tespitine itiraz” davasından dolayı verilen kararın bozulması üzerine direnme yoluyla; Marmaris Kadastro Mahkemesinden verilen 04.10.2013 gün ve 2013/77 E., 2013/81 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 04.03.2015 gün ve 2014/16-1229 E., 2015/889 K. sayılı ilamın, karar düzeltilmesi yoluyla incelenmesi davalı vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen ilam ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Temyiz ilamında yer alan açıklamalara göre 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanun’un 442/3. ve 4421 sayılı Kanun’un 4/b-1 maddeleri gereğince takdiren 261 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine; Harçlar Kanunu uyarınca eksik yatırılan 3,20 TL ilam harcının karar düzeltme talep edenden alınmasına , 27.04.2016 gününde oybirliğiyle karar verildi.
