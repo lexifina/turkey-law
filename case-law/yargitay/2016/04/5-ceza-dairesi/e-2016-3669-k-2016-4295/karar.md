@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3669 E. , 2016/4295 K.
+
+"İçtihat Metni"Güveni kötüye kullanma, özel belgede sahtecilik, nitelikli dolandırıcılık ve 6362 sayılı Sermaya Piyasası Yasasına muhalefet suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında;.... Ağır Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 09/02/2016 gün ve 2015/425 E. 2016/25 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/04/2016 tarihinde oybirliğiyle karar verildi.
