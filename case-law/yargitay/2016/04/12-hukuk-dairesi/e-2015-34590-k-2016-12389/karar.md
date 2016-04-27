@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2015/34590 E. , 2016/12389 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İİK.nun 170/3.maddesine göre tetkik mercii aynı Kanunun 68/a maddesine göre yapacağı inceleme sonunda inkar edilen imzanın borçluya ait olmadığı kanaatine varırsa itirazın kabulü ile birlikte takibin durdurulmasına ve 4.fıkra uyarınca şartların oluşması halinde borçlu yararına tazminata ve para cezasına karar verir.
+Somut olayda, mahkemece hükme esas alınan ... Kurumu Başkanlığı'nca düzenlenen 30.09.2014 tarihli raporda, itiraza konu olan imzanın borçlunun eli ürünü olup olmadığının tespit edilemediğinin belirtildiği ve imzanın aidiyeti konusunda kesin bir görüş bildiriminde bulunulmadığı görülmüştür.
+Bu durumda itiraza konu imzanın borçlunun eli ürünü olup olmadığı kesin olarak tespit edilemediği halde alacaklı aleyhine tazminata hükmedilmesi isabetsiz olup hükmün bu nedenle bozulması gerekir ise de anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... İcra Hukuk Mahkemesi'nin 06.11.2014 tarih ve 2013/166 E.-2014/131 K. sayılı kararının hüküm fıkrasının 2.bendinde yer alan tazminata ilişkin “davalı tarafa asıl alacak üzerinden %20 kötüniyet tazminatına hükmedilmesine” sözcüklerinin silinerek karar metninden çıkartılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 27/04/2016 gününde oybirliğiyle karar verildi.
