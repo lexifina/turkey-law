@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2016/4314 E. , 2016/3518 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı alacak davasına dair karar, davacılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya daha önce Dairemizin 12.11.2015 tarihli geri çevirme kararı ile, hükmün ve davacı vekilinin temyiz dilekçesinin davalılardan ...’ne usulüne uygun bir şekilde tebliği için mahalline geri çevrilmiş ise de geri çevirme kararının gerekleri yerine getirilmemiştir. Diyarbakır Ticaret Sicili Müdürlüğünün 19.01.2016 tarihli yazısında adı geçen davalı şirketin 08.10.2014 tarihinde ticaret sicilinden resen kaydının silindiği belirtilmektedir. Bu durumda davalı şirketin hükümden sonra ticaret sicilinden terkin edildiği sabit olup, temyiz incelemesinin yapılabilmesi için davanın taraflarına hüküm tebliği gerektiğinden davacılar vekiline davalı ... ....’nin ihyası için süre verilerek ihya gerçekleştirildiği takdirde davalı ticaret şirketine hükmün ve davacı vekilinin temyiz başvuru dilekçesinin usulüne uygun olarak tebliği ile yasal süresi de beklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE 28.04.2016 tarihinde oybirliğiyle karar verildi.
