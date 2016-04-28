@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3589 E. , 2016/4385 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında; Adana 11. Asliye Ceza Mahkemesiyle Büyükçekmece 10. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanık üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Büyükçekmece 10. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 11. Asliye Ceza Mahkemesinin 02/10/2015 gün ve 2015/315 E. 2015/522 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/04/2016 tarihinde oybirliğiyle karar verildi.
