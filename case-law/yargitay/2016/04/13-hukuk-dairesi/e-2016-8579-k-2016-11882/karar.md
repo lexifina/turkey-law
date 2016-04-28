@@ -1,0 +1,9 @@
+13. Hukuk Dairesi 2016/8579 E. , 2016/11882 K.
+
+"İçtihat Metni"
+
+... vekili avukat ... ile 1-... Özel Güv. Ltd. Şti. Vekili avukat ... 2-.... Kon. A.Ş vekili avukat ... 3-... Topl. Konut Ltd. Şti. vekili avukat ... aralarındaki dava hakkında İstanbul 4. Tüketici Mahkemesinden verilen 11.09.2014 tarih ve 2013/1272 2014/1374 sayılı hükmün Dairenin 01.02.2016 tarih ve 2014/47902 2016/2314 sayılı ilamiyle onanmasına karar verilmişti. Süresi içinde davalı... Kon. Ltd. Şti. avukatı tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+KARAR
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK nun 440/III-1 maddesindeki karar düzeltme ile ilgili parasal sınır 6.000.000.000 TL’ye 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2016 tarihinden itibaren 13.390,00 TL.ye çıkarılmıştır. Anılan yasalarda derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyiz incelemesi sonucunda Yargıtay daireleri tarafından verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Bu durumda 1.1.2016 tarihinden sonra verilen ve 13.390,00 TL den az olan hükümlerin onanması veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. Karar düzeltme isteği dairemizin 01.02.2016 günlü kararına ilişkin olduğuna göre davalı Kuzu Ltd. Şti. tarafın 4,456,00 TL asıl alacağa yönelik karar düzeltme dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle karar düzeltme dilekçesinin REDDİNE, peşin alınan harcın istek halinde iadesine, 28.04.2016 gününde oybirliğiyle karar verildi.
