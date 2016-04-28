@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/8939 E. , 2016/12580 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1- İhalenin gerçekleştirildiği Kaş İcra Müdürlüğü'nün 2012/149 Talimat sayılı dosyasının tamamının aslının temin edilerek;
+2- Dairemizin 2015/27099 Esas, 2015/24069 Karar sayılı 12.10.2015 tarihli ilamı ile; “Uyuşmazlık konusu ihaleye ilişkin satış kararı tarihinin 05.01.2013’den sonra olduğu anlaşıldığından; satış kararı tarihi itibariyle yürürlükte bulunan 6352 Sayılı Yasa ile değişik İİK'nun 114. maddesinin 3. fıkrasının son cümlesi gereğince satış ilanının elektronik ortamda yapılıp yapılmadığının, yapılmış ise buna ilişkin kayıtların (E-SATIŞ PORTAL İHALE YAYIN BİLGİSİ RAPORUNUN ONAYLI ÖRNEĞİNİN) ve ayrıca ihaleye elektronik ortamda katılım olmuş ise Yargıtay incelemesine esas teşkil edecek şekilde bununla ilgili tutanak, belge ve onaylı uyap çıktılarının (icra müdürlüğünün imza ve mührünü taşıyan birer örneğinin) satışı yapan icra müdürlüğünden temin edilerek (imza ve mührü ihtiva etmeyen belgelerin Yargıtay denetimi sırasında incelemeye esas teşkil etmeyeceği gözönünde tutularak) birlikte gönderilmesi için dosyanın mahalline geri çevrilmesine” karar verilmiş ise de ;
+a) Mahkemece gönderilen ve elektronik ortamda teklif verilmediğini gösteren uyap çıktılarının onaysız ve mühürsüz olduğu,
+b) E-SATIŞ PORTAL İHALE YAYIN BİLGİSİ RAPORUNUN ONAYLI ÖRNEĞİNİN ise gönderilmemiş olduğu görüldüğünden:
+İşin sürüncemede kalmaması bakımından sorumluluk doğurabilecek ve gecikmeye sebebiyet verecek davranışlardan kaçınılarak önceki geri çevirme kararında istenilen bu belgelerle birlikte gönderilmesi için dosyanın yeniden ve 3. kez mahalline GERİ ÇEVRİLMESİNE, 28/04/2016 gününde oybirliğiyle karar verildi.
