@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2016/2984 E. , 2016/7714 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki ihtiyati haciz kararına itiraz talebinin duruşmalı olarak yapılan incelemesi sonunda ilamda yazılı nedenlerden dolayı itirazın reddine yönelik olarak verilen kararın süresi içinde ihtiyati haciz isteyen vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Mahkemece, ..... Asliye Ticaret Mahkemesi'nin 17.04.2015 tarihli ve 2014/1489 E.-2015/392 K.sayılı ilamına dayalı olarak 39.794,75 TL alacak üzerinden ihtiyati haciz kararı verilmiştir.
+İtiraz eden vekili, müvekkilinin yerleşim yeri ..... Asliye Ticaret Mahkemelerinin yetkili olduğunu, talep dayanağı menfi tespit davasına ilişkin mahkeme ilamının kesinleşmediğini, kesinleşmemiş menfi tespit davası ve menfi tespitten istirdata dönüşen mahkeme ilamları için yerleşik Yargıtay içtihatlarına göre ihtiyati haciz kararı alınamayacağını, menfi tespit davasında verilen kararın kesinleşmeden icra takibine dahi konulamayacağını, İİK'nın 257. maddesindeki koşulların oluşmadığını, müvekkili hakkında mal kaçırma şüphesinin bulunmadığını ileri sürerek, ihtiyati haciz kararının kaldırılmasını istemiştir.
+Talep eden vekili, talep konusu mahkeme ilamının İİK'nın 72/7. maddesi hükmü uyarınca ödeme sonucunda takip sonrası açılmış bir istirdat davası olduğunu, bu durumda ilamın alacak hükmünde olduğunu ileri sürerek, itirazın reddine karar verilmesini istemiştir.
+Mahkemece duruşmalı olarak yapılan inceleme sonunda;ilama dayanan alacaklar bakımından İİK'nın 34. maddesi uyarınca her mahkemeden ihtiyati haciz isteminde bulunulabileceği, ihtiyati hacze konu ilamın ödeme ile sonuçlanan takip nedeniyle istirdat davasına ilişkin olduğu, istirdat davasında verilen ilamın kesinleşmeden icraya konulabilecek ilamlardan olduğu gerekçesiyle itirazın reddine karar verilmiş, karar ihtiyati hacze itiraz eden vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, ihtiyati hacze itiraz eden vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 28/04/2016 gününde oybirliğiyle karar verildi.
