@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3591 E. , 2016/4364 K.
+
+"İçtihat Metni"Yaralama, kişiyi hürriyetinden yoksun kılma, tehdit ve konut dokunulmazlığını ihlal etme suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Bozova Asliye Ceza Mahkemesiyle Şanlıurfa 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve fiilin kasten öldürmeye teşebbüs suçunu oluşturma ihtimaline göre, yerinde görülmeyen Şanlıurfa 1. Ağır Ceza Mahkemesinin 29/01/2016 gün ve 2016/23 E. 2016/30 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/04/2016 tarihinde oybirliğiyle karar verildi.
