@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/3843 E. , 2016/4819 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sırasında ... çalışma alanında bulunan 838 parsel sayılı 94.100,00 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliğine dayalı olarak davalılar murisi ... adına tespit edilmiştir. Davacı , çekişmeli taşınmazın devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu iddiası ile tapu kaydına dayanarak, ... ise miras yolu ile gelen hak ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlar; yargılama sırasında ... miras yolu ile gelen hak ve kazandırıcı zamanaşımı zilyetliğine dayanarak davaya katılmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişme konusu 838 parsel sayılı taşınmazın yargılama sırasında ölen davalı ... mirasçıları adına miras payları oranında tapuya tesciline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, harçtan muaf olduğundan harç alınmasına yer olmadığına, 28.04.2016 gününde oybirliği ile karar verildi.
