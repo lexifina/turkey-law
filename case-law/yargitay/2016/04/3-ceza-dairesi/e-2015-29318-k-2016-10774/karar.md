@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2015/29318 E. , 2016/10774 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanık hakkında, mahkemenin 15.05.2007 tarih 2005/769 Esas- 2007/264 Karar sayılı ilamı ile TCK'nin 87/3, 29,62 maddeleri gereğince verilen 7ay 15 gün hapis cezasının TCK'nin 50/1-a, 52/2 maddeleri gereğince adli para cezasına çevrilerek sonuç olarak 4500'TL adli para cezasına hükmolunduğu, hükmün 24.06.2009 tarihinde CMK'nin 231. maddesi uygulaması yönünden mahalli mahkemece değerlendirilmesi gerekesi ile Dairemizce bozulduğu ve yapılan yargılama sonunda sanık hakkında verilen hükmün açıklanmasının geri bırakılması kararının, sanığın denetim süresi içerisinde kasıtlı suç işlemesi nedeniyle açıklanmasına karar verildiğinin anlaşılması karşısında, Yargıtay CGK'nin 09/02/2016 tarih, 2014/71 Esas- 2016/42 Karar sayılı ilamı gereğince, sanığın 1412 sayılı CMUK'un 326/son maddesi gereğince kazanılmış hakkı nedeniyle hapis cezasının TCK'nin 50/1-a, 52/2 maddeleri gereğince adli para cezasına çevrilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, Ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK’un 322. maddesi gereğince, hüküm fıkrasının TCK'nin 53. maddesinin uygulanmasına ilişkin 5. paragrafı ve 50. maddesinin uygulanmamasına ilişkin 6. paragrafının hükümden çıkartılarak, yerine “ Sanığın ekonomik ve sosyal durumu ve suçun işlenmesindeki özelliklere göre, sanığa verilen kısa süreli hürriyeti bağlayıcı cezanın TCK'nin 50/1-a Mad. uyarınca adli para cezasına çevrilmesine,
+Sanığın ekonomik ve şahsi halleri dikkate alınarak, TCK'nin 52/2 mad. uyarınca adli para cezasının beher günü 20 YTL' den çarpılmak sureti ile sanığın 4.500 YTL ADLİ PARA CEZASI İLE CEZALANDIRILMASINA,
+Sanığın ekonomik ve şahsi halleri dikkate alınarak verilen adli para cezasının birer aylık ara ile 20 eşit taksit halinde ödenmesine “ cümlelerinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 28.04.2016 gününde oybirliğiyle karar verildi.
