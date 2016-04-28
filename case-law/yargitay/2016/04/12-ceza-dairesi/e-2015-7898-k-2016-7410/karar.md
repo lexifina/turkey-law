@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2015/7898 E. , 2016/7410 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62/1, 53/1, 58. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü.
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+Olay gecesi yapılan tespitte 303 promil alkollü araç kullandığı anlaşılan ve bu olay ile birlikte 3. kez alkollü araç kullandığı tespit edilen sanık hakkında, kastın yoğunluğu, tehlikenin ağırlığı, suçun işleniş biçimi nazara alınarak TCK'nın 61/1. maddesi uyarınca, temel cezanın alt sınırdan uzaklaşılarak belirlenmesi gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre sanığın yerinde görülmeyen sair temyiz itizarlarının reddine; ancak;
+Sanığa ait mevcut adli sicil kaydı incelendiğinde, tekerrüre esas alınan ... Sulh Ceza Mahkemesi'nin 2013/94-198 sayılı 4000 TL adli para cezasına ilişkin ilama konu cezanın adli para cezası olması ve Gaziantep 19. Asliye Ceza Mahkemesi'nin 2014/104-352 sayılı ve 11.07.2014 kesinleşme tarihli, kasten yaralama suçundan erteli 5 ay hapis cezasına ilişkin ilamın daha ağır cezayı içermesi sebebiyle tekerrüre esas alınması gerekirken, yazılı şekilde yanlış ilamın tekerrüre esas alınması;
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün tekerrüre ilişkin bölümündeki “... Sulh Ceza Mahkemesinin 2013/94 esas-2013198 karar sayılı alkol maddesinin etkisi altındayken araç kullanma suçundan verilen 4.000 TL adli para cezasının
+03/09/2014 tarihinde infaz edildiği“ ibaresinin çıkartılıp, yerine “... Asliye Ceza Mahkemesi'nin 2014/104-352 sayılı ve 11.07.2014 kesinleşme tarihli ilamın” ibaresinin ve ''CGTİK'nın 108/2. maddesinin miktar itibariyle mahkemenin esas aldığı ilamdaki cezanın esas alınmasına'' ibaresinin yazılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün, DÜZELTİLEREK ONANMASINA; 28.04.2016 tarihinde oybirliğiyle karar verildi.
