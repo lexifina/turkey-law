@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2014/15360 E. , 2016/5192 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada;
+Davacı, davaya konu 14 parsel sayılı taşınamzdaki 480/1280 payını 23.07.2009 tarihinde davalı ile kat karşılığı inşaat konusunda anlaşmalarına rağmen iradesinin yanıltılması ile satış suretiyle temlikinin sağlandığını, satış bedeli almadığını, ileri sürerek, tapu iptal ve tescile karar verilmesini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davanın reddine dair verilen karar Dairece "..Somut olayda, davacının imar öncesi 14 parsel sayılı taşınmazdaki payını davalıya temlik ettiği 23.07.2009 tarihinden, taşınmazda kat irtifakı tesis edilen 16.08.2010 tarihine kadar, davalı tarafından bağımsız bölümlerin kendisine devredileceği inancı yaratılarak hileye düşürüldüğü ve iradesinin ifsat edildiği, esasen bu hususun mahkemenin de kabulünde olduğu, bu tarih esas alınarak yapılan değerlendirmeye göre davanın süresinde açıldığı anlaşılmaktadır. Bununla beraber, yörede taşınmazların yaygın olarak kat karşılığı inşaat sözleşmesiyle yükleniciye devredildiği, özellikle tanık ...’un beyanlarında da davacı ile davalı ... arasında kat karşılığı inşaat sözleşmesi yapılması konusunda görüşmeler yapıldığını beyan ettiği, bu görüşmelerin neticesinde davalının davacıya telkin ettiği güven sonucu, taşınmazdaki payını tapuda satış şekilde intikal ettirildiği, bu şekilde davacının iradesinin sakatlanmak suretiyle hileye düşürüldüğü anlaşılmaktadır.Öte yandan, dosyaya ibraz edilen 22.12.2011 tarihli bilirkişi raporunda, çekişme konusu taşınmazın nitelikleri, taşınmazdaki davacının payı, bölgedeki kat karşılığı inşaat sözleşmelerinde arsa sahiplerinin aldığı pay, binanın toplam yüzölçümü gibi hususlar nazara alındığında davacıya çekişme konusu taşınmaz üzerinde yapılan binada iki daire isabet edeceğinin saptandığı görülmektedir. Hal böyle olunca, bilirkişi raporundaki saptama gözetilerek, tapu iptal ve tescile karar verilmesi gerekirken, davanın reddine karar verilmiş olmasının doğru olmadığı..." gerekçesiyle bozulmuş, mahkemece bozma ilamına uyularak yapılan yargılama sonucunda davanın kabulüne karar verilmiştir
+Karar, davalı vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'nun raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+
+-KARAR-
+
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davalının temyiz itirazı yerinde değildir. Reddi ile usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 7.505.76.-TL. bakiye onama harcının temyiz eden davalıdan alınmasına, 28.04.2016 tarihinde oybirliğiyle karar verildi.
