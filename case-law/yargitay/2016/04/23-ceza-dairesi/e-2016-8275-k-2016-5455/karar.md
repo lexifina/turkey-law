@@ -1,0 +1,7 @@
+23. Ceza Dairesi 2016/8275 E. , 2016/5455 K.
+
+"İçtihat Metni"Mala zarar verme suçundan sanık ...’ün, 5237 sayılı Türk Ceza Kanunu’nun 151/1, 62 ve 52/2. maddeleri uyarınca 2.000,00 Türk lirası adli para cezası ile cezalandırılmasına, cezasının aynı Kanun’un 51/1. maddesine göre ertelenmesine dair ...3. Asliye Ceza Mahkemesinin 08/12/2015 tarihli ve 2015/554 esas, 2015/1118 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 15.03.2016 gün ve 1031/2016/Kyb sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 22/03/2016 gün ve 2016/109552 sayılı yazısıyla dairemize gönderilmekle okundu.
+Kanun yararına bozma isteminde;
+Dosya kapsamına göre, 5237 sayılı Türk Ceza Kanunu’nun 51. maddesinde iki yıl veya daha az süreyle hapis cezasına mahkûm edilen kişinin cezasının ertelenebileceği hüküm altına alınmış iken, para cezasının ertelenmesine karar verilmesinde isabet görülmediğinden 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden ...3. Asliye Ceza Mahkemesinin 08/12/2015 tarihli 2015/554 Esas, 2015/1118 Karar sayılı kararının 5271 sayılı CMK'nın 309. maddesi gereğince aleyhe sonuç doğurmayacak şekilde BOZULMASINA, bozma sebebine nazaran müteakip işlemlerin merciince yapılmasına, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 28/04/2016 tarihinde oybirliğiyle karar verildi.
