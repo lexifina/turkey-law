@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2015/4951 E. , 2016/11820 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki ayıplı mal davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalıdan 2007 yılında 0 km olarak aldığı aracı, 2013 yılında satılığa çıkardığında, aracın tavan kısmında doğrultma ve boyama yapıldığının anlaşıldığını, bu gizli ayıp nedeniyle aracın davalıya iadesine ve ödediği bedelin faizi ile tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davacının davasının kabulü ile, davalı şirketten alınan aracın iadesi ile bedeli olan 27.419,39 TL'nin iade tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Dava, ayıp iddiasına dayalı olarak tüketicinin açtığı seçimlik hakların kullanılması istemine ilişkindir. Bilirkişi incelemesi ile araçta mevcut bulunan kusurun gizli ayıp olduğu mütalaa edilmiş, mahkemece bilirkişi raporu esas alınarak yazılı şekilde hüküm tesis edilmiştir. 25.08.2014 tarihli bilirkişi raporu incelendiğinde; “...aracın, onarım amaçlı tavanın doğrultularak, boyama işlemine tabi tutulmasının orjinaliteyi olumsuz etkileyecek kalıcı özelliklerinin olacağı, kalıcı izin, aracın orijinalitesini olumsuz etkileyecek, değerinden kaybetmesine neden olacağı, aracın doğrultma ve boyama işlemine tabi tutulmamış emsalleri ile aynı değerde satılmayacağı, bu bağlamda aracın markası, tipi, modeli, onarımın niteliği, ona bedeli, km.si, aracın 2. el alınır satılır değerleri, piyasasındaki genel geçer uygulan göz önüne alındığında değerinden 2.000,00TL kaybedeceği...” belirtilmiştir. Kanun gereğince tüketici, ayıplı malın ayıpsız misli ile değiştirilmesi, bedel iadesi, ayıp oranında bedel indirimi veya ücretsiz onarım isteme haklarına sahiptir. Verilen kararın hak ve menfaatler dengesini aşırı ölçüde bozması halinde ayıp oranında bedel indirimi veya ücretsiz onarım isteme hakkının da değerlendirilmesi gerekecektir. Somut olayda da iadesine hükmedilen aracın satın alındığı tarih, davacının elinde uzun zaman boyunca herhangi bir yakınma olmaksızın kullanılmış olması, ayıbın mahiyeti ve tespit edilen ayıbın aracın değerinde yalnızca 2.000TL kayba neden olacağı dikkate alındığında mahkemenin ayıp oranda hakkaniyet gereği bedel indirimi seçeneğini değerlendirmemesi usul ve yasaya aykırı olup hükmün bozulmasını gerektirir.
+SONUÇ: 1-Yukarıda birinci bentte açıklanan nedenlerle davalının ikinci bent kapsamı dışında kalan sair temyiz itirazlarının reddine, 2-ikinci bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA, peşin alınan 474,55 TL harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 28/04/2016 gününde oybirliğiyle karar verildi.
