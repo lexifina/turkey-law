@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2014/27793 E. , 2016/6451 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere ve iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Anayasanın 40/2, 5271 sayılı CMK.nun 34/2, 231/2. ve 232/6. maddeleri uyarınca karar ve hükümlerde, başvurulabilecek yasa yolu, süresi, başvuru yapılacak merciii ve başvuru yönteminin tereddüde yer vermeyecek şekilde açıkça gösterilmesi gerekir. Hükümde yasa yolu gösterilirken, sanığın yüzüne karşı verilen kararda 7 günlük temyiz süresinin tefhim tarihinden itibaren başlayacağının belirtilmesi gerekirken, yanıltıcı şekilde "kararın açıklanması veya tebliğinden itibaren" denilmek suretiyle sanığın yasa yolunda yanıltığı ve gerekçeli kararın anılan sanığa tebliğ edildiğine ilişkin tebligat parçasının da dosyada yer almadığı anlaşıldığından, yasa yolu, mercii, süresi ve yönetimini tam bir nitelikle ifade eden yeni bir bildirimin, yönetimine uygun açıklamalı tebligatla hükmü temyiz etmemiş bulunan sanık adına dosyaya ibraz edilmiş 08/10/2012 günlü vekaletname ile vekili olarak atanan Av. ...'na tebliğ edilmesi, hükmü temyiz etmesi halinde temyiz dilekçesi eklendikten ve bu temyize ilişkin ek tebliğname de düzenlendikten sonra,
+2- Katılan ... idaresi temsilcisinin yüzüne karşı verilen 28/02/2012 günlü mahkumiyet hükmünü, 05/03/2012 günlü süre tutum dilekçesi ile temyiz edip gerekçeli kararın tebliğini istediği halde mahkemece bu hususun yerine getirilmediği anlaşıldığından, gerekçeli kararın katılan temsilcisine tebliğ edildiğini gösteren bilgi ve belgeler var ise dosyasına eklenmesi, aksi halde, anılan tebligat noksanlığı giderilerek alınacak tebligat parçası ve verildiği takdirde ayrıntılı temyiz dilekçesinin eklenmesinden ve ayrıntılı temyiz dilekçesine ilişkin görüşleri içeren ek tebliğname de düzenlendikten sonra,
+Dairemize iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.04.2016 günü oybirliğiyle karar verildi.
