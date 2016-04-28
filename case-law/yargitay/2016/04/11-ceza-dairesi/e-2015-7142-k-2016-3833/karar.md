@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2015/7142 E. , 2016/3833 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1- Sanık hakkında sahte araç muayenesi yapmak suçundan açılan kamu davasında, UYAP ortamında yapılan araştırmada, hakkında benzer nitelikteki eylemleri nedeniyle mahkumiyetine karar verilmiş ve temyiz inceleme sırası bekleyen dosyaları bulunduğu anlaşılmakla, ayrıntıları Yargıtay Ceza Genel Kurulu'nun 22.04.2014 gün ve 2013/11-397-2014/202 sayılı kararında açıklandığı üzere, belgelerde sahtecilik suçunun hukuki konusunun kamu güveni olduğu ve fiil tarihleri de dikkate alınarak; sanığın fiillerinin her biri yenilenen kasıtla işlenmiş ayrı suçları mı, yoksa bir suç işleme kararıyla kanunun aynı hükmünün kısa zaman aralıkları içerisinde, birkaç kez ihlal etmek suretiyle zincirleme biçimde işlenmiş tek suçu mu oluşturduğunun değerlendirilmesi açısından, bu dosyanın benzer nitelikteki ...Asliye Ceza Mahkemesi'nin 2010/430 Esas, ...Asliye Ceza Mahkemesi’nin 2012/51 Esas sayılı dosyaları ile varsa benzer eylemler nedeniyle açılmış başka davalarının bulunup bulunmadığı araştırılıp mümkünse mevcut dava ile birleştirilmesi, aksi halde özetlerinin duruşma tutanağına geçirilip, bu davayı ilgilendiren onaylı örneklerinin dosya içerisine alınarak sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiğinin gözetilmemesi
+2- Bozmadan önce ... Asliye Ceza Mahkemesi tarafından verilen 26.12.2008 günlü kararın sadece sanık tarafından temyiz edildiği, bu kararda sanık hakkında tekerrür uygulaması yapılmadığı, aleyhe temyiz bulunmadığından kazanılmış hak oluşturduğu gözetilmeden sanık hakkında TCK 58. maddesi gereğince mükerrirlere özgü infaz rejiminin uygulanması
+Yasaya aykırı ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 28.04.2016 gününde oybirliği ile karar verildi.
