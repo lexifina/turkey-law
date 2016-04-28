@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3590 E. , 2016/4375 K.
+
+"İçtihat Metni"Edimin ifasına fesat karıştırma ve görevi kötüye kullanma suçlarından sanık... ve suç ortaklarının yapılan yargılanmaları sırasında; Doğanhisar Asliye Ceza Mahkemesiyle Akşehir Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Akşehir Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Doğanhisar Asliye Ceza Mahkemesinin 20/11/2015 gün ve 2015/221 E. 2015/226 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/04/2016 tarihinde oybirliğiyle karar verildi.
