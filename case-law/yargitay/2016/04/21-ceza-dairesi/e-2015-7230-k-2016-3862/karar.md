@@ -1,0 +1,15 @@
+21. Ceza Dairesi 2015/7230 E. , 2016/3862 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+1-Sanığın, hakkında dolandırıcılık suçundan kurulan mahkumiyet hükmüne yönelen temyiz itirazlarının incelenmesinde;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine;
+Ancak:
+T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, sanık hakkında dolandırıcılık suçundan kurulan hüküm fıkrasından TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına” ibaresi yazılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+2-Sanığın, hakkında resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelen temyiz itirazlarının incelenmesine gelince;
+a)Yargıtay İBK'nun 14.12.1992 tarih ve 1/5 ve Ceza Genel Kurulu'nun 24.03.1998 gün ve 51/106 sayılı kararlarında açıklandığı üzere kambiyo senetlerinde yapılan sahtekârlığın resmi belgede yapılmış sayılabilmesi için, ilgili kambiyo senedinin Türk Ticaret Kanununda öngörülen bütün unsurları taşıması gerekir. Aksi takdirde yasal unsurları taşımayan bir kambiyo senedinde sahtekârlık yapılması halinde fiil, özel belgede sahtekârlık suçunu oluşturacaktır. Türk Ticaret Kanunun 688/6 ve 689/4. maddeleri uyarınca bonoda tanzim yer ve tarihi ile lehdar adının yazılı bulunması zorunludur, tanzim edildiği yer gösterilmeyen bir bono tanzim edenin ad ve soyadı yanında yazılı olan yerde tanzim edilmiş sayılır. Suça konu senetlerden 650 YTL bedelli olanında lehdar ismi ile tanzim tarihinin; 1.300 YTL bedelli senette ise tanzim yer ve tarihi ile lehtar isminin bulunmadığı anlaşılmaktadır. Bu itibarla, suça konu senetlerin bono vasfı taşıdıklarını kabul mümkün olmadığı cihetle, özel belge niteliğinde bulundukları gözetilmeden yazılı şekilde "resmi belgede sahtecilik" suçundan sanığın mahkûmiyetine hükmolunması yasaya aykırı,
+b)T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 28.04.2016 günü oybirliği ile karar verildi.
