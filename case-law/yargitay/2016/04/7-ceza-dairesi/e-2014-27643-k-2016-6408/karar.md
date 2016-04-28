@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/27643 E. , 2016/6408 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya Muhalefet
+HÜKÜM : Beraat, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Oluşa ve dosya kapsamına göre, sanığın aşamalarda dava konusu sigaraların bulunduğu kargoyu göndermediğini savunması karşısında, irsaliyeli faturada gönderici kısmında yazılı bulunan adreste zabıta araştırması yaptırılarak sanığın bu adresi kullanıp kullanmadığının belirlenmesi, .... şirketinin ..... Şubesi'nden suça konu kargo kolisine ait kargo kabul belgelerinin celbi ile bu belgeleri düzenleyen ve kargoyu teslim alan görevliler ve kolinin alıcısı için verilen cep telefonu numarasının adına kayıtlı olduğu ... adlı şahıs dinlenilerek söz konusu kargo paketini kimin yolladığının, kimin teslim alacağının ve sanık ile ....’yi tanıyıp tanımadıklarının sorulması, anılan kargoyu teslim edenin ve gönderenin sanık olup olmadığının dinlenen bu kişilere teşhis ettirilmesi, ilgili kargo şubesinde teşhise imkan verecek kamera kayıtlarının olup olmadığının araştırılması ve gerekirse sanıktan tatbik imza örneği alınıp ayrıca kamu kurum ve kuruluşlarında imzaladığı belgelerin olması halinde bunlarda celp edilerek bu imzalar ile kargo paketine ait belgeler üzerinde koliyi gönderen kişiye ait imzalar arasında imza mukayesesi yaptırıldıktan sonra sanığın hukuki durumunun tayin ve takdiri gerekirken eksik incelemeye dayalı olarak hüküm tesisi,
+Yasaya aykırı, katılan ..... Kurumu vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün, 5320 sayılı Yasa'nın 8/1 maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 28/04/2016 gününde oybirliğiyle karar verildi.
