@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2016/6493 E. , 2016/6388 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya Muhalefet
+HÜKÜM : Sanık ... hakkında beraat, sanık ... hakkında hükümlülük, erteleme
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık ...'e yokluğunda verilen mahkumiyet hükmünü içerir gerekçeli kararın sanığın duruşmada bildirdiği adresine tebliğe çıkarıldığı, ancak tebligatın sanığın taşınması sebebiyle iade edildiği, sonrasında sanığın mernis adresi olan "..... ....../5 ..../....” adresine tebliğe çıkarıldığı, ancak sanığa ulaşılamadığından bahisle tebliğ evrakının iade edildiği anlaşıldığından, 7201 sayılı Tebligat Kanunu'nun 6099 sayılı Yasa'nın 9.maddesi ile değişik 35/2.maddesi, “Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır.” hükmünü öngörmüş olup, hakkında mahkumiyet hükmü kurulan sanık ...'in duruşmada bildirdiği önceden geçerli bir tebligatta yapılmayan adresine gerekçeli kararın Tebligat Kanunu'nun 35.maddesine göre yapılan tebliğinin usulsüz olduğu cihetle, kararın sanığa 6099 sayılı Yasa ile değişik 7201 sayılı Yasa hükümlerine göre usulüne uygun olarak tebliği ile temyiz edilmesi halinde temyiz dilekçesi eklendikten ve bu temyize ilişkin ek tebliğname de düzenlendikten sonra iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 28.04.2016 günü oybirliğiyle karar verildi.
