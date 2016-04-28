@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3899 E. , 2016/4382 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ...'ün yapılan yargılanması sırasında; Afyonkarahisar 4. Asliye Ceza Mahkemesiyle İstanbul 30. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Afyonkarahisar 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 30. Asliye Ceza Mahkemesinin 23/12/02015 gün ve 2015/596 E. 2015/486 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/04/2016 tarihinde oybirliğiyle karar verildi.
