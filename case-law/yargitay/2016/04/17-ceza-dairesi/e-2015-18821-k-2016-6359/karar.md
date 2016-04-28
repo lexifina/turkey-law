@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2015/18821 E. , 2016/6359 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+1-02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı “Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki” Kanun'un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde, "yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanık ya da sanıkları hakkında ceza verilmesine yer olmadığı karar verilerek işin esasına girilmesinin önlenmesi" olduğu değerlendirilip, anılan Kanun'un geçici 2. maddesi gereğince; sanığa, “şikâyetçi kurumun bilirkişi tarafından tespit edilen 7.076,02 TL zararını gidermesi halinde hakkında ceza verilmesine yer olmadığı kararı verileceği” hususunda bildirimde bulunulduktan sonra yasal sürenin geçmesi nedeni ile sanığa makul bir süre de tanınıp bu süre beklenilerek, sonucuna göre sanığın hukuki durumunun takdir ve tayininin gerekli olduğu gözetilmeden, yasal süre geçirilip yazılı şekilde karar verilmesi,
+2-Sanığın işyerinde aboneli ve kayıtlı sayaç takılı olduğu tarihlere ilişkin tüketim ekstreleri dosyaya getirtilip, bu tüketimlerle, zati sayacın takılı olduğu dönemde zati sayaca yansıyan tüketim miktarı karşılaştırılarak, tüketimin hangi oranda zati sayaca yansıdığına ilişkin bilirkişiden ek rapor alınarak, sanığın karşılıksız yararlanma kastının bulunup bulunmadığının ve hukuki durumunun değerlendirilmesi gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ...’un temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 28.04.2016 gününde oybirliğiyle karar verildi.
