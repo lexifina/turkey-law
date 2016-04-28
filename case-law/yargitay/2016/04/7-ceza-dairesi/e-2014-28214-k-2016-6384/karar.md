@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/28214 E. , 2016/6384 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, müsadere, erteleme
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+UYAP ortamından yapılan araştırmada; temyiz edilmeden kesinleşen ... 1. Asliye Ceza Mahkemesinin 2012/954 E, 2013/472 K (... 34. Asliye Ceza Mahkemesinin 2012/70 E, 2013/124 K) sayılı dosyası, temyiz edilmeden kesinleşen ... 1. Asliye Ceza Mahkemesinin 2012/359 E, 2013/948 K sayılı dosyası, Dairemizce daha önce incelenerek karar verilen(Temyiz isteminin reddi kararının onanması) 2014/24925 Esas 2015/17147 Karar sayılı (... 1. Asliye Ceza Mahkemesinin 2012/2061 (E) ve 2013/1259 (K) sayılı) dosyasındaki eylemlerin benzer suç vasfına yönelik olduğu gözetilerek, Yargıtay Ceza Genel Kurulunun 08.04.2014 tarih 2013/7-591 Esas-2014/171 Karar sayılı kararında ayrıntıları belirtildiği gibi suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işlendikleri yer ve işlenme zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özelliklerin birlikte değerlendirilmesiyle eylemin TCK.nun 43.maddesi kapsamında kalıp kalmadığının belirlenmesi için anılan dosyaların getirtilip incelenerek ilgili belge örneklerinin dosya arasına konulmasından sonra sonucuna göre sanığın hukuki durumunun takdiri gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 28/04/2016 gününde oybirliğiyle karar verildi.
