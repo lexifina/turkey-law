@@ -1,0 +1,15 @@
+21. Ceza Dairesi 2015/7282 E. , 2016/3914 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, başkasına ait kimlik veya kimlik bilgilerinin kullanılması, hırsızlık
+HÜKÜM : Mahkumiyet
+
+Gerekçeli Karar başlığında yazılmamış olan "Başkasına ait kimlik veya kimlik bilgilerinin kullanılması" suçunun mahallinde gerekçeli kararın "SUÇ" bölümüne eklenmesi mümkün görülmüştür.
+1-) Sanık hakkında hırsızlık suçlarından kurulan hükümlere yönelik incelemede:
+Sanığın, müştekilerin çalıştığı hastanenin radyoloji bölümüne ait odada yer alan dolap içerisindeki çantalardan para alırken müşteki ... tarafından görüldüğü, kaçarken hastane güvenlik görevlisince yakalandığı olayda, sanığın çantaların ayrı kişilere ait olduğunu bildiğinin ispat edilememesi ve suça konu paraların henüz sanığın hakimiyet alanına geçmeden kesintisiz takip sonucu ele geçirildiğinin anlaşılması karşısında, sanığın tek bir hırsızlığa teşebbüsten cezalandırılması gerektiği düşünülmeden, yazılı şekilde üç ayrı tamamlanmış hırsızlık suçundan hüküm kurulmak suretiyle fazla ceza tayini,
+2-) Sanık hakkında "Resmi belgede sahtecilik" ve "Başkasına ait kimlik veya kimlik bilgilerinin kullanılması" suçlarından dolayı ayrı ayrı cezalandırılması talebiyle açılan kamu davaları üzerine mahkemece Resmi belgede sahtecilik suçundan verilen hükme yönelik incelemede:
+a) İddianame ile sanık hakkında Resmi belgede sahtecilik ve başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçlarından dolayı ayrı ayrı cezalandırılması talebiyle açılan kamu davaları üzerine mahkemece her ne kadar "..iftira ve resmi belgede sahtecilik suçlarını işlediği iddiasıyla açılan davada söz konusu eylemlerin sabit olup eylemin bir bütün olarak resmi belgede sahtecilik suçunu oluşturduğu.." gerekçesiyle sadece resmi belgede sahtecilik suçundan dolayı hüküm kurulmuş ise de;
+Sanığın hırsızlık suçundan yakalandığı sırada kolluk görevlilerine kendisini ... olarak tanıtıp, onun adına düzenlenmiş nüfus cüzdanını ibraz ettiği ve ... adına hırsızlık suçundan tutanak düzenlendiği anlaşılan olayda; TCK'nın 212. maddesi de gözetildiğinde, oluşan "Resmi belgede sahtecilik" ve "Başkasına ait kimlik veya kimlik bilgilerinin kullanılması" suçları nedeniyle ayrı ayrı hükümler kurulması gerekirken mahkemece bu iki suça ait eylemlerin sadece resmi belgede sahtecilik suçunu oluşturduğunun kabulüyle yazılı şekilde sadece bu suçtan hüküm kurulmakla yetinilmek suretiyle eksik ceza tayini,
+3) Kabul ve uygulamaya göre de; her iki hükümle ilgili olarak;
+T.C. Anayasa Mahkemesi'nin, TCK’nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin bu sebeplerden dolayı 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, resmi belgede sahtecilikten kurulan hükümle ilgili olarak CMUK'nun 326/son maddesinin gözetilmesine, 28.04.2016 gününde oybirliğiyle karar verildi.
