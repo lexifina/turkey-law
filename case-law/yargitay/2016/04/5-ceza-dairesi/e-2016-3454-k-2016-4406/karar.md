@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3454 E. , 2016/4406 K.
+
+"İçtihat Metni"Kasten öldürmeye teşebbüs ve tehdit suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Kırıkhan Ağır Ceza Mahkemesiyle Hatay 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kırıkhan Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hatay 1. Ağır Ceza Mahkemesinin 05/11/2015 gün ve 2015/294 E. 2015/318 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/04/2016 tarihinde oybirliğiyle karar verildi.
