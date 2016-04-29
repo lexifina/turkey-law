@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3468 E. , 2016/4435 K.
+
+"İçtihat Metni"Başkasına ait kredi kartının veya banka kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ...'ın yapılan yargılanması sırasında; Şile Asliye Ceza Mahkemesiyle Antalya 26. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şile Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 26. Asliye Ceza Mahkemesinin 22/09/2015 gün ve 2015/660 E. 2015/601 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/04/2016 tarihinde oybirliğiyle karar verildi.
