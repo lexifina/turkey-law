@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3483 E. , 2016/4424 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında; Seydişehir Ağır Ceza Mahkemesiyle Beyşehir 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Seydişehir Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Beyşehir 1. Asliye Ceza Mahkemesinin 06/10/2015 gün ve 2013/249 E. 2015/548 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/04/2016 tarihinde oybirliğiyle karar verildi.
