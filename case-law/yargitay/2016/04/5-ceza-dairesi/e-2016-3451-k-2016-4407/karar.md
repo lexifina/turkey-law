@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/3451 E. , 2016/4407 K.
+
+"İçtihat Metni"Basit yaralama suçundan sanık ...'ın yapılan yargılanması sırasında; Milas 1. Asliye Ceza Mahkemesiyle Bodrum Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Bodrum Ağır Ceza Mahkemesinin itiraz üzerine verdiği 01/02/2016 gün ve 2016/88 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bodrum Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Milas 1. Asliye Ceza Mahkemesinin 03/12/2015 gün ve 2015/355 E. 2015/550 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/04/2016 tarihinde oybirliğiyle karar verildi.
