@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3472 E. , 2016/4414 K.
+
+"İçtihat Metni"Taksirle ölüme ve yaralanmaya neden olma suçundan sanık ...'un yapılan yargılanması sırasında; Sakarya 3. Ağır Ceza Mahkemesinin görevsizlik kararı sonrasında mahkemece olumsuz görev uyuşmazlığı çıktığı düşüncesiyle, olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Sakarya 3. Ağır Ceza Mahkemesinin görevsizlik kararı ile Sakarya Asliye Ceza Mahkemelerinin görevli olduğunun belirtildiği ancak Sakarya Asliye Ceza Mahkemeleri tarafından verilmiş bir karşı görevsizlik kararı bulunmadığından ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşılmakla, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/04/2016 tarihinde oybirliğiyle karar verildi.
