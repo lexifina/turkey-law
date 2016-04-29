@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3452 E. , 2016/4409 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'in yapılan yargılanması sırasında; Gölbaşı (Adıyaman) Asliye Ceza Mahkemesiyle Beykoz 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gölbaşı (Adıyaman) Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Beykoz 2. Asliye Ceza Mahkemesinin 01/02/2016 gün ve 2016/56 E. 2016/71 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/04/2016 tarihinde oybirliğiyle karar verildi.
