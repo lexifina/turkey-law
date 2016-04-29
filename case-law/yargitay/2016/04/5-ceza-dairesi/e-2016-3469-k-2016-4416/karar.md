@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3469 E. , 2016/4416 K.
+
+"İçtihat Metni"Dolandırıcılık ve sahtecilik suçlarından sanık ...'ın yapılan yargılanması sırasında; Ankara 3. Ağır Ceza Mahkemesiyle Kırıkkale Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırıkkale Ağır Ceza Mahkemesinin 20/08/2015 gün ve 2015/232 E. 2015/142 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/04/2016 tarihinde oybirliğiyle karar verildi.
