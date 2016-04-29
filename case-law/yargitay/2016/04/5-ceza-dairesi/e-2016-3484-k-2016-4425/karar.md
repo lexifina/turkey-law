@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3484 E. , 2016/4425 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanıklar ... ve ...'un yapılan yargılanmaları sırasında; Adana 9. Ağır Ceza Mahkemesiyle Adana 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 9. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 2. Asliye Ceza Mahkemesinin 10/02/2015 gün ve 2014/402 E. 2015/170 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/04/2016 tarihinde oybirliğiyle karar verildi.
