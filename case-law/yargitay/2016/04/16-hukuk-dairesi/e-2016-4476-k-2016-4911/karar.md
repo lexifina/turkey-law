@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2016/4476 E. , 2016/4911 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen kararın onanmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi ... tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu GEREĞİ GÖRÜŞÜLDÜ:
+
+Dosyada, gerekçeli kararın davalı ... mirasçıları ..., ..., ...,..., ..., ... ve ...; davalı ... mirasçıları ..., ..., ..., ... ve ...; davalı ... (...) mirasçıları ..., ..., ... ve ... adlarına tebliğine ilişkin bir belge veya bilgi bulunmamaktadır. Karar, adı geçenlere tebliğ edilmişse buna ilişkin tebliğ belgesinin dosyaya eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemişse gerekçeli karar ile Yargıtay ilamının davalı ... mirasçıları ..., ..., ..., ..., ..., ... ve ...; davalı ... mirasçıları ..., ... ..., ... ve ...; davalı ... (...) mirasçıları ..., ..., ... ve ... adlarına 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 29.04.2016 gününde oybirliğiyle karar verildi.
