@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3460 E. , 2016/4419 K.
+
+"İçtihat Metni"Güveni kötüye kullanma ve şantaj suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Alanya 1. Ağır Ceza Mahkemesiyle Alanya 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Alanya 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Alanya 7. Asliye Ceza Mahkemesinin 17/11/2015 gün ve 2015/547 E. 2015/608 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/04/2016 tarihinde oybirliğiyle karar verildi.
