@@ -1,0 +1,11 @@
+14. Hukuk Dairesi 2015/3152 E. , 2016/5285 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki ortaklığın giderilmesi davasından dolayı mahal mahkemesinden verilen hüküm davalı Hazine vekili tarafından temyiz edilmekle dosya incelendi, gereği düşünüldü:
+
+_ K A R A R _
+7201 sayılı Tebligat Kanununun 10. maddesinde, tebligatın, tebliğ yapılacak şahsa bilinen en son adresinde yapılacağı; bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresinin, bilinen en son adresi olarak kabul edileceği ve tebligatın buraya yapılacağı; 28. maddesinde, adresi meçhul olanlara tebligatın ilanen yapılacağı; 35. maddesinde kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimsenin adresini değiştirmesi durumunda bundan sonraki tebliğlerin ne şekilde yapılacağına ilişkin hükme yer verilmiştir.
+Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 16. maddesinde de, tebligatın, öncelikle tebliğ yapılacak şahsın bilinen en son adresinde yapılacağı; bilinen en son adresin tespitinde, tebliğ isteyenin beyanı, muhatabın veya diğer ilgililerin bildirimleri ya da mevcut belgeler esas alınacağı; bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresinin bilinen en son adresi olarak kabul edileceği ve tebligatın buraya yapılacağı; ayrıca adres araştırması yapılmayarak 79. maddenin ikinci fıkrasına göre renkli bastırılan tebligat zarfında, adresin muhatabın adres kayıt sistemindeki yerleşim yeri adresi olduğu belirtilerek bu adrese tebligat yapılacağına dair meşruhata yer verileceği ayrıntılı şekilde düzenlenmiştir.
+Mahkemece, gerekçeli karar davalılardan ...’ya 7201 sayılı Kanunun 21. maddesine göre tebliğe çıkarılmış ancak, adresin adres kayıt sistemine kayıtlı olduğu belirtilmeden, komşunun adı, soyadı ve imzası alınmadan, ayrıca muhatabın nereye gittiği belirtilmeden usule aykırı şekilde tebliğ edildiği anlaşıldığından yukarıda belirtilen kanun ve yönetmelik hükümleri çerçevesinde, mahkemece usulüne uygun olarak gerekçeli kararın tebliğ edilmesi ve temyiz süresi de beklendikten sonra Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 02.05.2016 tarihinde oybirliği ile karar verildi.
