@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2015/5431 E. , 2016/3939 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan, Başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : Resmi belgenin düzenlenmesinde yalan beyan; mahkumiyet
+Başkasına ait kimlik veya kimlik bilgilerinin kullanılması; beraat
+
+Cumhuriyet savcısının, 22.03.2012 tarihinde verilen hükmü karar tarihinde yürürlükte bulunan 1412 sayılı CMUK'nun 310. maddesinde belirlenen bir aylık yasal süresinden sonra 16.05.2012 tarihinde temyiz ettiği anlaşıldığından vaki temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken aynı Yasanın 317. maddesi uyarınca istem gibi REDDİYLE, sanıkların "resmi belgenin düzenlenmesinde yalan beyan" suçundan verilen mahkumiyet hükümlerine yönelik temyizleri nedeniyle, "başkasına ait kimlik veya kimlik bilgilerinin kullanılması" suçundan kurulan hükümlere hasren yapılan incelemede;
+Hırsızlık konusu araçla yakalanan sanıklar ... ve ...'nun, kimliklerini isteyen güvenlik güçlerine, dosya içerisindeki nüfus kayıt örneklerine göre gerçek kişi oldukları anlaşılan ... ve ... kimlik bilgilerine düzenlenmiş sahte sürücü belgelerini ibraz ederek yakalama tutanağını ve üst arama tutanağını bu isimlerle imzalamaları şeklindeki eylemlerinin, işledikleri suç nedeniyle kendileri hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla, başkasına ait kimlik bilgilerini kullanmaları nedeniyle, 5237 sayılı TCK'nun 268/1 delaletiyle 267/1. maddesindeki suçu oluşturacağı gözetilmeden, suç vasfında yanılgıya düşülerek, her iki sanık hakkında da aynı Yasanın 206/1. maddesinde yer alan resmi belgenin düzenlenmesinde yalan beyan suçundan mahkumiyet hükmü kurulması,
+Bozmayı gerektirmiş olup, sanıkların temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, aynı Yasanın 326/son maddesinin gözetilmesine, 02.05.2016 gününde oybirliği ile karar verildi.
