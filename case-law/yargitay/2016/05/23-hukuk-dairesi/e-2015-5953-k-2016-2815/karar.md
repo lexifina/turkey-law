@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2015/5953 E. , 2016/2815 K.
+
+"İçtihat Metni"Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili antreposunda bekleyen 12.04.2006 antrepo giriş-özet beyan tarihli kimyevi madde nevi emtianın 31.03.2011 tarihine kadar ödenmemiş ardiye ücretinin tahsili için davalı hakkında icra takibi başlattıklarını, davalının haksız itirazı üzerine takibin durdurulduğunu, gümrük beyannamesi ve tır karnesine göre davaya konu emtianın alıcısının davalı şirket olduğunu, müvekkili olan antrepo-ardiye sahibinin BK'nın 476/1. maddesi gereğince saklama süresine sözleşme uyarınca hesaplanan ücrete her zaman hakkının bulunduğunu ileri sürerek, itirazın iptali ile davalının icra inkâr tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, takibe konu faturalarla müvekkilinin bir ilgisinin bulunmadığını, müvekkilinin tekstil işiyle uğraşmakta olup, sözleşme konusu kimyevi madde faturalarıyla alakasının bulunmadığını, söz konusu faturalardaki firma ile hiçbir ithalat işlemi yapmadığını savunarak, davanın reddini istemiştir.
+Mahkemece iddia, savunma ve tüm dosya kapsamına göre, takibe konu faturlardaki firmalarla davalının ilişkisinin bulunmadığı, böyle bir ithalat işleminin yapılmadığı, kayıtlardaki şirketle arasında ABD'de ikamet adresli bir şirketin bile bulunmadığı, son rapor ile ilk iki rapor arasındaki çelişkinin giderildiği ayrıca Gümrük Başkontrolürlüğü tespitleri de dikkate alındığında davalıya karşı açılan davanın ispatlanamadığı ve davacının da kötüniyeti ispatlanamadığından kötüniyet tazminatı koşullarının da oluşmadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 02.05.2016 tarihinde oybirliğiyle karar verildi.
