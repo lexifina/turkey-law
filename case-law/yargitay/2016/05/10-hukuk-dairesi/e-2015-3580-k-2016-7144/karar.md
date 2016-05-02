@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2015/3580 E. , 2016/7144 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece; ilamında belirtildiği şekilde, davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ve davalılardan ... avukatları tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle; 14.12.2009 tarihinde meydana gelen iş kazası sonucu vefat eden sigortalının hak sahiplerine bağlanan gelirlerin, kazanın oluşumunda kusuru bulunan davalılardan rücûan tahsiline ilişkin davanın yasal dayanağının 5510 sayılı Kanunun 21/4'üncü maddesi olduğunun anlaşılması, anılan maddede; iş kazası, meslek hastalığı ve hastalık, üçüncü bir kişinin kusuru nedeniyle meydana gelmişse, sigortalıya ve hak sahiplerine yapılan veya ileride yapılması gereken ödemeler ile bağlanan gelirin başladığı tarihteki ilk peşin sermaye değerinin yarısının, zarara sebep olan üçüncü kişilere ve şayet kusuru varsa bunları çalıştıranlara rücû edileceğinin öngörülmüş olması, üçüncü kişilerin bağlanan gelir yönünden Kuruma karşı ilk peşin değerin yarısının kusur karşılığı ile sorumlu olduğu ve mevcut temyiz nedenleri karşısında, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davalılardan alınmasına, 02.05.2016 gününde oybirliğiyle karar verildi.
