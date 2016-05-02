@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/4124 E. , 2016/7209 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında İş Mahkemesinden verilen 09.12.2014 günlü ve 2014/349E.-2014/775K. sayılı hükmün, temyizen incelenmesi davacı avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Dosya arasından, davacıya, Kurumca sürekli iş göremezlik derecesi nedeniyle bağlanan gelire ilişkin 8/100131859 numaralı tahsis dosyası ile tüm gelir bağlama ve tahsis kararlarının onaylı ve okunaklı birer örneği, 2/101314776 sayılı aylık tahsis dosyasının onaylı bir örneği, davalı kurumca 506 Sayılı Yasanın 92’nci maddesi kapsamında yapılan işlemleri belirtir belgeler ve davacı hakkında yapılan borç tahakkukları ile var ise mahsuba ilişkin belgelerin okunaklı ve onaylı birer suretlerinin davalı kurumdan sorulmak suretiyle temini ve işbu dosyaya ekledikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine 02.05.2016 gününde oybirliğiyle karar verildi.
