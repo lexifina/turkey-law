@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3988 E. , 2016/4462 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve hırsızlık suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; İstanbul Anadolu 36. Asliye Ceza Mahkemesiyle Kütahya 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kütahya 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen İstanbul Anadolu 36. Asliye Ceza Mahkemesinin 27/01/2016 gün ve 2016/53 E. 2016/37 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/05/2016 tarihinde oybirliğiyle karar verildi.
