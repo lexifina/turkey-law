@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2015/5426 E. , 2016/7053 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum Avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağını oluşturan 506 sayılı Kanunun 26.maddesindeki halefiyet ilkesi uyarınca, Kurumun rücu alacağı; hak sahiplerinin tazmin sorumlularından isteyebileceği maddi zarar (Tavan) miktarı ile sınırlı iken, Anayasa Mahkemesi’nin, 21.03.2007 gün ve 26649 sayılı Resmi Gazetede yayınlanan 23.11.2006 gün ve E:2003/10, K:2006/106 sayılı kararı ile 26.maddedeki “…sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” bölümünün Anayasaya aykırılık nedeniyle iptali sonrasında, Kurumun rücu hakkının, yasadan doğan kendine özgü ve sigortalı ya da hak sahiplerinin hakkından bağımsız basit rücu hakkına dönüşmüş olması karşısında, ilk peşin değerli gelirlerin; tazmin sorumlularının kusuruna isabet eden miktarıyla sınırlı şekilde hüküm kurulması gerekmektedir.
+Diğer taraftan, faiz başlangıcı hususunda ayrıntıları Yargıtay Hukuk Genel Kurulunun 16.04,2008 günlü ve 2008/10-334 E-327 K. Sayılı ilamında belirtildiği gibi gelirler yönünden gelir onay tarihi; diğer harcamalar yönünden, sarf veya tediye tarihinin esas alınması gerekirken Mahkemece, geçici iş göremezli ödeneği yönünden ortalama bir tarih olan 31.01.2008 tarihinin esas alınarak bu tarihten itibaren faize hükmedilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ : Hükmün 1. no’lu bendinin 1. cümlesinde yer alan “31/01/2008 (ortalama) tarihinden" ibarelerinin silinerek yerine “sarf ve ödeme tarihlerinden” ibarelerinin eklenmesine ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 02.05.2016 gününde oybirliğiyle karar verildi.
