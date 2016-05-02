@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/5446 E. , 2016/7047 K.
+
+"İçtihat Metni"
+... adına Av. ... ile Tasfiye Halinde G... Gıda Üretim Dağıtım San. ve Tic. A.Ş. Tasfiye Memuru A..A.. Ö...adına Av. ... arasındaki dava hakkında İş Mahkemesinden verilen 15.09.2014 günlü ve .../...-.../... sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacı Kurum'a müzekkere yazılarak, gelirin yarıya inip inmediği şayet indi ise, gelirin başladığı tarih itibariyle 506 sayılı Yasa'nın 92. maddesi uyarınca indirilmiş hali üzerinden hesaplanan ilk peşin sermaye değerli gelir miktarının (gelir başlangıç tarihi itibariyle %50 üzerinden belirlenmiş hali), ayrıca, gelirin bağlandığı tarihten, 92. maddenin uygulandığı tarihe kadar fazladan yapılan fiili ödeme miktarının da sorularak cevabi yazı eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 02.05.2016 gününde oybirliğiyle karar verildi.
