@@ -1,0 +1,16 @@
+4. Ceza Dairesi 2014/2330 E. , 2016/8736 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, yaralama
+HÜKÜMLER : Mahkumiyet, beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine ve temyiz dilekçelerine göre, Cumhuriyet Savcısının, tüfekle ateş etme eylemi nedeniyle verilen beraat hükmünü temyiz ettiği, bıçakla tehdit eyleminden verilen beraat kararının temyiz edilmediği kabul edilerek dosya görüşüldü:
+A) Yaralama suçuna ilişkin kararda öngörülen cezanın nitelik ve niceliğine göre, verildiği tarih itibariyle hükmün temyiz edilemez olduğu anlaşıldığından, 5320 sayılı Yasanın 8/1 ve 1412 sayılı CMUK’nın 317.maddesi uyarınca sanık ... müdafiinin tebliğnameye uygun olarak, TEMYİZ İSTEĞİNİN REDDİNE,
+B) Tehdit eyleminden kurulan hükme gelince ;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Sanığın, kardeşi olan mağdur ...’in yaşadığı konutun önüne elinde tüfekle gelerek “... dışarı çıksın onu vuracağım sonra da kendimi vuracağım” diyerek av tüfeği ile havaya iki el ateş etiği iddiasıyla dava açıldığı anlaşılmıştır.
+1) Sanığın, uzun süredir konuşmadığı ancak akrabaların araya girmesi ile barıştığı kardeşi mağdur ...’le başka bir köyde tartıştığı, daha sonra aşırı alkollü olduğu halde yanında tüfekle ... ’in evinin önüne gelerek evde olduğu zannıyla “... dışarı çıksın, kendimi de ... ’i de vuracağım” dediği, havaya iki el ateş ettiği, kendisine müdahale ederek elindeki tüfeği almaya çalışan babasına da tüfekle vurarak yaraladığı, mağdur ...’in bu sırada evde olmadığı, annesi olan tanık Selcan’dan, kardeşi olan sanığın babasını yaraladığını öğrenerek evine geldiği, aynı gün alınan kolluk ifadesinde “avlusunun içinde tüfekle ateş eden kardeşinden şikayetçi olduğunu” söylediği, mahkemece, “sanığın bu tehdit sözlerinin müşteki ... ’e iletilmediği ve müştekinin de bu olaydan haberinin olmadığı, olay yerinde de müştekinin bulunmadığı, bu durumda sanığın üzerine atılı suçun yasal unsurlarının oluşmadığı” şeklindeki gerekçelerle beraat kararı verilmiş ise de, sanığın, mağdurun konutunun önünde ateş ettiğinden haberdar olduğu, bu durumda iletme kastının varlığının da kabulü gerektiği, mağdur tehdit içeren sözleri duymamış, ateş edilmeyi görmemiş olsa da gıyabında tehdit suçunun oluştuğu gözetilmeden, yasal olmayan gerekçelerle beraat kararı verilmesi,
+2) Kabule göre de; sanığın, mağdur ...’in evinin önünde tüfekle havaya ateş etmesi eyleminin, TCK’nın 44 maddesi gereğince hem silahlı tehdit hem de genel güvenliğin kasten tehlikeye sokulması suçlarını oluşturduğu, tehdit suçunun iletme kastının yokluğu nedeniyle unsurlarının oluşmadığı kabul edildiği takdirde eylemin, TCK’nın 170/1-c bendinde tanımlanan suçu oluşturacağı gözetilmeden beraat kararı verilmesi,
+Kanuna aykırı ve O Yer Cumhuriyet Savcısının temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 02.05.2016 tarihinde oybirliğiyle karar verildi.
