@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2015/23045 E. , 2016/7064 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, zamanaşımı nedeniyle ödeme emirlerinin iptali istemine ilişkindir.
+Mahkeme, yazılı biçimde bozma ilamına uyularak davanın kabulüne karar vermiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre davalı Kurum avukatının sair temyiz itirazlarının reddi gerekir.
+2-506 Sayılı Kanunun 80. maddesinde 3917 Sayılı Kanunla yapılan değişiklik uyarınca, Kurumun süresi içinde ödenmeyen prim ve diğer alacaklarının tahsilinde 6183 Sayılı Kanun hükümlerinin uygulanması öngörülmüştür. Bu durumda, zamanaşımı süresi bakımından, 3917 Sayılı Kanunun yürürlüğe girdiği 08.12.1993 tarihinden önceye ilişkin prim ve gecikme zamları yönünden Kurum alacakları, Borçlar Kanununun 125. maddesinde öngörülen 10 yıllık zamanaşımı süresine tabi olup zamanaşımının başlangıç tarihi, anılan Kanunun 128. maddesi hükmü gereğince alacağın muaccel olduğu tarihtir, bu bağlamda zamanaşımının kesilmesi ve durmasına ilişkin hallerde de Borçlar Kanununun 132 ve devamı maddeleri uygulanacaktır.
+08.12.1993 tarihi ve sonrasına ilişkin prim ve gecikme zammı borcu yönünden ise 6183 Sayılı Kanunun “Tahsil Zamanaşımı” başlığını taşıyan 102 ve ardından gelen maddeleri uygulanacaktır. Anılan madde hükmüne göre zamanaşımı süresi 5 yıl olup, zamanaşımı süresinin başlangıcı da alacağın vadesinin rastladığı takvim yılını izleyen yılbaşı olarak belirlenmiştir.
+Öte yandan 06.07.2004 tarihinde yürürlüğe giren 5198 Sayılı Kanun ile bu konuda yeniden bir düzenleme yapılarak 506 Sayılı Kanunun 80. maddesinin 5. fıkrasına eklenen ibare ile “kurumun süresi içinde ödenmeyen prim ve diğer alacaklarının tahsilinde 6183 Sayılı Kanunun 51. maddesi ile birlikte 102. maddesinin de uygulanmayacağı” hükme bağlanmıştır.
+Somut olayda, davaya konu edilen 19 adet ödeme emirlerinin 1997 Kasım -2004 Temmuz dönemi prim borcuna ait bulunduğu, anlaşılmaktadır.
+Davacı, 14.02.2014 tarihinde süresinde açtığı eldeki dava ile 10.02.2014 tarihinde tebliğ edilen yukarıdaki ödeme emirlerinin zamanaşımı nedeniyle iptalini istemektedir. Mahkeme, tümü yönünden 5 yıllık zamanaşımı süresinin geçtiğini gerekçe göstererek, ödeme emirlerinin iptaline karar vermiştir. 1997 Kasım -2004 Haziran aylarına ait borç yönünden ödeme emirlerinin yazılı gerekçelerle iptaline dair mahkeme kabulünde bir isabetsizlik bulunmamaktadır. Ancak, 06.07.2004 tarih 5198 Sayılı Yasa ile değişik 506 Sayılı Yasanın 80. maddesi kapsamında davacının 2004 yılı 7. ay prim borcundan sorumlu olup anılan dönem borcunun zamanaşımına uğramadığı gözetilmeksizin bu dönemleri de kapsar biçimde ödeme emirlerinin iptaline karar verilmiş olması usul ve yasaya aykırı görülmüştür.
+Bu hukuki olgular çerçevesinde, yeniden inceleme yapılmak üzere mahkeme hükmünün bozulmasına karar verilmesi gerekmektedir.
+O hâlde, davalı Kurum avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli hüküm bozulmalıdır.
+SONUÇ : Açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, 02.05.2016 gününde oybirliğiyle karar verildi.
