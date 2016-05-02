@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2016/2020 E. , 2016/5523 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Gerçekte yeşil kartı bulunmayan sanığın, sahte yeşil kart çıkarttıktan sonra söz konusu yeşil kartı kullanmak suretiyle muhtelif hastanelerde tedavi görüp, eczaneden ilaç almak suretiyle yaptığı sağlık harcamalarının katılan kurum tarafından ödendiği ve bu şekilde sanığın, kamu kurumunun zararına dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda;
+Suç tarihinde sanığın, ekonomik ve mali durumuna göre yeşil karta ihtiyacı bulunup bulunmadığı ve hukuken yeşil kart alabilecek durumda olup olmadığı, sanığın, suça konu yeşil kartla hangi tarihte ve ne şekilde tedavi gördüğü, hastaneye hangi şikayetle geldiği, poliklinik veya acilden giriş yapıp yapmadığı, Sağlık Bakanlığı vekili tarafından verilen temyiz dilekçesinde belirtildiği üzere;... isimli kişinin sahte yeşil kartlar düzenlediğini, bu hususta aynı mahiyette bir çok dosyanın bulunduğunu belirtmekle... isimli kişi hakkında soruşturma veya kovuşturma bulunup bulunmadığının araştırılması, varsa söz konusu dosyaların onaylı suretleri getirtilerek, hukuki ve fiili irtibat bulunması halinde birleştirme hususunun değerlendirilmesi, böyle bir soruşturma bulunmuyor ise, adı geçen kişinin açık kimlik bilgileri ve adresleri araştırılarak ifadesinin alınması, yapılan sahtecilik eylemleri hakkındaki bilgisi ve sanıkla olan irtibatlarının sorulması, zorunluluk halinin bulunup bulunmadığı ve kurum zararı bulunup bulunmadığı hususlarının karar yerinde tartışılmasından sonra sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik inceleme ve yetersiz gerekçeyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu nedenlerle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 02/05/2016 tarihinde oybirliğiyle karar verildi.
