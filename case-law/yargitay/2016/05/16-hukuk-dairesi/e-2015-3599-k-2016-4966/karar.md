@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/3599 E. , 2016/4966 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "mahkemece yapılan araştırma ve incelemenin hüküm için yetersiz olduğu açıklanarak; mahallinde yeniden keşif yapılarak davacının dayandığı 14.09.2004 tarihli paylaşma senedinin taşınmazlara uygulanması, paylaşmaya dava konusu taşınmazların da dahil olduğunun anlaşılması halinde satış vaadinden sonra yapılan paylaşmaya değer verilmesi ve ayrıca dinlenmeyen tanıklarda taşınmaz başında dinlenmek suretiyle toplanacak deliller birlikte değerlendirilerek sonucuna göre karar verilmesi" gereklerine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 137 ada 2, 138 ada 1 ve 139 ada 2 parsel sayılı taşınmazların tamamı 576 pay kabul edilerek 24 payın davacı .. oğlu ..., 552 payın ise davalı .. oğlu ... adlarına tesciline, çekişmeli 138 ada 1 parsel sayılı taşınmaz üzerinde bulunan tek katlı ahşap evin .. oğlu ...'ye ait olduğunun tapunun beyanlar hanesinde gösterilmesine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 02.05.2016 gününde oybirliği ile karar verildi.
