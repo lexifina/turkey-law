@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/3573 E. , 2016/4482 K.
+
+"İçtihat Metni"
+
+Dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ...'in yapılan yargılanması sırasında; Konya 2. Ağır Ceza Mahkemesiyle Konya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Konya 1. Ağır Ceza Mahkemesinin 2015/560 Esas sayılı dava dosyası ile Konya 2. Ağır Ceza Mahkemesinin 2015/226 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, Konya 1. Ağır Ceza Mahkemesinin 31/12/2015 gün ve 2015/560 Esas, 2015/491 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Konya 1. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/05/2016 tarihinde oybirliğiyle karar verildi.
