@@ -1,0 +1,9 @@
+17. Hukuk Dairesi 2015/13897 E. , 2016/5324 K.
+
+"İçtihat Metni"
+Davacı ... ile davalılar ... ve ... arasındaki dava hakkında Asliye Hukuk Mahkemesi'nce verilen 13/06/2013 gün ve 2007/42 Esas 2013/417 Karar sayılı hükmün Dairemizin 14/04/2015 gün ve 2013/16813 Esas 2015/5902 Karar sayılı ilamı ile onanmasına karar verilmiş olup davalılar vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+- K A R A R -
+1-Taraflar arasındaki trafik kazasından kaynaklanan maddi ve manevi tazminat davasının yapılan yargılaması sonunda, mahkemece davanın kısmen kabulüne dair verilen hükmün davalılar vekili tarafından temyiz edilmesi üzerine, her ne kadar Dairemizce hükmün onanmasına karar verilmiş ise de; davalılar vekilince talep edilen karar düzeltme incelemesinde;
+Karar düzeltme isteminden sonra davacı asil ... tarafından verilen 09/03/2016 havale tarihli dilekçe ile davadan feragat edildiği bildirildiğinden ve vaki feragat nedeniyle karar verilmek üzere hükmün bozulması gerektiğinden, davalılar vekilinin karar düzeltme isteği yerinde görülerek, Dairemizin anılan onama ilamının ortadan kaldırılmasına karar verildikten sonra, dosyanın yeniden yapılan temyiz incelemesi sonunda;
+2-Davacı asil ... tarafından verilen 09/03/2016 havale tarihli dilekçe ile davadan feragat edildiğinin bildirildiği anlaşılmakla, vaki feragat nedeniyle karar verilmek üzere hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalılar vekilinin karar düzeltme itirazlarının kabulü ile Dairenin 14/04/2015 gün ve 2013/16813 Esas 2015/5902 Karar sayılı ilamının ortadan kaldırılmasına, (2) nolu bentte açıklanan nedenlerle, davacı asilin davadan feragat dilekçesi doğrultusunda bir karar verilmek üzere hükmün BOZULMASINA, temyiz ve tashihi karar peşin harçlarının davalılara geri verilmesine, 02/05/2016 gününde oybirliğiyle karar verildi.
