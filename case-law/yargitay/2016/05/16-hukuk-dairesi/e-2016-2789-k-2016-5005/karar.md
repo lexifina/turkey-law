@@ -1,0 +1,12 @@
+16. Hukuk Dairesi 2016/2789 E. , 2016/5005 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan ve temyize konu edilen 103 ada 142 parsel sayılı ve 4.304,14 metrekare yüzölçümündeki taşınmaz irsen ve taksimen intikal ile kazandırıcı zamanaşımı zilyetliği nedeniyle Kadir, Kemal ve ... adına tespit edilmiştir. Davacı Hazine, taşınmazın kaçak ve yitik kişilerden kaldığı, 1936 yılı umumi tahririnde kayıtlı bulunduğu ve devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişme konusu 103 ada 142 sayılı parselin mera olarak sınırlandırılmasına ve özel siciline yazılmasına karar verilmiş; hüküm, davalı ... ve ... mirasçısı ... vasisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan sair temyiz itirazlarının reddine; ancak 11.01.2011 tarihinde kabul edilen ve 19.01.2011 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6099 sayılı Kanun'un 16. maddesi ile 3402 sayılı Kadastro Kanunu'na eklenen 36/A maddesi ile "kadastro işlemi ile oluşan tespit ve kayıtların iptali için devlet veya diğer kamu kurum ve kuruluşları tarafından kayıt lehtarına karşı Kadastro Mahkemeleri ile Genel Mahkemelerde açılan davalarda davalı aleyhine vekalet ücreti dahil yargılama giderine hükmolunmaz", 17. madde ile de, 3402 sayılı Kadastro Kanunu'na 11. geçici madde eklenerek, "bu Kanun'un 36/A maddesi hükmü, henüz infaz edilmemiş yargı kararlarındaki vekalet ücreti dahil yargılama giderleri içinde uygulanır" hükümleri getirilmiştir. Hal böyle olunca; mahkemece 1.098.35 TL yargılama giderinin davalıdan tahsiline karar verilmesi sonradan yürürlüğe giren 6099 sayılı Kanun'un 16. maddesi gereğince isabetsiz ve bozma nedeni ise de; bu hususun düzeltilmesi yeniden yargılama yapmayı gerektirmediğinden gerekçeli kararın hüküm fıkrasının yargılama giderlerine ilişkin 3 numaralı maddelerinin hüküm fıkrasından çıkartılarak hükmün DÜZELTİLEREK ONANMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edenlere ayrı ayrı iadesine,
+02.05.2016 gününde oybirliğiyle karar verildi.
