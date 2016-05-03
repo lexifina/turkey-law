@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2016/4451 E. , 2016/7783 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62, 53/6, 63. maddeleri gereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Oluşa ve dosya kapsamına göre; idaresindeki kapalı kasa kamyonet ile, içinde emniyetsiz şekilde taşıdığı 8 yolcu ile birlikte, gündüz vakti, meskun mahal dışında, her iki tarafında birer metre eninde banket bulunan yaklaşık 6 metre genişliğindeki çift yönlü yolda seyir halindeyken, yolun ortasındaki geçme yasağına işaret eden belirgin devamlı şerit çizgisi ve yolun virajlı yapısı ile yol genişliğini dikkate almadan önünde aynı yönde seyreden kamyoneti geçmek üzere hatalı ve tehlikeli biçimde yolun karşı bölümüne geçerek ilerlediği sırada, sollamakta olduğu aracın sol yan kısmına çarparak direksiyon hakimiyetini kaybedip sol taraftan yol dışına çıkarak uçurumdan yuvarlanması neticesi, araçta bulunan 5 kişinin ölümüne tam kusurlu şekilde sebebiyet veren sanığın eyleminde bilinçli taksirin koşullarının oluştuğu, tayin olunan cezasında bu nedenle TCK'nın 22/3. maddesi gereğince artırım yapılması gerektiği gözetilmeden, yazılı şekilde hüküm kurularak sanık hakkında eksik ceza tayini, aleyhe temyiz bulunmadığından bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kusura, ceza miktarına, eksik incelemeye ve TCK'nın 22/6. maddesinin uygulanması gerektiğine ilişkin temyiz itirazlarının reddiyle, eleştirilen husus dışında isteme uygun olan hükmün ONANMASINA, 03.05.2016 tarihinde oybirliğiyle karar verildi.
