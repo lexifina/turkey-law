@@ -1,0 +1,13 @@
+18. Hukuk Dairesi 2015/11708 E. , 2016/7230 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+KAYYIM ADAYI : ... Vek.Av....
+
+Dava dilekçesinde, tapu kayıtlarında malik olarak belirtilen ancak kimlikleri tespit edilemeyen şahıslara kayyım tayin edilmesi talep edilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Kanundan kaynaklanan sebeple defterdarın kayyım tayin edilmesi muhtemel kişi olması, davada defterdarı taraf haline getirmez. Dolayısıyla mahkemece davanın reddine karar verildiği halde kendisini vekille temsil ettiren kayyım adayı lehine vekalet ücreti verilmesi doğru değil ise de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, hüküm fıkrasının 3. paragrafının hükümden tamamen çıkartılması suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 03.05.2016 gününde oybirliğiyle karar verildi.
