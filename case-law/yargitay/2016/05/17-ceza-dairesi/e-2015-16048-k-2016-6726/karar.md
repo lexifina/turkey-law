@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2015/16048 E. , 2016/6726 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Sanık hakkında 30/10/2006 tarih, 2006/417 Esas ve 2006/931 Karar sayılı karar sadece sanık müdafii tarafından temyiz edilmekle Yargıtay 6. Ceza Dairesi'nin tarihli ilamıyla bozulması üzerine önceki hükümdeki ceza süresinin kazanılmış hak olacağı gözetilerek 6 ay ve 100,00 TL adli para cezasının uygulanması yerine, 10 ay tayin edilen cezanın kazanılmış hak gözetilerek sadece 6 ay hapis cezası olarak uygulanması, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Sanık hakkında güveni kötüye kullanma suçundan daha önce kurulan 30/10/2006 tarihli hükmün, sadece sanık müdafii tarafından temyizi üzerine, Yargıtay 6. Ceza Dairesi'nce verilen bozma ilamı üzerine yeniden hüküm kurulurken CMUK'nun 326/son maddesindeki kazanılmış hak korunmadan TCK'nın 58. maddesindeki tekerrür ve denetimli serbestlik hükümlerinin ve de yasaya aykırı şekilde denetimli serbestlik süresinin belirlenerek uygulanması,
+2-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan,.... Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından TCK'nın 58. maddesinin ve denetimli serbestlik hükümlerinin uygulanmasına dair ve TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" cümlesi eklenmek suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 03/05/2016 tarihinde oybirliği ile karar verildi.
