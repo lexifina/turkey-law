@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2015/31352 E. , 2016/11221 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) ... müdafiinin 17.12.2013 havale tarihli dilekçesiyle sanık müdafii sıfatıyla temyiz isteminde bulunduğu, katılan vekili olarak temyiz isteminde bulunmadığı anlaşılmakla, ... müdafiinin yüzüne karşı verilip 17.12.2013 tarihinde usulüne uygun olarak tefhim edilen hükme karşı 1412 sayılı CMUK'un 310. maddesinde gösterilen bir haftalık yasal süre geçtikten sonra 13.02.2014 havale tarihli dilekçe ile katılan vekili sıfatıyla yaptığı temyiz isteğinin 1412 sayılı CMUK'un 317. maddesi gereğince REDDİNE,
+2) Sanık ... hakkında kasten yaralama suçu nedeniyle verilen mahkumiyet hükmünün yapılan temyiz incelemesinde:
+a) Sanık hakkında iddianamede gösterilmeyen 5237 sayılı TCK'nin 87/1-c ve 87/1-d maddelerinin ek savunma hakkı tanınmadan uygulanması suretiyle 5271 sayılı CMK'nin 226/1 maddesine aykırı davranılması,
+b) Sanık müdafiinin 17.12.2013 tarihli duruşmada sanık hakkında tahrik hükümlerinin değerlendirilmesini talep ettiği de dikkate alınarak, müştekinin ifadelerinde ismi geçen ve gerçek alacaklı olan “Kamil” isimli kişi dinlenerek ve sanıktan bir gün önce müştekiyi telefon ile arayıp parayı ödemek için çağırıp çağırmadığı sorularak, ilk haksız hareketin hangi taraftan geldiğinin tespitine çalışılıp sonuca göre sanık hakkında haksız tahrik hükümlerinin uygulanıp uygulanmayacağının tartışılması gerektiğinin gözetilmemesi,
+c) Sanığın, kasıtlı suçtan hapis cezasına mahkûmiyetin kanuni sonucu olarak 5237 sayılı TCK'nin 53/1. maddesinde belirtilen hakları kullanmaktan yoksun bırakılmasına karar verilirken, 5237 sayılı TCK'nin 53/1-c maddesinde belirtilen hakları kendi altsoyu üzerinde koşullu salıverilme tarihine kadar, kendi altsoyu dışındakiler bakımından hapis cezasının infazı tamamlanıncaya kadar kullanamayacağına karar verilmesi gerektiğinin gözetilmemesi, yine Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas- 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle 5237 sayılı TCK'nin 53. maddesinde belirtilen hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 03.05.2016 gününde oybirliği ile karar verildi.
