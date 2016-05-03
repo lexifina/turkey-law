@@ -1,0 +1,12 @@
+9. Ceza Dairesi 2016/598 E. , 2016/4199 K.
+
+"İçtihat Metni"Mahkemesi : ........... Ağır Ceza
+Suç : Uyuşturucu madde ticareti yapma
+
+Sanık .. .. yönünden duruşmalı, diğer sanık yönünden ise duruşmasız olarak yapılan inceleme sonunda gereği düşünüldü:
+
+Yapılan yargılama sonunda aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda tartışılıp sanıkların suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanıklar müdafilerinin temyiz dilekçeleri ile sanık .. .. müdafiinin duruşmalı inceleme sırasında ileri sürdüğü yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 03.05.2016 tarihinde oybirliğiyle karar verildi.
+
+TEFHİM ŞERHİ:
+
+03.05.2016 tarihinde verilen iş bu karar, Yargıtay Cumhuriyet savcısı ın huzurunda, duruşmada sanık .. ..'nun savunmasını yapmış bulunan Av. .. .. ile Av. .. ..'in yokluklarında 11.05.2016 tarihinde usulen ve açık olarak tefhim olundu.
