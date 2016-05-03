@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/4812 E. , 2016/7326 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... Adına Av. ..., 2-... Adına Av. ..., 3-...'a vesayeten ... aralarındaki dava hakkında İş Mahkemesi’nce verilen 25.11.2015 günlü ve 2015/154 Esas, 2015/702 Karar sayılı hükmün temyizen incelenmesi, davacı Kurum ve davalı ... vekilleri tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+Dava, rücuan tazminat istemine ilişkin olup, geçirdiği trafik iş kazası sonucu vefat eden sigortalının hak sahiplerine bağlanan gelir ve fiili ödemelere ilişkin peşin sermaye değer tabloları denetime elverişli bulunmamıştır. Mahkemece, hak sahiplerine bağlanan gelirler ve artışlar ile fiili ödemelerin, ayrıca ...'ın gelirden çıkması nedeniyle ...'a bağlanan gelir miktarındaki değişikliği de gösterir peşin sermaye değer tablosu ve fiili ödemelerin (önceki bozma ilamı ve 92. madde uygulaması da gözetilerek) Kurumdan celbi ile eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 03.05.2016 gününde oybirliğiyle karar verildi.
