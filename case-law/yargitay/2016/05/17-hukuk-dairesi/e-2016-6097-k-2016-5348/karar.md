@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2016/6097 E. , 2016/5348 K.
+
+"İçtihat Metni"Davacı . ile davalı ... ve ... arasındaki dava hakkında.Asliye Ticaret Mahkemesince verilen 03.10.2013 gün ve 2013/161 Esas ve 2013/317 Karar sayılı hüküm, Dairemizin 12.11.2015 gün ve 2014/5971 Esas -2015/12021 sayılı kararı ile onanmış, süresi içinde davalılar vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı Hukuk Muhakemeleri Kanunu(HMK'nin)nun geçici 3.maddesi 2.fıkrası delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu(HUMK’nın)nun 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 265,00 TL para cezasının davalılardan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 60,80 TL peşin harcın karar düzeltme harcına mahsubuna 03/05/2016 tarihinde oybirliğiyle karar verildi.
