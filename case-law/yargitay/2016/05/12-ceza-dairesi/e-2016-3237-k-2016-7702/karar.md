@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/3237 E. , 2016/7702 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle yaralama
+Hüküm :TCK’nın 89/1, 89/2-b,e, 62/1, 52/2-4, 53/6. maddeleri uyarınca mahkûmiyet, sürücü belgesinin geri alınması.
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafii ve katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulu'nun 23.11.2010 tarih ve 7/191-227 sayılı kararında “Hükmün aleyhe bozulması halinde davaya yeniden bakacak mahkemece, sanıktan bozmaya karşı diyeceğinin sorulması 5320 sayılı Kanunun 8. maddesi uyarınca halen yürürlükte bulunan 1412 sayılı CMUK'un 326 ve 5271 sayılı TCK 'nın 307/2. maddeleri uyarınca zorunludur. Savunma hakkının sınırlandırılamayacağı ilkesine dayanan bu zorunluluk uyarınca, sanığa, bozmada belirtilen ve aleyhinde sonuç doğuracak olan hususlarda beyanda bulunma, kendisini savunma ve bu konudaki kanıtlarını sunma olanağı tanınmalıdır.” hususlarına yer verilmiş olup; somut olayda davaya yeniden bakan mahkemece bozma üzerine yapılan yargılamada, ilk hükümle mahkumiyet kararı verilen sanık hakkında, Dairemizin 2013/10813 E, 2013/30215 K. sayılı ve 23/12/2013 tarihli bozma kararı sanık aleyhine olmasına rağmen, sanığın duruşmaya katılımı sağlanıp bozmaya karşı diyeceklerinin sorulmaması suretiyle, savunma hakkının kısıtlanması sonucunu doğuracak şekilde 1412 CMUK'un 326 ve 5271 sayılı CMK'nın 307. maddelerinin ihlal edilmiş bulunması;
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince tebliğnamedeki isteme aykırı olarak BOZULMASINA, 03/05/2016 tarihinde oybirliğiyle karar verildi.
