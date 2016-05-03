@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2015/4346 E. , 2016/5071 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 133 ada 20 parsel sayılı 39.485,52 metrekare yüzölçümündeki taşınmaz Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Davacılar ... ve arkadaşları tarafından davalılar Hazine ve ... Köyü Tüzel Kişiliği aleyhine Asliye Hukuk Mahkemesinde açılan tescil davası, davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmış, 133 ada 24 parsel sayılı 71.339,82 metrekare yüzölçümündeki taşınmaz Devletin hüküm ve tasarrufu altında bulunan yerlerden olması nedeniyle Hazine adına tespit edilmiştir. Davacılar ... ve arkadaşları miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli 133 ada 24 parsel sayılı taşınmazın adlarına tescili istemiyle Kadastro Mahkemesine dava açmıştır. Kadastro Mahkemesinde dava dosyaları birleştirilerek yapılan yargılama sonunda davacı ve birleşen dosya davacısının davasının ayrı ayrı reddi ile, çekişmeli 133 ada 20 parsel sayılı taşınmazın ham toprak vasfıyla Hazine adına tapuya kayıt ve tesciline, çekişmeli 133 ada 24 parsel sayılı taşınmazın tespit gibi tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı ...vekili ile davacılar ... ve arkadaşları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacılar ve davalıdan alınmasına, 03.05.2016 gününde oybirliği ile karar verildi.
