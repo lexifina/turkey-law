@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2015/34259 E. , 2016/13206 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK'nun 78/2.maddesi gereğince ödeme emrinin tebliğinden itibaren bir yıl içinde haciz talep edilmesi gerekir. Bu süre içinde haciz talep edilmediği takdirde dosya işlemden kaldırılır.Yeniden haciz istenilebilmesi için yenileme harcı yatırılarak dosyanın yenilenmesi gerekir.
+Somut olayda, örnek 7 ödeme emrinin 07.06.2011 tarihinde borçluya tebliğ edildiği, alacaklı tarafından yasal sürede 23.06.2011 tarihinde haciz talep edildiği, 28.06.2011 tarihinde de fiilen haciz işleminin uygulandığı görülmektedir. Bu durumda alacaklı tarafından süresinde haciz talep edilmiş olmakla İİK.nun 78/4. maddesine aykırı olarak dosyanın işlemden kaldırılmasına karar verilmesi doğru değildir.
+Öte yandan, HMK'nın 297/2. maddesi gereğince mahkeme, taleplerin herbiri hakkında inceleme yaparak karar vermek zorundadır. Borçlu şikayetinde murisinden intikal eden taşınmaz üzerine kayden işlenen hacze ilişkin İİK'nun 82/1-12. maddeleri uyarınca meskeniyet iddiasında bulunduğuna göre bu konuda inceleme yapılmaksızın olumlu ya da olumsuz bir karar verilmemiş olması da yerinde görülmemiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 04/05/2016 gününde oybirliğiyle karar verildi.
