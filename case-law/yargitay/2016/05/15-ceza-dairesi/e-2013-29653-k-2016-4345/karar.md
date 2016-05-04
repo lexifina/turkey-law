@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2013/29653 E. , 2016/4345 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, ... mağazasından mobilya satın alarak karşılığında, katılan ...'nın aracından çalınması nedeniyle hakkında ödemeden men talimatı bulunan 9.350 TL bedelli çeki vermek suretiyle, nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda;
+1-Sanık hakkında resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2-Sanık hakkında nitelikli dolandırıcılık suçundan kurulan mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sair temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f) (j) ve (k) bentlerinde sayılan hallerde adli para cezasının tayininde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari ve bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı kanunun 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerektiği gözetilmeksizin TCK'nın 158/1-f. son maddesi gereğince temel ceza belirlenirken doğrudan haksız elde olunan yararın iki katının esas alınması fazla adli para cezası tayini,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8.maddesi gereğince halen uygulanmakta olan1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak, yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından adli para cezasına ilişkin sırasıyla “400 gün”, “8000 TL”, “18.700 TL” ve “15.583 TL” adli para cezası terimlerinin tamamen çıkartılarak yerine sırasıyla “935 gün”, “779 gün” ve “15.580 TL " ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 04/05/2016 tarihinde oybirliğiyle karar verildi.
