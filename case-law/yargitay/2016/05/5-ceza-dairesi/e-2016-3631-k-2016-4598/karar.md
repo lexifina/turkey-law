@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3631 E. , 2016/4598 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu veya uyarıcı madde satın almak suçundan sanık ...'nın yapılan yargılanması sırasında; Mersin 18. Asliye Ceza Mahkemesiyle Mersin 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 18. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 4. Ağır Ceza Mahkemesinin 25/01/2016 gün ve 2016/41 E. 2016/10 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/05/2016 tarihinde oybirliğiyle karar verildi.
