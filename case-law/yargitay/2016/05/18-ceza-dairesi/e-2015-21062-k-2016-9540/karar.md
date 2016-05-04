@@ -1,0 +1,16 @@
+18. Ceza Dairesi 2015/21062 E. , 2016/9540 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Görevi yaptırmamak için direnme, hakaret
+HÜKÜM : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1- Hakaret fiillerinin cezalandırılmasıyla korunan hukuki değer, kişilerin onur, şeref ve saygınlığı olup, bu suçun oluşabilmesi için, davranışın kişiyi küçük düşürmeye matuf olarak gerçekleşmesi gerekmektedir. Bir hareketin tahkir edici olup olmadığı bazı durumlarda nispi olup, zamana, yere ve duruma göre değişebilmektedir. Kişilere yönelik her türlü ağır eleştiri veya rahatsız edici sözlerin hakaret suçu bağlamında değerlendirilmemesi, sözlerin açıkça, onur, şeref ve saygınlığı rencide edebilecek nitelikte somut bir fiil veya olgu isnadını veya sövmek fiilini oluşturması gerekmektedir. Olay günü sanığın, şikayetçi polis memurlarının kendisinden kimlik sormaları üzerine, “kimliğim yok, ne yapacaksınız kimliği lan” şeklindeki sözlerinin şikayetçilerin onur, şeref ve saygınlığını rencide edici boyutta olmayıp, kaba söz niteliğinde olduğu ve hakaret suçunun unsurlarının oluşmadığı gözetilmeden, kanuni olmayan ve yerinde görülmeyen gerekçe ile mahkumiyet kararı verilmesi,
+2- TCK’nın 265. maddesinde "görevi yaptırmamak için direnme" başlığıyla "seçimlik hareketli" ve "amaçlı bir fiil" olarak düzenlenen ve görevin yapılmasını önleme maksadıyla kamu görevlisine karşı gelinmesi eylemleri cezalandırılan suç tipinde; hareketin icra vasıtalarının "cebir veya tehdit" şeklindeki icrai davranışlarla işlenebileceğinin öngörüldüğü ve belirtilen tipik hareketleri içermeyen pasif direnme fiillerinin bu suçu oluşturmayacağı göz önüne alındığında, müştekilerin anlatımları, olay tutanağı içeriği ve tüm dosya kapsamına göre, sanığın üst araması yapılacağı esnada buna izin vermeyerek “kimsiniz benim üzerimi aramak istiyorsunuz lan” dediği, zor kullanılarak yapılan üst aramasında kapıları açmada kullanılan sert plastik pvc, makasın ele geçirilmesi üzerine, işlem yapılmak üzere ekip otosuna bindirilmek istendiğinde arabaya binmeyerek ekip otosuna zarar vermeye kalkıştığının, bu nedenle şikayetçiler tarafından güç kullanılarak sanığın etkisiz hale getirildiğinin kabul edildiği somut olayda, TCK'nın 265. maddesinde düzenlenen görevi yaptırmamak için direnme suçunun cebir ve/veya tehdit unsurlarının ne şekilde gerçekleştiği gösterilmeksizin yetersiz gerekçe ile yazılı şekilde hüküm kurulması,
+3- Sanık hakkında iddianamede TCK'nın 58. maddesinin uygulanmasının talep edilmemesi karşısında, sanığa CMK'nın 226. maddesi uyarınca ek savunma hakkı tanınmadan tekerrür hükümlerinin uygulanması,
+Kanuna aykırı ve sanık ...’nın temyiz nedenleri yerinde görüldüğünden, tebliğnameye uygun olarak, HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas mahkemesine gönderilmesine, 04/05/2016 tarihinde oy birliğiyle karar verildi.
