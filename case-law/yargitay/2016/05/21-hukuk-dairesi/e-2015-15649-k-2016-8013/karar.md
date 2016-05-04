@@ -1,0 +1,27 @@
+21. Hukuk Dairesi 2015/15649 E. , 2016/8013 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı, Kurum işleminin iptali ile iptal edilen işlem olmasaydı hak edeceği aylıklarının toplamının tespiti ile hak kazanılan tarihlerden itibaren faiziyle tahsiline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Davacı, maluliyet durumunun tespitiyle, maluliyet aylığına hak kazandığının tespitini istemiştir.
+Mahkemece, hükümde belirtilen gerekçelerle davanın reddine, karar verilmiştir.
+Dosya kapsamındaki kayıt ve belgelerden; davacının malulen emeklilik talebinin davalı Kurum tarafından beden çalışma gücünün en az % 60 ını kaybetmediğinden bahisle reddedildiği, Bilim Dalı Başkanlığı'ndan alınan 30/05/2014 tarihli raporda davacının çalışma gücünün en az % 46'sını kaybetmediğinin bildirildiği anlaşılmaktadır.
+Davanın yasal dayanağı 5510 sayılı Yasa'nın 25. ve 26. maddesidir. Anılan madde; 4/a ve 4/b’li sigortalılar için “...çalışma gücünün veya iş kazası veya meslek hastalığı sonucu meslekte kazanma gücünün en az %60’ını kaybettiği...” Kurumca yetkilendirilen sağlık hizmeti sunucularının sağlık kurullarınca usulüne uygun düzenlenecek raporlar ve dayanağı tıbbi belgelerin incelenmesi sonucu Kurumun Sağlık Kurulunca tespit edilenlerin malul sayılacağı belirtilmiştir.
+Anılan Kanun’un 26’ncı maddesinde ise; “Sigortalıya malûllük aylığı bağlanabilmesi için sigortalının;
+a)25 inci maddeye göre malûl sayılması,
+b)En az on yıldan beri sigortalı bulunup, toplam olarak 1800 gün veya başka birinin sürekli bakımına muhtaç derecede malûl olan sigortalılar için ise sigortalılık süresi aranmaksızın 1800 gün malûllük, yaşlılık ve ölüm sigortaları primi bildirilmiş olması,
+c)Malûliyeti nedeniyle sigortalı olarak çalıştığı işten ayrıldıktan veya işyerini kapattıktan veya devrettikten sonra Kurumdan yazılı istekte bulunması, halinde malûllük aylığı bağlanır. Ancak, 4 üncü maddenin birinci fıkrasının (b) bendine göre sigortalı sayılanların kendi sigortalılığı nedeniyle genel sağlık sigortası primi dahil, prim ve prime ilişkin her türlü borçlarının ödenmiş olması zorunludur.” hükmü getirilerek, “malullük aylığı” bağlanma şartları düzenlenmiştir.
+Bu düzenleme çerçevesinde, sigortalı sayılanlar ve bunların bakmakla yükümlü oldukları veya hak sahibi çocuklarının çalışma gücü veya meslekte kazanma gücü kayıp oranlarının tespitine ilişkin, Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği 01.10.2008 tarihinden itibaren geçerli olmak üzere 11.10.2008 tarihli Resmi Gazete'de yayımlanarak; Maluliyet Tespiti İşlemleri Yönetmeliği 01.09.2013 tarihinden itibaren geçerli olmak üzere 03.08.2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe girmiştir.
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun 95’inci maddesinde malûl sayılmayı gerektirecek hastalık veya arızanın bulunup bulunmadığının tespitinde izlenecek yol açıklanmıştır. Buna göre, kurum sağlık tesislerince düzenlenen raporlara dayanılarak verilen kararlara karşı Sosyal Sigorta Yüksek Sağlık Kurulundan rapor alınmalı, söz konusu kurul raporlarının Kurumu bağlayacağı, ancak, diğer ilgilileri bağlamayacağı dikkate alınarak, itiraz halinde, Adli Tıp Kurumundan alınacak rapora göre karar verilmeli; Yüksek Sağlık Kurulu Raporu ile Adli Tıp Kurumu raporu arasında çelişki bulunması halinde ise, Adli Tıp Genel Kurulundan alınacak raporla, bu çelişki giderilip, varılacak sonuca göre karar verilmelidir.
+Somut olayda; mahkemece 5510 Sayılı Kanun'un 95'inci maddesinde belirtilen prosedüre uyulmadan verilen kararın eksik inceleme ve yanılgılı değerlendirmeye dayalı olduğu anlaşılmaktadır.
+Mahkemece yapılacak iş: 5510 sayılı Kanunun 58. maddesinde öngörülen prosedür uyarınca ve 5510 sayılı Yasanın 95’inci maddesi gereğince, öncelikle Sosyal Sigorta Yüksek Sağlık Kurulundan, davacıdaki hastalık ve arazların başvuru tarihinden, 01.10.2008 tarihine kadar Sosyal Sigorta Sağlık İşlemleri Tüzüğü çerçevesinde 01.10.2008–31.08.2013 tarihleri arası için Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri çerçevesinde; 01.09.2013 tarihi sonrası için Maluliyet Tespiti İşlemleri Yönetmeliği çerçevesinde malûl sayılmayı gerektirecek derecede bulunup bulunmadığı, malûl ise, malûllük halinin hangi tarihte oluştuğuna dair rapor almak, iş bu rapora davacının itiraz etmesi halinde ise; Adli Tıp Kurumundan aynı şekilde alınacak raporla; bu raporun Sosyal Sigorta Yüksek Sağlık Kurulundan alınan rapora göre sigortalı lehine olması ve davalının itiraz etmesi halinde ise, Adli Tıp Kurumu Genel Kurulundan aynı şekilde alınacak raporla itirazın değerlendirilmesini sağlayarak sonucuna göre karar vermektir.
+Mahkemece, açıklanan maddi ve hukuki ilkeler gözetilmeksizin, yanılgılı değerlendirme ve eksik inceleme ile yazılı şekilde hüküm kurulması, usûl ve yasaya aykırı olup, bozma nedenidir.
+O halde davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküım bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz edene iadesine 04.05.2016 gününde oybirliğiyle karar verildi.
+
+M.O
