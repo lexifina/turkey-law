@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3866 E. , 2016/4670 K.
+
+"İçtihat Metni"Dolandırıcılık ve başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçlarından sanık ...'ın yapılan yargılanması sırasında; İstanbul 48. Asliye Ceza Mahkemesiyle Çorlu 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Çorlu 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 48. Asliye Ceza Mahkemesinin 25/01/2016 gün ve 2016/39 E. 2016/63 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/05/2016 tarihinde oybirliğiyle karar verildi.
