@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2015/7344 E. , 2016/4096 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet, hükmün açıklanmasının geri bırakılması, hükmün açıklanması
+
+..... Asliye Ceza Mahkemesinin 04.10.2011 tarihli kararı ile sanık hakkında resmi belgede sahtecilik suçundan hükmün açıklanmasının geri bırakılmasına ve sanığın 5 yıl denetim süresine tabi tutulmasına karar verildiği ve kararın 22.11.2011 tarihinde kesinleştiği, 5271 sayılı CMK'nun 231/11. maddesinde, denetim süresi içinde kasten yeni bir suç işlenmesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranılması halinde, mahkemece hükmün açıklanacağı düzenlenmiş olup, mahkemeye yapılan ihbar ile denetim süresi içinde suç işlediği belirtilerek dosya ele alınıp hüküm açıklanmış ise de; sanığın denetim süresinde işlediği suçla ilgili olarak yargılandığı.... Sulh Ceza Mahkemesince sanık hakkında 16.05.2013 gün ve 2012/309 Esas, 2013/402 sayılı kararla, basit yaralama suçundan kurulan hükmün açıklanmasının geri bırakılmasına karar verildiği anlaşılmakla, verilen ikinci hükmün teknik anlamda kesinleşmiş bir mahkumiyet hükmü olmadığı, dolayısıyla CMK'nun 231/11. maddesinde belirtilen "denetim süresi içinde kasten yeni bir suç işlenmesi" koşulunun gerçekleşmediği ve bu karara dayanılarak hükmün açıklanmayacağı gözetilmeden, hükmün açıklanması suretiyle CMK'nun 231/11. maddesine aykırı davranılması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 04.05.2016 gününde oybirliği ile karar verildi.
