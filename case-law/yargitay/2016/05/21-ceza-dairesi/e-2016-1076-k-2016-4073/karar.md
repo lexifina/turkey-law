@@ -1,0 +1,17 @@
+21. Ceza Dairesi 2016/1076 E. , 2016/4073 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+I- Sanık ... hakkında, "... adına düzenlenmiş sahte sürücü belgesiyle" ilgili olarak kurulan hükme ilişkin incelemede;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre Üst Cumhuriyet savcısı, yerel Cumhuriyet savcısı ve sanıklar müdafilerinin yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+1)- Ayrıntısı Yargıtay Ceza Genel Kurulu'nun 23.02.2010 gün ve 2009/6-230 Esas, 2010/32 Karar sayılı kararında da açıklandığı üzere, 5237 sayılı TCK’nun 51/3. maddesindeki denetim süresinin kazanılmış hakka konu olamayacağı cihetle, hapis cezası ertelenen sanık hakkında belirlenecek denetim süresinin hükmolunan hapis cezası süresinden az olamayacağının gözetilmemesi,
+2-)- Hakkındaki hapis cezası ertelenen sanık hakkında 5237 sayılı TCK’nun 53. maddesinin 3. fıkrası gereğince aynı maddenin 1. fıkrasında yazılı hak yoksunluklarına hükmedilmemesi,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususların 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükme "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına' şeklinde bir fıkra eklenmek ve hüküm fıkrasının TCK’nun 51/3. maddesinin uygulanmasına ilişkin bölümde yer alan “1 yıl” ibaresi çıkartılıp yerine “ 2 yıl” denilmek suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II- Sanık ... hakkında, "... adına düzenlenmiş sahte sürücü belgesiyle", sanık ... hakkında ise, her iki sahte sürücü belgesiyle ilgili olarak kurulan hükümlere ilişkin incelemede;
+
+1- Sanıkların, ... adına tamamen sahte sürücü belgesi düzenlemek ve kullanmak suretiyle resmi belgede sahtecilik suçunu işledikleri iddiasıyla açılan kamu davasında, dosyada mevcut 06.10.2010 tarihli ekspertiz raporunda belgede fotoğraf bulunmaması nedeniyle aldatma kabiliyetinin bulunmadığının belirtilmesi ve mahkemece belge üzerinde yapılan gözlemde fotoğraf kısmının kesildiğinin belirlenmesi karşısında; mevcut haliyle suça konu belgenin unsurlarının tam olmadığı üzerindeki fotoğraf sökülmeden önceki halinin ise halihazırda denetlenemeyeceği cihetle, unsurları oluşmayan suç yönünden sanıkların beraatine karar verilmesi gerekirken, yazılı şekilde mahkumiyete hükmedilmesi,
+2- Sanık ... hakkında, sanık ... tarafından "... adına sahte sürücü belgesi" düzenlenmesi suçuna yardım ettiğinden bahisle kurulan hükme ilişkin incelemede; sanığın kendi kimlik bilgilerini ...’ye vererek onun sahte sürücü belgesi düzenleyerek kullanması eylemine iştirak ettiğine dair mahkumiyetini gerektirir her türlü kuşkudan uzak kesin ve inandırıcı delil bulunmadığı gözetilmeden beraati yerine yazılı şekilde mahkumiyetine hükmolunması,
+Yasaya aykırı olup, Üst Cumhuriyet savcısı, yerel Cumhuriyet savcısı ve sanıklar müdafiilerinin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin bu sebeplerden dolayı 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca kısmen istem gibi BOZULMASINA, 04.05.2016 gününde oybirliğiyle karar verildi.
