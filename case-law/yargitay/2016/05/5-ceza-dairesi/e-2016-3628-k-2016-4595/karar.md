@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3628 E. , 2016/4595 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ... ve ...'nın yapılan yargılanmaları sırasında; Antalya 7. Ağır Ceza Mahkemesiyle İstanbul Anadolu 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 10. Ağır Ceza Mahkemesinin 29/05/2015 gün ve 2015/260 E. 2015/175 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/05/2016 tarihinde oybirliğiyle karar verildi.
