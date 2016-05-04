@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3849 E. , 2016/4676 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; Akçakale 2. Asliye Ceza Mahkemesiyle Sarıkamış Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sarıkamış Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akçakale 2. Asliye Ceza Mahkemesinin 01/12/2015 gün ve 2015/360 E. 2015/324 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/05/2016 tarihinde oybirliğiyle karar verildi.
