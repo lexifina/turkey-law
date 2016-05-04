@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3611 E. , 2016/4602 K.
+
+"İçtihat Metni"Başkasına ait kimlik veya kimlik bilgilerini kullanma, iftira, yağma ve kasten yaralama suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Mersin 15. Asliye Ceza Mahkemesiyle Mersin 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 15. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 4. Ağır Ceza Mahkemesinin 03/12/2015 gün ve 2015/449 E. 2015/353 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/05/2016 tarihinde oybirliğiyle karar verildi.
