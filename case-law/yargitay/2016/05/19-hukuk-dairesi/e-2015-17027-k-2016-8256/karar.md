@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2015/17027 E. , 2016/8256 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Ticaret Mah.sıfatıyla)
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... gelmiş, diğer taraftan gelen olmadığından, onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, taraflar arasındaki ticari ilişki kapsamında faturaya konu dorsenin müvekkilince davalıya satılarak teslim edilmiş ise de, bedelinin ödenmediğini, alacağın tahsili için aleyhine girişilen takibe davalının itirazı sonucu takibin durduğunu belirterek, itirazın iptaliyle, takibin devamına ve % 20 oranında icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, satıma konu mal bedelinin davalı yönlendirmesi üzerine müvekkilinin kardeşi.... tarafından dava dışı ... hesabına havale edildiğini, böylece davacıya bir borcu kalmadığını bildirerek, davanın reddini savunmuş ve % 20 oranında tazminatın davacıdan tahsilini istemiştir.
+Mahkemece, davalının ödeme savunmasına konu yaptığı havale belgesi ile davadaki taraflar arasında irtibat bulunmadığı, ödeme miktarının da takibe konu fatura bedeliyle uyumlu bulunmadığı, davalı tarafın ödeme savunmasının ispatlanamadığı gerekçesiyle davanın kabulüne, davalının takibe itirazının iptaliyle, takibin devamına ve asıl alacağın % 20'si oranındaki icra inkar tazminatının davalıdan tahsiline karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 1.350,00 TL duruşma vekalet ücretinin davalıdan alınarak davacıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 04.05.2016 gününde oybirliğiyle karar verildi.
