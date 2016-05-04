@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3844 E. , 2016/4675 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama ve dolandırıcılık suçlarından sanık ...'nın yapılan yargılanması sırasında; Adana 9. Ağır Ceza Mahkemesiyle Adana 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adana 9. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 9. Ağır Ceza Mahkemesinin 22/12/2015 gün ve 2015/440 E. 2015/465 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/05/2016 tarihinde oybirliğiyle karar verildi.
