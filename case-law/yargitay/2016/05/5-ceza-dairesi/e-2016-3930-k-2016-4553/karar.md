@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3930 E. , 2016/4553 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ...'nin yapılan yargılanması sırasında; Bursa 7. Ağır Ceza Mahkemesiyle Gemlik 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gemlik 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 7. Ağır Ceza Mahkemesinin 12/02/2016 gün ve 2016/63 E. 2016/46 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/05/2016 tarihinde oybirliğiyle karar verildi.
