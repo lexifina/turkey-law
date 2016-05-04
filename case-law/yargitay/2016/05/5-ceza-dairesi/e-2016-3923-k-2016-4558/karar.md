@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3923 E. , 2016/4558 K.
+
+"İçtihat Metni"Dolandırıcılık ve bedelsiz senedi kullanma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında Konya 4. Ağır Ceza Mahkemesiyle Konya 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile Daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Konya 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 4. Ağır Ceza Mahkemesinin 29/12/2015 gün ve 2015/439 E. 2015/443 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/05/2016 tarihinde oybirliğiyle karar verildi.
