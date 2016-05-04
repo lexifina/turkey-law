@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2015/32992 E. , 2016/11229 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Diğer temyiz itirazları yerinde görülmediğinden reddine, ancak;
+1) Adli tıp kriterleri açısından kemik kırıklarının hayat fonksiyonlarına etkisinin hafif (1), ağır (6) derece şeklinde sınıflandırılması ve 5237 sayılı Türk Ceza Kanununun 87/3. maddesinde kemik kırığının hayat fonksiyonlarına etkisine göre cezanın en fazla 1/2'ye kadar arttırımının öngörülmüş olması karşısında, mağdurdaki kırığın hayat fonksiyonlarına etkisi ile ilgili olarak bu kriterler esas alınarak adli raporu aldırıldıktan sonra sanığın hukuki durumunun tayini gerektiğinin gözetilmemesi,
+2) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle 5237 sayılı TCK'nin 53. maddesinde belirilen hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; 04.05.2016 gününde oybirliğiyle karar verildi.
