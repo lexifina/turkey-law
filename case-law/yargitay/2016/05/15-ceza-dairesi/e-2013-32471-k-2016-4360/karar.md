@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/32471 E. , 2016/4360 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62/1, 52/2, 51/1 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm,sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, ... Sitesinin yöneticisi, temyiz dışı sanık ...'in apartman görevlisi olduğu, katılanın ... Sitesinde dairesi bulunup, 880 TL aidat borcu olduğu, bu miktarı eski ve yeni kiracılarından toplayarak tutanakla 880 TL'yi temyiz dışı sanık ...'a teslim etmesine ve sanık ...'a para intikal etmesine rağmen verilen aidatı yönetim defterine işlemedikleri ve makbuz da vermeyerek bu parayı uhdesinde tutup katılan hakkında icra takibine sebep olduğu bu suretle üzerine atılı suçu işledikleri iddia edilen olayda;
+Sanık ifadesinde, katılanın toplam olarak tahminen 1.200,00 TL borcu olduğunu, bu borcun 880,00 TL'si gönderince, katılanın kiracısının borcuna saydıklarını,halen katılanın yönetime 200,00 TL borcu olduğunu bildiğini beyan etmesi ve mahkemece iddiaya konu tutarın yönetim karar defterine kaydedilip kaydedilmediğinin araştırılmamış olması karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde tesbiti için, suç dönemine ait yönetim karar defterleri ile katılan aleyhine açılan ... İcra Müdürlüğünün 2010/126 takip esas sayılı dosyası getirtilerek, ehil bilirkişi aracılığıyla sözkonusu 880 TL tutarın yönetim defterine kaydedilip kaydedilmediği, kaydedilme tarihi ile katılanın borç ve icra takibi miktarlarının bilirkişi raporu alınarak belirlenmesi sonrasında, sanığın hukuki durumunun tayin ve takdiri gerektiği halde, eksik araştırma ile karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.un 321.maddesi uyarınca BOZULMASINA, 04.05.2016 tarihinde oybirliğiyle karar verildi.
