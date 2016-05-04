@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3619 E. , 2016/4607 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ...'in yapılan yargılanması sırasında; İstanbul Anadolu 58. Asliye Ceza Mahkemesiyle Bakırköy 42. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenendosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 42. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 58. Asliye Ceza Mahkemesinin 02/11/2015 gün ve 2015/553 E. 2016/701 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/05/2016 tarihinde oybirliğiyle karar verildi.
