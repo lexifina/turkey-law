@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/240 E. , 2016/13177 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından adi kira ve hasılat kiralarına dayalı örnek 13 nolu ödeme emri ile başlatılan takipte, borçlunun, icra mahkemesine başvurusunda; ödeme emrinin yasal unsurlarının eksik olduğunu ve sair şikayet sebeplerini ileri sürerek takibin iptaline karar verilmesini istediği, mahkemece, şikayetin reddine karar verildiği anlaşılmıştır.
+Borçlunun şikayet dilekçesindeki iddiaları, İİK.nun 16.maddesi kapsamında şikayet olup, anılan şikayetin de aynı maddenin 1.fıkrası uyarınca yedi günlük sürede icra mahkemesinde açıkça ileri sürülmesi gerekir (HGK. nun 27.01.2010 tarih, 2009/12-539 esas, 2010/16 karar sayılı kararı).
+Somut olayda, örnek 13 ödeme emrinin borçluya 12.06.2015 tarihinde tebliğ edildiği, borçlunun ise icra mahkemesine 13.10.2015 tarihinde şikayette bulunduğu, buna göre şikayetin İİK.nun 16/1. maddesinde öngörülen yasal yedi günlük süre içerisinde yapılmadığı görülmüştür.
+O halde mahkemece, şikayetin süre aşımı nedeniyle reddine karar verilmesi gerekirken, esasının incelenerek yazılı gerekçe ile reddine karar verilmesi isabetsiz ise de, sonuçta istem reddedildiğinden sonucu doğru kararın onanması gerekmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 29,20 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 04/05/2016 gününde oybirliğiyle karar verildi.
