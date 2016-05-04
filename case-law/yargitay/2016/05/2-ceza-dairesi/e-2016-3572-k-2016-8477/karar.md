@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2016/3572 E. , 2016/8477 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanık ... diğer sanık Burhanettin ile birlikte çaldıkları malları sattıkları yeri göstererek bir kısım malların iadesini sağlamış ise de, Yargıtay Ceza Genel Kurulunun 26.03.2013 gün ve 2012/6-1232 Esas -2013/106 Karar sayılı kararında da açıklandığı üzere; “4721 sayılı Türk Medeni Kanunu'nun 763.maddesi uyarınca suça konu eşyayı bir üçüncü kişiye satmak suretiyle zilyetliği devreden sanığın, satıştan elde ettiği menfaati iade etmeden, üzerinde tasarruf yetkisi bulunmayan eşyayı sattığı yeri göstermesi, etkin pişmanlık olarak değerlendirilemeyeceği gibi, eşyanın satın alınan kişiden alınarak mağdura iade edilmiş olması da 5237 sayılı TCK'nın 168.maddesi kapsamında sanık tarafından gerçekleştirilmiş bir iade veya tazmin olarak kabul edilemeyeceği’’ belirtildiğinden sanık hakkında hırsızlık suçundan hüküm kurulurken 5237 sayılı TCK'nın 168/1. maddesinin uygulanamayacağı, ancak sanığın babası olan... tarafından dava açıldıktan sonra mağdurun zararının giderilmiş olması nedeniyle aynı Kanun'un 168/2.maddesinin uygulanması gerektiği, ayrıca iş yeri dokunulmazlığının ihlali suçunun birden fazla kişi tarafından birlikte işlenmesi nedeniyle, sanıklar hakkında iş yeri dokunulmazlığının ihlali suçundan hüküm kurulurken 5237 sayılı TCK'nın 119/1-c maddesinin uygulanması gerektiği ve bu durumda da iş yeri dokunulmazlığının ihlali suçunun şikayete bağlı olmadığı gözetilerek;
+Sanığın eylemine uyan 765 sayılı TCK'nın ilgili hükümleri ile 01/06/2005 tarihinde yürürlüğe giren 5237 sayılı TCK'nın 142/1-b, 143, 168/2, 116/2-4, 119/1-c. maddeleri olaya ayrı ayrı uygulanarak, sonuç cezaların karşılaştırılması ve sonuca göre lehe olan kanunun belirlenmesi gerekirken yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, hükümlünün temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, 04/05/2016 tarihinde oybirliğiyle karar verildi.
