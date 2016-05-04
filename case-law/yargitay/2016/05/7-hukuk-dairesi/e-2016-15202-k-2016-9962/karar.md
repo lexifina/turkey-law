@@ -1,0 +1,19 @@
+7. Hukuk Dairesi 2016/15202 E. , 2016/9962 K.
+
+"İçtihat Metni"
+
+Mahkemesi :İş Mahkemesi
+
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-Davacı vekili, müvekkilinin, mülga ...'ne bağlı ...'nde işe başladığı tarihten kadrolu işçi statüsüne geçirildiği 2001 yılına kadar geçici/mevsimlik işçi statüsünde çalıştırıldığını, bu dönemde her yıl yeni bir geçici/mevsimlik iş sözleşmesi ile işe başladığını ve yıl sonunda işten ayrıldığını, 2001 yılında aynı müdürlükte daimi/kadrolu işçi statüsüne geçirildiğini, ancak kadrolu işçi statüsüne alındığında geçici mevsimlik işçilikte geçen sürelerin kıdem hesabında dikkate alınmadığını, sanki işe yeni başlamış bir işçi gibi, başlangıç derece ve kademesinden işe başlatıldığını, kadrosu dışındaki işlerde çalıştırıldığını, 2005 yılında .... lağvedilmesi ile tüm hak ve alacakları ile beraber İl Özel İdaresi'ne devredildiğini, aynı işverene bağlı hizmetlerinin kıdem süresinde birleştirilmediğini belirterek davacının mevsimlik işçilikte geçen hizmet süresinin dikkate alınması sureti ile yeni derece ve kademesinin tespitine, buna bağlı olarak fark ücret, akdi ikramiye, ilave tediye, yıpranma primi ve kadro dışındaki işlerde çalıştırılmasından kaynaklı fark ücret, eşit davranma ilkesine aykırılık nedeni ile tazminat alacaklarının davalıdan tahsilini talep etmiştir.
+Davalı İl Özel İdaresi vekili, davacının derece ve intibakının yasa ve ...hükümlerine göre usulüne uygun olarak yapıldığını, taleplerinin haksız olduğunu, zaman aşımına uğradığını, 2011/2013 dönemini kapsayan ...hükümlerine göre talepte bulunmasının mümkün olmadığını beyanla davanın reddini istemiştir.
+Dava devam ederken .... İdaresi'nin tüzel kişiliğinin sona ermesi nedeni ile dava kendisine teşmil edilen .... Büyükşehir Belediyesi vekili, davada taraf sıfatlarının bulunmadığını, 6360 sayılı Yasa'nın 3/2.maddesine göre kapatılan İl Özel İdaresinin taraf olduğu davaların İl Özel İdaresinin yetki, görev, taşınmaz veya personelinin devredildiği kuruma ait olduğunu beyanla davanın reddini istemiştir.
+Mahkemece, “...06/12/2012 tarih ve 28489 Sayılı Resmi Gazete'de yayımlanan 13 İlde Büyükşehir Belediyesi Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkındaki 6360 sayılı Kanunun 1. Maddesi 5. Fıkrası ile, 30/03/2014 tarihinden itibaren ... İdaresinin görevlerinin sona ermesi ve tüzel kişiliğinin ortadan kalkması ve davacının özlük haklarının ... Büyükşehir Belediyesine devredilmesi nedeniyle... Büyükşehir Belediyesine husumet yöneltilmiştir..” gerekçesi ile bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verilmiştir.
+Mahkemece davacı vekilinden her bir alacak için ne miktar talepte bulunduğu hususu açıklattırılarak alacaklar hakkında tek tek hüküm kurulması gerekirken toplu şekilde hüküm kurulması hatalı olmuştur.
+3-Öte yandan ilave tediye alacağı kaynağını 6772 sayılı Yasa'dan alan bir alacak olup yasada açık bir düzenleme bulunmadığından bu alacağın talepte dikkate alınarak yasal faiz oranını geçmemek üzere en yüksek banka mevduat faiziyle tahsiline karar vermek gerekirken yanılgılı değerlendirme ile doğrudan en yüksek banka mevduat faizi ile tahsiline karar verilmesi de isabetsiz olmuştur.
+O halde davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve karar bozulmalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenlerle BOZULMASINA,
+temyiz harcının istek halinde davalıya iadesine, 04.05.2016 gününde oybirliğiyle karar verildi.
