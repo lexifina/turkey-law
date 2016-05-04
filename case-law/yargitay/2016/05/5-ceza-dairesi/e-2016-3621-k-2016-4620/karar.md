@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3621 E. , 2016/4620 K.
+
+"İçtihat Metni"Hakaret, tehdit ve kasten öldürmeye teşebbüs suçlarından sanık ...'in yapılan yargılanması sırasında; Alanya 5. Asliye Ceza Mahkemesiyle Alanya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Alanya 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Alanya 5. Asliye Ceza Mahkemesinin 05/11/2015 gün ve 2014/714 E. 2015/705 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/05/2016 tarihinde oybirliğiyle karar verildi.
