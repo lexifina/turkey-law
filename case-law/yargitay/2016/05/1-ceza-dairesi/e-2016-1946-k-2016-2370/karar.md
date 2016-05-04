@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2016/1946 E. , 2016/2370 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kardeşini öldürmeye teşebbüs, 6136 sayılı Kanuna muhalefet.
+HÜKÜM : 1- TCK'nun 82/1-d, 35, 29, 62, 53. maddeleri gereğince 9 yıl 4 ay 15 gün hapis cezası.
+2- 6136 sayılı Kanunun 13/2, TCK.nun 62, 52/2, 52. maddeleri gereğince 4 yıl 2 ay hapis cezası ve 8.320.-TL adli para cezası.
+
+TÜRK MİLLETİ ADINA
+
+1- Oluşa uygun kabule göre, sanığın olayda, önce tabanca sonra da uzun namlulu tüfek kullanmış olması dikkate alındığında, sanık hakkında 6136 sayılı Yasaya aykırılık suçundan, alt sınırdan ayrılmak suretiyle hüküm kurulması yerine, yazılı şekilde hüküm kurulmak suretiyle eksik ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanık ... hakkında, kardeşi mağdur ...'e yönelik kasten öldürmeye teşebbüs ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç vasıfları tayin, kusurluluğu etkileyen sebeplerden haksız tahrikin nitelik ve derecesi ile takdire ilişen cezayı azaltıcı sebep takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilerek reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri ve düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan, müdafiin sübuta yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Sanık hakkında, TCK'nun 82/1-d maddesi uyarınca uygulama yapılmasına rağmen, uygulama maddesinin 81/1-d olarak gösterilmesi, ayrıca Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı Yasanın TCK'nun 53. maddesindeki iptal edilen bölümleri nazara alındığında, mahkemenin bu madde ile yaptığı uygulamalar Yasaya aykırı ise de, bu hususlar yeniden yargılamayı gerektirmediğinden, CMUK'nun 322. maddesindeki yetkiye dayanılarak hüküm fıkrasındaki "81/1-d" ibaresinin "82/1-d" olarak, 5237 sayılı Yasanın TCK'nun 53. maddesinin uygulanmasına ilişkin bölümlerinin ise "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek, 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükümlerin tebliğnamedeki düşünceye uygun olarak ONANMASINA, sanık hakkında hükmolunan ceza miktarı ve tutuklulukta geçen süre göz önüne alınarak, sanık müdafiinin tahliye talebinin reddine, 04.05.2016 gününde oybirliği ile karar verildi.
