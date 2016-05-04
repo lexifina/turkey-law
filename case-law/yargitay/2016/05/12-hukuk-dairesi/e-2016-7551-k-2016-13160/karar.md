@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/7551 E. , 2016/13160 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının bozulmasını mutazammın 03.12.2015 tarih, 2015/18927-30392 sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından adi ortaklığın ortağı borçlu .... hakkında yapılan icra takibinde, şikayetçiler vekilinin icra mahkemesine başvurusunda; .... ve .... Adi Ortaklığının, ... Üniversitesi Rektörlüğü'nden olan alacaklarına ilişkin olarak konulan hacizlerin kaldırılmasını talep ettiği, mahkemece şikayetin reddine karar verildiği görülmektedir.
+Ancak gerçek ve tüzel kişilerin taraf ehliyeti bulunmaktadır (Prof. Dr. Baki Kuru İcra Ve İflas Hukuku El Kitabı 2004 bas. sahife 137. HGK. nun 08.10.2003 tarih ve 2003/12-574 E. 2003/564 K. sayılı içtihadı).
+İki veya daha fazla işletmenin belli bir amaca ulaşmak için katkılarını birleştirdikleri ortaklığın (Joint Venture'nin) tüzel kişiliği bulunmadığından taraf ehliyeti de yoktur. Bu nedenle ortaklık adına açılacak davaların adi ortaklığı oluşturan ortaklardan herhangi biri tarafından açılması zorunludur. Bu husus kamu düzenine ilişkin olup mahkemece re’sen nazara alınır.
+Şikayet dilekçesinin incelenmesinden, vekil tarafından, .... ve ... İş Ortaklığı adına şikayette bulunulduğu görülmüştür.
+O halde mahkemece, istemin aktif husumet yokluğu nedeni ile reddi gerekirken, yazılı gerekçe ile reddi doğru değil ise de, sonuçta istem reddedildiğinden sonucu itibariyle doğru olan mahkeme kararının onanması gerekirken, Dairemizce bozulduğu anlaşılmakla alacaklının karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ : Alacaklının karar düzeltme isteminin kabulü ile Dairemizin 03/12/2015 tarih ve 2015/18927 E.-2015/30392 K. sayılı bozma ilâmının kaldırılmasına, sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK. 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA), 04/05/2016 gününde oybirliğiyle karar verildi.
