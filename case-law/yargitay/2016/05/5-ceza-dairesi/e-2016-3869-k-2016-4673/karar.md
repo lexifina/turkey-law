@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3869 E. , 2016/4673 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'un yapılan yargılanması sırasında; Ankara 33. Asliye Ceza Mahkemesiyle İzmir 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 33. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 5. Asliye Ceza Mahkemesinin 02/11/2015 gün ve 2015/702 E. 2015/539 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/05/2016 tarihinde oybirliğiyle karar verildi.
