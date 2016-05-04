@@ -1,0 +1,20 @@
+21. Hukuk Dairesi 2016/2992 E. , 2016/7996 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, işe giriş tarihinin 20/05/1992 olduğunun tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün, davalılardan Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+
+Dava, davacının sigortalılık başlangıcının 20/05/1992 tarihi olduğunun tespiti istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş ise de bu sonuca eksik araştırma ve inceleme ile gidilmiştir.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 108. maddesinin 1. fıkrasında; "Malullük, yaşlılık ve ölüm sigortalarının uygulanmasında nazara alınacak sigortalılık süresinin başlangıcı, sigortalının, yürürlükten kaldırılmış 5417 ve 6900 sayılı kanunlara veya bu kanuna tabi olarak ilk defa çalışmaya başladığı tarihtir" hükmü düzenlenmiştir.
+Bir kimsenin sigortalı sayılabilmesi için sigortalı işe giriş bildirgesinin varlığı yeterli değildir. Aynı zamanda o kimsenin Yasa'nın belirlediği biçimde (506 sayılı Yasa'nın 2. maddesi ve 5510 sayılı Yasa'nın 4/a maddesi) eylemli olarak çalışması da koşuldur. Bu yön 506 sayılı Yasa'nın 6. maddesi ile 5510 sayılı Yasa'nın 7/a maddesinde ve Yargıtay Hukuk Genel Kurulu'nun 1999/21-549-555, 2005/21-437-448 ve 2007/21-306-320 sayılı kararlarında da vurgulanmıştır. Bu bakımdan davacının işyerinde eylemli olarak çalışıp çalışmadığının yöntemince araştırılması gerektiği ortadadır.
+Bu tür davalar yalnızca bir günlük çalışmanın tespitinden ibaret olarak görülmemeli, bir günlük çalışmanın kabulü ile saptanacak sigortalılık başlangıcının sigortalıya sağlayacağı sigortalılık süresi ile birlikte kazandıracağı haklar dikkate alınmalı ve giriş bildirgesi ile birlikte eylemli çalışmanın bulunup bulunmadığı özellikle belirlenmeli, buna göre dönem bordrosunda yer alan ve davacının talep ettiği tarihte çalışması mevcut tanıklar ile gerektiğinde komşu işyerleri çalışanları olduğu kayıtlarla ya da emniyet yolu ile yaptırılacak araştırma ile belirlenen kimselerin beyanlarına başvurulmalı, sonucuna göre karar verilmelidir.
+.../....
+Dosyadaki kayıt ve belgelerden; 29/05/1992 varide tarihli işe giriş bildirgesi ile davacının 20/05/1992 tarihinde . ... ünvanlı ve 729339 sicil numaralı işyerinde çalışmaya başladığının Kuruma bildirildiği, davacının hizmet cetvelindeki bildirimlerinin 25/03/2002 tarihinde başladığı, işyerinden 1992 yılında dönem bordrosunun verilmediği, Kurum tarafından 729339 sicil numaralı işyerinin Metin Sağlam'a ait kahvehane işyeri olduğunun ve işyerinin 05/05/1992-31/05/1992 tarihleri arasında kanun kapsamında olduğunun bildirildiği, tanık beyanlarının alındığı anlaşılmaktadır.
+Yapılacak iş, işe giriş bildirgesinde işveren olarak ismi bulunan . ... ile Kurum tarafından işveren olduğu bildirilen Metin Sağlam'ın vergi kayıtlarını araştırmak, işyerinin devir edilip edilmediğini Kurumdan sormak, işverenin kim olduğunu belirlemek, Sosyal Güvenlik Kurumu, zabıta, maliye, meslek odası aracılığı ve muhtarlık marifetiyle işyerine komşu işyerlerini tespit edip bu işyerlerinin davacının talep ettiği tarihte çalıştığı tespit edilen kayıtlı çalışanları, yoksa işyeri sahipleri araştırılıp tespit edilerek tanık olarak beyanlarına başvurmak, davacının işyerinde yaptığı işin niteliğini belirlemek ve gerçek çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde ortaya koyduktan sonra sonucuna göre karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 04/05/2016 gününde oybirliğiyle karar verildi.
