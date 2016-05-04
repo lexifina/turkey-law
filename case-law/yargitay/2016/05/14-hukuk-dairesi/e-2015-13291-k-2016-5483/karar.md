@@ -1,0 +1,25 @@
+14. Hukuk Dairesi 2015/13291 E. , 2016/5483 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 09.04.2007 gününde verilen dilekçe ile mera aidiyetinin tespiti ve elatmanın önlenmesi istenmesi üzerine yapılan duruşma sonunda; davanın kısmen kabulüne, kısmen reddine dair verilen 29.05.2014 günlü hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacılar vekili, davacıların ... Köyü'ne bağlı ... Mezrası'nda ikamet ettiklerini, hayvancılık ve çiftçilik yaptıklarını ancak tapulama esnasında davaya konu meraların sehven davalı köylere bağlandığını, bu taşınmazların intifa hakkının kadimden beri münferiden ... Köyü ve bu köyde oturanların yetkisinde olduğunu, bu sebeplerle bu hususun tespiti ile yapılan müdahalelerin önlenmesine karar verilmesini talep ve dava etmiştir.
+Davalılar vekilleri, açılan davayı kabul etmediklerini, davanın reddini savunmuşlardır.
+Hükmü, davacılar vekili temyiz etmiştir.
+3402 sayılı Kanunun 16/B maddesi mera, yaylak, kışlak, otlak, harman ve panayır yerlerini orta malları niteliğinde kabul etmiş, tutanakların düzenlenip kesinleşmeleri halinde mülkiyet sicillerine değil de tapu sicilinde ayrı şekilde tutulacak özel sicile yazılacağını öngörmüştür. Kamunun kadimden beri yararlandığı yerlerden sayılan bu tür taşınmazlar 16. maddenin ana başlığında yazıldığı gibi “kamu malları”ndan sayılırlar. Kamu mallarının öncelikli olarak temsilcisi hazine ve köy muhtarlığıdır. Davada, dava konusu taşınmazların davacıların ikamet ettiği ... Köyü'nün ... Mezrası'nın kullanımında olan mera olduğu iddiasıyla mera aidiyetinin tespiti ve elatmanın önlenmesi istenildiğinden bu tür bir iddiada gerçek kişilerin aktif dava ehliyeti yoktur.
+Bu nedenle somut uyuşmazlıkta, davacı şahısların dava ehliyeti bulunmadığından reddedilmesi gerektiği halde yazılı gerekçe ile davanın esastan kısmen karar verilmesi doğru değildir.
+Ayrıca, 6100 sayılı HMK’nın 50. maddesinde medenî haklardan yararlanma ehliyetine sahip olanın davada taraf ehliyetine de sahip olacağı, 51. maddesinde dava ehliyetinin medenî hakları kullanma ehliyetine göre belirleneceği, 114/d maddesinde ise taraf ve dava ehliyetinin dava şartlarından olduğu ve 115. madde uyarınca da mahkemenin dava şartlarının mevcut olup olmadığını davanın her aşamasında kendiliğinden araştıracağı belirtilmektedir.
+4721 sayılı TMK’nın 47, 48, 49 ve 50. maddelerinde de tüzel kişiliğin kazanılması, hak ehliyeti ile fiil ehliyeti ve bunun kullanılmasına ilişkin hükümler yer almaktadır.
+442 sayılı Köy Kanununun 37/7 maddesi uyarınca da köy tüzel kişiliği adına dava açmak ve açılan davayı takip yetkisi köy muhtarına aittir. Köy muhtarının hukuki bir engelinin çıkması durumunda bu yetki aynı Kanunun 33/b maddesine göre köy derneğinin seçeceği temsilciye tanınmıştır.
+
+Ancak, On Dört İlde Büyükşehir Belediyesi ve Yirmi Yedi İlçe Kurulması İle Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair 6360 sayılı Kanunun 1. maddesi gereğince;
+1-Aydın, Balıkesir, Denizli, Hatay, Malatya, Manisa, Kahramanmaraş, Mardin, Muğla, Ordu, Tekirdağ, Trabzon, Şanlıurfa ve Van illerinde, sınırları il mülki sınırları olmak üzere aynı adla büyükşehir belediyesi kurulmuş ve bu illerin il belediyeleri büyükşehir belediyesine dönüştürülmüştür.
+2-Adana, Ankara, Antalya, Bursa, Diyarbakır, Eskişehir, Erzurum, Gaziantep, İzmir, Kayseri, Konya, Mersin, Sakarya ve Samsun Büyükşehir Belediyelerinin sınırları il mülki sınırlarıdır.
+3-Birinci ve ikinci fıkrada sayılan illere bağlı ilçelerin mülki sınırları içerisinde yer alan köy ve belde belediyelerinin tüzel kişiliği kaldırılmış, köyler mahalle olarak, belediyeler ise belde ismiyle tek mahalle olarak bağlı bulundukları ilçenin belediyesine katılmıştır.
+Aynı Kanunun geçici 1. maddesinin 13. fıkrasında, "1. maddeye göre tüzel kişiliği kaldırılan belediye ve köylerin mahkemelerde süren davalarında katıldıkları ilçe belediyesi taraf olur" hükmü yer almaktadır.
+Bu hüküm Kanunun "Yürürlük" başlıklı 36. maddesi uyarınca ilk mahalli idareler genel seçiminin yapıldığı 30.03.2014 tarihinde yürürlüğe girmiş bulunmaktadır.
+Somut olaya gelince, davacı ve davalı köylerin 6360 sayılı Kanunun yukarıda belirtilen hükümleri gereğince tüzel kişiliği kaldırılarak mahalle olarak Hilvan İlçesinin belediyesine katılmaları nedeniyle görülmekte olan davada taraf sıfatları kalmadığından ve davacı ile davalı sıfatlarının birleşmesi nedeniyle karar verilmesine yer olmadığına karar verilmesi için hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin yatırılan harcın istek halinde temyiz edenlerin katıldıkları belediyelere iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere
+04.05.2016 tarihinde oybirliği ile karar verildi.
