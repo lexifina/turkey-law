@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3917 E. , 2016/4559 K.
+
+"İçtihat Metni"Kullanmak amacıyla uyuşturucu veya uyarıcı madde bulundurma suçundan sanık ...'ın yapılan yargılanması sırasında; Ankara Batı 3. Ağır Ceza Mahkemesiyle Ankara Batı 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve Ankara Batı 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara Batı 2. Asliye Ceza Mahkemesinin 08/12/2015 gün ve 2015/229 E. 2015/796 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/05/2016 tarihinde oybirliğiyle karar verildi.
