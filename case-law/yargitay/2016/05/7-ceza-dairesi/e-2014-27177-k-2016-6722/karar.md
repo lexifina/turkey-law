@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2014/27177 E. , 2016/6722 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 ve 4733 sayılı Yasalara Muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1)Suç tarihi ve suça konu eşyanın niteliğine göre, sanığa atılı eylemin 15/05/2008 tarihinde yürürlüğe giren 5752 sayılı Kanun'un 3.maddesiyle değişik 4733 sayılı Kanun'un 8/4.maddesinde öngörülen suçu oluşturacağı gözetilmeden yalnızca anılan bu hüküm uyarınca sanığın mahkumiyetine karar verilmesi ile yetinilmesi gerekirken, oluşa ve dosya kapsamına uygun düşmeyen gerekçelerle eylem bölünerek 5607 sayılı Yasa'ya muhalefet suçundan adli para cezasına hükmedilmesi ve 4733 sayılı Yasa'ya muhalefet suçundan ise beraat kararı verilmesi,
+2)Sanığın adli sicil kaydında bulunan hükmün açıklanmasının geri bırakılması kararının kasıtlı suçtan mahkumiyet sayılamayacağı dikkate alındığında, CMK'nun 231 .maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine objektif koşullar bakımından engel hali bulunmayan sanığın savunmasının talimatla alındığı ve talimat evrakında KEMT varakası ya da kamu zararını belirten bir belge bulunmadığından kamu zararından haberdar olmadığı anlaşılmakla; dava konusu eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler miktarın kamu zararı olduğunun sanığa bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanununun 231/9 fıkrası da gözetilerek bir karar verilmesi gerekirken "kamu zararını gidermediği nazara alınarak hakkında CMK 231. maddesinin uygulanmasına yer olmadığına" şeklindeki gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+3)Suçtan doğrudan zarar görmeyen ve davaya katılma hakkı bulunmayan Gümrük İdaresinin katılan olarak kabulü ile lehine maktu vekalet ücretine hükmedilemeyeceğinin gözetilmemesi
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, sanığın cezada kazanılmış hakkının saklı tutulmasına, 04/05/2016 tarihinde oybirliğiyle karar verildi.
