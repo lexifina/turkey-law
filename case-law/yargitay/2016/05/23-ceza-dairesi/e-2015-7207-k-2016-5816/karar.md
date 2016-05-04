@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2015/7207 E. , 2016/5816 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 52/4, 53/1 maddeleri uyarınca 2 yıl hapis ve 4.000 TL adli para cezası
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın katılanın yanına yaklaşarak ...'dan geldiğini ve parasının kalmadığını, altın kaplamalı saatini satmak istediğini, saatin değerinin 15.000 Euro olduğunu söylemiş, tam o sırada sanıkla birlikte hareket eden temyiz dışı ikinci kişi gelerek saati 7.000 Euro'ya alabileceğini söylediğinde sanığın teklifi yetersiz bularak kabul etmemesi üzerine olay yerinden uzaklaştığı, bu defa katılanın yanına üçüncü bir şahıs gelerek üzerinde 17.000 TL olduğunu paranın üstünü evden getirmeye gideceğini söylemiş, katılana da saati sen al ben senden alırım deyip o da olay yerinden uzaklaşınca, saati elinde bulunduran sanık cenazesinin olduğunu acil gitmesi gerektiğini, üzerinde ne kadar para varsa o miktara satabileceğini söylediği, katılan da üzerinde bulunan 1.005 TL'yi vererek saati alıp sanığın yanında ayrıldığı, saatçiye gidip sorduğunda saatin değerinin 5 TL olduğunu öğrenerek dolandırıldığını anlayıp şikayetçi olduğu, böylece sanığın katılanı aldatıcı nitelikte hareketler ile sergiledikleri mizansenle kandıran ve değersiz saati değerli izlenimi uyandırarak ederinden çok yüksek bir fiyata sattığı sabit olduğu anlaşıldığından, dolandırıcılık suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+TCK'nın 53. maddesi ile ilgili hak yoksunluklarının Anayasa Mahkemesinin 24.11.2015 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 2015/85 sayılı iptal kararı doğrultusunda uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 04.05.2016 tarihinde oybirliğiyle karar verildi.
