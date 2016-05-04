@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3846 E. , 2016/4656 K.
+
+"İçtihat Metni"Terör örgütü propagandası yapmak ve hakaret suçlarından sanık ...'un yapılan yargılanması sırasında; İstanbul 62. Asliye Ceza Mahkemesiyle İstanbul 14. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 62. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 14. Ağır Ceza Mahkemesinin 25/12/2015 gün ve 2015/339 E. 2015/429 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/05/2016 tarihinde oybirliğiyle karar verildi.
