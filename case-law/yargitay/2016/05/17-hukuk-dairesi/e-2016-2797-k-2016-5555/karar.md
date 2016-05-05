@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2016/2797 E. , 2016/5555 K.
+
+"İçtihat Metni"
+
+Davacı ... ile davalılar ..., ... ve ... aralarındaki dava hakkında .... Asliye Hukuk Mahkemesinden verilen 26.03.2015 gün ve 2013/639-2015/274 sayılı hükmün Dairenin 22.10.2015 gün ve 2015/9589-2015/11050 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, Gereği düşünüldü:
+- K A R A R -
+
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, 05/05/2016 tarihinde oybirliğiyle karar verildi.
