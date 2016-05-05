@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2016/6871 E. , 2016/8286 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Şikayet konusu dikkate alındığında Dairemiz'in 24.11.2015 tarih 2015/5691-21098 esas ve karar sayılı ilam ile takip dayanağı ilamın bozma öncesi verilen ilk karar olan ..... Asliye Ticaret Mahkemesi'nin 2008/20 Esas-2011/623 Karar sayılı 14.11.2011 tarihli kararının temyizine dair, anılan dava dosyasında bulunan davalı ......'nin temyiz dilekçesinin onaylı bir örneğinin ilgili Mahkemeden getirtilerek dosya içerisine konulması ve birlikte gönderilmesi istenilmiş olmasına rağmen Mahkemece hatalı olarak dayanak ilam olan bozma sonrası ....... Asliye Ticaret Mahkemesi'nin 2013/18 Esas-2013/56 Karar sayılı 25.02.2013 tarihli kararının temyizine ilişkin temyiz dilekçesinin gönderilmiş olduğu anlaşılmakla yeni bir yazışmaya meydan vermeksizin ........ Asliye Ticaret Mahkemesi'nin 2008/20 Esas-2011/623 Karar sayılı 14.11.2011 tarihli kararına karşı dosyasına ibraz edilen davalı ......'nin temyiz dilekçesinin onaylı bir örneğinin mahkemesinden temin edilip dosyamıza eklenerek birlikte gönderilmesi için dosyanın mahalline yeniden GERİ ÇEVRİLMESİNE, 05.05.2016 tarihinde oybirliğiyle karar verildi .
