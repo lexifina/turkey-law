@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2016/5698 E. , 2016/7534 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonucunda ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraflar vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+1- Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davacı Kurum vekili ile davalı S. Aras Turizm AŞ. Vekilinin tüm temyiz itirazlarının reddi gerekir.
+2- Yargıtay Hukuk Genel Kurulu’nun 28.05.2008 gün ve 10-370/410 sayılı kararında da benimsendiği ve Hukuk Muhakemeleri Kanununun 326'ncı maddesinde belirtildiği üzere, vekâlet ücreti de dâhil yargılama giderlerinin davada haksız çıkan, yani aleyhe hüküm verilen tarafa yükletilir. Öte yandan; karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi'nin 3'üncü maddesinin 2'nci maddesi uyarınca “Müteselsil sorumluluk da dahil olmak üzere, birden fazla davalı aleyhine açılan davanın reddinde, ret sebebi ortak olan davalılar vekili lehine tek, ret sebebi ayrı olan davalılar vekili lehine ise her ret sebebi için ayrı ayrı avukatlık ücretine hükmolunur.”
+Somut olayda; davalı ... hakkındaki davanın zamanaşımı nedeniyle reddine karar verilmesi ve anılan davalının avukatla temsil edilmesi nedeniyle lehine vekalet ücretine hükmedilmesinin yasal bir zorunluluk olduğu gözetilmeksizin, buna ilişkin karar verilmemiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6217 sayılı Kanunun 30'uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen Geçici 3'üncü madde atfıyla uygulanmakta olan 1086 sayılı Hukuk Muhakemeleri Kanununun 438'inci maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının altıncı bendi sonuna “Avukatlık Asgari Ücret Tarifesine göre hesaplanan 1.500,00 TL. vekalet ücretinin davacı Kurumdan alınarak kendini vekille temsil ettiren davalı ...'a verilmesine” cümlesinin eklenmesine ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalılardan alınmasına, 05.05.2016 gününde oybirliği ile karar verildi.
