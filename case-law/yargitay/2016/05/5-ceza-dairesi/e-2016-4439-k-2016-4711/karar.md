@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4439 E. , 2016/4711 K.
+
+"İçtihat Metni"Resmi belgenin düzenlenmesinde yalan beyan suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İnegöl Ağır Ceza Mahkemesiyle İznik Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225. maddesi hükmüne ve İnegöl Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İznik Asliye Ceza Mahkemesinin 30/09/2015 gün ve 2015/156 E. 2015/610 K.sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/05/2016 tarihinde oybirliğiyle karar verildi.
