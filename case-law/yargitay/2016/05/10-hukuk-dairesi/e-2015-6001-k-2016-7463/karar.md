@@ -1,0 +1,17 @@
+10. Hukuk Dairesi 2015/6001 E. , 2016/7463 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücûan tazminat istemine ilişkindir
+Mahkemece, ilâmında belirtilen gerekçelerle davanın yetki yönünden reddine karar verilmiştir.
+Hükmün, davacı ... avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davaya konu somut olayda; 27.02.2009 tarihli trafik-iş kazası sonucu yaralanan sigortalıya bağlanan gelirlerin, ödenen işgöremezlik ödeneğinin ve sarfedilen tedavi giderlerinin 5510 sayılı Kanunun 21/1. maddesi uyarınca tazmini istemine ilişkin açılan davada, yasal süresi içerisinde davalı şirket vekilince ... İş Mahkemelerinin yetkili olduğu belirtilerek, yetki ilk itirazında bulunulduğu anlaşılmaktadır.
+5521 sayılı İş Mahkemeleri Kanunun yetki konusunun düzenlendiği 5’nci maddesinde; “ İş mahkemelerinde açılacak her dava, açıldığı tarihte dava olunanın Türk Medeni Kanunu gereğince ikametgahı sayılan yer mahkemesinde bakılabileceği gibi, işçinin işini yaptığı işyeri için yetkili mahkemede de bakılabilir. Bunlara aykırı sözleşme muteber sayılmaz.” hükmü öngörülmüştür. Söz konusu düzenleme, uyuşmazlığın iş akdi veya İş Kanunundan kaynaklanması halinde geçerli bir kuraldır.
+5510 sayılı Kanunun “Uyuşmazlıkların çözüm yeri” başlığını taşıyan 101. maddesinde, bu Kanunda aksine hüküm bulunmayan durumlarda, bu Kanun hükümlerinin uygulanmasıyla ilgili ortaya çıkan uyuşmazlıkların iş mahkemelerinde görüleceği belirtilerek görev konusu açıklanmış olmasına karşın, Kanunda yetkiye ilişkin herhangi bir genel düzenleme yapılmamıştır. “Primlerin ödenmesi” başlıklı 88. maddenin on dokuzuncu fıkrasında, Kurumun prim ve diğer alacaklarının tahsilinde,
+
+6183 sayılı Kanunun uygulanmasından doğacak uyuşmazlıkların çözümlenmesinde Kurumun alacaklı biriminin bulunduğu yer iş mahkemesinin yetkili olduğu bildirilmiş ise de, bu hükmün, inceleme konusu davada uygulama yeri bulunmamaktadır. 5521 sayılı Kanunun 15’nci maddesinde, “Bu yasada açıklık bulunmayan hususlarda Hukuk Usulü Muhakemeleri Kanununun hükümleri uygulanır” düzenlemesi uyarınca yetki konusunun (Hukuk Muhakemeleri Kanununun 447’nci maddesindeki atıf gereği) Hukuk Muhakemeleri Kanununda yer alan genel hükümlere göre belirlenmesi gerekir.
+6100 sayılı Hukuk Muhakemesi Kanunu'nun 6. maddesi (mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 9'uncu maddesi) uyarınca ilke olarak bir dava, davalının ikametgâhı mahkemesinde açılabileceği gibi, 6100 sayılı Hukuk Muhakemesi Kanunu'nun 16. maddesi (mülga 1086 Sayılı Hukuk Usulü Muhakemeleri Kanununun 21'inci maddesi) uyarınca davacıya tanınan seçimlik hak kapsamında haksız fiilin vuku bulduğu yer mahkemesinde de açılabilir.
+Somut olayda, trafik kazası haksız fiil niteliğindedir. Söz konusu haksız fiil B... ilçesinde meydana gelmiş ve davacı Kurum seçimlik hakkını kullanarak davayı B... Mahkemelerinde açmıştır. Davalıların ikametgahının K... olması davacıya ait seçimlik hakkı ve dolayısıyla B... Mahkemesinin yetkisini kaldırmayacağından; mahkemece, işin esasına girilerek sonucuna göre hüküm kurulması gerekirken, yetkisizlik kararı verilmesi, usûl ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 05.05.2016 gününde oybirliğiyle karar verildi.
