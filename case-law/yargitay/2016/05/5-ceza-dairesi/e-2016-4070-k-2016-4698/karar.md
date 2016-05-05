@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4070 E. , 2016/4698 K.
+
+"İçtihat Metni"Yaralama, mala zarar verme ve genel güvenliğin kasten tehlikeye sokulması suçlarından sanıklar ... ile ...'in yapılan yargılanmaları sırasında; Diyarbakır 6. Ağır Ceza Mahkemesiyle Diyarbakır 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 6. Ağır Ceza Mahkemesinin 01/02/2016 gün ve 2016/41 E. 2016/39 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/05/2016 tarihinde oybirliğiyle karar verildi.
