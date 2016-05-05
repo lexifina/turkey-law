@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2015/15757 E. , 2016/6958 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığını ihlal etme, mala zarar verme, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet, beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Dosya içerisinde yer alan, sanık savunmaları ve mağdur beyanları doğrultusunda, suç tarihinden 1 gün sonra 05/04/2012 tarihinde iki şahıs tarafından başka bir şahsa ait evden hırsızlık yapıldığı ve şahısların.... plakalı araca binerek uzaklaştıkları ihbarı üzerine yapılan araştırmada, .... plakalı aracın...isimli şahıs tarafından kiralandığı GPRS sistemi sayesinde aracın bulunduğu yerin tespit edildiği, bu tespite istinaden sanığın ...plakalı araç içerisinde otururken bulunduğu, araç içerisinde yapılan aramada 05/04/2012 tarihinde evden hırsızlık sonucu çalınan eşyaların bulunduğu, sanığın ikametinde yapılan aramada ise müştekiye ait çalınan fotoğraf makinası ve hard diskin bulunduğu, sanığın alınan savunmasında suça konu eşyaları mahalleden tanıdığı ...den aldığını beyan ettiği, sanığın adli sicil kaydında yer alan...4. Çocuk Mahkemesi'nin 2008/850 Esas, 2013/188 Karar sayılı ilamında Yasin Demirer ile birlikte hırsızlık suçu işlediği ve soruşturmada ...in evrakının yaşı itibariyle tefrik edildiğinin anlaşılması karşısında; Uyap sistemi üzerinden yada...Cumhuriyet Başsavcılığı'ndan ...in ve ...plakalı aracı kiralayan şirketten aracı kiralayan...isimli şahsın açık kimlik ve adres bilgilerinin tespiti ile tanık olarak dinlenmelerinden sonra sonuca göre sanığın hukuksal durumunun belirlenmesi gerektiğinin gözetilmeyerek, eksik inceleme ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, O yer Cumhuriyet Savcısı'nın temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 05.05.2016 tarihinde oybirliğiyle karar verildi.
