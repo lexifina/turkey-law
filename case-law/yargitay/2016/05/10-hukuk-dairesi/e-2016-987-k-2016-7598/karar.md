@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2016/987 E. , 2016/7598 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, ödeme emirlerinin iptali istemine ilişkindir.
+Mahkemece, uyulan bozma ilamı sonrasında ilamda yazılı şekilde karar verilmiştir.
+Hükmün davalı ... avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+Dava dışı ...’nin sigorta primi, damga vergisi, işsizlik sigortası primi borçları yönünden davalı Kurumca üst düzey yönetici veya yetkili olduğu gerekçesiyle davacı hakkında düzenlenen 9 adet ödeme emrinin 05.02.2013 tarihinde yöntemince tebliğ edilmesi üzerine 28.05.2013 günü işbu davanın açıldığı anlaşılmakta olup, mahkemece yapılan yargılama sonunda, yargılama aşamasında Kuruma yatırılan tutar bakımından konusuz kalma nedeniyle hüküm kurulmasına yer olmadığına karar verilip kalan bölüm açısından istem aynen hüküm altına alınmıştır.
+Davanın yasal dayanaklarından olan 6183 sayılı Kanunun “Ödeme emri” başlığını taşıyan 55. maddesinde, kamu alacağını vadesinde ödemeyenlere, 7 gün içinde borçlarını ödemeleri veya mal bildiriminde bulunmaları gereğinin bir ödeme emri ile tebliğ olunacağı belirtildikten sonra “Ödeme emrine itiraz” başlıklı 58. maddenin ilk fıkrasında, kendisine ödeme emri tebliğ olunan kişinin, böyle bir borcu olmadığı veya kısmen ödediği veya zamanaşımına uğradığı hakkında tebliğ tarihinden itibaren 7 gün içinde itirazda bulunabileceği açıklanmış olmakla anlaşılacağı üzere, menfi tespit niteliğindeki ödeme emrine itiraz/ödeme emrinin iptali davasının söz konusu hak düşürücü süre içerisinde açılması gerekmekte olup uyuşmazlık konusu ödeme emirlerinin tebliğinden itibaren 7 gün içerisinde davanın açılmadığı belirgin bulunmasına karşın, mahkemece eksik inceleme ve yanılgılı değerlendirme sonucu işin esasına girilerek yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 05.05.2016 gününde oybirliğiyle karar verildi.
