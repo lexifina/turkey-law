@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3887 E. , 2016/4731 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'un yapılan yargılanması sırasında; Eskişehir 2. Ağır Ceza Mahkemesiyle Eskişehir 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 6. maddesi hükmüne ve Eskişehir 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Eskişehir 2. Ağır Ceza Mahkemesinin 10/12/2015 gün ve 2015/439 E. 2015/429 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/05/2016 tarihinde oybirliğiyle karar verildi.
