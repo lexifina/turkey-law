@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/7244 E. , 2016/13297 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK. nun 134/2. madde hükmü gereği ihalenin feshini ilgililer ihale tarihinden itibaren 7 gün içinde isteyebilirler. Öte yandan, anılan Kanunun 6.fıkra hükmüne göre satış ilanı tebliğ edilmemiş veya satılan malın esaslı vasıflarındaki hataya veya ihalede fesada bilahare vakıf olunmuşsa şikayet süresi ıttıla tarihinden başlar. Şu kadarki, bu müddet ihaleden itibaren bir seneyi geçemez.
+Somut olayda, şikayete konu ihalenin 02.12.2014 tarihinde gerçekleştirildiği, şikayetin ise 12.12.2014 tarihinde yapıldığı ve bu hali ile İİK.nun 134/2.maddesinde öngörülen yasal yedi günlük süreden sonra olduğu görülmektedir.
+Buna göre, şikayetçi alacaklının satış ilanı tebliğ işleminin usulsüzlüğüne ilişkin bir iddiasının bulunmadığı gibi şikayet nedenleri İİK.nun 134/6.maddesi kapsamında bulunmadığına göre mahkemece ihalenin feshi isteminin süre aşımı nedeniyle reddi gerekirken, esası incelenerek reddi doğru değil ise de sonuçta istem reddedildiğinden sonucu doğru mahkeme kararının onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 29,20 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 05/05/2016 gününde oybirliğiyle karar verildi.
