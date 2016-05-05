@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2016/192 E. , 2016/5570 K.
+
+"İçtihat Metni"Davacılar ... ve ... ile Davalı ... arasındaki tazminat davasının yapılan yargılaması sonunda; . Asliye Hukuk Mahkemesinden verilen 09.04.2015 gün ve 2015/42 Esas ve 2015/200 Karar sayılı hükmün Dairenin 14.10.2015 gün ve 2015/9988 Esas ve 2015/10630 Karar sayılı ilamı ile onanmasına karar verilmiş olup, süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, 6100 Sayılı HMK.nun geçici 3. maddesinin 2. fıkrası delaletiyle, 1086 Sayılı HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan davalı ... vekilinin karar düzeltme isteminin REDDİNE, aynı Yasanın 442. maddesi uyarınca 265,00 TL para cezasının davalı ...'ndan alınarak Hazineye gelir kaydettirilmesine ve 492 sayılı Harçlar Kanunu'nun 13/J maddesi gereğince davalı ...'ndan harç alınmamasına, 05.05.2016 tarihinde oybirliğiyle karar verildi.
