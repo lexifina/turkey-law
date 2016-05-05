@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3903 E. , 2016/4746 K.
+
+"İçtihat Metni"Bilişim sistemine hukuka aykırı olarak girme ve nitelikli hırsızlık suçlarından sanık ...'ün yapılan yargılanması sırasında; Çarşamba 2. Asliye Ceza Mahkemesiyle İstanbul 16. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 16. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çarşamba 2. Asliye Ceza Mahkemesinin 26/11/2015 gün ve 2015/358 E. 2015/619 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/05/2016 tarihinde oybirliğiyle karar verildi.
