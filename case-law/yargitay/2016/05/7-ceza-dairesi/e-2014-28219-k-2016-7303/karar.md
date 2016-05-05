@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2014/28219 E. , 2016/7303 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya Muhalefet
+HÜKÜM : Sanık ... hakkında beraat diğer sanık hakkında Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Katılan ... İdaresi adına hazine vekilinin, 08/04/2013 günlü, hakim havaleli dilekçesi ile ... hakkındaki temyizinden vazgeçtiği gözetilerek, beraat eden sanık ... hakkındaki temyizine göre yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliği itibariyle, sanığın eyleminin 5752 sayılı Yasa ile değişik 4733 sayılı Yasa kapsamında kaldığı cihetle, suçtan doğrudan zarar görmeyen gümrük idaresinin davaya katılma ve hükmü temyize yetkisi bulunmadığı gibi katılmasına karar verilmesi de hükmü temyiz yetkisi vermeyeceğinden, gümrük idaresi adına hazine vekilinin vaki temyiz talebinin 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 317.maddesi gereğince REDDİNE,
+Sanık ... müdafiinin temyizine göre yapılan incelemede;
+1-5237 sayılı TCK.nın 3/1.madde fıkrasındaki “Suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur.” düzenlemesi ile aynı yasanın 61. maddesindeki “Hakim, somut olayda; suçun işleniş biçimi, suçun işlenmesinde kullanılan araçları, suçun işlendiği zaman ve yeri, suçun konusunun önem ve değerini, meydana gelen zarar veya tehlikenin ağırlığını, failin kast veya taksire dayalı kusurunun ağırlığını, failin güttüğü amaç ve saiki, göz önünde bulundurarak, işlenen suçun kanuni tanımında öngörülen cezanın alt ve üst sınırı arasında temel cezayı belirler.” düzenlemesi dikkate alınarak temel cezanın belirlenmesi gerektiği gözetilmeden, dosya kapsamına göre sanığın, benzer olaylarla karşılaştırıldığında, vehamet arz etmeyen fiilinin, eylem ile ceza arasındaki muvazeneyi bozacak şekilde alt sınırdan fazlaca uzaklaşılmak suretiyle temel cezanın belirlenmesi,
+2- 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli ve 2014/140 esas, 2015/85 karar sayılı iptal kararı ile 5237 sayılı TCK.nın 53. Maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+Dava konusu kaçak sigaralar hakkında 30.11.2012 tarihinde tasfiye kararı verildiğinin anlaşılması karşısında, sigaraların imha edilmemiş ise 4733 sayılı Yasa'nın 8/4.maddesi yollamasıyla 5237 sayılı TCK.nın 54.maddesi uyarınca müsaderesine karar verilmesi, imha edilmiş ise; müsadere konusunda karar verilmesine yer olmadığına karar verilmesi gerektiğinin gözetilmemesi,
+Atılı suçun niteliğine göre, suçtan zarar görmediği halde davaya katılmasına karar verilen Gümrük İdaresi lehine vekalet ücreti hükmedilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasa'nın 8/1.maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 05/05/2016 günü oybirliğiyle karar verildi.
