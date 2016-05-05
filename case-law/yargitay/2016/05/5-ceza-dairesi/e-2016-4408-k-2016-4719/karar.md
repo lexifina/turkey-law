@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4408 E. , 2016/4719 K.
+
+"İçtihat Metni"2313 sayılı Yasaya muhalefet suçundan sanık ...'nun yapılan yargılanması sırasında; Akçaabat Asliye Ceza Mahkemesiyle Trabzon 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Akçaabat Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Trabzon 1. Ağır Ceza Mahkemesinin 09/12/2015 gün ve 2015/242 E. 2015/255 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/05/2016 tarihinde oybirliğiyle karar verildi.
