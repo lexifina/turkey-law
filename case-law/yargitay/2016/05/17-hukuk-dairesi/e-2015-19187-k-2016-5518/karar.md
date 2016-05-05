@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/19187 E. , 2016/5518 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... arasındaki dava hakkında . Asliye Hukuk Mahkemesinden verilen 30/10/2013 gün ve 2013/54 E. - 2013/574 K. sayılı hükmün davacı vekili tarafından temyiz edilmesi üzerine Daire’mizin 04/05/2015 gün ve 2013/21208 - 2015/6352 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, Gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 265,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 3,20 TL kalan red harcının karar düzeltme isteyen davacıdan alınmasına 05/05/2016 tarihinde oybirliğiyle karar verildi.
