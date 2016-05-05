@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2016/3821 E. , 2016/4182 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+1- Sanığın hakkında defter belge ibraz etmeme suçundan verilen mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Toplanan deliller karar yerinde incelenip sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı nedenin bulunmadığı, azaltıcı sebebin ise nitelik ve derecesi takdir kılınmış, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2- Sanığın hakkında 2005 ve 2006 takvim yıllarında sahte fatura düzenlemek suçundan verilen mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesine gelince;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sahte fatura düzenleme suçunda suçun maddi konusunun fatura olması ve 213 sayılı Vergi Usul Kanunu'nun 227. maddesinin 3. fıkrasındaki ''Bu Kanuna göre kullanılan veya bu Kanun'un Maliye ve Gümrük Bakanlığına verdiği yetkiye dayanılarak kullanma mecburiyeti getirilen belgelerin, öngörülen zorunlu bilgileri taşımaması halinde bu belgeler vergi kanunları bakımından hiç düzenlenmemiş sayılır'' şeklindeki düzenlemeye göre faturaların Vergi Usul Kanunu'nun 230. maddesinde öngörülen zorunlu bilgileri içermesinin gerekmesi karşısında, anılan yıllara ait fatura ayrıntılarının Vergi Dairesi'nden sorularak her takvim yılı için kanaat oluşturacak sayıda fatura aslı ya da onaylı suretinin istenerek dosya arasında bulundurulması gerektiğinin gözetilmemesi,
+3- Kabule göre de; 5237 sayılı TCK'nun 43. maddesine göre "bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi" halinde zincirleme suç hükümlerinin uygulanması gerektiği; somut olayda sanığın 2005 Takvim yılı içinde farklı tarihlerde birden fazla sahte fatura düzenlemesine karşın hakkında zincirleme suç hükümlerinin uygulanmaması
+Yasaya aykırı olup sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, sanığın 2005 takvim yılında sahte belge düzenlemek suçundan verilen ceza bakımından kazanılmış hakkının gözetilmesine 05.05.2016 tarihinde oybirliğiyle karar verildi.
