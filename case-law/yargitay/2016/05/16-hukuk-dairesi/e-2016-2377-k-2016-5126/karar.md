@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/2377 E. , 2016/5126 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişmeli 120 ada 24 parsel sayılı taşınmaza ait tutanağın aslı dosya içerisinde bulunmamaktadır. Kadastro davalarında tutanak aslının dosyada bulunması zorunludur. Bu nedenle tutanak aslının, başka dosyada davalı ise dava dosyalarının,
+2- .... Kadastro Mahkemesinin 2007/..... Esas sayılı dava dosyası karara çıkmış ise gerekçeli kararın onaylı örneğinin,
+3- Dava konusu 120 ada 24 parsel sayılı taşınmazı ve bu taşınmazı dıştan çevreleyen komşu parselleri (ada ve parsel numaralarını da gösterir şekilde) bir arada gösterir geniş çaplı kadastro paftası ile bu paftaya göre belirlenecek tüm yönlerden komşu taşınmazların tutanak örnekleri ile kadastro tespitleri kesinleşmişse kadastro sonucunda oluşmuş sicil kayıt örneklerinin, hükmen tescil edilmiş iseler kesinleşme şerhini içerir mahkeme ilamı ve Yargıtay denetiminden geçmiş iseler Yargıtay ilamlarının onaylı örneklerinin, getirtilerek dosya içine konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 05.05.2016 gününde oybirliği ile karar verildi.
