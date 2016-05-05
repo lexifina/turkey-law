@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2016/3973 E. , 2016/7530 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonucunda ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalılar vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+1- Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre sair temyiz itirazlarının reddi gerekir.
+2- Davacının davalıya ait işyerinde 25.06.2008 – 10.10.2008 tarihleri arasında asgari ücret üzerinden hizmet akdine tabi olarak çalıştığının ve davalı Kuruma herhangi bir bildiriminin yapılmadığının anlaşılması nedeniyle davanın kabulüne ilişkin Mahkeme kararı yerindedir. Ancak; 6100 sayılı Hukuk Muhakemeleri Kanununun 297’nci maddesindeki “...taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir” düzenlemesi uyarınca; hükümlerin çelişkiden uzak ve infaza elverişli olması, gerçeğe ve hukuka uygun bir karar verilmesi gerektiği nazara alınmaksızın; davacının çalışmasının 2925 sayılı Tarım İşçileri Sigorta Kanunu kapsamında çalışma ile karıştırılmasına ve dolayısıyla hükmün infazında tereddüte neden olacak şekilde, Mahkemece, davacının “tarım işçisi” olarak çalıştığından bahisle hüküm kurulması, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6217 sayılı Kanunun 30'uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen Geçici 3'üncü madde atfıyla uygulanmakta olan 1086 sayılı Hukuk Muhakemeleri Kanununun 438'inci maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ : Hüküm fıkrasının birinci bendinde yer alan “...tarım işçisi...” ibaresi silinerek yerine “hizmet akdine tabi” ibaresinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 05.05.2016 gününde oybirliği ile karar verildi.
