@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/6002 E. , 2016/7475 K.
+
+"İçtihat Metni" ... adına Av. ... ile 1-) ... adına Av. ... 2-) Tasfiye Halinde ... arasındaki dava hakkında İş Mahkemesi’nden verilen 02.10.2014 gün ve 2010/817-2014/530 E.-K. sayılı hükmün temyiz yolu ile incelenmesi davalı Kurum vekili tarafından istenilmesi üzerine dosya incelendi, gereği düşünüldü :
+
+Davalı Tasfiye Hâlinde ...'nin tasfiye memuru Metin Peker’in dava tarihinden sonra ve fakat karar tarihinden önce 22.08.2013 tarihinde vefat ettiğinin anlaşılması karşısında, şirkete yeni bir tasfiye memuru atanmasına ilişkin gerekli işlemler yürütülerek, atanan yeni tasfiye memuruna gerekçeli kararın yönetimince tebliğ edilip temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usûlü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu eksiklik giderilip dosya geldikten sonra incelenmesine, 05.05.2016 gününde oybirliğiyle karar verildi.
