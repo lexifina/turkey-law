@@ -1,0 +1,13 @@
+23. Ceza Dairesi 2015/15564 E. , 2016/5903 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme, nitelikli hırsızlık
+HÜKÜM : Mahkumiyet (Nitelikli hırsızlık suçundan, 5237 sayılı TCK'nın 142/1.b, 62/1, 53/1 maddeleri uyarınca, 1 yıl 8 ay hapis cezası ile cezalandırılmasına,
+Kamu malına zarar verme suçundan, 5237 sayılı TCK'nın 152/1.a, 62/1, 53/1 maddeleri gereğince, 10 ay hapis cezası ile cezalandırılmasına)
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın, ...Hastanesi Üroloji Polikliniği içerisinde, doktorların şahsi eşyalarını yerleştirdikleri dolaplardan bir tanesinin kilidini kırdıktan sonra içerisinden, mağdura ait olan cüzdanı almak suretiyle kamu malına zarar verme ve nitelikli hırsızlık suçunu işlediğinin iddia edildiği olayda;
+Oluşa ve tüm dosya kapsamına göre; mahkemenin eylemlerin sübutuna dair kabullerinde bir isabetsizlik görülmemiş; ancak sanığın bu şekilde gerçekleştirdiği hırsızlık eyleminin, 5237 sayılı TCK'nın 142/1.a maddesinde tanımlanan suçu oluşturduğu gözetilmeden suç vasfında yanılgıya düşülerek sanığın, 142/1.b maddesi gereğince cezalandırılması suretiyle yapılan hatanın, maddenin her iki bendinde tanımlanan suçların yaptırımlarının aynı olması nedeniyle sonuç değişmeyeceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 53/1. maddesinde düzenlenen hak yoksunluklarının, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararı doğrultusunda infaz aşamasında gözetilmesi mümkün görülmekle beraber, maddenin (b) fıkrasında yer alan "ve diğer siyasi hakları kullanmaktan" şeklindeki ibarenin Anayasa Mahkemesi tarafından iptal edilmesi nedeniyle bu husus,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükümlerde TCK'nın 53/1. maddesinin (b) bendinin uygulanmasına ilişkin fıkrasında yer alan "ve diğer siyasi hakları kullanmaktan" ibaresinin tamamen çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 09/05/2016 tarihinde oybirliğiyle karar verildi.
