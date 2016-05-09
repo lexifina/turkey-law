@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4288 E. , 2016/4822 K.
+
+"İçtihat Metni"Nitelikli yaralama suçundan sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; İstanbul 10. Ağır Ceza Mahkemesiyle İstanbul 65. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 65. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 10. Ağır Ceza Mahkemesinin 24/02/2016 gün ve 2016/88 E. 2016/48 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/05/2016 tarihinde oybirliğiyle karar verildi.
