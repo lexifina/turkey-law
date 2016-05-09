@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4292 E. , 2016/4818 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'un yapılan yargılanmaları sırasında; Osmaniye 2. Ağır Ceza Mahkemesiyle Kadirli 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Osmaniye 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kadirli 2. Asliye Ceza Mahkemesinin 05/11/2015 gün ve 2014/209 E. 2015/481 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/05/2016 tarihinde oybirliğiyle karar verildi.
