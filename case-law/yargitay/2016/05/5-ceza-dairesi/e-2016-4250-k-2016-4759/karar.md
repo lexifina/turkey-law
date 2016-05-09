@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4250 E. , 2016/4759 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ...'ün yapılan yargılanması sırasında; Ayvalık 2. Asliye Ceza Mahkemesiyle Erdek Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ayvalık 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erdek Asliye Ceza Mahkemesinin 10/11/2015 gün ve 2015/785 E. 2015/1137 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/05/2016 tarihinde oybirliğiyle karar verildi.
