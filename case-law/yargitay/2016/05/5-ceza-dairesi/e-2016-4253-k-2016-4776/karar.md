@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4253 E. , 2016/4776 K.
+
+"İçtihat Metni"Kasten yaralama ve hırsızlık suçlarından sanık ...'un yapılan yargılanması sırasında; Nizip 1. Asliye Ceza Mahkemesiyle Nizip Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Nizip 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Nizip Ağır Ceza Mahkemesinin 25/02/2016 gün ve 2016/33 E. 2016/40 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/05/2016 tarihinde oybirliğiyle karar verildi.
