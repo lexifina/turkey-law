@@ -1,0 +1,16 @@
+20. Ceza Dairesi 2015/15269 E. , 2016/2821 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+1...Genel Kurulu'nun 2013/610-2014/512, 2013/841-2014/513 ve 2014/166-514 sayılı kararlarında da belirtildiği üzere; adli arama kararı alınmasını gerektiren olayda arama kararı alınmadan arama yapılması hukuka aykırıdır. Böyle bir arama sonucu bulunan ve suçun maddi konusunu oluşturan deliller ya da suçun maddi konusu "hukuka aykırı yöntemlerle elde edilmiş" olacağından, ikrar bulunsa bile Anayasa'nın 38. maddesinin 6. fıkrası ile CMK'nın 206. maddesinin 2. fıkrasının (a) bendi, 217. maddesinin 2. fıkrası, 230. maddesinin 1. fıkrasının (b) bendi uyarınca hükme esas alınamaz.
+Oluş ve dosya içeriğine göre, sanığın Yeni Mahalle ... Sokak üzerinde metruk boş binaların bulunduğu yerde boş arsada uyuşturucu sattığı yönünde istihbari bilgi elde edilmesinden sonra, kolluk görevlilerince olay yerine gidildiğinde; sanığın yanında bulunan üç kişiye uyuşturucu sattığının tespit edilmesi ve sonradan bu şahısların sanıktan ayrılacaklarının görüldüğü, bu şahısların ..., ...ve ... olduğu,...ve...’ın uyuşturucuyu alıp içtikleri, ...’in ise parayı verdiği ancak eroini alamadan yakalandığını belirtmesi karşısında; adli arama kararı alınmasını gerektiren olayda, önleme arama kararına dayanılarak sanığın üzerinde 0,1 gr eroin ele geçirildiği anlaşılmakla,
+a)Öncelikle, sanığın üst aranmasına ilişkin CMK'nın 116-119. maddelerine uygun bir arama kararı ya da yazılı emir olup olmadığının araştırılıp varsa temini ile dosyaya eklenmesi,
+b)Sanığın üst aramasına ilişkin bir arama kararı ya da yazılı emir bulunmaması halinde, yapılan arama ve bunun sonucu elde edilen delillerin hukuka aykırı olacağı ve Anayasa'nın 38/6, CMK'nın 206/2-a, 217/2 ve 230/1-b maddelerine aykırılık oluşturup hükme esas alınamayacağı,
+Hususları da dikkate alınarak tüm deliller birlikte değerlendirilerek sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırmaya dayalı olarak hüküm kurulması,
+2-Olay yerinde sanıkla birlikte yakalanıp kullanmadan soruşturmaları tefrik edilen ..., ... ve ...’in dosya içerisinde uyuşturucu kullandıklarına ilişkin olarak kan ve idrar tahlilleri bulunmadığı anlaşılmakla; uyuşturucu kullanmaktan soruşturma açılan..., ... ve ... hakkındaki soruşturmaların sonuçlarının araştırılması, dava açılmış ve derdest ise birleştirilmesi, hüküm verilmiş ve kesinleşmiş ise dosyaların bu dosya içerisine konulması,..., ... ve ..'in uyuşturucu kullanıp kullanmadıklarına ilişkin tıbbi rapor varsa dosyaya getirtilmesi, tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ile hüküm kurulması,
+3-Anayasa Mahkemesi'nin 08.10.2015 tarih ve E.2014/140; K.2015/85 sayılı kararının 24.11.2015 tarih ve 29542 sayılı Resmi Gazetede yayımlanarak yürürlüğe girmiş olması nedeniyle TCK'nın 53. maddesiyle ilgili olarak yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları ve duruşmadaki sözlü savunması bu nedenlerle yerinde olduğundan, hükmün BOZULMASINA, hükmolunan hapis cezasının süresi ile tutuklama tarihine göre sanığın salıverilmesine ilişkin talebin reddine, 09.05.2016 tarihinde oybirliğiyle karar verildi.
