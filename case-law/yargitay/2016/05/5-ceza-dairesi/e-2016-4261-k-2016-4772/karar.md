@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4261 E. , 2016/4772 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'un yapılan yargılanması sırasında; İstanbul Anadolu 70. Asliye Ceza Mahkemesiyle İstanbul Anadolu 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, İstanbul Anadolu 70. Asliye Ceza Mahkemesinin görevsizlik kararına karşı itiraz edilmiş olduğu, bu itirazın itiraz mercii olan İstanbul Anadolu 9. Ağır Ceza Mahkemesince usulünce incelenerek kararın kesinleşmesi sağlanmadan dosyanın Yargıtaya gönderildiği, bu haliyle henüz görev ihtilafı oluşmadığından dosyanın incelenmeksizin mahalline iadesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/05/2016 tarihinde oybirliğiyle karar verildi.
