@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2015/5394 E. , 2016/4213 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma, kumar oynanması için yer ve imkan sağlama
+HÜKÜM : Mahkumiyet
+
+1-Sanık hakkında kumar oynanması için yer ve imkan sağlama suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Sanık hakkında hükmolunan hapis cezası “suçun işleniş şekli, amacı, meydana getirdiği sonuç “ nazara alınarak takdiren asgari hadden tayin olunduğu halde aynı gerekçe ile hapis cezası yanında hükmolunan adli para cezasının birim gün sayısının alt sınırdan uzaklaşılarak 30 gün olarak tayini suretiyle gerekçede çelişkiye düşülmesi,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki 5237 sayılı TCK.nun 157/1. maddesi gereğince belirlenen temel adli para cezasının 5 güne, 5237 sayılı TCK.nun 52. maddesi uyarınca günlüğü 20 TL’ den hesaplanarak belirlenen sonuç adli para cezasının da 100,00 TL’ye indirilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+2-Sanık hakkında mühür bozma suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesine gelince;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+UYAP kayıtlarına göre, sanık hakkında mühür bozma suçundan açılmış birden çok dava anlaşılması karşısında; farklı tarihlerde işlenen mühür bozma suçlarının, düzenlenen ilk iddianame tarihine kadar zincirleme tek mühür bozma suçunu oluşturabileceği ve yine suç tarihleri dikkate alındığında mükerrer dava açılmış olabileceği cihetle; sanık hakkında aynı işyeri ile ilgili açılmış tüm dava dosyaları getirtilip incelenerek, irtibatlı dosyaların mümkünse birleştirilmesi değilse gerekli belgelerin onaylı örneklerinin dosya içerisine alınmasından sonra sanığın mühür bozma eylemleri ile ilgili zincirleme suç hükümlerinin uygulanma olanağının veya mükerrer dava bulunup bulunmadığının tartışılması, sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden eksik inceleme sonucu yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 09.05.2016 gününde oybirliği ile karar verildi.
