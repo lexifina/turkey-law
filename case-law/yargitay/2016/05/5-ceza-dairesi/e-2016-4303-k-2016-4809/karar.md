@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4303 E. , 2016/4809 K.
+
+"İçtihat Metni"Banka veya kredi kartının kötüye kullanılması suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Bursa 2. Ağır Ceza Mahkemesiyle Bursa 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 4. Asliye Ceza Mahkemesinin 02/02/2016 gün ve 2015/996 E. 2016/80 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/05/2016 tarihinde oybirliğiyle karar verildi.
