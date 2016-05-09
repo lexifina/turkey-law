@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4258 E. , 2016/4773 K.
+
+"İçtihat Metni"Yağma, hakaret ve tehdit suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Karacasu Asliye Ceza Mahkemesiyle Nazilli 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Karacasu Asliye Ceza Mahkemesinin görevsizlik kararına karşı itiraz edilmiş olduğu, bu itirazın itiraz mercii olan Nazilli 2. Ağır Ceza Mahkemesince usulünce incelenerek kararın kesinleşmesi sağlanmadan dosyanın Yargıtay'a gönderildiği, bu haliyle henüz görev ihtilafı oluşmadığından dosyanın incelenmeksizin mahalline iadesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/05/2016 tarihinde oybirliğiyle karar verildi.
