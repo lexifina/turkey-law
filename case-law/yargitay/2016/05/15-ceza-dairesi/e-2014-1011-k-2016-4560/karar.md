@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/1011 E. , 2016/4560 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 5237 sayılı TCK 157/1, 43/1, 52/2-4, 58/6-7 maddeleri uyarınca mahkumiyetine
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Her ne kadar 5237 sayılı TCK'nın 53. maddesi uygulanmamış ise de, sanığın belli hakları kullanmaktan yoksun bırakılmasının, kasten işlenen suçtan dolayı hapis cezası ile cezalandırılmasının kanuni sonucu olması nedeniyle, bu hususun infaz aşamasında gözetilmesi mümkün görülmüştür
+Katılan ...'ın ... gitmek için kendisine yardımcı olması amacıyla Sivas'ta oturan sanık ... isimli şahısla görüştüğü, bir ay kadar sonra sanığın katılanı telefonla arayarak ... hakkında ek kovuşturmaya yer olmadığına karar verilen ... isimli şahsın kendisini arayacağını ve işleri takip edeceğini söylediği, sonrasında ...'ın katılanı arayarak katılanın sanık ... ile irtibatını sağladığı, katılanın sanık ...'le irtibat kurduğu ve sanığın önce 1500 euro daha sonra 1400 Euro ve son olarak 1250 TL parayı sanığa verdiği, ancak paraları alan sanığın vize işlemlerini yapmadan ortadan kaybolduğu, bunun üzerine katılanın ...'ı aradığı , ... ile irtibata geçerek katılanın sanığa verdiği pasaportunun iadesini sağladığı, bu suretle sanık ...'nun katılanı 2900 euro ve 1250 TL yi almak suretiyle üzerine atılı dolandırıcılık suçunu işlediğinin iddia edildiği olayda, dosya kapsamına göre, sanık ...'nun kendisine ait olmadığını iddia ettiği hattın fiilen kullanıcısı olduğu, sanığın hile kullanarak farklı zamanlarda katılandan haksız çıkar sağladığı, bu suretle eyleminin dolandırıcılık suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suç sübuta erdiği gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, sanık müdafinin hükmün usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, mahkumiyete ilişkin hükmün ONANMASINA, 09/05/2016 tarihinde oybirliğiyle karar verildi.
