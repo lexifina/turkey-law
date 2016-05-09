@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4263 E. , 2016/4762 K.
+
+"İçtihat Metni"5651 sayılı Yasa gereğince internet içeriğine erişimin engellenmesi talebi hakkında yapılan yargılama sırasında; İstanbul Anadolu 1. Sulh Ceza Hakimliğiyle Küçükçekmece 1. Sulh Ceza Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve İstanbul Anadolu 1. Sulh Ceza Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen Küçükçekmece 1. Sulh Ceza Hakimliğinin 22/02/2016 gün ve 2016/1830 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/05/2016 tarihinde oybirliğiyle karar verildi.
