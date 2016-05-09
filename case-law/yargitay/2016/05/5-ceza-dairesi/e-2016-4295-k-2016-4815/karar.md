@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4295 E. , 2016/4815 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve tehdit suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Bakırköy 11. Ağır Ceza Mahkemesiyle Büyükçekmece 10. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Büyükçekmece 10. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 11. Ağır Ceza Mahkemesinin 22/12/2015 gün ve 2015/312 E. 2015/424 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/05/2016 tarihinde oybirliğiyle karar verildi.
