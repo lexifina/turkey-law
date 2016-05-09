@@ -1,0 +1,11 @@
+21. Ceza Dairesi 2015/7129 E. , 2016/4130 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1- Suç tarihinde sanık ...'ın ... Emniyet Müdürlüğü'ne başvurarak suça konu sahte noter satış sözleşmesi ile.... plaka sayılı aracı diğer sanık ... adına tescil ettirmek isterken sahteliğin anlaşılması üzerine resmi belgede sahtecilik suçundan kamu davası açıldığı, sanık ...'in aşamalardaki savunmalarında ısrarla suçlamayı reddederek, suça konu sahte noter sözleşmesi ve araçla ilgisi olmadığını savunması, tanık ...'ın, suça konu aracı .... isimli şahsa haricen sattığını fakat parasını alamadığını, bir süre sonra ...'un kendisini arayarak aracın emniyette bağlı olduğunu söylediğini beyan etmesi, sanık ... müdafiinin temyiz dilekçesinde ... isimli şahsın sanık ...'un arkadaşı olduğunu ve atılı suçu birlekte işlediklerini iddia etmesi karşısında; öncelikle sahte noter belgesi üzerindeki imzaların sanıklar eli ürünü olup olmadığının tespiti açısından bilirkişi incelemesi yaptırılarak... isimli şahsın kimlik ve adres bilgilerinin tespit edilip olayla ilgili beyanı alınarak sanıklarla irtibatının bulunup bulunmadığının araştırılması suretiyle sanıkların hukuki durumlarının takdir ve tayin edilmesi gerektiğinin gözetilmeyerek eksik soruşturma ile yazılı şekilde hüküm kurulması,
+2- Suça konu sahte noter satış sözleşmesinin kanun hükmü gereği sahteliği sabit oluncaya kadar geçerli belgelerden olduğu ve suçun sübutu halinde sanıklar hakkında 5237 sayılı TCK'nun 204/1-3. maddesi gereğince uygulama yapılması gerektiğinin gözetilmemesi,
+3- Suça konu sahte noter satış sözleşmesinin akıbeti hakkında karar verilmemesi, yasaya aykırı,
+4- T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş olup, sanık ... müdafii ile sanık ...'un temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ceza miktarı itibarıyla sanıkların kazanılmış haklarının saklı tutulmasına, 09.05.2016 gününde oybirliği ile karar verildi.
