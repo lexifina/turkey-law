@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/29029 E. , 2016/4498 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+MÜŞTEKİ : Ankara İl Sağlık Müdürlüğü
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+.
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıkların beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Suçtan zarar gören kurumun katılmaya hak ve yetkisinin bulunduğu dikkate alınarak usul ve yasaya aykırı olan katılma talebinin reddine dair 18/10/2011 tarihli ara kararın kaldırılması ve şikayetçi kurum vekilinin 5271 sayılı CMK' nın 237/2 ve 238. maddeleri uyarınca davaya katılmasına karar verilmek suretiyle yapılan incelemede;
+Sanık ...'nin doğum sancılarının başlaması nedeniyle hastaneye kaldırıldığı, hastanede diğer sanığın kimlik bilgilerini kullandığı, durumun hemen farkedilmesi üzerine tutanak tutulduğu, böylece sanıkların nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediklerinin iddia edildiği olayda, ortada gerçeğe aykırı olarak düzenlenen bir resmi belgenin bulunmadığı, sanık ...'nin beyanı üzerine durumun hemen ortaya çıktığı, bu nedenle resmi belgede sahtecilik suçunun yasal unsurlarının oluşmadığı, ayrıca ilgili kurumun yazısına göre, adı geçen sanığın, suç tarihi itibariyle yeşil kart alma imkanının bulunduğu ve kurum zararının buradan karşılandığının belirtildiği dikkate alınarak nitelikli dolandırıcılık suçunun unsurlarının da oluşmadığı, sanık ...'nin de bu suçlara iştirak ettiğine dair mahkumiyete yeter kesin ve inandırıcı deliller bulunmadığı anlaşılmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılama sonunda, yüklenen suçun unsurlarının oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, beraat hükümlerinin kanuna aykırı olduğuna ve eylemlerin suç teşkil ettiğine ilişkin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 09/05/2016 tarihinde oybirliğiyle karar verildi.
