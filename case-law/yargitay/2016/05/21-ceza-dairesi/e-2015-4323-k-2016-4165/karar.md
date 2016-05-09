@@ -1,0 +1,9 @@
+21. Ceza Dairesi 2015/4323 E. , 2016/4165 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgeyi bozma, yok etme veya gizleme
+HÜKÜM : Mahkumiyet
+
+1-Suç tarihinde jandarma karakol komutan vekili olan sanık hakkında, müştekilerin 20.07.2007 tarihinde bıçakla yaralanmaları nedeniyle düzenlenen müştekilere ait geçici ve kati raporların, müştekilerin Adli Tıp Kurumuna sevklerine dair sanık imzasını taşıyan resmi yazı ile müştekilerce sanık tarafından alındığı belirtilen ifade tutanaklarını adli makamlara intikal ettirmediği iddiasıyla açılan kamu davasında, sanığın ......... Jandarma Karakolunda hangi tarihler arasında çalıştığı, müştekilerin iddialarıyla ilgili idari soruşturma yapılıp yapılmadığı hususlarının ilgili Jandarma Komutanlığından sorulması ve suça ilişkin belgelerin getirtilmesi müştekilerden kendilerini yaralayan kişilerden kim yada kimler olduğu sıkı bir şekilde sorularak tespiti ve sanığın suç faillerini yada ilgili bir başkasını korumaya yönelik özel bir kastının bulunup bulunmadığının araştırılması resmi belgeyi yok etmek ve gizlemenin kasıtla işlenmesi gerekeceğide gözetilerek böyle bir kastın varlığının tespit edilememesi halinde eyleminin TCK'nun 257. maddesinde düzenlenen görevi kötüye kullanma suçunu oluşturup oluşturmayacağı karar yerinde tartışılmak suretiyle sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden yasal ve yetersiz gerekçeyle yazılı şekilde hüküm kurulması, yasaya aykırı ,
+2-T.C. Anayasa Mahkemesi'nin, TCK’nın 53. maddesine ilişkin olan, 2014/140 esas ve 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 09.05.2016 gününde oybirliği ile karar verildi.
