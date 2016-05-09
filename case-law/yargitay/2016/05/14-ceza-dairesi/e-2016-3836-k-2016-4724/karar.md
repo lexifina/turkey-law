@@ -1,0 +1,12 @@
+14. Ceza Dairesi 2016/3836 E. , 2016/4724 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma, kasten yaralama
+HÜKÜM : Eylemler bütün halinde kişiyi hürriyetinden yoksun kılma kabul edilerek bu suçtan mahkûmiyet
+
+İlk derece mahkemesince bozma üzerine verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Hükümden önce 5237 sayılı TCK'nın 53. maddesi ile ilgili olarak Anayasa Mahkemesinin 24.11.2015 tarihli, 29542 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 Esas, 2015/85 Karar sayılı ilamıyla verilen iptal kararı değerlendirilmeden yazılı şekilde uygulama yapılması,
+Sanık hakkında bozma öncesi kasten yaralama suçundan 1 yıl 3 ay ve kişiyi hürriyetinden yoksun kılma suçundan 1 yıl 8 ay hapis cezası verilmesinin ardından Dairemizce verilen bozma ilamı sonrası kurulan hükümde, 1412 sayılı CMUK'nın 326/son. maddesine göre sanığın sonuç ceza miktarları itibariyle kazanılmış hakları gözetilirken, her iki suçtan kurulan ceza miktarı toplanarak hakkında 2 yıl 11 ay hapis cezası verilmesi yerine yazılı şekilde ayrı ayrı 1 yıl 3 ay ve 1 yıl 8 ay hapis cezalarına hükmedilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususların yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak düzeltilmesi mümkün bulunduğundan; hüküm fıkrasında yer alan TCK'nın 53. maddesinin uygulanması ile ilgili bölüm ve sanığın ceza miktarı itibariyle kazanılmış haklarının uygulanmasına yönelik hükmün yedinci bendinin karardan çıkartılarak yerlerine “Anayasa Mahkemesinin 08.10.2015 gün ve 2014/140 Esas, 2015/85 sayılı iptal kararı da nazara alınmak kaydıyla sanık hakkında 5237 sayılı TCK'nın 53. maddesinin birinci, ikinci ve üçüncü fıkralarının uygulanmasına'' ve “7-1412 sayılı CMUK'nın 326/son. maddesi gereğince sanığın neticeten 2 YIL 11 AY HAPİS CEZASI İLE CEZALANDIRILMASINA VE İNFAZIN BU MİKTAR ÜZERİNDEN YAPILMASINA,” ibarelerinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 09.05.2016 tarihinde oybirliğiyle karar verildi.
