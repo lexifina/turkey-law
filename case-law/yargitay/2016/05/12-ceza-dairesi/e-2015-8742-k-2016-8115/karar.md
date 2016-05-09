@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/8742 E. , 2016/8115 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3, 62, 50/1, 52/4. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın suçun unsurlarının oluşmadığına, lehe olan hükümlerin uygulanması gerektiğine ilişkin tüm temyiz itirazlarının reddine, ancak;
+TCK'nın 179/3. maddesinde alkol ve uyuşturucu madde etkisiyle araç kullanmanın suç olarak düzenlenip aynı maddenin 2. fıkrasında ise yaptırımının belirlendiği gözetilmeksizin yaptırıma ilişkin TCK'nın 179/2. maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususta aynı Kanun'un 322. maddesi uyarınca karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 1. paragrafındaki “TCK'nın 179/3. madde ve fıkrası” ibaresinin “TCK'nın 179/3. maddesi yollaması ile TCK'nın 179/2. maddesi” olarak değiştirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09.05.2016 tarihinde oybirliği ile karar verildi.
