@@ -1,0 +1,17 @@
+4. Hukuk Dairesi 2016/4542 E. , 2016/6413 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 13/04/2015 gününde verilen dilekçe ile adli yardım talepli olarak tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; adli yardım isteminin kabulü ile davanın reddine dair verilen 24/12/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 10/05/2016 gününde oyçokluğuyla karar verildi.
+
+KARŞI OY YAZISI
+
+Dava; dava dışı eş ile davalının evlilik dışı birlikteliğinin, davacının kişilik haklarına saldırı oluşturması nedeniyle manevi tazminat ödetilmesi istemine ilişkindir.
+Mahkemece, istemin reddedilmiş; davacı tarafından temyiz edilen hüküm, Dairemiz çoğunluğunca, davalının bu eyleminin, davacının kişilik değerlerine saldırı oluşturacak nitelikte bir fiil olarak kabul edilemeyeceği benimsenerek, mahkeme hükmü onanmıştır.
+Dairemiz çoğunluğu ile aramızdaki uyuşmazlık; davalının açıklanan eyleminin davacının kişilik haklarına saldırı teşkil edip etmediği noktasında toplanmaktadır.
+Eşler evlilik birliğini kurmakla birbirlerine sadakat borcu altına girmelerinin yanında, mensubu oldukları aile birliğine karşı da sorumlulukları bulunmaktadır. Davacının eşinin evli olmasına rağmen bir başkası ile cinsel ve duygusal ilişkiye girmesi, evlilik sözleşmesi ile bağlandığı, sadakat borcu altına girdiği eşine karşı haksız eylem niteliğindedir. Davalı da evli olduğunu bilerek davacının eşiyle gayri resmi ilişkiye girmek suretiyle, gerek yasalarca, gerek örf ve adet hukukunca korunmayan haksız bir davranış içine girmiştir. Bu davranış da açıkça haksız eylem niteliğindedir.
+Eş söyleyişle, esasen dava dışı eşin evlilik birliğinin gerektirdiği sadakat yükümü bulunmakla birlikte, onun evli olduğunu bilen ve buna rağmen onunla birlikte ilişkiye giren davalının da dava dışı eşin sadakatsizlik eylemine katıldığında, her ikisinin de bu haksız eylemlerinden birlikte ve müteselsilen sorumlu olduklarında kuşku bulunmamaktadır. O halde, Türk Borçlar Kanunu’nun 61. (Borçlar Kanunu’nun 50. md.) maddesinde düzenlenen birden fazla şahsın müşterek kusurlarıyla bir zarara yol açmaları, diğer bir deyimiyle tam teselsül hali mevcut olup, davalı doğan zarardan davacının eşi ile birlikte müteselsilen sorumludur.(HGK 2010/4-129 E. - 173 K.)
+Müteselsilen sorumluluğun bulunduğu durumda da davacı, alacağını sorumluların tamamından isteyebileceği gibi, bunlardan biri veya birkaçından da isteyebilir. (HGK 12.11.2003 gün ve 2003/9-685 E. - 690 K.)
+Hal böyle olunca; mahkemece, davalının açıklanan şekilde gerçekleşen eyleminden sorumluluğu kabul edilerek davacı eş yararına uygun bir miktar tazminata karar verilmesi gerekirken, fiilin davacının kişilik değerlerine saldırı oluşturmadığı benimsenerek davanın reddedilmesi doğru olmamıştır. Bu nedenlerle, yerel mahkeme kararının onanmasına dair çoğunluk kararına katılmıyoruz. 10/05/2016
