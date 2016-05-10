@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/4099 E. , 2016/5334 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... Köyünde bulunan Eski 1314 (Yeni 28147 ada 24) parsel sayılı 4.950,66 metrekare yüzölçümündeki taşınmaz, tapu kaydının beyanlar hanesine, parsel üzerindeki cam seranın ...'a ait olduğu şerhi yazılarak Hazine adına hükmen tespit ve tescil edilmiştir. Davacılar ... ve ..., “dava konusu taşınmazın 2/B maddesi uyarınca orman sınırı dışına çıkartıldığı ve taşınmazda zilyet olduklarının” şerhi verilmesi istemi ile dava açmıştır. Yargılama sırasında ... ve arkadaşları aynı nedenlerle davaya katılmışlardır. Mahkemece yapılan yargılama sonunda davacılar ve müdahillerin davasının kısmen kabulüne, çekişmeli taşınmazın 1942 yılında yapılan orman tahdidinde tahdid sınırları içerisinde orman sayılan yerlerden iken 1976 yılında 6831 sayılı Kanun'un 1744 sayılı Kanunla değişik 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığının tespiti ile tapu kaydının beyanlar hanesine, taşınmazın 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı şerhinin yazılmasına karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 10.05.2016 gününde oybirliği ile karar verildi.
