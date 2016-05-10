@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/7963 E. , 2016/8248 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3. maddesi yollamasıyla aynı Kanun'un 179/2, 62, 50/1-a, 52/2, 52, 5275 sayılı Kanun'un 106/3. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın eksik incelemeye dayalı olarak karar verildiğine, sübuta ilişkin sair temyiz itirazlarının reddine, ancak;
+Adli para cezası taksitlendirilen sanık hakkında, taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceğine ve ödenmeyen adli para cezasının hapse çevrileceğine dair ihtaratın TCK'nın 52/4. maddesi yerine, infaz aşamasında nazara alınması gereken 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 106/3. maddesi gereğince yapılması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu hususta aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 4 numaralı bölümünün taksitlendirmeye ilişkin 2 ve 3. paragraflarının hükümden çıkarılarak, yerlerine, “Sanığın ekonomik ve şahsi halleri nazara alınarak, hükmedilen adli para cezasının TCK'nın 52/4. maddesi gereğince birer ay ara ile 12 eşit taksitte ödenmesine, taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceğinin sanığa bildirilmesine,” ibarelerinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 10.05.2016 tarihinde oybirliğiyle karar verildi.
