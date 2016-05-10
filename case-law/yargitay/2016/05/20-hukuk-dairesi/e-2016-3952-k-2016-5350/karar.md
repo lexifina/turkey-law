@@ -1,0 +1,17 @@
+20. Hukuk Dairesi 2016/3952 E. , 2016/5350 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen dava sırasında davacı tarafından reddi hâkim yoluna başvurulmuştur.
+Ret talebini inceleyen merci tarafından verilen kararın Yargıtayca incelenmesi davacı tarafından istenilmiş olmakla, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Taraflar arasında görülen dava sırasında davacı tarafından sunulan 25.01.2016 tarihli dilekçede özetle; "...hâkimin davada taraf tuttuğu, verilen gün ve saatte ara vererek tamamen başka şekilde davrandığı, karşı tarafın avukatı hâkim ve katip içerde iken duruşma salonuna girip 20-30 dakika kadar mahkeme heyetinin yanında bulunduğu, kendisinin daha sonra duruşma salonuna davet edilmesi nedeniyle içerde olup bitenlerden haberinin olmadığı, hâkimce keşifte tutulan raporun kendisine verildiği ve bir diyeceğinin olup olmadığının sorulduğu, kendisinin de; söyleyeceklerinin çok olduğu ama rapor içeriğini bilmediği için söyleyemediğini ifade ettiği, hâkimin kendisinin sorduğu sorulara cevap vermediği, hâkimin bu tavrından dolayı taraf tuttuğunu düşündüğü..." gerekçesiyle reddi hâkim yoluna başvurmuştur.
+Reddedilen hâkim tarafından, istemin reddi gerektiği yönünde görüş bildirilmesi üzerine, dosyayı inceleyen merci tarafından reddi hâkim talebinin reddine, davacının 500,00.-TL idarî para cezası ile cezalandırılmasına ilişkin verilen karar, davacı tarafından temyiz edilmiştir.
+HMK'nın 41. maddesi gereğince ret talebi süresinde yapılmamışsa, inandırıcı delil veya emare gösterilmemişse ve davayı uzatmak amacıyla yapıldığı açıkça anlaşılıyor ise, toplu mahkemelerde ret edilen hâkimin müzakereye katılmasıyla; tek hâkimli mahkemelerde ise reddedilen hâkimin kendisi tarafından geri çevrilir.
+HMK'nın 38/5. maddesi uyarınca; hâkimi reddeden taraf, dilekçesini karşı tarafa tebliğ ettirir. Karşı taraf bir hafta içinde cevap verebilir. Bu süre geçtikten sonra yazı işleri müdürü tarafından ret dilekçesi, varsa karşı tarafın cevabı ve ekleri, dosya ile birlikte reddi istenen hâkime verilir. Hâkim bir hafta içinde dosyayı inceler ve ret sebeplerinin kanuna uygun olup olmadığı hakkındaki düşüncesini yazı ile bildirerek, dosyayı hemen merciine gönderilmek üzere yazı işleri müdürüne verir.
+HMK'nın 40. maddesi ise; ret talebini incelemeye yetkili merciyi göstermiştir.
+Somut olayda; ret talebi HMK'nın 42. maddesi gereğince merci tarafından incelenmesi gerekirken, ret talep edilen dava dosyasının esası üzerinden kurulan ara kararla reddi istenen hâkimden farklı bir hâkimce değerlendirilmiştir. Reddi istenen hâkimce yazılan mütalaa ile birlikte dosya merciye gönderilmek üzere yazı işleri müdürlüğüne verilmeli ve merci tarafından reddi hâkim talebi değişik iş esasına kaydedilip, ret talebi hakkında inceleme yaparak talebin değerlendirilmesi gerekirken, reddi hâkim talep edilen ... Asliye Hukuk Mahkemesinin 2014/1001 Esas sayılı dosyası üzerinden ara kararla ret kararı vermesi usûl ve kanuna uygun olmadığından hükmün bozulması gerekmiştir.
+Kabule göre de; ret talep eden hakkında verilen para cezasının disiplin para cezası olduğu kanunda düzenlenmiş olmasına rağmen idarî para cezasına hükmedilmiş olması da doğru değildir
+SONUÇ: Yukarıda açıklanan nedenlerle; davacının temyiz isteminin kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair hususların incelenmesine yer olmadığına, temyiz harcının istek halinde iadesine 10/05/2016 tarihinde oy birliği ile karar verildi.
