@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/15469 E. , 2016/5400 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "3402 sayılı Kadastro Kanunu'nun 14. maddesi gereğince bir kimsenin aynı çalışma alanı içerisinde kayıtsız ve belgesizden zilyetlikle sulu toprakta 40, kuru toprakta 100 dönüm yüzölçümüne kadar taşınmaz malı iktisap edebilecek olması nedeni ile, davacı ve miras bırakanı ... ile ...'ın davacı dışındaki mirasçıları adına aynı çalışma alanı içerisinde kayıtsız ve belgesizden kazandırıcı zamanaşımı zilyetliği yoluyla başkaca taşınmaz mal tespit ya da tescil edilip edilmediğinin ilgili Kadastro Müdürlüğü, Tapu Sicil Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüğü'nden ayrı ayrı sorulup saptanması, aynı nedenlerle açılmış dava varsa birleştirilmesi gerekip gerekmediğinin değerlendirilmesi ve miktar fazlasının söz konusu olması durumunda davacı tarafa tercih hakkı hatırlatılarak fazla kısmın ifrazı ile bu kısım için davanın reddi ve tespit gibi tescile karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, çekişmeli 480, 483, 485, 494, 496, 497, 694 nolu parsel sayılı taşınmazların tespit gibi tapuya kayıt ve tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 10.05.2016 gününde oybirliği ile karar verildi.
