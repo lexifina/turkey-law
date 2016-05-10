@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2015/9656 E. , 2016/4256 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Gerekçeli karar başlığında yanlış yazılan suç tarihinin ...'ın nüfusa tescilinin yapıldığı 23.03.2005 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Ayrıntısı Yargıtay Ceza Genel Kurulu'nun 29.09.2015 gün ve 2015/412 Esas, 2015/286 Karar sayılı ilamında açıklandığı üzere, sanığın nüfus müdürlüğüne müracaatla bir belgeye dayanmadan sadece beyanen, gayriresmi eşi ...'den olan ... isimli çocuğunu resmi nikahlı eşi ... ve kendi üzerine nüfusa kaydettirmekten ibaret oluşa uygun olarak sübutu kabul edilen 23.03.2005 tarihli eyleminin, suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 445. maddesinde tanımlanan “nesebi değiştirme” suçunu oluşturduğu, yüklenen suçun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, yüklenen suçun işlendiği tarihten hüküm tarihine kadar gerçekleştiği ve kamu davasının düşürülmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması, yasaya aykırı ve sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Yasanın 322. maddesine göre karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının, gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve 5271 sayılı Kanun'un 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 10.05.2016 gününde oybirliği ile karar verildi.
