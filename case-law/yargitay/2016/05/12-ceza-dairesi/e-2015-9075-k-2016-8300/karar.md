@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/9075 E. , 2016/8300 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 223/2-a maddesi gereğince beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü sevk ve idaresindeki araç ile seyir halinde iken trafik ekiplerince durdurulan sanığın, saat 02:10'da alkolmetre ile yapılan ölçümde 216 promil alkollü olduğunun tespit edildiği, itiraz üzerine ... Devlet Hastanesine götürülen sanığın, anılan hastanede saat 03:27 de muayene edildiği ve yapılan alkol ölçümünde 0.82 promil alkollü olduğunun anlaşıldığı, olaydan 1 saat 17 dakika sonra alkolmetre ile yapılan ölçümde sanık 0.82 promil alkollü tespit edilmiş ise de yerleşik Adli Tıp Kurumu 5. İhtisas Dairesi uygulamalarına göre vücuttaki alkol oranının her saat ortalama 15-20 promil düştüğü hususu dikkate alındığında, sanığın olay anı itibarıyla 100 promilin üzerinde alkollü olduğunun kabulü gerekeceği, 100 promilin üzerinde alkollü olarak araç kullandığı tespit edilen sanığın, güvenli sürüş yeteneğini kaybettiği ve 2918 sayılı Karayolları Trafik Kanununun 48/6. maddesindeki "yapılan tespit sonucunda, 1.00 promilin üzerinde alkollü olduğu tespit edilen sürücüler hakkında ayrıca Türk Ceza Kanununun 179 uncu maddesinin üçüncü fıkrası hükümleri uygulanır" şeklindeki düzenleme de dikkate alınarak atılı suçun yasal unsurlarının oluştuğu gözetilmeksizin, sanığın mahkumiyeti yerine, yazılı şekilde beraatine karar verilmesi,
+Kanuna aykırı olup, mahalli Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, beraate ilişkin hükmün isteme uygun olarak BOZULMASINA, 10/05/2016 tarihinde oybirliğiyle karar verildi.
