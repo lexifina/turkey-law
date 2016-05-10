@@ -1,0 +1,9 @@
+21. Hukuk Dairesi 2015/19920 E. , 2016/8287 K.
+
+"İçtihat Metni"
+Davacılar murisinin, davalılara ait işyerinde çalışmakta iken geçirmiş olduğu kazanın iş kazası olduğunun tesbitine, aksi yöndeki Kurum işleminin iptaline, iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; bozmaya uyarak ilamda yazılı nedenlerle; birleşen dosya yönünden davanın kabulüne, 100.556,07TL maddi ve manevi tazminatın yasal faiziyle birlikte davalılardan ... ile ... İnş.San. Ltd. Şti'den müştereken ve müteselsilen alınarak davacılara verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davalılardan...A.Ş. vekilince duruşmalı, Kurum vekilince de duruşmasız olarak istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 10/05/2016 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılardan ... Tic.A.Ş. vekili Avukat ... ile karşı taraf vekili Avukat ... geldiler. Diğer davalılar adına gelen olmadı. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsiz bulunmamasına göre, davalılardan Kurum ile ....A.Ş. vekillerinin yerinde görülmeyen bütün itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davacılar yararına takdir edilen 1.350.00TL duruşma avukatlık parasının karşı taraf yükletilmesine, aşağıda yazılı temyiz harcının davalılardan ...A.Ş.'ne yükletilmesine, 10/05/2016 gününde oybirliğiyle karar verildi.
+
+Not:Önceki bozma ilamında iadesine karar verilen harç miktarları dikkate alınmamıştır.
