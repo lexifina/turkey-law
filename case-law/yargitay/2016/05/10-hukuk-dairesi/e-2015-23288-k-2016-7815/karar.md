@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/23288 E. , 2016/7815 K.
+
+"İçtihat Metni"... adına Av. ... ile 1... adına Av. ... 2-... 3-... 4-... arasındaki dava hakkında İş Mahkemesi'nden verilen 22.06.2012 günlü ve 2010/1146 E. - 2012/466 K. sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Gıyabi hüküm, davalı ...'nin ticaret sicil adresine Tebligat Kanunun 35. maddesine göre tebliğ edilmiş ise de, dosya içeriğinden davalı şirkete tasfiye memuru olarak Taceddin Demir'in atandığı anlaşıldığından, gıyabi hükmün şirketi temsile yetkili tasfiye memuruna, ticaret sicilinden gelecek T.C. kimlik numarası ile birlikte belirtilen adresine veya mernis adresine yöntemince tebliğ edilerek, temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesindeki düzenleme gereği, gerektiğinde Hukuk Usûlü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 10.05.2016 gününde oybirliğiyle karar verildi.
