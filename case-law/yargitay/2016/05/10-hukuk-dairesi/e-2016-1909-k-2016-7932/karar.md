@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2016/1909 E. , 2016/7932 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, rücûan tazminat istemine ilişkindir.
+Mahkemece, ilâmında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalıların avukatların vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, iş kazası sonucu sürekli iş göremez duruma giren sigortalıya bağlanan gelir, geçici iş göremezlik ödemeleri ve tedavi gideri nedeniyle uğranılan Kurum zararının davalılardan 506 sayılı Yasanın 26. maddesi uyarınca tahsili istemine ilişkindir.
+
+1- Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre davalılar vekillerinin sair temyiz itirazlarının reddi gerekir.
+Peşin değer, gelecekte ödenecek gelirlerin, yaş, kesilme ihtimali ve Kurumca belirlenecek iskonto oranı dikkate alınarak hesaplanan tutarını ifade etmektedir.
+506 sayılı Kanunun 26’ıncı maddesindeki “...sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarlarla sınırlı olmak üzere...” bölümünün, Anayasa Mahkemesince 23.11.2006 tarih ve 2003/10 Esas 2006/106 Karar sayılı kararı ile iptal edilmiş olması karşısında, Kurumun bu maddeden doğan rücu hakkının, “halefiyete” değil, “kanundan doğan basit rücu hakkına” dayandığının kabul edilmesi ve bu kabul çerçevesinde, Kurumun rücu alacağının, ilk peşin değerin kusura tekabül eden miktarıyla sınırlı bulunması; fiili ödemenin mevcudiyeti halinde ise, kurumun talep edebileceği miktarın hesabının da aynı şekilde gerçekleştirilmesi gerekmekte olup; şayet ilk peşin sermaye değerli gelir, fiili ödeme miktarından düşük ise o takdirde ilk peşin sermaye değerine itibar edilmesi; aksine fiili ödeme miktarı ilk peşin değerden düşük ise o takdirde de fiili ödeme miktarının esas alınması gerekir. Şüphesiz, somut olayda, Kurumun rücu alacağının belirlenmesinde gerçek zarar (tavan) hesabı yapılmasına gerek bulunmamaktadır.
+Eldeki dosyada, sigortalının 24.09.2013 tarihinde vefatı nedeniyle, gelire giriş tarihindeki geçerli ilk peşin sermaye değerli gelir ile gelire giriş tarihinden gelirden çıkma tarihine kadar ödenen fiili ödeme tutarı karşılaştırılarak, miktarı düşük (az) olanın kusur karşılığı belirlendikten sonra hasıl olacak sonuca göre bir karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalılar vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan iadesine, 10.05.2016 gününde oybirliğiyle karar verildi.
