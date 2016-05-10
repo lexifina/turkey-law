@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2015/19918 E. , 2016/5332 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında .. Mahallesi çalışma alanında bulunan 290 ada 74 parsel sayılı 12.441,37 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve taşınmazın tamamının eylemli orman haline dönüştüğü şerhi yazılarak ağaçlık vasfıyla Hazine adına tespit edilmiştir. Davacı ..., taşınmazın bir bölümünün kendi kullanımında olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 290 ada 74 parsel sayılı taşınmazın fen bilirkişi tarafından hazırlanan rapor ve eki haritada (B) harfi ile gösterilen 8.594,67 metrekare yüzölçümündeki bölümün tespit gibi eylemli orman vasfı ile beyanlar hanesi korunarak Hazine adına tapuya tesciline, taşınmazın aynı rapor ve eki haritada (A) harfi ile gösterilen 3.846.70 metrekare yüzölçümündeki bölümün aynı ada son parsel numarası verilmek suretiyle Hazine adına tapuya tesciline, tapu kaydının beyanlar hanesine, taşınmazın 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ...'ın fiili kullanımında bulunduğu şerhinin yazılmasına karar verilmiş; hüküm, davalı ... İdaresi vekili ile davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davalı ... İdaresinden alınmasına, 10.05.2016 gününde oybirliği ile karar verildi.
