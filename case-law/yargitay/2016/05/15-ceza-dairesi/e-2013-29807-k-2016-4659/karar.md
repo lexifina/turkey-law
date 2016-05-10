@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2013/29807 E. , 2016/4659 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK'nın 158/1-f-son, 43/1, 62, 53/1-2-3 ve 63.
+maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, 17/10/2008 tarihinde kendi fotoğrafını yapıştırarak ... ait kimlik bilgilerine göre düzenlediği, ele geçirilemeyen sahte nüfus cüzdanını kullanarak katılan ... A.Ş'nin ... şubesinden 8.000 TL tüketici kredisi aldığı, 18/11/2008 tarihinde ise yine aynı bankanın Avcılar şubesinden, üzerinde kendi fotoğrafı bulunup ... ait kimlik bilgilerini içeren ve ele geçirilemeyen sahte kimliği kullanarak 15.000 TL ihtiyaç kredisi aldığı şeklindeki olayda;
+5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f), (i) ve (k) bentlerinde sayılan hallerde adli para cezasının tayininde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari ve bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı kanunun 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerektiği gözetilmeksizin yazılı şekilde hüküm kurulması sonuca etkili görülmediğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin, sanığın samimi ikrarına rağmen lehe hükümlerin uygulanmadığına ilişkin sair temyiz itirazlarının reddine, ancak;
+Sanığın, sahte belge kullanmak suretiyle kredi çekmesi şeklindeki eyleminin, 5237 sayılı TCK'nın 158/1-j maddesinde düzenlenen banka tarafından tahsis edilmemesi gereken bir kredinin açılmasını sağlamak maksadıyla dolandırıcılık suçunu oluşturduğu gözetilmeden, hatalı değerlendirme yapılarak aynı kanunun 158/1-f maddesi gereğince bankayı aracı kılmak suretiyle dolandırıcılık suçundan hüküm kurulması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılanmayı gerektirmeyen bu hususta, aynı kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasından “158/1-f” ibaresinin çıkarılarak, yerine “158/1-j" ibaresinin eklenmesi suretiyle, diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 10/05/2016 tarihinde oy birliğiyle karar verildi.
