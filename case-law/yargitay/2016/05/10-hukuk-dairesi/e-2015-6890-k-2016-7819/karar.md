@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2015/6890 E. , 2016/7819 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, sürekli işgöremezlik oranının tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalılardan Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+Davalı sigortalı hakkında , 26.5.2009 tarihinde geçirdiği iş kazası sebebiyle oluşan sürekli işgöremezlik oranı, Kurum tarafından %9,2 olarak belirlenmiş, yargılama aşamasında ... tarafından da bu oran benimsenmiş, ... tarafından ise anılan iş kazası sonucu meydana gelen sürekli işgöremezlik oranının %5,2 olduğu sonucuna varılmıştır.
+Mahkemece, son belirleme esas alınarak karar verilmiş ise de; bu haliyle davacının iddiasının kısmen de olsa subuta ermediği, zira davalı Kurumun kendi içinde vardığı sonuç ile ...'nun değerlendirmesi arasında bir çelişki meydana geldiği belirgindir.
+Bu yönde, sürekli iş göremezlik ve malullük halinin belirlenmesinde izlenecek yolun ne olduğu 506 sayılı Kanunun 109. maddesi ile 01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Kanunun “Sağlık Raporlarının Usul ve Esasları”na dair 95. maddesinde hükme bağlanmıştır. Buna göre, kurum sağlık tesisleri tarafından raporlara dayanılarak verilen kararlara karşı ilgililerin ... itiraz hakları mevcuttur. Söz konusu kurulun raporlarının Kurumu bağlayacağı diğer ilgililer yönünden bağlayıcı olmayıp, ... veya ... ilgili ana bilim dalı konseylerinden Sosyal Sigorta Sağlık İşlemleri Tüzüğü çerçevesinde inceleme ve araştırma yapılmasını isteyebilecekleri 28.06.1976 tarih ve 6/4 sayılı Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu kararının gereğidir. Öte
+yandan;... ile ... raporu arasında çelişki ortaya çıkması durumunda, Yargıtay Hukuk Genel Kurulunun 06.10.2010 gün ve 10-390/449 sayılı kararında da belirtildiği şekilde, çelişkinin Adli Tıp Kanunu'nun 15. maddesi gereği ... giderilmesi gereklidir. Çelişkinin ... ile ... ilgili ana bilim dalından alınan sağlık kurulu arasında çıkması halinde de, amacın uyuşmazlığı en geniş katılımlı bir kurul kararı ile sona erdirmek, yeni çelişkilerin ortaya çıkıp uyuşmazlığı çözümsüzlüğe itmeyi engellemek olduğu dikkate alındığında, ... başvurulmalı ve alınacak raporla uyuşmazlık sona erdirilmelidir.
+Yukarıda belirtilen hukuki ve fiili durumlar gözetilmeksizin, Mahkemece, eksik inceleme ve araştırma sonucunda yazılı şekilde hüküm kurulmuş olması, usûl ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalılardan Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 10.05.2016 gününde oybirliğiyle karar verildi.
