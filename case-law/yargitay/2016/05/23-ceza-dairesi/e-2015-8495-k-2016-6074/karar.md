@@ -1,0 +1,12 @@
+23. Ceza Dairesi 2015/8495 E. , 2016/6074 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 43/1, 62/1, 52/2, 52/4, 53/1, 51 maddeleri uyarınca 1 yıl 6 ay 22 gün hapis ve 60.400 TL adli para cezası, erteleme
+
+Dosya incelenerek gereği düşünüldü:
+Katılanın muhasebe işlerini yürüten ve serbest muhasebeci olan sanığın, katılandan vergi ve SGK borcunu yatırmak amacıyla değişik zamanlarda aldığı farklı miktardaki paraları ilgili kurumlara yatırmayıp mal edinmek suretiyle hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia ve kabul olunan olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre katılan vekili ve sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine,ancak;
+1-Serbest Muhasebecilerin, 3568 sayılı Serbest Muhasebeci ve Mali Müşavirlik Kanununun 2/A maddesinde belirtilen görevleri arasında vergi ve SSK prim borcunu yatırmak gibi bir görevlerinin olmadığı, ayrıca Türkiye Serbest Muhasebiceler Mali Müşavirler ve Yeminli Mali Müşavirler Odaları Birliğinin Mecburi Meslek Kararlarına ilişkin 26/01/1996 tarihli Resmi Gazetede yayımlanan 1996/1 sayılı genelgesinin 1. maddesinde yer alan "meslek mensupları, müşteri adına üçüncü kişilere ödeme yapmak üzere her ne isim altında olursa olsun mali değerler alamazlar." şeklindeki hükmüne göre; serbest muhasebeci olan sanığın, katılanların sigorta prim borçlarını yatırmak üzere aldığı paraları ilgili kurumlara yatırmayarak özel işlerinde kullandığının iddia ve kabul olunması karşısında, eyleminin görevi ile ilgisinin bulunmayıp 5237 sayılı TCK'nın 155/1. maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturacağı gözetilmeden, suç vasfında yanılgıya düşülmek suretiyle aynı maddenin ikinci fıkrasında düzenlenen hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğu kabul edilerek yazılı şekilde hüküm kurulması,
+2-TCK'nın 53/1. maddesinde düzenlenen hak yoksunluklarının, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararı doğrultusunda uygulama zorunluluğu,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 10/05/2016 tarihinde oybirliği ile karar verildi.
