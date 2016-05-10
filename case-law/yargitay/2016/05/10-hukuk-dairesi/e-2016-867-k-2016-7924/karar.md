@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/867 E. , 2016/7924 K.
+
+"İçtihat Metni"... adına Av. ... ile ... Mirasçıları 1-... 2-... 3-... 4-... 5-... 6-... 7-... 8-... adlarına Av. ... arasındaki dava hakkında Asliye Hukuk (İş) Mahkemesi sıfatıyla verilen 28.06.2012 günlü ve 2010/600-2012/247 sayılı hükmün Dairemizin 06.10.2015 tarih ve 2015/9469-2015/15926 sayılı ilâmı ile Onanmasına karar verilmiştir. Davalılar tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanununun 8. maddesinin son fıkrasında, iş mahkemelerinden verilen hükümlerin Yargıtay tarafından incelenip karar bağlanmasından sonra bu kararlara karşı karar düzeltme yoluna başvurulamayacağı öngörülmüş olup, özellikle onama ilamda herhangi bir maddi hata da bulunmadığından, davalılar vekilinin karar düzeltme istemi niteliğini taşıyan başvurusunun reddi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenle karar düzeltme isteminin REDDİNE, 10.05.2016 gününde oybirliğiyle karar verildi.
