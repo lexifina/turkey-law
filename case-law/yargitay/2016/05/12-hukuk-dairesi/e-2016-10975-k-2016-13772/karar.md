@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/10975 E. , 2016/13772 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından genel haciz yolu ile ilamsız icra takibine başlandığı, örnek 7 numaralı ödeme emri tebliği üzerine borçlular ... ve ...'in itirazları üzerine icra müdürlüğünce takibin durdurulduğu, alacaklının adı geçen borcun 417.224,93 TL'lik kısmına itiraz ettiği halde müdürlükçe 1.066.581,30 TL'lik kısım yönünden takibin durduğunu, borçlu ...'nin ise itirazı olmadığı halde onun yönünden de takibin durdurulduğunu ileri sürerek icra müdürlüğü kararının iptali talebi ile icra mahkemesine başvurduğu, mahkemece alacaklının hukuki yararı bulunmadığı gerekçesiyle şikayetin reddine karar verildiği anlaşılmıştır.
+İİK'nun 66. maddesi uyarınca süresinde yapılan itiraz üzerine takip olduğu yerde durur. İtiraz kısmi ise itiraz edilen kısım yönünden takip durur. İtiraz edilmeyen kısım yönünden alacaklının takibe devam hakkı vardır.
+Buna göre itiraz olmadığı ya da kısmi itiraz olduğu halde icra müdürlüğünce takibin itiraz etmeyen borçlu yönünden ya da kısmi itiraz dışında kalan alacak yönünden icra takibine devam edilmesi gerekip bu hususu göz ardı ederek takibin tümden durdurulması doğru olmayacağından alacaklının memurluk işlemini şikayette hukuki yararı vardır.
+O halde mahkemece şikayetin esasının incelenerek oluşacak sonuca göre karar verilmesi gerekirken, yazılı gerekçe ile reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10.05.2016 gününde oybirliğiyle karar verildi.
