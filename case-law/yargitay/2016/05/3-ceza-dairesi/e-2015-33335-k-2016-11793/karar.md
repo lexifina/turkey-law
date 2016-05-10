@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2015/33335 E. , 2016/11793 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanıkların mahkumiyetlerine dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanıklar hakkında mağdur ...'u kasten yaralama suçu nedeniyle verilen mahkumiyet hükümlerinin yapılan temyiz incelemesinde:
+Sanıklar hakkında tayin olunan cezaların, karar tarihindeki miktar ve türü itibariyle hükümlerin, 14.04.2011 tarihinde yürürlüğe giren 6217 sayılı Kanunun 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanuna eklenen geçici 2. madde uyarınca kesin nitelikte olup temyizleri mümkün olmadığından, sanıkların temyiz isteminin CMUK'un 317. maddesi gereğince ayrı ayrı REDDİNE,
+2) Sanıklar hakkında müşteki ...'i kasten yaralama suçu nedeniyle verilen mahkumiyet hükümlerinin yapılan temyiz incelemesinde:
+a) Müştekinin yaralanması hakkında düzenlenen ... Tıp Fakültesi Adli Tıp Ana Bilim Dalın'a ait 26.12.2012 tarihli adli raporda, kırığın hayat fonksiyonlarına etkisi orta (2.) derecede olduğu belirtilmesine rağmen sanıklar hakkında 5237 sayılı TCK'nin 86/1-3-e madde/fıkraları uyarınca belirlenen temel cezanın, 5237 sayılı TCK'nin 87/3. maddesi uyarınca, kırığın derecesi ile orantılı olacak şekilde 1/12 ilâ 6/12 oranlarında artırım yapılması gerekirken, 1/2 oranında artırılıp 5237 sayılı TCK'nin 3. maddesinde öngörülen orantılılık ilkesine aykırı davranılarak sanıklar hakkında fazla ceza tayini,
+b) Sanıkların, kasıtlı suçtan hapis cezasına mahkûmiyetlerinin kanuni sonucu olarak 5237 sayılı TCK'nin 53/1. maddesinde belirtilen hakları kullanmaktan yoksun bırakılmalarına karar verilirken, 5237 sayılı TCK'nin 53/1-c maddesinde belirtilen hakları kendi altsoyları üzerinde koşullu salıverilme tarihine kadar, kendi altsoyları dışındakiler bakımından hapis cezasının infazı tamamlanıncaya kadar kullanamayacaklarına karar verilmesi gerektiğinin gözetilmemesi, yine Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle 5237 sayılı TCK'nin 53. maddesinde belirtilen hak yoksunlukları yönünden sanıkların hukuki durumlarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 10.05.2016 gününde oybirliği ile karar verildi.
