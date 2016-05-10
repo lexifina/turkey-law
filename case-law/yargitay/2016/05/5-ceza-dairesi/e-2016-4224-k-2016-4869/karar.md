@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/4224 E. , 2016/4869 K.
+
+"İçtihat Metni"
+
+Kamu görevlisinin resmi belgede sahteciliği suçundan sanıklar ..., ... ve ...'nun haklarında yapılan yargılama sonunda; zincirleme biçimde kamu görevlisinin resmi belgede sahteciliği suçundan ayrı ayrı mahkumiyetlerine dair, Yalova Ağır Ceza Mahkemesinden verilen 15/05/2014 gün ve 2006/223 Esas, 2014/147 Karar sayılı hükümlerin sanıklar müdafiileri tarafından temyiz edilmesi üzerine, Dairemizin 17/11/2015 gün ve 2014/11657 Esas, 2015/16350 Karar sayılı ilamı ile sanıklar hakkında TCK'nın 53/5. maddesi gereğince hak yoksunluğuna karar verilmesi gerektiğinin gözetilmemesi eleştirisiyle hükümlerin onanması yönündeki kararına karşı Yargıtay Cumhuriyet Başsavcılığının 08/04/2016 gün ve 5-2014/385205 sayılı yazısı ile itiraz isteminde bulunması üzerine dosya Daireye verilmekle incelenerek gereği düşünüldü:
+İtirazın kapsamı ve tüm dosya içeriğine göre Dairemizce verilen onama kararları usul ve yasaya uygun olup, Yargıtay Cumhuriyet Başsavcılığı tarafından ileri sürülen itiraz nedenleri yerinde görülmediğinden, 6352 sayılı Kanunun 99. maddesi ile değişik CMK’nın 308/3. maddesi uyarınca İTİRAZIN REDDİNE, dosyanın itiraz konusunda karar verilmek üzere Yargıtay Ceza Genel Kuruluna gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/05/2016 tarihinde oybirliğiyle karar verildi.
