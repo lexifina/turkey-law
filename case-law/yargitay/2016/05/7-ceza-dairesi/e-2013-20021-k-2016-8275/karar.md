@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2013/20021 E. , 2016/8275 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı yasaya muhalefet
+HÜKÜM : Sanıklar hakkında hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Dava konusu eşyaya ilişkin sevk irsaliyelerinde göndericinin A- ... Gümrükleme ... olarak gözüktüğü, adı geçen sanığın aşamalarda alınan savunmasında söz konusu sevk irsaliyelerini sanık ...’nın düzenlediğini beyan ettiği, sanık ...’nın da dava konusu eşyayı kendisinin göndermediğini ve irsaliyeleri de düzenlemediğini ifade ettiği anlaşılmakla; dosya içinde bulunan sevk irsaliyelerindeki imzaların sanıkların eli ürünü olup olmadığı hususunda bilirkişi incelemesi yaptırılması, aynı gün temyiz incelemesi yapılan dairemizin 2014-35731 esas sayılı dava dosyasının bu dosya ile birleştirilerek incelenmesi ve sonucuna göre sanıkların hukuki durumlarının tayin ve takdiri gerekirken yazılı şekilde eksik inceleme ile hüküm tesisi,
+2- Sanık ...'nın üzerine atılı eylemin sübutu halinde; 13.04.2011 tarihinde 3650 adet yazlık şal naklederken yakalandığı ve aynı gün temyiz incelemesine konu Dairemizin 2014-11605 Esas numarasında kayıtlı aynı mahkemenin 2011-251 esas 2012/141 Karar sayılı dosyasındaki atılı eylemin benzer mahiyette olduğu dikkate alınarak; sanık hakkında yargılaması devam eden anılan dosyanın bu dosya ile gerektiğinde birleştirilip varsa benzer dosyalar da araştırılarak tespit edildikten sonra sanığın bu eylemleri bir suç işleme kararının icrası kapsamında işleyip işlemediği ve hakkında 5237 sayılı TCK'nun 43. maddesi uyarınca zincirleme suç hükümlerinin uygulanıp uygulanamayacağı hususu tartışılarak bir karar verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 11/05/2016 günü oybirliğiyle karar verildi.
