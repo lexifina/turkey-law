@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4371 E. , 2016/4983 K.
+
+"İçtihat Metni"213 sayılı Vergi Usul Kanununa muhalefet suçundan sanık ...'ın yapılan yargılanması sırasında; İstanbul Anadolu 8. Asliye Ceza Mahkemesiyle Sürmene Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sürmene Asliye Ceza Mahkemesinin 24/12/2015 gün ve 2015/535 E. 2015/468 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/05/2016 tarihinde oybirliğiyle karar verildi.
