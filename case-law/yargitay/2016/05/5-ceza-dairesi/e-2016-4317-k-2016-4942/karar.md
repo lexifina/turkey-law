@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4317 E. , 2016/4942 K.
+
+"İçtihat Metni"Kasten yaralama, korku, kaygı veya panik yaratabilecek tarzda silahla ateş etme ve mala zarar verme suçlarından sanık ...'in yapılan yargılanması sırasında; İstanbul 18. Ağır Ceza Mahkemesiyle Gaziosmanpaşa 13. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gaziosmanpaşa 13. Asliye Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen İstanbul 18. Ağır Ceza Mahkemesinin 23/02/2016 gün ve 2016/69 E. 2016/51 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/05/2016 tarihinde oybirliğiyle karar verildi.
