@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2015/9017 E. , 2016/3840 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Kira bedelinin tespiti
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı kira bedelinin tespiti davasına dair karar, davacılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+6100 sayılı HMK'ya 6217 sayılı kanunla eklenen geçici 3. Madde hükmü gözetilerek HUMK.un 434/3. Maddesi ile gerekli temyiz harç ve giderlerinin tamamının ödenmesi gerektiği eksik ödenmesi durumda ise mahkeme başkanı tarafından verilecek 7 günlük süre içinde tamamlatılması aksi takdirde temyiz isteğinden vazgeçmiş sayılacağı hususunun yazılı olarak bildirileceği, süresinde temyiz harç ve giderleri tamamlanmadığı taktirde ise mahkeme kararının temyiz edilmemiş sayılmasına karar verileceği düzenlenmiştir. Temyiz eden davacı temyiz harcını eksik yatırmıştır. Temyiz karar harcının tamamlatılmasına ilişkin muhtıranın davacıya tebliğ edilmiş olmasına rağmen davacı tarafından eksik kalan temyiz karar harcının tamamlanmadığı, hatta 25/08/2015 tarihli dilekçe ile itiraz ediliği görülmüştür. Bu durumda mahkemece HUMK 434/3 maddesi gereğince işlem yapılarak karar verilmesi ve verilecek kararın temyiz edilmesi halinde buna ilişkin belgelerin evraka eklenmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 11.05.2016 tarihinde oybirliğiyle karar verildi.
