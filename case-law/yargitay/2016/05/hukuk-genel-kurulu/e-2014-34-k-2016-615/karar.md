@@ -1,0 +1,23 @@
+Hukuk Genel Kurulu 2014/34 E. , 2016/615 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki “kadastro tespitine itiraz” davasından dolayı yapılan yargılama sonunda; Tunceli Kadastro Mahkemesince davanın kısmen kabulüne dair verilen 02/06/2004 gün ve 1991/67 E.- 2004/12 K.sayılı kararın incelenmesi davacılar vekili, Orman İşl.Müd. ve asli müdahil tarafından istenilmesi üzerine, Yargıtay 20.Hukuk Dairesinin 01/03/2005 gün ve 2004/11469 E.-2005/1847K. sayılı ilamı ile bozularak dosya yerine geri çevrilmekle yeniden yapılan yargılama sonunda; mahkemece önceki kararda direnilmiştir.
+
+HUKUK GENEL KURULU KARARI
+
+Hukuk Genel Kurulu’nca incelenerek dosyadaki kağıtlar okunduktan sonra gereği görüşüldü:
+6100 sayılı Hukuk Muhakemeleri Kanunu (HMK)’nun;
+“Vekaletnamenin İbrazı” başlıklı 76.maddesinde:
+“(1) Avukat, açtığı veya takip ettiği dava ve işlerde, noter tarafından onaylanan ya da düzenlenen vekâletname aslını veya avukat tarafından onaylanmış aslına uygun örneğini, dava yahut takip dosyasına konulmak üzere ibraz etmek zorundadır.
+(2) Kamu kurum ve kuruluşlarının avukatlarına, yetkili amirleri tarafından usulüne uygun olarak düzenlenip verilmiş olan temsil belgeleri de geçerli olup, ayrıca noterce onaylanmasına gerek yoktur.”
+“Vekâletnamesiz Dava Açılması Ve İşlem Yapılması” başlıklı 77.maddesinde:
+“(1) Vekâletnamesinin aslını veya onaylı örneğini vermeyen avukat, dava açamaz ve yargılamayla ilgili hiçbir işlem yapamaz. Şu kadar ki, gecikmesinde zarar doğabilecek hâllerde mahkeme, vereceği kesin süre içinde vekâletnamesini getirmek koşuluyla avukatın dava açmasına veya usul işlemlerini yapmasına izin verebilir. Bu süre içinde vekâletname verilmez veya asıl taraf yapılan işlemleri kabul ettiğini dilekçeyle mahkemeye bildirmez ise dava açılmamış veya gerçekleştirilen işlemler yapılmamış sayılır.
+(2) Vekâletnamesiz işlem yapmasına izin verilen ancak haklı bir sebep olmaksızın süresi içinde vekâletname ibraz etmeyen avukat, celse harcı ile diğer yargılama giderleri ve karşı tarafın uğradığı zararları ödemeye mahkûm edilir. Bunu kötüniyetle yapan avukat aleyhine, ceza ve disiplin soruşturması açılmasını sağlamak üzere, Cumhuriyet başsavcılığına ve vekilin bağlı olduğu baro başkanlığına durum yazıyla bildirilir.
+(3) Bir tarafın avukat tutmak istemesi sebebiyle, yargılama hiçbir şekilde başka bir güne bırakılamaz.
+(4) Avukatın istifa etmesi, azledilmesi veya dosyayı incelememiş olması sebebiyle yargılama başka bir güne bırakılamaz. Ancak, dosyanın incelenmemiş olması geçerli bir özre dayanıyorsa, hâkim bir defaya mahsus olmak üzere, kısa bir süre verebilir. Verilen süre sonunda, dosya incelenmemiş olsa bile davaya devam olunur.”
+hükümleri yer almaktadır.
+Yerel Mahkemenin 17/05/2013 günlü direnme kararını temyiz eden davacılardan ... vekili ...’ın vekaletnamesi ya da usulünce düzenlenmiş yetki belgesi dosya arasında bulunmamaktadır.
+Bu eksikliğin giderilmesinden sonra dosyanın Yargıtay’a gönderilmek üzere mahkemesine geri çevrilmesi gerekir.
+
+SONUÇ : Yukarıda yazılı noksanlığın tamamlanması için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 11/05/2016 gününde oybirliği ile karar verildi.
