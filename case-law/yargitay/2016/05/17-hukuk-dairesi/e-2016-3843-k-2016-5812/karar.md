@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2016/3843 E. , 2016/5812 K.
+
+"İçtihat Metni"Davacı ...Ş ile davalılar ..., ... arasındaki dava hakkında.Asliye Hukuk Mahkemesi'nce verilen 04.12.2012 gün ve 2010/332 Esas 2012/699 Karar sayılı hükmün, Dairemizin 30.4.2015 gün ve 2013/15935 – 2015/6252 Karar sayılı ilamı ile onanmasına karar verilmiş olup, süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R –
+Dosya içeriğine, mahkeme kararında belrtilip Yargıtay ilamında benimsenen gerektirici sebeplere, davacı vekilinin temyiz dilekçesinde duruşmalı inceleme talep edilmiş olmasına karşın duruşma gününün taraflara tebliğine ilişkin gerekli posta pulu masrafının ikmal edilmemiş olmasına göre 6100 sayılı HMK.nin geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 265,00-TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine, aşağıda yazılı 60,80 TL karar düzeltme harcının davacıdan alınmasına 11/05/2016 tarihinde oybirliğiyle karar verildi.
