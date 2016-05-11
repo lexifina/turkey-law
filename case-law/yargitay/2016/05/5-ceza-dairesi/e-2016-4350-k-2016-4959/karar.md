@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4350 E. , 2016/4959 K.
+
+"İçtihat Metni"6136 sayılı Yasaya muhalefet suçundan sanık ...'ın yapılan yargılanması sırasında; Trabzon 2. Ağır Ceza Mahkemesiyle Sürmene Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sürmene Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Trabzon 2. Ağır Ceza Mahkemesinin 26/02/2016 gün ve 2016/19 E. 2016/81 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/05/2016 tarihinde oybirliğiyle karar verildi.
