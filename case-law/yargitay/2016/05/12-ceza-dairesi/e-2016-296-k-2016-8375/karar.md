@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/296 E. , 2016/8375 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Verileri hukuka aykırı olarak verme veya ele geçirme
+Hüküm : TCK'nın 136/1, 62, 50/1-a, 52/2-4, 63. maddeleri gereğince mahkumiyet
+
+Verileri hukuka aykırı olarak verme veya ele geçirme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Oluşa ve dosya kapsamına göre; sanığın, daha önce mesai arkadaşı olan ve tek taraflı duygusal ilgi duyduğu katılanın isim, soyisim, elektronik posta adresi ve iş yeri bilgileri ile katılanın çalıştığı iş yerindeki resmi internet sayfasından elde ettiği katılana ait fotoğrafı kullanarak, evlilik sitesinde katılan adına profil düzenlediği, bu profili gören kişilerin katılana arkadaşlık isteği göndermesi üzerine katılanın durumdan haberdar olduğu olayda, katılan beyanı ve tüm dosya kapsamından sanığın üzerine atılı eylemin sabit olduğu anlaşıldığından, sanık hakkında, verileri hukuka aykırı olarak verme veya ele geçirme suçundan mahkumiyet kararı verilmesinde bir isabetsizlik görülmediğinden,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, sübuta, mahkumiyete yetere delil bulunmadığına, atılı suçu işlemediğine, eksik incelemeye ve beraat istemine ilişkin sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmolunan adli para cezası taksitlendirilirken TCK'nın 52/4. maddesi uyarınca ödenmeyen adli para cezasının hapse çevrileceğinin ihtar edildiği halde, TCK'nın 50/6. maddesinin tedbirlerle sınırlı olduğu gözetilmeksizin, TCK'nın 50/6. maddesi uyarınca da ihtarata karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; TCK’nın 50/6.maddesinin uygulanmasına ilişkin hüküm fıkrasının 6.bendinin hükümden çıkartılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 11/05/2016 tarihinde oybirliğiyle karar verildi.
