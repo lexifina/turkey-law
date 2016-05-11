@@ -1,0 +1,12 @@
+23. Ceza Dairesi 2015/8635 E. , 2016/6181 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : 5237 sayılı TCK'nın 155/2, 35, 52/2, 51 maddeleri uyarınca 6 ay hapis ve 40,00 TL adli para cezası, erteli 1 yıl süreyle denetim süresine tabi tutulmasına,
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın katılana ait firmada çalıştığı, firmaya ait iskele ve kalıp malzemelerini araca yükleyip hurdacıya satmak istediği anda yakalandığı bu şekilde güveni kötüye kullanma suçunu işlediği iddia ve kabul olunan somut olayda;
+Sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-Katılanın sahibi olduğu firmada çalışan sanığın, 13/03/2010 tarihinde depodan firmaya ait iskele ve kalıp malzemelerini, hurdacıya satmak amacıyla araca yüklediği sırada yakalandığının iddia olunması, katılan ...'ın soruşturma aşamasındaki beyanında sanığın deponun sorumlusu olduğunu, bu şekilde 15-20 bin TL zarara uğratıldığını, olay sonrasında sanığın işine son verildiğini belirttiği halde 16/04/2010 tarihinde şikayette bulunulması, Tanık ...'in ".. Şirketin tahsilat işleri ile ilgilendiğini, yüklenen malzemelerin uzun süredir kullanılmayan hasarlı malzemeler olup, daha öncede bu şekilde hurdacıya malzemelerin verildiğini.." beyanetmesi karşısında; suçun vasıflandırılması, sanığın kastının belirlenebilmesi ve gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkarılması bakımından öncelikle, suça konu hurda malzemelerin kimin denetim ve sorumluluğunda olduğu, herhangi bir kaydının tutulup tutulmadığı, önceki uygulamaların ne şekilde gerçekleştirildiği, sanığın iş yerinden çıkış işlemlerinin hangi tarihte yapıldığı ve buna ilişkin kayıt ve belgelerin usulen araştırılıp, sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik araştırma ve inceleme ile suçun sübutuna ilişkin deliller ortaya konulmadan yazılı şekilde sanığın cezalandırılmasına karar verilmesi,
+2-Sanık ve müdafiinin lehe olan hükümlerden olan TCK’nın 62., CMK'nın 231. maddelerinin uygulanmasını açıkça talep etmesi karşısında, bu talebin karar yerinde tartışılmaması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 11/05/2016 tarihinde oybirliği ile karar verildi.
