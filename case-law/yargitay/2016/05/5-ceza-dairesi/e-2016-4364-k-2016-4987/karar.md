@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4364 E. , 2016/4987 K.
+
+"İçtihat Metni" Hükümlü ve tutuklunun kaçması suçundan sanık ...'ın yapılan yargılanması sırasında; İnegöl 3. Asliye Ceza Mahkemesiyle Gölpazarı Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İnegöl 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gölpazarı Asliye Ceza Mahkemesinin 06/11/2015 gün ve 2015/133 E. 2015/270 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/05/2016 tarihinde oybirliğiyle karar verildi.
