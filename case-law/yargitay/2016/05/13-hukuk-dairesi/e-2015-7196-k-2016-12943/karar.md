@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2015/7196 E. , 2016/12943 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+
+Davacı, dan emekli maaşı aldığını, maaşının davalı banka hesabına yatırıldığını, davalı bankadan tüketici kredisi kullandığını, kullanılan kredi nedeniyle emekli maaşının tümüne bloke konularak, kredinin tahsil edildiğini, bankaya gönderdiği yazı ile yapılan kesintiye muvafakat etmediğini bildirdiğini, yapılan işlemin haksız olduğunu ileri sürerek maaş hesabına konulan blokenin kaldırılarak maaş hesabından kesilen 4.000,00 TL.'nin davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafça temyiz edilmiştir.
+Taraflar arasında imzalanan kredi sözleşmesine ek rehin sözleşmesi ve taahhütname ile virman-takas mahsup talimatı gereği davacının davalı bankadan kullandığı kredinin teminatı olarak banka nezdinde bulunan tüm alacakları, mevduat ve bloke hesapları üzerinde hapis, mahsup ve takas etme yetkisini davalı bankaya verdiği açıktır. Banka bu yetkiyi davacının borcunu sözleşme şartlarına uygun olarak ödemediği takdirde kullanacaktır. Davacının bankadan aldığı kredi borcunu sözleşme şartlarına uygun olarak ödemesi gerekir. Ödememesi halinde kredi borcunun teminatı olarak bankaya sözleşmenin ilgili maddeleri gereğince yetki vermesinin haksız şart olarak nitelendirilmesi mümkün değildir. Zira davacı sözleşmenin her sayfasını ayrı ayrı imzalamış olup, serbest iradesi ile sözleşme şartlarına uygun olarak kredi borcu taksitlerinin bankadan aldığı maaşdan ödenmesi için otomatik ödeme talimatı verdiğine göre artık sözleşmenin söz konusu hükmünün müzakere edilerek kararlaştırılmadığı söylenemez. Aksinin kabulü halinde; kredi isteyen kişinin mali durumu ve maaş gelirine göre borcunun ödenebileceği güvencesiyle kredi veren bankanın alacağının imkansızlaşması, kötü niyetli bir kredi borçlusunun borcunu hiç ödememesi gibi bir sonuç doğacaktır. Bu nedenlerle davanın reddine karar verilmesi gerekirken davalı bankadan kredi alabilmek için davacının serbest iradesi ile kabul edip onayladığı söz konusu sözleşme hükmünün haksız şart olarak nitelendirilip, yanlış değerlendirme ile davanın kabulüne karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz olunan kararın davalı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, 11/05/2016 gününde oybirliğiyle karar verildi.
