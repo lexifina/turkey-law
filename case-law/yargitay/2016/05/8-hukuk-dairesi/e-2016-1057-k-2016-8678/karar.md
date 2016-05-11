@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2016/1057 E. , 2016/8678 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+Dairemize ait 13.03.2015 gün, 2014/903 Esas, 2015/5920 Karar sayılı geri çevirme kararının gereğinin kısmen yerine getirilmediği, mülkiyeti muhafaza kaydı ile yapılan satış sözleşmesinin alıcının yerleşim yerindeki Noterde tutulan özel sicile tescilinin yapılıp yapılmadığı hususuyla ilgili araştırmanın eksik yapıldığı ve yerine getirilmesi gerekli hususun, sadece Kemalpaşa 1. Noteliği'nden sorulduğu, alıcı-davacı 3. kişinin ise Alsancak'ta ikamet ettiği görülmektedir. Bu sebeple, bu kez bizzat hakim denetiminde gerekli dikkat ve özenin gösterilerek yeni bir iade kararına mahal verilmeden;
+Sözleşmenin yapıldığı 18.03.2010 tarihi itibariyle İzmir Alsancak'ta ikamet eden kişilerle ilgili Türk Medeni Kanunu'nun 764/1 maddesi uyarınca mülkiyeti muhafaza kaydıyla yapılacak resmi sözleşmelerin tutulacağı özel sicilin İzmir Noterlikleri'nin hangisinde tutulduğunun İzmir Noter Odası'ndan sorulup, bu şekilde davacının dayandığı Kemalpaşa 1. Noterliği'nce düzenlenen 18.03.2010 tarih ve 4629 yevmiye numaralı mülkiyeti muhafaza kaydı ile yapılan sözleşmenin hangi Noterlik nezdinde tutulan özel sicilde kayıtlı olduğunun tespit edilerek, dava konusu mahcuzların sicile kaydının bulunup bulunmadığının sorulması, tescil tarihi de dahil tüm bilgi ve belgelerin temin edilip eklenmesinden sonra gönderilmesi için dosyanın Mahal Mahkeme'sine GERİ ÇEVRİLMESİNE, 11.05.2016 tarihinde oybirliğiyle karar verildi.
