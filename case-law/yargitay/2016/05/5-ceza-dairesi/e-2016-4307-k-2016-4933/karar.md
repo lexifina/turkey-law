@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4307 E. , 2016/4933 K.
+
+"İçtihat Metni"Dolandırıcılık, resmi belgede sahtecilik ve güveni kötüye kullanma suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Mersin 5. Ağır Ceza Mahkemesiyle Mersin 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 6. maddesi hükmüne ve Mersin 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Mersin 5. Ağır Ceza Mahkemesinin 18/02/2016 gün ve 2015/424 E. 2016/53 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/05/2016 tarihinde oybirliğiyle karar verildi.
