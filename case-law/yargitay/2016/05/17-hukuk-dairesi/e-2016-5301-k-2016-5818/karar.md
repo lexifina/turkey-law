@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2016/5301 E. , 2016/5818 K.
+
+"İçtihat Metni"Davacı ... mirasçıları 1-.... aralarındaki dava hakkında... Asliye Ticaret Mahkemesi'nden verilen 05.11.2014 gün ve 2014/419 Esas - 2014/411 Karar sayılı hükmün Dairenin 02.12.2015 gün ve 2015/3552 Esas - 2015/13204 sayılı kararı ile onanmasına karar verilmiştir. Davalı ..... onama ilamında harcın yanlış belirlendiğini iddia ederek harcın düzeltilmesini istemiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Mahkemece davanın kısmen kabulü ile icra takibine yapılan itirazın iptaline ve takibin davalı ...Ş açısından 4.900,00 TL asıl alacak ve 193,32 TL işlemiş faiz olmak üzere toplam 5.093,32 TL üzerinden devamına karar vermiş olmakla, bu tutar üzerinden belirlenen harç 347,92 TL'dir. O halde onama ilamında davalı ...Ş'den alınmasına karar verilmesi gereken harç tutarı peşin harcın mahsubu ile 76,03 TL olmalıdır. Bu itibarla, onama ilamında yazılan "2.209,10 TL" ibaresinin ilamdan çıkarılarak yerine "76,03 TL" ibaresinin yazılmasına, maddi hatanın bu şekilde DÜZELTİLMESİNE, tashihi karar peşin harcın davalı ...Ş.'ye geri verilmesine 11/05/2016 tarihinde oybirliğiyle karar verildi.
