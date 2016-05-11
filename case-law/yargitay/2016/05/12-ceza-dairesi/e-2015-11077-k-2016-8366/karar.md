@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/11077 E. , 2016/8366 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Kasten öldürme
+Hüküm : TCK'nın 86/2, 85/1, 29, 62/1. maddeleri gereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanıkların mahkûmiyetine ilişkin hükümler, sanıklar müdafiileri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Ayrıntıları Yargıtay Ceza Daireleri Başkanlar Kurulunun 02.07.2015 tarihli, 2015/Bşk-198 esas, 2015/509 sayılı kararında da vurgulandığı üzere; 2797 sayılı Yargıtay Kanunu'nun 6572 sayılı Kanun'la değişik 14. maddesi uyarınca hazırlanıp, 22.01.2015 tarihli ve 29244 sayılı Resmi Gazetede yayımlanarak, 02.02.2015 günü yürürlüğe giren ve tebliğname tarihine göre uygulanması gereken 19.01.2015 tarihli ve 2015/8 sayılı iş bölümünün; “Yargıtay Ceza Daireleri İşbölümü Ortak Hükümler” kısmının beşinci maddesinde; “Ceza daireleri, yürürlük tarihinden önce kendisine gelip bozma veya başka nedenlerle daire dışına gönderdiği işlerden kendisine geri gelenlere bakar. Ancak; bu iş bölümüyle konusu bakımından başka daireye verilen ve bozma veya başka nedenlerle Yargıtay incelemesinden geçmiş bulunan dosyaların tekrar Yargıtaya gelmesi hâlinde yeni işbölümüne göre görevli daire tarafından incelenir.” hükmü kabul edilmiştir.
+İncelemeye konu dosyada, mahalli mahkemece kurulan 21.12.2011 tarihli hükmün, Yargıtay 1. Ceza Dairesince incelenip, 20.11.2013 tarihli, 2012/3282 esas, 2013/6452 karar sayılı ilamla bozulmasına karar verildiği, tebliğname tarihinin 22.05.2015 olduğu ve söz konusu tarihte yürürlükte bulunan 19.01.2015 tarihli ve 2015/8 sayılı işbölümüyle inceleme konusu suç bakımından herhangi bir değişiklik yapılmadığı anlaşılmakla, temyizen inceleme görevi Yargıtay 1. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE, 11/05/2016 tarihinde oy birliğiyle karar verildi.
