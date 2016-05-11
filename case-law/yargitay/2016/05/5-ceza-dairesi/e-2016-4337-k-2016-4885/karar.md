@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4337 E. , 2016/4885 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'un yapılan yargılanması sırasında; Manisa 3. Asliye Ceza Mahkemesiyle Manisa 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 6. maddesi hükmüne ve Manisa 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Manisa 2. Ağır Ceza Mahkemesinin 04/03/2016 gün ve 2016/1 E. 2016/70 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/05/2016 tarihinde oybirliğiyle karar verildi.
