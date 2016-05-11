@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4361 E. , 2016/4984 K.
+
+"İçtihat Metni"6222 sayılı Yasaya muhalefet suçundan sanık ...'ın yapılan yargılanması sırasında; Muş 3. Asliye Ceza Mahkemesiyle Mersin 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muş 3. Asliye Ceza Mahkemesinin 16/12/2015 gün ve 2015/616 E. 2015/707 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/05/2016 tarihinde oybirliğiyle karar verildi.
