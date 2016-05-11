@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4311 E. , 2016/4941 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ...'ün yapılan yargılanması sırasında; Van 6. Asliye Ceza Mahkemesiyle Van 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Van 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Van 3. Ağır Ceza Mahkemesinin 31/12/2015 gün ve 2015/357 E. 2015/391 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/05/2016 tarihinde oybirliğiyle karar verildi.
