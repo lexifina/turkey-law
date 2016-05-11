@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2015/9123 E. , 2016/5410 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro Haritalarının Yeniden Düzenlenmesi ve Tapu Sicilinde Gerekli Düzeltmelerin Yapılmasında Uyulacak Esaslara İlişkin Yönetmeliğin 25. maddesine göre yapılan kadastro çalışmasında, ... ili, ... ilçesi, ... Beldesi, 827 ada 3 sayılı parsel 2413,34 m² yüzölçümüyle (eski 101 ada 92 parsel 2476,19 m²) bademlik niteliği ile davalı adına tespit edilmiş ve 3402 sayılı Kanunun 22/2-a maddesine göre yenileme çalışmalarına ilişkin ilân cetveli, 25/02/2012 - 26/03/2012 tarihleri arasında ilân edilmiştir.
+Davacı ... Yönetimi, ... ilçesi, ... beldesi, merkez mahallesinde bulunan ve yörede 3402 sayılı Kanunun 22/2-a maddesi uyarınca yapılan uygulama kadastrosu sonucunda 827 ada 3 parsel numarasıyla tespit edilen taşınmazın bir kısmının, 25.01.1991 tarihinde ilân edilip kesinleşen orman tahdidine göre orman sınırları içerisinde kaldığını ileri sürerek, dava konusu 827 ada 3 parsel sayılı taşınmazın kadastro tespitinin iptali ile taşınmazın orman sınırları içinde kalan kısmının orman niteliği ile ... adına tescil istemiyle kadastro mahkemesinde dava açmış; kadastro mahkemesince, yenileme çalışmalarının usûlüne uygun yapıldığı anlaşıldığından davanın reddine, dava konusu taşınmazın tesbit gibi tesciline, davacının taşınmazın orman vasfıyla tescili talebi yönünden ise mahkemenin görevsizliğine karar verilmiş, hüküm davacı ... Yönetimi vekili tarafından temyiz edilmekle, Yargıtay 20. Hukuk Dairesinin 26.12.2013 gün ve 2013/1345 E. - 12294 K. sayılı kararı ile onanmıştır.
+Asliye hukuk mahkemesinde yapılan yargılama sonunda, dava konusu yerin orman sayılmayan yerlerden olduğu gerekçesi ile davanın reddine karar verilmiş; hüküm, davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, tapu iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde genel arazi kadastrosu 1993 yılında yapılmıştır. Yörede 1991 yılında yapılarak kesinleşen orman kadastrosu ve 2/B uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, çekişmeli taşınmazın 1992 tarihinde kesinleşen orman kadastrosu ve 2/B uygulamasıyla ... adına orman sınırları dışına çıkartılmış olduğu anlaşıldığına göre kullanıcı ...'ın davaya dahil edilmemiş olması doğru değilse de ... Yönetiminin davası reddolunarak tespit gibi tescil kararı verilmesi nedeniyle yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 11/05/2016 gününde oybirliği ile karar verildi.
