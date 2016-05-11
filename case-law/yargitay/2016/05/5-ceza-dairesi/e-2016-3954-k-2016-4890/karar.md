@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3954 E. , 2016/4890 K.
+
+"İçtihat Metni"Dolandırıcılık ve 1219 sayılı Yasaya muhalefet suçlarından sanık ...'in yapılan yargılanması sırasında; İzmir 37. Asliye Ceza Mahkemesiyle Uşak 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Uşak 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 37. Asliye Ceza Mahkemesinin 07/12/2015 gün ve 2015/972 E. 2015/748 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/05/2016 tarihinde oybirliğiyle karar verildi.
