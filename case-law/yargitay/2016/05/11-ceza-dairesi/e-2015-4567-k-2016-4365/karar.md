@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2015/4567 E. , 2016/4365 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait kredi kartının izinsiz kullanılması suretiyle yarar sağlama, hırsızlık
+HÜKÜM : Mahkumiyet
+
+I-Hırsızlık suçundan kurulan hükme yönelik temyiz talebinin incelenmesinde;
+5237 sayılı TCK’nun 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08/10/2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II-Banka veya kredi kartlarının kötüye kullanılması suçundan kurulan hükme yönelik temyiz talebinin incelenmesinde;
+5237 sayılı TCK’nun 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08/10/2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5320 sayılı Yasanın 8/1. maddesi gereğince halen uygulanması gereken 1412 sayılı CMUK'nun 326/son maddesi uyarınca önceki hükmün yalnızca sanık lehine temyiz edilmiş olması nedeni ile sonuç cezanın evvelki hükümle tayin edilmiş olan cezadan daha ağır olamayacağı cihetle, sonuç cezanın 2 yıl 6 ay hapis cezası olarak belirlenmesi gerekirken, ceza miktarı değiştirilmeksizin yalnızca cezanın 2 yıl 6 ay hapis üzerinden infazına karar verilmesi,
+Yasaya aykırı; sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün banka veya kredi kartlarının kötüye kullanılması suçuna ilişkin kısmında yer alan, hükmolunan cezanın infazının 2 yıl 6 ay hapis üzerinden yapılmasına ilişkin paragrafın "5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 326/son maddesi uyarınca, kazanılmış hak gözetilerek, sonuç cezanın 2 yıl 6 ay hapis cezasına indirilmesine” şeklinde düzeltilmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 11/05/2016 gününde oybirliğiyle karar verildi.
