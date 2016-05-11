@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2013/31415 E. , 2016/4780 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 62, 52/2-4, 53. maddeleri gereğince iki kez mahkumiyet
+
+Sanığın nitelikli dolandırıcılık suçundan mahkumiyetine, ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, katılan ...'ya ait koyunları satın aldığı, karşılığında 15/01/2008 keşide tarihli 6000 TL bedelli ... Bankası Yenişehir Şubesine ait... nolu çekin boş kısımlarını doldurarak çeki katılana verdiği, katılan tarafından çekin bankaya ibraz edildiğinde sahte olduğunun anlaşıldığı, yine farklı bir tarihte sanığın katılan ...'a ait 83 adet koyunu 10.000TL karşılığında satın aldığı ve karşılığında ... Bankası ... şubesine ait 25/03/2008 keşide tarihli 4422641 seri nolu ve 10.000 TL bedelli çekin sanık tarafından bizzat doldurularak imzalandığı, katılanın daha sonra çeki ibraz için bankaya gittiğinde çekin sahte olduğunun anlaşıldığının iddia edildiği olayda, sanığın üzerine atılı suçu işlediğine dair mahkemenin mahkumiyet yönünde kabulünde isabetsizlik görülmemiştir.
+Yargıtay Ceza Genel Kurulu'nun 11/07/2014 tarih ve 2013/15-782 Esas ve 2014/355 Karar sayılı kararında da vurgulandığı üzere çekin hile unsuru olarak kullanılmasının daha ağır bir cezayı gerektirdiği, her ne kadar dava konusu çeklerin keşide yeri bulunmasa da, iğfal kabiliyetleri bulunduğu, çekin kullanılması suretiyle bankanın maddi varlığının araç olarak kullanılmış olunması nedeniyle sanık hakkında katılanlara yönelik eylemlerinden dolayı 5237 sayılı yasanın 158/1-f maddesinde belirtilen nitelikli dolandırıcılık suçundan hüküm kurulması gerekirken yazılı şekilde basit dolandırıcılık suçundan hüküm kurulması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kararın usul ve yasaya aykırı olduğuna dair itirazlarının reddiyle, hükmün ONANMASINA, 11/05/2016 tarihinde oybirliğiyle karar verildi.
