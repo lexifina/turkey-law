@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/3946 E. , 2016/4911 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ...'ın yapılan yargılanması sırasında; İstanbul Anadolu 60. Asliye Ceza Mahkemesiyle İstanbul Anadolu 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 60. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 7. Ağır Ceza Mahkemesinin 18/02/2016 gün ve 2016/48 E. 2016/50 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/05/2016 tarihinde oybirliğiyle karar verildi.
