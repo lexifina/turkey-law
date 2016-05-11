@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2015/8807 E. , 2016/5388 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi 26/11/2013 havale tarihli dava dilekçesinde özetle; ... ili, ... ilçesi, ... köyünde bulunan 2180 parsel sayılı taşınmazın tapuda davalı adına kayıtlı olduğunu, ancak, 6831 sayılı Orman Kanununa göre yapılan ve 18/01/2013 tarihinde kesinleşen Orman Kadastrosu çalışmasına göre 2180 parsel sayılı taşınmazın tamamının orman sınırları içerisinde kaldığını, bu sebeple dava konusu 2180 parsel sayılı taşınmazın tapusunun iptali ile orman niteliğiyle ... adına kayıt ve tescili, taşınmaza vaki müdahalenin men'i, muarazanın giderilmesi ve parsel üzerindeki muhdesatların kal'ine karar verilmesini talep etmiştir.
+Mahkemece, davanın kısmen kabulü ve kısmen reddiyle; 2180 parsel sayılı davalıya ait taşınmazın tapusunun iptali ile orman niteliğiyle ... adına tapuya kayıt ve tesciline, müdahalenin men'i ile muarazanın giderilmesi ve muhdesatın kal'i taleplerinin reddine karar verilmiş, hüküm davacı ... Yönetimi vekili tarafından reddedilen taleplere yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kesinleşen orman kadastrosu içinde kalan tapu kaydının iptali, tescil, müdahalenin men'i, muarazanın giderilmesi ve muhdesatın kal'i istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 21.02.1980 tarihinde kesinleşen genel arazi kadastrosu ve 18.12.2012 tarihinde askı ilânı yapılarak kesinleşen orman kadastrosu bulunmaktadır. Genel arazi kadastro çalışması sırasında 2181 parsel sayılı 4900 m2 yüzölçümündeki taşınmaz, tarla niteliğiyle davalı adına tespit ve tescil edilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve davalı dava konusu yapılan ve tapusunun iptaline karar verilen taşınmazı kendi adına olan tapu kaydına dayanarak kullandığından, davalının dava konusu taşınmaza haksız elatmasından sözedilemeyeceğinden davacının müdahalenin men'i isteminin reddinde kanuna bir aykırılık bulunmadığı, dava konusu taşınmaz üzerinde kal'ine karar verilecek davalılara ait herhangi bir yapı, çit vs. bulunmadığı anlaşıldığından muhdesatın kal'i istemlerinin reddinde de kanuna bir aykırılık bulunmadığına göre yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine 11/05/2016 günü oy birliği ile karar verildi.
