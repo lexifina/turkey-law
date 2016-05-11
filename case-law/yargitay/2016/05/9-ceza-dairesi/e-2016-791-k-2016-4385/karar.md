@@ -1,0 +1,12 @@
+9. Ceza Dairesi 2016/791 E. , 2016/4385 K.
+
+"İçtihat Metni"
+Mahkemesi : .... Ağır Ceza
+
+Kullanmak için uyuşturucu veya uyarıcı madde bulundurmak veya kabul etmek suçundan şüpheli .... hakkında yapılan soruşturma sırasında, hükümlü hakkında aynı suçtan ... Cumhuriyet Başsavcılığınca kamu davasının açılmasının ertelenmesine karar verildiği cihetle 5237 sayılı Türk Ceza Kanununun 191/5. maddesi uyarınca evrakın ... Cumhuriyet Başsavcılığına gönderilmesine dair ... Cumhuriyet Başsavcılığı'nın 23.11.2015 tarihli ve 2015/38766 soruşturma, 2015/1850 sayılı yetkisizlik kararını müteakip, .. Cumhuriyet Başsavcılığınca şüphelinin atılı suçu işlediğine dair ikrarı dışında delil bulunmadığından bahisle evrakın ... Cumhuriyet Başsavcılığına gönderilmesine dair 03.12.2015 tarihli ve 2015/5073 soruşturma, 2015/305 sayılı yetkisizlik kararı üzerine, yetkili savcılığın belirlenmesi için dosyanın gönderildiği ... Ağır Ceza Mahkemesi'nce verilen ... Cumhuriyet Başsavcılığı'nın yetkisizlik kararının kaldırılmasına ilişkin 14.12.2015 tarihli ve 2015/1550 değişik iş sayılı kararı ile ilgili olarak;
+
+Dosya kapsamına göre, şüphelinin alınan ifadesinde bonzai isimli uyuşturucu madde kullanması neticesinde rahatsızlanarak hastaneye kaldırıldığını beyan ettiği, tedavi gördüğü ... Eğitim ve Araştırma Hastanesi'nin 10.10.2015 tarihli raporunda şüpheliden alınan örnekte uyuşturucu madde bulunduğunun tespit edildiği cihetle şüphelinin uyuşturucu madde kullandığını gösterir delil mevcut olduğu, atılı suçtan hakkında kamu davasının açılmasının ertelenmesi kararı verilen şüphelinin eyleminin 5237 sayılı Kanun’un 191/5. maddesi kapsamında değerlendirilmesi gerektiği gözetilmeksizin yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Adalet Bakanlığının 15.03.2016 tarih ve 94660652-105-38-643-2016-Kyb sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 22.03.2016 tarih ve 2016/109537 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdii kılınmakla;
+
+Dosya incelenerek gereği düşünüldü:
+
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran bu gerekçelerle yerinde görüldüğünden, ... Ağır Ceza Mahkemesinin 14.12.2015 tarihli ve 2015/1550 değişik iş sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.05.2016 tarihinde oybirliğiyle karar verildi.
