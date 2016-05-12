@@ -1,0 +1,8 @@
+19. Hukuk Dairesi 2016/2958 E. , 2016/8818 K.
+
+"İçtihat Metni"
+Temlik eden davacı ...Ş. Temlik alan davacı...A.Ş. vek. Av. ... ile davalılar 1-... 2-... Gaz Dağ. ve Tük. Malz. Tic. Ltd. Şti. vek. Av. ..., 3-... arasındaki alacak davası hakkında ...0. Asliye Ticaret Mahkemesi'nden verilen 22/12/2014 gün ve 2014/23 E. - 2014/349 K. sayılı hükmün temlik alan davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+
+Dairemizin 2015/8268 E. - 2015/12519 K. sayılı 12/10/2015 tarihli kararıyla (1) nolu bentte “hükmü temyiz eden davacı-temlik alan...A.Ş. vekili Av. ... adına düzenlenen vekaletnamenin süreli olduğu ve 31/08/2014 tarihine kadar geçerli olduğu anlaşıldığından, adı geçen vekile yeni bir vekaletname verilmiş ise sunulması, aksi halde hükmün davacı-temlik alana tebliği ile yasal temyiz süresinin beklenilmesi, ... (1) ve (2) nolu bentlerde belirtilen eksik hususların ikmalinden sonra gönderilmesi için” dosya yerel mahkemesine geri çevrilmiş ise de; Dairemiz kararının (2) nolu bendi yerine getirilmiş ise de, (1) nolu bendin gereğinin yerine getirilmediği anlaşılmıştır. Dairemizin geri çevirme kararları gereklerinin yerine getirilmesi konusunda gerekli özen ve dikkatin ivedilikle gösterilmesi, yapılacak işlemlerin yargılamanın uzamasına sebep olunmasının sorumluluk gerektireceği nazara alınarak, hükmü temyiz eden davacı-temlik alan...A.Ş. vek. Av. ...'a yeni bir vekaletname verilmiş ise sunulması, aksi halde hükmün davacı-temlik alana tebliği ile yasal temyiz süresinin beklenilerek gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 12/05/2016 gününde oybirliğiyle karar verildi.
