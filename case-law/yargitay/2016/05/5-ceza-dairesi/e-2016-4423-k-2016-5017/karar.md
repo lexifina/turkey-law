@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4423 E. , 2016/5017 K.
+
+"İçtihat Metni"Yaralama suçundan sanık ...'ın yapılan yargılanması sırasında; Kırklareli Ağır Ceza Mahkemesiyle Babaeski Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225. maddesi hükmüne ve Kırklareli Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Babaeski Asliye Ceza Mahkemesinin 02/12/2015 gün ve 2015/170 E. 2015/893 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/05/2016 tarihinde oybirliğiyle karar verildi.
