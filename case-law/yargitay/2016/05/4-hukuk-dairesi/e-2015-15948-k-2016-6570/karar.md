@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2015/15948 E. , 2016/6570 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 21/06/2013 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 24/03/2015 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, İdarenin hizmet kusuru nedeniyle uğranılan maddi zararın ödetilmesi istemine ilişkindir. Mahkemece, istemin kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı, davalı ... tarafından tarlalarına su verilmemesi sonucu ürünlerinin yeterince gelişemediğini ve verim kaybı meydana geldiğini belirterek oluşan zararının davalıdan tazmini isteminde bulunmuştur.
+Davalı, sulamanın yapıldığı derenin ıslahı nedeniyle su verilemediğini belirterek davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkemece, yapılan keşif sonrası düzenlenen bilirkişi raporları doğrultusunda istem kabul edilmiştir.
+6172 sayılı Sulama Birlikleri Kanunu'nun 1/2. maddesi uyarınca sulama birlikleri kamu tüzel kişiliğine sahiptirler. Aynı kanun hükümleri uyarınca; DSİ'nin uygun görüşü alınmak suretiyle ana statülerinin ilgili bakanlıkça onaylanması sonucu tüzel kişilik kazanırlar ve hizmet alanları içerisinde DSİ'nin sahip olduğu görev ve yetkilere sahiptirler. Görev alanı içindeki tesislerin işletme, bakım, onarım ve yönetim hizmetleri sulama birliklerinin görevleri arasındadır.
+Davaya konu olayda, bir kamu kurumu olan davalının gerekli hizmeti sunmaması nedeniyle zarar görüldüğü ileri sürülmüştür. Bu olgu, kamu hizmeti ile ilgili ve hizmet kusuruna ilişkindir. İdare’nin, hizmet kusuru niteliğindeki eylemi sonucu meydana gelen zararlardan dolayı; İdari Yargılama Usulü Kanunu’nun 2/1-b maddesi gereğince İdare’ye karşı idari yargı yerinde tam yargı davası açılması gerekir. Görev sorunu, açıkça veya hiç ileri sürülmese de kendiliğinden (re’sen) dikkate alınır. Mahkemece, açıklanan olgular gözetilerek yargı yolu bakımından mahkemenin görevsizliği nedeniyle davanın usulden reddine karar verilmesi yerine işin esasının çözümlenmesi doğru görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 12/05/2016 gününde oybirliğiyle karar verildi.
