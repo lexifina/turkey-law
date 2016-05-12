@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2016/6245 E. , 2016/5915 K.
+
+"İçtihat Metni"
+MAHKEMESİ :......Tüketici Mahkemesi
+
+- K A R A R -
+
+7201 sayılı Tebligat Kanunu'nun 35. maddesine göre bir kimseye tebligat yapılabilmesi için evvela o dava veya takipte muhataba sözkonusu tebligattan önce usulüne uygun olarak bir tebligat yapılmış olması gerekir. Diğer bir anlatımla muhataba daha öncesinde usulüne göre herhangi bir tebligat yapılmamışsa sonraki tebligatların 35. madde kapsamında yapılması mümkün değildir. Kaldı ki, aynı maddenin ikinci fıkrası gereğince muhataba daha önce usulüne uygun yapılmış bir tebligat olsa dahi, tebligat esnasında muhatabın adres kayıt sisteminde yerleşim yeri adresinin de tespit edilememesi gerekir. Muhatabın adres kayıt sisteminde adresinin bulunması halinde sonraki tebligatların 35. madde kapsamında yapılması mümkün değildir.
+Davalı ...'a gerekçeli karar ve temyiz dilekçesi 7201 sayılı Tebligat Kanunu'nun karar tarihi itibariyle yürürlükte bulunan 35. maddesine göre tebliğ edilmiş ise de söz konusu tebligatlar usulüne uygun olarak yapılmamıştır. Dava dilekçesi davalı ...'un “......” adresine çıkartılmış olup tebligat isim ve imzadan imtina eden komşunun beyanına göre mahalle muhtarına bırakılarak tebliğ edilmiştir. Gerekçeli kararın tebliği için aynı adrese çıkartılan tebligatın iade edilmesi üzerine bu kez 7201 sayılı Tebligat Kanunu'nun 35. maddesine göre tebligat çıkartılmıştır.
+Davalı ...'un kimlik numarası dava dilekçesinde yazılı olup Uyap sisteminde yapılan kontrolde mernis adresi “.......” olarak gösterilmiştir. Yine dosya arasında ceza soruşturmasına ait evrak örnekleri bulunmakta olup davalının ifade tutanağında ikamet adresi olarak bu adresi göstermiştir. Davalı tarafça ceza dosyasına sunulan vekaletnamede de davalının adresi yine bu adres olarak gösterilmiştir.
+Bu haliyle davalı ...'un adres kayıt sisteminde kayıtlı bir adresi olmasına rağmen gerekçeli karar ve temyiz dilekçesi Tebligat Kanunu'nun 35. maddesine göre tebliğ edilmiştir.
+O halde, Tebligat Kanunu'nun 35. maddesi gereğince adıgeçen davalının güncel adresinin Tebligat Kanunu'nda yapılan değişiklikler dikkate alınmak suretiyle usulüne uygun şekilde araştırılarak gerekçeli karar ve temyiz dilekçesinin tebliği ile temyiz süresinin beklenilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 12/05/2016 tarihinde oybirliğiyle karar verildi.
