@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2016/10422 E. , 2016/14013 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-Satışın iptali isteminin reddine ilişkin mahkeme kararına yönelik temyiz itirazlarının incelenmesinde;
+İcra mahkemesi kararlarından hangilerinin temyiz olunabileceği özel hükümlerle ve genel olarak da İİK'nun 363. maddesinde birer birer açıklanıp gösterilmiştir. Bunların dışında kalan mahkeme kararları kesindir. Yargıtayca incelenmesi istenen karar bu maddelerle tespit edilen kararlar arasına girmeyip kesin nitelikte bulunduğundan temyiz dilekçesinin (REDDİNE);
+2-Meskeniyet şikayetinin reddine ilişkin mahkeme kararına yönelik temyiz itirazlarının incelenmesinde;
+Alacaklı tarafından ipoteğin paraya çevrilmesi yolu ile icra takibine başlanıldığı ve borçluya örnek 6 nolu icra emri tebliğ edildiği, borçlunun icra mahkemesine başvurusunda meskeniyet şikayetinde bulunarak taşınmaz üzerindeki haczin kaldırılmasını istediği, mahkemece, şikayetin reddine karar verildiği görülmüştür.
+Takip, ipotek alacağına dayalı olarak başlatılmıştır. İİK'nun 82. maddesinin birinci fıkrasının 12. bendine dayalı olarak yapılacak meskeniyet iddiası haczedilmezlik şikayeti olup, borçlu hakkında yapılan ipoteğin paraya çevrilmesi yoluyla takipte haciz safhası bulunmadığı gibi meskeniyet şikayetine konu edilecek bir “haciz işlemi” de mevcut değildir.
+O halde, mahkemece şikayetin bu gerekçe ile reddine karar verilmesi gerekirken, taşınmazın alacaklı bankadan alınan kredi karşılığı ipotek edildiği ve meskeniyet iddiasının takip alacaklısına karşı ileri sürülemeyeceğinden bahisle istemin reddine karar verilmesi isabetsiz ise de, sonuçta şikayet reddedildiğinden sonucu doğru mahkeme kararının onanması gerekmiştir.
+SONUÇ: Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 29,20 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12/05/2016 gününde oybirliğiyle karar verildi.
