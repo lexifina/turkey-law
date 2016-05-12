@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/9247 E. , 2016/8445 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 50, 52. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+İki sınır arasında temel ceza belirlenirken, cezanın alt ve üst sınırını oluşturan ceza miktarları, suçun işleniş biçimi, meydana gelen zarar ve tehlikenin ağırlığının dikkate alınması esas olup, dava konusu olayda yapılan kontrolde 1.28 promil alkollü halde araç kullandığı tespit edilen sanık hakkında, maddede öngörülen cezanın alt sınırı da nazara alınmak suretiyle, adalet, hakkaniyet ve nesafet kurallarına uygun bir şekilde alt sınırdan bir miktar uzaklaşılarak ceza tayini yerine, asgari haddin çok üzerinde temel ceza tayini ve 5271 sayılı CMK'nın 231. maddesinin sanık hakkında uygulanıp uygulanmamasına karar verilirken, dosyaya yansıyan bilgi ve kanıtlar birlikte ve isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle takdir hakkının kullanılması gerektiği, dosya içeriğindeki delillere göre olumsuz bir kişiliği belirlenemeyen, sabıkası ve daha önce alkollü olarak araç kullandığına dair bir tespit bulunmayan sanık hakkında, talebi doğrultusunda hükmün açıklanmasının geri bırakılmasına karar verilmesi gerekirken, dosya kapsamına uygun düşmeyen yazılı gerekçelerle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA; 12.05.2016 tarihinde oybirliğiyle karar verildi.
