@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4389 E. , 2016/5052 K.
+
+"İçtihat Metni"Suçu ve suçluyu övme suçundan sanık ...'nın yapılan yargılanması sırasında; Konya 2. Ağır Ceza Mahkemesiyle Konya 20. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 20. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 2. Ağır Ceza Mahkemesinin 25/11/2015 gün ve 2015/448 E. 2015/370 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/05/2016 tarihinde oybirliğiyle karar verildi.
