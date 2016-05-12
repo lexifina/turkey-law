@@ -1,0 +1,7 @@
+19. Ceza Dairesi 2015/17709 E. , 2016/17936 K.
+
+"İçtihat Metni"Tebliğname No : ....
+5809 sayılı Elektronik Haberleşme Kanunu'na muhalefet suçundan sanık ...., anılan Kanun'un 63/10, 5237 sayılı Türk Ceza Kanunu'nun 62, ve 52/2. maddeleri uyarınca altı kez 820 Türk Lirası adli para cezası ile cezalandırılmasına dair .... Asliye Ceza Mahkemesinin 20/05/2015 tarihli ve .... Esas, .... karar sayılı kararı aleyhine Adalet Bakanlığının 08/09/2015 gün ve ... sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası Yargıtay Cumhuriyet Başsavcılığının 06/10/2015 gün ve....sayılı ihbarnamesi ile daireye verilmekle okundu.
+Anılan ihbarnamede;
+Dosya kapsamına göre, sanık .... müşteki ....kimlik bilgilerini kullanarak onun rızası dışında 6 adet...hattı çıkarma şeklindeki eylemi hakkında, zincirleme suç hükümleri uygulanarak 5237 sayılı Kanun'un 43. maddesine göre verilecek cezadan artırım yapılması gerekirken, her ...hattı için ayrı eylem kabul edilemeyeceği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediği gerekçesiyle 5271 sayılı Ceza Muhakemesi Kanunu'nun 309. maddesi uyarınca anılan kararının kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, .... Asliye Ceza Mahkemesinin 20/05/2015 tarihli ve ... Esas, ....karar sayılı kararının CMK'nın 309/4-b maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yerine getirilmesine, 12/05/2016 tarihinde oybirliğiyle karar verildi.
