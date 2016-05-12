@@ -1,0 +1,4 @@
+18. Ceza Dairesi 2016/6346 E. , 2016/10396 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ...'ın yapılan yargılanması sırasında;... Asliye Ceza Mahkemesi ile ... Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle, Yargıtay Cumhuriyet Başsavcılığınca gönderilen dosya incelenerek gereği düşünüldü:
+Sanık hakkında açılan davalarda, birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesine ilişkin uyuşmazlığın, 2797 sayılı Yargıtay Kanunu'nun 6545 sayılı Kanun'la değişik 14. ve eklenen geçici 13. maddeleri uyarınca; temyizin kapsamına, mahkeme kararındaki nitelendirmeye ve Yargıtay Birinci Başkanlık Kurulu'nun 26.02.2016 günlü Resmi Gazete'de yayımlanan 12.02.2016 gün ve 2016/1 sayılı kararına göre temyiz inceleme görevi Yargıtay Yüksek 5. Ceza Dairesine ait olmakla Dairemizin görevsizliğine, dosyanın görevli Daireye gönderilmesine, 12/05/2016 tarihinde oy birliğiyle karar verildi.
