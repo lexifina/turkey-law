@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4501 E. , 2016/5059 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama ve suç işlemek amacıyla örgüt kurma suçlarından sanık ...'nin yapılan yargılanması sırasında; Ankara 3. Ağır Ceza Mahkemesiyle Alanya 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Alanya 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 3. Ağır Ceza Mahkemesinin 29/01/2016 gün ve 2015/246 E. 2016/18 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/05/2016 tarihinde oybirliğiyle karar verildi.
