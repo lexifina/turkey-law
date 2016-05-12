@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/4453 E. , 2016/5039 K.
+
+"İçtihat Metni"
+
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ...'ın yapılan yargılanması sırasında; Van 1. Ağır Ceza Mahkemesiyle Van 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmakla birlikte, Van 3. Ağır Ceza Mahkemesindeki dava dosyasının karara bağlanmış olması, bu dosyadaki bilgi ve belgelerden de yararlanarak ayrı yargılama yaparak hüküm verme olanağının bulunması karşısında, davaların birlikte yürütülmesinde zorunluluk görülmediğinden, Van 1. Ağır Ceza Mahkemesinin 2015/316 Esas sayılı dava dosyası ile Van 3. Ağır Ceza Mahkemesinin 2015/189 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Van 1. Ağır Ceza Mahkemesinin 2015/316 Esas, 2016/52 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/05/2016 tarihinde oybirliğiyle karar verildi.
