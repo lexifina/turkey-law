@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/13064 E. , 2016/8514 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62, 50/1-a-4, 52/2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii, katılanlar ..., ... ve ... vekili ile katılan ... vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kusura, eksik incelemeye ve ceza miktarına ilişkin temyiz itirazları ile katılanlar vekillerinin sair temyiz itirazlarının reddine, ancak;
+14.06.2013 günü saat 15:30 sıralarında, sanık sürücü ...'in yönetimindeki kamyonet ile yerleşim yeri içinde, 8 metre genişliğinde, bölünmüş, tek yönlü, düz, kuru, asfalt kaplama yolda, ... istikametinden, ... istikametine seyri sırasında geldiği olay mahalli yol bölümündeki ışıklı kavşaktan geçişi sırasında, ... devlet hastanesi istikametinden gelip yeni devlet hastanesi istikametine geçmek isteyen ... idaresindeki cenaze aracına çarpmamak için sola manevra ile karşı yönden gelen araçlara ait yol bölümüne geçmesi akabinde, tekrar nizami yol bölümüne geçişi sırasında, orta refüj tarafından karşıya geçmek için, karşı yönden gelen araçlara ait yol bölümünde bulunan yaya ..., ..., ...’a çarpması sonucu ...'in vefat ettiği, ...'ın hayati tehlikeye ve kemik kırığına neden olacak şekilde, ...'ın da basit tıbbi müdahale ile giderilecek şekilde yaralandığı ve sanığın tam kusurlu olduğu olayda, adalet ve hakkaniyet kuralları uyarınca alt sınırdan daha fazla uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş olup, katılan ..., ... ve ... vekili ile katılan ... vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 12/05/2016 tarihinde oybirliğiyle karar verildi.
