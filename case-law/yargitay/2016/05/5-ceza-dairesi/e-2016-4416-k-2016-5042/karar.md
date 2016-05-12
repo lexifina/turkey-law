@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4416 E. , 2016/5042 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'nin yapılan yargılanması sırasında; Yüksekova 1. Asliye Ceza Mahkemesiyle Yüksekova Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve Yüksekova Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yüksekova 1. Asliye Ceza Mahkemesinin 20/01/2015 gün ve 2013/290 E. 2015/31 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/05/2016 tarihinde oybirliğiyle karar verildi.
