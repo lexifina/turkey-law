@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4454 E. , 2016/5031 K.
+
+"İçtihat Metni"Mala zarar verme ve hırsızlık suçlarından sanık ...'in yapılan yargılanması sırasında; Malatya 3. Ağır Ceza Mahkemesi ile Akçadağ Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Malatya 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akçadağ Asliye Ceza Mahkemesinin 11/11/2015 gün ve 2014/89 E. 2015/263 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/05/2016 tarihinde oybirliğiyle karar verildi.
