@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2016/4703 E. , 2016/6597 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 20/05/2014 gününde verilen dilekçe ile maddi manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın yargı yolu nedeniyle görev yönünden reddine dair verilen 18/12/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız el koyma nedeniyle uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Mahkemece, yargı yolu bakımından görevsizlik kararı verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Davacı vekili, .. esas sayılı dosyası ile müvekkiline ait araca 19/11/2002 tarihinde el konulduğunu, 06/07/2005 tarihinde aracın iadesine karar verildiğini, müvekkiline .. tarihinde kesinleşmiş ilamın tebliğ edildiğini, aracın kullanılamaz hale geldiğini belirterek uğradığı maddi ve manevi zararın tazminini talep etmiştir.
+Davalı vekili, davanın idari yargı yerinde açılması gerektiğini belirterek davanın görev ve esas bakımından reddine karar verilmesi gerektiğini savunmuştur.
+Mahkemece, davanın idari işlem nedeniyle uğranılan zararın tazmini istemine ilişkin olduğu, idari yargı yerinde açılması gerektiği belirtilerek görevsizlik kararı verilmiştir.
+Dava, BK’nın 41. ve devamı maddelerinde düzenlenen, haksız eyleme dayalı tazminat davasıdır. Genel hükümler uyarınca davacı, uğradığı zararın tazminini talep edebilir, bu hususta ... sorumluluğuna ilişkin açık bir düzenlemenin varlığına gerek bulunmamaktadır. BK’nın 41. vd. maddelerinde; zararın ve tazminat miktarının tayini ile belirlenecek tazminatın tenkisi halleri de hüküm altına alınmıştır. Anılan maddeler gereğince dava konusu uyuşmazlık değerlendirilmeli; somut olayın oluşu, hal ve mevkiin icabı, hatanın ağırlığı, bölüşük kusur halinin bulunup bulunmadığı hususları tartışılarak, gerekirse hakkaniyet indirimi de yapılmak sureti ile tazminatın miktarı belirlenmelidir. Yukarıda açıklanan ilkeler uyarınca; işin esasına girilerek sonucuna göre karar verilmesi gerekirken yanılgılı gerekçe ile davanın adli yargı yerinde görülmesi gerektiği gözetilmeden görevsizlik kararı verilmesi doğru görülmemiş; hükmün, bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 12/05/2016 gününde oybirliğiyle karar verildi.
