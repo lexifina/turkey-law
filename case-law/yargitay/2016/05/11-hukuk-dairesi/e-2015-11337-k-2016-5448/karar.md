@@ -1,0 +1,16 @@
+11. Hukuk Dairesi 2015/11337 E. , 2016/5448 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : .........FİKRÎ VE
+SINAÎ HAKLAR HUKUK MAHKEMESİ
+TARİHİ : 14/04/2015
+NUMARASI : 2014/66-2015/71
+
+Taraflar arasında görülen davada ......... Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce bozmaya uyularak verilen 14.04.2015 tarih ve 2014/66-2015/71 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi .........tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacılar vekili; müvekkili ile aynı iş kolunda faaliyet gösteren davalı tarafın müvekkilinden izin almadan müvekkilinin tescilli endüstriyel tasarım ve faydalı model konusu buluşunun ayırt edilemeyecek kadar benzerini imal ederek sattığını, bu durumun müvekkillerinin tasarım ve faydalı modelden kaynaklanan haklarına tecavüz oluşturduğunu ileri sürerek, davalının eyleminin müvekkilinin endüstriyel tasarım ve faydalı modelden doğan haklarına tecavüz oluşturduğunun tespiti ile tecavüz fiillerinin durdurulmasını, önlenmesini ve tecavüzün giderilmesini, faydalı model ve endüstriyel tasarımı için ayrı ayrı 2.500,00 TL maddi tazminat ile 60.000,00 TL manevi tazminatın delil tespiti tarihinden itibaren reeskont faiziyle birlikte davalıdan tahsilini talep ve dava etmiş, ıslah dilekçesiyle maddi tazminat talebini toplam 40.000 TL'ye yükseltmiştir.
+Davalı vekili; davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılamaya göre; davalı eyleminin davacı C.. D..’ın faydalı model ve endüstriyel tasarımına tecavüz oluşturduğu, davacı .... ...... İnşaat Taah. Tic. Ltd. Şti.'nin belgeleri geçerli bir lisans sözleşmesiyle kullanmadığı, davacının lisans bedeline göre hesaplanan tazminat miktarının 40,000,00 TL olduğu, ancak bozma öncesi kararın davacı tarafından temyiz edilmediği için davalı lehine usuli kazanılmış hak oluştuğu gerekçesiyle davacı ........Temizlik İnşaat Taah. Tic. Ltd. Şti. bakımından davanın reddine, davacı C.. D.. tarafından açılan dava bakımından davanın kısmen kabulü ile davalı eylemlerinin davacı taraf tescilli endüstriyel tasarım tescil ve faydalı modelden kaynaklı haklarına tecavüz teşkil ettiğinin tespitine, tecavüz fiillerinin durdurulmasına, önlenmesine, giderilmesine, faydalı model belgesi bakımından 5.000,00 TL maddi, 5.000,00 TL, manevi, endüstriyel tasarım tescil belgesi bakımından 5.000,00 TL maddi, 5.000,00 TL, manevi tazminatın 19/09/2007 tarihinden itibaren işleyecek reeskont faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 1.024,65 TL temyiz ilam harcının temyiz edenden alınmasına, 09.05.2016 tarihinde oybirliğiyle karar verildi.
