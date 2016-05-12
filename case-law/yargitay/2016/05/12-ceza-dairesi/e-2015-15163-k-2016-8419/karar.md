@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/15163 E. , 2016/8419 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Karar tarihi : 16/09/2014
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5271 sayılı CMK'nın 231/11. maddesi uyarınca hükmün açıklanması ile 2863 sayılı Kanunun 67/1, 5237 sayılı TCK'nın 62, 53/1. maddeleri uyarınca mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Denetim süresi içerisinde kasten yeni bir suç işleyen sanık hakkında, 2863 sayılı Kanuna aykırılık suçundan verilen 29/04/2010 tarih ve 2009/581 - 2010/285 sayılı hükmün açıklanmasının geri bırakılması kararına konu hüküm, CMK’nın 231/11. maddesi uyarınca açıklanmakla, sanık müdafii tarafından temyiz edilen hüküm incelendi:
+Sanığa isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem 2863 sayılı Kanunun 67. maddesinde yaptırıma bağlanmış olup, anılan suç 5237 sayılı TCK’nın 7/2. maddesi yollamasıyla lehe neticeler doğuran (mülga) 765 sayılı TCK'nın 102/4. maddesi uyarınca 5 yıllık zamanaşımına tabidir. Dava zamanaşımını kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, bu süre 104/2. maddesi uyarınca en fazla yarı oranında uzayacağından, suç tarihi olan 28/02/2005 tarihinden itibaren 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık zamanaşımının durma süresi de gözetildiğinde, karar tarihinden önce dolduğu halde yargılamaya devamla mahkumiyet hükmü kurulması kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak, 765 sayılı TCK’nın 102/4, 104/2 ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince davanın DÜŞMESİNE, suça konu kültür varlıklarının, 2863 sayılı Kanunun 75. maddesi uyarınca müzeye teslimine, 12/05/2016 tarihinde oybirliğiyle karar verildi.
