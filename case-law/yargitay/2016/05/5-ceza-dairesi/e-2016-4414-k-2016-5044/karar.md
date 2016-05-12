@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4414 E. , 2016/5044 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Çat Asliye Ceza Mahkemesiyle Erzurum 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Erzurum 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çat Asliye Ceza Mahkemesinin 15/09/2015 gün ve 2015/45 E. 2015/175 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/05/2016 tarihinde oybirliğiyle karar verildi.
