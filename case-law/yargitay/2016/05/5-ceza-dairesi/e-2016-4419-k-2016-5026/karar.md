@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4419 E. , 2016/5026 K.
+
+"İçtihat Metni"Dolandırıcılık, resmi belgede sahtecilik ve suç eşyasının satın alınması veya kabul edilmesi suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Ankara 12. Ağır Ceza Mahkemesiyle Ankara 16. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 12. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 16. Asliye Ceza Mahkemesinin 02/06/2015 gün ve 2013/593 E. 2015/724 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/05/2016 tarihinde oybirliğiyle karar verildi.
