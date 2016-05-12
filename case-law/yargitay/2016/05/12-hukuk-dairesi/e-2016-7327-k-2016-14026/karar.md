@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/7327 E. , 2016/14026 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 20.01.2016 tarih ve 2015/30969 Esas, 2016/1471 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair karar düzeltme nedenleri yerinde değil ise de;
+İİK'nun 128/a-2. maddesinde; "Kesinleşen kıymet takdirinin yapıldığı tarihten itibaren iki yıl geçmedikçe yeniden kıymet takdiri istenemez" hükmüne yer verilmiştir. Hukuk Genel Kurulu'nun 26.02.1992 tarih ve 1992/4-70 Esas, 1992/130 Karar sayılı kararında da vurgulandığı üzere, İİK'nun 128. maddesinde öngörülen iki yıllık sürenin başlangıcı, sonradan kesinleşmesi koşulu ile kıymet takdirinin fiilen yapıldığı (keşif) tarihidir. Bu husus kamu düzenine ilişkin olup, mahkemece re'sen nazara alınmalıdır.
+Somut olayda, ihaleye konu tapuda 13424 ada 8 parselde kayıtlı 15 bağımsız bölüm no'lu taşınmazın, 18.03.2013 tarihinde keşif yapılarak satışa esas kıymetinin takdir edildiği, ihalenin ise yukarıdaki maddede belirtilen iki yıllık süreden sonra 19.03.2015 tarihinde yapıldığı görülmektedir.
+O halde, mahkemece, kıymet takdiri tarihinden itibaren iki yıllık süre geçmiş olduğundan, bu husus re'sen gözetilerek ihalenin feshine karar verilmesi gerekirken, yazılı gerekçe ile şikayetin reddi yönünde hüküm tesisi isabetsiz olup, mahkeme kararının bu gerekçeyle bozulması gerekirken Dairemizce onandığı anlaşılmakla, borçlunun karar düzeltme isteminin kabulüne karar verilmesi gerekmiştir.
+SONUÇ : Borçlunun karar düzeltme isteminin kısmen kabulü ile Dairemizin 20.01.2016 tarih ve 2015/30969 E., 2016/1471 K. sayılı onama ilamının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 12.05.2016 gününde oybirliğiyle karar verildi.
