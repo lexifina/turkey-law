@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2015/9067 E. , 2016/6275 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın uzaktan akrabası olan ...’ın katılan ...’ndan 220034748 tahsis numarası ile dul aylığı almakta iken 09/03/2008 tarihinde ...’da vefat ettiği, ...’ın ölümünden önce ...Noterliğince tanzim edilen 27/08/1991 tarihli vekaletnameye istinaden vermiş olduğu yetkiye istinaden adı geçenin maaşının çeken sanığın ...’ın ölümünü katılan ...’na bildirmediği gibi katılan Kurum tarafından 22/03/2008 – 21/10/2008 tarihleri arasında ...’ın hesabına yatırılan 4.351,53 TL parayı da adı geçenin vefatı ile geçersiz hale gelen vekaletnameye istinaden çektiği, bu şekilde hileli hareketlerle katılan Kurum zararına ve kendi yararına olacak şekilde haksız menfaat temin eden sanığın üzerine atılı “kamu kurum ve kuruluşlarının zararına olarak nitelikli dolandırıcılık” suçunu işlediğinin iddia edildiği somut olayda;
+Sanığın üzerine atılı suçu inkara dayalı savunmalarına, ölen ...’a ilişkin Mernis kayıtlarına, dosyadaki ölüm belgesi ve nüfus kayıt örneğinden 09/03/2008 tarihinde öldüğü anlaşılan ...’ın ölümünün adı geçenin kızı olan ... tarafından 25/06/2009 tarihinde posta marifeti ile Nüfus İdaresine bildirildiğinin anlaşılmış olmasına ve tüm dosya kapsamına göre; aşamalardaki savunmalarında ...’ın öldüğünden ...’da yaşayan kızının 2009 yılı yaz aylarında Türkiye’ye gelmesi üzerine haberdar olduğunu beyan eden ve bu tarihten sonra katılan kurumdan maaş almadığı gibi usulsüz yere çekilen parayı da iade eden sanık hakkında ...’ın ölmesinden sonra onun maaşını bilerek aldığı hususunda her türlü şüpheden uzak ve kesin deliller elde edilemediğinden bahisle verilen beraat kararında herhangi bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan Kurum vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 12/05/2016 tarihinde oybirliğiyle karar verildi.
