@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2016/2175 E. , 2016/6517 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakkı olmayan yere tecavüz
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+
+Ceza Genel Kurulu'nun 14.1.2014 gün 2013/8-222 E.-2014/6 K. sayılı ve 18.02.2014 gün, 2013/8-130 E.-2014/71 sayılı kararları gereğince, suçtan doğrudan zarar görme ihtimali bulunan Maliye Hazinesi yokluğunda verilen hükmün, tebliğ edildiğine ilişkin bir belgeye rastlanılmadığından, varsa dosyasına konulması, aksi takdirde CMK.nun 34/2. madde ve fıkrasında belirtilen başvurulabilecek kanun yolu, süresi, mercii ve şekli de belirtilmek suretiyle yöntemine uygun olarak tebliği ile belgesi ve temyiz edilmesi halinde dilekçesi de eklenip ek tebliğname düzenlendikten sonra iadesi, temyiz etmemesi halinde ise Cumhuriyet Savcısının temyizine hasren inceleme yapılmak üzere dosyanın geri gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE) 12.05.2016 gününde oybirliğiyle karar verildi.
