@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2016/6564 E. , 2016/8149 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, ölüm aylığına hak kazandığının tespiti istemine ilişkindir
+Mahkemece uyulan bozma ilamı sonrasında davanın kabulüne karar vermiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği görüşülüp düşünüldü ve aşağıdaki karar tespit edildi.
+
+Dosya kapsamı incelendiğinde, mahkemece uyulan bozma ilamızda, dava dışı... adına kayıtlı sürelerin murise aidiyeti hususu davalı Kurumdan sorularak aydınlatılması ile bu sürelerin davacıya ait olmadığının anlaşılması durumunda 2829 sayılı Yasa kapsamında değerlendirme yapılması gerektiği belirtilmiş, davalı Kurum tarafından, davacılar murisinin hizmet cetvelinde dava dışı ... adına görülen sürelerin davacılar murisine ait olduğunun belirtilmesi üzerine, mahkemece davanın kabulüne karar verildiği anlaşılmış ise de, verilen kararın eksik incelemeye dayalı olduğu anlaşılmaktadır.
+Dava dışı ...’e ait gözüken hizmetlerin, davacılar murisine ait olup olmadığı yönünden, gerçeğin tam olarak saptanması için, işin kuşku ve duraksamaya yer vermeyecek şekilde etraflıca araştırılması gereği ortadır. Vazgeçilemez ve devredilemez nitelikteki temel haklardan olan sosyal güvenlik hakkının yaşama geçirilmesine yönelik tespit ve aidiyet davalarının kamu düzenine ilişkin davalardan olduğu gözetilerek, söz konusu hizmetlerin resen araştırma ile saptanması gereklidir.
+Husumet konusu, davanın her aşamasında ileri sürülebilir. Taraflarca ileri sürülmese dahi, gerek, mahkemece, gerekse Yargıtay’ca tarafların bu yönde bir savunmasının olup olmadığına bakılmaksızın kendiliğinden göz önünde tutulur. Mahkemece verilecek karar dava dışı ...’ün hizmetlerinin iptal edilmesi dolayısıyla hak alanını ilgilendireceğinden, 6100 Hukuk Muhakemeleri Kanunu'nun 124. maddesinde “…maddi bir hatadan kaynaklanan veya dürüstlük kuralına aykırı olmayan taraf değişikliği talebi, karşı tarafın rızası aranmaksızın hâkim tarafından kabul edilir. Dava dilekçesinde tarafın yanlış veya eksik gösterilmesi kabul edilebilir
+bir yanılgıya dayanıyorsa, hâkim karşı tarafın rızasını aramaksızın taraf değişikliği talebini kabul edebilir…” hükmü gereği dava dışı ...’e usulüne uygun şekilde husumet yöneltilmeli, göstereceği bütün deliller toplandıktan sonra, tüm deliller birlikte değerlendirilerek varılacak sonuca göre hüküm kurulmalıdır.
+Mahkemece, açıklanan bu yönler üzerinde durulmaksızın eksik araştırma ve inceleme ile yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 12.05.2016 gününde oybirliğiyle karar verildi.
