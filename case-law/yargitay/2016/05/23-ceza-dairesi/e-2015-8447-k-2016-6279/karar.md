@@ -1,0 +1,11 @@
+23. Ceza Dairesi 2015/8447 E. , 2016/6279 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Kamu davasına katılma istemi hakkında olumlu veya olumsuz bir karar verilmeyen şikâyetçi Şirket vekilinin 5271 sayılı CMK'nın 260/1. maddesine göre, sanık hakkında kurulan hükmü temyize hakkı bulunduğu anlaşılmakla; aynı Kanun'un 237/2. maddesi uyarınca şikâyetçi... Ticaret A.Ş.’nin davaya katılmasına karar verildikten sonra yapılan incelemede;
+Kendisini ... Ticaret Limited Şirketinin yetkilisi olarak tanıtan sanığın katılan Şirket tarafından üstlenilen bir proje içerisinde yer alan ve katılan Şirketin hizmet alımı suretiyle gerçekleştirmeye karar verdiği kütüphane merdiveni yapılması işine teklif verdiği, katılan Şirket yetkilileri tarafından sanık tarafından yapılan bu teklifin uygun görüldüğü, bunun üzerine katılan Şirket çalışanı ...tarafından sanığa 3.000 TL avans ödendiği, ancak sanığın söz konusu merdiveni yapmadığı gibi aldığı parayı da iade etmediği, bunun üzerine katılan şirket yetkilileri tarafından yapılan araştırma neticesinde sanığın ... Ticaret Limited Şirketi ile hiçbir bağlantısının olmadığının tespit edildiği, bu şekilde sanığın yetkilisi olmadığı bir şirketin ünvanını kullanmak suretiyle katılan Şirket aleyhine ve kendi lehine olacak şekilde haksız kazanç temin ederek üzerine atılı “dolandırıcılık” suçunu işlediğinin iddia edildiği somut olayda;
+Sanık savunmasına, tanık anlatımlarına, Ticaret Sicil Gazetesi suretlerine, sanığın suç tarihinden önce ... Ticaret Limited Şirketi sahibi olan ...tarafından adı geçen Şirketi temsil konusunda yetkilendirildiğine ilişkin... Noterliğince tanzim edilen 17/02/2009 tarihli ve 2827 yevmiye numaralı vekaletname içeriğine ve tüm dosya kapsamına göre; yerel mahkemece sanık hakkında “sanıkla katılan Şirket arasındaki uyuşmazlığın hukuki mahiyette olduğu ve somut olayda sanığın üzerine atılı dolandırıcılık suçunun oluşmadığı” gerekçesi ile verilen beraat kararında herhangi bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 12/05/2016 tarihinde oybirliğiyle karar verildi.
