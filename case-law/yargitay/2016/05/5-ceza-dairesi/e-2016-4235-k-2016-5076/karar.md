@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4235 E. , 2016/5076 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu madde bulundurmak suçundan sanık ...'nin yapılan yargılanması sırasında; Çorlu 2. Ağır Ceza Mahkemesiyle Saray (Tekirdağ) Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Saray (Tekirdağ) Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorlu 2. Ağır Ceza Mahkemesinin 19/01/2016 gün ve 2016/3 E. 2016/28 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2016 tarihinde oybirliğiyle karar verildi.
