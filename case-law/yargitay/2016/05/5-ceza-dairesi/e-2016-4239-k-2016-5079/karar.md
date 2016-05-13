@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4239 E. , 2016/5079 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu madde kabul etmek ve bulundurmak suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 77. Asliye Ceza Mahkemesiyle İstanbul 19. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 77. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 19. Ağır Ceza Mahkemesinin 21/11/2013 gün ve 2013/434 E. 2013/352 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/05/2016 tarihinde oybirliğiyle karar verildi.
