@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "Büyük Genel Kurulu",
+  "chamber_as_listed": "Büyük Genel Kurulu",
+  "esas_no": "2016/3",
+  "karar_no": "2016/3",
+  "decision_date": "2016-05-13",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=435832300",
+  "source_id": "435832300",
+  "source_sha256": "6619e166e74cece7bbb81f4b9eb62e9ab9021510e5ccc89c27dff9c6bf53f289",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:435832300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
