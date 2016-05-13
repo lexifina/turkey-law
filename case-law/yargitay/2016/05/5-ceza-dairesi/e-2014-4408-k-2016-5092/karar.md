@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2014/4408 E. , 2016/5092 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma, imar kirliliğine neden olma
+HÜKÜM : Görevi kötüye kullanma suçundan beraat (sanıklar Müslüm, Sedat ve Metin Avni hakkında), imar kirliliğine neden olma suçundan hükmün açıklanmasının geri bırakılmasına (sanık ... hakkında)
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Sanıklar ..., ... ve ... hakkında imar kirliliğine neden olma suçundan açılan kamu davasıyla ilgili zamanaşımı süresi içinde mahallinde bir karar verilmesi mümkün görüldüğünden, sanık ... hakkında imar kirliliğine neden olma suçundan verilen hükmün açıklanmasının geri bırakılmasına dair kararın, 5271 sayılı CMK'nın 231/12. maddesi uyarınca itirazı kabil olup, temyizi mümkün bulunmadığı, katılan vekilinin itirazının, itiraz merciince incelenerek reddine karar verildiği anlaşıldığından, incelemenin sanıklar ..., ... ve ... hakkında görevi kötüye kullanma suçundan kurulan beraat hükümlerine yönelik temyiz itirazları ile sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Dosya içeriğine göre yapı denetim şirketinde görev yapan sanıkların ruhsata aykırı inşa edilen yapıda 4708 sayılı Yapı Denetim Kanununun 2. maddesi uyarınca yükümlü oldukları denetim görevlerini tümüyle ihmal ettiklerinin anlaşılması ve sanık ...'ün olaydan önce şirketten ayrıldığını savunması karşısında, sanıkların suç tarihinde denetim şirketinde görevli olup olmadıklarını gösteren bilgi ve belgeler temin edildikten sonra görevli olduklarının belirlenmesi halinde aynı Yasanın 9/1. maddesi delaletiyle ihmali davranışla görevi kötüye kullanma suçundan mahkumiyetleri yerine, dosya içeriği ile uyumsuz ve yanılgılı gerekçeyle beraatlerine karar verilmesi,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 13/05/2016 tarihinde oybirliğiyle karar verildi.
