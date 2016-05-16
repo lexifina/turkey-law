@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2015/4304 E. , 2016/4512 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+5271 sayılı CMK’nun 231/8-son cümlesi hükmü uyarınca suçun işlendiği 23.12.1998 tarihinden hükmün açıklanmasının geri bırakılmasına dair kararın kesinleştiği 10.06.2009 tarihine kadar bazı kesintilerle, her seferinde yeniden başlayan dava zamanaşımı süresinin işlediği, bu tarihten sonra ve denetim süresi içinde işlenen kasıtlı suçtan dolayı verilen ve 13.06.2013 tarihinde kesinleşen mahkumiyet hükmü nedeniyle hükmün açıklanmasına karar verildiği, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 10.06.2009 gününden itibaren deneme süresi içinde işlenen ikinci suçun işlendiği 02.06.2011 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "resmi belgede sahtecilik” suçunun sonradan yürürlüğe giren ve sanık lehine olan 5237 sayılı TCK.nun 204/1. maddesinde öngörülen cezanın miktarına göre tabi olduğu aynı Kanunun 66/1-e, 67. maddelerinde öngörülen dava zamanaşımının, 23.12.1998 olan suç tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı ve sanık müdafinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle TCK'nun 66/1-e, 67/4 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 16.05.2016 gününde oybirliğiyle karar verildi.
