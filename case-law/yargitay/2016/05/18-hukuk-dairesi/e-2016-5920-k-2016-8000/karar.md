@@ -1,0 +1,26 @@
+18. Hukuk Dairesi 2016/5920 E. , 2016/8000 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVALILAR : ... vd. Vek.Av....
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, .... sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Mahkemece yapılan araştırma ve inceleme ile alınan bilirkişi raporu hüküm kurmaya yeterli değildir.
+Şöyle ki;
+Mahkemece, dava konusu taşınmazın arsa niteliğinde olduğu kabul edildiğine göre; Kamulaştırma Kanununun kıymet takdiri esaslarını gösteren 11.maddesinin 1.fıkrasının özellikle arsalara ilişkin (g) bendi uyarınca, kamulaştırma gününden önce özel amacı olmayan emsal satışlara göre satış değerinin tesbiti ve bedelin tesbitinde etkisi olan diğer unsurlar da dikkate alınarak her unsurun gerekçeleri ve değere katkı oranları ayrı ayrı belirlenip dayanakları gösterilmek suretiyle değerlendirilerek kamulaştırma bedelinin tespiti gerekmektedir.
+Emsalin kamulaştırılan taşınmazla aynı konumda ve taşınmaza yakın mesafede bulunması, aynı nitelik ve özellikleri taşıması, benzer yüzölçümünde olması veya kamulaştırmaya yakın günlerde satılması zorunlu değildir. Aynı özellik ve nitelikleri taşıyan başka yerlerde bulunan ve kamulaştırma gününden önce satılan taşınmazlar da emsal alınabilir. Bu emsalin satış fiyatına .... üretici fiyat endeksi uygulanmak suretiyle değerlendirme tarihinde oluşan fiyatları bulunduktan sonra dava konusu taşınmazla karşılaştırılıp incelenerek aradaki farklılıklar gösterilip üstün ve eksik yönleri açıklanmalı, bu nitelik ve farklılıkların taşınmazın değerine olan etkilerinin ne olduğu belirtilmeli ve bu suretle yapılacak karşılaştırma ile dava konusu taşınmazın değeri tespit edilmelidir.
+....
+
+Emsal kayıtlar tapu müdürlüğünden getirtildikten sonra bunun imar parseli olup olmadığı da sorulup saptanmalıdır. İncelenen emsal imar parseli olup da dava konusu taşınmazın bu nitelikte olmaması halinde, dava konusu taşınmazın yapılacak karşılaştırmadan sonra bulunacak değerinden, İmar Yasası'nın 18.maddesinin 2. fıkrası gözetilerek, düzenleme ortaklık payına tekabül edecek oranda indirim yapılması gerektiği de dikkate alınmalıdır.
+2942 sayılı Yasa'nın 4650 sayılı Yasa ile değişik 11. maddesinin 1. fıkrasının (d) bendi gereği emlak vergi değerlerinin de dava konusu taşınmazın emsalle karşılaştırılmasında gözönünde tutulması gerekir. Buna göre dava konusu taşınmaz ve emsallerin emlak vergisine esas tutulan asgari m² değerlerinin ilgili belediye başkanlığından 2012 yılı itibarıyla getirtilerek karşılaştırılması ve değerlendirmeye esas alınan oranlar fahiş ölçüde farklı olduğunda bu farklılık ve çelişkinin giderilmiş olması gerekir.
+Dosya içerisindeki ve geri çevirme kararı üzerine getirtilen bilgi ve belgelerin incelenmesinde; hükme esas bilirkişi kurulu raporunda emsal olarak Yenimahalle 313 ada 2 parsel sayılı taşınmazın 21.12.2011 tarihli satışı incelenmiş, emsal taşınmazın 2012 yılı itibariyle emlak vergisine esas asgari m² değerinin 503,80 TL, dava konusu taşınmazın ise 427,09 TL olup emsal taşınmaz daha değerli olduğu halde, bilirkişi kurulunca dava konusu taşınmaz emsal taşınmazdan 1.72 kat değerli kabul edilmek suretiyle değerlendirme yapılmıştır. Emsal taşınmaz satışının dava konusu taşınmazın değerlendirilmesinde uygun emsal olmadığı anlaşılmaktadır.
+Mahkemece; tarafların vereceği veya re'sen getirtilecek kayıtlar üzerinden yukarıda açıklanan ilkelere uygun taşınmaz satışları araştırılarak emsal olabilme niteliklerine uygun olanlar tespit edilip bu emsallerin 11. maddenin (d) bendinde öngörülen vergiye esas olmak üzere ilgili belediyelerce bulundukları cadde veya sokak için değerlendirme tarihindeki asgari m² değerleri getirtilip, dava konusu taşınmazın değerlendirme, emsal taşınmazların ise değerlendirmeye esas alınan satış tarihleri itibarıyla imar düzenlemesi sonucu meydana gelen imar parselleri olup olmadıkları da belediye imar ve tapu müdürlüklerinden araştırılıp bu emsallere göre ve ayrıntılı olarak karşılaştırma yapan raporlar alınarak oluşacak duruma göre bir karar verilmelidir. Yetersiz araştırma ve eksik inceleme ile vergi değerlerine ters düşecek şekilde değerlendirme yapan bilirkişi kurulu raporuna göre hüküm kurulmuş olması,
+2-Kamulaştırma Kanununun 29.maddesinde, Kanunun 10. ve 15. maddesine ve bu Kanunun gerektirdiği diğer giderlere ilişkin harç ve yargılama masraflarının kamulaştırmayı yapan idarece ödeneceği düzenlenmiş olup davalı tarafından yapılmış masraflar hakkında bir karar verilmemesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 16.05.2016 gününde oybirliğiyle karar verildi.
