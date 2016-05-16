@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2013/28771 E. , 2016/4928 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan sanıkların, resmi belgenin düzenlenmesinde yalan beyan suçundan ise sanık ...'nin beraatine ilişkin hükümler, katılanlar vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'nin, sosyal güvencesi olmadığı için amcasının kızı olan diğer sanık ...'ın sağlık karnesi ile ... Kadın ve Çoçuk Hastanesine giderek muayene olmak istediği, görevli hemşire tarafından bu durumun fark edilerek muayene işlemlerinin yapılmadığı ve bunun üzerine sağlık belgesine el konulup durumun ihbar edildiği olayda; muayene için gelen kişilerin ibraz ettiği belgedeki kişi olup olmadığını denetleme görevi bulunan hastane görevlilerinin muayene edilen kişinin karne sahibi olmadığını ilk bakışta anlayabilecekleri, sanıkların bu durumun denetlenmesi imkanını ortadan kaldırıcı bir davranışlarının bulunmadığı, dolayısıyla nitelikli dolandırıcılık suçunun aldatıcılık unsurunun gerçekleşmediği yine sanık ...'nin, muayene için müracatı sırasında hakkında herhangi bir resmi belge düzenlenmeden ve muayene olamadan sağlık karnesinin ona ait olmadığının anlaşıldığı dolayısıyla resmi belge düzenlenmesi sırasında yalan beyanda bulunmadığı anlaşıldığından unsurları itibariyle oluşmayan atılı suçlardan verilen beraat kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suçların unsurlarının oluşmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılanlar vekillerinin, hükümlerin usul ve yasalara aykırı olduğuna, sanıklar hakkında mahkumiyet kararı verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 16.05.2016 tarihinde oy birliğiyle karar verildi.
