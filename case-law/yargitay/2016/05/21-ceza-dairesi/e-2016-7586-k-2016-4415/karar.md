@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2016/7586 E. , 2016/4415 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre bozmaya uyularak verilen hükümde başkaca bir isabetsizlik görülmediğinden, Cumhuriyet Savcısının ve sanığın, yerinde görülmeyen sair temyiz itirazlarının reddiyle;
+1-)..... Asliye Ceza Mahkemesi'nin .... Esas ve ..... Karar sayılı kararı ile sanık hakkında sonuç ceza olarak özel belgede sahtecilik suçundan 1 yıl hapis cezasına hükmolunması, bu hükmün sadece sanık tarafından temyiz edilmesi üzerine, Dairemizin 22.12.2015 gün ve .... esas sayılı kararı ile bozulması ancak bozmadan sonra verilen hükümde, bozma kararında da belirtilmesine rağmen CMUK'nun 326/son maddesi gözetilmeyerek "2 yıl 6 ay hapis cezasına" hükmedilmek suretiyle sanık hakkında fazla cezaya hükmedilmesi,
+2-)5237 sayılı TCK'nın 53. maddesi ile ilgili olarak T.C. Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının gözönünde bulundurulmaması,
+Yasaya aykırı ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususların 5320 Sayılı Yasanın 8. maddesi uyarınca uygulanması gereken 1412 sayılı Yasanın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından "sanığın 2 yıl 6 ay hapis cezası ile cezalandırılmasına" ibaresinin ve "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" çıkartılması ile yerlerine CMUK'nun 326/son maddesi gözetilerek, “..... Asliye Ceza Mahkemesi'nin .... Esas ve.....Karar sayılı kararındaki sonuç ceza gözönünde bulundurulmak suretiyle sanığın neticeten 1 yıl hapis cezası ile cezalandırılmasına" ve "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 esas ve 2015/85 karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına” ibareleri eklenerek sair yönleri usul ve yasaya uygun bulunan hükmün tebliğnamedeki istem gibi DÜZELTİLEREK ONANMASINA, 16.05.2016 gününde oybirliği ile karar verildi.
