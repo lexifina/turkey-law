@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2016/793 E. , 2016/4451 K.
+
+"İçtihat Metni"Mahkemesi : ........ Asliye Ceza
+
+Kullanmak için uyuşturucu veya uyarıcı madde kabul etmek veya bulundurmak suçundan sanık .. ..'un, 5237 sayılı Türk Ceza Kanunu’nun 191/1, 31/3, 62/1, 50/1-a ve 52/2. maddeleri uyarınca 4.000,00 Türk Lirası adlî para cezası ile cezalandırılmasına dair ...... Asliye Ceza Mahkemesinin 02.10.2015 tarihli ve 2015/307 esas, 2015/285 sayılı kararı ile ilgili olarak;
+
+Dosya kapsamına göre, 28.06.2014 tarihli ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Türk Ceza Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un 65. maddesi ile 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 7. maddenin 2. fıkrasında yer alan, “Bu Kanunun yürürlüğe girdiği tarih itibarıyla Türk Ceza Kanununun 191'inci maddesinde tanımlanan suç nedeniyle yürütülen kovuşturmalarda, hakkında daha önce denetimli serbestlik veya tedavi tedbiri uygulanmayan kişilerle ilgili olarak 191'inci madde hükümleri çerçevesinde hükmün açıklanmasının geri bırakılması kararı verilir.” biçimindeki düzenleme nazara alınarak, 5271 sayılı Kanun’un 231/6. maddesinde belirtilen şartlar aranmaksızın sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilmesinin yasal bir zorunluluk olduğu gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Adalet Bakanlığı'nın 15.03.2016 tarih ve 94660652-105-30-15366-2015-kyb sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 25.03.2016 tarih ve 2016/13078 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdii kılınmakla;
+
+Dosya incelenerek gereği düşünüldü:
+
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran bu gerekçelerle yerinde görüldüğünden, .............. Asliye Ceza Mahkemesinin 02.10.2015 tarihli ve 2015/307 esas, 2015/285 karar sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.05.2016 tarihinde oybirliğiyle karar verildi.
