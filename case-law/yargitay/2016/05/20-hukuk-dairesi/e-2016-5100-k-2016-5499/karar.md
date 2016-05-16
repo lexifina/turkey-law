@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2016/5100 E. , 2016/5499 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasından dolayı yerel mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 14/01/2016 gün ve ... sayılı ilâmıyla onanmasına karar verilmiş, süresi içinde davacı ... tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip gereği düşünüldü:
+
+K A R A R
+
+Karar düzeltme istemine yönelik inceleme yapılabilmesi için;
+Hükme esas alınan raporda uygulanan memleket haritasının ve hava fotoğrafının tarihi belirtilmediğinden, öncelikle çekişmeli taşınmazın bulunduğu ... ili, ... ilçesi, ... köyü, ... mevkiini içeren en eski tarihli 1950'li yıllara ait memleket haritasının ve bu haritanın hazırlanmasında altlık olarak kullanılan hava fotoğrafının; ayrıca, dava tarihinden 20 yıl geriye doğru 1990'lı yıllara ait memleket haritasının ve bu haritanın hazırlanmasında altlık olarak kullanılan hava fotoğrafının, ... veya ilgili kuruluşlardan dosyaya getirtildikten sonra;
+Dava dosyasının, hükme esas alınan raporu düzenleyen fen ve bilirkişilerine verilerek keşif sırasında uygulandığı bildirilen orijinal-renkli (renkli fotokopi) memleket haritasının (1/25000-1/10000-1/5000 ölçekli olarak ayrı ayrı) ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunu çevre parsellerle birlikte haritalar üzerinde gösterilmeli, topoğrafik haritadan ve paftasındaki münhanilerden de yararlanılarak taşınmazın minimum, maksimum ve ortalama eğiminin saptanması ve ayrıca memleket haritası lejantından ve harita üzerindeki rumuzlardan yararlanılarak taşınmazın kısmen veya tamamen bu haritalarda ne olarak işaretlendiği saptanmalı, hava fotoğraflarındaki konumu ve durumu stereoskopik yöntemle yapılacak üç boyutlu incelemede belirlenmeli ve haritalarında ayrı ayrı gösterilmeli ve açıklama yapılmalı ve buna ilişkin müşterek imzalı ek rapor kendilerinden alınarak dosya içine konulmalıdır.
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 16/05/2016 günü oy birliğiyle karar verildi.
