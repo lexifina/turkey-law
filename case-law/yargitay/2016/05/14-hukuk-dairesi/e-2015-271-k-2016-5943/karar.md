@@ -1,0 +1,27 @@
+14. Hukuk Dairesi 2015/271 E. , 2016/5943 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 10.04.1995 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 26.06.2014 günlü hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+
+Dava, inanç sözleşmesine dayalı tapu iptali ve tescil isteğine ilişkindir.
+Davalılar, davanın reddini savunmuştur.
+Mahkemece, davanın reddine karar verilmiştir.
+Hükmü, davacılar vekili temyiz etmiştir.
+İnançlı işlemler, inananın teminat oluşturmak veya yönetilmek üzere mal varlığı kapsamındaki bir şey veya hakkını, inanılana devretmesi ve inanılanın da inanç anlaşmasındaki koşullara uygun olarak inanç konusu şeyi kullanmasını, amaç gerçekleştiğinde ise belirlenen şekilde inanana iade etmesini içeren işlemlerdir.
+İnançlı bir işlem ile inanan, sahibi olduğu bir mülkiyet veya alacak hakkını inanılana kazandırıcı bir işlemle devretmekte ancak borçlandırıcı bir sözleşme ile de onu bazı yükümlülükler altına sokmaktadır.
+İnançlı işlemin taraflarını, inanan ve inanılan oluşturur. Bir hakkı ya da nesneyi, güvendiği bir kişiye inançlı olarak devreden kimseye “inanan” adı verilir. Devredilen hak veya nesneyi, kendisine ait bir hak olarak kendi yararına, doğrudan doğruya ve dolaylı olarak kullanan kişiye de “inanılan” denir. İnananın, inanılana inançlı olarak kazandırdığı hak ya da nesne ise “inanç konusu şey” olarak nitelenir. İnançlı bir işlemde, kazandırıcı işlemin tarafları ile borç doğuran anlaşmanın tarafları aynıdır.
+İnançlı işlemde inanılan, hakkını kullanırken kararlaştırılan koşullara uymayı, amaç gerçekleşince veya süre dolunca hak veya nesneyi tekrar inanana (veya onun gösterdiği üçüncü kişiye) devretmeyi yüklenmektedir. İnançlı işlem, kazandırmayı yapan kişiye yani inanana belirli şartlar gerçekleşince, kazandırmanın iadesini isteme hakkı sağlayan bir sözleşmedir. Bu yükümlülüğün yerine getirilmemesi halinde bunun dava yoluyla hükmen yerine getirilmesi istenebilir.
+İnanç sözleşmesi, 5.2.1947 tarihli ve 20/6 sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca ancak, yazılı delille kanıtlanabilir. Bu yazılı delil, tarafların getirecekleri ve onların imzalarını taşıyan bir belge olmalıdır.
+Açıklanan nitelikte bir yazılı delil bulunmasa da, taraflar arasındaki uyuşmazlığın tümünü kanıtlamaya yeterli sayılmamakla beraber bunun vukuuna delalet edecek karşı tarafın elinden çıkmış (inanılan tarafından el ile yazılmış fakat imzalanmamış olan bir senet veya
+mektup, daktilo veya bilgisayarla yazılmış olmakla birlikte inanılanın parafını taşıyan belge, usulüne uygun onanmamış parmak izli veya mühürlü senetler gibi) “delil başlangıcı” niteliğinde bir belge varsa 6100 sayılı HMK’nın 202. maddesi uyarınca inanç sözleşmesi "tanık" dahil her türlü delille ispat edilebilir.
+Yazılı delil veya "delil başlangıcı" yoksa inanç sözleşmesinin ikrar (HMK m. 188) yemin (HMK m. 225 v.d.) gibi kesin delillerle de ispat edilmesi olanaklıdır. Davacının yemin deliline dayanması halinde mahkemenin davacıya bu hakkını hatırlatması gerekir (Yargıtay Hukuk Genel Kurulunun 09.12.2015 tarihli, 2014/14-516 sayılı kararı da bu doğrultudadır).
+İnanç sözleşmesinden doğan davalar için özel bir zamanaşımı süresi öngörülmediğinden Borçlar Kanununun 125. maddesi hükmü gereğince inanç sözleşmesinden kaynaklanan davalarda zamanaşımı süresi on yıl olarak kabul edilmektedir.
+Bu ilkeler ışığında somut olaya gelince; 25.01.1985 tarihli tapu tahsis belgesi ile bir kısım davalıların murisi ... adına tahsis ve tesciline karar verilen taşınmaz, 30.07.1985 tarihli gayrimenkul zilyetlik devir sözleşmesi ile davacılar ve davalıların murisinin diğer kızı ...'nin eşi aynı zamanda ...'nin de kardeşi olan ... adına tescil edilmiştir.19.04.1996'da yapılan imar uygulaması ile bu defa taşınmaz 234 metrekare yüzölçümü ile 3870 ada 1 parsel no'su ile 154/234 hissesinin ... adına 80/234 hissesinin ise dava dışı ... adına tescil edilmiş olduğu anlaşılmıştır.
+Davacılar tarafından dosyaya sunulan taahhütname ile bir kısım davalıların murisi ...'nin çekişmeye konu yeri davacı ve davalıların murisi ...'a tapudan devretmeyi taahhüt ettiği belirtilmiş, ... mirasçıları tarafından da sözleşmenin içeriği doğrulanmıştır.
+Dosya içerisindeki belge ve delillere göre tarafların yakın akraba olmaları da nazara alındığında bir kısım davalıların murisi ...'nin inanç sözleşmesine aykırı olarak taahhüt ettiği miktardaki taşınmazı muvazaalı şekilde kardeş ve bacanağı olan ...'e devrettiği açıkça anlaşılmaktadır.
+Bu durumda mahkemece ...'nin adına tescil edilen 221 metrekare taşınmazda 105 metrekare yeri davacıların üstüne devretmeyi taahhüt ettiği gözönüne alınarak ve daha sonra imar uygulaması sonucu 3870 ada 1 parsel sayılı taşınmazda kendisine 154 metrekare yer tescil edildiği gözetilerek oran kurulmak suretiyle ... mirasçılarından ... ve ...'ye miras payları oranında adlarına tescile karar verilmesi gerekirken yerinde olmayan gerekçeyle yazılı şekilde hüküm kurulması doğru görülmemiş kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatıranlara iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 16.05.2016 tarihinde oybirliği ile karar verildi.
