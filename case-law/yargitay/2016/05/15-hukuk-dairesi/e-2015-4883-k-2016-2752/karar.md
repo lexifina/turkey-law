@@ -1,0 +1,14 @@
+15. Hukuk Dairesi 2015/4883 E. , 2016/2752 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davacı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ile davalı vekili Avukat ... geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesi kapsamında, davacı yüklenici tarafından davalı iş sahibine verilen 18.06.2014 tarihli dilekçenin geçersizliğine, bloke işleminin hukuka aykırı olduğunun tespiti ile muarazanın meni talebine ilişkin olup, mahkemece yapılan yargılama sonucunda davanın reddine dair verilen karar davacı yüklenici vekili tarafından temyiz edilmiştir..
+Dosya kapsamından, taraflar arasında Asliye Hukuk Mahkemesi'nin 2004/990 Esas sayılı dosyasında, davacı yüklenici tarafından açılan asıl davada, eser sözleşmesi nedeniyle davacının davalıya borçlu bulunmadığının tesbiti ile sözleşme uyarınca verilen teminat mektuplarının iadesi, davacı yüklenici tarafından açılan ve birleşen 2004/1185 Esas sayılı dava ise menfi tesbit istemine ilişkin olup, iş sahibi İller Bankası tarafından açılan birleşen Asliye Ticaret Mahkemesi'nin 2004/765 Esas sayılı davada ise eser sözleşmesi uyarınca yükleniciye yapılan fazla ödemenin davalıdan tahsili istenilmiştir. Mahkemece yapılan yargılama sonucunda yüklenici tarafından açılan asıl ve birleşen 2004/1185 Esas sayılı davanın kabulüne, iş sahibi tarafından açılan birleşen 2004/765 Esas sayılı davanın reddine karar verilmiş, karar iş sahibi tarafından temyiz edilmiştir.
+Görülmekte olan ve henüz kesinleşmediği anlaşılan Asliye Hukuk Mahkemesi'nin 2004/990 Esas sayılı dava dosyasının sonuçları eldeki davayı etkileyecek niteliktedir.
+Mahkemece yapılması gereken iş, . Asliye Hukuk Mahkemesi'nin 2004/990 Esas sayılı dava dosyasının kesinleşmesini beklemek, kesinleştikten sonra sonucuna uygun karar vermekten ibarettir. 6100 sayılı HMK'nın 165/1. maddesi hükmü gereğince ilgili dava dosyası bekletici mesele yapılmadan ve sonuçları değerlendirilmeden eksik incelemeyle yazılı şekilde hüküm tesisi doğru olmamış, kararın bozulması gerekmiştir.
+
+SONUÇ: Yukarıda açıklanan nedenlerle kararın temyiz eden davacı yararına BOZULMASINA, 1.350,00 TL duruşma vekâlet ücretinin davalıdan alınarak Yargıtay'daki duruşmada vekille temsil olunan davacıya verilmesine, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 16.05.2016 gününde oybirliğiyle karar verildi.
