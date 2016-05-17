@@ -1,0 +1,10 @@
+22. Ceza Dairesi 2015/23327 E. , 2016/8408 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, kararın niteliği ve suç tarihine göre dosya görüşüldü:
+1-25/03/2011 ve 14/12/2011 tarihli kolluk tutanaklarında, suça konu işyerini üç yıldır işlettiğinin belirtilmesi nedeniyle hakkında suç duyurusunda bulunulmasına karar verilen... hakkında kamu davası açıldığı takdirde, dosyası bu dosya ile birleştirildikten sonra deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun tayin ve takdiri yerine eksik araştırma ile yazılı şekilde hüküm kurulması,
+2-02/07/2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazete'de yayımlanan ve 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, katılan kurumun zararını tazmin etmeleri halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, katılan kurumun uğradığı gerçek zararın, vergisiz ve cezasız olarak normal tarifeye göre bilirkişi tarafından 174,05 TL olarak hesaplandığının anlaşılması karşısında; mahkemece ödeme için makul bir süre de belirlenerek sanığa “katılan kurumun bilirkişi tarafından belirlenen zararını verilen süre içerisinde gidermesi halinde 6352 sayılı Kanun'un geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunulduktan sonra sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden, eksik inceleme sonucu yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan ... Elektrik Dağıtım A.Ş. vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı isteme aykırı olarak BOZULMASINA, 17/05/2016 tarihinde oybirliğiyle karar verildi.
