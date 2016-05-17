@@ -1,0 +1,11 @@
+21. Ceza Dairesi 2016/1486 E. , 2016/4461 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+1-TCK'nun 51/7. maddesinde "hükümlünün deneme süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hâkimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceği"nin belirtilmesi karşısında; mahkemece sanık hakkında "denetim süresi içerisinde kasıtlı bir suç işlenmesi halinde ertelenen cezanın 5237 sayılı Yasanın 51/7 maddesi uyarınca aynen infazına" karar verilerek infazı kısıtlayacak şekilde hüküm tesisi,
+2-Yargılama giderinin miktarı dikkate alındığında, 5271 sayılı CMK’nun 324/4-ek cümle gereğince, hazine üzerinde bırakılması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında TCK 51. maddesinin uygulanıldığı kısımda "denetim süresi içerisinde kasıtlı bir suç işlenmesi halinde ertelenen cezanın 5237 sayılı Yasanın 51/7 maddesi uyarınca aynen infazına" ibaresinin çıkartılarak yerine "hükümlünün deneme süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hâkimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine " ibaresinin eklenmesi ve yine hükümde yargılama giderleri ile ilgili olan tüm kısımların çıkartılarak yargılama giderlerinin Hazine üzerinde bırakılmasına ibaresi eklenmesi suretiyle, eleştiri dışında sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 17.05.2016 gününde oybirliği ile karar verildi.
