@@ -1,0 +1,18 @@
+14. Hukuk Dairesi 2015/108 E. , 2016/6017 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 13.11.2007 gününde verilen dilekçe ile İİK'nın 121. maddesi gereğince alınan yetki belgesine dayalı ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kısmen kabul, kısmen reddine dair verilen 09.04.2014 günlü hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+_ K A R A R _
+
+Dava, İİK'nın 121. maddesi uyarınca alınan yetki belgesine dayalı olarak açılan ortaklığın giderilmesi isteğine ilişkindir.
+Mahkemece, davanın kısmen kabul kısmen reddine karar verilmiştir.
+Hükmü, davalı ... vekili temyiz etmiştir.
+Dava konusu taşınmazlarda kamulaştırma şerhi bulunduğu takdirde kamulaştırma belgeleri getirtilerek kamulaştırma işlemlerinin kesinleşip kesinleşmediği araştırılmalı, kamulaştırma kesinleşmişse kamulaştırılan kısmın ifrazı için davacıya uygun bir süre verilerek taşınmazın kalan kısmının ortaklığının giderilmesine karar verilmesi gerekir.
+3083 sayılı Sulama Alanlarında Arazi Düzenlenmesine Dair Tarım Reformu Kanununun 13. Maddesinde; "Uygulama alanlarında Bakanlar Kurulu Kararının Resmi Gazete'de yayımı tarihinden itibaren, kamulaştırma, toplulaştırma, arazi değiştirilmesi ve dağıtım işlemlerinin tamamlanması veya tapuya tescili sonuçlandırılıncaya kadar, gerçek kişilerle özel hukuk tüzel kişilerine ait arazinin mülkiyet ve zilyetliğinin devir ve temlik edilemeyeceği; bu arazilerin ipotek ve satış vaadine konu olamayacağı, ancak, bu kısıtlama süresinin beş yılı aşamayacağı; sulama alanlarında toplulaştırma çalışmaları kısıtlama süresi içerisinde sonuçlandırılamadığı takdirde, toplulaştırma çalışmalarının sonuçlandırılması amacıyla kısıtlama süresinin en fazla beş yıla kadar daha uzatılabileceği,mahkemeler veya icra ve iflas daireleri tarafından bu araziler hakkında devir ve temliki gerektiren karar verilemeyeceği; mahkemelerce satış suretiyle miras ortaklığının giderilmesine karar verilemeyeceği" hükmü yer almakta iken, ...nin 11.04.2012 tarihli kararıyla bu düzenlemenin" mahkemeler veya icra ve iflas daireleri tarafından bu araziler hakkında devir ve temliki gerektiren karar verilemeyeceğine ilişkin kısmı iptal edilmiş; 30.04.2014 tarihli ve 6537 sayılı Kanunun 9. maddesiyle de "Bu taşınmazlar hakkında mahkemelerce satış suretiyle miras ortaklığının giderilmesine karar verilemeyeceğine ilişkin cümlesi ilga edilmiştir.
+Yukarıdaki açıklamalar doğrultusunda 3083 sayılı yasanın 13. maddesi uyarınca konulan şerhin taşınmazların mahkeme kararıyla ortaklığın giderilmesine yasal engel teşkil etmediği anlaşılmakla bu taşınmazlar yönünden davanın esasının incelenmesi gerekirken yazılı şekilde karar verilmesi doğru görülmemiştir.
+Ayrıca satış suretiyle ortaklığın giderilmesine karar verilen 222 ada 72 parsel, 153 ada 245 parsel ve 121 ada 379 parsel sayılı taşınmazların yol niteliğinde oldukları ve kamulaştırma sonucu davalı ...’nün taşınmazlarda paydaş olduğu anlaşılmaktadır. Bu durumda yol olarak kamulaştırılan bölümlerin ifrazı için davacıya uygun bir süre verilerek ifraz işleminin tamamlanmasından sonra kalan kısımlar için ortaklığın giderilmesi yönünden inceleme yapılarak bir karar verilmesi gerekmektedir.
+Belirtilen hususlar gözetilmeden yazılı şekilde karar verilmesi doğru görülmemiş, bu sebeple hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 17.05.2016 tarihinde oybirliği ile karar verildi.
