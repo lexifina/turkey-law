@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2016/4943 E. , 2016/6116 K.
+
+"İçtihat Metni"Davacılar ...,..., ... ile davalılar ..., ... A.Ş., ..., ... arasındaki dava hakkında ... Asliye Hukuk Mahkemesi'nce verilen 15/05/2013 gün ve 2007/44 Esas 2013/176 Karar sayılı hükmün, Dairemizin 22.10.2015 gün ve 2015/21272 – 2015/11114 sayılı ilamı ile onanmasına karar verilmiş olup, süresi içinde davalı ... tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+6100 sayılı HMK'nın geçici 3/2. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 2015 yılı için 12.690,00 TL'dir. Mahkemece davacılar için ayrı ayrı 5.000,00'er TL manevi, tazminat miktarlarına göre, davalı ...'in karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
+Davalı ...'in sair karar düzeltme itirazlarının incelenmesinde;
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK.nin geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 265,00-TL para cezasının davalı ...'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 3,20 TL kalan red harcının karar düzeltme isteyen davalı ...'dan alınmasına 18/05/2016 tarihinde oybirliğiyle karar verildi.
