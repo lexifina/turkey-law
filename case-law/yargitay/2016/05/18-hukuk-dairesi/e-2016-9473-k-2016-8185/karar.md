@@ -1,0 +1,22 @@
+18. Hukuk Dairesi 2016/9473 E. , 2016/8185 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca,.... taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak,
+1-Kamulaştırma Yasasının 4650 sayılı Yasayla değişik 11. maddesinin birinci fıkrasının arazilere ilişkin (f) bendinde taşınmazın dava tarihindeki mevkii ve şartlarına göre olduğu gibi kullanılması halinde getireceği net gelir üzerinden değerinin belirleneceği öngörülmekte olup bu yöntemle taşınmazın değerinin saptanmasında münavebeye alınacak ürünler yönünden sulu ya da kuru tarım arazisi niteliğinde olup olmaması önem taşıdığından; bilirkişi kurulu raporunda, dava konusu taşınmaz hakkında sulu ya da kuru arazi olarak bir belirleme yapmadan sulu olarak değerlendirilmiş ise de; sulama kaynağının ne olduğu açıkça gösterilmeden (taşınmazın üzerindeki bir su kaynağından veya yakınındaki bir dereden sulanıp sulanmadığı), sulamanın taşınmazın tamamında ve her mevsim için fiilen yeterli olup olmadığı, dereden sulanıyorsa bu suyun kendi doğal akışı ile mi yoksa özel bir pompalama ya da başka bir sistemle mi taşınmaza ulaştığı, yeraltı suyundan hangi sistemle yararlanıldığı hususları ayrıntılı bir biçimde araştırma yapılarak belirlenmeden, pompalama veya damla sulama yöntemi ile yapılan bir sulama varsa bunun için yapılacak giderlerin de üretim masraflarına ilave edilmesi gerektiği düşünülmeden ve sulama kaynağı, suyun her mevsim yeterli olup olmadığı açıklanmadan taşınmazın sulu veya sulanabilir tarım arazisi olarak kabul edilmesi ve bu yönde düzenlenen bilirkişi kurulu raporuna dayalı hüküm kurulması,
+2-Dava konusu taşınmazın üzerindeki bağın yaşları ve sayısı gerekirse fotoğraf çekilerek tespit edilip, kapama bahçe yapılması halinde dekara yetiştirilmesi gereken ağaç sayısı gıda, tarım ve hayvancılık ilçe müdürlüğünden sorularak buna göre taşınmazın kapama bağ olarak değerlendirilmesi gerekirken hükme esas alınan bilirkişi raporunda bağların yaş ve sayısının belirtilmeden hesaplama yapılmış olması,
+...
+
+Ayrıca;
+3-..... Bölümünün 19.12.2013 tarih ve 2013/817 sayılı kararında, kamulaştırma bedelinin tespiti için açılan davada uzun süren bir yargılama sonunda, dava tarihi itibarıyla belirlenen bedele hükmedilmesinin Anayasa'nın 35. maddesinde güvence altına alınan mülkiyet hakkının ihlal edildiği kabul edilerek mal sahibine tazminat ödenmesi gerektiği belirtilmiştir.
+Yasa koyucu da, bu hak ihlalini dikkate alarak, 6459 sayılı Kanunun 6. maddesiyle 2942 sayılı Kanunun 10. maddesine eklenen fıkrada (yürürlük tarihi 30.04.2013) kamulaştırma bedelinin tesbiti için açılan davanın dört ay içinde sonuçlandırılmaması halinde, tespit edilen bedele bu sürenin bitiminden itibaren faiz uygulanmasına ilişkin düzenleme getirmiştir.
+Her ne kadar, getirilen bu faiz hükmü maddi hukuka ilişkin olup, aynı yasanın 29. maddesi gereğince yayımı tarihinden sonra açılacak davalara uygulanması gerekir ise de; 30.04.2013 tarihinden sonra açılacak davalar için yapılan bu düzenleme ile Anayasa Mahkemesi'nin makul süreyi aşan yargılamanın hak ihlali oluşturduğuna ilişkin kararı birlikte değerlendirildiğinde, 30.04.2013 tarihinden önce açılmış ve henüz kesinleşmemiş kamulaştırma bedelinin tespiti ve tescili davalarında öngörülen dört aylık yargılama süresinin makul süre kabul edilerek, hakkaniyet gereğince taşınmaz malikinin zararının giderilmesi amacıyla mahkemece tesbit edilen bedele dava tarihinden itibaren dört aylık sürenin bittiği tarihten karar tarihine kadar tespit edilen kamulaştırma bedeline faiz uygulanması gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 18.05.2016 gününde oybirliğiyle karar verildi.
