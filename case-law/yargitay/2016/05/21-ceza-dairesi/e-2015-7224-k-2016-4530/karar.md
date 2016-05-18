@@ -1,0 +1,12 @@
+21. Ceza Dairesi 2015/7224 E. , 2016/4530 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya içeriğine göre sanığın, yerinde görülmeyen temyiz itirazlarının reddine;
+Ancak:
+1- Yargıtay İçtihadı Birleştirme Kurulunun 14.12.1992 tarih ve 1/5 ve Ceza Genel Kurulu'nun 24.03.1998 gün ve 51/106 sayılı kararlarında açıklandığı üzere kambiyo senetlerinde yapılan sahtekarlığın resmi belgede yapılmış sayılabilmesi için, ilgili kambiyo senedinin Türk Ticaret Kanunu'nda öngörülen bütün unsurlarını taşıması gerekir. Aksi takdirde yasal unsurları taşımayan bir kambiyo senedinde sahtekarlık yapılması halinde fiil, özel belgede sahtekarlık suçunu oluşturacaktır. Suç tarihinde yürürlükte bulunan 6762 sayılı Türk Ticaret Kanunu'nun 688/6 ve 689/4. maddeleri (6102 sayılı yasanın 776 ve 777. maddeleri) uyarınca bonoda tanzim yerinin yazılı bulunması zorunludur, tanzim edildiği yer gösterilmeyen bir bono tanzim edenin ad ve soyadı yanında yazılı olan yerde tanzim edilmiş sayılır. Yargıtay İçtihadı Birleştirme Genel Kurulu'nun anılan kararında belirtildiği üzere düzenleme (keşide) yerinin hiçbir duraksamaya yer vermeyecek ve başka yerleşim yerlerini çağrıştırmayacak biçimde açık, net ve herkes tarafından anlaşılabilir şekilde gösterilmesi gerekir. Dosya içerisinde örneği bulunan suça konu bonoda açıkça düzenleme yeri belirtilmemiş, senedi düzenleyenin ismi yanında da "...” biçiminde bir adres gösterilmiştir. Bu adres hiçbir kuşku ve duraksamaya yer vermeyecek biçimde anlaşılabilir bir idari birim adını ifade etmemektedir. Bu itibarla, suça konu senedin bono vasfını taşımadığı, özel belge niteliğinde bulunduğu gözetilmeden yazılı şekilde "resmi belgede sahtecilik" suçundan hüküm kurulması,
+Kabul ve uygulamaya göre;
+2- T.C. Anayasa Mahkemesi'nin, TCK’nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk bulunması,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 18.05.2016 gününde oybirliğiyle karar verildi.
