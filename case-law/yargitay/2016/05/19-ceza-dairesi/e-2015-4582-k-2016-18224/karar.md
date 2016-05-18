@@ -1,0 +1,9 @@
+19. Ceza Dairesi 2015/4582 E. , 2016/18224 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : 1163 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+1163 sayılı Kooperatifler Kanunu'nun 5983 sayılı Kanun ile değişik Ek 1-2. maddelerinde belirtilip suçtan doğrudan zarar görme olasılığı bulunan ancak davadan haberdar edilip duruşmalara çağrılmayan ... Bakanlığının, 08/06/2011 tarih ve 27958 sayılı Mükerrer Resmi Gazete'de yayımlanarak yürürlüğe giren 635 sayılı ... Bakanlığının Teşkilat ve Görevleri ile 640 sayılı ... Bakanlığının Teşkilat ve Görevleri Hakkındaki Kanun Hükmünde Kararnameler ile bir kısım birimlerinin ... Bakanlığına, bir kısım birimlerinin ise ... Bakanlığına devredilerek 3143 sayılı ... Bakanlığının Teşkilat ve Görevleri Hakkındaki Kanun'un yürürlükten kaldırılmış olduğu cihetle, bahse konu Kanun Hükmünde Kararnameler çerçevesinde... Genel Müdürlüğünün de (... Genel Müdürlüğü) ... Bakanlığı bünyesinde teşkilatlanmış olduğu göz önüne alınarak gıyabi kararın ... Bakanlığına tebliğ olunması gerektiği,
+Anlaşıldığından, anılan Kuruma gerekçeli kararın tebliğ işlemleri gerçekleştirildikten sonra temyiz dilekçesi verildiği takdirde ek tebliğname düzenlenerek Dairemize gönderilmek üzere, dosyanın incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.05.2016 tarihinde oybirliğiyle karar verildi.
