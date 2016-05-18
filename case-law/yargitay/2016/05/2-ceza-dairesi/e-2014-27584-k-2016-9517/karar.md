@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2014/27584 E. , 2016/9517 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın tekerrüre esas alınan ... Sulh Ceza Mahkemesinin 25.01.2011 tarih ve 3142-102 sayılı karar sayılı kararı ile kullanmak için uyuşturucu madde bulundurma suçundan 10 ay hapis cezası ile birlikte tedavi ve denetimli serbestlik uygulanmasına karar verilmiştir. 6545 sayılı Kanun'un 85. maddesi ile 5320 sayılı Kanun'a eklenen geçici 2. maddesinde ''Bu kanun yürürlüğe girdiği tarih itibariyle Türk Ceza Kanunu'nun 191 inci maddesinde tanımlanan suç nedeniyle yürütülen kovuşturmalarda, hakkında daha önce denetimli serbestlik veya tedavi tedbiri uygulanmayan kişilerle ilgili olarak 191 inci madde hükümleri çerçevesinde hükmün açıklanmasının geri bırakılmasına karar verilir.'' denmiştir. Buna göre kesinleşmiş olan hükümlerle ilgili olarak uyarlama yapılıp hükmün açıklanmasının geri bırakılmasına karar verilmesi gerekmekte olup, denetim süresine uyması ve uyduğu taktirde davanın düşmesine hükmolunması ihtimali bulunduğundan, bu mahkûmiyetin tekerrüre esas alınamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılık yeniden yargılanmayı gerektirmediğinden, aynı Kanun'un 322. maddesi uyarınca sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin bölümün hüküm fıkrasından çıkartılmasına, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18/05/2016 tarihinde oybirliğiyle karar verildi.
