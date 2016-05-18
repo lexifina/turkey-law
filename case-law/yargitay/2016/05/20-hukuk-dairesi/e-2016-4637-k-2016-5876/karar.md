@@ -1,0 +1,20 @@
+20. Hukuk Dairesi 2016/4637 E. , 2016/5876 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacılar vekili, 20.09.2013 havale tarihli dilekçe ile; Silivri ilçesi, ... köyü 3288 parsel sayılı taşınmazın, yörede 1999 yılında yapılan kadastro çalışmalarında 11/10/1944 tarih 41 sıra nolu tapu kaydına dayanarak vekil edenleri murisleri adına tespit görmüş iken, Hazine tarafından Silivri Kadastro Mahkemesinde açılan dava neticesinde Kadastro Mahkemesinin 17/07/2006 tarih VE 2005/6-2006/39 sayılı kararı ile taşınmazın kadastro tespitinin iptali ile orman niteliğiyle Hazine adına tesciline karar verilip kesinleşmesi nedeniyle mülkiyet haklarının ihlal edildiği ve karşılığında bir bedel ödenmediği, Devletin kadastro işlemlerinden kaynaklanan sorumluluğunun da 4721 sayılı TMK'nın 1007. maddesi kapsamında kaldığı iddiasıyla müvekillerinin zararlarının tazminini istemiştir.
+Davalı Hazine vekili, davanın reddini istemiştir.
+Mahkemece, davanın reddine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 4721 sayılı TMK'nın 1007. maddesi gereğince tapu sicilinin tutulmasından kaynaklı tazminat davasıdır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve tapu işlemleri, kadastro tespiti işlemlerinden başlayarak birbirini takip eden sıralı işlemler olup, tapu kütüğünün oluşumu aşamasındaki kadastro işlemleri ile tapu işlemleri bir bütün oluşturduğundan, bu kayıtlarda yapılan hatalar, hatalı tapu sicili oluşmasına sebebiyet verdiği için, kadastro tespitinde yapılan hatalar da, TMK'nın 1007. maddesi anlamında tapu sicili kavramı içindedir. Hatalı yapılan kadastro tespiti ile oluşan tapu kaydının daha sonra mahkeme kararıyla iptal edilmesi halinde, tapu malikinin bu nedenle doğan zararından TMK'nın 1007. maddesi anlamında Devlet sorumludur. Ancak kadastro tespiti kesinleşip tapu sicili oluşmadan önce, kadastro ekibi veya komisyonunca yapılan tespitin, Kadastro Komisyonu veya Kadastro Mahkemesi kararlarıyla iptal edilmesi durumunda, bu durum kadastro tespit malikine, kadastro tespit işlemine dayanarak TMK'nın 1007. maddesi uyarınca tazminat isteğinde bulunma hakkı vermez. Zira, tespit maliki adına oluşmuş bir tapu kaydı veya tapu sicili bulunmamaktadır. Kadastro tespit maliki, lehine yapılan tespit kesinleştikten sonra taşınmazın tapu maliki olacaktır. Lehlerine yapılan kadastro tespiti iptal edilip tapuda malik sıfatı kazanamayanların, TMK.nun 1007. maddesi kapsamında tapu sicilinden kaynaklı bir zararlarının olamayacağı tartışmasızdır.
+Bu açıklamalar ışığında somut olaya dönüldüğünde, davacılar vekilinin tazminat isteğine dayanak yaptığı 3288 parsel 1999 yılında yapılan kadastro sırasında davacılar adına tespit edilmiş ise de Hazinenin açtığı kadastro tespitine itiraz davası ile davacılar adına tapu kaydı
+
+-2-
+2016/4637 - 5876
+
+oluşmadan kadastro mahkemesinin kesinleşmiş kararı ile davacılar adına yapılan kadastro tespitinin iptaline karar verildiği, ayrıca tazminat isteğine dayanak yapılan parsellerin kadastro tespitlerine esas alınan Ekim 1944 tarih 41 sıra numaralı tapu kaydının malikinin ise davacılar değil “İstanbul Vakıflar Baş Müdürlüğü” olduğu gözetildiğinde, davacılar vekilinin tazminat isteğine dayanak yaptığı taşınmazlar yönünden müvekkili adına oluşmuş bir tapu kaydı veya tapu sicili bulunmadığından, bunun doğal sonucu olarak davacıların tapu sicilinin tutulmasından doğan veya kaynaklanan bir zararı da sözkonusu olamayacağına göre, mahkemece yazılı biçimde davanın reddi yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır.
+SONUÇ: Yukarıda açıklanan nedenlerle; davacılar vekilinin yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 18/05/2016 günü oy birliği ile karar verildi.
