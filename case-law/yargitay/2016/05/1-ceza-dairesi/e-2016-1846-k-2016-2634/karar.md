@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2016/1846 E. , 2016/2634 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA)
+
+4207 sayılı Tütün Mamüllerinin Zararlarının Önlenmesi ve Kontrolü Hakkındaki Kanun'a aykırı davranmaktan ... Mert Turz. ve İnş. Ltd. Şti. hakkında ... Kaymakamlığı Toplum Sağlığı Merkezinin 17/02/2015 tarihli ve 2015/49 sayılı kararı ile uygulanan 5.000,00 Türk lirası idari para cezasına yönelik başvurunun kısmen kabulü ile 2.286,00 Türk liralık kısmının iptaline dair ... 1. Sulh Ceza Hakimliğinin 09/04/2015 tarihli ve 2015/1447 değişik iş sayılı kararına itirazın kabulü ile 2.286,00 Türk liralık kısmının iptali kararının kaldırılmasına ilişkin ... 2. Sulh Ceza Hakimliğinin 08/06/2015 tarihli ve 2015/3167 değişik iş sayılı kararını kapsayan dosyanın Yargıtay Cumhuriyet Başsavcılığının 23.12.2015 tarih ve 2015/398491 sayılı kanun yararına bozma talebi ile ilgili olarak yapılan incelemede;
+Yargıtay Kanunu'nun 6545 sayılı Kanun'un 31. maddesiyle değişik 14. ve aynı Kanunla eklenen geçici 13. maddeleri ile Yargıtay Büyük Genel Kurulu'nun 12.02.2016 tarih ve 2016/1 sayılı kararı uyarınca; Kanun yararına bozma talebinin mahiyeti nazara alındığında inceleme görevi Yargıtay Yüksek 19. Ceza Dairesine ait olduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye GÖNDERİLMESİNE, 23/05/2016 gününde oybirliği ile karar verildi.
