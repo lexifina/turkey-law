@@ -1,0 +1,19 @@
+23. Ceza Dairesi 2015/7983 E. , 2016/6380 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : TCK'nın 158/1-f-son, 62, 52/2-4, 53/1 maddeleri uyarınca 2 yıl 6 ay hapis ve 21.660 TL adli para cezası TCK'nın 204/1, 62, 53/1 maddeleri uyarınca 1 yıl 8 ay hapis cezası
+
+Dosya incelenerek gereği düşünüldü:
+Sanık ...'in alışveriş karşılığı... isimli şahsa, ... Bankası'na ait 30/05/2010 keşide tarihli, 12900 TL bedelli ve keşidecisi ... Tic. Limited Şirketi olan çeki, ikinci ciranta olarak imzalayarak verdiği, çekin bankaya ibrazında orjinalinden kopyalanarak sahte olarak oluşturulduğunun anlaşıldığı, sanığın birinci cirantanın açık kimlik ve adres bilgilerini bilmediğini beyan ettiği ve alışveriş yaptığına dair belgeleri sunamadığı, bu şekilde nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediği iddia olunan olayda:
+1-Nitelikli dolandırıcılık suçundan verilen hükme yönelik temyiz itirazlarının incelenmesinde:
+Oluşa ve tüm dosya kapsamına göre, nitelikli dolandırıcılık suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+TCK'nın 53 maddesi ile ilgili hak yoksunluklarının Anayasa Mahkemesinin 24.11.2015 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 2015/85 sayılı iptal kararı doğrultusunda infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak ;
+Yargıtay Ceza Genel Kurulunun 19.06.2007 tarih ve 2007/10-108 E.,2007/152 K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, yeterli ve yasal gerekçe gösterilmeksizin adli para cezasının alt sınırın üzerinde 1300 gün olarak tayin edilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla "1300 GÜN", "1083 GÜN" ve "21.660 TL." terimlerinin tamamen çıkartılarak yerine, sırasıyla "1290 GÜN", ''1075 GÜN" ve "21.500 TL" ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+2-Resmi belgede sahtecilik suçundan verilen hükme yönelik temyiz itirazlarının incelenmesinde:
+Sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak ;
+a-Sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdir ve tayininin hakime ait olduğu da dikkate alınarak, gerçeğin kuşkuya yer verilmeyecek şekilde açığa çıkarılabilmesi ve suçun unsurlarının oluşup oluşmadığının tespiti amacıyla, söz konusu senedin mahkeme tarafından incelenip, özellikleri zapta geçirilerek, iğfal kabiliyeti bulunup bulunmadığının tespit edilmesi, gerekirse bu konuda bilirkişi incelemesi yaptırılması gerektiği gözetilmeden eksik inceleme ile yazılı şekilde karar verilmesi,
+b-Anayasa Mahkemesinin 24.11.2015 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 2015/85 sayılı iptal kararı nazara alınarak TCK'nın 53 maddesi ile ilgili uygulamanın yeniden değerlendirilmesinde zorunluluk bulunması
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 23/05/2016 tarihinde oybirliği ile karar verildi.
