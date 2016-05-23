@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4752 E. , 2016/5191 K.
+
+"İçtihat Metni"Nitelikli yaralama suçundan sanık ...'un yapılan yargılanması sırasında; Bolvadin Ağır Ceza Mahkemesiyle Bolvadin Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bolvadin Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bolvadin Ağır Ceza Mahkemesinin 17/02/2016 gün ve 2016/23 E. 2016/5 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/05/2016 tarihinde oybirliğiyle karar verildi.
