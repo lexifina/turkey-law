@@ -1,0 +1,18 @@
+8. Ceza Dairesi 2015/11796 E. , 2016/6603 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık ve kasten yaralama
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+
+Tebliğnamedeki adı yazılı olan sanık ... hakkındaki hükme yönelik temyiz bulunmadığından temyiz incelemesi sanık ... hakkındaki hükme özgülenmiştir.
+1- Sanık hakkında diğer sanık ...’yı kasten yaralama suçundan tayin edilen adli para cezasının tutarına ve karar tarihinde yürürlükte olan 6217 sayılı Kanunun 26. maddesi ile 5320 sayılı Kanuna eklenen geçici 2. madde uyarınca hüküm kesin nitelikte olup temyizi olanaklı olmadığından sanık müdafiinin, bu suça yönelik temyiz isteğinin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 317. maddesi uyarınca oybirliğiyle (REDDİNE),
+2- Sanık hakkında mağdur ...’ı kasten yaralama suçundan kurulan hükme ilişkin temyizde;
+Mağdur tarafından sanığa yönelik haksız bir davranışta bulunulmadığının anlaşılması karşısında, şartları oluşmadığı halde sanık hakkında 5237 sayılı TCK.nun 29. maddesinde düzenlenen haksız tahrik hükümlerinin uygulanması suretiyle eksik cezaya hükmolunması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçların oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, eylemin meşru müdafaa olduğuna ve kararın usul ve yasaya aykırı olduğuna ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün oybirliğiyle (ONANMASINA),
+
+3- Sanık hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan hükme ilişkin temyize gelince;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, eylemin meşru müdafaa olduğuna, kararın usul ve yasaya aykırı olduğuna ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak:
+5237 sayılı TCK.nda cezaların içtimaının düzenlenmediği gözetilmeden sanığa hükmolunan hapis cezası ile adli para cezasına esas alınan birim gün sayısı toplanarak, bir gün karşılığı belirlenen miktar ile çarpılmak suretiyle yazılı şekilde ceza tayini,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükümden TCK.nun 50/1-a ve TCK.nun 52/2. maddelerinin uygulanmasına ilişkin bölümlerin çıkarılarak yerine "sanığa verilen kısa süreli hapis cezası, sanığın kişiliği, sosyal ve ekonomik durumu, yargılama sürecine yansıyan davranışları gözönüne alınarak verilen hürriyeti bağlayıcı cezanın TCK.nun 50/1-a maddesi uyarınca adli para cezasına çevrilmesine, TCK.nun 52/2. maddesi uyarınca sanığın ekonomik ve sosyal durumu gözönüne alınarak bir gün karşılığı takdiren 20 TL'den hesaplanarak 6.000 TL adli para cezası ile cezalandırılmasına, sanığın ekonomik ve sosyal durumu gözönüne alınarak hapis cezası yanında tayin olunan adli para cezasına esas alınan 25 günün, TCK.nun 52/2. maddesi uyarınca bir gün karşılığı takdiren 20 TL'den hesaplanarak 500 TL adli para cezası ile cezalandırılmasına" ibaresinin yazılması suretiyle sair yönleri usul ve yasaya uygun olan hükmün (DÜZELTİLEREK ONANMASINA), 23.05.2016 gününde oybirli- ğiyle karar verildi.
