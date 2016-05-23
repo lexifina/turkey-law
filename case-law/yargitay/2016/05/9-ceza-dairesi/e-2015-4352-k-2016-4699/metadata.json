@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "9. Ceza Dairesi",
+  "chamber_as_listed": "9. Ceza Dairesi",
+  "esas_no": "2015/4352",
+  "karar_no": "2016/4699",
+  "decision_date": "2016-05-23",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=198318500",
+  "source_id": "198318500",
+  "source_sha256": "91ccfc9f631e1a3216f8de17d37b70883aa7c201b892851c48ab5fb53f669bb5",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:198318500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
