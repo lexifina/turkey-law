@@ -1,0 +1,20 @@
+17. Ceza Dairesi 2015/14794 E. , 2016/7745 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığını ihlal etme, yaralama
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+A-Katılan sanık ... hakkında kurulan hükümlerin temyiz incelemesi neticesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların katılan sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+2-Yargılama gideri olarak hesaplanan 29,15 TL'nin katılan sanıklardan eşit olarak tahsili halinde CMK'nın 324/4. maddesine 6352 sayılı Kanun'un 100. maddesiyle eklenen değişiklik gözetilerek, terkin edilecek miktar olan 20,00 TL'nin altında kaldığının anlaşılması karşısında, hazineye yükletilmesine karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, katılan sanık ...'ın temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümlerden çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" cümlesi eklenmek suretiyle ve hüküm fıkrasından "Yargılama gideri olan 4 davetiye gideri 24,00 TL ile posta gideri 5,15 TL olmak üzere toplam 29,15 TL'nin katılan sanıklardan eşit olarak tahsili ile hazineye gelir kaydına" cümlesinin çıkarılarak yerine "Katılan sanık ... hakkında hesaplanan yargılama giderinin 6183 sayılı Kanun'un 106/1. maddesinde belirlenen 20,00 TL'den az olması nedeniyle 6352 sayılı Kanun'un 100. maddesiyle eklenen 5271 sayılı CMK'nın 324/4. maddesi gereğince Devlet Hazinesine yükletilmesine" cümlesinin eklenmesi suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA,
+B-Katılan sanık ... hakkında kurulan hükmün temyiz incelemesi neticesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun katılan sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-5237 sayılı TCK 86/1 ve 87/1.d-son maddeleri uyarınca sanığa hükmedilecek cezanın alt haddinin 3 yıldan az olamayacağının gözetilmemesi suretiyle sanık hakkında yazılı şekilde fazla ceza tayini,
+2-Kabule göre de; sanığın, katılan sanığın yaşamını tehlikeye sokan bir duruma ve vücudunda kemik kırılmasına neden olacak şekilde yaralaması nedeniyle, daha ağır netice olan yaşamını tehlikeye sokan yaralanmadan dolayı, 5237 sayılı TCK’nın 86/1, 87/1-d-son maddelerinin tatbiki ile ceza tayini gerekirken, oluşan kırık nedeniyle ayrıca 5237 sayılı TCK'nın 87/3. maddesinin tatbiki ile katılan sanık hakkında fazla ceza tayini,
+3-Mahkum olduğu uzun süreli hapis cezası ertelenen katılan sanık hakkında TCK'nın 53. maddesinin uygulanması gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, katılan sanık ... müdafiinin temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 23/05/2016 gününde oybirliğiyle karar verildi.
