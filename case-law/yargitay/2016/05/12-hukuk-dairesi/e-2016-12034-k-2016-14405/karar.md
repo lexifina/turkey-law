@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2016/12034 E. , 2016/14405 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Borçlu ... vekili tarafından, diğer fesih nedenleri ile birlikte satış ilanı tebliğ edilmediğinden bahisle 03.08.2015 tarihinde yapılan taşınmaz ihalesinin feshi istemi ile icra mahkemesine başvurulmuş, mahkemece istemin reddine karar verilmiştir.
+7201 Sayılı Tebligat Kanunu'nun 11. ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 18. maddeleri gereğince vekil ile takip edilen işlerde tebligatın vekile yapılması zorunludur.
+7201 Sayılı Tebligat Kanunu'nun TK'nun 17. maddesinde; "Belli bir yerde devamlı olarak meslek veya sanatını icra edenler, o yerde bulunmadıkları takdirde tebliğ aynı yerdeki daimi memur veya müstahdemlerinden birine, meslek veya sanatını evinde icra edenlerin memur ve müstahdemlerinden biri bulunmadığı takdirde aynı konutta oturan kişilere veya hizmetçilerinden birine yapılır" hükmünü içermektedir.
+Yine Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 26. maddesinde; "Belirli bir yerde devamlı olarak meslek veya sanatını icra edenlere, o yerde de tebligat yapılabilir. Muhatabın işyerinde bulunmaması halinde tebliğ, aynı yerde sürekli olarak çalışan memur veya müstahdemlerinden birine yapılır.
+Muhatap, meslek veya sanatını konutunda icra ediyorsa, kendisi bulunmadığı takdirde memur veya müstahdemlerinden birine yapılır. Bunlardan hiç birinin bulunmaması durumunda tebliğ, aynı konutta sürekli olarak oturan kişilere veya hizmetçilerinden birine yapılır " hükmü düzenlenmiştir.
+Somut olayda, satış ilanı tebligatının şikayetçi borçlu şirket vekiline “…. gittiğini beyan eden birlikte çalışan daimi ehil işçisi/sekreteri ....(ismi tam olarak okunamamakta) imzasına…” tebliğ edildiği bildirilmiş ancak muhatabın adreste bulunup bulunmadığı tespit ve tevsik edilmeksizin tebligatın doğrudan vekilin çalışanına yapıldığı anlaşılmakla yapılan tebligat yukarıda açıklanan yasal düzenleme ve yönetmelik hükümlerine aykırı olup, borçlu vekiline yapılan satış ilanı tebligatı usulsüzdür.
+İİK'nun 127. maddesi gereğince taşınmaz satışlarında, satış ilanının bir örneği borçluya tebliğ edilmelidir. Borçluya satış ilanının tebliğ edilmemiş olması veya usulsüz tebliğ edilmesi başlı başına ihalenin feshi sebebidir.
+O halde mahkemece şikayetin kabulü ile yukarıda açıklanan nedenle ihalenin feshine karar verilmesi gerekirken istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 23.05.2016 gününde oybirliğiyle karar verildi.
