@@ -1,0 +1,19 @@
+22. Ceza Dairesi 2015/12634 E. , 2016/8613 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet, temyiz talebinin reddi
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, kararların niteliği, cezaların türü, süresi ve suç tarihine göre dosya görüşüldü:
+7201 sayılı Tebligat Kanunu’nun 10. maddesine göre, tebligatın bilinen en son adrese yapılması gerekir. Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat bu adrese yapılır. Sanığın bilinen en son adresinin duruşmada beyan ettiği ...-... " adresi olmasına rağmen anılan yasal düzenlemeye uyulmadan tebligatın doğrudan UYAP sisteminde yurt içi ikametgah adresi olarak kayıtlı olan adresine yapılması sebebiyle geçerli olmadığı anlaşıldığından, sanığın öğrenme üzerine bulunduğu temyiz isteminin süresinde olduğu kabul edilip, temyiz isteminin reddine dair 04.06.2013 tarihli ek kararın kaldırılmasına karar verilerek yapılan incelemede;
+I-Sanık hakkında mala zarar verme suçundan kurulan hükmün temyiz incelemesinde:
+Doğrudan hükmolunan adli para cezalarının miktar ve türüne göre; 14.04.2011 tarihinde yürürlüğe giren 6217 sayılı Yasanın 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkındaki Kanuna eklenen geçici 2. maddesi gereğince doğrudan hükmolunan 3000 TL dahil adli para cezasına mahkumiyet hükümlerinin temyizi mümkün olmadığından, sanık ...'ın temyiz isteminin 1412 sayılı CMUK'un 317. maddesi uyarınca istem gibi REDDİNE,
+II-Sanık hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesinde:
+Anayasa Mahkemesi'nin hüküm tarihinden sonra, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin, 24.11.2015 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 esas, 2015/85 karar sayılı kararının infazda gözetilmesi mümkün görüldüğünden, bu husus bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre sanık ...'ın temyiz itirazları yerinde olmadığından usul ve yasaya uygun bulunan hükmün istem gibi ONANMASINA,
+III-Sanık hakkında konut dokunulmazlığını bozma suçundan kurulan hükmün temyiz incelemesinde :
+Diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-Hükmün açıklanmasının geri bırakılmasına karar verilmesinin objektif koşullarından birisi de suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tamamen giderilmesi olduğu ancak herhangi bir zararın doğmadığı veya zarar doğurmaya elverişli bulunmayan suçlar yönünden bu koşulun aranmayacağı, somut olayda konut dokunulmazlığını ihlal suçunun zarar doğurmaya elverişli suçlardan olmadığı, suç tarihinde sabıkasız olan sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işleyip işlemeyeceği hususundaki kanaat ile hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendirilmesi gerekirken “katılanın uğradığı zararın giderilmediği” biçimindeki yetersiz gerekçe ile sanık hakkında konut dokunulmazlığını ihlal suçlarından hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2- Kabule göre de;
+Anayasa Mahkemesi'nin karar tarihinden sonra 24.11.2015 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 Esas, 2015/85 Karar sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin kararının gözetilmesinde zorunluluk bulunması;
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı isteme aykırı olarak BOZULMASINA, 23.05.2016 tarihinde oybirliğiyle karar verildi.
