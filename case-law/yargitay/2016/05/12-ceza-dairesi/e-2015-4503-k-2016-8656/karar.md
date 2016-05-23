@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/4503 E. , 2016/8656 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklardan ... hakkında verilen hükmün açıklanmasının geri bırakılmasına dair karara yönelik katılan vekili tarafından yapılan itirazın ... Ağır Ceza Mahkemesi'nin 17/06/2014 tarih, 2014/1290 değişik iş sayılı kararı ile incelendiği anlaşıldığından, bu konuda herhangi bir değerlendirme yapılmamıştır.
+Suç tarihinde, ... Emniyet Müdürlüğü görevlileri tarafından yürütülen kolluk faaliyetleri sırasında, ... isimli şahsın, izinsiz kazılar sonucunda ele geçirdiği kültür varlıklarını satmaya çalıştığı ve bu varlıkların bir kısmını sanık ...'un evinde sakladığı yönünde istihbari bilgiler ele geçirilmesi üzerine, ... Sulh Ceza Mahkemesi'nin 27/03/2013 tarih, 2013/166 değişik iş sayılı kararına istinaden sanık ...'un evinde yapılan aramada, kültür varlığı olabileceği değerlendirilen 3 adet obje, ...'in evinde yapılan aramada ise 2 adet obje ele geçirildiği, bu parçalar üzerinde tarafsız arkeolog bilirkişi tarafından yapılan inceleme sonucunda düzenlenen dosya kapsamında mevcut 04/11/2013 tarihli raporda, sanık ...'in evinde bulunan bir adet sikke dışındaki objelerin 2863 sayılı Kanun kapsamında kalmadığının belirtildiği, sanık ...'un evinde bulunan objelerin 2863 sayılı Kanun kapsamında kalmadığı, ayrıca dosya kapsamında mevcut savunması dikkate alındığında, atılı suçu işlediğine dair mahkumiyeti için yeterli delil bulunmadığı, anlaşılmakla;
+Yapılan yargılama sonunda yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, sanığın mahkumiyetine karar verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, beraata ilişkin hükmün isteme uygun olarak ONANMASINA, 23/05/2016 tarihinde oybirliğiyle karar verildi.
