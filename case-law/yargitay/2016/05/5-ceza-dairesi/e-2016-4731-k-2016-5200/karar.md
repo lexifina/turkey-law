@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4731 E. , 2016/5200 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ...'ın yapılan yargılanması sırasında; İnegöl Ağır Ceza Mahkemesiyle İnegöl 1. Asliye Ceza arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; görev uyuşmazlığından söz edebilmek için iki ayrı mahkemece verilmiş karşılıklı görevsizlik kararları olması gerekirken, sadece İnegöl 1. Asliye Ceza Mahkemesinin kararıyla İnegöl Ağır Ceza Mahkemesinin görevli olduğunun belirtildiği, bu itibarla ortada çözümü gereken bir uyuşmazlık olmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/05/2016 tarihinde oybirliğiyle karar verildi.
