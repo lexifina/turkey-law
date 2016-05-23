@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2015/7774 E. , 2016/6765 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı-karşı davalı ... vekili Avukat ... tarafından, davalı-karşı davacı ... aleyhine 18/11/2011 gününde, davalı-karşı davacı ... vekili Avukat ... tarafından, davacı-karşı davalı ... aleyhine 26/12/2011 gününde verilen dilekçeler ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl ve karşı davanın reddine dair verilen 29/01/2015 günlü kararın Yargıtay’ca duruşmalı olarak incelenmesi davacı-karşı davalı vekili, duruşmasız olarak incelenmesi de davalı-karşı davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne, tebligat gideri verilmediğinden duruşma isteminin reddine karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 29,20 TL'sinin davacı-karşı davalıya, 29,20 TL'sinin de davalı-karşı davacıya yükletilmesine, peşin alınan harçların bundan mahsubuna 23/05/2016 gününde oybirliğiyle karar verildi.
