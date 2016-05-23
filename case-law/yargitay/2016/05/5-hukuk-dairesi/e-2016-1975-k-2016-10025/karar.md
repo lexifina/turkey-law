@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2016/1975 E. , 2016/10025 K.
+
+"İçtihat Metni"MAHKEMESİ : Halfeti Asliye Hukuk Mahkemesi
+TARİHİ : 05/12/2014
+NUMARASI : 2014/567-2014/869
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili için açılan ilk davada saklı tutulan bölümün tahsili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 19/10/2015 gün ve 2015/6285 Esas - 2015/17568 Karar sayılı ilama karşı davacılar vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+
+-K A R A R-
+
+Dosyada bulunan kanıt ve belgelere, Yargıtay kararında yazılı gerekçelere göre karar düzeltme isteği HUMK'nun 440. maddesinde yazılı nedenlerden hiçbirisine uymadığından REDDİNE, peşin alındığından harç alınmasına yer olmadığına, H.U.M.K’nun 442. maddesi göz önünde bulundurularak takdiren 261,00-TL. para cezasının karar düzeltme isteyenden alınarak Maliye Hazinesine gelir kaydedilmesine, 23/05/2016 gününde oybirliğiyle karar verildi.
