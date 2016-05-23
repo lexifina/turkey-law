@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/19987 E. , 2016/5608 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1993 yılında kesinleşen tesis kadastrosu çalışmaları sonucu ... Köyü çalışma alanında bulunan 105 ada 21 ve 81 parsel sayılı 5100 ve 14800 metrekare yüzölçümündeki taşınmazlar kadastro tutanaklarının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ...'ın kullanımında oldukları şerhi yazılarak tarla vasfıyla Hazine adına tespit ve tescil edilmiştir. 2011 yılında 3402 sayılı Yasa'ya 5831 sayılı Yasa'nın 8. maddesi ile eklenen Ek-4. madde kapsamında yapılan kullanıcı güncelleme çalışması sonucunda çekişmeli taşınmazların kullanımsız olduğu belirlenmiştir. Davacı ..., çekişmeli taşınmazların kendi fiili kullanımında olduğu iddiasıyla dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 105 ada 21 ve 81 parsel sayılı taşınmazların davacı Hüseyin oğlu ... tarafından fiilen kullanıldığının tespitine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve temyiz edenin sıfatına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 23.05.2016 gününde oybirliği ile karar verildi.
