@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2015/10951 E. , 2016/5532 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada .... Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 26/11/2014 tarih ve 2014/302-2014/379 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin 01.08.2013 tarihinde gerçekleştirdiği 9/1-15. sınıftaki ürünleri içeren "..." ibareli ... sayılı marka tescil başvurusunun 9/4, 10 ve 11. sınıf ürünler haricindeki ürünler için Markalar Dairesi tarafından dava dışı firmaya ait "..." ibareli, 9. sınıftaki ürünleri içeren 25.09.2007/51681 sayılı marka mesnet alınarak 556 sayılı KHK'nın 7/b maddesi uyarınca reddedildiğini, ret kararının kaldırılması amacıyla itirazda bulunduklarını, ancak itirazın YİDK'in 2014/M-9766 sayılı kararıyla reddedildiğini, kararın haksız ve hukuka aykırı olduğunu, zira başvuru konusu işaretle redde mesnet alınan marka arasında ayırt edilemeyecek derecede benzerlik bulunmadığını, kaldı ki redde mesnet ... sayılı markanın kullanmadığını, bu sebeple hükümsüzlüğü istemiyle dava açtıklarını ileri sürerek, YİDK kararının iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre; davaya konu başvuru ile ile redde mesnet marka arasında 556 sayılı KHK'nın 7/1-b maddesi anlamında ayırt edilemeyecek kadar benzerlik bulunduğu gerekçesiyle, davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından temyiz edilmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 01,50 TL temyiz ilam harcının temyiz edenden alınmasına, 23.05.2016 tarihinde oybirliğiyle karar verildi.
