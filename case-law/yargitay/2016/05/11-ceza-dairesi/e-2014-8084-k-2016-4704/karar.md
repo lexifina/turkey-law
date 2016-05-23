@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2014/8084 E. , 2016/4704 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+Sanığın yetkilisi olduğu ..... şirketinin 2005 ve 2006 takvim yıllarında kullandığı ve sahte olduğu iddia olunan faturaları düzenleyen şirket yetkilileri hakkında vergi tekniği raporları tanzim edilip edilmediği, tanzim edilmiş ise raporların aslı veya onaylı örnekleri getirtilerek, sahte fatura düzenlemek suçundan dava açılıp açılmadığı, açılmışsa akıbetleri araştırılıp bu dava ile birleştirilememesi halinde, dava dosyaları celp edilip incelenerek özetleri duruşma tutanağına geçirilip, bu davayı ilgilendiren ve sahteliği belirleyen delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, faturaların gerçek alım satım karşılığı olup olmadığının tespiti bakımından, mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile, faturaları düzenleyen mükelleflerin yeterli üretimi, mal girişi ya da stoku olup olmadığı da araştırılarak toplanan tüm deliller değerlendirilip sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik inceleme sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 23.05.2016 gününde oybirliğiyle karar verildi.
