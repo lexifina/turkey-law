@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2015/7770 E. , 2016/8654 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Sanıklar hakkında beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatlerine ilişkin hüküm, katılan vekili ve sanıklar müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1-Sanıklar müdafinin sanık ... hakkındaki hükme yönelik temyiz isteminin incelemesinde;
+Sanık ... 'in yüzüne karşı 14/05/2014 tarihinde tefhim olunan kararın 1412 sayılı CMUK 310. maddesi gereğince 21/05/2014 tarihine kadar temyiz edilmesi gerekirken, 12/06/2014 tarihinde temyiz edildiği, hüküm tarihi itibariyle temyiz isteminin süresinde olmaması nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’nın 317. maddesi uyarınca sanık ... müdafinin temyiz isteminin REDDİNE,
+2-Katılan vekili ve sanık ... müdafinin temyiz itirazlarının incelenmesine gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, katılan vekili ve sanık ... müdafinin sair temyiz itirazlarının reddine, ancak;
+Suç tarihinde, saat 20:30 sıralarında, ... İlçesi, ... Köyü’nde bulunan sanık ...’e ait ahırda izinsiz kazı yapıldığı ihbarı üzerine, ... İlçe Jandarma Komutanlığı görevlilerince olay mahalline gelindiği, Cumhuriyet Başsavcılığı tarafından gecikmesinde sakınca bulunan hal nedeniyle verilen izne istinaden, yapılan arama neticesinde, ahırın samanlık bölümünde, 10 m. derinliğinde 1 m. çapında çukur kazılmış olduğu, çevresinde ise, kazıda kullanılan araç gereçlerin bulunduğunun tespit edildiği, sanıkların dosya kapsamında mevcut ifadeleri incelendiğinde, dava konusu yerde kazı yapmadıklarını beyan ettikleri görülmesine karşın, ...'da ikamet eden sanık ...'in olay günü diğer sanık ...'in yanına gelip, aracını kazı yapılan ve sanık ...'e ait samanlığın önüne bırakmış olması, aracın samanlığın önünde olduğunu gören tanık ...'ın, şüphelenerek dava konusu yerde bir kısım şahıslar tarafından kaçak kazı yapıldığını köy muhtarı olan ...'a bildirmesi üzerine olay yerine gelen ...'ın kazı yapıldığını görmesi ile durumu ... İlçe Jandarma Komutanlığı'na ihbar etmesi hususları dikkate alındığında, sanıkların atılı suçu işlediklerinin tüm dosya kapsamı itibariyle sabit olduğu gözetilmeksizin, delilerin takdirinde yanılgıya düşülerek, beraatlerine dair, yazılı şekilde hüküm tesis edilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 23/05/2016 tarihinde oybirliğiyle karar verildi.
