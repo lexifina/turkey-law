@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2015/3044 E. , 2016/4711 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+Sanığın yetkilisi olduğu işyerinin; 11.08.2011 tarihinde..... Büyükşehir Belediye Başkanlığı Zabıta Daire Başkanlığı Ruhsat ve Denetim Şube Müdürlüğünün 22/10/2009 tarihli ve 8980 sayılı çalışma ruhsatı almadan faaliyet gösteren işyerlerinin men edilmelerine dair kararı uyarınca üretim bölümü ana şartelinden mühürlenmesi, 19.09.2011 tarihinde yapılan kontrollerde mührün bozularak faaliyete devam edildiğinin tespiti üzerine suç duyurusunda bulunulması; işyerinin ... Atık Su Havzasında kalmakta olup arıtma tesisi çıkışından alınan ikinci ardışık numune analiz sonuçlarının İSKİ deşarj limitleri üzerinde çıkması nedeni ile faaliyetten menine ilişkin kararın, yükümlülüklerin yerine getirildiğinin tespit edilmesi nedeni ile hükme esas alınan 23.08.2011 tarihli yazı ile kaldırılması karşısında; suça konu mühürleme işleminin işyeri açma ve çalıştırma ruhsatı bulunmadan faaliyette bulunulmasına ilişkin olduğu gözetilerek sanığın mühürleme işleminden sonra işyeri açma ve çalıştırma ruhsatı başvurusunun bulunup bulunmadığı, ruhsat işlemlerine devam ederken faaliyette devam edilebileceğine ilişkin olarak karar alınıp alınmadığı araştırılıp sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik inceleme ve araştırma ile karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 23.05.2016 gününde oybirliğiyle karar verildi.
