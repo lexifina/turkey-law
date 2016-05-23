@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2014/12341 E. , 2016/4723 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- Vergi incelemesine esas olmak üzere istenmesine rağmen 2005 takvim yılına ilişkin defter ve belgelerini merciine teslim etmediğinden bahisle eylemine uyan 213 sayılı Vergi Usul Kanununun 359/a-2. maddesi uyarınca cezalandırılması istemiyle kamu davası açılan sanık hakkında düzenlenen vergi inceleme raporlarında somut bir zarara yer verilmediği, ancak defter ve belgelerin incelemeye ibraz edilmemesinden dolayı, geçmiş dönemlere ilişkin gelir vergisi ile katma değer vergisi beyanları yeniden hesaplanmak suretiyle, bu vergiler tarh edilerek bunlara bağlı bir kısım cezalara hükmedildiği, bir başka ifade ile tarh edilen bu vergi ve cezaların eylemden doğan zarar niteliğinde bulunmadıkları anlaşılmaktadır. Şu halde sanığın vaki eylemi nedeniyle CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesinin uygulanmasına engel oluşturabilecek somut bir zararın meydana geldiğinin kanıtlanamadığı gözetilmeden, “zarar giderilmediğinden” bahisle yazılı şekilde hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi, yasaya aykırı,
+2- Kabule göre de; uzun süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK'nun 53. maddesinin 1 ve 3. fıkralarında yazılı hak yoksunluğunun uygulanmasına karar verilmemesi gerektiğinin gözetilmemesinin, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 23.05.2016 gününde oybirliğiyle karar verildi.
