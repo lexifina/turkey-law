@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2016/5558 E. , 2016/8526 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanun gereğince tazminat
+Hüküm : Davanın kısmen kabulü ile 5.810,18 TL maddi, 17.000 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Davacının tutuklandığı tarih itibariyle uygulanması gereken 466 sayılı Kanun’un 3. maddesinde ‘’Maddede yazılı yetkili mahkeme, zarar istemine dair dilekçe üzerine, üyelerinden birisini işin incelenmesiyle görevlendirir. Görevlendirilen üye, ilk önce, istemin kanuni süre içerisinde yapılmış olup olmadığını inceler. İstem süresi içinde yapılmışsa, görevli üye, hüküm ve karar dosyasını aldırtmak, her türlü incelemeleri yapmak ve gerekiyorsa, tazminat isteminde bulunan kimseyi de dinlemek suretiyle delilleri topladıktan sonra, yazılı düşüncesini bildirmesi için evrakı Cumhuriyet Savcılığına gönderir. Mahkeme, Cumhuriyet Savcısının yazılı görüşü üzerine, duruşma yapmaksızın kararını verir. Bu karar aleyhine tebliğ tarihinden başlayarak bir hafta içinde temyiz yoluna başvurulabilir.’’ Şeklindeki hükmüne göre, Cumhuriyet Savcısının yazılı görüşü alınarak hüküm kurulmasının olanaklı olduğu ve aynı konu ve tutuklama nedenine dayalı açılmış tazminat davası bulunduğunun davalı hazine vekili tarafından ileri sürülmemiş olması ve dosya kapsamında bu yönde yapılmış bir tespitin bulunmaması nedeniyle tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Bozma ilamına uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 23.05.2016 tarihinde oybirliğiyle karar verildi.
