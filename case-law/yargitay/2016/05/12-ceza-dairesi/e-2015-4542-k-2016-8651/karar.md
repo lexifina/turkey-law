@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2015/4542 E. , 2016/8651 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanun'un 67/1; 5237 sayılı TCK'nın 62, 50/1-a, 52/4. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre sanığın, sair temyiz itirazlarının reddine, ancak;
+Dava konusu varlıklar üzerinde üniversitelerin arkeoloji ve sanat tarihi kürsülerine mensup öğretim üyelerinden oluşan bilirkişi kuruluna inceleme yaptırılarak, hali hazır durumları itibariyle bilim, kültür, din veya güzel sanatlarla ilgileri, tasnif ve tescile tabi, bildirim zorunluluğu olan, yani 2863 sayılı Kanun kapsamında korunması gerekli taşınır kültür varlıkları olup olmadığı tespit edilip, bu vasıfta olduklarının anlaşılması halinde, sanığın dosya kapsamında mevcut savunmasında, dava konusu varlıkların babasından kendisine kaldığını ve hatıra olsun diye evinde bulundurduğuna ilişkin beyanları karşısında, eyleminin 2863 sayılı Kanunun 70. maddesine temas eden izinsiz olarak kültür varlığı bulundurma suçunu oluşturacağı gözetilmeksizin, dosyanın tarafı konumundaki ... görevlilerinin soruşturma safhasında düzenledikleri rapor esas alınmak suretiyle, sanığın bildirim yükümlülüğünü ihlal suçundan mahkumiyetine ilişkin yazılı şekilde hüküm tesisi,
+Kabul ve uygulamaya göre de;
+1-2863 sayılı Kanun'un 75. maddesinde, kanun kapsamında kalan suçlar nedeniyle el konulan taşınır kültür ve tabiat varlıklarının tasnif ve tescili yapılmak üzere müzeye teslim edileceği öngörülmüş olmasına, mahkemelerin belirtilen hususu karar altına almamaları halinde idarenin dava konusu eşyaların mülkiyeti ve yapılacak işlemler konusunda karşılaşacağı tereddüte rağmen ele geçen ve 2863 sayılı Kanun kapsamında korunması gerekli taşınır kültür varlığı niteliğine haiz eserlerin Müze Müdürlüğüne teslimi konusunda bir karar verilmemesi
+2-Sanık hakkında tayin edilen adli para cezasının bir gün karşılığının belirlenmesi sırasında uygulanan kanun maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı davranılması,
+3-Kültür ve Turizm Bakanlığı adına katılma talebinde bulunduğu ve bu talebe istinaden katılma kararı verildiği halde, gerekçeli karar başlığında ...'nün katılan olarak gösterilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, sanığın ceza miktarı itibariyle kazanılmış hakkı saklı tutularak, isteme uygun olarak BOZULMASINA, 23/05/2016 tarihinde oybirliğiyle karar verildi.
