@@ -1,0 +1,7 @@
+16. Ceza Dairesi 2015/7103 E. , 2016/3256 K.
+
+"İçtihat Metni"
+Hakeret suçundan sanık ...'ün, 5237 sayılı Türk Ceza Kanununun 125/1, 125/4, 62 ve 52/2. maddeleri uyarınca üç kez 1.740,00 Türk lirası adli para cezası ile cezalandırılmasına dair ...Asliye Ceza Mahkemesinin 06.04.2015 tarihli ve 2014/305 esas, 2015/298 sayılı kararını kapsayan dosya incelendi.
+Sanığın hakaret suçunu her üç mağdura karşı tek bir fiiil ile işlemiş olması karşısında, sanık hakkında 5237 sayılı Kanunun 43/2. maddesi uyarınca 43/1. maddesinin uygulanması gerekirken, mağdur sayısınca ayrı ayrı mahkumiyet hükmü kurularak sonuçta fazla ceza tayin olunmasında, isabet görülmediğinden 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu ... Genel Müdürlüğü 25.08.2015 gün ve 94660652-105-52-7685-2015-E. 17341/55720 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 29.09.2015 tarih ve 2016/73199 sayılı tebliğnamesi ile bozma talep edilmiş olmakla dosya incelenerek gereği düşünüldü:
+KARAR:
+Mahekeme kararındaki nitelendirmeye, nitelemedeki ağırlığa kanun yararına temyizin kapsamına, 2797 sayılı Yargıtay Kanununa 6572 sayılı Kanunun 27. maddesi ile eklenen geçici 14. maddesi hükmüne, 22.01.2015 tarih ve 29244 sayılı Resmi Gazete'de yayımlanan Yargıtay Birinci Başkanlık Kurulunun 19.01.2015 tarih ve 2015/8 sayılı kararındaki iş bölümüne göre, işin incelenmesi Yüksek 4. Ceza Dairesine ait olmakla, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE, 23.05.2016 tarihinde oybirliğiyle karar verildi.
