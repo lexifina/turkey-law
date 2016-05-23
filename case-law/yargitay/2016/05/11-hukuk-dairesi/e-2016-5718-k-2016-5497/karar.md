@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2016/5718 E. , 2016/5497 K.
+
+"İçtihat Metni"MAHKEMESİ : ... .. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 15/04/2015
+NUMARASI : 2015/589-2015/606 D. İŞ
+
+... .. Asliye Ticaret Mahkemesi’nce verilen 15/04/2015 tarih ve 2015/589-2015/606 D. İş sayılı kararın Yargıtayca incelenmesi alacaklı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+İhtiyati haciz talep eden vekili; müvekkili bankanın keşidecisi karşı taraf olan 27/02/2015 keşide tarihli çekten dolayı 198.400,00 TL alacaklı olduğunu, karşı taraf borçlunun mal kaçırma hazırlığı içinde olduğunu, ihtiyati haciz talebine konu çekin süresinde ibraz edilmediğini, ancak ihtiyati haciz kararı verilebileceğini, ileri sürerek karşı taraf borçlunun borca yeter miktarda taşınır ve taşınmazları ile üçüncü şahıslardaki hak ve alacaklarının ihtiyaten haczine karar verilmesini talep etmiştir.
+Mahkemece, tüm dosya kapsamına göre; ihtiyati hacze konu çekin bankaya ibraz süresinin geçmiş olduğu ve bu nedenle kambiyo vasfını yitirdiği, çekin bu haliyle yazılı delil başlangıcı özelliğine sahip olduğu, yazılı delil başlangıcı olan evrak ile ihtiyati haciz kararı verilemeyeceği, alacağın bulunup bulunmadığının ancak yargılama sonucu belli olacağı gerekçesiyle ihtiyati haciz talebinin reddine karar verilmiştir.
+Kararı, ihtiyati haciz talep eden vekili temyiz etmiştir.
+Talep, çeke dayalı ihtiyati haciz istemine ilişkin olup, mahkemece yazılı şekilde ihtiyati haciz talebinin reddine karar verilmiştir. Ancak, İİK.’nun 257/1. maddesi gereğince, vadesi gelmiş para borcunun alacaklısı ihtiyati haciz talep edebilir. Alacaklının alacağının bulunduğuna dair mahkemeye kanaat verecek kadar delil göstermesi yeterli olup, alacağın tam olarak ispatı gerekmediğinden, yaklaşık ispat yeterlidir. Bu durumda, mahkemece, İİK’nun 257. maddesinde gösterilen şartlar çerçevesinde talebin ele alınıp değerlendirilmesi gerekirken, çekin bankaya ibraz süresinin geçirildiği gerekçesiyle ihtiyati haciz talebinin reddine karar verilmesi doğru görülmemiş, hükmün ihtiyati haciz talep eden yararına bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle ihtiyati haciz talep eden vekilinin temyiz itirazının kabulü ile kararın ihtiyati haciz talep eden yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 23/05/2016 tarihinde oybirliğiyle karar verildi.
