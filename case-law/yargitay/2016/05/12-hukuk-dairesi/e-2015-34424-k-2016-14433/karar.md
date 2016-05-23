@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2015/34424 E. , 2016/14433 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değilse de;
+Alacaklı tarafından borçlu aleyhine 03.02.2014 tarihli komisyon sözleşmesine dayalı olarak genel haciz yolu ile ilamsız takip başlatıldığı, borçlunun süresi içerisinde icra dairesine müracaat ederek borca itiraz etmesi üzerine takibin durduğu, alacaklının ititirazınaın kaldırılması talebi ile icra mahkemesine başvurduğu, mahkemece talebin kabulü ile itirazın kaldırılmasına karar verildiği görülmektedir.
+İİK.'nun 68/1. maddesi gereğince; talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tastik edilen "borç ikrarını" içeren bir senede yahut resmi dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenit ise, alacaklı itirazın kaldırılmasını isteyebilir.
+Somut olayda, takip dayanağı yapılan komisyon sözleşmesinde, satışın gerçekleşmemesi halinde yatırılan emlak vergisinin iade edilerek ödenmesi kararlaştırılmış olup, kayıtsız şartsız borç ikrarını içermediği gibi, borçlu tarafından icra dairesine verilen itiraz dilekçesinde de borç kabul edilmediğinden, sözleşme şartlarının yerine getirilip getirilmediği ve dolayısıyla alacağın varlığı ile tahsil edilip edilmeyeceği yargılamayı gerektirmektedir.
+O halde mahkemece, alacaklının takibinin İİK'nun 68/1. maddesinde belirtilen belgelerden birisine dayanmaması sebebiyle itirazın kaldırılması isteminin reddine karar verilmesi gerekirken, yazılı gerekçeyle istemin kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 23.05.2016 gününde oybirliğiyle karar verildi.
