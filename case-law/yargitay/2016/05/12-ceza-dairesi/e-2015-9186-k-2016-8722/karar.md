@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/9186 E. , 2016/8722 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesine göre açıklanan; TCK'nın 179/3-2, 62/1, 53/1. maddeleri gereğince mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Denetim süresi içerisinde kasten yeni bir suç işleyen sanık hakkında, trafik güvenliğini tehlikeye sokma suçundan verilen 23/09/2010 tarihli ve 2010/697 esas, 2010/803 karar sayılı hükmün açıklanmasının geri bırakılması kararına konu hüküm CMK'nın 231/11. maddesi uyarınca açıklanmakla, hüküm incelendi:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+19/06/2010 tarih saat 20:15 sıralarında sanığın sevk ve idaresindeki aracı park etmek için geriye doğru manevra yaptığı sırada, mağdur ...'ın ayağının üzerinden geçerek, mağdurun basit tıbbi müdahale ile giderilebilir şekilde yaralanmasına sebep olduğu olayda; kazadan 45 dakika sonra, saat 20:59' da alınan adli raporda sanığın 77 promil alkollü olduğunun tespit edildiği, Adli Tıp Kurumu 5. İhtisas Kurulu raporlarında istikrarlı bir şekilde vurgulandığı üzere; alkollü bir şekilde trafikte seyreden bir sürücünün alkol konsantrasyonu hangi seviyede olursa olsun bireysel farklılıklar göstermekle birlikte trafik güvenliği açısından değişen derecelerde risk oluşturabileceği, 100 promilden yüksek olarak saptanan alkol düzeyinin güvenli sürüş yeteneğini kaybettireceğinin bilimsel olarak kabulü gerektiği, olay saati itibarıyla sanıkta tespit edilen alkol miktarının 100 promilden düşük olduğu, sanığın almış olduğu alkolün etkisiyle güvenli sürüş yeteneğini kaybettiğine dair dosya kapsamında da bir delil bulunmadığı anlaşılmakla, atılı suçtan sanığın beraatine karar verilmesi gerekirken, yasal olmayan gerekçelerle sanık hakkında mahkûmiyet hükmü kurulması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 24/05/2016 tarihinde oybirliğiyle karar verildi.
