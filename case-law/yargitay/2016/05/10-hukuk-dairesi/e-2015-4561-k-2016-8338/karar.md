@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/4561 E. , 2016/8338 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına Av. ... 2-... adına Av. ... arasındaki dava hakkında İş Mahkemesinden verilen 11.11.2014 günlü ve 2013/325-2014/493 sayılı hükmün, davacı ve davalılardan ... Avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+... vekili olarak cevap dilekçesi sunan ve bu davalı adına gerekçeli kararı tebellüğ eden Av. ...'ın, anılan davalı tarafından verilmiş usulüne uygun vekâletname veya yetki belgesi aslı veya onaylı örneğinin dosya içerisinde bulunmadığı anlaşıldığından; mahkemece öncelikle anılan avukattan kesin süre içeren muhtıra ile vekaletname ibrazı istenmeli, vekaletname ibrazı halinde dosyanın aynen, ibraz edilmemesi hâlinde ise, gıyabi hükmün anılan davalı asile yöntemince tebliğ edilerek, temyiz süresinin geçirilmesi ile gerektiğinde Hukuk Usûlü Muhakemeleri Kanunu'nun 432. maddesindeki prosedürün işletilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 24.05.2016 gününde oybirliğiyle karar verildi.
