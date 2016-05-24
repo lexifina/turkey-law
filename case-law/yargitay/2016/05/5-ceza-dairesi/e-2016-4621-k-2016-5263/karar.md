@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/4621 E. , 2016/5263 K.
+
+"İçtihat Metni"
+
+Yağma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Bingöl 2. Ağır Ceza Mahkemesiyle Elazığ 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bingöl 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elazığ 2. Ağır Ceza Mahkemesinin 15/01/2016 gün ve 2016/23 E. 2016/16 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, sanıklara yüklenen suçun ağır cezalık işten olduğu, 5271 sayılı CMK'nın 102. maddesinde öngörülen tutuklama sürelerindeki sınırların aşılmadığı, sürdürülen tutuklama tedbirinin orantılı olduğu, tutuklama koşullarında bir değişiklik bulunmadığı ve bu aşamada bir mağduriyet ile hak ihlalinin söz konusu olmadığı anlaşılmakla, tahliye isteminin REDDİNE, karardan bir suretin istemde bulunana tebliğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/05/2016 tarihinde oybirliğiyle karar verildi.
