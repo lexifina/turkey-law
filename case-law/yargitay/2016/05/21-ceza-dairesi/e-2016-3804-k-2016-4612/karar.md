@@ -1,0 +1,11 @@
+21. Ceza Dairesi 2016/3804 E. , 2016/4612 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı Vergi Usul Kanununa Muhalefet
+HÜKÜM : Sanık ... hakkında beraat, sanık ... hakkında mahkumiyet
+
+I. Sanık ... hakkında verilen hükme yönelik incelemede;
+Elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin, yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II. Sanık ... hakkında verilen hükme yönelik incelemede;
+Sanık hakkında, 2005 takvim yılında... vergi Dairesi mükellefi.. tarafından sahte olarak düzenlenen faturaları yasal defterlerine kaydedip, KDV beyannamesinde indirim konusu yaptığı iddiasıyla “sahte fatura kullanma” suçunu işlediği iddiasıyla açılan kamu davasında; sahte fatura düzenlediği iddia olunan mükellef hakkında.... Asliye Ceza Mahkemesi'nin 2007/882 Esas sayılı dosyasında görülen kamu davasının bulunduğunun anlaşılması karşısında, dava dosyasının getirtilip incelenmesi, özetinin duruşma tutanağına yansıtılması, bu dava ile birleştirilememesi halinde davayı ilgilendiren ve sahteliği belirleyen delillerin dava dosyasına intikal ettirilmesi, faturaların gerçek alım satım karşılığı olup olmadığının tespiti bakımından, mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile, faturaları düzenleyen mükellefin yeterli üretimi, mal girişi ya da stoğu olup olmadığı dikkate alınarak, faturaları düzenleyen ile kullanan mükellefin ticari defter ve belgeleri üzerinde karşılaştırmalı bilirkişi incelemesi yaptırılması ve sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık müdafiinin ve katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 24.05.2016 gününde oybirliğiyle karar verildi.
