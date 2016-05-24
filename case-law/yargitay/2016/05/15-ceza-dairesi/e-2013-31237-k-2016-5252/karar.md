@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2013/31237 E. , 2016/5252 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Beraat
+
+Sanık hakkında nitelikli dolandırıcılık ve resmi belgenin düzenlenmesinde yalan beyan suçlarından verilen beraat hükümleri katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın sahibi olduğu kırtasiye malzemesi alım satım iş yerinde, gerçekte iş yerinde çalışmayan kişileri gerçeğe aykırı olarak sigorta bildirimlerini düzenleyerek kuruma giriş yaptığı, bu şekilde katılan ... toplam 17.080,85 TL zarara uğrattığı ve üzerine atılı suçları işlediğinin iddia edildiği olayda, sanığın, "hasta olduğu dönemde, Hacı Savaş ve ... isimli şahısların noterde bazı belgeler imzalatmak suretiyle adına işyeri açtıklarını ve bazı şahısları çalışıyormuş gibi gösterdiklerini, çalışıyormuş gibi gösterilen şahısların kendisini tanımadıklarını" savunmasında ileri sürmesi karşısında, ... ve... isimli şahıslar temin edilip beyanlarına başvurulup, gerektiği taktirde haklarında kamu davası açılıp davalar birleştirilip, sanık adına kurulan şirkete ait defter ve belgeler üzerinde inceleme yapılarak kuruluşa ilişkin işlemlerin kim tarafından yapıldığı belirlendikten, sigortalılık işlemlerine ait e-bildirimlerin yapıldığı bilgisayarların kime ait olduğu belirlenip, sigortalılık işlemleri yapılan şahısların tanık sıfatıyla beyanlarına başvurulup sonucuna göre sanığın hukuki durumunun tayini gerekirken soyut savunmasına itibar edilip yazılı şekilde beraat kararı verilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün BOZULMASINA, 24.05.2016 tarihinde oybirliğiyle karar verildi.
