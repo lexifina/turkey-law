@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2016/1406 E. , 2016/8397 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, tedavide kullanılan ilaç salınımlı stent bedelinin tahsili istemine ilişkindir.
+Mahkemece, bozma ilâmına uyulduktan sonra yapılan yargılama sonucu davanın kısmen kabulüne karar verilmiştir.
+Hükmü, tarafların avukatlarının temyiz etmeleri üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-)Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin taktirinde bir isabetsizlik bulunmamasına göre, davacı avukatının tüm, davalı avukatının sair temyiz itirazlarının reddi gerekir.
+2-)Dairemizin uyulan bozma kararında; tedavide kullanılan tıbbi cihaz bedelinin belirlenecek rayiç fiyatı esas alınarak karar verilmesi gerektiği belirtilmiştir. Dosyadaki belgelerden, ilaç salınımlı stent için bir adedi KDV hariç 1.018,00 TL bedelin rayice uygun olduğu, faturadaki % 8 KDV oranı eklendiğinde 1.099,44 TL esas alınarak, 2 adet stent bedeli olan 2.198,88 TL’den Kurum'un ödediği 490,50 TL düşüldükten sonra bakiye 1708,38 TL'nin tahsiline karar verilmesi yerine, daha yüksek olan bedelin tahsiline karar verilmiş olması;
+3-)HMK'nın 326. maddesi gereğince karar ve ilam harcının sorumlusu, davada haksız çıkan taraf olup; kısmen kabul kararı verilmesi hâlinde, harcın bölünmezliği ilkesi uyarınca kısmen reddedilen miktar için davacıya harç yüklenmesine imkan bulunmadığı gözetilmeksizin bu konuda yazılı şekilde karar verilmiş olması;
+Usûl ve yasaya aykırı olup, bozma nedenleridir.
+Ne var ki; bu aykırılıkların giderilmesi, yeniden yargılama yapılmasını gerektirmediğinden, hüküm bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesindeki atıf gözetilerek, Hukuk Usûlü Muhakemeleri Kanunu'nun 438. maddesi gereğince düzeltilerek onanmalıdır.
+
+S O N U Ç : Hükmün "1" numaralı bendindeki "Davacıya kurum tarafından ödenmesi gereken 2 adet ilaçlı stent bedeli olan 6.490,00 TL'den, kurumca ödenen 490,50 TL düşültükten sonra kalan 5.999,50" ibaresi silinerek yerine "ilaçlı stent bedeli 1.708,38 TL'nin dava tarihinden itibaren işleyen yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine" ibaresinin yazılmasına; "2" numaralı bendindeki "Peşin harcın mahsubu ile bakiye 26,60 TL harcın davacıdan tahsiline" ibaresi silinerek yerine "Ödediği harcın isteği halinde davacıya iadesine" ibaresi yazılmasına; "6" numaralı bendindeki "Davacı tarafça yapılan ve önceki kararda hesaplanan 564,00 TL yargılama gideri ile, mahkememizde yapılan 36,00 TL müzekkere ve tebligat gideri ile 500,00 TL bilirkişi ücreti olmak üzere toplam 1.100,00 TL yargılama giderinin davanın red ve kabul oranları dikkate alınarak 3/4'ünün davalıdan alınıp davacıya verilmesine, 1/4'ünün davacı üzerinde bırakılmasına" ibaresi silinerek yerine "Takdiren 230,00 TL yargılama giderinin davalıdan alınarak davacıya verilmesine" ibaresi yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davacıdan alınmasına, 24.05.2016 gününde oybirliğiyle karar verildi.
