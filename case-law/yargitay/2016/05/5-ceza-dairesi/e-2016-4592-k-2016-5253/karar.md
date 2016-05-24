@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4592 E. , 2016/5253 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Çorum 3. Asliye Ceza Mahkemesiyle Çorum 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çorum 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorum 1. Ağır Ceza Mahkemesinin 25/02/2016 gün ve 2016/47 E. 2016/59 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/05/2016 tarihinde oybirliğiyle karar verildi.
