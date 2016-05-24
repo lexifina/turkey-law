@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2016/4158 E. , 2016/6845 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğeri vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 13/10/2008 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 17/11/2015 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız fiil nedeniyle açılan maddi ve manevi tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Davacılar vekili, müvekkillerinin müşterek çocukları olan .. hastalanması üzerine götürdükleri ... davalı doktorların gerekli teşhis ve tedavi uygulamayarak davacıların oğlunun ihmalen ölümüne sebebiyet verdiklerini iddia ederek maddi ve manevi tazminat isteminde bulunmuştur.
+Davalılar davanın reddine karar verilmesini savunmuşlardır.
+Mahkemece, olayda davalıların kusurunun bulunmadığı gerekçesi ile davanın reddine karar verilmiştir.
+Kamu görevlilerinin yetkilerini kullanırken veya görevlerini yaparken kişilere zarar vermesi, ilgili kamu kurumunun hizmet kusurunu oluşturur. Bu durumda sorumlu, kamu görevlisinin emrinde çalışmakta olduğu kamu kurumu olup dava o kurum aleyhine açılmalıdır. (TC Anayasası 40/III, 129/V, 657 Sy. K.13, HGK 2011/4-592 E., 2012/25 K.) Bu konuda yasal düzenlemeler, emredici hükümler içermektedir. Diğer yandan sorumluluk hukukunun temel ilkeleri açısından bakıldığında da; bu şekilde düzenlemenin mevzuatta yer almış olması zarar görenin zararının karşılanması yönünde önemli bir teminattır.
+Davaya konu edilen olayda; .. doktor olarak çalışan ve kamu görevlisi olan davalıların hatalı teşhis ve tedavisinden dolayı meydana gelen zarar nedeniyle tazminat talep edilmektedir. Anayasa’nın 129/5. maddesi ile 657 sayılı Devlet Memurları Kanunu’nun 13/1. maddesi gereğince; kamu görevlilerinin yetkilerini kullanırken kusurlu eylemleri nedeniyle oluşan zararlardan doğan tazminat davaları, kendilerine rücu edilmek kaydıyla ve yasada gösterilen koşullara uygun olarak, idare aleyhine açılabileceğine göre; adı geçen davalılara husumet yöneltilmez.
+Mahkemece açıklanan yasal düzenlemeler gözetilerek, davanın husumet nedeniyle reddine karar verilmesi gerekirken, yanılgılı gerekçe ile işin esasına girilerek davanın reddine karar verilmesi usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenlerle BOZULMASINA, bozma nedenine göre davacıların diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 24/05/2016 gününde oybirliğiyle karar verildi.
