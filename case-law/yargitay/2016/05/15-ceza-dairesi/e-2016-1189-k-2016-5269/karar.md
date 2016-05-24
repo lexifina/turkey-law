@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2016/1189 E. , 2016/5269 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık ve resmi belgede sahtecilik
+
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+I-Nitelikli dolandırıcılık suçu yönünden mahkûmiyet hükmüne karşı sanık müdafiinin temyiz itirazlarının incelenmesinde:
+Bozmaya uyularak yapılan yargılmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında nitelikli dolandırıcılık suçundan dolayı sonuç ceza olarak adli para cezasına hükmedilmesine rağmen, kasten işlemiş olduğu suçtan hapis cezasına mahkûmiyetin kanuni sonucu olarak uygulanan TCK 53/1 maddesinde yazılı güvenlik tedbirlerinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından 5237 sayılı Yasanın 53. maddesinin uygulanmasına ilişkin bölümün çıkartılmak suretiyle suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II-Resmi belgede sahtecilik suçundan mahkumiyet hükmüne yönelik sanık müdafiinin temyiz itirazlarının incelenmesinde ise;
+Ayrıntıları Ceza Genel Kurulunun 14.10.2003 gün ve 232-250 sayılı, 09.10.2012 gün 2011/8-335 Esas 2012/1804 sayılı kararlarında da açıklandığı üzere, belgenin nesnel olarak aldatıcılık niteliğinin bulunması ve aldatma keyfiyetinin belgeden objektif olarak anlaşılması gerektiği, muhatabın hatasından, dikkatsizlik veya özensizliğinden kaynaklanan fiili iğfalin, aldatma niteliğinin varlığını göstermeyeceği cihetle; belgelerde sahtecilik suçlarında aldatma niteliğinin bulunup bulunmadığının takdiri hakime ait olduğundan, suça konu ve sahte olduğu kabul edilen (7) yedi adet çek'in incelenmek suretiyle, özellikleri duruşma tutanağına yazılıp, gerekçede aldatıcılık niteliği irdelenerek, denetime olanak verecek şekilde suça konu çek asıllarının dosya içine konulması ve sonucuna göre karar verilmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün BOZULMASINA, 24.05.2016 tarihinde oybirliğiyle karar verildi.
