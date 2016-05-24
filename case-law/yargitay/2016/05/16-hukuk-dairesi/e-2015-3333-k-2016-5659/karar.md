@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2015/3333 E. , 2016/5659 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "dava konusu 101 ada 11, 103 ada 3, 104 ada 14, 110 ada 1 ve 112 ada 134 parsel sayılı taşınmazların tarafların ortak miras bırakanı ...’tan kaldığı yönünde bir uyuşmazlık bulunmadığı, uyuşmazlığın, ortak miras bırakanın ölüm gününden sonra mirasçıları arasında yöntemine uygun şekilde bir paylaşmanın yapılıp yapılmadığı yönünde toplandığı, sağlıklı bir sonuca varılabilmesi için öncelikle ortak miras bırakanın terekesine dahil dava dışı başka taşınmaz mallar bulunup bulunmadığının araştırılması, varsa sözü edilen taşınmazların kadastro tespit tutanakları, vergi kayıtları ve dayanakları belgeler, davalı iseler dava dosyalarının da getirtilerek taşınmaz başında yeniden keşif yapılarak, yerel bilirkişi ve tanıklardan ortak miras bırakanın ölüm gününden sonra mirasçıları arasında yöntemine uygun bir paylaşma yapılıp, yapılmadığı, yapılmış ise dava konusu taşınmazın hangi mirasçı ya da mirasçıların miras payına isabet ettiği yolunda yerel bilirkişi ve tanıklardan olaylara dayalı bilgi alınması, diğer mirasçı ya da mirasçıların, miras payına karşılık kendilerine terekeden ne verildiğinin duraksamasız belirlenmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın ve birleşen davaların kabulüne, çekişmeli taşınmazların kadastro tutanaklarının iptali ile ...'un mirasçılarının payları oranında tapuya tesciline karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenlerden alınmasına, 24.05.2016 gününde oybirliği ile karar verildi.
