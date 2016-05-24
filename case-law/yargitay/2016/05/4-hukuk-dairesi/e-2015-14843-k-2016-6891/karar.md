@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2015/14843 E. , 2016/6891 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar .. ve diğeri aleyhine 26/01/2012 gününde verilen dilekçe ile adli yardım talepli olarak tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece adli yardım isteminin kabulü ile davanın kısmen kabulüne dair verilen 28/04/2015 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı vekili, duruşmasız olarak incelenmesi de davalılar vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 19/04/2016 duruşma günü için yapılan tebligat üzerine temyiz eden davacı adına gelen olmadı. Karşı taraftan davalılar vekili Avukat .. geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davalılar yararına takdir olunan .. TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının davacıya yükletilmesine 24/05/2016 gününde oybirliğiyle karar verildi.
