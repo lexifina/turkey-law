@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/1106 E. , 2016/5682 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında .... Köyü çalışma alanında bulunan 86 ada 423 parsel sayılı 6.991,67 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ...'ın fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacı ..., taşınmazın kendi fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Yargılama sırasında Hazine, taşınmazın beyanlar hanesinde ...'ın kullanımı şeklinde şerh edilen kullanıcı şerhinin iptali talebiyle davaya katılmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 423 parsel sayılı taşınmazın 12.01.2015 tarihli fen bilirkişi raporu doğrultusunda tespitinin iptali ile taşınmazın taşlık-çalılık vasfı ile ve kullanıcısız olarak Hazine adına tespit ve tesciline karar verilmiş; hüküm, vekalet ücreti yönünden davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 24.05.2016 gününde oybirliği ile karar verildi.
