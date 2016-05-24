@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2015/6367 E. , 2016/6882 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... aleyhine 22/11/2013 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 25/12/2014 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı vekili, duruşmasız olarak incelenmesi ise davalı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 24/05/2016 duruşma günü için yapılan tebligat üzerine davacı asil ... ile karşı taraftan davalı vekili Avukat ... geldiler Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanlarn sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davalı yararına takdir olunan 1.350,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının 29,20 TL'sinin davacıya, 410,00 TL'sinin de davalıya yükletilmesine, peşin alınan harçların bundan mahsubuna 24/05/2016 gününde oybirliğiyle karar verildi.
