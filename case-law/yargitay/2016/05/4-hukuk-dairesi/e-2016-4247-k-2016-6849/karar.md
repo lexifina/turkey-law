@@ -1,0 +1,15 @@
+4. Hukuk Dairesi 2016/4247 E. , 2016/6849 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğeri aleyhine 14/09/2015 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 29/12/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının davalı .. yönelik temyiz itirazları reddedilmelidir.
+2- Davacının davalı ... yönelik temyizine gelince;
+Dava, kişisel durum sicilinin yanlış tutulması nedeniyle tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Davacı kızı .. 09/06/2001 tarihinde vefat etttiğini, ancak davalı hastanece nüfusa sehven kendisinin ölümünün bildirildiğini, davalı idare tarafından ölüm kaydının nüfusa işlendiğini, müvekkilinin kayıtlarda ölü olarak gözükmesinin müvekkiline telafisi güç zararlar verdiğini, ölüm kaydının .. esas, .. . karar sayılı ilamı ile düzeltildiğini, nüfus kayıtlarında düzeltme yapılana kadar resmi ve özel işlemlerinde mağduriyetler yaşadığını, ölen kızının ardından doğan kızlarını nüfusa kaydettiremediğini, sigortalı olamadığını, siyasi ve ticari faaliyette bulunamadığını, muayene olamadığı için verem hastalığı nedeniyle %82 malul kaldığını belirterek davalılardan tazminat isteminde bulunmuştur.
+Davalılar, davanın reddi gerektiğini savunmuşlardır.
+Mahkemece, davacının kaydın hatalı olduğunu anladığı anda düzeltilmesi imkanı varken düzeltmeyerek aynı kaydı yıllarca kullandığı, davacının mahkemece kayıt düzeltilene kadar oluştuğunu iddia ettiği maddi ve manevi zararını sunduğu delillerle ispatlayamadığı gerekçesiyle davanın reddine karar verilmiştir.
+Davalı Üniversite bir kamu tüzel kişisidir. İşlem ve eylemleri kural olarak kamusal nitelik taşır. Tazminat istemine konu olayın kamu hizmetinin görüldüğü bir sırada doğduğu ve hizmet ile ilgili bulunduğu kabul edilmelidir. İdare’nin hizmet kusuru niteliğindeki eylemi sonucu meydana gelen zararlardan dolayı, İdari Yargılama Usulü Yasası’nın 2/1-b maddesi gereğince İdare’ye karşı, idari yargı yerinde tam yargı davası açılması gerekir.
+Görev sorunu, açıkça veya hiç ileri sürülmese de kendiliğinden (re’sen) dikkate alınır. Mahkemece, davalı ... yönünden yargı yolu bakımından görevsizlik nedeniyle dava dilekçesinin reddine karar verilmesi gerekirken, işin esasına girilerek davanın reddine karar verilmesi usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın, (2) no'lu bentte gösterilen nedenle davalı ... yönünden BOZULMASINA; davacının davalı ... Müdürlüğüne yönelik temyiz itirazlarının ilk bentteki sebeplerle reddine ve peşin alınan harcın istek halinde geri verilmesine 24/05/2016 gününde oybirliğiyle karar verildi.
