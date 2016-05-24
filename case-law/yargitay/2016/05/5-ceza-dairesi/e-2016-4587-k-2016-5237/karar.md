@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4587 E. , 2016/5237 K.
+
+"İçtihat Metni"Tehdit, kasten yaralama, mala zarar verme ve hakaret suçlarından sanıklar ... ve ...'ün yapılan yargılanmaları sırasında; Çorum 1. Ağır Ceza Mahkemesiyle Çorum 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Çorum 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorum 1. Ağır Ceza Mahkemesinin 03/03/2016 gün ve 2016/58 E. 2016/67 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/05/2016 tarihinde oybirliğiyle karar verildi.
