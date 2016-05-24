@@ -1,0 +1,11 @@
+13. Hukuk Dairesi 2015/36965 E. , 2016/13368 K.
+
+"İçtihat Metni"
+
+... vekili avukat ... ile .... vekili avukat ..., Feri Müdahil.. vekili avukat ... aralarındaki dava hakkında .. Tüketici Mahkemesinden verilen 26/02/2014 tarih ve 2013/13-2014/168 sayılı hükmün Dairenin 24/06/2015 tarih ve 2014/43411-2015/21679 sayılı ilamiyle onanmasına karar verilmişti. Süresi içinde davalı, davacı ... feri müdahil avukatı tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+KARAR
+
+1-Temyiz ilamında belirtilen gerektirici nedenler karşısında ve özellikle karar başlığındaki dava tarihine ilişkin yazım hatası maddi hataya dayalı olup, mahallinde her zaman düzeltilmesinin mümkün olmasına göre usulün 440. maddesinde sayılan nedenlerden hiçbirine uygun olmayan davacının karar düzeltme isteğinin reddi gerekir.
+2-14.7.2004 günlü ve 5219 sayılı yasa ile HUMK nun 440/III-1 maddesindeki karar düzeltme ile ilgili parasal sınır 6.000.000.000 TL'ye 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2015 tarihinden itibaren 12.690,00 TL'ye çıkarılmıştır. Anılan yasalarda derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyiz incelemesi sonucunda Yargıtay Daireleri tarafından verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Bu durumda 1.1.2015 tarihinden sonra verilen ve 12.690,00 TL'den az olan hükümlerin onanması veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. Karar düzeltme isteği Dairemizin 24.06.2015 günlü kararına ilişkin olduğuna göre davalı şirket ve feri müdahilin 9.221,00 TL'lik alacağa yönelik karar düzeltme dilekçelerinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacının karar düzeltme isteğinin reddine, 2 nolu bentte açıklanan nedenlerle davalı ... feri müdahilin karar düzeltme dilekçelerinin REDDİNE, 3,20 TL karar düzeltme harcın davalı ......'den, 3,20 TL karar düzeltme harcın feri müdahil Toki'den alınmasına 24/05/2016 gününde oybirliğiyle karar verildi.
