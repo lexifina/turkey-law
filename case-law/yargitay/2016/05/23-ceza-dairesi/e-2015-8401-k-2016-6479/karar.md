@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2015/8401 E. , 2016/6479 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+2797 sayılı Yargıtay Kanunu’nun, 28.06.2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 31. maddesiyle değişik 14. maddesi hükmü ile Yargıtay Birinci Başkanlık Kurulu'nun 19.01.2015 tarih ve 2015/8 sayılı kararı uyarınca; “ceza dairelerinde, daireler arasındaki iş.” bölümünün belirlenmesinde, mahkeme kararındaki nitelendirme, mahkumiyet dışındaki kararlarda ise, iddianame ve iddianame yerine geçen belgedeki nitelendirme esas alınır. Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir”.
+Yargıtay Birinci Başkanlık Kurulu'nun 19.01.2015 tarih ve 2015/8 sayılı kararının “ortak hükümler” başlıklı bölümünde ise; “daireler arasında iş bölümünün belirlenmesinde 28.06.2014 tarihinden önce düzenlenen tebliğnameler bakımından iddianame veya iddianame yerine geçen belgedeki nitelendirmeye göre görevli daire belirlenir. Bu tarihten sonra düzenlenen tebliğnameler bakımından ise mahkeme kararındaki nitelendirme, mahkumiyet dışındaki kararlarda da iddianame veya iddianame yerine geçen belgedeki nitelendirme esas alınır.” hükümleri bulunmaktadır.
+Sanıkların S. S. Müge Yapı Kooperatifinin yönetim kurulu başkan ve üyeleri olduğu ve 1163 sayılı Kooperatifler Kanun'un 62/son hükmüne göre, kooperatif çalışanlarının işledikleri suçlardan dolayı kamu görevlisi gibi cezalandırılacağı hüküm altına alınmış olduğu, sanıkların kooperatif adına yapılan ödemeyi kayıtlara geçirmek yerine kendi uhdesinde tutmak şeklinde oluşan eylemde, TCK’nın 247. maddesindeki “Zimmet” suçunun tavsif edilmiş olması karşısında, iddianamedeki anlatıma göre, Yargıtay Kanunu'nun Değişik 14. maddesi gereğince temyiz incelemesi Yargıtay (5.) Ceza Dairesi'nin görevi dâhilinde olduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 24.05.2016 tarihinde oybirliği ile karar verildi.
