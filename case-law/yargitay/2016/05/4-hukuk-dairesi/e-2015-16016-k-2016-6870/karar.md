@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2015/16016 E. , 2016/6870 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Bakanlığı aleyhine 23/05/2011 gününde verilen dilekçe ile alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 08/04/2015 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazlarına gelince;
+Dava, alacak istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı, kurum zararı iddiasıyla kendisine yapılan çağrı üzerine yapmış olduğu ödemenin kurum zararı bulunmadığı gerekçesiyle yersiz olduğunu belirtmiştir. Mahkemece, istem kabul edilmiş ve ödeme tarihinden itibaren avans faizi uygulanmasına karar verilmiştir. Davaya konu alacak, haksız eylem hükümleri çerçevesinde davacıdan istenmiş olup yasal faiz uygulanması gerekir. Şu durumda mahkemece avans faizine hükmedilmesi doğru değildir. Ancak bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, mahkeme kararının 6217 sayılı Kanun'un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 438. maddesi gereğince düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz edilen kararın, yukarıda (2) nolu bentte gösterilen nedenle hüküm fıkrasının 1. bendinde yer alan "...avans..." sözcüğünün silinerek yerine ''...yasal...'' sözcüğünün yazılmasına, davalının diğer temyiz itirazlarının (1) nolu bentte açıklanan nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA 24/05/2016 gününde oybirliğiyle karar verildi.
