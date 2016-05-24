@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/12793 E. , 2016/8731 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/1-a-4, 52/2-4. maddeleri gereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanık müdafinin, sair temyiz itirazlarının reddine, ancak;
+Ölen ...'nın eşi katılan ...'nın 06/03/2012 tarihinde, sanığın imar müdür vekili olarak görev yaptığı İslahiye Belediye Başkanlığı'na yazılı şekilde başvurarak, kendilerine ait olan yaklaşık 50-60 yıllık, virane, iki katlı kerpiç evin yağışlardan dolayı yıkılmak üzere olduğunu, çevre sakinlerinin can güvenliği için tehlike arz ettiğini, maddi güçleri yerinde olmadığından evin yıkılarak enkazın güvenli bir şekilde kaldırılması için talepte bulunduğu, belediyece henüz yıkım işlerine başlanılmadan, 22/04/2012 tarih saat 14:00 sıralarında ...'nın tek başına evin merdivenlerinden çıkarak, yaklaşık 2 metre yükseklikteki balkonda demir levye ile hem tahta kırıklarını çıkarmak hem de yıkım işini gerçekleştirmek için çalıştığı sırada, çöken balkonla beraber yere düştüğü ve ağır yaralı olarak kaldırıldığı hastanede 30/04/2012 tarihinde hayatını kaybettiği olayda; evin yıkılma tehlikesinin olduğunu bildiği halde, herhangi bir güvenlik önlemi almadan, yaklaşık 2 metre yükseklikteki balkonunda demir levye ile tahta kırıklarını çıkarmaya çalışan ...'nın ölümüne kendi ihmali davranışı ile sebep olduğu, bu nedenle belediye fen işleri müdürü olarak görev yapan sanığa yüklenecek kusur bulunmadığı anlaşıldığından, sanığın atılı suçtan beraati yerine, yazılı gerekçeyle mahkumiyetine hükmedilmesi,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün isteme aykırı olarak BOZULMASINA; 24/05/2016 tarihinde oybirliğiyle ile karar verildi.
