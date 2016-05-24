@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2015/8858 E. , 2016/6538 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : CMK'nın 223/2-e maddesi gereğince beraat
+
+Dosya incelenerek gereği görüşülüp düşünüldü:
+Sanıkların, katılan ...'na ait ...Bankası hesabından verilen 384485 numaralı, 30.08.2007 keşide tarihli ve 10.800 TL tutarındaki çeki sırayla ciro ettikleri, sanık ...'nun, katılan ...Bankası ... şubesinden aldığı krediye karşılık suça konu bu çeki teminat olarak verdiği, çekin daha önce 06.10.2006 tarihinde katılan ...'nun aracından çalınan çeklerden olduğunun anlaşıldığı, sanıkların bu şekilde dolandırıcılık ve resmi belgede sahtecilik suçlarını işledikleri iddia olunan olayda;
+Sanık ...'nun istikrarlı bir şekilde suça konu çeki ... isimli müşterisinden aldığını savunması karşısında, gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından; sanık ...'un daha önceden satış yaptığı başka müşterilerine yönelik uygulamasının araştırılarak verdiği mal karşılığı çek alıp almadığının ve çek alırken müşterinin kimlik fotokopisine yazı yazdırıp yazdırmadığının tespit edilmesi, bu sanığın ibraz ettiği 23.01.2007 tarihli ve ... nolu irsaliye aslının getirtilmesi, irsaliye ile çek arasında tarih ve meblağ bakımlarından mevcut çelişkilerin giderilmesi, kendisini ... olarak tanıtan şahsın eşyaları iş yerinden nasıl aldığı ile nakliye aracı kullanılmış ise plakasının ve sürücüsünün tespit edilerek eşyaların hangi adrese teslim edildiğinin belirlenmesi, sanık ...'ın o dönemde tespit edilen marka ve model bir aracının olup olmadığının araştırılması ve toplanan tüm delillerin sonucuna göre sanıkların hukuki durumlarının tayin ve takdirinin gerektiği gözetilmeden eksik incelemeyle yazılı şekilde beraat kararı verilmesi,
+Bozmayı gerektirmiş, katılan banka vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 24/05/2016 tarihinde oybirliği ile karar verildi.
