@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2014/29401 E. , 2016/7447 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere ve iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Ele geçen kaçak eşyanın miktarına göre, temel cezada TCK 61. madde uyarınca teşdit uygulanarak alt sınırdan uzaklaşılması sureti ile hüküm kurulması gerektiğinin gözetilmemesi,
+2- Hükmün açıklanmasının geri bırakılmasına engel adli sicil kaydı bulunmayan sanığa dosyada mevcut bilirkişi raporuna göre daha aleyhe olan kaçak eşyaya mahsus tespit varakası talimat evrakına eklenerek alınan savunmasında hakkında hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmasını talep etmesi karşısında, bilirkişi raporu doğrultusunda davaya konu eşyanın cif değeri esas alınarak tespit edilecek olan eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplamından oluşan gümrük vergilerinin kamu zararı olduğunun sanığa bildirilmesi ve sonucuna göre gerektiğinde 5271 sayılı CMK.nun 231/9 maddesi hükümleri gözetilerek bir karar verilmesi gerekirken yazılı şekilde hüküm kurulması,
+3- Sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirileceğinin sanığa ihtarına karar verilirken uygulanan kanun ve maddelerinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine muhalefet edilmesi ve TCK'nın 51/8 maddesi gereğince denetim süresinin iyi halli olarak geçirilmesi halinde cezanın infaz edilmiş sayılacağının ihtaratının yapılmaması,
+4- Anayasa Mahkemesi'nin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli ve 2014/140 esas, 2015/85 karar sayılı iptal kararı gözönünde bulundurularak hüküm oluşturulmasının gerekmesi,
+5- Dava konusu eşyanın müsaderesi ile yetinilmesi gerekirken söz konusu eşyanın 4733 sayılı Yasa'nın 8/4. maddesi ve 5607 sayılı Yasa'nın 16. maddesi uyarınca tasfiyesine de hükmedilmesi,
+6- Nakil aracının kayden malikinin mahkemede alınan beyanında araca sanık ile birlikte ortak olduğuklarını ve hissesine düşen miktarı sanığa sattığını beyan etmesi karşısında; Dava konusu nakil aracında yakalanan 2950 karton kaçak sigaranın, miktar ve değeri, hacim itibariyle aracın taşıma kapasitesinin ağırlıklı bölümünü oluşturduğu, aracın ve sigaraların değeri itibarıyla müsaderesinin hakkaniyete aykırı olmayacağı gözetilmeksizin, nakil aracının müsaderesi yerine yazılı gerekçeyle iadesine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, cezada kazanılmış hakkın saklı tutulmasına, 24.05.2016 tarihinde oybirliği ile karar verildi.
