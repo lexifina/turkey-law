@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/1706 E. , 2016/14795 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından, bonoya dayanılarak başlatılan genel haciz yolu ile ilamsız takipte borçlunun süresi içinde borca yaptığı itiraz üzerine takibin durdurulduğu, alacaklının itirazın kaldırılması isteminin mahkemece dayanak belgenin zamanaşımına uğradığı gerekçesiyle reddedildiği anlaşılmıştır.
+İİK'nun 68/1. maddesi gereğince; talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmi dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenit ise, alacaklı itirazın kaldırılmasını isteyebilir.
+Somut olayda; takip dayanağı belge bono olup, borçlu icra dairesine yaptığı itirazı ile itirazın kaldırılması sırasında yapılan yargılamada zamanaşımı itirazında bulunmuş değildir. Zamanaşımı itirazı ileri sürülmediği taktirde re'sen nazara alınacak itirazlardan olmayıp, borca yönelik itiraz ise kanıtlanamamıştır. Öte yandan takip dayanağı bono kayıtsız şartsız para borcu ikrarını içermekle İİK'nun 68/1. maddesi anlamında itirazın kaldırılmasını sağlayan bir belge niteliğindedir.
+O halde, mahkemece, itirazın kaldırılması isteminin kabulü gerekirken, yazılı gerekçe ile reddi yönünde yazılı gerekçe ile hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 25.05.2016 gününde oybirliğiyle karar verildi.
