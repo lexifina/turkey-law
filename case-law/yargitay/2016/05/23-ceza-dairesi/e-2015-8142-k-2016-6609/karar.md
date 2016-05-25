@@ -1,0 +1,12 @@
+23. Ceza Dairesi 2015/8142 E. , 2016/6609 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62/2, 52/2, 53/1 maddeleri uyarınca 10 ay hapis cezası ve 80 TL adli para cezası
+
+Dosya incelenerek gereği düşünüldü;
+Katılanın, ...Taşıyıcılar birliğinde sevkiyat görevlisi olduğu, ...Fabrikasından, 22.620 kg yağı ...'e götürmek için sanığın kullandığı ...plakalı kamyonun arkasında bulunan...plakalı römorka yüklendiği, sanığın aynı gün kantar fişi ve sevk irsaliyesi alarak ...'e gitmek için fabrikadan ayrıldığı, aracın ulaşmadığının bildirilmesi üzerine sanığa bıraktığı telefon numarasından ulaşılamadığı, bu suretle hizmet sözleşmesi kapsamında kendisine tevdi edilen malı teslim etmeyip mal edinen sanığın güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda; dosya kapsamı ile örtüşmeyen sanık savunması, katılan beyanı, yapılan teşhis, aracın sanığa satışına ilişkin noter satış sözleşmesi, nakliye taahhütnamesi, mal teslimi sırasında sanığın sunduğu sürücü belgesi fotokopisi, sevk irsaliyesi, bilirkişi raporu ve tüm dosya kapsamına göre, suçun sabit olduğu anlaşıldığından mahkemenin sanığın mahkumiyeti yönündeki kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine,
+Ancak;
+5237 sayılı TCK'nın 53/1. maddesinde düzenlenen hak yoksunluklarının, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararı doğrultusunda infaz aşamasında gözetilmesi mümkün görülmekle beraber, maddenin (b) fıkrasında yer alan "ve diğer siyasi hakları kullanmaktan" şeklindeki ibarenin Anayasa Mahkemesi tarafından iptal edilmesi karşısında bu husus,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususların aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, TCK'nın 53/1. maddesinin (b) bendinin uygulanmasına ilişkin kısımda yer alan "ve diğer siyasi hakları kullanmaktan" ibaresinin tamamen çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 25.05.2016 tarihinde oybirliğiyle karar verildi.
