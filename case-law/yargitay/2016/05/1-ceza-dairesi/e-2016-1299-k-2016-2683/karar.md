@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2016/1299 E. , 2016/2683 K.
+
+"İçtihat Metni"MAHKEMESİ :. Ağır Ceza Mahkemesi
+SUÇ : Kardeşini öldürme, kasten öldürme, kasten öldürmeye teşebbüs
+
+TÜRK MİLLETİ ADINA
+
+1-A-) Sanık . müdafiinin yasal süresinden sonra bulunduğu duruşmalı inceleme isteminin CMUK’nun 318. maddesi uyarınca reddine karar verilmiştir.
+B-) Gerekçeli karar başlığında hüküm tarihinin "17.09.2014" yerine "16.01.2013" olarak gösterilmesi hususu mahallinde düzeltilmesi mümkün yazım hatası olarak görülmüştür.
+2-) Toplanan deliller karar yerinde incelenip, sanık . kardeşi olan maktul İhsan'a yönelik nitelikli öldürme, sanık . maktul . yönelik kasten öldürme, sanık . mağdur . yönelik öldürmeye teşebbüs
+suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, kusurluluğu etkileyen nedenlerden haksız tahrikin nitelik ve derecesi ile takdiri indirim sebebi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık . müdafiinin sübuta vesaireye ilişen, katılan sanık .müdafilerinin TCK.nun 25 ve 27. maddelerindeki koşulların oluştuğuna, haksız tahrik indiriminin azami düzeyde yapılması gerektiğine vesaireye ilişen, katılan sanık . müdafiinin TCK.nun 25. maddesindeki koşulların oluştuğuna, sanıklar .,.,hakkında haksız tahrik indirimi uygulanmasına vesaireye ilişen, katılan . vekilinin sanıklar .,., hakkında haksız tahrik indirimi uygulanmasına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Anayasa Mahkemesinin 08.10.2015 tarih, . esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında, mahkemenin sanıklar hakkında bu maddeyle yaptığı uygulamaların kanuna aykırı olduğu anlaşılmakta ise de; Bu husus yeniden yargılamayı gerektirmediğinden, 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkralarında yer alan 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümlerin, "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN ve kısmen re'sen de temyize tabi olan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, sanıklar .,., hakkında tayin olunan ceza miktarı ile tutuklu kaldığı süre dikkate alınarak sanıklar müdafilerinin tahliye talebinin REDDİNE, 25/05/2016 gününde oybirliği ile karar verildi.
