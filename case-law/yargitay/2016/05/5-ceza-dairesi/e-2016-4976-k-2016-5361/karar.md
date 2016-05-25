@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4976 E. , 2016/5361 K.
+
+"İçtihat Metni" Kasten yaralamaya teşebbüs, olası kastla kasten yaralama ve mala zarar verme suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Doğubayazıt Ağır Ceza Mahkemesiyle Doğubayazıt 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Doğubayazıt 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Doğubayazıt Ağır Ceza Mahkemesinin 21/03/2016 gün ve 2016/111 E. 2016/62 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/05/2016 tarihinde oybirliğiyle karar verildi.
