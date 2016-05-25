@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4960 E. , 2016/5338 K.
+
+"İçtihat Metni"Yağma ve hakaret suçlarından sanık ...'in yapılan yargılanması sırasında; Burhaniye 1. Asliye Ceza Mahkemesiyle Burhaniye 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Burhaniye 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Burhaniye 1. Asliye Ceza Mahkemesinin 16/02/2016 gün ve 2016/85 E. 2016/248 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/05/2016 tarihinde oybirliğiyle karar verildi.
