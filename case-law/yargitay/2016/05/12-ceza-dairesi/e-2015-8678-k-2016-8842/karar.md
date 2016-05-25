@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/8678 E. , 2016/8842 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3. maddesi yollamasıyla aynı Kanun'un 179/2, 62, 53/1-2-3, 50/3, 50/1-a, 52/2. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hükmün tefhim edildiği 02.12.2014 tarihli duruşmada, mahkumiyet kararı verilmesi halinde, lehe olan yasa hükümlerinin uygulanmasını talep ettiği halde, taksitlendirme talebini de içeren bu istek hakkında bir karar verilmemesi, hükmedilen cezanın miktarı ve infazı sırasında taksitlendirme yapılabileceğinin anlaşılması karşısında, bozma sebebi sayılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+TCK'nın 53/1. maddesinde, kişinin kasten işlemiş olduğu suçtan dolayı hapis cezasına mahkumiyetin kanuni sonucu olarak, anılan maddede belirtilen hakları kullanmaktan yoksun bırakılacağının belirtilmesi ve aynı Kanun'un 50/5. maddesinde, “Uygulamada asıl mahkumiyet, bu madde hükümlerine göre çevrilen adli para cezası veya tedbirdir.” hükmüne yer verilmesi karşısında, hükmedilen hapis cezası TCK'nın 50/1-a maddesi gereğince adli para cezası seçenek yaptırımına çevrilen sanık hakkında, aynı Kanun'un 53/1. maddesinde belirtilen hak yoksunluklarına hükmedilemeyeceğinin gözetilmemesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu hususta aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 53. maddenin uygulanmasına ilişkin 4 numaralı bölümünün hükümden çıkarılması suretiyle, eleştirilen husus dışında, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 25.05.2016 tarihinde oybirliğiyle karar verildi.
