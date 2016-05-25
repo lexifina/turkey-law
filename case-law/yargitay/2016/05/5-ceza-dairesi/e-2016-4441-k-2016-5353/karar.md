@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/4441 E. , 2016/5353 K.
+
+"İçtihat Metni"
+
+Silahli terör örgütüne üye olma, tehlikeli maddeleri izinsiz bulundurma, 6136 sayılı Yasaya muhalefet, silahlı terör örgütüne silah sağlama suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Diyarbakır 5. Ağır Ceza Mahkemesiyle Diyarbakır Çocuk Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında hukuki ve fiili irtibat bulunmadığı, davaların birlikte yürütülmesinde zorunluluk görülmediğinden Diyarbakır 5. Ağır Ceza Mahkemesinin 2015/419 Esas sayılı dava dosyası ile Diyarbakır Çocuk Ağır Ceza Mahkemesinin 2015/559 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Diyarbakır Çocuk Ağır Ceza Mahkemesinin 11/02/2016 gün ve 2015/559 Esas, 2016/69 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/05/2016 tarihinde oybirliğiyle karar verildi.
