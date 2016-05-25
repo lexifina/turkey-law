@@ -1,0 +1,13 @@
+21. Ceza Dairesi 2015/8293 E. , 2016/4740 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : Mahkumiyet
+
+1- Sanık hakkında resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelik incelemede;
+Sanığın, üzerinde kendi fotoğrafı bulunan sahte nüfus cüzdanının fotokopisini kolluk görevlilerine ibraz ettiği ancak kolluk görevlileri tarafından yapılan araştırmada gerçek kimliğinin ortaya çıktığı olayda; hukuki sonuç doğurmaya elverişli bulunmayan fotokopinin resmi belgede sahtecilik suçunu oluşturmayacağı cihetle, maddi unsuru oluşmayan suç yönünden beraate hükmedilmesi gerekirken, yazılı şekilde mahkumiyete hükmedilmesi,
+2- Sanık hakkında başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan kurulan mahkumiyet hükmüne yönelik incelemede;
+Toplanan deliller karar yerinde tartışılıp sanığın kolluk görevlilerine gerçekte kendisine ait olmayan kimliği bildirme eyleminin subutu kabul edilmiş bulunmakla, sanığın sair temyiz itirazlarının reddine,
+Ancak;
+5237 sayılı TCK'nun 268. maddesinde düzenlenen başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçunun oluşabilmesi için, failin işlediği bir suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla kendi kimliğini saklayarak, başkasına ait kimlik veya kimlik bilgilerini kullanması ve onun hakkında soruşturma ve kovuşturma yapılmasına neden olması gerektiği cihetle, kamyon sürücüsü olan sanığın olay günü tek taraflı maddi hasarlı trafik kazası yapması ve buna ilişkin ihbar nedeniyle görevlilerin olay yerine gitmesi üzerine, görevlilere ... adına düzenlenmiş kimlik fotokopisini ibraz etmesine istinaden görevliler tarafından ... adına “ehliyetsiz araç kullanmak kabahatinden dolayı” bir tutanak düzenlenerek idari para cezası kesilmesi şeklinde gerçekleşen olayda, İdari Yaptırım Karar Tutanağının tanzimi sırasında görevli polis memurlarına kimliği hakkında yalan beyanda bulunmaktan ibaret eylemin; “başkasına ait kimlik veya kimlik bilgilerinin kullanılması” suçunu değil, TCK'nın 206. maddesinde düzenlenen “resmi belgenin düzenlenmesinde yalan beyan” suçunu oluşturduğu düşünülmeden, yazılı şekilde suç vasfının tayininde hataya düşülerek yazılı “başkasına ait kimlik veya kimlik bilgilerinin kullanılması” suçundan mahkumiyetine hükmedilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca kısmen tebliğnamedeki istem gibi BOZULMASINA, 25.05.2016 gününde oybirliğiyle karar verildi.
