@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2016/1885 E. , 2016/14824 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-Borçlu ....'nin temyiz itirazlarının incelenmesinde;
+Tarafların iddia ve savunmalarına, dosya içeriğindeki bilgi ve belgelere ve kararın gerekçesine göre borçlu ....'nin temyiz itirazlarının REDDİNE;
+2-Borçlu ...'in temyiz itirazlarının incelenmesinde;
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine başlandığı, örnek 10 numaralı ödeme emrinin tebliği üzerine borçlu ...'in yasal sürede icra mahkemesine yaptığı başvuruda imzaya ve borca itiraz ettiği ve ayrıca aval yazısının çekin arka yüzüne yazılması nedeniyle geçersiz olduğunu ileri sürerek takibin iptalini istediği, mahkemece istemin reddine karar verildiği anlaşılmıştır.
+TTK.nun 818/1-g maddesi göndermesi ile çekler hakkında da uygulanması gereken aynı kanunun 701. ve 702. maddeleri gereğince, keşideci imzası dışında çekin ön yüzüne konulan her imza aval şerhi sayılır. Aval veren kimse, kimin için taahhüt altına girmiş ise tıpkı onun gibi sorumlu olur. Çekin arka yüzünde ise avalin geçerli olabilmesi için kimin için olduğunun belirtilmesi gerekir. Kimin için olduğu belirtilmeksizin çek arkasına aval olduğu belirtilerek imza atılması halinde geçerli bir avalden sözedilemez.
+Takip dayanağı çeklerin incelenmesinde alacaklının lehdar olduğu, ...'in ise çeklerin arkasında ve alacaklı lehdarın cirosundan önce “avalimdir” açıklaması ile cirosunun bulunduğu görülmüştür. Bu hali ile yukarıda belirtilen yasa hükümlerine uygun ve geçerli bir aval bulunmadığı gibi, lehdarın cirosundan önce yapılan ciroda yok hükmünde sayılacağından, alacaklının kambiyo senetlerine mahsus yol ile ...’i takip hakkı yoktur.
+O halde mahkemece, borçlu ...'in şikayetinin kabulü ile İİK.nun 170/a maddesi uyarınca hakkındaki takibin iptaline karar verilmesi gerekirken, yazılı gerekçe ile reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlu ...'in temyiz itirazlarının kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 25/05/2016 gününde oybirliğiyle karar verildi.
