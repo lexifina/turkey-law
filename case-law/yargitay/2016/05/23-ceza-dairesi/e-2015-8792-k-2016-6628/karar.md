@@ -1,0 +1,9 @@
+23. Ceza Dairesi 2015/8792 E. , 2016/6628 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : 5237 sayılı TCK'nın 155/2, 168/1-4, 62, 52 ve 53. maddeleri gereğince 2 yıl 6 ay hapis ve 1500 TL adli para cezası ile mahkumiyet.
+
+Dosya incelenerek gereği düşünüldü:
+Mağdur ...'ın yetkilisi olduğu ... Bilgisayar Yazılım şirketinde satış sorumlusu ve teknik eleman olarak çalışan sanığın, şirketin faaliyeti kapsamında, şirkete ait bilgisayarları satmak için internet sitesinde satış ilanı verdiği ve bu ilan üzerine sanık ile irtibata geçen müşterilere 90.000 TL civarındaki bilgisayarları satarak gönderip, müşterilerin bilgisayar bedeli olarak gönderdiği paraların da kendi hesabına yatmasını sağladığı, olayın ortaya çıkmaması amacıyla da daha önce arkadaşlarından kendisine lazım olduğunu söyleyerek aldığı kredi kartlarını satılan bilgisayarların bedeli olarak şirkete ait pos makinesinden geçirmek suretiyle tahsilat yapılmış gibi gösterip, ardından da kısa süre sonra satışı iptal etmek suretiyle, satışlardan elde ettiği parayı uhdesinde tuttuğu, bu şekilde sanığın hizmet ilişkisinin gereği olarak kendisine teslim edilmiş olan eşya üzerinde zilyetliğin devri amacı dışında tasarrufta bulunduğu, sanığın ikrar içeren savunması, mağdur beyanları, satışlara ilişkin fatura ve pos cihazı slipleri, bilirkişi raporu tüm dosya kapsamında anlaşıldığından, zincirleme şekilde hizmet nedeniyle güveni kötüye kullanma suçunun oluştuğuna yönelik mahkeme kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 25/05/2016 tarihinde oybirliği ile karar verildi.
