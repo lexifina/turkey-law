@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2015/8386 E. , 2016/4742 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanık ...'in, haklarında... Cumhuriyet Başsavcılığı'nın 13.08.2007 tarih ve 2007/10788 nolu iddianamesi ile .... Asliye Ceza Mahkemesine kamu davası açılan ... ve ...'a,...Mahalle muhtarlığınca düzenlenmiş görünen nüfus cüzdanı örneği ile işe başlama bildirimini sahte olarak düzenlettirdiğinin ve bu kişiler aracılığı ile ... Vergi Dairesi Başkanlığı... Vergi Dairesi Müdürlüğüne ibraz ettiğinin ve bu suretle resmi belgede sahtecilik suçunu işlediğinin iddia edildiği, sanık ...'in hakkında çıkarılan yakalama kararı infaz edilemediği için sanık ...'in evrakının tefrik edildiği, ... ve ... hakkında .... Asliye Ceza Mahkemesinin 2007/434 Esas ve 2008/716 Karar sayılı ilamı ile haklarında beraat kararı verildiği ve dosyanın Yargıtay'da temyiz aşamasında olduğu anlaşılmakla, .... Asliye Ceza Mahkemesinin 2007/434 Esas sayılı dosyasının akıbeti araştırılarak mümkünse birleştirilmesi, değilse özetlerinin duruşma tutanağına geçirilip bu davayı ilgilendiren belgelerin onaylı birer suretlerinin dosya içerisine konulması, toplanan tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini yerine, eksik inceleme ile yazılı şekilde beraate hükmedilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca tebliğnamedeki istem gibi BOZULMASINA, 25.05.2016 gününde oybirliğiyle karar verildi.
