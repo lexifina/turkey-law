@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2016/165 E. , 2016/8786 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Özel hayatın gizliliğini ihlal
+Hüküm : Beraat
+
+Özel hayatın gizliliğini ihlal suçundan sanığın beraatine ilişkin hüküm, katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Güvenlik firmasında denetleme amiri olan sanığın, aynı firmada güvenlik görevlisi olan katılanı görev sırasında denetlediği esnada, katılanın görev başında sandalye üzerinde uyuduğunu farketmesi üzerine, cep telefonuyla katılanın uyuduğu ana ait fotoğrafını çektiği olayda,
+Sanığın, katılanın görevi başında uyuduğu ana ait fotoğrafı çekme biçimindeki eylemi, TCK'nın 134/1-2. maddesinde düzenlenen özel hayatın gizliliğini ihlal suçu kapsamında değerlendirilebilir ise de, sanık ve katılan arasında ast-üst ilişkisi bulunması, sanığın konumu itibariyle katılanı denetlemeye yetkisi bulunması, bahse konu görüntüleri, iş ilişkisi çerçevesinde işvereni dışında üçüncü kişi ya da kişilerle paylaştığı ve/veya çoğaltarak dağıttığına ilişkin hakkında bir iddia ileri sürülmeyen sanığın, katılanın görevi sırasında uyuduğunu ispatlama amacını taşıyan eyleminde, hukuka aykırı hareket ettiği bilinciyle hareket etmediği anlaşılmakla, sanığın beraatine karar verilmesinde isabetsizlik görülmemiş olup,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanın, atılı suçun unsurlarının oluştuğuna ve mahkumiyet istemine ilişkin sair temyiz itirazlarının reddine, ancak;
+Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm fıkrasında, sanık hakkında beraat hükmü kurulurken, uygulanan Kanun ve maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, katılanın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak, yeniden yargılama gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 1 numaralı bendinde yer alan “BERAATİNE,” ibaresinden önce gelmek üzere, hüküm fıkrasına “CMK'nın 223/2-a maddesi gereğince” ibaresinin yazılması ve hüküm fıkrasındaki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 25/05/2016 tarihinde oybirliğiyle karar verildi.
