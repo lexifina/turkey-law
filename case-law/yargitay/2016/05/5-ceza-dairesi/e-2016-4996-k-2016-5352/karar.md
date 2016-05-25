@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4996 E. , 2016/5352 K.
+
+"İçtihat Metni"Kasten yaralama, tehdit ve hakaret suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Elazığ 1. Ağır Ceza Mahkemesiyle Elazığ 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Elazığ 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Elazığ 1. Ağır Ceza Mahkemesinin 10/03/2016 gün ve 2016/118 E. 2016/138 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/05/2016 tarihinde oybirliğiyle karar verildi.
