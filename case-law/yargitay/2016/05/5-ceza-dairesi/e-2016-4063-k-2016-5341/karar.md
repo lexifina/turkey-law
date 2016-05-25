@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/4063 E. , 2016/5341 K.
+
+"İçtihat Metni" Taksirle bir kişinin ölmesine neden olma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Sarıveliler Asliye Ceza Mahkemesiyle Ermenek Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Ermenek Ağır Ceza Mahkemesinin itiraz üzerine verdiği 25/01/2016 gün ve 2016/10 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sarıveliler Asliye Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Ermenek Ağır Ceza Mahkemesinin 25/01/2016 gün ve 2016/10 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/05/2016 tarihinde oybirliğiyle karar verildi.
