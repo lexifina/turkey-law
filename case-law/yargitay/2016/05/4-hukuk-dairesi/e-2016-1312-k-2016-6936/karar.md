@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2016/1312 E. , 2016/6936 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki maddi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 17/09/2015 gün ve 2015/9446-2015/10115 sayılı ilamıyla onanmasına karar verilmiştir. Süresi içinde davalılar vekilleri tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’nın 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Temyiz ilamında bildirilen gerektirici nedenler karşısında Hukuk Usulü Muhakemeleri Kanununun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan karar düzeltme isteğinin reddine ve aynı kanunun 442/3. ve 4421 sayılı Kanunun 2. ve 4/b-1. maddeleri gereğince takdiren 261,00 TL para cezasının ... İETT İşletmeleri Genel Müdürlüğü'nden, 261,00 TL para cezasının da diğer davalılardan alınarak hazineye gelir kaydedilmesine ve aşağıda yazılı ret karar harcının 60,80 TL'sinin davalı ... İETT İşletmeleri Genel Müdürlüğü'ne yükletilmesine, 60,80 TL'sinin de diğer davalılara yükletilmesine, peşin alınan harcın bundan mahsubuna 25/05/2016 gününde oybirliğiyle karar verildi.
