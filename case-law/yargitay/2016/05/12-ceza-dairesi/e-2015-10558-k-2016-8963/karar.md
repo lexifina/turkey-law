@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/10558 E. , 2016/8963 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/1,62,50/4-1a,52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, katılan vekili ve sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Vekili aracılığıyla katılma isteminde bulunmasına rağmen, kovuşturma evresindeki 11.07.2014 tarihli duruşmada şikayetçi olduğunu, davaya katılmak istediğini belirten dilekçe gönderen ölenin annesi ...’ın bu talebi aynı tarihli duruşmada reddedilmiş olup; şikayetçinin CMK'nın 260. maddesi uyarınca katılma talebi reddedilen sıfatıyla hükmü temyiz hakkının bulunduğu, olayda oğlu ...'ın ölümü nedeniyle suçtan doğrudan zarar gördüğü anlaşılmakla hükmü temyiz etmek suretiyle katılma iradesini ortaya koyan şikayetçi hakkında mahkemece verilen katılma talebinin reddine ilişkin 11.07.2014 tarihli ara kararın kaldırılmasına ve CMK'nın 237/2. maddesi uyarınca davaya katılmasına karar verilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin eksik inceleye beraat kararı verilmesi gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+Kendisini vekil ile temsil ettiren katılan lehine, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücretine hükmedilmesinde zorunluluk bulunması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına “Katılan ... kendisini vekil ile temsil ettirdiğinden yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre 1.500 TL avukatlık ücretinin sanıktan alınarak katılana verilmesine” bendi eklenip hükümdeki sair hususların aynen bırakılmasına karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 26.05.2016 tarihinde oybirliğiyle karar verildi.
