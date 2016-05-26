@@ -1,0 +1,8 @@
+22. Ceza Dairesi 2015/23145 E. , 2016/9017 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, kararın nitelik ve suç tarihine göre dosya görüşüldü:
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre; katılan ... vekilinin temyiz itirazları yerinde görülmediğinden reddiyle, hükmün isteme uygun olarak ONANMASINA, 26.05.2016 tarihinde oybirliğiyle karar verildi.
