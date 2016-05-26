@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/4991 E. , 2016/5379 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ...'un yapılan yargılanmaları sırasında; Bilecek Ağır Ceza Mahkemesiyle Ödemiş Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ödemiş Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bilecik Ağır Ceza Mahkemesinin 25/03/2016 gün ve 2016/77 E. 2016/44 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/05/2016 tarihinde oybirliğiyle karar verildi.
