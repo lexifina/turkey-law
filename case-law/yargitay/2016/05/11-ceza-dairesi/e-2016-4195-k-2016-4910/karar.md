@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/4195 E. , 2016/4910 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 18.06.2013 gün 2013/8-151/304 sayılı ilamında açıklandığı üzere, birden fazla tekerrüre esas alınabilecek hükümlülüğün bulunması halinde bunlardan en ağırının esas alınması gerektiği cihetle .... 1 Asliye Ceza Mahkemesinin 2003/565 sayılı ilamının, tekerrüre esas alınan .... 4. Asliye Ceza Mahkemesinin ilamından daha ağır hükümlülük içerdiği gözetilmeden yazılı şekilde uygulama yapılması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususların 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hükmün tekerrür uygulamasına ilişkin fıkrasındaki ".... 4. Asliye Ceza Mahkemesinin 2008/269 Esas 2008/554 Karar sayılı ilamı '' ibaresi çıkartılarak yerine '' .... 1. Asliye Ceza Mahkemesinin 2003/565 Esas sayılı ilamı '' ibaresinin eklenmesi, aleyhe temyiz bulunmadığından 1412 sayılı CMUK’nun 326/son ve 5275 sayılı Yasanın 108/2. maddeleri gereğince koşullu salıverilmeye eklenecek sürenin, hatalı uygulama sonucu hükümde gösterilen ilam nedeniyle koşullu salıverilmeye eklenecek süreden fazla olmayacağı hususunun infaz aşamasında gözetilmesine denilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 26.05.2016 gününde oybirliğiyle karar verildi.
