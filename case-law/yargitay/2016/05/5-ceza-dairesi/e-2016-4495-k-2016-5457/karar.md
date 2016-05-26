@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/4495 E. , 2016/5457 K.
+
+"İçtihat Metni"
+
+Uyuşturucu veya uyarıcı madde imal ve ticareti suçundan sanık ...'un yapılan yargılanması sırasında; Konya 4. Ağır Ceza Mahkemesiyle Konya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanığı ve suçu yönünden şahsi, hakuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Konya 4. Ağır Ceza Mahkemesinin 2015/416 Esas sayılı dava dosyası ile Konya 1. Ağır Ceza Mahkemesinin 2016/62 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, iddianame tarihi ve Konya 1. Ağır Ceza Mahkemesinin gerekçesine göre Konya 4. Ağır Ceza Mahkemesinin 08/02/2016 gün ve 2015/416 E. 2016/43 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Konya 4. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/05/2016 tarihinde oybirliğiyle karar verildi.
