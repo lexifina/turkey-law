@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2016/5488 E. , 2016/6885 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakkı olmayan yere tecavüz
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, suçun sübut bulma- dığına yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün (ONANMA- SINA), 26.05.2016 gününde oybirliği ile karar verildi.
