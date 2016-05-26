@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2016/4037 E. , 2016/7873 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı yasaya muhalefet
+HÜKÜM : Sanıklar hakkında hükümlülük, erteleme ve müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Olay tarihinde sanık ...'ye ait iki ayrı depoda usulüne uygun alınan arama kararına istinaden yapılan aramada, toplam 163.000 kg çay ele geçirildiği, sanık ...'nin aşamalardaki savunmalarında bu çayları diğer sanık ...'dan satın aldığını beyan ettiği ve el konulan çayların 02.12.2011 tarihinde teminat karşılığı sanık ...'ye yediemin olarak teslim edildiği,
+Dairemizin aynı gün incelenen 2014/28758 Esas (... Asliye Ceza Mahkemesinin 2012/301 Esas., 2013/57 Karar) sayılı dosyasında, sanık ...'ın sürücülüğünü yaptığı araçta 18.228 kg çay ele geçirilmesi üzerine sanıklar ..., ... ve ... hakkında kamu davası açıldığı, sanıklar ... ve ...'ın savunmalarında, suça konu çayların Yüksekova Cumhuriyet Başsavcılığının 2011/2349 nolu soruşturma dosyası kapsamında yediemin olarak ...'ye teslim edilen 163.000 kg çayın bir kısmı olduğunu beyan ettikleri,
+Dairemizin 2015/1453 E. - 2015/18351 K. sayılı ilamı ile bozulmasına karar verilen ... Asliye Ceza Mahkemesinin 2012/299 E., 2013/56 K. sayılı dosyasının Uyap üzerinden yapılan incelemesinde ise, sanıklardan ... ve ...' nin savunmalarında dava konusu edilen 18.230 kg çayın yine Yüksekova Cumhuriyet Başsavcılığının 2011/2349 nolu soruşturma dosyası kapsamında yediemin olarak ...' ye teslim edilen 163.000 kg çayın bir kısmı olduğunu ifade ettikleri cihetle;
+Temyiz incelemesine konu işbu dosya ile ... Asliye Ceza Mahkemesinin 2012/301 E. -2013/57 K. ve 2012/299 E., 2013/56 K. sayılı dosyaları arasında hukuki ve fiili irtibat bulunduğunun anlaşılması karşısında, eldeki dosya ile anılan dosyalar birleştirilerek delillerin birlikte değerlendirilmesi suretiyle sonucuna göre sanıkların hukuki durumunun değerlendirilmesi ve suçun sübutu halinde zincirleme suç hükümlerinin uygulanıp uygulanmayacağı hususu da tartışıldıktan sonra bir karar verilmesi gerekirken eksik inceleme ve araştırma sonucu yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanıklar müdafiilerinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün sair yönleri incelenmeksizin 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 26.05.2016 günü oybirliğiyle karar verildi.
