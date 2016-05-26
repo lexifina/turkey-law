@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/4775 E. , 2016/5441 K.
+
+"İçtihat Metni"Tehdit, yaralama, mala zarar verme ve hakaret suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Iğdır 1. Asliye Ceza Mahkemesiyle Iğdır Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Iğdır Ağır Ceza Mahkemesinin itiraz üzerine verdiği 24/02/2016 gün ve 2016/100 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Iğdır 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Iğdır Ağır Ceza Mahkemesinin 24/02/2016 gün ve 2016/100 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/05/2016 tarihinde oybirliğiyle karar verildi.
