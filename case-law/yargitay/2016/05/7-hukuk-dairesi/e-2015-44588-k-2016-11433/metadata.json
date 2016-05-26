@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "7. Hukuk Dairesi",
+  "chamber_as_listed": "7. Hukuk Dairesi",
+  "esas_no": "2015/44588",
+  "karar_no": "2016/11433",
+  "decision_date": "2016-05-26",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=235519700",
+  "source_id": "235519700",
+  "source_sha256": "f3ba217b3704f9f6085bdab9d63dc90aefe8a4dbeb041fcbe0d09176ed9c7bc2",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:235519700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
