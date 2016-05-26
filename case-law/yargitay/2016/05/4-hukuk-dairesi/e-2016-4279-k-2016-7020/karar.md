@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2016/4279 E. , 2016/7020 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğeri aleyhine 01/07/2005 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 15/12/2015 günlü kararın Yargıtay’ca incelenmesi davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle uğranılan maddi ve manevi zararın tazmini istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Mahkemenin 30/12/2010 tarih ve 2008/623-2010/954 sayılı kararı, dairemizin 11/06/2012 tarih ve 2011/6877-2012/10084 sayılı ilamı ile bozulmuş olup; bozmaya uyulduktan sonra yapılan yargılama sırasında 10/02/2015 tarihli dilekçe ile tazminat istemi ıslah edilmiştir.
+Mahkemece, dava ve ıslah dilekçeleri ile talep edilen maddi ve manevi tazminat istemlerinin ödetilmesine karar verilmiştir.
+Islah, iddia ve savunmanın genişletilmesi ve değiştirilmesi yasağının istisnası olup, HUMK'nun 83 ve devamı maddelerinde, 6100 sayılı HMK'nun 176 ve devamı maddelerinde düzenleme altına alınmıştır. Her iki kanunda da ıslahın tahkikatın bitimine kadar yapılması gerektiği öngörülmüş olup 04/02/1948 tarih ve 1944/10-1948/3 sayılı İçtihadı Birleştirme Kararı ile de bozmadan sonra ıslah yapılamayacağı kabul edilmiştir. Şu durumda eldeki davada bozma kararından sonra yapılan ıslah ile arttırılan maddi tazminat isteminin kabulü yasal düzenlemeye ve İçtihadı Birleştirme kararına aykırıdır. Karar, açıklanan nedenle yerinde görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre davalılar vekilinin diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 26/05/2016 gününde oybirliğiyle karar verildi.
