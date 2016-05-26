@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/7927 E. , 2016/8917 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3. maddesi delaletiyle 179/2, 53, 58. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+Alaşehir 2. Asliye Ceza Mahkemesinin 30.07.2007 tarih ve 2007/500 esas, 2007/467 sayılı ilamı ile silahla tehdit suçundan verilen 2 yıl 1 ay hapis cezasını içerir ilamın en ağır cezayı içermesi nedeniyle tekerrüre esas alınması gerektiği gözetilmeden daha hafif cezayı içeren ilamın tekerrüre esas alınması,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, hükmün 7. bendinin “sanık hakkında Alaşehir 2. Asliye Ceza Mahkemesinin 30.07.2007 tarih ve 2007/500 esas, 2007/467 karar sayılı ilamının tekerrüre esas olduğu anlaşılmakla, TCK'nın 58/6. maddesi gereğince sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına, sanık aleyhine temyiz bulunmaması nedeniyle CGTİK'nin 108/2. maddesinin miktar itibariyle mahkemenin esas aldığı 2012/62 Esas, 2013/53 Karar sayılı ilamdaki cezanın esas alınmasına, ” cümlesinin eklenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 26/05/2016 tarihinde oybirliğiyle karar verildi.
