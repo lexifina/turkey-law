@@ -1,0 +1,7 @@
+21. Ceza Dairesi 2016/6612 E. , 2016/4749 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+Yargıtay Büyük Genel Kurulu'nun iş bölümüne ilişkin 19.01.2015 gün ve 2015/8 sayılı kararının ortak hükümler kısmındaki "Ceza Daireleri yürürlük tarihinden önce kendisine gelip bozma veya başka nedenlerle Daire dışına gönderdiği işlerden kendisine geri gelenlere bakar" şeklindeki düzenleme ile Ceza Daireleri Başkanlar Kurulu'nun 15.07.2010 gün, .... sayılı ve benzeri kararları ile Yargıtay Kanunu'nun 14. maddesi uyarınca temyiz incelemesi yapma görevinin dosyayı daha önce inceleyerek karar veren Yüksek ... Ceza Dairesine ait olduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 26.05.2016 gününde oybirliğiyle karar verildi.
