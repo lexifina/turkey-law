@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2016/7331 E. , 2016/14992 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 21/12/2015 tarih, 2015/23678-32316 sayılı daire ilamının müddeti içinde tashihen tetkiki davacı ve davalı .... tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Mahkemenin karar gerekçesinde geçen iflas idare memurlarının toplantı tarihine ilişkin 18.08.2014 yerine 16.06.2014 tarihinin yazılması maddi hataya müstenit olup, sonuca etkisinin bulunmadığı ve söz konusu hatanın mahallinde düzeltilebileceği anlaşılmakla düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında tarafların karar düzeltme istekleri yerinde görülmediği gibi HUMK.nun 440. maddesinde yazılı dört halden hiç birine de uymadığından İİK.nun 366. ve HUMK.nun 442. maddeleri uyarınca (REDDİNE), takdiren 265,00'er TL para cezasının karar düzeltme isteyenlerden alınmasına, 60,80'er TL karar düzeltme harcından, evvelce alınan harç varsa mahsubu ile eksik harcın karar düzeltme isteyenlerden tahsiline, 26.05.2016 gününde oybirliğiyle karar verildi.
