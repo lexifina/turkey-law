@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2016/3607 E. , 2016/10081 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+08.12.2014 tarihli bilirkişi raporuna göre kaçak elektrik tahakkuk tüketim bedelinin 451.04 TL olduğunun belirtildiği, katılan kurumun 21.07.2014 tarihli yazısına göre sanığın soruşturma aşamasında iddianame ile dava açılmadan evvel 04.02.2014 tarihinde katılan kurumun suçtan doğan zararı olan 451.04 TL'yi ödemek suretiyle giderdiğinin anlaşılması karşısında, 6352 sayılı Kanun'un 84. maddesi ile değişik TCK'nın 168/5. maddesinin ilk cümlesi uyarınca sanık hakkında dava açılmaması gerektiği halde, bu hükme aykırı olarak açılan davada, dava şartı gerçekleşmediğinden, TCK'nın 168/5 ve CMK'nın 223/8. maddesi uyarınca kamu davasının düşmesine ve karar kesinleştiğinde bir suretinin Adli Sicil Kanunu'nun 6/2. maddesi uyarınca mahsus siciline kaydı için Adalet Bakanlığı Adli Sicil ve İstatistik Genel Müdürlüğüne gönderilmesine karar verilmesi gerektiği gözetilmeden, yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, TCK'nın 168/5. maddesi ve 5271 sayılı CMK'nın 223/8. maddesi uyarınca sanık hakkında açılan kamu davasının kovuşturma şartının gerçekleşmemesi nedeniyle DÜŞÜRÜLMESİNE, karar kesinleştiğinde bir suretinin Adli Sicil Kanunu'nun 6/2. maddesi uyarınca mahsus siciline kaydı için Adalet Bakanlığı Adli Sicil ve İstatistik Genel Müdürlüğüne GÖNDERİLMESİNE, 26/05/2016 tarihinde oy birliğiyle karar verildi.
