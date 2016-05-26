@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/5386 E. , 2016/4946 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri ibraz etmemek
+HÜKÜM : Mahkumiyet
+
+Yargıtay Ceza Genel Kurulu'nun 2012/12-1519 esas, 2013/613 sayılı kararında da belirtildiği üzere; erteleme de, hapis cezasının seçenek yaptırım olarak adli para cezasına çevirmesi de cezanın suçlunun kişiliğine uydurulması, yani bireyselleştirilmesinin yollarından birisi olup mutlak olarak birinin diğerinden daha lehe olduğundan söz edilemeyecektir. Bu bağlamda ödeme gücü bulunmayan bir sanık için ertelemenin, ödeme gücü yerinde olan ve bu yönde talepte bulunan bir sanık için ise adli para cezasına çevirmenin daha lehe olduğunun kabulü mümkündür. Her somut olayda sanığın sosyal ve ekonomik durumu ile kişiliğine göre bir belirleme yapmak gerekir. Buna göre, somut olayda, 12.06.2014 tarihli celsedeki beyanından da anlaşılacağı üzere, üç çocuğu bulunan ve 2500,00 TL aylık geliri bulunan sanık hakkında bozmadan önce verilen seçenek yaptırım niteliğindeki adli para cezası yerine; hükmolunan hapis cezasının ertelenmesi 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 326/4. maddesine aykırılık teşkil etmeyeceği cihetle tebliğnamedeki bozma isteyen görüşe iştirak olunmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezasının nitelik ve derecesi takdir kılınmış ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 26.05.2016 gününde oybirliği ile karar verildi.
