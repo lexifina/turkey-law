@@ -1,0 +1,12 @@
+22. Ceza Dairesi 2015/15217 E. , 2016/8950 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, kararın niteliği ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Anayasa Mahkemesinin karar tarihinden sonra 24.11.2015 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 Esas, 2015/85 Karar sayılı TCK'nin 53. maddesinin bazı bölümlerinin iptaline ilişkin kararının infazda gözetilmesi olanaklı görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde
+görülmemiştir. Aneak;
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 108. maddesinin 3. fıkrasındaki "ikinci defa tekerrür hükümlerinin uygulanması durumunda, hükümlünün koşullu salıverilmeyeceğine" ilişkin hükmün uygulanabilmesi için; sanık hakkında 5237 sayılı TCK'nin 58. maddesi uyarınca tekerrür hükümleri uygulanıp 5275 sayılı Kanun'un 108/1. maddesi uyarınca infazı yapıldıktan sonra tekrar suç işleyerek ikinci kez tekerrür hükümlerinin uygulanması gerektiği, sanık hakkında tekerrür uygulamasına esas alınan ... 2. Asliye Ceza Mahkemesi’nin 09/11/2007 tarih 2007/1336 Esas 2007/848 Karar sayılı ilamının, suç tarihinden sonra 23/08/2011 tarihinde infaz edildiği anlaşılmakla, hükümlülük kararında mükerrir olan sanık hakkında 5237 sayılı TCY'nın 58/7. maddesi gereğince "Mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" karar verilmesiyle yetinilmesi gerekirken, şartları oluşmadığı halde yazılı şekilde sanığın 2. kez mükerrir olduğu belirtilerek 5275 sayılı Yasanın 108/3. maddesinin uygulanmasına karar verilmesi.
+Bozmayı gerektirmiş, sanık ...’in temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı CMUK’nın 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılanmayı gerektirmediğinden, aynı Yasanın 322. maddesi uyarınca hükümden ikinci kez mükerrirlik hükümlerinin uygulanmasına ilişkin bölümün çıkarılarak yerine ''... 2. Asliye Ceza Mahkemesi'nin 09/11/2007 tarih 2007/1336 Esas- 2007/848 Karar sayılı ilamı uyarınca mükerrir olan sanık
+hakkında TCK'nin 58. maddesi uyarınca cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezasının infazından sonra denetimli serbestlik tedbiri uygulanmasına'' karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 26/05/2016 tarihinde oybirliğiyle karar verildi.
