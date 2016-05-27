@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2016/13155 E. , 2016/13664 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalı ile kira adı altında devre tatil sözleşmesi imzaladığını, bu sözleşmeye göre ödeme yaptığını ancak 2014 yılında teslim edileceği kararlaştırılan otelin inşaatına bile başlanmadığını, bu nedenle alacağın tahsili amacıyla icra takibine başladığını, davalının takibe haksız itiraz ettiğini ileri sürerek takibe vaki itirazın kaldırılması ile davalının %20 den aşağı olmamak üzere icra inkar tazmınatı ödemesine karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, taraflar arasındaki sözleşme devre tatil niteliğinde olmasına rağmen davacının bu sözleşmeyi gelir elde etmek kastıyla yaptığından görevsizlik kararı verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+6502 Sayılı Tüketicinin Korunması Hakkında Kanunun 3. maddesine göre tüketici; ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, tüketici işlemi;mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.
+6502 sayılı yasanın 73. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür.
+Bir hukuki işlemin sadece 6502 Sayılı yasada düzenlenmiş olması tek başına o işlemden kaynaklanan uyuşmazlığı tüketici mahkemesinde görülmesini gerektirmez. Bir hukuki işlemin 6502 sayılı yasa kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir. Eldeki davada davacı, devre tatil sözleşmesini fesh ettiği gerekçesi ile ödediği bedelin iade edilmesi gerektiğini ileri sürerek eldeki davayı açmıştır.Somut uyuşmazlıkta davacıya devre tatili kullanmadığında kiraya verme hakkı tanınmıştır. Davacının kullanmadığı dönemlerde kendisine ayrılan yeri kiraya vermesi ticari amaçla hareket ettiğini göstermez. Hal böyle olunca uyuşmazlığın çözümünde tüketici mahkemeleri görevlidir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz. Bu durumda mahkemece, davaya bakılarak sonuçlandırılması gerekirken aksi düşüncelerle yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup bozmayı gerektirir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, 27/05/2016 gününde oybirliğiyle karar verildi.
