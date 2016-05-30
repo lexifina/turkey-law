@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/4933 E. , 2016/8984 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddi
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre davacı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5271 sayılı CMK'nın 141 ve devamı maddelerinde koruma tedbirleri nedeni ile tazminat davasının açılma koşulları ve süresi düzenlenmiş olup, anılan kanunun 142/1. maddesinde karar veya hükümlerin kesinleştiğinin ilgilisine tebliğinden itibaren üç ay ve her halde hükümlerin kesinleşme tarihini izleyen bir yıl içinde tazminat isteminde bulunulabileceğinin hüküm altına alındığı, tazminat talebinin dayanağı olan ... Ağır Ceza Mahkemesinin 06.12.2013 tarih, 2011/369 Esas – 2013/449 sayılı beraat kararının 16.12.2013 tarihinde kesinleştiği ve kesinleşme şerhli beraat hükmünün 19.02.2014 tarihinde davacıya (sanığa) tebliğ edildiği ancak beraat hükmü içeriğinde CMK'nın 141/2. ve 232/6. maddelerinde belirtildiği şekilde ilgiliye ayrıntılı olarak tazminat hakkının bulunduğunun, başvuru merci ve süresinin hatırlatılmadığı gibi kesinleşen hükmün tebliğinde de dava hakkının kullanma süresine ilişkin bir açıklamaya yer verilmediği dikkate alınarak tazminat davasının 17.06.2014 tarihinde ve CMK'nın 142/1. maddesinde öngörülen 1 yıllık süre içinde açıldığı gözetilip esas hakkında bir karar verilmesi gerekirken, ''davanın açıldığı tarih itibariyle kesinleşmenin tebliğ edildiği tarih arasındaki 3 aylık hak düşürücü sürenin geçtiğinden'' bahisle davanın reddine karar verilmesi,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 30.05.2016 tarihinde oybirliğiyle karar verildi.
