@@ -1,0 +1,12 @@
+23. Ceza Dairesi 2015/8935 E. , 2016/6788 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet (5237 sayılı TCK'nın 155/2, 52/2-4, 51/1 maddeleri uyarınca erteli 1 yıl hapis ve 2.000 TL adli para cezası ile cezalandırılmasına )
+
+Dosya incelenerek gereği düşünüldü;
+Katılana ait kuyumcuda işçi olarak çalışan sanığın, katılan tarafından parlatılması amacıyla başka bir işyerine götürülmek üzere kendisine teslim edilen 800 gram altını, istenilen yere götürmeyip uhdesine geçirmek suretiyle hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda;
+Oluşa, sanığın savunmalarına, katılanın beyanlarına, tanıkların anlatımlarına ve tüm dosya kapsamına göre; sanığın, sabit görülen eyleminin hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulunun 19.06.2007 tarih ve 2007/10-108 E., 2007/152 K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamasına rağmen, yeterli ve yasal gerekçe gösterilmeksizin adli para cezasının alt sınırın üzerinde 2.000 gün olarak tayin edilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8.maddesi uyarınca uygulanması gereken CMUK'nın 321. maddesi gereğince BOZULMASINA; ancak, bu aykırılığın yeniden yargılama yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hükümde yer alan ''5237 sayılı TCK'nın 155/2, 52/2 maddeleri gereğince sonuç olarak verilen 2.000 gün adli para cezası karşılığı aynı Kanunun 52. maddesi gereğince günlüğü 20.00 TL'den olmak üzere 40.000 TL adli para cezası ile cezalandırılmasına ifadelerinin yerine ''5237 sayılı TCK'nın 155/2 maddesi gereğince 5 gün adli para cezası ile cezalandırılmasına ve aynı Kanunun 52/2 maddeleri gereğince, verilen 5 gün adli para cezası karşılığı günlüğü 20.00 TL 'den olmak üzere sonuç olarak 100.00 TL adli para cezası ile cezalandırılmasına'' ifadelerinin yazılması suretiyle hükümlerin DÜZELTİLEREK ONANMASINA, 30.05.2016 tarihinde oybirliğiyle karar verildi.
