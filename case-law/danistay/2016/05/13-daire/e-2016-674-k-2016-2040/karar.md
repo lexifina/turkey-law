@@ -1,0 +1,20 @@
+Danıştay 13. Daire Başkanlığı 2016/674 E. , 2016/2040 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONÜÇÜNCÜ DAİRE
+Esas No:2016/674
+Karar No:2016/2040
+
+Temyiz İsteminde Bulunan (Davacı) :
+Vekili :
+Karşı Taraf (Davalı) :
+Vekili :
+İstemin Özeti : … 12. İdare Mahkemesi'nin … tarih ve … sayılı kararının; sözleşmenin yükümlülüklerin yerine getirilmediğinden bahisle feshedilmediği, sözleşmenin uygulanmasından kaynaklanan bir uyuşmazlığın söz konusu olmadığı, davalı idarece tek taraflı bir işlemle, hiç bir haklı gerekçe gösterilmeksizin sözleşmenin feshedildiği, davaya bakmaya yetkili mahkemenin İdare Mahkemesi olduğu ileri sürülerek bozulması istenilmektedir.
+Savunmanın Özeti : Temyiz isteminin reddi ile usul ve yasaya uygun olan İdare Mahkemesi kararının onanması gerektiği savunulmaktadır.
+Danıştay Tetkik Hâkimi 'nın Düşüncesi : Temyiz isteminin reddi ile Mahkeme kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onüçüncü Dairesi'nce, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, dosya tekemmül ettiğinden yürütmenin durdurulması istemi hakkında ayrıca bir karar verilmeksizin işin gereği görüşüldü:
+Dava; mülkiyeti … Belediyesi'ne ait ... üzerinde mevcut pazar yeri içerisinde intifa hakkı karşılığında ekmek üretim tesisi kurulması, dağıtımı ve 16 adet noktaya ekmek büfesi konularak 10 yıl süre ile işletilmesi için 03.02.2009 tarih ve 22 sayılı Belediye Meclis Kararı ve 13.03.2009 tarih ve 185 sayılı Encümen Kararı ile davacılar adına ihale edilen ve Belediye ile yapılan Tesis İşletme Sözleşmesi ve Ekleri'nin 01.04.2015 tarih ve 107333 sayılı Başkanlık Olur'u ile iptal edilmesine ilişkin işlemin iptali istemiyle açılmış; İdare Mahkemesi'nce; Uyuşmazlık Mahkemesi ve Danıştay kararlarında da vurgulandığı üzere idari sözleşmelerin, idarelerin tek yanlı kamusal yetkiye dayanarak kamu hizmetinin gereklerinin yerine getirilmesi için kamu yararı amacı ile bağıtlanan idareye üstün hak ve yetkiler veren, gerektiğinde tek yanlı değişiklik ve fesih yetkisini de idareye tanıyan sözleşmeler olduğu; kamu idarelerinin özel hukuk alanında akdettiği sözleşmelerin ise idari sözleşme niteliği taşımayıp özel hukuk kurallarına göre düzenlendiği; öte yandan, idarelerce mal veya hizmet alımı için ihaleye çıkılması safhasında ihalenin sonuçlanıp kesinleşmesine kadar geçen aşamada tesis edilen işlemler idari nitelikte kabul edildiği ve bu aşamada ortaya çıkan anlaşmazlıkların çözümünün idari yargı yerlerine ait bulunduğunun; sözleşmenin bağıtlanmasından sonraki aşamada ve ihale önceki aşamaya ilişkin nedenlerle değil de idare ile yüklenici arasındaki sözleşmenin uygulanmasından doğan ve bu bağlamda istenilen zarar için tarafların sözleşmedeki edim yükümlülüklerini ihlal edip etmedikleri inceleneceğinden sözleşme hükümlerine başvurulacak olan bu uyuşmazlığın çözümünün özel hukuk hükümlerine göre adli yargı yerlerine ait bulunduğunun yargısal içtihatlarla kabul edildiği, bu itibarla, uyuşmazlığın ihale sözleşmesinin uygulanmasından kaynaklandığı, sözleşmesinin fesih koşullarının oluşup oluşmadığı incelemesinin özel hukuk hükümlerine göre belirlenecek olması nedeniyle görüm ve çözümünün adli yargının görevinde olup İdare Mahkemesi'nin görevsiz olduğu gerekçesiyle davanın 2577 sayılı İdari Yargılama Usulü Kanunu'nun 15/1-a. maddesi uyarınca görev yönünden reddine karar verilmiş, bu karar davacı şirket tarafından temyiz edilmiştir.
+Davanın yukarıda özetlenen gerekçeyle görev yönünden reddi yolundaki temyize konu … 12. İdare Mahkemesi'nin … tarih ve … sayılı kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinin 1. fıkrasında sayılan bozma nedenlerinden hiçbirisi bulunmadığından, temyiz istemi yerinde görülmeyerek anılan Mahkeme kararının ONANMASINA; dosyanın anılan Mahkeme'ye gönderilmesine, kullanılmayan …TL yürütmeyi durdurma harcının istemi hâlinde davacıya iadesine, bu kararın tebliğ tarihini izleyen 15 (on beş) gün içerisinde kararın düzeltilmesi yolu açık olmak üzere, 30.05.2016 tarihinde oybirliğiyle karar verildi.
