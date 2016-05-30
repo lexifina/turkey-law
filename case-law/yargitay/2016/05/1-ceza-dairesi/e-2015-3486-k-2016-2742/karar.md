@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2015/3486 E. , 2016/2742 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, tehdit
+HÜKÜM : 1- TCK.nun 81/1, 29, 62/1, 53, 63, 58/1-6-7. maddeleri uyarınca 12 yıl 6 ay hapis cezası,
+2- TCK.nun 106/2-a, 62/1, 53, 63, 58/1-6-7 maddeleri uyarınca 1 yıl 8 ay hapis cezası.
+
+1) Katılan ...’ın 21/02/2014 tarihinde yüzüne karşı tefhim edilen hükmü bir haftalık yasal süreden sonra 18/04/2014 günü temyiz ettiği anlaşılmakla CMK.nun 317. maddesi uyarınca temyiz isteminin reddine karar verilmiş, inceleme sanık müdafiinin temyiz itirazlarıyla sınırlı olarak yapılmış,
+2) Oluşa, tüm dosya kapsamına, maktulden kaynaklanan söz ve davranışların ulaştığı boyuta göre 12-18 yıl arasında ceza öngören TCK.nun 29. maddesi uyarınca en alt sınırdan indirimi yapılmasının yeterli olduğu gözetilmeden 15 yıl hapis cezası belirlenmesi aleyhe temyiz bulunmadığından bozma nedeni sayılmamıştır.
+3) Toplanan deliller karar yerinde incelenip, sanık ...’in maktul ...’ı kasten öldürme, mağdur ...’ı nitelikli tehdit etme suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezaları azaltıcı haksız tahrik ve takdiri indirim sebeplerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri ve düzeltme nedenleri dışında bir isabetsizlik görülmediğinden, sanık müdafiinin yasal savunmaya, sübuta yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin sanık hakkında bu madde ile yaptığı uygulamalar yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasında yer alan 5237 sayılı TCK.nun 53. maddesinin uygulanmasına ilişkin bölümlerin "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükümlerin tebliğnamedeki düşünceye uygun olarak ONANMASINA, 30/05/2016 tarihinde oybirliğiyle karar verildi.
