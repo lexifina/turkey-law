@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2016/7047 E. , 2016/10191 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+... Asliye Ceza Mahkemesi'nin 30/05/2012 tarih ve 2011/77 E, 2012/611 K sayılı kararına yönelik temyiz isteminin daha önce Yargıtay 13. Ceza Dairesi tarafından incelenip sonuçlandırılmış olmasına ve Yargıtay Kanunu’nun 14. maddesi ile Yargıtay Büyük Genel Kurulunun 24.01.2014 gün ve 2014/1 sayılı iş bölümü kararına göre temyiz incelemesi, Yargıtay 13. Ceza Dairesinin görevi dahilinde olduğundan dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 30/05/2016 gününde oybirliğiyle karar verildi.
