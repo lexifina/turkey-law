@@ -1,0 +1,9 @@
+20. Ceza Dairesi 2015/15218 E. , 2016/3228 K.
+
+"İçtihat Metni"Mahkeme : Asliye Ceza Mahkemesi
+Suç : Kenevir ekme
+Hüküm : Beraat
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanığa yüklenen kenevir ekme suçunun niteliği itibariyle suçtan doğrudan doğruya zarar görmeyen ve bu nedenle de davaya katılma hakkı bulunmayan ...'nün davaya katılmasına ilişkin olarak verilen karar hukuki değerden yoksun olup hükmü temyiz yetkisi vermeyeceğinden anılan idare vekilinin temyiz isteminin 1412 sayılı CMUK'nın 317. maddesi uyarınca REDDİNE, 30.05.2016 tarihinde oybirliğiyle karar verildi.
