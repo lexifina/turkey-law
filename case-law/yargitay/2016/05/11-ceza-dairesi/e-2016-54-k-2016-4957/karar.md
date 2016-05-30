@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/54 E. , 2016/4957 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Bozmaya uyulmak suretiyle yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine incelenen dosya içeriğine göre sanıklar müdafilerinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Sanıklar hakkında farklı tarihlerde ayrı kişilere ait araçlara yönelik sahte trafik tescil ve müracaat formlarında sahtecilik yapmaları eylemlerinde, Dairemizce de benimsenip kabul edilen Yargıtay Ceza Genel Kurulu'nun 22.04.2014 gün, 2013/11-397 E., 2014/202 K. sayılı kararında da belirtildiği üzere, 765 sayılı TCK ile 5237 sayılı TCK'nun “Kamu güvenine karşı suçlar” bölümünde düzenlenen ve belgenin gerçeğe aykırı olarak düzenlenmesi ile kamu güveninin sarsıldığı kabul edilerek suç sayılıp yaptırıma bağlanan “resmi belgede sahtecilik” suçlarının hukuki konusunun kamu güveni olması, suçun işlenmesi ile kamu güveninin sarsılması dışında, bir veya birden fazla kişi de haksızlığa uğrayıp, suçtan zarar görmesi halinde dahi, suçun mağdurunun toplumu oluşturan bireylerin tamamının, diğer bir ifadeyle kamunun olduğuna dair kabulünün etkilenmeyeceği, eylemin belirli bir kişinin zararına olarak işlenmesi halinde bu kişinin mağdur değil, suçtan zarar gören olacağı da dikkate alındığında, sanıkların eylemlerinin zincirleme şekilde işlenmiş resmi belgede sahtecilik suçunu oluşturacağı gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 30.05.2016 gününde oybirliğiyle karar verildi.
