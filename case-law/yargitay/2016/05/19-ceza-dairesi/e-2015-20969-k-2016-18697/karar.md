@@ -1,0 +1,13 @@
+19. Ceza Dairesi 2015/20969 E. , 2016/18697 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Gerekçeli karar başlığında suç tarihinin yanlış yazılması mahallinde düzeltilebilir hata olarak kabul edilmiştir.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+2004 sayılı İcra İflas Kanunu'nun 44.maddesinin 1.fıkrasında, ''Ticareti terk eden bir tacir 15 gün içinde keyfiyeti kayıtlı bulunduğu ticaret siciline bildirmeye ve bütün aktif ve pasifi ile alacaklılarının isim ve adreslerini gösteren bir mal beyanında bulunmaya mecburdur. Keyfiyet ticaret sicili memurluğunca ticaret sicili ilanlarının yayınlandığı gazetede ve alacaklıların bulunduğu yerlerde de mutat ve münasip vasıtalarla ilan olunur. İlan masraflarını ödemiyen tacir beyanda bulunmamış sayılır'' ve aynı Kanun'un 337/a maddesinin 1.fıkrasında, ''44'üncü maddeye göre mal beyanında bulunmayan veya beyanında mevcudunu eksik gösteren veya aktifinde yer almış malı veya yerine kaim olan değerini haciz veya iflas sırasında göstermeyen veya beyanından sonra bu malları üzerinde tasarruf eden borçlu, bundan zarar gören alacaklının şikâyeti üzerine, üç aydan bir yıla kadar hapis cezası ile cezalandırılır.'' hükümleri yer almaktadır.
+Sanığa yüklenen "ticareti usulüne aykırı terk etmek" suçunun takibi şikayete bağlı olup, ...Vergi Dairesi Müdürlüğünün 08/07/2013 tarih ve 18248 sayılı yazısı ile borçlu şirketin 15.12.2009 tarihi itibariyle ticareti terk işleminin yapıldığının belirtilmesi, buna göre de suç tarihinin sanığın ticareti terk ettiği tarihi takip eden 15'inci günün mesai saati sonu olan 30.12.2009 olmasına rağmen, şikayetçi vekilinin aynı Kanun'un 347. maddesinde düzenlenen suç tarihinden itibaren bir yıllık süre geçtikten sonra 03.06.2013 tarihinde şikayette bulunması nedeniyle şikayet hakkının düşürülmesi yerine yazılı şekilde mahkumiyet kararı verilmesi,
+Kanuna aykırı ve şikayetçi vekili ile sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye uygun olarak HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan, İİK'nın 347. maddesi uyarınca şikayet hakkının DÜŞÜRÜLMESİNE, 30/05/2016 tarihinde oybirliğiyle karar verildi.
