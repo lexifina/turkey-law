@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2015/10850 E. , 2016/5917 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL ANADOLU 1. FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 14/05/2015 tarih ve 2012/130-2015/91 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin ... ve ... markalarının adına TPE de tescil olduğunu davalı tarafın bu markaları ve logoları ürünlerinde kullanmasının markaya tecavüz oluşturduğunu ve haksız rekabete yol açtığını ileri sürerek, markaya tecavüzün önlenmesine, tescilli markaların kullanıldığı tabelaların sökülmesine, reklam vasıtası ile basılı ürünlerin toplatılmasına, hükmün ilanına, 20.000 TL manevi 50.000 TL maddi tazminata karar verilmesini dava ve talep etmiştir.
+Davalı vekili, davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalı şirketin ticaret ünvanının esaslı unsuru ile davacı şirketin tescilli markasının aynı ... ibaresinden oluştuğu, tarafların iştigal konusunun benzer olduğu ancak davalı tarafından ticaret ünvanının esaslı unsurunun markasal kullanımına ilişkin olduğu hususunun ispatlanamadığı ve Yargıtay'ın yerleşik içtihatları gereğince usulüne uygun bir şekilde tescil edilmiş ünvanın tescil edildiği şekilde kullanılması terkin edilinceye kadar markaya tecavüz ve haksız rekabet oluşturmayacağı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 01,50 TL temyiz ilam harcının temyiz edenden alınmasına, 30/05/2016 tarihinde oybirliğiyle karar verildi.
