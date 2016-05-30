@@ -1,0 +1,10 @@
+18. Ceza Dairesi 2015/17975 E. , 2016/11653 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Mahkumiyet
+
+KARAR
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, 7201 sayılı Tebligat Kanunu’nun 28. maddesindeki “Adresi meçhul olanlara tebligat ilanen yapılır. Yukarıdaki maddeler mucibince tebligat yapılamayan ve ikametgahı, meskeni veya iş yeri de bulunamıyan kimsenin adresi meçhul sayılır. Adresin meçhul olması halinde keyfiyet tebliğ memuru tarafından mahalle veya köy muhtarına şerh verdirilmek suretiyle tesbit edilir. Bununla beraber tebliği çıkaran merci, muhatabın adresini resmi veya hususi müessese ve dairelerden gerekli gördüklerine sorar ve zabıta vasıtasıyla tahkik ve tespit ettirir. Yabancı memleketlerde oturanlara ilanen tebligat yapılmasını icabettiren ahvalde tebliği çıkaran merci, tebliğ olunacak evrak ile ilan suretlerini yabancı memlekette bulunan kimsenin malüm adresine ayrıca iadeli taahhütlü mektupla gönderir ve posta makbuzunu dosyasına koyar.” hükümlerine riayet edilmeden, yurt dışı adresi belli olan ve yapılan yurt dışı tebligatın iade notuna ekli sanık avukatının sanığın geçici olarak adreste bulunmadığına dair mektubu bulunan sanığa, yine ilan sureti de iadeli taahhütlü mektupla sanığın adresine gönderilmeden, ilanen yapılan tebligatın geçerli olmadığı kabul edilerek yerel mahkemenin temyiz isteğinin reddine ilişkin kararına karşı yapılan itiraz bu nedenle yerinde görüldüğünden red kararı kaldırılarak dosya görüşüldü:
+Mahkemece gerekçeli kararın yokluğunda karar verilen sanık ...'e yöntemince tebliğ edilmediği,
+Anlaşıldığından, sanık ...'in temyiz davası isteği hakkında bir KARAR VERMEYE YER OLMADIĞINA, dosyanın sanık ...'e gerekçeli kararın tebliğ işlemleri gerçekleştirildikten ve verilmesi halinde temyiz dilekçesi eklendikten sonra Dairemize yollanılmak üzere, incelenmeksizin karar mahkemesine GERİ GÖNDERİLMESİNE, 30/05/2016 tarihinde oy birliğiyle karar verildi.
