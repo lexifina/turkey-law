@@ -1,0 +1,10 @@
+15. Hukuk Dairesi 2016/2625 E. , 2016/3055 K.
+
+"İçtihat Metni"Davacı ..... San.Tic.Ltd.Şti. ile davalı ..... arasındaki davadan dolayı ........ Asliye Hukuk Hakimliğince verilen ...... gün ve ......... sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+İtirazın iptâli ile takibin devamı istemiyle açılan davada, mahkemece, davanın kısmen kabulü ile itirazın 230.000,00 TL asıl alacak yönünden iptâline, bu miktar alacağa 27.06.2012 temerrüt tarihinden itibaren ticari faiz uygulanmak suretiyle takibin devamına, asıl alacağın %20'si oranında icra inkâr tazminatının davalıdan tahsiline, fazla istemin reddine karar verilmiş, karar davalı vekilleri tarafından ve temyize cevapla katılma yoluyla da davacı vekili tarafından temyiz edilmiştir.
+Dosya Yargıtay'da iken davacı vekili Avukat ......... 21.04.2016 tarihli dilekçesi ile davadan feragat etmiş, davalı vekili Avukat ...'da 04.05.2016 tarihli dilekçesiyle feragat nedeniyle davanın konusuz kaldığını, davacıdan yargılama gideri ve vekâlet ücreti taleplerinin olmadığını bildirerek bu yönde karar verilmesini istemiştir.
+Dosyaya sunulan ..... Noterliği'nin ..... tarih ve ......... yevmiye nolu vekâletnamesinden davacı vekilinin davadan feragate yetkili olduğu anlaşılmıştır. HMK'nın 311. madde hükmü gereğince, davadan feragat, kesin bir mahkeme hükmünün hukuksal sonuçlarını doğuran taraf işlemi olup; karşı tarafın kabulüne bağlı değildir. Yerel mahkeme kararının kesinleşmesine kadar davadan feragat mümkündür. Mahkemece davacı vekilinin davadan feragat dilekçesinin değerlendirilerek feragat sebebiyle davanın reddine karar verilmek üzere kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA, bozma nedenine göre davalı vekilinin sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına, ödediği temyiz peşin ve Yargıtay başvurma harçlarının istek halinde temyiz eden davalıya geri verilmesine, 30.05.2016 gününde oybirliğiyle karar verildi.
