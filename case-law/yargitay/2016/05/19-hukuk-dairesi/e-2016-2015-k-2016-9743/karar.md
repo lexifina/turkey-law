@@ -1,0 +1,14 @@
+19. Hukuk Dairesi 2016/2015 E. , 2016/9743 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Asliye Hukuk Mahkemesi
+TARİHİ : 27/03/2014
+NUMARASI : 2012/610-2014/193
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin dava dışı ...'nin ... ... şubesinden aldığı kredi borcuna kefil olduğunu, SGK'dan emekli eşinden dolayı aldığı emekli aylığının banka şubesi tarafından kesildiğini, kesintinin 5510 sayılı Yasa hükümlerine aykırı olduğunu, davalı aleyhine icra takibine geçildiğini, itiraz üzerine takibin durduğunu ileri sürerek, davalının itirazının iptaline, takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının iadesini istediği tahsilatların borçlunun muvafakatini havi virman talimatına dayanarak yapıldığını savunarak, davanın reddini istemiştir.
+Mahkemece toplanan delillere ve benimsenen bilirkişi raporuna göre, davacının maaş hesabından virman, takas ve mahsup yapılmak suretiyle ödeme yapılmasına muvafakatini içeren talimatının birisinin 25.000 TL tutarındaki krediye, "virman sözleşmesi ve temlikname" başlığını taşıyan 03/03/2011 tarihli olanın ise ... ... şubesi nezdinde kullanılan krediye ilişkin olduğu, ayrıca davacının davalı bankanın herhangi bir şubesi tarafından kullandırılan kredilere kefalet halinde emekli maaşından kesinti yapılmasına rıza gösterdiği, bu nedenle davalı banka tarafından davacının hesabından kesinti, mahsup veya virman yapılmasının taraflar arasındaki sözleşme ve talimat ile verilen açık muvafakate dayandığı, davalı bankanın itirazında haklı olduğu gerekçesiyle davanın ve davalının tazminat talebinin reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Emekli sandığından emekli maaşı alanlara uygulanan 5510 sayılı Yasanın 93. maddesi hükmü uyarınca borçlunun gelir, aylık ve ödeneklere borçlunun muvafakati bulunmadıkça haczedilemez. Davacının kefil olduğu sözleşmede borçlarının ödenmesi amacıyla emekli maaşı hesabından mahsup, virman ve takas yapılmasına rıza göstermesi maaşta tasarrufu engelleyici nitelikte bir sözleşme olduğundan ve BK'nun 19. ve 20. maddeleri uyarınca geçersiz sayılacağından bu konuda önceden yapılan anlaşmaların geçersiz olacağından mahkemece bankanın davacının emekli maaş hesabından kesinti yapamayacağı kabul edilerek davacı alacağı belirlenip sonucuna göre bir karar verilmesi gerekirken yasaya aykırı yoruma dayanan bilirkişi raporuna itibar edilerek yazılı şekilde karar verilmesi doğru olmamış, mahkemece kararının bozulması gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 30/05/2016 gününde oybirliğiyle karar verildi.
