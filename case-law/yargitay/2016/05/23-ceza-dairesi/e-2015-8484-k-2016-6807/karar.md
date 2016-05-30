@@ -1,0 +1,12 @@
+23. Ceza Dairesi 2015/8484 E. , 2016/6807 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 52. maddeleri uyarınca verilen 10 ay hapis ve 2000 TL adli para cezası, hapis cezasının TCK'nın 51. maddesi uyarınca ertelenmesi.
+
+Dosya incelenerek gereği düşünüldü:
+Katılan ...'in bozulan av tüfeğini katılan ... vasıtası ile silah satışı ve silah tamiri işi yapan sanığa gönderdiği, sanığın kendisine tamir için verilen av tüfeğini katılanlara teslim etmeyerek başka bir av tüfeğini kendisine verilen av tüfeği diye katılanlara teslim etmek istediği, bilirkişi raporları ile sanığın katılanlara vermeye calıştığı tüfeğin farklı bir tüfek olduğu tespit edildiğinden, hizmet nedeniyle güveni kötüye kullanma suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-Yargıtay Ceza Genel Kurulunun 19.06.2007 tarih ve 2007/10-108 E.,2007/152 K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, yeterli ve yasal gerekçe gösterilmeksizin adli para cezasının alt sınırın üzerinde 120 gün olarak tayin edilmesi,
+2- TCK’nın 53/4. maddesi gereğince, kısa süreli hapis cezası ertelenen sanık hakkında aynı maddenin birinci fıkrasında gösterilen hak yoksunluklarına hükmedilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla "120 GÜN", "100 GÜN" ve "2.000 TL" terimlerinin tamamen çıkartılarak yerine, sırasıyla "5 GÜN", "4 GÜN" ve "80 TL" ibarelerinin eklenmesi ve TCK'nın 53. maddesinin uygulanmasına ilişkin bölümün çıkartılması suretiyle suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 30.05.2016 tarihinde oybirliğiyle karar verildi.
