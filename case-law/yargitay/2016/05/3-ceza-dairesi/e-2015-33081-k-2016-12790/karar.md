@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2015/33081 E. , 2016/12790 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Mahkumiyetine dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+7201 sayılı Tebligat Kanununun 10/1. maddesi uyarınca öncelikle müştekinin bildirdiği bilinen son adresine tebligat çıkarılarak tebligat yapılmaya çalışılması, aynı Kanunun 10/2. maddesi uyarınca da bilinen son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresinin bilinen son adresi olarak kabul edilip tebligatın bu adrese yapılması gerekirkirken, duruşma günü ve gerekçeli karar tebligatlarının müştekinin soruşturmada ifadesi alınırken bildirdiği bilinen en son adresi olan ...' adresine değil adres kayıt sisteminde bulunan yerleşim yeri adresine yapıldığı, iade gelen 04.02.2014 tarihli tebligat üzerine yeniden adres kayıt sisteminde bulunan yerleşim yeri adresine tebligat yapıldığı, kararın bu adrese 25.02.2014 tarihinde Tebligat Kanununun 21/2. maddesi uyarınca tebliğ edildiği, 04.02.2014, 25.02.2014 tarihli tebligatların usulsüz olduğu, bu nedenle gerekçeli kararın ... Askeri Mahkemesinde şikayetçi olan ve katılma talebini bildiren, hükmü temyize hakkı bulunan müşteki ... usulüne uygun şekilde tebliğ edilerek, süresi içerisinde hükmü temyiz etmesi halinde temyiz dilekçesi ile birlikte ek tebliğname düzenlendikten sonra, temyiz isteminde bulunmaması halinde sanığın temyizi yönünden incelenmek üzere yeniden Dairemize gönderilmesi için dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.05.2016 gününde oybirliğiyle karar verildi.
