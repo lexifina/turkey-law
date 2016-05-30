@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2015/6218 E. , 2016/8750 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına Av. ... 2-... arasındaki dava hakkında İş Mahkemesinden verilen 07.11.2014 günlü ve 2011/454-2014/505 sayılı hükmün, davalılardan ... avukuatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Gıyabi hükmün, aleyhine dava açılarak hüküm kurulan davalılardan ...'ne Tebligat Kanununun 35. maddesi hükmüne göre tebliğ edildiği, Ticaret Sicil Gazetesinde şirket adresinin “... ” olarak belirtilmesine rağmen tebliğin “ ... ... adresine” adresinde yapıldığı anlaşılmaktadır.
+Gıyabi hükmün, aleyhine hüküm kurulan ....'nin Ticaret Sicilinde kayıtlı adresine, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanun ile değişik 7201 sayılı Tebligat Kanunu hükümlerine göre yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra, gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 30.05.2016 gününde oybirliğiyle karar verildi.
