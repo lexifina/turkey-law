@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/5054 E. , 2016/5583 K.
+
+"İçtihat Metni"6136 sayılı Kanuna muhalefet suçundan sanık ...'nın yapılan yargılanması sırasında; Yeşilova Asliye Ceza Mahkemesiyle Burdur Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığı niteliğindeki yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Yeşilova Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Burdur Ağır Ceza Mahkemesinin 20/11/2015 gün ve 2015/230 E. 2015/333 K. sayılı görevsizlik kararı niteliğindeki YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/05/2016 tarihinde oybirliğiyle karar verildi.
