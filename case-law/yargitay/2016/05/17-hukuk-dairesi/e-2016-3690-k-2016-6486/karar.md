@@ -1,0 +1,18 @@
+17. Hukuk Dairesi 2016/3690 E. , 2016/6486 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kasko sigorta poliçesinden doğan rücuen tazminat alacağına dayalı itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili; davacının kasko sigorta poliçesi ile sigortacısı olduğu aracın tali yoldan çıkan davalının maliki olduğu araca çarptığını, davalının kaza sonrasında olay yerini terk ettiğini, söz konusu kaza neticesinde sigortalı aracın perte çıktığını, sovtaj bedeli düşüldükten sonra sigortalısına 11.310,00 TL ödeme yapıldığını, kazaya karışan davalı aracın kaza sonrası düzenlenen resmi belge olan kaza tutanağı ile sabit olduğunu bildirerek bu miktarın tahsili için.İcra Müdürlüğü'ne 2013/2494 sayılı dosyası ile icra takibi başlatıldığını, söz konusu takibe borçlu tarafından yapılan itiraz üzerine takibin durduğunu ileri sürerek, davalının itirazının iptali ile takibin devamına karar verilmesini talep etmiştir.
+Davalı vekili; davalının iddia edilen trafik kazasına karışmadığını, kazanın meydana geldiği yere kaza tarihinde gitmediğini, kaza yeri terk bildirim tutanağında usulüne uygun düzenlenmediğinden hukuken yok hükmünde olduğunu, sigortalı sürücüsünün de kendi aracına çarpan aracın plakasını bilmediğinin açıkça belirtildiğini, sigortalı araçtaki hasar miktarını kabul etmediklerini belirterek davanın reddini talep etmiştir.
+Mahkemece, davacı tarafça kazaya karışan aracın davalıya ait araç olduğu ispat edilemediğinden davacının sübut bulmayan davasının reddine karar verilmiş; hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Dava, kasko sigorta poliçesinden doğan rücuen tazminat alacağına dayalı itirazın iptali istemine ilişkindir.
+Davacı vekili; kazaya karışan kusurlu davalı aracın sigortalı araca çarpıp kaçtığını, bu hususun kaza sonrası düzenlenen resmi belge olan kaza tutanağı ile sabit olduğunu iddia etmiştir. Davalı vekili ise kazaya karışan aracın davalıya ait araç olmadığını, trafik kazası sonrası tanzim edilen tutanağın delil olma niteliğinin bulunmadığını ve tutulan tutanağın tek memur tarafından düzenlendiği için ancak rapor sayılabileceğini savunmuştur.
+Trafik polisi olan ... tarafından düzenlenen kaza yeri terk bildirim tutanağında; sigortalı sürücü 'un seyrettiği esnada tali yoldan çıkan plakasını bilmediği bir aracın plakalı aracın sağ arka tamponuna çarpması ile aracın takla attığının görüldüğü, kaza yerinde vuran araca ait "Hyundai" yazılı tampon parçasının bulunduğu, görgü tanıkları tarafından kaçan aracın plakasının plaka sayılı araç olduğunun beyan edildiği bildirilmiştir.
+Somut olayda, davaya konu trafik kazasına ilişkin olarak düzenlenen kaza yeri terk bildirim tutanağında kaza yerinde vuran araca ait "Hyundai" yazılı tampon parçasının bulunduğu ve görgü tanıkları tarafından kaçan aracın plakasının plaka sayılı araç olduğunun beyan edildiği belirtilmiştir.
+Bu durumda mahkemece, olay yerine ait varsa mobese kayıtları, CD görüntüleri, davalı araca ilişkin tramer kayıtları getirtilerek inceleme yaptırılması, gerekirse plaka sayılı davalının maliki olduğu araç üzerinde bilirkişi incelemesi yaptırılarak sonucuna göre karar verilmesi gerekirken yazılı olduğu biçimde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine, 30/05/2016 gününde oybirliğiyle karar verildi.
