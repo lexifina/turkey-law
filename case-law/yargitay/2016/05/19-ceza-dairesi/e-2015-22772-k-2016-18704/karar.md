@@ -1,0 +1,12 @@
+19. Ceza Dairesi 2015/22772 E. , 2016/18704 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+2004 sayılı İcra İflas Kanunu'nun 333/a maddesinin 1.fıkrası, '' Ticaret şirketlerinde hukuken veya fiilen yönetim yetkisine sahip olanların alacaklıları zarara uğratmak kastıyla ticarî işletmenin borçlarını kısmen veya tamamen ödemeyerek alacaklıları zarara soktukları takdirde, bu işlem ve eylemlerin başka bir suç oluşturmaması hâlinde, alacaklının şikâyeti üzerine, altı aydan iki yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır. '' amir hükmünü içermektedir.
+Sanığa yüklenen İİK'nın 333/a maddesinde belirten ''alacaklıyı zarara uğratmak kastiyle şirket borcunu ödememek'' suçunun oluşması için, takibin kesinleştiği tarih itibariyle şirketin borcu ödeme gücüne sahip olması ve şirketin hukuken veya fiilen yönetim yetkisine sahip olan şirket yetkilisinin alacaklıyı zarara uğratmak kastıyla şirket borcunu ödememesi gerekmekte olup, takibin kesinleştiği tarih itibariyle şirketin borcu ödeme gücüne sahip olup olmadığının tespiti için borçlu şirket defter ve belgeleri ile banka hesapları üzerinde karşılaştırılmalı olarak bilirkişi marifeti ile inceleme yaptırılıp, borcu ödeme gücüne sahip olup olmadığı belirlenerek sonucuna göre sanığın hukuki durumunun takdiri gerekirken, dönem varlıklarının ve borçların neler olduğunu açıkça belirtmeyen, takibin kesinleştiği tarihte borçlu sanığın borcu ödeme gücünün bulunup bulunmadığı hususunu tam olarak tespit etmekten uzak denetime elverişli bulunmayan yetersiz bilirkişi raporu hükme esas alınarak eksik kovuşturma sonucu yazılı şekilde mahkumiyet kararı verilmesi,
+Kanuna aykırı ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye uygun olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 30/05/2016 tarihinde oybirliğiyle karar verildi.
