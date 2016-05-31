@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2016/1452 E. , 2016/5569 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeni ile güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 52/2. maddeleri uyarınca mahkumiyet
+
+Hizmet nedeni ile güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılanın, sanığa ait soğuk hava deposunda muhafaza edilen sanığa ait armutları satın aldığı ve bedelini çek ile ödediği halde sanığın, armudun bir kısmını başka şahıslara satmak suretiyle hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin kabul edildiği olayda:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın haksız ve hukuka aykırı karar verildiğine ilişkin sair temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 51/7. maddesi gereğince, sanık hakkında "Hükümlünün deneme süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hâkimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine” karar verileceği gözetilmeden, “denetim süresi içinde kasıtlı yeni bir suç işlemesi halinde ertelenen cezasının infaz kurumunda çektirilmesine, ” denilmesi suretiyle infazda çelişki yaratacak şekilde karar verilmesi ve denetim süresinin iyi hâlli olarak geçirildiği takdirde, cezanın infaz edilmiş sayılacağının bildirilmemesi suretiyle TCK'nın 51/8. maddesine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412
+sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılanmayı gerektirmeyen bu hususta, aynı kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden TCK’nın 51/7 maddesinin uygulanmasına ilişkin kısmın tamamen çıkarılarak “Hükümlünün deneme süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğine” ve "Denetim süresi yükümlülüklere uygun veya iyi hâlli olarak geçirildiği takdirde, cezanın infaz edilmiş sayılacağına" cümlelerinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 31.05.2016 tarihinde oy birliğiyle karar verildi.
