@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2016/1459 E. , 2016/5565 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK’nın 158/1-e, 62/1, 52/2-4, 53/1 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, kendisi ve çocuğu adına sahte yeşil kart temin ettiği, bu şekilde temin edilen sahte yeşil kartlarla sanığın eczanelerden 271,60 TL tutarında, oğlu ... ise 166,52 TL tutarında ilaç alarak katılan kurumu zarara uğrattığı ve bu şekilde kamu kurum ve kuruluşlarının zararına dolandırıcılık suçunu işlediğinin iddia edildiği olayda;
+3816 sayılı ödeme Gücü Olmayan Vatandaşların Tedavi Giderlerinin Yeşil Kart Verilerek Devlet Tarafından Karşılanması Hakkında Kanun'un 9. maddesinde ve buna bağlı olarak çıkarılan Yönetmelik'teki; "Kanun'dan yararlanmak isteyenlerin başvuruları ile ilgili araş tırma ve incelemeler üzerine, aynı hanede yaşayanların ücret veya yevmiye gibi hizmet karşılığı olan gelirleri, tarım gelirleri, menkul veya gayrimenkul kirası, faiz ve temettü gelirleri ile Devlet'den, özel teşebbüslerden veya başka kişi ve kuruluşlardan elde edilen transfer ve hibe niteliğindeki nakdi gelirlerinin ve bu türlerden ayni gelirlerinin yıllık net toplamının 1/12'inin hane halkı sayısına bölünmesi suretiyle her bir kişinin hane içindeki aylık net gelir payının 4857 sayılı İş Kanununa göre sanayide çalışan 16 yaşından büyük işçiler için belirlenen yürürlükteki asgari Ücretin, eşi gelir getirici bir işte çalışmayan, evli ve bir çocuklu bir mükellefin ödemesi gereken en düşük gelir vergisi ve sosyal sigorta primi düşüldükten sonra geriye kalan miktarının 1/3 ünden az olduğu takdirde, o hanede yaşayan ve sağlık güvencesi bulunmayan talep sahiplerine Yeşil Kart verilmesi kararlaştırılır." hükmü çerçevesinde, sanığın suç tarihinde yasa hükmünde öngörüldüğü biçimde yeşil kart edinme yeterliliğine sahip olup olmadığının
+... İl İdare Kurulu nezdinde araştırılarak hüküm kurulması gerekirken, belirtilen gerekçe ile mahkûmiyetine karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesine istinaden halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün BOZULMASINA, 31.05.2016 tarihinde oybirliğiyle karar verildi.
