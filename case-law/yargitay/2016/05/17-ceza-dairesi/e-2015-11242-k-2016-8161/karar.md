@@ -1,0 +1,16 @@
+17. Ceza Dairesi 2015/11242 E. , 2016/8161 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Konut dokunulmazlığını bozma, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet, beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Sanık hakkında suç eşyasının kabul edilmesi suçundan kurulan mahkumiyet hükmüne ve konut dokunulmazlığının ihlali suçundan verilen beraat hükmüne yönelik temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-Sanığın 30.06.2011 tarihli soruşturma aşamasında alınan beyanında, müştekinin evinden çalınan trident marka telefonu 2-3 ay önce kendisinin çalıştığı Konyaaltı 5 nolu ... parkta çalışan ... isimli çocuğun bulup getirdiğini, kendisinin de çekmeceye koyduğunu, 1 ay kadar kimse sormayınca hattını takıp kullanmaya başladığını, mahkeme aşamasında ise suça konu cep telefonunu ismini ... olarak bildiği ancak soyadını, açık kimlik bilgilerini ve adresini bilmediği şahıstan 20,00 TL bedel karşılığında satın aldığını ifade ettiği, ancak suça konu cep telefonun görüşme kayıtlarının çıkarıldığı ve sanığın ifadeleriyle örtüşmeyecek şekilde suç tarihinde sanık adına kayıtlı hat ile görüşme yapıldığının tespit edilmesi üzerine çalındığı gün sanığın sim kartı ile kullanıldığının Cumhuriyet Savcısı tarafından sanığa sorulması üzerine çalıntı olduğunu bilmediğini, hattı takmış olabileceğini hatırlamadığına dair savunmada bulunduğu, sanığın tüm beyanları ve delillerin çelişkili olduğu ve sanığın savunmalarında suça konu cep telefonunu ismini... olarak bildiği ancak soyadını, açık kimlik bilgilerini ve adresini bilmediği şahıstan 20,00 TL bedel karşılığında satın aldığına dair beyanın suçtan kurtulmaya yönelik olduğu anlaşılmakla, sanığın hırsızlık ve konut dokunulmazlığının ihlali suçlarından mahkumiyeti gerekirken konut dokunulmazlığının ihlali suçundan beraat kararı verilmesi ve suç eşyasının satın alınması suçundan sanığın mahkum edilmesi,
+2-Kabul ve uygulamaya göre de;
+a-Suç eşyasının satın alınması suçunda etkin pişmanlık hükümlerinin uygulanacağına ilişkin kanunda bir düzenleme bulunmadığı halde sanık hakkında TCK'nın 168/2. maddesinin uygulanması suretiyle eksik ceza tayini,
+b-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+c-Tekerrüre esas hükümlülüğü bulunan sanık hakkında 5237 sayılı TCK’nın 58/6-7. maddesi gereğince mükerrirlere özgü infaz sisteminin ve denetimli serbestlik tedbirinin uygulanması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, O yer Cumhuriyet Savcısı ve sanık ... müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 31.05.2016 gününde oybirliğiyle karar verildi.
