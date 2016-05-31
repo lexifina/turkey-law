@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2016/3639 E. , 2016/8155 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+1-Sanık hakkında hırsızlık suçundan kurulan hükmün yapılan temyiz incelemesinde;
+Sanık hakkında, Ünye Asliye Ceza Mahkemesi'nin 16.02.2012 gün, 2011/418 Esas ve 2012/100 Karar sayılı kararla verilen “hükmün açıklanmasının geri bırakılmasına” ilişkin kararlar için 5271 sayılı CMK'nın 231/11. maddesi uyarınca, mahal mahkemesince ilgili mahkemesine ihbarda bulunulması mümkün görülmüştür.
+5237 sayılı TCK'nın 53. maddesinin uygulanması sırasında aynı maddenin birinci, ikinci ve dördüncü fıkralarındaki bazı sözcüklerin iptaline ilişkin Anayasa Mahkemesi'nin 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayınlanarak yürürlüğe giren 08.10.2015 gün, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının anılan kanun maddesinin 1. fıkrasındaki ''hapis cezasına mahkumiyetin kanuni sonucu olarak'' hükmü gereğince infaz aşamasında gözetilmesi mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...'ın temyiz nedeni yerinde görülmemiş olduğundan reddiyle diğer yönleri usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+2-Sanığın resmi belgede sahtecilik suçundan kurulan hükmün yapılan temyiz incelemesinde;
+Resmi belgede sahtecilik suçu ile ilgili olarak 17.07.2015 günlü uzmanlık raporunda, madeni oto plakası üzerinde trafiğe ait soğuk mühür izinin bulunmadığının belirtilmesi; mahkemece suça konu plaka üzerinde bulunması gerekli zorunlu unsurlarının bulunup bulunmadığı ve aldatma kabiliyetini haiz olup olmadığı yönünde plaka üzerinde herhangi bir incelemede bulunulmaması, iğfal kabiliyeti konusunda yorum yapılmayıp uzmanlık raporunda da iğfal kabiliyetinin bulunup-bulunmadığı konusunda tespitin olmadığının anlaşılması karşısında; belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdirinin mahkemeye ait olduğu göz önüne alınarak, suça konu ... ibareli oto plakasının duruşmaya getirtilip incelenmek suretiyle, özellikleri duruşma tutanağına yazıldıktan sonra aldatma kabiliyetinin bulunup bulunmadığının tespit edilmesi ve denetime olanak verecek şekilde dosya içine konulması gerektiğinin gözetilmemesi,Bozmayı gerektirmiş, sanık ...'ın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 31.05.2016 tarihinde oybirliğiyle karar verildi.
