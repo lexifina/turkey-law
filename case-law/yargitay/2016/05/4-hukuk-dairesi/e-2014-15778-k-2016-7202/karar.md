@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2014/15778 E. , 2016/7202 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Kireç ve Tuğla Tic. San. A.Ş. aleyhine 03/04/2002 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 15/07/2014 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylemden kaynaklanan maddi zararın ödetilmesi istemine ilişkindir. Mahkemece, istemin kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Hukuk Muhakemeleri Kanunu'nun "hukuki dinlenilme hakkı" başlıklı 27. maddesi; ''Davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahiptirler. Bu hak, yargılama ile ilgili olarak bilgi sahibi olunmasını, açıklama ve ispat hakkını, mahkemenin açıklamaları dikkate alarak değerlendirmesini ve kararların somut ve açık olarak gerekçelendirilmesini içerir.'' şeklinde düzenlenmiştir.
+Somut olaya gelince; 13/06/2014 günlü duruşmada verilen ara kararı gereğince bir sonraki duruşma 15/07/2014 günü saat 14:55’e bırakılmasına rağmen mahkemece duruşma saati beklenmeksizin aynı gün saat 11:44’te duruşma açılarak davalının yokluğunda karar verildiği görülmüştür. Mahkemece, davalı vekiline bildirilen duruşma saatinden önce savunma hakkını ihlal edecek şekilde duruşma yapılarak karar verilmesi doğru görülmemiş, bu sebeple hükmün bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre davalının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 31/05/2016 gününde oybirliğiyle karar verildi.
