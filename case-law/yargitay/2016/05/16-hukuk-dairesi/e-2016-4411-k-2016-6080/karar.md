@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/4411 E. , 2016/6080 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen kararın bozulmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi Hazine tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dosyada, çekişmeli bir kısım taşınmazlar yönünden dava açan ..... Kimlik nolu davacı ... vekili olarak kendisine karar tebliğ edilen Av. ...'ın vekaletnamesi olmadığı gibi dosya kapsamında bulunan nüfus kaydına göre ..... in karar tarihinden evvel 24.05.2010 tarihinde vefat ettiği bildirilmesine rağmen mirasçılarınca Av. ...'a verilmiş vekaletname de bulunamamış; gerekçeli kararın mirasçılarına tebliğ edildiğine ilişkin belgeye de rastlanmamıştır. Bu halde; öncelikle davacı ...'in tüm mirasçılarının Av. ...'a verilmiş vekaletnameleri var ise onaylı örneklerinin dosyaya konulması, adı geçen Avukata verilen bir vekaletname yok ve karar davacı mirasçılarına tebliğ edilmişse, buna ilişkin tebliğ belgesinin dosyaya eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemişse kararın, davacı .... Kimlik nolu ...'in tüm mirasçılarına 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi, sonrasında inceleme yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 31.05.2016 gününde oybirliği ile karar verildi.
