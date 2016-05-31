@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2015/20383 E. , 2016/6185 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU KAYDINA ŞERH YAZILMASI
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1990 yılında yapılan kadastro sırasında ... Köyü çalışma alanında bulunan eski 1692 parsel sayılı (yeni 28152 ada 2) 927.00 metrekare yüzölçümündeki taşınmaz ... adına tespit edilmiş, ... Kadastro Mahkemesi'nin 17.09.1996 tarih 1991/936 Esas ve 1996/106 Karar sayılı ilamı ile Hazine adına tescil edilmiş, taşınmaz üzerindeki ev ile bahçenin ...'e ait olduğuna ilişkin tapunun beyanlar hanesinde şerh verilmiştir. Davacı ... taşınmazın 6831 sayılı Yasa'nın 2/B maddesi gereğince Hazine adına orman sınırları dışına çıkartılan yerlerden 2/B vasfında olduğu ve ...'den devralınmak sureti ile kendi fiili kullanımında bulunduğuna dair tapunun beyanlar hanesine şerh verilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, 28152 ada 2 parsel sayılı taşınmazın 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışarısına çıkartılan yer olduğuna, davacı ...'in zilyet olduğuna ilişkin tapu kaydının beyan hanesine şerh verilmesine, taşınmaz üzerinde ... lehine olan şerhin terkinine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Antalya Kadastro Mahkemesi'nin kesinleşen 1991/936 Esas ve 1996/106 Karar sayılı ilamı gözetildiğinde, taşınmazın tapu kaydına 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışarısına çıkartıldığına ilişkin şerh verilmesinde bir isabetsizlik bulunmamaktadır. Zilyetlik şerhine yönelik temyiz itirazlarına gelince; çekişmeli taşınmazın 5831 sayılı Yasa'nın 8. maddesi ile 3402 sayılı Yasa'ya eklenen Ek-4. maddesi kapsamında 2/B alanlarında yapılan kullanım veya güncelleme kadastrosuna konu olmadığı anlaşılmaktadır. Bu çalışma yapılmadan 2/B alanlarında zilyetlik şerhi verilmesi de mümkün değildir. Hal böyle olunca; bu hususa yönelik istemin reddine karar verilmesi gerekirken yazılı şekilde karar verilmesi isabetsiz olup, davalı Hazine vekilinin temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, 31.05.2016 gününde oybirliğiyle karar verildi.
