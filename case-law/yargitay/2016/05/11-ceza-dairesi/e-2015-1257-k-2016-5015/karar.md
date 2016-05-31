@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2015/1257 E. , 2016/5015 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+1- Yargıtay İçtihadı Birleştirme Kurulunun 14.12.1992 tarih ve 1/5 ve Ceza Genel Kurulu'nun 24.03.1998 gün ve 51/106 sayılı kararlarında açıklandığı üzere kambiyo senetlerinde yapılan sahtekarlığın resmi belgede yapılmış sayılabilmesi için, ilgili kambiyo senedinin Türk Ticaret Kanununda öngörülen bütün unsurlarını taşıması gerekir. Aksi takdirde yasal unsurları taşımayan bir kambiyo senedinde sahtekarlık yapılması halinde fiil, özel belgede sahtekarlık suçunu oluşturacaktır. 6762 sayılı Türk Ticaret Kanunun 688. (6102 sayılı Kanunun 776.) maddesinin 6. fıkrası uyarınca senet metninde bulunması gerekli zorunlu unsurlardan olan "tanzim tarihinin” bulunmaması halinde senedin özel belge niteliğinde olacağı, dosyada mevcut suça konu senet fotokopilerinde, senetler üzerinde düzenleme tarihinin bulunmadığının anlaşılması karşısında; sanığın eyleminin TCK'nun 207. maddesi uyarınca özel belgede sahtecilik suçunu oluşturacağı gözetilmeden yazılı şekilde resmi belgede sahtecilik suçundan mahkumiyet kararı verilmesi,
+2- 5237 sayılı TCK'nun 43. maddesinde, "değişik zamanlarda" denilmesi karşısında; aynı anda gerçekleşen fiillerde zincirleme suça ilişkin hükümlerin uygulanma olanağı bulunmadığı, ancak belge sayısının TCK'nun 61. maddesi uyarınca temel cezanın tayininde nazara alınması gerektiğinden, sanığın aynı tarihte 6 adet sahte senet düzenleyip kullanması olayında zincirleme suç hükmünün uygulanma olanağının bulunmadığı gözetilmeden, TCK'nun 43. maddesinin uygulanması suretiyle fazla ceza tayini, yasaya aykırı,
+3- Kabule göre de;
+5237 sayılı TCK’nun 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08/10/2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 31.05.2016 gününde oybirliği ile karar verildi.
