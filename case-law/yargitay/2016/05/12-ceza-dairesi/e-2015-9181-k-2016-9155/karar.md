@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/9181 E. , 2016/9155 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesine göre açıklanan; TCK'nın 179/3-2, 62/1, 50, 52/2-4. maddeleri gereğince mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Denetim süresi içerisinde kasten yeni bir suç işleyen sanık hakkında, trafik güvenliğini tehlikeye sokma suçundan verilen 09/01/2014 tarihli ve 2013/382 esas, 2014/2 karar sayılı hükmün açıklanmasının geri bırakılması kararına konu hüküm CMK'nın 231/11. maddesi uyarınca açıklanmakla, sanık tarafından temyiz edilen hüküm incelendi:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+Olay günü sevk ve idaresindeki araç ile seyir halinde iken kolluk kuvvetlerince durdurulan sanığın, saat 21:37'de alkolmetre ile yapılan ölçümde 0.89 promil alkollü olduğunun tespit edildiği, Gerede Devlet Hastanesine götürülen sanığın, anılan hastanede saat 22:17'de muayene edildiği ve yapılan alkol ölçümünde 0.95 promil alkollü olduğunun anlaşıldığı, Adli Tıp Kurumu 5. İhtisas Kurulu raporlarında istikrarlı bir şekilde vurgulandığı üzere; alkollü bir şekilde trafikte seyreden bir sürücünün alkol konsantrasyonu hangi seviyede olursa olsun bireysel farklılıklar göstermekle birlikte trafik güvenliği açısından değişen derecelerde risk oluşturabileceği, 100 promilden yüksek olarak saptanan alkol düzeyinin güvenli sürüş yeteneğini kaybettireceğinin bilimsel olarak kabulü gerektiği, olay saati itibarıyla sanıkta tespit edilen alkol miktarının 100 promilden düşük olduğu, sanığın almış olduğu alkolün etkisiyle güvenli sürüş yeteneğini kaybettiğine dair dosya kapsamında da bir delil bulunmadığı anlaşılmakla, atılı suçtan sanığın beraatine karar verilmesi gerekirken, dosya içeriğiyle de örtüşmeyen gerekçelerle sanık hakkında mahkûmiyet hükmü kurulması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 31/05/2016 tarihinde oybirliğiyle karar verildi.
