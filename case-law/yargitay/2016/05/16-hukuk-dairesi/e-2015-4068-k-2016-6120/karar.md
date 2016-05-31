@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/4068 E. , 2016/6120 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ.
+Kadastro sonucu .... Mahallesi çalışma alanında bulunan 149 ada 11 parsel sayılı 1.758,97 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ölü olduğu belirtilerek ... adına tespit ve 22.07.1996 tarihinde tescil edilmiştir. Taşınmazın, .... Asliye Hukuk Mahkemesi'nin 17.12.1996 tarih 1996/.... Esas, 1996/.... Karar sayılı isim tashihi davası sonunda .... adına tesciline karar verilmiş ve taşınmaz 10.02.1999 tarihinde hükmen tescil edilmiştir. Davacılar ... ve ..., 15.12.2009 tarihinde irsen intikal ve satın alma iddiasına dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın 10 yıllık hak düşürücü süreden dolayı reddine karar verilmiş; hüküm, davacılar ... ve ... tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere ve kadastro tespitinin kesinleştiği tarih ile dava tarihi arasında 3402 sayılı Kadastro Kanunu'nun 12/3. maddesinde yazılı 10 yıllık hak düşürücü süre geçmiş bulunduğuna göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacılardan alınmasına, 31.05.2016 gününde oybirliği ile karar verildi.
