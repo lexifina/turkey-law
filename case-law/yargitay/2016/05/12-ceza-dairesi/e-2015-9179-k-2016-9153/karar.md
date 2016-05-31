@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/9179 E. , 2016/9153 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62, 52/2-4. maddeleri gereğince mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, sair temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında tayin edilen hapis cezasının adli para cezasına çevrilmesi sırasında uygulanan kanun maddesinin gösterilmemesi,
+2-TCK'nın 50/6. maddesinde bulunan “yaptırımın” ibaresinin 01/03/2008 tarihli Resmi Gazete'de yayımlanan 26/02/2008 tarih 5739 sayılı Kanunun 4. maddesi ile “tedbirin” olarak değiştirilmesi, maddenin birinci fıkrasının “a” bendi uyarınca hapis cezasının paraya çevrilmesi seçenek yaptırım, diğer bentlerde düzenlenen hususların ise seçenek tedbir niteliğinde olması, TCK'nın 50/6. maddesinde hüküm kesinleştikten sonra Cumhuriyet savcılığınca yapılan tebligata rağmen otuz gün içinde seçenek tedbirin gereklerinin yerine getirilmesine başlanmaması veya başlanıp da devam edilmemesinin sonuçlarının düzenlenmesi karşısında, sanık hakkında hükmolunan hapis cezasının adli para cezasına çevrilmesi esnasında TCK'nın 50/6 ve infazda gözetilmesi gereken 5275 sayılı Kanunun 106/3. maddesine yer verilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasının (1). bendinin üçüncü paragrafındaki, “52 md.” ibaresinin "50/1-a ve 52/2. maddeleri" olarak değiştirilmesi; (2). bendin ikinci paragrafından “ve 5275 Sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 106. Maddesinin 3.fıkrası gereğince” ibaresi ile (2). bendin üçüncü paragrafının hüküm fıkrasından çıkartılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 31/05/2016 tarihinde oybirliğiyle karar verildi.
