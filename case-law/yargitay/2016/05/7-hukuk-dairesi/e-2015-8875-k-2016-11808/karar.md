@@ -1,0 +1,21 @@
+7. Hukuk Dairesi 2015/8875 E. , 2016/11808 K.
+
+"İçtihat Metni"
+
+Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay’ca incelenmesi davalı ... İnşat Ltd. Şti. vekilince istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davalı vekilinin aşağıdaki bentlerin kapsamı dışındaki temyiz itirazlarının reddine,
+2-Davacı, sözleşmesinin davalı işverence haksız olarak feshedildiğini belirterek, ihbar tazminatı ile eksik ödenen aylık ücret, fazla çalışma, hafta tatili ve ulusal bayram genel tatil alacaklarının davalıdan tahsilini talep etmiştir.
+Davalı, cevap dilekçesi ile davanın reddini savunmuştur.
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davanın kısmen kabulüne karar verilmiştir.
+Taraflar arasında ihbar tazminatına uygulanacak faiz konusunda uyuşmazlık söz konusudur.
+4857 sayılı İş Kanununun 17 nci maddesine göre ödenmesi gereken ihbar tazminatında faize hak kazanabilmek için kural olarak işverenin temerrüde düşürülmesi gerekir. Bununla birlikte bireysel ya da toplu iş sözleşmesiyle, iş sözleşmesinin feshi halinde ihbar tazminatının ödeme zamanıyla ilgili olarak açık bir hükme yer verilmişse, belirlenen ödeme tarihi faiz başlangıcı olarak esas alınır.
+İhbar tazminatı bakımından uygulanması gereken faiz oranı değişen oranlara göre yasal faiz olmalıdır. Bireysel ya da toplu iş sözleşmesinde faklı bir faiz türü öngörülmüşse, yasal faizin altında olmamak kaydıyla kararlaştırılan faiz uygulanır.
+Somut olayda davacı tarafından dava ve ıslah dilekçesinde ihbar tazminatının en yüksek banka mevduat faiziyle tahsili talep edildiğinden talep dikkate alınarak ihbar tazminatının yasal faiz oranını geçmemek üzere en yüksek banka mevduat faiziyle tahsiline hükmedilmesi gerekirken doğrudan yasal faize hükmedilmesi hatalı ise de, bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden karar bozulmamalı, düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın hüküm fıkrasının ihbar tazminatına ilişkin,
+“239,70 TL net ihbar tazminatının 100,00 TL sinin dava tarihinden bakiyesinin 21/11/2013 ıslah tarihinden işleyecek yasal faizi ile birlikte davalıdan alınıp davacıya verilmesine,” bendinin çıkarılarak yerine;
+“239,70 TL net ihbar tazminatının 100,00 TL'sinin 07/01/2013 dava tarihinden, bakiyesinin 21/11/2013 ıslah tarihinden yasal faiz oranını geçmemek üzere en yüksek banka mevduat faizi ile birlikte davalıdan alınarak davacıya verilmesine," rakam ve sözcüklerinin yazılmasına hükmün düzeltilmiş bu şekliyle ONANMASINA, temyiz harcının istek halinde davalıya iadesine, 31/05/2016 gününde oybirliğiyle karar verildi.
