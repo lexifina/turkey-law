@@ -1,0 +1,9 @@
+22. Ceza Dairesi 2015/14851 E. , 2016/9229 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, kararın niteliği, cezanın türü, süresi ve suç tarihine göre dosya görüşüldü:
+Yargıtay Birinci Başkanlık Kurulunun, Dairelerin iş bölümünü düzenleyen 19/01/2015 gün, 2015/8 sayılı kararının "Ortak Hükümler" başlığını taşıyan 3. bendinde, “Daireler arasındaki iş bölümünün belirlenmesinde, 28/6/2014 tarihinden önce düzenlenen tebliğnameler bakımından iddianame veya iddianame yerine geçen belgedeki nitelendirmeye göre görevli dairenin belirleneceği, bu tarihten sonra düzenlenen tebliğnameler bakımından ise mahkeme kararındaki nitelendirme, mahkumiyet dışındaki kararlarda da iddianame veya iddianame yerine geçen belgedeki nitelendirmenin esas alınacağı” hususunun düzenlendiği anlaşılmakla;
+İddianamede açıklanan eylem ve sevk maddelerine, ... Asliye Ceza Mahkemesi’nin 26/01/2012 gün, 2011/308 Esas, 2012/19 Karar sayılı karşı görevsizlik kararındaki sevk ve nitelendirmeye, görev uyuşmazlığına ilişkin Yargıtay 5. Ceza Dairesi’nin 03/05/2012 gün, 2012/5425 Esas ve 2012/4641 Karar sayılı kararı ile temyizin kapsamına, Yargıtay Kanununun 14. maddesi ve Yargıtay Büyük Genel Kurulunun 09/02/2012 gün, 2012/1 sayılı kararına göre; 11/12/2013 tarihli tebliğname tarihi itibariyle işin incelenmesi Yüksek 6. Ceza Dairesinin görevine girdiğinden Dairemizin GÖREVSİZLİĞİNE, adı geçen daire tarafından 2797 sayılı Yargıtay Kanunu'na 6572 sayılı Kanunun 27. maddesi ile eklenen geçici 14. maddesi gereğince Birinci Başkanlık Kurulunca yapılan ve 22/01/2015 günlü Resmi Gazete'de yayımlanarak 01/02/2015 tarihinde yürürlüğe giren 19/01/2015 tarih, 2015/8 sayılı iş bölümü kararı uyarınca incelemeye konu dosyanın idari tasarruf niteliğinde olan Başkanlık kararı ile Dairemize devredilmesine karar verildiğinden, dosyanın adı geçen Daireye İADESİNE, 31/05/2016 tarihinde oybirliğiyle karar verildi.
