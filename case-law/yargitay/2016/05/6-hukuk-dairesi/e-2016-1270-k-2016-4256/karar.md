@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2016/1270 E. , 2016/4256 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Menfi tespit-Kiracılık sıfatının tespiti
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı menfi tespit ve kiracılık sıfatının tespiti davasına dair kararın temyiz incelemesi duruşmalı olarak davacı tarafından süresi içinde istenilmekle gün tayin edilerek taraflara gönderilen davetiyelerin tebliğ edilmesi üzerine belli günde temyiz eden davacı vekili Av. ... ile davalı vekili Av....esinden kaynaklanan menfi tespit ve kiracılığının devam ettiğinin tespiti istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+6100 sayılı HMK'nın 4/1-a maddesinde, Sulh Hukuk Mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın; kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanun'una göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaları görürler, hükmüne yer verilmiştir.
+Somut olayımızda; dava, kira sözleşmesinden kaynaklanmakta olup dava 29.04.2014 tarihinde açılmıştır. Dava tarihinde yürürlükte olan HMK. 4/1-a maddesi gereğince dava değerine bakılmaksızın davaya bakma görevi Sulh Hukuk Mahkemesine aittir. Bu nedenle mahkemece görevsizlik kararı verilmesi gerekirken yazılı şekilde işin esası hakkında karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre davacı vekilinin sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, Yargıtay duruşması için kendisini vekille temsil ettiren davacı yararına takdir edilen 1.350 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine, istek halinde peşin alınan temyiz harcının temyiz edenlere iadesine, 31.05.2016 tarihinde oybirliğiyle karar verildi.
