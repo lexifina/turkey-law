@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/5004 E. , 2016/5625 K.
+
+"İçtihat Metni"Haksız koruma tedbiri uygulanması nedeniyle tazminat talebi üzerine yapılan yargılama sırasında; Gaziantep 2. Ağır Ceza Mahkemesiyle Gaziantep 1. Asliye Hukuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Gaziantep 1. Asliye Hukuk Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 2. Ağır Ceza Mahkemesinin 15/12/2015 gün ve 2015/276 E. 2015/396 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31/05/2016 tarihinde oybirliğiyle karar verildi.
