@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2015/25590 E. , 2016/10974 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş, hüküm, taraf vekillerince temyiz edilmiştir.
+Arazi niteliğindeki taşınmaza gelir metodu esas alınarak değer biçilmesi yöntem olarak doğrudur.Ancak;
+1-4650 sayılı yasa ile değişik 2942 Sayılı Kanunun 10.maddesi gereğince açılan tespit ve tescil davalarında değerlendirme; aynı kanunun 15.maddesi uyarınca dava tarihi itabarıyla yapılır
+Bu nedenle dava konusu taşınmaza birleşen 2014/248 Esas sayılı dosyasında değerlendirme tarihi olan 2014 yılı resmi verileri esas alınarak değer biçilmesi gerektiğinin düşünülmemesi,
+2-Üretim giderlerine idare giderleri, beklenmeyen giderler ve sermaye faizi eklenmek suretiyle, masrafı fazla tespit eden bilirkişi raporu esas alınarak yazılı şekilde az bedel tespiti,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle BOZULMASINA, peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 31/05/2016 gününde oybirliğiyle karar verildi.
