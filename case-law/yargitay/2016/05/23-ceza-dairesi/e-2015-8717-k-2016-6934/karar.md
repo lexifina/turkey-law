@@ -1,0 +1,14 @@
+23. Ceza Dairesi 2015/8717 E. , 2016/6934 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 43/1, 62, 52/2, 58 maddeleri uyarınca 1 yıl 15 gün hapis, 240 TL adli para cezası, hak yoksunluğu ve mükerrirlere özgü infaz
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın olay tarihinde kasiyerliğini ve müdürlüğünü yaptığı katılana ait işyerinde birkaç kez kasadan aldığı paraları kayıtlara işlemeden uhdesine geçirdiği, bu suretle hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen olayda,
+Sanık savunması, katılan ve tanık beyanları ile tüm dosya kapsamı itibariyle; sanığın üzerine atılı suçun sabit olduğu yönündeki mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+TCK'nın 53. maddesi ile ilgili hak yoksunluklarının Anayasa Mahkemesinin 24.11.2015 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 2015/85 sayılı iptal kararı çerçevesinde uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın ve müdafiinin yerinde görülmeyen diğer temyiz istemlerinin reddine, ancak;
+1- Sanığın adli sicil kaydındaki mahkumiyetinin kesin hüküm niteliğinde olup, 5320 sayılı Yasa'nın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'un 305/2. maddesi gereğince tekerrüre esas alınamayacağı gözetilmeden, sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+2- Yargıtay Ceza Genel Kurulunun 19.06.2007 tarih ve 2007/10-108 E., 2007/152 K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, yeterli ve yasal gerekçe gösterilmeksizin adli para cezasının alt sınırın üzerinde 12 gün olarak tayin edilmesi,
+Bozmayı gerektirmiş, sanığın ve müdafiinin temyiz istemleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından, 5237 sayılı Yasa'nın 58. maddesinin uygulanmasına ilişkin paragrafın tamamen kaldırılmasına, ayrıca hüküm fıkrasından adli para cezasına ilişkin sırasıyla “12 gün”, “15 gün”, “12 gün” ve “240 TL” terimlerinin de tamamen çıkartılarak yerine, sırasıyla “5 gün”, “6 gün”, “5 gün” ve “100 TL” ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 31.05.2016 tarihinde oybirliği ile karar verildi.
