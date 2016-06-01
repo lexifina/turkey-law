@@ -1,0 +1,11 @@
+23. Ceza Dairesi 2016/6091 E. , 2016/7081 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 43/1, 62, 51 maddeleri 1 yıl 15 gün hapis cezası ve 100 TL adli para cezas, erteleme-1 yıl 15 gün denetim süresi
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın, katılanın yetkilisi olduğu Diana Turizm A.Ş. şirketinde havaalanı operasyon görevlisi olarak çalıştığı döneme ilişkin olarak, Dairemizin temyiz incelemesinden geçerek haklarındaki mahkumiyet kararları kesinleşen temyiz dışı sanıkların, görevlerinin gelen transferli veya transfersiz turistleri havaalanında karşılamak ve şirkete ait araçlarla kalacağı otellere göndermek olduğu, bu arada transfersiz gelen turistlerden araç-yolcu parasını makbuz karşılığı alıp bu parayı şirket muhasebe ve veznesine teslim etmek olduğu halde sanıkların sezon boyunca liste harici gelen turistlerden yolcu parasını aldıkları halde bunu şirket muhasebesine yatırmayarak şirketteki iş durumlarına göre paylaşıp mal edindikleri, sanığın da bu kapsamda iş ve para paylaşımına dahil olmak suretiyle hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia olunan olayda; sanık savunması, katılan ve vekilinin beyanları, sanığın otobüse binen biletsiz yolculardan elden para aldığını ve firmaya teslim etmediği, hatta biletsiz yolcunun taşınması hususunda sanığın otobüs şöförü ile kavga ettiğine ilişkin özellikle tanıklar Erdem Gültekinler, Emirhan Çontu ve temyiz dışı sanık Zafer Elmaderesi'nin anlatımları, tutanaklar ve tüm dosya kapsamına göre hizmet nedeniyle güveni kötüye kullanma suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+
+Sanık hakkında uzun süreli hapis cezasının ertelenmiş olması gözetilerek, TCK'nın 53/1. maddesi uyarınca belirli hakları kullanmaktan yoksun bırakılmasına karar verilmemiş ise de; hapis cezasının kanuni sonucu olan bu hususun infaz aşamasında gözetilmesi mümkün görülmemiştir.
+Bozma sonrası yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 01.06.2016 tarihinde oybirliği ile karar verildi.
