@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2016/4792 E. , 2016/12012 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalılar vekillerince istenilmekle, temyiz isteklerinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+
+1-Davalı ... Bakanlığının temyizi bakımından; Davalı Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle vekilinin sunduğu dilekçede mahkeme kararının hangi nedenlerle bozulması gerektiğine dair neden bildirilmemiş olması, Dairemizce gerekçeli olarak temyiz edilen dosyalarda da incelemenin belirtilen nedenlere bağlı kalınarak yapılması ile yine mahkeme kararında Dairemizce kamu düzenini ilgilendiren ve re'sen bozma nedeni yapılmasını gerektirecek bir hata bulunmadığının anlaşılmasına göre davalı ... vekilinin bozma isteğinin reddine,
+2-Davalılar ... ile ... (...)'ün temyizi bakımından; Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalılar ... ile ... (....) vekilinin yerinde bulunmayan tüm temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davalı ....ne yükletilmesine, davalı ... (....)'den temyiz harcı peşin alındığından yeniden alınmasına yer olmadığına davalı Bakanlık harçtan muaf olduğundan harç alınmasına yer olmadığına, 01/06/2016 gününde oybirliğiyle KESİN olarak karar verildi.
