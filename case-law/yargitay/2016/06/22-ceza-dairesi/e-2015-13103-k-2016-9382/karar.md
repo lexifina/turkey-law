@@ -1,0 +1,10 @@
+22. Ceza Dairesi 2015/13103 E. , 2016/9382 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, kararın nitelik, cezanın türü, süresi ve suç tarihine göre dosya görüşüldü:
+1-Sanığın, suçlamayı kabul etmediğinin anlaşılması karşısında; olay tarihinde katılana ait işyerinde çalışan kişilerin tanık olarak beyanlarına başvurularak, hırsızlığın gerçekleştiği katılana ait işyerinde çelik kasa anahtarı ile işyeri kepenk anahtarlarının olay tarihinde bulundukları yer, anılan anahtarlara erişimin kolay olup olmadığı, işyeri kepenk anahtarlarının kimlerde bulunduğu, sanıkta işyeri anahtarı bulunup bulunmadığı, bulunuyor ise işten ayrıldığı sırada anahtarı teslim edip etmediği, katılanın işyerinden çalınan eşyalar ile ilgili kendilerine beyanda bulunup bulunmadığı, sanığın olayın gerçekleştiği işyerinde ne zaman çalışmaya başladığı ve olayın gerçekleştiği 12.04.2008 tarihinden sonra bir daha işyerine gelip gelmediği, sanığın işyerinden ayrılma sebebi hakkında bilgileri olup olmadığı hususlarının sorulup anılan hususlara yönelik araştırma yapıldıktan sonra, yine katılanın soruşturma aşamasında yaprak numaralarını bildirdiği, ... Bankasına ait çalınan boş çek yapraklarının kullanılıp kullanılmadığı araştırılıp, kullanılmış ise bu hususta yapılan soruşturma, icra takibi, açılmış dava var ise anılan dosyalar getirtilip incelenerek sonucuna göre, delillerin birlikte değerlendirilip sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden eksik incelemeyle yazılı şekilde hüküm kurulması,
+2-Kabule göre de; Anayasa Mahkemesi'nin karar tarihinden sonra 24.11.2015 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 Esas, 2015/85 Karar sayılı TCK'nin 53. maddesinin bazı bölümlerinin iptaline ilişkin kararının gözetilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'in temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, 01/06/2016 tarihinde oybirliğiyle karar verildi.
