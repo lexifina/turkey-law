@@ -1,0 +1,17 @@
+18. Ceza Dairesi 2015/29143 E. , 2016/12022 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : İmar kirliliğine neden olmak, 4708 sayılı Yasaya muhalefet
+HÜKÜM : Beraat
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1- Sanıklar müdafinin temyiz isteminin incelenmesinde;
+Temyiz dilekçesinin süresi içerisinde verilmediği,
+Anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca, sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ... ve ...'in tebliğnameye uygun olarak, TEMYİZ İSTEĞİNİN REDDİNE,
+2- Katılan vekilinin temyiz istemine gelince;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1- TCK'nın 184/1. maddesinde "yapı ruhsatiyesi alınmadan veya ruhsata aykırı olarak bina yapan veya yaptıran" kişilerin cezalandırılması öngörülmüş olup, İmar Yasasının 5. maddesinde de bina kavramının "kendi başına kullanılabilen, üstü örtülü ve insanların içine girebilecekleri ve insanların oturma, çalışma eğlenme veya dinlenmelerine veya ibadet etmelerine yarayan, hayvanların ve eşyaların korunmasına yarayan yapılardır." şeklinde açıklanması karşısında, Bakanlık Teftiş Raporunda belirtilen aykırılıkların binaların taşıyıcı sistemini etkileyip etkilemediği, alan kazanma niteliğinde olup olmadığı ve TCK'nın 184/1. maddesi kapsamında bina niteliğinde bulunup bulunmadığı hususlarında keşif yapılıp bilirkişi raporu alınarak sonucuna göre sanıkların hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik incelemeyle hüküm kurulması,
+2- Yapılan keşif sonucu projeye aykırılıkların TCK'nın 184. maddesi kapsamında imar kirliliğine neden olma suçunu oluşturduğu belirlendiği takdirde, TCK'nın 184/5. maddesinin uygulanabilmesi için kişinin, ruhsatsız ya da ruhsata aykırı yaptığı veya yaptırdığı binayı imar planına ve ruhsatına uygun hale getirmesi gerekir. Dosyaya konu olayda, sanıkların binalardaki aykırlıkları tespit yapıldıktan sonra tadilat projesi yaparak mimari projeyi onaylattıkları belirtilmiştir. Mimari projenin belediye tarafından onaylanması ile yapı ruhsatının düzenlenmiş olması hususları TCK'nın 184/5. maddesinin sanıklar hakkında uygulanması açısından yeterli değildir. Zira, burada önemli olan, binaların bu proje ve ruhsata uygun inşa edilmesidir. Bu sebeple mahallinde yapılacak keşif neticesinde alınacak uzman bilirkişi raporuyla, “mevcut binaların mimari proje ile yapı ruhsatına uygun inşa edilip edilmediğinin tespit edilmesinden” sonra sanıkların hukuki durumunun belirlenmesi gerektiği gözetilmeksizin, eksik araştırma ve yetersiz gerekçe ile karar verilmesi,
+3- Sanık ...'in hüküm tarihinden sonra 21.09.2015 tarihinde öldüğünün UYAP'tan temin edilen nüfus kayıt örneğinden anlaşılması karşısında, hakkında açılan kamu davasının 5237 sayılı TCK'nın 64/1.maddesi uyarınca düşürülmesine karar verilmesinde zorunluluk bulunması,
+Kanuna aykırı ve katılan ... Bakanlığı ... Kurulu Başkanlığı vekilinin temyiz nedenleri yerinde görüldüğünden, tebliğnameye aykırı olarak, HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 01.06.2016 tarihinde oy birliğiyle karar verildi.
