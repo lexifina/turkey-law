@@ -1,0 +1,17 @@
+20. Hukuk Dairesi 2015/9340 E. , 2016/6210 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ve davalı vekilleri tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+1) Yapılan incelemede, hükmü temyiz eden davacı ... Yönetiminin temyiz harcını yatırdığına dair belgenin dosyada bulunmadığı gözlenmiştir.
+6100 sayılı Kanunun geçici 3/2. maddesinin atfıyla 1086 sayılı Kanunun 434/3. maddesi hükmü uyarınca harca tâbi davalarda temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamının ödenmesi, bunların eksik ödendiğinin anlaşılması halinde ise kararı veren hâkim veya mahkeme başkanı tarafından verilecek 7 günlük süre içerisinde tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususunun temyiz edene yazılı olarak bildirilmesi zorunludur.
+Yine, 25.01.1985 gün ve 5/1 sayılı Yargıtay İçtihadı Birleştirme Kararına göre de temyiz harcının eksik ödenmesine ilişkin bu hükmün, kıyasen temyiz harcının hiç yatırılmaması halinde de uygulanması gerekmektedir. Ne var ki; dosya içeriğinde, hükmü temyiz eden davacı ... Yönetiminin gerekli temyiz harcını ödediğine ilişkin bir makbuz ve belge bulunmamaktadır. Harç yatırılmadan temyiz incelemesi yapılması mümkün olmadığından davacı ... Yönetiminin temyiz harcını yatırıp yatırmadığının araştırılması, yatırılmış ise bunun belgelendirilmesi ve harç makbuzunun dosyaya eklenmesi, harç yatırılmamış ise az yukarıda açıklanan hüküm doğrultusunda ilgilisine kesin süre verildiği bildirilen ve "verilen kesin süre içinde temyiz harcının yatırılması, aksi takdirde temyizden vazgeçmiş sayılacağı ve mahkemece kararın temyiz edilmemiş sayılmasına karar verileceği" ihtarını içerir meşruhatlı davetiye gönderilmesi, süre sonunun beklendikten sonra dosyanın temyiz incelemesi yapılması için gönderilmesi,
+2) Davalı tarafından orman tahdidinin iptaline yönelik herhangi bir dava açılıp açılmadığının taraflardan sorulması ve mahkeme Yazı İşleri Müdürlüklerinden araştırılması,
+3) Dava konusu taşınmazın bulunduğu yörede yapılan ve 27.08.2009 tarihinde kesinleşen orman kadastrosuna ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneğinin dosyada yer alması ve dosya keşfe katılan fen, harita ve orman bilirkişilerine verilerek değişik açı ve uzaklıklarda olan en az 4 ya da 5 orman tahdit sınır (OTS) noktası görülecek biçimde, dava konusu taşınmaz ile komşu taşınmazların orman kadastro
+haritasına göre konumu ve orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları bu haritalar ile paftaların tümü üzerinde ayrı renkli kalemlerle çizilip gösterilecek ve dava konusu taşınmazların orman tahdit sınırı içinde kalıp kalmadığını açıklayacak biçimde müşterek imzalı krokili rapor alınıp dava dosyası içine konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın yerel mahkemeye gönderilmesine 01/06/2016 günü oy birliğiyle karar verildi.
