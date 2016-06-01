@@ -1,0 +1,11 @@
+23. Ceza Dairesi 2015/8248 E. , 2016/7064 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 62/1-2, 52/2, 53 maddeleri uyarınca 2 yıl 6 ay hapis ve 10.000 TL adli para cezası
+
+Dosya incelenerek gereği düşünüldü:
+Katılan ile sanık ...'in daha önceden tanıştıkları, olay tarihinden 3 gün önce sanık ...'in, katılanı telefonla arayarak ucuz hayvan olduğunu söyleyerek kendisini Hatay'a çağırması üzerine katılanın Hatay'a geldiği ve sanık ...'in katılanı otogarda karşılayarak hayvan satacak kişi olarak temyiz dışı diğer sanık ... ile tanıştırdığı, sanık ...'nın katılana kendisini Mustafa olarak tanıttığı ve kimlikleri meçhul iki şahıs ile birlikte katılanı gece vakti bir ahıra götürdükleri, sanık ...'nın katılana ahırda bulunan hayvanları birlikte satın almayı teklif ettiği, katılanın da sanık ... ile ortak olmayı kabul ettiği ve ahırda bulunan 40 hayvanı 57.000 TL'ye satın almak için kimlikleri meçhul şahıslar ile anlaştıkları, ertesi gün katılanın bankadan 15.000 TL çekerek sanıklar ile buluştuğu ve satın aldığı hayvanların bedeli olarak kimlikleri meçhul şahıslara parayı verdiği, sanık ...'nın ise katılanın durumdan şüphelenmemesi için ortaklık payı olarak suç ortağı olan kimlikleri meçhul şahıslara 2.700 TL verdiği, kimlikleri meçhul şahısların katılandan nüfus cüzdanı fotokopisini alarak hayvanların sevk belgelerini hazırlayacaklarını söyledikleri ve katılanın yanından ayrıldıkları, sanık ...'in telefonunun arızalandığını söyleyerek, sanık ...'nın ise hastalandığını söyleyerek katılanın yanından ayrıldıkları ve kendilerine bir daha ulaşamadığı anlaşıldığından, sanığa yüklenen dolandırıcılık suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+
+TCK'nın 53. maddesi ile ilgili hak yoksunluklarının Anayasa Mahkemesinin 24.11.2015 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 2015/85 sayılı iptal kararı doğrultusunda uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 01.06.2016 tarihinde oybirliğiyle karar verildi.
