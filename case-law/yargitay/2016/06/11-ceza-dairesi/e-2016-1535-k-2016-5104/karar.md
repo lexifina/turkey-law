@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/1535 E. , 2016/5104 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+... Sağlık Ocağında doktor olarak görev yapan sanığın dört ayrı kişiye ait sağlık karnelerine ilaç yazdığı, ilaçları kendisinin temin edeceğini söyleyerek alıkoyduktan sonra bu sağlık karnelerindeki reçetelerin eczanede kalan nüshaları ile sağlık ocağı protokol defterine karne sahiplerinin bilgisi dışında sonradan ilave ilaçlar eklemek suretiyle resmi belgede sahtecilik suçunu işlediğinin iddia ve kabul olunduğu olayda, Dairemizin 05.10.2012 tarihli bozma kararı uyarınca suça konu reçete ile hastahane protokol defterindeki sahteciliğin ilk bakışta dikkati çekip çekmeyeceği ile aldatıcılık niteliğini haiz olup olmadığının değerlendirilebilmesi bakımından, reçete ve protokol defterinin denetime olanak verecek şekilde dosyada bulundurulup, ilk hükümle suç duyurusunda bulunulan eczacı hakkında dava açılıp açılmadığının araştırılması, açılmış ise her iki dosyanın birleştirilmesi, mümkün değil ise ilgili evrakların dosya içerisine aldırılması, ayrıca suça konu reçete sayısının dört adet olması ve eklenen ilaç bedellerinin az olduğunun belirlenmesi de dikkate alınarak, toplanan tüm deliller birlikte değerlendirilip sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik inceleme sonucu yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 01.06.2016 gününde oybirliği ile karar verildi.
