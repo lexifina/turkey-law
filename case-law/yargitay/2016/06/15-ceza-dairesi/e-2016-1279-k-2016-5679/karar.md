@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2016/1279 E. , 2016/5679 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ......... Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+
+Nitelikli dolandırıcılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın çek sahibinin rızası dışında elinden çıkmış olan çeki, sahte olarak düzenlenmiş şekilde önceden doğan borca yönelik olarak beraat eden temyiz dışı sanık ......'e verdiği, .... in de belirtilen çeki, aldığı mal karşılığı katılana verdiği, beraat kararı kesinleşen sanık .....'in sanık .....'nin evinin mermer mutfak tezgahını yaptırdığı, sanık ....'nin....'a ait aracı alarak borçlandığı, borcuna karşılık kendisine ait 5.500 TL lik bir çek verdiği ancak çekin karşılığının olmaması nedeniyle ....'ın da bu çeki sanık...'ya verdiği, sanık .....'nın bu kez suça konu, keşidecisi ..... olan Türkiye Halk bankası Anamur Şubesinden alınan 10/11/2005 tarihli 7500 TL bedelli çeki verdiği, ....'ın da bu çeki ve bir miktar bono ile birlikte katılan .....'e verdiği, somut olayın bu şekilde cereyan etmesi nedeniyle, Yargıtay Ceza Genel Kurulunun 03/03/1998 tarih ve 6/8-69 sayılı kararında açıklandığı üzere, önceden doğmuş bir zarar veya doğmuş bir borç için hileli davranışlarda bulunulması halinde, zarar veya borç, kandırıcı nitelikteki davranışlar sonucu doğmayacağından, suça konu çekin beraat hükmü kesinleşen ......'e önceden doğan borç nedeniyle sonradan düzenlenerek verilmesi sebebiyle, dolandırıcılık suçunun unsurlarının oluşmadığı gerekçesine dayanan kabulde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak, yapılan yargılama sonunda, yüklenen suç yönünden gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yeterince araştırılmadan kanuna aykırı karar verildiğine ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün ONANMASINA, 01.06.2016 tarihinde oy birliği ile karar verildi.
