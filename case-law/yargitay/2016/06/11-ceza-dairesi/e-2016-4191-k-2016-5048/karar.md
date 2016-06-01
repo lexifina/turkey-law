@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2016/4191 E. , 2016/5048 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet (Defter ve belgeleri gizlemek)
+HÜKÜM : Mahkumiyet
+
+Gerekçeli karar başlığında yanlış yazılan suç tarihinin, defter ve belgeleri ibraz etmemek suçu bakımından sanığa 10.08.2009 tarihinde tebligat yapıldığı ve 15 günlük süre verildiği gözetildiğinde 26.08.2009 olarak, yine karar başlığında “müşteki” olarak yazılan ... sıfatının “katılan” olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1- Ayrıntıları Yargıtay Ceza Genel Kurulu'nun 03.02.2009 gün ve 2008/250-13 sayılı kararında açıklandığı üzere, hükmün açıklanmasının geri bırakılmasına ilişkin 5271 sayılı CMK’nun 231/6-c madde ve bendinde işaret olunan, zarar kavramının kanaat verici basit bir araştırma ile belirlenebilir, ölçülebilir maddi zararlara ilişkin olduğu, manevi zararların bu kapsama dahil edilmemesi gerektiği, zarar koşulunun ancak zarar suçlarında dikkate alınması gereken bir unsur olduğu, defter ve belge ibraz etmeme suçunda anılan maddenin aradığı anlamda somut bir zarardan söz edilemeyeceği dikkate alındığında; ileride bir daha suç işlemeyeceği yönünden mahkemeye kanaat geldiğinden bahisle cezası ertelenen ve engel adli sicil kaydı bulunmayan sanık hakkında yasanın aradığı objektif ve sübjektif şartlar karar yerinde tartışılmadan, katılan kurumun zararının karşılanmadığından bahisle yazılı şekilde hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi, yasaya aykırı,
+2- 5237 sayılı TCK’nun 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün belirtilen sebeplerden dolayı, 5320 sayılı yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321.maddesi uyarınca BOZULMASINA, 01.06.2016 gününde oybirliği ile karar verildi.
