@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2015/17645 E. , 2016/6436 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 13.12.2012 gününde verilen dilekçe ile miras taksim sözleşmesine dayalı alacak istenmesi üzerine yapılan muhakeme sonunda; davanın kabulüne dair verilen 08.01.2015 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davalılar vekili tarafından istenilmekle tayin olunan 31.05.2016 günü için yapılan tebligat üzerine temyiz eden davalılar vekili Av. ... geldi. Karşı taraftan gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenin sözlü açıklaması dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, miras taksim sözleşmesinden kaynaklanan alacağın tahsili isteğine ilişkindir.
+Davacı vekili, muris ...'ın 17.09.1996 tarihinde vefat ettiğini, muristen intikal eden taşınmazların 3.6.1999 tarihli miras taksim sözleşmesi ile mirasçıları arasında paylaşıldığını, davacının diğer mirasçılara isabet eden taşınmazlardaki hakkını devrettiğini ancak davacıya isabet eden 1055 parsel sayılı taşınmazın muristen satış vaadi sözleşmesi ile satın alan dava dışı kişi adına hükmen tesciline karar verildiğini, taşınmazın rayiç değerinin davalılardan müştereken ve müteselsilen tahsilini istemiştir
+Davalılar, davanın zamanaşımına uğradığını, davacının taksim sırasında taşınmazın davalı olduğunu bildiğini, taşınmazın baştan beri tereke dışında kalması nedeni ile taksim sözleşmesinin tarafları bağlamayacağını, her bir mirasçının zenginleştiği miktardan sorumlu tutulması gerektiğini belirterek davanın reddini savunmuştur.
+Mahkemece, davanın kabulü ile 1055 parsel sayılı taşınmazın dava tarihindeki rayiç bedelinin davalılardan miras payları oranında tahsiline karar verilmiştir.
+Hükmü, davalılar vekili temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve dosya kapsamına göre davalılar vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Dava konusu 1055 parsel sayılı taşınmazın dava tarihi itibari ile belirlenen rayiç değeri içerisinde tüm ... mirasçıları arasında paylaştırılmasında davacının miras payının da bulunduğu gözetilerek bu konuda bilirkişiden ek rapor alınarak davacının miras payına isabet eden miktar düşüldükten sonra bakiye bedelin miras payları oranında davalılardan alınarak davacıya ödenmesine karar vermek gerekirken yazılı şekilde hüküm tesisi doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalılar vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bent uyarınca temyiz itirazlarının kabulü ile kararın BOZULMASINA, 1.350,00 TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalılara verilmesine, peşin yatırılan harcın istek halinde yatıranlara iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere,
+01.06.2016 tarihinde oybirliği ile karar verildi.
