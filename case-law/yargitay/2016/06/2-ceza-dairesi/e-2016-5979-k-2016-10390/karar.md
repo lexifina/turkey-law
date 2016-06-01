@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2016/5979 E. , 2016/10390 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında13/01/2010 tarihli iddianame ile şikayetçi ... ile katılan ...'e yönelik iki ayrı hırsızlık suçundan ve katılan ...'e yönelik ayrıca mala zarar verme ve işyeri dokunulmazlığını bozma suçlarından dava açıldığı, 17/12/2012 tarihinde şikayetçi ve katılana yönelik eylemler nedeniyle ayrı ayrı mahkumiyete hükmedildiği, sanığın temyizi üzerine katılan ...'e yönelik kurulan mahkumiyet hükümlerinin Dairemizin 13/11/2014 gün ve 2013/28573 Esas - 2014/26719 Karar sayılı ilamı ile düzeltilerek onanmasına karar verilerek kesinleştiği, katılan ...'e ait işyerine giren sanığın, katılana ait cep telefonu ve kontör kartları ile dükkanda bulunan şikayetçi Mahmut'a ait bilgisayarı çalması şeklindeki eyleminin, söz konusu bilgisayarın farklı kişilere ait olduğunu bilebilecek durumda olmaması nedeniyle sanığın, adı geçen müştekilere yönelik hırsızlık eyleminin tek hırsızlık suçunu oluşturduğu ve şikayetçi Mahmut’a yönelik hırsızlık eylemin de katılan ...’e yönelik hırsızlık eylemiyle açılan dava kapsamında kalması nedeniyle, sanığın şikayetçi Mahmut’a ait bilgisayarı çalınması eylemiyle ilgili olarak bozma doğrultusunda ceza verilmesine yer olmadığına karar verilmesi yerine, yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle istem gibi BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında şikayetçi Mahmut'a yönelik hırsızlık suçundan açılmış dava nadeniyle 5271 sayılı CMK'nın 223/4. maddesi uyarınca ayrıca CEZA VERİLMESİNE YER OLMADIĞINA, 01/06/2016 gününde oybirliğiyle karar verildi.
