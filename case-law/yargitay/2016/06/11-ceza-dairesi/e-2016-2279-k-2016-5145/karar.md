@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/2279 E. , 2016/5145 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+1 - Sahte fatura düzenleme suçunda suçun maddi konusunun fatura olması, 213 sayılı Vergi Usul Kanunu'nun 227. maddesinin 3. fıkrasındaki ''Bu Kanuna göre kullanılan veya bu Kanun'un ...Bakanlığına verdiği yetkiye dayanılarak kullanma mecburiyeti getirilen belgelerin, öngörülen zorunlu bilgileri taşımaması halinde bu belgeler vergi kanunları bakımından hiç düzenlenmemiş sayılır'' şeklindeki düzenlemeye göre de faturaların Vergi Usul Kanunu'nun 230. maddesinde öngörülen zorunlu bilgileri içermesinin gerekmesi, vergi suçu ve tekniği raporlarında faturaların varlığından söz edilmesine rağmen dosya içine faturaların konulmadığının anlaşılması karşısında; öncelikle 2012 takvim yılına ilişkin düzenlendiği iddia edilen suça konu faturaların veya onaylı suretlerinin getirtilip incelenerek, kanunda öngörülen şekil şartlarını taşıyıp taşımadığının tespit edilmesi, ardından sanığın fatura düzenlemediğini savunması nedeniyle, faturalar üzerinde imza ve yazı incelemesi yaptırılması ve faturaları kullanan şirket yetkilileri veya kişiler dinlenerek sözü edilen faturaları kimden ve hangi hukuki ilişkiye dayanarak aldıkları ve bunlarla ilgili belgeler olup olmadığının sorulmasından sonra sanığın hukuki durumunun takdiri gerekirken eksik kovuşturma sonucu yazılı şekilde mahkumiyet kararı verilmesi yasaya aykırı,
+2 – Kabule göre de; 5237 sayılı TCK’nun 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 02.06.2016 gününde oybirliğiyle karar verildi.
