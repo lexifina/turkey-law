@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/3745 E. , 2016/6225 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında dava konusu 1658 ada 1 parsel sayılı taşınmaz malik hanesi açık bırakılmak suretiyle tespit edilmiş, 23.03.2000 tarihinde imar-ıslah uygulaması nedeniyle 10080 ada 8 parsel sayısını alarak 85,83 metrekare yüzölçümlü arsa niteliği ile davalı olarak tescili yapılmıştır. Davacı... dava konusu taşınmazın malik hanesinin boş olduğunu ileri sürerek ... adına tapuya tescil istemi ile dava açmıştır. Yargılama sırasında ... ve ... miras yolu ile gelen hak ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazın adlarına tescili istemiyle karşı dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın ... yönünden kabulüne, karşı davacılar yönünden reddine dava konusu 10080 ada 8 parsel sayılı taşınmazın açık olan malik hanesinin davacı ... adına doldurulmasına ve taşınmazın ... adına tapuya tesciline, dava konusu taşınmaz üzerindeki binanın ... mirasçılarına ait olduğunun tapu kütüğünün beyanlar hanesinde gösterilmesine karar verilmiş; hüküm, davalı karşı davacılar ... ve ... vekili ile davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, davacı ... harçtan muaf olduğundan harç alınmasına yer olmadığına, peşin yatırılan temyiz karar harcının talep halinde temyiz eden davalı-karşı davacılara iadesine,
+02.06.2016 gününde oybirliği ile karar verildi.
