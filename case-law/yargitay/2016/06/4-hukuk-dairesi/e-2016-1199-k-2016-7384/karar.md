@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2016/1199 E. , 2016/7384 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğeri aleyhine 22/04/2013 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 06/05/2015 günlü kararın Yargıtay’ca incelenmesi davalılar vekilleri tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Davalı ... Müdürlüğünün temyiz istemi yönünden dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özelikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazları reddedilmelidir.
+2-Davalı ... Belediyesinin temyiz itirazlarına gelince; Dava, maddi tazminat ödetilmesi istemine ilişkindir. Mahkemece istemin bir bölümü kabul edilmiş; karar, davalılar tarafından temyiz olunmuştur.
+Davacı, 27/09/2012 günü aşırı yağış nedeniyle kanalizasyonun geri teperek evine pis su dolduğunu, evinin ve eşyalarının zarar gördüğünü belirterek davalıların kusurundan kaynaklanan zararının ödetilmesini istemiştir.
+Davalılar, kusurları ve sorumlulukları olmadığını savunarak davanın reddine karar verilmesini istemişlerdir.
+Mahkemece, benimsenen bilirkişi görüşü uyarınca davalıların kusur oranına isabet eden zarar tutarının ödetilmesine karar verilmiştir.
+Davalı ... Belediye Başkanlığı bir kamu tüzel kişisidir. Anılan tüzel kişiliğe bağlı olarak ve kamusal kurallar çerçevesinde faaliyet gösteren Belediye organlarının eylem ve işlemleri de kamusal nitelikte olup, kamu hizmeti kavramı çerçevesindedir. İstemin ileri sürülüş ve olayın gerçekleşme biçimine göre davanın anılan davalıya yöneltilmesinin nedeni de davalı Belediye’nin hizmet kusuruna ilişkindir. 2577 sayılı İdari Yargılama Usulü Kanunu’nun 2/1-b maddesi gereğince bu tür istemlerin tam yargı davası olarak idari yargı yerinde açılacak davada ileri sürülmesi gerekir.
+Mahkemece, görevin kamu düzenine ilişkin bulunması ve resen nazara alınması gerektiği gözetilerek davalı ... Belediye Başkanlığı yönünden uyuşmazlığın çözümünde öncelikle idari yargı yerinin görevli olması nedeni ile yargı yolu bakımından mahkemenin görevsizliğine karar verilmesi gerektiğinden kararın bozulması gerekmiştir.
+SONUÇ : Temyiz olunan kararın yukarıda ( 2 ) sayılı bentte gösterilen nedenle davalı ... Belediye Başkanlığı yararına bozulmasına, bozma nedenine göre davalı ... Belediye Başkanlığının öteki temyiz itirazlarının şimdilik incelenmesine yer olmadığına, davalı ... Müdürlüğünün temyiz itirazlarının ( 1 ) sayılı bentte açıklanan nedenlerle reddine ve davalı ...'nden peşin alınan harcın istek halinde geri verilmesine 02/06/2016 gününde oybirliğiyle karar verildi.
