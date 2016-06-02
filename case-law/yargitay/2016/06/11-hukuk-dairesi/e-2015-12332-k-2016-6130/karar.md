@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2015/12332 E. , 2016/6130 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... Asliye Ticaret Mahkemesi’nce verilen 30.06.2015 gün ve 2014/1225-2015/300 sayılı hükmün Yargıtayca incelenmesi duruşmalı olarak istenmiş olup, davacı vekili, katılma yoluyla davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+21.05.1985 gün ve 1984/5 esas, 1985/1 sayılı Yargıtay İçtihadı Birleştirme Kararında, harca tabi olmasına rağmen hesap edilip ilgilisinden alınmadan, temyiz defterine kaydedilen temyiz dilekçeleri hakkında da HUMK`nun 434/3. maddesinde öngörülen eksik harç ödenmesi ile ilgili işlemin kıyasen uygulanması ve bu durumda temyiz isteminin, temyiz defterine kaydedildiği tarihte yapılmış sayılması gerektiği açıklanmıştır.
+Bu itibarla, davalı vekilince temyiz süresi içinde harç yatırılmış ise makbuzu dosyaya konulmak, yatırılmamış ve de mümeyyiz vekilinin temyiz dilekçesinin temyiz süresi içerisinde temyiz defterine kaydı yapılmış ise, yukarıda belirtilen işlem uygulanmak, sonucuna göre karar verilmek, temyiz süresi içinde kayıt yapılmamışsa temyiz isteminin aynı Kanun'un 432/4.maddesi uyarınca reddine karar verilmek, bu olasılıklara göre temyiz istemi süresinde ise, temyiz dilekçesine deftere kayıt işlemi yansıtıldıktan sonra dosya iade edilmek, her halükarda davacı vekilinin temyiz itirazları incelenmesi için Dairemize gönderilmek üzere dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle, dosyanın mahalline GERİ ÇEVRİLMESİNE, 02/06/2016 tarihinde oybirliğiyle karar verildi.
