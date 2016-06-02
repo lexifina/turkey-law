@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2016/4343 E. , 2016/6238 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki davada .... Asliye Hukuk ve .... Tüketici Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-K A R A R-
+Dava, gayrimenkul satış sözleşmesi gereğince süresinde teslim edilmeyen taşınmaz nedeniyle davalıya ödenen bedelin ve cezai şartın davalıdan tahsili istemine ilişkindir.
+.... Asliye Hukuk Mahkemesince, uyuşmazlığın 4077 sayılı Kanun kapsamında kaldığı gerekçesiyle görevsizlik kararı vermiştir.
+.... Tüketici Mahkemesi ise sözleşmede satın alınan dairenin davalıya kiralanacağı hükmünün bulunduğu, oturma amacının değil, yatırım amacının bulunduğu, davacının tüketici olmadığı gerekçesiyle genel mahkemeye görevsizlik kararı verilmiştir.
+4822 sayılı Kanunla değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde kanunun amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar.” hükmüne yer verilmiştir. Kanunun 3. maddesinde "mal, alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları; hizmet, bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti; satıcı, kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri; tüketici, bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek ya da tüzel kişiyi, ifade eder." şeklinde tanımlanmıştır.
+Bir hukukî işlemin 4077 sayılı Kanun kapsamında kaldığının kabul edilmesi için Kanunun amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukukî işlemin olması gerekir.
+Somut uyuşmazlıkta davacı alıcı ile davalı satıcı arasında daire alım satımına ilişkin sözleşme imzalandığı, taraflar arasındaki sözleşme ilişkisinin 4077 sayılı Kanun kapsamında kaldığı anlaşılmaktadır. Sözleşmede davacının satın aldığı daireyi davalıya kiralayacağına ilişkin hüküm bulunması ilişkiyi tüketici yasası kapsamından çıkarmaz.
+4077 sayılı Kanunun 23. maddesi, bu Kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür. Taraflar arasındaki uyuşmazlık, Tüketicinin Korunması Hakkında Kanun kapsamında kaldığına göre, Tüketici Mahkemesinde görülüp sonuçlandırılması gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerle, 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince .... Tüketici Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 02/06/2016 gününde oy birliğiyle karar verildi.
