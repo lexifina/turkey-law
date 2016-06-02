@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2016/5347 E. , 2016/7340 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 31.12.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; (... 1. Asliye Ceza Mahkemesinin 21.10.2014 gün ve 2014/267 esas, 2014/405 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+a) 11.10.2006 olan suç tarihinin gerekçeli karar başlığında 2006 olarak yazılması,
+b) Sadece sanık müdafii tarafından temyiz edilen 31.05.2007 tarihli hükümde sanık hakkında hükmolunan kısa süreli hapis cezasının adli para cezasına çevrilmesine karar verildiği, bu uygulamanın sanık bakımından CMUK 326/son maddesi uyarınca kazanılmış hak oluşturacağı gözetilmeden yazılı şekilde hüküm kurulması,
+c) Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 esas, 2015/85 karar sayılı iptal kararı gereğince TCK.nun 53. maddesinde yeniden değerlendirme yapılma- sında zorunluluk bulunması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi gereğince (BOZULMASINA), 02.06.2016 gününde oybirliğiyle karar verildi.
