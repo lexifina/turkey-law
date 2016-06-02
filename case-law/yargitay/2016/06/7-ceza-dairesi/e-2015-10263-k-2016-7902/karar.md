@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2015/10263 E. , 2016/7902 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya Muhalefet
+HÜKÜM : Beraat, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Olay tarihinde ... kargo ... aktarım merkezinde 16 koli içerisinde yakalanan 951 karton sigara ile ilgili olarak, kargo barkodunda gönderici ... alıcı ... yazıldığı, göndericisi tarafından kolilerin ... Kargo Batman Şubesine teslim edildiği, sanık ...’nin bahse konu kargoyu kendisinin göndermediğini beyan ettiği dikkate alınarak; kolilerin kargoya teslim ve sevkine ilişkin fatura ve irsaliyelerin öncelikle asıllarının veya suretlerinin ... Kargonun teslim merkezi olan Batman Kargo Merkezi bilgisayar kayıtlarında bulunması gerektiğinden bu belgelerin bilgisayar sistemi içinde aranması, bilgisayar sistemi yok ise, bu belgelerin kaydına dair defterlerin incelenmesi ayrıca fatura ve irsaliye asıllarının kaçak sigara kolilerinin üzerine yapıştırılarak veya koliler içinde Gümrük Müdürlüğüne gitme ihtimaline binaen ... Gümrük Müdürlüğünden sorulup bahse konu belgelerin temininin sağlanarak teslim fişi üzerindeki imzanın sanığa ait olup olmadığı hakkında bilirkişi raporu alınması, kargo kolisini göndericiden teslim alan kargo görevlisinin tespiti ile bu görevlinin dinlenip, gerektiğinde hakkında Cumhuriyet Başsavcılığına suç duyurusunda bulunulması, kamu davası açılması halinde dosyaların birleştirilerek sanığın hukuki durumunun tayin ve takdir edilmesi yerine eksik ...tırma İle yazılı şekilde hüküm verilmesi,
+Yasaya aykırı, katılan ... Kurumu vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nm 321. maddesi uyarındı BOZULMASINA, 02/06/2016 tarihipde oybirliğiyle karar verildi.
