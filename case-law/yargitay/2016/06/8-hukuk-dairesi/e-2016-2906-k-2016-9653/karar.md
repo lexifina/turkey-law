@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2016/2906 E. , 2016/9653 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu İptali ve Tescil
+
+K A R A R
+
+Yerel mahkeme tarafından hükmü temyiz eden ancak zorunlu giderleri yatırmayan davacılar vekili Av. ...'e dosyanın Yargıtay'a gidiş dönüş masraflarının yatırılması bakımından 09.02.2016 tarihinde muhtıra tebliğ edilmiş, ancak adı geçen vekil, aynı tarihli mahkemeye sunduğu dilekçe ile davacıların vekilliğinden gördüğü lüzum üzerine çekildiğini ve davacı asıllara tebliğini istemiştir. Ne var ki mahkemece vekilin çekilme dilekçesinin ve muhtıranın davacı asıllara tebliği ile gerekli giderlerin alınması sağlanmadan dosya temyiz incelemesi için Dairemize gönderilmiştir. Bu durumda öncelikle vekilin çekilme dilekçesinin davacılar ..., ..., ... ve ... mirasçılarına usule uygun biçimde tebliğ edilmesi bundan ayrı hükmün temyizi sebebiyle zorunlu masraflardan olan Yargıtay'a gidiş dönüş giderlerinin 7 gün içerisinde yatırılması için adı geçen davacılara muhtıra çıkarılması, 7 günlük kesin süre içerisinde giderlerin tamamlanmaması halinde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde tamamlanmadığı taktirde mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde uyarı yapılması, tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenilmesi, bu konuda 25.01.1985 tarih ve 5/1 sayılı Yargıtay İçtihatları Birleştirme Kararının kapsamının gözönünde bulundurulması, ondan sonra temyiz incelemesi yapılmak üzere dosyanın Yerel Mahkemesi'ne GERİ ÇEVRİLMESİNE, 02.06.2016 tarihinde oybirliğiyle karar verildi.
