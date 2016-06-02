@@ -1,0 +1,7 @@
+23. Ceza Dairesi 2016/8991 E. , 2016/7143 K.
+
+"İçtihat Metni"
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanık ...'nın, TCK'nın 155/2, 62/1. maddeleri gereğince 2 yıl 1 ay hapis cezası ve 500 gün karşılığı 10.000 TL adli para cezası ile cezalandırılmasına dair ... 23. Asliye Ceza Mahkemesi'nin 24/05/2011 tarihli ve 2010/125 esas, 2011/621 sayılı karar lehine vaki temyiz istemi üzerine bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 27/03/2013 tarih ve 2011/345292 sayılı tebliğnamesi ile dairemize gönderilmiş, Dairemizin 09/04/2015 tarih ve 2015/901 Esas, 2015/501 sayılı kararıyla hükmün onamasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un yürürlüğe girmesi üzerine anılan Kanun'un 99. maddesiyle değişik 5271 sayılı CMK 'nın 308. maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığı'ndan yapılan itiraz üzerine Dosya incelenerek gereği görüşülüp düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığı'nın itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+09/04/2015 tarih ve 2015/901 Esas, 2015/501 sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığı'na GÖNDERİLMESİNE, 02/06/2016 tarihinde oybirliğiyle karar verildi.
