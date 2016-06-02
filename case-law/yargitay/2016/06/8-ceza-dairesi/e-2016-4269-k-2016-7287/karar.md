@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2016/4269 E. , 2016/7287 K.
+
+"İçtihat Metni" Dilencilik suçundan sanık ... hakkında 17.03.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 229/1. madde ve fıkrası uyarınca hükümlülüğüne dair; ...Asliye Ceza Mahkemesinin 04.07.2013 gün ve 2013/86 esas, 2013/1001 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+5237 sayılı TCK.nun 53. maddesindeki hak yoksunluklarının; Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 esas, 2015/85 karar sayılı iptal kararı gözetilerek infaz aşamasında değerlendirilmesi mümkün görülmüş, eylemini TCK.nun 53/1-c maddesin- deki yetkinin kötüye kullanılması suretiyle gerçekleştiren sanık hakkında aynı Kanunun 53/5. maddesinin uygulanmaması ve sanığın 1. derece kan hısımları olan çocuğu ...’yı dilencilikte araç olarak kullanmak sureti ile atılı suçu işlediği bu sebeple, 5237 sayılı TCK.nun 229/2. maddesi uyarınca cezalarının yarı oranında artırılması gerektiği göze- tilmeden, yazılı şekilde hüküm kurularak eksik ceza tayini, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suçun sabit olmadığına ve lehe hükümlerin uygulanmadığına yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün (ONANMASINA), 02.06.2016 gününde oybirliğiyle karar verildi.
