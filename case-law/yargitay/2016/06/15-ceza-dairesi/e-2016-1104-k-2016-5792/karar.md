@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2016/1104 E. , 2016/5792 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 43/1, 52/2-4, 53/1, 58, 63 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle,dosya incelenerek gereği düşünüldü:
+Sanığın, Adıyaman merkezde bulunan parka gelip burada bulunan katılan ...'ın yanına oturduğu, kendini İmam olarak tanıtıp, MİT'ten emekli olduğunu, eşinin MİT'te aşçı olduğunu, MİT'e işçi alınacağını, işçilerin 900 TL maaşla çalışacaklarını, bu işler ile vefat eden savcı eşi ... isimli bayanın ilgilendiğini, bu işleri kendisinin hallettiğini söylediği, bunun üzerine katılan ...'ın oğlunun işsiz olduğunu belirtip işe yerleştirip yerleştiremeyeceğini sanığa sorduğu, sanığında yapabileceğini söylemesi üzerine katılan ...'ın bu kez arkadaşınında işsiz çocukları olduğunu bunları da işe yerleştirip yerleştiremeyeceğini sorduğu, sanığın bu konuda da yardımcı olabileceğini beyan etmesi üzerine katılan ... ile sanığın birlikte katılan ...'ın arkadaşı olan diğer katılan ...'in evine gittikleri, burada sanığın katılan ... ve ...'tan çocuklarını işe yerleştireceği vaadi ile ayrı ayrı 450 ve 200 TL para ile nüfus cüzdanı fotokopisi, diploma sureti, nüfus kayıt örneği ve benzeri belgeleri aldığı ancak katılanların çocuklarını işe yerleştirmediği gibi paralarını da iade etmediği olayda, mahkemenin dolandırıcılık suçunun oluştuğuna ilişkin kabulünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın herhangi bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 02.06.2016 tarihinde oybirliğiyle karar verildi.
