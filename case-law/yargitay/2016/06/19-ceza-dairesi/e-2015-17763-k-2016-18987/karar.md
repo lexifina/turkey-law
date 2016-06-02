@@ -1,0 +1,7 @@
+19. Ceza Dairesi 2015/17763 E. , 2016/18987 K.
+
+"İçtihat Metni"Tebliğname No :....
+6001 sayılı Karayolları Genel Müdürlüğünün Teşkilat ve Görevleri Hakkında Kanun'un 30/1. maddesine aykırılıktan kabahatli ..... hakkında, Ulaştırma, Denizcilik ve Haberleşme Bakanlığı Karayolları ... Bölge Müdürlüğünün 06/11/2014 tarihli ve ... sayılı idarî para cezası tutanağı ile verilen 874,50 Türk lirası idarî para cezasına yönelik itirazın reddine dair.... Sulh Ceza Hâkimliğinin 09/03/2015 tarihli ve ... değişik iş sayılı kararı aleyhine Adalet Bakanlığının 12/08/2015 gün ve ... sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası Yargıtay Cumhuriyet Başsavcılığının 18/09/2015 gün ve .....sayılı ihbarnamesi ile daireye verilmekle okundu.
+Anılan ihbarnamede;
+Dosya kapsamına göre, itiraz konusu eylemin kabahatli....ait .... plaka sayılı aracın otoyol ve/veya köprülerden ücret ödemeksizin geçişi olması karşısında, kararın gerekçesinde eylemin taşıma sözleşmesi olmadan taşımacılık yapma olarak değerlendirilerek karar verilmesinde isabet görülmediği gerekçesiyle 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden,....Sulh Ceza Hâkimliğinin 09/03/2015 tarihli ve ... değişik iş sayılı kararının CMK'nın 309/4. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, 02/06/2016 tarihinde oybirliğiyle karar verildi.
