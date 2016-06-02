@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/13098 E. , 2016/9351 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 22/3, 62, 63. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+21.02.2014 tarihinde, saat 01:15 sıralarında, 207 promil alkollü olduğu tespit edilen sanık sürücü ...'ın yönetimindeki otomobil ile yerleşim yeri içinde, gece vakti, aydınlatma bulunan mahalde, bölünmüş yolda D-100 İstanbul istikametine seyir halinde iken, makas atmak suretiyle yolda ilerlediği sırada aracın direksiyon hakimiyetini kaybedip, sol taraftan yol dışı kalıp orta ayırıcı kısıma çarparak savrulup, aynı istikamette sağ şeridi takiben seyir halinde olan sürücü ... yönetimindeki çekiciye takılı yarı römorkun sol arka kısmına, daha sonra da refüj taşlarına ve çelik bariyerlere çarparak devrilmesi ve aracındaki arkadaşının ölümü ile sonuçlanan olayda, sanığın tam kusurlu oluşu bilinçli taksir teşkil eden birden fazla hareketi bulunmasına, olayın gerçekleşme şekli ve bir kişinin de öldüğü gözetilerek, temel ceza tayininde ve TCK'nın 22/3. maddesi ile arttırım yapılmasında alt sınır aşılarak hak ve nasafete uygun bir ceza tayini yerine, asgari hadden ceza tayin edilmesi, temyiz edenin sıfatına göre bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin alkol miktarının gerçeği yansıtmadığına, lehe olan hükümlerin uygulanması gerektiğine ilişkin temyiz itirazlarının reddiyle, eleştirilen hususlar dışında sair yönleri usul ve kanuna uygun olan hükmün isteme uygun olarak ONANMASINA, 02/06/2016 tarihinde oybirliğiyle karar verildi.
