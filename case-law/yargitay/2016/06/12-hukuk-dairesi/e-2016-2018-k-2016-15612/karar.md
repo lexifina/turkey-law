@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2016/2018 E. , 2016/15612 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından genel haciz yolu ile başlatılan ilamsız icra takibinde borçlunun icra mahkemesine başvurarak, süresinde haciz istenmediğinden, ödeme emri ve yenileme emri tebliğ edilmeksizin takibe devam edildiğinden İİK'nun 78/2 ve 71. maddesine göre icranın geri bırakılmasına karar verilmesini istediği, mahkemece şikayetin reddine hükmedildiği anlaşılmaktadır.
+HMK’nun 33. maddesi uyarınca, hukuki tavsif hakime aittir.
+İİK'nun 78/2. maddesi gereğince, alacaklının haciz isteme hakkı, ödeme emrinin tebliğ tarihinden itibaren bir yıl geçmekle düşer. Bu durumda takip dosyası işlemden kaldırılır (md. 78/4). Bir yıllık süre (md.78/2) içinde haciz talebinde bulunan alacaklı, haciz talebini geri alabilir. Bu halde yeniden bir yıllık haciz isteme süresi işlemeye başlamaz. Alacaklı ancak, ödeme emrinin tebliğinden itibaren işlemeye başlamış olan bir yıllık sürenin, varsa kalan kısmında, yeniden haciz talebinde bulunabilir (md. 78/5).
+Anılan sürelerin geçirilmesi halinde alacaklının "haciz isteme hakkı" düşer. Alacaklı, yeniden haciz isteyebilmek için yenileme talebinde bulunmalı ve bu talep borçluya tebliğ edilmelidir. İlâma dayalı olmayan takiplerde, yenileme talebi üzerine harç alınır (md.78/5).
+Somut olayda; şikayetçi borçlu ...'a ödeme emrinin 01.05.2007 tarihinde tebliğ edildiği, İİK'nun 78. maddesi gereğince, 1 yıllık süre geçtikten sonra 29.06.2011 tarihinde şikayetçi borçlu hakkında haciz talebinde bulunduğu görülmektedir. Buna göre İİK'nun 78/2. maddesi uyarınca borçluya yenileme emri tebliğ edilmeden ve yenileme harcı yatırılmadan yapılan haciz işlemleri usulsüzdür.
+O halde, mahkemece şikayetin kabulü ile yenileme emri tebliğ edilmeden ve yenileme harcı yatırılmadan, şikayetçi borçlu hakkında yapılan haciz işlemlerinin iptaline karar verilmesi gerekirken, istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 02.06.2016 gününde oybirliğiyle karar verildi.
