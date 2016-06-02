@@ -1,0 +1,14 @@
+20. Ceza Dairesi 2015/15833 E. , 2016/3435 K.
+
+"İçtihat Metni"Mahkeme : ADANA 6. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya İncelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Oluşa ve dosya içeriğine göre; olay günü, “...İli ...Mah. 18025 Sk. No:25 sayılı yerde” kullanıcılara paketi 10 TL'den eroin satıldığı, kapının önünde bazen ...'ın, bazen ise ...'ın uyuşturucu madde sattıklarına” ilişkin istihbari bilgi edinilmesi üzerine, belirtilen adrese gidildiğinde, sanık ...'ın, yanında “kullanmak için uyuşturucu madde bulundurma suçu” nedeniyle dosyaları tefrik edilen sanıklar ... ve .... ile birlikte olduğu halde kolluk görevlilerini görünce kaçmaya çalıştıkları ve yakalandıkları, yakalama sırasında yaşanan bağrışmalar nedeniyle no:23 sayılı evden çıkan sanık ...'in de, “bırakın kardeşimi” diyerek kolluk görevlilerine direnmesi üzerine yakalandığı, yapılan üst aramalarında, sanık ...'ın montunun sol cebinde daralı 7 gram gelen 15 paket halinde eroin; sanık ...'in eşofmanın cebinde daralı 8,85 gram gelen 2 adet paket eroin ve daralı 3,80 gram gelen bir paket esrar maddesinin ele geçirildiği olayda; ... Ceza Genel Kurulu'nun 25/11/2014 tarih 2013/9-610 esas 2014/512 kararında sayılı kararında da belirtildiği üzere; 5271 sayılı CMK'nın 2/e, 161 ve 2559 sayılı PVSK'nın Ek 6. maddeleri uyarınca bir suçun işlendiği izlenimini veren bir hâli öğrenen kolluğun derhal Cumhuriyet savcısına olayı haber verip emri doğrultusunda soruşturma işlemlerine başlaması gerekmekte olup, usulüne uygun adli arama emri veya kararı almadan delil elde etmek amacıyla yapılan arama işleminde usulüne uygun verilmiş bir arama kararı bulunmadığının tespiti halinde arama açıkça hukuka aykırı olup, bu arama sonucunda elde edilen delillerin hükme esas alınması da mümkün değildir. Bu nedenle;
+a) Öncelikle, kolluk tarafından oluşturulan Cumhuriyet savcısıyla yapılan görüşme ve alınan talimatlara, yakalanan şahısların üstlerinin ve eşyalarının CMK 116-119. maddeleri gereğince aranmaları için Cumhuriyet savcısının imzasının bulunduğu bir tutanağın olup olmadığının tespiti ile varsa dosya içerisine konulması,
+b) Böyle bir tutanak yoksa, şüphelilerin üstlerinin aranmasına ilişkin başka bir arama kararı ya da yazılı emir olup olmadığının araştırılıp varsa temini ile dosyaya eklenmesi,
+c) Üst aramalarına ilişkin bir arama kararı ya da yazılı emir bulunmaması halinde, yapılan arama ve bunun sonucu elde edilen delillerin hukuka aykırı olup Anayasanın 38/6, CMK 206/2-a, 217/2 ve 230/1-b maddelerine aykırılık oluşturup hükme esas alınamayacağı,
+Hususları da dikkate alınarak tüm deliller birlikte değerlendirilerek sanıkların hukuki durumunlarının tayin ve takdiri gerekirken eksik araştırmaya dayalı olarak hüküm kurulması,
+Kanuna aykırı, sanıklar müdafilerinin ve Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde olduğundan, diğer yönleri incelenmeksizin hükümlerin BOZULMASINA, 02/06/2016 tarihinde oybirliği ile karar verildi.
