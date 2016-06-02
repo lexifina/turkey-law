@@ -1,0 +1,12 @@
+23. Ceza Dairesi 2015/8707 E. , 2016/7135 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 5237 sayılı Kanunun 157/1, 62/1, 52/2, 58 ve 53. maddelerine göre 1 yıl hapis ve 80 TL adli para cezası
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın, yanında temyiz kapsamı dışında kalan sanıkla birlikte müştekinin işletmeciliğini yaptığı kahvehanenin önüne bir araç ile gelerek kendisinin polis memuru olduğunu, istihbarattan geldiğini söyleyip kahvehane içerisinde oyun oynanırken çekilmiş video görüntülerini müştekiye göstererek hakkında kumar oynatmaktan işlem yapmamak için para talep etmesi üzerine müştekinin kahvehaneden 1 şişe Jonnıe Walker marka viskiyi getirerek sanığa verdiği, anlaşıldığından dolandırıcılık suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine,
+Ancak ;
+Sanık hakkında hüküm kurulurken, 10 ay hapis cezası ile cezalandırılmasına karar verildikten sonra, sehven hükmün A-4. maddesinde neticeten 1 yıl hapis cezası ile cezalandırılmasına karar verilmesi ve TCK'nın 53/1. maddesinde düzenlenen hak yoksunluklarının, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararı doğrultusunda uygulamasının infaz aşamasında gözetilmesi mümkün görülmekle beraber, maddenin (b) fıkrasında yer alan "ve diğer siyasi hakları kullanmaktan" şeklindeki ibarenin Anayasa Mahkemesi tarafından iptal edilmesi nedeniyle bu hususlar,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususların aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, A-4 maddesindeki hüküm fıkrasından “1 yıl hapis” teriminin tamamen çıkartılarak yerine, “10 ay hapis” ibaresinin eklenmesi ve TCK'nın 53/1. maddesinin (b) bendinin uygulanmasına ilişkin kısımdaki "ve diğer siyasi hakları kullanmaktan" ibaresinin tamamen çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02.06.2016 tarihinde oybirliğiyle karar verildi.
