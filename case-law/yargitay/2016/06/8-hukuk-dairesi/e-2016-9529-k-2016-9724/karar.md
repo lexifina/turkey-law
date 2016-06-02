@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2016/9529 E. , 2016/9724 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Mahkeme dosyası, Dairemiz'in 06.04.2016 tarihli, 2014/13685 Esas 2016/6166 Karar sayılı kararının 1. bendinde gösterilen nedenle, tebligat, 2. bentte gösterilen nedenle de nispi temyiz harcı eksikliği nedeniyle mahal mahkemesine geri çevrilmiş, mahal mahkemesince, dairemiz kararının 2 numaralı bendi gereği yerine getirilmekle birlikte, kararın ve davalı 3. kişinin temyiz dilekçesinin davalı alacaklıya tebliğ edilerek temyiz süresinin beklenmesine ilişkin 1 numaralı bendi gereği yerine getirilmemiştir. Bu nedenle, yukarıda sözü edilen geri çevirme kararının 1 numaralı bendi gereği, kararın ve davalı 3. kişinin temyiz dilekçesinin davacı alacaklıya tebliğ edilip edilmediğinin araştırılması, tebliğ edilmiş ise tebligat parçalarının dosya arasına konulması; tebliğ edilmemiş ise, 7201 sayılı Tebligat Kanunu'nun ilgili hükümleri uyarınca tebliğ edilerek temyiz sürelerinin beklenilmesinden sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle eksik hususların tamamlanması için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 02.06.2016 tarihinde oybirliğiyle karar verildi.
