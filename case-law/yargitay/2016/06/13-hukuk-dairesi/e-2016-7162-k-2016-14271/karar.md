@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2016/7162 E. , 2016/14271 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki hakem kurulu kararına itiraz davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün Yargıtay Cumhuriyet Başsavcılığınca kanun yararına bozulması istenilmekle dosya incelendi gereği konuşulup dünüşüldü.
+
+KARAR
+
+Davacı vekili, davalının bankadan aldığı kredi nedeniyle tahsis ücreti adı altında alınan 100,00 TL'nin iadesi için ... Kaymakamlığı Tüketici Hakem Heyeti Başkanlığına yapılan başvuru üzerine, adı geçen Heyet tarafından talebin kabulüne dair verilen 12/05/2015 tarihli ve 15562 sayılı kararın itirazen incelenerek iptalinin istendiği, Mahkemece davanın reddine karar verildiği ve hükmün kesin olduğu bu nedenle mahkeme kararının kanun yararına bozulmasını talep etmiştir.
+6502 Sayılı Tüketicinin Korunması Hakkında Kanunun 4/3 fıkrasına göre “Bankalar, tüketici kredisi veren finansal kuruluşlar ve kart çıkaran kuruluşlar tarafından tüketiciye sunulan ürün veya hizmetlerde ise tüketiciden faiz dışında alınacak her türlü ücret, komisyon ve masraf türleri ile bunlara ilişkin usul ve esaslar Bakanlığın görüşü alınarak bu Kanunun ruhuna uygun olarak ve tüketiciyi koruyacak şekilde Bankacılık Düzenleme ve Denetleme Kurumu tarafından belirlenir.” Düzenlemesi getirmiştir.
+Bu yasal mevzuata dayalı olarak Bankacılık Düzenleme ve Denetleme Kurumu 03.10.2014 tarih 29138 sayılı Resmî Gazete'de yayınlanarak yürürlüğe giren Finansal Tüketicilerden Alınacak Ücretlere İlişkin Usûl Ve Esaslar Hakkında Yönetmelik düzenlemesi yapmıştır.
+Finansal Tüketicilerden Alınacak Ücretlere İlişkin Usul ve Esaslar Hakkında Yönetmeliğin "Tüketici ve konut finansmanı kredilerine ilişkin ücretler" başlıklı 10. maddesinin 1. fıkrasında; "Finansal tüketicilere kullandırılacak krediler için kredi ihtiyacının karşılanmasına olanak sağlayan sistemin işletilmesi ve operasyonel süreçlerin yönetilmesi amacıyla alınan tahsis ücreti dışında, istihbarat ücreti, kredi işlem fişi ücreti, ödeme planı değiştirme ücreti, değişken taksitli ödeme planı ücreti gibi her ne ad altında olursa olsun başkaca bir ücret alınamaz. Kredi tahsis ücreti, kullandırılan kredi anaparasının binde beşini geçemez..."denilmiştir
+6502 sayılı Kanuna göre çıkarılan 03.10.2014 tarih 29138 sayılı Resmî Gazete'de yayınlanarak yürürlüğe giren Bankacılık Düzenleme ve Denetleme Kurumu tarafından hazırlanan söz konusu Yönetmelikte tahsis ücretinin alınabileceği belirtilmiş olup, somut olayda kredi sözleşmesinin Yönetmeliğin yürürlüğe girdiği tarihten sonra 10/11/2014 tarihinde düzenlendiği, bu nedenle davanın kabulüne karar verilmesi gerekirken yazılı şekilde reddine karar verilmiş olması usul ve yasaya aykırı olup, bozma nedenidir. Açıklanan nedenlerle Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma talebinin kabulü gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle Yargıtay Cumhuriyet Başsavcılığının kanun yararına temyiz talebinin kabulü ile; Kayseri 3. Tüketici Mahkemesinin 01.10.2015 tarih ve 2015/1045 Esas 2015/1332 karar sayılı kararının sonuca etkili olmamak üzere kanun yararına BOZULMASINA, 03/06/2016 gününde oybirliğiyle karar verildi.
