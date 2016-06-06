@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/22498 E. , 2016/9279 K.
+
+"İçtihat Metni"
+... adına Av. ... ile S... adına Av. ... arasındaki dava hakkında İş Mahkemesinden verilen 10.09.2015 günlü ve .../... E. .../... K. sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dava dosyasından, davacının, 02.09.2001 tarihinde vefat eden eşinin üzerinden ölüm aylığı ile ölüm geliri alıp almadığı hususlarında tereddüt oluştuğundan davalı Kurumdan davacının eşi üzerinden hak sahipliği nedeniyle ölüm aylığı ile birlikte ölüm geliri alıp almadığı, aynı şekilde babası üzerinden de ölüm aylığı bağlanıp bağlanmadığı hususlarının sorulması ile gelir ve aylıklara ilişkin tahsis dosyalarının onaylı ve özellikle okunaklı birer suretlerinin davalı kurumdan celbi ile iş bu dava dosyasına eklendikten sonra, gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 06.06.2016 gününde oybirliğiyle karar verildi.
