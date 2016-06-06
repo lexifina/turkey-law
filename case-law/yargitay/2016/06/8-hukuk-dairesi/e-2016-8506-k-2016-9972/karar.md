@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2016/8506 E. , 2016/9972 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dairenin 28.03.2016 tarih, 2016/1823 Esas-2016/5667 Karar sayılı geri çevirme yazısıyla;
+1....Asliye Hukuk Mahkemesi'nin 2009/397 Esas ve 2014/15 Karar sayılı dava dosyasının aslının veya onaylı bir örneğinin incelenmek ve iade edilmek üzere mahkemesinden getirtilerek dosyaya eklenmesi,
+2- Gerekçeli kararın ve davalıların temyiz dilekçelerinin davacıya tebliğ edilip edilmediğinin araştırılması, tebliğ edilmişse tebligat evraklarının dosya arasına konulması, tebliğ edilmemişse kararın ve davalıların temyiz dilekçelerinin davacıya tebliği ile buna ilişkin belgelerin dosyaya eklenmesi istenilmiştir. Yapılan incelemede; istenilen dava dosyasının getirtildiği, davalı ... Belediyesi vekilinin temyiz dilekçesinin davacıya tebliğ edildiği, ancak gerekçeli kararın davacıya tebliği ve diğer davalının temyiz dilekçesinin davacıya tebliğ edilip edilmediği konusunda bir işlem yapılmadığı anlaşılmıştır. Gerekçeli kararın ve davalı ... .'nin temyiz dilekçesinin davacıya tebliğ edilip edilmediğinin araştırılması, tebliğ edilmişse tebligat evraklarının dosya arasına konulması, tebliğ edilmemişse kararın ve ismi geçen davalının temyiz dilekçesinin davacıya tebliği ile buna ilişkin belgelerin dosyaya eklenmesi, yeni bir yazışmaya neden olunmaması için gelen belgelerin mahkeme hakiminin denetiminden geçtikten sonra dosyanın gönderilmesi için Yerel Mahkemesi'ne GERİ ÇEVRİLMESİNE 06.06.2016 tarihinde oybirliğiyle karar verildi.
