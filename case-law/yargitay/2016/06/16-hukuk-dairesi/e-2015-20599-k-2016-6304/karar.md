@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/20599 E. , 2016/6304 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 104 ada 8 parsel sayılı 142.04 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı, bahçe ve üzerindeki binanın 2004 yılından beri ..., ... ve ...'ın kullanımda olduğu şerhi verilerek bahçe vasfıyla adına tespit edilmiştir. Davacı ... Genel Müdürlüğü, çekişmeli taşınmaz üzerinde bulunan yapının bir bölümünün ormana tecavüzlü olduğunu belirterek tecavüzlü bu bölümün tutanağın beyanlar hanesinde gösterilmesi ve kullanıcı şerhinin kaldırılması istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davacının kullanım kadastrosunun iptaline yönelik talebinin reddine, beyanlar hanesindeki şerhe yönelik talebin ise görev yönünden reddine, çekişmeli 104 ada 8 parsel sayılı taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı ... İdaresi vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 06.06.2016 gününde oybirliği ile karar verildi.
