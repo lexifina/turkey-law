@@ -1,0 +1,19 @@
+10. Hukuk Dairesi 2015/23537 E. , 2016/9287 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, malûllük aylığının reddine ilişkin kurum işleminin iptaline, maluliyetinin tespiti ile malullük aylığı tahsisine ve aylıklarının ödeme tarihlerinden itibaren faizi ile tahsiline karar verilmesini talep etmiştir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın reddine karar verilmiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davacı vekilinin sair temyiz itirazlarının reddi gerekir.
+2-(8.11.1980-22.2.2012) tarihleri arası aralıklı (4/a) sigortalı 301 gün, 17.3.1998-8.1.2013 tarihleri arası 1479 sayılı Kanuna tabi 4422 gün sigortalılığı bulunan davacının, 13.1.2013 tarihinde Kurumdan malullük aylığı talebinde bulunduğu ve malullük şartları bulunmadığı için Kurumca talebinin ret edildiği, Kurumun ret kararı üzerine eldeki davanın açıldığı ve davacı yönünden malullük aylığı tahsis şartlarının bulunmadığı anlaşılmakla, davanın yasal dayanağı 5510 sayılı Kanunun 28. maddesidir. 5510 sayılı Yasanın 28. maddesinin 5. fıkrasında “Kurumca yetkilendirilen sağlık hizmet sunucularının sağlık kurullarınca usûlüne uygun düzenlenecek raporlar ve dayanağı tıbbî belgelerin incelenmesi sonucu, Kurum Sağlık Kurulunca çalışma gücündeki kayıp oranının;
+a) % 50 ilâ % 59 arasında olduğu anlaşılan sigortalılar, en az 16 yıldan beri sigortalı olmaları ve 4320 gün,
+b) % 40 ilâ % 49 arasında olduğu anlaşılan sigortalılar, en az 18 yıldan beri sigortalı olmaları ve 4680 gün,
+malûllük, yaşlılık ve ölüm sigortaları primi bildirilmiş olmak şartıyla ikinci fıkranın (a) bendindeki yaş şartları aranmaksızın yaşlılık aylığına hak kazanırlar. Bunlar 94 üncü madde hükümlerine göre kontrol muayenesine tâbi tutulabilirler.” hükmü ile, sigortalı iken çalışma gücünü kaybeden, ancak kayıp oranı 25. madde çerçevesinde malullük aylığı bağlanmasını gerektirir seviyede olmayan sigortalıların yaşlılık aylığı şartları düzenlenmiş bulunmaktadır.
+
+Hal böyle olunca, Kurumdan anılan yasal düzenleme çerçevesinde yaşlılık aylığı tahsis talebi bulunmayan davacının, dava tarihi ve sonrası itibari ile yaşlılık aylığı tahsisini gerektirecek düzeyde malul sayılmayı gerektirecek hastalık veya özrünün bulunup bulunmadığının tespiti için, öncelikle tüm tedavi evrakının davacıdan ve ilgili kurumlardan sorularak temini ile, 5510 sayılı Yasanın 95. maddesinde öngörülen prosedür çerçevesinde, Sosyal Sigortalar Yüksek Sağlık Kurulundan davacının dava tarihi ve sonrasındaki çalışma gücü kayıp oranı belirlenmeli, anılan Kurul raporlarının Kurum açısından bağlayıcı olduğu gözetilmeli, davacının rapora itirazı halinde, Adli Tıp Kurumu ilgili ihtisas dairesinden rapor alınmalı, raporlar arası çelişkinin bulunması halinde ise, Adli Tıp Genel Kurulundan çelişkileri giderecek şekilde rapor alınarak, davacının dava tarihi ve sonrasındaki çalışma gücü kayıp oranı tereddüde yer vermeyecek şekilde belirlenmeli, bu aşamadan sonra, davacının yukarıda zikredilen 28. maddenin 5. fıkrası çerçevesinde yaşlılık aylığı şartlarına haiz olup olmadığı ayrı irdelenmeli, anılan maddenin 10. fıkrasının hükmü gözetilerek varılacak sonuca göre karar verilmelidir.
+Mahkemece, bu maddi ve hukuki olgular gözetilmeksizin, eksik inceleme ve araştırma sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 06.06.2016 gününde oybirliğiyle karar verildi.
+
+.
