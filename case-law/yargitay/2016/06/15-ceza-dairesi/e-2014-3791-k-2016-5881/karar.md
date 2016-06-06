@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2014/3791 E. , 2016/5881 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK 157/1, 62, 50/1-a, 52/2 -4 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kendisini ... olarak tanıtan sanığın, hayvan pazarında satılık büyük baş hayvanı olan katılan ile pazarlık yaparak 2.950 TL'ye anlaştığı, yanında parasının olmadığını bir hafta sonra vereceğini söyleyip telefon numarasını yazdığı bir kağıdı katılana verip hayvanı da teslim alarak ayrıldığı, bir hafta sonra parasının ödenmemesi üzerine katılanın sanığın verdiği telefon numarasını aradığı, ancak çıkan şahsın kendisinin ... olduğunu söylediği, katılanın yaptığı araştırmada kendisinden hayvan alan şahsın sanık ... olduğunu öğrendiği, sanıkla yaptığı görüşmede ise sanığın alışveriş yaptığını kabul etmediği, sanığın bu şekilde dolandırıcılık suçunu işlediğinin iddia edildiği olayda; sanığın inkara yönelik savunmasına karşın, gerek katılanın gerekse sanığı teşhis eden tanık beyanları karşısında, mahkemenin dolandırıcılık suçunun oluştuğuna yönelik kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın suçun sübutuna ve eksik incelemeyle karar verildiğine ilişkin sair temyiz itirazlarının reddine, ancak;
+TCK 52/3. maddesine aykırı olarak, hapis cezasından çevrilen gün para cezasının adli para cezasına çevrilmesine karar verilmesi sırasında adlî para cezasının belirlenmesinde esas alınan tam gün sayısının gösterilmemiş olması,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8.maddesi gereğince halen uygulanmakta olan1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılanmayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasının "TCK 50/1-a maddesi uyarınca" ibaresinden sonra gelmek üzere "300 gün adli para cezasına çevrilmesine ve bu cezanın" ibaresinin yazılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 06/06/2016 tarihinde oybirliğiyle karar verildi.
