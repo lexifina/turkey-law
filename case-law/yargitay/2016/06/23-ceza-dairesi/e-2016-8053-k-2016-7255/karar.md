@@ -1,0 +1,12 @@
+23. Ceza Dairesi 2016/8053 E. , 2016/7255 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Açığa imzanın kötüye kullanılması, nitelikli dolandırıcılık
+HÜKÜM : 1) "Açığa atılan imzanın kötüye kullanılması" suçundan; TCK.nın 209/1, 211/1, 53/1-a-b-c-d-e, 54. maddeleri uyarınca 6 ay hapis cezası ile müsadere
+2) "Nitelikli Dolandırıcılık" suçundan; beraat
+
+Dosya incelenerek gereği düşünüldü:
+Katılan ...'nın İstanbul Eminönü semtinde Tahtakale Eczanesi isimli bir işletmesinin olduğu, 2007 yılında bina mülkiyetini satın alması nedeniyle ekonomik sıkıntı içerisine girdiği ve kendisine ilaç temin eden depolardan Haseki Ecza Deposu yetkilisi sanık ...'dan 2010 yılında binanın 1/2 hissesi karşılığında 1.650.000 TL para aldığı, ancak sanığın bu hukuki ilişki nedeniyle mülkün devredilmemesi ihtimaline binaen katılandan güvence olarak A4 kağıdına katılanın imzası bulunan boş bir belge aldığı, katılanın eczane mülkünün 1/2 hissesi sanığa devir edilmesine rağmen, sanığın bu belgeyi katılana iade etmek yerine bilgisayar yardımıyla bono haline dönüştürerek 1.700.000 TL bedelli olarak katılan aleyhine 25.07.2013 tarihinde kambiyo senetlerine mahsus haciz yolu ile takip talebinde bulunmak suretiyle sanığın açığa atılan imzanın kötüye kullanılması ve kamu kurum ve kuruluşlarını araç olarak kullanmak suretiyle nitelikli dolandırıcılık suçunu işlediği iddia edilen olayda; sanık hakkında savunma, katılan anlatımı, bilirkişi raporu, takip dosyası ve tüm dosya kapsamı birlikte değerlendirildiğinde sanığın eyleminin açığa imzanın kötüye kullanma suçunu oluşturduğuna ilişkin kabulde ve unsurları itibarıyla oluşmadığı gerekçesiyle nitelikli dolandırıcılık suçundan verilen beraat kararında bir isabetsizlik görülmemiştir.
+Açığa atılı imzanın kötüye kullanılması suçundan;
+TCK'nın 53/1. maddesinde düzenlenen hak yoksunluklarının, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararı doğrultusunda uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekili ve sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle mahkumiyet ve beraate ilişkin hükümlerin ONANMASINA, 06.06.2016 tarihinde oybirliği ile karar verildi.
