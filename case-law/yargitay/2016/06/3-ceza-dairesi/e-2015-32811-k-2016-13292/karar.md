@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2015/32811 E. , 2016/13292 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Adli tıp kriterleri açısından kemik kırıklarının hayat fonksiyonlarına etkisinin hafif (1) ile ağır (6) derece şeklinde sınıflandırılması ve 5237 sayılı TCK'nin 87/3. maddesinde kemik kırığının hayat fonksiyonlarına etkisine göre cezanın en fazla 1/2 oranında artırılması öngörülmüş olması karşısında, katılanın adli raporunda vücudundaki kemik kırığının hayat fonksiyonlarına etkisinin ağır (4) derece olduğunun belirtilmesine rağmen, TCK'nin 3. maddesine göre orantılılık ilkesine aykırı olarak 1/2 oranında artırım yapılmış ise de, sanığın katılan kardeşine yönelik eylemini silahtan sayılan taş ile gerçekleştirdiği anlaşılmakla, sanığın eyleminde TCK'nin 86/3. maddesindeki birden fazla artırım nedeninin bulunması sebebiyle TCK'nin 86/1. maddesi uyarınca temel hapis cezasının alt sınırdan uzaklaşılarak belirlenmesi gerektiğinin gözetilmemesi karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Sanık hakkında, 5237 sayılı TCK'nin 53. maddesi uyarınca hak yoksunluklarına karar verilirken, 5237 sayılı TCK'nin 53/1-c maddesinde belirtilen hakları kendi altsoyu üzerinde koşullu salıverilme tarihine kadar, kendi altsoyu dışındakiler bakımından hapis cezasının infazı tamamlanıncaya kadar kullanamayacağına karar verilmesi gerektiği gözetilmemiş ise de, bu husus Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas- 2015/85 Karar sayılı iptal kararı ile oluşan yeni hukuki durum da gözetilerek infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın temyiz itirazlarının reddiyle hükmün isteme aykırı ONANMASINA, 06.06.2016 gününde oybirliğiyle karar verildi.
