@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/5597 E. , 2016/5943 K.
+
+"İçtihat Metni"Tebliğname No : 5 - 2016/141685
+
+Nitelikli yağma ve suç işlemek amacıyla kurulan örgüte üye olma suçlarından sanıklar ... yapılan yargılanmaları sırasında; Bandırma Ağır Ceza Mahkemesiyle İstanbul 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, İstanbul 3. Ağır Ceza Mahkemesince birleştirme uyuşmazlığının çözümünden önce kamu davasının karara bağlanmış olmasına ve dosyanın onaylı örneğinin getirilmesi olanağına göre; bu aşamada davaların birlikte yürütülmesinde yarar görülmediğinden, İstanbul 3. Ağır Ceza Mahkemesinin 2015/178 Esas sayılı dava dosyası ile Bandırma Ağır Ceza Mahkemesinin 2015/353 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, Bandırma Ağır Ceza Mahkemesinin 18/02/2016 tarih ve 2015/353 Esas, 2016/42 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davaların ayrı ayrı yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/06/2016 tarihinde oybirliğiyle karar verildi.
