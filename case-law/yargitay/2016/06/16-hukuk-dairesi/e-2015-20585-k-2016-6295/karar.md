@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/20585 E. , 2016/6295 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 120 ada 20 parsel sayılı 15.02 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı, bahçe ve üzerindeki binanın 2002 yılından beri ...'in kullanımda olduğu şerhi verilerek bahçe vasfıyla ... adına tespit edilmiştir. Davacı ... Genel Müdürlüğü, çekişmeli taşınmaz üzerinde yapı bulunmadığını belirterek taşınmaz üzerinde yapı bulunduğuna dair şerh ile kullanıcı şerhinin kaldırılması istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 120 ada 20 parsel sayılı taşınmazın kadastro tutanağının beyanlar hanesinde yazılan "ve üzerindeki bina" ibaresinin iptaline, diğer hususlarda taşınmazın kadastro tutanağında yazılı kayıtlarla tespit gibi ... adına tapuya tesciline, davacının kullanıcı isminin iptaline yönelik talebinin reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 06.06.2016 gününde oybirliği ile karar verildi.
