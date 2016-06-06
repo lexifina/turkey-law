@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/22705 E. , 2016/9277 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... Başkanlığı adına Av. ... arasındaki dava hakkında... verilen 16.09.2015 günlü ve 2012/232E. 2015/410K. sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dava dosyasından, davacının maluliyet ve diğer tahsis talepleriyle sigortalılık sürelerine ilişkin belgelerin bulunmadığı anlaşılmakla, davacının tahsise hazırlık dosyası ile davalı Kurumda bulunan tüm sigortalılık sürelerini ve Kurumca kabul edilen sigortalılık süreleri bakımından prim borcunun bulunup bulunmadığını ve tahsis talebine ilişkin yazılı belgelerin Kurumdan celbi ile davacı hakkında davalı Kurumca alınan tüm kararların ve raporların onaylı ve okunaklı birer suretini belirtir cevabi yazıların dosya içine konulduktan sonra, gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 06.06.2016 gününde oybirliğiyle karar verildi.
