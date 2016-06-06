@@ -1,0 +1,19 @@
+22. Hukuk Dairesi 2016/16366 E. , 2016/16674 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA : Davacı, kıdem, ihbar tazminatı, yıllık izin, ücret ile fazla çalışma ücret alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davacı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı işçi, iş sözleşmesinin haksız feshedildiğini ileri sürerek, kıdem ve ihbar tazminatları ile bir kısım işçilik alacaklarının ödenmesine karar verilmesini talep etmiştir.
+Davalı, davanın reddini istemiştir.
+Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak davanın kısmen kabulüne ilişkin verilen karar Dairemizin 03.11.2015 tarih, 2014/16742 esas ve 2015/29960 karar sayılı kararı ile bozulmuştur. Bozma ilamına uyularak yapılan yargılama sonrası fazla çalışma ücreti alacağının reddine, bozma kapsamı dışında bırakılan alacak kalemleri hakkında karar verilmesine yer olmadığına karar verilmiştir.
+Karar, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine göre sorun bozma üzerine verilen kararda bozma dışında kalan hususlarda yeniden hüküm kurulup, kurulmayacağıdır.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 297. maddesi uyarınca, mahkeme kararlarının; hükmü veren mahkeme ile hâkim veya hâkimlerin ve zabıt kâtibinin ad ve soyadları ile sicil numaraları, mahkeme çeşitli sıfatlarla görev yapıyorsa hükmün hangi sıfatla verildiğini, tarafların ve davaya katılanların kimlikleri ile Türkiye Cumhuriyeti kimlik numarası, varsa kanuni temsilci ve vekillerinin ad ve soyadları ile adreslerini, tarafların iddia ve savunmalarının özetini, anlaştıkları ve anlaşamadıkları hususları, çekişmeli vakıalar hakkında toplanan delilleri, delillerin tartışılması ve değerlendirilmesini, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebepleri, hüküm sonucu, yargılama giderleri ile taraflardan alınan avansın harcanmayan kısmının iadesi, varsa kanun yolları ve süresini, hükmün verildiği tarih ve hâkim veya hâkimlerin ve zabıt kâtibinin imzalarını, gerekçeli kararın yazıldığı tarihi, içermesi, hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi zorunludur. Bu biçim yargıda açıklık ve netlik prensibinin gereğidir. Aksi hal, hükmün infazında zorluklara ve tereddütlere, yargılamanın ve davaların gereksiz yere uzamasına, davanın tarafı bulunan kişi ve kurumların mağduriyetlerine sebebiyet verecek ve Kamu düzeni ve barışını olumsuz yönde etkileyecektir.
+Hükmün bir kısmının bozma kapsamı dışında bırakılması bu kısımların bağımsız bir şekilde onandığını göstermez, hükmün bir kısmının bozma kapsamı dışında bırakılmasının amacı bu kısımların doğru olduğunu belirlemek, bozmanın sınırlarını çizmek ve bu şekilde usulü kazanılmış hakları oluşturup, korumaktır.
+Bozma kararı üzerine önceki hüküm tamamen ortadan kalkar. Bu sebeple bozma kararından sonra mahkemece 6100 sayılı Kanun'un 297. maddesinde belirtilen unsurları içeren yeni bir karar verilmek zorundadır.
+Somut olayda, mahkeme tarafından hükmüne uyulan bozma kararı doğrultusunda fazla çalışma ücreti alacağının reddine ilişkin verilen karar doğru olmakla birlikte bozma kapsamı dışında bırakılan alacak kalemleri hakkında bozma öncesi olduğu gibi ve açıkça hüküm kurulması gerekirken karar verilmesine yer olmadığına karar verilmesi hatalı olup hükmün bu sebeple bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 06.06.2016 tarihinde oybirliğiyle karar verildi.
