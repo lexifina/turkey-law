@@ -1,0 +1,9 @@
+22. Ceza Dairesi 2015/20348 E. , 2016/9604 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; kararın nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Sanık hakkında 21.06.2011 tarihinde hükmün açıklanmasının geriye bırakılmasına ve 5 yıl süre ile denetimli serbestlik tedbirine tabi tutulmasına karar verilip bu kararın 11.10.2011 tarihinde kesinleştiği, sanığın belirlenen denetim süresi içinde 03.08.2012 tarihinde yeniden kasıtlı bir suç işlemesi nedeniyle ... Sulh Ceza Mahkemesi'nin 08.05.2013 tarihli kararı ile hapis cezasına mahkum edildiği bu kararın da 12.11.2013 tarihinde kesinleştiği, sanığın 5 yıllık denetimli serbestlik süresi içerinde kasıtlı bir suç işlemesi ve bu suçtan kendisine kesinleşmiş mahkumiyet kararı verilmiş olması nedeni ile yargılamanın yapıldığı mahkemece dosya yeniden ele alınıp, 26.02.2014 tarihinde hükmün açıklanmasına karar verilerek mahkumiyet hükmü kurulmuş olduğu; ancak yüklenen ve zamanaşımı bakımından lehe olan 5237 sayılı TCY'nin 142/1-b. maddesine uyan suçun gerektirdiği cezanın türü ve üst sınırına göre; aynı Yasanın 66/1-e ve 67/4. maddelerinde öngörülen 12 yıllık dava zamanaşımının üzerine durma süresi olan 9 ay 22 gün eklendiği halde belirlenen sürenin, suç tarihi olan 01.11.2002 tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ... savunmanının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nin 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 06.06.2016 tarihinde oybirliğiyle karar verildi.
