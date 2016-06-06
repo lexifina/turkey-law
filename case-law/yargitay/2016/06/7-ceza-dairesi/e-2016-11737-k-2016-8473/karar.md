@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2016/11737 E. , 2016/8473 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere ve tasfiye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Dosya içerisinde yer alan dava dışı...'na ait dosya örneği içerisinde yer alan KEMT varakasında ele geçen 6560 paket kaçak sigaraya ilişkin cif değerin 1.968.00 TL, gümrük vergilerinin 126.425.55 TL ve gümrüklenmiş değerin 128.393.55 tl olarak belirlendiği, ancak sanığa ait dava dosyası içerisinde yer alan KEMT varakasında 6560 paket kaçak sigaraya ilişkin cif değerin 3.280.00 TL, gümrük vergilerinin 23.479.33 TL ve gümrüklenmiş değerin 26.759.33 TL olarak tespit edildiği dosyada ;aynı miktar sigaraya ilişkin düzenlenen her iki KEMT varakası arasındaki fahiş farkın nedeninin araştırılması, bu hususta bir bilirkişi tarafından hesaplanacak cif değer üzerinden gümrük müdürlüğünce düzenlenecek KEMT varakasındaki gümrük vergileri toplamının sanığa ihtar edildikten sonra 5271 sayılı CMK'nın 231. maddesi kapsamında sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi;
+2- ... Asliye ceza mahkemesinin 2009-423 E-2010-323 K sayılı dosyasında dava konusu sigaraların müsaderesine karar verilmesi karşısında anılan kararın kesinleşip kesinleşmediği araştırıldıktan sonra müsadere talebi hakkında olumlu ya da olumsuz hüküm kurulması gerekirken yazılı şekilde kaçak eşyanın 5607 sayılı kanunun 13/1 maddesi delaletiyle müsaderesi ile beraber tasfiyesine de hükmedilmesi;
+3- 24.11.2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 karar sayılı iptal kararı ile 5237 sayılı TCK.nın 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, sanığın ve O yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 06/06/2016 tarihinde oybirliğiyle karar verildi.
