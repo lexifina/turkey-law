@@ -1,0 +1,10 @@
+15. Hukuk Dairesi 2016/2899 E. , 2016/3198 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... vs. arasındaki davadan dolayı Mucur Asliye Hukuk Hakimliğince verilen 03/12/2015 gün ve 2015/55-2015/324 sayılı hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Mahkemece davanın davalılardan ... yönünden kabulüne, 19.000,00 TL alacağın 16.04.2013 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline, diğer davalılar yönünden davanın husumetten reddine karar verilmiş, karar davalı ... tarafından temyiz edilmiştir.
+Davalı ... temyizi yönünden yapılan incelemede; davalının davada verilen kabul kararını temyiz ettiği, 20.01.2016 tarihli sayman mutemedi alındısı ile temyiz karar harcı olarak maktu 29,20 TL, temyiz yoluna başvurma harcı olarak 143,50 TL yatırdığı anlaşılmaktadır. Oysa hüküm altına alınan miktar üzerinden hesaplama yapıldığında peşin olarak alınması gereken temyiz karar harcı 324,47 TL olmaktadır. Davalı vekilince 295,27 TL eksik harç yatırılmıştır.
+6100 sayılı HMK'nın geçici 3. maddesinin yollamasıyla uygulanması gereken 1086 sayılı HUMK'nın 434/son maddesinde temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamının ödeneceği, bunların eksik ödenmiş olduğu sonradan anlaşılırsa kararı veren hâkim veya mahkeme başkanı tarafından verilecek 7 günlük kesin süre içinde tamamlanması gerektiği, aksi halde temyizden vazgeçmiş sayılacağı hususunun temyiz edene yazılı olarak bildirileceği, verilen süre içinde harç ve giderler tamamlanmadığı takdirde kararın temyiz edilmemiş sayılmasına karar verileceği, bu kararın temyiz edilmesi halinde HUMK.nın 432/son fıkrasının kıyasen uygulanacağı düzenlenmiştir. Bu madde hükmüne göre, davalı ...'un temyiz itirazlarının incelenebilmesi için eksik alınan harç ve masrafların tamamlatılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle, noksan harçların tamamlatılması için HUMK'nın 434/son maddesinde belirtilen şekilde işlem yapılmak üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 06.06.2016 gününde oybirliğiyle karar verildi.
