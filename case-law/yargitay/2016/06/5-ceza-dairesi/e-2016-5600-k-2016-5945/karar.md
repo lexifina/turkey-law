@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/5600 E. , 2016/5945 K.
+
+"İçtihat Metni"
+
+Tefecilik, tehdit ve başkalarına ait kimlik veya kimlik bilgilerini kullanma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Çorlu 1. Asliye Ceza Mahkemesiyle Çorlu 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamelerde olayların anlatılış biçimine, suç tarihlerine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Çorlu 1. Asliye Ceza Mahkemesinin 2016/68 Esas, 2016/293 Karar sayılı dava dosyası ile Çorlu 2. Ağır Ceza Mahkemesinin 2016/6 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Çorlu 1. Asliye Ceza Mahkemesinin 2016/68 E. 2016/293 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/06/2016 tarihinde oybirliğiyle karar verildi.
