@@ -1,0 +1,5 @@
+22. Hukuk Dairesi 2016/15761 E. , 2016/16626 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dosya içeriğine göre kararı temyiz eden davacının, peşin ödemesi gereken temyiz başvuru harcını yatırdığı ancak maktu temyiz karar harcını ödemediği anlaşılmaktadır. Bu durumda, peşin alınması gereken temyiz karar harcının kanunda öngörülen yedi günlük kesin süre içinde ödenmesi, aksi halde temyiz başvurusundan vazgeçilmiş sayılacağı konusunda 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 434. maddesi uyarınca davacı tarafa muhtıra çıkartılarak kanuni süre beklendikten sonra gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 06.06.2016 tarihinde oybirliği ile karar verildi.
