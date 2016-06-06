@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2016/9665 E. , 2016/9922 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Dairemize ait 12.02.2015 gün, 2014/22812 Esas, 2015/4095 Karar sayılı geri çevirme kararı ile 03.01.2012 tarihli haciz tutanağının ve bu haciz işleminin yapıldığı ... İcra Müdürlüğü'nün 2012/6929 Esas sayılı icra takip dosyasının ve eldeki dava ile ilgisi olduğu anlaşılan...İcra Hukuk Mahkemesi'nin 2012/307 Esas sayılı dava dosyasının aslının ya da okunaklı onaylı bir örneğinin tüm belgeleri ile noksansız ve sıralı olarak temin edilip gönderilmesi istenmiş ise de;
+İstenilen takip dosyalarının fiziki olarak ve UYAP ortamında gönderildiği ancak 03.01.2012 tarihli haciz tutanağının 1.sayfasının dışındaki diğer sayfalarının olmadığı anlaşılmış olmakla eksikliğin giderilmesi hususunun gereğinin yerine getirilmediği anlaşıldığında, bu kez bizzat hakim denetiminde gerekli dikkat ve özenin gösterilerek yeni bir iade kararına mahal verilmeden; 03.01.2012 tarihli haciz tutanağının 1.sayfası dışındaki diğer sayfalarının aslının ya da okunaklı onaylı bir örneğinin noksansız ve sıralı olarak temin edilip eklenmesinden sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 06.06.2016 tarihinde oybirliğiyle karar verildi.
