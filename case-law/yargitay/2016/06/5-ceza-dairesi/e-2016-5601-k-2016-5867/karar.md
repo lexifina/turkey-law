@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/5601 E. , 2016/5867 K.
+
+"İçtihat Metni"
+
+Olası kastla adam öldürme, zehirli madde katma ve olası kastla adam öldürmeye teşebbüs etme suçlarından sanık ... Yeniekici ve suç ortaklarının yapılan yargılanmaları sırasında; İzmir 1. Ağır Ceza Mahkemesiyle İzmir 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamelerde olayların anlatılış biçimlerine göre, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İzmir 1. Ağır Ceza Mahkemesinin 2016/36 Esas sayılı dava dosyası ile İzmir 6. Ağır Ceza Mahkemesinin 2016/91 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İzmir 6. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, İzmir 6. Ağır Ceza Mahkemesinin 30/03/2016 gün ve 2016/91 E. 2016/103 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/06/2016 tarihinde oybirliğiyle karar verildi.
