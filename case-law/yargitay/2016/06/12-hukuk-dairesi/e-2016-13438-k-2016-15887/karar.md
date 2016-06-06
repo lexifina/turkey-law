@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/13438 E. , 2016/15887 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayetçi tarafından icra mahkemesine yapılan başvuruda, ihalenin feshi sebebi olarak ileri sürdüğü sair iddialarının yanı sıra, ipotekli taşınmazın ipotek bedelinin altında satıldığını ileri sürerek, ihale bedelinin ipotek bedelinin altında kaldığı iddiaları ile ihalenin feshi talep edilmiş, mahkemece şikayetin kabulü ile ihalenin feshine karar verilmiştir.
+İİK.'nun 129/1. maddesi uyarınca, birinci ve ikinci ihalede satışın yapılabilmesi için artırma bedelinin, malın tahmin edilen bedelinin yüzde ellisini bulması ve satış isteyenin alacağına rüçhanı olan alacakların toplamından fazla olması, bundan başka paraya çevirme ve paraların paylaştırılması masraflarını geçmesi zorunludur. Anılan maddede yer alan "rüçhanlı alacak" sözcüğü, taşınmazla temin edilen ipotekli alacakları ifade eder. İpotek alacaklısının, satışın, ipotek bedelinden daha aşağıya yapılmasına muvafakat etmesi halinde ihalenin, rüçhanlı alacak olan ipotek alacağının altında bir bedelle yapılması mümkündür.
+İİK'nun 129. maddesindeki rüçhanlı alacaktan anlaşılması gereken satış yapılan dosya alacağına rüçhanlı alacaklardır. Somut olayda takip alacaklısının alacağına rüçhanlı alacak olmadığına göre İİK'nun 129 /1. maddesine aykırılık yoktur.
+O halde, mahkemece ihalenin feshi isteminin reddine karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 06/06/2016 gününde oybirliğiyle karar verildi.
