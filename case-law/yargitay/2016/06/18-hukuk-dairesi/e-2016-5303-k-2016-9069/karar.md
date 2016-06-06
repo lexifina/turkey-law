@@ -1,0 +1,15 @@
+18. Hukuk Dairesi 2016/5303 E. , 2016/9069 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, arsa paylarının düzeltilmesi istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalılar ... vd. vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı, davaya konu ve kat mülkiyetine tabi anataşınmazda arsa paylarının hatalı tespit edildiğini belirterek yeniden düzenlenmesini ve tapuya tescilini istemiş, mahkemece davanın kabulüne karar verilmiştir.
+Dava, bağımsız bölümlere özgülenen arsa paylarının yeniden düzenlenmesi istemine ilişkindir.
+634 sayılı Kat Mülkiyeti Yasasının 5711 sayılı Yasayla değişik 3. maddesi hükmüne göre; "Kat mülkiyeti ve kat irtifakı bu mülkiyete konu olan anayapının bağımsız bölümlerden her birine kat irtifakının kurulduğu tarihteki, doğrudan doğruya kat mülkiyetine geçilme halinde ise, bu tarihteki değeri ile oranlı olarak tahsis edilen arsa payının ortak mülkiyet esaslarına göre açıkça gösterilmesi suretiyle kurulur. Arsa paylarının bağımsız bölümlerin değeri ile oranlı olarak tahsis edilmediği hallerde, her kat maliki veya kat irtifakı sahibi arsa payının yeniden düzenlenmesi için mahkemeye başvurabilir." öte yandan, kat irtifakı veya kat mülkiyetinin kurulması sırasında arsa payları bizzat kendileri tarafından düzenlenmiş olan kat maliki veya maliklerinin sonradan arsa paylarının düzeltilmesini istemekte iyiniyetli olup olmadıklarının ve ayrıca arsa paylarının düzeltilmesini isteyen kat malikinin bu isteminde korunmaya değer bir hukuki yararının bulunup bulunmadığının mahkemece dikkatle değerlendirilmesi gerekir.
+Açıklanan bu yasal durum çerçevesinde somut olayda; davacının dava konusu anataşınmazda ilk olarak 28.04.1959 tarihinde 1/6 hisse satın aldığı ve “3. kat ve dairesi üzerine” lehine irtifak hakkı tescil ettirdiği, davacının 03.10.1967 tarihli dilekçesi ile anataşınmazda diğer daireler üzerinde kat irtifakının kurulmadığını beyanla anataşınmazda kat mülkiyetinin kurulması için tapu müdürlüğüne müracaat ettiği, bunun üzerine her katta bir bağımsız bölüm bulunan zemin ve iki kattan müteşekkil binada her bağımsız bölüm için 2/6 arsa paylı kat mülkiyetinin kurulduğu, davacının üç nolu dairedeki diğer ½ hisseyi 23.06.2010 tarihinde satın alarak bağımsız bölümün tam maliki olduğu anlaşılmakla, davacının taşınmazdaki arsa paylarının mevcut haliyle kat mülkiyetine çevrilmesine rızası mevcut olup, kendisi tarafından kurulmuş olan kat mülkiyetindeki arsa paylarının düzeltilmesini istemekte iyiniyetli sayılmayacağı ve bu davayı açmakta korunmaya değer hukuki yararlarının bulunmadığı dikkate alınarak davanın reddi yerine kabulüne karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 06.06.2016 gününde oybirliğiyle karar verildi.
