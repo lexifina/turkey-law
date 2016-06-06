@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2016/6978 E. , 2016/9257 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, davacının sigortalılık başlangıç tarihinin 01.04.1988 tarihi olduğunun tespiti istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan, dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Mahkemenin kabulünde bir isabetsizlik görülmemiş olup, 6552 sayılı Kanunun 11.09.2014 günü yürürlüğe giren 64. maddesiyle 5521 sayılı İş Mahkemeleri Kanununun 7. maddesine eklenen 4. fıkrasında yer verilen, hizmet akdine tabi çalışmaları nedeniyle zorunlu sigortalılık sürelerinin tespiti talebi ile işveren aleyhine açılan davalarda, davanın Kuruma resen ihbar edileceği, ihbar üzerine davaya davalı yanında feri müdahil olarak katılan Kurumun, yanında katıldığı taraf başvurmasa dahi kanun yoluna başvurabileceği hükmünün; işverence yasal süresinde verilmekle zorunlu sigortalılık tescilinin dayanağını oluşturan bildirgede işe giriş günü olarak yazılı olan bir günlük çalışma süresinin geçerliliğinin tespiti niteliğinde olan, dolayısıyla zorunlu sigortalı hizmetlerinin tespiti mahiyetinde olmayan eldeki davada uygulama yeri olmadığı gözetilmeksizin, yanılgılı değerlendirme ile davalı Kurumun fer'i müdahil olarak gösterilmesi isabetsiz ise de, dosyadaki yazılara, delillerin takdirinde bir isabetsizlik bulunmamasına, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 06.06.2016 gününde oybirliğiyle karar verildi.
