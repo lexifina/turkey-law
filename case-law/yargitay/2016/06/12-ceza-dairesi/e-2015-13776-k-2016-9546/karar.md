@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2015/13776 E. , 2016/9546 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK 231/11. maddesi uyarınca hüküm açıklanarak; TCK'nın 179/3-2, 62. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Denetim süresi içerisinde kasten yeni bir suç işleyen sanık hakkında, trafik güvenliğini tehlikeye sokma suçundan verilen 28.05.2008 tarih ve 2008/242 E- 2008/448 sayılı hükmün açıklanmasının geri bırakılması kararına konu hüküm CMK'nın 231/11. maddesi uyarınca açıklanmakla, sanık tarafından temyiz edilen hüküm incelendi;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre; sanığın bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+1-) Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. madde ve fıkralarında yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, 2.80 promil alkollü olarak kullandığı araçla şehir merkezinde seyir halinde iken önünde aynı istikamette seyreden başka bir araca arkadan çarpan sanığın kastının yoğunluğu, almış olduğu alkolün derecesi ve meydana gelen tehlikenin ağırlığı gözetilerek, temel cezanın asgari hadden uzaklaşılarak belirlenmesi gerektiğinin gözetilmemesi,
+2-) TCK'nın 50/3. madde ve fıkrası gereğince, daha önce hapis cezasına mahkum edilmemiş bulunan onsekiz yaşını doldurmamış veya altmışbeş yaşını bitirmiş sanıkların kısa süreli, diğer sanıkların ise otuz gün ve daha az süreli hapis cezalarının aynı maddenin birinci fıkrasında yazılı yaptırımlara çevrilmesi zorunlu olup, hapis cezası mahkumiyetini içeren adli sicil kaydı bulunmayan sanık hakkında hükmedilen 25 gün hapis cezasının, TCK'nın 50. maddesinin 1. fıkrasında yazılı seçenek yaptırımlardan birine çevrilmesi gerektiğinin gözetilmemesi,
+3-) Sanık hakkında hükmedilen hapis cezasının kanuni sonucu olarak TCK’nın 53. maddesinin uygulanmaması,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321, 326. maddeleri gereğince isteme aykırı olarak BOZULMASINA, CMUK'un 326/son maddesi gereğince sanığın ceza miktarı itibari ile kazanılmış hakkının gözetilmesine, 06/06/2016 tarihinde oybirliğiyle karar verildi.
