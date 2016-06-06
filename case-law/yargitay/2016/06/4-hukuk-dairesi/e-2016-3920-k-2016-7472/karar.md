@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2016/3920 E. , 2016/7472 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki maddi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı karar ile ilgili olarak; Dairemizin 12/10/2015 gün ve 2014/13761-2015/11157 sayılı ilamıyla temyiz dilekçesinin reddine karar verilmiştir. Davalılardan ... tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’nun 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde; Dairemiz'in 12/10/2015 tarihli ve 2014/13761 esas, 2015/11157 karar sayılı miktar itibarıyla temyiz dilekçesinin reddi kararına karşı davalılardan ...'in karar düzeltme talebinde bulunduğu, mahkemece 11/01/2016 tarihinde verilen ek karar ile miktar itibarıyla karar düzeltme talebinin reddedildiği anlaşılmaktadır. HUMK'un 440. ve müteakip maddeleri gereğince bu yetki Yargıtay'a ait olup, mahkemece bu hususta karar verilemeyeceğinden yerel mahkemenin karar düzeltme talebinin reddine ilişkin ek kararı kaldırılarak davalılardan ...'in karar düzeltme talebinin incelenmesine geçildi.
+Hukuk Usulü Mahkemeleri Kanunu'nun 5236 sayılı Kanun ile eklenen Ek Madde 4' e göre karar düzeltmeye konu bölümün 12.690,00 TL'den az olması durumunda karar düzeltilmesi yoluna gidilmez. Somut olayda karar düzeltmeye konu olan tutar bu düzeye ulaşmadığından dilekçenin reddine ve peşin alınan harcın istek halinde geri verilmesine 06/06/2016 gününde oybirliğiyle karar verildi.
