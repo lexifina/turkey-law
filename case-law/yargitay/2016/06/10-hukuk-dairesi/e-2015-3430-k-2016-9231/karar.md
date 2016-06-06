@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2015/3430 E. , 2016/9231 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile ... aralarındaki dava hakkında...Asliye Hukuk (İş) Mahkemesinden verilen 04.12.2014 günlü ve 2014/377 E.-2014/784 K., sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün, aleyhine dava açılarak hüküm kurulan davalı ...'ye usulüne uygun bir biçimde tebliğ edilmediği, gerekçeli kararın tebligat çıkarılan adresten iade edilmesi nedeniyle gıyabi hüküm tebliğinin usulüne uygun olmadığı anlaşılmıştır.
+Mahkemece; yeni bir geri çevirmeye mahal vermeksizin, gıyabi hükmün, aleyhine hüküm kurulan davalıya öncelikle kayıtlı mernis adresi sorgulanarak tespit edilecek yasal adresine Tebligat Kanunu hükümlerine göre yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra, gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı Kurum vekilinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 06.06.2016 gününde oybirliğiyle karar verildi.
