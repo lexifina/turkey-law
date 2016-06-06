@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2015/13396 E. , 2016/9549 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Karar Tarihi : 16/09/2014
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK 231/11. maddesi uyarınca hüküm açıklanarak; TCK'nın 179/3, 62, 50/1-a, 52/2-4. maddeleri gereğince
+mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Denetim süresi içerisinde kasten yeni bir suç işleyen sanık hakkında, trafik güvenliğini tehlikeye sokma suçundan verilen 10.03.2009 tarih ve 2008/294 E- 2009/84 sayılı hükmün açıklanmasının geri bırakılması kararına konu hüküm CMK'nın 231/11. maddesi uyarınca açıklanmakla, sanık tarafından temyiz edilen hüküm incelendi;
+Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. maddesinde yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, önündeki aracı solladıktan sonra geri manevra yaparak yolun sağına park eden solladığı araca çarpan ve ileri derecede alkollü olduğu tespit edilen sanık hakkında, kastının yoğunluğu, almış olduğu alkolün miktarı ve meydana gelen tehlikenin ağırlığı gözetilerek, alt sınır aşılarak hak ve nasafete uygun bir ceza yerine alt sınırdan ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafinin bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+1-) TCK'nın 179/3. maddesinde alkol ve uyuşturucu madde etkisiyle araç kullanmanın suç olarak düzenlenip aynı maddenin 2. fıkrasında ise yaptırımının belirlendiği gözetilmeksizin temel ceza tayininde TCK'nın 179/2. maddesinin gösterilmemesi,
+2-) Sanık hakkında hükmedilen adli para cezasının ödenmemesi halinde cezanın hapse çevrileceğinin ihtarı yerine infazı kısıtlar biçimde “hapse çevrilmesine” karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasının 2. bendindeki "TCK 179/3" ibaresinden sonra gelmek üzere "delaletiyle TCK'nın 179/2" ibaresinin eklenmesi ve 4. bendin 4. paragrafındaki “tahsil edilmesine ve ödenmeyen adli para cezasının hapse çevrilmesine,” ibaresinin yerine “ tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına" yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 06/06/2016 tarihinde oybirliğiyle karar verildi.
