@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2016/6240 E. , 2016/10166 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+Taraflar arasındaki menfi tespit davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Mahkemece davanın reddine dair verilen 26/12/2012 tarihli ilk hüküm, Dairemizin 29/05/2013 tarihli, 2013/5918 E., 2013/9916 K. sayılı kararı ile bozulmuştur. Bozma kararında '' Mahkemece imzasını inkar eden davacı keşideci yönünden HMK'nın 211. maddesi gereği davacı keşideci yönünden senet tanzim tarihinden öncesine ait imza örneklerinin getirtilerek konusunda uzman bir bilirkişi vasıtasıyla imza incelemesi yapılması gerekirken anılan savcılık soruşturması kapsamında alınan rapora atıfta bulunularak karar verilmesi isabetsiz olduğu gibi, davalı-lehtarın ... Cumhuriyet Başsavcılığınca alınan 11.05.2011 tarihli “senedin ön ve arka yüzündeki yazı ve imzanın kendisine ait olmadığını, davacı ...'e 8000 TL. para vermediğini, ...'den herhangi bir alacağının bulunmadığını, ayrıca bu senetle ilgili icra dosyasından ödeme emri gönderilmediğini, böyle bir senet düzenlemediğine” dair savcılık beyanı üzerinde durulmadan karar verilmesi doğru görülmemiştir. Kaldı ki davalı hamil ... yönünden ise senedin bedelsiz olduğunu bilerek iktisap edip etmediği üzerinde değerlendirme yapılmadan yazılı gerekçe ile karar verilmesi da isabetsizdir. ''denilmiştir.
+Mahkemece bozma ilamına uyularak imza incelemesi yaptırılmış, senetteki imzanın davacı eli ürünü olduğu gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dairemiz bozma kararına uyulduğu halde, bozma gerekleri tam olarak yerine getirilmemiştir. Bozma kararında belirtilen imza incelemesi yaptırıldığı halde, kararda belirtilen diğer hususlar hakkında inceleme ve değerlendirme yapılmadan karar verilmesi doğru görülmemiş, hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 06.06.2016 gününde oybirliğiyle karar verildi.
