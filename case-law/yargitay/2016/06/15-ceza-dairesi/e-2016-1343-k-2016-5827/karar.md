@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2016/1343 E. , 2016/5827 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, gerçeğe aykırı yeşil kart çıkartıp, bu kartla tedavi olarak ilgili kurumun zararına sebebiyet vermek suretiyle nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda, söz konusu yeşil kartın ele geçmemesi nedeniyle sahte olup olmadığının belirlenemediği, buna göre; aslı olmayan belge üzerinde inceleme yapılarak aldatma kabiliyetinin bulunup bulunmadığının belirlenemeyeceği, ayrıca, sanığın, yeşil kart alma imkanının zaten bulunması nedeniyle kamu zararının bulunmayacağı dikkate alınarak, dolandırıcılık ve sahtecilik suçlarının yasal unsurlarının bulunmadığının anlaşılması karşısında bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Bozmaya uyularak yapılan yargılama sonunda, yüklenen suçun unsurlarının oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, beraat hükümlerinin kanuna aykırı olduğuna ve eylemin suç teşkil ettiğine ilişkin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 06/06/2016 tarihinde oybirliğiyle karar verildi.
