@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2015/8454 E. , 2016/7286 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın, İran ülkesinde faaliyet gösteren İran Mayeh A.Ş'nin satış sorumlusu olarak görev yaptığı sırada şirket adına satış yaparak bedellerini uhdesine geçirmek suretiyle üzerine atılı suçu işlediği iddia edilen somut olayda;
+Katılanın, sanığın İran adli makamlarınca yargılandığını iddia etmesi karşısında gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından öncelikle sanık hakkında TCK'nın 11. maddesi gözönünde bulundurularak İran ülkesinde bu eylemi nedeniyle yargılanıp yargılandığının tespitinin yaptırılması, hakkında bir hüküm kurulmuş olması halinde, CMK'nın 223/8. maddesi uyarınca düşme kararı verilmesi, hüküm kurulmamış olması halinde ise, katılana ait işyerinin muhasebe, bilgisayar ve diğer kayıtlarının tamamının getirtilerek, sanığın çalıştığı dönem içerisinde, sanık tarafından yapılan ve yapılmayan kayıtların karşılaştırılması, para tahsilatlarının hangi usulle yapıldığının belirlenmesi ve tahsil edildiği halde şirkete iade edilmeyen paranın ne kadar olduğu, bunlara ilişkin düzenlenen makbuz veya diğer belgelerin bulunup bulunmadığının tespit edilmesi, ilgili belgelerin onaylı suretlerinin dosyaya konulmasından sonra, söz konusu evrakların bir bütün halinde bilirkişi kuruluna tevdii edilerek sanığın, hangi tahsilatları hangi müşterilerden yaptığının tespiti ile hangi tarihlerde katılana göndermesi gerekirken uhdesinde tuttuğu ve şirketin zararının ne kadar olduğunun düzenlenecek bilirkişi raporuyla kesin olarak belirlenmesinden sonra, sanığın hukuki durumunun tayin ve takdir edilmesinin gerektiği gözetilmeyerek eksik inceleme sonucunda yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 06/06/2016 tarihinde oybirliği ile karar verildi.
