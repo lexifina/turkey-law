@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/5615 E. , 2016/5954 K.
+
+"İçtihat Metni"
+
+Yaralama ve nitelikli hırsızlık suçlarından sanık ...'in yapılan yargılanması sırasında; Konya 4. Ağır Ceza Mahkemesi ile Konya 16. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen Konya 4. Ağır Ceza Mahkemesinin 09/02/2016 gün ve 2016/55 Esas, 2016/46 Karar sayılı GÖREVSİZLİK kararının KALDIRILMASINA, sanığa yüklenen suçların niteliği dikkate alındığında 5271 sayılı CMK'nın 102. maddesinde öngörülen tutuklama sürelerindeki sınırların aşılmadığı, tutuklama tarihi dikkate alındığında sürdürülen tutuklama tedbirinin orantılı olduğu, tutuklama koşullarında bir değişiklik bulunmadığı ve tutuklulukta geçen süreye göre bu aşamada bir mağduriyet ile hak ihlalinin söz konusu olmadığı anlaşılmakla, tahliye isteminin REDDİNE, karardan bir suretin istemde bulunana tebliğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/06/2016 tarihinde oybirliğiyle karar verildi.
