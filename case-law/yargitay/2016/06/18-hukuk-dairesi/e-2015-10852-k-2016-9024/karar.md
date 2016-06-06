@@ -1,0 +1,11 @@
+18. Hukuk Dairesi 2015/10852 E. , 2016/9024 K.
+
+"İçtihat Metni"
+Davacılar .... vd. ile davalı ... aralarındaki ... İli ... İlçesi ... Mahallesi 5521 ada 11 parsel sayılı taşınmazın kamulaştırmasız el koyma nedenine dayalı olarak tazminat davasına dair Asliye Hukuk Mahkemesinden verilen 06.11.2013 günlü ve 2012/352-2013/485 sayılı hükmün onanması hakkında Dairece verilen 22.12.2014 günlü ve 2014/15857-18796 sayılı ilama karşı davalı ... vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davalı ... vekilinin karar düzeltme istemi üzerine dosya ve eklerinin yeniden incelenmesi sonucunda; 12.11.2012 tarihinde kabul edilerek 06.12.2012 günlü Resmi Gazete'de yayımlanan 6360 sayılı Yasa gereğince davalı ... idaresinin tüzel kişiliği sona erdiğinden Yasanın yürürlüğe girmesinden sonra hak ve yükümlülükleri devam ettiren ...'nın davada yasal hasım durumuna geldiği (davada taraf olarak yer aldığı) ve bu idarenin yargı harçlarından muaf olduğu gözetildiğinde mahkemece davalı ...'na harç yüklenmesinin de doğru olmadığı anlaşıldığından davalı ... vekilinin karar düzletme isteminin bu nedenle kabulüne, Dairemizin 22.12.2014 gün ve 2014/15857 Esas-2014/18796 Karar sayılı onama kararının kaldırılmasına karar verilip dosyadaki tüm bilgi ve belgelerin yeniden incelenmesi sonucunda;
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+12.11.2012 tarihinde kabul edilerek 06.12.2012 günlü Resmi Gazete'de yayımlanan 6360 sayılı Yasa gereğince davalı ... idaresinin tüzel kişiliği sona erdiğinden Yasanın yürürlüğe girmesinden sonra hak ve yükümlülükleri devam ettiren ... davada yasal hasım durumuna geldiğinden ve bu idarenin de yargı harçlarından muaf olduğu gözetilmeden adı geçen davalının karar ve ilam harcından sorumlu tutulması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 06.06.2016 gününde oybirliğiyle karar verildi.
