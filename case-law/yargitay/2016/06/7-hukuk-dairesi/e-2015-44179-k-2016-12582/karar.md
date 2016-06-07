@@ -1,0 +1,21 @@
+7. Hukuk Dairesi 2015/44179 E. , 2016/12582 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+
+1- Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle temyiz edenin sıfatına göre davalı Bakanlık vekilinin aşağıdaki bendin kapsamı dışındaki itirazlarının reddine,
+2- Davacı, davalı işyerinde mutfak görevlisi olarak çalıştığını, iş akdinin işveren tarafından haksız olarak feshedildiğini ileri sürerek kıdem ve ihbar tazminatı ile yıllık izin, fazla çalışma ve ücret alacaklarının davalıdan tahsilini istemiştir.
+Davalı Bakanlık vekili, davalının ihale makamı olduğunu, husumet yöneltilemeyeceğini, davacının alacağının bulunmadığını savunarak davanın reddine karar verilmesini talep etmişlerdir.
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davanın kısmen kabulüne karar verilmiştir.
+Taraflar arasında ihbar tazminatı ve yıllık izin alacaklarına uygulanacak faiz konusunda uyuşmazlık söz konusudur.
+4857 sayılı İş Kanununun 17 nci maddesine göre ödenmesi gereken ihbar tazminatında faize hak kazanabilmek için kural olarak işverenin temerrüde düşürülmesi gerekir. Bununla birlikte bireysel ya da toplu iş sözleşmesiyle, iş sözleşmesinin feshi halinde ihbar tazminatının ödeme zamanıyla ilgili olarak açık bir hükme yer verilmişse, belirlenen ödeme tarihi faiz başlangıcı olarak esas alınır.
+İhbar tazminatı bakımından uygulanması gereken faiz oranı değişen oranlara göre yasal faiz olmalıdır. Bireysel ya da toplu iş sözleşmesinde farklı bir faiz türü öngörülmüşse, yasal faizin altında olmamak kaydıyla kararlaştırılan faiz uygulanır.
+4857 sayılı İş Kanununun 59 uncu maddesinde, iş sözleşmesinin feshi halinde kullanılmayan izin sürelerine ait ücretlerin, son ücret üzerinden ödenmesi gerektiği kurala bağlanmıştır. Ancak, Yasada izin ücreti için kesin bir ödeme günü belirlenmiş değildir. İş sözleşmesinin feshedildiği tarihte izin ücreti muaccel olur. Bununla birlikte, faiz başlangıcı bakımından işverenin ayrıca temerrüde düşürülmesi gerekir.
+Dairemizce, iş sözleşmesinin feshinde ödenmesi gereken izin ücreti, geniş anlamda ücret içinde değerlendirilmemiş ve 4857 sayılı Kanunun 34 üncü maddesinde sözü edilen bankalarca mevduata uygulanan en yüksek faize karar verilemeyeceği kabul edilmiştir. O halde, izin ücreti için uygulanması gereken faiz, yasal faiz olmalıdır.
+Somut olayda davacı miktar arttırım dilekçesinde ihbar tazminatının en yüksek banka mevduat faiziyle tahsilini talep ettiğinden talep dikkate alınarak ihbar tazminatının miktar arttırım dilekçesi ile arttırılıp hüküm altına alınan bölümüne yasal faiz oranını geçmemek üzere en yüksek banka mevduat faiziyle tahsiline, yine dava dilekçesinde yıllık izin alacağının banka mevduat faiziyle tahsili talep edildiğinden, talep dikkate alınarak yıllık izin alacağına yasal faiz oranını geçmemek üzere en yüksek banka mevduat faiziyle tahsiline hükmedilmesi gerekirken doğrudan yasal faize hükmedilmesi hatalı olup bozma sebebi ise de bu yanlışlığın düzeltilmesi yeniden yargılamayı gerektirmediğinden hükmün 6100 sayılı HMK'nun geçici 3/2. maddesi yollamasıyla 1086 sayılı HUMK'nun 438/7. maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın hüküm fıkrasının ihbar tazminatına ilişkin,
+“1.606,32 TL net ihbar tazminatının dava tarihinden itibaren işleyecek yasal faiziyle birlikte,” bendinin çıkarılarak yerine;
+“1.606,32 TL net ihbar tazminatının 13.01.2014 dava tarihinden itibaren işleyecek yasal faizi ile birlikte, davalı Bakanlığın faiz yönünden sorumluluğu 1.600,00 TL'sına yasal faiz 6,32 TL'sına yasal faiz oranını geçmemek üzere en yüksek banka mevduat faizi ile sınırlı olmak üzere”
+Yıllık izin alacağına ilişkin,
+“486,87 TL net yıllık izin alacağının dava tarihinden itibaren işleyecek yasal faiziyle birlikte,” bendinin çıkarılarak yerine;
+“486,87 TL net yıllık izin alacağının dava tarihinden itibaren işleyecek yasal faiz oranını geçmemek üzere en yüksek banka mevduat faizi ile birlikte” rakam ve sözcüklerinin yazılmasına, hükmün düzeltilmiş bu şekliyle ONANMASINA, 07/06/2016 gününde oybirliğiyle karar verildi.
