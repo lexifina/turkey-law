@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2016/7590 E. , 2016/9414 K.
+
+"İçtihat Metni"
+Davacı ... Başkanlığı adına Av. ... ile davalılar 1-... adına Av. ... 2-... aralarındaki dava hakkında ...Asliye Hukuk (İş) Mahkemesinden verilen 04/03/2015 günlü ve 2013/198-2015/36 karar sayılı bozma üzerine verilen hükmün Dairemizin 08.03.2016 tarih ve 2015/14893- 2016/2716 sayılı ilamı ile onanmasına karar verilmiştir. Davalı ... tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+Davalı ... vekilinin, müvekkili bankanın sigortalı Gülsüme'nin ölümünden sonraki dönemde aylıkların ödenmesinde bir kusurunun bulunmadığı gerekçesiyle, maddi hatanın giderilerek onama konusu yapılan kararın bozulması istenmiş olup, davanın davalı ... yönünden kabulüne dair kararda herhangi bir maddi hata bulunmadığı gibi; 5521 sayılı İş Mahkemeleri Kanununun 8. maddesinin son fıkrası hükmüne göre İş Mahkemelerinden verilen kararlara karşı karar düzeltme yoluna başvurma olanağı da bulunmadığı gözetilerek, davalı ... vekilinin karar düzeltme isteği niteliğini taşıyan başvurusunun reddi gerekir.
+SONUÇ: Yukarıda yazılı sebepten ötürü karar düzeltme talebinin REDDİNE, 07.06.2016 gününde oybirliğiyle karar verildi.
