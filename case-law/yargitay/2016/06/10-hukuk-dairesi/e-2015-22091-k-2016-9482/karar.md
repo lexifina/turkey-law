@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2015/22091 E. , 2016/9482 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, ölüm aylığının kesilmesine ilişkin Kurum işleminin iptali ve Kuruma karşı borçlu olmadığının tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın reddine karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünülüp aşağıdaki karar tespit edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle kanunî gerektirici sebeplere ve özellikle, sigortalıya ait şartlar sigortalının ölüm günü itibarıyla yürürlükte olan yasal mevzuat kapsamında, hak sahiplerine ilişkin koşullar ise hak sahipliği sıfatının kazanıldığı tarihte yürürlükte olan yasal düzenlemeler çerçevesinde irdelemeye tabi tutulması gerektiğinden, hak sahibi sıfatının kazanıldığı babanın ölüm tarihi itibariyle yürürlükte olan 1479 sayılı Kanunun 45/2-(c) maddesinde yer alan, geçimini sağlayacak başka bir geliri olmamak koşulunun, eşi üzerinden dul aylığı almakta olan davacı yönünden gerçekleşmemesine, diğer taraftan 02.08.2003 günü yürürlüğe giren yasal değişiklikle, bu Kanun ile diğer sosyal güvenlik kanunları kapsamında çalışmayan, bu kanunlar kapsamındaki çalışmalarından dolayı gelir veya aylık almayan davacı hakkında 45. maddedeki aylık bağlama engeli kaldırılmış ise de bu kez 46/2. maddedeki, ölen eşinden aylık almaya hak kazanan kız çocuklarına bu aylıklardan fazla olanının ödeneceğine ilişkin hüküm karşısında, davacıya üzerinden bağlanan aylığın daha fazla bulunmasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davacıdan alınmasına, 07.06.2016 gününde oybirliği ile karar verildi.
