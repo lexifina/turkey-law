@@ -1,0 +1,12 @@
+22. Ceza Dairesi 2015/14829 E. , 2016/9792 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığını ihlal, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, kararların nitelik, cezaların türü, süreleri ve suç tarihine göre dosya görüşüldü:
+Anayasa Mahkemesinin hüküm tarihinden sonra 24.11.2015 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 Esas, 2015/85 Karar sayılı TCK'nin 53. maddesinin bazı bölümlerinin iptaline ilişkin kararının infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydına göre; 5275 sayılı Kanunun 108/2. maddesi uyarınca daha ağır cezayı içeren ... Asliye Ceza Mahkemesinin 06/05/2008 tarih ve 2008/26 Esas, 2008/220 Karar sayılı hırsızlık suçundan verilen ve 17/01/2013 tarihinde kesinleşen 5 yıl 4 ay 1 gün hapis cezasına mahkumiyetinin tekerrüre esas alınması gerekirken, daha az cezayı içeren mahkumiyetinin tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanık ...’ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebepten dolayı 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, ancak bu aykırılığın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün olduğundan, TCK'nin 58. maddesinin uygulanmasıyla ilgili olan kısmın hüküm fıkrasından çıkartılarak yerine, “.... Asliye Ceza Mahkemesinin 06/05/2008 tarih ve 2008/26 Esas, 2008/220 Karar sayılı hırsızlık suçundan verilen ve 17/01/2013 tarihinde kesinleşen 5 yıl 4 ay 1 gün hapis cezasına mahkumiyetinden dolayı 5237 sayılı TCK'nin 58. maddesinin 6. ve 7. fıkraları uyarınca sanık hakkında hükmolunan cezanın, mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” cümlesinin hükme eklenmek suretiyle, diğer yönleri usul ve kanuna uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 5320 sayılı Kanunun 8/1. maddesi gereğince halen yürürlükte bulunan 1412 sayılı CMUK'nun 326/son maddesi gözetilerek, 5275 sayılı Kanunun 108/2. maddesine göre koşullu salıverilmeye eklenecek sürenin,
+yanılgılı uygulama sonucu hükümde tekerrüre esas gösterilen ilam nedeniyle koşullu salıverilmeye eklenecek süreden fazla olamayacağının gözetilmesine, 07/06/2016 tarihinde oybirliğiyle karar verildi.
