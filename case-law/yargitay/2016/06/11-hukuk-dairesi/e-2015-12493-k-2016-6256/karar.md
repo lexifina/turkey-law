@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2015/12493 E. , 2016/6256 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Hukuk Mahkemesi'nce verilen 17/07/2014 gün ve 2012/552 - 2014/459 sayılı kararı bozan Daire'nin 18/02/2015 gün ve 2015/817 - 2015/2126 sayılı kararı aleyhinde davalı ... San. Dış Tic. Ltd. Şti. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin, nakliyat emtia sigorta poliçesi kapsamında sigortalısı ... San. ve Tic. Ltd. Şti.'ye ait yağ emtiasının, davalı şirket tarafından diğer davalıların sahibi olduğu araç tarafından taşınması sırasında 12.04.2012 tarihinde araçta meydana gelen yangın nedeniyle hasar meydana geldiğini, 81.885 TL olarak tespit edilen hasar bedelinin sigortalıya 24.07.2012 tarihinde ödendiğini, müvekkili şirketin sigortalısı yerine kamil olduğunu, davalılara ihtar gönderilmesine rağmen alacağın tahsil edilemediğini ileri sürerek 81.885 TL'nin ödeme tarihi olan 24.07.2012 tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı şirket vekili davanın reddini istemiş, diğer davalılar cevap vermemiştir.
+Mahkemece, davanın reddine dair verilen karar, davacı vekilinin temyizi üzerine Dairemizce bozulmuştur.
+Bu kez, davalı... Teks. Ltd. vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı ... Pet. Teks. San. Dış Tic. Ltd. Şti. vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... Pet. Teks. San. Dış Tic. Ltd. Şti. vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 3,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 265,00 TL para cezasının karar düzeltilmesini isteyen davalı ... Pet. Teks. San. Dış Tic. Ltd. Şti'den alınarak Hazine'ye gelir kaydedilmesine, 07/06/2016 tarihinde oybirliğiyle karar verildi.
