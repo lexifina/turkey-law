@@ -1,0 +1,13 @@
+21. Ceza Dairesi 2015/8023 E. , 2016/4953 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin ve Cumhuriyet savcısının yerinde görülmeyen sair temyiz itirazlarının reddine;
+Ancak:
+1- Dosya içinde bulunan belgelerden muayenede sahtecilik eylemlerinden dolayı sanık hakkında resmi belgede sahtecilik suçundan başkaca kamu davalarının açıldığının anlaşılması karşısında, ayrıntıları Yargıtay Ceza Genel Kurulu'nun 22.04.2014 gün ve 2013/11-397-2014/202 sayılı kararında açıklandığı üzere, belgelerde sahtecilik suçunun hukuki konusunun kamu güveni olduğu ve fiil tarihleri de dikkate alınarak; sanığın fiillerinin her biri yenilenen kasıtla işlenmiş ayrı suçları mı, yoksa bir suç işleme kararıyla kanunun aynı hükmünün kısa zaman aralıkları içerisinde, birkaç kez ihlal etmek suretiyle zincirleme biçimde işlenmiş tek suçu mu oluşturduğunun değerlendirilmesi açısından, sanık hakkında benzer eylemlerden açılan tüm dosyalar getirtilip incelenerek mümkünse birleştirilmeleri, değilse bu davayı ilgilendiren kısımlarının onaylı örnekleri dosya içerisine konulup sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde karar verilmesi,
+2- Kabule göre de;
+a- Yargıtay Ceza Genel Kurulu ile Dairemizin yerleşmiş kararlarında açıklandığı üzere yasalarda yer alan hükümler uygulanırken gösterilen gerekçelerde çelişkiye, zaafiyete düşülmemesi gerekir. Buna göre adli sicil kaydı bulunmayan sanığın kişiliği ve suç işleme eğilimine göre ileride bir daha suç işlemekten çekineceği hususunda olumlu kanaate varıldığı belirtilerek hükmolunan cezanın ertelenmesine karar verildiği halde, “sanığın benzer suçtan ... esas sayılı dosyalarda yargılandığı nazara alınarak takdiren hakkında hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmasına yer olmadığına” denilmek suretiyle çelişkiye düşülmesi, yasaya aykırı,
+b- T.C. Anayasa Mahkemesi'nin, TCK’nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin ve Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ceza miktarı bakımından kazanılmış hakkının saklı tutulmasına, 07.06.2016 gününde oybirliği ile karar verildi.
