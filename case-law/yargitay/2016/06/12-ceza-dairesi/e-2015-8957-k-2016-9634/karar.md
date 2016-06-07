@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/8957 E. , 2016/9634 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : 5271 sayılı CMK'nın 231/11 maddesi uyarınca hükmün açıklanması ile TCK'nın 179/3-2, 62, 50/1-a. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet savcısı ile sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Denetim süresi içerisinde kasten yeni bir suç işleyen sanık hakkında, trafik güvenliğini tehlikeye sokma suçundan, 06/09/2010 tarih 2009/249, 2010/268 sayıl kararı CMK'nın 231/11. maddesi uyarınca açıklanmakla, sanık tarafından temyiz edilen hüküm incelendi;
+Olay tarihinde saat 18.00 sıralarında sanığın idaresindeki otomobiliyle seyir halindeyken, önünde seyreden mağdura ait araca arkadan çarptığı, mağdur ile konuştukları ve aracın zararının sigorta şirketi tarafından karşılanacağını söyleyerek olay yerinden ayrıldığı, mağdurun şikayetçi olması üzerine sanığın ertesi gün saat 11.30 sıralarında alınan doktor raporuna göre 8 promil alkollü olduğu, sanığın alınan savunmasında mağdurun tereddütlü araç kullandığını, yolu ortalayarak gittiği sırada sağından geçmek istediğini fakat sanığın ani şekilde sağa dönüş yaptığını, frene bastığını fakat yağmur sebebiyle ıslak zeminli yolda aracını durduramayarak mağdura çarptığını beyan ettiği görülmekle, olay anındaki alkol seviyesinin tespit edilemediği, dosya kapsamından sanığın aşırı hızlı araç kullanarak veya kasıtlı şekilde kural hataları yaparak trafik güvenliğini tehlikeye düşürdüğüne dair delilin de bulunmadığı, bu sebeple unsurları itibarıyla oluşmayan suçtan, sanığın beraati yerine, yazılı şekilde mahkumiyetine hükmedilmesi,
+İsabetsiz olup, mahalli Cumhuriyet savcısı ile sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, isteme uygun olarak BOZULMASINA, 07.06.2016 tarihinde oybirliğiyle karar verildi.
