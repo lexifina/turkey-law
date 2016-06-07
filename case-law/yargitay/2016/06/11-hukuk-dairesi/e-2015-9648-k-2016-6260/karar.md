@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2015/9648 E. , 2016/6260 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Ticaret Mahkemesi’nce verilen 30/12/2013 gün ve 2012/21-2013/342 sayılı kararı bozma Daire’nin 12.03.2015 gün ve 2014/5356 - 2015/3383 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacılar vekili, müvekkillerinin ... /... Şubesi'nde bulunan mevduatlarının ... Ltd. adlı kıyı bankası adına açılan hesaba aktarıldığı ve buradan da ...'e ait şirketlere usulsüz kredi vermek suretiyle tüketildiği, davalı bankanın müvekkillerinin güvenini kötüye kullanarak yanıltıcı çabası sonucu davacıların mevduatını off shore banka hesabına aktardıkları, davacıların bankaya yatan parasının kayıtlı olduğu banka cüzdanlarına göre davacıların 24.12.1999 tarihi itibarıyla faizli bakiyesinin 13.541,04 TL, 24.12.1999 tarihi itibarıyla 58.992,20 TL, 03.01.2000 tarihi itibarıyla 94.875,73 TL, 17.01.2000 tarihi itibarıyla da 136.577,03 TL olmak üzere toplam 303.986 TL olduğunu ileri sürerek, toplam 303.986 TL'nin vade sonuna kadar akdi faizinin eklenerek, fiili ödeme tarihine kadar akdi faizden az olmamak üzere temerrüt faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne dair verilen karar, davalı Banka vekili ile fer'i müdahil ... vekilinin temyiz istemi üzerine Dairemizce bozulmuştur.
+Bu kez davalı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı Banka vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı Banka vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyene iadesine, 07/06/2016 tarihinde oybirliğiyle karar verildi.
