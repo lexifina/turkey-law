@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/2579 E. , 2016/16053 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte borçlular icra mahkemesine başvurularında, imzaya itiraz ederek takibin iptalini istemişler, mahkemece itirazın reddi ile birlikte borçlular aleyhine para cezasına hükmedilmiştir.
+İİK'nun 170/3. maddesinde; “İnkar edilen imzanın borçluya ait olduğu anlaşılırsa ve itiraz ile birlikte takip ikinci fıkraya göre durdurulmuşsa, borçlu sözü edilen senede dayanan takip konusu alacağın yüzde yirmisinden aşağı olmamak üzere inkar tazminatına ve takip konusu alacağın yüzde onu oranında para cezasına mahkum edilir ve itiraz reddedilir” düzenlemesine yer verilmiştir.
+Somut olayda; 20.09.2012 tarihli tedbir kararı ile alacağın %40'ı oranında teminat karşılığında takibin geçici olarak durdurulmasına karar verilmiş ise de, öngörülen teminat yatırılmadığından takibin durmadığı anlaşılmaktadır.
+O halde mahkemece, takibin durdurulmadığı dikkate alınarak imzaya itirazın reddi ile yetinilmesi gerekirken, borçlular aleyhine ayrıca para cezasına hükmedilmesi isabetsiz olup, kararın belirtilen nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzelterek onanması gerekmiştir.
+SONUÇ : Borçluların temyiz itirazlarının kısmen kabulü ile... İcra Hukuk Mahkemesi’nin 02.10.2015 tarih ve 2012/1023 E.-2015/579 K. sayılı kararının hüküm bölümünün ikinci bendinde yer alan; “Davacıların asıl alacağın %10 oranında para cezası ile cezalandırılmasına," şeklindeki cümlenin karar metninden çıkartılmasına, kararın düzeltilmiş bu şekliyle İİK.nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 07.06.2016 gününde oybirliğiyle karar verildi.
