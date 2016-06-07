@@ -1,0 +1,10 @@
+15. Hukuk Dairesi 2015/4539 E. , 2016/3235 K.
+
+"İçtihat Metni"Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, itiraz üzerine takip tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi üzerinden hesaplanan vekâlet ücreti yönünden takibe itirazın iptâli ve takibin devamı istemine ilişkin olup, mahkemece davanın kısmen kabulüne dair verilen karar davalı tarafından temyiz edilmiştir.
+Davacı yüklenici İcra Müdürlüğü'nün 2011/ sayılı dosyasıyla 09.08.2011 tarihinde faturaya dayalı olarak ilâmsız icra takibi yapmış, icra takibinde 1.646.665,35 TL asıl alacak, 13.398,89 TL işlemiş faiz olmak üzere toplam 1.660.060,24 TL'nin tahsilini istemiş, davalı ödeme emri tebliği üzerine asıl alacak ve işlemiş faiz yönünden takibe süresinde itiraz ettiğinden takip durmuştur.
+Davalı borçlunun takibe itirazının davacıya tebliğinden itibaren yasal süreside takibe konu asıl alacak ve işlemiş faiz yönünden açılmış bir itirazın iptâli davası mevcut olmayıp, açılan bu davada asıl alacak miktarı üzerinden tarife uyarınca hesaplanan vekâlet ücreti yönünden itirazın iptâli ve takibin devamı talep edilmiştir. Vekâlet ücreti asıl alacağın fer'i niteliğinde olup, davacı asıl alacak ve işlemiş faiz yönünden harçlandırmak suretiyle itirazın iptâli davası açmadığından ve alacağı mahkemece hüküm altına alınmış olmadığından, ticari defter kayıtları üzerinde yapılan bilirkişi incelemesi ile davacının davalıdan 1.522.732,88 TL alacaklı olduğu benimsenerek bu miktar üzerinden hesaplanan 68.581,99 TL vekâlet ücreti yönünden davanın kabulüne karar verilmiş olması doğru olmamış, açılan davanın tamamen reddine karar verilmek üzere kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle kararın temyiz eden davalı yararına BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 07.06.2016 gününde oybirliğiyle karar verildi.
