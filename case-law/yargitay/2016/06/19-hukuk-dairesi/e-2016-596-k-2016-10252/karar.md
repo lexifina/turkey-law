@@ -1,0 +1,8 @@
+19. Hukuk Dairesi 2016/596 E. , 2016/10252 K.
+
+"İçtihat Metni"Davacı-karşı davalı... vek. Av. ... ile davalı-karşı davacı ... vek. Av. ... aralarındaki karşılıklı alacak davaları hakkında Asliye Ticaret Mahkemesinden verilen 30.06.2015 gün ve 2014/957 E.-2015/518 K. sayılı hükmün taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+
+Davacı-karşı davalı vekilince gerek asıl dava gerekse karşı dava hakkında verilen kararlar temyiz edildiği halde, bir adet maktu temyiz harcı ve temyiz yoluna başvurma harcı yatırıldığı, karşı dava için ise nispi temyiz harcı ile temyiz yoluna başvuru harçlarını yatırmadığı anlaşılmaktadır. Yine davalı-karşı davacı vekilince gerek asıl dava gerekse karşı dava hakkında verilen kararlar temyiz edildiği halde, bir adet maktu temyiz harcı ve temyiz yoluna başvurma harcı yatırıldığı, asıl dava için ise yatırılan nisbi harcın eksik yatırıldığı ve temyiz yoluna başvuru harcının da yatırılmadığı dosyadaki sayman mutemedi alındısı belgelerinin tetkikinden anlaşılmıştır. Asıl ve karşı davalar ayrı davalar olup, mahkemece haklarında ayrı kararlar verilmesi ve bu davaların bağımsızlıklarını koruması nedeniyle temyiz harcı(maktu veya nisbi) ve temyiz yoluna başvurma harçlarının tahsili gerekmektedir.
+Harç yatırılmadan müteakip işlemlerden olan temyiz incelemesi yapılamayacağından (Harçlar Kanunu m.27/3, 32) belirtilen eksik harçların yatırılması için HUMK'nun 434/3. maddesi uyarınca işlem yapıldıktan sonra sonucuna göre yeniden Dairemize gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 07.06.2016 gününde oybirliğiyle karar verildi.
