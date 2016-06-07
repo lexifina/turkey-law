@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2016/5408 E. , 2016/6466 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Davacı, 6831 sayılı Kanun'un 2/B maddesi gereğince adına orman sınırları dışına çıkartılan taşınmazda yapılan kullanım kadastrosu ile oluşan tapu kaydında davalı lehine konulan kullanım şerhinin taşınmazın bir bölümü yönünden iptaline ve bu bölümde kendi adına şerh verilmesi istemi ile dava açmış olup; daha sonra ise, taşınmazın yargılama sırasında 6292 sayılı Kanun uyarınca davalıya satıldığını belirterek ıslahla davasını tapu iptali ve tescil istemine dönüştürmüştür. Davanın, açıklanan bu niteliği itibarı ile taşınmazın gerçek kullanım durumuna aykırı olacak şekilde davalıya satışı ile oluşan tapunun yolsuz tescile dayalı olduğu iddiasını da içerdiği kuşkusuz olup, 2797 sayılı Yargıtay Kanunu'nun Geçici 14. maddesi ve Yargıtay Birinci Başkanlık Kurulu'nun 2015/8 sayılı iş bölümü kararı uyarınca temyiz inceleme görevinin Yargıtay 1. Hukuk Dairesine ait bulunması nedeniyle görevli Dairenin belirlenmesi bakımından dosyanın, 6644 sayılı Kanunla değişik 2797 sayılı Yargıtay Kanunu'nun 60/2 maddesi uyarınca Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 07.06.2016 gününde oybirliğiyle karar verildi.
