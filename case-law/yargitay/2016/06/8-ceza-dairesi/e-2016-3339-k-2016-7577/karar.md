@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2016/3339 E. , 2016/7577 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+
+31.05.2011 tarihinde katılana ait kart bilgilerini rızası olmadığı halde kötüye kullanarak internet ortamında harcama yaptığı ve www..... .com sitesi üzerinden sanal kontör yükleyerek bedelini suça konu kredi kartı bilgilerini kullanarak ödediğinden bahisle açılan davada, asıl kart sahibi katılan ile suça konu ek kart sahibi beyanlarında, kartla kontör yüklemesi yapmadıklarını, harcama yapıldıktan sonra mesaj gelmesi üzerine haberdar olup bankadan aldıkları bilgi üzerine sanıkla görüştüklerini, savcılıktan belge getirirseniz ödeme yaparız dediğini, ancak ödemediklerini belirtmeleri, sanık ise suçlamayı kabul etmemiş, kontör satışı yaptığını, satışların internet ortamında 3D güvenlik sistemi aracılığıyla kart sahibine mesajla güvenlik şifresi gönderilmek sure- tiyle gerçekleştiğini, hakkında hükmün açıklanmasının geri bırakılması kararı verilen sanık ...'nin de kendisinden zaman zaman kontör aldığını suçla ilgisi olmadığını savunması, sanık tarafından satışa ilişkin ibraz edilen belgelerde IP numarası yer aldığı ancak bu IP'nin ve hangi GSM operatörüne ait numaraya yükleme yapıldığı ve kontör yüklenen numaranın kime ait olduğunun tespitinin yapılmadığının anlaşılması karşısında; sanığın sahibi olduğu ve internet üzerinden sanal post vasıtasıyla kontör satışı yapan şirkette internet aracılığıyla suç tarihinde katılana ait kartla işlem yapan IP numarasının kime ait olduğu, kontör yüklemesi yapılan telefon numara veya numara- larının ve abone sahiplerinin tespiti, bu kişilerin CMK.nun 48. maddesi uyarınca tanık sıfatıyla dinlenerek sanıkla irtibatları olup olmadığının araştırılması, yüklemeler sırasında güvenlik şifresinin gönderildiği ve onay kodunun geldiği telefon numarasının saptanması, sonucuna göre hukuki durumun tayin ve takdiri gerekirken eksik incelemeye dayanarak yazılı şekilde hüküm kurulması,
+
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş oldu- ğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulan- ması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA), 08.06.2016 gününde oybirliğiyle karar verildi.
