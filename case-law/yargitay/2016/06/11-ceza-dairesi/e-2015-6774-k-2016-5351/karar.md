@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2015/6774 E. , 2016/5351 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Şehadetnamede sahtecilik
+HÜKÜM : Düşme
+
+...Odası Başkanı olan sanık...'in, normalde oda üyesi olmamasına rağmen 2000 yılında ....'dan yaşlılık (....) aylığı alabilmek için sanık ... adına oda başkanı ve genel sekreter vekili... imzasıyla 1971 ile 27.11.2000 tarihleri arasında odaya kayıtlı üye olduğuna dair sahte belgeleri tanzim ederek ...Müdürlüğüne verilmek üzere sanık ...'e teslim ettiği, sanık ...'in ise bu belgeleri 11.12.2000 tarihinde katılan kuruma emekli olmak için ibraz ettiği olayda, sanıkların eylemlerinin 765 sayılı TCK'nun 355. maddesinde düzenlenen suçu oluşturduğundan, değişen suç vasfı nedeniyle, 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “şehadetnamede sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 11.12.2000 tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının düşürülmesi gerektiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 08.06.2016 gününde oybirliğiyle karar verildi.
