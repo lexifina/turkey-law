@@ -1,0 +1,11 @@
+13. Hukuk Dairesi 2016/12562 E. , 2016/14713 K.
+
+"İçtihat Metni"
+.... vekili avukat ... ile ... aralarındaki dava hakkında ... 3. Asliye Hukuk Mahkemesinden (Tüketici Mahkemesi sıfatıyla) verilen 16/02/2016 gün ve 2015/1143-2016/111 sayılı hükmün davalı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+
+KARAR
+Davacı, davalının tüketici kredisi kullandığını, kendisinden tahsil edilen dosya masrafının iadesi için tüketici hakem heyetine başvurduğunu, savunma aşamasında talep edilen paranın davalının hesabına yatırıldığını ileri sürerek ... Tüketici İl hakem heyetinin iptaline karar verilmesini istemiştir.
+Davalı, davaya cevap vermediği gibi duruşmalarada katılmamıştır.
+Mahkemece, davanın kabulüne karar verilmiş; Hüküm, davalı tarafından temyiz edilmiştir.
+Dava, 6502 Sayılı Tüketicinin Korunması Hakkında Kanu'nun 70 maddesi gereğince Tüketici Hakem Heyeti tarafından verilen kararın iptali isteğine ilişkindir. Anılan yasanın 68/1 maddesine göre; “ Değeri iki bin Türk Lirasının altında bulunan uyuşmazlıklarda ilçe tüketici hakem heyetlerine, üç bin Türk lirasının altında bulunan uyuşmazlıklarda il tüketici hakem heyetlerine, büyük şehir statüsünda bulunan illerde ise iki bin Türk lirası ile üç bin Türk lirası arasındaki uyuşmazlıklarda il tüketici hakem heyetlerine başvuru zorunludur. Bu değerlerin üzerindeki uyuşmazlıklar için tüketici hakem heyetlerine başvuru yapılamaz. ” ...2014/2 sayılı tebliğ ile İl tüketici hakem heyetleri için üst parasal sınır üçbin üçyüz liraya, ilçe tüketici hakem heyetlerinde ikibin ikiyüz liraya ve Büyük şehir statüsünde olan illerdeki il tüketici hakem heyetleri için parasal sınır ikibin ikiyüz Türk lirası ile Üçbin üçyüz Türk lirası olarak belirlenmiştir. Aynı yasanın 70/5 maddesine göre; “ Tüketici Hakem heyeti kararlarına karşı yapılan itiraz üzerine tüketici mahkemesinin vereceği karar kesindir.” Karar tarihi itibariyle dava değeri 3.165.75 TL olduğuna göre davalı tarafın temyiz hakkı bulunmamaktadır. Bu nedenle temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ :Yukarıda açıklanan nedenlerle temyiz dilekçesinin REDDİNE, peşin alınna harcın istek halinde iadesine, HUMK'nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 08/06/2016 gününde oybirliğiyle karar verildi.
