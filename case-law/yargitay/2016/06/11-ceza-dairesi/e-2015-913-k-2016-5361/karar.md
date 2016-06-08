@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2015/913 E. , 2016/5361 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü uyarınca, sanık ...'ın, gayri resmi beraberliğinin olduğu...isimli kadından doğan ... isimli çocuğunu, suç tarihinde resmi nikahlı eşi olan ...(...)'nun çocuğuymuş gibi 25/12/2004 tarihinde nüfusa kaydettirmekten ibaret oluşa uygun olarak sübutu kabul edilen eyleminin, Yargıtay Ceza Genel Kurulunun 29/09/2015 tarih, 2015/412 Esas ve 2015/286 Karar sayılı ilamında da belirtildiği üzere 5237 sayılı TCK'nun 231/1. (765 sayılı TCK'nun 445.) maddesinde düzenlenen çocuğun soy bağını değiştirme suçunu oluşturduğu, bu suçun işlendiği tarihte yürürlükte bulunan ve lehe olan 765 Sayılı TCK'nun 102/4. maddesinde öngörülen dava zamanaşımının, 25/12/2004 olan suç tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen 5320 sayılı Yasanın 8/1. maddesi gereğince 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4 ve 5271 sayılı Yasa'nın 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 08/06/2016 gününde oybirliği ile karar verildi.
