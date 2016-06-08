@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2015/11766 E. , 2016/4481 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili için başlatılan icra takibine yapılan itirazın kaldırılması ve kiralananın tahliyesi istemine ilişkindir. Mahkemece davanın kısmen kabulüne ve davalının kiralanandan tahliyesine karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
+Takipte dayanılan ve karara esas alınan 01.03.2014 başlangıç tarihli ve 1 yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Davacı tarafından 09.04.2015 tarihinde başlatılan icra takibi ile 2.806,20-TL kira alacağı ile 11,65-TL işlemiş faizin tahsili talep edilmiş olup bu istek üzerine düzenlenen 13 örnek ödeme emri davalı borçluya tebliğ edilememiş, bila tebliğ iade olunmuştur. İ.İ.K.'nun 269. maddesinde ödeme emrinin tebliğinden sonra borçlunun itiraz sebeplerini icra dairesine bildirip yasal ödeme süreleri geçtikten sonra alacaklının merciden itirazın kaldırılması ve tahliye isteyebileceği öngörülmüştür. Ödeme emri tebliğ edilmediğinden henüz itiraz hakkı doğmamış olup, anılan maddedeki süreler işlemez. Borçlunun haricen takibi öğrenip, icra dairesine itiraz etmesi, yasanın emredici hükümleri karşısında sonuca etkili değildir. Mahkemece itiraz hakkı doğmadan, itirazın kaldırılması istenemeyeceğinden istemin reddine karar vermek gerekirken yazılı şekilde karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 08.06.2016 tarihinde oybirliğiyle karar verildi.
