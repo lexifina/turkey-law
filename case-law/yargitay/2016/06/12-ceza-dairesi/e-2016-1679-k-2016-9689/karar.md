@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2016/1679 E. , 2016/9689 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanun gereğince tazminat
+Hüküm : 10,58 TL maddi ve 3.520 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacı vekilinin 03.05.2010 tarihli dilekçesi ile müvekkili davacının bir suç soruşturması nedeniyle tutuklu kaldığını, yapılan yargılama sonunda üzerine atılı suçtan beraatine hükmedildiğini belirterek 466 sayılı Kanun gereğince maddi ve manevi tazminat istemine ilişkin açılan davanın kısmen kabulü kararı, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağını oluşturan Hakkari Ağır Ceza Mahkemesinin, 1990/60 Esas - 1999/77 Karar sayılı ceza dava dosyasının incelenmesinde; sanığın (davacının) birden çok kişiyi öldürme suçundan tutuklu kaldığı ve yapılan yargılama sonunda beraatine hükmedildiği, hükmün temyiz edilmeksizin 10.05.2000 tarihinde kesinleştiği, tazminat davasının 03.05.2010 tarihinde işlem tarihi itibariyle yürürlükte bulunan 466 sayılı Kanun gereğince öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, dava için kanunda öngörülen yasal şartların oluştuğu anlaşılmış, davacının hakkında yapılan soruşturma sırasında üzerine atılı birden çok kişiyi öldürme, birden çok kişiyi yaralama ve bu suçlara katılma suçları nedeniyle tutuklandığı, kanuna uygun olarak 773 gün süreyle tutuklu kaldıktan sonra serbest bırakıldığı, tazminat istemine konu olan Hakkari Ağır Ceza Mahkemesinin, 1990/60 Esas - 1999/77 Karar sayılı ceza dava dosyasında, davacı hakkında değişen suç vasfına göre faili gayri muayyen şekilde kasten adam öldürme suçu nedeniyle beraatine hükmedildiği, birden ziyade kişiye karşı faili gayri muayyen şekilde müessir fiil suçundan ise gerçekleşen zamanaşımı nedeniyle kamu davasının ortadan kaldırılmasına karar verildiği anlaşıldığından, davacının tutuklanmasına konu olan suç ile ilgili olarak beraat etmesi nedeniyle 466 sayılı Kanun’da aranan tazminat davası şartlarının gerçekleştiği ve beraat etmesi nedeniyle haksız yere tutuklu kaldığı bu sebeple uğradığını iddia ettiği maddi ve manevi zararla ilgili olarak bir karar verilmesi nedeniyle tebliğnamede yer alan bozma isteyen görüşe iştirak edilmemiştir,
+
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin ve davacı vekilinin temyiz itirazlarının reddiyle hükmün, isteme aykırı olarak ONANMASINA, 08.06.2016 tarihinde oy birliğiyle karar verildi.
