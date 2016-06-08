@@ -1,0 +1,11 @@
+21. Ceza Dairesi 2016/7046 E. , 2016/5059 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık ve müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+TCK'nın 61. maddesi uyarınca hakim somut olayda; suçun işleniş biçimini, suçun işlenmesinde kullanılan araçları, suçun işlendiği zaman ve yeri, suçun konusunun önem ve değerini, meydana gelen zarar veya tehlikenin ağırlığını, failin kast veya taksire dayalı kusurunun ağırlığını ve failin güttüğü amaç ve saiki göz önünde bulundurarak, işlenen suçun kanunî tanımında öngörülen cezanın alt ve üst sınırı arasında temel cezayı belirler. Aynı yasanın “Adalet ve kanun önünde eşitlik ilkesi” başlıklı 3/1. maddesi uyarınca suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur. Bu itibarla; kanunda öngörülen alt ve üst sınır arasında temel cezayı belirlemek hâkimin takdir ve değerlendirme yetkisi içindedir, ancak Anayasa'nın 141, 5271 sayılı CMK' nın 34, 230 ve 289. maddeleri uyarınca hükümde bu takdirin denetime olanak sağlayacak biçimde, hak ve nesafet kurallarına uygun, dosya içeriği ile uyumlu yasal ve yeterli gerekçesinin gösterilmesi zorunludur. Yasa metinlerdeki ifadelerin tekrarı bu metinlerdeki genel nitelikli ölçütler somut olaya ve faile özgülenmediği müddetçe yeterli bir gerekçe değildir.
+Bu açıklamalar ışığında somut olay değerlendirildiğinde; sanığın dört çift sahte plaka düzenlemesinden ibaret olayda, temel cezanın belirlenmesi sırasında daha makul bir temel ceza belirlenmesi gerekirken sanık hakkında yasal ibarelerin tekrarı ile yetinilerek yasal ve yeterli olmayan gerekçe ile orantılılık ilkesini zedeleyecek şekilde temel cezanın üst sınırdan belirlenmesi,
+Yasaya aykırı, sanık ve müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 08.06.2016 gününde oybirliği ile karar verildi.
