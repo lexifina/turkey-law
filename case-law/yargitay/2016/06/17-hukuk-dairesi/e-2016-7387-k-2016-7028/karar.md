@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2016/7387 E. , 2016/7028 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Dairemizin 2014/3637 E. 2015/8616 K. sayılı ilamı ile; incelenmesi gerekli görülen, davacı vekilinin 16.12.2011 tarihli davalı ... şirketine yapmış olduğu başvurusunda belirttiği 27.09.2006 tarihinde yapmış oldukları başvuru nedeniyle açılmış olan hasar dosyasının (davacının 27.09.2006 tarihli başvuru dilekçesinin sigorta şirketine tebliğine dair tebliğ evrakını da içerir şekilde), sigorta şirketinden celbi temin edilerek dosya içerisine konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine geri çevrilmesine karar verilmiş; fakat mahkeme tarafından 27.09.2006 tarihinde yapmış oldukları başvuru nedeniyle açılmış olan hasar dosyasının celbi istenirken davacının 27.09.2006 tarihli başvuru dilekçesinin sigorta şirketine tebliğine dair tebliğ evrakını da içerir şekilde istenmemiş ve sigorta şirketi tarafından davacının 27.09.2006 tarihli başvuru dilekçesi ve 27.09.2006 tarihli başvuru dilekçesinin sigorta şirketine tebliğine dair tebliğ evrakı eksik olarak hasar dosyası gönderilmiştir. Bu nedenle söz konusu eksiklik giderilerek ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 08/06/2016 tarihinde oybirliğiyle karar verildi.
