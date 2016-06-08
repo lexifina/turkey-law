@@ -1,0 +1,10 @@
+22. Ceza Dairesi 2015/15618 E. , 2016/9820 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, kararın nitelik, cezanın türü, süresi ve suç tarihine göre dosya görüşüldü:
+Anayasa Mahkemesi'nin hüküm tarihinden sonra 24.11.2015 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014-140 esas, 2015-85 karar sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin kararının infazda gözetilmesi olanaklı görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık ...'nin adli sicil kaydındaki tekerrüre esas ilamlardan, .... Asliye Ceza Mahkemesi'nin 2002/1678 Esas, 2007/847 Karar sayılı, 03/01/2008 kesinleşme tarihli, 6136 sayılı Kanuna muhalefet suçundan verilen 1 yıl hapis cezasını içeren ilamının tekerrüre esas alınması gerekirken, sanığın suç tarihinden sonra kesinleşen ... Asliye Ceza Mahkemesi'nin 2005/1098 Esas, 2006/47 Karar sayılı, 26/09/2011 kesinleşme tarihli, hırsızlık suçundan verilen 3 yıl 6 ay hapis cezasını içeren ilamının da tekerrür hükümleri uygulanırken beraberce gösterilmesi suretiyle infazda tereddüte neden olunması,
+Bozmayı gerektirmiş ...'nin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından tekerrür hükmünün uygulanmasına ilişkin bölüm çıkartılarak yerine, “Sanığın adli sicil kaydında gösterilen ... Asliye Ceza Mahkemesi'nin 2002/1678 Esas, 2007/847 Karar sayılı, 03/01/2008 kesinleşme tarihli, 6136 sayılı Kanuna muhalefet suçundan verilen 1 yıl hapis cezasını içeren ilamının tekerrüre esas olduğu anlaşıldığından, 5237 sayılı TCK'nın 58/6. maddesi gereğince sanığa hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına" karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 08/06/2016 tarihinde oybirliğiyle karar verildi.
