@@ -1,0 +1,19 @@
+8. Ceza Dairesi 2015/11795 E. , 2016/7614 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık ve kasten yaralama
+HÜKÜM : Sanık ... hakkında 6136 sayılı Yasaya aykırılık ve kasten yaralama suçlarından hükümlülük ve müsadere
+Sanık ...'ın 6136 sayılı Yasaya aykırılık ve kasten yaralama suçlarından beraatine
+
+Gereği görüşülüp düşünüldü:
+A- Katılan vekilinin, sanıklar hakkında verilen 6136 sayılı Yasaya aykırılık suçu yönünden temyiz itirazının incelenmesinde;
+Bu suçtan doğrudan zarar görmeyen mağdurun davaya katılma ve kararı temyiz etmeye hak ve yetkisi bulunmadığı cihetle; katılan vekilinin temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi gereğince oybirliğiyle (REDDİNE),
+B- Sanık ... hakkında yaralama suçundan kurulan hükmün incelenmesinde;
+Mahkemece kanıtlar değerlendirilip gerektirici nedenleri açıklanmak suretiyle verilen beraat kararı usul ve yasaya uygun bulunduğundan katılan vekilinin, yerinde görülmeyen temyiz itirazlarının reddiyle hükmün oybirliğiyle (ONANMASINA),
+C- Sanık ... hakkında yaralama suçundan kurulan hükmün incelenmesinde;
+5237 sayılı TCK.nun 53. maddesindeki hak yoksunluklarının; Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 esas, 2015/85 karar sayılı iptal kararı gözetilerek infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, kararın usul ve yasaya aykırı olduğuna ve katılan vekilinin, alt sınırdan uzaklaşılması ve haksız tahrik hükümlerinin uygulanmaması gerektiğine ilişkin temyiz itirazları yerinde görülmediğin- den reddiyle hükmün oybirliğiyle (ONANMASINA),
+D- Sanık ... hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan hükmün incelenmesinde;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, kararın usul ve yasaya aykırı olduğuna ilişkin ve yerinde görülmeyen temyiz itirazlarının reddine, ancak:
+5237 sayılı TCK.nda cezaların içtimaının düzenlenmediği gözetilmeden sanığa hükmolunan hapis cezası ile adli para cezasına esas alınan birim gün sayısı toplanarak, bir gün karşılığı belirlenen miktar ile çarpılmak suretiyle yazılı şekilde ceza tayini,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün (B) 3. şıkkındaki TCK.nun 50/1-a ve TCK.nun 52/2. maddelerinin uygulanmasına ilişkin bölümlerin çıkarılarak yerine "sanığa verilen kısa süreli hapis cezası, sanığın kişiliği, sosyal ve ekonomik durumu, yargılama sürecine yansıyan davranışları gözönüne alınarak verilen hürriyeti bağlayıcı cezanın TCK.nun 50/1-a maddesi uyarınca adli para cezasına çevrilmesine, TCK.nun 52/2. maddesi uyarınca sanığın ekonomik ve sosyal durumu gözönüne alınarak bir gün karşılığı takdiren 20 TL'den hesaplanarak 6.000 TL adli para cezası ile cezalandırılmasına, sanığın ekonomik ve sosyal durumu gözönüne alınarak hapis cezası yanında tayin olunan adli para cezasına esas alınan 20 günün, TCK.nun 52/2. maddesi uyarınca bir gün karşılığı takdiren 20 TL'den hesaplanarak 500 TL adli para cezası ile cezalandırılmasına" ibaresinin yazılması suretiyle hükmün (DÜZELTİLEREK ONANMASINA), 08.06.2016 gününde oybirliğiyle karar verildi.
