@@ -1,0 +1,13 @@
+22. Ceza Dairesi 2015/15613 E. , 2016/9813 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını ihlal, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, kararların nitelik, cezaların türleri, süreleri ve suç tarihine göre dosya görüşüldü:
+Anayasa Mahkemesi'nin hüküm tarihinden sonra 24.11.2015 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 Esas, 2015/85 Karar sayılı TCK'nin 53. maddesinin bazı bölümlerinin iptaline ilişkin kararının infazda gözetilmesi olanaklı görülmüştür.
+Yapılan duruşmaya, toplanan delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine göre diğer temyiz itirazları yerinde görülmemiştir.Ancak;
+1-Sanığın TCK'nin 58. maddesinin uygulanmasına dayanak yapılan hükümlülüğünün, birden fazla suçtan verilen cezalardan oluşması karşısında; en ağır cezayı içeren hükümlülüğü gösterilmek suretiyle hakkında tekerrür hükümlerinin uygulanmasına karar verilmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+2-Sanık hakkında hırsızlık, konut dokunulmazlığını ihlal ve mala zarar verme suçlarından hüküm kurulurken 5237 sayılı TCK'nin 58. maddesinin uygulanmasına karar vermekle yetinilmesi gerektiği gözetilmeden ve 5275 sayılı Yasa'nın 108/4. maddesi uyarınca, denetim süresini belirleme ve gerektiğinde uzatma görevi hükümlünün infaz aşamasındaki davranışlarını da değerlendirerek koşullu salıverme ile ilgili kararı verecek olan mahkemeye ait olduğu düşünülmeden, infazı kısıtlayacak biçimde "5237 sayılı TCK'nin 51/6. maddesi uyarınca sanığın kişiliği ve sosyal durumu göz önüne alınarak denetim süresi içerisinde sanığa yükümlülük yüklenmesine yer olmadığına" şeklinde karar verilmesi,
+Bozmayı gerektirmiş sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak bu aykırılıkların aynı Kanunun 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkralarından tekerrür
+hükmünün uygulanmasına ilişkin bölümlerin çıkartılarak yerine, “Sanığın adli sicil kaydında gösterilen ... Asliye Ceza Mahkemesinin 11/01/2011 gün, 2010/287 Esas -2011/4 Karar sayılı kararı ile hırsızlık suçundan verilen 6 ay hapis cezasına ilişkin ilamının tekerrüre esas olduğu anlaşıldığından, 5237 sayılı TCK'nin 58/6. maddesi gereğince sanığa hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına" karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 08/06/2016 tarihinde oybirliğiyle karar verildi.
