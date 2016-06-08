@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2016/8164 E. , 2016/7025 K.
+
+"İçtihat Metni"
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+
+Davacı vekili, sigorta ettiren ... tarafından davalı ... şirketine aralarında müvekkilinin de bulunduğu kişiler lehine 50.000,00 TL limitli Grup Ferdi Kaza Sigorta Poliçesi yaptırdığını, müvekkilinin poliçe dönemi içinde 01.04.2013 tarihinde sol elinden yaralandığını ve tüm tedavi imkanlarına rağmen sol el 2. parmağı (işaret parmağı) dibinden kesildiğini, sol elinde daimi hareket kısıtlığı ve kalıca fonksiyon kaybının meydana geldiğini, sigorta poliçesi kapsamında davacıya 21.05.2014 tarihinde 11.000,00 TL 04.02.2015 tarihinde 4.000,00 TL ödeme yapıldığını, bu nedenlerle davacının bu kazadan dolayı sürekli sakat kalması ve yapılan ödeme sakatlık derecesine göre çok düşük olduğunu, davacının daimi sakatlık oranının tespit edilmesi ve fazlaya dair haklarının saklı kalmak koşuluyla 12.000,00 TL daimi sakatlık tazminatının temerrüt tarihinden itibaren işleyecek ticari avans faizi ile davalıdan tahsilini talep etmiştir.
+Davalı vekili, müvekkili şirketin davacıya sakatlık durumuna göre tazminat rapor doğrultusunda 11.000,00 TL miktarı 21.01.2014 tarihinde 4.000,00 TL miktarı 04.02.2015 tarihinde ödediğini ve poliçeden doğan sorumluluğunu yerine getirdiğini belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre, mahkemenin görevsizliğine, görevsizlik nedeniyle dava dilekçesinin reddine, dava dosyasının görevli mahkemeye gönderilmesini talep etmesi halinde dava dosyasının görevli ...Asliye Hukuk (Tüketici Mahkemesi sıfatıyla) Mahkemesine gönderilmesine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 08/06/2016 gününde oybirliğiyle karar verildi.
