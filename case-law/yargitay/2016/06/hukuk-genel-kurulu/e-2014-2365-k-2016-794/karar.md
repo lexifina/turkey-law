@@ -1,0 +1,15 @@
+Hukuk Genel Kurulu 2014/2365 E. , 2016/794 K.
+
+"İçtihat Metni"MAHKEMESİ : Yargıtay 4. Hukuk Dairesi (İlk Derece)
+
+Taraflar arasındaki "tazminat" davasından dolayı yapılan yargılama sonunda; Yargıtay 4. Hukuk Dairesince (İlk Derece Mahkemesi Sıfatıyla) davanın reddine dait verilen 06.05.2014 gün ve 2013/46 E-20114/44 K. sayılı kararın incelenmesi davacı vekili tarafından istenilmiştir.
+
+HUKUK GENEL KURULU KARARI
+
+Hukuk Genel Kurulunca incelenerek dosyadaki kağıtlar okunduktan sonra gereği görüşüldü:
+Dava, tazminat istemine ilişkindir.
+Mahkemece istem reddedilmiş hükmün temyiz edilmesi üzerine Yargıtay 4. Hukuk Dairesi’ne ait yukarıda esas ve karar numarası belirtilen karar ile bozulmuştur.
+6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 433/1.maddesi gereğince temyiz dilekçesinin hüküm veren mahkeme aracılığı ile karşı tarafa tebliğ edilmesi ve karşı tarafa cevap verme ve karşı temyiz isteminde bulunmak hakkının tanınması gereklidir.
+Mevcut bu yasal düzenlemeye karşın davacı vekiline ait temyiz dilekçesi davalıya tebliğ edilmeden temyiz incelemesi yapılmak üzere gönderilmiştir.
+Bu nedenle davacı vekiline ait 08.07.2014 tarihli temyiz dilekçesinin davalı tarafa tebliğ edilmesi ve yasal süre beklenildikten sonra dosyanın gönderilmesi için dosyanın mahal mahkemesine geri çevrilmesi gereklidir.
+S O N U Ç : Yukarıda usulü işlemlerin yerine getirilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESINE, 08.06.2016 gününde oybirliği ile karar verildi.
