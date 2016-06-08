@@ -1,0 +1,17 @@
+20. Hukuk Dairesi 2016/4033 E. , 2016/6461 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki davada Karşıyaka 1. Asliye Hukuk ve İzmir 3. Tüketici Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dava, kat karşılığı inşaat sözleşmesine aykırılık nedeniyle sözleşmenin feshi istemine ilişkindir.
+Karşıyaka 1. Asliye Hukuk Mahkemesince, uyuşmazlığın 6502 sayılı Kanun kapsamına girdiği ve tüketici mahkemesinin görevli olduğu gerekçesiyle görevsizlik kararı verilmiştir.
+İzmir 3. Tüketici Mahkemesi ise davacının arsa sahibi, davalının yüklenici olduğu, 6502 sayılı Kanun anlamında tüketici ilişkisi bulunmadığı gerekçesiyle görevsizlik kararı vermiştir.
+28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Kanunun 3/1. maddesinin (l) bendinde "gerçek veya tüzel kişilerle tüketiciler arasında kurulan eser sözleşmelerini" tüketici işlemi kapsamına almıştır. Kanunun 73/1. maddesi ise tüketici işlemlerinden doğan davalarda tüketici mahkemelerinin görevli olduğunu belirlemiştir.
+6502 sayılı Kanunun 3. maddesi gerekçesinde eser sözleşmelerinin kanun kapsamına alınmasına herhangi bir açıklama getirilmemiştir. Ancak, kanunun sistematiği nazara alındığında kanunda zikredilen eser sözleşmelerinden kastın; ticari ve mesleki olmayan amaçlarla, salt kişisel ihtiyaçları için kullanma ve tüketme amacıyla gerçek ve tüzel kişi ile tüketici arasında yapılan eser sözleşmeleri olduğu anlaşılmaktadır. Arsa payı karşılığı inşaat sözleşmeleri 818 sayılı BK'nın 155 vd. maddelerinde düzenlenen eser sözleşmelerinin kendine özgü bir türüdür. Bu sözleşmelerin bir tarafı arsa sahibi diğer tarafı yüklenicidir. Bu tür sözleşmelerde arsa sahibinin, Tüketici Kanununda 3/1. maddesinin (k) bendindeki tüketici tanımına uymadığı anlaşılmaktadır.
+Arsa payı karşılığı inşaat sözleşmelerinde arsa sahibi açısından güdülen amaç, kullanmak için konut edinmek değil, arsasını değerlendirmektir. Bu nedenle, arsa sahibinin arsa payı karşılığı inşaat sözleşmesi imzalarken güttüğü saikin, 6502 sayılı Kanunda tanımlanan tüketicinin saikinden farklı olduğu gözden kaçırılmamalıdır.
+Somut olayda davacı vekili, müvekkili ile davalı arasında mülkiyeti müvekkiline ait ... ili ... ilçesi, .... mahallesinde kain 306 ada, 125 parsel üzerinde inşaat yapmak üzere kat karşılığı inşaat sözleşmesi düzenlendiğini, sözleşmeye göre ruhsat alınmasından itibaren 35 ay içerisinde inşaatın tamamlanması gerektiğini, sözleşme tarihinden bugüne 37 aylık süre geçmiş olmasına rağmen, ruhsat alınıp inşaata başlanamadığını, sözleşmenin ifasının imkansız olduğunu, belirtilen nedenlerle taraflar arasında düzenlenen taşınmaz satış vaadi ve kat karşılığı inşaat sözleşmesinin feshine, taşınmaz üzerindeki sözleşmeye dayalı şerhlerin kaldırılmasına karar verilmesini talep etmiştir.
+Bu durumda, davacının, 6502 sayılı Kanunda belirtilen “Tüketici” tanımı kapsamında arsasını değerlendirme amacının olduğu anlaşılmakla, Tüketicinin Korunması Hakkında Kanun kapsamında bulunmayan uyuşmazlığın HMK'nın 2. maddesi uyarınca genel hükümlere göre Karşıyaka 1. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince Karşıyaka 1. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 08/06/2016 gününde oy birliğiyle karar verildi.
