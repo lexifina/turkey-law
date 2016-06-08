@@ -1,0 +1,17 @@
+13. Ceza Dairesi 2016/5203 E. , 2016/10695 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanıklar ..., ... ve ... hakkında yapılan duruşma sonunda; sanıklar hakkında hırsızlık suçundan, mahkumiyetlerine ilişkin ... Asliye Ceza Mahkemesince verilen 12.06.2013 tarih ve 2006/916-2013/929 sayılı hükmü sanık ... tarafından temyizi üzerine Yargıtay 13. Ceza Dairesinin 10.03.2015 tarih 2014/36703-2015/4084 sayılı ilamı ile sanık ... hakkında verilen mahkumiyet hükmünün bozulmasından sonra, bozmadan temyiz etmeyen sanıklar ... ve ...'in de yararlandırılması yönünde karar verildiği, ...Asliye Ceza Mahkemesi tarafından kararı temyiz etmeyen sanıklar ... ve ...'in bozma sonrası yargılamaya dahil edildiği ve haklarında, 5237 sayılı TCK'nın 141/1,62 ile sonuç 1 yıl 8 ay hapis cezasıyla mahkumiyetlerine karar verildiği, bu karara ilişkin Küçükçekmece 12.Asliye Ceza Mahkemesinin 11.11.2015 tarih 2015/292E – 2015/513 K sayılı hükmünün sanıklar ... ve ... müdafii tarafından temyizi üzerine Dairemizin 23.03.2016 tarih 2016/2246 E – 2016/5087 K sayılı ilamı ile sanıklar ... ve ...'e ilişkin olarak daha önce temyiz talebi olmayan sanıkların temyiz hakkı bulunmadığından REDDİNE ilişkin kararına karşı, Yargıtay Cumhuriyet Başsavcılığı'nın 19.04.2016 ve 2-2016/33732 sayılı yazısı ile itiraz edilerek onanması talebinde bulunulması üzerine dosya Daireye gönderilmekle okunarak gereği görüşülüp düşünüldü:
+TÜRK MİLLETİ ADINA
+
+Dairemizin anılan kararında usul ve yasaya aykırı bir yön bulunmaması nedeniyle Yargıtay Cumhuriyet Başsavcılığının 19.04.2016 ve 2-2016/33732 sayılı itiraz istemi yerinde görülmemiş olduğundan itirazın reddi ile 5271 sayılı CMK’nın 308/2. fıkrası uyarınca Dairemizin 23.03.2016 tarih 2016/2246 E – 2016/5087 sayılı temyizin reddi kararı ile ilgili itirazı incelemek üzere dosyanın Yargıtay Ceza Genel Kuruluna GÖNDERİLMESİNE, 08.06.2016 gününde oyçokluğu ile karar verildi.
+
+KARŞI OY :
+Adil yargılanma hakkının en önemli başlıklarından birini oluşturan savunma hakkı, temel bir insanlık hakkı olarak İHAS 6. ve 2709 sayılı Anayasa’mızın 36. maddeleriyle 5271 sayılı CMK’nın çeşitli hükümlerinde güvence altına alınmıştır.
+Kanun yoluna başvurma hakkı da, savunma hakkının en önemli bölümlerinden birini oluşturmaktadır.
+./..
+Ayrıca; 7 No.'lu Ek Protokolün “Cezai konularda iki dereceli yargılanma hakkı” başlıklı 2. maddesi uyarınca; kural olarak herkes aleyhine verilen mahkûmiyet hükmünü temyiz etme hakkına sahiptir.
+5271 sayılı CMK'nın 267. maddesi uyarınca, hâkim kararları ile kanunun gösterdiği hâllerde mahkeme kararlarına karşı itiraz kanun yoluna gidilebilir.
+5320 sayılı CMK'nın Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici (ya da 1412 sayılı CMUK'un 305/son ) maddesinde belirtilen istisnalar dışında, bütün nihai kararlar yâni hükümler temyiz kanun yolu denetimine tâbidir.
+İstisna kapsamında kalan hükümler ise; kesindir.
+Önceki hükmü temyiz etmeyen sanığın 1412 sayılı CMUK'nın 325. maddesi uyarınca sirayet sonrası ele alınan dava dosyasında aleyhine olarak verilen hükmü temyiz edemeyeceğine dair çoğunluk görüşü, İHAS'ın 6., 7 No.'lu Ek Protokol'ün 2. ve 5320 sayılı CMK'nın Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici (ya da 1412 sayılı CMUK'un 305/son) maddelerinin âmir hükümleri ile "istisnaların genişletici yoruma tâbi tutulamaması" ilkesi uyarınca kabule şayân değildir.
+Bu sebeple, 11.11.2015 tarihinde sanıklar hakkında verilen 1yıl 8 ay hapis cezasının temyizi kâbil olduğu düşüncesiyle, karara ilişkin çoğunluk görüşüne katılmıyoruz.
