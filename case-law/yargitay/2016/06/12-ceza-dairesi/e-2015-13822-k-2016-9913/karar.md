@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/13822 E. , 2016/9913 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 62/1, 52/2, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında güvenlik tedbiri niteliğindeki sürücü belgesinin süreli olarak geri alınmasına karar verilmiş olması karşısında, hükmün temyiz edilebilir olduğu kabul edilerek yapılan incelemede:
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle aynı Kanun'un 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın asli kusurlu olduğunun mahkemece de kabul edildiği somut olayda, sanığın taksirinin yoğunluğu gözetilerek, alt sınır aşılıp hak ve nasafete uygun bir ceza hükmedilmesi yerine, asgari hadden ceza tayin edilmesi, aleyhe temyiz bulunmadığından; ayrıca, sanık müdafii, hükmün tefhim edildiği 02.10.2014 tarihli duruşmada, mahkumiyet kararı verilmesi halinde, lehe olan kanun hükümlerinin uygulanmasını talep ettiği halde, taksitlendirme talebini de içeren bu istek hakkında bir karar verilmemesi, hükmedilen cezanın miktarı ve infazı sırasında taksitlendirmenin yapılabileceğinin anlaşılması karşısında, bozma nedenleri olarak kabul edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin ceza miktarına, hükmün açıklanmasının geri bırakılmamasına ilişkin temyiz itirazlarının reddiyle, eleştirilen hususlar dışında, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak ONANMASINA, 09.06.2016 tarihinde oybirliğiyle karar verildi.
