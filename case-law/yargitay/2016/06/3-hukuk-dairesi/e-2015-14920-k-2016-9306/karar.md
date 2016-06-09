@@ -1,0 +1,22 @@
+3. Hukuk Dairesi 2015/14920 E. , 2016/9306 K.
+
+"İçtihat Metni"MAHKEMESİ :TÜKETİCİ MAHKEMESİ
+
+Taraflar arasındaki geçici abonelik tesisi davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı dilekçesinde;...nolu taşınmaz üzerinde bulunan binada bulunan 8 nolu bağımsız bölümün maliki olduğunu, müteahhit tarafından binanın iskan raporunun alınmamış olması nedeni ile elektrik abonesi olamadığını ve mağdur olduğunu ileri sürerek; elektrik aboneliğinin yapılarak elektrik akışının sağlanmasına karar verilmesini talep ve dava etmiştir.
+Davalı vekili davanın reddini istemiştir.
+Mahkemece; davanın kabulü ile ........2/8 (30324 ada 4 parsel) adresinde davacı adına geçici abonelik tesisine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+3194 sayılı İmar Kanunu'nun Yapı Kullanma İzni başlıklı 30.maddesinde; "Yapı tamamen bittiği takdirde tamamının, kısmen kullanılması mümkün kısımları tamamlandığı takdirde bu kısımlarının kullanılabilmesi için inşaat ruhsatını veren belediye... ve valilikten izin alınması mecburidir. Mal sahibinin müracaatı üzerine, yapının ruhsat ve eklerine uygun olduğu ve kullanılmasında fen bakımından mahzur görülmediğinin tespiti gerekir" denilmektedir. Yine aynı kanunun Kullanma İzni Alınmamış Yapılar başlıklı 31. maddesinde de; "İnşaatın bitme günü, kullanma izninin verildiği tarihtir. Kullanma izni verilmeyen ve alınmayan yapılarda izin alınıncaya kadar elektrik, su ve kanalizasyon hizmetlerinden ve tesislerinden faydalandırılmazlar. Ancak, kullanma izni alan bağımsız bölümler bu hizmetlerden istifade ettirilir." hükmü bulunmaktadır. Açıklanan madde hükümleri birlikte değerlendirildiğinde yapı kullanma (iskan) izni verilmeyen veya alınmayan yapıların izin alınıncaya kadar belediye hizmetlerinden ve tesislerinden faydalanamayacakları açıktır.
+
+./..
+-2-
+
+Hal böyle iken, yasa koyucu; ülkemizde, yapı (inşaat) ruhsatı alınmış olup, buna rağmen yapı kullanma (iskan) izni alınmamış birçok yapının bulunması nedeniyle yukarıda açıklanan yasal düzenlemelere, 3194 sayılı İmar Kanununa 5784 sayılı yasanın 25. maddesi ile eklenen geçici 11. maddesi ile bir istisna getirmiştir. 26.07.2008 tarihinde yürürlüğe giren bu madde; "Bu maddenin yürürlüğe girdiği tarihe kadar yapı (inşaat) ruhsatı alınmış ve buna göre yapılmış olup, kullanma izni verilmeyen ve alınmayan yapılara; yol, elektrik, su, telefon, kanalizasyon ve doğalgaz gibi altyapı hizmetlerinden birinin veya birkaçının götürüldüğünün belgelenmesi halinde, ilgili yönetmelikler doğrultusunda fenni gereklerin yerine getirilmiş olması ve bu maddenin yayımı tarihinden itibaren başvurulması üzerine, kullanma izni alınıncaya kadar ilgili mevzuatta tanımlanan ait olduğu abone grubu dikkate alınarak, geçici olarak su ve/veya elektrik bağlanabilir. Bu kapsamda, ilgili belediyeden dağıtım şirketlerine elektriğin kesilmesi talebinin söz konusu olması halinde, aboneliği iptal edileceğinden, su ve/veya elektrik bağlanması herhangi bir kazanılmış hak teşkil etmez. Ancak, yapı (inşaat) ruhsatı alınmış ve buna göre yapılmış olma şartı 12/10/2004 tarihinden önce yapılmış olan yapılarla ilgili olarak uygulanmaz. Bu maddenin yürürlüğe girdiği tarihten önce yapılan abonelikler de ait olduğu gruba dönüştürülür." hükmünü ihtiva etmektedir.
+Yukarıda anılan yasal düzenlemeler ve yapılan açıklamalardan sonra, somut olaya dönüldüğünde; davacıya ait bağımsız bölümün yer aldığı binanın yapı kullanma (iskan) izninin bulunmaması ve yapı (inşaat) ruhsatının 30.03.2009 tarihinde alınmış olması karşısında, davaya konu yere ilişkin ferdi abonelik tesisinin mümkün olmadığı gibi, yapı (inşaat) ruhsat tarihi itibariyle 3194 sayılı İmar Kanununun geçici 11. maddesinde ifade edilen istisnai halin de, eldeki dava bakımından uygulanamayacağı anlaşılmaktadır.
+Şu durumda, mahkemece; istemin reddi gerekirken, yanılgılı değerlendirme ile yazılı şekilde hüküm tesis edilmesi usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 09.06.2016 tarihinde oybirliğiyle karar verildi.
+
+...
