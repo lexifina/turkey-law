@@ -1,0 +1,9 @@
+21. Ceza Dairesi 2016/6728 E. , 2016/5107 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+Sanık müdafiinin, beraat hükmü nedeniyle vekalet ücreti verilmesi gerektiğine ilişkin temyiz istemiyle sınırlı olarak yapılan inceemede gereği görüşüldü:
+1136 sayılı Kanun'un 168. ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13. maddesinin 5. fıkrası uyarınca, beraat eden ve kendisini vekil ile temsil ettiren sanık lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına "Sanık ...'in kendisini vekil ile temsil ettirdiği anlaşıldığından hüküm tarihinde yürürülükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 1.500 lira vekalet ücretinin hazineden alınıp sanığa verilmesine" ibaresi eklenmesi suretiyle hükmün istem gibi DÜZELTİLEREK ONANMASINA, 09.06.2016 gününde oybirliğiyle karar verildi.
