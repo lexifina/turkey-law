@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2016/5011 E. , 2016/6745 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki davada İzmir 3. Asliye Hukuk ve İzmir 5. Tüketici Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, tellallık sözleşmesinden kaynaklanan alacak istemine ilişkindir.
+İzmir 3. Asliye Hukuk Mahkemesince, dava kapsamı itibariyle simsarlık sözleşmesinden kaynaklanan itirazın iptali olup 6502 sayılı Kanunun 73/1. maddesi ile tüketici mahkemesinin görevli olduğu gerekçesiyle görevsizlik kararı verilmiştir.
+İzmir 5. Tüketici Mahkemesi ise arsa almak isteyen davacının 6502 sayılı Kanun kapsamında tüketici olmadığı gibi mesleki hareket ettiği tespit edilemeyen davalı arasında 6502 sayılı Kanun anlamında tüketici işlemi bulunmadığı gerekçesiyle görevsizlik kararı vermiştir.
+Dava tarihi itibariyle yürürlükte bulunan 6502 sayılı Kanunun 2. maddesinde; "Bu Kanun her türlü tüketici işleri ile tüketiciye yönelik uygulamaları kapsar.” denilmekte, aynı Kanunun 3. maddesinde “Tüketici işlemi; eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dahil olmak üzere kurulan her türlü sözleşme ve işlemi ifade eder.” şeklinde yeniden tanımlanmıştır.
+6502 sayılı Kanuna göre, davalı tüketici taraflar arasında yapılan simsarlık (tellallık) sözleşmesi ise, kanunun tanımladığı anlamda tüketici işlemidir.
+6502 sayılı Kanunun, tüketici işlemleri ile tüketiciye yönelik uygulamaların tüketici mahkemelerinde çözümünü öngören 73. maddesi hükmü ile, “Taraflardan birini tüketicinin oluşturduğu işlemler ile diğer kanunlarda düzenleme olması bu işlemin tüketici işlemi sayılmasını ve bu Kanunun göreve ilişkin hükümlerinin uygulanmasını engellemeyeceğini” düzenleyen 83/2. maddesinin açık hükmü nedeniyle somut uyuşmazlığa bakma görevi tüketici mahkemelerinin görev alanına girmiştir.
+Dosya kapsamından; davacı vekilinin, taraflar arasında, bir arsanın satın alınması amacıyla, davacı tarafından arsanın peşinat ve simsarlık (tellallık) bedeli olarak davalıya muhtelif tarihlerde 40.000.-TL, 25.000.-TL ve 75.000.-TL olarak toplamda 140.000.-TL ödendiği, davalının sözleşme şartlarını yerine getirmemesi sonucunda davacının ödenen bedelin davalıdan tahsili amacıyla yaptıkları icra takibine davalının itiraz ettiğini ileri sürerek, itirazın iptaline karar verilmesi istemiyle dava açtığı, dava tarihi itibariyle yürürlüğe girmiş olan 6502 sayılı Tüketicinin Korunması Hakkında Kanunun 3, 73/1 ve 83/2 maddeleri uyarınca bu tür davalara bakma görevinin tüketici mahkemelerine ait olduğu nazara alındığında uyuşmazlığın tüketici mahkemesinde görülüp sonuçlandırılması gerekir.
+SONUÇ:Yukarıda açıklanan nedenlerle, 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince İzmir 5. Tüketici Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 09/06/2016 gününde oy birliğiyle karar verildi.
