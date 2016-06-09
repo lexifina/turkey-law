@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/14489 E. , 2016/9910 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/4, 52/2-4, 53/6, 63. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusur durumuna, hükmün açıklanmasının geri bırakılmamasına, katılanlar vekilinin kusur durumuna, delillerin takdirinde hataya düşüldüğüne ilişkin sair temyiz itirazlarının reddine, ancak;
+1- Sanığa taksirle öldürme suçundan dolayı TCK'nın 85/1. maddesi gereğince hükmedilen ve temel cezanın belirlenmesinden sonraki uygulamaya göre asgari hadden tayin edildiği anlaşılan hapis cezasının “2 yıl” yerine “2” olarak yazılması,
+2- Sanığa hükmedilen adli para cezası taksitlendirildikten sonra, TCK'nın 52/4. maddesi gereğince, ödenmeyen adli para cezasının hapse çevrileceğinin kararda belirtilmemesi,
+Kanuna aykırı olup, sanığın ve katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu hususlarda aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün temel cezanın tayin edilmesine ilişkin ilk paragrafındaki, “2 HAPİS cezası” ibarelerinin, “asgari hadden 2 YIL HAPİS CEZASI” olarak değiştirilmesi, hükmün taksitlendirmeye ilişkin 5. paragrafının hükümden çıkarılarak, yerine, “Sanığın ekonomik ve şahsi halleri nazara alınarak, hükmedilen adli para cezasının TCK'nın 52/4. maddesi gereğince birer ay ara ile 24 eşit taksitte ödenmesine, taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceğinin sanığa bildirilmesine,” ibarelerinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09.06.2016 tarihinde oybirliğiyle karar verildi.
