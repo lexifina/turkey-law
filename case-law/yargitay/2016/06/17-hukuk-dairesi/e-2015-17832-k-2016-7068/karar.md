@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/17832 E. , 2016/7068 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davalı .... vekiline gerekçeli karar ve davacılar vekilinin temyiz dilekçesi 7201 sayılı Tebligat Kanunu'nun karar tarihi itibari ile yürürlükte bulunan 35. maddesine göre tebliğ edilmiş ise de bu tebligatlar usulüne uygun olarak yapılmış bir tebligat değildir. Zira Barosu Başkanlığı tarafından davalı ... vekili olan Av. ...'ın 21.03.2013 tarihinde Baro levhasından kaydının silindiği bildirilmiştir. Davalı vekilinin Baro levhasından kaydı silindiğinden ve başka bir baro levhasına kaydının yapılarak vekalet ilişkisinin devam ettiğine dair belge bulunmadığından artık davalı vekili yerine davalı asilin kendisine tebligat yapılması gerekmektedir. Bu nedenle, davalı asil ...'ye gerekçeli kararın ve davacılar vekilinin temyiz dilekçesinin tebliği ile temyiz süresinin beklenilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 09.06.2016 tarihinde oybirliğiyle karar verildi.
