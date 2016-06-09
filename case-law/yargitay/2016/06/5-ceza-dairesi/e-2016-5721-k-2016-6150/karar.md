@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/5721 E. , 2016/6150 K.
+
+"İçtihat Metni"
+
+Özel hayatın gizliliğini ihlal, kişiler arasındaki konuşmaların dinlenmesi ve kayda alınması, resmi belgeyi bozmak, yok etmek veya gizlemek, silahlı terör örgütüne üye olma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 14. Ağır Ceza Mahkemesiyle İstanbul 13. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İstanbul 14. Ağır Ceza Mahkemesinin 2016/160 Esas sayılı dava dosyası ile İstanbul 13. Ağır Ceza Mahkemesinin 2015/366 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İstanbul 13. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/06/2016 tarihinde oybirliğiyle karar verildi.
