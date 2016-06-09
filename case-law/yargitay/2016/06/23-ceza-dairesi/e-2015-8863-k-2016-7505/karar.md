@@ -1,0 +1,12 @@
+23. Ceza Dairesi 2015/8863 E. , 2016/7505 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : Sahtecilik suçundan TCK'nın 207/1, 62/1, 51 maddeleri uyarınca 10 ay erteli hapis cezası,
+Nitelikli dolandırıcılık suçundan TCK'nın 158/1-e, 62/1, 52/2, 52/4, 53/1 maddeleri gereği 2 yıl 6 ay hapis ve 1.250 TL adli para cezası
+
+Dosya incelenerek gereği düşünüldü:
+.... şoförü olarak çalışan sanığın tıp merkezinden ve hastaneden alınmış gibi tamamen sahte düzenlenmiş raporları idareye vererek haksız menfaat elde ettiği iddia edilen olayda;
+İkrar, bilirkişi raporu, tanık beyanları ve tüm dosya kapsamına göre, sanığın gerçekleştirdiği sabit olan özel belgede sahtecilik, nitelikli dolandırıcılık suçlarından mahkumiyetine yönelik kabulde bir isabetsizlik görülmemiştir.
+Sanığın aynı kasıt altında birden fazla sahte özel evrak düzenleyip idareden birden fazla haksız menfaat sağladığı anlaşıldığı halde, her iki suçtan TCK'nın 43. maddesinin uygulanmaması ve 5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f), (j) ve (k) bentlerinde sayılan hallerde adli para cezasının tayininde eğer suçtan elde edilen haksız menfaat miktarı belli ise; o takdirde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari miktarda yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı Kanun'un 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezası belirlenecektir. Bu açıklama kapsamında sonuç adli para cezasının 149 gün karşılığı belirlenip arttırım ve indirim üzerinden yapılması gerekirken, yazılı şekilde 75 gün olarak belirlenip paraya çevrildikten sonra bulunan miktar üzerinden artırım indirim yapılmak suretiyle 1.230 TL eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır. TCK'nın 53/1. maddesinde düzenlenen hak yoksunluklarının uygulanması bakımından, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 09/06/2016 tarihinde oybirliğiyle karar verildi.
