@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2016/1268 E. , 2016/7063 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada;
+Davacılar, mirasbırakan ...’ın mirasçıdan mal kaçırmak amacıyla 628 (yeni 106 ada 298) parsel sayılı taşınmazı satış suretiyle üvey oğlu davalıya temlik ettiğini, satışın gerçek olmadığını, davalının o tarihte yaşı küçük olup, alım gücünün bulunmadığını ileri sürerek muvazaa nedeniyle tapu kaydının iptali ile miras payları oranında adlarına tesciline karar verilmesini istemişlerdir.
+Davalı, dava konusu taşınmazın satışının 1962 yılında yapılmış olup, dava zaman aşımının dolduğunu, çekişmeli yeri bedelini ödeyerek satın aldığını, muvazaa iddiasının doğru olmadığını belirterek davanın reddini savunmuştur.
+Mahkemece, çekişme konusu taşınmazın davalıya temlikinin mirasçıdan mal kaçırma amaçlı ve muvazaalı olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Karar, davalı tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 21.01.2014 Salı günü için yapılan tebligat üzerine temyiz eden vekili Avukat ... ile temyiz edilenler vekili Avukat .... geldiler duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare Tetkik Hakimi ... tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü:
+-KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle, mirasbırakanın çekişme konusu taşınmazı üvey oğlu davalıya temlikinin mirasçıdan mal kaçırma amaçlı ve muvazaalı olduğu belirlenmek suretiyle yazılı şekilde karar verilmiş olmasında bir isabetsizlik bulunmadığına göre; davalının temyiz itirazı yerinde değildir. Reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 28.12.2013 tarihinde yürürlüğe giren Avukatlık Ücret Tarifesi gereğince gelen temyiz edilenler vekili için 1.100.00.-TL. duruşma vekâlet ücretinin ve aşağıda yazılı 1.166.85.-TL bakiye onama harcının temyiz eden davalıdan alınmasına, 09.06.2016 tarihinde oybirliğiyle karar verildi.
