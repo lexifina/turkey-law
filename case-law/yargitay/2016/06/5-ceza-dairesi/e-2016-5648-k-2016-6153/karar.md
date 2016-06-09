@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/5648 E. , 2016/6153 K.
+
+"İçtihat Metni"
+
+Nitelikli yağma, yaralama, kişiyi hürriyetinden yoksun kılma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Gaziantep 5. Ağır Ceza Mahkemesiyle Gaziantep 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında hukuki ve fiili irtibat bulunmadığı davaların birlikte yürütülmesinde zorunluluk görülmediğinden Gaziantep 5. Ağır Ceza Mahkemesinin 2015/346 Esas sayılı dava dosyası ile Gaziantep 3. Ağır Ceza Mahkemesinin 2016/30 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Gaziantep 3. Ağır Ceza Mahkemesinin 18/03/2016 gün ve 2016/30 Esas, 2016/115 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/06/2016 tarihinde oybirliğiyle karar verildi.
