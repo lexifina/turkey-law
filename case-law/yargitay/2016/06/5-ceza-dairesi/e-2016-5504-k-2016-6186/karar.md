@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/5504 E. , 2016/6186 K.
+
+"İçtihat Metni"
+
+Güveni kötüye kullanma suçundan sanık ...'nin yapılan yargılanması sırasında; Konya 5. Asliye Ceza Mahkemesiyle Konya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Konya 5. Asliye Ceza Mahkemesinin 2013/417 Esas sayılı dava dosyası ile Konya 1. Ağır Ceza Mahkemesinin 2016/38 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Konya 5. Asliye Ceza Mahkemesinin 25/02/2016 gün, 2013/417 Esas, 2016/169 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/06/2016 tarihinde oybirliğiyle karar verildi.
