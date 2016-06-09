@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/7099 E. , 2016/9690 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1...adına Av. ... 2-... adına Av. ... arasındaki dava hakkında...İş Mahkemesi’nden verilen 01.03.2016 gün ve 2015/153-2016/107 E.-K. sayılı hükmün temyiz yolu ile incelenmesi davacı ve davalı Kurum vekilleri tarafından istenilmesi üzerine dosya incelendi, gereği düşünüldü :
+Davalı Kurum vekili tarafından sunulan 12.04.2016 havale tarihli temyiz dilekçesinin işbu dosya ile ilgisi olmadığı, Mahkemenin 2014/466 E. sayılı dosyasına ait olduğu, Uyap sisteminde de Kurumun bu dosya ile ilgili temyiz dilekçesinin kayıtlı olmadığı anlaşılmakla, davalı Kurum vekilinden işbu dosyaya ilişkin temyiz talepleri olup olmadığı yöntemince sorularak varsa temyiz dilekçesi eklendikten ve gerektiğinde 6100 Sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi uyarınca 1086 Sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu eksiklik giderilip dosya geldikten sonra incelenmesine, 09.06.2016 gününde oybirliğiyle karar verildi.
