@@ -1,0 +1,11 @@
+21. Ceza Dairesi 2015/7044 E. , 2016/5067 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Sanık ...: Mahkumiyet
+Sanık ... : Beraat
+
+1-) Suça konu iki adet çek yaprağının tümden sahte olarak düzenlenmiş olduğunun ilgili bankalarca bildirilmiş olması karşısında; belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri hakime ait olduğu cihetle, suça konu çek asıllarının duruşmaya getirtilip incelenmek suretiyle, özelliklerinin duruşma tutanağına yazılması, aldatıcı nitelikte olup olmadığının kararda tartışılması ve denetime imkan verecek şekilde dosya içine konulması gerekirken; eksik inceleme sonucu yazılı şekilde karar verilmiş olması,
+2-) Katılanın aşamalardaki kararlı beyanlarında iplik alışverişini ... ile yaptığı, malların sanık tarafından kargodan teslim alındığı, parasını istemesi üzerine, sanık ...'ın yönlendirmesi sonucu ...'ın suça konu çekleri cirolayarak verdiğini söylemesi ve sanığın, katılan ile aralarındaki alış verişi doğruladığı ancak ödemeleri elden yaptığı ve elinde buna dair belge olmadığını savunması ve de İşbankası'na ait çekteki yazıların aidiyeti hususunda aldırılan 12.06.2013 tarihli bilirkişi raporunun sonuç bölümünde sanıkların mukayeseye yeter yazı ve rakam örneklerinin bulunmaması nedeni ile herhangi bir değerlendirme yapılamadığının bildirilmesi karşısında; maddi gerçeğin ortaya çıkartılması bakımından sanık ...'ın suça konu çekleri hangi hukuki ilişkiye dayanarak katılana verdiğine dair ayrıntılı beyanları alınmadan, bilirkişi raporundaki eksiklik giderilip çekteki yazı ve rakamların sanıkların eli ürü olup olmadığı belirlenmeden eksik inceleme ve araştırma sonucu sanığın savunmaları ile yetinilerek yazılı şekilde beraatine karar verilmiş olması, yasaya aykırı,
+3-) Kabule göre de; T.C. Anayasa Mahkemesi'nin, TCK’nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş, Cumhuriyet savcısının ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 09.06.2016 günü oy birliği ile karar verildi.
