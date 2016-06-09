@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2015/12375 E. , 2016/6353 K.
+
+"İçtihat Metni"
+MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Fikri ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 12/02/2014 gün ve 2011/63 - 2014/31 sayılı kararı bozan Daire'nin 10/06/2015 gün ve 2015/2048 - 2015/8014 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacılar vekili, müvekkilleri ... ve ...'ın dava dışı .., ..., ..., ... ve ... ile birlikte "... EL KİTABI" isimli eseri vücuda getirdiklerini, eserdeki çizimlerin ve grafiklerin müvekkili ...'a ait olduğunu, müvekkili ...'nın eser sahiplerinden olan dava dışı ...,...,...,..., ve ...'den eser ile ilgili işleme, çoğaltma, yayma, umuma iletim gibi mali hakları devir aldığını, anılan eserin ilk olarak 2005 yılında kamuya sunulduğunu, davalı kurumun "... EL KİTABI" isimli eserin yayımcısı olduğunu, davalının kamuya sunduğu kitabta yer alan bir kısım grafik ve çizimlerin, anlatımların müvekkillerine ait kitaptan alındığını, bu şekilde müvekkillerinin çoğaltma, yayma ve işleme gibi mali ile umuma arz, adın gösterilmesi ve eserin bütünlüğünün korunmasına ilişkin manevi haklarına tecavüzde bulunulduğunu ileri sürerek, 5846 sayılı FSEK'nın 68. maddesi uyarınca mali hakların ihlali karşılığı şimdilik 1.000,00 TL maddi tazminatın ve FSEK'nın 70. maddesi uyarınca manevi hakların ihlali karşılığı 5.000,00 TL manevi tazminatın, tecavüz tarihinden itibaren işleyecek avans faizi ile tahsiline, davalının eserin yeni baskılarını yapmak suretiyle muhtemel tecavüzünün önlenmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen karar davacılar vekilinin temyizi üzerine Dairemizce davacılar yararına bozulmuştur.
+Bu davalı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, davalıdan harç ve ceza alınmasına yer olmadığına, 09/06/2016 tarihinde oybirliğiyle karar verildi.
