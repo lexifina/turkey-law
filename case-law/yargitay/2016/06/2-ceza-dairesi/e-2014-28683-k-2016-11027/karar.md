@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2014/28683 E. , 2016/11027 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Suç tarihinde yargılamaya konu Çomaklar mevkiindeki trafolardan bakır lamaların çalınması şeklinde gerçekleşen olayda, aynı gece Kaşınhanı ve Çarıklar bölgesinde de hırsızlığın gerçekleştirildiği ve bununla ilgili Konya 8. Asliye Ceza Mahkemesinde davaların görüldüğü, sanıklar Adem ve Hasan bakımından mahkumiyet hükümlerinin onanmasına, Mustafa hakkında ise bozma ilmı sonrasında beraat kararının verildiği, olay gecesi sanık ... tarafından yapılan ihbarda, 16.06.2011 tarihli ihbar tutanağına göre, Çomaklar bölgesinde de hırsızlık yapılacağının belirtilmesi, sanık ...'in yakalandığında suça konu Çomaklar mevkiini de kapsayacak birçok bölgeye hırsızlık amacıyla gittiklerini belirtmesi, sanıkların bulunduğu araçta farklı ebatlarda toplamda 60 adet bakır lamının ele geçirilip; Konya 8. Asliye Ceza Mahkemesince görülen davada 8 müştekinin olması ve sanık ...'nın ifadesinde her bir trafodan 3-4 bakır lama olduğu olduğu düşünüldüğünde başkaca tarfolardan da hırsızlıkların yapıldığı ve bu tarafoların yargılamaya konu katılanlara ait trafolar olma ihtimali de gözetilerek, her bir trafoya ait özellikler, trafolardaki bakır lamaların yeri konusunda eşleştirmeler yapılarak ve ve bu hususta konusunda uzman bilirkişi marifetiyle ele geçirilen bakır levhaların katılanlara ait trafolardan çalınıp çalınmadığı belirlenerek sonucuna göre sanıklar hakkında hüküm kurulması gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, 09/06/2016 gününde oybirliğiyle karar verildi.
