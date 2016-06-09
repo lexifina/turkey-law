@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2016/2601 E. , 2016/5072 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+Sahte belge düzenlemek suçundan açılan kamu davasında, dosyada mevcut VDENR-2010-2516/17 sayılı vergi tekniği raporunun sonuç bölümünde sanığın düzenlediği iddia edilen sahte faturayı kullananlar hakkındaki incelemenin daha sonra vergi denetmenliğince bildirileceğinin yer alması karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından; sahte olduğu iddia edilen faturaları kullanan ilgili firma yetkilileri hakkında sahte fatura kullanmak suçundan karşıt inceleme yapılıp yapılmadığı, yapılmışsa dava açılıp açılmadığının Vergi Dairesinden sorulması, varsa karşıt inceleme raporlarının dosya arasına alınması, dava açıldığının tespiti halinde dava dosyaları celp edilip incelenerek özetlerinin duruşma tutanağına geçerilip, bu davayı ilgilendiren ve sahteliği belirleyen delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi; ödeme belgeleri araştırılarak temini halinde şirketlerin defter ve belgeleri üzerinde karşılaştırılmalı inceleme yaptırılması suretiyle toplanan deliller bir bütün halinde değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, eksik inceleme ile yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 09.06.2016 gününde oybirliğiyle karar verildi.
