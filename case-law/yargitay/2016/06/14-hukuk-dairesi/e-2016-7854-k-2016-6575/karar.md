@@ -1,0 +1,12 @@
+14. Hukuk Dairesi 2016/7854 E. , 2016/6575 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı mahal mahkemesinden verilen hüküm ortaklığın giderilmesi tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+K A R A R
+Dairemizin 26.02.2016 tarihli 2015/682 E. 2016/2240 K. sayılı mahalline iade kararında yanlışlıkla başka bir dosyaya ilişkin mahalline iade kararının mahkemenize gönderildiği anlaşılmıştır.
+6099 sayılı Kanun ile 7201 sayılı Tebligat Kanununda yapılan değişiklikler 19.01.2011 tarihinde yürürlüğe girmiş olup, anılan Kanunun 10. maddesi "Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır. Şu kadar ki; kendisine tebliğ yapılacak şahsın müracaatı veya kabulü şartıyla her yerde tebligat yapılması caizdir.
+(Ek fıkra:11.01.2011 - 6099 S.K./3.mad.) Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır "hükmünü,
+Tebligat Kanununun 21/2. maddesi; (Ek fıkra:11.01.2011 - 6099 S.K./5.mad) gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır" hükmünü,
+Tebligat Kanununun 35/2. maddesi ise "Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır" hükmünü içermektedir.
+Gerekçeli karar davalılardan ...'na Tebligat Kanununun 35. maddesine göre tebliğ edilmiş olup, 6099 sayılı Kanunun yürürlüğe girmesinden sonra Tebligat Kanununun 21. ve 35. maddelerinde yapılan değişiklikler uyarınca bu şekilde tebligat yapılması usulsüz olduğundan, gerekçeli kararın adı geçen davalıya adres kayıt sistemindeki adresine Tebligat Kanununun 10 ve 21. maddelerine uygun olarak tebliğ edilmesi ve temyiz süresinin beklenerek Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 09.06.2016 tarihinde oybirliği ile karar verildi.
