@@ -1,0 +1,12 @@
+16. Ceza Dairesi 2016/1477 E. , 2016/3863 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Cumhurbaşkanına hakaret
+Hüküm : TCK'nın 299/1-2, 53, 58, 63. maddeleri uyarınca
+mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonucuna uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1-)Sanık hakkında en ağır cezayı içeren ... 2. Asliye Ceza Mahkemesinin 2006/384 esas 2008/163 karar sayılı ilamın tekerrüre esas alınması gerektiği gözetilmeden daha az süreli mahkumiyete ilişkin kararın tekerrüre esas alınması,
+2-)TCK'nın 53. maddesinde düzenlenen hak yoksunluklarının uygulanması bakımından, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararının gözetilmesi lüzumu,
+Bozmayı gerektirmiş hükmün bu sebeplerle BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın CMK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan hüküm fıkrasının TCK'nın 58. maddesinin uygulanmasına ilişkin kısmından "... 1. Sulh Ceza Mahkemesi'nin 2012/313 esas, 2012/597 karar sayılı dosyasında verilen 10 ay hapis cezasına" ilişkin bölümün çıkartılarak yerine sanığın sabıka kaydındaki Düzce 2. Asliye Ceza Mahkemesinin 2006/384 esas 2008/163 karar sayılı ilamı ile mükerrir olan sanık hakkında 5237 sayılı TCK'nın 58/6-7. maddeleri gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına CMK'nın 326/son maddesi uyarınca kazanılmış hak ilkesi gözetilerek 5275 sayılı Kanunun 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın ... 1. Sulh Ceza Mahkemesinin 2012/313 esas 2012/597 karar sayılı ilamına konu olan cezanın esas alınarak belirlenmesine" cümlesinin hükme eklenmesi ve hükümdeki TCK'nın 53. maddesinin uygulanmasına ilişkin kısımlarının bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" ibaresi ilave edilmek suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 10.06.2016 tarihinde oybirliğiyle karar verildi.
