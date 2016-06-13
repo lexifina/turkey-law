@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/310 E. , 2016/16690 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından yapılan ilamlı icra takibinde, borçlu ... Aydınlatma Elek. Mal. San. ve Tic. AŞ'nin hak ve alacaklarının haczi için şikayetçi 3. kişi ...'a sırasıyla İİK.nun 89. maddesi uyarınca 1, 2 ve 3. haciz ihbarnamelerinin tebliğ edildiği, adı geçenin, icra mahkemesine başvurusunda, borçlu şirketin ortağı olup, şirkete karşı üçüncü kişi sayılamayacağından, haciz ihbarnamelerinin iptalini istediği, mahkemece istemin kabulüne karar verildiği anlaşılmıştır.
+Hukuk Genel Kurulu’nun, 11.05.2016 tarih ve 2014/12-1078 esas, 2016/1600 karar sayılı kararında, şirket ortağının İİK.nun 89. maddesi uygulamasında, şirket açısından 3.kişi sayılacağı ve şirket hakkına borçlu sıfatıyla yapılan icra takibi nedeniyle borçlu şirketin hak ve alacaklarının haczi için şirket ortağına İİK.nun 89. maddesi uyarınca haciz ihbarı gönderilebileceği kabul edilmiştir.
+Dairemizce, daha önce İİK.nun 89. maddesi açısından şirket ortağının, şirket yönünden üçüncü kişi kabul edilmemekte ise de anılan karar doğrultusunda içtihat değişikliğine gidilerek, Hukuk Genel Kurulu’nca kabul edilen ilke benimsenmiştir.
+O halde şirket hakkında yapılan icra takibi nedeniyle şirket ortağı olan şikayetçiye İİK.nun 89. maddesi uyarınca haciz ihbarı gönderilmesinde yasaya aykırılık bulunmadığından, mahkemece şikayetin reddi yerine yazılı gerekçe kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 13/06/2016 gününde oybirliğiyle karar verildi.
