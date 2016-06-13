@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2015/34817 E. , 2016/13898 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) CMK'nin 231/11. maddesi gereğince sanık tarafından denetim süresi içinde kasten yeni bir suç işlemesi halinde, duruşma açılmasını müteakip sanığın duruşmadan haberdar edilerek açıklanması geri bırakılan hükmün açıklanmasına karar verilmesi gerektiği gözetilmeden, duruşma açılmadan savunma hakkı kısıtlanmak suretiyle yazılı şekilde hüküm tesisi,
+2) 5271 sayılı CMK'nin 231/11. maddesi uyarınca açıklanmasına dair kararın, 5271 sayılı CMK'nin 223. maddesi kapsamında mahkumiyet hükmü niteliğinde olup hükmün gerekçesinde, iddia ve savunmada ileri sürülen görüşlerin gösterilmesi, delillerin tartışılıp değerlendirilmesi, hükme esas alınan ve reddedilen delillerin gösterilmesi suretiyle hükmün açıklanması gerektiğinin gözetilmemesi suretiyle Anayasanın 141/3, 5271 sayılı CMK'nin 34, 223 ve 230/1. 289/1-g maddelerine aykırı davranılması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı yasanın 8/1 maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 13/06/2016 gününde oybirliğiyle karar verildi.
