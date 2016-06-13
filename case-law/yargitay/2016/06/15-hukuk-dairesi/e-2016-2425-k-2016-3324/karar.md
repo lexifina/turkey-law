@@ -1,0 +1,11 @@
+15. Hukuk Dairesi 2016/2425 E. , 2016/3324 K.
+
+"İçtihat Metni"
+Davacı ...Ş. ile davalı ...arasındaki davadan dolayı...31.03.2016 gün ve 2016/119 Değişik iş sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Davalı DSİ vekilince Hakem Kurulu'nca verilen 14.03.2016 tarihli karar temyiz edilmiştir.
+Hakem kararı ve ekleri Ankara 5. Asliye Ticaret Mahkemesi'ne verilmiş; anılan bu mahkemece, 2016/119 Değişik iş ve Karar sayılı kararla hakem kurulunca verilen kararın mahkemede saklanmasına karar verilmiş; ancak yapılması gereken diğer işlemler yapılmamıştır.
+Somut olayda; uygulanması gereken 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 532. maddesindeki düzenlemeye göre hakemler, kararlarını yetkili ve görevli mahkeme kalemine verirler. Hakem kararı mahkeme kalemince, evrak mahzeninde saklanır ve isteyen tarafa bir sureti verilir. Hakem kararı kendisine verilen mahkeme, hakem kararının kendisine verildiğini ve kararın neden ibaret olduğunu iki tarafa yazılı olarak tebliğ eder. Karar, iki taraf hakkında ancak bu tebliğ tarihinde mevcut sayılır. Temyiz süresi de tebliğ tarihinden itibaren başlar. Aynı Kanun'un 536. maddesi gereğince, hakem kararları, temyiz süresi geçince mahkeme başkanı veya hakim tarafından tasdik edilir. Temyiz edilmeksizin kesinleşen bu kararların tasdiki, yalnızca kararın kesinleştiğini tespit eden bir şerh niteliğinde olmayıp; aynı zamanda hakem kararının usule, şekle ve kamu düzenine uygunluğunu tespit eden ve bu karara kesin hüküm ve icra edilebilir olma niteliğini veren yargısal bir karardır. Hakem veya hakem kurulu kararının tebliği üzerine taraflarca ya da taraflardan biri tarafından temyiz edilmiş olması durumunda ise; kararın onaylanmasına gerek kalmaz. Bu durumda, hakem kurulu kararı ve bağlı dosyasının temyiz incelemesi için Yargıtay'a gönderilmesi gerekir. Yukarıda açıklanan yasal nedenle, mahkemece hakem kurulu kararının taraflara tebliğ edilerek, temyiz süresinin geçmesinden sonra tüm dosyası kapsamı ile birlikte temyiz incelemesi yapılmak üzere Dairemize gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan sebeplerle dava dosyasının ve eklerinin mahalli mahkemesine GERİ ÇEVRİLMESİNE, 13.06.2016 gününde oybirliğiyle karar verildi.
