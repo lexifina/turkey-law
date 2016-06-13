@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2016/5621 E. , 2016/7181 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacı vekili, müvekkiline ait ve davalıya kasko sigortalı aracın tek taraflı kaza yapması sonucu araçta toplam 52.650,26 TL hasar tespit edildiğini beyanla fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL hasar bedelinin kaza tarihinden işleyecek reeskont faizi ile birlikte davalıdan tahsilini talep etmiş, ıslah dilekçesiyle talebini 31.985,00 TL'ye yükseltmiştir.
+Davalı vekili, davacının otomobilini kazanın ardından terk ettiğinin tespit edildiğini, sürücünün kaza yerinden ayrılması halinde hasarın teminat dışında kaldığını, sağlık ve can güvenliği sebebi ile ilk tıbbi müdahalenin yapılması amacıyla kaza yerinden ayrılan sürücülerin haklarının saklı olduğunu, davacının ise malvarlığını korumak adına kaza yerini terk ettiğini beyanla davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre, davanın kabulüne, 31.985,00 TL'nin 20/06/2014 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsili ile davacıya verilmesine karar verilmiş; hüküm davalı vekili tarafından temyiz edilmiştir.
+Dava, kasko sigorta sözleşmesinden kaynaklanan kasko tazminat istemine ilişkindir.
+28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkında Kanun’un 3. maddesinin k bendinde tüketici; Ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişi, l bendinde de tüketici işlemi; mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler
+de dâhil olmak üzere her türlü sözleşme ve hukuki işlem olarak tanımlanmış, anılan kanunun 73. maddesinde de tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğabilecek uyuşmazlıklara ilişkin davalarda tüketici mahkemelerinin görevli olduğu belirtilmiştir.
+Somut olayda dava 10.07.2014 tarihinde açılmış olup, davacı sigortalı davalıya kasko sigortalı kendisine ait araçta oluşan hasar bedelini talep etmektedir.
+Görev, kamu düzenine ilişkin olup, yargılamanın her aşamasında re’sen dikkate alınmalıdır. Dava, 6502 sayılı Yasa yürürlüğe girdikten sonra açılmış olup yasanın 3/1-1. maddesi hükümlerine göre uyuşmazlığın çözüm yeri tüketici mahkemesi bulunup, davanın görevsizlik nedeniyle dava şartı yokluğundan usulden reddine karar verilmesi gerekirken işin esasına girilerek yazılı olduğu şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 13/06/2016 gününde oybirliğiyle karar verildi.
