@@ -1,0 +1,6 @@
+22. Hukuk Dairesi 2016/16830 E. , 2016/17460 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Miktar ve değeri temyiz kesinlik sınırını aşmayan taşınır mal ve alacak davalarına ilişkin nihai kararlar 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 427. maddesi uyarınca temyiz edilemez. Kesinlik sınırı kamu düzeni ile ilgilidir.
+Dosya içeriğine göre hüküm altına alınan ve temyize konu edilen miktar karar tarihi itibari ile kesinlik sınırı kapsamında kaldığından davalı vekilinin temyiz isteminin 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 427, 432. maddeleri uyarınca REDDİNE, 13.06.2016 tarihinde oybirliği ile karar verildi.
