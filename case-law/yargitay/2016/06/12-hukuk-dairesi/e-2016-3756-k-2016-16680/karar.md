@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/3756 E. , 2016/16680 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından adi kira ve hasılat kiralarına dayalı olarak örnek 13 nolu ödeme emri ile başlatılan takipte borçlu, ödeme emri tebligatının usulsüz olduğunu ileri sürerek icra mahkemesine başvurmuş, mahkemece şikayetin kabulüne karar verildiği anlaşılmıştır.
+Tebliğ işleminin usulsüzlüğü iddiasının yasal dayanağı İİK'nun 16. maddesidir. Hukuk Genel Kurulunun 05.06.1991 tarih ve 1991/12-258 Esas ve 1991/344 Karar sayılı ilamında da açıklandığı üzere; ".. usulsüz tebliğ işlemini öğrenen muhatabın bu tebliği öğrendiği tarihten itibaren yedi gün içinde şikayet yolu ile tebligatın usulsüzlüğünü icra mahkemesi önüne getirmesi gereklidir." Borçlunun bildirdiği öğrenme tarihi esas olup, bu tarihin aksi karşı tarafça ancak yazılı belge ile ispatlanabilir.
+Somut olayda borçlu, şikayet dilekçesinde, takibi, 17.04.2015 günü öğrendiğini belirtmiş, buna göre de icra müdürlüğüne itiraz dilekçesi vermiş, icra mahkemesine ise, bu tarihten itibaren yasal (7) günlük süreyi geçirdikten sonra 13.08.2015 tarihinde başvurmuştur.
+Bu durumda, mahkemece, şikayetin süre aşımından reddi gerekirken, istemin kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz isteminin kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca re'sen (BOZULMASINA), bozma nedenine göre alacaklının temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 13/06/2016 gününde oybirliğiyle karar verildi.
