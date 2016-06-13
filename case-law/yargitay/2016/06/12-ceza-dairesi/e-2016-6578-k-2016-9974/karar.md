@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/6578 E. , 2016/9974 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanun gereğince tazminat
+Hüküm : 285.476.928 TL maddi ve 500 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+466 sayılı Kanun gereğince tazminat davası olan dava türünün gerekçeli karar başlığında koruma tedbirleri nedeniyle tazminat davası olarak yazılmış olması mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiştir.
+Bozma ilamına uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekili ve davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Davacının gözaltında ve tutuklu kaldığı döneme ilişkin olarak ... Bakanlığınca belirlenen net asgari ücret miktarları üzerinden hesaplama yapıldığında bulunan 240,30 TL’nin maddi tazminat olarak ödenmesine karar verilmesi gerekirken, hükme esas alınan bilirkişi raporunda brüt asgari ücret üzerinden eksik yasal kesinti yapılması ve gelir kaybı miktarının da icra aşamasında karışıklığa yol açacak şekilde eski para biriminden hesaplanması suretiyle belirlenen 285.476.928 TL'nin maddi tazminat olarak tayini,
+Kanuna aykırı olup, davalı vekili ve davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün maddi tazminata ilişkin 1 numaralı bendinin içeriğinin hüküm fıkrasından çıkarılarak yerine ''Davacının maddi tazminat talebinin kısmen kabulü ile 240,30 TL maddi tazminatın haksız işlem tarihi olan 05.10.2001 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... hazinesinden alınarak davacıya verilmesine'' cümlesinin yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 13.06.2016 tarihinde oybirliğiyle karar verildi.
