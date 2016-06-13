@@ -1,0 +1,9 @@
+18. Hukuk Dairesi 2015/12691 E. , 2016/9373 K.
+
+"İçtihat Metni"
+Davacılar ... vd. ile davalı ... Müdürlüğü aralarındaki ... İli ...İlçesi ...Köyü 731 parsel sayılı taşınmaz bedelinin ve ecrimisilin tahsili davasına dair ... .... Asliye Hukuk Mahkemesinden verilen 16.04.2014 günlü ve 2013/297-2014/207 sayılı hükmün bozulması hakkında Dairece verilen 10.03.2015 günlü ve 2014/18280-2015/3455 sayılı ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı tarafın karar düzeltme istemi üzerine dosya ve eklerinin yeniden incelenmesi sonucunda; mahkeme kararının aşağıda eklenen nedenle de bozulması gerektiği anlaşılmakla davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 10.03.2015 gün ve 2014/18280Esas- 2015/ 3455Karar sayılı ilamının .... bendinden sonra gelmek üzere "...-" numarası verilmek suretiyle "...- 2942 sayılı Kamulaştırma Kanunu'nun 6487 sayılı Kanunla değiştirilen Geçici ....maddesinin onikinci ve onüçüncü fıkraları 13.03.2015 tarihli Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 13.11.2014 tarih, 2013/95 Esas 2014/176 Karar sayılı kararıyla iptal edildiğinden; 04.11.1983 tarihinden sonra el atılan taşınmazlar yönünden, kamulaştırmasız el atma nedeniyle açılan davalarda, mahkeme ve icra harçları ile her türlü vekalet ücretinin nispi olarak uygulanması yönünde getirilen yasal düzenlemeye göre mahkemece nispi vekalet ücretine hükmedilmesi gerektiğinden bu yönden de mahkeme kararının bozulması gerekmiştir." kısmının eklenmesi suretiyle mahkeme kararının yukarıda .... bentte açıklanan nedenle de bozulması yönünde ilave bozma maddesi yazılmasına, bozma ilamındaki diğer kısımlarının aynen muhafazasına, karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 13.06.2016 gününde oybirliğiyle karar verildi.
