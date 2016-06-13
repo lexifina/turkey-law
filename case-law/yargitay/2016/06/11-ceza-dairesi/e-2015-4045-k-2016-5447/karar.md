@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2015/4045 E. , 2016/5447 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+5237 sayılı TCK'nun 204. maddesinde düzenlenen resmi belgede sahtecilik suçu seçimlik hareketli bir suç olarak tanımlanmış olup, aynı maddenin 1. fıkrasında bu seçimlik hareketler, “bir resmi belgenin sahte olarak düzenlenmesi”, “gerçek bir resmi belgenin başkalarını aldatacak şekilde değiştirilmesi” veya “sahte resmi belgenin kullanılması” şeklinde ifade edilmiştir. Kullanılan sahte belgenin kişinin kendisi veya başkası tarafından düzenlenmiş olmasının da bir önemi yoktur. Seçimlik hareketli suçlar, suçun kanuni tanımında gösterilen alternatifli hareketlerden herhangi birisinin işlenmesi ile tamamlanabilen suçlardır. Alternatifli hareketlerin hepsinin işlenmesi şart olmayıp, sadece bir tanesinin yapılması dahi suçun oluşması için yeterlidir.
+Aynı Kanunun “Yer Bakımından Uygulama” başlığı altında düzenlenen 8. maddesine göre, Türkiye'de işlenen suçların kimin tarafından işlendiği veya kime karşı işlendiği nazara alınmadan bu eylemlerle ilgili Türk Kanunları uygulanır. Başka bir deyişle, Türkiye ülkesi içerisinde suç işleyen veya kendisine karşı suç işlenen kimsenin uyruğu, tabiiyeti önemli değildir.
+Yukarıdaki açıklamalar ışığında somut olay değerlendirildiğinde; ...'den ...'ya gitmek üzere ... Havalimanı pasaport çıkış kontuarına gelen Suriye uyruklu şüphelinin görevli kolluk memurlarına sahte pasaport ibraz ettiği iddia edilen olayda, suça konu pasaportun Türkiye'de kullanıldığının anlaşılması karşısında yargılamaya devam olunarak sonucuna göre karar verilmesi gerekirken eksik inceleme ve hatalı gerekçeyle yazılı şekilde hüküm kurulması,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 13.06.2016 gününde oybirliğiyle karar verildi.
