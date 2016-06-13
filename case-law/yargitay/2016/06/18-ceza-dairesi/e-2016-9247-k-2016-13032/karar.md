@@ -1,0 +1,16 @@
+18. Ceza Dairesi 2016/9247 E. , 2016/13032 K.
+
+"İçtihat Metni" Hakaret suçundan sanık ...'ın 5237 sayılı Türk Ceza Kanunu'nun 125/1, 125/4. 62/1 ve 52/2. maddeleri gereğince 1.740,00 Türk Lirası adlî para cezası ile cezalandırılmasına dair .... Asliye Ceza Mahkemesinin 13/01/2016 tarihli ve 2015/779 esas, 2016/38 sayılı kararının, ... Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığının 23/03/2016 gün ve 109404 sayılı istem yazısıyla, Dairemize gönderilen dava dosyası incelendi.
+İstem yazısında; “Dosya kapsamına göre, 5271 sayılı Ceza Muhakemesi Kanunu'nun 226/1-2. madde ve fıkralarında yer alan "1) Sanık, suçun hukukî niteliğinin değişmesinden önce haber verilip de savunmasını yapabilecek bir hâlde bulundurulmadıkça. iddianamede kanunî unsurları gösterilen suçun değindiği kanun hükmünden başkasıyla mahkûm edilemez.(2) Cezanın artırılmasını veya cezaya ek olarak güvenlik tedbirlerinin uygulanmasını gerektirecek hâller, ilk defa duruşma sırasında ortaya çıktığında aynı hüküm uygulanır." şeklindeki hüküm gereğince, hakkında 5237 sayılı Kanun'un 125/4. maddesinin uygulanması... Cumhuriyet Başsavcılığının 11/11/2015 tarihli ve 2015/4378 soruşturma, 2015/1037 esas, 2015/1031 sayılı iddianamesi ile talep edilmeyen sanığa ek savunma hakkı verilerek diyeceklerinin tespitinin akabinde anılan Kanun hükmünün uygulanması gerekirken belirtilen yasa hükmüne muhalefet edilmek suretiyle sanık hakkında fazla cezaya hükmolunmasında isabet görülmemiştir. ” denilmektedir.
+Hukuksal Değerlendirme:
+5271 sayılı CMK'nın 226. maddesinde: “1) Sanık, suçun hukukî niteliğinin değişmesinden önce haber verilip de savunmasını yapabilecek bir hâlde bulundurulmadıkça, iddianamede kanunî unsurları gösterilen suçun değindiği kanun hükmünden başkasıyla mahkûm edilemez.
+2) Cezanın artırılmasını veya cezaya ek olarak güvenlik tedbirlerinin uygulanmasını gerektirecek hâller, ilk defa duruşma sırasında ortaya çıktığında aynı hüküm uygulanır.
+3) Ek savunma verilmesini gerektiren hâllerde istem üzerine sanığa ek savunmasını hazırlaması için süre verilir.
+4) Yukarıdaki fıkralarda yazılı bildirimler, varsa müdafie yapılır. Müdafii sanığa tanınan haklardan onun gibi yararlanır” düzenlemelerine yer verilmiştir.
+Maddenin açık düzenlemesinden de anlaşılacağı üzere, iddianamede gösterilen eylemin hukuki niteliğinin değişmesi ya da cezanın artırılmasını veya cezaya ek olarak güvenlik tedbirlerinin uygulanmasını gerektirecek hallerin ilk defa duruşma sırasında ortaya çıkması halinde, anılan maddenin birinci fıkrası uyarınca sanık veya müdafiine ek savunma hakkı verilmesi gerekmektedir.
+Sanık hakkında TCK'nın 125/1 ve 53. maddeleri gereğince cezalandırılması istemiyle kamu davası açıldığı halde ek savunma hakkı tanınmadan TCK'nın 125/4. maddesi uyarınca ceza artırılarak, CMK'nın 226. maddesine aykırı davranılması, hukuka aykırı bulunmuştur.
+Sonuç ve Karar:
+Yukarıda açıklanan nedenlerle;
+Yargıtay Cumhuriyet Başsavcılığının düzenlediği tebliğnamedeki düşünce yerinde görüldüğünden,
+1- ... Asliye Ceza Mahkemesinin 13/01/2016 tarihli ve 2015/779 esas, 2016/38 sayılı kararının, 5271 sayılı CMK’nın 309. maddesi uyarınca BOZULMASINA,
+2- Aynı Kanun maddesinin 4-b fıkrası gereğince, sonraki işlemlerin mahallinde tamamlanmasına, 13/06/2016 tarihinde oy birliğiyle karar verildi.
