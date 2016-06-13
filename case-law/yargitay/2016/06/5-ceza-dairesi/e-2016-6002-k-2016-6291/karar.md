@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/6002 E. , 2016/6291 K.
+
+"İçtihat Metni"
+
+Hırsızlık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Gebze 1. Asliye Ceza Mahkemesiyle İstanbul Anadolu 17. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, UYAP sisteminden yapılan incelemede İstanbul Anadolu 17. Asliye Ceza Mahkemesince birleştirme uyuşmazlığının çözümünden önce kamu davasının karara bağlanmış olmasına ve dosyanın onaylı örneğinin getirilmesi olanağının bulunmasına göre; bu aşamada davaların birlikte yürütülmesinde yarar görülmediğinden, İstanbul Anadolu 17. Asliye Ceza Mahkemesinin 2016/53 Esas sayılı dava dosyası ile Gebze 1. Asliye Ceza Mahkemesinin 2014/1118 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, Gebze 1. Asliye Ceza Mahkemesinin 07/04/2016 gün ve 2014/1118 Esas, 2016/503 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davaların ayrı ayrı yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/06/2016 tarihinde oybirliğiyle karar verildi.
