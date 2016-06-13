@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2015/7560 E. , 2016/5456 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+Yargıtay Ceza Genel Kurulu’nun 20.10.2009 gün ve 2009/89-243 sayılı kararında açıklandığı üzere; 5353 sayılı Yasayla eklenen 5271 sayılı CMK’nun 193. maddesinin 2. fıkrasının konuluş amacı gerekçesinde belirtildiği gibi, sanık hakkında sorgusu yapılmamış olsa dahi mahkumiyet dışında bir hüküm kurulması gerektiğinin anlaşılması durumunda, 5271 sayılı CMK'nun 193/2. maddesi uyarınca sanığın sorgusu yapılmadan da yargılamanın sonlandırılmasının mümkün olduğu cihetle; 5237 sayılı TCK'nun 203/1. maddesinde düzenlenen mühür bozma suçunun gerçekleşmesi için önceden yapılmış usulüne uygun mühürleme bulunması gerektiği cihetle,...ve ...A.Ş.’nin 20.11.2012 tarihli yazısında sayacın plastik mühür ile mühürlenmiş olduğunu ancak mühürleme tutanağı bulunmadığını açıklaması, dosya kapsamından kaçak elektrik kullanımını engellemeye ilişkin yöntemince mühürleme yapıldığına dair herhangi bir bilgiye rastlanılmaması karşısında sanığa yüklenen mühür bozma suçunun unsurları itibariyle oluşmadığı anlaşılmakla birlikte mahkemenin elde edilen delillerin cezalandırılmasına yeterli olmadığına dair beraat kararı sonuç itibariyle doğru olduğundan tebliğnamedeki bozma düşüncesine iştirak olunmamıştır.
+Sanığa yüklenen suçun yasal unsurları oluşmaması nedeniyle mahkemece sanık hakkında kurulan beraat hükmü sonucu itibariyle yerinde olduğundan, Cumhuriyet savcısı ve katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 13.06.2016 gününde oybirliğiyle karar verildi.
