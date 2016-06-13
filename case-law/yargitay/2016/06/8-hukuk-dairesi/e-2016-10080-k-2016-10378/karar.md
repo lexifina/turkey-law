@@ -1,0 +1,23 @@
+8. Hukuk Dairesi 2016/10080 E. , 2016/10378 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Muhdesatın Tespiti
+
+... ile ... ve müşterekleri aralarındaki muhdesatın tespiti davasının reddine dair... 4. Asliye Hukuk Mahkemesi'nden verilen 30.11.2012 gün ve 271/903 sayılı hükmün Yargıtay'ca incelenmesi davacı vekili tarafından süresinde istenilmiş olmakla; dosya incelendi, gereği düşünüldü:
+
+KARAR
+
+Davacı vekili, tarafların tapuda paydaş olduğu 390 ada 1 parsel sayılı taşınmaz üzerinde bulunan binalardan 260 m2 yüzölçümlü tek katlı olan binanın davacı tarafından yapıldığını açıklayarak bu hususun tespitine karar verilmesini istemiştir.
+Davalılardan ... ile ..., binanın muris ...tarafından yapıldığını belirterek davanın reddini savunmuş, diğer davalılar cevap vermemiştir.
+Mahkemece, dava konusu binanın kayıt maliklerinden... tarafından yapıldığı, davacı tarafından yapıldığının ispatlanamadığı gerekçesiyle davanın reddine karar verilmesi üzerine; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava, ortaklığın giderilmesi davasına konu taşınmaz üzerinde bulunan muhdesatın davacı tarafından yapıldığının tespiti istemine ilişkindir. Taşınmaz üzerindeki muhdesatın tespiti davaları kendine özgü davalardan olup, dava sonucunda istihsal edilecek ilamın icra ve infaz kabiliyeti bulunmamaktadır. Bunun sonucu olarak bu davaların uygulama alanı sınırlıdır. Muhdesatın tespiti davalarında muhdesatın davacı tarafça meydana getirildiğini açıkça kabul ederek uyuşmazlık çıkarmayanlar dışında kalan ve muhdesatın üzerinde bulunduğu taşınmazda paydaş olan diğer tüm tapu kayıt maliklerinin veya mirasçılarının davada taraf olmaları zorunludur.
+Toplanan deliller ve tüm dosya kapsamından; dava konusu muhdesatın üzerinde yer aldığı 390 ada 1 parsel sayılı taşınmazın tapuda taraflar ve davacı ile bir kısım davalıların murisi ... adına kayıtlı olduğu, kayıt maliklerinden...'in ortaklığın giderilmesi davasında muhdesat konusunda açık kabulünün bulunmadığı (hiç beyanı yok), buna rağmen bu kişiye husumet yöneltilmediği, dolayısıyla taraf teşkilinin sağlanamadığı anlaşılmaktadır.
+Yukarıda açıklandığı üzere dava açılırken taraf teşkili sağlanmamış ise de; davanın mahiyeti gereği ortaklığın giderilmesi davasında muhdesat iddiasını açıkça kabul edenler dışında kalan tapu kayıt malikleri arasında zorunlu dava arkadaşlığının bulunduğu gözetilerek taraf teşkilinin sağlanması konusunda davacı tarafa süre ve imkan tanınması gerekirken, mahkemece bu husus dikkate alınmaksızın yazılı şekilde karar verilmiş olması usul ve yasaya uygun olmamıştır.
+SONUÇ: Davacı vekilinin temyiz itirazları yukarıda açıklanan nedenle yerinde olduğundan kabulüyle, usul ve yasaya uygun bulunmayan hükmün 6100 sayılı HMK'nın Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA, bozma sebebine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, taraflarca HUMK'un 440/I. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 24,30 TL peşin harcın istek halinde temyiz eden davacıya iadesine 13.06.2016 tarihinde oyçokluğuyla karar verildi.
+(Muhalif)
+
+KARŞI OY
+
+Dava, elbirliği mülkiyetine konu taşınmaz üzerinde bulunan bir bölüm yapının mirasçılardan sadece davalı tarafından meydana getirildiğine ilişkin kişisel hakka yönelik olarak açılmış bir tespit davasıdır.
+Muhdesatın üzerinde bulunduğu taşınmaz için mirasçılar arasında ortaklığın giderilmesi davasının derdest olduğu, bu bakımdan davacının bu tespit davasını açmada güncel hukuki yararının (HMK.m.106/2) mevcut olduğu da görülmektedir.
+Bu nitelikteki muhtesat davaları mülkiyet hakkına (ayni hakka) ilişkin olmadığı; kişisel hakka ilişkin ve bu hakkın tespitine karar verildiği takdirde; ortaklığın giderilmesi davası sonucu yapılacak olası satışta, satış parasından daha fazla pay alınmasını amaçladığından davanın ortaklığın giderilmesi davasında muhtesat yönünden uyuşmazlık çıkaran diğer elbirliği maliklerine (mirasçılara) veya paydaş(lar)a karşı açılması gerekir. Davacı her uyuşmazlık çıkarana karşı dava açmak zorunda da değildir. İstediği diğer hak sahiplerinden birine, bir kaçına veya tamamına karşı tespit davası açabilir. Öz söyleyişle; muhtesat tespiti davasında davalı tarafta dava açıldığı sırada sağ olmak koşuluyla zorunlu dava arkadaşlığı mevcut değildir ve tespit hükmü kime karşı alınmış ise, ona karşı hüküm doğurur. Açıklanan sebeplerle; davada davalı taraf yönünden eksik hasım ve zorunlu dava arkadaşlığı durumu mevcut olmadığından; sayın çoğunluğun bozma kararına katılmıyor; temyizin esastan incelenmesi gerektiğini düşünüyorum. 13.06.2016
