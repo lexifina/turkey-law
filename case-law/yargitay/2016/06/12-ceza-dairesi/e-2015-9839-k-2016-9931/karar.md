@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/9839 E. , 2016/9931 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanun'un 65/b, 5237 sayılı TCK'nın 62, 52/2-4, 53/1, 51/1-3. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24/11/2015 günlü Resmi Gazete'de yayımlanan 08/10/2015 tarihli, 2014/140 - 2015/85 sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+İzmir 1 Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 15/09/1994 tarihli kararı ve İzmir 2 Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 25/01/2006 tarihli kararı ile 1. derece doğal sit alanı olarak tescil edilen sınırlar dahilinde yer almakta iken sınırları İzmir 2 Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 10/04/2008 tarih, 3805 sayılı kararı ile yeniden değerlendirilip, 3. derece doğal sit alanı olarak tespit edilen sınırlar dahilinde yer alan Foça İlçesi, ... Mevkii, ... ada ...parsel üzerine sanık tarafından betonarme nitelikte garaj ve havuz yaptırıldığından bahisle açılan kamu davası ile ilgili olarak, 1994 ve 2008 tarihli Koruma Kurulu kararlarının dava konusu taşınmazın bulunduğu yerde usulüne uygun olarak ilan edilmiş olması ve dava konusu taşınmazın tapu kaydının beyanlar hanesine 26/12/2006 tarihinde doğal sit alanında bulunduğuna dair şerh konulmuş olması hususu dikkate alındığında, sanığın dava konusu taşınmazın doğal sit alanında kaldığını bildiği ve buna rağmen üzerinde inşai nitelikte uygulamalarda bulunduğu, tüm dosya kapsamı itibariyle sabit olmakla;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 13/06/2016 tarihinde oybirliğiyle karar verildi.
