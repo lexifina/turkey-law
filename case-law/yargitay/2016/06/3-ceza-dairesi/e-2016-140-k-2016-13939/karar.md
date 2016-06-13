@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2016/140 E. , 2016/13939 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyetlerine dair
+
+Mahalli mahkemece bozmaya uyularak verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Anayasa Mahkemesinin 08.10.2015 gün ve 2014/140 Esas- 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK' nın 53. maddesindeki 1., 2., ve 4. fıkralarındaki bazı hükümlerin iptal edildiği ancak bu hususun infaz aşamasında dikkate alınabileceği anlaşılmakla bu durum bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın temyiz itirazlarının reddiyle hükümlerin isteme uygun ONANMASINA, 13.06.2016 tarihinde oybirliği ile karar verildi.
