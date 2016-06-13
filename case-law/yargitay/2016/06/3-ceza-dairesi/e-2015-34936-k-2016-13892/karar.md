@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2015/34936 E. , 2016/13892 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) 29/03/2013 tarihli ...Devlet Hastanesinden alınan raporun geçici olduğu gözetilmeden, teşhis ve tedaviyi gösteren tüm belgeler celb edilerek mağdurun kesin raporu aldırılmadan yetersiz raporlara dayanılarak hüküm kurulması,
+2) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas- 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle 5237 sayılı TCK'nin 53. maddesinde belirtilen hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten 1412 sayılı CMUK'un 326/son maddesine göre sanıkların kazanılmış hakkı saklı kalmak kaydı ile 5320 sayılı yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 13/06/2016 gününde oybirliğiyle karar verildi.
