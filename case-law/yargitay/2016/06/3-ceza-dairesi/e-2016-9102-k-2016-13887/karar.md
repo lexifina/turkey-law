@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2016/9102 E. , 2016/13887 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanığın 14/01/2014 tarihinde tebliğ olunan kararı, CMUK'un 310/1. maddesinden öngörülen bir haftalık yasal süreden sonra 30/03/2016 tarihinde temyiz etmesi nedeniyle temyiz isteminin 5320 sayılı Kanunun 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca istem gibi REDDİNE, 13/06/2016 gününde oybirliğiyle karar verildi.
