@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2016/5423 E. , 2016/7115 K.
+
+"İçtihat Metni"Davacı ... ile davalı ...arasındaki dava hakkında . Asliye Ticaret Mahkemesi'nce verilen 09/02/2015 gün ve 2013/332 Esas 2015/50 Karar sayılı hükmün, Dairemizin 14/12/2015 gün ve 2015/6805 Esas 2015/50 Karar sayılı ilamı ile onanmasına karar verilmiş olup, süresi içinde davalı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nın geçici 3. maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 265,00 TL para cezasının davalıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 60,80 TL peşin harcın karar düzeltme harcına mahsubuna 13/06/2016 tarihinde oybirliğiyle karar verildi.
