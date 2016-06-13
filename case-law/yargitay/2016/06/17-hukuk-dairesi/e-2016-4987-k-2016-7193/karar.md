@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2016/4987 E. , 2016/7193 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacı vekili; davacı şirkete ait araç ile davalıların maliki ve sürücüsü olduğu aracın trafik kazası yaptığını, davalı sürücünün kusurlu olduğunu, fazlaya dair hakları saklı kalmak kaydıyla davacıya ait araçta kaza nedeniyle meydana gelen 2.890 TL değer kaybı ve 1.000,00 TL aracın onarım süresi zarfında kullanılamamasından kaynaklanan zararın yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalılar vekili; kaza tutanağı ve kazaya ilişkin fotoğraflar incelendiğinde aracın sadece arka tampon kısmının hasar gördüğünü, araç değerlendirmesinde tampon hasarlarından dolayı 2.el fiyatının düşmesinin söz konusu olmadığını, ayrıca tampona yönelik hasarın aracın kullanımına engel olmayacağından kazanç kaybı zararının oluşmadığını belirterek davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, davanın kısmen kabulü ile 2.890,00 TL değer kaybına yönelik maddi tazminat istemi bakımından davanın reddine, 1.000,00 TL ulaşım nedeni ile maddi zarara yönelik tazminat alacağının dava tarihi olan 25/07/2014 tarihinde itibaren işleyecek yasal faizi ile birlikte davalı taraftan müştereken ve müteselsilen tahsili ile davacı tarafa ödenmesine, fazlaya ilişkin 140,00 TL yönünden davacı tarafın haklarının saklı tutulmasına karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarınınreddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 29,20 TL peşin harcın onama harcına mahsubuna 13.6.2016 gününde oybirliğiyle karar verildi.
