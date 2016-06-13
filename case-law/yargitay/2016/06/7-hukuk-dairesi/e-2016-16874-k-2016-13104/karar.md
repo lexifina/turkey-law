@@ -1,0 +1,18 @@
+7. Hukuk Dairesi 2016/16874 E. , 2016/13104 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+(İş Mahkemesi Sıfatıyla)
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacılar tarafından istenilmekle, temyiz isteklerinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+
+Davacılar, davalının işçilik alacaklarının tahsili istemi ile açtığı dava neticesinde alacaklarının tahsili için icra takibi başlattığını, apartman yönetiminin sorumlu olduğunu, kendilerinin yönetici olduklarını iddia ederek borçlu olmadıklarının tespitini talep etmişlerdir.
+Davalı cevap dilekçesi ile davanın reddini savunmuştur.
+Mahkemece, davanın reddine karar verilmiştir.
+Site yöneticilerinin işçilik alacaklarından şahsi sorumluluklarının bulunup bulunmadığı konusunda uyuşmazlık bulunmaktadır.
+Kapıcılık hizmetlerinin diğer işlere göre bir farklılık gösterir. Bu nedenle 1475 sayılı Yasada olduğu gibi, 4857 sayılı İş Kanununda da konut kapıcıları hakkında ayrı düzenlemeler getirilmiş, 110 uncu maddede “Konut kapıcılarının hizmetlerinin kapsam ve niteliği ile çalışma süreleri, hafta tatili, ulusal bayram ve genel tatil günleri, yıllık ücretli izin hakları ve kapıcı konutları ile ilgili hususların düzenlenmesinde uygulanacak değişik şekil ve esaslar ... hazırlanacak bir yönetmelikle düzenlenir.” hükmüne yer verilmiştir.
+Konut Kapıcıları Yönetmeliğinin 3 üncü maddesinde kapıcı, anataşınmazın bakımı, korunması, küçük çaptaki onarımı, ortak yerlerin ve döşemelerin bakımı, temizliği, bağımsız bölümlerde oturanların çarşı işlerinin görülmesi, güvenliklerinin sağlanması, kaloriferin yakılması ve bahçenin düzenlenmesi ve bakımı ve benzeri hizmetleri gören kişi olarak tanımlanmıştır. Aynı maddede, işveren ise konutun maliki ve ortakları olarak açıklanmıştır. Kamu kurumlarına ait lojman işyerlerinde anataşınmaz maliki, ilgili kamu kurumudur.
+Yönetici ise konutun maliki ya da kat malikleri adına hareket eden kişidir. Yönetici, Kat Mülkiyeti Kanununa göre seçilir ve görevlerini ifa eder.
+Yönetmelikte işyeri, kapıcının çalıştığı konut ile bağımsız bölüm, ortak yerler, eklenti ve tesislerin tümü olarak ifade edilmiştir.
+Kapıcıyı işe alma konusunda yönetici yetkili kılınmıştır. Kaloriferli konutlarda kapıcının ateşçi belgesini haiz olması gerekir.
+Yönetici, İş Kanunu ve Yönetmeliğin uygulanması yönüyle işveren temsilcisidir. İş hukuku anlamında ortaya çıkabilecek idarî ve yargısal uyuşmazlıklarda yönetici işvereni temsil eder. Bu itibarla, kapıcının işveren hakkında açabileceği davanın kat maliki ya da maliklerine karşı açılması gerekmekte ise de, Yönetmelikten doğan bu temsil yetkisine göre davanın doğrudan yönetici hasım gösterilerek açılması da mümkündür. Ancak bu halde dahi hükmün doğrudan yönetici hakkında kurulması doğru değildir. Mahkemece kat maliki ya da malikleri adına yönetici hakkında karar verilmesi gerekir. Zira Yönetmeliğin 4/d maddesine göre, yöneticinin ana taşınmazda üstlendiği görevleri itibarıyla kat maliki ya da maliklerinden tahsil ederek, kapıcının Yasadan doğan haklarını ödeme yükümlülüğü vardır.
+Somut olayda taraflarca temyiz edilmeyerek kesinleşen işçilik alacağı dosyasında davalı olarak ... adına ... ve ... gösterilmiş, mahkemece alacakların davalıdan tahsiline karar verilmiştir. Davacıların apartman yöneticisi oldukları sabit olup, işçilik alacaklarından dolayı şahsi sorumlulukları bulunmamaktadır. Mahkemece yanılgılı değerlendirme ile davanın reddine karar verilmesi hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenle BOZULMASINA, peşin alınan temyiz harcının istek halinde davacılara iadesine, 13/06/2016 gününde oybirliğiyle karar verildi.
