@@ -1,0 +1,9 @@
+19. Ceza Dairesi 2015/14205 E. , 2016/19537 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+KABAHAT : 2918 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkemenin Görevsizliği Nedeni İle İtirazın Reddi
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve kabahat tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+5326 sayılı Kabahatler Kanunu kapsamındaki idari yaptırım kararına karşı, Sulh Ceza Mahkemesine başvuru üzerine, idari yaptırım kararının Sulh Ceza Mahkemesinde incelenebilecek kararlardan olmadığı gerekçesiyle anılan Kanun'un 28/1-b maddesine göre verilen başvurunun (görev yönünden) reddi veya bu anlamdaki görevsizlik kararları temyiz kanun yoluna tabi olmayıp 14.04.2011 gün 27905 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 6217 sayılı Kanun'un 27. maddesiyle değişik Kabahatler Kanunu'nun 29. maddesi uyarınca "Ceza Muhakemesi Kanunu'na göre" itiraza tabidir.
+Açıklanan gerekçeyle kararın temyizi mümkün bulunmayıp 5271 sayılı CMK'nın 268. maddesi uyarınca itiraz edilebileceğinden, itiraz dilekçesi gereği mahallinde itiraz merciince değerlendirilmek üzere dosyanın incelenmeksizin iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13/06/2016 tarihinde oybirliğiyle karar verildi.
