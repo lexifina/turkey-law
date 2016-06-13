@@ -1,0 +1,16 @@
+23. Ceza Dairesi 2015/8932 E. , 2016/7640 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Açığa imzanın kötüye kullanılması, bedelsiz senedi kullanma
+HÜKÜM : Mahkumiyet (TCK'nın 156/1, 62/1, 50/1-a, 52 maddelerine göre hapisten çevrilmiş 3.000 TL adli para cezası, 820 TL doğrudan adli para cezası; TCK'nın 209/1, 62/1, 50/1-a, 52 maddelerine göre 1.500 TL adli para cezası)
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın, katılan tarafından imzalı olarak kendisine borçlarına teminat amacı ile verilen açık senedi, katılanın tüm borçlarını ödemesine rağmen hem katılanın borcundan fazla bir miktarı, katılanın kardeşinin kendisine olan borçlarını da eklemek suretiyle, senede yazdığı; hem de borcu ödenmiş olmasına rağmen bu senedi icraya koyduğu sanığın bu suretle açığa imzanın kötüye kullanılması ve bedelsiz kalmış senedi kullanmak suçlarını işlediği iddia ve kabul olunan somut olayda;
+1- Bedelsiz kalmış senedi kullanmak suçu yönünden kurulan hükmün incelenmesinde:
+Suçun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulunun 19.06.2007 tarih ve 2007/10-108 E.,2007/152 K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, yeterli ve yasal gerekçe gösterilmeksizin adli para cezasının alt sınırın üzerinde 50 gün olarak tayin edilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla "50 GÜN", "41 GÜN" ve "820 TL." terimlerinin tamamen çıkartılarak yerine, sırasıyla "5 GÜN", "4 GÜN" ve "80 TL" ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+2- Açığa imzanın kötüye kullanılması suçu yönünden kurulan hükmün incelenmesinde:
+TCK'nın 209/1 maddesinde yazılı açığa imzanın kötüye kullanılması suçunun oluşabilmesi için belirli bir tarzda doldurulup kullanılmak üzere teslim olunan imzalı ve kısmen veya tamamen boş bir kağıdı verilme nedeninden farklı şekilde doldurulmasının gerekli olduğu, somut olayda mağdur tarafından imzalanan belgenin boş bir kağıt olmayıp bono olması karşısında; sanığın unsurları itibariyle oluşmayan açığa imzanın kötüye kullanılması suçundan beraat kararı verilmesi gerektiği gözetilmeden dosya kapsamına uygun olmayan gerekçeyle yazılı şekilde mahkumiyet kararı verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 13/06/2016 tarihinde oybirliğiyle karar verildi.
