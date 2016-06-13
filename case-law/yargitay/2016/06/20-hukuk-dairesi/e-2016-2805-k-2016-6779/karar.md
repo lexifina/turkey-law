@@ -1,0 +1,16 @@
+20. Hukuk Dairesi 2016/2805 E. , 2016/6779 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki davada İstanbul 10. Asliye Hukuk ve İstanbul 3. Tüketici Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dava, taraflar arasında düzenlenen vekâlet sözleşmesinden kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
+İstanbul 10. Asliye Hukuk Mahkemesi tarafından ise uyuşmazlığın tüketici işleminden kaynaklandığı gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
+İstanbul 3. Tüketici Mahkemesince, 4077 sayılı Tüketici Kanununa göre eser sözleşmesinden kaynaklanan davaların tüketici mahkemesinde görülemeyeceği gerekçesiyle görevsizlik kararı verilmiştir.
+Davanın açıldığı 25.04.2014 tarihinde yürürlükte olan 4822 sayılı Kanunla değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Kanunun 3. maddesinde "Mal, alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları; hizmet, bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti; satıcı, kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri; tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek ya da tüzel kişiyi, ifade eder." şeklinde tanımlanmıştır.
+Bir hukukî işlemin 4077 sayılı Kanun kapsamında kaldığının kabul edilmesi için kanunun amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukukî işlemin olması gerekir.
+Somut olayda davacı vekili, müvekkili şirket ile davalı arasında avukatlık ücret sözleşmesi yapıldığını, davalı avukatın sözleşme kapsamında takip ettiği dava ve icra dosyalarından tahsil ettiği paraları davacı vekil edene ödemediğini, vekâlet sözleşmesinin gerektirdiği özen borcunu yerine getirmediğini, bu nedenle haklı olarak azledildiğini, müvekkili şirketin adı geçen avukatın 58.925,59.-TL cezai şart alacağı, 2.604,50.-TL tahsilat alacağı, 1.042,48.-TL avans alacağı ve 2.410,24.-TL dosyalara işlenmeyen alacağının bulunduğunu, ancak, şimdilik bunun 1.000,00.-TL'sinin talep edildiğini, bu sebeple müvekkilinin fazlaya ilişkin hakları saklı kalmak kaydı ile 1.000,00.-TL alacağının akdi faizi ile birlikte davalıdan tahsilini talep etmiştir.
+Buna göre taraflar arasında vekalet sözleşmesinin mevcut olduğu ve dava tarihi itibariyle vekâlet sözleşmesinin 4077 sayılı Kanunun kapsamında bulunmadığı; ayrıca, davacının şirket davalının ise mesleki amaçla hareket eden avukat olduğu anlaşılmakla, uyuşmazlığın İstanbul 10. Asliye Hukuk Mahkemesinde görülerek çözümlenmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince İstanbul 10. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 13.06.2016 gününde oy birliğiyle karar verildi.
