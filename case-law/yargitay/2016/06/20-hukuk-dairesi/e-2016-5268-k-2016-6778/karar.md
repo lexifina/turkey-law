@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2016/5268 E. , 2016/6778 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki davada ... Asliye Hukuk ve ... Tüketici Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, alacak istemine ilişkindir.
+... Asliye Hukuk Mahkemesince, uyuşmazlığın tüketici işleminden kaynaklandığı gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
+... Tüketici Mahkemesi tarafından ise tarafların tüketici sıfatının bulunmadığı gibi uyuşmazlığın tüketici işleminden kaynaklanmadığı gerekçesiyle görevsizlik kararı verilmiştir.
+6502 sayılı Tüketicinin Korunması Hakkında Kanunun 3. maddesine göre tüketici; ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, tüketici işlemi; mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukukî işlemi ifade eder.
+6502 sayılı Kanunun 73. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür.
+Bir hukukî işlemin sadece 6502 sayılı Kanunda düzenlenmiş olması tek başına o işlemden kaynaklanan uyuşmazlığın tüketici mahkemesinde görülmesini gerektirmez. Bir hukukî işlemin 6502 sayılı Kanun kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir. Davacı vekili, müvekkilinin devlet memuru olarak çalıştığını, gerek zaman sıkıntısı ve gerekse fiziki engelleri nedeniyle, hissedarı olduğu ... köyü 43154 ada 2 parsel sayılı taşınmaz üzerinde kat karşılığı inşaat sözleşmesi ve benzeri işlemlerin yürütülmesi konusunda davalı asile, vekâletname verdiğini, bu vekâletnameye istinaden davalı asilin, müvekkiline verilmesi öngörülen B Blok 5. kat 22 numaralı bağımsız bölüm ile A Blok 1. kat 7 numaralı bağımsız bölümü trampa etmesi gerekirken, B Blok 5. kat 22 numaralı bağımsız bölüm ile A Blok zemin kat 3 numaralı bağımsız bölümü trampa ettiğini, aradaki farkı müvekkiline ödemediğini, müvekkilinin, yapılan trampa işlemi sonucu zarara uğradığını, davalının vekâlet görevine aykırı davrandığını, belirterek 20.000,00.-TL miktarın davalı taraftan tahsiline karar verilmesini talep etmiş olup, davalının meslek olarak vekâlet hizmeti sunmadığı anlaşılmıştır.
+Buna göre taraflar arasındaki ilişki 6502 sayılı Kanun kapsamı dışında kaldığından genel hükümlere göre sonuçlandırılması gereken uyuşmazlığın ... Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince ... Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 13.06.2016 gününde oy birliğiyle karar verildi.
