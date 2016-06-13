@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2016/4889 E. , 2016/6855 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dernekler hukukuna ilişkin olarak açılan davada Kocaali Sulh ve Asliye Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi gereği düşünüldü:
+K A R A R
+Dava, derneğin mahkeme kararıyla kendiliğinden sona erdiğinin tespiti ve tasfiyesi isteğine ilişkindir.
+Kocaali Sulh Hukuk Mahkemesi, HMK'nın 4. maddesinde sulh hukuk mahkemesinin görevlerinin sınırlı olarak sayıldığı ve bunlar arasında derneğin feshi davalarının bulunmadığı gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
+Kocaali Asliye Hukuk Mahkemesi ise derneğin kendiliğinden sona erdiğinin tespiti hususunda 4721 sayılı Türk Medenî Kanununun 87. maddesi gereğince sulh hukuk mahkemelerinin görevli olduğu gerekçesiyle görevsizlik kararı vermiştir.
+5253 sayılı Dernekler Kanununun 15. maddesi hükmü “Genel kurul kararı ile feshedilen veya kendiliğinden sona erdiği tespit edilen derneğin para, mal ve haklarının tasfiyesi, tüzüğünde gösterilen esaslara göre yapılır. Tüzükte tasfiyenin ne şekilde yapılacağının genel kurul kararına bırakıldığı hallerde, genel kurul tarafından bir karar alınmamış veya genel kurul toplanamamışsa, yahut dernek mahkeme kararı ile feshedilmişse, derneğin bütün para, mal ve hakları, mahkeme kararıyla derneğin amacına en yakın ve kapatıldığı tarihte en fazla üyeye sahip derneğe devredilir.” şeklinde olup, maddede tasfiyeye karar verecek mahkemenin asliye hukuk ya da sulh hukuk mahkemesi olduğu hususu düzenlenmemiştir.
+Somut olayda, davalı derneğin hem sona erdiğinin tespiti, hem de tasfiyesine karar verilmesi istenmekte olup, Dernekler Kanununda ve Türk Medenî Kanununun 87/son maddesinde, derneğin kendiliğinden sona erdiğinin tespitine sulh hukuk mahkemelerince karar verileceği düzenlenmiş ise de; sona eren derneğin para, mal ve haklarının tasfiyesinde açıkça sulh mahkemesinin görevli olduğuna dair bir hüküm bulunmamaktadır. Derneğin kendiliğinden sona erdiğinin tespitine (münfesih hale düştüğüne) sulh mahkemesince karar verilecek olması, tasfiyesinin de bu mahkemece yapılacağı anlamına gelmez. Derneklerin tasfiyesi işleminde asliye hukuk mahkemeleri görevli olup uyuşmazlığın Kocaali Asliye Hukuk Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince Kocaali Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 13/06/2016 gününde oy birliğiyle karar verildi.
