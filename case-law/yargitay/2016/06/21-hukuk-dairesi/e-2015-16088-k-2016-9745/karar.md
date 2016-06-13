@@ -1,0 +1,21 @@
+21. Hukuk Dairesi 2015/16088 E. , 2016/9745 K.
+
+"İçtihat Metni"
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+1- Dosyadaki yazılara, kararın dayandığı delillerle, kanuni gerektirici sebeplere, temyiz kapsam ve nedenlerine göre davacının aşağıdaki bendin kapsamı dışındaki sair temyiz itirazlarının reddine,
+2-Dava, 13.06.2006 tarihinde gerçekleşen iş kazası nedeniyle sigortalının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, taraflar arasındaki ibraname dikkate alınarak maddi ve manevi tazminat isteminin reddine karar verilmiştir.
+04.10.2006 tarihinde Noter huzurunda düzenlenen ibranameye göre, davacının 13.06.2006 tarihli iş kazası nedeniyle maddi tazminat istemine karşılık 95.000,00 TL ve manevi tazminat istemine karşılık 5.000,00 TL alarak davalı işvereni ibra ettiği belirtilmiştir. İbraneme içeriğinin davacı tarafça kabul edildiği, ibranamedeki imzaya görülmekte olan dava sırasında itiraz edilmediği, banka kayıtlarına göre ibraname nedeniyle 04.10.2006 tarihinde 52.000 TL, 05.10.2006 tarihinde 48.000 TL ödenmek suretiyle ödemenin gerçekleştirildiği anlaşılmıştır.
+Hukuka aykırı bir eylem yüzünden çekilen elem ve üzüntüler, o tarihte duyulan ve duyulması gereken bir haldir. Başka bir anlatımla üzüntü ve acıyı zamana yaymak suretiyle, manevi tazminatın bölünmesi, bir kısmının dava konusu yapılması kalanın saklı tutulması olanağı yoktur. Niteliği itibariyle manevi tazminat bölünemez. Bir defada istenilmesi gerekir. Yargıtay H.G.K’ nun 25.9.1996 gün ve 1996/21-397-637 karar ile 13.10.1999 gün ve 1999/21-684-818 sayılı kararı da bu doğrultudadır. Bu durumda davacının manevi zararına karşılık yapılan ödemeyi kabul ederek ibraname verildiği anlaşılmakla mahkemece manevi tazminat talebinin reddi yerindedir.
+Uyuşmazlık, ibraname nedeniyle davacıya ödendiğinin kabulü gereken 95.000,00 TL yönünden davacının tüm alacağını aldığı ve bu suretle borçluyu borcundan kurtardığı biçiminde değerlendirilip değerlendirilmeyeceği noktasında toplanmaktadır.
+
+Kural olarak hak sahiplerine yapılmış ödemenin bu miktar ile sınırlı olmak üzere bağlayıcılığı asıldır. Gerçek anlamda ödemeden söz edebilmek için tazmin edilecek miktar ile buna karşılık alınan meblağ arasında açık oransızlığın bulunmaması koşuldur. Başka bir anlatımla, ödemenin yapıldığı tarihteki verilerle hesaplanan tazminat ile ödenen miktar arasında açık oransızlığın bulunduğu durumlarda, yapılan ödeme makbuz niteliğinde kabul edilebilir. Bu durumun, ödemenin yapıldığı tarih göz önünde tutularak davacının gerçek zararının uzman bilirkişiler aracılığı ile saptanması suretiyle belirleneceği hukuksal gerçeği ortadadır. Oysa yukarıda açıklandığı biçimde inceleme ve araştırma yapılmadığı dosya içeriğinden anlaşılmaktadır.
+Yapılacak iş; ödemenin yapıldığı tarihteki veriler esas alınarak davacının gerçek zararını saptamak, böylece tazmin edilecek miktar ile buna karşılık alınan meblağ arasında açık oransızlığın bulunup bulunmadığını denetlemek, açık oransızlığın bulunması durumunda ödemeleri “kısmi ifayı içeren makbuz” niteliğinde kabul etmek ve yapılan ödemenin; davacının ödeme tarihindeki, gerçek zararını hangi oranda karşıladığını saptamak; son verilere göre hesaplanan tazminat miktarından, yasal indirimler yapılmak suretiyle belirlenecek gerçek zarardan, davalı tarafın; ödeme yapılan tarih itibarıyla davacının karşıladığı zarar oranında indirim yapmak ve varsa kalan miktara hükmetmek, açık oransızlığın bulunmadığının tespiti halinde ise davacının maddi tazminat talebinin reddine karar verilmekten ibarettir.
+Mahkemece bu maddi ve hukuki olgular göz önünde bulundurulmaksızın yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, Davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz edene iadesine 13.06.2016 gününde oybirliğiyle karar verildi.
