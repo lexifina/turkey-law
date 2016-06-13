@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2016/6672 E. , 2016/6810 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasından dolayı yerel mahkemece verilen yukarıda gün ve sayılı hükmün; Dairemizin 09/04/2015 gün ve 2014/9796 E. - 2015/2865 K. sayılı ilâmıyla onanmasına karar verilmiştir. Süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya içindeki tüm belgeler incelenerek gereği düşünüldü:
+K A R A R
+
+Karar düzeltme dilekçesinde değinilen hususlar temyiz aşamasında da ileri sürülmüştür.
+Dairemiz kararı, karar düzeltme dilekçesinde değinilen hususlara cevap teşkil edecek nitelikte olduğu gibi, usûl ve kanuna da uygun bulunduğundan davalı vekilinin esasa ilişkin karar düzeltme istemlerinin reddi gerekmiştir.
+Ancak; çekişmeli ... parsel sayılı taşınmaz 7666,50 m² yüzölçümüyle harnupluk ve zeytinlik niteliğiyle davalı adına tesbit ve tescili yapılmış, Dairenin hükmüne uyulan bozma ilâmı doğrultusunda yapılan inceleme sonunda mahkemece, Hazinenin davasının kabulü ile ... parsel sayılı taşınmazın davalı adına olan tapusunun iptali ile davacı ... adına tesciline, şeklinde karar verildiği halde Dairenin ilâmında mahkeme kararı özetlenirken maddi hata sonucunda “davanın kabulü ile dava konusu taşınmazın tapu kaydının iptal edilerek orman niteliğiyle ... adına tapuya tesciline karar verilmiş,” şeklinde yazılmış olması doğru değilse de maddi hata usûlî kazanılmış hakkın istisnasını teşkil ettiğinden, usûl ekonomisi yönünden Daire kararındaki maddi hatanın düzeltilmesi gerekmiştir.
+SONUÇ: 1- Yukarıda açıklanan nedenlerle ve 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi atfıyla HUMK'nın 440. maddesinde yazılı hallerden hiçbirine uymayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442. maddesi uyarınca takdiren 262.00.-TL para cezasının düzeltme isteyenden alınmasına,
+2- Dairemizin 09/04/2015 gün ve 2014/9796 E. - 2015/2865 K. sayılı onama ilâmının beşinci paragrafında geçen “davanın kabulü ile dava konusu taşınmazın tapu kaydının iptal edilerek orman niteliğiyle ... adına tapuya tesciline karar verilmiş,” ibaresinin ilâmdan ÇIKARTILMASINA bunun yerine “davanın kabulü ile dava konusu ... parsel sayılı 7666,50 m² yüzölçümüyle harnupluk ve zeytinlik niteliğindeki davalı adına kayıtlı taşınmazın tapu kaydının iptali ile davacı ... adına tapuya tesciline karar verilmiş,” ibaresinin yazılmak suretiyle İLAMIN DÜZELTİLMESİNE 13/06/2016 gününde oy birliği ile karar verildi.
