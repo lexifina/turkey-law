@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/819 E. , 2016/10103 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Trafik güvenliğini tehlikeye sokma
+Hüküm :TCK'nın 179/2, 62/1, 53/1, 58/7. maddeleri gereğince mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete ‘de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin bir nedene dayanmayan sair temyiz itirazlarının reddine, ancak;
+Sanığın adli sicil kaydında mevcut ve tekerrüre esas alınan ilamın, Yargıtay 7. Ceza Dairesi’nin 17.06.2014 tarih ve 2013/14566 E. 2014/12253 K sayılı ilamı ile TCK’nın 58. maddesinin uygulanmasına ilişkin kısmın hüküm fıkrasından çıkarılmak sureti ile düzeltilerek onanmasına karar verildiğinin, dolayısıyla sanığın ilk kez mükerrir olduğunun gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının (4.) bendinin “Sanığın Kars 1. Asliye Ceza Mahkemesinin 2009/701 Esas ve 2011/656 Karar 17/06/2014 kesinleşme tarihli ilamı ile verilmiş 2 yıl hapis cezası nedeniyle 5237 sayılı TCK'nın 58. maddesi uyarınca mükerrir olduğu anlaşıldığından sanık hakkında verilen cezanın TCK'nın 58/7 maddesi gereğince MÜKERRİRLERE ÖZGÜ İNFAZ REJİMİNE GÖRE İNFAZ EDİLMESİNE ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına,” şeklinde değiştirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 14/06/2016 tarihinde oybirliğiyle karar verildi.
