@@ -1,0 +1,7 @@
+13. Ceza Dairesi 2016/5198 E. , 2016/11021 K.
+
+"İçtihat Metni"Karşılıksız yararlanma suçundan sanık ... ...’ın, 5237 sayılı TCK'nın 163/3, 62 ve 52/2. maddeleri uyarınca 2.500 TL. adli para cezası ile cezalandırılmasına dair ... Asliye Ceza Mahkemesinin 05.06.2014 tarih ve 2013/112 esas, 2014/334 karar sayılı kararına karşı, ... 03.03.2016 gün ve 94660652-105-34-8611-2015-Kyb sayılı yazısı ile kanun yararına bozma ihbarında bulunulduğundan ... Cumhuriyet Başsavcılığı'nın 22.03.2016 gün ve 2016/104328 sayılı ihbarnamesiyle Dairemize gönderildiği,
+MEZKUR İHBARNAMEDE;
+Dosya kapsamına göre; 5271 sayılı CMK'nın 193. maddesindeki düzenlemeye aykırı biçimde, sanığın savunması alınmadan mahkumiyet kararı verilmesinde isabet görülmediğinden, anılan kararın bozulması gerektiğinin ihbar olunduğu anlaşılmıştır.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Kanun yararına bozma istemine dayanan ... Cumhuriyet Başsavcılığı'nın ihbar yazısı, incelenen dosya içeriğine göre yerinde görüldüğünden kabulü ile karşılıksız yararlanma suçundan sanık ... ... ... Asliye Ceza Mahkemesinin 05.06.2014 tarih ve 2013/112 esas, 2014/334 karar sayılı kararın 5271 sayılı CMK'nın 309. maddesi uyarınca BOZULMASINA, aynı maddenin 4. fıkrasının (b) bendi uyarınca müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 14.06.2016 tarihinde oybirliğiyle karar verildi.
