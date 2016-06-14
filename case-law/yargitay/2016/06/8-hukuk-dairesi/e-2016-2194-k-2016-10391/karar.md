@@ -1,0 +1,16 @@
+8. Hukuk Dairesi 2016/2194 E. , 2016/10391 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+K A R A R
+
+Borçlu vekili, müvekkiline ait ... Bankası hesabına ve ... nezdindeki çevre ve temizlik vergisi alacaklarına haciz konulduğunu, haczin yasaya aykırı olduğunu belirterek hacizlerin kaldırılmasına karar verilmesini talep etmiştir.
+Mahkemece, ..., Büyükşehir Belediyesi ve Derterdarlık bünyesinde bulunan alacakların vergi hükmünde olduğu, ... Bankası ... şubesinde bulunan hesapların 08/07/2015 tarihli karar ile kamuya tahsis edildiği bu nedenle haczin mümkün olmadığı gerekçesi ile hacizlerin kaldırılmasına karar verilmiş, hüküm, alacaklı vekili tarafından temyiz edilmiştir.
+5393 sayılı Belediye Yasası'nın 15/son maddesine göre, belediyenin proje karşılığı borçlanma yoluyla elde ettiği gelirleri, şartlı bağışlar ve kamu hizmetlerinde fiilen kullanılan malları ile belediye tarafından tahsil edilen vergi, resim ve harç gelirleri haczedilemez. Ayrıca 5779 sayılı İl Özel İdarelerine ve Belediyelere Genel Bütçe ve Vergi Gelirlerinden Pay Verilmesi Hakkında Kanun'un 7. maddesinde, bu Kanun'da belediyelere genel bütçe vergi gelirleri tahsilatından ayrılacak payları ile diğer kanunlarda bu idarelere verilmesi öngörülen payların vergi hükmünde olduğu düzenlenmiştir. Bu maddelere göre haczedilmezlik şikayetinin kabul edilmesi için, mahcuzların kamu hizmetinde fiilen kullanılması gerekli olup, kamuya tahsis kararı alınmasının sonuca etkisi bulunmamaktadır. Öte yandan borçlu Belediyece haczi kabil olmayan paralar ile haczi mümkün olan paraların aynı hesapta toplanması ve birbirine karıştırılmasının tespiti halinde bu durum haczedilmezlik hakkından feragat olarak kabul edilmelidir.
+.//..
+
+Mahkemece, borçlu Belediyenin şikayete konu hesaplar ile ilgili kayıtlar ve hesap ekstreleri haciz tarihleri ve öncesini kapsar şekilde getirtilmeli, bu hesaplara yatan paraların nitelikleri, mahiyeti ve kaynağı araştırılarak yukarıda açıklanan Yasa maddesi kapsamında kalıp kalmadığı belirlenmeli, gerektiğinde bilirkişi incelemesi de yapılarak yatan paraların mahiyetleri itibarıyle havuz hesabı teşkil edip etmediği belirlenmeli, ayrıca kamu hizmetinde fiilen kullanılıyor olduğu yönünde varsa iddialar değerlendirilerek yapılacak inceleme sonucu oluşacak sonuca göre karar verilmesi gerekirken eksik incelemeyle karar verilmesi isabetsizdir.
+SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddeleri uyarınca BOZULMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 27,70 TL peşin harcın temyiz edene iadesine, 14.06.2016 tarihinde oybirliğiyle karar verildi.
