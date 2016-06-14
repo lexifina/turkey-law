@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/8857 E. , 2016/10081 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Trafik güvenliğini tehlikeye sokma
+Hüküm :TCK'nın 179/3-2, 62/1, 58/6. maddeleri gereğince mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete ‘de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin bir nedene dayanmayan sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında tekerrür hükümlerinin uygulanmasına esas alınan Malkara Sulh Ceza Mahkemesinin 11.6.2010 tarih ve 2008/533 Esas ve 2010/409 Karar sayılı, TCK’nın 179/3-2, 62, 50/1-a,52/2-4. maddeleri uyarınca hükmedilen 2000 TL adli para cezasının, Anayasa Mahkemesinin 07.10.2009 gün ve 27369 sayılı Resmi Gazete'de yayınlanıp, yayımından itibaren bir yıl sonra 07.10.2010 tarihinde yürürlüğe giren, 23.07.2009 gün ve 2006/65 Esas, 2009/114 karar sayılı iptal hükmünün yürürlüğe girdiği tarihe kadar 5237 sayılı TCK'nın 50. ve 52. maddeleri ve 765 sayılı TCK hükümleri uyarınca doğrudan hükmedilip, başkaca hak mahrumiyeti içermeyen 2.000 TL'ye kadar (2000 TL dahil) adli para cezalarına ilişkin mahkumiyet hükümlerinin 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı Kanunun 305. maddesi uyarınca kesin nitelikte olması nedeniyle tekerrüre esas alınamayacağının gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının (7.) bendinin hükümden çıkarılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 14/06/2016 tarihinde oybirliğiyle karar verildi.
