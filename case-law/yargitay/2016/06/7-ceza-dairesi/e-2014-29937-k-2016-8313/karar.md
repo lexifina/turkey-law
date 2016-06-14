@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2014/29937 E. , 2016/8313 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 ve 4733 sayılı Yasalara Muhalefet
+HÜKÜM : 5607 sayılı Yasaya Muhalefetten hükümlülük, müsadere, 4733 sayılı Yasaya Muhalefetten, beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Suç tarihi ve ele geçen eşyanın niteliğine göre, sanığın eyleminin bir bütün halinde 4733 sayılı Yasa’ya Muhalefet suçunu oluşturduğu ve anılan Yasa'nın 8/4 fıkrası gereğince cezalandırılması gerektiği halde eylem bölünerek 4733 sayılı Yasa'nın 8/4 fıkrası gereğince beraat, 5607 sayılı Yasa'nın 3/5 fıkrası gereğince mahkumiyet hükmü tesis edilmesi,
+2- CMK.nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine engel hali bulunmayan sanığın, alınan savunmasında, hükmün açıklanmasının geriye bırakılması müessesinden yararlanmak istediğini beyan etmesi karşısında dava konusu eşyanın bilirkişi taralından belirlenen daha düşük Cif değeri esas alınarak gümrük idaresince hesaplanacak "eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarı'’ olan miktarın kamu zararı olduğunun bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunun 231/9 fıkrası da gözetilerek bir karar verilmesi gerekirken, gümrük idaresince belirlenen daha yüksek Cif değeri esas alınarak hesaplanan miktarın sanık tarafından giderilmediğinden bahisle ve başka bir gerekçe de gösterilmeden hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+3- Hapis cezasının adli para cezasına çevrilmesi sırasında uygulama maddesi olan TCK.nun 50. maddesinin (1/a) fıkra ve bendinin yazılmaması ve doğrudan verilen adli para cezasının bir gün karşılığının 20 TL üzerinden hesaplanması sırasında uygulama maddesi olarak fıkra belirtilmeksizin TCK.nun 52. maddesinin gösterilmesi suretiyle CMK.nun 232/6. maddesine aykırı davranılması,
+4- Dava konusu kaçak eşyanın 5607 sayılı Yasa'nın 13. maddesi delaletiyle 5237 sayılı TCK.nun 54. maddesi gereğince müsaderesine karar verilmesi gerekirken yazılı şekilde katılan lehine müsaderesine karar verilmesi,
+5- Suçtan doğrudan zarar görmeyen ve katılma hakkı bulunmayan Gümrük İdaresinin davaya katılan olarak kabul edilip lehine vekalet ücretine hükmolunması.
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte olan 1412 sayılı CMUK’nun 321.maddesi uyarınca hükmün BOZULMASINA, cezada kazanılmış hakkının saklı tutulmasına 14.06.2016 gününde oybirliğiyle karar verildi.
