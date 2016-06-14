@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2014/5531 E. , 2016/6323 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Zor kullanma yetkisine ilişkin sınırı aşılması
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Olay tarihinde sivil polis memuru olarak görev yapan sanığın, 1 Mayıs İşçi Bayramını kutlamak amacıyla toplanan kalabalığa güvenlik kuvvetlerinin biber gazı sıkarak müdahale ettikleri sırada gazdan etkilenerek kaldırıma oturan katılana tekme vurmak ve saçını çekmek suretiyle yaralayarak zor kullanma yetkisine ilişkin sınırı aşılması suçunu işlediği iddia edilen olayda; mahkemece olay yeri görüntüleri incelendiğinde müştekinin saçından çekilmek ve tekmeyle vurulmak suretiyle darp edildiğinin sabit olmasına rağmen suçun sanık tarafından işlendiğine dair yeterli delil elde edilemediği gerekçesiyle beraatine karar verilmişse de, görüntülerle sanığın vesikalık fotoğrafının karşılaştırılması nedeniyle soruşturma aşamasında Emniyet Kriminal Laboratuvarından alınan raporun hüküm kurmak için yeterli olmadığı nazara alındığında, sanığın olay tarihine yakın tam boy önden arkadan ve yandan çekilmiş fotoğraflarının tespiti ve aynı şekilde güncel fotoğrafları da çektirilerek dosyada mevcut görüntü kayıtları ile birlikte Emniyet Kriminal Polis Laboratuvarları dışında bir kurumdan görüntülerde katılanın başına tekme vuran ve/veya saçını çeken kişinin sanık olup olmadığı hususunda ayrıntılı rapor aldırılmasından sonra sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik inceleme ve yetersiz gerekçe ile yazılı şekilde beraat kararı verilmesi,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA,14/06/2016 tarihinde oybirliğiyle karar verildi.
