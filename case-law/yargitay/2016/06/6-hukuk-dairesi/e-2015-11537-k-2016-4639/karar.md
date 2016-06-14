@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2015/11537 E. , 2016/4639 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın kaldırılması ve tahliye davasına dair karar, davalı vekili tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, İcra ve İflas Kanunu 269/c maddesi uyarınca icra takibine yapılan itirazın kaldırılması, temerrüt nedeniyle kiralananın tahliyesi istemine ilişkindir. Mahkemece, tahliyeye ve itirazın kaldırılması ile takibin devamına karar verilmiş, karar, davalı borçlu tarafından temyiz edilmiştir.
+Davacı alacaklı, taraflar arasındaki 01.09.2010 tarihli kira sözleşmesine dayanılarak 16.01.2015 tarihinde tahliye istekli başlatılan icra takibi ile Haziran ve Ağustos/2014 aylarına ilişkin 3.000 TL asıl alacak ve 181,04 TL işlemiş faiz alacağından oluşan toplam 3.181,04 TL'nin tahsilini istemiştir. Davalı süresinde yaptığı itirazında aylık kira miktarına itiraz etmiş, kira borcu bulunmadığını ileri sürmüş, ödemelere ilişkin banka makbuz ve ekstrelerinin getirtilerek bilirkişi incelemesi yapılmasını taleple davanın reddini savunmuştur.
+1-Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre temyiz eden davalı borçlunun tahliyeye yönelik temyiz itirazları yerinde değildir.
+2-Alacağa yönelik temyiz itirazlarına gelince; Davalı borçlu kira bedellerinin ödendiği banka hesabının icra takibine konu edilen Haziran 2014 ayı bedelini 1.200 TL olarak Haziran ayı açıklamasıyla, Ağustos 2014 ayı bedelini 01.09.2014 tarihinde Ağustos ayı kira bedeli açıklamasıyla ödediğine göre TBK.nun 101.maddesi gereğince davacı alacaklı bu ödemeleri geçmiş aylara ait kira bedellerine mahsup edemez. Bu nedenle eksik ödenen 300 TL üzerinden itirazın kaldırılmasına karar vermek gerekirken yazılı gerekçe ile itirazın tümden kaldırılmasına karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz itirazlarının reddi ile kararın tahliyeye ilişkin kısmının ONANMASINA, (2) bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK'ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK'nın 428.maddesi uyarınca kararın alacağa ilişkin bölümünün BOZULMASINA, onanan kısım için aşağıda yazılı temyiz harcının temyiz edenden alınmasına 14.06.2016 tarihinde oybirliğiyle karar verildi.
