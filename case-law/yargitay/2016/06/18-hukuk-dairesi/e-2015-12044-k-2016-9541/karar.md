@@ -1,0 +1,10 @@
+18. Hukuk Dairesi 2015/12044 E. , 2016/9541 K.
+
+"İçtihat Metni"
+Davacı ... Vakfı adına ...'nun hasımsız olarak açtığı dağılan vakfın yeniden tescili istemine dair Asliye Hukuk Mahkemesinden verilen 20.03.2014 günlü ve 2013/416-2014/136 sayılı hükmün bozulması hakkında Dairece verilen 09.02.2015 günlü ve 2014/13179-2015/1582 sayılı ilama karşı ilgili kurum ... vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davalı vekilinin karar düzeltme istemi üzerine dosya ve eklerinin yeniden incelenmesi sonucunda; 6495 sayılı Yasa ile 5737 sayılı Vakıflar Kanunu’na eklenen Geçici 12. maddesinde, vakfın Türk Medeni Kanunu’nun 116/1.(dağılma) veya 116/2.(dağıtılma) maddesine göre kapatılma şekline göre bir ayrım yapılmadığı belirtilerek mahkeme kararının Dairemizce bozulmasına karar verilmiş ise de; belirtilen madde kapsamına, 01.01.1990 tarihinden bu maddenin yayımı tarihine kadar Genel Müdürlüğün dağıtılma talebi ile açtığı dava sonucunda dağılmasına veya dağıtılmasına karar verilen vakıfların girdiği, dava konusu vakıf hakkında Türk Medeni Kanunu’nun 116/1.(dağılma) maddesi uyarınca dağılması talebi ile dava açıldığı ve vakfın dağılmasına karar verildiği, bu durumda 6495 sayılı Yasa ile 5737 sayılı Vakıflar Kanununa eklenen Geçici 12. maddesinde belirtildiği şekilde dava konusu vakıf hakkında dağıtılma talebi ile dava açılıp dağılmasına veya dağıtılmasına karar verilmemiş olduğu anlaşıldığından davalı vekilinin karar düzeltme isteminin kabulüne, Dairemizin 09.02.2015 gün ve 2014/13179 Esas, 2015/1582 Karar sayılı bozma kararının kaldırılmasına karar verilip dosyadaki bilgi ve belgelerin yeniden incelenmesi sonucunda;
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı fazla alınan temyiz peşin harcının istek halinde düzeltme isteyene iadesine, 14.06.2016 gününde oybirliğiyle karar verildi.
