@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2014/6626 E. , 2016/6310 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet, resmi belgede sahtecilik, görevi kötüye kullanma, 1163 sayılı Kanuna muhalefet, görevi ihmal
+HÜKÜM : Sanıklar ..., ... ve ... hakkında görevi kötüye kullanma ve 1163 sayılı Kooperatifler Kanununa muhalefet, sanıklar Halil İbrahim Başpınar ve ... hakkında görevi ihmal suçlarından açılan kamu davalarının zaman aşımı nedeniyle düşürülmesine, sanıklar ..., ... ve ...'nin zimmet, sanıklar ... ve ... hakkında resmi belgede sahtecilik suçlarından mahkumiyetlerine
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Gerekçeli kararda sanıklar ... ve ... hakkında sahtecilik suçundan, sanıklar ..., ... ve ... hakkında Sincan Asliye Ceza Mahkemesinde görevi kötüye kullanma ve Kooperatifler Kanununa muhalefet suçlarından, yine sanıklar .... ve ... hakkında da Kooperatifler Kanunu Ek 2. maddesine muhalefet suçundan ayrı ayrı kamu davaları açıldığı, en son olarak Sincan Cumhuriyet Başsavcılığının 16/06/2006 tarihli iddianamesi ile sanıklar ..., .... ve ... hakkında zimmet ve Kooperatifler Kanununa muhalefet, sanıklar Halil İbrahim Başpınar ve ... hakkında ise görevi ihmal suçundan kamu davaları açıldığının belirtildiği; ancak 13/02/2004 tarihli iddianame ile 3 dosyaya ait birleştirme kararlarına dosyada rastlanılmadığı, ayrıca kararda belirtilen 13/12/2010 tarihli bilirkişi raporunun da dosyada bulunmadığı anlaşılmakla; söz konusu iddianameler ve birleştirme kararları ile 13/12/2010 tarihli bilirkişi raporunun eklenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/06/2016 tarihinde oybirliğiyle karar verildi.
