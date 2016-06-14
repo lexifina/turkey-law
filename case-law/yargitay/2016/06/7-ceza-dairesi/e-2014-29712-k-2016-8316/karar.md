@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/29712 E. , 2016/8316 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya Muhalefet
+HÜKÜM : Müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Hükmü temyiz etmeyen sanık ...’e çıkartılan gerekçeli karar tebligatında, sanığın bilinen son adresi “ .....” olmasına rağmen tebligatın “....” adresine çıkarılarak gıyabi karar mahalle muhtarı imzasına tebliğ edilmiş ise de, gıyapta verilen kararın dosya kapsamına göre sanığın yargılama aşamasında bildirdiği bilinen en son adresine tebliğ edilmesi, bu adrese çıkartılacak tebligatın bila - tebliğ iade edilmesi halinde ise, 6099 sayılı yasa ile değişik 7201 sayılı Tebligat Kanunun 21/2. maddesi uyarınca mernis adresinde tebliğ edileceği gözetilmeden, 6099 sayılı yasa ile değişik 7201 sayılı Tebligat Kanunun 21 maddesi uyarınca mahalle muhtarı imzasına tebligat yapılması usulsüz bulunmakla, kararın sanığa 6099 sayılı Yasa ile değişik 7201 sayılı Yasa hükümlerine göre usulüne uygun olarak tebliği ile,
+2- Hükmü temyiz etmeyen sanık ...'in gıyabında verilen mahkumiyet kararının, tebliğine ilişkin 13.05.2013 günlü tebligat evrakında, kararın aynı adreste birlikte oturan amcasının kızı .... tebliğ edildiği belirtilmekle birlikte, bu kişinin tebligatı almaya ehil olup olmadığı evrakta açıklanmadığından, evrakı tebliğ alanın, tebliğ tarihi itibariyle ehil olup olmadığı hususu araştırılarak, ehil olmadığının anlaşılması halinde gerekçeli kararın adı geçen sanığa 6099 sayılı Yasa ile değişik 7201 sayılı Yasa hükümlerine göre usulüne uygun olarak tebliği ile temyiz edilmesi halinde temyiz dilekçeleri eklendikten ve bu temyizlere ilişkin ek tebliğname de düzenlendikten sonra iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 14.06.2016 gününde oybirliğiyle karar verildi.
