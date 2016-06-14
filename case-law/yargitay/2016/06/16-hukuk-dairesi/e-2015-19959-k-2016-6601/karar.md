@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/19959 E. , 2016/6601 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 2959 parsel sayılı 24083 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ... vereselerinin fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla ... adına tespit ve tescil edilmiş, daha sonra güncelleme çalışmaları sonrasında hisse devri nedeniyle taşınmazın 2/5 payının ..., 1/5 payının ..., 1/5 payının ..., 1/5 payının ...'un fiili kullanımında bulunduğu şerhi yazılmak suretiyle tescil edilmiştir. Davacı ... ve arkadaşları, taşınmazın ... kullanımında olduğu tespit edilen 1/5 payının kendi murislerinden intikal ettiği ve tüm mirasçıların hak sahibi olduğu iddiasına dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine, karar verilmiş; hüküm, davacı ... ve arkadaşları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacılardan alınmasına, 14.06.2016 gününde oybirliği ile karar verildi.
