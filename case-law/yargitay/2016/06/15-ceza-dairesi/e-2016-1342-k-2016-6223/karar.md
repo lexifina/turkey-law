@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2016/1342 E. , 2016/6223 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu görevlisine zincirleme hakaret ve tehdit
+HÜKÜM : TCK 125/1,125/4,43/2,62,52/2-4 ve 106/1-1.cümle, 43/2, 62,50/1-a,52/2-4, maddeleri uyarınca mahkumiyet
+
+Kamu görevlisine zincirleme hakaret ve tehdit suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında 18.02.2010 tarihinde verilen kamu malına zarar verme suçuna teşebbüs, müşteki ...'a karşı kasten yaralama ve kamu görevlisi hakime ve polise yönelik hakaret suçları yönünden ayrı ayrı mahkumiyet hükümleri sanık tarafından temyiz edilmekle Dairemizin 09.04.2013 tarihli kararı ile onama, tehdit suçundan verilen hükme yönelik ise bozma kararı verilmesine karşın 10.10.2013 tarihli hükümde sanık hakkında onanarak kesinleşen hakaret suçlarından usul ve yasaya aykırı olarak yeniden kurulan mahkumiyet ve cezalandırılmasına yer olmadığına dair hükümler yok hükmünde sayılarak temyizin sadece tehdit suçundan kurulan mahkumiyet hükmüne yönelik olduğu kabul edilerek yapılan incelemede;
+Başka suçtan tutuklanan sanığın duruşma salanundan çıkarılırken görevli polis memurlarına karşı "Herkesi öldüreceğim, 15 tane cinayet olacak" dediği, ayrıca aynı soruşturmada tutuklanmayan ...'a hitaben görevli polis memurları olan müştekileri kastederek "... seninle konuştuğum konunun gereğini yapacaksın, bunların yanına bırakma, ben yokum bu görev senin, seninle sonra tekrar görüşürüz" dediği, bu şekilde tehdit suçunu işlediği gerekçesiyle verilen mahkumiyet hükmünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın suçu işlemediğine ve cezanın haksız olarak verildiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 14.06.2016 tarihinde oybirliğiyle karar verildi.
