@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2015/8428 E. , 2016/5252 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+... Cumhuriyet Başsavcılığı'nın 10.03.2006 tarih ve 2006/131 Esas sayılı iddianamesi ile sanıklar ..., ... ve ...'un resmi belgede sahtecilik suçundan cezalandırılmaları talebiyle kamu davası açıldığı, ... 1. Asliye Ceza Mahkemesi'nin 2006/136 Esas, 2008/425 Karar ve 03.07.2008 tarihli kararı ile sanıkların atılı suçtan cezalandırılmalarına karar verildiği, kararın sanık ... müdafii ve sanık ... tarafından temyiz edildiği, Yargıtay 11. Ceza Dairesi'nin 25.12.2012 gün ve 2010/11599 Esas, 2012/22324 Karar sayılı ilamıyla bozulduğu,
+... 1. Asliye Ceza Mahkemesince bozma ilamına uyularak yapılan yargılama sonucunda verilen 01.11.2013 tarih ve 2013/324 Esas, 2013/1343 Karar sayılı kararın temyiz edildiği, dosyanın Yargıtay 11. Ceza Dairesine gönderildiği,
+... 1. Asliye Ceza Mahkemesi'nin 2006/136 Esas, 2008/425 Karar ve 03.07.2008 tarihli kararının sanık ...'a tebliğ edilmediği belirtilerek sanığın 22.03.2013 havale tarihli temyiz dilekçesi kabul edilip dosyanın onaylı örneğinin Dairemize gönderildiği, gönderilen evrakların incelenmesinde sanık adına daha önce yapılan tebligat bulunup bulunmadığı konusunda tereddüt oluştuğu, dosya aslının ise Yargıtay 11. Ceza Dairesi'nin 2015/4832 Esasında kayıtlı olduğu ve önceki bozma ilamının da anılan daire tarafından verildiği anlaşılmakla;
+Yargıtay Büyük Genel Kurulu'nun iş bölümüne ilişkin 19.01.2015 gün ve 2015/8 sayılı kararının ortak hükümler kısmındaki "Ceza Daireleri yürürlük tarihinden önce kendisine gelip bozma veya başka nedenlerle Daire dışına gönderdiği işlerden kendisine geri gelenlere bakar" şeklindeki düzenleme ile Ceza Daireleri Başkanlar Kurulunun 15.07.2010 gün, 27/28 sayılı ve benzeri kararları ile Yargıtay Kanununun 14. maddesi uyarınca temyiz incelemesi yapma görevinin dosyayı daha önce inceleyerek karar veren Yüksek 11. Ceza Dairesine ait olduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 14.06.2016 tarihinde oybirliğiyle karar verildi.
