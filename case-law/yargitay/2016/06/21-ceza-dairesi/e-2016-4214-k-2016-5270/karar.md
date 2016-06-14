@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2016/4214 E. , 2016/5270 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı vergi usul kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+Kooperatif üyesi olan sanık ...'in 2005 yılında ... Orman İşletme Müdürlüğü'nde her hangi bir hizmet yapmadığı halde kooperatif adına 16.204,42 TL tutarında fatura düzenlediği, sanık ...'in ise 2005 yılında 4,741,86 TL tutarında iş yaptığı halde 50.391,28 tl tutarında fatura düzenlediği, suça konu sahte faturaların kooperatif yetkilisi sanık ... tarafından kooperatifin defter, kayıtlarına ve beyanlarına intikal ettirilerek KDV indiriminde kullanıldığı iddia ve kabul edilen olayda; sanıkların suçlamayı kabul etmemesi, sanıklar müdafinin ise bilirkişi raporunun hazırlanması sırasında istiflemeye ilişkin bilgiler getirtilmeden inceleme yapıldığının belirtilmiş olması karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından, ... Orman işletme Müdürlüğü'ne müzekkere yazılarak suça konu faturaları düzenleyen sanıklar ... ve ... ve temyiz kapsamında olmayan sanık ...'un 2005 yılında kooperatif aracılığı ile yaptıkları ''tüm işlerin'' ve yapılan işlere isabet eden hizmet bedellerinin sorularak alınan cevabın sonucuna göre sanıkların hukuki durumlarının değerlendirilmesi gerekirken eksik inceleme ile mahkumiyet hükümleri kurulması,
+Yasaya aykırı olup sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 14.06.2016 gününde oybirliğiyle karar verildi.
