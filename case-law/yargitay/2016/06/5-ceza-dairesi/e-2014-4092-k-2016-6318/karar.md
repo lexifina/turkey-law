@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2014/4092 E. , 2016/6318 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tefecilik
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Sanık ... müdafiin yasal süresinden sonra yaptığı ve hükmolunan sonuç ceza miktarı itibariyle de koşulları bulunmayan duruşmalı inceleme isteminin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 318. maddesi uyarınca reddiyle, incelemenin duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+Anayasa Mahkemesinin hükümden sonra yürürlüğe giren 08/10/2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı TCK'nın 53. maddesinde yer alan bazı ibarelerin iptaline ilişkin kararının infaz aşamasında nazara alınması mümkün görülmüş, 5237 sayılı TCK'nın 61. maddesi uyarınca temel ceza belirlenirken söz konusu maddenin 1. fıkrasında yedi bent halinde sayılan hususlarla aynı Kanunun 3. maddesinin 1. fıkrasındaki "suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur" şeklindeki yasal düzenlemeler ile dosyaya yansıyan bilgi ve kanıtlar birlikte ve isabetle değerlendirilip, olayın oluş şekli ve süresi, suç sayısı, suçların ağırlığı, sanığın kişiliği ve suçu sürdürmedeki ısrarlı tutumu göz önüne alınarak temel ceza ve zincirleme suç nedeniyle yapılacak arttırımın hak ve nesafete uygun bir şekilde belirlenmesi gerekirken, 5237 sayılı TCK'nın 3/1. maddesindeki orantılılık ilkesine aykırı olacak şekilde takdirde hataya düşülerek temel cezanın alt sınırdan belirlenmesi ve aynı Yasanın 43. maddesi gereğince asgari oranda artırım yapılması aleyhe temyiz bulunmadığından bozma nedeni sayılmamıştır.
+Delillerle iddia ve savunma duruşma göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanıklar müdafiilerinin temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükümlerin ONANMASINA, 14/06/2016 tarihinde oybirliğiyle karar verildi.
