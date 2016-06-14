@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2015/12503 E. , 2016/6562 K.
+
+"İçtihat Metni"MAHKEMESİ : ... .. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 26/09/2014
+NUMARASI : 2014/1000-2014/506
+
+Taraflar arasında görülen davada ... .. Asliye Ticaret Mahkemesi’nce verilen 26.09.2014 gün ve 2014/1000-2014/506 sayılı kararı bozan Daire’nin 01.06.2015 gün ve 2015/2450-2015/7345 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı şirket ortağı olan müvekkilinin davalı şirketi temsil etmek üzere yetkilendirildiğini, ancak müvekkilinin katılmadığı 30.06.2011 tarihli genel kurulda alınan kararla şirket müdürlüğünden azledildiğini, bunun üzerine müvekkilinin ortaklıktan çıkmaya izin ile ayrılma payı ve kar payı taleplerini içeren ... .. Asliye Ticaret Mahkemesi'nde 2011/499 Esas sayılı davayı açtığını, mahkemece ortaklıktan çıkmaya izin verilip 2009, 2010 ve 2011 yılı 7. ayının 25'ine kadar olan döneme ilişkin kar paylarının ödenmesine karar verildiğini ileri sürerek 2011 yılından bakiye ve 2012-2013 yılı kar payı alacaklarından şimdilik 20.000,00 TL'nin davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davacı tarafından açılan ortaklıktan çıkmaya izin ve kar payı ile ayrılma payına ilişkin ... .. Asliye Ticaret Mahkemesi'nce verilen kararın taraf vekillerince temyiz edilmeksizin 11.03.2014 tarihinde kesinleştiğini, bu davada davacının ıslahla dava tarihinden sonrasına ilişkin talepte bulunduğunu, ancak mahkeme tarafından dava tarihi olan 25.07.2011 tarihinden sonraya ilişkin kar payı alacağı talebinin reddedildiğini, bu kararın kesin hüküm oluşturduğunu savunarak davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen karar, davacı vekilinin temyiz istemi üzerine Dairemizce bozulmuştur.
+Bu kez davalı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 3,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 265,00 TL para cezasının karar düzeltilmesini isteyenden alınarak ...'ye gelir kaydedilmesine, 14.06.2016 tarihinde oybirliğiyle karar verildi.
