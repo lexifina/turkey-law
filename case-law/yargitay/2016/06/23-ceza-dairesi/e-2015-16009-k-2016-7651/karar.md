@@ -1,0 +1,13 @@
+23. Ceza Dairesi 2015/16009 E. , 2016/7651 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme, görevi yaptırmamak için direnme, kamu görevlisine görevi sebebiyle hakaret
+HÜKÜM : TCK'nın 265/1, 62, 58 maddeleri gereğince 5 ay hapis, TCK'nın 125/1,3-a, 125/4, 62, 58 maddeleri gereğince 11 ay 22 gün hapis
+TCK'nın 152/1-a, 168/2, 62, 58 maddeleri gereğince 5 ay hapis
+
+Dosya incelenerek gereği düşünüldü:
+Olay gecesi sanığın arkadaşlarının kavga olayına karıştıkları, ihbar üzerine olay yerine gelen görevlilerin kavgaya karışanları alıp polis merkezine götürdükleri, bu sırada arkadaşlarının karakola götürüldüğünü öğrenen sanığın aynı bölgede bulunan polis memurları olan şikayetçiler ... ve ...'nin bulunduğu ekip aracının yanına gelerek kendisini karakola götürmelerini istediği, görevlilerin başka bir olaya müdahale edeceklerini söyleyerek ticari taksi ile karakola gidebileceğini söylemesiyle sanığın ekip aracına tekme atarak zarar verdiği, bu kez aracı durduran şikayetçilerin sanığa müdahalede bulunmak istedikleri, sanığın şikayetçi ...'a küfürler ettiği, bunun üzerine sanığın rızası ile ekip aracına alınarak karakola götürüldüğü, karakolda kavgaya karışanlardan birinin de sanık olduğunun kavganın diğer tarafınca tespit edilmesi üzerine sanığın karakoldan kaçmak istediği sırada görevlilerce kapıda yakalandığı, bunun üzerine sanığın şikayetçileri vurmakla tehdit ettiği ve yumrukla saldırmaya çalıştığı, sonrasında sanığın kelepçe takılarak kontrol altına alındığı, bu suretle sanığın şikayetçilere karşı kamu görevlisine görevi sebebiyle hakaret ve görevi yaptırmamak için direnme suçları ile kamu malına zarar verme suçunu işlediği beyanlar, olay tutanağı, görgü tespit tutanağı ve tüm dosya kapsamından anlaşıldığından mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+
+Sanığın, hakaret ve görevi yaptırmamak için direnme suçlarını bir suç işleme kararının icrası kapsamında birden fazla şikayetçiye karşı işlemesi nedeniyle TCK'nın 43. maddesi uyarınca zincirleme suç hükümlerinin uygulanması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+TCK'nın 53/1. maddesinde düzenlenen hak yoksunluklarının, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararı doğrultusunda uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, O yer Cumhuriyet savcısının ve sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 14/06/2016 tarihinde oybirliği ile karar verildi.
