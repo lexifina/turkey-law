@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2016/12798 E. , 2016/16852 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 07.03.2016 tarih ve 2015/30553 Esas, 2016/6509 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair karar düzeltme nedenleri yerinde değil ise de;
+İtirazın, duruşma açılmadan dosya üzerinden sonuçlandırıldığı ve alacaklı vekilinin bir cevap da vermediği anlaşıldığından, borçlu aleyhine vekalet ücretine hükmedilmesi isabetsiz olup, hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, Dairemizce, mahkeme kararının düzeltilerek onanması gerekirken, doğrudan onandığı anlaşılmakla, borçlunun karar düzeltme isteminin kısmen kabulüne karar vermek gerekmiştir.
+SONUÇ : Borçlunun karar düzeltme isteminin kısmen kabulü ile Dairemiz'in 07/03/2016 tarih ve 2015/30553 E.-2016/6509 K. sayılı onama ilamının kaldırılmasına, İstanbul Anadolu 14. İcra Hukuk Mahkemesi'nin 12.10.2015 tarih ve 2015/741 E., 2015/721 K. sayılı kararının hüküm bölümünün 300 TL vekalet ücreti hükmolunmasına ilişkin “4” nolu bendinin tamamen silinerek karar metninden çıkartılmasına, kararın düzeltilen şekliyle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), 14.06.2016 gününde oybirliğiyle karar verildi.
