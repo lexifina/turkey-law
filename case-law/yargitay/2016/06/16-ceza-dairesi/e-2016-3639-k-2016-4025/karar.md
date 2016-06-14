@@ -1,0 +1,14 @@
+16. Ceza Dairesi 2016/3639 E. , 2016/4025 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : 5237 sayılı TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62/1, 53/1, 58/7-9 ve 63. maddeleri uyarınca mahkumiyet (Her iki sanık hakkında ayrı ayrı)
+
+Dosya incelenerek gereği düşünüldü:
+Silahlı terör örgütüne üye olmak suçunun ceza alt sınırının beş yıldan fazla olmadığı ve sanıklar hakkında mahkemece hüküm kurulurken TCK'nın 53. maddesinin uygulanmasında Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 K. sayılı iptal kararına uygun olarak TCK'nın 53/1-b maddesinin uygulanmadığı gözetilerek tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+1-Sanık ... yönünden kurulan hükme yönelik yapılan incelemede;
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezaları azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık ve müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2- Sanık ... yönünden kurulan hükme yönelik yapılan incelemede;
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezaları azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre suçun sübutuna yönelik sanık ve müdafiin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Suçta kullanılmayan, örgüte aidiyeti hususunda delil bulunmayan ve ruhsat süresi geçmiş emanetin 2015/137 sırasında kayıtlı bulunan 12 mm çapında üzümlü marka 43318 seri nolu çifte av tüfeği ve tüfeğe ait özkursan karka 39 av. 12 mm çapında av tüfeği fişeğinin 2521 sayılı Kanun uyarınca işlem yapılmak üzere idareye teslimine karar verilmesi gerekirken, TCK'nın 54. maddesi uyarınca müsaderesine karar verilmesi,
+Kanuna aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Kanunun 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün ilgili fıkrasından "5237 Sayılı TCK'nun 54/1. Maddesi gereğince MÜSADERESİNE," ibaresinin çıkarılarak yerine "Emanetin 2015/137 sırasında kayıtlı bulunan süresi geçen 12 mm çapında üzümlü marka 43318 seri nolu çifte av tüfeği, tüfeğe ait özkursan karka 39 av. 12 mm çapında av tüfeği fişeğinin 2521 sayılı Kanun uyarınca işlem yapılması için idareye teslimine" ibaresinin yazılmak suretiyle diğer yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 14.06.2016 gününde oybirliğiyle karar verildi.
