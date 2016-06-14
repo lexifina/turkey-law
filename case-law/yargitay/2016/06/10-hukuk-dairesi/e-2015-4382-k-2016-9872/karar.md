@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/4382 E. , 2016/9872 K.
+
+"İçtihat Metni"
+...Başkanlığı adına Av. ... il... adına Av. ... aralarındaki dava hakkında.... İş Mahkemesinden verilen 22.12.2014 günlü ve 2014/277-2014/628 sayılı hükmün, davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi...Semiha'ya 19.856,00 TL ödeme yapıldaığı ileri sürülmüş olup, Mahkemece; sigorta şirketi bakımından ödeme yapılıp yapılmadığı, yapılmışsa kime ve poliçedeki hangi teminat yönünden ödeme yapıldığı, tarih ve miktarı dayanağı belgeler de getirtilerek, gerektiğinde sigorta şirketi kayıtları üzerinde inceleme yapılarak Kurumdan da sorulup, ilgili belgeler denetime elverişli şekilde celp edilip, eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 14.06.2016 gününde oybirliğiyle karar verildi.
