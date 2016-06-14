@@ -1,0 +1,16 @@
+20. Hukuk Dairesi 2015/9466 E. , 2016/6905 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan ... ve ... ... vekilleri tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ...; 27.06.2012 tarihli dava dilekçesinde sınırlarını bildirdiği ... ilçesi, ... beldesi, ... mahallesinde bulunan bir parça tespit dışı taşınmazı imar ve ihya ettiğini, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğunu belirterek adına tescili istemiyle dava açmıştır.
+Mahkemece, fen bilirkişi tarafından düzenlenen 28.11.2013 tarihli krokili raporda (A) harfi ile işaretlenen 705,73 m2 yüzölçümlü taşınmazın davacı adına tapuya tesciline karar verilmiş, hüküm davalılardan ... ... vekili ve ... vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, TMK'nın 713. maddesi uyarınca açılan tapusuz taşınmazın tescili istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede 6831 sayılı Kanun hükümlerine göre yapılıp 20.04.1990 tarihinde ilân edilerek kesinleşen orman kadastrosu ve 2/B uygulaması, 1954 yılında yapılıp kesinleşen arazi kadastrosu vardır. Arazi kadastrosunun kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+Mahkemece taraf teşkili sağlanmadan yazılı şekilde karar verilmesi usûl ve kanuna aykırıdır. Şöyle ki; 4721 sayılı Medenî Kanunun 713/3. maddesi uyarınca, tescil davaları ...ye ve ilgili kamu tüzel kişilerine veya varsa tapuda malik gözüken kişinin mirasçılarına karşı açılmalıdır. 30.03.2014 tarihinde yürürlüğe giren 6360 sayılı Kanunun 1/2. maddesi ile ... Büyükşehir Belediyesinin sınırları il mülkî sınırları olarak genişletilmiş; bu sınırlar içinde kalan köy ve beldelerin tüzel kişilikleri sona ererek bağlı bulundukları ilçe belediyelerine mahalle olarak katılmışlardır. Bu nedenle, büyükşehir sınırları içinde yer alan ... Beldesinin tüzel kişiliği sona ermiş olup, 6360 sayılı Kanunun geçici 1. maddesinin onüçüncü fıkrası uyarınca, yerine, bağlı bulunduğu ... İlçe Belediye Başkanlığı geçmiştir. Bu durumda ; 5216 sayılı Kanun hükümleri ve 6360 sayılı Kanunun geçici 1. maddesinin onüçüncü fıkrası gereğince, ... Beldesinin bağlı bulunduğu ... Büyükşehir Belediye Başkanlığı ve ... Belediye Başkanlığının huzuruyla davanın görülmesinde yasal zorunluluk bulunduğu halde ... davaya dahil edilmeden davanın esası hakkında hüküm kurulmuştur. Taraf sıfatı 6100 sayılı Hukuk Usûlü Muhakemeleri Kanunun 114/1-d maddesi uyarınca dava şartı olup istek olmasızın re'sen gözetilmelidir.
+Bu sebeplerle öncelikle dava dilekçesi ve duruşma gününü bildirir davetiye ... Büyükşehir Belediye Başkanlığına tebliğ edilerek husumet yaygınlaştırılmalı, delil ve belgeleri istenmeli, ondan sonra işin esası hakkında hüküm kurulmalıdır.
+Açıklanan hususlar gözetilmeksizin yazılı biçimde hüküm kurulması isabetsizdir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davalılar ... vekili ve ... ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer konuların bu aşamada incelenmesine yer olmadığına, temyiz harcının istek halinde iadesine 14.06.2016 günü oy birliği ile karar verildi.
