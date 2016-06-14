@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2016/6099 E. , 2016/7858 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Parada sahtecilik
+HÜKÜM : 765 sayılı TCK.nun 316/3. madde ve fıkrası uyarınca hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+5237 sayılı Türk Ceza Kanununun 7, 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanıklara yüklenen suçun yasa maddesinde öngörülen cezalarının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/3. ve 104/2. maddelerinde belirlenen 15 yıllık dava zamanaşımının suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar ile sanık ... müdafiinin temyiz itirazları bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca (BOZULMASINA) ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkında açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/3. ve 104/2. CMK.nun 223. maddeleri gözetilerek oybirliğiyle (DÜŞÜRÜLMESİNE), emanete kayıtlı suça konu sahte paraların 765 sayılı TCK.nun 36. maddesi uyarınca müsaderesine ve 5320 sayılı Ceza Muhakamesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 17. maddesi uyarınca çıkarılan Sahte Banknotların İncelenmesi ve Değerlendirilmesinde Uyulacak Usul ve Esaslar Hakkında Yönetmelik'in 16. maddesi gereğince işlem yapılmak üzere T.C. Merkez Bankasına gönderilmesine, 14.06.2016 gününde oybirliğiyle karar verildi.
