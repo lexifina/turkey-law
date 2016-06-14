@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2015/1673 E. , 2016/5510 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1-Sanık ... ile...'da bir ticaret şirketinde satış temsilcisi olarak birlikte çalışan ...'nın ihbarı sonucu, sanığın da içerisinde bulunduğu araç içerisinde yapılan aramada, ...'ın bilgilerini içeren sanığın resminin yapıştırılmış olduğu sahte ehliyetin ele geçirildiğinin iddia ve kabul edildiği olayda; sanık ...'ın 06.11.2009 tarihli sorgusunda, ...'ya hiç gitmediğini, resmi belgede sahtecilik yapan kişinin kardeşi olan ...olduğunu, bununla ilgili olarak ... C.Başsavcılığı'nın 2009/37344 esas sayılı dosyasında soruşturma yürütüldüğünü beyan ettiği, 18.07.2013 tarihli sorgusunda da aynı şekilde beyanda bulunduğu, ...'da kolluk tarafından ifadeleri alınan ..., .... ve ...'in hakkında ... olarak işlem yapılan kişiyi ... olarak tanıdıklarını beyan ettikleri; gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından sanık ...'a ait kimlik bilgilerini kullanarak sahte ehliyet kullanan kişinin nüfus kayıtlarında sanıktan 2 yaş küçük olarak görünen ... olma ihtimali karşısında, sanığın kardeşi olan ...'ın tanık sıfatıyla dinlenmesinden sonra sanık ile kardeşinin teşhise elverişli fotoğraflarının temin edilerek ehliyet üzerine yapıştırılmış olan fotoğrafın kime ait olduğunun tespit edilmesi, bahsi geçen ... Cumhuriyet Başsavcılığı'nın 2009/37344 esas sayılı dosyasının getirtilip incelenmesi ve tüm bu araştırmaların sonucuna göre sanığın hukuki durumunun tayin ve takdirinin gerektiği gözetilmeden yazılı şekilde eksik inceleme ile mahkumiyet kararı verilmesi,
+2- Kabule göre de;
+5237 sayılı TCK’nun 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08/10/2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması bozmayı gerektirmiş,
+3- Adli emanetin 2006/236 sırasında kayıtlı dava konusu ehliyet hakkında karar verilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 14.06.2016 gününde oybirliği ile karar verildi.
