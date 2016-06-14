@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2016/1316 E. , 2016/6227 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : TCK'nın 152/1-a, 152/2-a, 168/2, 62, 53/1 ve 58 maddeleri gereğince mahkumiyet
+
+Kamu malına zarar verme suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+... Tipi Kapalı Ceza İnfaz Kurumu'nda başka suçtan tutuklu bulunan sanığın müşahade bölümünde kaldığı esnada nöbetçi müdür ile görüşmek istediği, görevliler tarafından isteklerinin nöbetçi müdüre iletildiği safhada, müşahade koğuşunun battaniyesini çakmak ile yakmak suretiyle kamu malına zarar verme suçunu işlediği iddia edilen olayda; Yerel Mahkeme'nin sanığın mahkumiyetine ilişkin 18/07/2013 gün 2013/43-494 sayılı kararının Dairemizin 21/10/2015 gün 2015/5906-30394 sayılı kararıyla 28/06/2014 tarih ve 29044 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 28/06/2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 65. maddesiyle 5237 sayılı TCK'nın 152. maddenin birinci fıkrasında yer alan "altı" ibaresi "dört" ve ikinci fıkrasında yer alan "iki" ibaresi "bir" şeklinde değiştirilmiş olması karşısında ve mahkumiyet kararındaki teşdit ve artırım oranı da dikkate alınarak, söz konusu yasa değişikliğine göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması, gerekçesiyle bozulduğu anlaşılmakla, yapılan yargılama sonunda sanığın eyleminin yakarak kamu malına zarar verme suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın gerekçeye dayanmayan temyiz itirazlarının reddiyle, hükmün ONANMASINA, 14.06.2016 tarihinde oybirliğiyle karar verildi.
