@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2015/38828 E. , 2016/13341 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+(İş Mahkesi Sıfatıyla)
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davacı vekilinin yerinde bulunmayan tüm temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davacıya yükletilmesine, 15/06/2016 gününde oybirliğiyle karar verildi.
