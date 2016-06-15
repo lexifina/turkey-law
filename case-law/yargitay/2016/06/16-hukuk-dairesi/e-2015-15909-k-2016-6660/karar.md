@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/15909 E. , 2016/6660 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "önceki günlü Yargıtay bozma ilamına uyulmakla taraflar yararına usuli müktesep hak oluşur. Bu hakkın zedelenmemesi için bozmada işaret edilen hususların eksiksiz olarak yerine getirilmesi gerekir. Hükmüne uyulan bozma ilamında, dava konusu taşınmazın davacıya intikal biçiminin araştırılması ve sonucuna göre karar verilmesi gereğine değinildiği halde mahkemece hükmüne uyulan bozma ilamının gerekleri tam olarak yerine getirilmediği gibi bozma kapsamı dışına çıkılarak son dönemdeki kullanım durumlarına itibar edilmek suretiyle yazılı olduğu şekilde hüküm kurulmasının isabetsiz olduğu" belirtilmiştir. Mahkemece bozmaya uyularak yapılan yargılama sonunda davacının davasının kabulüne, çekişmeli 141 ada 4 parsel sayılı taşınmazın tapu kaydının iptali ile davacı adına tapuya tesciline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı nispi temyiz karar harcının temyiz eden davalıdan alınmasına, 15.06.2016 gününde oybirliği ile karar verildi.
