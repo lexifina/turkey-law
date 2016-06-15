@@ -1,0 +1,29 @@
+DANIŞTAY İDARİ DAVA DAİRELERİ KURULU 2015/1249 E. , 2016/2550 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İDARİ DAVA DAİRELERİ KURULU
+Esas No : 2015/1249
+Karar No : 2016/2550
+
+Temyiz Eden (Davacı) :
+Karşı Taraf (Davalılar) :
+Davalı İdareler Yanında Davaya Katılan :
+İstemin Özeti : ....İdare Mahkemesinin....günlü, E:...., K:... sayılı ısrar kararının temyizen incelenerek bozulması, davacı tarafından istenilmektedir.
+.... Savunmasının Özeti : ...İdare Mahkemesince verilen ısrar kararının usul ve hukuka uygun bulunduğu ve temyiz dilekçesinde öne sürülen nedenlerin, kararın bozulmasını gerektirecek nitelikte olmadığı belirtilerek temyiz isteminin reddi gerektiği savunulmaktadır.
+.....Savunmasının Özeti : Savunma verilmemiştir.
+Danıştay Tetkik Hakimi :
+Düşüncesi : Temyiz isteminin kabulü ile ısrar kararının, Danıştay Beşinci Daire kararı doğrultusunda bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+
+Hüküm veren Danıştay İdari Dava Daireleri Kurulunca, dosyanın tekemmül ettiği anlaşıldığından davacının yürütmenin durdurulması istemi görüşülmeyerek dosya incelendi, gereği görüşüldü:
+Dava; ....Asliye Hukuk Mahkemesinde zabıt katibi olarak görev yapan davacının, ... İç Denetim Birimi Başkanlığı sekreteri ....'nin İskenderun Yazı İşleri Müdürlüğüne atamasının yapılması için teklifte bulunulmasına ilişkin İskenderun Adli Yargı İlk Derece Mahkemesi Adalet Komisyonu Başkanlığının 13/02/2012 günlü, 2012/43 sayılı işlemi ile söz konusu atamanın yapılmasına dair Adalet Bakanlığının 02/03/2012 günlü işleminin iptali istemiyle açılmıştır.
+....İdare Mahkemesinin ... günlü, E:...., K:...sayılı kararıyla; Adalet Bakanlığı Personeli Görevde Yükselme ve Unvan Değişikliği Yönetmeliğinde, görev yeri esas alınarak başka adalet komisyonlarında görev yapanların görevde yükselme eğitimi başvurularının kabul edilemeyeceği düzenlenmekle birlikte, bu konuda başvuru yapamayacakları yönünde kısıtlayıcı bir kural bulunmayan Adalet Bakanlığı merkez teşkilatında çalışanların görevde yükselme eğitimine başvurularının kabul edilmemesinin söz konusu olamayacağı, yapılan sınavda başarılı olan personelin yazı işleri müdürlüğü görevine atanmasına ilişkin dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Anılan karar Danıştay Beşinci Dairesinin 21/01/2014 günlü, E:2013/4169, K:2014/312 sayılı kararıyla; 25/3/2004 günlü, 25413 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Adalet Bakanlığı Personeli Görevde Yükselme ve Unvan Değişikliği Yönetmeliğinin "Görevde yükselme eğitimi ve eğitime çağrılacak personelin seçimi" başlıklı 10. maddesinde; görevde yükselme sınavına ilişkin duyuru üzerine sınava katılmak isteyenlerin ilgili sınav kuruluna başvuracakları, başvuruların görevde yükselme eğitimi istenen unvan ve mahal belirtilmek suretiyle yapılacağı, başvuruda bulunanların gerekli şartları taşıyıp taşımadıklarının sınav kurulunca inceleneceği, görevde yükselme eğitimine katılacakların sayısının, atama yapılacak sınav kurulunda her mahal için ilan edilen boş kadro sayısının üç katını geçemeyeceği, ilgili sınav kuruluna yapılan başvurularda duyurulan kadro sayısının üç katından az istekli olması veya üç katı kadar aranan şartları taşıyan aday bulunmaması halinde bu oranın aranmayacağı ve başvuranlardan şartları tutanların tamamının eğitime alınacağı, başka adalet komisyonlarında görev yapanların başvurusunun kabul edilmeyeceği, ancak, herhangi bir mahal için duyurulan kadro sayısının üç katından az istekli olması veya aranan şartları taşıyan üç katı kadar aday bulunmaması ve Bakanlıkça da uygun görülmesi halinde; bu mahallerin bağlı olduğu adalet komisyonunun bulunduğu ilin mülki hudutları içerisindeki diğer adalet komisyonlarında görev yapanlardan, kendi komisyonuna başvurup üç katı aday arasına giremeyenlerin müracaatlarının ek başvuru ile alınabileceği, bu adayların ek başvuru yoluyla sadece bir mahal için başvurabilecekleri ve başvurdukları mahalde üç katlık kontenjandan dolmayan kısım için kendi aralarında beşinci fıkradaki usûle göre sıralanacakları hükmüne yer verildiği, taşra adalet komisyonu başkanlıkları nezdinde görevde yükselme eğitimi ve sınavı sonucunda atama yapılacak kadrolara Adalet Bakanlığı merkez teşkilatı personelinin başvuruda bulunması yukarıda yer verilen Yönetmeliğin amacına aykırılık teşkil etttiğinden; Bakanlık merkez teşkilatı personeli değerlendirme dışı bırakılmak suretiyle yazı işleri müdürü kadrosu için oluşturulacak kesin liste sonucuna göre yapılan sınavdaki başarı sırasına göre atama yapılması gerektiği açık olup; bu haliyle davalı idarelerce bu hükümlere uyulmaksızın, söz konusu kadroya başvuru hakkı bulunmayan merkez teşkilatı personeli Zahide Taşkın Tekeli'nin atamasının yapılmasına ilişkin dava konusu işlemlerde hukuka uyarlık, davanın reddi yolundaki Mahkeme kararında hukuki isabet bulunmadığı gerekçesiyle bozulmuş ise de; İdare Mahkemesince, bozma kararına uyulmayarak, davanın reddi yolundaki ilk kararda ısrar edilmiştir.
+Davacı, ... İdare Mahkemesinin.... günlü, E:..., K:... sayılı ısrar kararını temyiz etmekte ve bozulmasını istemektedir.
+Temyiz edilen kararla ilgili dosyanın incelenmesinden; .... İdare Mahkemesince verilen kararın usul ve hukuka uygun bulunduğu, dilekçede ileri sürülen temyiz nedenlerinin kararın bozulmasını gerektirecek nitelikte olmadığı anlaşıldığından, davacının temyiz isteminin reddine, ... İdare Mahkemesinin .... günlü, E:..., K:...sayılı ısrar kararının ONANMASINA, yürütmenin durdurulması istemi hakkında karar verilmediğinden .... TL harcın istemi halinde davacıya iadesine, kararın tebliğ tarihini izleyen 15 (onbeş) gün içinde karar düzeltme yolu açık olmak üzere, 15/06/2016 tarihinde oyçokluğu ile karar verildi.
+
+KARŞI OY
+
+X- Temyiz isteminin kabulü ile Mahkeme kararının, Danıştay Beşinci Daire kararındaki gerekçeyle bozulmasına karar verilmesi gerektiği oyuyla karara katılmıyoruz.
