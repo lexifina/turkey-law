@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2016/4232 E. , 2016/7000 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada ... Asliye Hukuk Mahkemesi ve ... Asliye Hukuk Mahkemesince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dava, davalı kurum ile davacı şirket arasında akdedilen sözleşme ilişkisine dayanılarak davacı şirketten yapılan kesintinin haksız olduğundan bahisle iptali istemine ilişkindir.
+... Asliye Hukuk Mahkemesince, davaya konu hizmetin ... sınırları içinde verildiği, HUMK'nın 10. maddesi uyarınca hizmetin verildiği ... Mahkemelerinin davaya bakmakla yetkili olduğunu belirterek görevsizlik kararı verilmiştir.
+... Asliye Hukuk Mahkemesi ise, davalı kurum vekilinin süresi içinde cevap dilekçesi sunmuş olduğu ve cevap dilekçesiyle yetki ilk itirazını ileri sürdüğü ve fakat yetkili mahkemenin ''... veya ...'' mahkemeleri olması gerektiğinin belirtildiği, bu şekilde birden fazla mahkemenin yetkili mahkeme olarak gösterildiği durumda davalının usûlüne uygun olarak yetki itirazında bulunmadığının kabulü gerektiği, usulüne uygun yetki itirazında bulunulmadığı durumlarda ise davanın ilk açıldığı mahkemenin yetkili hale geleceği gerekçesiyle görevsizlik kararı vermiştir.
+6100 sayılı HMK'nın 19. maddesinde" (1) Yetkinin kesin olduğu davalarda, mahkeme yetkili olup olmadığını, davanın sonuna kadar kendiliğinden araştırmak zorundadır; taraflar da mahkemenin yetkisiz olduğunu her zaman ileri sürebilir. (2) Yetkinin kesin olmadığı davalarda, yetki itirazının, cevap dilekçesinde ileri sürülmesi gerekir. Yetki itirazında bulunan taraf, yetkili mahkemeyi; birden fazla yetkili mahkeme varsa seçtiği mahkemeyi bildirir. Aksi takdirde yetki itirazı dikkate alınmaz. (3) Mahkeme, yetkisizlik kararında yetkili mahkemeyi de gösterir. (4) Yetkinin kesin olmadığı davalarda, davalı, süresi içinde ve usûlüne uygun olarak yetki itirazında bulunmazsa, davanın açıldığı mahkeme yetkili hâle gelir." şeklinde düzenlenmiştir.
+Somut olayda her ne kadar davalı taraf süresi içinde cevap dilekçesi sunmuş olsa da, cevap dilekçesinde ileri sürülen yetkili mahkemelerin ''... veya Şanlıurfa'' mahkemeleri olması gerektiğinin belirtildiği, bu şekilde birden fazla mahkemenin yetkili mahkeme olarak gösterildiği anlaşılmaktadır. Bu durumda davalının usûlüne uygun olarak yetki itirazında bulunmadığının kabulü gerektiği, usûlüne uygun yetki itirazında bulunulmadığı durumlarda ise davanın ilk açıldığı mahkemenin yetkili hale geleceği (HMK 19/son), bu nedenle, ... Asliye Hukuk Mahkemesinin yetkili mahkeme olduğu anlaşılmaktadır.
+SONUÇ: Yukarıda açıklanan nedenlerle, 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince ... Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 15/06/2016 gününde oy birliğiyle karar verildi.
