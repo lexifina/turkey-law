@@ -1,0 +1,18 @@
+21. Ceza Dairesi 2015/8455 E. , 2016/5323 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Temyizin kapsamına göre; sanık hakkındaki mahkumiyet hükümlerine hasren yapılan incelemede;
+I) Sanık hakkında mağdur ...'a yönelik olarak dolandırıcılık suçundan kurulan hükme yönelik incelemede;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya içeriğine göre sanığın, yerinde olmayan temyiz itirazlarının reddiyle,
+T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların hükümden çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" ibaresi eklenmek suretiyle, sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA,
+II) Sanık hakkında resmi belgede sahtecilik, özel belgede sahtecilik ve ...'e yönelik dolandırıcılık suçlarından kurulan mahkumiyet hükümlerine yönelik incelemede;
+1) Sanık hakkında resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelik incelemede;
+6762 sayılı TTK'nun 688. (6102 sayılı Kanunun 776.) maddesine göre keşide tarihinin bononun zorunlu unsurlarından olduğu, dosyada örneği bulunan suça konu senette keşide tarihinin bulunmadığı anlaşılmakla; belgenin bono niteliğinde olmayıp, 5237 sayılı TCK'nun 207. maddesi kapsamında özel belge niteliğinde bulunduğunun gözetilmemesi,
+2) Sanık hakkında özel belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelik incelemede;
+Hüküm tarihinden sonra 19.02.2014 tarih ve 28918 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 6518 sayılı Kanunun 104 ve 105. maddeleri ile değişik 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 4. fıkrasındaki "Kişinin bilgisi ve rızası dışında işletmeci veya adına iş yapan temsilcisi tarafından abonelik tesisi, işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz ve yaptırılamaz, bu amaçla gerçeğe aykırı evrak düzenlenemez, evrakta değişiklik yapılamaz ve bunlar kullanılamaz" ve 5. fıkrasındaki "gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükmü karşısında; özel hüküm niteliğinde bulunan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki düzenleme de gözetilip, sonucuna göre sanığın hukuki durumunun takdir ve tayininde zorunluluk bulunması,
+3)Sanık hakkında mağdur ...'e yönelik dolandırıcılık suçundan kurulan mahkumiyet hükmüne yönelik incelemede;
+Sanığın, ... adına olan nüfus müdürlüğünden almış olduğu nüfus cüzdanı fotokopisi ile katılan ... adına sahte abonelik sözleşmesi düzenleterek katılan adına hat çıkarması ve bu hattı kullanıp faturalarını ödemeyerek katılan ...'i zarara uğratması şeklindeki eyleminden ibaret olayda; dolandırıcılık suçunun unsurları oluşmadığı cihetle, beraat kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde sanığın mahkûmiyetine hükmolunması,
+Bozmayı gerektirmiş olup sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca tebliğnamedeki düşüncenin aksine BOZULMASINA, 15.06.2016 gününde oybirliğiyle karar verildi.
