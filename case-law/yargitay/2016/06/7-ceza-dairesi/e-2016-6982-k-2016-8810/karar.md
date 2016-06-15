@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2016/6982 E. , 2016/8810 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasa'ya Muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanıklar hakkında 5607 sayılı Yasa'ya muhalefet suçundan açılan davanın yargılaması sonucunda 31.03.2010 tarihli kararla sanıklar hakkındaki hükmün açıklanmasının geri bırakılmasına karar verildiği, bu karara karşı gümrük idaresi vekilinin yapmış olduğu itiraz üzerine ... Ağır Ceza Mahkemesi'nin 09.06.2010 tarihli kararı ile "suçun işlenmesiyle oluşan zararın giderilmesi" koşulunun gerçekleşmediği gerekçesi ile itirazın kabulüne ve hükmün açıklanmasının geri bırakılmasına dair kararın kaldırılmasına karar verildiği, bundan sonra ise, mahkemesince dosya yeniden esasa kaydedilerek, duruşma da açılmaksızın temyiz incelemesine konu 22.07.2010 tarihli hükmün kurulduğu anlaşılmış ise de,
+Suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, sanıkların eyleminin 4733 sayılı Yasa'ya Muhalefet suçunu oluşturup, bu suçtan doğrudan zarar görenin ... olduğu, bu anlamda hükmün açıklanmasının geri bırakılmasına ilişkin karara yönelik ...'nın itiraz hakkı bulunduğu halde bu kuruma tebligat yapılmadığı, suçtan doğrudan zarar görmeyen Gümrük İdaresi'nin kamu davasına katılmasına karar verilmiş olmasının ise yasa yollarına başvurma hakkı vermeyecği gözetilerek, hükmün açıklanmasının geri bırakılmasına ilişkin karara yönelik itiraz hakkı bulunmayan Gümrük İdaresi vekilinin itirazı yönünden merciince verilen itirazın kabulü kararı üzerine, mahkemesince dosya yeniden esasa kaydedilip yargılama yapılarak yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 15/06/2016 gününde oybirliğiyle karar verildi.
