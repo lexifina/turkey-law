@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "İDARİ DAVA DAİRELERİ KURULU",
+  "chamber_as_listed": "DANIŞTAY İDARİ DAVA DAİRELERİ KURULU",
+  "esas_no": "2015/2959",
+  "karar_no": "2016/2557",
+  "decision_date": "2016-06-15",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=336935800",
+  "source_id": "336935800",
+  "source_sha256": "cff3f8a5fc06d87187302e3910f252a793f959037acc0aa3a7c4abf7922da7c5",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:336935800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
