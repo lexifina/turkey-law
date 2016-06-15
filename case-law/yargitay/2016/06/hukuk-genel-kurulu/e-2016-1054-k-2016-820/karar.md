@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2016/1054 E. , 2016/820 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki “menfi tespit” davasından dolayı, bozma üzerine direnme yoluyla; İzmir 8. Asliye Ticaret Mahkemesince verilen 02.10.2013 gün ve 2013/273 E., 2013/368 K. sayılı kararın yeni hüküm nedeniyle Özel Daireye gönderilmesini kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 18.11.2015 gün ve 2014/19-299 E., 2015/2661 K. sayılı ilamın, karar düzeltilmesi yoluyla incelenmesi davalı vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen ilam ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Temyiz ilamında gösterilen gerektirici nedenlere göre 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanununa eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 261,00-TL para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 492 sayılı Harçlar Kanunun uyarınca 60,80-TL karar düzeltme harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 15.06.2016 gününde oybirliği ile karar verildi.
