@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/12349 E. , 2016/10249 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 2.067,80 TL maddi ve 4.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan Erzurum 1. Ağır Ceza Mahkemesinin 22.04.2014 tarihli ve 2014/67 esas, 2014/110 karar sayılı dava dosyasının incelenmesinde; sanığın (davacının) uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, hükmün temyiz edilmeksizin 30.04.2014 tarihinde kesinleştiği, tazminat davasının 03.06.2014 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemede açıldığı, kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Tazminat davasına dayanak olan dava dosyasında davacının 12.02.2014-22.04.2014 tarihleri arasında 69 gün süreyle tutuklu kaldığı gözetilip, 16 yaşından büyükler için geçerli net asgari ücret üzerinden kesinti yapılmadan ay ve gün üzerinden hesaplama yapıldığında maddi zararı 1.917.6 TL olup, maddi zarar olarak bu miktarın ödenmesine karar verilmesi gerekirken, asgari ücret üzerinden yapılan hesaplamada gözaltına alındığı günün hesaba katılması ve asgari geçim indiriminin eklenmesi suretiyle toplam maddi tazminatın 2.067,80 TL olarak belirlendiği bilirkişi raporu hükme esas alınarak maddi tazminatın fazla tayini,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 1. bendinde yer alan maddi tazminat miktarının “1.917.6 TL”ye indirilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 15.06.2016 tarihinde oybirliğiyle karar verildi.
