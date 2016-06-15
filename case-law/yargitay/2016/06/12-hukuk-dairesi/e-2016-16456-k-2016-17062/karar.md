@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2016/16456 E. , 2016/17062 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının temyizine ilişkin dilekçenin reddini mutazammın 15.12.2015 tarih, 2015/21518-31627 sayılı daire ilamının müddeti içinde tashihen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Mahkemenin temyize konu kararının satışın yapılmamasına yönelik olması nedeniyle İİK'nın 363.maddesi uyarınca kararın mahiyeti gereği temyizinin kabil olduğu anlaşılmakla davalının karar düzeltme isteminin kabulü ile temyiz dilekçesinin reddine dair Dairemizin 15/12/2015 tarih ve 2015/21518 Esas - 2015/31627 Karar sayılı ilamının oybirliği ile kaldırılmasına karar verildi. Asıl karara yönelik temyiz incelemesine geçildi;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK. 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA), alınması gereken 29,20 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 15/06/2016 gününde oybirliğiyle karar verildi.
