@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2015/3108 E. , 2016/11204 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+1- 02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkındaki Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği hususu gözetilerek, sanığın kurum zararını giderip gidermediği sorularak, gidermediğinin tespiti halinde, sanığa “bilirkişi tarafından hesaplanan 4.435 TL değerindeki tüketim bedeline ilişkin zarar miktarını gidermesi halinde 6352 sayılı Yasanın Geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+Kabule göre de;
+2-Sanığın tekerrüre esas alınan hükümlülüğünün 5237 sayılı TCK'nın 142/1-a maddesinde düzenlenen hırsızlık suçuna ilişkin olması, söz konusu ilama konu suçun 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yasanın 83. maddesi ile karşılıksız yararlanma suçu kapsamında yeniden suç olarak düzenlenmesi, 84. maddesinde de karşılıksız yararlanma suçu yönünden etkin pişmanlık hükümlerinin yer alması, geçici 2/2. maddesinde kesinleşen hükümler yönünden zararın yasada belirlenen koşul ve sürede karşılanması durumunda verilen cezanın tüm sonuçlarıyla ortadan kalkacağının ve ... Asliye Ceza Mahkemesinin 13/02/2013 havale tarihli yazısından da tekerrüre esas alınan ilamla ilgili olarak henüz bir uyarlama kararının verilmediğinin anlaşılması karşısında, sanık hakkında 5237 sayılı TCK'nın 58. maddesi ile uygulama yapılamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...' in temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 15/06/2016 tarihinde oybirliği ile karar verildi.
