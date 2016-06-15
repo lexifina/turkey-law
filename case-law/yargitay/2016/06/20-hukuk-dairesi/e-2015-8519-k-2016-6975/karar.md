@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2015/8519 E. , 2016/6975 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalı ... tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Davalı Köyün Tüzel Kişiliğinin, 6360 sayılı On Dört İlde Büyükşehir Belediyesi ve Yirmi Altı İlçe Kurulması İle Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun ile Tüzel Kişiliği sona erdiğinden bağlı bulunduğu ilgili Büyükşehir Belediye Başkanlığı ve İlçe Belediye Başkanlığına usûlünce gerekçeli karar tebliği yapılıp; gerekli temyiz süresinin beklenmesi,
+2) Çekişmeli taşınmazın bulunduğu yörede orman kadastrosu yapılıp yapılmadığı ilgili yerlerden sorularak şayet yapılmış ise orman tahdidine ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilân tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneğinin,
+3) Hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine dava dosyasının verilerek çekişmeli taşınmazın bulunduğu yerde en eski tarihli olan memleket haritası ve hava fotoğrafları ile 1985-1990'lı yıllara ait hava fotoğrafları ile bu hava fotoğraflarına dayanılarak elde edilen memleket haritalarının ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de memleket haritaları ve hava fotoğrafları ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunun çevre parsellerle birlikte memleket haritaları ve hava fotoğrafları üzerinde gösterilmesi, hava fotoğraflarının stereskop aleti vasıtasıyla üç boyutlu incelemesi yapılarak, taşınmaz üzerindeki bitki örtüsünü oluşturan unsurların tek tek sayı olarak tarif edildiği, ağaçların cinsi, ortalama yaşı, kapalılık oranı, hakim ağaç türü ve kullanım şeklinin detaylı olarak incelenmesi ve açıklamalı, müşterek imzalı krokili rapor alınıp,
+4) Dava konusu taşınmazları geniş çevresiyle gösterildiği orijinal kadastro paftasının,
+5) Çekişmeli taşınmaza komşu olan taşınmazlara ilişkin kadastro tespit tutanakları örneği ile dayanakları, itirazlı ise dava dosyalarının, kesinleşmiş ise tapu kayıtlarının,
+dava dosyası içine konulması, ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın yerel mahkemeye gönderilmesine 15/06/2016 günü oy birliğiyle karar verildi.
