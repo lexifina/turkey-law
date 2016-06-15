@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2016/11073 E. , 2016/14170 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan sanık ...’ın, 5237 sayılı Türk Ceza Kanunu’nun 86/2, 62/1 ve 52/2. maddeleri uyarınca 2.000,00 Türk lirası adli para cezası ile cezalandırılmasına dair ... Asliye Ceza Mahkemesinin 18/03/2015 tarihli ve 2014/627 esas, 2015/402 sayılı kararına karşı kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 05.02.2016 tarih ve 2016/38002 sayılı tebliğnamesi ile 1. Ceza Dairesine gönderildikten sonra görevsizlikle Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre, kasten yaralama suçunun mağduru ..., 08/04/2014 tarihli oturumda şikayetinden vazgeçmesi sebebiyle, sanığın müştekiye yönelik basit yaralama biçimindeki eyleminden dolayı düşme kararı verilmesi gerektiği gözetilmeksizin, yazılı şekilde ceza tayin olunmasında; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+... Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; ... Asliye Ceza Mahkemesinin 18/03/2015 tarihli ve 2014/627 esas, 2015/402 sayılı kararının 5271 sayılı CMK'nin 309/4.maddesinin (d) bendi gereğince kanun yararına BOZULMASINA, sanık hakkında açılan kamu davasının 5237 sayılı Türk Ceza Kanununun 73/4. maddesi delaletiyle 5271 sayılı CMK' nin 223/8. maddesi gereğince mağdur Gülay Meşe'nin şikayeti söz konusu olmadığından DÜŞÜRÜLMESİNE, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.06.2016 gününde oybirliğiyle karar verildi.
