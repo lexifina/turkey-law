@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/3518 E. , 2016/17034 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından borçlu aleyhine bir adet bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan icra takibi üzerine, borçlunun yasal süresinde icra mahkemesine yaptığı başvurusunda, sair itirazlarının yanı sıra 5.000 TL olan bono bedelinde tahrifat yapılarak 50.000 TL üzerinden senedin takibe konulduğunu ileri sürerek borca itiraz ettiği, mahkemece, itirazın kabulü ile takibin 45.000 TL yönünden iptaline, 5.000 TL üzerinden devamına karar verildiği anlaşılmaktadır.
+Borca itiraz hakkında uygulanması gereken İİK'nun 169/a maddesinin 5. fıkrasında; “İtirazın kabulü kararı ile takip durur” hükmüne yer verilmiştir.
+Somut olayda, borçlunun başvurusu İİK'nun 169/a maddesi kapsamında borca itiraz niteliğinde olup, kabulü halinde takibin durdurulmasına karar verilmesi gerekirken, takibin iptaline hükmedilmesi isabetsiz olup, kararın bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile,.... İcra Hukuk Mahkemesi'nin 22/12/2015 tarih ve 2013/1212 E. -2015/1222 K. sayılı kararının hüküm bölümünde yer alan “takibin iptaline” sözcüklerinin karar metninden çıkartılmasına, yerine “takibin durdurulmasına” sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK.nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 15.06.2016 gününde oybirliğiyle karar verildi.
