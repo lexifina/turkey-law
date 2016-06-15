@@ -1,0 +1,14 @@
+16. Ceza Dairesi 2015/3405 E. , 2016/4226 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Muhafaza görevini kötüye kullanma
+Hüküm : TCK'nın 289/1, 62/1, 53/1, 52/2, 58 maddeleri
+gereğince mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Dosya kapsamı, keşif zaptı ve bilirkişi raporu nazara alınarak tebliğnamedeki görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-Sanığın hacizli malların sahibi olmasına göre cezasından TCK 289/1 madde ve fıkrası son cümlesi uyarınca indirim yapılması gerektiğinin gözetilmemesi,
+2-Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı ile TCK'nın 53. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu hususların yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümde temel cezanın belirlendiği 1. paragraftan sonra gelmek üzere, "mahcuzlar sanığın kendisine ait olduğu anlaşıldığından 5237 sayılı Kanunun 289. maddesinin 1. fıkrasının son cümlesi
+uyarınca 1/2 oranında indirim yapılarak 1 AY 15 GÜN HAPİS CEZASI ve 2 GÜN BİRİM SAYISI KADAR ADLİ PARA CEZASI İLE CEZALANDIRILMASINA" ibaresi eklenmek, 5237 sayılı TCK'nın 62. maddesinin uygulandığı bölümden "2 AY 15 GÜN HAPİS CEZASI ve 4 GÜN BİRİM SAYISI KADAR ADLİ PARA CEZASI İLE CEZALANDIRILMASINA" ibaresi çıkarılıp yerine gelmek üzere "1 AY 7 GÜN HAPİS CEZASI ve 1 GÜN BİRİM SAYISI KADAR ADLİ PARA CEZASI İLE CEZALANDIRILMASINA" ibaresi eklenmek, doğrudan tayin olunan adli para cezasının belirlendiği bölümden "5237 sayılı Kanunun 52/2 maddesine göre takdiren bir gün karşılığı 20 TL'den hesap edilmek suretiyle sanığın 80,00 TL ADLİ PARA CEZASIYLA CEZALANDIRILMASINA" ibaresi çıkarılıp yerine gelmek üzere "5237 sayılı Kanunun 52/2 maddesine göre takdiren bir gün karşılığı 20 TL'den hesap edilmek suretiyle sanığın 20,00 TL ADLİ PARA CEZASIYLA CEZALANDIRILMASINA" ibaresi eklenmek, yine hükümdeki TCK'nın 53. maddesinin uygulanmasına ilişkin kısımlarının bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 K. sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" ibaresi eklenmek suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 15.06.2016 tarihinde oybirliğiyle karar verildi.
