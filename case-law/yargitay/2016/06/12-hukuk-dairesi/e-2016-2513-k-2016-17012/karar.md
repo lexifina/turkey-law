@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/2513 E. , 2016/17012 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (İcra Hukuk)
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine başlandığı, örnek 10 numaralı ödeme emrinin tebliği ve takibin kesinleşmesinden sonra vefat eden keşideci borçlunun mirasçılarına yöneltilen takipte imza itirazı ile zamanaşımı şikayetinde bulunulduğu, mahkemece imzaya itirazın kabulüne karar verildiği görülmektedir.
+Bir hakkı dava etme yetkisi kural olarak o hakkın sahibine aittir. Keşideci muris hakkında başlatılan icra takibi, muris hayatta iken başlayıp kesinleştiğine ve keşideci muris tarafından imza ve sahtecilik itirazı ileri sürülmediğine göre, sonradan mirasçı Tukan'ın, muris tarafından itiraz edilmeyen keşideci imzasına itiraz hakkı bulunmamaktadır. Mirasçı şikayetçinin takibin kesinleşmesinden sonraki döneme ilişkin zamanaşımı şikayetinin ise değerlendirilmediği görülmektedir.
+O halde mahkemece, zamanaşımı itirazının incelenmesi ve oluşacak sonuca göre karar verilmesi gerekirken, eksik inceleme ile imza itirazının kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 15.06.2016 gününde oybirliğiyle karar verildi.
