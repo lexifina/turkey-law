@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2015/12342 E. , 2016/10254 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 18.045,52 TL maddi ve 15.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat davasının dayanağı olan ... Ağır Ceza Mahkemesinin 30.10.2013 tarihli ve 2013/218 esas, 2013/215 karar sayılı dava dosyasının incelenmesinde; sanığın (davacının) kasten öldürme suçundan tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, hükmün temyiz edilmeksizin 20.10.2014 tarihinde kesinleştiği, tazminat davasının 28.10.2014 tarihinde, CMK’nın 142/1. maddesinde öngörülen süre içinde yetkili ve görevli mahkemede açıldığı anlaşılmakla;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davalı vekilinin tüm ve davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+1) Manevi tazminat miktarı belirlenirken objektif bir kriter olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre, tutuklama tarihinden itibaren faize hükmedilmesi nedeniyle tazminat davasının kesinleştiği tarihe kadar davacının elde edeceği parasal değer ve benzeri hususlar da gözetilmek suretiyle, hakkaniyet ölçüsünü aşmayacak, hak ve nasafet kurallarına uygun makul bir miktar olarak tayin ve tespiti gerekirken, 845 gün süreyle tutuklu kalan davacı için hükmedilen manevi tazminat miktarının bu ölçütlere uymayacak şekilde az tayini,
+2) Tazminat davasına dayanak olan dava dosyasında davacının 03.03.2011-25.06.2013 tarihleri arasında 845 gün süreyle tutuklu kaldığı gözetilip, 16 yaşından büyükler için geçerli net asgari ücret üzerinden kesinti yapılmadan ay ve gün üzerinden hesaplama yapıldığında maddi zararı 19.586,269 TL olup, maddi zarar olarak bu miktarın ödenmesine karar verilmesi gerekirken, asgari ücret üzerinden yapılan hesaplamada vergi kesintilerinde hata yapılması suretiyle toplam maddi tazminatın 18.045,52 TL olarak az tayini,
+Kanuna aykırı olup, davacı vekilinin ve davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince, hükmün isteme aykırı olarak BOZULMASINA, 15.06.2016 tarihinde oybirliğiyle karar verildi.
