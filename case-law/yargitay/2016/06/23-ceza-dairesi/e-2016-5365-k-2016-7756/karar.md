@@ -1,0 +1,14 @@
+23. Ceza Dairesi 2016/5365 E. , 2016/7756 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+2797 sayılı Yargıtay Kanunu'nun 14. maddesinin 3. fıkrasının (a) bendinde; “Daireler arasında işbölümünün belirlenmesinde dava açılan belgedeki nitelendirme esas alınır. Açıklama ile sevk maddelerinin uyumsuz olduğu durumlarda, açıklamaya itibar edilir.”, (b) bendinde de; “Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir.” hükmüne yer verilmiştir.
+Çeşitli suçlara ilişkin açılan davalardan en ağırı saptanırken, hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır kabul edilmeli, üst sınırların eşit olması halinde bu kez alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu sonucuna varılmalıdır. Hapis cezası ile birlikte öngörülen adli para cezaları ise, her iki suça ilişkin hapis cezalarının alt ve üst sınırlarının eşit olması halinde dikkate alınmalıdır.
+19/01/2015 tarih ve 2015/8 tarihli Yargıtay Birinci Başkanlık Kurulu kararına göre, tebliğname tarihi 28/06/2014 tarihinden önce düzenlenen tebliğnameler bakımından iddianame veya iddianame yerine geçen belgedeki nitelendirmeye göre görevli daire belirlenir. Bu tarihten sonra düzenlenen tebliğnameler bakımından ise mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda da iddianame veya iddianame yerine geçen belgedeki nitelendirme esas alınır.” hükmüne yer verilmiştir. Bu durumda beraat eden
+
+sanıklar yönünden görev hususunda iddianamenin dikkate alınacağının belirtildiğinden incelenen dosya içeriğine göre; eczacı olan sanığın yönlendirmesiyle .... Devlet Hastanesinde doktor olan diğer sanıklar ... ve ...’nun görevleri dahilinde sahte ilaç muafiyet raporu ve buna dayanan sahte reçete düzenledikleri, eczacı olan sanıklar ..., ... ve ...'in bu reçeteleri katılan kuruma fatura ettiği, bu suretle sanıkların haksız menfaat temin ederek resmi evrakta sahtecilik ve nitelikli dolandırıcılık suçlarını işlediklerinin iddia edildiği olayda;
+Bu şekilde tavsif olunan sanıkların eylemi TCK'nın 204/2. maddesinde tanımlanan "kamu görevlisinin resmi belgede sahteciliği" suçunu oluşturacağından ve söz konusu suçun cezasının üç yıldan sekiz yıla kadar hapis; "nitelikli dolandırıcılık" suçunun cezası ise aynı Kanun'un 158/1-e maddesi uyarınca üç yıldan yedi yıla kadar hapis ve para cezasından ibaret olduğu gözetildiğinde;
+İddianamedeki anlatım ve nitelendirmeye, temyiz kapsamına göre, Yargıtay Kanun'unun Değişik 14. maddesi gereğince temyiz incelemesi (21.) Ceza Dairesi'nin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine 15/06/2016 tarihinde oybirliği ile karar verildi.
