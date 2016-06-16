@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/22285 E. , 2016/10020 K.
+
+"İçtihat Metni"
+...adına Av. ... ile...adına Av. ... arasındaki dava hakkında ... Mahkemesi’nden verilen 07.05.2015 gün ve 2014/934-2015/619 E.-K. sayılı hükmün temyiz yolu ile incelenmesi taraflar vekillerince istenilmesi üzerine dosya incelendi, gereği düşünüldü :
+Yargılama sırasında bilirkişi tarafından da incelendiği anlaşılan ancak dava dosyası ekinde yer almayan klasörün ve “bu klasör içinde mevcut değil ise”, davacı Kurumdan ve davalı Belediyeden müzekkerelere cevaben gönderildiği belirtilen ancak dava dosyasında bulunmayan dava dışı ... 1011735.005 ve 1011595.005 sicil nolu işyerleri ile ilgili (bilirkişi tarafından incelendiği anlaşılan) ihale sözleşmeleri, Kurumun prim tahakkuk belgeleri, Belediyenin ve şirketin ödeme belgeleri, dekontları gibi evrakların tamamı celbedilerek dosyaya eklendikten sonra gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu eksiklik giderilip dosya geldikten sonra incelenmesine, 16.06.2016 gününde oybirliğiyle karar verildi.
