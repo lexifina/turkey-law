@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2015/5875 E. , 2016/5647 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Muhasebecilik yapan sanık ...'in, üzerine atılı, diğer sanıkları, işyerinde çalışmadıkları halde çalışıyormuş gibi göstererek iş veren sıfatıyla sahte işe giriş bildirgesi düzenlemek suretiyle sağlık hizmetlerinden faydalanmasını ve hizmet süresi kazanmalarını sağlamak şeklinde gerçekleşen eyleminin; işe giriş bildirgesi verme yükümlülüğünün suç tarihinde yürürlükte bulunan 506 sayılı Sosyal Sigortalar Kanunu'nun 9. maddesi uyarınca işverene ait olması, 3568 sayılı Serbest Muhasebecilik, Serbest Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu'nun 2-A maddesinde belirtilen “muhasebecilik ve mali müşavirlik mesleğinin konusu” kapsamındaki işlerden olmaması nedeniyle, aynı Yasa'nın 47. maddesine göre, anılan meslek mensuplarının görevleri sırasında veya görevleri sebebiyle işledikleri suç kapsamında sayılamayacağı cihetle, 765 sayılı TCK'nun 345, 80. (5237 sayılı TCK'nun 207/1, 43.) maddeleri kapsamında özel belgede sahtecilik suçunu oluşturduğu; sanıklara yüklenen eylemlerin özel belgede sahtecilik ve/veya kamu kurum ve kuruluşlarının zararına dolandırıcılık (TCK md. 158/1.e) kapsamında kaldığı cihetle;
+İddianamedeki anlatıma, temyizin kapsamına ve Yargıtay Kanunu'nun 14. maddesine göre temyiz inceleme görevinin Yüksek 15. Ceza Dairesi'ne ait olduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, Dairemiz ile Yüksek 15. Ceza Dairesi arasında ortaya çıkan görev uyuşmazlığının çözülmesi için dosyanın Yargıtay Ceza Daireleri Başkanlar Kuruluna gönderilmesine, 16.06.2016 gününde oybirliğiyle karar verildi.
