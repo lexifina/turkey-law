@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2016/5134 E. , 2016/8021 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... aleyhine 10/07/2014 gününde verilen dilekçe ile itirazın iptalinin istenmesi üzerine mahkemece yapılan yargılama sonunda; dava dilekçesinin görev yönünden reddine dair verilen 30/12/2014 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, itirazın iptali istemine ilişkindir. Mahkemece, tüketici mahkemesinin görevli olduğu gerekçesiyle görevsizlik kararı verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Dosya kapsamından, davacının avukat olduğu ve takip ettiği bir davada dava dışı müvekkili ile davalının sulh oldukları, avukatlık ücretini alamadığı, 1136 sayılı Avukatlık Kanunu'nun 165. maddesine göre ödenmesi gereken vekalet ücretinden her iki tarafında müteselsilen sorumlu olduğu kabul edildiğinden davacı tarafından davalı aleyhine icra takibi başlatıldığı, yapılan icra takibine davalının itiraz etmesi üzerine itirazın iptali ve icra inkar tazminatı istemine ilişkin bu davanın açıldığı anlaşılmaktadır. Tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğabilecek uyuşmazlıklara ilişkin davalarda tüketici mahkemeleri görevlidir. Dolayısıyla taraflar arasındaki hukuki ilişkinin 6502 sayılı Tüketicinin Korunması Hakkında Kanun kapsamında değerlendirilmesi mümkün değildir. Bu nedenle davaya tüketici mahkemesinde değil, genel mahkemede bakılması gerekir.
+Yerel mahkemece açıklanan yönler gözetilmeden, uyuşmazlığın genel hükümler uyarınca ve asliye hukuk mahkemesi tarafından çözümlenmesi gerektiği halde işin esasının incelenmeksizin görevsizlik kararı verilmesi usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre öteki temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 16/06/2016 gününde oybirliğiyle karar verildi.
