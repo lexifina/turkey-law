@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2015/5718 E. , 2016/3693 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik olarak verilen hükmün davalı vekilince duruşmasız, davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili Av. ... ile davalı vekili Av...'ün gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- KARAR -
+Dava, taraflar arasındaki hizmet alım sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve dosya kapsamına göre; dava konusu takibe konu alacak kalemlerinden 26.586,35 TL'lik cari hesap alacağının mükerrer olarak takibe konu edilmiş olduğu, geçmişe yönelik olarak 01.05.2007-Ağustos 2008 tarihleri arası döneme ilişkin her ay itibariyle garanti edilen 175.000 sayfalık hizmet alım rakamından eksik kalan kısma ilişkin fatura edilen alacak kalemi yönünden ise, sözleşmenin garanti hizmet alım maddesinin uzun süre fiilen uygulanmadığı, davacının faturaları fiilen yapılan çekim üzerinden düzenleyip, bunun üzerinden yapılan ödemeyi de ihtirazi kayıt koymaksızın kabul etmiş olması nedeniyle sözleşmenin bu maddesinin fiilen tadil edilmiş olduğundan talep edilmeyeceği gerekçesiyle bu talepler yönünden davanın reddine, sözleşmenin davalı tarafça haksız olarak feshedilmiş olması nedeniyle davacının sözleşmenin 8.1. maddesindeki cezai şartı ihtar tarihinden itibaren işlemiş faizi ile birlikte talep edebileceği gerekçesiyle bu talep yönünden davanın kısmen kabulü ile takibe vaki itirazın 53.635,05 TL asıl alacak ve 3.861,72 TL işlemiş faiz olmak üzere toplam 57.496,77 TL üzerinden iptali ile takibin bu tutar üzerinden devamına, %40 oranında icra inkâr tazminatının davalıdan tahsiline karar verilmiştir.
+Kararı, taraf vekilleri temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, taraf vekillerinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harçlarının temyiz edenlerden alınmasına, 1.350,00 TL duruşma vekalet ücretinin taraflardan karşılıklı alınarak birbirlerine verilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 16.06.2016 tarihinde oybirliğiyle karar verildi.
