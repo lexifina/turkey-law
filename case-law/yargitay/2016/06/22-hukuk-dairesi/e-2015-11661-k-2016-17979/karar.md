@@ -1,0 +1,8 @@
+22. Hukuk Dairesi 2015/11661 E. , 2016/17979 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+İncelenmesine gerek duyulduğundan, Bodrum Cumhuriyet Başsavcılığının ...../....... ve ......./...... esas sayılı soruşturma dosyalarının teminiyle eklenerek gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 16 .06.2016 gününde oybirliği ile karar verildi.
