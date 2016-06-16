@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/3027 E. , 2016/17179 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayetçinin icra mahkemesine başvurusunda; sıra cetveli tebliğ işleminin usulsüz olduğunu ileri sürerek tebligattan haberdar olduğunu bildirdiği 31/03/2015 tarihinin tebliğ tarihi olarak düzeltilmesini istediği, mahkemece, tebliğ işleminin usulüne uygun olduğu gerekçesiyle şikayetin reddine karar verildiği anlaşılmaktadır.
+Sıra cetveli tebliğ işleminin usulsüzlüğü iddiasının yasal dayanağı İİK.nun 16. maddesi olup, bu yöndeki şikayetin, aynı maddenin 1. fıkrası uyarınca usulsüz tebliğ işleminin öğrenildiği tarihten itibaren 7 günlük süre içinde yapılması zorunludur.
+Somut olayda, şikayetçi vekili 09/04/2015 tarihli şikayet dilekçesinde ödeme emri tebliğ işleminden 31/03/2015 tarihinde haberdar olduğunu bildirdiğine göre, usulsüz tebligat şikayetini de bu tarihten itibaren en geç 7 gün içinde icra mahkemesinde ileri sürmesi gerekmektedir.
+Bu durumda, borçlunun bildirdiği öğrenme tarihine göre, 09/04/2015 tarihinde icra mahkemesine yaptığı başvuru, İİK'nun 16/1. maddesinde öngörülen yasal yedi günlük süreden sonra olup, mahkemece, şikayetin süre aşımı nedeniyle reddine karar verilmesi gerekirken, işin esasının incelenerek yazılı şekilde hüküm tesisi isabetsiz ise de sonuçta istem reddedildiğinden sonucu itibariyle doğru olan kararın onanması gerekmiştir.
+SONUÇ: Şikayetçinin temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 29,20 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 16/06/2016 gününde oybirliğiyle karar verildi.
