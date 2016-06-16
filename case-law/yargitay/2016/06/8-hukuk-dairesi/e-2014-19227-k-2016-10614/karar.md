@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2014/19227 E. , 2016/10614 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki temyiz eden tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+KARAR
+Davacı 3. kişi vekili, 20.11.2012 tarihinde müvekkiline ait makinelerin haczedildiğini, müvekkilinin borçluyla ilgisinin olmadığını belirterek davanın kabulü ile takibin durdurulmasına ve tazminata karar verilmesini talep ve dava etmiştir.
+Davalı alacaklı vekili, haciz mahallinde borçluya ait evraklar bulunduğunu savunarak davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, davacı 3. kişi tarafından, haczedilen 3 adet makinenin ihale yolu ile satın alındığı, daha sonra...kiralandığı davacı ve ...çlu şirket ortakları arasında, herhangi bir akrabalık, iş ortaklığı veya organik bağ tespit edilemediği, haczin de dava dışı ...iş yerinde yapıldığı, haciz adresinin borçlu ile bir ilgisinin bulunmadığı, sadece borçluya ait bir kaç evraka rastlandığı gerekçesiyle, davanın kabulüne karar verilmiştir
+Hüküm, davalı alacaklı vekili tarafından temyiz edilmiştir.
+Dava, üçüncü kişinin İİK'nun 96. vd. maddeleri uyarınca açtığı istihkak davası niteliğindedir.
+1-Yargıtay’ın ve Dairemiz'in istikrar kazanan uygulamasına göre; borçlunun, istihkak iddiasına karşı tutumu belirli ise duruşmalara dahil edilmesi, işin esasına etki etmeyecekse, davada taraf olarak gösterilmesi gerekli değildir. Ne var ki, somut olayda yokluğunda alınan haciz kararlarından haberdar edilmeyen, 103 davet kağıdı da tebliğ edilmeyerek haciz zaptının bir suretinin 103 davetiyesi yerine geçmek üzere 3. kişiye teslim edilmesiyle yetinilen borçlunun, istihkak iddiasına karşı tutumu belirlenememiştir. Bu nedenle borçlunun davalı sıfatı ile davaya katılmasının sağlanması için, davacı 3. kişiye süre ve imkan verilerek taraf teşkilinin sağlanması, tarafların tüm delillerinin toplanmasının ardından, işin esası hakkında bir karar verilmesi gerekir. Mahkemece taraf teşkili sağlanmadan, işin esasına yönelik karar verilmesi isabetli olmamıştır.
+2-Bozma neden ve şekline göre diğer temyiz itirazlarının bu aşamada incelenmesi gerekli görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı alacaklı vekilinin bu yönleri amaçlayan temyiz itirazlarının kabulüyle hükmün BOZULMASINA, (2) numaralı bentte açıklanan nedenlerle diğer temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 161,30 TL peşin harcın istek halinde temyiz edene iadesine, 16.06.2016 tarihinde oybirliğiyle karar verildi.
