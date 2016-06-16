@@ -1,0 +1,28 @@
+22. Hukuk Dairesi 2015/11943 E. , 2016/18025 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, kıdem, ihbar tazminatı, yıllık izin, fazla mesai, ulusal bayram ve genel tatil, hafta tatili ile ücret alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davacı ve davalı ... avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, davacının iş sözleşmesinin işverence haksız olarak feshedildiğini, tazminat ve alacaklarının ödenmediğini ileri sürerek, kıdem ve ihbar tazminatı ile izin, ücret, fazla mesai, hafta tatili ve ulusal bayram genel tatil ücret alacaklarını istemiştir.
+Davalı Cevabının Özeti:
+Davalı ... vekili, 30.04.2004 tarihinde çobanlık işlerinin üç yıl süreyle ihale yoluyla davalı firmaya verdiğini, davacının davalı firmanın işçisi olduğunu, davalı kurum ile aralarında hukuki bir ilişkin bulunmadığını, sözleşmenin 31.05.2007 tarihinde sona erdiğini, belirli iş sözleşmesinin sürenin dolmasıyla kendiliğinden sonra erdiğini, bu sebeple davacının kıdem ve ihbar tazminatına hak kazanmadığını, ayrıca davacının iş sözleşmesinin sözleşme tarihinden sonra 31.05.2007 tarihinde feshedildiğini savunarak davanın reddini istedi.
+Davalı şirket vekili ise davalı idareden ihale ile almış olduğu işte 20.04.2004-31.05.2007 tarihleri arasında çalıştırılmak üzere davacının alındığını belirli süreli iş sözleşmesi ile çalıştırıldığını süre bitiminde iş sözleşmesinin kendiliğinden sona erdiğini savunarak davanın reddini istedi.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan delillere ve bilirkişi raporuna dayanılarak, yazılı gerekçeyle davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı, davacı vekili ve davalılardan ... vekili temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının tüm davacının aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-İşverenler arasında muvazaalı biçimde asıl işveren alt işveren ilişkisi kurulmasının önüne geçilmek amacıyla İş Kanunu'nun 2. maddesinde bazı muvazaa kriterlerine yer verilmiştir. Muvazaa Borçlar Kanununda düzenlenmiş olup, tarafların üçüncü kişileri aldatmak amacıyla, kendi gerçek iradelerine uymayan, aralarında hüküm ve sonuç meydana getirmesini arzu etmedikleri, görünüşte bir anlaşma olarak tanımlanabilir. Muvazaada, taraflar arasında üçüncü kişileri aldatma kastı bulunmakta ve sözleşmedeki gerçek amaç gizlenmektedir. Muvazaa genel ispat kuralları ile ispat edilebilir. Bundan başka İş Kanunu'nun 2. maddesinin yedinci fıkrasında sözü edilen hususların, aksi ispatlanabilen adi kanunî karineler olduğu kabul edilmelidir.
+5538 sayılı Kanun ile İş Kanunu'nun 2. maddesine bazı fıkralar eklenmiş ve kamu kurum ve kuruluşlarıyla sermayesinin yarısından fazlasının kamuya ait olan ortaklıklara dair ayrık durumlar düzenlenmiştir. Ancak, maddenin diğer hükümleri değişikliğe tabi tutulmadığından, asıl işveren alt işveren ilişkisinin unsurları ve muvazaa öğeleri değişmemiştir. Kanuni olarak verilmesi mümkün olmayan bir işin alt işverene bırakılması veya muvazaalı bir ilişki içine girilmesi halinde, işçilerin baştan itibaren asıl işverenin işçileri olarak işlem görecekleri 4857 sayılı Kanun'un 2. maddesinin yedinci fıkrasında açık biçimde ifade edilmiştir. Kamu işverenleri bakımından farklı bir uygulamaya gidilmesi hukuken korunamaz. Muvazaaya dayanan bir ilişkide işçi, gerçek işverenin işçisi olmakla kıdem ve unvanının dışında bir kadro karşılığı çalışması ve diğer işçilerle aynı ücreti talep edememesi, İş Kanunu'nun 5. maddesinde öngörülen eşitlik ilkesine aykırılık oluşturur. Yine koşulların oluşmasına rağmen işçinin toplu iş sözleşmesinden yararlanamaması, Anayasal temeli olan sendikal hakları engelleyen bir durumdur. Dairemizin kararları da bu doğrultudadır.
+Muvazaalı bir hukuki muamele ile üçüncü kişinin ızrar edilmesi ona karşı bir haksız eylem niteliğindedir. Üçüncü kişiler muvazaa sebebiyle hakları halele uğratıldığı takdirde haksız fiil sorumluluğuna dayanarak muvazaalı hukuki işlemi yapan taraftan zararının tazminini isteyebilir. Haksız fiil işleyen kimse uygun illiyet bağı çevresine giren bütün zararlardan sorumludur.
+Somut olayda, mahkemece davacı işçinin iş sözleşmesi hususunda muvazanın bulunduğuna ve asıl işverenin ........ olduğu, talep konusu tarihler arasında davacının ....... çalışanı olduğunun kabul edilmesi isabetli olup bu yöne ilişkin temyiz itirazları yerinde değildir. Ancak iyiniyetli olan davacı işçiye karşı taraf olmadığı muvazaanın ileri sürülemeyeceği, sözleşmesinin hükümsüzlüğünün davacıya karşı ileri sürülmesinin MK.'nun 2.maddesindeki iyiniyet kurallarına aykırı olması ve hiç kimsenin kendi hilesinden yararlanamayacağı ilkesi gereğince muvazaalı işlemi yapan Davalı ... ile Davalı .......Tic. Ltd. Şti.'nin talep edilen alacaklardan birlikte müştereken ve müteselsilen sorumlu olduğu kabul edilmesi gerekirken davalı ....... Ltd. Şti. Yönünden davanın husumet sebebiyle REDDİNE karar verilmesi hatalı olup bozmayı gerektirmiştir.
+3-Kabule göre de; izin alacağı bilirkişi raporunda 787.50 TL olarak hesaplandığı ve ıslah dilekçesi ile davacı tarafından 787.50 tl olarak artıtırldığı halde mahkemece 851.76 TL olarak kabul edilmesi hatalı olup kararın belirtilen sebeple bozulması gerekmiştir.
+Sonuç: Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 16.06.2016 gününde oybirliğiyle karar verildi.
