@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2015/12467 E. , 2016/6716 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Ticaret Mahkemesi'nce verilen 13/05/2014 gün ve 2011/112 - 2014/122 sayılı kararı bozan Daire'nin 06/07/2015 gün ve 2014/17401 - 2015/8839 sayılı kararı davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davalı şirketin müvekkilinin "..." yetkili acentesi olarak çalışmakta iken, müvekkiline olan borçlarını ödemediğinden acenteliğinin fesholunduğunu, davalı acentenin 27.12.2005 tarihi itibariyle olan 372.053,19 YTL borcunu ödemediğini, alacağın tahsili amacıyla başlatılan icra takibi sonrası davalı şirketin 82.863,11 YTL'nı ödeyip bakiye 289.190,08 YTL'na itiraz ettiğini ileri sürerek, itirazın iptali ile icra-inkar tazminatının tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, dava konusu ... İcra Müdürlüğü'nün 2005/11140 Esas (eski ... 1.İcra Müdürlüğü'nün) sayılı dosyasındaki davalının itirazının 49.586,08-TL lik kısmına ilişkin olarak iptaline, İ.İ.K 67 maddesindeki icra inkar şartları oluşmadığından ve takibe konu alacak yargılama sonucu belirlenebildiğinden davacının icra inkar tazminat talebinin reddine dair verilen kararın taraf vekillerince temyizi üzerine karar Dairemizce bozulmuştur.
+Davacı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nın 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nın 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 3,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nın 442/3. maddesi hükmü uyarınca takdiren 265,00 TL para cezasının karar düzeltilmesini isteyenden alınarak ...'ye gelir kaydedilmesine, 16/06/2016 tarihinde oybirliğiyle karar verildi.
