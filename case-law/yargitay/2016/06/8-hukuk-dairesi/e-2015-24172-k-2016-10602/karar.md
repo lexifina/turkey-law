@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2015/24172 E. , 2016/10602 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+... ve müşterekleri ile ... ve müşterekleri aralarındaki tapu iptali ve tescil, tazminat davasının reddine dair ...Asliye Hukuk Mahkemesi'nden verilen 17.03.2015 gün ve 222/204 sayılı hükmün duruşma yapılması suretiyle Yargıtay'ca incelenmesi davacılar vekili ile duruşmasız incelenmesi davalılar vekili tarafından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 14.06.2016 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü temyiz eden davacılar vekili Avukat ..., davalılar vekili ve karşı taraftan Avukat ... geldiler. Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanların sözlü açıklaması dinlendikten sonra duruşmaya son verilerek; dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmün, yargılamanın devamı sırasında 27.09.2013 tarihinde vefat eden ... mirasçılarından ...'e tebliğ edildiğine ilişkin tebliğ mazbatası dosya içerisinde bulunmamaktadır. Gerekçeli kararın ve davalı tarafın temyiz dilekçesinin anılan mirasçı ...e tebliğ edilip edilmediğinin araştırılması, tebliğ edilmişse tebligat evraklarının dosya arasına konulması, tebliğ edilmemişse gerekçeli kararın ve davalı tarafın temyiz dilekçesinin ...'e tebliği ile temyiz süresinin beklenilmesi, ondan sonra temyiz incelemesi yapılmak üzere dosyanın gönderilmesi için Yerel Mahkeme'ye GERİ ÇEVRİLMESİNE, 16.06.2016 tarihinde oybirliğiyle karar verildi.
