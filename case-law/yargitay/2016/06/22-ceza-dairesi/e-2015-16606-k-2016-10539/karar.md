@@ -1,0 +1,10 @@
+22. Ceza Dairesi 2015/16606 E. , 2016/10539 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, kararın nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Dosya kapsamına göre diğer temyiz sebepleri yerinde görülmemiştir. Ancak;
+Sanık hakkında 23.06.2005 tarihli, bozma öncesi verilen hükümde müşteki ... karşı eylemi nedeniyle; 8 ay 12 gün hapis, müşteki ... karşı eylemi nedeniyle; 8 ay 12 gün hapis, müşteki ... karşı eylemi nedeniyle; 7 ay 6 gün hapis, müşteki ... karşı eylemi nedeniyle; 2 yıl 4 ay hapis müşteki ... karşı eylemi nedeniyle; 2 yıl 4 ay hapis müşteki .... karşı eylemi nedeniyle; 9 ay 10 gün hapis cezasına hükmedildiği ve hükmün karşı temyiz olmaksızın bozulduğunun anlaşılması karşısında; 23.06.2005 tarihli, tarihinde verilen karardaki hapis cezalarını kazanılmış hak oluşturacağının gözardı edilmesi suretiyle 5320 sayılı Yasanın 8/1. maddesinin yollamasıyla 1412 sayılı CMUK'nun 326/son maddesine muhalefet edilerek fazla ceza tayin edilmesi,
+Bozmayı gerektirmiş, sanık ...'in temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasanın 8/1. maddesini aracılığıyla CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanıklar hakkında kurulan hükümlerde hırsızlık suçlarından hesaplanan sonuç cezalardan sonra gelmek üzere "1412 sayılı CMUK'nun 326/son maddesi uyarınca hükmolunan cezalarınn süresi bakımından 23.06.2005 tarihli hükümde verilen müşteki ... karşı eylemi nedeniyle; 8 ay 12 gün hapis, müşteki ... karşı eylemi nedeniyle; 8 ay 12 gün hapis; müşteki ... karşı eylemi nedeniyle; 7 ay 6 gün hapis; müşteki ... karşı eylemi nedeniyle; 2 yıl 4 ay hapis müşteki ... karşı eylemi nedeniyle; 2 yıl 4 ay hapis; müşteki ... karşı eylemi nedeniyle; 9 ay 10 gün hapis cezalarına ilişkin kazanılmış hakkın korunmasına ve infazın bu cezalar üzerinden yapılmasına" cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 16.06.2016 tarihinde oybirliğiyle karar verildi.
