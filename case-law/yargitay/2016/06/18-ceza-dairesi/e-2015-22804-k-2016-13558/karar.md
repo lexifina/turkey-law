@@ -1,0 +1,26 @@
+18. Ceza Dairesi 2015/22804 E. , 2016/13558 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Görevi yaptırmamak için direnme, hakaret
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre hükmolunan ceza miktarı nedeniyle sanık ...'nın duruşmalı inceleme isteğinin 1412 sayılı CMUK’nın 318/1. maddesi uyarınca reddine karar verilerek dosya görüşüldü:
+1- Sanığın, mağdur ...'nu tehdit suçuna ilişkin kararda öngörülen cezanın nitelik ve niceliğine göre, karar tarihi itibariyle hükmün temyiz edilemez olduğu anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca sanık ...'nın tebliğnameye uygun olarak, TEMYİZ İSTEĞİNİN REDDİNE,
+2- Diğer hükümlere yönelik temyize gelince;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre dosyadaki kanıtlara ve mahkemenin kabul ve takdirine göre suçun sübutunda ve vasfında isabetsizlik görülmediğinden tebliğnamedeki bozma isteyen düşünceye iştirak edilmeyerek yapılan incelemede,
+a- Mağdur ...'e yönelik görevi yaptırmamak için direnme ve hakaret suçlarından kurulan hükmün incelenmesinde;
+Sanığa yükletilen görevi yaptırmamak için direnme ve hakaret eylemleriyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tiplerine uyduğu,
+Cezaların kanuni bağlamda uygulandığı,
+Anlaşıldığından, sanık ...'nın, ileri sürdüğü nedenler yerinde görülmemiş olmakla, tebliğnameye kısmen uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKÜMLERİN ONANMASINA,
+b- Sanığın mağdur ...'na hakaret suçundan kurulan hükme gelince; başkaca nedenler yerinde görülmemiştir.
+Ancak,
+Hakaret fiillerinin cezalandırılmasıyla korunan değer, kişilerin onur, şeref ve saygınlığı üzerindeki hakları olup, bu suçun oluşabilmesi için fiilin, gerçek bir kişinin belirtilen kişilik haklarını rencide edecek şekilde işlenmesi gerekmektedir. Hakaret suçu, Anayasanın 24 ila 30. maddeleri ile Avrupa İnsan Hakları Sözleşmesinin 9 ve 10. maddelerinde düzenlenen ifade hürriyetinin sınırlarını oluşturmaktadır. Suçu oluşturan eylem bakımından failin ifade hürriyeti, mağdur yönünden ise onur, şeref ve saygınlığı ile din, vicdan ve kanaat hürriyetine ilişkin temel kişilik hakları çatışmaktadır. Uyuşmazlığın çözümü, sözü edilen karşılıklı hakların dengelenmesini gerektirmektedir. Ancak, ileri sürülen bir düşünceyle bağlantısı bulunmayan, esasında düşünce açıklaması vasfında da görülemeyen sövme niteliğindeki fiillerin ifade özgürlüğünden yararlanamayacağı açıktır.
+Avrupa İnsan Hakları Sözleşmesinin ifade hürriyetini düzenleyen 10/2. maddesinde, bu hakkın sınırlanmasında gözetilebilecek meşru nedenler arasında yargı erkinin üstünlüğünün (otoritesinin) ya da tarafsızlığının sağlanması da sayılmış, hükmün uygulanması ve kapsamı mahkeme içtihatlarıyla belirlenmiştir. Avrupa İnsan Hakları Mahkemesi (AİHM), içtihatlarında Sözleşme bağlamında ulusalüstü insan hakları hukukunu yorumlarken, kamu görevlilerinin görevlerini yerine getirirken fonksiyonlarını etkilemeyi ve saygınlıklarına zarar vermeyi amaçlayan aşağılayıcı saldırılara karşı korunmalarının zorunlu olduğunu (AİHM Busuioç-Moldova kararı, 2004, prg. 64), bununla birlikte görevlerini yerine getirirken icra ettikleri eylem ve sözlerine yönelik eleştirilere karşı daha fazla hoşgörü göstermeleri gerektiğini (bkz; AİHM Steur-Hollanda kararı, 2003, prg. 39) belirtmektedir. Avrupa İnsan Hakları Mahkemesi ayrıca, fiil isnadına dayanmayan ve ispat gerektirmeyen değer yargılarından ibaret sözlerin sarsıcı olsa bile eleştiri hakkı ve ifade özgürlüğü kapsamında değerlendirilebileceğini kabul etmektedir (bkz; AİHM Hriko- Slovakya kararı, 2004, prg. 40, 45; Jeruselam-Avusturya kararı, 2001, prg. 44; Sokolowski-Polonya kararı, 2005, prg. 47; Paturel-Fransa kararı, 2005, prg. 37; Harris/Boyle/Bates/Buckley, Avrupa İnsan Hakları Sözleşmesi Hukuku, Ankara 2013, sy.518-520),
+İncelenen dosyada;
+Sanık ...'in, duruşma sonrasında söylediği kabul edilen "hakim bey evimi yıktın" şeklindeki sözlerinin ağır eleştiri ve kaba hitap tarzı niteliğinde olması nedeniyle hakaret suçunun unsurlarının oluşmadığı gözetilmeden, mahkumiyet kararı verilmesi,
+c- Kabule göre,
+1- Hükümden önce hazır bulunan sanığa son sözü sorulmayarak, CMK'nın 216/3. maddesine aykırı davranılması,
+2- TCK'nın 53/1-b maddesinde yer alan hak yoksunluğunun uygulanmasına ilişkin hükmün, Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 esas, 2015/85 sayılı kararıyla iptal edilmesi nedeniyle uygulanma olanağının ortadan kalkmış olması,
+Bozmayı gerektirmiş ve sanık ...'nın, temyiz nedenleri ile tebliğnamedeki düşünce kısmen yerinde görüldüğünden HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 16/06/2016 tarihinde oy birliğiyle karar verildi.
