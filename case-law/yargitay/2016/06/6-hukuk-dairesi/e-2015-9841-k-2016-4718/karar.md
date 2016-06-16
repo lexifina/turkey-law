@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2015/9841 E. , 2016/4718 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın iptali
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsiline yönelik başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş, hüküm, davacı tarafından temyiz edilmiştir.
+Davacı dava dilekçesinde, 01.10.2009 başlangıç tarihli 1 yıl süreli kira sözleşmesi uyarınca aylık 300 TL’den ödenmeyen 01.10.2009 ile 01.6.2013 tarihleri arası 45 aylık toplam 13.500TL kira alacağının tahsili istemli başlattığı icra takibine davalı tarafından yapılan itirazın iptalini istemiştir. Davalı cevap dilekçesinde, davacının işçisi olduğunu, tarafına tahsis edilen ve ücret istenmeyen lojman nedeniyle borcu bulunmadığını, işçi alacaklarının tahsili istemiyle .... İş Mahkemesi'nin 2013/644 esas sayılı dosyasında açtığı dava sonrasında kötü niyetli olarak kira alacağının tahsili amacıyla icra takibi başlatıldığını belirterek haksız ve yersiz açılan davanın reddini savunmuştur.
+Taraflar arasında 01.10.2009 başlangıç tarihli kira sözleşmesi hususunda uyuşmazlık bulunmamaktadır. Davalı kiracı 6.11.2014 tarihli celsede kira sözleşmesindeki imzayı kabul etmiştir. Davacı, 01.10.2009 başlangıç tarihli kira sözleşmesi nedeniyle ödenmeyen kira alacaklarının tahsili istemiyle icra takibi başlatmış olup davalı kiracı kira sözleşmesi ve altındaki imzayı kabul ettiğine göre işin esasına girilerek kira borcunun olup olmadığı tespit edilip oluşacak sonuca göre karar verilmesi gerekirken, soyut gerekçeyle yapılan icra takibinin Türk Medeni Kanunun 2., 3. maddeleri uyarınca iyiniyetle bağdaşmadığından davanın reddine karar verilmiş olması doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 16.06.2016 tarihinde oybirliğiyle karar verildi.
