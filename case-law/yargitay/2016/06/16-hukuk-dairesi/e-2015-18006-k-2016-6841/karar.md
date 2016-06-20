@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/18006 E. , 2016/6841 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ..., vs. vekili Avukat ... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 180 ada 14 ve 202 ada 180 parsel sayılı 15.348,39 ve 41.311,42 metrekare yüzölçümündeki taşınmaz bağış ve kazandırıcı zamanaşımı zilyetliği nedeniyle eşit paylarla davalı ... ve ... adına tespit edilmiştir. Davacı ... Altun, tapu kaydı ve miras yoluyla gelen hakka dayanarak, davacı ... ve paydaşları tapu kaydı ve miras yoluyla gelen hakka dayanarak ayrı ayrı dava açmışlardır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davanın kabulüne, çekişmeli 180 ada 14 ve 202 ada 180 parsel sayılı taşınmazlar toplam 6912 pay kabul edilerek, 2592 payının davalı ..., 2592 payının ... adına, kalan payların ise miras payları oranında davacı tarafın miras bırakanı ... mirasçıları adına tapuya tesciline karar verilmiş; hüküm, davalı ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davalılardan alınmasına, 20.06.2016 gününde oybirliği ile karar verildi.
