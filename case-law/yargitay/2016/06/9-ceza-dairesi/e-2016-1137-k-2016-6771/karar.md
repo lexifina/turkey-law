@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2016/1137 E. , 2016/6771 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza
+
+Kullanmak için uyuşturucu madde satın almak ve bulundurmak suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu’nun 191/1 ve 62. maddeleri uyarınca 10 ay hapis cezası ile cezalandırılmasına, aynı Kanun’un 191/2. maddesi gereğince hakkında tedavi ve denetimli serbestlik tedbiri uygulanmasına dair.... Sulh Ceza Mahkemesi'nin 20.06.2012 tarihli ve 2012/416 esas, 2012/585 sayılı kararını müteakip, hükümlünün tedavi ve denetimli serbestlik tedbirine uyması sebebiyle açılan kamu davasının düşürülmesine ilişkin ... Sulh Ceza Mahkemesi'nin 16.02.2015 tarihli ve 2012/416 esas, 2012/585 ek karar sayılı kararı ile ilgili olarak;
+
+1- Sanık hakkında verilen 25.01.2016 tarihli düşme kararından önce, 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun ile 5237 sayılı Kanun'un 191. maddesinde değişiklik yapıldığı cihetle sanığın hukuki durumunun yeniden belirlenmesi gerektiği gözetilmeksizin yazılı şekilde karar verilmesinde,
+
+2- 5237 sayılı Türk Ceza Kanunu'nun 191/7. maddesi uyarınca, sanığın tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması hâlinde mahkûm olduğu cezanın infaz edilmiş sayılacağı ve Cumhuriyet savcılığınca sadece yerine getirme fişi tanzim edilmesi gerektiği gözetilmeden, sanığın tedavi ve denetimli serbestlik tedbirine uyduğundan bahisle kamu davasının düşürülmesine karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu .. Bakanlığı'nın 18.05.2016 tarih ve 94660652-105-71-3572-2016-Kyb sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığı'nın 06.06.2016 tarih ve 2016/219887 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdii kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran bu gerekçelerle yerinde görüldüğünden,.... Sulh Ceza Mahkemesi'nin 16.02.2015 tarihli ve 2012/416 esas, 2012/585 ek karar sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 20.06.2016 tarihinde oybirliğiyle karar verildi.
