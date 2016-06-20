@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2015/14569 E. , 2016/9191 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Y.C.G.K.'nın 18.12.2012 günlü, 2012/1411 Esas ve 2012/1852 Karar sayılı içtihadında belirtildiği üzere; sanığın, şikayetçiye ait motorlu bisikleti, kullanım gereği açık alanda park hâlinde iken çaldığının anlaşılması karşısında, eyleminin 5237 sayılı TCK'nın 142/1. maddesinin (e) bendine uyduğu gözetilmeyerek aynı Kanun'un 141/1 ile hüküm kurulması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; atılı suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+Atılı hırsızlık suçundan neticeden hükmedilen 1 yıl 2 ay hapis cezasının 5237 sayılı TCK'nın 51. maddesi uyarınca ertelenmesine karar verildiği, aynı Yasa'nın 53/4. maddesi gereğince "kısa süreli hapis cezası ertelenmiş olan kişiler hakkında aynı maddenin 1. fıkra hükmünün uygulanamayacağı" öngörüldüğünden, bu haliyle uzun süreli hapis cezası ertelenenler hakkında, TCK 53/1-c maddesinde yazılı bulunan haklar dışında kalan diğer haklardan yoksun kılınma kararı verilmesi gerektiğinin gözetilmemesi ile ayrıca T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'ün temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hüküm fıkrasından çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle “c” bendi dışında uygulanmasına" cümlelerinin eklenmesi suretiyle, eleştiri dışında, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 20.06.2016 tarihinde oybirliğiyle karar verildi.
