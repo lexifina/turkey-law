@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2016/11901 E. , 2016/17337 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından kredi borçlusu ve ipotekli taşınmaz maliki aleyhine ipoteğin paraya çevrilmesi yoluyla ilamlı takip başlatıldığı, ipotekli taşınmaz malikinin örnek 6 icra emrinin usulsüz tebliğ edildiğini, icra emrinde ve takip talebinde bulunması gereken unsurların bir kısmının bulunmadığını, kat ihtarının kendisine tebliğ edilmediğini ileri sürerek icra emrinin ve takibin iptalini talep ettiği, mahkemece usulsüz tebligat şikayetinin kabulüne karar verildiği anlaşılmaktadır.
+Mahkemece, şikayetçinin usulsüz tebligat şikayeti kabul edilip, öğrenme tarihi olan 15.06.2015 tarihi tebliğ tarihi olarak kabul edildiğine göre, öğrenme tarihinden itibaren yasal 7 günlük sürede ileri sürülen diğer şikayet sebepleri incelenerek sonucuna göre hüküm tesisi gerekirken, şikayetçinin diğer şikayetleri incelenmeksizin yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 20.06.2016 gününde oybirliğiyle karar verildi.
