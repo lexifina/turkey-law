@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2016/7598 E. , 2016/5692 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Bozma üzerine yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine ancak,
+1) UYAP sisteminden yapılan kontrolde sanık hakkında benzer şekilde sahte düzenlediği bonoları teminat amaçlı bankalara vermesi eylemlerinden dolayı devam eden ve kesinleşmiş kamu davalarının bulunduğunun anlaşılması, sanık müdafinin temyiz aşamasında sunduğu dilekçesinde katılan adına düzenlenen senetlerin farklı bankalara verilmesinden dolayı sanık hakkında birden fazla davanın bulunduğunu beyan etmesi karşısında; sanığın benzer şekilde açılmış dosyaların bulunup bulunmadığı araştırılarak mümkünse tüm dosyaların birleştirilmesi, mümkün değilse onaylı örneklerinin dosya arasına alınıp incelenmesi ile, birden fazla açılan davalarda hukuki kesintiyi oluşturan iddianamelerin düzenlenme tarihi itibariyle kapsadığı eylemler belirlenerek zincirleme suç hükümlerinin uygulanıp uygulanmayacağı, her bankaya karşı yapılan eylemlerin aynı suç işleme kararı ile mi yoksa yeni suç işleme kararı ile mi gerçekleştirildiği, mükerrer dava olup olmadığı ve teselsül nedeniyle arttırılacak cezadan önceki cezanın mahsubu koşullarının bulunup bulunmadığı hususları karar yerinde tartışılarak sonucuna göre hukuki durumunun tayin ve takdiri gerektiği gözetilmeden yazılı şekilde karar verilmesi yasaya aykırı,
+2) 5237 sayılı TCK’nun 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 20.06.2016 gününde oybirliği ile karar verildi.
