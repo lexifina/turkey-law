@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2016/6679 E. , 2016/10152 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... Başkanlığı adına Av. ... arasındaki dava hakkında .... İş Mahkemesince verilen 02.07.2015 günlü ve 2015/247 E.- 2015/497 K. sayılı hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Geri çevirme kararımız ile ; “dosya içerisinde yer alan ... sigortasına tabi çalışmaların gösterildiği 15.11.2011 tarihli TR-4 belgesinde 31.12.2011 tarihine kadar davacının, ranta tabi çalışmasının devam ettiği, yaşlılık aylığı koşulu olan kesin dönüş şartının davacı tarafından yerine getirip getirmediğinin tespiti için, davacıya ait ...sigortasına tabi çalışmalarını gösterir yeni tarihli ...belgesinin davalı Kurumdan celbi ile, eklendikten sonra dosyanın incelenmek üzere gönderilmesinin” istenildiği, geri çevirme kararı gereğince yeni tarihli... belgesi celp edilmeksizin dosyanın gönderildiği anlaşılmış olup,
+Gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, davacıya ait... sigortasına tabi çalışmalarını gösterir yeni tarihli...belgesinin davalı Kurumdan celbi ile, eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 20.6.2016 günü oybirliği ile karar verildi.
