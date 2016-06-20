@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2014/26874 E. , 2016/8519 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık ... hakkındaki hükme ilişkin temyiz isteminin incelenmesinde;
+Anayasa Mahkemesi'nin, TCK'nın 53.maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli ve 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+Sanığın adli sicil kaydında görünen ... Asliye ceza Mahkemesinin 2010/417 Esas sayılı dosyasındaki mahkumiyet kararı tekerrüre esas oluşturduğu halde, sanık hakkında TCK'nın 58. maddesinin uygulanmaması,
+Yasaya aykırı, sanığın ve ... vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322.maddesi uyarınca; sanık ... hakkındaki hükmün sonuna gelmek üzere " Sanığın adli sicil kaydında görünen ... Asliye Ceza Mahkemesinin 2010/417 Esas, 2011/113 Karar ve 27.04.2011 tarihli ilamının tekerrüre esas oluşturduğu anlaşıldığından TCK'nın 58/6 maddesi uyarınca sanık hakkında hükmolunan hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine, cezasının infazından sonra denetimli serbestlik tedbirinin uygulanmasına" bendinin eklenmesi ve sair kısımlarının aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+Sanık ... hakkındaki hükme ilişkin temyiz isteminin incelenmesinde;
+Dairemizde daha önce incelemesi yapılıp onanmasına karar verilen 2013/20808 Esas sayılı dosyada, 22/03/2012 tarihinde işlenen suç nedeniyle 06/04/2012 tarihli iddianameyle açılan ve ... Asliye Ceza Mahkemesinin 2012/304 esas sayılı dosyasında görülen davada sanığın mahkumiyetine karar verildiği anlaşılmakla;
+Sanığın anılan dosyadaki eylemi ile temyiz incelemesine konu dava dosyasındaki eyleminin benzer suç vasfına yönelik olduğu gözetilerek Yargıtay Ceza Genel Kurulunun 08.04.2014 gün ve 2013/7-591 E 2014/171 K sayılı kararında ayrıntıları belirtildiği şekilde, suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işlendikleri yer ve işlenme zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özelliklerin birlikte değerlendirilmesiyle eylemin TCK.nun 43.maddesi kapsamında kalıp kalmadığının belirlenmesi için sözkonusu dosyanın getirtilip incelenmesi, ilgili belge örneklerinin dosya içine alınması suretiyle yargılama yapılarak sonucuna göre sanığın hukuki durumunun takdiri gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın ve ... vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı, 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 20.06.2016 tarihinde oybirliğiyle karar verildi.
