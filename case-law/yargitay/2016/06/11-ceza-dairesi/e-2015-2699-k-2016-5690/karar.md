@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2015/2699 E. , 2016/5690 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Beraat
+
+Sanığın aşamalarda suça konu senet ile ... İcra Dairesi'nin 2012/2247 esas sayılı dosyasındaki senedin katılanın da tanıdığı ...isimli şahıs tarafından katılan ile aralarındaki alacak meselesine istinaden getirildiğini, şahsın istemesi üzerine senetlerden birini cirolayarak kendisine teslim ettiğini savunarak atılı suçlamayı kabul etmemesi, katılanın sanığa borcu olmadığını, söz konusu senetleri kabul etmediğini beyan etmesi, sanık ile katılan yönünden yapılan bilirkişi incelemesinde borçlu imzasının katılana ait olmadığının anlaşılması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından öncelikle dosya içerisinde kimlik ve adres bilgileri yer alan...'nın tanık olarak celp edilmesi, imza, yazı örneklerinin alınması ve senetler üzerindeki imza ve yazılar yönünden bilirkişi incelemesi yaptırılması, ... İcra Dairesi'nin 2012/2247 esas sayılı dosyasına konu senet ile ilgili açılmış bir ceza davası var ise mümkünse birleştirilerek değilse bu davayı ilgilendiren belgeler alındıktan sonra sanığın Abdullatif Sarıkaya'ya borcu olmadığı halde getirdiği senetlerden birini cirolayıp bu kişiye vermesi de dikkate alınarak sanığın hukuki durumunun belirlenmesi yerine eksik inceleme ile yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 20.06.2016 gününde oybirliği ile karar verildi.
