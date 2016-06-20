@@ -1,0 +1,23 @@
+21. Hukuk Dairesi 2016/9062 E. , 2016/10235 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, 13.08.1997-31.05.2004 tarihleri arasında geçen çalışmalarının yararlanılması gereken süre için itibari hizmet süresinin tespiti ile salt sigortalılık süresine eklenmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalılar vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ...arafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava, itibari hizmet süresinin tespiti istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+11.09.2014 tarihli Mükerrer Resmî Gazete'de yayımlanarak yürürlüğe giren 6552 sayılı Kanunun 64'üncü maddesi ile 5521 sayılı Kanunun 7'inci maddesinin üçüncü fıkra olarak “31/5/2006 tarihli ve 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ile diğer sosyal güvenlik mevzuatından kaynaklanan uyuşmazlıklarda, hizmet akdine tabi çalışmaları nedeniyle zorunlu sigortalılık sürelerinin tespiti talepleri hariç olmak üzere, dava açılmadan önce Sosyal Güvenlik Kurumu'na müracaat edilmesi zorunludur. Diğer kanunlarda öngörülen süreler saklı kalmak kaydıyla yapılan müracaata altmış gün içinde Kurumca cevap verilmezse talep reddedilmiş sayılır. Kurum'a karşı dava açılabilmesi için taleplerin reddedilmesi veya reddedilmiş sayılması şarttır. Kuruma başvuruda geçirilecek süre zamanaşımı ve hak düşürücü sürelerin hesaplanmasında dikkate alınmaz.” hükmü eklenmiştir.
+Dava şartları, mahkemenin davanın esasına girebilmesi için aranan kamu düzeni ile ilgili zorunlu koşullardır.
+HMK’nun 115/2. maddesindeki kurala göre, “Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak, dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için kesin süre verir. Bu süre içinde dava şartı noksanlığı giderilmemişse davayı dava şartı yokluğu sebebiyle usulden reddeder”. düzenlemesi gereğince, eksik olan bir dava şartı, belirli bir süre verilerek giderilebilecek ise hâkim tarafından eksikliğin giderilmesi için kesin süre verilmesi gerekir. Bu süre içinde dava şartı eksikliği tamamlanmaz ise dava, dava şartı yokluğu sebebiyle usûlden reddedilmelidir.
+
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 114/2. fıkrasında, “diğer kanunlarda yer alan dava şartlarına ilişkin hükümler saklıdır.” şeklinde düzenlenme gözetildiğinde, 6100 sayılı Hukuk Muhakemeleri Kanun'u dışındaki kanunlar ile de dava şartı düzenlenebileceği anlaşılmaktadır.
+Eldeki dava 12/12/2014 tarihinde, 6552 sayılı Kanunun yürürlük tarihinden sonra açılmıştır. Dava,hizmet tespitine ilişkin değildir.İtibari hizmet süresinin tespiti istemine ilişkindir.
+Yukarıda belirtilen açıklamalar ışığında, 11.09.2014 tarihinde yürürlüğe giren 6552 sayılı Kanunun 64. maddesi ile 5521 sayılı Kanunun 7. maddesine 3. fıkra olarak eklenen düzenleme gereği, dava açılmadan önce Sosyal Güvenlik Kurumuna müracaatın olması ve Kurumca müracaata konu istemin zımnen ya da açıkça reddedilmesi gerektiği dava şartı olarak düzenlenmiş olup, eldeki davada, davacı tarafından 5521 sayılı Kanunun 7/3 maddesine uygun bir şekilde, davaya konu istem hakkında, dava tarihinde Sosyal Güvenlik Kurumuna müracaat ve Kurum tarafından bu müracaata konu istemin reddine ilişkin bir işlem veya eylem bulunmadığı görülmekle, mahkemece, davacı tarafa 6100 sayılı HMK'nun 115/2. maddesi uyarınca, 6552 sayılı Kanunun 64. maddesi ile 5521 sayılı Kanunun 7. maddesine üçüncü fıkra olarak eklenenen düzenleme doğrultusunda, davaya konu istemi hakkında Sosyal Güvenlik Kurumu'na müracaat etmesi ve bu müracaat hakkında anılan yasal düzenleme uyarınca Kurum'un red iradesini gösterir işlem veya eyleminin olduğunun belgelenmesi için kesin süre ihtaratlı önel verilmeli, bu süre içerisinde dava şartı eksikliğinin tamamlanmaması halinde, dava, dava şartı yokluğu sebebiyle usulden reddedilmeli, Kurum'a müracaat ve müracaatın reddine dair Kurum işlem veya eylemine ilişkin dava şartının tamamlanması hâlinde ise davanın esasına girilerek, varılacak sonuca göre karar verilmelidir.
+Mahkemenin, yukarıda belirtilen eksik inceleme ve yanılgılı değerlendirmeye dayalı olarak, yazılı şekilde hüküm kurması, usûl ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz eden davalılardan A.Ş.'ne iadesine
+20/06/2016 gününde oybirliğiyle karar verildi.
