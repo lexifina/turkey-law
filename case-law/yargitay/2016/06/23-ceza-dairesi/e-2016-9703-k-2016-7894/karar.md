@@ -1,0 +1,14 @@
+23. Ceza Dairesi 2016/9703 E. , 2016/7894 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet (5237 sayılı TCK'nın 157/1, 52/2-4, 53/1, 58 maddeleri uyarınca 1 yıl 6 ay hapis ve 2.000 TL adli para cezası ile cezalandırılmasına), temyiz talebinin reddi
+
+Dosya incelenerek gereği düşünüldü:
+Tebligat Kanunun 35. maddesinin 1. fıkrası hükmüne göre; muhataba veya tebligat evrakında belirtilen adreste bulunan ve muhatap adına tebligatı kabule yetkili kişilere önceden usulüne uygun olarak tebligat yapılmış olması gerekir. Bu durum Tebligat Kanunu 35. maddesinin uygulanabilmesi için ilk aşamayı oluşturur.
+Gerekçeli kararın tebliğ edildiği son adreste, sanığa usulüne uygun bir tebligatın yapılmamış olduğunun anlaşılması karşısında; 7201 sayılı Tebligat Kanununun 35. maddesi uyarınca yapılan tebligatın usul ve yasaya aykırı olduğu dikkate alınarak, sanığın temyiz başvurusunun öğrenme tarihinden itibaren süresinde yapıldığı ve kesinleştirme işleminin usulüne uygun olmadığı kabul edilerek ve 5320 sayılı kanunun 8/1. maddesi gereğince uygulanması gereken CMUK'nın 311. maddesi hükmüne göre eski hale getirme talebi ile birlikte temyiz isteminde bulunulmuş olması halinde bu talebi inceleme merciinin Yargıtay'ın ilgili dairesi olması karşısında, Mahkemenin sanık hakkında eski hale getirme ve temyiz talebinin reddine ilişkin verdiği 24/05/2012 tarihli talebinin reddine ilişkin ek kararın hukuki değerden yoksun bulunduğu kabul edilip bu karar kaldırılmak suretiyle yapılan incelemede,
+
+Sanığın, mimar olduğuna ve Amerika'da yaşadığına dair yalanlar söyleyerek katılana ait evi satın alma husunda pazarlık yapıp anlaştıktan sonra bu duruma inanan katılandan iade edilmek üzere 100 TL para istediği, sanığa inanan katılanın, PTT havalesi yoluyla sanığın hesabına istenilen parayı gönderdiği,ancak sanığın, parayı çekmesine rağmen katılan ile iletişimini keserek kendisine bir daha ulaşılamadığı, bu şekilde haksız menfaat temin eden sanığın, dolandırıcılık suçunu işlediğinin iddia edildiği olayda;
+Oluşa, sanığın savunmalarına, katılanın beyanlarına ve tüm dosya kapsamına göre; sanığın, sabit görülen eyleminin dolandırıcılık suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+TCK'nın 53/1. maddesinde düzenlenen hak yoksunluklarının, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararı doğrultusunda uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 20.06.2016 tarihinde oybirliğiyle karar verildi.
