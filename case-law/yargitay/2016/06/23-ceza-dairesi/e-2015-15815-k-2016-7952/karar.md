@@ -1,0 +1,11 @@
+23. Ceza Dairesi 2015/15815 E. , 2016/7952 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme, kamu görevlisine hakaret, kamu malına zarar vermek
+HÜKÜM : TCK'nın 265/1, 62, 53/1 maddeleri gereğince 5 ay hapis; 125/1-3-a-4, 43/1, 62, 53/1 maddesi gereğince 1 yıl 2 ay 17 gün hapis;152/1-a, 168/1, 62, 53/1 maddeleri gereğince 3 ay 10 gün hapis
+
+Dosya incelenerek gereği düşünüldü:
+Olay tarihinde şikayetçi Hacer'in, sanık tarafından bir pavyonun pansiyonu olarak kullanılan yerde, zorla tutulduğunu bildirmesi üzerine katılan ve diğer şikayetçi polis memurlarından oluşan görevli güvenlik kuvvetlerinin belirtilen adrese intikal ettikleri, sanık hakkında şikayet doğrultusunda işlem yapılmak üzere karakola götürülmek istenirken ekip otosuna binmemek için direndiği ve polis memurlarına hitaben "ulan Erol Başkomiserin itleri, şerefsizler beni indirin, beni nereye götürüyorsunuz, orospu çocukları, sizin hepinizi sinkaf ederim, bir işaretim ile adam vuracak kaç tane adamım var biliyor musunuz. Ben bunu sizin yanınıza bırakmayacağım, sizin başkomiseriniz çok oldu, artık onu vurduracağım, sizin emniyet müdürünüzü s,.,,, ulan sizin Erol başkomiseriniz ne y....m oluyor, ulan siz birahaneden sigara çerez alacağınıza birahanelere kons yaptırmayın" diyerek alenen hakaret ettiği, görevlerini yaptırmamak için tehdit edip fiilen saldırdığı, akabinde karakola getirilen sanığın bu kez görüşme odasının kartonpiyer duvarlarını kırıp zarar verdiği anlaşıldığından, görevi yaptırmamak için direnme, kamu görevlisine görevinden dolayı alenen hakaret ve kamu malına zarar verme suçlarının oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir,
+
+Sanığın görevi yaptırmamak için direnme suçunu birden fazla kişiye karşı aynı fiille işlediğinin anlaşılması karşısında TCK'nın 43/2 maddesi atfıyla TCK'nın 43/1. maddesi uyarınca zincirleme suç hükümlerinin uygulanması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiilerinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 20/06/2016 tarihinde oybirliği ile karar verildi.
