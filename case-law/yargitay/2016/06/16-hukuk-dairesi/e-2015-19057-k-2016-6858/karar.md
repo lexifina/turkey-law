@@ -1,0 +1,12 @@
+16. Hukuk Dairesi 2015/19057 E. , 2016/6858 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vs. vekili Avukat ... ve ... vs. vekili Avukat ... ile aleyhine temyiz istenilen ... vs. vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+
+1- Çekişmeli taşınmazın sınırında bulunan 107 ada 22 parsel sayılı taşınmazın tapu kaydının hükmen oluştuğu anlaşılmakla taşınmazın tesciline esas dosyasının,
+2- Çekişmeli taşınmazın sınırında bulunan 107 ada 10 parsel sayılı taşınmaza uygulanan 28.12.1976 tarih 53 sıra numaralı, aynı ada 19 ve 20 parsel sayılı taşınmazlara uygulanan 17.06.1969 tarih 16 ve 06.09.1952 tarih 2 sıra numaralı, aynı ada 21, 24, 25 ve 26 parsel sayılı taşınmazlara uygulanan 28.09.1972 tarih 36, 06.09.1952 tarih 3 ve Haziran 1960 tarih 30, aynı ada 30 parsel sayılı taşınmaza uygulanan Ekim 1948 tarih 88 sıra numaralı tapu kayıtlarının tesisinden itibaren okunaklı, bilgisayara dökülmüş ve açıkta pay kalmayacak tedavüllerinin ... Müdürlüğü ve ... Daire Başkanlığı'ndan, yine aynı taşınmazların (107 ada 10, 19, 20, 21, 24, 25, 26 ve 30) kadastro tespiti kesinleşmişse kadastro sonucunda oluşan tedavüllü tapu kayıtlarının, hükmen oluşmuşsa taşınmazların tesciline esas dosyalarının, bulunamazsa mahkeme ilamları ve Yargıtay denetiminden geçmiş ise Yargıtay ilamlarının onaylı örneğinin,
+3- Çekişmeli taşınmaza komşu 108 ada 4, 5 ve 7 parsel sayılı taşınmazlara ait kadastro tespit tutanağı örneği ve varsa tespit dayanağı kayıt ve belgelerin, kadastro tespiti kesinleşmişse kadastro sonucunda oluşan tapu kaydının, hükmen tescil edilmiş ise kesinleşme şerhini içerir mahkeme ilamının ve Yargıtay denetiminden geçmiş ise Yargıtay ilamının onaylı örneğinin,
+4- Dava konusu taşınmazın sınırında bulunan 107 ada 29 parsel sayılı taşınmazın kadastro sonucunda oluşan tedavüllü tapu kaydının,
+5- ... Kadastro Mahkemesinin 1987/202 Esas, 1989/30 Esas sayılı dosyalarının getirtilerek dosya içerisine konulması, bundan sonra dosyanın temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 20.06.2016 gününde oybirliğiyle karar verildi.
