@@ -1,0 +1,13 @@
+23. Ceza Dairesi 2016/9414 E. , 2016/7907 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik.
+HÜKÜM : Mahkumiyet
+1) TCK'nın 204/1, 62, 53, 58 maddeleri gereğince 1 yıl 8 ay hapis cezası, mükerrirlik, hak yoksunlukları
+2) TCK'nın 158/1-f-son, 62, 52, 53, 58 maddeleri gereğince 2 yıl 6 ay hapis ve 15.500 TL adli para cezası mükerrirlik, hak yoksunlukları.
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın katılandan 13.000 TL bedelle anlaşmış olduğu araç karşılığında suça konu sahte çeki vererek katılanı aldatmak suretiyle aldığı vekaletnameye istinaden aracın devrini gerçekleştirerek haksız menfaat temin ettiği iddia ve kabul olunan olayda;
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen 07.06.2011 tarih, 2011/9-88 esas, 2011/116 karar sayılı kararına göre, sanığın tekerrüre esas daha ağır mahkumiyeti bulunmasına karşın daha az cezayı içeren hükümlülüğünün tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün çıkartılarak yerine "Sanığın Konya 1. Asliye Ceza Mahkemesinin 06/03/2003 tarih ve 2000/352 esas 2002/134 karar sayılı hükmü ile mükerrir olduğu anlaşıldığından TCK'nın 58. maddesi uyarınca cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan 1412 sayılı CMUK'nın 326/son maddesi uyarınca aleyhe değiştirmeme ilkesi gözetilerek 5275 sayılı Kanun'un 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın sanık hakkında tekerrüre esas alınan Konya 2. Asliye Ceza Mahkemesinin 2004/623 esas 2005/2024 karar sayılı ilamına konu olan 7 ay hapis cezası esas alınarak belirlenmesine" cümlesinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 20.06.2016 tarihinde oybirliğiyle karar verildi.
