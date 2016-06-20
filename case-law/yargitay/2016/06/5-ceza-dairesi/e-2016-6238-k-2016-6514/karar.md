@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/6238 E. , 2016/6514 K.
+
+"İçtihat Metni"
+
+Dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Büyükçekmece 4. Asliye Ceza Mahkemesiyle Bakırköy 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Dairemizce 22/06/2012 gün ve 2012/6885 Esas, 2012/7130 Karar sayılı ilam ile Büyükçekmece 4. Asliye Ceza Mahkemesinin görevsizlik kararının kaldırıldığı, söz konusu dosyanın benzer bir gerekçeyle yeniden görüşülmek üzere dairemize gönderildiği anlaşılmışsa da halen geçerliliğini sürdüren 10/06/1942 gün ve 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ile dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 23/05/2000 gün ve 111-117; 27/12/2011 gün ve 2010/1-158 E. 2011/296 K. sayılı kararlarında vurgulandığı gibi merci tayini kararları kesin nitelikte olup görev hususu tekrar değerlendirme konusu yapılamayacağından istemin reddine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/06/2016 tarihinde oybirliğiyle karar verildi.
