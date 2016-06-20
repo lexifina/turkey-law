@@ -1,0 +1,10 @@
+1. Hukuk Dairesi 2016/7373 E. , 2016/7424 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki tapu kayıt malikinin tespiti isteğine ilişkin davadan dolayı ... Sulh Hukuk Mahkemesinden verilen 09/10/2015 gün ve 2015/237 Esas, 2015/499 Karar sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenilmiş olmakla, dosya tetkik olunarak gereği düşünüldü.
+
+-KARAR-
+
+Dairece; davalı vekilinin, davacının murisi ...adına olan ... 1314 tarih, 22 sıra numaralı kaydın sırasıyla, Mayıs... tarih, . ..sıra numarasına gittiği, taşınmazların 08/6/1972 tarihinde yapılan tesis kadastrosunda ... ada 58, 60, 61 ve 64 parsel ile 588 ada 17 parsel sayılı taşınmazların oluştuğunu, yeni kayıtlarda murisin kayıt maliki olmadığını belirttiğinden bahisle, muris ....adına olan ... 1314 tarih, 22 sıra numaralı kaydın, kadastroca uygulanıp uygulanmadığının merciinden sorulması, uygulandığının tespiti halinde, yeni oluşan kayıtların ilk tesisinden itibaren tüm tedavüllerini gösterir tapu kayıtları ve dayanak belge suretlerinin (kadastro tespit tutanakları, mahkeme kararları vb.) merciinden temini ile evrakına eklenmesi için dosyanın 22.02.2016 tarihinde geri çevrilmesine karar verilmiştir.
+Ne var ki, geri çevirme kararı sonrasında mahkemece; anılan kayıtlar getirtilmeden dosyanın tekrar incelenmek üzere Daireye gönderildiği anlaşılmakla, temyiz incelemesine esas olmak üzere; muris .... adına olan ... 1314 tarih, 22 sıra numaralı kaydın, kadastroca uygulanıp uygulanmadığının merciinden sorulması, uygulandığının tespiti halinde, yeni oluşan kayıtların ilk tesisinden itibaren tüm tedavüllerini gösterir tapu kayıtları ve dayanak belge suretlerinin (kadastro tespit tutanakları, mahkeme kararları vb.) merciinden temin edilerek evraka eklenmesi, istenen hususların eksiksiz olarak yerine getirilip getirmediğinin mahkeme hakimince denetlenmesi, ondan sonra gönderilmesi, aksi takdirde ilgililer hakkında suç duyurusunda bulunulacağı da gözetilerek dosyanın yerel mahkemesine, GERİ ÇEVRİLMESİNE 20.06.2016 tarihinde oybirliğiyle karar verildi.
