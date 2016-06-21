@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/7015 E. , 2016/6874 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 110 ada 8 parsel sayılı 12.062,90 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle ... ve ... adına, 202 ada 9 parsel sayılı 7.340,33 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle ... ve müşterekleri adına tespit ve tescil edilmiştir. Davacı satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptali ve tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulü ile çekişmeli 110 ada 8 parsel sayılı taşınmazın 25.05.2012 havale tarihli fen bilirkişi raporunda (A) ile gösterilen kısmın aynı parsel numarası altında davalı adına tapuya tesciline, (B) ile gösterilen kısmın yeni bir parsel numarası verilerek davalı ... adına tapuya tesciline, 202 ada 9 parsel sayılı taşınmazın tapu kaydının iptali ile davacı adına tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, 21.06.2016 gününde oybirliği ile karar verildi.
