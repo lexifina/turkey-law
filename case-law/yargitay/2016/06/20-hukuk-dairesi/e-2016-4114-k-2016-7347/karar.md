@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2016/4114 E. , 2016/7347 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davada Kilis 2. Asliye Hukuk ve Kilis Sulh Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, müdahalenin men'i ve ecri-misil istemine ilişkindir.
+Kilis 2. Asliye Hukuk Mahkemesi, uyuşmazlığın kira ilişkisinden kaynaklandığı, HMK'nın 4/a maddesi gereğince sulh hukuk mahkemelerinin görevli olduğu gerekçesiyle görevsizlik kararı vermiştir.
+Kilis Sulh Hukuk Mahkemesi ise kiralayan veya üçüncü kişiler tarafından açılacak müdahalenin men'i davalarında genel görevli asliye hukuk mahkemesinin görevli olduğu gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
+Dava tarihinde yürürlükte bulunan 6100 sayılı HMK'nın 4/1. maddesi gereğince sulh hukuk mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın; kiralanan taşınmazların, 09/06/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilâmsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalara bakmakla görevlidir.
+Somut olayda davacı vekili, müvekkili ile davalı arasında yapılan sözleşme ile müvekkiline ait ... ili, .. ilçesi, .. köyü, 037.B.08.C pafta, 613 nolu parselde kayıtlı taşınmazın 12.500 m²'lik kısmında davalı tarafından maden çıkartılması hususunda anlaşma sağlandığını, ancak davalı tarafın sözleşmeye uymadığını, sözleşmede, taşınmazın yarısı olan 12.500 m²'lik kısmının kullanılması kararlaştırılmışken; şu anda davalı tarafın taşınmazın tamamını işgal ederek kullanmaya başladığını fazla alan kullanan davalının, kötü niyetli olduğunun aşikar olduğunu müvekkili tarafından davalı tarafa telefon edilerek sözleşmenin feshedildiğinin bildirildiğini, mülk sahibi-müvekkilinin sözleşmeyi tek taraflı feshetme hakkının bulunduğunu tüm bu nedenle davalı şirketin, dava konusu taşınmazın tamamındaki müdahalesine son verilmesi ve fazladan kullandığı alanın 5 aylık ecrimisil bedelinin davalıdan alınarak müvekkiline ödenmesine karar verilmesini talep ve dava etmiştir
+Taraflar arasındaki ilişki kira sözleşmesinden kaynaklandığına göre bu davaya bakma görevi HMK'nın 4/1. maddesi gereğince değerine bakılmaksızın sulh hukuk mahkemesine aittir. Buna göre, kira hükümlerine göre çözümlenecek olan uyuşmazlığın Kilis Sulh Hukuk Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince Kilis Sulh Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 21/06/2016 gününde oy birliğiyle karar verildi.
