@@ -1,0 +1,10 @@
+22. Hukuk Dairesi 2015/26946 E. , 2016/18576 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA : Taraflar arasındaki, kıdem tazminatı, ücret alacağı, teşvik ikramiyesi, yıllık izin, fazla mesai, hafta tatili ile ulusal bayram ve genel tatil ücreti alacaklarının ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı sebeplerle gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde duruşmalı olarak temyizen incelenmesi davalı avukatınca istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 21.06.2016 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı adına vekili ... ile karşı taraf adına vekili ... ... geldiler. Duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Somut uyuşmazlıkta, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca, kendisini vekille temsil ettiren davalı lehine 6.944,25 TL vekalet ücretine hükmedilmesi gerekirken, 5.892,00 TL vekalet ücretine hükmedilmesi hatalı olmuştur. Bu husus bozma sebebi ise de, yeniden yargılamayı gerektirmediğinden, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca halen yürürlükte olan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca hükmün aşağıdaki şekilde düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Temyiz olunan kararın hüküm sonucunun, “11” numaralı bendinde yer alan “5.892,00 TL” şeklinde yazılı miktarın silinerek yerine, “6.944,25 TL” miktarının yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, davalı yararına takdir edilen 1.350,00 TL duruşma vekalet ücretinin karşı tarafa yükletilmesine, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 21.06.2016 gününde oybirliğiyle karar verildi.
