@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2015/25604 E. , 2016/12336 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırılarak üzerinde irtifak hakkı tesis edilen taşınmazdaki enerji nakil hattının sökülmesi üzerine, taşınmazın tapu kaydındaki irtifak hakkı şerhinin terkini karşılığında idarece takdir edilen ve davacı tarafından ödenen bedelin fazla olduğunun tespiti ile davalıya fazla ödenen bedelin tahsili davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+Dava, kamulaştırılarak üzerinde irtifak hakkı tesis edilen taşınmazdaki enerji nakil hattının sökülmesi üzerine, taşınmazın tapu kaydındaki irtifak hakkı şerhinin terkini karşılığında idarece takdir edilen ve davacı tarafından ödenen bedelin fazla olduğunun tespiti ile davalıya fazla ödenen bedelin tahsili istemine ilişkindir.
+Mahkemece, davanın reddine karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
+Yapılan incelemede; dava konusu taşınmazlar üzerindeki enerji nakil hattının davalı idare tarafından deplase edilmesi üzerine, davacının taşınmazların tapu kaydındaki irtifak haklarının da terkini istemiyle davalı idareye başvurduğu, idarece irtifak haklarının terkini karşılığı olarak 283 ada 11 parsel sayılı taşınmaz için 8.991,00.-TL, 9037 parsel sayılı taşınmaz için 15.651,00.-TL belirlendiği, davacı tarafça bu bedeller ödenerek, tapu kayıtlarındaki irtifak haklarının terkin edildiği anlaşılmıştır.
+Yukarıda açıklandığı üzere, uyuşmazlık Kamulaştırma Kanununun 22. maddesi uyarınca tarafların anlaşmasıyla vazgeçme ve devir değil, dava konusu taşınmazdan geçen enerji nakil hattının deplase edilmesi nedeniyle söz konusu irtifak hakkının bedeli karşılığı terkini, yani Borçlar Hukuku anlamında bir icap ve kabul ilişkisi temeline dayanmaktadır. Bu durumda ise; irtifak hakkı bedelinin Kamulaştırma Kanununun değer biçmeye ilişkin 11. maddesinin hükümleri kıyasen uygulanarak belirlenmesi gerektiği tartışmasızdır.
+Bu durumda; öncelikle, arsa niteliğindeki dava konusu taşınmazların emsal incelemesi yapılarak değeri belirlendikten sonra, dava konusu taşınmazların tamamının yüzölçümü, geometrik durumu ve enerji nakil hatlarının taşınmazlardan geçiş güzergahı dikkate alınıp, söz konusu enerji nakil hatları nedeniyle taşınmazın tamamında meydana gelecek olan değer düşüklüğü oranı belirlenip, taşınmazın tamamının değeri ile bu oranın çarpılması sonucu bulunacak miktar belirlenerek, davalı idareye fazla ödenen bir miktar olup olmadığının tespit edilmesinden sonra işin esası hakkında hüküm kurulması gerekirken, yasal olmayan gerekçelerle ret kararı verilmesi,
+Doğru görülmemiştir.
+Davacı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 21/06/2016 gününde oybirliğiyle karar verildi.
