@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/7133 E. , 2016/6893 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 119 ada 1, 2 parsel sayılı 1.426,58 ve 9.218,30 metrekare yüzölçümündeki taşınmazlar, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ...'un fiili kullanımında bulunduğu, 120 ada 3 parsel sayılı 31.308,46 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ...'un fiili kullanımında bulunduğu şerhi yazılarak adına, 111 ada 3 parsel sayılı 226,82 metrekare yüzölçümündeki taşınmaz ise 6292 sayılı Kanun gereği 23.08.2013 tarihli satış işlemi ile ... adına tescil edilmiştir. Davacı ..., taşınmazın müşterek muristen intikal ettiği ve tüm mirasçıların hak sahibi olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı fazla yatırılan bakiye nispi temyiz karar harcının temyiz edene iadesine, 21.06.2016 gününde oybirliği ile karar verildi.
