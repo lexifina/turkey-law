@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/14341 E. , 2016/10613 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç :Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi uyarınca açıklanan TCK'nın 179/2, 62/1, 50/1a, 52/2 maddeleri gereğince mahkûmiyet,
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Denetim süresi içerisinde kasten yeni bir suç işleyen sanık hakkında, trafik güvenliğini tehlikeye sokma suçundan, 11.03.2013 tarih, 2012/739- 2013/219 sayılı hükmün açıklanmasının geri bırakılması kararına konu hüküm, CMK'nın 231/11. maddesi uyarınca açıklanmakla, sanık tarafından temyiz edilen hüküm incelendi;
+Oluşa ve dosya kapsamına göre, sanık ile aralarında alacak meselesi nedeniyle husumet bulunduğu anlaşılan müştekinin motosikleti ile seyri sırasında karşı yönden aracı ile gelmekte olan sanık ile karşılaştıkları, sanığın müştekiyi görünce aracı ile dönüş yaparak, müştekiye, "seni sinkaf ederim, seni öldüreceğim, duman edeceğim" diye hakaret edip, tehdit ederek uzaklaştığı bunun üzerine müştekinin motosikletini köye bırakarak, şikayette bulunmak üzere arkadaşına ait araçla Antalya Konyaaltı İlçe Jandarma Komutanlığı'na gittiği esnada sanığın müştekinin içinde bulunduğu aracı takip ederek karakolun önüne geldiklerinde aniden çapraz bir şekilde duruş yapıp, müştekiyi tehlikeye düşürdüğü iddiası ile hakkında dava açılan sanığın aşamalarda değişmeyen savunmasında suçlamaları reddettiği, buna karşın müştekinin ve tanık olarak dinlenilen arkadaşlarının aşamalarda çelişkili beyanlarda bulunduğu halde tanık beyanları arasındaki çelişki giderilmeden sanığın aleyhine olan anlatımlarına itibar edilip, delillerin takdirinde yanılgıya düşülerek, dosya kapsamına uygun düşmeyen isabetsiz gerekçelerle sanığın mahkumiyetine karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 21.06.2016 tarihinde oybirliğiyle karar verildi.
