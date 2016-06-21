@@ -1,0 +1,13 @@
+15. Hukuk Dairesi 2015/6093 E. , 2016/3603 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan iş bedeli alacağının tahsili için yapılan ilamsız icra takibine itirazın iptâli ve takibin devamı istemine ilişkindir. Mahkemece davanın kısmen kabulüne dair verilen karar, reddedilen bölüm yönünden davacı vekilince temyiz edilmiştir.
+Mahkemece 33 ve 34 nolu 01/03/2013 ve 10/03/2013 tarihli davacı şirketin unvanını taşıyan ve işin yapıldığı firma olarak davalı olarak gösterilen puantaj belgelerinin yetkili kısımlarında davalı şirket yetkilisinin imzası bulunmadığı ve davacı yüklenici tarafından bu belgelerdeki işin yapıldığı kanıtlanamadığından bahisle bunlarla ilgili talep reddedilmiş ise de; 01/03/2013 tarihli 33 nolu puantajda 01/03/2013'ten 30/03/2013'e kadar 08:00-18:00 saatleri arasında işe başlanış ve bitişin gösterildiği, yetkili kısmı boş olmakla birlikte bu çizelgenin yol ve çalışma saati kısmının altında isim belirtilmeksizin iki adet imzanın bulunduğu, keza 34 nolu 10/03/2013 tarihli puantajda 10/03/2013'den 30/03/2013'e kadar yine 08:00 -18:00 saatleri arasında çalışma görüldüğü bu puantajında yetkili isim ve imzası bölümü boş olmakla birlikte yol ve çalışma saati bölümü altında isim olmaksızın yine iki adet imzanın bulunduğu görülmektedir. Davacı yüklenici bu imzaların şirket yetkilisi ....ya ait olduğunu ileri sürmektedir. Davalı vekilinin vekâletnamesindeki bilgilerden ....nın davalı şirket yetkilisi olduğu anlaşılmaktadır.
+Bu durumda mahkemece 33 ve 34 nolu puantajlarda yol ve çalışma saati bölümü altındaki imzaların kendisine ait olup olmadığı konusunda davalı şirket yetkilisi Serkan Yasa'nın 6100 sayılı HMK'nın 171/1-2 maddelerinde yazılı meşruhatlı isticvap davetiyesi ile celp edilerek imza konusunda beyanının alınması, imzaların inkâr edilmesi halinde yine 6100 sayılı HMK'nın 211 ve devamı maddeleri gereğince imza incelemesi yaptırılıp, bu puantajların davalı iş sahibi için bağlayıcı olup olmadığı değerlendirilerek sonucuna uygun bir karar verilmesi gerekirken eksik inceleme ile kısmen kabul kararı verilmesi doğru olmamış, bozulması uygun görülmüştür.
+
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, karar düzeltme yolu kapalı olmak üzere 21.06.2016 gününde oybirliğiyle karar verildi.
