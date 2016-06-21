@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/7854 E. , 2016/5743 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Asıl Karar: Mahkumiyet
+Ek Karar: Temyiz talebinin reddi
+
+6217 sayılı Kanunun 26. maddesi ile değişik 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun geçici 2. maddesi uyarınca, sanık hakkında mahkemece doğrudan hükmedilen 3000 TL adli para cezasına dair hükmün temyizi olanaklı bulunmayıp kesin nitelikte olduğundan sanığın temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 317. maddesi uyarınca reddine ilişkin 31.12.2015 günlü 2011/570 E. 2015/293 K. sayılı ek karar usul ve yasaya uygun bulunduğundan sanığın temyiz itirazlarının reddiyle temyiz talebinin reddi kararının istem gibi ONANMASINA, 21.06.2016 gününde oybirliğiyle karar verildi.
