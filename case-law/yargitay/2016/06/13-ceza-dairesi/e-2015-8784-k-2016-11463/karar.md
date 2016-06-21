@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2015/8784 E. , 2016/11463 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Müştekiye ait 2012 model ve çalınmadan 3 ay önce trafiğe çıkartılmış olan Mondial marka motosikletin evinin önünde park halindeki iken çalınmasından itibaren 15 gün geçtikten sonra sanığın evinde yapılan aramada, terastaki güvercin kümesinin arkasında üstü branda ile örtülmüş halde motor bloğunun şasiye monteli şekilde bulunduğunun, motor numarasından müştekinin çalınan motosikletine ait olduğunun tespit edildiğinin, sanığın savunmasında şasi üzerine monteli motor bloğunu evin önünden geçen ismini bilmediği hurdacıya 70 TL. verip satın aldığını iddia etmesine rağmen satın aldığı kişinin açık kimlik bilgileri ile adresini bildiremediğinin, satın aldığı iddiasını doğrulayacak belge sunamadığının ve sanığa ait başka bir marka motosiklet üzerinde müştekinin motosikleti ile aynı markayı taşıyan gösterge paneli, jant, egzoz, koltuk, benzin deposu, silindir ve arka amortisörlerin tespit edildiğinin anlaşılması karşısında; ... Ceza Genel Kurulunun 18.12.2012 tarih ve 2012/1411 esas 2012/1852 karar sayılı içtihadında belirtildiği üzere; adet ve kullanım gereği yol kenarında park hâlindeki motosikleti sanığın çaldığının sabit olduğu ve eyleminin 5237 sayılı TCK'nın 142/1. maddesinin (e) bendine uyduğu gözetilmeyerek delillerin takdirinde yanılgı sonucu yazılı şekilde aynı Kanun’un 165/1 maddesi ile hükümlülüğüne karar verilmesi,
+Bozmayı gerektirmiş, sanık ... ...’nin temyiz istemi bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, 5320 sayılı Kanun’un 8/1. maddesi aracılığı ile 1412 sayılı CMUK’un 326/son maddesi uyarınca kazanılmış hakkın korunmasına, 21.06.2016 tarihinde oybirliğiyle karar verildi.
