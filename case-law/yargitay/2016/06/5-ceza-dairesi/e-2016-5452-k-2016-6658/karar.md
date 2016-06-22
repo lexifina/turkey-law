@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/5452 E. , 2016/6658 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık ve suç eşyasının satın alınması, kabul edilmesi ve kullanılması suçlarından sanık Çetin Erdem ve suç ortaklarının yapılan yargılanmaları sırasında; Kızıltepe 1. Asliye Ceza Mahkemesiyle Konya 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamelerde olayların anlatılış biçimine, suç tarihlerine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Kızıltepe 1. Asliye Ceza Mahkemesinin 2016/40 Esas sayılı dava dosyası ile Konya 4. Ağır Ceza Mahkemesinin 2015/54 Esas sayılı dava dosyalararının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Kızıltepe 1. Asliye Ceza Mahkemesinin 03/03/2016 gün ve 2016/40 E. 2016/198 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/06/2016 tarihinde oybirliğiyle karar verildi.
