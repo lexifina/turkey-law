@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2015/5420 E. , 2016/3644 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... arasındaki davadan dolayı Söke 2. Asliye Hukuk Hakimliğince verilen 04.02.2014 gün ve 2013/680-2014/77 sayılı hükmü bozan Dairemizin 30.06.2015 gün ve 2015/463-3808 sayılı ilâmı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 248,00 TL para cezası ile bakiye 3,20 TL red harcının karar düzeltme isteyen davalıya yükletilmesine, 22.06.2016 gününde oybirliğiyle karar verildi.
