@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2014/32988 E. , 2016/11753 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Hüküm tarihine kadar yapılan yargılama gideri toplamı, 5271 sayılı CMK'nun 324/4 maddesinde atıfta bulunulan 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutar olan 20 TL'den az olduğu halde yargılama giderinin sanıktan tahsiline karar verilmiş ise de, hüküm kesinleşinceye kadar yapılacak yargılama giderlerinin de toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıktan tahsili gereken yargılama giderinin yukarda açıklanan terkin miktarından az olması halinde Devlet Hazinesi üzerinde bırakılmasının infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+5237 sayılı TCK'nın 165. maddesinde düzenlenen suç eşyasının satın alınması veya kabul edilmesi suçunun oluşması için önceden işlenmiş bir suçun olması, failin önceden işlenen suça iştirak etmemiş olması ve önceki suçun işlenmesine katılmamış olan failin aldığı eşyanın veya diğer mal varlığı değerinin suç eşyası veya mal varlığı değeri olduğunu bilmesi veya bilebilecek durumda olması gerekir. Önceki suçun nerede, ne zaman ve ne şekilde işlendiği, failin kim olduğunu bilmesi zorunlu değildir. Madde kapsamında işlenen suçlarda çoğu zaman failin kastının ne olduğu açık bir şekilde anlaşılamamaktadır. Bu durumlarda suçun işleniş şekline göre, her somut olay kendi içerisinde değerlendirilerek failin kastının belirlenmesi gerekir.
+Somut olayda ikinci el telefon alım satımı yapan sanığın yaşı büyük tanık İbrahim Elitaş'ın kimlik bilgilerini alarak tanığa ait olduğunu düşündüğü telefonu satın aldığının anlaşılması karşısında bilirkişi aracılığı ile söz konusu cep telefonun suç tarihi itibariyle değerinin tespiti ile, sanığın piyasa fiyatının altındaki bir ücret karşılığında alıp almadığı değerlendirilerek sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle isteme aykırı olarak BOZULMASINA, 22.06.2016 tarihinde oybirliğiyle karar verildi.
