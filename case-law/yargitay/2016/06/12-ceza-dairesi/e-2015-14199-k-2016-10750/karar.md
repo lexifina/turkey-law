@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/14199 E. , 2016/10750 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin eksik incelemeye, sanığın kusuru bulunmadığına ve lehe hükümlerin uygulanması gerektiğine ilişkin temyiz itirazlarının reddine ancak:
+TCK’nın 53/6. maddesinde “Belirli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkumiyet halinde 3 aydan 3 yıla kadar bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebileceği ve fıkra uyarınca bir mesleğin icrasının yasaklanabilmesi için ruhsatnameye bağlı olarak yürütülmesi gerektiği gözetilmeksizin dosya içeriğine göre sanığın pansiyon işletme yetkilisi olarak faaliyette bulunması ruhsatnameye bağlı olarak yürütülen bir meslek olmadığı nazara alınmadan çalışma hürriyetini kısıtlayacak şekilde 1 yıl 8 ay süreyle özel pansiyon işletmeciliğinden yasaklanmasına karar verilmesi,
+Kanuna aykırı olup sanık müdafinin temyiz itirazları bu nedenlerle yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Kanunun 8 maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA ancak yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan aynı maddenin verdiği yetkiye istinaden; hükmün 6. paragrafında yer alan TCK’nın 53/6. maddesinin uygulanmasına ilişkin kısmın hüküm fıkrasından çıkarılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA 22.06.2016 tarihinde oybirliği ile karar verildi.
