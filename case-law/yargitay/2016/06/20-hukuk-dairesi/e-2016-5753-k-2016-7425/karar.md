@@ -1,0 +1,15 @@
+20. Hukuk Dairesi 2016/5753 E. , 2016/7425 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Taraflar arasındaki işçilik alacaklarına ilişkin davada İstanbul 4. İş ve Bakırköy 6. İş Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü.
+KARAR
+Dava, kıdem tazminatı, yıllık izin, fazla mesai ve genel tatil ücreti alacakları istemine ilişkindir.
+İstanbul 4. İş mahkemesi, 5521 sayılı İş Mahkemeleri Kanununun 5. maddesi gereğince davanın, davalının ikametgâhı veya işin görüldüğü yer mahkemesinde açılması gerektiği, iş yargılamasında yetkinin kamu düzeninden olması ve re’sen dikkate alınması gerektiği gerekçesiyle yetkisizlik kararı vermiştir.
+Bakırköy 6. İş Mahkemesi ise iş yargılamasında yetkinin kamu düzeninden olduğu ve re’sen dikkate alınması gerektiği, 5521 sayılı Kanunun 5. maddesi gereğince, davanın davalının ikametgahı veya işin görüldüğü yer mahkemesinde açılması gerektiği, somut uyuşmazlıkta işin yapıldığı yerin İstanbul yargı alanında, şirket merkezinin ise ... yargı alanında olduğu, davanın işin yapıldığı yer mahkemesinde açılmış olmasına rağmen yetkisizlik kararı verilerek dosyanın gönderildiği, davacının işini yürüttüğü yer adresinin ".../..." olduğu, bu adresin ... Mahkemesinin yetki alanında kaldığı gerekçesiyle yetkisizlik kararı vermiştir.
+5521 sayılı İş Mahkemeleri Kanununun 5. maddesinde, iş uyuşmazlıklarında yer itibarıyla yetkili olarak iş mahkemeleri belirlenmiştir. Buna göre, "İş mahkemelerinde açılacak her dava, açıldığı tarihte dava olunanın Türk Medenî Kanunu gereğince ikametgahı sayılan yer mahkemesinde bakılabileceği gibi, işçinin işini yaptığı işyeri için yetkili mahkemede de bakılabilir. Bunlara aykırı sözleşme muteber sayılmaz." hükmü yer almaktadır .
+İş Mahkemelerinde yetki kuralı, Hukuk Muhakemeleri Kanununun yetki kurallarına uygun olup buna ek olarak işin yapıldığı yer, diğer bir ifadeyle işyerinin bulunduğu yer mahkemelerini de yetkili kılmaktadır.
+İş mahkemesine açılan dava, dava tarihinde davalının ikametgâhının bulunduğu veya işçinin işini yaptığı yerdeki iş mahkemesi veya iş davalarına bakmakla görevli asliye hukuk mahkemesinde açılmalıdır.
+İş mahkemesinin yetkisini düzenleyen anılan maddede yer alan yetki kuralı kamu düzeni ilişkin olup kesin niteliktedir. Söz konusu hükme göre davacı işçi, davayı işin yapıldığı yer mahkemesinde açabileceği gibi davalının ikametgâhı mahkemesinde de açabilir.
+Somut uyuşmazlıkta, davacının işini yaptığı yer adresinin ".../..." olduğu, bu adresin de İstanbul İş Mahkemelerinin yargı alanında kaldığı, davacının seçimlik hakkını kullanarak yetkili olan işini yaptığı yer mahkemesinde dava açtığı, bu nedenle uyuşmazlığın İstanbul 4. İş Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle, 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince İstanbul 4. İş Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 22.06.2016 tarihinden oy birliği ile karar verildi.
