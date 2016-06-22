@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2016/9324 E. , 2016/5822 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine: ancak;
+1) Olay günü çevreyi rahatsız eden bir aracın bildirilmesi üzerine emniyet görevlilerince aracın takibe alındığı, aracın durdurulmaya çalışıldığı sırada camdan bir poşetin dışarı atıldığı, içerisinde hint keneviri bulunduğunun tespit edildiği, durdurulan araç içerisinden çıkan sanığın, kendisini mağdur ...... olarak tanıtarak yakalama muhafaza altına alma teslim tutanağı, adli rapor ve üst arama tutanaklarının bu isimle düzenlenmesine sebebiyet verdiği olayda; sanığın işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla, başkasına ait kimlik bilgilerini kullanması eyleminin 5237 sayılı TCK'nun 268/1. maddesi yollamasıyla, 267/1. maddesindeki "iftira" suçunu oluşturacağı ve sanığın yakalandıktan sonra başka bir şubeye teslim edildiği sırada karıştığı uyuşturucu madde suçundan arkadaşını zor durumda bırakmamak için kendi kimliğini açıkladığının 02.04.2012 tarihli tutanak içeriğinden anlaşılması karşısında, hakkında TCK'nun 269. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanması gerektiği gözetilmeden suç vasfında yanılgıya düşülerek yazılı şekilde unsurları oluşmayan resmi belgenin düzenlenmesinde yalan beyan suçundan hüküm kurulması, yasaya aykırı,
+2) 5237 sayılı TCK’nun 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ceza miktarı itibariyle kazanılmış hakkın saklı tutulmasına, 22.06.2016 gününde oybirliğiyle karar verildi.
