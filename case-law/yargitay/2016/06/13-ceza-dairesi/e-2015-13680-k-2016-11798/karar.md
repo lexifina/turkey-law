@@ -1,0 +1,17 @@
+13. Ceza Dairesi 2015/13680 E. , 2016/11798 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+6352 sayılı Kanunun geçici 2. maddesinin 2. fıkrası uyarınca iade kararı sadece elektrik enerjisi hakkında hırsızlık (karşılıksız yararlanma) suçundan kurulan hükümle ilgili olup, mühür bozma suçundan kurulan ilk hüküm ve bu hükme karşı yapılan temyiz başvuruları geçerli olduğundan sanık ...' nın mühür bozma suçundan kurulan 27.04.2011 tarihli hükme yönelik temyiz talebi ile elektrik enerjisi hakkında hırsızlık (karşılıksız yararlanma) suçundan kurulan 18/01/2013 tarihli hükme yönelik temyiz taleplerinin yapılan incelemesinde;
+I-Sanık hakkında mühür bozma suçundan kurulan hükmün incelenmesinde;
+Sanık hakkında mühür bozma suçu yönünden usulüne uygun şekilde açılmış bir kamu davası bulunmadığı halde, sanığa ek savunma hakkı tanınmak suretiyle sanığın bu suçtan da cezalandırılması,
+II-Sanık hakkında elektrik enerjisi hakkında hırsızlık (karşılıksız yararlanma) suçundan kurulan hükmün incelenmesine gelince;
+1-Dosya içerisindeki hükme esas alınan evrakın onaysız fotokopiden ibaret olduğu anlaşılmakla, evrakın aslı ya da onaylı suretinin Yargıtay denetimine olanak verecek şekilde temin edildikten sonra karar verilmesi gerektiği gözetilmeden yazılı şekilde hüküm kurularak 5271 sayılı CMK’nın 169. maddesine aykırı davranılması,
+2-Dosya ve duruşma tutanakları içeriğine, kararın dayandığı gerekçeye, takdire, iddiaya dayanak alınan tespit tutanağında abonesiz olan sayaçtan elektrik kullanılması dışında, sayaca, yapılan tüketimi kaydetmesine engel olacak bir müdahalede bulunulduğuna, eksik kayda, tüketimin düşürülmesine veya sayacın kullanıcı tarafından sıklıkla değiştirilerek kullanıldığına dair hiçbir tespit yer almadığının, dosya içerisinde yer alan ek bilirkişi raporunda, kurulu güç ile endeksteki miktarların orantılı olduğunun belirtilmesi, soruşturma evresinde de karşılıksız yararlanmayı ortaya koyan delil toplanmadığının anlaşılması karşısında; sanığın atılı suçtan mahkumiyetine yeterli deliller karar yerinde tartışılmadan yetersiz gerekçe ile mahkumiyetine karar verilmesi,
+
+Kabule göre de;
+3-02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkındaki Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği hususu gözetilerek, sanığın 18/01/2013 tarihli celsede alınan ve borcu taksitlendirip, bir kısmını ödediğine dair beyanı da gözetilerek, kurum zararını giderip gidermediği sorulup, gidermediğinin tespiti halinde, sanığa “bilirkişi tarafından hesaplanan 120 TL (kısmi ödeme bulunması halinde bu kısım çıkarıldıktan sonra kalan bölüm) değerindeki tüketim bedeline ilişkin zarar miktarını gidermesi halinde 6352 sayılı Yasanın Geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ...'nın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle BOZULMASINA, 22.06.2016 gününde oybirliğiyle karar verildi.
