@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2016/736 E. , 2016/6590 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK 155/2, 62, 52/2, 53/1, 51 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenip gereği düşünüldü:
+Suç tarihinde katılanın yanında şoför olarak çalışan sanığın, katılan adına sevk irsaliyesi ile iş yerine getirmek üzere teslim aldığı mallardan yaklaşık olarak 23.000 TL tutarındaki malzemeyi katılanın deposuna teslim etmeyerek uhdesinde bırakıp hizmet ilişkisi sebebiyle görevini kötüye kullanma suçunu işlediği gerekçesine dayanan kabulde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre,sanık müdafinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Hapis cezası ertelenen sanık hakkında, denetim süresi içinde kasıtlı bir suç işlemesi hâlinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğine yönelik ihtarın yapılmaması suretiyle TCK'nın 51/7. maddesine ve denetim süresinin iyi hâlli olarak geçirilmesi halinde, cezanın infaz edilmiş sayılacağının bildirilmemesi suretiyle TCK'nın 51/8. maddesine aykırı davranılması,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, erteleme hükmünden sonra gelmek üzere; “TCK'nın 51/7. maddesi gereğince hükümlünün denetim süresi içinde kasıtlı bir suç işlemesi hâlinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesinin ihtarına” ve “TCK'nın 51/8. maddesi gereğince denetim süresinin iyi hâlli olarak geçirildiği takdirde, cezanın infaz edilmiş sayılayacağına” cümleleri eklenmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 22.06.2016 tarihinde oy birliğiyle karar verildi.
