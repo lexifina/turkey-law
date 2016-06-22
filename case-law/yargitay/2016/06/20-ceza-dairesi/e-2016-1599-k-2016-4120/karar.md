@@ -1,0 +1,15 @@
+20. Ceza Dairesi 2016/1599 E. , 2016/4120 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Olay tutanağı içeriğine göre, muhbirden alınan bilgide 31 R 2058 plakalı römork ve plakası tespit edilemeyen çekici ile Lice ilçesinden temin edilen esrarın batı illerine sevk edileceğinin bildirilmesi üzerine aracın güvenlik görevlilerince durdurulduğu, ... Sulh Ceza Hakimliği'nin 16.02.2015 tarih ve 2015/888 D.iş sayılı önleme araması kararına dayalı olarak çekici ve dorsede yapılan aramada 3 adet çuval içerisinde 35 paket halinde net 42276 gram esrarın ele geçirildiği anlaşılmaktadır.
+2559 sayılı PVSK'nın 9. maddesine göre "önleme araması", suç işlenmesinin veya bir tehlikenin önlenmesi için yapılan aramadır. Önleme aramasının muhatapları suç şüphesi altında olmayan kişilerdir.
+CMK'nın 116 ve 119. maddelerine göre "adli arama" ise, şüphelinin veya sanığın yakalanması ya da suç delillerinin elde edilmesi için yapılan aramadır. Somut bir suçun işlendiği şüphesi varsa önleme araması değil ancak adli arama yapılabilir.
+Yargıtay Ceza Genel Kurulu'nun 2013/610- 2014/512, 2013/841- 2014/513 ve 2014/166 - 514 sayılı kararlarında da belirtildiği üzere; adli arama kararının alınmasını gerektiren olayda arama kararı alınmadan arama yapılması hukuka aykırıdır. Böyle bir arama sonucu bulunan ve suçun maddi konusunu oluşturan deliller ya da suçun maddi konusu "hukuka aykırı yöntemlerle elde edilmiş" olacağından, ikrar bulunsa bile Anayasa'nın 38. maddesinin 6. fıkrası ile CMK'nın 206. maddesinin 2. fıkrasının (a) bendi, 217. maddesinin 2. fıkrası, 230. maddesinin 1. fıkrasının (b) bendi uyarınca hükme esas alınamaz.
+Oluş ve dosya kapsamına göre, ...römork ve plakası tespit edilemeyen çekici ile esrar nakledileceği bilgisi üzerine başlatılan soruşturma kapsamında, CMK'nın 116, 117 ve 119. maddelerine uygun şekilde "adli arama kararı" ve "yazılı adli arama emri" alınmadan sanığın aracında yapılan arama sonucunda, suça konu uyuşturucu maddenin ele geçirildiği anlaşılmakla, hukuka aykırı arama sonucu ele geçirilen uyuşturucu maddenin, "suçun madde konusu" ve "suçun delili" olarak hükme esas, alınamayacağı gözetilerek, sanığın aracında arama yapılmadan önce CMK'nın 116, 117 ve 119. maddesine uygun şekilde "adli arama kararı" veya "yazılı adli arama emri" alıp alınmadığı araştırılarak sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiğinin düşünülmeden eksik araştırma ile hüküm kurulması,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları ile sanık müdafiinin duruşmadaki sözlü savunması bu nedenlerle yerinde olduğundan diğer yönleri incelenmeksizin hükmün BOZULMASINA, tutuklama koşullarında bir değişiklik bulunmamasına ve tutuklu kaldığı süreye göre sanık hakkındaki salıverilme isteğinin reddine, 22.06.2016 tarihinde oybirliğiyle karar verildi.
+TEFHİM TUTANAĞI : 22.06.2016 tarihinde verilen bu karar Yargıtay Cumhuriyet savcısı ... katılımıyla ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...'ın yokluğunda 30.06.2016 tarihinde açık olarak okunup anlatıldı.
