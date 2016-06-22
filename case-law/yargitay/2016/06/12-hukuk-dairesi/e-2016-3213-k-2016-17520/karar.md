@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/3213 E. , 2016/17520 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayetçinin sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takipte, şikayetçi mahkemeden takibin öncelikle....Anonim şirketi hakkında başlatıldığını, şirket hakkında takibin mahkeme kararıyla iptal edilmesi sonrasında aynı icra dosyasında kendilerine yeni ödeme emri gönderildiğini belirterek takibin iptalini talep etmiş, mahkemece davanın reddine karar verilmiştir.
+İİK'nun 167.maddesi uyarınca aynı Kanunun 58.maddesine uygun olarak düzenlenen takip talebi üzerine ve gene aynı Kanunun 168.maddesi uyarınca icra müdürü borçluya bir ödeme emri gönderir. Takip talebinde borçlu olarak gösterilmeyen kişiye ödeme emri gönderilmesi ona borçlu sıfatı kazandırmaz.
+Somut olayda takip alacaklısı tarafından düzenlenen takip talebinde borçlu olarak şikayetçinin adının yer almadığı, yaptırılan imza incelemesi sonunda imzanın şikayetçinin eli ürünü olduğundan bahisle şikayetçi adına sonradan ödeme emri düzenlenerek tebliğ edildiği görülmektedir. Takip talebinde borçlu olarak gösterilmeyen kişiye bu şekilde ödeme emri gönderilmesi ona borçlu sıfatı kazandırmaz. Bu durumda takipte taraf olmayan şikayetçi adına ödeme emri gönderilmesinin yasal dayanağı bulunmadığı dikkate alınarak şikayetin kabulü gerekir iken yazılı gerekçe ile reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22/06/2016 gününde oybirliğiyle karar verildi.
