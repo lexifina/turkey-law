@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2016/3270 E. , 2016/17519 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte borçlu tarafından icra mahkemesine yapılan başvuruda, 16.06.2015 tarihi itibariyle dosya borcunun ödendiğinden bahisle dosyanın infazen kapatılması talebinin icra müdürlüğünce reddine ilişkin işlemin iptalini talep etmiş, mahkemece şikayetin reddine karar verildiği görülmüştür.
+Mahkemece 16.06.2015 tarihi itibariyle dosya borcunun kapanıp kapanmadığının tespiti hususunda Yargıtay denetimine elverişli bilirkişi raporu alınarak ve dosyada mevcut . Sulh Hukuk Mahkemesi'nin 08.10.2015 tarihli raporu da değerlendirilmek suretiyle oluşacak sonuca göre karar verilmesi gerekirken, eksik inceleme ile icra müdürlüğü kararının yerinde olduğundan bahisle şikayetin reddine karar verilmesi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre sair temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22/06/2016 gününde oybirliğiyle karar verildi.
