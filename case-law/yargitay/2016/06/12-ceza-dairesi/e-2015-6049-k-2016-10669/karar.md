@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/6049 E. , 2016/10669 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Katılanlar : 1- ..., 2- ...
+Suçlar : Haberleşmenin gizliliğini ihlal, tehdit
+Hükümler : 1- Katılan sanık ... hakkında haberleşmenin gizliliğini ihlal suçundan dolayı beraat
+2- Sanık ... hakkında tehdit suçundan dolayı TCK'nın 38/1. maddesi yollamasıyla 106/1-1, 62/1, 50/1-a, 52/2-4, 5275 sayılı Kanun'un 106/3. maddeleri gereğince iki kez mahkumiyet
+
+Haberleşmenin gizliliğini ihlal suçundan katılan sanık ...'ün beraatine ilişkin hüküm, katılan sanık ... müdafii ve katılan ... vekili, tehdit suçundan sanık ...'in mahkumiyetine ilişkin hükümler, katılan sanık ... müdafii ile katılan ... vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan sanık ...'ün haberleşmenin gizliliğini ihlal suçundan dolayı TCK'nın 132/1-1. maddesi gereğince cezalandırılmasının talep edildiği 18.03.2010 tarihli iddianamede ve iddianame yerine geçen Adana (Kapatılan) 2. Sulh Ceza Mahkemesinin 19.04.2012 tarihli görevsizlik kararında; katılan sanık ...'ün, katılan ...'e gönderilen mektupları saklayıp, ona vermediğinin iddia edilmiş olması karşısında, iddianamedeki anlatımın içeriğinden katılan sanık ... hakkında kişiler arasındaki haberleşmeyi hukuka aykırı olarak engellemek suretiyle TCK'nın 124/1. maddesindeki haberleşmenin engellenmesi suçundan dava açıldığı, sanık ... hakkında ise TCK'nın 106/1-1. maddesinden tanımlanan tehdit suçundan mahkumiyet hükümleri kurulduğu anlaşılmakla,
+İncelenen dosya kapsamına, temyiz incelemesine konu edilen eylemlere ilişkin iddianamedeki anlatım ve mahkeme kararındaki nitelendirmeye, atılı eylemler için TCK'da öngörülen ceza miktarlarına, 28.06.2014 tarihli ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 31. maddesi ile değişik Yargıtay Kanunu'nun 14. maddesi hükmüne ve Yargıtay Ceza Daireleri Başkanlar Kurulunun istikrar kazanan uygulamasına göre, Yargıtay Kanunu'nun 14. maddesi uyarınca hazırlanan 19.01.2015 gün ve 2015/8 sayılı Yargıtay Büyük Genel Kurul kararı gereğince temyize konu hükümlerin incelenmesi görevi Yargıtay 4. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE, 22.06.2016 tarihinde oybirliğiyle karar verildi.
