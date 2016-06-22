@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2016/927 E. , 2016/5499 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+Yargıtay Ceza Genel Kurulu'nun 20.10.2009 tarih, ..... Esas ve ..... sayılı kararında belirtildiği üzere; 5271 sayılı Ceza Muhakemesi Kanunu'nun "sanığın duruşmada hazır bulunmaması" başlığını taşıyan 193. maddesine, 01.06.2005 gnülü Resmi Gazete'de yayımlanarak yürürlüğe giren 5353 sayılı Yasa ile eklenen 2. fıkrası gerekçesinde, "sanık hakkında, toplanan delillere göre mahkumiyet dışında bir karar verillmesi gerektiği kanısına varılırsa, sorgusu yapılmamış olsa dahi dava gıyabında bitirilebilir şeklinde düzenleme yapılmıştır. Böylece sanığın lehine bir düzenleme getirilmiş ve grekesiz yere davanın uzaması önlenmek istenmiştir" şeklinde açıklanmış olup, sanık hakkında, mahkumiyet dışında bir karar verileceği, toplanan delillerin değerlendirilmesinden anlaşılan hallerde, davanın gereksiz yere uzamaması için sorgusu yapılmadan da davanın bitirilmesi olanaklı hale gelmiştir. Somut olayda dosya içerisinde yer alan ...'nün 18.11.2013 tarihli yazısında, .... aboneliğe ait 10.08.2011 tarihinden önce mühürleme işlemi yapılmadığının bildirilmiş olması karşısında, mühür bozma suçunun yasal unsurlarının oluşmadığına ilişkin mahkemenin takdir ve kabulünde bir isabetsizlik görülmediğinden, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yüklenen suçun yasal unsurları itibariyle oluşmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 22.06.2016 gününde oybirliği ile karar verildi.
