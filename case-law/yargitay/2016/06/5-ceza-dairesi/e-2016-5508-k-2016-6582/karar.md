@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/5508 E. , 2016/6582 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; İstanbul Anadolu 3. Ağır Ceza Mahkemesiyle İstanbul Anadolu 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden doğrudan hukuki ve fiili irtibat bulunmadığı, suç tarihleri ve olayların farklı olduğu gibi varsa ortak delillerin onaylı örneklerinin karşılıklı olarak temininin de mümkün bulunması karşısında, davaların birlikte yürütülmesinde hukuki ve fiili yarar görülmediğinden İstanbul Anadolu 3. Ağır Ceza Mahkemesinin 18/02/2016 gün ve 2015/312 E. 2016/40 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davaların her mahkemenin kendi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/06/2016 tarihinde oybirliğiyle karar verildi.
