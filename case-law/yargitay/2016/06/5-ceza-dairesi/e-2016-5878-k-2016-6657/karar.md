@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/5878 E. , 2016/6657 K.
+
+"İçtihat Metni"
+
+Parada sahtecilik suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Burhaniye 1. Ağır Ceza Mahkemesiyle Çanakkale 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Çanakkale 2. Ağır Ceza Mahkemesinin 2016/14 Esas sayılı dava dosyası ile Burhaniye 1. Ağır Ceza Mahkemesinin 2016/32 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Çanakkale 2. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, Çanakkale 2. Ağır Ceza Mahkemesinin 09/03/2016 gün ve 2016/14 E. 2016/33 K. sayılı yetkisizlik kararının KALRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/06/2016 tarihinde oybirliğiyle karar verildi.
