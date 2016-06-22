@@ -1,0 +1,16 @@
+19. Ceza Dairesi 2016/9117 E. , 2016/20040 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 1163 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+1-Sanıklar müdafiinin temyizinin incelemesinde,
+Sanıklar müdafiinin, 02.11.2015 tarihinde tebliğ olunan kararı, CMUK'nın 310/1. maddesinde öngörülen bir haftalık süreden sonra 10.11.2015 tarihinde temyiz etmesi nedeniyle temyiz isteminin, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 317. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+2- Üst Cumhuriyet Savcısının temyize gelince;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+a-Kooperatifin yönetim kurulu üyesi olan sanıkların olağan genel kurul toplantısını yasal süresi içinde yapmadıklarından bahisle 1163 sayılı Kanunun Ek 2/2. maddesi uyarınca cezalandırılması istemiyle açılan kamu davasının yapılan yargılaması sonucunda, sanıkların hapis ve adli para cezalarıyla cezalandırılmalarına karar verilmiş ise de; 1163 sayılı Kanun'un ek 2/2. maddesinde yer alan “ Bu madde öngörülen hürriyeti bağlayıcı cezalar paraya tahvil edilemez” hükmünün 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Kanun ile yürürlükten kaldırıldığı ve 5237 Sayılı Kanun'un 5. maddesinde yer alan "Bu Kanunun genel hükümleri, özel ceza kanunları ve ceza içeren kanunlardaki suçlar hakkında da uygulanır." düzenlemesi uyarınca 01.01.2009 tarihinden itibaren özel kanunların TCK'nın genel hükümlerine aykırı hükümlerinin uygulanamayacağı cihetle, daha önce hapis cezasına mahkum edilmeyen sanıklar hakkında hükmolunan 25 gün hapis cezasının TCK'nın 50/3. maddesinde düzenlenen “ Daha önce hapis cezasına mahkum edilmemiş olmak koşuluyla mahkum olunan otuz gün ve daha az süreli hapis cezası ile fiili işlediği sırada onsekiz yaşını doldurmamış veya altmışbeş yaşının bitirmiş bulunanların mahkum olduğu bir yıl veya daha az süreli hapis cezası, birinci fıkrada yazılı seçenek yaptırımlardan birine çevrilir” hükmü uyarınca TCK'nın 50/1. maddesindeki seçenek yaptırımlardan birisine çevrilmesi zorunluluğunun gözetilmemesi,
+b-Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanıklar hakkında 5237 sayılı TCK'nın 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Kanuna aykırı ve Üst Cumhuriyet Savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye uygun olarak HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 22.06.2016 tarihinde oybirliğiyle karar verildi.
