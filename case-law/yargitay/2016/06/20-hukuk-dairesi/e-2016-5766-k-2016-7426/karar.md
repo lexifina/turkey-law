@@ -1,0 +1,17 @@
+20. Hukuk Dairesi 2016/5766 E. , 2016/7426 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Taraflar arasındaki işçilik alacaklarına ilişkin davada ... İş ve ... İş Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü.
+
+K A R A R
+
+Dava, kıdem tazminatı, fazla mesai, asgari geçim indirimi ile milli gün ve bayram tatili ücreti alacakları istemine ilişkindir.
+... İş Mahkemesi, davalının adresinin "..." olduğu, davalının çalıştığı ve işin görüldüğü yerinde "..."da olduğu, 5521 sayılı İş Mahkemeleri Kanununun 5. maddesi gereğince, iş davalarında davalının ikametgahı veya işçinin işini yaptığı yer işyeri mahkemesinin yetkili olduğu, davalının adresinin bağlı olduğu "..."nın ... Adliyesinin yargı alanında bulunduğu, HSYK’nın 12/07/2011 tarih ve 233 sayılı kararı ile ... Adliyesinin bakması gereken davaların ... Mahkemelerine gönderilmesi gerektiği gerekçesiyle yetkisizlik kararı vermiştir.
+... İş Mahkemesi ise; Hâkimler ve Savcılar Yüksek Kurulu Genel Sekreterliğinin yargı çevresi konulu 281 sayılı yazısı ile 12/02/2013 tarihli ve 15151 sayılı yazıları, 03/04/2015 tarihli ... Baro Başkanlığına hitaben yazılan ... ... Adliyesinin yargı alanını düzenleyen ... Barosunun ... İli Adli Yargı çevresini gösteren ve adreslerini belirten çizelgesinde davalının işveren adresinin bulunmadığı, bu nedenle ... İş Mahkemelerinin yetkili olduğu gerekçesiyle yetkisizlik kararı vermiştir.
+5521 sayılı İş Mahkemeleri Kanununun 5. maddesinde iş uyuşmazlıklarında yer itibari ile yetkili iş mahkemelerini belirlenmiştir. Buna göre, "İş mahkemelerinde açılacak her dava, açıldığı tarihte dava olunanın Türk Medenî Kanunu gereğince ikametgahı sayılan yer mahkemesinde bakılabileceği gibi, işçinin işini yaptığı işyeri için yetkili mahkemede de bakılabilir. Bunlara aykırı sözleşme muteber sayılmaz."
+İş Mahkemelerinde yetki kuralı, Hukuk Muhakemeleri Kanununun yetki kurallarına uygun olup buna ek olarak işin yapıldığı yer, diğer bir ifadeyle işyeri mahkemelerini de yetkili kılmaktadır.
+İş mahkemesine açılan dava, dava tarihinde davalının ikametgahının bulunduğu veya işçinin işini yaptığı yerdeki iş mahkemesi veya iş davalarına bakmakla görevli asliye hukuk mahkemesinde açılmalıdır.
+Somut uyuşmazlıkta, davalının yerleşim yerinin ve işin görüldüğü yerin "..." olduğu, "..."nın da adli yargı çevresi olarak "..."e bağlı olduğu anlaşılmaktadır. Hâkimler ve Savcılar Yüksek Kurulunun 04/10/2007 tarih ve 348 sayılı kararı ile "1-... Ağır Ceza Mahkemeleri ile ... İş Mahkemelerinin 25 Ekim 2007 tarihinden itibaren kaldırılması ve ... İlçesi ve Mülhakatı olan Gaziosmanpaşa İlçesi adliyelerinin ağır ceza yargı alanı olarak ... Adliyesi yargı alanına bağlanmasına, 2. ... Ağır Ceza Mahkemesi ile ... İş
+Mahkemelerinde bulunan dosyaların herhangi bir karara gerek kalmaksızın bulunduğu safhadan devam edilmek üzere Yüksek Kurulca yetkilendirilecek ... Ağır Ceza ve İş Mahkemelerine gönderilmesine" karar verilmiştir. Ancak yine Hakimler ve Savcılar Yüksek Kurulunun 12/07/2011 tarihli ve 233 sayılı kararı ile de ... Ağır Ceza Merkezine bağlı olarak faaliyet gösteren ... Adliyesinin ... Adliyesi ile birleştirilmesine karar verilmiştir. Bu durumda, uyuşmazlığın ... İş Mahkemesinde görülüp çözümlenmesi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince ... İş Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 22.06.2016 tarihinden oy birliği ile karar verildi.
