@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/13697 E. , 2016/17478 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 19.01.2016 tarih ve 2015/26392 Esas, 2016/1315 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine özgü haciz yolu ile başlatılan icra takibinde, borçluların örnek 10 numaralı ödeme emrinin tebliği üzerine yasal süre içerisinde icra mahkemesine başvurularında; borca itirazı ile birlikte ... İcra Müdürlüğü'nün yetkisine de itiraz ettikleri, mahkemece yetki itirazının kabulüne karar verildiği görülmektedir.
+HMK'nun 19/2. maddesi uyarınca, borçlu yetki itirazında seçtiği icra dairesini bildirmelidir. Aksi takdirde yetki itirazı dikkate alınmaz.
+Somut olayda, icra takibi ... 9. İcra Müdürlüğü'nde başlatılmış, muteriz borçlu vekilinin icra mahkemesine verdiği dilekçede, adresinin ... olduğunu ve çekin keşide yerinin ... olduğunu bu iki yer icra dairelerinin de yetkili olduğunu ileri sürdüğü görülmüştür. Bu durumda borçlu birden fazla yerin yetkili olduğunu ileri sürerek, yetkili icra dairelerinden hangisini seçtiğini belirtmediğinden HMK'nun 19/2. maddesine uygun bir yetki itirazından söz edilemez.
+O halde mahkemece, yetki itirazının reddi ile borca itirazın esasının incelenmesi ve oluşacak sonuca göre karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsiz olup, mahkeme kararının belirtilen nedenlerle bozulması gerekirken, onandığı anlaşılmakla alacaklının karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ : Alacaklının karar düzeltme isteminin kabulü ile Dairemizin 19.01.2016 tarih ve 2015/26392 E.-2016/1315 K. sayılı onama ilamının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 22.06.2016 gününde oybirliğiyle karar verildi.
