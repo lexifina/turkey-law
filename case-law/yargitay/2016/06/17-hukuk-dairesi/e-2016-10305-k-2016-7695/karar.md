@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2016/10305 E. , 2016/7695 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın usulden reddine dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacılar vekili, davacıların mirasçısı müteveffa.....'nin davalı ile düzenlediği ... numaralı poliçe ile hayat sigortası yaptırdığı, müteveffanın kaza sonucu vefatı durumunda 18.000.00 TL tazminat ödemesinin yapılacağının davalı tarafından teminat altına alındığını, Hayat Sigortasının yanında müteveffa ile davalı bireysel emeklilik sistemi anlaşması da yapıldığını, sigortalı müteveffanın 15/07/2013 tarihinde geçirdiği trafik kazasında hayatını kaybettiğini, sigortalı ...’nin ölümü ile davacılar eşi ... ve oğlu ....'nin yasal mirasçıları olarak geride kaldığını, davacıların hayat sigortasından kaynaklı tazminatın ve bireysel emeklilik sistemine mahsuben müteveffanın yatırdığı prim ödemeleri toplamının tahsili istemiyle yapılan takibe davalının itiraz ettiğini belirterek itirazın iptali ile takibin devamına, davalının %20'den az olmamak üzere inkar ve kötüniyet tazminatına karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, yapılan yargılama sonucunda, davacıların murisi ile davalı arasında hayat sigortası poliçesi düzenlendiğini, ancak ticari amaçla sigorta yaptırılmadığını, 6502 sayılı TKHK.nun 2/1. maddesine göre sigorta işlemleri tüketici işlemlerinden sayıldığından aynı kanunun 83/2 ve 73. maddelerine göre davaya bakmaya Tüketici Mahkemeleri görevli olduğundan mahkemenin görevsizliğine, Nöbetçi Tüketici Mahkemesi'nin görevli olduğuna, karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 29,20 TL temyiz peşin harcının onama harcına mahsubuna, 23/06/2016 gününde oybirliğiyle karar verildi.
