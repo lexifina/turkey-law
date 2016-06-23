@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/3338 E. , 2016/17667 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Takip dayanağı bonolardan 21/11/2011, 20/01/2012, 05/02/2012 ve 27/02/2012 vade tarihli olanlar yönünden zamanaşımının gerçekleşmiş bulunması nedeniyle sair temyiz itirazları yerinde değil ise de;
+Bonolara dayalı olarak kambiyo senetlerine mahsus haciz yolu ile yapılan icra takibinde, borçlu icra mahkemesine başvurarak, takibin kesinleşmesinden önceki dönemde bonoların zamanaşımına uğradığını ileri sürmüş, mahkemece istem yerinde görülerek icranın geri bırakılmasına karar verilmiştir.
+Borçlunun başvurusu bu hali ile icra takibinin kesinleşmesinden önceki döneme ilişkin zamanaşımı itirazı olup, İİK'nun 169/a maddesine dayalıdır. Anılan maddenin 5. fıkrası uyarınca; “İtirazın kabulü kararı ile takip durur.”
+Mahkemece borçlunun zamanaşımı itirazı kabul edildiğine göre, İİK'nun 169/a-5. maddesi uyarınca takibin durdurulmasına karar verilmesi gerekirken, icranın geri bırakılmasına hükmedilmesi isabetsiz olup, hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile .... İcra Hukuk Mahkemesi'nin 01/12/2015 tarih ve 2015/309 Esas-2015/677 Karar sayılı kararının hüküm bölümünün üçüncü paragrafında yer alan “icranın geri bırakılmasına” sözcüğünün silinerek karar metninden çıkartılmasına, yerine “takibin durdurulmasına” sözcüğünün yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 23/06/2016 gününde oybirliğiyle karar verildi.
