@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/14136 E. , 2016/10775 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Karar Tarihi : 09/09/2014
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5271 sayılı CMK'nın 231/11 maddesi uyarınca hükmün açıklanması ile 2863 sayılı Kanunun 67, 765 sayılı TCK'nın 59, 72, 647 sayılı Kanunun 4. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Denetim süresi içerisinde kasten yeni bir suç işleyen sanık hakkında, 2863 sayılı Kanuna aykırılık suçundan verilen 20/03/2008 tarih ve 2007/361-2008/51 sayılı hükmün açıklanmasının geri bırakılması kararına konu hüküm CMK’nın 231/11. maddesi uyarınca açıklanmakla, sanık müdafii tarafından temyiz edilen hüküm incelendi;
+Sanığa isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem 6948 sayılı Kanun ile değişik 2863 sayılı Kanunun 67. maddesinde yaptırıma bağlanmış olup, anılan suç 5237 sayılı TCK’nın 7/2 maddesi yollamasıyla lehe neticeler doğuran (mülga) 765 sayılı TCK'nın 102/4 maddesi uyarınca 5 yıllık zamanaşımına tabidir. Dava zamanaşımını kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, bu süre 104/2 maddesi uyarınca en fazla yarı oranında uzayacağından, suç tarihi olan 01/05/2002 tarihinden itibaren 765 sayılı TCK’nın 102/4 ve 104/2 maddelerinde öngörülen 7 yıl 6 aylık zamanaşımı inceleme tarihinden önce gerçekleşmiş olmakla, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak, 765 sayılı TCK’nın 102/4, 104/2 ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince kamu davasının isteme uygun olarak DÜŞMESİNE, suça konu kültür varlıklarının 2863 sayılı Kanunun 75. maddesi gereğince müze müdürlüğüne tevdiine, 23/06/2016 tarihinde oybirliğiyle karar verildi.
