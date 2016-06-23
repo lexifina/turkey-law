@@ -1,0 +1,9 @@
+14. Ceza Dairesi 2016/5342 E. , 2016/6291 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksnu kılma
+HÜKÜM : Sanıklar ...'in atılı suçtan mahkûmiyetlerine, sanıklar ... haklarında müsnet suçtan kurulan hükümlerin açıklanmasının geri bırakılması
+
+İlk derece mahkemesince bozma üzerine verilen hükümler temyiz edilmekle dosya incelendi.
+Mahkemece, 17.12.2008 tarihli kararla sanık ... hakkında kişiyi hürriyetinden yoksun kılma suçundan verilen hükmün açıklanmasının geri bırakılması kararının diğer hükümlerle birlikte temyizi üzerine Dairemizin 15.11.2013 tarihli 2011/11635 Esas 2013/11605 Karar sayılı ilamında sanık ... hakkında verilen hükmün açıklanmasının geri bırakılmasına dair kararın itiraza tabi olduğunun belirtildiği, bu suç yönünden kurulan hükmün açıklanmasının geri bırakılması kararı ile ilgili bozma yapılmadığı halde mahkemece bu hususta tekrar karar verildiği, bu husus da dikkate alındığında sanıklar... haklarında kişiyi hürriyetinden yoksun kılma suçundan verilen hükümlerin açıklanmasının geri bırakılmasına dair kararların 5271 sayılı CMK'nın 231/12. maddesine göre itirazı kabil nitelikte olması nedeniyle aynı Kanunun 264. maddesi hükmü de gözetilerek mahallinde incelenmesi esasen sanık ... yönünden itiraz merciince itirazın reddine karar verildiğinden, incelemenin sanıklar...haklarında kişiyi hürriyetinden yoksun kılma suçundan kurulan mahkûmiyet hükümleri ile sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Delillerle iddia ve savunma; duruşma göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanık ... müdafii ile katılanlar vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 23.06.2016 tarihinde oybirliğiyle karar verildi.
