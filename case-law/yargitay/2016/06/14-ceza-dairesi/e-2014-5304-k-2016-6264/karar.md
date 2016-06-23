@@ -1,0 +1,12 @@
+14. Ceza Dairesi 2014/5304 E. , 2016/6264 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama, kişiyi hürriyetinden yoksun kılma (sanıklar ...), kasten yaralama (sanık ...)
+HÜKÜM : Sanık ...'ın atılı suçtan beraati ile sanıklar ...'ın müsnet suçlardan mahkûmiyetlerine
+
+İlk derece mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıklar... haklarında kasten yaralama suçundan kurulan hükümlerin incelenmesinde;
+14.04.2011 tarihinde yürürlüğe giren 6217 sayılı Kanunun 26. maddesiyle 5320 sayılı Kanuna eklenen geçici 2. madde ile hapis cezasından çevrilenler hariç sonuç olarak hükmedilen 3.000 TL'ye kadar (3.000 TL dahil) para cezaları kesin nitelikte olup, sanıklar haklarında atılı suçtan tayin edilen 3.000 TL adli para cezalarının miktar itibariyle kesin olması nedeniyle hükümlerin temyizi mümkün bulunmadığından, vaki temyiz istemlerinin 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK'nın 317. maddesi uyarınca REDDİNE,
+Sanıklar... haklarında kişiyi hürriyetinden yoksun kılma suçundan kurulan mahkûmiyet hükümleri ile sanık ... hakkında kasten yaralama suçundan verilen beraat kararının temyiz incelemesine gelince;
+5271 sayılı CMK'nın 260/1. maddesine göre katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için kanun yolunun açık olduğu, suçtan zarar gören ...müdafiin mahkemece sanık ... hakkında kasten yaralama suçundan verilen beraat hükmünü temyiz ederek açıkça katılma iradesini ortaya koyduğu, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 19.10.2010 gün ve 2010/9-149 Esas, 2010/205 sayılı Kararında da belirtildiği üzere mağdurun katılan sıfatını alabilecek surette suçtan zarar gördüğü konusunda araştırma yapmayı gerektirecek bir tereddüt bulunmadığı görülmekle, CMK'nın 237/2. maddesi uyarınca suçtan zarar gören ...'ın davaya katılmasına ve vekilinin katılan vekili olarak kabul edilmesine karar verildikten sonra gereği düşünüldü:
+Delillerle iddia ve savunma; duruşma göz önünde tutularak tahlil ve takdir edilmiş, beraati ve sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanıklar ile katılan sanık müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle, sanıklar ...haklarında kişiyi hürriyetinden yoksun kılma suçundan kurulan mahkûmiyet hükümleri ile sanık ... hakkında kasten yaralama suçundan verilen beraat kararının ONANMASINA, 23.06.2016 tarihinde oybirliğiyle karar verildi.
