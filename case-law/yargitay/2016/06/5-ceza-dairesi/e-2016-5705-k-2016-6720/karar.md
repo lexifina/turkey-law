@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/5705 E. , 2016/6720 K.
+
+"İçtihat Metni"
+
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama ve suç işlemek amacıyla kurulan örgüte üye olma suçlarından sanık ...'in yapılan yargılanması sırasında; Bakırköy 3. Ağır Ceza Mahkemesiyle Bakırköy 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında suç tarihleri ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Bakırköy 3. Ağır Ceza Mahkemesinin 2015/207 Esas sayılı dava dosyası ile Bakırköy 6. Ağır Ceza Mahkemesinin 2015/28 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Bakırköy 3. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, Bakırköy 3. Ağır Ceza Mahkemesinin 03/12/2015 gün ve 2015/207 E. 2015/408 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/06/2016 tarihinde oybirliğiyle karar verildi.
