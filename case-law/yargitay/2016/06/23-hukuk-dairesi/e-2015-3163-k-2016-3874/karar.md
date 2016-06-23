@@ -1,0 +1,20 @@
+23. Hukuk Dairesi 2015/3163 E. , 2016/3874 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVACILAR : 1- ... 2- ... 3- ...
+4- ... 5- ... 6- ... 7- ...
+Vekilleri Av. ...
+
+Taraflar arasında görülen tazminat davası sonucunda verilen hükmün bozulmasına ilişkin Dairemizin 19.12.2014 gün ve ....sayılı ilamının karar düzeltme yoluyla incelenmesi davacılar vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü.
+- KARAR -
+Davacılar vekili, müvekkillerine ait taşınmaz üzerine inşaat yapılması için davalı yüklenici ile müvekkilleri arasında arsa payı karşılığı inşaat sözleşmesi yapıldığını, davalının sözleşmede kararlaştırılan sürede inşaatı bitirmediğini, ayrıca sözleşmede paylaşım oranının %50 olacağının kararlaştırıldığını, ancak taraflara verilecek olan bağımsız bölümlerin hangileri olacağının ayrı ayrı belirlenmediğini ileri sürerek, paylaşım oranına göre müvekkillerine ait bağımsız bölümlerin tespiti ile şimdilik 25.000,00 TL gecikme tazminatının davalıdan tahsilini talep ve dava etmiş; 13.05.2011 tarihli ıslah dilekçesi ile, gecikme tazminatı talebini 595.556,80 TL'ye artırmıştır.
+Davalı vekili, yapı ruhsatı alınabilmesi için davacıların müvekkiline 02.04.2004 tarihinde vekaletname verdiklerini ve ruhsatın 04.08.2004 tarihinde alınabildiğini, bu sebeple inşaatın süresinde tamamlanamamasında müvekkilinin kusurunun bulunmadığını savunarak, davanın reddini istemiş, davanın ıslahı üzerine ıslahla talep edilen miktarlar yönünden talebin zamanaşımına uğradığını belirtmiştir.
+Mahkemece davanın reddine dair verilen kararın, davacılar vekili tarafından temyizi üzerine Yargıtay 15. Hukuk Dairesi'nin 24.09.2008 tarih ve ..... sayılı ilamıyla, davadan sonra imzalanan 21.08.2006 tarihli sözleşme ile bağımsız bölümlerin paylaşımı yapılarak davacılara hangi bloktan hangi bağımsız bölümlerin verileceği belirlenmiş ise de, sözleşmenin müzayaka altında yapıldığından bahisle iptali için .... Sayılı dosyası ile dava açıldığından o davanın bekletici mesele yapılması ve gecikme tazminatı yönünden sözleşmenin 3. maddesinde teslim tarihi 29.01.2003 olarak belirlendiğinden bu tarihten itibaren davacı arsa sahiplerinin gecikme tazminatına hak kazandığı, vekalet konusunda davalı yüklenici arsa sahiplerini ihtarla temerrüte düşürmediğinden vekaletnamenin geç verilmesinin gecikme tazminatının reddine gerekçe yapılamayacağı, ek raporla hesaplatılacak gecikme tazminatının hüküm altına alınması gerektiği belirtilerek, bozulmasına karar verilmiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama sonunda dosya kapsamı ve benimsenen bilirkişi raporuna göre; davacılarca bağımsız bölümlerin paylaşımı yönünde .../...
+S.2.
+
+yapılan düzenlemenin müzayaka altında yapıldığına ilişkin ..... Asliye Hukuk Mahkemesi'nin.... sayılı dosyası ile açmış oldukları davanın reddine karar verildiği, kararın kesinleştiği, taşınmaz üzerinde daha sonra kat irtifakının tesis edildiği, bu durumda davacı tarafın kat irtifakı tesisine ilişkin talebinin konusuz kaldığı, davacı tarafın bağımsız bölümlerinin sözleşmeye göre geç teslim edilmesi sebebiyle talep edebileceği kira tazminatı miktarının 595.556,80 TL olduğu gerekçesiyle, tespit ve kat irtifakı tesisi talebi yönünden konusuz kalan dava hakkında karar verilmesine yer olmadığına, gecikme tazminatı talebinin kabulü ile 595.556,80 TL'nin 25.000,00 TL'sinin dava tarihinden, 570.556,80 TL'sinin ıslah tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline dair verilen kararın davalı vekilince temyizi üzerine Dairemizin 19.12.2014 gün, 3666 esas ve 8274 karar sayılı ilamı ile bozulmuştur.
+Bu kez, davacılar vekili karar düzeltme talebinde bulunmuştur.
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin karar düzeltme isteminin REDDİNE, 3,20 TL harç ve takdiren 261,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 23.06.2016 tarihinde oybirliğiyle karar verildi.
