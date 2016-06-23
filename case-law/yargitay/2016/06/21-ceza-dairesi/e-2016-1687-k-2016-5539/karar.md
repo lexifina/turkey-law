@@ -1,0 +1,11 @@
+21. Ceza Dairesi 2016/1687 E. , 2016/5539 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı Vergi Usul Kanunu'na muhalefet
+HÜKÜM : Mahkumiyet
+
+1- Vergi denetmenince düzenlenen vergi tekniği raporlarında sanığın kullandığı faturaların sahte olduğunun tespit edilmiş olması karşısında; anılan raporlarla ilgili olarak faturaları düzenleyen şirket yetkilileri hakkında dava açılmış olup olmadığının ilgili vergi dairesinden araştırılması, açıldığının tespiti halinde dava dosyaları getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim ve tesellüm belgeleri, bedelinin ödendiğine dair ticari teamüle uygun, kanıtlama yeterliliği olan banka hesapları ve kasa mevcuduyla uyumlu geçerli belgeler, faturaları düzenleyenin yeterli mal girişi veya üretimi olup olmadığı da dikkate alınarak gerektiğinde faturaları düzenleyen şirket ile sanığa ait ticari defter ve belgeler üzerinde karşılaştırmalı bilirkişi incelemesi yaptırılmasından sonra toplanan deliller bütün halinde değerlendirilerek sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde karar verilmesi,
+Kabule göre de;
+2- Sanığın 2005 takvim yılında mal alışlarını belgelendirmek amacıyla sahte fatura ticareti yapan kişilerden temin ettiği faturaları yasal defterlerine kaydederek farklı dönemlerde kullandığının kabul edilmesi karşısında, sanık hakkında zincirleme olarak sahte fatura kullanmak suçundan hüküm tesisi yerine, uygulama yeri olmayan aynı Yasanın 359/a-2. maddesi gereğince mahkumiyetine karar verilmek suretiyle eksik ceza tayini,
+3- Kısa süreli hapis cezasının ertelenmesine karar verilmesine rağmen TCK'nın 53. maddesindeki hak yoksunluklarına hükmedilmiş olması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, ceza miktarı itibariyle kazanılmış hakkın saklı tutulmasına 23.06.2016 gününde oybirliği ile karar verildi.
