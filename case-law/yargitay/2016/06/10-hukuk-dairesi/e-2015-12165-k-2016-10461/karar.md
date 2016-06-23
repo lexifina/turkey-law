@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2015/12165 E. , 2016/10461 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, davacının yurtdışında (...) geçen hizmetlerinin geçerli olduğunun, aylığın kesilme tarihi itibariyle yeniden bağlanması gerektiğinin ve Kuruma borçlu olmadığının tespiti istemlerine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+L... ülkesinde iş üstlenen dava dışı L... A.Ş. nezdinde 01.09.1985-30.10.1994 tarihleri arasında çalıştığını belirten T... Büyükelçiliği Çalışma ve Sosyal Güvenlik Müşavirliğinin 07.03.1997 tarihli yurt dışı hizmet belgesine istinaden anılan dönemdeki hizmetlerinin Kurumca 506 sayılı Yasa kapsamında sayılarak davacıya 01.12.2011 tarihinden itibaren yaşlılık aylığı bağlandığı belirgin olup, Kurum müfettişince yapılan inceleme neticesinde düzenlenen 17.08.2012 tarih ve 01 sayılı müfettiş raporu ile anılan yurt dışı hizmet belgesinin sahte içerikli olduğunun tespit edildiği gerekçesiyle Kurumca 2013 yılında gerçekleştirilen işlemle davacının murisinin bahse konu 01.09.1985-30.10.1994 tarihleri arasındaki hizmetleri ile davacıya bağlanan yaşlılık aylığının iptal edilmesi üzerine eldeki davanın açıldığı anlaşılmaktadır.
+Davacı, yurtdışında (L...) geçen hizmetlerinin geçerli olduğunun, aylığın kesilme tarihi itibariyle yeniden bağlanması gerektiğinin ve Kuruma borçlu olmadığının tespitini istemiş, yapılan yargılama sonucunda mahkemece davanın kabulüne karar verilmiş ise de, mahkemenin hükmü eksik inceleme ve araştırmaya dayalıdır.
+Mahkemece, öncelikle, sigortalılığın ve dolayısıyla yaşlılık aylığının iptaline esas olan 17.08.2012 tarih ve 01 sayılı müfettiş raporu ve bu rapora esas tüm tahkikat evrakları ile Ağır Ceza Mahkemesinin .../... Esas sayılı ceza dosyası getirtilip incelenmeli, emniyet vs. kayıtları ile L...’a giriş-çıkışının bulunup-bulunmadığı araştırılmalı, Dışişleri Bakanlığından veya mümkünse T...Büyükelçiliğinden davacıya ait 07.03.1997 tarihli yurt dışı hizmet belgesine dayanak olan bilgi ve belgeler istenmeli, L... ülkesinde kurulu bulunan dava dışı L... A.Ş.'ne ait işyerinde uyuşmazlık konusu dönemde çalışan ve çalışması kayıtlara geçmiş olan sigortalılar resen saptanarak bilgi ve görgülerine başvurulmalıdır.
+Mahkemenin, yukarıda açıklanan maddi ve hukuki esaslar doğrultusunda yargılama yaparak, elde edilecek sonuca göre karar vermesi gerekirken, eksik inceleme sonucu yazılı şekilde hüküm kurması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 23.06.2016 gününde oybirliğiyle karar verildi.
