@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/5946 E. , 2016/5870 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+Hükmün açıklanmasının geri bırakılması kararının kesinleştiği 03.07.2009 gününden itibaren deneme süresi içinde işlenen ikinci suçun suç tarihi olan 12.04.2012 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; yüklenen 2002 takvim yılında sahte fatura düzenlemek suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının; suçun işlendiği tarihten hüküm tarihine kadar gerçekleştiği gözetilmeden kamu davasının düşürülmesi yerine, sanığın mahkumiyetine karar verilmesi,
+Yasaya aykırı ve yüklenen 2003 ve 2004 takvim yıllarında sahte fatura düzenlemek suçları yönünden ise, suçların yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının suçun işlendiği tarihlerden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı yasanın 8/1 yollamasıyla 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında 2002, 2003 ve 2004 takvim yıllarında sahte fatura düzenlemek suçlarından açılmış olan kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı Yasanın 102/4, 104/2 ve 5271 sayılı CMK.nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 23.06.2016 günü oybirliğiyle karar verildi.
