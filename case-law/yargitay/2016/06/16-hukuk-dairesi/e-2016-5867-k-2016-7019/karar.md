@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/5867 E. , 2016/7019 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Mahallesi çalışma alanında bulunan 230 ada 7, 244 ada 305 ve 312 parsel sayılı 5.978.77, 4.848,50 ve 18.650,54 metrekare yüzölçümündeki taşınmazlar irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ...adına tespit ve tescil edilmiştir. Davacı ..., çekişmeli taşınmazların devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasına dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 230 ada 7 parsel sayılı taşınmazın fen bilirkişi raporunda (B) harfi ile gösterilen 1.388,19 metrekarelik bölümünün, 244 ada 305 parsel sayılı taşınmazın fen bilirkişi raporunda (D) harfi ile gösterilen 2805 metrekarelik bölümünün, 244 ada 312 parsel sayılı taşınmazın fen bilirkişi raporunda (F) harfi ile gösterilen 12.616,62 metrekarelik bölümünün tapu kaydının iptali ile ... adına tapuya tesciline karar verilmiş; hüküm, davacı ... vekili ile davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, peşin yatırılan temyiz karar harcının talep halinde temyiz eden davalıya iadesine, 23.06.2016 gününde oybirliği ile karar verildi.
