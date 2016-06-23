@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2015/3082 E. , 2016/10418 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, Kurum tarafından müfettiş raporuna istinaden eksik işçiliğe dayalı olarak resen tahakkuk ettirilen prim borcu ve ferilerinin iptali istemine ilişkindir.
+Mahkemece, uyulan bozma sonrasında, ilamında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davalı kurumun 26.05.2009 tarih ve 6933627 sayılı yazısı ile davacı şirketin 1065301 sicil nolu şube işyeri ile ilgili olarak kurum müfettişince düzenlenen rapora istinaden 2004 yılı otobüs işletmeciliği, kamyon işletmeciliği ve...İşletmesi için yapılan asgari işçilik hesaplamaları sonucunda kuruma bildirilmediğinden bahisle resen prim tahakkuku yapılarak, ek tahakkuk belgelerine göre primlerin gecikme cezası ile birlikte ödenmesinin talep edildiği, eldeki dava ile de, eksik işçilik bildirimi bulunmadığı gerekçesiyle prim borcunun iptalinin talep edildiği, Mahkemece bozma öncesinde yapılan yargılama sonucu, davacı şirkete ait üretim araçları ve üretim kapasitesine göre bildirilen işçi sayısının yeterli olduğu, eksik bildirim bulunmadığı gerekçesiyle davanın kabulüne karar verildiği anlaşılmaktadır.
+Mahkemece verilen 29.12.2010 tarihli bu hükmün, Dairemizin 25.06.2012 gün, 2011/1679 E. 2012/12247 K. sayılı ilamı ile, kararın eksik incelemeye dayalı olduğu, müfettiş raporundaki tespitlerin tümünün gerekçeli olarak irdelenmediği, şehirlerarası otobüs işletmeciliği, kamyon işletmeciliği ve küp şeker imalatı ve paketleme işi nedeniyle trafik ceza tutanakları, terminal giriş-çıkış kayıtları gibi delillerin araştırılması gerektiği belirtilerek bozulmasına karar verilmiştir.
+Mahkemece, bozma sonrasında, Dairemizin yukarıda anılan bozma ilamına uyulmasına karar verilmekle birlikte, bozma ilamının gereğinin tam olarak yerine getirilemediği, müfettiş raporunda yer verilen prim borcunun dayanaklarının tamamının irdelenmediği gibi, bozmada araştırılması istenip de araştırılan trafik ceza
+ve terminal giriş-çıkış kayıtları gibi delillerden de uyuşmazlığı aydınlatmaya yeter bir sonuç elde edilemediği, buna rağmen araştırma genişletilmeden, mevcut delillere göre alınan, Yargıtay denetim ve irdelemesine elverişsiz nitelikte, müfettiş raporunu ve Dairemizin bozma ilamını karşılamaya yetersiz bulunan ek bilirkişi raporuna dayalı olarak, ilk hükme benzer gerekçelerle davanın kabulüne karar verildiği anlaşılmıştır.
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, mahkemece eksik inceleme ve araştırma sonucu yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 23.06.2016 gününde oybirliğiyle karar verildi.
