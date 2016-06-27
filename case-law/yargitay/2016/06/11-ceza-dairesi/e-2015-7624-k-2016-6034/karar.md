@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2015/7624 E. , 2016/6034 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine,ancak;
+1- UYAP sorgulamasında, sanık hakkında mühür bozma suçlarından ... Asliye Ceza Mahkemesi' nin 2013/308 E. 2014/7 K.,... Asliye Ceza Mahkemesi'nin 2013/597 E. 2014/58 K. ve ... Asliye Ceza Mahkemesi'nin 2013/107 (E) ve 2013/297 (K) sayılı ilamları ile hüküm kurulduğu anlaşılmakla; her iddianameye kadar olan eylemlerin zincirleme biçimde işlenmiş bir mühür bozma suçunu, iddianameden sonraki eylemlerin ise ayrı suçu oluşturacağı cihetle, diğer dava dosyalarına konu olan tutanakların zincirleme olarak işlenmiş tek bir mühür bozma suçunu oluşturabileceği yine mühür bozma suçundan sanık hakkında kesinleşen hükümler bulunduğu dikkate alınarak, sonradan sübutu kabul edilen eylemler nedeniyle zincirleme suça ilişkin hükümler de uygulanarak tayin olunacak cezadan kesinleşmiş önceki cezanın mahsup edilmesi gerekebileceği de anlaşıldığından, kesinleşen ve yargılaması devam eden ilgili dava dosyalarının incelenerek, yargılaması devam eden dava dosyalarının mümkünse bu dava ile birleştirilmesi, mümkün olmadığı takdirde bu davayı ilgilendiren delillerin onaylı örneklerinin dosya içine konulması ile birlikte tüm delillerin birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden eksik incelemeyle yazılı şekilde hüküm kurulması yasaya aykırı,
+2-5237 sayılı TCK’nun 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 27.06.2016 gününde oybirliğiyle karar verildi.
