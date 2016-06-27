@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2016/7274 E. , 2016/6032 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+1- Sanık hakkında, 2005 takvim yılında sahte fatura düzenlediği iddiasıyla açılan kamu davasında; sanığın şirkete işçi olarak girmek için evrakları imzaladığını söyleyerek suçlamaları kabul etmemesi ve yetkilisi olduğu şirket hakkında yapılan vergi incelemesinde, şirketin kurucularından olan ...'ın hisselerini devrettikten sonra da şirketle bizzat ilgilenmeye devam ettiğinin tespit edilmesi karşısında, gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından, suça konu şirketin suç tarihi ve öncesinde fiilen kimin tarafından idare edildiği araştırılıp, bu konuda vergi tekniği raporunda BA bildiriminde bulunarak 2005 yılında düzenlenen faturaları aldığı belirtilen şirket yetkililerinin tespiti ile faturaları kimden aldıkları, hususu duraksamaya yer bırakmayacak biçimde saptandıktan ve sahte fatura düzenleme suçunun oluşabilmesi için düzenlenen belgelerin 213 sayılı VUK'nun 230. maddesinde sayılan zorunlu unsurları taşıması gerektiği aksi takdirde ilgili Kanunun 227/3. maddesine göre hiç düzenlenmemiş sayılacağı cihetle; sanığın düzenlediği iddia olunan faturaların asılları veya onaylı örneklerinin faturaları alan kişilerden sorulup temin edilerek yine vergi incelemesinde ...'na beyanda bulunan ... ve ...'ın da konu hakkında detaylı bilgileri sorulduktan sonra yine sonucuna göre hüküm kurulması yerine eksik inceleme ile yetinilip yazılı biçimde hüküm kurulması, yasaya aykırı,
+2- Kabule göre de;
+5237 sayılı TCK'nun 53. maddesine ilişkin uygulamanın Anayasa Mahkemesi'nin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, Cumhuriyet savcısı ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulaması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 27.06.2016 gününde oybirliğiyle karar verildi.
