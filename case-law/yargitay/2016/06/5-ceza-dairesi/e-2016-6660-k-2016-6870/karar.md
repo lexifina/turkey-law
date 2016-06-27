@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/6660 E. , 2016/6870 K.
+
+"İçtihat Metni"
+
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama ve suç işlemek için örgüt kurma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Mersin 3. Ağır Ceza Mahkemesiyle Mersin 4. Ağır Ceza Mahkemesi arasında oluşan birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Mersin 3. Ağır Ceza Mahkemesinin 2016/122 Esas sayılı dava dosyası ile Mersin 4. Ağır Ceza Mahkemesinin 2016/67 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, Mersin 3. Ağır Ceza Mahkemesinin 19/04/2016 gün ve 2016/122 Esas, 2016/157 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Mersin 3. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/06/2016 tarihinde oybirliğiyle karar verildi.
