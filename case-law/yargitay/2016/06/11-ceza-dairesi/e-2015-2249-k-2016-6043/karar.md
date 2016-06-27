@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2015/2249 E. , 2016/6043 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : Mahkumiyet
+
+1- Sanığın yetkisiz olduğu halde,...Gıda Turizm İnşaat San. ve Tic. A.Ş. adına çek düzenlediğinin iddia ve kabul edildiği olayda, sanığın, hesap sahibi şirketin müdürü olduğunu ve şirketin bütün işleri ile kendisinin ilgilendiğini, bu şekilde birçok çek imzaladığını savunması karşısında; sanığın suç kastının, savunmasının doğruluğunun ve gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından, suç tarihi itibariyle şirket yetkilisi olan kişiler tanık sıfatıyla dinlenip, bu hususta sanığa yetki verip vermediklerinin, suça konu çekin bilgi ve rızaları dahilinde düzenlenip düzenlenmediğinin sorulması, sanığın bu şekilde başka şahıslara da çek keşide edip etmediği ve bu şekilde keşide edilen çeklerin daha öncesinde ödenip ödenmediği araştırılıp, gerektiğinde çek/çeklerin verildiği kişilerin de tanık olarak dinlenmesi, suça konu çekle ilgili icra takibi yapılıp yapılmadığı, yapılmış ise borca itiraz veya ödeme durumu bulunup bulunmadığı belirlenip icra dosyasının denetime olanak verecek şekilde dosya içerisine konulması, sanık hakkında hesap sahibi şirket adına düzenlenen çeklerle ilgili açılmış başka davalar bulunup bulunmadığının tespit edilmesi ve toplanan deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini yerine eksik inceleme ile yazılı şekilde hüküm kurulması,
+2- Hapis cezasına hükmedildiği halde adli para cezasının 647 sayılı Yasanın 6. maddesi uyarınca ertelenmesine karar verilerek çelişki oluşturulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 27.06.2016 gününde oybirliği ile karar verildi.
