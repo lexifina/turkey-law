@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/6490 E. , 2016/6836 K.
+
+"İçtihat Metni"
+
+Tehdit suçundan sanık ...'nin yapılan yargılanması sırasında; Gaziosmanpaşa 4. Asliye Ceza Mahkemesiyle İstanbul 18. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve İstanbul 18. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziosmanpaşa 4. Asliye Ceza Mahkemesinin 09/02/2016 gün ve 2016/16 E. 2016/150 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/06/2016 tarihinde oybirliğiyle karar verildi.
