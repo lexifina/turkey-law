@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2016/5971 E. , 2016/12120 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanıklar hakkında mala zarar verme suçundan kurulan mahkumiyet hükmüne yönelik temyiz istemlerinin incelenmesinde;
+Mala zarar verme suçundan hükmolunan cezanın miktar ve türüne göre hükmün; 14.04.2011 tarihinde yürürlüğe giren 6217 sayılı Kanun'un 26. maddesiyle, 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanuna eklenen geçici 2. maddesinde, Bölge Adliye Mahkemeleri faaliyete geçinceye kadar hapis cezasından verilenler hariç olmak üzere sonuç olarak belirlenen üçbin Türk Lirası dahil adli para cezasına ilişkin mahkumiyet hükümlerine karşı temyiz yasa yoluna başvurulamayacağı öngörülmekle, hüküm tarihine göre temyizi mümkün olmadığından, sanık ... müdafii, sanıklar ....temyiz isteğinin 5320 sayılı Kanun'un 8. maddesine göre yürürlükte bulunan 1412 sayılı CMUK'nın 317. maddesi gereğince istem gibi REDDİNE,
+2-Sanıklar hakkında hırsızlık suçundan kurulan mahkumiyet hükümlerine yönelik temyiz istemlerinin incelenmesinde;
+Sanıkların eylemlerine uyan 765 sayılı TCK'nın 493/1-son, 522 maddelerinde belirtilen hırsızlık suçu için öngörülen cezanın türü ve üst sınırlarına göre, aynı Kanun'un 102/3. maddesi ile 5237 sayılı TCK'nın aynı suça uyan 142/1-b, 143, 116/1-4, 119/1-c, 151/1, 66/1-d maddelerinin ayrı ayrı ve bir bütün olarak uygulanması sonucu, anılan Kanun'un 7/2, 5252 sayılı Kanun'un 9/3. maddeleri ışığında, zamanaşımı bakımından 765 sayılı TCK'nın sanıklar lehine olduğunun anlaşılması karşısında; aynı Kanun'un 102/3. maddesinde belirtilen 10 yıllık olağan dava zamanaşımının, sanıklar ..., ..., ... ve ...'in, savunmalarının alındığı 17/06/2003-16/08/2003-03/03/2004 tarihinden, hüküm tarihine kadar geçmiş bulunduğu gözetilmeden, sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle düşürülmesi yerine yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ... müdafii, sanıklar Ahmet, Cumali ve Ali'nin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanıklar hakkında açılan kamu davasının 5271 sayılı CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 27/06/2016 gününde oybirliğiyle karar verildi.
