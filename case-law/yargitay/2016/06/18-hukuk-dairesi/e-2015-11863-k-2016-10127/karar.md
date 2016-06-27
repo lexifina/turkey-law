@@ -1,0 +1,18 @@
+18. Hukuk Dairesi 2015/11863 E. , 2016/10127 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, ... İli ... İlçesi ... Köyü 587 parsel sayılı taşınmazın kamulaştırmasız el koyma nedenine dayalı olarak bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece asıl ve birleşen davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Davacılar vekili tarafından, el atma tarihi olarak 1990-2001 yılları olarak beyan edildiğine göre ve ... ile .... arasında imzalanmış olan ve dosyada mevcut 24.07.2006 tarihli sözleşmenin 7.4. maddesindeki "Dağıtım faaliyetinin ... tarafından yürütüldüğü dönemde bu faaliyetin yürütülmesi amacıyla gerçekleştirilen her türlü iş ve işlemlerin bütün sorumluluğu ...'a aittir." şeklindeki düzenleme nedeniyle, el atma ve işletme hakkı devir sözleşmesinin tarihine göre sorumluluğun ...' a ait olduğu düşünülmeden ve ... davaya dahil edilip, taraf teşkilinin sağlanmasından sonra sonucuna göre karar verilmesi gerekirken yeterli inceleme ve araştırma yapılmadan kamulaştırmasız el atmadan davalı ....'ın sorumlu tutulması,
+2-Kamulaştırma Yasasının 11. maddesinin son fıkrası hükmüne göre kamulaştırma yoluyla irtifak hakkı tesisinde kamulaştırma bedeli, bu kamulaştırma nedeniyle taşınmazın tamamında oluşacak değer düşüklüğüdür. Başka bir deyişle taşınmazın kamulaştırma öncesindeki değeri ile irtifakın geçmesinden sonraki değeri arasındaki fark kamulaştırma bedelidir. Bu bedel taşınmazın büyüklüğüne, kullanma biçimine, arsa ya da tarım arazisi oluşuna, irtifakın niteliği ile geçtiği yer ve kapladığı alana göre yüzde olarak belirlenir ve irtifakın taşınmazda doğurduğu bu değer düşüklüğü oranına göre kamulaştırma bedeli bulunur. Ayrıca Yargıtay uygulamalarında üzerinde irtifak hakkı kurulmuş olan taşınmazda bu irtifak nedeniyle oluşacak değer düşüklüğünün en fazla (taşınmazın cins ve niteliğine göre uygun kullanımını önemli ölçüde etkileyen özel bir durum yoksa) irtifaktan etkilenen alanın mülkiyet değerinin arazide % 35’i, arsada ise % 50’si oranında olacağı kabul edilmektedir. Açıklanan bu esaslar gözönünde tutulduğunda irtifak kamulaştırmasından dolayı arsa olarak değerlendirilen dava konusu taşınmazda oluşacak değer düşüklüğü oranının en fazla %3,7 olması gerekirken %4,5 alınmak suretiyle değer belirleyen rapora göre hüküm kurulması,
+3-Dava konusu taşınmazın tapu kaydında yer alan davacılardan ... ve .... hissesindeki haciz şerhlerinin bedele yansıtılmaması,
+Doğru görülmemiştir.
+4-Ayrıca; 2942 sayılı Kamulaştırma Kanunu'nun 6487 sayılı Kanunla değiştirilen Geçici 6.maddesinin onikinci ve onüçüncü fıkraları 13.03.2015 tarihli Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 13.11.2014 tarih, 2013/95 Esas ve 2014/176 Karar sayılı kararıyla iptal edildiğinden; 04.11.1983 tarihinden sonra el atılan taşınmazlar yönünden, kamulaştırmasız el atma nedeniyle açılan davalarda, mahkeme ve icra harçları ile her türlü vekalet ücretinin nispi olarak uygulanması gerektiğinden, harcın maktu olarak belirlenmis olması da bozma nedeni yapılmıştır.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 27.06.2016 gününde oybirliğiyle karar verildi.
