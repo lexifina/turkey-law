@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2016/4308 E. , 2016/5439 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : TCK.nın 142/2-b, 143/1, 168/1-2, 62/1, 53/1-a.b.d.e, 53/1-c, 63. maddeleri gereğince 2 yıl 13 ay 15 gün hapis
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Hükümdeki nitelendirmeye ve uygulama maddelerine, temyizin kapsamına, tebliğname tarihine ve Yargıtay Kanununun 14. maddesi ile Yargıtay Büyük Genel Kurulu'nun 12/02/2016 tarih ve 2016/1 sayılı iş bölümüne ilişkin kararına göre; işin incelenmesi Yüksek 13. Ceza Dairesinin görevine girdiğinden, Dairemizin GÖREVSİZLİĞİNE, dosyanın incelenmek üzere adı geçen Daireye GÖNDERİLMESİNE, 27/06/2016 tarihinde oybirliğiyle karar verildi.
