@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2014/30051 E. , 2016/8866 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında 5607 sayılı Yasaya muhalefet iddiası ile açılan kamu davasının yapılan yargılaması neticesinde, 11/10/2011 tarihinde hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın ... Kurumu'na tebliğ edilmeden 18/11/2011 tarihinde kesinleştirildiği, akabinde sanığın 30/07/2012 tarihinde işlediği suç kasten yaralama suçu nedeniyle hakkında verilen 3.000 TL adli para cezasının 06/03/2013 tarihinde kesinleşmesi nedeniyle hükmün açıklanmasının geri bırakılmasına dair kararın açıklanması için mahkemesine bildirimde bulunulduğu, bunun üzerine yeni esasa kaydedilen dosyada sanık hakkında verilen önceki hükmün açıklanmasına karar verilerek temyize konu hükmün kurulduğu anlaşılmakla,
+Suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, sanığın eyleminin 4733 sayılı Yasa'ya muhalefet suçunu oluşturduğu, bu suçtan doğrudan zarar görenin ise ... Düzenleme Kurumu olduğu, bu nedenle hükmün açıklanmasının geri bırakılmasına ilişkin 11/10/2011 tarihli hükme yönelik ... Düzenleme Kurumu’nun itiraz hakkının bulunduğu, ancak söz konusu karar anılan kuruma tebliğ edilmediği için henüz kesinleşmediği ve sanık hakkındaki denetim süresinin de başlamadığı, dolayısıyla sanığın 30/07/2012 tarihinde işlediği suç nedeniyle verilen mahkumiyet kararının kesinleşmesi üzerine yapılan bildirim sonucunda sanık hakkında açıklanması geri bırakılan hükmün açıklanamayacağı gözetilmeden yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden hükmün sair yönleri incelenmeksizin 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 27.06.2016 gününde oybirliğiyle karar verildi.
