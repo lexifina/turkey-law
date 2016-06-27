@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2015/7525 E. , 2016/6031 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+1- Sanık hakkında, ruhsatsız iş yerinin mührünü bozarak faaliyete devam ettiği iddiasıyla mühür bozma suçundan açılan kamu davasında; sanığın mühürlemeden sonra iş yerini kapattığını ve mührü bozmadığını savunması, 07.06.2010 tarihli mühür bozma tutanağında, şikayet üzerine iş yerine gelindiği, mührün bozulduğu ancak iş yerinde faaliyet bulunmadığının belirtilmesi karşısında, gerçeğin ve failin kuşkuya yer vermeyecek biçimde belirlenebilmesi bakımından; sanığın savunmasının aksine mühürleme sonrasında işyerinin kısa süreliğinde de olsa faal olup olmadığı araştırılmadan, mühür bozma tutanağını düzenleyen görevliler tanık sıfatıyla dinlenip beyanları alınmadan eksik araştırma ile yazılı şekilde hüküm kurulması,
+2- Kabule göre de;
+Sanığın işletmeciliğini yaptığı işyeri hakkında 26.03.2010 tarihinde gerçekleşen mühür bozma eyleminden dolayı... Cumhuriyet Başsavcılığı' nın 02.11.2010 tarihli iddianamesi ile ... Asliye Ceza Mahkemesi' ne kamu davası açıldığı, ... Asliye Ceza Mahkemesi' nin 2010/1653 E. Sayılı dosyasının ise ... Asliye Ceza Mahkemesi' nin 2010/399 E. Sayılı dosyası ile birleştirilmesine karar verilip sanık hakkında zincirleme şekilde işlenen mühür bozma suçundan mahkumiyet kararı verildiği ve kararın kesinleştiğinin anlaşılması karşısında, ... Asliye Ceza Mahkemesi' nin bahsi geçen ve kesinleşen hükmü dikkate alınarak, sonradan sübutu kabul edilen eylem nedeniyle zincirleme suça ilişkin hükümler de uygulanarak tayin olunacak cezadan kesinleşmiş önceki cezanın mahsup edilmesi gerektiği dikkate alınmadan eksik inceleme ve değerlendirme sonucu yazılı şekilde hüküm kurulması, yasaya aykırı,
+3- 5237 sayılı TCK’nun 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 27.06.2016 gününde oybirliğiyle karar verildi.
