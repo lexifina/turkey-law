@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2016/7654 E. , 2016/10700 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, hak sahibi sıfatıyla davalıya ödenen yersiz aylıkların, yasal faizi ile birilikte tahsili istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalının sair temyiz itirazlarının reddi gerekir.
+2-T.C. Anayasası'nın 141/3 maddesi gereğince bütün mahkemelerin her türlü kararlarının gerekçeli olarak yazılması gerekir. 6100 sayılı HMK'nun 297/1-c maddesi (1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 388/1-3. maddesi), bir mahkeme hükmünün kapsamının ne şekilde olması gerektiğini açıklamıştır. HMK'nın 297/2. maddesine göre ise hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir. Bir mahkeme hükmünde, tarafların iddia ve savunma özetinin, anlaştıkları ve anlaşamadıkları hususların, çekişmeli vakıalar hakkında toplanan delillerin, tartışılması ve değerlendirilmesinin, sabit görülen vakıalarla, bunlardan çıkarılan sonuç ve hukuki sebeplerin birer birer, şüphe ve ereddüt uyandırmayacak şekilde hükümde gösterilmesi gereklidir. Bu kısım, hükmün gerekçe bölümüdür. Gerekçe, hakimin (mahkemenin) tespit etmiş olduğu maddi vakıalar ile hüküm fıkrası arasında bir köprü görevi yapar. Gerekçe bölümünde hükmün dayandığı hukuki esaslar açıklanır. Hakim, tarafların kendisine sundukları maddi vakıaların hukuki niteliğini (hukuk sebepleri) kendiliğinden (re’sen) araştırıp bularak hükmünü dayandırdığı hukuk kurallarını ve bunun nedenlerini gerekçede açıklar.
+Eldeki dava da, mahkemenin gerekçesinde dava ile ilgisi olmayan, Ayşe Gönen isimli başka bir şahsa ait dellilere yer verildiği ve bu delillerin değerlendirilmesi yapıldığı nazara alındığında, mahkemece, yerinde olmayan
+gerekçeyle, yazılı biçimde karar verilmiş olması usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki bu aykırılığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 günü yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesinin yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç : Hükmün gerekçe kısmında dava ile ilgisi olmayan ilk 8 paragrafın gerekçe kısmından çıkartılmasına ve bu şekliyle hükmün DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, 27.06.2016 gününde oybirliğiyle karar verildi.
