@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/4022 E. , 2016/7062 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davacıların dayandığı Şubat 1325 tarih 103 ve 02.06.1947 tarih 97 ile Hazine adına kayıtlı olduğu bildirilen Mayıs 1985 tarih 18 sıra numaralı tapu kayıtlarının tesisinden itibaren tüm tedavüllerini gösterir şekilde ayrıntılı kayıtlar (köy, mahalle, mevki, cins, sınırlar, oluşum sebebi, yüzölçümü, malik, hisse, geldi, gitti ve revizyona ilişkin tüm bilgileri içerir ve okunaklı şekilde) ile varsa tesis ve ifraz haritalarının Mahalli Tapu Müdürlüğünden (eski yazı tapu kayıtları varsa Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından) getirtilmesi, ayrıca bu kayıtların kadastro çalışmaları sırasında revizyon görüp görmediklerinin Kadastro Müdürlüğü ile Tapu Sicil Müdürlüğünden ayrı ayrı sorularak alınacak cevabi yazıların, varsa revizyon gördükleri parsellere ait kadastro tutanaklarının onaylı örneklerinin,
+2- Dava konusu 101 ada 67 ve 70 parsel sayılı taşınmazlara uygulanan .... Mevkii, 1936 tarih 122 tahrir numaralı vergi kaydının kadastro sırasında başka taşınmazlara da revizyon görüp görmediği araştırılarak, revizyon görmüş ise ilgili taşınmazların kadastro tutanaklarının,
+3- Dava konusu taşınmazlara komşu 101 ada 72, 83, 896, 897, 898, 899, 900, 901, 902 ve 919 parsel sayılı taşınmazların kadastro tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler bu hususta düzenlenecek dosya inceleme tutanağının, hükmen kesinleşenlere ait mahkeme kararları ile Yargıtay ilamlarının onaylı örneklerinin getirtilmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 27.06.2016 gününde oybirliğiyle karar verildi.
