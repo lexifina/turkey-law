@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2015/20772 E. , 2016/15689 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacılar avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı asil ... ve vekili avukat ... geldi, karşı taraftan gelen olmadığından onun yokluğunda duruşmaya başlanılmış ve hazır bulunan avukatın sözlü açıklaması dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacılar, davalı doktor tarafından yapılan tedavisi aşamasında küçük İrem'in kolunda elektrikli alçı testeresi ile 6 yerinden kesik oluşturulmak sureti ile tıbbi hataya bağlı olarak iyileşmeyen derin yaralar meydana gelmesine sebebiyet verildiğini ileri sürerek, maddi manevi tazminat istemişlerdir.
+Davalılar, davanın reddini dilemişlerdir.
+Mahkemece, davanın reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+Dava, davalı doktorun yaptığı tedavi sırasında gerekli beceri, özen ve dikkati göstermemesi ve olumsuz sonucun doğmasına engel olacak şekilde önlemleri almaması nedeniyle istenilen maddi manevi tazminata ilişkindir. Vekil, vekalet görevini yerine getirirken yöneldiği sonucun elde edilmemesinden sorumlu değil ise de, bu sonuca ulaşmak için gösterdiği çabanın, yaptığı işlemlerin, eylemlerin ve davranışlarının özenli olmayışından doğan zararlardan sorumludur. O nedenle, vekil konumunda olan doktorların bilim ve teknolojinin getirdiği bütün imkanları kullanmak suretiyle özen borcunu yerine getirmeleri gerekir. Mahkemece,...2. İhtisas Kurulundan 21.03.2014 tarihli ve .. Fakültesi'nce oluşturulan bilirkişi kurulunun 06.01.2015 tarihli, davalıların kusursuz olduklarını belirten raporları benimsenmek suretiyle hüküm kurulmuştur. Oysa, davalı doktorun ... 9. Sulh Ceza Mahkemesi'nin 2011/121E. sayılı dosyasıyla taksirle yaralamaya neden olma suçundan adli para cezası ile cezalandırılmasına karar verildiği ve kararın 01.03.2012 de kesinleştiği anlaşılmıştır. Dosya kapsamı incelendiğinde, doktorun kusurunun açık olduğu değerlendirildiğinden, bu husus gözönünde bulundurulmak suretiyle, sonucuna göre hüküm kurulması gerekirken, aksi düşüncelerle yazılı şekilde karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davacılar yararına BOZULMASINA, 1350,00 TL duruşma avukatlık parasının davalılardan alınarak davacılara ödenmesine, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 28/06/2016 gününde oybirliğiyle karar verildi.
