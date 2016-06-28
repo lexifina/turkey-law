@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2016/5163 E. , 2016/7692 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı.... Asliye Hukuk Mahkemesinden verilen 07.03.2013 gün ve 2011/66 Esas - 2013/69 Karar sayılı hükmün bozulmasına ilişkin olan 05.11.2015 gün ve 11054-12696 sayılı kararın düzeltilmesi süresinde davalı vekili tarafından istenilmiş olmakla, dosya incelendi gereği görüşülüp düşünüldü:
+
+-KARAR-
+Dava, 5737 sayılı Yasaya dayalı olarak açılan alacak isteğine ilişkin olup, mahkemece, davanın reddine ilişkin olarak verilen kararın davacı vekilince temyizi üzerine, Dairece; “...aslı vakıf olan ve vakıf yoluyla meydana gelen taşınmazların yukarıda açıklanan ilkeler doğrultusunda kural olarak...’ye intikal yolu kapatıldığı ve mutasarrıf veya maliklerinin mirasçı bırakmadan ölümleri, gaip vs. gibi durumlarda vakfına döneceği gözetilerek kayıt maliki .... oğlu ...’nin gaipliğine karar verilmesi talebi ile ilgili olarak usulüne uygun olarak araştırma ve inceleme yapılması, gaipliğinin tespiti halinde taşınmazın satılmış olması da nazara alınarak bedel isteğinin dikkate alınması gerekirken yazılı gerekçelerle davanın reddine karar verilmiş olmasının doğru olmadığı...'' gerekçesiyle bozulmuş, bozmaya karşı davalı vekili tarafından karar düzeltme isteğinde bulunulmuştur.
+Hemen belirtilmelidir ki; dava konusu taşınmaz üzerindeki .... gayri sahih vakıflardandır. Vakfın belirtilen bu niteliği doğrultusunda 5737 sayılı Yasanın 18. maddesine göre değerlendirme yapılması gerekmekte olup, aynı kanunun 17. maddesinin eldeki davada uygulama yeri bulunmamaktadır.
+Bu durumda; davanın reddine ilişkin olarak verilen kararda bir isabetsizlik bulunmadığı kuşkusuzdur.
+Anılan bu husus karar düzeltme isteği üzerine bu defa yapılan inceleme sonucu anlaşıldığından, davalı vekilinin karar düzeltme isteğinin kabulü ile, Dairenin, 05.11.2015 tarihli, 2014/11054 Esas, 2015/12696 Karar sayılı bozma kararının ORTADAN KALDIRILMASINA, yukarıda açıklanan gerekçelerle, usul ve yasaya uygun olan mahkemenin 20.03.2013 tarihli, 2011/66 Esas, 2013/69 Karar sayılı kararının ONANMASINA, aşağıda yazılı 4.90.-TL. bakiye onama harcının temyiz eden davacıdan alınmasına, 28.06.2016 tarihinde oybirliğiyle karar verildi.
