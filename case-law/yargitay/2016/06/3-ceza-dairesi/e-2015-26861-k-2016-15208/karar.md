@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2015/26861 E. , 2016/15208 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyetlere dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü.
+Sanık ... müdafiine gerekçeli kararın bizzat 05/02/2014 tarihinde tebliğ edildiği, sanık müdafii tarafından mahkemeye sunulan temyiz dilekçesinin ... Asliye Ceza Mahkemesi Hakimi tarafından 03/03/2014 tarihinde havale edildiği, sanık müdafii tarafından sunulan temyiz dilekçesinin başlığında ... Nöbetçi Asliye Ceza Mahkemesi Hakimliği aracılığı ile temyiz dilekçesinin gönderilmesinin talep edildiği, Uyap üzerinde yapılan incelemede temyiz dilekçesinin ... Nöbetçi Asliye Ceza Mahkemesi aracılığı ile gönderilmesine ilişkin bir kayda rastlanılmadığı, Yargıtay Cumhuriyet Başsavcılığı'nca eksiklik giderimi istenilmesi öncesinde tanzim edilen temyiz formunda sanık ... müdafiinin temyiz tarihinin 07/02/2014 olarak gösterilmesine rağmen, eksiklik giderilerek dosyanın gönderilmesi sırasında tanzim edilen temyiz formunda sanık ... müdafiinin temyiz tarihinin 03/03/2014 olarak gösterildiği görüldüğünden, sanık ... müdafiinin temyiz tarihinin ne olduğu, ... Nöbetçi Asliye Ceza Mahkemesi aracılığıyla temyiz dilekçesinin gönderilip gönderilmediği, temyiz dilekçesinin süresi içinde temyiz defterine kayıt edilip edilmediği araştırılarak, bu hususta tutulacak tutanağa, temyiz defterinin ilgili bölümünün onaylı örneği ve temyiz dilekçesinin ... Nöbetçi Asliye Ceza Mahkemesi'nce gönderilmesi halinde buna ilişkin belgeler de eklenildikten sonra iade edilmek üzere, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine, 28.06.2016 gününde oybirliğiyle karar verildi.
