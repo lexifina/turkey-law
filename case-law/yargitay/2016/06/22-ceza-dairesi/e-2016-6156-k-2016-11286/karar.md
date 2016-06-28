@@ -1,0 +1,11 @@
+22. Ceza Dairesi 2016/6156 E. , 2016/11286 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığını ihlal, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, kararların nitelik, cezaların türü, süresi ve suç tarihine göre dosya görüşüldü:
+Anayasa Mahkemesi'nin karar tarihinden önce 24.11.2015 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 08.10.2015 gün, 2014/140 Esas ve 2015/85 Karar sayılı TCK'nin 53. maddesinin bazı bölümlerinin iptaline ilişkin kararının infazda gözetilmesi olanaklı görülmüştür.
+Yapılan duruşmaya, uyulan bozmaya, toplanan delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı hakkındaki Yasanın 108/2. maddesi uyarınca tekerrür nedeniyle koşullu salıverme süresine eklenecek miktarın, tekerrüre esas alınan cezanın en ağırından fazla olamayacağının anlaşılması karşısında; sanığın tekerrüre esas alınan ... Asliye Ceza Mahkemesi’nin 13/09/2011 kesinleşme tarihli, 2011/ 18 Esas ve 2011/ 415 Karar sayılı ilamında birden fazla suçtan mahkumiyetin bulunduğu ve bu suçların içinde en ağırının hırsızlık suçundan hükmedilen 2 yıl 1 ay hapis cezası olduğu ve bu hükümlülüğün tekerrüre esas alınması gerektiğinin karar yerinde gösterilmemesi suretiyle infazda duraksamaya neden olunması,
+Bozmayı gerektirmiş, sanık ... ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından 58. maddesinin uygulanması ilişkin bölüm çıkartılarak, yerine “5237 sayılı TCK’nin 58/6-7. maddesi gereğince, sanık hakkında hükmolunan cezanın, ... Asliye Ceza Mahkemesi’nin 13/09/2011 kesinleşme tarihli, 2011/ 18 Esas ve 2011/ 415 Karar sayılı ilamı uyarınca ve bu ilamdaki hırsızlık suçuna ilişkin önceki hükümlülüğü nedeni ile mükerrirlere özgü infaz rejimine göre çektirilmesine” cümlesinin yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 28/06/2016 tarihinde oybirliği ile karar verildi.
