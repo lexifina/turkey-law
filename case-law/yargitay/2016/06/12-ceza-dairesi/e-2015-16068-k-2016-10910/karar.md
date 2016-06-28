@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2015/16068 E. , 2016/10910 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 223/2-e maddesi uyarınca beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm, katılan kurum vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+17/12/2010 tarihinde, ... İlçe Jandarma Komutanlığının, ... İl Jandarma Komutanlığı Hareket Merkezince aranarak; 71 AS 818 plakalı bir aracın, trafik güvenliğini tehlikeye düşürecek şekilde, süratli ve kontrolsüz olarak Köprüköyü beldesinden ... İlçesine seyir halinde olduğu ve araçtaki şahısların alkollü olabileceği hususunun bildirilmesi üzerine, Jandarma tarafından bahse konu aracın Konur kasabası yol ayrımında park edilmiş vaziyette tespit edildiği ve araçta yapılan arama neticesinde bir miktar faturasız sigaranın ele geçirildiği; aracı kullanan sanık hakkında, trafik güvenliğini tehlikeye sokma ve 5607 sayılı Kanuna aykırılık suçlarından kamu davası açıldığı, sanığa atılı suçlar ile ilgili bir ayrım yapılmadan ... Müdürlüğünün davaya müdahil olarak katılmasına karar verildiği; trafik güvenliğini tehlikeye sokma suçu bakımından herhangi bir zararı olmayan kurumun, bu suç yönünden katılma hakkı bulunmadığı gözetilmeden, katılma kararı verilmiş olmasının hukuki değerden yoksun olduğu anlaşılmakla, hükmü temyiz etme hakkı bulunmayan katılan kurum vekilinin temyiz isteminin, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 317. maddesi gereğince isteme aykırı olarak REDDİNE, 28/06/2016 tarihinde oybirliğiyle karar verildi.
