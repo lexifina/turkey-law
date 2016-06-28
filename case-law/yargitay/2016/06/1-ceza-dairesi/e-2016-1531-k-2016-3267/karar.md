@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2016/1531 E. , 2016/3267 K.
+
+"İçtihat Metni"
+(KANUN YARARINA BOZMA İSTEMİ)
+
+Muhtelif suçlardan hükümlü .,., İnfaz Hakimliği'nin 26.02.2015 gün ve. esas, 2015/175 karar sayılı kararıyla mahkum olduğu 24 ay 25 gün hapis cezasnın infazı sırasında 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 105/A maddesi gereğince cezasının koşullu salıverilme tarihine kadar olan kısmının denetimli serbestlik tedbiri uygulanmak suretiyle infazına başlanmasını müteakip, adı geçen hükümlünün yükümlülüklerine uymadığı anlaşıldığından, aynı Kanunun 6-b fıkrası uyarınca, ilk ihlalden dolayı uyarılmasından sonraki ikinci ihlal tarihi olan 05.01.2015 tarihinden koşullu salıverilme tarihine kadar olan cezasının infazı için kapalı ceza infaz kurumuna gönderilmesi talebinin reddine dair .. Ağır Ceza Mahkemesi'nin 13.11.2015 gün ve 2015/1200 değişik iş sayılı kararıyla ilgili olarak;
+Dosya kapsamına göre,
+Hükümlü hakkında denetimli serbestlik uygulamasına başlanarak uyması gereken yükümlülüklerin kendisine tebliğinden sonra 16.05.2015 tarihli ikinci bireysel görüşmesine gelmeyerek ilk defa yükümlülük ihlalinde bulunduğu, bu konuda 21.05.2015 tarihinde yazılı olarak uyarıldığı, ancak daha sonra 16.07.2015 ve 22.07.2015 tarihlerindeki yükümlülüklerini ihlal etmesi üzerine denetimli serbestlik dosyasının kapatılarak bila infaz iade edildiği ve infaz hakimliğince hükümlünün ilk ihlalden dolayı uyarılmasından sonraki ikinci ihlal tarihi olan 16.07.2015 tarihinden koşullu salıverilme tarihine kadar olan cezasının infazı için kapalı ceza infaz kurumuna iadesine karar verilmesi gerektiği gözetilmeden, itirazın kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu'nun 309. maddesi uyarınca anılan Kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü 19.01.2016 gün ve 94660652-105-55-14606-2015-E.1274/4983 sayılı yazılı istemlerine müsteniden ihbar ve mevcut evrak gönderilmekle, gereği görüşülüp, düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'nün kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden, .. Ağır Ceza Mahkemesi'nin 13.11.2015 tarihli ve 2015/1200 değişik iş sayılı kararının 5271 sayılı CMK'nun 309. maddesi uyarınca KANUN YARARINA BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yerine getirilmesine, dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28/06/2016 gününde oybirliği ile karar verildi.
