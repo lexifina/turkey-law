@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/10033 E. , 2016/10955 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3. maddesi yollamasıyla aynı Kanun'un 179/2, 62, 50, 52/2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kanun yoluna başvurulması halinde yapılacak masrafların alınmasına ilişkin CMK'nın 330. maddesi gözetildiğinde, kararın henüz kesinleşmemesi nedeniyle sanıktan tahsil edilecek yargılama gideri tutarının belli olmaması karşısında, 6352 sayılı Yasa ile değişik CMK'nın 324/4. maddesi uyarınca 6183 sayılı Kanun'un 106. maddesine göre yapılacak terkin işleminin, infaz aşamasında mahkemece yerine getirilmesi gerektiğinden tebliğnamedeki düzeltilerek onama görüşüne iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın eksik incelemeye dayalı olarak karar verildiğine ilişkin sair temyiz itirazlarının reddine, ancak;
+Sanığa hükmedilen adli para cezası taksitlendirildikten sonra, TCK'nın 52/4. maddesi gereğince, ödenmeyen adli para cezasının hapse çevrileceğinin kararda belirtilmemesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu hususta aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün taksitlendirmeye ilişkin 5. paragrafının hükümden çıkarılarak, yerine, “Sanığın ekonomik ve şahsi halleri nazara alınarak, hükmedilen adli para cezasının TCK'nın 52/4. maddesi gereğince birer ay ara ile 5 eşit taksitte ödenmesine, taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceğinin sanığa bildirilmesine,” ibarelerinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 29.06.2016 tarihinde oybirliğiyle karar verildi.
