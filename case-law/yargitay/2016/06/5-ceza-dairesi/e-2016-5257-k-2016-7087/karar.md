@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/5257 E. , 2016/7087 K.
+
+"İçtihat Metni"
+
+Özel belgede sahtecilik suçundan sanıklar ... ve ...'nun yapılan yargılanmaları sırasında; Beyşehir 2. Asliye Ceza Mahkemesiyle Konya 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmakla birlikte, Konya 2. Asliye Ceza Mahkemesindeki dava dosyasının karara bağlanmış olması, bu dosyadaki bilgi ve belgelerden de yararlanarak ayrı yargılama yaparak hüküm verme olanağının bulunması karşısında, davaların birlikte yürütülmesinde zorunluluk görülmediğinden, Beyşehir 2. Asliye Ceza Mahkemesinin 2015/411 Esas sayılı dava dosyası ile Konya 2. Asliye Ceza Mahkemesinin 2014/243 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Beyşehir 2. Asliye Ceza Mahkemesinin 2015/411 Esas sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/06/2016 tarihinde oybirliğiyle karar verildi.
