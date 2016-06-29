@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2016/725 E. , 2016/861 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki “itirazın iptali” davasından dolayı, bozma üzerine direnme yoluyla; İstanbul (Kapatılan) 49. Asliye Ticaret Mahkemesinden verilen 09.09.2013 gün ve 2013/165 E. - 2013/203 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 27.05.2015 gün ve 2013/19-2287 E., 2015/1438 K. sayılı ilamın, karar düzeltme yoluyla incelenmesi davalı ...Ş. Genel Müdürlüğü vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen ilam ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Temyiz ilamında gösterilen gerektirici nedenlere göre 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanununa eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 261,00 TL para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 492 sayılı Harçlar Kanunu uyarınca 60,80-TL karar düzeltme harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 29.06.2016 gününde oybirliği ile karar verildi.
