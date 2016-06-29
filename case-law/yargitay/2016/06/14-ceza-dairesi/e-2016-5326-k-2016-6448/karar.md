@@ -1,0 +1,12 @@
+14. Ceza Dairesi 2016/5326 E. , 2016/6448 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma (sanıklar ...haklarında ikişer kez), çocuk düşürtme (sanıklar ... ve hakkında birer kez)
+HÜKÜM : Sanık ... hakkında kişiyi hürriyetinden yoksun kılma suçundan mahkûmiyet (iki kez), sanık ... hakkında kişiyi hürriyetinden yoksun kılma (iki kez) ve sanıklar ... , haklarında çocuk düşürtme suçlarından beraat, sanık ... müdafiin temyiz isteminin reddi
+
+İlk derece mahkemesince verilen hükümler temyiz edilmekle dosya incelendi.
+Sanık ... hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükümlere ilişkin verilen 08.07.2015 tarihli Ek karara yönelik müdafiin temyiz isteminin incelenmesinde;
+Gerekçesi gösterilmek suretiyle temyiz isteminin reddine dair verilen Ek karar usul ve kanuna uygun olduğundan, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle Ek kararın ONANMASINA,
+Sanıklar ... haklarında kişiyi hürriyetinden yoksun kılma ve sanıklar ... ve haklarında çocuk düşürtme suçlarından verilen beraat hükümlerine yönelik katılan ... vekilinin temyiz isteminin incelenmesine gelince;
+Mağdure ...'in 03.02.2015 tarihli duruşmada sanıklardan hakkında şikayetçi olmadığını beyan etmesi karşısında vekilinin bu sanık yönünden kamu davasına katılma ve hükmü temyize hakkı bulunmadığı anlaşıldığından, sanık ... hakkındaki hükme yönelik temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK'nın 317. maddesi uyarınca Reddiyle, incelemenin katılan mağdure vekilinin sanık ... hakkında kişiyi hürriyetinden yoksun kılma suçundan (iki kez) kurulan mahkûmiyet hükümleri ile sanık ... hakkında aynı suçtan (iki kez) verilen beraat kararları ve sanıklar ... ile haklarında çocuk düşürtme suçundan verilen beraat hükümlerine ilişkin temyiziyle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Delillerle iddia ve savunma; duruşma göz önünde tutularak tahlil ve takdir edilmiş, beraati ve sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, katılan ... vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, sanık ... hakkında kişiyi hürriyetinden yoksun kılma suçundan (iki kez) kurulan mahkûmiyet hükümleri ile sanıklar ... ve haklarında çocuk düşürtme, sanık ... hakkında kişiyi hürriyetinden yoksun kılma (iki kez) suçlarından verilen beraat kararlarının ONANMASINA, 29.06.2016 tarihinde oybirliğiyle karar verildi.
