@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2015/3327 E. , 2016/6159 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın adli sicil kaydında yer alan, ... Asliye Ceza Mahkemesinin 527/340 E.K. sayılı kararı ile güveni kötüye kullanma suçundan verilen 1 yıl 3 ay hapis cezasının 09.04.1999 tarihinde infaz edilmesi, 3682 sayılı Adli Sicil Kanunun 8/1, 8/1-b, 8/2. maddelerinde “Cezanın çekildiği veya ortadan kalktığı veya düştüğü tarihten itibaren; basit ve nitelikli zimmet, irtikap, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, inancı kötüye kullanma ve dolanlı iflas gibi yüz kızartıcı suçlar ile beş yıldan fazla ağır hapis ve hapis cezasına mahkumiyetler on yıl içinde, evvelce verilen ceza cinsinden bir cezaya veya daha ağır bir cezaya mahkum olunmadığı takdirde ilgilinin, Cumhuriyet savcısının veya Adalet Bakanlığı Adli Sicil ve İstatistik Genel Müdürlüğünün talebi üzerine hükmü veren mahkemece veya talep edenin bulunduğu yer asliye ceza mahkemesince duruşma yapılmaksızın adli sicildeki kaydın çıkartılmasına karar verilir.” denilmesi, suçun işlendiği 10.07.2007 tarihi itibariyle sanığın sabıka kaydında yer alan ilamın silinme koşulunun gerçekleşmediğinin anlaşılması karşısında tebliğnamedeki düşünceye iştirak edilmemiştir.
+5237 sayılı TCK’nun 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak toplanan deliller karar yerinde incelenip yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı bir sebebin bulunmadığı, azaltıcı sebebin ise nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 29.06.2016 gününde oybirliği ile karar verildi.
