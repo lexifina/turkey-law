@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2015/5549 E. , 2016/6188 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgeyi bozmak
+HÜKÜM : Mahkumiyet
+
+1-UYAP sistemi üzerinden yapılan incelemede, sanığın aynı nitelikteki suçtan ... Asliye Ceza Mahkemesinin 2013/301 Esas ve 2013/484 Karar sayılı dosyasında yargılandığının anlaşılması karşısında; gerçeğin şüpheye yer bırakmayacak biçimde ortaya çıkarılması, mükerrer yargılamanın önlenmesi açısından, belirtilen davaya ilişkin dosyasının incelenerek özetinin duruşma tutanağına geçirilmesi, birleştirme olanağının bulunması halinde kamu davalarının birleştirilmesi, aksi takdirde bu davayı ilgilendiren delillerin onaylı örneklerinin dosyaya intikali sağlanıp, toplanan tüm deliller birlikte değerlendirilerek sonucuna göre hüküm kurulması gerekirken, eksik soruşturmayla yetinilip yazılı şekilde mahkumiyete karar verilmesi,
+2-Kabule göre de;
+Sanığın, ...'nin kimlik bilgileri adına düzenlenmiş gerçek sürücü belgesi üzerindeki mevcut fotoğrafı söküp, kendi fotoğrafını yapıştırdığı eylemle ilgili açılan kamu davasında, sanığın kastının gerçek bir resmi belgeyi bozmak olmayıp, fotoğraf değişikliği suretiyle belgenin içindeki gerçeği değiştirmek olduğu ve herhangi bir hakkın kullanılmasının engellenmemesi nedeniyle de TCK'nun 205. maddesindeki suçun unsurlarının oluşmadığı, suça konu belgede gerçekleştirilen sahteciliğin aldatıcılık özelliğine sahip olması halinde eylemin TCK'nın 204/1. maddesindeki suçu oluşturacağı, dosya kapsamında bulunan sürücü belgesi aslının aldatıcılık özelliğinin bulunup bulunmadığının takdiri hakime ait olduğu cihetle, suça konu sürücü belgesinin duruşmaya getirtilerek aldatma kabiliyeti hususunda incelenip özelliklerinin duruşma tutanağına yazılması gerektiği gözetilmeden sanığın mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 29/06/2016 gününde oybirliğiyle karar verildi.
