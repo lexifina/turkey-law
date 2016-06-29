@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2015/5319 E. , 2016/3753 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... Temizlik Mad. Mak. Oto. Kimya San. ve Tic. Ltd. Şti. birleşen dosya 2005/ sayılı davada davacı ... ile davalı ... Temizlik Mad. Mak. Oto. Kimya San. ve Tic. Ltd. Şti., birleşen dosya 2008/ sayılı davada davacılar ... 2-... ile davalı ... arasındaki davadan dolayı Asliye Hukuk Hakimliğince verilen .. gün ve .. sayılı hükmü bozan Dairemizin.. gün ve ..sayılı ilâmı aleyhinde birleşen dosya davalısı ... vekili ile asıl ve birleşen dosya davalısı .. Tüketim Temizlik Mad. Mak. Oto. Kimya San. ve Tic. Ltd. Şti. vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış, eksiklik nedeniyle mahalline iade edilen dosya ikmâl edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında birleşen dosya davalısı ... vekili ile asıl ve birleşen dosya davalısı .. Tüketim Temizlik Mad. Mak. Oto. Kimya San. ve Tic. Ltd. Şti. vekillerince HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 248,00 TL para cezası ile bakiye 3,20 TL red harcının karar düzeltme isteyen birleşen dosya davalısı ...'a, 248,00 TL para cezası ile bakiye 3,20 TL red harcının karar düzeltme isteyen asıl ve birleşen dosya davalısı Tüketim Temizlik Mad. Mak. Oto. Kimya San. ve Tic. Ltd. Şti.'ye yükletilmesine, 29.06.2016 gününde oybirliğiyle karar verildi.
