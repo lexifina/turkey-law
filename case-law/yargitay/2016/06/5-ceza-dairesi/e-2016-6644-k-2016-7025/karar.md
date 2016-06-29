@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/6644 E. , 2016/7025 K.
+
+"İçtihat Metni"
+
+Özel belgede sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında; Reyhanlı 3. Asliye Ceza Mahkemesiyle Akçakale 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Dairemizce 08/09/2014 gün ve 2014/6484 Esas, 2014/7820 Karar sayılı ilam ile Akaçakale 1. Asliye Ceza Mahkemesinin yetkisizlik kararının kaldırıldığı, söz konusu dosyanın mahkemesince benzer bir gerekçeyle yeniden görüşülmek üzere dairemize gönderildiği anlaşılmışsa da halen geçerliliğini sürdüren 10/06/1942 gün ve 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ile dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 23/05/2000 gün ve 111-117; 27/12/2011 gün ve 2010/1-158 E. 2011/296 K. sayılı kararlarında vurgulandığı gibi merci tayini kararları kesin nitelikte olup yetki hususu tekrar değerlendirme konusu yapılamayacağından istemin reddine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/06/2016 tarihinde oybirliğiyle karar verildi.
