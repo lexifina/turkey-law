@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/6678 E. , 2016/7151 K.
+
+"İçtihat Metni"
+
+Suç işlemek amacıyla örgüt kurma, suç işlemek amacıyla kurulan örgüte üye olma, kasten yaralama, kişiyi hürriyetinden yoksun kılma, tehdit ve 6136 sayılı Yasaya muhalefet suçlarından sanık ... Taşçı ve suç ortaklarının yapılan yargılanmaları sırasında; Eskişehir 2. Asliye Ceza Mahkemesiyle Eskişehir 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Eskişehir 2. Asliye Ceza Mahkemesinin 2015/250 Esas sayılı dava dosyası ile Eskişehir 2. Ağır Ceza Mahkemesinin 2014/101 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Eskişehir 2. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/06/2016 tarihinde oybirliğiyle karar verildi.
