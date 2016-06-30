@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "8. Hukuk Dairesi",
+  "chamber_as_listed": "8. Hukuk Dairesi",
+  "esas_no": "2016/12627",
+  "karar_no": "2016/11369",
+  "decision_date": "2016-06-30",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=227575100",
+  "source_id": "227575100",
+  "source_sha256": "e1268bba875b9ccd02f8cf5f7c81b70a5dc32b22fc7c23749db83300aad38e1a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:227575100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
