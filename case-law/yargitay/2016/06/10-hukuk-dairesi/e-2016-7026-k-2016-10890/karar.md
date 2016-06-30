@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2016/7026 E. , 2016/10890 K.
+
+"İçtihat Metni"
+... adına Av. ... ile adına ...arasındaki dava hakkında ... Mahkemesi’nden verilen 02.06.2015 gün ve 2014/886-2015/532 E.-K. sayılı hükmün temyiz yolu ile incelenmesi davalı Kurum vekili tarafından istenilmesi üzerine dosya incelendi, gereği düşünüldü :
+
+Dairemizin 24.03.2016 tarihli geri çevirme ilamı ile istenilmesine rağmen gönderilmediği anlaşılan, ...nce düzenlenen 01/07/2011 tarih ve 120648/AİR/04 sayılı raporunun ve bu rapora istinaden tahakkuk ettirildiği iddia edilen 108.131,83 TL prim ve 19.442,81 TL gecikme zammı olmak üzere 127.554,64 TL tutarındaki prim borcuna ilişkin tüm bilgi ve belgelerin onaylı suretlerinin ... tarafından 30.03.2016 tarihli yazı ekinde klasör içinde gönderildiği belirtilen 01/07/2011 tarih ve 120648/AİR/04 sayılı müfettiş raporu sureti ve ekleri, fark prim borcuna ilişkin itiraz dilekçesi, itiraza karşı verilen kararlar ve tebliğ evraklarının) ve davacının ihtirazi kayıtla yapıldığını iddia ettiği ödeme kayıtlarının Davalı Kurumdan celbedilerek, dosyaya eklendikten sonra gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu eksiklik giderilip dosya geldikten sonra incelenmesine, 30.06.2016 gününde oybirliğiyle karar verildi.
