@@ -1,0 +1,9 @@
+15. Hukuk Dairesi 2016/929 E. , 2016/3787 K.
+
+"İçtihat Metni"Davacılar - .. Hayv. Tarım Ürn. Gıd. San. Tic. Ltd. Şti. 2-... 3-... 4-... ile davalılar 1-... 2-... 3- .. Demir San. Tic. A.Ş. 4- .. Çelik Müh. Mak. İnş. Mal. Tic. A.Ş. 5-... 6-... arasındaki davadan dolayı .. Asliye Hukuk Hakimliğince verilen .. gün ve .. sayılı hükmü bozan Dairemizin .. gün ve .. sayılı ilâmı aleyhinde davalılar ... ve ... vekillerince karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Mahkemece, davanın reddine dair verilen kararın davacı vekilince temyizi üzerine Dairemiz'in 08.10.2015 günlü, 2015/ Esas, 2015/ Karar sayılı bozma ilâmına karşı davalı ... ve ... vekillerince karar düzeltme isteminde bulunulmuştur.
+1-Dairemiz'in bozma ilâmına karşı karar düzeltme isteminde bulunan davalı ... vekiline bozma kararı 24.11.2015 tarihinde tebliğ edilmiş ise de; davalının karar düzeltme dilekçesinde tarih, havale ve kayıt tarihi bulunmadığından, Dairemizce karar düzeltme isteminin süresinde yapılıp yapılmadığı denetlenememektedir. Bu nedenle mahkemece davalı ...'ın karar düzeltme dilekçesinin havale ve deftere kayıt tarihini gösteren belge ile şayet yatırıldı ise karar düzeltme harcının yatırıldığına ilişkin sayman mutemedi alındısının gönderilmesi,
+2-Dosyanın incelenmesinde 25.11.2012 vade tarihli 50.000,00 TL bedelli bononun arka sayfasının, 05.01.2013 vade tarihli 15.000,00 TL bedelli bono ile 10.01.2013 vade tarihli 20.000,00 TL tutarındaki bononun ön ve arka yüzünü gösteren onaylı suretlerinin bulunmadığı anlaşıldığından, mahkemece 25.11.2012 vade tarihli 50.000,00 TL bedelli bononun arka sayfasının ve 05.01.2013 vade tarihli 15.000,00 TL bedelli bono ile 10.01.2013 vade tarihli 20.000,00 TL tutarındaki bononun aslına uygun onaylı suretlerinin temin edilerek birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 30.06.2016 gününde oybirliğiyle karar verildi.
