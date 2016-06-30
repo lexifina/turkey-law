@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2015/19935 E. , 2016/9097 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya Muhalefet
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I. Müşteki ... Kurumu vekilinin temyiz talebine yönelik yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliğine göre suçtan doğrudan zarar görmeyen ... Kurumu'nun davaya katılma ve hükmü temyize yetkisi bulunmadığından şikayetçi ... vekilinin vaki temyiz talebinin 5320 sayılı Yasanın 8/1.maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nın 317.maddesi gereğince REDDİNE,
+II. Katılan ... İdaresi vekilinin temyiz talebine yönelik yapılan incelemede;
+1.5607 sayılı Kanun’un 28/06/2014 tarihli ve 29044 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 6545 sayılı Kanun’un 89. maddesi ile değişik 3/11.maddesi yurda yasal yollardan giren veya yurt içinde üretilen akaryakıtın marker seviyesinin geçersiz olması durumunda uygulanacak müeyyideyi düzenlerken, akaryakıtın yurda yasal yollardan girmediğinin tespiti halinde (marker seviyesi geçerli olsa dahi) 5607 sayılı Yasa'nın 3/1 ve 3/10. maddeleri gereğince hüküm kurulacaktır. Bu açıklamalar doğrultusunda,
+Olay günü örgüt kapsamında akaryakıt kaçakçılığı suçundan yapılan eş zamanlı operasyonlarda, sanıklara ait petrol istasyonlarında yapılan aramada ele geçen motorinlerin marker seviyelerinin geçerli olduğu ancak dava konusu akaryakıtın yasal yollarla serbest dolaşıma girdiğinin belgelendirilemediğinin anlaşıldığı, sanıkların akaryakıtı MMG Petrol isimli şirketten faturalı satın aldıklarını beyan etmeleri karşısında, anılan şirketin defter ve yasal belgeleri incelenerek suça konu akaryakıtın yurda yasal yollardan girip girmediği tespit edilip sonucuna göre sanıkların hukuki durumlarının değerlendirilmesi gerekirken yazılı şekilde beraatlerine karar verilmesi,
+2. 6455 sayılı Yasa'nın 54. maddesiyle 5607 sayılı Kanun'un 3. maddesine eklenen 14. fıkrası, "Kaçak akaryakıt veya sahte ulusal marker elde etmeye, satmaya ya da herhangi bir piyasa faaliyetine konu etmeye yarayacak şekilde lisansa esas teşkil eden belgelerde belirlenenlere aykırı olarak sabit ya da seyyar tank, düzenek veya ekipman bulunduranlar iki yıldan beş yıla kadar hapis ve yirmibin güne kadar adli para cezası ile cezalandırılır" şeklinde düzenlenmiştir.
+Bu hüküm uyarınca, sanık ...'in işlettiği ... Petrol İstasyonunda olay günü yapılan aramada tespit edilen 1 ve 4 numaralı tankların ... Kurulu'ndan alınan lisansa esas teşkil eden belgelere aykırı olup olmadığının tespiti için keşif yapılarak bu hususta bilirkişi raporu aldırılmadan eksik inceleme ile yazılı şekilde sanığın beraatine karar verilmesi,
+Yasaya aykırı, katılan ... idaresi vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 30/06/2016 günü oybirliğiyle karar verildi.
