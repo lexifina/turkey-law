@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2016/923 E. , 2016/3797 K.
+
+"İçtihat Metni"Davacılar SS .. Gıda Maddeleri Toplu İşyeri Yapı Kooperatifi Yetkilileri 1-... 2-... ile davalı .. Gıda Pazarlama Reklam Hizmetleri San. ve Tic. A.Ş. arasındaki davadan dolayı Asliye Hukuk Hakimliğince verilen .. gün ve .. sayılı hükmü bozan Dairemizin 18/11/2015 gün ve 2014/ -2015/ sayılı ilâmı aleyhinde davacı SS .. Maddeleri Toplu İşyeri Yapı Kooperatifi Yetkilileri ... ile davalı .. Gıda Pazarlama Reklam Hizmetleri San. ve Tic. A.Ş. vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında ve özellikle 10.02.2014 tarihli dilekçenin davanın tamamen ıslahı niteliğinde olduğunun anlaşılmış olmasına göre davacı ile davalı .. Gıda Pazarlama Reklam Hizmetleri San. ve Tic. A.Ş. yetkilisinin HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 261,00 TL para cezası ile 60,80 TL red harcının karar düzeltme isteyen davacı SS .. Maddeleri Toplu İşyeri Yapı Kooperatifi Yetkilileri ...'a, 248,00 TL para cezası ile 60,80 TL red harcının karar düzeltme isteyen davalı .. Gıda Pazarlama Reklam Hizmetleri San. ve Tic. A.Ş.'ye yükletilmesine, 30.06.2016 gününde oybirliğiyle karar verildi.
