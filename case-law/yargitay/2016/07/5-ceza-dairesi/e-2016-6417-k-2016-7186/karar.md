@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/6417 E. , 2016/7186 K.
+
+"İçtihat Metni"
+
+Resmi belgede sahtecilik, resmi belgenin düzenlenmesinde yalan beyan, özel belgede sahtecilik, banka veya kredi kartlarının kötüye kullanılması suçlarından sanık ...'nün yapılan yargılanması sırasında; Elmalı Ağır Ceza Mahkemesiyle Mersin 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanığı ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Elmalı Ağır Ceza Mahkemesinin 2016/7 Esas sayılı dava dosyası ile Mersin 3. Ağır Ceza Mahkemesinin 2015/172 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, Elmalı Ağır Ceza Mahkemesinin 03/03/2016 tarih ve 2016/7 Esas, 2016/45 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Elmalı Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/07/2016 tarihinde oybirliğiyle karar verildi.
