@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "22. Ceza Dairesi",
+  "chamber_as_listed": "22. Ceza Dairesi",
+  "esas_no": "2015/20818",
+  "karar_no": "2016/14857",
+  "decision_date": "2016-08-09",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=331995900",
+  "source_id": "331995900",
+  "source_sha256": "f8bd4bb772bd2e6361dbf90c38f7a546093f51e7dcd57b10bbd4ccb2a8fa9b5f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:331995900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
