@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7776 E. , 2016/7201 K.
+
+"İçtihat Metni"Kasten yaralama ve 6136 sayılı Yasaya muhalefet suçlarından sanık ...'un yapılan yargılanması sırasında;... 1. Ağır Ceza Mahkemesiyle ... 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen... 1. Ağır Ceza Mahkemesinin 25/05/2016 gün ve 2016/174 E. 2016/244 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/08/2016 tarihinde oybirliğiyle karar verildi.
