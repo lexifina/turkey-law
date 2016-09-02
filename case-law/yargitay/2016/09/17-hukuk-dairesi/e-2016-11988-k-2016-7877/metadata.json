@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "17. Hukuk Dairesi",
+  "chamber_as_listed": "17. Hukuk Dairesi",
+  "esas_no": "2016/11988",
+  "karar_no": "2016/7877",
+  "decision_date": "2016-09-02",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=260930000",
+  "source_id": "260930000",
+  "source_sha256": "66c2c1a7f73639ef815512ad29b10034a771bcea7384afba10ba59f63b6d1a8a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:260930000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
