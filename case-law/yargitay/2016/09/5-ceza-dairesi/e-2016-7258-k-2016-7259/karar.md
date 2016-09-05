@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7258 E. , 2016/7259 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu veya uyarıcı madde satın alma, kabul etme, bulundurma ve kullanma suçundan sanık ...'in yapılan yargılanması sırasında; Akçakoca Asliye Ceza Mahkemesiyle Beykoz 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve Beykoz 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akçakoca Asliye Ceza Mahkemesinin 09/12/2015 gün ve 2015/757 E. 2015/568 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/09/2016 tarihinde oybirliğiyle karar verildi.
