@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7404 E. , 2016/7231 K.
+
+"İçtihat Metni"Yaralama ve tehdit suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Turgutlu Ağır Ceza Mahkemesiyle Turgutlu 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Turgutlu 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Turgutlu Ağır Ceza Mahkemesinin gün 26/04/2016 gün ve 2016/98 E. 2016/91 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/09/2016 tarihinde oybirliğiyle karar verildi.
