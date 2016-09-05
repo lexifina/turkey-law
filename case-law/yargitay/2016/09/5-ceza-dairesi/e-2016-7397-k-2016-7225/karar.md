@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7397 E. , 2016/7225 K.
+
+"İçtihat Metni"Dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar ... ve ...'nin yapılan yargılanmaları sırasında; İstanbul Anadolu 8. Ağır Ceza Mahkemesiyle İstanbul Anadolu 28. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 28. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 8. Ağır Ceza Mahkemesinin 03/03/2016 gün ve 2016/106 E. 2016/66 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/09/2016 tarihinde oybirliğiyle karar verildi.
