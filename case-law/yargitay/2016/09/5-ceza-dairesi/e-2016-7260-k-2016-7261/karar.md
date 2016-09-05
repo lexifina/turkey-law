@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7260 E. , 2016/7261 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında; Kızıltepe 4. Asliye Ceza Mahkemesiyle İstanbul 78. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 78. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kızıltepe 4. Asliye Ceza Mahkemesinin 19/01/2016 gün ve 2016/18 E. 2016/35 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/09/2016 tarihinde oybirliğiyle karar verildi.
