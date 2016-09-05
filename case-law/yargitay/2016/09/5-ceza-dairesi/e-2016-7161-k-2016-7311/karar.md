@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7161 E. , 2016/7311 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'nın yapılan yargılanması sırasında; Kahramanmaraş 5. Asliye Ceza Mahkemesiyle Şanlıurfa 2. Asliye Ceza mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kahramanmaraş 5. Asliye Ceza Mahkemesinin 14/04/2016 gün ve 2016/302 E. 2016/312 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/09/2016 tarihinde oybirliğiyle karar verildi.
