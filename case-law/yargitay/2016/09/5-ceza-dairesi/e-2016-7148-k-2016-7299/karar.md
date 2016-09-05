@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7148 E. , 2016/7299 K.
+
+"İçtihat Metni"Bilişim sisteminin işleyişini engelleme veya bozma suçundan sanık ...'un yapılan yargılanması sırasında; Sakarya 6. Asliye Ceza Mahkemesiyle Batman 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sakarya 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Batman 4. Asliye Ceza Mahkemesinin 29/03/2016 gün ve 2016/214 E. 2016/274 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/09/2016 tarihinde oybirliğiyle karar verildi.
