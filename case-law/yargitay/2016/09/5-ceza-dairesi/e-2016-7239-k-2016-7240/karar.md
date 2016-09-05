@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7239 E. , 2016/7240 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'nın yapılan yargılanması sırasında; Pınarhisar Asliye Ceza Mahkemesiyle Lüleburgaz 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan Pınarhisar Asliye Ceza Mahkemesiyle Lüleburgaz 2. Asliye Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yerinin CMK'nın 17/1. maddesi uyarınca müşterek görevli Ağır Ceza mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/09/2016 tarihinde oybirliğiyle karar verildi.
