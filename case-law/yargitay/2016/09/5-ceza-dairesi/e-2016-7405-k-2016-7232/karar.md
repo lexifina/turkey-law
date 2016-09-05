@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/7405 E. , 2016/7232 K.
+
+"İçtihat Metni"Yaralama ve hakaret suçlarından sanıklar ..., ... ve ...'ın yapılan yargılanmaları sırasında; Biga 2. Asliye Ceza Mahkemesiyle Çanakkale 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Çanakkale 1. Ağır Ceza Mahkemesinin itiraz üzerine verdiği 06/05/2016 gün ve 2016/437 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Biga 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çanakkale 1. Ağır Ceza Mahkemesinin 06/05/2016 gün ve 2016/437 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/09/2016 tarihinde oybirliğiyle karar verildi.
