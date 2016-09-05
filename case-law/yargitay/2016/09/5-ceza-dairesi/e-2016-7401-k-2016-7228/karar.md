@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7401 E. , 2016/7228 K.
+
+"İçtihat Metni"Kasten öldürmeye teşebbüs, kişiyi hürriyetinden yoksun kılma, 6136 sayılı Yasaya muhalefet suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Şanlıurfa 9. Asliye Ceza Mahkemesiyle Şanlıurfa 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 9. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şanlıurfa 4. Ağır Ceza Mahkemesinin 18/02/2016 gün ve 2016/82 E. 2016/86 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/09/2016 tarihinde oybirliğiyle karar verildi.
