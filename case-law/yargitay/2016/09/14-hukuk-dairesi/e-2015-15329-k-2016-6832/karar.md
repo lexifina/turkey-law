@@ -1,0 +1,20 @@
+14. Hukuk Dairesi 2015/15329 E. , 2016/6832 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVACILAR : ... v.d.
+DAVALILAR : ... v.d.
+Davacılar vekili tarafından, davalılar aleyhine 30.04.2014 gününde verilen dilekçe ile mirasın hükmen reddi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 15.04.2015 günlü hükmün Yargıtayca incelenmesi davacılar vekili ve davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, TMK'nın 605/2. maddesi gereğince mirasın hükmen reddi (terekenin borca batık olduğunun tespiti) istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalı ... vekili ve davacılar vekili temyiz etmiştir.
+TMK'nın 605/2. maddesine dayanan mirasın reddi istemi süreye tabi olmayıp mirasçıların iyiniyetli ya da kötüniyetli olmalarının bir önemi bulunmamaktadır. Murisin ödemeden aczi ölüm tarihine göre belirlenir. Ölüm tarihi itibariyle, murisin tüm malvarlığı terekenin aktifini, tüm borçları ise terekenin pasifini oluşturur. Terekenin pasifinin aktifinden fazla olması terekenin ödemeden aczini ve dolayısıyla da terekenin borca batık olduğunu gösterir (TMK m. 605/2).
+Mirasın hükmen reddine ilişkin olarak açılan davalarda, terekenin açıkça borca batık olup olmadığının araştırılması gerekmektedir. İcra takibi sonunda aciz vesikası düzenlenmesi halinde terekenin borca batık olduğu kabul edilir. Aksi halde terekenin borca batık olup olmadığı, murisin malvarlığı bulunup bulunmadığının usulüne uygun olarak bankalar, trafik tescil müdürlüğü, vergi daireleri, belediyeler ve tapu müdürlüğü v.b. kurum ve kuruluşlardan sorulması, murisin alacak ve borçları zabıta marifetiyle de araştırılarak aktif malvarlığı ile takibe konu borç miktarı gözönünde tutularak aktif ve pasifinin tereddüde neden olmayacak şekilde belirlenmesi gerekmektedir.
+...
+Murisin ölümü anında terekenin borca batık olduğunun tespiti isteği bir eda davası niteliğinde olmayıp, mirasçıların bir irade açıklamasında bulunmalarına gerek kalmaksızın, kanundan dolayı mirasın reddedilmiş sayılması sonucunu doğuran "mirasçılar, mirabırakanın ölümü ile mirası bir bütün olarak, kanun gereği kazanırlar" yönündeki (TMK. m. 599/1) yasal kuralın istisnasını oluşturan bir hukuki durumun saptanmasına yönelik dava türüdür. Bu niteliği gereğince maktu harca tabidir ve kabul veya reddi halinde de maktu vekalet ücretine hükmedilir.
+Yukarıda açıklanan ilkeler uyarınca somut olaya gelince; mahkemece yapılan araştırma, inceleme, uyuşmazlığı çözüme ulaştırmaya yeterli değildir. Bu durumda mahkemece muris .... ölüm tarihi itibariyle mevduat hesabının, hak ve alacağının olup olmadığının ilgili banka müdürlüklerinden, muris adına kayıtlı araç bulunup bulunmadığının trafik tescil müdürlüğünden sorulması, zabıta marifetiyle de alacak ve borçları araştırılarak terekesinin aktifi ve pasifi belirlendikten sonra terekenin borca batık olup olmadığının tespit edilmesi suretiyle bir karar verilmesi gerekir.
+Ayrıca davanın kabulüne karar verilmesine rağmen kendisini vekille temsil ettiren davacılar yararına vekalet ücretine hükmedilmesi gerekirken bu hususun gözardı edilmesi doğru görülmemiştir.
+Öte yandan.... maddesinin ikinci fıkrası uyarınca vekilin vekaletnamesinde mirasın reddi yetkisi bulunması gerektiğinden davacı vekiline özel yetki içeren vekaletname ibraz etmesi için süre verilmesi bu eksiklik tamamlattırılarak sonuca gidilmesi gerekir.
+Eksik inceleme ve araştırmayla kurulan hükmün belirtilen nedenlerle bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı.... vekilinin ve davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozmanın niteliği gereği diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin yatırılan harcın istek halinde davacılara iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 05.09.2016 tarihinde oybirliği ile karar verildi.
