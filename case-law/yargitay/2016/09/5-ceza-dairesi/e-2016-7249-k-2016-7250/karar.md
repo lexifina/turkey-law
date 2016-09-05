@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7249 E. , 2016/7250 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Sapanca Asliye Ceza Mahkemesiyle Sakarya 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sakarya 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sapanca Asliye Ceza Mahkemesinin 15/12/2015 gün ve 2014/255 E. 2015/509 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/09/2016 tarihinde oybirliğiyle karar verildi.
