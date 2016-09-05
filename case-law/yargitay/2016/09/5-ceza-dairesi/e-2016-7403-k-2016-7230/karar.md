@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7403 E. , 2016/7230 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve rüşvet suçlarından sanık ... ile suç ortaklarının yapılan yargılanmaları sırasında; Kumluca 1. Asliye Ceza Mahkemesiyle Elmalı Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kumluca 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elmalı Ağır Ceza Mahkemesinin gün 16/10/2015 gün ve 2015/191 E. 2015/187 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/09/2016 tarihinde oybirliğiyle karar verildi.
