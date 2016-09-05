@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7253 E. , 2016/7254 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Akşehir Ağır Ceza Mahkemesiyle Denizli 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Akşehir Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Denizli 2. Ağır Ceza Mahkemesinin 24/05/2016 gün ve 2016/208 E. 2016/168 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/09/2016 tarihinde oybirliğiyle karar verildi.
