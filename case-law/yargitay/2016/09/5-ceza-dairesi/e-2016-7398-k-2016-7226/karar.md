@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7398 E. , 2016/7226 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması ve verileri hukuka aykırı olarak verme veya ele geçirme suçlarından sanık ...'un yapılan yargılanması sırasında; Büyükçekmece 11. Asliye Ceza Mahkemesiyle Bakırköy 43. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan Büyükçekmece 11. Asliye Ceza Mahkemesiyle Bakırköy 43. Asliye Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yerinin CMK'nın 17. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/09/2016 tarihinde oybirliğiyle karar verildi.
