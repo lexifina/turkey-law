@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2016/12333 E. , 2016/11073 K.
+
+"İçtihat Metni"
+
+Mahkemesi :İş Mahkemesi
+
+İnceleme konusu karar, ... Hukuk Dairesinin bozma kararı üzerine verilen iş kolu tespit kararının iptali isteğine ilişkin olup, dosyanın Yargıtay ... Hukuk Dairesine GÖNDERİLMESİNE, 05.09.2016 gününde oybirliğiyle karar verildi.
