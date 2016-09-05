@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7282 E. , 2016/7223 K.
+
+"İçtihat Metni"4320 sayılı Kanun kapsamında verilen tedbire aykırılık suçundan sanık ...'ın yapılan yargılanması sırasında; ... Asliye Hukuk Mahkemesiyle ... Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve .... Asliye Hukuk Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen... Sulh Ceza Mahkemesinin 11/06/2014 gün ve 2014/88 E. 2014/634 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/09/2016 tarihinde oybirliğiyle karar verildi.
