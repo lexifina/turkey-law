@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7168 E. , 2016/7318 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'un yapılan yargılanması sırasında; Tarsus 3. Asliye Ceza Mahkemesiyle Tarsus 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tarsus 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tarsus 3. Asliye Ceza Mahkemesinin 07/01/2016 gün ve 2016/2 E. 2016/52 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/09/2016 tarihinde oybirliğiyle karar verildi.
