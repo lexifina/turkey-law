@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7485 E. , 2016/7285 K.
+
+"İçtihat Metni"Dolandırıcılık ve başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçlarından sanık ...'nun yapılan yargılanması sırasında; İstanbul 29. Asliye Ceza Mahkemesiyle Nazilli 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Nazilli 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 29. Asliye Ceza Mahkemesinin 06/05/2016 gün ve 2016/219 E. 2016/167 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/09/2016 tarihinde oybirliğiyle karar verildi.
