@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7091 E. , 2016/7330 K.
+
+"İçtihat Metni"Türkiye Cumhuriyeti Devletini alenen aşağılama suçundan sanık ...'ın yapılan yargılanması sırasında; Diyadin Asliye Ceza Mahkemesiyle İzmir 13. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyadin Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 13. Asliye Ceza Mahkemesinin 01/03/2016 gün ve 2016/207 E. 2016/102 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/09/2016 tarihinde oybirliğiyle karar verildi.
