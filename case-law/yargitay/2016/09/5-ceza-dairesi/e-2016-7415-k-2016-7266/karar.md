@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7415 E. , 2016/7266 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanık ...'in yapılan yargılanması sırasında; Gaziantep 17. Asliye Ceza Mahkemesiyle Gaziantep 13. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan Gaziantep 17. Asliye Ceza Mahkemesiyle Gaziantep 13. Asliye Ceza Mahkemesi arasında meydana gelen olumsuz birleştirme uyuşmazlığının çözüm yerinin CMK'nın 10/1. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/09/2016 tarihinde oybirliğiyle karar verildi.
