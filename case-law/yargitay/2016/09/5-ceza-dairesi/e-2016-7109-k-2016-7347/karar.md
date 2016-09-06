@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7109 E. , 2016/7347 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Kırklareli Ağır Ceza Mahkemesiyle Lüleburgaz 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kırklareli Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Lüleburgaz 3. Asliye Ceza Mahkemesinin 04/04/2016 gün ve 2016/304 E. 2016/346 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/09/2016 tarihinde oybirliğiyle karar verildi.
