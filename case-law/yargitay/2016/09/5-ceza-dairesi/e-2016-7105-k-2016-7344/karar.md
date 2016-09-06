@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7105 E. , 2016/7344 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanıklar ... ve ...'ün yapılan yargılanmaları sırasında; Pazar 2. Asliye Ceza Mahkemesiyle Rize 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan Pazar 2. Asliye Ceza Mahkemesiyle Rize 1. Asliye Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yerinin CMK'nın 17. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/09/2016 tarihinde oybirliğiyle karar verildi.
