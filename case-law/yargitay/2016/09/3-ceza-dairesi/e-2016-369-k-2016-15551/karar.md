@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2016/369 E. , 2016/15551 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) Müşteki ... hakkında,... Devlet Hastanesi tarafından düzenlenen 07.05.2013 tarihli raporda, müştekinin yaralanmasının basit tıbbi müdahale ile giderilemeyecek nitelikte olduğu bildirilmiş ise de, müşteki hakkında aynı hastane tarafından düzenlenen 04.05.2013 tarihli geçici raporda, sol kalçada 2 adet yaklaşık 3 cm genişliğinde kesiler olduğu belirtilerek müştekinin hayati tehlikesinin bulunduğunun bildirilmesi karşısında, raporlar arasında çelişki bulunması ve adli tıp kriterleri gözetildiğinde müştekide tespit edilen yaralanma bulgularına göre 07.05.2013 tarihli raporun hükme esas alınacak yeterlilikte olmaması nedeniyle, müştekinin mevcut raporlarının ve temin edilecek tıbbi evrakının en yakın Adli Tıp Şube Müdürlüğüne gönderilerek, hem yaralanmanın kişinin yaşamını tehlikeye sokan bir duruma neden olup olmadığı hususunun belirlenmesi suretiyle raporlar arasındaki çelişkinin giderilmesi, hem de yaralanmanın kişi üzerindeki etkisinin basit bir tıbbi müdahale ile giderilebilecek ölçüde hafif olup olmadığı hususunun duraksamaya yer vermeyecek şekilde belirlenmesi gerekirken eksik kovuşturmayla yazılı şekilde hüküm kurulması,
+2) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas- 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 1412 sayılı CMUK'un 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış hakkın saklı tutulmasına, 06.09.2016 gününde oybirliğiyle karar verildi.
