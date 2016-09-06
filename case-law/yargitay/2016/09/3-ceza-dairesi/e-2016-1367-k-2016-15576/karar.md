@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2016/1367 E. , 2016/15576 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Açıklanması geri bırakılan hükmün açıklanmasına dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+...Asliye Ceza Mahkemesinin 2008/409 Esas, 2011/45 Karar sayılı kararı ile, sanık hakkında 5237 sayılı TCK'nin 86/2, 86/3-e, 62. maddeleri uyarınca 5 ay hapis cezası ile cezalandırılmasına ve hükmün açıklanmasının geri bırakılmasına karar verildiği, sanığın denetim süresi içerisinde suç işlediğini bildirir... Sulh Ceza Mahkemesi'nin 10/01/2014 tarih ve 2013/205 Esas sayılı ihbar yazısı üzerine dosyanın yeniden ele alınarak, hükmün açıklanmasına karar verildiği, bu karara karşı sanığın temyiz isteminde bulunması üzerine dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderildiği, ancak ... Asliye Ceza Mahkemesinin 2008/409 Esas, 2011/45 karar sayılı ilamı ile verilen hükmün açıklanmasının geri bırakılmasına ilişkin soruşturma ve kovuşturmaya ilişkin tüm dosya kapsamının (kolluk ifadeleri, raporlar, tebligatlar, müzekkere cevapları, tanık ifadeleri, tutanaklar vs.) fiziken gönderilmemiş olduğu gibi, Uyap üzerinden yapılan incelemede de tüm soruşturma ve kovuşturma evrakının Uyap ortamına da aktarılmamış olduğu anlaşılmakla, Yargıtay denetimine elverişli olacak şekilde soruşturma ve kovuşturma safhasındaki tüm belgeleri içerir ... Asliye Ceza Mahkemesinin 2008/409 Esas, 2011/45 Karar sayılı dosyasının tamamının Dairemize gönderilmek üzere mahalline iadesi için Yargıtay Cumhuriyet BaşsavcılığınaTEVDİİNE, 06/09/2016 gününde oybirliğiyle karar verildi.
