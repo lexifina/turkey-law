@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7108 E. , 2016/7346 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ...'in yapılan yargılanması sırasında; İstanbul 69. Asliye Ceza Mahkemesiyle Antalya 24. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 24. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 69. Asliye Ceza Mahkemesinin 09/03/2016 gün ve 2016/185 E. 2016/138 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/09/2016 tarihinde oybirliğiyle karar verildi.
