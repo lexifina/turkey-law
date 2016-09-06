@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/7100 E. , 2016/7339 K.
+
+"İçtihat Metni"Nitelikli hırsızlık, mala zarar verme ve konut dokunulmazlığını ihlal suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Milas 2. Asliye Ceza Mahkemesiyle Bodrum Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Bodrum Ağır Ceza Mahkemesinin itiraz üzerine verdiği 17/05/2016 gün ve 2016/451 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Milas 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bodrum Ağır Ceza Mahkemesinin 17/05/2016 gün ve 2016/451 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/09/2016 tarihinde oybirliğiyle karar verildi.
