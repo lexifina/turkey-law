@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7476 E. , 2016/7276 K.
+
+"İçtihat Metni"Resmi belgenin düzenlenmesinde yalan beyan suçundan sanık ...'ın yapılan yargılanması sırasında; Bodrum Ağır Ceza Mahkemesiyle Bodrum 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve eylemin kamu görevlisinin sahteciliği suçunu oluşturma ihtimaline göre, yerinde görülmeyen Bodrum Ağır Ceza Mahkemesinin 12/04/2016 gün ve 2016/94 E. 2016/85 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/09/2016 tarihinde oybirliğiyle karar verildi.
