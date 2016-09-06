@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7103 E. , 2016/7342 K.
+
+"İçtihat Metni"Parada sahtecilik suçundan sanıklar. ve ...'in yapılan yargılanmaları sırasında; Kayseri 3. Ağır Ceza Mahkemesiyle Sarıoğlan Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kayseri 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sarıoğlan Asliye Ceza Mahkemesinin 24/02/2016 gün ve 2016/3 E. 2016/41 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/09/2016 tarihinde oybirliğiyle karar verildi.
