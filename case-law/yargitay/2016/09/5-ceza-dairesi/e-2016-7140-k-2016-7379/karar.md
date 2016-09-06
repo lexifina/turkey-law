@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7140 E. , 2016/7379 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ...'nın yapılan yargılanması sırasında; Siverek 1. Asliye Ceza Mahkemesiyle Şanlıurfa 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Siverek 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şanlıurfa 9. Asliye Ceza Mahkemesinin 09/02/2016 gün ve 2016/197 E. 2016/162 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/09/2016 tarihinde oybirliğiyle karar verildi.
