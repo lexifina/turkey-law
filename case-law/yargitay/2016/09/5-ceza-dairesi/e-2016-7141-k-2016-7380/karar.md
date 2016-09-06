@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7141 E. , 2016/7380 K.
+
+"İçtihat Metni"Haksız tutuklama nedeniyle tazminat istemi üzerine yapılan yargılama sırasında; Kayseri 2. Ağır Ceza Mahkemesiyle Kayseri 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine, iddianamede olayın anlatılış biçimine ve Kayseri 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kayseri 2. Ağır Ceza Mahkemesinin 17/05/2016 gün ve 2016/224 E. 2016/208 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/09/2016 tarihinde oybirliğiyle karar verildi.
