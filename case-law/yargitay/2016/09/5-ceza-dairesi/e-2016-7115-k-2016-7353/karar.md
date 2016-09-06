@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/7115 E. , 2016/7353 K.
+
+"İçtihat Metni"Yaralama ve silahla tehdit suçlarından sanık ...'nin yapılan yargılanması sırasında; Kaş Asliye Ceza Mahkemesiyle Elmalı Ağır Ceza Mahkemesi arasında oluşan zımni görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Elmalı Ağır Ceza Mahkemesinin itiraz üzerine verdiği 05/02/2016 gün ve 2016/74 Değişik İş sayılı Kararın zımni görevsizlik kararı niteliğinde olduğu ve Kaş Asliye Ceza Mahkemesince sonradan verilen kararın ise hukuksal değerden yoksun olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Elmalı Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kaş Asliye Ceza Mahkemesinin 21/12/2015 gün ve 2015/269 E. 2015/1120 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/09/2016 tarihinde oybirliğiyle karar verildi.
