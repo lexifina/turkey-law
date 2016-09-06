@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7106 E. , 2016/7345 K.
+
+"İçtihat Metni"Suç eşyasının satın alınması veya kabul edilmesi suçundan sanık...'ın yapılan yargılanması sırasında; Antalya 7. Asliye Ceza Mahkemesiyle Bucak Asliye Ceza mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeye Bucak Asliye Ceza Mahkemesinin 10/12/2015 gün ve 2015/843 E. 2015/1206 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/09/2016 tarihinde oybirliğiyle karar verildi.
