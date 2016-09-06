@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7490 E. , 2016/7290 K.
+
+"İçtihat Metni"Kasten yaralama ve evi terk eden çocuğu ailesini ve yetkili makamları haberdar etmeden yanında tutmak suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Elmalı Ağır Ceza Mahkemesiyle Kumluca 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Elmalı Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kumluca 2. Asliye Ceza Mahkemesinin 17/09/2015 gün ve 2014/433 E. 2015/206 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/09/2016 tarihinde oybirliğiyle karar verildi.
