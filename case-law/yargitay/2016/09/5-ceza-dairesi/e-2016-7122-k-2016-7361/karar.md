@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7122 E. , 2016/7361 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ...'nın yapılan yargılanması sırasında; Tekirdağ 2. Ağır Ceza Mahkemesiyle Tekirdağ 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tekirdağ 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tekirdağ 4. Asliye Ceza Mahkemesinin 17/03/2016 gün ve 2015/782 E. 2016/359 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/09/2016 tarihinde oybirliğiyle karar verildi.
