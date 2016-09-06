@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7144 E. , 2016/7383 K.
+
+"İçtihat Metni"Tehdit, hakaret ve şantaj suçlarından sanık ...'ın yapılan yargılanması sırasında; Suşehri Asliye Ceza Mahkemesiyle Gaziosmanpaşa 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Suşehri Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziosmanpaşa 11. Asliye Ceza Mahkemesinin 04/02/2016 gün ve 2016/74 E. 2016/68 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/09/2016 tarihinde oybirliğiyle karar verildi.
