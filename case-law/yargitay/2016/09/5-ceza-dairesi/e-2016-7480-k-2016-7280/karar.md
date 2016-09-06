@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7480 E. , 2016/7280 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 12. Ağır Ceza Mahkemesiyle Gaziosmanpaşa 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Gaziosmanpaşa 4. Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen İstanbul 12. Ağır Ceza Mahkemesinin itirazı yerinde bularak, kaldırılmasına karar verdiği, İstanbul ilinde birden fazla Ağır Ceza Mahkemesi bulunduğu, kararın kesin nitelikte olduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının bulunmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/09/2016 tarihinde oybirliğiyle karar verildi.
