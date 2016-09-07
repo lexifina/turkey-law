@@ -1,0 +1,10 @@
+15. Hukuk Dairesi 2016/3726 E. , 2016/3950 K.
+
+"İçtihat Metni"Davacı-karşı davalı ...Bilişim Hizmetleri Turz. ve ... San. Tic. Ltd. Şti. ile davalı-karşı davacı .... Mim. İnş. San. Tic. Ltd. Şti. arasındaki davadan dolayı... Asliye Ticaret Mahkemesince verilen 16/12/2015 gün ve 2014/944-2015/768 sayılı hükmün Yargıtayca incelenmesi davalı-karşı davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Yapılan incelemede;
+Mahalli mahkemesince verilen karar davalı-karşı davacı vekilinin temyizi üzerine dosya temyiz incelemesi yapılmak üzere Dairemize gönderilmiş ise de;
+1-Asıl dava davalısı ve karşı dava davacısı vekilince sunulan temyiz dilekçesi içeriğinden hem asıl davada verilen kısmen kabul kararını hem de karşı davanın red kararını temyiz ettiği anlaşılmaktadır. Asıl ve karşı dava birbirinden bağımsız davalar olup, her bir kararın temyiz incelemesinin yapılabilmesi için ayrı ayrı temyiz harçlarının yatırılması zorunludur. Davaların tek dosya üzerinden çözüme kavuşturulması da bu davaların bağımsız niteliklerinin ortadan kalkmasına neden olmaz. 492 sayılı Harçlar Kanunu'nun 32. maddesi uyarınca da yargı işlemlerinden alınacak harçlar ödenmedikçe müteakip işlemlerin yapılması mümkün değildir. Asıl dava davalısı ve karşı dava davacısı vekilince bu 2 dava için temyiz karar harçlarının önce tek dosya için yatırıldığı, çıkarılan muhtıra üzerine diğer dosya için eksikliğin tamamlandığı görülmekle birlikte, temyiz yoluna başvurma harcının 136,00 TL olarak tek yatırıldığı ve eksik başvuru harcının muhtıraya konu edilmediği görülmüştür. 6100 sayılı HMK'nın geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nın 434/III. maddesi prosedürü uygulanmak suretiyle davalı-karşı davacı tarafından eksik yatırılan 136,00 TL temyiz yoluna başvurma harcının ikmâlinin sağlanması,
+SONUÇ: Yukarıda açıklanan nedenlerle davalı taraftan eksik alınan 136,00 TL temyiz harcının tamamlatılması için HUMK'nın 434/III. maddesinde belirtilen şekilde işlem yapılmak üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 07.09.2016 gününde oybirliğiyle karar verildi.
