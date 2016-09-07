@@ -1,0 +1,11 @@
+15. Hukuk Dairesi 2016/3961 E. , 2016/3938 K.
+
+"İçtihat Metni"
+Davacı ... And. Nak. Mad. İnş. Taah. Gıda ve Haf. San. Tic. Ltd. Şti. ile davalılar 1...İnş. Enerji Tur. Taş. San. ve Tic. Ltd. Şti. 2-...İnş. Ltd. Şti. ve ... İnş. Ltd. Şti. İş Ortaklığı 3-... arasındaki davadan dolayı .... Asliye Hukuk Hakimliğince (Tic. Mah. Sıf.) verilen 10/05/2016 gün ve 2015/576-2016/430 sayılı hükmün Yargıtayca incelenmesi davacı vekili ile davalı ... İnş. Enerji Tur. Taş. San. ve Tic. Ltd. Şti. vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Yapılan incelemede;
+Mahkemece davalı ... İnş. Enerji Tur. Taş. San. ve Tic. Ltd. Şti.'ye karşı açılan davanın kısmen kabulüne, diğer davalılar .... Ltd. Şti.'ye ve ...'na karşı açılan davanın husumetten reddine karar verilmiş,.... Ltd. Şti. ile iş ortağı olduğu belirtilerek davalı gösterilen ...İnş. Ltd. Şti.'ne karşı açılan dava hakkında bir karar verilmemiştir. Karar davacı vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+Gerekçeli karar başlığında “.... Ltd. Şti. ve ...İnş. Ltd. Şti. İş Ortaklığı” bir tek davalı olarak yazılmış ve sadece ... İnş. Ltd. Şti.'nin vekâletnamesini sunan Av. ... vekilleri olarak gösterilmiş ise de ortaklığın tüzel kişiliği bulunmayıp ortaklara ayrı ayrı gerekçeli kararın tebliği gerekmektedir. Dosyada davalı... İnş. vekili Av. ...'e ve diğer ortak ... İnş. Ltd. Şti.'ne gerekçeli kararın ve davacı tarafın temyiz dilekçesinin tebliğine dair belge ve kayda ve yine davalı ... vekiline davacı vekilinin temyiz dilekçesinin tebliğine dair belge ve kayda rastlanmamıştır. Bu eksik tebligatlar araştırılarak tebliğ edilmiş iseler tebliğ belgesinin eklenmesi veya kayıtlara dayanılarak tebliğ tarihlerinin bildirilmesi, tebliğ edilmemiş iseler gerekçeli kararın davalı... İnş. Ltd. Şti. vekili ile davalı ...İnş. Ltd. Şti. ve davacı vekilin temyiz dilekçesinin davalı ...nş. Ltd. Şti. vekili'ne, davalı...nş. Ltd. Şti.'ne ve davalı ... vekili'ne tebliğ edilip cevap süresinin geçmesi beklendikten sonra gönderilmek üzere geçi çevirme kararı vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle tebligat eksiklikleri giderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 07.09.2016 gününde oybirliğiyle karar verildi.
