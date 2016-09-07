@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7206 E. , 2016/7389 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ...'in yapılan yargılanması sırasında; Burdur Ağır Ceza Mahkemesiyle Bakırköy 16. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 16. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Burdur Ağır Ceza Mahkemesinin 13/05/2016 gün ve 2016/161 E. 2016/129 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/09/2016 tarihinde oybirliğiyle karar verildi.
