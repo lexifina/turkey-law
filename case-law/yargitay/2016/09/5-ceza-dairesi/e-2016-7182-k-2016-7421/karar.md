@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7182 E. , 2016/7421 K.
+
+"İçtihat Metni"Hükmün açıklanmasının geri bırakılması kararına itiraz üzerine yapılan yargılama sırasında; Bakırköy 10. Ağır Ceza Mahkemesiyle Bakırköy 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, görev uyuşmazlığından söz edebilmek için iki ayrı mahkemece verilmiş karşılıklı görevsizlik kararları olması gerektiği, sadece Bakırköy 10. Ağır Ceza Mahkemesinin kararıyla Bakırköy 6. Ağır Ceza Mahkemesinin görevli olduğunun belirtildiği, buna karşı verilmiş bir görevsizlik kararı bulunmadığı, bu itibarla ortada çözümü gereken bir uyuşmazlık olmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/09/2016 tarihinde oybirliğiyle karar verildi.
