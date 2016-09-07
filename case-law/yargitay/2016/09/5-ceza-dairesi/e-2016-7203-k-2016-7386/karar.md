@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/7203 E. , 2016/7386 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Anamur 3. Asliye Ceza Mahkemesiyle Silifke Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Silifke Ağır Ceza Mahkemesinin itiraz üzerine verdiği 09/03/2016 gün ve 2016/212 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve Silifke Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Anamur 3. Asliye Ceza Mahkemesinin 18/11/2015 gün ve 2015/56 E. 2015/111 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/09/2016 tarihinde oybirliğiyle karar verildi.
