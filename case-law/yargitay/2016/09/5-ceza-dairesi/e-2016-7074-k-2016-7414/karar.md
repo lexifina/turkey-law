@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7074 E. , 2016/7414 K.
+
+"İçtihat Metni"5464 sayılı Yasaya muhalefet ve tefecilik suçlarından sanık ...'in yapılan yargılanması sırasında; Gaziantep 16. Asliye Ceza Mahkemesiyle Gaziantep 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan Gaziantep 16. Asliye Ceza Mahkemesiyle Gaziantep 3. Asliye Ceza Mahkemesi arasında meydana gelen olumsuz birleştirme uyuşmazlığının çözüm yerinin CMK'nın 10/1. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/09/2016 tarihinde oybirliğiyle karar verildi.
