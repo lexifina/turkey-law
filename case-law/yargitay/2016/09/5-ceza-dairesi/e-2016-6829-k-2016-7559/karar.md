@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6829 E. , 2016/7559 K.
+
+"İçtihat Metni"Dolandırıcılık ve sahtecilik suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Diyarbakır 6. Ağır Ceza Mahkemesiyle Diyarbakır 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 6. Ağır Ceza Mahkemesinin 24/03/2016 gün ve 2016/117 E. 2016/109 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
