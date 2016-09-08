@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/6971 E. , 2016/7518 K.
+
+"İçtihat Metni"Mala zarar verme, görevi yaptırmamak için direnme ve 2911 sayılı Yasaya aykırılık suçlarından sanık ...'ın yapılan yargılanması sırasında; Ağrı Ağır Ceza Mahkemesiyle Taşlıçay Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Ağrı Ağır Ceza Mahkemesinin itiraz üzerine verdiği 20/04/2016 gün ve 2016/266 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ağrı Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Taşlıçay Asliye Ceza Mahkemesinin 17/03/2016 gün ve 2015/66 E. 2016/57 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
