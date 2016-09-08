@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6422 E. , 2016/7542 K.
+
+"İçtihat Metni"2313 sayılı Kanuna muhalefet suçundan sanık ...'un yapılan yargılanması sırasında; Diyabakır 6. Ağır Ceza Mahkemesiyle Lice Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Lice Asliye Ceza Mahkemesinin 08/02/2016 gün ve 2016/22 E. 2016/26 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
