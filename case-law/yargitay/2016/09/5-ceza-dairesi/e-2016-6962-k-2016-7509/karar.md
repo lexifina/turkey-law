@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6962 E. , 2016/7509 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Ankara 6. Ağır Ceza Mahkemesiyle İstanbul 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 8. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 6. Ağır Ceza Mahkemesinin 29/04/2016 gün ve 2016/237 E. 2016/129 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
