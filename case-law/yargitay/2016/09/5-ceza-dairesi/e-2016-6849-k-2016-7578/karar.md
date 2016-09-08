@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6849 E. , 2016/7578 K.
+
+"İçtihat Metni"5607 sayılı Yasaya muhalefet, resmi belgede sahtecilik ve mühürde sahtecilik suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Küçükçekmece 11. Asliye Ceza Mahkemesiyle Bakırköy 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Küçükçekmece 11. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 1. Ağır Ceza Mahkemesinin 07/05/2014 gün ve 2014/233 E. 2014/202 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
