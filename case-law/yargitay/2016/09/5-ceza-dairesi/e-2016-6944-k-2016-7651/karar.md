@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6944 E. , 2016/7651 K.
+
+"İçtihat Metni"Hırsızlık ve suç eşyasının satın alınması veya kabul edilmesi suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Diyarbakır 8. Asliye Ceza Mahkemesiyle Kızıltepe 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kızıltepe 1. Asliye Ceza Mahkemesinin 24/12/2015 gün ve 2015/731 E. 2015/967 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
