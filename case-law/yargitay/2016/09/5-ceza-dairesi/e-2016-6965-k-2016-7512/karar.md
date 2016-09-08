@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6965 E. , 2016/7512 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olmak suçundan sanık ...'ın yapılan yargılanması sırasında; Doğubayazıt Ağır Ceza Mahkemesiyle İstanbul Anadolu 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Doğubayazıt Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 2. Ağır Ceza Mahkemesinin 14/03/2016 gün ve 2016/94 E. 2016/64 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
