@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7062 E. , 2016/7441 K.
+
+"İçtihat Metni"Dolandırıcılık, nitelikli hırsızlık ve konut dokunulmazlığını ihlal etme suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Akşehir Ağır Ceza Mahkemesiyle Akşehir 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Akşehir Ağır Ceza Mahkemesinin görevsizlik kararına karşı sanıklar ... ve ... tarafından itiraz edilmiş olduğu, bu itirazın incelenerek kararın kesinleşmesi sağlanmadan dosyanın Dairemize gönderildiği, bu haliyle henüz görev ihtilafı oluşmadığı anlaşıldığından, gereği için incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcığılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
