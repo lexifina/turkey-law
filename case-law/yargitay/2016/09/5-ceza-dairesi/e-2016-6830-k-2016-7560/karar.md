@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6830 E. , 2016/7560 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; Kocaeli 3. Ağır Ceza Mahkemesiyle Kocaeli 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kocaeli 3. Asliye Ceza Mahkemesinin 15/02/2016 gün ve 2014/46 E. 2016/41 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
