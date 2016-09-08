@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6955 E. , 2016/7505 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Bilecik Ağır Ceza Mahkemesiyle Bozüyük 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bilecik Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bozüyük 2. Asliye Ceza Mahkemesinin 27/05/2015 gün ve 2014/175 E. 2015/357 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
