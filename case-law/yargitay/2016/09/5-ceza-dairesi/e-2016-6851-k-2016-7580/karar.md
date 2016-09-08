@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6851 E. , 2016/7580 K.
+
+"İçtihat Metni"2313 sayılı yasaya aykırılık suçundan sanık ...'ın yapılan yargılanması sırasında; Diyarbakır 4. Asliye Ceza Mahkemesiyle Hazro Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan Diyarbakır 4. Asliye Ceza Mahkemesiyle Hazro Asliye Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yerinin CMK'nın 17. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
