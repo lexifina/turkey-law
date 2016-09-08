@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6828 E. , 2016/7558 K.
+
+"İçtihat Metni"Kasten öldürmeye teşebbüs, genel güvenliği tehlikeye atmak, 6136 sayılı Yasaya muhalefet ve mala zarar verme suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Kocaeli 7. Asliye Ceza Mahkemesiyle Kocaeli 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kocaeli 3. Ağır Ceza Mahkemesinin 11/04/2016 gün ve 2016/179 E. 2016/147 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
