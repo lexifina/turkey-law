@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7070 E. , 2016/7448 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; Gebze 1. Ağır Ceza Mahkemesiyle Muş Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Gebze 1. Ağır Ceza Mahkemesinin yetkisizlik kararına itiraz etmiş olduğu, bu itirazın itiraz mercii olan Gebze 2. Ağır Ceza Mahkemesince usulünce incelenerek kararın kesinleşmesi sağlanmadan dosyanın Yargıtay'a gönderildiği, bu haliyle henüz görev ihtilafı oluşmadığından dosyanın incelenmeksizin mahalline iadesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
