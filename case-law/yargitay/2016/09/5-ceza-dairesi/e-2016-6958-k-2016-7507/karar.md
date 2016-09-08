@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6958 E. , 2016/7507 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık, özel belgede sahtecilik ve bilişim sistemine müdahele ile haksız çıkar sağlamak suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 5. Ağır Ceza Mahkemesiyle Gebze 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 5. Ağır Ceza Mahkemesinin 14/04/2016 gün ve 2016/156 E. 2016/119 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
