@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6966 E. , 2016/7513 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık, banka veya kredi kartlarının kötüye kullanılması suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Denizli 3. Asliye Ceza Mahkemesiyle Denizli 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Denizli 2. Ağır Ceza Mahkemesinin 03/02/2016 gün ve 2016/48 E. 2016/30 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
