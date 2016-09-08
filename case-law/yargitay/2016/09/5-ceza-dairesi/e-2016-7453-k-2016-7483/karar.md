@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7453 E. , 2016/7483 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; Uşak 1. Asliye Ceza Mahkemesiyle Uşak 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Uşak 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Uşak 1. Asliye Ceza Mahkemesinin 13/04/2016 gün ve 2016/48 E. 2016/602 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
