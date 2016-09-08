@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7080 E. , 2016/7457 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'nün yapılan yargılanması sırasında; Gebze 1. Ağır Ceza Mahkemesiyle Silifke Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silifke Ağır Ceza Mahkemesinin 25/02/2016 gün ve 2016/77 E. 2016/91 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
