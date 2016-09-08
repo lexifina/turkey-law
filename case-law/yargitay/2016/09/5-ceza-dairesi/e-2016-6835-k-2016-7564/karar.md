@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6835 E. , 2016/7564 K.
+
+"İçtihat Metni"İnfaz kurumuna veya tutukevine yasak eşya sokma suçundan sanık ...'un yapılan yargılanması sırasında; Samsun 2. Ağır Ceza Mahkemesiyle Samsun 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Samsun 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Samsun 5. Asliye Ceza Mahkemesinin 19/02/2016 gün ve 2016/330 E. 2016/224 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
