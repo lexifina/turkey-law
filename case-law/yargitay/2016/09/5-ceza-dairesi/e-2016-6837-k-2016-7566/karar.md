@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6837 E. , 2016/7566 K.
+
+"İçtihat Metni"Bilişim sistemindeki verileri bozma, yok etme, erişilmez kılma, sisteme veri yerleştirme suçundan sanık ...'ın yapılan yargılanması sırasında; Ankara 1. Ağır Ceza Mahkemesiyle Ankara 16. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 16. Asliye Ceza Mahkemesinin 03/11/2015 gün ve 2015/165 E. 2015/1222 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
