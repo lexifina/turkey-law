@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6947 E. , 2016/7654 K.
+
+"İçtihat Metni"Tehdit ve hakaret suçlarından sanık ...'ün yapılan yargılanması sırasında; İstanbul 9. Ağır Ceza Mahkemesiyle Gaziosmanpaşa 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 9. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziosmanpaşa 4. Asliye Ceza Mahkemesinin 21/01/2016 gün ve 2015/8 E. 2016/33 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
