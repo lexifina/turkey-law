@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7048 E. , 2016/7659 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Adana 26. Asliye Ceza Mahkemesiyle Beykoz 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 26. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Beykoz 3. Asliye Ceza Mahkemesinin 18/11/2015 gün ve 2015/852 E. 2015/685 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
