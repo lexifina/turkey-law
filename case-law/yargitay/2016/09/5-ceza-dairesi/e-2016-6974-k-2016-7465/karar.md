@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/6974 E. , 2016/7465 K.
+
+"İçtihat Metni"Özel belgede sahtecilik, 6415 sayılı Kanuna aykırılık suçlarından sanık ... Yavaşça ve suç ortaklarının yapılan yargılanmaları sırasında; Balıkesir 2. Ağır Ceza Mahkemesiyle Balıkesir 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Balıkesir 2. Ağır Ceza Mahkemesinin itiraz üzerine verdiği 12/05/2016 gün ve 2016/523 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Balıkesir 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Balıkesir 2. Ağır Ceza Mahkemesinin 12/05/2016 gün ve 2016/523 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
