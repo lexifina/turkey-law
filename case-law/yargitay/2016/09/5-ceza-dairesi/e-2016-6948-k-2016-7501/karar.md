@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6948 E. , 2016/7501 K.
+
+"İçtihat Metni"Yaralama, hakaret ve tehdit suçlarından sanıklar ... ve ...'un yapılan yargılanmaları sırasında; Zonguldak 1. Ağır Ceza Mahkemesiyle Çaycuma 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Zonguldak 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çaycuma 1. Asliye Ceza Mahkemesinin 23/06/2015 gün ve 2015/247 E. 2015/524 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
