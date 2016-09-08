@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6935 E. , 2016/7645 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; Uşak 4. Asliye Ceza Mahkemesiyle Uşak 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Uşak 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Uşak 1. Ağır Ceza Mahkemesinin 14/07/2014 gün ve 2014/217 E. 2014/222 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
