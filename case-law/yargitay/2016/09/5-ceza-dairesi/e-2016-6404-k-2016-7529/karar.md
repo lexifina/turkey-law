@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6404 E. , 2016/7529 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'nin yapılan yargılanması sırasında; Kocaeli 7. Asliye Ceza Mahkemesiyle Kocaeli 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kocaeli 7. Asliye Ceza Mahkemesinin 11/04/2016 gün ve 2016/284 E. 2016/184 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
