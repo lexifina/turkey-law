@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6890 E. , 2016/7608 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanık ...'ın yapılan yargılanması sırasında; Turgutlu Ağır Ceza Mahkemesiyle Manisa 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Manisa 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Turgutlu Ağır Ceza Mahkemesinin 25/03/2016 gün ve 2016/74 E. 2016/46 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
