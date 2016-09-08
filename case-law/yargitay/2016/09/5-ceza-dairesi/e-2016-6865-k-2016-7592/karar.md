@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6865 E. , 2016/7592 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Alanya 1. Ağır Ceza Mahkemesi, Şanlıurfa 2. Asliye Ceza Mahkemesi ve Alanya 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev ve yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve Şanlıurfa 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Alanya 5. Asliye Ceza Mahkemesinin 04/02/2016 gün ve 2015/487 E. 2016/82 K. sayılı yetkisizlik kararı niteliğindeki GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
