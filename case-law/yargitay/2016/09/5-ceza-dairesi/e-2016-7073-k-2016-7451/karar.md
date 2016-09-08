@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7073 E. , 2016/7451 K.
+
+"İçtihat Metni"İnfaz kurumuna veya tutukevine yasak eşya sokma suçundan sanık ...'ın yapılan yargılanması sırasında; Konya 6. Asliye Ceza Mahkemesiyle Konya Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Konya 6. Asliye Ceza Mahkemesince verilen görevsizlik kararına karşı sanık tarafından yapılan itiraz ile ilgili olarak 5271 sayılı CMK'nın 5/2. ve 268/3-c maddeleri uyarınca itiraz merciince usulünce incelenip bir karar verilmesi gerekirken dosyanın dairemize gönderildiği anlaşılmakla, bu aşamada henüz dairemizce çözümü gereken bir görev uyuşmazlığı bulunmadığından dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
