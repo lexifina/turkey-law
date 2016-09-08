@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7464 E. , 2016/7493 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'nun yapılan yargılanması sırasında; Şanlıurfa 9. Asliye Ceza Mahkemesiyle Kemalpaşa 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 9. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kemalpaşa 1. Asliye Ceza Mahkemesinin 03/09/2015 gün ve 2015/385 E. 2015/469 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
