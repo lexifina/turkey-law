@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7438 E. , 2016/7468 K.
+
+"İçtihat Metni"Konut dokunulmazlığını ihlal etme ve kasten yaralama suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Antalya 7. Ağır Ceza Mahkemesiyle Kemer 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kemer 1. Asliye Ceza Mahkemesinin 15/01/2016 gün ve 2016/42 E. 2016/50 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
