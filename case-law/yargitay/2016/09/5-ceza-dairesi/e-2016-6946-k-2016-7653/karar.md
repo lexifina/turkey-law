@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6946 E. , 2016/7653 K.
+
+"İçtihat Metni"Tehdit ve kasten yaralama suçlarından sanık ...'un yapılan yargılanması sırasında; Kırıkkale Ağır Ceza Mahkemesiyle Kırıkkale 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kırıkkale 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırıkkale Ağır Ceza Mahkemesinin 02/05/2016 gün ve 2016/129 E. 2016/165 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
