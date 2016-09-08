@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/6416 E. , 2016/7539 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'in yapılan yargılanması sırasında; Şebinkarahisar Ağır Ceza Mahkemesiyle Suşehri Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Şebinkarahisar Ağır Ceza Mahkemesinin itiraz üzerine verdiği 06/04/2016 gün ve 2016/58 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelmede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şebinkarahisar Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Suşehri Asliye Ceza Mahkemesinin 03/03/2016 gün ve 2016/2 E. 2016/211 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
