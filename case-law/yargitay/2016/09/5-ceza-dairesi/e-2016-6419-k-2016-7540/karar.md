@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6419 E. , 2016/7540 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'in yapılan yargılanması sırasında; Kırıkkale Ağır Ceza Mahkemesiyle Kocaeli 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kırıkkale Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kocaeli 2. Ağır Ceza Mahkemesinin 08/03/2016 gün ve 2016/112 E. 2016/117 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
