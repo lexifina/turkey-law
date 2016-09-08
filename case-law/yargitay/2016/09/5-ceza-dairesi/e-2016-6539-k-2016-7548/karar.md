@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6539 E. , 2016/7548 K.
+
+"İçtihat Metni"Dolandırıcılık ve sahtecilik suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Mersin 6. Ağır Ceza Mahkemesiyle Mersin 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 6. Ağır Ceza Mahkemesinin 14/03/2016 gün ve 2016/102 E. 2016/99 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
