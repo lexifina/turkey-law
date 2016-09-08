@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6956 E. , 2016/7506 K.
+
+"İçtihat Metni"Hükümlü ...'ın müddetnameye itirazı üzerine yapılan yagılama sırasında; Kırıkkale Ağır Ceza Mahkemesiyle İzmir 2. Çocuk Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 2. Çocuk Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırıkkale Ağır Ceza Mahkemesinin 06/04/2016 gün ve 2016/322 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
