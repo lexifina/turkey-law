@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6930 E. , 2016/7637 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ...'ın yapılan yargılanması sırasında; İstanbul 17. Ağır Ceza Mahkemesiyle Gaziosmanpaşa 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 17. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziosmanpaşa 4. Asliye Ceza Mahkemesinin 26/11/2015 gün ve 2013/1078 E. 2015/717 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
