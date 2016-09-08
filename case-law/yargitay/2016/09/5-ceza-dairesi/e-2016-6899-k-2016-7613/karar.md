@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6899 E. , 2016/7613 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'in yapılan yargılanması sırasında; Fethiye Ağır Ceza Mahkemesiyle Fethiye 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Fethiye Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Fethiye 4. Asliye Ceza Mahkemesinin 25/02/2016 gün ve 2016/38 E. 2016/144 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
