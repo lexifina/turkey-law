@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6902 E. , 2016/7615 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; Adana 24. Asliye Ceza Mahkemesiyle Adana 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 24. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 9. Ağır Ceza Mahkemesinin 10/02/2016 gün ve 2016//81 E. 2016/55 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
