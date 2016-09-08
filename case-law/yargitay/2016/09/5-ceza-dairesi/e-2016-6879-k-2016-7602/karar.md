@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6879 E. , 2016/7602 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'nın yapılan yargılanması sırasında; Bingöl 2. Ağır Ceza Mahkemesiyle Elbistan Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bingöl 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elbistan Ağır Ceza Mahkemesinin 11/02/2016 gün ve 2016/58 E. 2016/41 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
