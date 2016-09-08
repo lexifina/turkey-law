@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6898 E. , 2016/7612 K.
+
+"İçtihat Metni"Dolandırıcılık ve başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; İstanbul Anadolu 45. Asliye Ceza Mahkemesiyle Adana 19. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adana 19. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 45. Asliye Ceza Mahkemesinin 14/12/2015 gün ve 2015/703 E. 2015/897 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
