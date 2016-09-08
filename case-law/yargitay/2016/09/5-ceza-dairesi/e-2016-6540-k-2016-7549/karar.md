@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/6540 E. , 2016/7549 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'nin yapılan yargılanmaları sırasında; Ankara 7. Ağır Ceza Mahkemesiyle Ankara 27. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 27. Asliye Ceza Mahkemesinin 04/04/2016 gün ve 2014/1537 E. 2016/230 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/09/2016 tarihinde oybirliğiyle karar verildi.
