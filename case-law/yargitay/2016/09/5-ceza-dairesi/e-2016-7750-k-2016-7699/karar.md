@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7750 E. , 2016/7699 K.
+
+"İçtihat Metni"Teşekkül halinde uyuşturucu ihraç etmek suçundan sanık ...'ın yapılan yargılanması sırasında; Bingöl 2. Ağır Ceza Mahkemesiyle Diyarbakır 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bingöl 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 1. Ağır Ceza Mahkemesinin 01/03/2016 gün ve 2014/216 E. 2016/87 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/09/2016 tarihinde oybirliğiyle karar verildi.
