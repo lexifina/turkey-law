@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2015/11899 E. , 2016/5255 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması-Tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde duruşmalı olarak temyiz edilmiş, ancak dosyada pulu olmadığı gibi nitelik itibariyle de duruşmaya tabi olmadığından duruşma isteminin reddine karar verildikten sonra dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili için başlatılan icra takibine yapılan itirazın kaldırılması ve kiralananın tahliyesi istemine ilişkindir. Mahkemece davanın reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+Davacı alacaklı vekili tarafından, davalı borçlu aleyhine, 19.12.2012 tarihinde haciz ve tahliye istekli olarak başlatılan icra takibi sonucunda gönderilen ilk ödeme emrinde 30 günlük yasal ödeme süresi gösterilmediğinden mahkemece verilen tahliye kararı dairemizin 17.02.2014 gün ve 2014 /1171-1627 sayılı ilamında açıklandığı üzere tahliye isteminin reddine karar verilmesine değinilmiş ve mahkemece bozma ilamına uyularak tahliye isteminin reddine karar verilmiştir. Bu aşamadan sonra aynı takip dosyasına dayanılarak 30 gün süreli ihtarlı ödeme emri gönderilmesi davacıya tahliye yönünden bir hak bahşetmez. İstemin bu gerekçe ile reddi gerekirken yazılı gerekçe ile reddi doğru değilse de bu hususta yeniden yargılamaya gerek bulunmadığından gerekçenin düzeltilerek kararın düzeltilmiş bu şekli ile ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına, 19/09/2016 tarihinde oybirliğiyle karar verildi.
