@@ -1,0 +1,14 @@
+22. Hukuk Dairesi 2016/20147 E. , 2016/19773 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen 18.05.2016 tarihli ek kararın Yargıtay'ca incelenmesi davalı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşılmakla, dosya incelendi, gereği görüşüldü:
+Davacı, kıdem tazminatı ve birkısım işçilik alacağının davalıdan tahsilini talep etmiştir.
+Mahkemece, davanın kısmen kabulüne ilişkin verilen karar davalı tarafından 27,70 TL maktu temyiz karar harcı yatırılarak temyiz edilmiştir. Nispi temyiz karar harcının eksik yatırıldığından bahisle, tamamlattırılması için çıkartılan muhtıraya rağmen kanuni süresi içerisinde ödenmediği gerekçesi ile 18.05.2016 tarihli ek karar ile temyiz isteminin reddine karar verilmiştir. Ek karar süresi içerisinde davalı tarafından temyiz edilmiştir.
+Nispi harca tabi davaların kabulüne ilişkin kararların temyizi halinde, mahkemece hüküm altına alınan miktar üzerinden hesaplanan nispi temyiz karar harcının dörtte birinin peşin olarak yatırılması gerekirken, mahkemece düzenlenen ve davalıya tebliğ edilen muhtırada, ödenmesi gereken bakiye temyiz karar harcı peşin ödenen 27,70TL mahsup edilmeden hesaplanmıştır. Ödenmesi gereken bakiye temyiz karar harcının miktarının doğru bildirilmemesi nedeni ile muhtıra hukuki sonuç doğuracak nitelikte değildir ve gerekleri süresi içerisinde yerine getirilmemiş olsa dahi, buna dayanılarak temyiz eden vekilinin temyiz isteminin reddine karar verilmesine olanak yoktur.
+Açıklanan bu durum karşısında anılan muhtıra geçersiz olup, Hukuk Usulü Muhakemeleri Kanunu’nun 434/3. maddesindeki, “hükmün temyiz edilmemiş sayılmasının koşulu olarak düzenlenen halin” somut olayda gerçekleşmediği anlaşıldığından, mahkeme verilen, temyiz isteminin reddine ilişkin 18.05.2016 tarihli ek kararın BOZULARAK ORTADAN KALDIRILMASINA karar verilmiştir. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+Y A R G I T A Y K A R A R I
+
+Nispi harca tabi davaların kabulüne ilişkin kararların temyizi halinde, mahkemece hükmedilen miktar üzerinden hesaplanan nispi temyiz karar harcının dörtte birinin peşin olarak yatırılması gerekirken, kararı temyiz eden davalı vekilince temyiz karar harcı olarak 27,70 TL yatırılmıştır. Bu durumda, hesaplanan nispi temyiz karar harcının dörtte birinin bakiyesinin (277,57 TL'nin) kanunda öngörülen yedi günlük kesin süre içinde tamamlanması, aksi halde temyiz başvurusundan vazgeçilmiş sayılacağı konusunda 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 434. maddesi uyarınca davalı tarafa yeniden ve usulüne uygun muhtıra çıkartılarak kanuni süre beklendikten sonra gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 19.09.2016 tarihinde oybirliği ile karar verildi.
