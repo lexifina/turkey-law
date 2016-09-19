@@ -1,0 +1,9 @@
+9. Hukuk Dairesi 2016/26039 E. , 2016/15912 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Y A R G I T A Y K A R A R I
+
+Uyuşmazlık hizmet tespiti talebine ilişkin olup, daha önce 21.Hukuk Dairesi'nin 19.09.2013 tarih ve 2012/9380 esas 2013/16182 karar sayılı BOZMA kararına uyularak karar verildiği için kararın temyizen incelenmesi Yargıtay 21. Hukuk Dairesi'nin görev alanı içerisine girmektedir.
+SONUÇ:
+Yukarıda açıklanan nedenle dosyanın Yargıtay 21. Hukuk Dairesi'ne GÖNDERİLMESİNE, 19.09.2016 tarihinde oybirliğiyle karar verildi.
