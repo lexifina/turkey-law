@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/7747 E. , 2016/7697 K.
+
+"İçtihat Metni"
+
+5607 sayılı Kanuna aykırılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Söke 1. Asliye Ceza Mahkemesiyle Güroymak Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Dairemizce 28/01/2016 gün ve 2015/13235 E. 2016/1139 K. sayılı ilam ile Söke 1. Asliye Ceza Mahkemesinin yetkisizlik kararının kaldırıldığı, söz konusu dosyanın mahkemesince benzer bir gerekçeyle yeniden görüşülmek üzere dairemize gönderildiği anlaşılmışsa da halen geçerliliğini sürdüren 10/06/1942 gün ve 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu kararı ile dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 23/05/2000 gün ve 111-117; 27/12/2011 gün ve 2010/1-158 E. 2011/296 K. sayılı kararlarında vurgulandığı gibi mercii tayini kararları kesin nitelikte olup yetki hususu tekrar değerlendirme konusu yapılamayacağından istemin reddine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/09/2016 tarihinde oybirliğiyle karar verildi.
