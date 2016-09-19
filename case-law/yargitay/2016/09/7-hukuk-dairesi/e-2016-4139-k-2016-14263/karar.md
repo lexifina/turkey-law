@@ -1,0 +1,15 @@
+(Kapatılan) 7. Hukuk Dairesi 2016/4139 E. , 2016/14263 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava Türü : Alacak
+
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine.
+2-Davacı, davalı şirkete ait işyerinde 20.10.2009 tarihinden iş akdini feshettiği 06.11.2012 tarihine kadar hizmet akdine dayalı olarak çalıştığını, müvekkilinin işyerinde işveren yetkililerinin yaptıkları baskılar ve zorlayıcı hareketler sonucunda iş akdini kendisinin feshetmek zorunda bırakıldığı halde ödenmesi gereken kıdem tazminatı alacağı ile diğer işçilik haklarının ödenmediğini belirterek kıdem tazminatı ile fazla mesai, yıllık izin ve genel tatil ücreti alacaklarının faizleri ile birlikte davalı şirketten tahsiline karar verilmesini istemiştir.
+Davalı, davacının 07.11.2012 tarihinden 15.11.2012 tarihine kadar sebepsiz şekilde işe gelmemesi sonucu haklı nedenle iş akdinin feshedildiğini, bu nedenle tazminat istemeye hakkının olmadığını beyanla davanın reddini savunmuştur.
+Mahkemece toplanan delillere ve bilirkişi raporuna dayanılarak dinlenen tanık beyanlarına göre belirtilen şekilde ve şüpheye yer vermeyecek düzeyde davacıya mobing uygulandığına dair bir eylem ve emarenin mevcut olmadığı, dolayısıyla davacının iş sözleşmesinin işe devamsızlık nedeniyle davalı işverence sona erdirilmesinin haklı nedene dayandığı, bu bağlamda davacının kıdem tazminatına hak kazanamayacağı sonucuna varılmakla davanın kısmen kabulüne karar verilmiştir.
+Kararın davacı vekili tarafından temyizi üzerine, Dairemizin 2014/ 18725 Esas ve 2014/11585 Karar sayılı ilamıyla “...Davacının fazla çalışma ve ulusal bayram genel tatil ücreti alacaklısı olduğunun tespit edilmesi karşısında iş akdinin eylemli olarak haklı nedenle davacı işçi tarafından feshedildiği anlaşılmaktadır. Bu tespit karşısında davacı işçinin iş akdini haklı nedenle feshettiği kabul edilerek kıdem tazminatı talebinin kabulü gerektiği....ve ....Mahkemece her ne kadar davacının asgari ücretle çalıştığı kabul edilerek hüküm kurulmuş ise de davalı işveren tarafından ibraz edilen, imzalı ücret bordrolarına itibar edilerek davacının ücretinin ve bu hesaplamaya göre davacının işçilik alacaklarının belirlenmesi gerekirken yazılı şekilde karar verilmesi isabetsizdir.” şeklindeki gerekçelerle karar bozulmuştur.
+Mahkemece, hükmüne uyulan bozma ilamımızda imzalı bordrolara göre alacakların hesaplanmasına işaret edilmiş olup bordrolardaki ücretin brüt miktarları içerdiği gözden kaçırılarak davacının iddia ettiği ücret seviyesine göre hüküm kurulması hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenle BOZULMASINA, peşin alınan temyiz harcının istek halinde davalıya iadesine, 19.09.2016 tarihinde oybirliğiyle karar verildi.
