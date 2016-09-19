@@ -1,0 +1,17 @@
+18. Hukuk Dairesi 2015/13063 E. , 2016/10407 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, kayyım tayini istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı...vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bilgi ve belgeler okunup gereği düşünüldü:
+Davacı...vekili dava dilekçesinde, ... İli Merkez İlçesi T.. 201 ada 25 parsel sayılı taşınmazın tapuda kayıtlı malikleri ...oğlu...ve gerçek kimlikleri ile adreslerinin ve mirasçılarının tespit edilemediğini, 3561 sayılı Kanun uyarınca kayyım atanmasını istemiş; mahkemece, davanın reddine karar verilmiştir.
+3561 sayılı Mal Memurlarının Kayyım Tayin Edilmesine Dair Kanunun 2/1.maddesinde, bir kimsenin uzun süreden beri bulunamaması veya oturduğu yerin bilinememesi veya ortada bulunmayan ve miras açıldığında sağ olup olmadığı ispatlanamayan mirasçıya ait payın resmen yönetilmesi amacıyla kayyım atanmasının gerektiği hallerde, vesayet makamının bu kimselerin malları üzerinde Hazinenin hak ve menfaati bulunup bulunmadığını, mahallin en büyük mal memurluğundan araştıracağı,... hak ve menfaatinin söz konusu olduğunun anlaşılması hâlinde, mahallin en büyük mal memurunu yönetim kayyımı tayin edeceği; Türk Medeni Kanununun 427. maddesinde ise, bir kimse uzun süreden beri bulunamaz ve oturduğu yer de bilinemezse, vesayet makamının, yönetimi kimseye ait olmayan mallar için gereken önlemleri alacağı ve bir yönetim kayyımı atayacağı hükme bağlanmıştır.
+Somut olayda, mahkemece tapu ve nüfus kayıtlarına göre davaya konu taşınmaz maliklerin nüfus kaydı ile dayanak tapu kayıtlarından, kayyım tayini istenenlerin dosyada kayıtları bulunan kişiler oldukları, mirasçılarının bulunduğu gerekçesiyle davanın reddine karar verilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Kayyım atanması talebinin yukarıda açıklanan kanun hükümleri gözetilerek, kanunun amacı da dikkate alınmak suretiyle değerlendirilip sonuçlandırılması gerekir. Dava konusu taşınmazın tapu kaydında malik hanesinde 21984/51840 payının ... 5040/51840 payının da ....adına kayıtlı olduğu dosyadan anlaşıldığından; mahkemece, konuya ilişkin kanun hükümleri ve kanunun amacı gözetilerek dava konusu taşınmaza ait tapu kaydının ilk tesisinden itibaren bütün tedavül kayıtları ile dayanakları belgelerin tapu müdürlüğünden, vergi kaydıyla ilgili bilgi ve belgelerin belediye başkanlığından ve vergi dairesi müdürlüğünden getirtilip kayıt ve belgelerde kimlik bilgilerinin bulunması halinde nüfus müdürlüğünden ilgililerin nüfus aile kayıtlarının getirtilerek tapu malikleriyle irtibatının araştırılması, varsa mirasçılara ilişkin mirasçılık belgelerinin istenilmesi ve toplanan delillerin birlikte değerlendirilerek oluşacak sonuca göre bir karar verilmesi gerektiği düşünülmeden, eksik inceleme ile davanın reddi doğru görülmemiştir.
+Davacı... vekilinin temyiz itirazları yerinde olduğundan kabulüne, yukarıda yazılı nedenlerden dolayı 6217 sayılı Kanunla 6100 sayılı Hukuk Muhakemeleri Kanununa eklenen Geçici 3. maddesindeki atıf nedeniyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 428. maddesi gereğince hükmün BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 19.09.2016 gününde oybirliğiyle karar verildi.
