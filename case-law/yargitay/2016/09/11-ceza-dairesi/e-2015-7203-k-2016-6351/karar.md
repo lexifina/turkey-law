@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2015/7203 E. , 2016/6351 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Gerekçeli karar başlığında yanlış yazılan suç tarihinin, suça konu vekaletname kullanılarak gayrimenkul satışının yapıldığı 17.10.2003 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+1- Ayrıntıları Yargıtay Ceza Genel Kurulunun 14.10.2003 gün ve 232-250 sayılı, 09.10.2012 gün ve 2011/8-335 Esas 2012/1804 sayılı kararlarında da açıklandığı üzere, belgenin nesnel olarak aldatıcılık yeteneğinin bulunması ve aldatma keyfiyetinin belgeden objektif olarak anlaşılması gerektiği, muhatabın hatasından, dikkatsizlik veya özensizliğinden kaynaklanan fiili iğfalin, aldatma yeteneğinin varlığını göstermeyeceği, belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri hakime ait olduğu cihetle; 1512 sayılı Noterlik Kanunu'nun 89. maddesi uyarınca gayrimenkul satış yetkisi içeren vekaletnamelerin düzenleme şeklinde ve fotoğraflı olması gerektiğine ilişkin ... 2. Noterliği'nin 05.08.2004 tarihli yazısı da gözetilerek, suça konu vekaletname aslı araştırılıp elde edilmesi halinde incelenmek suretiyle özelliklerinin duruşma tutanağına yazılması, aldatıcı nitelikte olup olmadığının kararda tartışılması, denetime olanak verecek şekilde belge aslının dosya içine konulması, aslının bulunamaması veya aldatıcı niteliğinin olmaması durumunda ise sanıklar hakkında atılı suçtan beraat hükmü verilmesi gerekirken eksik inceleme ve yetersiz gerekçe ile yazılı şekilde karar verilmesi,
+2- 5237 sayılı TCK’nun 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... ve müdafii ile sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün belirtilen sebeplerden dolayı, 5320 sayılı yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321.maddesi uyarınca BOZULMASINA, 19.09.2016 gününde oybirliği ile karar verildi.
