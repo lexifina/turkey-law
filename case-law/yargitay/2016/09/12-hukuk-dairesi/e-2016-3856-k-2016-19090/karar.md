@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/3856 E. , 2016/19090 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Kambiyo senetlerine mahsus haciz yoluyla başlatılan takipte alacaklının icra müdürlüğüne başvurarak borçlunun annesine haciz ihbarnamesi gönderilmesi talebinde bulunduğu, söz konusu istemin icra müdürlüğünün 06.11.2015 tarihli kararıyla ve "borçlunun annesi alelade bir üçüncü kişi olmadığından gönderilecek haciz ihbarnamelerinin aile bireylerini küçük düşüreceği" gerekçesiyle reddine karar verildiği bu kararın şikayet edilmesi üzerine mahkemece borçlunun annesinin alelade bir üçüncü kişi olmadığı, akrabalar arasında sarih bir hukuki işlemin varlığını ispat külfetinin iddia edene ait olduğu gerekçesiyle şikayetin reddine karar verildiği görülmüştür.
+İİK'nun 89. maddesinde düzenlenen "haciz ihbarnamesi" gönderilmesi kanunun emreden hükmü olup alacaklının talebi halinde icra müdürlüğünce bu talebin yerine getirilmesi gerekmekte olup icra memurunun bu hususta taktir hakkı yoktur. Kaldı ki üçüncü kişi, haciz ihbarnamesine itiraz etme hakkına da sahiptir.
+O halde mahkemece şikayetin kabulü ile yasaya aykırı müdürlük kararının kaldırılması gerekirken şikayetin reddine dair hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19/09/2016 gününde oybirliğiyle karar verildi.
