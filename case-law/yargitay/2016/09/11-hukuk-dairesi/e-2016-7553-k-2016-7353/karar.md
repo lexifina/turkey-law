@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/7553 E. , 2016/7353 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+... Asliye Ticaret Mahkemesi’nce verilen 03/12/2015 tarih ve 2015/1297-2015/1298 D.İş sayılı kararın Yargıtayca incelenmesi ihtiyati haciz kararına itiraz eden (borçlu) vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+İhtiyati hacze itiraz eden vekili, takip dayanağı bono nedeniyle müvekkilinin borcunun bulunmadığını, takip dayanağı bono üzerinde borçlu kısmına müvekkil şirket kaşesi vurulmasına karşın, atılan imzaların şirket kaşesi üzerinde olmadığını, takibe dayanak bono üzerindeki imzaların ... tarafından atıldığını ve onun sorumluluğunda olduğunu savunarak, ihtiyati haciz kararının kaldırılmasını talep etmiştir.
+Karşı taraf (alacaklı) vekili, alınan ihtiyati haciz kararının usul ve yasaya uygun olduğunu, imza itirazının iş bu değişik iş dosyasının konusu olmadığını, imza atanın şirket yetkilisi olduğunu, buna dair imza sirkülerinin mevcut olduğunu, itiraz eden tarafından borca karşılık verilen çeşitli kambiyo senetlerinin vadesinde ödenmediğini, usulüne uygun ödeme protestosu çekildiğini, ileri tarihlerde vadesi gelecek başkaca kambiyo senetlerinin de mevcut olduğunu belirterek, itirazın reddini talep etmiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre, ihtiyati hacze itirazın İİK'nun 265. maddesinde düzenlendiği, ihtiyati hacze itiraz edenin ileri sürdüğü hususların bu madde kapsamına girmediği, bu hususların menfi tespit davası açılmasını gerektiren sebeplerden olduğu gerekçesiyle ihtiyati hacze itirazın reddine karar verilmiştir.
+Kararı, ihtiyati haciz kararına itiraz eden (borçlu) vekili temyiz etmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 01,50 TL temyiz ilam harcının temyiz edenden alınmasına, 19/09/2016 tarihinde oybirliğiyle karar verildi.
