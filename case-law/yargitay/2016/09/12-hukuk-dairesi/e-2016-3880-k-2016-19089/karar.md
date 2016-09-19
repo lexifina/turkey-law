@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/3880 E. , 2016/19089 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından başlatılan kambiyo senetlerine mahsus haciz yolu ile takipte, borçlunun yasal süre içerisinde icra mahkemesine başvurarak borca itiraz ettiği, mahkemece davanın reddine ve borçlu aleyhine icra inkar tazminatına hükmedildiği anlaşılmaktadır.
+Borca itiraz hakkında uygulanması gereken İİK'nun 169/a maddesinin 6. fıkrasında borca itirazın esasa ilişkin nedenlerle reddi halinde takibin muvakkaten durdurulmuş olması koşuluyla alacaklının isteği üzerine borçlunun takip konusu alacağın yüzde yirmisinden aşağı olmamak üzere tazminata mahkum edileceği hükme bağlanmıştır.
+Somut olayda, mahkemece takibin durdurulmasına karar verilmediği gibi, alacaklı vekilinin de tazminat talebinde bulunmadığı görülmektedir.
+O halde mahkemece, itirazı reddedilen borçlunun yukarıda açıklanan yasal düzenlemeye aykırı şekilde tazminatla sorumlu tutulması isabetsiz olup, hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından mahkeme kararının düzeltilerek onanması cihetine gidilmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile ... İcra Hukuk Mahkemesi'nin 16/09/2015 tarih ve 2015/41 E. - 2015/127 K. sayılı ilamının hüküm bölümünün “1” nolu bendinde yer alan tazminata ilişkin “Davaya konu icra takip alacağının yüzde yirmisi oranında tazminatın davacıdan alınarak davalıya verilmesine” cümlesinin tamamının silinerek karar metninden çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19/09/2016 gününde oybirliğiyle karar verildi.
