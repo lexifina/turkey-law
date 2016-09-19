@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2016/7771 E. , 2016/14346 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+(İş Mahkemesi Sıfatıyla)
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle temyiz edenin sıfatına ve temyiz nedenlerine göre davalı vekilinin yerinde bulunmayan tüm temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davalıdan temyiz harcı peşin alındığından yeniden alınmasına yer olmadığına, 19/09/2016 gününde oybirliğiyle KESİN olarak karar verildi.
