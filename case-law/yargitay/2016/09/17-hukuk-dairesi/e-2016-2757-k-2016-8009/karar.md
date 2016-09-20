@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2016/2757 E. , 2016/8009 K.
+
+"İçtihat Metni"
+-K A R A R-
+Nispi harca tabi davalarda, hükmü temyiz eden davalının temyiz ilam harcının 1/4'ünü peşin olarak yatırması gerekmektedir. (10.05.1965 gün ve 1/1 Sayılı İçtihadı Birleştirme Kararı) Temyiz eden davalı ... vekilinin süresinde davalı belediye vekili ile verdiği ortak temyiz dilekçesinin temyiz defterine kaydı yapılmış olmasına rağmen, davalı ... vekilinin peşin temyiz harcını yatırmadığı anlaşılmaktadır. Bu durumda 25.01.1985 gün ve 5/1 sayılı İ.B.K. göz önünde tutularak, davalı ... vekiline harcı ikmal etmesi için 6100 Sayılı HMK'nun geçici 3/2 maddesi delaletiyle, 1086 Sayılı HUMK'nun 434. maddesi gereğince süre verilmesi, süresi içerisinde harç yatırılmadığı takdirde kararın davalı ... tarafından temyiz edilmemiş sayılmasına karar verilmesi, süresi içerisinde harç yatırıldığı takdirde dosyanın temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, belirtilen işlemler tamamlandıktan sonra diğer davalının temyiz talebi de bulunduğundan dosyanın dairemize tekrar gönderilmesine, 20/09/2016 gününde oybirliğiyle karar verildi.
