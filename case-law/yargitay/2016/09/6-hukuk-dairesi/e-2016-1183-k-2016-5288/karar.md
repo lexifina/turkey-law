@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2016/1183 E. , 2016/5288 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın iptali
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair kararın temyiz incelemesi duruşmalı olarak davalı tarafından süresi içinde istenilmekle gün tayin edilerek taraflara gönderilen davetiyelerin tebliğ edilmesi üzerine belli günde taraflardan gelen olmadı. Davalı vekili Av. ...'in vekaletten çekildiğine ilişkin istifa dilekçesi ibraz ettiği görüldü. İncelemeye evrak üzerinden devam edilerek dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili amacı ile başlatılan icra takibine itirazın iptali istemine ilişkindir. Mahkemece itirazın iptaline karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Dosya kapsamına toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre sair temyiz itirazları yerinde görülmemiştir. Ancak davalı Üniversitenin 2547 Sayılı Yasa'nın 56/b maddesi uyarınca harçtan muaf olduğu halde harçla yükümlü tutulması doğru değil ise de bu nedenle hükmün bozularak yeniden yargılama yapılması usul ekonomisi yönünden yerinde görülmediğinden hükmün fıkrasından harçla ilgili kısmının kaldırılarak yerine "Davalı üniversite harçtan muaf olduğundan harca hükmedilmesine yer olmadığına ve davacının yatırdığı başvuru harcı ile peşin harcın karar kesinleştiğinde ve isteği halinde davacıya iadesine" ibaresinin eklenmesine hükmün bu şekliyle HUMK'nun 438/son maddesi gereğince değiştirilerek ve düzeltilerek ONANMASINA, 20/09/2016 tarihinde oybirliğiyle karar verildi.
