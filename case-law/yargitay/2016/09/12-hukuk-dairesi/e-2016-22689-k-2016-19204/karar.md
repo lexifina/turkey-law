@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2016/22689 E. , 2016/19204 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-Borçlu ... Tic. Ltd. Şti'nin temyiz itirazlarının incelenmesinde;
+Tarafların iddia ve savunmalarına, dosya içeriğindeki bilgi ve belgelere ve kararın gerekçesine göre borçlu ... Tic. Ltd. Şti'nin temyiz itirazlarının REDDİNE;
+2-Borçlular ... Tic. Ltd. Şti ve .... A.Ş'nin temyiz itirazlarına gelince;
+Alacaklı tarafından borçlular hakkında bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile yapılan takipte, borçluların icra mahkemesine yaptıkları başvuruda; senet metni içinde yer almayan imzalarına dayanılarak haklarında takip yapılamayacağını, borçlulardan ...Ltd.Şti'nin imzası dışında senede atılan imzaların ne için atıldığının belli olmadığını ileri sürerek takibin iptalini talep ettikleri, mahkemece istemin reddine karar verildiği anlaşılmıştır.
+Borçluların icra mahkemesine başvuruları, bu hali ile İİK'nun 168/5. maddesinde düzenlenen borca itirazdır.
+TTK'nun 778. maddesinin göndermesi ile bonolar hakkında da uygulanması gereken aynı Kanunun 701. maddesi gereğince; keşideci imzası dışında bononun ön yüzüne konulan her imza aval şerhi sayılır. Aval için sadece imza yeterli olup, ayrıca ad ve soyadın yazılması gerekmez. Aval veren kimse, kimin için taahhüt altına girmiş ise tıpkı onun gibi sorumlu olur. Ancak atılan imzaların aval veren sıfatıyla sorumluluk doğurması için, senet metni içine dahil olması zorunludur. Senet metni dışına atılmış imzaların aval şerhi sayılmayacağının kabulü gerekir.
+Somut olayda, takibe konu bonunun incelenmesinde; aval veren sıfatıyla bononun kefil hanesinde senet metni içine gelecek şekilde ... Tic.Ltd.Şti'nin imzalı kaşesi bulunduğu, borçlulardan .....A.Ş'nin kaşe ve imzalarının ise, bononun sol ön yüzünde bono metni dışında kalacak şekilde atılmış olduğu görülmektedir. Bu halde, yukarıdaki açıklamalar ışığı altında, senet metni dışına atılmış imzaların, düzenleyen lehine aval veren sıfatı ile atıldığının ve imza sahibinin de aval veren sıfatı ile sorumlu olduğunun kabulü mümkün değildir.
+O halde mahkemece, borçlular..... A.Ş tarafından yapılan borca itirazın kabulü ile takibin durdurulmasına karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlular ... A.Ş'nin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 20/09/2016 gününde oybirliğiyle karar verildi.
