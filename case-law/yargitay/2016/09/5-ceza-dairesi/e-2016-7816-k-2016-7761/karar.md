@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7816 E. , 2016/7761 K.
+
+"İçtihat Metni"Muhafaza görevini kötüye kullanma suçundan sanık ...'ın yapılan yargılanması sırasında; Gölcük 3. Asliye Ceza Mahkemesiyle Kocaeli 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan Gölcük 3. Asliye Ceza Mahkemesiyle Kocaeli 4. Asliye Mahkemesi arasında meydana gelen yetki uyuşmazlığının çözüm yerinin CMK'nın 17. maddesi uyarınca ortak yüksek görevli ağır ceza mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyasının mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/09/2016 tarihinde oybirliğiyle karar verildi.
