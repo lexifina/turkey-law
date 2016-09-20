@@ -1,0 +1,15 @@
+20. Hukuk Dairesi 2016/8649 E. , 2016/8076 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki davada ... 2. Asliye Hukuk Mahkemesince görevsizlik, ... 11. Tüketici ve ... 3. Tüketici Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belli edilmesi için gönderilen dosya içindeki tüm belgeler incelendi gereği düşünüldü:
+
+K A R A R
+
+Dava, vekâlet sözleşmesinden kaynaklanan alacağın tahsili istemine ilişkindir.
+... 2. Asliye Hukuk Mahkemesince, dava konusu olayda davacının avukat olduğu, davalı site yönetimi ile sözleşmesinin bulunduğu, site yönetiminin kat maliklerini temsilen hareket ettiği, buna göre kat maliklerinin de tüketici sıfatını haiz bulunduğu anlaşılmakla davaya bakmada tüketici mahkemeleri görevli olduğu gerekçesiyle görevsizlik kararı verilmiştir.
+... 11. Tüketici Mahkemesince, HSYK'nın 19/03/2014 tarih 129 sayılı kararı ile ... Tüketici Mahkemesinin yargı alanının ... Ağır Ceza Mahkemeleri ile aynı olduğunun belirlendiği, Küçükçekmecenin ... Tüketici Mahkemelerinin yetki alanında kaldığı gerekçesiyle yetkisizlik kararı verilmiştir.
+... 3. Tüketici Mahkemesi ise HMK'nın 6. maddesi gereğince "Genel yetkili mahkeme davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesidir." düzenlemesi mevcut olduğu, 6502 sayılı Kanunun 73/5. maddesinde ise “Tüketici davaları tüketicinin yerleşim yerinin bulunduğu yerdeki tüketici mahkemelerinde de açılabilir.” hükmü mevcut olup, somut olayda kesin yetki düzenlemesi sözkonusu değildir. Buna karşın HMK'nın 19. maddesine göre, yetkinin kesin olmadığı hallerde yetki itirazı cevap dilekçesinde ileri sürülmelidir, davalı süresi içinde ve usûlüne uygun olarak yetki itirazında bulunmazsa, davanın açıldığı mahkeme yetkili hâle gelir. ... 3.Tüketici Mahkemesince re'sen yetkisizlik kararı verildiği gerekçesiyle yetkisizlik kararı vemiştir.
+6100 sayılı HMK'nın 6. maddesi gereğince bir davada genel yetkili mahkeme, davalının yerleşim yerinin bulunduğu yer mahkemesidir. Aynı Kanunun 10. maddesinde sözleşmeden doğan davalar için, sözleşmenin ifa edileceği yer mahkemesinin de yetkili olduğu belirtilmiştir ki bu da özel yetkiye ilişkin bir düzenlemedir. Ayrıca BK'nın 73. (6098 sayılı Türk Borçlar Kanunu 89.) maddesi uyarınca para alacağına ilişkin davalarda aksi kararlaştırılmadıkça para borcu alacaklının yerleşim yerinde ödenmesi gerektiğinden alacaklının bulunduğu yer mahkemesi de yetkilidir. Dolayısıyla dava, davacının seçimine göre, hem genel ve hem de özel yetkili mahkemede açılabilir.
+Somut olayda, ... ve ... mahkemeleri arasında yetki uyuşmazlığı çıkmıştır. Dava, vekâlet sözleşmesinden kaynaklanan alacağın tahsili istemine ilişkin olup, kesin yetki kuralı bulunmamaktadır. Kesin yetki sözkonusu olmadığına ve tarafların yetki itirazı da bulunmadığına göre uyuşmazlığın, ... 11. Tüketici Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince ... 11. Tüketici Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 20/09/2016 gününde oy birliğiyle karar verildi.
