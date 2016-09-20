@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7821 E. , 2016/7766 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ...'in yapılan yargılanması sırasında; Alanya 1. Ağır Ceza Mahkemesiyle Alanya 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Alanya 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Alanya 7. Asliye Ceza Mahkemesinin 14/12/2015 gün ve 2015/634 E. 2015/673 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/09/2016 tarihinde oybirliğiyle karar verildi.
