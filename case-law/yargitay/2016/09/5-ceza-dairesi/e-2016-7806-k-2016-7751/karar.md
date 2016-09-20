@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7806 E. , 2016/7751 K.
+
+"İçtihat Metni"Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Aksaray 1. Asliye Ceza Mahkemesiyle Aksaray Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Aksaray Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Aksaray 1. Asliye Ceza Mahkemesinin 06/05/2016 gün ve 2016/870 E. 2016/821 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/09/2016 tarihinde oybirliğiyle karar verildi.
