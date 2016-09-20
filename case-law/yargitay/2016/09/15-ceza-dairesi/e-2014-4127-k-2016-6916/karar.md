@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2014/4127 E. , 2016/6916 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanık hakkında TCK'nın 157/1, 52/2, 53, 58 (2 kez); müşteki ...'a yönelik 157/1, 35, 52/2, 53. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5237 sayılı ...nın 53. maddesinin (1), (2) ve (4) numaralı fıkralarıyla ilgili olarak Anayasa Mahkemesi'nin verdiği 08.10.2015 tarihli ve E.2014/140, K.2015/85 sayılı kısmi iptal kararının, 24.11.2015 tarihli Resmi Gazete'de yayımlanarak yürürlüğe girdiğinden koşulları oluşması halinde infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanığın, gerçekte değeri 20 TL olan saati müştekilerden ...’a altın saat olduğunu söyleyerek 600 TL’ye, müştekilerden....’ya 295 TL’ye sattığı, müşteki ...’a da satmaya çalışırken polisler tarafından yakalandığı şeklinde gerçekleşen eylemlerinin dolandırıcılık suçunu oluşturduğuna dair mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak, yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; müştekiler ... ve...’ya karşı eylemleri nedeniyle kurulan hüküm fıkrasından adli para cezasına ilişkin sırasıyla “100 gün” ve “2000 TL” adli para cezası terimlerinin tamamen çıkartılarak yerlerine, sırasıyla “5 gün“ ve “100 TL“; müşteki ...‘a karşı eylemleri nedeniyle kurulan hüküm fıkrasından adli para cezasına ilişkin sırasıyla “100 gün”, ’50 gün’ ve “1000 TL” adli para cezası terimlerinin tamamen çıkartılarak yerlerine, sırasıyla “5 gün“, "2 gün" ve “40 TL“ adli para cezası ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 20/09/2016 tarihinde oybirliğiyle karar verildi.
