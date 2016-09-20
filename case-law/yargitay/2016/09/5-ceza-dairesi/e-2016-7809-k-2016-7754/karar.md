@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7809 E. , 2016/7754 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ...'in yapılan yargılanması sırasında; Ereğli (Konya) Ağır Ceza Mahkemesiyle Ereğli (Konya) 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ereğli (Konya) Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ereğli (Konya) 3. Asliye Ceza Mahkemesinin 10/03/2016 gün ve 2015/1095 E. 2016/168 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/09/2016 tarihinde oybirliğiyle karar verildi.
