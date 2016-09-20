@@ -1,0 +1,14 @@
+18. Hukuk Dairesi 2016/9957 E. , 2016/10470 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el koyma nedenine dayalı olarak ... İli ... İlçesi ... Köyü 1403 ve 1050 parsel sayılı taşınmazların bedellerinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bilgi ve belgeler okunup gereği düşünüldü:
+Bozma ilamına uyularak davanın reddine karar verilmiş ise de, bozmadan sonra yürürlüğe giren mevzuat değişikliği üzerine yapılan incelemede;
+11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Kanun ile, 2942 sayılı Kamulaştırma Kanununun değiştirilen Geçici 6. maddesinde; kamulaştırma işlemleri tamamlanmamış veya kamulaştırması hiç yapılmamış olmasına rağmen fiilen kamu hizmetine ayrılan veya kamu yararına ilişkin bir ihtiyaca tahsis edilerek üzerinde tesis yapılan taşınmazlara veya kaynaklara kısmen veya tamamen veyahut irtifak hakkı tesis etmek suretiyle malikin rızası olmaksızın fiili olarak el konulması sebebiyle, mülkiyet hakkından doğan taleplere ilişkin düzenlemeler getirilmiş olup maliklerin taşınmazlarına fiilen el konulması nedeniyle isteklerini belirterek (nakdi ödeme, idareye ait taşınmazın trampası, idareye ait taşınmaz üzerinde sınırlı ayni hak tanınması veya imar mevzuatı çerçevesinde başka bir yerde imar hakkı kullandırılması) öncelikle idare ile uzlaşma yoluna başvurması 1. fıkrasında dava şartı olarak kabul edilmiş, yasanın yürürlüğe girdiği tarihte henüz kesinleşmeyen davalarla ilgili ise 10. fıkrasında uzlaşma yoluna gitmeyi isteyip istemediklerini maddenin yürürlüğe girmesinden itibaren üç ay içinde idareye ve mahkemeye verecekleri dilekçeler ile bildirebilecekleri, uzlaşma talebi üzerine, uzlaşma görüşmelerinin neticesine kadar davanın bekletileceği, uzlaşılamaması hâlinde ise uzlaşmazlık tutanağının mahkemeye sunulmasından sonra davaya devam edileceği öngörülmüştür
+Dava konusu somut olay incelendiğinde, kamulaştırmasız el koyma nedeni ile tazminat davasının yukarıda açıklanan yasal değişikliğin yürürlüğe girmesinden önce 17.03.2011 tarihinde açıldığı ve yasanın yürürlüğe girdiği tarihte derdest olan davalarla ilgili olarak uzlaşma yoluna başvurulması isteğe bağlı olduğundan ve 3 ay içinde kullanılacak bu hakka ilişkin sürenin geçtiği de dikkate alınarak mahkemece taraflara ait tüm deliller toplanıp oluşacak sonuca göre esas hakkında bir karar verilmesi gerekirken yazılı şekilde davanın reddine karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 20.09.2016 gününde oybirliğiyle karar verildi.
