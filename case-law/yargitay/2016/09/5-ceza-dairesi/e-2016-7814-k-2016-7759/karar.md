@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7814 E. , 2016/7759 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Alanya 7. Asliye Ceza Mahkemesiyle Alanya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Alanya 7. Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen Alanya 1. Ağır Ceza Mahkemesinin itirazı yerinde bularak, kaldırılmasına karar verdiği, Alanya ilçesinde birden fazla Ağır Ceza Mahkemesi bulunduğu, bu nedenle kararın kesin nitelikte olduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının mevcut olmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/09/2016 tarihinde oybirliğiyle karar verildi.
