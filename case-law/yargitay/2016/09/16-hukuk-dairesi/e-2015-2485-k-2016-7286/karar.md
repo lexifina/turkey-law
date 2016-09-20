@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/2485 E. , 2016/7286 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davacı ...'nun dayanağı R.Ahir 1279 tarih 233 sıra numaralı, davacı ...'nin dayandığı R.Ahir 1279 tarih 8, 9, 10, 77 sıra numaralı, davacı ...'nin dayandığı, R.Ahir 1280 tarihli 142 numaralı, müdahil davacı ... ve ...'un dayandığı R.Ahir 1288 tarihli 166 ve 167 sıra numaralı tapu kayıtlarının iktisap sebebinin ve maliklerinin kimler olduğu anlaşılacak şekilde tesisinden itibaren okunaklı, bilgisayara dökülmüş ve açıkta pay kalmayacak tedavüllerinin Tapu Müdürlüğü ve Arşiv Daire Başkanlığı'ndan getirtilmesi, ayrıca bu tapu kayıtlarının varsa revizyon gördüğü tüm parsellerin kadastro tutanaklarının onaylı örnekleri, kadastro tespitleri kesinleşmişse kadastro sonucu oluşan tapu kayıtlarının getirtilmesi,
+2- Müdahil davacılar .. ve müşterekleri tarafından dayanılan 1955 tarih ve 22 sıra numaralı tapu kaydının geldisi olan 279 R.Ahir 233 sıra numaralı tapu kaydının tesisinden itibaren iktisap sebebinin ve maliklerinin kimler olduğu anlaşılacak şekilde okunaklı, bilgisayara dökülmüş ve açıkta pay kalmayacak tedavüllerinin Tapu Müdürlüğü ve Arşiv Daire Başkanlığı'ndan getirtilmesi, ayrıca bu tapu kaydının varsa revizyon gördüğü tüm parsellerin kadastro tutanaklarının onaylı örnekleri, kadastro tespitleri kesinleşmişse kadastro sonucu oluşan tapu kayıtlarının getirtilmesi,
+3- Çekişmeli 82 parsel sayılı taşınmazın, tüm komşularıyla birlikte gösterir pafta örneğinin getirtilmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 20.09.2016 gününde oybirliğiyle karar verildi.
