@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7822 E. , 2016/7767 K.
+
+"İçtihat Metni"Kamu kurum ve kuruluşlarındaki eşya hakkında hırsızlık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Susurluk Asliye Ceza Mahkemesiyle Yenice (Çanakkale) Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Susurluk Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yenice (Çanakkale) Asliye Ceza Mahkemesinin 10/03/2016 gün ve 2016/28 E. 2016/54 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/09/2016 tarihinde oybirliğiyle karar verildi.
