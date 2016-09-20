@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/13849 E. , 2016/11280 K.
+
+"İçtihat Metni" ... adına Av. ... ile ...-... Başkanlığı adına ... ...-... adına Av. ... ...-... adına Av. ... arasındaki dava hakkında .... .... İş Mahkemesi’nden verilen ........2015 gün ve 2015/67-2015/460 sayılı hükmün, Dairemizin ....02.2016 tarih ve 2016/160 esas, 2016/ 1593 karar numaralı ilamı ile bozulmasına karar verilmiştir. Davalılar ....- ... vekilince bu kez Dairemizin anılan kararının düzeltilmesi 03.05.2016 tarihli başvuruyla istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanunu'nun .... maddesinin son fıkrasında, iş mahkemelerinden verilen hükümlerin ... tarafından incelenip karara bağlanmasından sonra bu kararlara karşı karar düzeltme yoluna başvurulamayacağı öngörülmüş olup özellikle ilamda herhangi bir maddi hata da bulunmadığından, karar düzeltme istemi niteliğini taşıyan başvurunun reddi gerekmektedir.
+S O N U Ç : Yukarıda açıklanan nedenle karar düzeltme isteminin REDDİNE, ....09.2016 gününde oybirliğiyle karar verildi.
