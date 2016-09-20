@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/3954 E. , 2016/19200 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından borçlu aleyhine bir adet çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan icra takibi üzerine, borçlunun icra mahkemesine başvurusunda; alacaklının, keşideci şirketi temsil yetkisi bulunmadığını, temsil yetkisi sona erdikten sonra kendi lehine işlem yapmak suretiyle, dayanak çeki keşideci sıfatıyla şirket adına imzaladığını ileri sürerek borca itiraz ettiği, mahkemece, itirazın kabulü ile takibin iptaline karar verildiği anlaşılmaktadır.
+Borca itiraz hakkında uygulanması gereken İİK'nun 169/a maddesinin 5. fıkrasında; “İtirazın kabulü kararı ile takip durur” hükmüne yer verilmiştir.
+Somut olayda, borçlunun başvurusu İİK'nun 169/a maddesi kapsamında borca itiraz niteliğinde olup, kabulü halinde takibin durdurulmasına karar verilmesi gerekirken, takibin iptaline hükmedilmesi isabetsiz olup, kararın bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... 11. İcra Hukuk Mahkemesi'nin 10/07/2015 tarih ve 2015/961 E.-801 K. sayılı kararının hüküm bölümünün (1) nolu bendinde yer alan “İPTALİNE” sözcüğünün karar metninden çıkartılmasına, yerine “durdurulmasına” sözcüğünün yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 20/09/2016 gününde oybirliğiyle karar verildi.
