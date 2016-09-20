@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7738 E. , 2016/7742 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Kütahya 1. Ağır Ceza Mahkemesiyle Manisa 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kütahya 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Manisa 1. Ağır Ceza Mahkemesinin 22/03/2016 gün ve 2016/99 E. 2016/106 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/09/2016 tarihinde oybirliğiyle karar verildi.
