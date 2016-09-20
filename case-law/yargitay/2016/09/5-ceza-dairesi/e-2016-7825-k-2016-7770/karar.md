@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7825 E. , 2016/7770 K.
+
+"İçtihat Metni"6222 sayılı Yasaya muhalefet suçundan sanık ...'in yapılan yargılanması sırasında; İstanbul 3. Asliye Ceza Mahkemesiyle Kızıltepe 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kızıltepe 1. Asliye Ceza Mahkemesinin 15/10/2015 gün ve 2015/40 E. 2015/628 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/09/2016 tarihinde oybirliğiyle karar verildi.
