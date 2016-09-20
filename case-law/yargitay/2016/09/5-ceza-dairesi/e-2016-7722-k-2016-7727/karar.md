@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7722 E. , 2016/7727 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ...'ün yapılan yargılanması sırasında; İstanbul 7. Ağır Ceza Mahkemesiyle İstanbul 19. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 19. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 7. Ağır Ceza Mahkemesinin 25/04/2016 gün ve 2016/186 E. 2016/158 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/09/2016 tarihinde oybirliğiyle karar verildi.
