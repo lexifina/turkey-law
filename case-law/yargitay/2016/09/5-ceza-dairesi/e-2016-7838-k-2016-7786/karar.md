@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7838 E. , 2016/7786 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'un yapılan yargılanması sırasında; Silivri 2. Asliye Ceza Mahkemesiyle Büyükçekmece 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Silivri 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Büyükçekmece 1. Asliye Ceza Mahkemesinin 01/02/2016 gün ve 2016/204 E. 2016/194 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/09/2016 tarihinde oybirliğiyle karar verildi.
