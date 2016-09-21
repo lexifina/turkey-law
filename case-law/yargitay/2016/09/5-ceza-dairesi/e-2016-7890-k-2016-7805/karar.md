@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/7890 E. , 2016/7805 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanık ...'nin yapılan yargılanması sırasında; Rize 3. Asliye Ceza Mahkemesiyle Rize Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Rize Ağır Ceza Mahkemesinin itiraz üzerine verdiği 04/05/2016 gün ve 2016/561 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Rize 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Rize Ağır Ceza Mahkemesinin 04/05/2016 gün ve 2016/561 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/09/2016 tarihinde oybirliğiyle karar verildi.
