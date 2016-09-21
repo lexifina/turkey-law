@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "22. Hukuk Dairesi",
+  "chamber_as_listed": "22. Hukuk Dairesi",
+  "esas_no": "2016/22741",
+  "karar_no": "2016/20363",
+  "decision_date": "2016-09-21",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=256096700",
+  "source_id": "256096700",
+  "source_sha256": "9e0f9035f3252cc8160a58634891c248e417b6928858714b602d9af137a8ffc4",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:256096700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
