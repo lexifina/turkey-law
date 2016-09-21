@@ -1,0 +1,23 @@
+Danıştay 15. Daire Başkanlığı 2016/7530 E. , 2016/4606 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+ON BEŞİNCİ DAİRE
+Esas No : 2016/7530
+Karar No : 2016/4606
+
+Davacı :
+Davalı :
+Davanın Özeti : 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nun 60. maddesinin 1. fıkrasının g bendi uyarınca genel sağlık sigortası kapsamında prim ödeme yükümlülüğüne ilişkin tüm düzenleyici işlemlerin iptali istemiyle açılmıştır.
+Düşüncesi : 2577 sayılı İdari Yargılama Usulü Kanunu'nun 3. ve 5. maddelerine uygun olmayan dava dilekçenin reddine karar verilmesi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+
+Hüküm veren Danıştay Onbeşinci Dairesince 2577 sayılı Kanunun 14. maddesi uyarınca hazırlanan Tetkik Hakiminin raporu ve sözlü açıklamaları dinlenildikten sonra gereği görüşüldü:
+Dava; 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nun 60. maddesinin 1. fıkrasının g bendi uyarınca genel sağlık sigortası kapsamında prim ödeme yükümlülüğü getiren tüm düzenleyici işlemlerin iptali istemiyle açılmıştır.
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 14. maddesinin 3. fıkrasında, dilekçelerin Danıştay'da daire başkanının görevlendireceği bir tetkik hakimi, idare ve vergi mahkemelerinde ise mahkeme başkanı veya görevlendireceği bir üye tarafından, görev ve yetki, idari merci tecavüzü, ehliyet, idari davaya konu olacak kesin ve yürütülmesi gereken bir işlem olup olmadığı, süre aşımı, husumet ve 3. ve 5.maddelere uygun olup olmadıkları yönlerinden sırasıyla inceleneceği, 15. maddesinin 1. fıkrasının (d) bendinde ise otuz gün içinde 3. ve 5.maddelere uygun şekilde yeniden düzenlenmek veya noksanları tamamlanmak üzere dilekçelerin reddine karar verileceği kurala bağlanmıştır.
+Aynı Kanun'un 3. maddesinde, idari davaların, Danıştay, idare mahkemesi ve vergi mahkemesi başkanlıklarına hitaben yazılmış imzalı dilekçelerle açılacağı; dilekçelerde tarafların ve varsa vekillerinin veya temsilcilerinin ad ve soyadları veya ünvanları ve adresleri ile gerçek kişilere ait Türkiye Cumhuriyeti kimlik numarasının, davanın konusu ve sebepleri ile dayandığı delillerin, davaya konu olan işlemin yazılı bildirim tarihinin gösterileceği belirtilmiştir. Kanunu'un 5. maddesinin 1. Fıkrasında ise, her idari işlem aleyhine ayrı ayrı dava açılacağı; ancak, aralarında maddi veya hukuki yönden bağlılık ya da sebep-sonuç ilişkisi bulunan birden fazla işleme karşı bir dilekçe ile de dava açılabileceği hükmüne yer verilmiştir.
+İptal davalarında iptali istenilen işlem ya da işlemlerin sayı, tarih, tebliğ tarihi belirtilmek ve menfaat bağı kurulmak suretiyle işlemin tamamının mı, yoksa belli kısımlarının mı iptalinin istenildiğinin hukuka aykırılık sebepleriyle birlikte açıkça gösterilmesi gerekmektedir.
+Birden çok konuda düzenleme içeren ve çok sayıda maddeden oluşan bir düzenleyici işlemin tümünün iptali, ancak yetki veya şekil yönünden hukuka aykırılık sebebiyle istenebilecek olup, yargı yerince, dava konusu düzenlemeyi yapan idarenin yetkili bulunması ve işlemde şekil yönünden hukuka aykırılık bulunmaması halinde, tek tek maddelerin incelenmesine geçileceğinden, incelenecek her maddeye veya düzenlemeye yönelik olarak menfaat ilgisinin ve hukuka aykırılık sebeplerinin gösterilmiş olması gerekmektedir.
+Bu nedenle bir düzenleyici işlemin tümüne yönelik yetki veya şekil yönünden hukuka aykırılık iddialarıyla birlikte düzenlemenin bir kısmının veya tamamının aynı anda dava konusu edilebilmesi mümkün bulunmaktadır. Ancak bu durumda, yukarıda da açıklandığı üzere, dilekçede istemin açık, tereddüt yaratmayacak şekilde belirtilmiş olması, hangi düzenleyici işlemin iptali istenmekte ise her bir madde veya kısım ile menfaat ilgisi kurulmak ve hukuka aykırılık sebeplerinin ortaya konulması gerekmektedir. Ayrıca birden çok düzenleyici işlemin birlikte dava edilebilmesi için de bu düzenleyici işlemler arasında maddi veya hukuki yönden ne tür bir bağlılığın bulunduğu hususunun da dava dilekçesinde ortaya konulması veya her bir düzenleyici işlem için ayrı ayrı dava açılması gerekmektedir.
+Açıklanan nedenlerle; 2577 sayılı İdari Yargılama Usulü Kanunu'nun 15. maddesinin 1. fıkrasının (d) bendi uyarınca, bu kararın tebliğinden itibaren 30 (otuz) gün içinde, 2577 sayılı Kanun'un 3. ve 5. maddelerine uygun şekilde yeniden dilekçe düzenlenmek ve gerekli harç ve masrafları yatırılmak suretiyle dava açmakta serbest olmak üzere DAVA DİLEKÇESİNİN REDDİNE, anılan Kanun'un 15. maddesinin 5. fıkrası hükmüne göre dilekçenin reddi üzerine yeniden verilen dilekçede de aynı yanlışlıkların yapılması halinde davanın reddedileceğinin davacılara duyurulmasına, dava dilekçesi örneği ile eklerinin ve ... TL karar harcının davacıya iadesine, 21/09/2016 tarihinde oybirliğiyle karar verildi.
