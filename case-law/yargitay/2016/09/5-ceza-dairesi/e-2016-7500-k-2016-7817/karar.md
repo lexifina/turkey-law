@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7500 E. , 2016/7817 K.
+
+"İçtihat Metni"Yargılama sırasında kişisel kusur nedeniyle tazminat talebi üzerine yapılan yargılama sırasında; Denizli 3. Ağır Ceza Mahkemesiyle Denizli 1. Asliye Hukuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Denizli 1. Asliye Hukuk Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Denizli 3. Ağır Ceza Mahkemesinin 14/04/2016 gün ve 2016/15 E. 2016/141 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/09/2016 tarihinde oybirliğiyle karar verildi.
