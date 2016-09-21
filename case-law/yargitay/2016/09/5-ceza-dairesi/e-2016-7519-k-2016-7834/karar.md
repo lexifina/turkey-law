@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7519 E. , 2016/7834 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'nun yapılan yargılanması sırasında; Batman 2. Asliye Ceza Mahkemesiyle Batman 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Batman'da birden fazla Ağır Ceza Mahkemesi bulunmakla Batman 2. Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kararı kaldıran Batman 2. Ağır Ceza Mahkemesinin kararı kesin nitelikte olup ortada çözümü gereken bir uyuşmazlık doğmadığı anlaşılmakla, incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 21/09/2016 tarihinde oybirliğiyle karar verildi.
