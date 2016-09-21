@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7840 E. , 2016/7788 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'nin yapılan yargılanmaları sırasında; Hatay 1. Ağır Ceza Mahkemesiyle Hatay 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hatay 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hatay 5. Asliye Ceza Mahkemesinin 07/12/2015 gün ve 2015/606 E. 2015/614 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/09/2016 tarihinde oybirliğiyle karar verildi.
