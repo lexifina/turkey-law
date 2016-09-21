@@ -1,0 +1,16 @@
+18. Ceza Dairesi 2016/955 E. , 2016/14665 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre, Yerel Mahkemece, sanığın sabıka kaydında yer alan ... 3. Asliye Ceza Mahkemesine ait açıklanması geri bırakılan hükümle ilgili olarak CMK'nın 231/11. maddesi gereğince işlem yapılmak üzere mahkemesine ihbarda bulunulabileceği öngörülerek yapılan incelemede;
+Sanığa yükletilen hakaret eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerin ve bu eylemin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu,
+Temel ceza doğrudan TCK'nın 125/3-a maddesi gereğince belirlenmemiş ise de, bu hususun sonuca etkili olmadığı,
+Ancak;
+53/1-c maddesindeki hak yoksunluklarından, kendi alt soyu yönünden koşullu salıverme tarihine, kendi alt soyu dışındakiler bakımından ise cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına karar verilmesi yerine, (c) bendindeki tüm haklardan koşullu salıverme tarihine kadar yoksunluğa karar verilmesi,
+TCK'nın 53/1-b maddesinde yer alan hak yoksunluğunun uygulanmasına ilişkin hükmün, Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı kararı ile iptal edilmesi nedeniyle uygulanma olanağının ortadan kalkmış olması,
+Kanuna aykırı, sanık ...'ın temyiz iddiaları bu nedenle yerinde ise de, bu aykırılıklar yeniden duruşma yapılmasına gerek olmaksızın düzeltilebilir nitelikte olduğundan, temyiz edilen kararın açıklanan noktası tebliğnameye aykırı olarak, “TCK'nın 53/1-c maddesindeki hak yoksunluklarından kendi alt soyu yönünden koşullu salıverme tarihine, bunlar dışındakiler bakımından ise cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına” biçiminde değiştirilmek ve “TCK’nın 53/1-b maddesinin uygulanmasına ilişkin kısmın ise” karardan çıkarılmak suretiyle HÜKMÜN DÜZELTİLEREK ONANMASINA, 21.09.2016 tarihinde oy birliğiyle karar verildi.
