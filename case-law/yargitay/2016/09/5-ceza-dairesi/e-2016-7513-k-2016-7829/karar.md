@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7513 E. , 2016/7829 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında; Batman 1. Asliye Ceza Mahkemesiyle İdil Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Batman 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İdil Asliye Ceza Mahkemesinin 29/09/2015 gün ve 2015/199 E. 2015/299 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/09/2016 tarihinde oybirliğiyle karar verildi.
