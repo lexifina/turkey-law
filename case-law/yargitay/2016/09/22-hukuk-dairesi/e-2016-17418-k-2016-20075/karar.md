@@ -1,0 +1,16 @@
+22. Hukuk Dairesi 2016/17418 E. , 2016/20075 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+DAVALILAR : 1-... ADINA VEKİLİ AVUKAT ...
+2-ADINA VEKİLİ AVUKAT ...
+İHBAR
+OLUNANLAR : 1-...
+2-...
+3-... ADINA VEKİLİ
+AVUKAT ...
+4-
+
+Y A R G I T A Y K A R A R I
+
+Mahkemece incelenen, nöbet devir teslim ve rapor defterlerinin, Dairemize gönderilen dava dosyası ekinde yer almadığı anlaşılmakla, bahsi geçen defterlerin dosyaya eklendikten sonra dosyanın eksiksiz şekilde gönderilmesi için mahkemesine GERİ ÇEVRİLMESİNE, 21.09.2016 gününde oybirliği ile karar verildi.
