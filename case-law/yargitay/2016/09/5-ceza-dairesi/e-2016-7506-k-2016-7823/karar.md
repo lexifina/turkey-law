@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7506 E. , 2016/7823 K.
+
+"İçtihat Metni"Edimin ifasına fesat karıştırma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; İstanbul 7. Ağır Ceza Mahkemesiyle Gaziosmanpaşa 12. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziosmanpaşa 12. Asliye Ceza Mahkemesinin 01/12/2015 gün ve 2015/137 E. 2015/295 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/09/2016 tarihinde oybirliğiyle karar verildi.
