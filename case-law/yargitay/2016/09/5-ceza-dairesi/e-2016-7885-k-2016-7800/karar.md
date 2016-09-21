@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7885 E. , 2016/7800 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ...'nun yapılan yargılanması sırasında; İstanbul Anadolu 74. Asliye Ceza Mahkemesiyle Ankara 39. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 39. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 74. Asliye Ceza Mahkemesinin 18/03/2016 gün ve 2016/130 E. 2016/151 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/09/2016 tarihinde oybirliğiyle karar verildi.
