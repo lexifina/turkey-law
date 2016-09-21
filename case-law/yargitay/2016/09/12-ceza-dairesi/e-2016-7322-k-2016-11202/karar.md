@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/7322 E. , 2016/11202 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 51/1-3. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizin 09.03.2016 tarihli tevdi kararı uyarınca malen sorumlu sıfatıyla 27.09.2012 tarihli duruşmada beyanı alınan ve 12.03.2014 tarihli duruşmada davaya katılan olarak kabulüne karar verilen ...Üçkardeş'e yokluğunda verilen kararın tebliğ edildiği ve adı geçenin hükmü temyiz etmediği belirlenerek yapılan incelemede:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kusur durumuna, hükmün açıklanmasının geri bırakılmamasına, katılan vekilinin sanık hakkında erteleme hükümlerinin uygulanmasının isabetsiz olduğuna ilişkin sair temyiz itirazlarının reddine, ancak;
+Meydana gelen trafik kazasında tali kusurlu olduğu kabul edilen sanık hakkında temel ceza tayin edilirken, sehven “sanığın asli kusurlu olması” ibaresine yer verilmesi; ayrıca, Yargıtay Ceza Genel Kurulunun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından TCK'nın 61/1. maddesinin (g) bendinde yer alan “failin güttüğü amaç ve saiki” gerekçesine dayanılamayacağının gözetilmemesi,
+Kanuna aykırı olup, sanık müdafiinin ve katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu hususlarda aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 1 numaralı paragrafındaki, “suç sebep ve saikleri,” ibarelerinin hükümden çıkarılması, aynı paragraftaki “sanığın asli kusurlu olması” ibarelerinin, “sanığın tali kusurlu olması” şeklinde değiştirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 21.09.2016 tarihinde oybirliğiyle karar verildi.
