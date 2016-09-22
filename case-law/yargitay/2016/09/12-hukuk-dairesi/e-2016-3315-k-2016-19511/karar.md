@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/3315 E. , 2016/19511 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından, çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla yapılan takipte, borçlunun icra mahkemesine başvurarak; takibin kesinleşmesinden önceki dönemde çekin zamanaşımına uğradığını ileri sürdüğü, mahkemece istem yerinde görülerek takibin geri bırakılmasına karar verildiği görülmüştür.
+Borçlunun icra mahkemesine başvurusu, takibin kesinleşmesinden önceki dönemde çeke dayanan alacağın zamanaşımına uğradığına ilişkin olup, başvuru bu hali ile İİK'nun 169/a-4. maddesi kapsamında borca itiraz niteliğindedir.
+Mahkemece, takip öncesi zamanaşımı itirazının kabulü halinde, İİK'nun 169/a-5. maddesi uyarınca takibin durdurulmasına karar verilmesi gerekirken, takibin geri bırakılmasına hükmedilmesi isabetsiz olup, hükmün bu sebeple bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile Kayseri 3. İcra Hukuk Mahkemesi'nin 01.12.2015 tarih ve 2015/868 E.-2015/825 K. sayılı kararının hüküm bölümünün 1. maddesinde yer alan "takibin geri bırakılmasına" sözcüklerinin karar metninden çıkartılmasına, yerine, "takibin durdurulmasına" sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22/09/2016 gününde oybirliğiyle karar verildi.
