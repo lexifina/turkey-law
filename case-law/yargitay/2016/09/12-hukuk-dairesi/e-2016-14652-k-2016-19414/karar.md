@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/14652 E. , 2016/19414 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 09.02.2016 tarih ve 2015/27260 Esas, 2016/3157 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından adi kira ve hasılat kiralarına dayalı olarak örnek 13 nolu ödeme emri ile başlatılan takipte borçlunun, ödeme emri tebligatının usulsüz olduğunu ileri sürerek icra mahkemesine başvurduğu, mahkemece şikayetin reddine karar verildiği anlaşılmaktadır.
+Somut olayda, borçlu ...'e ödeme emri tebliğ işleminin; “iş yerinde yetkili Tebliğ evrak Tebligat Kanunu'nun 13. maddesi gereğince kendilerine tebliğ yapılacak kimselerin mutad iş saatlerinde ....” şerhi ile 11.02.2015 tarihinde yapıldığı görülmektedir. Örnek 13 nolu ödeme emri tebliğinin muhatabı, hükmi şahsiyet olmayıp gerçek kişidir. Bu durumda tebligatın, Tebligat Kanunu'nun 12 ve 13. maddelerine göre değil, 17. maddesine göre yapılması gerekir.
+Tebligat Kanunu’nun 17. maddesine göre, bir yerde devamlı olarak meslek veya sanatını icra edenler o yerde bulunmadıkları takdirde, tebliğ, o yerdeki daimi memur veya müstahdemlerden birine yapılır.
+Dosya kapsamında bulunan, ... Ticaret Odası'nın firma sicil kayıtlarına ve ... Kurumu Başkanlığı'nın 22.05.2015 tarihli yazı cevabına göre, örnek 13 nolu ödeme emri tebliğ edilen adresin, ...Ltd. Şti.'nin adresi olduğu ve tebligat şerhinde adı geçen ...'un, şirketin ortağı olduğu görülmektedir.
+O halde, borçlu adına yapılan ödeme emri tebliğ işlemi usulsüz olduğundan mahkemece, şikayetin kabulü yerine istemin reddi isabetsiz olup, kararın belirtilen nedenle bozulması gerekirken, Dairemizce onandığı anlaşılmakla, borçlunun karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ : Borçlunun karar düzeltme isteminin kabulü ile Dairemizin 09/02/2016 tarih ve 2015/27260 E- 2016/3157 K. sayılı onama ilamının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 22.09.2016 gününde oybirliğiyle karar verildi.
