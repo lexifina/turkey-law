@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2016/7246 E. , 2016/8886 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı .... vekili Avukat ... tarafından, davalı ... aleyhine 05/03/2015 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın yetki nedeniyle usulden reddine dair verilen 09/07/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, itirazın iptali istemine ilişkindir. Mahkece, davanın yetki nedeniyle usulden reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı, davalı tarafından yapılan inşaat çalışması sırasında, elektrik direk ve kablolarında hasar meydana geldiğini, uğramış olduğu maddi zararın tahsili için yapılan icra takibine davalının itiraz ettiğini belirterek itirazın iptalini ve takibin devamını istemiştir.
+Davalı, süresinde yetki itirazında bulunmuş, esas bakımından da davanın reddedilmesi gerektiğini savunmuştur.
+Mahkemece yetki itirazı kabul edilerek, haksız fiilin işlendiği yerin ve davalının ikametgahının ... ilçesi olduğu, davalının icra dairesinin yetkisine de itiraz ettiği, davacı zarar görenin yerleşim yeri mahkemesinin yetkili olmayacağı, ... Asliye Hukuk Mahkemesinin yetkili olduğu gerekçesiyle davanın yetki nedeniyle usulden reddine karar verilmiştir.
+Davanın dayanağı olan icra takibinin, haksız fiilden kaynaklanan zarar nedeniyle başlatıldığı anlaşılmaktadır. İcra takibinin tarihi itibarıyla yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 16. maddesine göre "Haksız fiilden doğan davalarda, haksız fiilin işlendiği veya zararın meydana geldiği yahut gelme ihtimalinin bulunduğu yer ya da zarar görenin yerleşim yeri mahkemesi de yetkilidir". Anılan Kanun hükmü haksız eylemden kaynaklanan tazminat davaları için özel yetki kuralı olup, davacıya seçimlik hak tanımaktadır. 2004 sayılı İİK'nun 50. maddesinde ise icra takiplerinde yetki hususunda HMK'daki yetki kurallarının kıyasen uygulanacağı belirtilmiştir.
+Dosya kapsamından, davacının yerleşim yerinin Ankara olduğu, HMK'nın 16. maddesi gereğince zarar gören davacının seçimlik hakkını kullanarak, yerleşim yerinde dava açtığı anlaşılmaktadır. Şu halde, Mahkemece davalının yetki itirazı reddedilip işin esasına girilerek sonucuna göre karar verilmesi gerekirken, yerinde olmayan gerekçe ile yetkisizlik kararı verilmiş olması usul ve yasaya uygun olmadığından kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenlere BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 22/09/2016 gününde oybirliğiyle karar verildi.
