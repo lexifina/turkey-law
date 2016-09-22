@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/7728 E. , 2016/11222 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 03/04/2009
+Hüküm : 2863 sayılı Kanun'un 70, TCK'nın 62, 52/2-4, CMK'nın 307/son maddeleri gereğince mahkumiyet
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+03/04/2012 tarih, 2009/868 Esas, 2012/296 Karar sayılı ilk hükmün sadece sanık müdafii tarafından temyiz edilmesi nedeniyle, Dairemizin 26/11/2013 tarih, 2013/20191 Esas, 2013/26834 Karar sayılı ilamı ile sanığın kazanılmış hakkı saklı tutularak bozma kararı verildiğinden, ilk hükümde sanık hakkında tayin edilen ceza miktarı üzerinden infazın yapılması gerektiği dikkate alınmaksızın, sanığın neticeten 3.000 TL adli para cezası ile cezalandırılmasına karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının sekizinci paragrafının, “03/04/2012 tarih, 2009/868 Esas, 2012/296 Karar sayılı ilk hükmün sadece sanık müdafii tarafından temyiz edilmiş olması nedeniyle, 5271 sayılı CMK'nın 307/4 maddesi dikkate alınarak, sanık hakkında 3.000 TL adli para cezası üzerinden infazın yapılmasına” şeklinde düzeltilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 22/09/2016 tarihinde oybirliğiyle karar verildi.
