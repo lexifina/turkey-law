@@ -1,0 +1,12 @@
+15. Hukuk Dairesi 2016/2344 E. , 2016/4008 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı bozmaya yazılarak verilen hükmün temyizen tetkiki taraf vekillerince istenmiş ve temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan bakiye iş bedeli alacağının tahsili amacıyla girişilen icra takibine vâki itirazın iptâli, takibin devamı ve icra inkâr tazminatının tahsili istemine ilişkin olup, mahkemece davanın kısmen kabulüne ve davalının icra inkâr tazminatı ile sorumlu tutulmasına dair verilen karar, taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre davacının tüm, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Mahkemece davanın kısmen kabulüne karar verilmiş olup, kabul edilen alacak miktarı üzerinde icra inkâr tazminatına hükmedilmiş ise de, alacağın varlığı ve miktarı alınan bilirkişi raporu ve yapılan yargılama ile saptandığından borçlu itirazında tamamen haksız ve alacak likid değildir. Bu nedenle davacı yararına icra inkâr tazminatına hükmedilmesi hatalı olmuştur. Kararın bu nedenle bozulması gerekir ise de; bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın 6100 sayılı HMK’nın geçici 3. maddesi yollaması ile 1086 sayılı HUMK'nın 438/VII. maddesi gereği düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının tüm, davalının sair temyiz itirazlarının reddine, 2. bent uyarınca mahkeme kararının hüküm fıkrasının 1 nolu bendinin 6 nolu satırında yer alan “İİK'nın 67.maddesi uyarınca kabul edilen 3.188,08-TL üzerinden %40 oranında icra inkâr tazminat tutarı olan 1.275,23-TL’nin davalıdan tahsili ile davacıya verilmesine,” ibaresinin hüküm fıkrasından çıkarılmasına, yerine “Yasal koşullar oluşmadığından davacının icra inkâr tazminatı talebinin reddine” cümlesinin yazılmasına, kararın değiştirilmiş bu şekli ile DÜZELTİLEREK ONANMASINA, aşağıda yazılı bakiye 1,50 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 22.09.2016 gününde oybirliğiyle karar verildi.
