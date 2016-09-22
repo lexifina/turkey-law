@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2016/2271 E. , 2016/16114 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanık hakkında katılana karşı mala zarar verme suçundan verilen mahkumiyet hükmünün incelenmesinde;
+Tayin edilen cezanın tür ve miktarına göre; 6217 sayılı Kanunun 26. maddesi ile yapılan değişiklik ile 5320 sayılı Kanuna eklenen ek geçici 2. maddesi ile “..hapis cezasından çevrilenler hariç olmak üzere, sonuç olarak belirlenen 3.000 TL. (dahil) ve altındaki adli para cezalarına ilişkin mahkumiyet hükümleri kesindir" hükmü gereğince, sanığa verilen cezanın türü ve miktarı itibariyle hükmün temyiz edilemez olduğu anlaşıldığından, 5320 sayılı Yasanın 8/1 maddesi ve CMUK'un 317. maddesi uyarınca, sanık ve katılanın temyiz talebinin isteme uygun olarak REDDİNE,
+2) Sanık hakkında ...'ye karşı kasten yaralama suçundan verilen mahkumiyet hükmünün incelenmesinde;
+a) Katılanda meydana gelen kemik kırığının hayati fonksiyonlara etkisinin hafif derece olması karşısında sanık hakkında hükmolunan cezada 5237 sayılı TCK'nin 87/3. maddesince artırım yapılırken kırığın derecesi ve TCK'nın 3.maddesinde belirtilen orantılılık ilkesi dikkate alınarak cezada orantılı olarak artırım yapılması gerektiği gözetilmeyerek yazılı şekilde (1/4) oranında artırım yapılmak suretiyle fazla ceza tayini,
+b) Sanık hakkında kemik kırığına neden olacak şekilde kasten yaralama suçundan hüküm kurulurken, kemik kırığı nedeniyle temel ceza üzerinden artırım yapıldığı esnada uygulama maddesi olan TCK'nin 87/3. maddesinin kararda gösterilmemesi,
+c) 28/06/2014 tarihinde Resmi Gazete'de yayınlanarak yürürlüğe giren 6545 sayılı Kanun’un 81. maddesi ile 5275 sayılı Kanun’un 106/3. maddesinde; “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” şeklindeki düzenlemeye aykırı olarak, hükümde infaz yetkisini kısıtlayacak şekilde verilen adli para cezasının ödememesi durumunda hapse çevrileceğine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, 22.09.2016 gününde oybirliğiyle karar verildi.
