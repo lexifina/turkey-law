@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2016/10403 E. , 2016/8058 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki rücuen tazmiat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerle verilen görevsizlik kararının süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı ... şirketi vekili, kazanın ...'da meydana geldiğini, sürücü ...'ın kaza sırasında 222,7 promil alkollü olduğunu, müvekkil şirket tarafından kazada yaralanarak malül kalan yolcu ... vekili Av. ...'e aktüerya raporu doğrultusunda 16/03/2015 tarihinde 81.677,79 TL ödendiğini, bu nedenlerden dolayı kazada zarar gören 3. Kişilere ödenen 81.677,79 TL'nin ödeme tarihi olan 16/03/2015 tarihinden itibaren avans faizi ile birlikte davalıdan rücuen tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davanın haksız fiile dayalı rücuen tazminat davası olduğu, Asliye hukuk mahkemesinin görevli olduğu gerekçesiyle mahkemenin görevsizliğine, karar kesinleştiğinde ve talep halinde dosyanın ... Nöbetçi Asliye Hukuk Mahkemesine gönderilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan rücuen tazminat istemine ilişkindir. Dava tarihinden önce, 28.05.2014 tarihinde yürürlüğe giren 6502 sayılı 6502 sayılı Yasanın 73/1. maddesinde "Tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğabilecek uyuşmazlıklara ilişkin davalarda tüketici mahkemeleri görevlidir" şeklinde düzenlenmiştir. Aynı yasanın 3.maddesinin 1.fıkrasının (l) bendinde, "Tüketici işlemi, mal veya hizmet piyasalarında kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan
+eser, taşıma, simsarlık, sigorta, vekalet, bankacılık ve benzer sözleşmeler de dahil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder" şeklinde düzenleme getirilmiştir.
+Somut olayda, davacı ... şirketi, tek taraflı kazada sigortalı motorsiklette yolcu olarak bulunan ve yaralanan 3. kişiye ödediği bedelin kendi sigortalısından rücuen tahsiline karar verilmesini talep etmektedir. Yukarıda açıklanan yasa maddeleri ve düzenlemeler ışığında, somut uyuşmazlıkta davalı sigortalı gerçek kişi tüketici konumunda olup, davacı ... şirketi ile aralarında akdedilen sigorta sözleşmesi bir tüketici işlemidir. O halde, tüketici işleminden kaynaklanan bu uyuşmazlığın Tüketici Mahkemesi tarafından görülmesi gerekir. Tüm bu açıklamalarla Mahkemece, Tüketici Mahkemesi sıfatıyla davanın açıldığı ve davaya Tüketici Mahkemesi sıfatıyla bakan ... 4. Asliye Hukuk Mahkemesinin davanın esasına girip inceleme yaparak davayı sonuçlandırması gerekirken, Asliye Hukuk mahkemesinin görevli olduğu gerekçesiyle yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 22.9.2016 gününde oybirliğiyle karar verildi.
