@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/7786 E. , 2016/7880 K.
+
+"İçtihat Metni"Kasten yaralama ve konut dokunulmazlığını ihlal suçlarından katılan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Bartın 2. Asliye Ceza Mahkemesiyle Bartın Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Bartın Ağır Ceza Mahkemesinin itiraz üzerine verdiği 16/05/2016 gün ve 2016/430 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, katılan sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bartın Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bartın 2. Asliye Ceza Mahkemesinin 08/03/2016 gün ve 2015/1304 E. 2016/372 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/09/2016 tarihinde oybirliğiyle karar verildi.
