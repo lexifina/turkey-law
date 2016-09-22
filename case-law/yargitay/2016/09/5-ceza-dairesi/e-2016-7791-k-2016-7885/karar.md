@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7791 E. , 2016/7885 K.
+
+"İçtihat Metni"Serbest meslek sahibi kişilerin dolandırıcılığı ve resmi belgede sahtecilik suçlarından sanık ...'nun yapılan yargılanması sırasında; Eskişehir 9. Asliye Ceza Mahkemesiyle Eskişehir 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Eskişehir 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Eskişehir 9. Asliye Ceza Mahkemesinin 02/05/2016 gün ve 2016/370 E. 2016/328 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/09/2016 tarihinde oybirliğiyle karar verildi.
