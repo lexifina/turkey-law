@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2016/6886 E. , 2016/12860 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Mahkumiyet
+Dosya incelenerek gereği düşünüldü;
+1-Yargıtay Ceza Genel Kurulu'nun 08/03/2016 gün ve 2015/1121 – 2016/111 sayılı kararı da dikkate alınarak, mahkemenin “UEDAŞ'ın 01/09/2010 tarihinde özelleştirildiği ve suça konu sayacın özelleştirme işleminden sonraki bir tarihte mühürlendiği anlaşılmakla, sanığın üzerine atılı mühür bozma suçunun unsurları oluşmadığından beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+2-Sanığın abonesiz kaçak elektrik kullandığına dair 09.01.2013 ve 07.02.2013 tarihlerinde kaçak elektrik tespit tutanağı düzenlenmiş olması karşısında; kuruma kaydı bulunmayan sayacın kullanıcısı tarafından istenildiği zaman değiştirilmesinin mümkün olduğu da dikkate alınarak, sanığın tüketim miktarının belirlenmesini engelleyecek şekilde sayaca müdahale edip etmediğinin tespiti açısından; öncelikle sanığın tutanağa konu işyerini hangi tarihler arası işlettiği hususunda kolluk araştırması yaptırılarak, abonesiz kullanım süresi tespit edildikten sonra, mahallinde bilirkişi marifetiyle keşif yapılarak, kurulu güç tespit edilip, abonesiz dönemde normal kullanıma göre tüketebileceği ortalama elektrik miktarı bilirkişiye hesaplattırılarak, kayıtsız sayaçtan geçirilen tüketim miktarıyla uyumlu olup olmadığına dair bilirkişiden rapor alındıktan sonra, sanığın karşılıksız yararlanma kastıyla hareket edip etmediği değerlendirilerek sonucuna göre sanığın hukuki durumunun tayin ve tespiti gerekirken eksik araştırma ve inceleme sonucunda karşılıksız yararlanma suçundan dolayı yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle BOZULMASINA, 22.09.2016 gününde oybirliğiyle karar verildi.
