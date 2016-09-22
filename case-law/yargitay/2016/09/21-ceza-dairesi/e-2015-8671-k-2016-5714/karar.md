@@ -1,0 +1,9 @@
+21. Ceza Dairesi 2015/8671 E. , 2016/5714 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1-Belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri hakime ait olduğu cihetle, suça konu sahte belge aslı incelenmiş ise de; aldatıcı nitelikte olup olmadığının kararda tartışılması ve denetime imkan verecek şekilde dosya içine konulması gerektiğinin gözetilmemesi,
+2-UYAP sistemi üzerinden yapılan incelemede, sahte araç muayenesi yapmak suçundan hakkında kamu davası açılan sanığın, benzer suçlardan birden çok dosyasının bulunduğu, bazı dosyalar hakkında hüküm kurulup, temyiz incelemesi sonucunda karar verildiğinin anlaşılması karşısında; ayrıntıları Yargıtay Ceza Genel Kurulu'nun 22.04.2014 gün ve 2013/11-397-2014/202 sayılı kararında açıklandığı üzere, belgelerde sahtecilik suçunun hukuki konusunun kamu güveni olduğu ve eylem tarihleri de dikkate alınarak; sanığın fiillerinin her biri yenilenen kasıtla işlenmiş ayrı suçları mı, yoksa bir suç işleme kararıyla kanunun aynı hükmünün kısa zaman aralıkları içerisinde, birkaç kez ihlal etmek suretiyle zincirleme biçimde işlenmiş tek suçu mu oluşturduğunun değerlendirilmesi açısından, sanık hakkında benzer suçlardan diğer dava dosyalarının getirtilip, mümkünse mevcut dava ile birleştirilmesi, aksi halde özetlerinin duruşma tutanağına geçirilip, bu davayı ilgilendiren onaylı örneklerinin intikal ettirilerek sonucuna göre hukuki durumunun tayin ve takdiri gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 22.09.2016 gününde oybirliği ile karar verildi.
