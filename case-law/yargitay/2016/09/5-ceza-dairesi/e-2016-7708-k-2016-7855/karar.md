@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7708 E. , 2016/7855 K.
+
+"İçtihat Metni"Hakaret ve halkı kin ve düşmanlığa tahrik veya aşağılama suçlarından sanık ...'ın yapılan yargılanması sırasında; Bakırköy 46. Asliye Ceza Mahkemesiyle Antalya 28. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 28. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 46. Asliye Ceza Mahkemesinin 06/05/2016 gün ve 2016/312 E. 2016/172 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/09/2016 tarihinde oybirliğiyle karar verildi.
