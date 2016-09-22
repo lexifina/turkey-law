@@ -1,0 +1,11 @@
+21. Ceza Dairesi 2016/4097 E. , 2016/5711 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine;
+Ancak;
+1-5237 sayılı TCK'nun 43. maddesine göre “Bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi” durumunda zincirleme suç hükümlerinin uygulanması mümkün olup; aynı anda işlenen eylemlerde zincirleme suça ilişkin hükümlerin uygulanma olanağı bulunmadığı cihetle, sanığın 2006 yılında Vergi Dairesi Müdürlüğünün 786 003 5409 vergi numaralı mükellefi Yaş Meyva Alım satım Ltd. Şti. adına düzenlediği iddia edilen faturaların değişik zamanlarda düzenlendiklerine dair dosya arasında delil bulunmadığından TCK.nun 43/1. maddesindeki zincirleme suç hükümlerinin uygulanamayacağı gözetilmeden eksik inceleme ile yazılı şekilde hüküm kurulması yasaya aykırı,
+2-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususların 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, sanık ... hakkında 2005-2006 takvim yıllarında sahte fatura düzenlemek suçlarından kurulan hüküm fıkralarındaki TCK'nun 53. maddesinin uygulanmasına ilişkin olan tüm kısımların çıkartılması ile yerıine "TCK'nun 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına' ibaresinin eklenmesi ve sanık ... hakkında ayrıca 2006 takvim yılında sahte fatura düzenlemek suçundan kurulan hüküm fıkrasından TCK.nun 43. maddesinin uygulanmasına ilişkin kısım çıkarılarak sonuç cezanın 18 ay hapis cezasına indirilmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, düzeltmenin hükmü temyiz etmeyen diğer sanık ...'ye teşmiline, 22.09.2016 gününde oybirliğiyle karar verildi.
