@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/7801 E. , 2016/7895 K.
+
+"İçtihat Metni"Basit tehdit, kasten yaralama ve hırsızlık suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Kırıkhan 1. Asliye Ceza Mahkemesiyle Kırıkhan Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Kırıkhan Ağır Ceza Mahkemesinin itiraz üzerine verdiği 09/05/2016 gün ve 2016/337 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kırıkhan Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırıkhan 1. Asliye Ceza Mahkemesinin 11/12/2015 gün ve 2015/622 E. 2015/1969 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/09/2016 tarihinde oybirliğiyle karar verildi.
