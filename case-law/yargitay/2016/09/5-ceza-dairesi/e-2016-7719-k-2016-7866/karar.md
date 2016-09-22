@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7719 E. , 2016/7866 K.
+
+"İçtihat Metni"Hükümlü veya tutuklunun kaçması suçundan sanık ...'ın yapılan yargılanması sırasında; ... Asliye Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan ... 1. Asliye Ceza Mahkemesiyle... 3. Asliye Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yerinin CMK'nın 17. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/09/2016 tarihinde oybirliğiyle karar verildi.
