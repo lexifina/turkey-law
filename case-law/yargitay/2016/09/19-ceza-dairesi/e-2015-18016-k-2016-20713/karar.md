@@ -1,0 +1,10 @@
+19. Ceza Dairesi 2015/18016 E. , 2016/20713 K.
+
+"İçtihat Metni"MAHKEMESİ : İcra Ceza Mahkemesi
+SUÇ : Sermaye Şirketlerinin İflasını İstememe Suçu
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+İİK'nın 345/a maddesindeki suçun oluşabilmesi için, aynı Yasanın 179 ve 6102 sayılı TTK’nun 376. maddesinde öngörülen koşullarda şikayet tarihi itibariyle şirketin aktif ve pasif durumunun belirlenerek sonucuna göre şirketin iflasının istenmesi şartlarının bulunup bulunmadığının tespit edilmesi gerektiği cihetle; sanık müdafiinin temyiz dilekçesinde belirttiği ... isimli kişinin şirketin muhasebecisi olup olmadığının araştırılarak ayrıca şirketin kayıtlı olduğu vergi dairesinden de muhasebecisi belirlenip buradan veya zabıta marifetiyle araştırılıp, borçlu şirkete ait ticari defterler, bilançolar ve banka hesapları üzerinde birlikte bilirkişi incelemesi yaptırıldıktan sonra sanığın hukuki durumunun tayini gerekirken, şikayet tarihi itibariyle inceleme yapmayan ve sadece vergi dairesince gönderilen tarh dosyasına göre düzenlenen yetersiz bilirkişi raporu esas alınarak yazılı şekilde mahkumiyet kararı verilmesi,
+Kabule göre de ;
+Sanık hakkında sabıkalı olmadığına dair adli sicil kaydını içeren belge yanında ayrıca sabıkalı olduğuna dair adli sicil kayıtlarını içeren belgenin de mevcut olması karşısında suç tarihinde sanığın kasıtlı suçtan hapis cezasına ilişkin mahkumiyetinin bulunup bulunmadığı araştırılarak ,sonucuna göre 5237 Sayılı Türk Ceza Kanunu'nun 50/3. maddesinin uygulanma olanağının tartışılması yasaya aykırı ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 23.09.2016 gününde oybirliği ile karar verildi.
