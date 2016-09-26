@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2015/12463 E. , 2016/11272 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın kısmen kabulü ile 2.881 TL maddi, 2.000 TL manevi tazminat ile beraat edilen yargılamaya ilişkin 1000 TL vekalet ücretinin davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+5271 sayılı Ceza Muhakemesi Kanunu'nun 142/1. maddesine göre, koruma tedbirleri nedeniyle tazminat taleplerinin kararın kesinleştiğinin ilgilisine tebliğinden itibaren üç ay ve her halde karar veya hükümlerin kesinleşme tarihini izleyen bir yıl içinde dava konusu edilebileceği, bu kapsamda dava dosyası incelendiğinde, tazminat talebinin dayanağı olan ... Ağır Ceza Mahkemesinin 21/02/2006 tarih, 2005/763-2006/90 sayılı ceza dava dosyasında davacı (sanık) müdafinin yüzüne karşı verilen beraat hükmünün temyiz edilmeksizin 01/03/2006 tarihinde kesinleştiği, buna karşın tazminat davasının bir yıllık hak düşürücü süreden sonra 07/01/2014 tarihinde açılmış olduğunun anlaşılması karşısında, süresinde açılmayan davanın reddi yerine, yargılamaya devamla davacı lehine tazminata hükmedilmesi,
+Kabule göre de;
+1-29/05/1957 tarih ve 4-16 sayılı Yargıtay İçtihadı Birleştirme Kararında da belirtildiği üzere, vekalet ücreti, yargılama giderleri kapsamında olup, bu hakkın asıl davadan bağımsız olarak dava konusu yapılamayacağı ancak ait olduğu davada hüküm altına alınması gereken ve ilgili davada temyizen incelenebilecek haklardan olduğundan, ceza davasında ödenmeyen vekalet ücretinin, maddi tazminat kapsamında ayrıca dava konusu edilemeyeceğinin belirtilmiş olması karşısında, tazminat talebinin dayanağı olan ceza dava dosyasında, beraatine hükmedilen davacının kendisini vekil ile temsil ettirdiği gerekçesiyle ''1.000'' TL vekalet ücretinin hüküm altına alınması,
+2-Maddi tazminatın, davacının tutuklu kaldığı döneme ilişkin net asgari ücret üzerinden hesaplanarak ‘’1.470.63’’ TL yerine, hatalı bilirkişi raporuna dayanılarak bu miktarın üzerinde kalacak şekilde ‘’2.881,00’’ TL olarak tayin edilmesi suretiyle, davacı lehine fazla maddi tazminata hükmolunması,
+İsabetsiz olup, davalı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 26/09/2016 tarihinde oybirliğiyle karar verildi.
