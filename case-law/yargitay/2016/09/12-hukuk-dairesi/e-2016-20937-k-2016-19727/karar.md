@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/20937 E. , 2016/19727 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Hükmi şahıslara ne şekilde tebligat yapılacağı 7201 sayılı Tebligat Kanunu'nun 12 ve 13. maddelerinde belirlenmiştir.
+Tebligat adresinin, tevziat saatlerinde kapalı olması veya tebligatın alınmasından imtina edilmesi halinde bu adrese 7201 sayılı Tebligat Kanunu'nun 21/1. maddesine göre tebligatın yapılması gerekir.
+Tüzel kişilerin adreslerine gönderilen tebligatın, 7201 sayılı Tebligat Kanunu'nun 21/1. maddesine göre yapılmış olması halinde, tebliğ memurunun Yönetmeliğin 30 ve 31.maddelerindeki koşulları araştırmasına gerek yoktur. Zira, muhatabın adreste bulunmaması halinde, bunun nedeninin araştırılması ve tevziat saatinden sonra adrese dönüp dönmeyeceğinin tespit edilmesi, gerçek kişiler yönünden zorunlu olup, hükmi şahısların sıfatı ve niteliği itibari ile böyle bir araştırmanın yapılmamış olması, tebligatın usulsüzlüğü sonucunu doğurmaz.
+Somut olayda, örnek 7 numaralı ödeme emrinin, borçlu her iki şirkete de; “muhatap tevziat saatlerinde adreste bulunmadığından güvenlik isim ve imzadan imtina eden şifahi beyanına göre muhatabın adres geçici kapalı olduğundan ilgili mahalle muhtarına 7201 sayılı TK’nun 21. maddesine göre 21.01.2015 tarihinde … tebliğ edildi. Aynı komşusuna haber verilerek 2 nolu formül kapısına yapıştırıldı” şerhi ile tebliğ edildiği görülmekte olup, tebliğ işlemi bu hali ile usulüne uygundur.
+O halde mahkemece şikayetin reddine karar verilmesi gerekirken, yazılı gerekçe ile aksi yönde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26/09/2016 gününde oybirliğiyle karar verildi.
