@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2016/4306 E. , 2016/5735 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 Sayılı Vergi Usul Kanunu'na muhalefet
+HÜKÜM : Mahkumiyet
+
+I-) ................................................................... Sanayi Ticaret Limited Şirketinin %50 ortağı olan sanığın sahte fatura düzenleme suçunu işlediğinin iddia ve kabul olunduğu olayda; şirketin diğer ortağı olan ................'ın aynı zamanda 10 yıllığına şirketin müdürü olarak atandığı ve şirketi münferiden temsil yetkisinin bulunduğunun, ...................'ın 28.12.2005 tarihinde ölmüş olmasına rağmen bu durumun ticaret siciline bildirilmediğinin ve şirket müdürü olarak gözükmeye devam ettiğinin, suça konu sahte olarak düzenlendiği iddia olunan faturaların da ............... tarafından alındığının dosyadaki belgelerden anlaşılması, sanığın yapmış olduğu savunmasında da kendisini işçi olarak bu şirkete aldıklarını, sigortalı yapacaklarını söyleyerek bazı belgelere imza attırdıklarını, hiç bir zaman şirketin yetkilisi olmadığını, suçsuz olduğunu beyan etmiş olması karşısında gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından söz konusu faturaların kullanıldığı şirketlerin yetkililerin beyanına başvurularak bu faturaların şirketin hangi ortağından ve neye istinaden alındığının tespit edilmeden ve ölen ortak .................. yerine bu payların kime geçtiği tespit edilerek onun beyanına başvurulmadan eksik inceleme ile yazılı şekilde mahkumiyet hükmü kurulmuş olması,
+II-) Kabul ve uygulamalara göre de;
+T.C. Anayasa Mahkemesi'nin, TCK’nın 53. maddesine ilişkin olan, 2014/140 esas ve 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 26.09.2016 gününde oybirliği ile karar verildi.
