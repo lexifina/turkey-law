@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2016/1486 E. , 2016/7520 K.
+
+"İçtihat Metni"...
+
+Davacılar vekili tarafından, davalılar aleyhine 22.02.2014 gününde verilen dilekçe ile mirasın hükmen reddi istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 14.07.2015 günlü hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Davacılar vekili, 22.08.2013 tarihinde vefat eden muris ...'nın terekesinin borca batık olduğunu beyanla mirasın hükmen reddini istemiştir.
+Davalı .... vekili, davanın reddini savunmuştur.
+Mahkemece, murisin terekesinin aktifinde birden fazla taşınmazın bulunduğu, terekenin borca batık olmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Hükmü, davacılar vekili temyiz etmiştir.
+Dava, Türk Medeni Kanunu'nun 605/2 maddesi hükmü gereğince mirasın hükmen reddine (terekenin borca batık olduğunun tespitine) ilişkindir. Murisin ödemeden aczi ölüm tarihine göre belirlenir. Ölüm tarihi itibariyle, murisin tüm malvarlığı terekenin aktifini, tüm borçları ise terekenin pasifini oluşturur. Terekenin pasifinin aktifinden fazla olması terekenin ödemeden aczini ve dolayısıyla da terekenin borca batık olduğunu gösterir (TMK m. 605/2). Bu maddeye dayanan talepler süreye tabi olmayıp mirasçıların iyiniyetli ya da kötüniyetli olmalarının bir önemi bulunmamaktadır. Mirasın hükmen reddine ilişkin olarak açılan davalarda, terekenin açıkça borca batık olup olmadığının araştırılması gerekmektedir. İcra takibi sonunda aciz vesikası düzenlenmesi halinde terekenin borca batık olduğu kabul edilir. Aksi halde terekenin borca batık olup olmadığı, murisin malvarlığı bulunup bulunmadığının usulüne uygun olarak bankalar, trafik tescil müdürlüğü, vergi
+....
+daireleri, belediyeler ve tapu müdürlüğü v.b. kurum ve kuruluşlardan sorulması, murisin alacak ve borçları zabıta marifetiyle de araştırılarak aktif malvarlığı ile takibe konu borç miktarı gözönünde tutularak aktif ve pasifinin tereddüde neden olmayacak şekilde belirlenmesi gerekmektedir.
+Somut olaya gelince; mahkemece dava dilekçesine ekli 10.04.2014 tarihli .... borç bildirim belgesi dikkate alınarak... murisin kuruma borçlu olup olmadığı sorulmalı, borcun bulunduğuna dair cevap geldiği taktirde ..... davaya dahil edilip taraf teşkili sağlandıktan sonra yargılamaya devam edilmesi,...İlçesindeki murisin müşterek mülkiyetinde bulunan taşınmazlar için talimat yoluyla keşif yapılarak murisin ölüm tarihi itibariyle hissesine düşecek bedelin tespit edilip murisin terekesinin aktifi ve pasifi belirlendikten sonra terekenin borca batık olup olmadığının tespit edilmesi suretiyle bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiş, bu nedenlerle hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, peşin yatırılan temyiz harcının istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere 26.09.2016 tarihinde oybirliği ile karar verildi
