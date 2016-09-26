@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7200 E. , 2016/7912 K.
+
+"İçtihat Metni" Kasten öldürme suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Bodrum Ağır Ceza Mahkemesiyle Mersin 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, Mersin 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bodrum Ağır Ceza Mahkemesinin 27/04/2016 gün ve 2016/101 E. 2016/101 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26/09/2016 tarihinde oybirliğiyle karar verildi.
