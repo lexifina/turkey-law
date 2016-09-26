@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2016/8630 E. , 2016/11718 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Davacı, davalılardan işveren yanında, 20.06.2005-11.04.2006 tarihleri arasında hizmet akdine dayalı olarak çalıştığının tespitine karar verilmesini istemiştir.
+Mahkemece, bozma ilamına uyularak hükümde belirtilen gerekçelerle davanın reddine karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Mahkemece, Dairemizin bozma ilamına uyularak karar verilmiş ise de, bozma ilamının gereği tam olarak yerine getirilmemiştir.
+Davanın yasal dayanağı önceki bozma ilamında da belirtildiği gibi 506 sayılı Yasanın 79/10. maddesi olup bu tür sigortalı hizmetlerin tespitine ilişkin davaların, kamu düzeniyle ilgili olduğu ve bu nedenle de özel bir duyarlılıkla ve özenle yürütülmesinin zorunlu ve gerekli bulunduğu açıktır. Bu çerçevede, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyip, gerek görüldüğünde resen araştırma yapılarak kanıt toplanabileceği de göz önünde bulundurulmalıdır.
+Eldeki dava dosyasına konu olayda, mahkemece yapılan araştırma ve inceleme, hüküm kurmaya yeterli ve elverişli değildir. Mahkemece, dinlenen bordro tanığının beyanına göre hüküm kurulmuş ise de, dava konusu işverene ait dönem bordrolarında 13 kişinin isminin bulunduğu gözetilerek, ihtilaf konusu dönemde davalı işveren yanında çalışan tüm sigortalıların adresleri resen saptanarak, varsa davacıdan bu yönde ek delilleri istenerek, çalışmaların varlığı ve süresi yönünden bilgi ve görgülerine başvurulmalı, bunun dışında sigortalının kayıtlarda gözükmeyen çalışmalarının hangi nedenlerle kayıtlara geçmediği ya da bildirim dışı kaldığı hususu gereğince tespit edilerek, uyuşmazlık konusu husus, hiçbir kuşku ve duraksamaya yer bırakmayacak biçimde çözümlenip, deliller hep birlikte değerlendirilip takdir edilerek, varılacak sonuca göre bir karar verilmelidir.
+Mahkemece bu maddi ve hukuki olgular göz önünde tutulmaksızın, eksik inceleme sonucu, yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 26.09.2016 gününde oybirliğiyle karar verildi.
