@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/6201 E. , 2016/6513 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+Sanığın 2010 takvim yılında sahte fatura kullandığı iddiası ile açılan kamu davasında; vergi denetmenlerince düzenlenen vergi inceleme raporlarına göre kullanılan faturaların sahte düzenlendiğinin tespit edilmiş olması karşısında; sahte fatura düzenleyen ilgili şirketler hakkında düzenlenen raporlar getirtilerek, şirket yetkilileri hakkında dava açılmış olup olmadığının araştırılması, açıldığının tespiti halinde birleştirilmesi, mümkün olmadığı takdirde, dava dosyaları getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile faturaları düzenleyen mükellefin yeterli üretimi, mal girişi ya da stoğu olup olmadığı da araştırılıp, karşılaştırmalı bilirkişi incelemesi yaptırılması ve toplanan tüm deliller değerlendirilip sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik inceleme ile beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 26.09.2016 gününde oybirliği ile karar verildi.
