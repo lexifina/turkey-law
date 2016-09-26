@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2014/9110 E. , 2016/8122 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki maddi ve manevi tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle davanın kısmen kabulüne ilişkin verilen hüküm, davalı ... tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalıların işleteni ve sürücüsü olduğu aracın, davacıya çarpmasıyla oluşan kazada davalı sürücünün tam kusurlu olduğunu, davacının kaza nedeniyle aylarca tedavi gördüğünü ve ameliyatlar geçirdiğini, manevi zarara uğradığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla araç hasarı için 354,00 TL. maddi tazminat ile yaralanması nedeniyle 10.000,00 TL. manevi tazminatın kaza tarihinden işleyecek yasal faiziyle birlikte davalılardan müteselsilen tahsilini talep etmiştir.
+Davalı ..., olayda kusurunun olmadığını belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, yapılan yargılama ve toplanan delillere göre; davacının maddi tazminat isteminin kabulü ile 354,00 TL'nin kaza tarihinden işleyecek yasal faiziyle birlikte davalılardan müteselsilen tahsiline; manevi tazminat isteminin kısmen kabulü ile 4.000,00 TL'nin kaza tarihinden işleyecek yasal faiziyle birlikte davalılardan müteselsilen tahsiline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dava, maddi hasarlı ve yaralamalı trafik kazası sonucu davacı aracında oluşan hasar bedeli ve cismani zarar nedeniyle manevi tazminat istemine ilişkindir.
+1-Davalı ...'in maddi tazminata ilişkin temyiz talebi yönünden; 6100 Sayılı HMK'nun geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nun 427. maddesinde öngörülen kesinlik sınırı 01.01.2014 tarihinden itibaren 1.890,00 TL’ye çıkarılmıştır.
+Temyize konu kararda, davalılar aleyhine 354,00 TL. maddi tazminata hükmedilmiş olup; karar, anılan yasanın yürürlüğünden sonra verilmiştir. Davalılar aleyhine hükmolunan maddi tazminat kesin niteliktedir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebileceğinden, davalının maddi tazminata ilişkin temyiz isteminin reddine karar vermek gerekmiştir.
+2-Davalı ...'in manevi tazminata ilişkin temyiz talebi yönünden; dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, manevi tazminatın takdirinde TBK'nun 56 (eski BK 47) maddesindeki özel haller dikkate alınarak hak ve nesafet kuralları çerçevesinde hüküm kurulmuş olmasına göre; davalının yerinde görülmeyen tüm temyiz itirazlarının reddine karar vermek gerekmiştir.
+SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı ...'in temyiz dilekçesinin, maddi tazminat yönünden mahkeme hükmünün kesin olması nedeniyle REDDİNE; (2) nolu bentte açıklanan nedenlerle, davalı ...'in manevi tazminata yönelik yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 198,24 TL kalan onama harcının temyiz eden davalıdan alınmasına 26/09/2016 gününde oybirliğiyle karar verildi.
