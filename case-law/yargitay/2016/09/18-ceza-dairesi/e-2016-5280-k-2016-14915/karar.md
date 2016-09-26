@@ -1,0 +1,12 @@
+18. Ceza Dairesi 2016/5280 E. , 2016/14915 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Konut dokunulmazlığını ihlal etme, yaralama
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, sanığın yokluğunda verilen kararın, mahkemeye beyan ettiği son adresi yerine mernis adresine yapılması nedeniyle usulsüz olduğunun anlaşılması karşısında, eski hale getirme isteğinin kabulüyle, eski hale getirme ve temyiz talepleri ile ilgili olarak karar verme yetkisinin CMK'nın 42/1. maddesine göre hükmü temyizen incelemekle görevli Yargıtay'a ait olduğu gözetilmeksizin, Mahkemenin eski hale getirme temyiz istemlerinin reddine ilişkin ek kararının hukuki değerden yoksun olduğu ve usulsüz tebligat sonrasında başka suretle öğrenme üzerine gerçekleştirilen temyizin süresinde olduğu kabul edilerek dosya görüşüldü:
+1- Kasten yaralama suçuna ilişkin kararda öngörülen cezanın nitelik ve niceliğine göre, karar tarihi itibariyle hükümlerin temyiz edilemez olduğu anlaşıldığından, 5271 sayılı CMK’nın 298. maddeleri uyarınca sanık ...'in tebliğnameye uygun olarak, TEMYİZ İSTEĞİNİN REDDİNE,
+2- Konut dokunulmazlığını ihlal etme suçundan kurulan hükme yönelik temyiz talebinin incelenmesinde;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Türkiye Cumhuriyeti Anayasa'sının 141, 5271 sayılı CMK’nın 34/1, 230 ve 1412 sayılı CMUK’nın 308/7. maddeleri uyarınca mahkeme kararlarının, Yargıtay denetimine olanak verecek biçimde açık ve gerekçeli olması ve Yargıtayın bu işlevini yerine getirmesi için gerekçe bölümünde iddia ve savunmada ileri sürülen görüşlerin belirtilmesi, mevcut delillerin tartışılması ve değerlendirilmesi, hükme esas alınan ve reddedilen delillerin açıkça gösterilmesi ve ulaşılan kanaat, sanığın suç oluşturduğu sabit görülen fiilinin ve bunların nitelendirilmesinin belirtilmesi, delillerle sonuç arasında bağ kurulması gerektiği, hükmün CMK’nın 230. maddesine uygun şekilde gerekçe içermemesinin CMUK’nın 308/7. maddesinde kesin hukuka aykırılık hali olarak düzenlendiği gözetilmeden, önceki hükme atıf yapılarak gerekçesiz hüküm kurulması,
+Kanuna aykırı, sanık ...'in temyiz nedenleri bu nedenle yerinde görüldüğünden tebliğnameye uygun olarak, sair hususlar incelenmeksizin HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 26/09/2016 tarihinde oy birliğiyle karar verildi.
