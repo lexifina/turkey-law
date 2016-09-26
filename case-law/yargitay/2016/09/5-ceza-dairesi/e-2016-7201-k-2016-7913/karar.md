@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/7201 E. , 2016/7913 K.
+
+"İçtihat Metni"Taksirle ölüme neden olma suçundan sanık ...'nün yapılan yargılanması sırasında; Çay Asliye Ceza Mahkemesiyle Bolvadin Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Bolvadin Ağır Ceza Mahkemesinin itiraz üzerine verdiği 29/04/2016 gün ve 2016/394 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çay Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bolvadin Ağır Ceza Mahkemesinin 29/04/2016 gün ve 2016/394 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/09/2016 tarihinde oybirliğiyle karar verildi.
