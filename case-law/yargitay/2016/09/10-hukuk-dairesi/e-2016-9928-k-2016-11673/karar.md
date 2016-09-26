@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2016/9928 E. , 2016/11673 K.
+
+"İçtihat Metni"
+Kemal Köse adına Av. ... ile ...-..... Başkanlığı adına Av. ... ...-... ...-... adlarına Av. ... ...-....... A.Ş. adına Av. ... ...-...... Tic. Ltd. Şti. aralarındaki dava hakkında ...... İş Mahkemesi'nden verilen 05.04.2016 günlü ve 2013/366-2016/207 sayılı hükmün, davacı ve davalılardan ..... Başkanlığı ile ............, ... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+7201 sayılı Tebligat Kanunu'nun 12. maddesine göre, tüzel kişilere tebligat yetkili temsilcilerine yapılır.
+Gıyabi hükmün davalılardan .....Ltd. Şti.’nin ....n faaliyet durumu sorularak ilgili tasfiye memuruna, şayet yetkili bir tasfiye memurunun bulunmaması halinde, tasfiye memuru atanmasının sağlanarak atanacak tasfiye memuruna usûlüne uygun olarak tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici .... maddesi gereğince, Hukuk Usûlü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 26.09.2015 gününde oybirliğiyle karar verildi.
