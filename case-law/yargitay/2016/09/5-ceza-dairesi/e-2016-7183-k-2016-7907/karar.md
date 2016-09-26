@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7183 E. , 2016/7907 K.
+
+"İçtihat Metni" 4320 sayılı Kanuna aykırılık suçundan sanık ...'ın yapılan yargılanması sırasında; Gazipaşa Asliye Hukuk Mahkemesiyle Gazipaşa Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gazipaşa Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gazipaşa Asliye Hukuk Mahkemesinin 06/01/2015 gün ve 2014/114 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26/09/2016 tarihinde oybirliğiyle karar verildi.
