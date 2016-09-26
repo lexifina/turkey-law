@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/20551 E. , 2016/19673 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı vekili tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibine karşı borçlunun icra mahkemesine başvurusunda, takibe dayanak çekin dava dilekçesine ekli protokol çerçevesinde şarta bağlı olarak düzenlenen teminat senedi olduğunu ileri sürerek takibin iptalini talep ettiği, mahkemece, davanın kabulü ile takibin davacı yönünden iptaline karar verildiği görülmektedir.
+Senedin taraflar arasındaki protokol çerçevesinde şarta bağlı olarak düzenlenen teminat senedi olduğu iddiası İcra ve İflas Kanunu'nun 169. maddesi kapsamında borca itirazdır. Aynı Kanun'un 169/a-5. maddesi uyarınca itirazın kabulü halinde takibin durmasına karar verilir.
+Bu durumda, mahkemece, ''takibin durdurulması'' yerine ''takibin iptaline'' karar verilmesi isabetsiz ise de; yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden mahkeme kararının düzelterek onanmasına karar verilmesi gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... 12. İcra Hukuk Mahkemesi’nin 03.12.2015 tarih ve 2015/953 E.-2015/1186 K. sayılı kararının hüküm bölümünün 1. bendinde yazılı "takibin iptaline" sözcüklerinin karar metninden çıkarılarak, yerine "takibin durdurulmasına" sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26/09/2016 gününde oybirliğiyle karar verildi.
