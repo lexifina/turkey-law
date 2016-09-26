@@ -1,0 +1,9 @@
+19. Ceza Dairesi 2015/18887 E. , 2016/20791 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 1072 Sayılı Kanuna Aykırılık, Kumar oynanması için yer ve imkan sağlama
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1072 sayılı Kanunun 1. maddesinde düzenlenen "Türk Ceza Kanununun 228. maddesinin kapsamı dışında kalsa bile umuma mahsus veya umuma açık yerlerde her ne ad altında olursa olsun kazanç kastiyle oynanmasa dahi rulet, tilt, langırt ve benzeri baht ve talihe bağlı veya maharet isteyen, otomatik, yarı otomatik el veya ayakla kullanılan oyun alet veya makinaları ile benzerlerini bulundurmak veya çalıştırmak veya yurda sokmak yahut imal etmek yasaktır." hükmü uyarınca söz konusu makinelerin bulundurulmasının suç olduğu, bu nedenle sanığın suç kastının yokluğundan söz edilemeyeceğinden, dava konusu makineler konusunda uzman bilirkişiye incelettirilerek, 1072 sayılı Kanun kapsamına giren, rulet, tilt veya benzeri baht ve talihe bağlı veya maharet isteyen, otomatik, yarı otomatik el veya ayakla kullanılan oyun alet veya makineleri ile benzerlerinden olup olmadığı tespit edildikten sonra oluşacak sonuca göre karar verilmesi gerekirken yazılı şekilde hüküm verilmesi,
+Kanuna aykırı ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye uygun olarak HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 26/09/2016 tarihinde oybirliğiyle karar verildi.
