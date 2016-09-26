@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7197 E. , 2016/7910 K.
+
+"İçtihat Metni" Uyuşturucu veya uyarıcı madde imal ve ticareti suçundan sanık ...'ın yapılan yargılanması sırasında; Çorlu 2. Ağır Ceza Mahkemesiyle Tekirdağ 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, Çorlu 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tekirdağ 2. Ağır Ceza Mahkemesinin 11/03/2016 gün ve 2016/58 E. 2016/83 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26/09/2016 tarihinde oybirliğiyle karar verildi.
