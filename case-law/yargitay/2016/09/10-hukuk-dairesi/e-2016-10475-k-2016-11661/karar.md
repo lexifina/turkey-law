@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/10475 E. , 2016/11661 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ...-.... İmalat Tic. ve San. A.Ş. adına Av. ... ...-..... ve Tic. Ltd. Şti. arasındaki dava hakkında .... .... Asliye Hukuk (İş) Mahkemesinden verilen 05.08.2014 günlü ve 2012/588-2014/603 sayılı hükmün, davalılardan ....İmalat Tic. ve San. A.Ş. avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gerekçeli kararın davalılardan ....Tem. ve Tic. Ltd. Şti’ne usulüne uygun olarak tebliğ edilmediği anlaşılmakla, davalı şirketin .....ili'nde kayıtlı en son adresine Tebligat Kanunu’nun 35. maddesinde belirtilen şekilde usulüne uygun tebliğinin sağlanmasına takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici .... maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 26.09.2016 günü oybirliği ile karar verildi.
