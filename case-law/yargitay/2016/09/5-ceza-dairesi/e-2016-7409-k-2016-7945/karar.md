@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/7409 E. , 2016/7945 K.
+
+"İçtihat Metni"Dolandırıcılık ve açığa atılan imzanın kötüye kullanılması suçlarından sanık ...'nin yapılan yargılanması sırasında; Turgutlu 2. Asliye Ceza Mahkemesiyle Turgutlu Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Turgutlu Ağır Ceza Mahkemesinin itiraz üzerine verdiği 25/05/2016 gün ve 2016/147 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Turgutlu 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Turgutlu Ağır Ceza Mahkemesinin 25/05/2016 gün ve 2016/147 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/09/2016 tarihinde oybirliğiyle karar verildi.
