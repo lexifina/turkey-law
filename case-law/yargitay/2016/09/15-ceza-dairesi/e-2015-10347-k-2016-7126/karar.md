@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2015/10347 E. , 2016/7126 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, hakaret, yaralama
+HÜKÜM : Sanık hakkında TCK'nın 86/2, 62, 50/1-a, 52/2, 151/1, 62, 50/1-a, 52/2, 125/1, 125/4, 62, 50/1-a, 52/2 maddeleri gereğince mahkumiyet
+
+Mala zarar verme,yaralama ve hakaret suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kaza yapan sanık ve temyiz dışı sanık ...’e yardım etmek için duran katılan arasında çıkan kavgada sanığın,katılana hakaret edip , elleriyle vurmaya başlayıp yere düşmesinden sonra katılanın aracına vurarak araçta zarar meydana getirdiği şeklinde gerçekleşen eyleminin hakaret,yaralama ve mala zarar verme suçlarını oluşturduğuna dair mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+1)Sanık hakkında mala zarar verme suçundan kurulan hükmün incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın suçu işlemediğine, hükmün açıklanmasının geri bırakılması kararı verilmesi gerektiğine dair temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2)Sanık hakkında yaralama ve hakaret suçlarından kurulan hükmün incelenmesinde;
+Yargıtay Ceza Genel Kurulu’nun 03.02.2009 tarih ve 2008/ 11-250 Esas ve 2009/13 Karar sayılı kararında da kabul edildiği gibi, hükmün açıklanmasının geri bırakılmasına karar verilmesinde mahkemece kanaat verici basit bir araştırma ile belirlenecek maddi zararların esas alınması, manevi zararların bu kapsama dahil edilmemesi gerektiği, olayda mağdurun tazminat talebi olmadığı gibi, dosya içerisindeki bilgi ve belgelerin incelenmesinde sanığa yüklenen mala zarar verme ve hakaret suçlarından doğan herhangi bir maddi zararının bulunmadığı da gözetilerek kayden suç tarihinden önce sabıkasız olan sanık hakkında 5271 sayılı CMK’nın 231. maddesinin 6. fıkrasının (b) bendinde belirtilen “sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” koşulunun oluşup oluşmadığı hususunun karar yerinde değerlendirilerek, sonucuna göre hukuki durumunun belirlenmesi gerekirken, zararın giderilmediği gerekçesi ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükümlerin BOZULMASINA, 27/09/2016 tarihinde oybirliğiyle karar verildi.
