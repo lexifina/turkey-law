@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7429 E. , 2016/7961 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Antalya 26. Asliye Ceza Mahkemesiyle İstanbul Anadolu 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 26. Asliye Ceza Mahkemesinin 22/02/2016 gün ve 2016/152 E. 2016/111 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/09/2016 tarihinde oybirliğiyle karar verildi.
