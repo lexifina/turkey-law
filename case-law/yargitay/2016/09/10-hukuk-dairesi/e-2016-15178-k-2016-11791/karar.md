@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/15178 E. , 2016/11791 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... arasındaki dava hakkında ....... İş Mahkemesi'nden verilen 04.12.2013 günlü ve 2012/503-2013/847 sayılı hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı vasisinin mernis adresi ...... mh. ...../....... olduğu halde gerekçeli hükmün, vasinin ikametgah adresinde annesine tebliğ yapıldığı anlaşılmış olup, gerekçeli hükmün vasinin mernis adresine usulüne uygun tebliği ile temyiz süresi geçtikten ve (6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici .... maddesinde yer alan 1086 sayılı Yasa'nın temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) Hukuk Usûlü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra; dosyanın aynen gönderilmek üzere, mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 27.09.2016 gününde oybirliğiyle karar verildi.
