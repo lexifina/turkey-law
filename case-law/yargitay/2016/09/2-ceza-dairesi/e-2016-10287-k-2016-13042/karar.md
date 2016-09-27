@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2016/10287 E. , 2016/13042 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın, kapı ve pencereleri takılmış olan dört katlı inşaata zemin kattaki pvc pencereyi tornavida ile zorlayarak girip suça konu malzemeleri çalmak şeklindeki eyleminin 5237 sayılı TCK.nun 142/1-b maddesine uyan hırsızlık suçunu oluşturduğu gözetilmeden, aynı Kanun'un 142/1-e maddesi ile uygulama yapılması, her iki madde ve fıkrada aynı tür ve miktar yaptırım öngörülmesi karşısında, sonuca etkili görülmediğinden bozma nedeni yapılmamış, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı iptal kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, yapılan duruşmaya toplanan delillere mahkemenin soruşturma sonuçlarına uygun oluşan kanaat ve takdirine göre diğer itirazlar yerinde görülmemiştir. Ancak;
+Sanık hakkında TCK'nın 142/1-e ve 143. maddeleri uyarınca belirlenen 2 yıl 4 ay hapis cezasından aynı Kanun'un 62. maddesi uyarınca 1/6 oranında indirim yapılırken, "1 yıl 11 ay 10 gün" yerine hesap hatası sonucu "1 yıl 11 ay 20 gün" hapis cezasına hükmolunarak sanık hakkında fazla ceza tayini,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı Yasa'nın 321. maddesi gereğince BOZULMASINA, ancak, bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, sanık hakkında 5237 sayılı TCK'nın 142/1-e ve 143. maddeleri uyarınca belirlenen 2 yıl 4 ay hapis cezasından, aynı Kanun'un 62. maddesi uyarınca 1/6 oranında indirim yapılarak 1 yıl 11 ay 10 gün hapis cezası ile cezalandırılmasına karar verilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün istem gibi DÜZELTİLEREK ONANMASINA, 27/09/2016 gününde oybirliğiyle karar verildi.
