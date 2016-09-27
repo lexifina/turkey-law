@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7421 E. , 2016/7954 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ...'un yapılan yargılanması sırasında; Uşak 5. Asliye Ceza Mahkemesiyle Uşak 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Uşak 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Uşak 5. Asliye Ceza Mahkemesinin 22/02/2016 gün ve 2016/122 E. 2016/192 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/09/2016 tarihinde oybirliğiyle karar verildi.
