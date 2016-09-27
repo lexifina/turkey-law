@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2016/995 E. , 2016/16424 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyetlerine dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanığın üzerine atılı suçu işlemediğini ve olay tarihinde ... ilinde çalışmakta olduğunu savunması, müşteki ... ile tanık ...'in kolluk tarafından alınan ilk ifadelerinde müştekilerin biri genç biri yaşlıca iki ayrı şahıs tarafından yaralandığını beyan etmelerine karşın kovuşturma ifadelerinde müştekilerin sanık tarafından yaraladığını beyan etmeleri, tanık ...'in 29.09.2009 tarihli tutanak ile sanığın babası ...'i olayı gerçekleştiren şahıslardan biri olarak teşhis etmesine, olay tarihinde aldırılan ...'in adli raporunda yaralanma bulgularının bulunmasına ve ...'in de kavganın tanık ... ... ile kendisi arasında gerçekleştiğini beyan etmesine rağmen tanık ...'in 13.09.2012 tarihli Savcılık anlatımında...'in olay yerinde olmadığını beyan etmesi, kovuşturma beyanında ise ...'ten hiç bahsetmemesi karşısında, müşteki ve tanık beyanlarındaki çelişkiler giderilmeye çalışılarak sanığın kime karşı hangi eylemi gerçekleştirdiğinin açıkça tespiti ile sanık ...'in kullandığını belirttiği ...numarası ve TC. numarası yazılmak suretiyle 16.09.2009 tarihi itibariyle üzerine kayıtlı cep telefon numaralarının tespit edilerek, bu telefon numaraları ile 16.09.2009 tarihinde yapılan tüm görüşmelerin baz istasyonları ile birlikte tespiti için Bilgi Teknolojileri ve İletişim Kurumundan bilgi alınmasından sonra oluşacak kanaate göre hüküm kurulması yerine eksik kovuşturmaya dayalı olarak yazılı şekilde hüküm verilmesi,
+Kabule göre ise;
+2) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas- 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 27/09/2016 tarihinde oybirliğiyle karar verildi.
