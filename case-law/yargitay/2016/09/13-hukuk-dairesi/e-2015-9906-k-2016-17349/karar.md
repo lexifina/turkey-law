@@ -1,0 +1,8 @@
+13. Hukuk Dairesi 2015/9906 E. , 2016/17349 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle taraflar arasında imzalanan satış vaadi sözleşmesinin 6. maddesine göre, satıcı davalı müteahhidin sözleşme ekindeki teknik şartnamede belirtilen vasıflarda gayrımenkulü alıcı tüketiciye teslim etmeyi kabul ve taahhüt ettiğinin, ekli teknik şartnamede de sitenin kullanımı için yüzme havuzu ve çocuk havuzu (soyunma odaları ve duşları ile birlikte) spor kompleksi (çocuk oyun alanı ve diğer spor aktiviteleri) yapılacağı, (güvenlik ve daireler arası görüşme imkanlı) görüntülü ve sesli intercom sistemi kurulacağı taahhüdünde bulunduğunun, gerek cevap dilekçesinde gerekse yargılama sırasında dava dışı arsa sahibinin dava dışı 10698 ada 1 parsel sayılı taşınmazı site yönetimine bağışlaması halinde havuz ve ek tesisleri yapacağı yönünde taahhüdünü yenilediğinin ancak dava tarihi itibariyle bu durumun gerçekleşmesinin mümkün olmadığının anlaşılmasına göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda dökümü yazılı 460,63 TL kalan harcın temyiz edenden alınmasına, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 27/09/2016 gününde oybirliğiyle karar verildi.
