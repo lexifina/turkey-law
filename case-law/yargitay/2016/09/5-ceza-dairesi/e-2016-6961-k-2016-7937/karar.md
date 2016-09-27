@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/6961 E. , 2016/7937 K.
+
+"İçtihat Metni"
+
+İhaleye fesat karıştırma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Antalya 2. Ağır Ceza Mahkemesiyle Alanya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamelerde olayların anlatılış biçimine, dava dosyalarının geldikleri aşamaya ve dosyanın onaylı örneği getirtilip ayrı ayrı yargılama yaparak hüküm verme olanağının bulunmasına göre, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmakla birlikte, davaların birlikte yürütülmesinde zorunluluk görülmediğinden, Alanya 1. Ağır Ceza Mahkemesinin 2008/138 Esas sayılı dava dosyası ile Antalya 2. Ağır Ceza Mahkemesinin 2012/80 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Alanya 1. Ağır Ceza Mahkemesinin 07/04/2016 gün, 2008/138 E. 2016/99 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/09/2016 tarihinde oybirliğiyle karar verildi.
