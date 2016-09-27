@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2016/2928 E. , 2016/5459 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tazminat
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tazminat davasına dair kararın temyiz incelemesi duruşmalı olarak davalı ... davacı tarafından süresi içinde istenilmekle gün tayin edilerek taraflara gönderilen davetiyelerin tebliğ edilmesi üzerine belli günde davacı vekili Av. ... ile davalı vekili Av.... geldiler. Hazır bulunanların sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, bozma gereklerine uygun şekilde karar verilmiş olmasına ve delillerin takdirinde de bir isabetsizlik bulunmamasına ve 10/10/2007 olan dava tarihinin karar başlığında 26/10/2011 olarak gösterilmesinin yazım hatasından kaynaklanmasına, yazım hatasının mahallinde düzeltilebileceğinin anlaşılmasına göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna ve bozma gereklerine uygun olan hükmün ONANMASINA, Yargıtay duruşması için kendisini vekille temsil ettiren davacı yararına takdir olunan 1.350.-TL vekalet ücretinin davalıdan alınarak davacıya verilmesine, keza Yargıtay duruşması için kendisini vekille temsil ettiren davalı yararına takdir olunan 1.350.-TL vekalet ücretinin davacıdan alınarak davalıya verilmesine ve aşağıda yazılı temyiz giderinin temyiz eden davalıdan alınmasına, istek halinde aşağıda yazılı temyiz giderinin davacıya iadesine, 27/09/2016 tarihinde oybirliğiyle karar verildi.
