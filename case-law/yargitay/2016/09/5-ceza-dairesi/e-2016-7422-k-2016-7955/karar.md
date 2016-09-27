@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7422 E. , 2016/7955 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'nın yapılan yargılanması sırasında; İstanbul 16. Ağır Ceza Mahkemesiyle Hatay 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 16. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hatay 1. Ağır Ceza Mahkemesinin 23/05/2016 gün ve 2016/173 E. 2016/164 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/09/2016 tarihinde oybirliğiyle karar verildi.
