@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7437 E. , 2016/7969 K.
+
+"İçtihat Metni"Hükümlü veya tutuklunun kaçması suçundan sanık ...'ün yapılan yargılanması sırasında; Silivri 1. Asliye Ceza Mahkemesiyle Fethiye 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Silivri 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Fethiye 3. Asliye Ceza Mahkemesinin 12/05/2016 gün ve 2016/1 E. 2016/490 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/09/2016 tarihinde oybirliğiyle karar verildi.
