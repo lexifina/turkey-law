@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7531 E. , 2016/8005 K.
+
+"İçtihat Metni"Suçu ve suçluyu övme, terör örgütü propagandası yapma suçlarından sanık ...'nin yapılan yargılanması sırasında; İstanbul Anadolu 2. Ağır Ceza Mahkemesiyle Doğubayazıt Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Doğubayazıt Ağır Ceza Mahkemesinin 23/03/2016 gün ve 2016/120 E. 2016/66 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/09/2016 tarihinde oybirliğiyle karar verildi.
