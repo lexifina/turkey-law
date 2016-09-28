@@ -1,0 +1,17 @@
+15. Ceza Dairesi 2014/2625 E. , 2016/7211 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : 1- TCK'nın 158/1-f-son, 62, 52/2, 53. maddeleri gereğince mahkumiyet
+2- TCK'nın 204/1, 62, 53. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık hakkında verilen mahkumiyet hükümleri sanık müdafii ve o yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın ...Bankası.... seri numaralı çeki, 15/08/2008 keşide tarihli 12.000 YTL meblağlı olarak sahte şekilde düzenlettirdiği ve satın aldığı ürünler karşılığında katılan ...'a verdiğinin iddia edildiği olayda;
+1-Sanık hakkında resmi belgede sahtecilik suçundan verilen mahkumiyet hükmüne yönelik incelemede;
+Sanık, katılan, tanık beyanları, kriminal raporu ve dosya kapsamına göre, suçun sanık tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bunulmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin suçun sabit olmadığına ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2-Sanık hakkında nitelikli dolandırıcılık suçundan verilen mahkumiyet hükmüne yönelik temyiz incelemesinde;
+Katılan ...'in soruşturma safhasında alınan beyanında sanığın suça konu çeki borcuna karşılık verdiğini beyan etmesi karşısında; çekin borca karşılık verilip verilmediği husununun açıklığa kavuşturulması için sanık ile katılana, çekin önceden doğan borca karşılık olup olmadığı açıklattırılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kabule göre de;
+5237 sayılı TCK'nın 158. madesinin 1. fıkrasının (e), (f) ve (j) bentlerinde sayılan hallerde adli para cezasının tayininde öncelikle suçtan elde edilen haksız menfaat miktarının belli olup olmadığına bakılacaktır. Eğer suçtan elde edilen haksız menfaat miktarı belli değil ise, 5 ila 5.000 tam gün arasında TCK'nın 61. maddesi hükmü göz önünde bulundurularak takdir edilen gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı Kanun'un 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezası belirlenecektir. Eğer suçtan elde edilen haksız menfaat miktarı belli ise; o takdirde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı Kanun'un 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezası belirlenmesi gerekirken, infazda tereddüt oluşturacak şekilde doğrudan, elde olunan haksız yararın iki katı esas alınmak suretiyle belirlenip buna göre TCK'nın 62. maddesi gereğince indirim yapılmak süretiyle hüküm kurulması,
+Bozmayı gerektirmiş, Cumhuriyet savcısı ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 28/09/2016 tarihinde oybirliğiyle karar verildi.
