@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7925 E. , 2016/8039 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'un yapılan yargılanması sırasında; Akçakale 2. Asliye Ceza Mahkemesiyle Bodrum 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bodrum 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akçakale 2. Asliye Ceza Mahkemesinin 14/03/2016 gün ve 2016/73 E. 2016/66 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/09/2016 tarihinde oybirliğiyle karar verildi.
