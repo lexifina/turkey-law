@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7528 E. , 2016/8002 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; İstanbul 5. Ağır Ceza Mahkemesiyle Vezirköprü Ağır Ceza Mahkemesi ve Bakırköy 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Vezirköprü Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 3. Ağır Ceza Mahkemesinin 31/03/2016 gün ve 2016/148 E. 2016/123 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/09/2016/ tarihinde oybirliğiyle karar verildi.
