@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7938 E. , 2016/8049 K.
+
+"İçtihat Metni"Tehdit, kasten yaralama, birden fazla kişiyle birlikte tehdit, hakaret suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Nazilli 2. Ağır Ceza Mahkemesiyle Nazilli 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Nazilli 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Nazilli 2. Ağır Ceza Mahkemesinin 31/03/2016 gün ve 2016/42 E. 2016/84 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/09/2016 tarihinde oybirliğiyle karar verildi.
