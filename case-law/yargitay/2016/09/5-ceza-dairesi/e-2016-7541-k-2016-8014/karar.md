@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7541 E. , 2016/8014 K.
+
+"İçtihat Metni"Hizmet nedeniyle güveni kötüye kullanma suçundan sanık ...'ın yapılan yargılanması sırasında; Burhaniye 1. Ağır Ceza Mahkemesiyle Burhaniye 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Burhaniye 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Burhaniye 1. Ağır Ceza Mahkemesinin 13/05/2016 gün ve 2016/146 E. 2016/147 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/09/2016 tarihinde oybirliğiyle karar verildi.
