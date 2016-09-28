@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7524 E. , 2016/7998 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ... Göğebakan'ın yapılan yargılanması sırasında; Eskişehir 3. Asliye Ceza Mahkemesiyle Gaziantep 22. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Eskişehir 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 22. Asliye Ceza Mahkemesinin 11/02/2016 gün ve 2016/83 E. 2016/44 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/09/2016 tarihinde oybirliğiyle karar verildi.
