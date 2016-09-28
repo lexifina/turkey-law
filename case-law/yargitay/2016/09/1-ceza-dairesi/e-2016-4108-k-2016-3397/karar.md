@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2016/4108 E. , 2016/3397 K.
+
+"İçtihat Metni"MAHKEMESİ : . Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, 6136 sayılı Kanuna muhalefet
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık . maktul . kasten öldürme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ve kasten öldürme suçu yönünden tahrike ilişkin cezaları azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, verilen hükümlerde düzeltme nedeni dışında bir isabetsizlik görülmediğinden, Cumhuriyet savcısının haksız tahrik hükümlerinin uygulanmaması gerektiğine, katılanlar vekilinin eksik incelemeye, haksız tahrik hükümlerinin uygulanmaması gerektiğine, sanık müdafiilerinin kararın gerekçe ve hukuki dayanaktan yoksun olduğuna, TCK'nun 27/2. maddesinin uygulanması gerektiğine, haksız tahrikin derecesine, teşdiden ceza tayininin adil olmadığına, TCK'nun 62. maddesi uyarınca 1/6 oranında indirim yapılması gerektiğine, erteleme ve hükmün açıklanmasının geri bırakılmasına ilişkin hükümlerin uygulanması gerektiğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle,
+. günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, .esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53.maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu maddeyle yaptığı uygulamaların hukuka aykırı olduğu anlaşılmakta ise de;
+Bu husus yeniden yargılama yapılmasını gerektirmediğinden, 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkralarında yer alan 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümlerin "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, re'sen de incelemeye tabi olan hükümlerin tebliğnamedeki düşünceye uygun olarak ONANMASINA, hükmolunan cezaların miktarı ve temyiz incelemesi dışında tutuklulukta geçen süre göz önüne alınarak sanık müdafiinin tahliye talebinin REDDİNE, 28.09.2016 tarihinde oybirliğiyle karar verildi.
