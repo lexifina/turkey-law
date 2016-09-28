@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2015/11324 E. , 2016/9109 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 25.09.2012 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce Bozulması üzerine ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne ve müsadereye dair; ... 14. Asliye Ceza Mahkemesinin 30.05.2014 gün ve 2014/439 esas, 2014/667 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Dairemizin 19.03.2014 tarih ve 2013/18976 esas, 2014/6947 karar sayılı bozma ilamıyla, "CMK.nun 231/11. madde ve fıkrasına göre, açıklanması geri bırakılan hükmün, denetim süresi içinde kasten yeni bir suç işlenmesi veya denetim yüküm- lülüklerine aykırı davranılması halinde açıklanacağı hükmünün yer aldığı, sanık hakkında açıklanması geri bırakılan hükmün, sanığın sonradan işlediği suçtan dolayı... Ağır Ceza Mahkemesinin 10.04.2013 tarih ve 2013/78 esas, 2013/168 karar sayılı tedavi ve denetimli serbestlik kararına ilişkin olup, koşulları bulunmadığı halde hükmün açıklanmasına karar verilmesi" nedeniyle bozulan karara yerel mahkemece uyma kararı verilmesine karşın, bozma ilamının gereği yerine getirilmeden, koşulları bulunmadığı halde hükmün açıklanmasına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 321. maddesi gereğince (BOZULMASINA), 28.09.2016 gününde oybirliğiyle karar verildi.
