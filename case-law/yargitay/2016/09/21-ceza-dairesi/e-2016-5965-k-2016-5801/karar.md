@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2016/5965 E. , 2016/5801 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+2005 takvim yılında sahte fatura kullandığı iddia edilen sanık hakkında, kullanılan faturaları düzenleyen şirketler yönünden yapılan karşıt incelemeler neticesinde vergi inceleme ve vergi suçu raporları düzenlendiğinin anlaşılması karşısısında; faturaları düzenleyen kişi/şirket yetkilileri hakkında düzenlenen tüm vergi raporlarının getirtilmesi, vergi raporları uyarınca açılmış dava varsa dosyasının celp edilip incelenmesi, bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, faturaları düzenleyen kişi/şirket ile sanığın ticari defter ve belgeleri üzerinde karşılaştırmalı bilirkişi incelemesi yaptırılarak suça konu faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren taşıma, sevk irsaliyeleri, teslim-tesellüm belgeleri, bedellerinin ödendiğine ve satıcı hesabına girdiğine dair ticari teamüle uygun kanıtlama yeteneğini haiz, banka hesapları ve kasa mevcuduyla uyumlu geçerli belgeler olup olmadığının araştırılması ve sonucuna göre hukuki durumunun belirlenmesi gerekirken, yetersiz bilirkişi raporuna atıfta bulunularak eksik araştırma ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 28.09.2016 gününde oybirliği ile karar verildi.
