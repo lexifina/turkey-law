@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2016/3292 E. , 2016/9113 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 09/05/2014 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 08/09/2015 günlü kararın Yargıtay’ca duruşmalı olarak incelenmesi davacı vekili tarafından süresi içinde istenilmekle tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, kişilik haklarına saldırı nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı vekili, temyiz aşamasında verdiği 18/08/2016 tarihli dilekçeyle davadan feragat ettiklerini bildirmiştir. Feragat davanın her aşamasında nazara alınabilir ve kesin hükmün sonuçlarını doğurur. Feragat karşı tarafın kabulüne bağlı olmayan tek taraflı irade beyanı ile davayı sonuçlandıran işlemdir. Şu halde feragat dikkate alınarak mahallinde bir karar verilmek üzere hükmün bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 28/09/2016 gününde oybirliğiyle karar verildi.
