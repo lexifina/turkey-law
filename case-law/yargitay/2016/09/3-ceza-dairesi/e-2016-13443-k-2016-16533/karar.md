@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2016/13443 E. , 2016/16533 K.
+
+"İçtihat Metni"
+Basit yaralamaya teşebbüs suçundan sanık ...'nun, 5237 sayılı Türk Ceza Kanunu’nun 86/2, 86/3-c, 29, 62 ve 52/2. maddeleri uyarınca 2.240,00 Türk lirası adlî para cezası ile cezalandırılmasına dair...Asliye Ceza Mahkemesinin 04/03/2016 tarihli ve 2016/7 esas, 2016/64 sayılı kararına karşı Adalet Bakanlığı'nın 24.06.2016 tarih ve 2016/6238 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 19.07.2016 tarih ve 2016/280731 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına, tanık beyanlarına ve mahkemenin kabulüne göre, sanığın olay tarihinde katılan ...'ı yaralamayacak şekilde, üzerine yürümekten ibaret olan eyleminin teşebbüs aşamasında kaldığı hâlde, sanık hakkında tayin olunan cezadan, 5237 sayılı Türk Ceza Kanunu’nun 35. maddesi gereğince indirim yapılmamak suretiyle fazla ceza tayininde; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; ... Asliye Ceza Mahkemesinin 04/03/2016 tarihli ve 2016/7 esas, 2016/64 sayılı kararının 5271 sayılı CMK'nin 309/4.maddesinin (d) bendi gereğince kanun yararına BOZULMASINA; sanığın 5237 sayılı TCK'nin 86/2. maddesi gereğince takdiren 120 gün adli para cezası ile cezalandırılmasına, TCK'nin 86/3-c maddesi gereğince ½ artırım yapılarak 180 gün adli para cezasıyla cezalandırılmasına, TCK'nin 35. maddesi gereğince takdiren ½ oranında indirim yapılarak 90 gün adlipara cezasıyla cezalandırılmasına, TCK'nin 29. maddesi gereğince takdiren ¼ oranında indirimyapılarak 67gün adli para cezasıyla cezalandırılmasına, sanığın cezasından 5237 sayılı kanunun 62/1. maddesi gereğince takdiren 1/6 oranında indirim yapılarak 55 gün adli para cezası ile cezalandırılmasına, aynı kanunun 52/2. maddesi gereğince günlüğü takdiren 20 Türk Lirasından hesaplanarak sanığın sonuç itibariyle 1100 Türk Lirası Adli Para Cezası ile cezalandırılmasına; infazın bu miktar üzerinden yapılmasına, hükmün diğer kısımlarının aynen korunmasına,
+
+dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 28.09.2016 gününde oybirliğiyle karar verildi.
+
+.
