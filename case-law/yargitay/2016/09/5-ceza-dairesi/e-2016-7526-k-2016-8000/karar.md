@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7526 E. , 2016/8000 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; Uşak 2. Ağır Ceza Mahkemesiyle Uşak 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Uşak 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Uşak 2. Ağır Ceza Mahkemesinin 07/03/2016 gün ve 2016/39 E. 2016/86 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/09/2016 tarihinde oybirliğiyle karar verildi.
