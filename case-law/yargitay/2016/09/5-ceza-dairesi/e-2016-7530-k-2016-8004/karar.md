@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7530 E. , 2016/8004 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ...'in yapılan yargılanması sırasında; Urla 1. Asliye Ceza Mahkemesiyle İstanbul 34. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Urla 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 34. Asliye Ceza Mahkemesinin 13/11/2015 gün ve 2015/545 E. 2015/573 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/09/2016 tarihinde oybirliğiyle karar verildi.
