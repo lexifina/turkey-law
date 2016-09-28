@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7934 E. , 2016/8045 K.
+
+"İçtihat Metni"İdari para cezasına itiraz üzerine yapılan yargılama sırasında; İstanbul Anadolu 4. Sulh Ceza Hakimliğiyle Bakırköy 5. Sulh Ceza Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, İstanbul Anadolu 4. Sulh Ceza Hakimliğinin yetkisizlik kararı ile İstanbul Sulh Ceza Hakimliğinin yetkili olduğunun belirtildiği ancak, İstanbul Sulh Ceza Hakimliği tarafından verilmiş bir karşı yetkisizlik kararı bulunmadığından ortada çözümü gereken yetki uyuşmazlığının doğmadığı anlaşılmakla, incelenmenyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/09/2016 tarihinde oybirliğiyle karar verildi.
