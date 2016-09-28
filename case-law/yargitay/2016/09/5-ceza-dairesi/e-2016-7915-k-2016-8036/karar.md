@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7915 E. , 2016/8036 K.
+
+"İçtihat Metni"Resmi belgenin düzenlenmesinde yalan beyan suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Ankara 12. Ağır Ceza Mahkemesiyle Ankara 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK 225. maddesi hükmüne ve Ankara 12. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 11. Asliye Ceza Mahkemesinin 11/04/2016 gün ve 2015/231 E. 2016/223 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/09/2016 tarihinde oybirliğiyle karar verildi.
