@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7539 E. , 2016/8012 K.
+
+"İçtihat Metni"Tehlikeli maddeleri izinsiz olarak bulundurma veya el değiştirme suçundan sanık ...'in yapılan yargılanması sırasında; Bayburt Asliye Ceza Mahkemesiyle Bayburt Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bayburt Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bayburt Ağır Ceza Mahkemesinin 21/04/2016 gün ve 2016/17 E. 2016/27 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/09/2016 tarihinde oybirliğiyle karar verildi.
