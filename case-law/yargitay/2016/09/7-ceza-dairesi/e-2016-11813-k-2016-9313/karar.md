@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2016/11813 E. , 2016/9313 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İdari para cezasına itiraz
+HÜKÜM : İtirazın reddine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hükmün konusuna, Yargıtay Kanun'unun 14.maddesi ile Yargıtay Büyük Genel Kurul'unun 12.02.2016 tarih ve 2016/1 sayılı kararına göre, inceleme görevi Yargıtay Yüksek 19.Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın anılan daireye gönderilmesine, 28.09.2016 tarihinde oybirliğiyle karar verildi.
