@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/4036 E. , 2016/11415 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK nın 66/1-e maddesi gereğince düşme
+
+Taksirle yaralama suçundan sanıklar hakkında açılan davanın zamanaşımı nedeniyle düşmesine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1-Sanık ... hakkındaki hükme yönelik temyiz isteminin incelenmesinde;
+Sanıklara isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem TCK'nın 89/1. maddesinde yaptırıma bağlanmış olup, anılan suç 5237 sayılı TCK'nın 66/1-e maddesi uyarınca 8 yıllık zaman aşımına tabidir. Kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, sanıklar hakkında verilen 29.01.2009 tarihli beraat hükmünün temyizi üzerine Dairemiz'in 04.03.2014 tarihli ilamı ile sanıkların mahkumiyetlerine karar verilmesi gerektiğinden bahisle hükmün bozulduğu, bu durumda zaman aşımını kesen en son işlem sanık ... için 14.12.2007 tarihli sorgu olup, anılan tarihten itibaren 5237 sayılı TCK'nın 66/1-e maddesinde öngörülen 8 yıllık zaman aşımı, sanık ... için hüküm tarihinden önce 14.12.2015 tarihinde dolduğu anlaşılmakla, 5271 sayılı CMK’nın 223/8. maddeleri uyarınca verilen düşme kararında bir isabetsizlik bulunmadığından, katılan vekilinin, zaman aşımının dolmadığına ilişkin temyiz itirazlarının reddiyle, sanık ... hakkındaki hükmün isteme uygun olarak ONANMASINA;
+2-Sanık ... hakkındaki hükme yönelik temyiz isteminin incelenmesine gelince;
+Mahkemece sanık yönünden hüküm tarihi itibariyle zaman aşımı süresinin dolduğu kabul edilmiş ise de, zaman aşımını kesen en son işlem sanık ... yönünden 28.02.2008 tarihli sorgu olup, sanık ... yönünden dava zaman aşımı hüküm tarihinden sonra ve inceleme tarihinden önce 28.02.2016 tarihinde gerçekleşmiş olduğundan, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanun'un 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, aynı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak. 5237 sayılı TCK'nın 66/1-e ve 5271 sayılı CMK'nın 223/8. maddeleri gereğince sanık ... hakkındaki kamu davasının DÜŞMESİNE; 29.09.2016 tarihinde oybirliği ile karar verildi.
