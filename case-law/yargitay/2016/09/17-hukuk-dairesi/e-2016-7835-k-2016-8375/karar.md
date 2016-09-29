@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2016/7835 E. , 2016/8375 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulü kısmen reddine dair verilen hükmün süresi içinde davacı vekili ve davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Hükmüne uyulan bozma ilamında özetle; davacının maluliyetinin tespiti bakımından 01/10/2008 tarihinde yürürlüğe giren Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununa göre çıkarılan ve 11/10/2008 tarihli Resmi Gazetede yayınlanan "Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği esas alınarak belirlenmesi ve kusur oranlarının tespiti için, konusunda uzman üç kişilik bilirkişi heyetinden rapor alınarak sonucuna göre hüküm kurulması gereğine değinilmiştir.
+Davalılar vekilleri; davanın reddini istemiştir.
+Mahkemece, iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre; maddi tazminat bakımından davanın kabulü ile; 8.000,00 TL'nin olay tarihi olan 28/09/2010 tarihinden itibaren (davalı ... Bakımından dava tarihinden itibaren yasal faizi ile birlikte ve poliçe limiti ile sınırlı olmak kaydıyla) yasal faizi ile birlikte tüm davalılardan müştereken ve müteselsilen tahsiline, manevi tazminat bakımından davanın kısmen kabulü ile; toplam 7.500,00 TL'nin olay tarihi olan 28/09/2010 tarihinden itibaren yasal faizi ile birlikte davalı ...'tan tahsiline karar verilmiş; hüküm, davacı vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde ve özellikle, oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranını ve maddi tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına ve manevi tazminatın takdirinde 6098 sayılı Türk Borçlar Kanunu'nun 56.maddesindeki özel haller dikkate alınarak hak ve nesafet kuralları çerçevesinde hüküm kurulmuş olmasına göre, davacı vekili ve davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda yazılı 231,80 TL fazla alınan temyiz peşin harcının davacıya geri verilmesine ve aşağıda dökümü yazılı 797,80 TL kalan onama harcının temyiz eden davalı ...'tan alınmasına 29/09/2016 gününde oybirliğiyle karar verildi.
