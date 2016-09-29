@@ -1,0 +1,4 @@
+11. Ceza Dairesi 2016/10537 E. , 2016/6588 K.
+
+"İçtihat Metni"Gerçeğe aykırı beyanda bulunmak suçu ve İİK'nın 89/4. maddesi uyarınca tazminat talebi ile ilgili olarak yapılan yargılama sonucunda; sanığın beraatine ve tazminat talebinin reddine dair ... 4. İcra Ceza Mahkemesince verilen 15.05.2013 gün ve 2011/1313 esas, 2013/650 sayılı kararın onanmasına ilişkin 10.07.2014 gün ve 2014/5738 esas, 2014/14016 sayılı Daire ilamına karşı davacı-müşteki vekili süresi içinde karar düzeltme talebinde bulunmakla; Yargıtay Cumhuriyet Başsavcılığının 23.05.2016 tarihli yazısı uyarınca “beraat” hükmüne itiraza gidilmediğinden tazminat yönünden yapılan incelemede gereği görüşüldü:
+Düzeltilmesi istenen Yargıtay ilamı ile bunda atıf yapılan mahkeme kararındaki yazılı gerekçeler ve dosyadaki belgeler karşısında davacı-müşteki vekilinin karar düzeltme isteği yerinde görülmediğinden REDDİNE, 29.09.2016 gününde oybirliğiyle karar verildi.
