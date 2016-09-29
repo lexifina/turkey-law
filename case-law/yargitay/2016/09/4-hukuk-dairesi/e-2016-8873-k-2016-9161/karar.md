@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2016/8873 E. , 2016/9161 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğeri aleyhine 11/11/2013 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 23/12/2014 günlü kararın Yargıtay’ca incelenmesi taraflar vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacı ile davalılardan ...'nin tüm, davalı ...'nün aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davalı ...'nün diğer temyiz itirazına gelince;
+Dava, maddi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacı, davalı .... ve davalı ... tarafından temyiz edilmiştir.
+492 sayılı Harçlar Kanunu’nun 13/j maddesi uyarınca; genel bütçeye dâhil idarelerin bu Kanunun 1 ve 3 sayılı tarifelerine giren bütün işlemleri harçtan müstesnadır. Açıklanan nedenle davalı ...'nün davada harçtan sorumlu tutulması doğru değildir. Ne var ki bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, mahkeme kararının 6217 sayılı Kanun'un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 438/7. maddesi gereğince düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Yukarıda (2) numaralı bentte açıklanan nedenle, temyiz edilen kararın, hüküm fıkrasının 2. ve 3. bentlerinde yer alan "davalılardan" ifadelerinin silinerek yerine "davalı ....'nden" ifadelerinin yazılmasına, davacı ile davalılardan ....'nin tüm, davalı ...'nün diğer temyiz itirazlarının ilk bentte gösterilen nedenlerle reddine ve kararın düzeltilmiş bu biçiminin ONANMASINA ve aşağıda yazılı onama harcının 29,20 TL'sinin davacıya, 1.259,00 TL'sinin de davalı ....'ne yükletilmesine ve peşin alınan harçların bundan mahsubuna 29/09/2016 gününde oybirliğiyle karar verildi.
