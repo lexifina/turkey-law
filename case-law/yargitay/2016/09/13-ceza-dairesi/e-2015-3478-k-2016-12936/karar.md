@@ -1,0 +1,10 @@
+13. Ceza Dairesi 2015/3478 E. , 2016/12936 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız Yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Sanığın kovuşturma aşamasındaki beyanında; sayacın yanması üzerine mülk sahibi tarafından sökülerek götürüldüğünü sonrasında mülk sahibinin yeni sayaç getirerek takmadığını bunun üzerine de evden taşınmak zorunda kaldığını iddia etmesi karşısında; mülk sahibi araştırılıp dinlenerek, tutanağını düzenleyenlerin tanık olarak ifadesine başvurularak ve tutanak tarihinde evi kullanan şahsın kimliği mahalle muhtarı, kolluk kuvvetleri aracılığıyla ve diğer resmi abone kayıtlarından araştırılarak tespit edildikten sonra sonucuna göre karar verilmesi gerekirken, sanık hakkında eksik araştırma sonucu yazılı şekilde hüküm kurulması,
+2- Suça konu yeri sanığın kullandığının tespiti halinde; 02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığın kurumun zararını giderip gidermediği sorularak, gidermediğinin tespiti halinde, “bilirkişi tarafından hesaplanacak vergili ve cezasız kaçak kullanım bedelini ödeyerek şikayetçi kurumun zararını gidermesi halinde 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ...'un temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 29.09.2016 gününde oy birliğiyle karar verildi.
