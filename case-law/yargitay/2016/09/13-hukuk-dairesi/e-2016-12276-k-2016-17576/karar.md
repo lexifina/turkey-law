@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2016/12276 E. , 2016/17576 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı bankadan konut kredisi kullandığını, kullandığı konut kredisi nedeniyle masraf ve yapılandırma adı altında haksız olarak kesinti yapıldığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 3.658,00 TL'nin kesinti tarihinden itibaren en yüksek mevduat faizi ile birlikte tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulü ile 3.658,00 TL'nin dava tarihinden itibaren yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Davacı eldeki dava ile, davalı banka ile imzaladığı kredi sözleşmesi nedeni ile kendisinden farklı isimler altında tahsil edilen bedellerin iadesini talep etmiştir. Dairemizin yerleşik içtihatlarında da vurgulandığı üzere, davalı banka tacir olup, yaptığı masrafları tüketiciden isteme hakkı bulunduğu anlaşılmakta ise de, somut uyuşmazlığın tüketici hukukundan kaynaklandığı da gözetildiğinde, bankanın ancak davaya konu kredinin verilmesi için zorunlu, makul ve belgeli masraflarını tüketiciden isteyebileceğinin kabulü gerekir. Hemen belirtmek gerekir ki, bankaların kredi borçlusuna sigorta yaptırmasındaki asıl amacının, kredi borcunu teminat altına almak olduğu ve sigorta nedeni ile kredi borçlusunun belli bir prim ödeme borcu altına girdiği anlaşılmakla birlikte, sigorta kapsamına alınmasında kredi borçlusu tüketicilerin de bir menfaatinin olduğu açıktır. Hal böyle olunca, sözleşme kapsamında ve 20.07.2010 tarihli ferdi kaza sigortası poliçesi karşılığı tahsil edilen 405,00 TL’lik sigorta primine ilişkin kaydın haksız şart niteliğinde olduğunun kabulüne olanak bulunmamaktadır. Ayrıca bilirkişi raporunda 1.650,00 Tl kredi tahsis ücreti, 405 TL hayat sigortası ücreti, 1,449,89 Tl yapılandırma ücreti alındığı tespit etmesine rağmen haksız alınan tutarı 3.504,85 Tl belirlemesi gerekirken davacının talebi gibi belirlediği görülmüştür. Hal böyle olunca mahkemece, davacıdan poliçe karşılığı tahsil edilen 405,00 TL’lik sigorta primine yönelik talebin haksız şart teşkil etmediği gözetilerek 3.099,85 TL'nin kabulüne karar verilmesi gerekirken, yanılgılı değerlendirme ile yazılı şekilde davanın tümden kabulüne karar verilmiş olması usul ve yasaya aykırı olup, bozma nedenidir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle temyiz edilen hükmün davalı yararına BOZULMASINA, peşin alınan 62,47 TL harcın istek halinde iadesine, 29/09/2016 gününde oybirliğiyle karar verildi.
