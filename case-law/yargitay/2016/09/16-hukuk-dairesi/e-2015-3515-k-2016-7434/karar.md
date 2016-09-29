@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/3515 E. , 2016/7434 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davacı Hazine tarafından açılan davanın kısmen kabulüne karar verilmesi sureti ile tapu kayıt maliki olan davalılar aleyhine durum oluşmuş olup aleyhlerine olan kararın kendilerine ya da mirasçılarına tebliğ edilmesi zorunludur. Bu kapsamda çekişmeli 2747 parsel sayılı taşınmazın tapu kayıt maliki ... , 2750 parsel sayılı taşınmazın tapu kayıt maliki ..., 2760 parsel sayılı taşınmazın tapu kayıt maliki ..., 2774 parsel sayılı taşınmazın tapu kayıt malikleri ... ve Selman Şaylan, 2773 parsel sayılı taşınmazın tapu kayıt maliki .. , 2765 parsel sayılı taşınmazın tapu kayıt maliki ... 'in verasete esas nüfus kayıt örneklerinin (kapalı kayıt kalmayacak şekilde) getirtilerek sağ iseler kendilerine, ölü olmaları halinde mirasçılarına gerekçeli karar usulüne uygun olarak tebliğ edilerek temyiz süresinin beklenmesi,
+2- Çekişmeli tüm taşınmazların kadastro sonucu oluşan tapu kayıtlarının,
+3- Davacı Hazinenin dayanağı 26.08.1955 tarih ve 64 sıra nolu tapu kaydının tesisinden itibaren tüm tedavüllerinin (oluşum nedenlerini gösterecek ve birbirini takip edecek şekilde bilgisayar ya da daktilo ile yazılı) ve varsa haritasının mahalli Tapu Müdürlüğünden (eski yazı tapu kayıtları varsa Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından) getirtilerek dosyasına konulması, gelen cevabi yazıların ilgili hakim tarafından titizlikle kontrol edilmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 29.09.2016 gününde oybirliğiyle karar verildi.
