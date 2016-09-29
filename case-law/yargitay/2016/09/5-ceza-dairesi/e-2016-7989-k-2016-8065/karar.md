@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/7989 E. , 2016/8065 K.
+
+"İçtihat Metni"
+
+Kasten yaralama suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; Adana 7. Asliye Ceza Mahkemesiyle Adana 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Adana 6. Ağır Ceza Mahkemesinin 28/03/2016 gün ve 2016/132 E. 2016/105 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, 5271 sayılı CMK'nın 102. maddesinde öngörülen tutuklama sürelerindeki sınırların aşılmadığı, sürdürülen tutuklama tedbirinin orantılı olduğu, tutuklama koşullarında bir değişiklik bulunmadığı ve bu aşamada bir mağduriyet ile hak ihlalinin söz konusu olmadığı anlaşılmakla, sanık ...'ın tahliye isteminin REDDİNE, karardan bir suretin istemde bulunana tebliğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/09/2016 tarihinde oybirliğiyle karar verildi.
