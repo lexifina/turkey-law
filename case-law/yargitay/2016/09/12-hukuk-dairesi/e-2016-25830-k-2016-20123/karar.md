@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/25830 E. , 2016/20123 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından kira alacağının tahsili amacıyla tahliye istekli olarak başlatılan icra takibine karşı borçlunun, örnek 13 numaralı ödeme emri tebligatının usulsüz olduğunu; icra takibinden 25.6.2015 tarihinde haberdar olduğunu ileri sürerek, şikayet yoluyla icra mahkemesine başvurduğu anlaşılmaktadır.
+Tebliğ işleminin usulsüzlüğü iddiasının yasal dayanağı İİK'nun 16. maddesi olup, bu yöndeki şikayetin, aynı maddenin 1. fıkrası uyarınca usulsüz tebliğ işleminin öğrenildiği tarihten itibaren yedi gün içerisinde yapılması zorunludur. Bu nedenle, mahkemece, öncelikle borçlunun, takibi ve ödeme emri tebligatını öğrenme tarihinin tespiti gerekir.
+Somut olayda,... İcra Hukuk Mahkemesi'nin 12.11.2015 tarih ve 2015/282 Esas, 2015/608 Karar sayılı tahliye istekli dava nedeniyle yapılan duruşma davetiyesinin, borçlu asile 16.6.2015 tarihinde tebliğ edildiği görülmekte olup; borçlu, icra mahkemesine yaptığı 01.7.2015 tarihli şikayet başvurusunda bu tebliğ işleminin de usulsüz olduğunu ileri sürmemektedir.
+O halde, her nekadar mahkemenin ödeme emri tebliğ işleminin usulsüz olduğuna ilişkin gerekçesi yerinde ise de; borçlunun hakkındaki takipten tahliye davasından gönderilen dava dilekçesinin tebliğ tarihi olan 16.6.2015 tarihinde haberdar olduğu anlaşılmakla mahkemece, şikayetin süreden reddi gerekirken esastan incelemeyle kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 29.09.2016 gününde oybirliğiyle karar verildi.
