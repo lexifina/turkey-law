@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2016/3550 E. , 2016/7273 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Düşme,TCK'nın 342/1. maddesi ile mahkumiyet
+
+Sanıkların resmi belgede sahtecilik suçundan mahkumiyetlerine, dolandırıcılık suçundan zamanaşımı nedeniyle kamu davasının düşürülmesine ilişkin hükümler, katılan vekili ve sanıkların müdafiileri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Birinci Başkanlık Kurulu'nun 19/01/2015 tarih ve 2015/8 sayılı kararının Yargıtay Ceza Daireleri işbölümünü düzenleyen II nolu bölümün, ortak hükümler başlığının 3. bendinde, "Daireler arasındaki işbölümünün belirlenmesinde, 28.06.2014 tarihinden önce düzenlenen tebliğnameler bakımından iddianame veya iddianame yerine geçen belgedeki nitelendirmeye göre görevli daire belirlenir. Bu tarihten sonra düzenlenen tebliğnameler bakımından ise mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda da iddianame veya iddianame yerine geçen belgedeki nitelendirme esas alınır.” hükmüne yer verilmiştir.
+Çeşitli suçlara ilişkin açılan davalardan en ağırı saptanırken, hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır kabul edilmeli, üst sınırların eşit olması halinde bu kez alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu sonucuna varılmalıdır. Hapis cezası ile birlikte öngörülen adli para cezaları ise, her iki suça ilişkin hapis cezalarının alt ve üst sınırlarının eşit olması halinde dikkate alınmalıdır.
+Temyiz incelemesine konu suçlardan iddianamede anlatılan ve sevk maddeleri gösterilen dolandırıcılık suçunun cezası TCK'nın 158/1-h maddesi uyarınca iki yıldan yedi yıla kadar, resmi belgede sahtecilik suçunun cezası ise 765 sayılı TCK'nın 342/1. maddesi uyarınca iki yıldan sekiz yıla kadar hapis hapis cezasından ibaret ve tebliğname tarihinin de 29.08.2016 olduğu gözetildiğinde;
+İddianame ve mahkumiyet kararındaki nitelendirmeye göre, Yargıtay Kanunu'nun Değişik 14. maddesi gereğince temyiz incelemesi Yüksek (11.) Ceza Dairesi'nin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye TEVDİİNE, 30.09.2016 tarihinde oybirliğiyle karar verildi.
