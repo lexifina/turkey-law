@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2015/13775 E. , 2016/11450 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/1-a, 52/4. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Ölenin de kusur durumu dikkate alınarak, olaya asli kusuruyla sebebiyet veren sanık hakkında tayin olunan temel ceza miktarında bir isabetsizlik görülmediğinden tebliğnamedeki bozma öneren (1) nolu görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafii ile katılanlar vekilinin diğer temyiz itirazlarının reddine, ancak;
+TCK'nın 50/6. maddesinde bulunan “yaptırımın” ibaresinin 01/03/2008 tarihli Resmi Gazete'de yayımlanan 26/02/2008 tarih 5739 sayılı Kanunun 4. maddesi ile “tedbirin” olarak değiştirilmesi ile sözü edilen maddenin birinci fıkrasının “a” bendi uyarınca hapis cezasının paraya çevrilmesi seçenek yaptırım, diğer bentlerde düzenlenen hususların ise seçenek tedbir niteliğinde olduğu, TCK'nın 50/6. maddesinde hüküm kesinleştikten sonra Cumhuriyet Başsavcılığınca yapılan tebligata rağmen otuz gün içinde seçenek tedbirin gereklerinin yerine getirilmesine başlanmaması veya başlanıp da devam edilmemesinin sonuçlarının düzenlediği, somut durumda ise sanık hakkında bir tedbir niteliğini haiz olmayan, hapis cezasının adli para cezasına çevrilmesine karar verildiği, kaldı ki bu durumun hükmün tesisi aşamasında değil, hükmün kesinleşmesinden sonra infaz aşamasında nazara alınacağı hususu gözetilmeksizin infazı kısıtlar biçimde karar tesis edilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi uyarınca karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının
+9. bendinin hükümden çıkartılarak 8. bendin devamına “taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmının tamamının tahsil edileceği ve ödenmeyen adli para cezalarının hapse çevrileceğinin sanığa ihtarına" ibarelerinin yazılması suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 30.09.2016 tarihinde oybirliğiyle karar verildi.
