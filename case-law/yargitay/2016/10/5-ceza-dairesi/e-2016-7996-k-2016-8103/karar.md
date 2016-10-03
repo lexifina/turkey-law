@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7996 E. , 2016/8103 K.
+
+"İçtihat Metni"Mala zarar verme, işyeri dokunulmazlığını ihlal etme ve hırsızlık suçlarından sanık ...'ün yapılan yargılanması sırasında; Edremit 2. Asliye Ceza Mahkemesiyle Burhaniye 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Burhaniye 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Edremit 2. Asliye Ceza Mahkemesinin 01/04/2016 gün ve 2016/176 E. 2016/222 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/10/2016 tarihinde oybirliğiyle karar verildi.
