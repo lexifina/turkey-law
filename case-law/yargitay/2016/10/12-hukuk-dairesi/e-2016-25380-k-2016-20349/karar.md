@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/25380 E. , 2016/20349 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayette bulunan kiracı ... icra mahkemesine başvurusunda; kiralayan tarafından yazılı sözleşme ile kiralanan taşınmazın kira süresinin bitmesi sebebiyle tahliye emri gönderildiğini, sair itiraz ve şikayetlerinin yanı sıra tahliye emrinin usulsüz tebliğ edildiğini ileri sürerek iptali ile tebliğ tarihinin öğrenme tarihi olarak düzeltilmesini talep ettiği, mahkemece davanın reddine karar verildiği anlaşılmıştır.
+Mahkemece hükme esas alınan ... 17/11/2015 havale tarihli yazı cevabına ekli 12/02/2008 tarihli vekaletnamenin, ... 90 nolu ganyan bayiliğinin iş ve işlemleriyle ilgili olduğu, ganyan bayiliği ile ilgisi bulunmayan ve mal sahibi ... olmayan işyerinin tahliyesi ile ilgili olarak gönderilen tebligatları alması hususunda, tahliye emrinin kendisine tebliğ edildiği ...'a yetki verildiğine dair vekaletnamede açık bir hüküm bulunmadığı anlaşılmaktadır.
+O halde mahkemece, usulsüz tebligata ilişkin şikayetin kabulü ile tebliğ tarihinin Tebligat Kanunu'nun 32. maddesi uyarınca düzeltilerek, borçlunun diğer şikayetlerinin esasının incelenmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 03/10/2016 gününde oybirliğiyle karar verildi.
