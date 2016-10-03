@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8019 E. , 2016/8123 K.
+
+"İçtihat Metni"Kasten öldürmeye teşebbüs, hakaret, tehdit ve kasten yaralama suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 1. Ağır Ceza Mahkemesiyle ... 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 23/11/2015 gün ve 2015/359 E. 2015/304 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/10/2016 tarihinde oybirliğiyle karar verildi.
