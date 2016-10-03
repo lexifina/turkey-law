@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8031 E. , 2016/8131 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtelecilik suçlarından sanık ...'ın yapılan yargılanması sırasında; Van. 3. Ağır Ceza Mahkemesiyle Van 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Van 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 3. Ağır Ceza Mahkemesinin 04/02/2016 gün ve 2015/283 E. 2016/29 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/10/2016 tarihinde oybirliğiyle karar verildi.
