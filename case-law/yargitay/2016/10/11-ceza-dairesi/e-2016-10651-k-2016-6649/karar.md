@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2016/10651 E. , 2016/6649 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Asıl Karar: Mahkumiyet
+
+Sanığın yokluğunda verilen hükmün öncelikle sorgusu sırasında bildirdiği en son adresine tebliğ edilmesi gerekirken, doğrudan mernis adresine Tebligat Kanununun 21.maddesine göre tebliğ edildiği ve bu nedenle usulüne uygun bulunmadığı anlaşılmakla, temyiz isteminin reddine ilişkin 21/04/2016 tarihli ek karar kaldırılarak yapılan temyiz incelemesinde;
+Tekerrüre esas geçmiş hükümlülüğü bulunan sanık hakkında 5237 sayılı Yasanın 58. maddesinin uygulanmaması aleyhe temyiz olmadığında bozma nedeni yapılmamıştır.
+1- Sanık hakkında dolandırıcılık suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2- Sanık hakkında resmi belgede sahtecilik suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesine gelince;
+Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 14.12.1992 tarih ve 1/5 ve Ceza Genel Kurulu'nun 24.03.1998 gün ve 51/106 sayılı kararlarında açıklandığı üzere kambiyo senetlerinde yapılan sahtekarlığın resmi belgede yapılmış sayılabilmesi için, ilgili kambiyo senedinin Türk Ticaret Kanununda öngörülen bütün unsurlarını taşıması gerekir. Aksi takdirde yasal unsurları taşımayan bir kambiyo senedinde sahtekarlık yapılması halinde fiil, özel belgede sahtekarlık suçunu oluşturacaktır. 6762 sayılı Türk Ticaret Kanunun 688. (6102 sayılı Kanunun 776.) maddesinin 6. fıkrası uyarınca senet metninde bulunması gerekli zorunlu unsurlardan olan "tanzim yerinin” bulunmaması halinde senedin özel belge niteliğinde olacağı, dosyada mevcut suça konu senet fotokopilerinde, senet üzerinde düzenleme yerinin bulunmadığı ve keşidecinin adı ve soyadı yanında yazılı ve idari birim olarak kabulü mümkün bir yer ismi de bulunmadığının anlaşılması karşısında; sanığın eyleminin TCK'nun 207. maddesi uyarınca özel belgede sahtecilik suçunu oluşturacağı gözetilmeden yazılı şekilde resmi belgede sahtecilik suçundan mahkumiyet kararı verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 03.10.2016 gününde oybirliği ile karar verildi.
