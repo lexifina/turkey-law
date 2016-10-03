@@ -1,0 +1,29 @@
+9. Hukuk Dairesi 2016/28373 E. , 2016/17067 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :İŞ MAHKEMESİ
+DAVALILAR :
+
+DAVA : Davacı, kıdem tazminatı, ihbar tazminatı ile yol ücreti, yıllık izin ücreti, fazla mesai ücreti, bayram ve genel tatil ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hüküm süresi içinde davacı ile davalılardan ... avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+A) Davacı İsteminin Özeti:
+Davacı, 02.06.2008 tarihinde hiçbir gerekçe gösterilmeden müvekkilinin iş sözleşmesinin işverence feshedildiğini ileri sürerek, kıdem ve ihbar tazminatları ile yol ücreti, yıllık izin ücreti, fazla çalışma ile bayram-genel tatil ücreti alacaklarını istemiştir.
+B) Davalı Cevabının Özeti:
+Davalı....... vekili, davacı ile müvekkili arasında kurulmuş herhangi bir hizmet ilişkisi veya hizmet akdinin bulunmadığını, davacının, davalı idarenin işçisi olarak çalışmadığını, işverenin diğer davalı ....şirketi olduğunu, bu davalı şirketin .... yapılan temizlik hizmetleri alım ihalesini kazandığını, bu şekilde garajın temizlik hizmetlerini üstlendiğini, söz konusu işle ilgili olarak her türlü istihdam, kontrol ve çalışanların özlük hakları gibi konuların davalı şirketin sorumluluğunda olduğunu, dolayısıyla davalı kurumun ihale kurumu olduğunu, yeni ihaleyi kazanamayan davalı şirket ile aralarındaki hizmet ilişkisinin kendiliğinden sona erdiğini, davanın müvekkili yönünden reddine karar verilmesini talep etmiştir.
+Davalı ....şirketi vekili, davalı .... tarafından açılan ihale sonunda .....'nda temizlik işini aldığını, ihalenin kapsama sürecinin 06/04/2008 tarihinde son bulduğunu, bu tarihin bitiminden sonra davalı ....nin temizlik işi için yeniden ihale yaptığını, ihaleyi yeni bir şirketin aldığını, davacı ve diğer çalışanların iş ilişkilerinin davalı işverenlikle kesildiğini ve işçilerin tüm hak ve alacaklarıyla birlikte ihaleyi yeni alan şirkete devredildiğini, davacının ihaleyi alan şirkette aynı işi kesintisiz olarak devam ettirdiğini, işyeri devrinden dolayı devreden şirket ile devralan şirketin sorumluluğunun bulunduğunu, devreden şirket olarak devir tarihinden itibaren 2 yıllık süreyle sorumluğunun olduğunu, en son sözleşmenin yenilenmesinden önce davacı ve diğer işçilerin tüm hak ve alacaklarının kendilerine ödendiğinin noter vasıtasıyla tespit edildiğini savunarak davanın reddine karar verilmesini talep etmiştir.
+C) Bozma İlamı ve Yerel Mahkeme Kararının Özeti:
+Mahkemenin davanın kısmen kabulüne ilişkin kararının, Dairemizin .....K. sayılı "...davacının, 01.09.2002-01.10.2002 tarihleri arasında davalı .....şçisi olarak, 01.08.2007-02.06.2008 tarihleri arasında ise dava dışı .....işçisi olarak davalı .....bünyesinde çalıştığı ve buradaki iş akdinin sona ermesinin hemen ardından 03.06.2008 tarihinde..... bünyesinde çalışmasını ihaleyi alan yeni bir şirket nezdinde sürdürdüğü sabittir. Bu ikinci çalışma dönemiyle ilgili olarak davalı işveren tarafından yapılan bir fesih bildirimi bulunmayıp, tarafların fesih hususunda iradelerinin birleştiğinden de bahsedilemez. Dolayısıyla, davacının ikinci çalışma dönemiyle ilgili iş akdi ihaleyi alan yeni alt işveren nezdinde devam ettiğinden 01.08.2007-02.06.2008 tarihleri arasındaki çalışmadan dolayı da feshe bağlı işçilik alacaklardan olan ihbar tazminatı alacağına hükmedilmesi hatalıdır. Zira, yerel Mahkeme kararının gerekçesinde her ne kadar 01.09.2002-01.10.2002 tarihleri arasındaki çalışmanın son bulması sebebiyle tazminat ödenmesi gerektiği sonucuna varılmış ve bu varılan sonuç dosya kapsamı itibariyle doğru bir sonuç ise de, bilirkişi raporundaki hesaplama 01.09.2002-01.10.2002 tarihleri arasındaki 1 ay ile 01.08.2007-02.06.2008 tarihleri arasındaki 10 ay 1 günlük süre toplamı olan 11 ay 1 gün esas alınarak 4 haftalık ihbar tazminatı hesabına dayanmakta olup, Mahkemece de bu hesaba binaen hüküm tesis edilmiştir. Bu ise, yukarıdaki açıklamalar ışığında hatalıdır. Davacının sadece 01.09.2002-01.10.2002 tarihleri arasındaki çalışmasından dolayı 2 haftalık ihbar tazminatına hükmedilmesi gerekirken fazla ihbar tazminatına hükmedilmesi hatalıdır.
+Diğer işçilik alacaklarında ise, davacının, 01.09.2002-01.10.2002 tarihleri arasında davalı ...... işçisi olarak çalıştığı gözönünde bulundurulduğunda adı geçen şirketin sorumluluğunun bulunmadığı dikkate alınmaksızın hüküm tesisi de isabetsizdir." gerekçesiyle bozlulması üzerine Mahkemece direnme kararı verilmiş olup, Yargıtay Hukuk Genel Kurulu'nun 18/11/2015 gün ve 2015/9-1602 E., 2015/2635 K. sayılı ilamıyla Mahkemenin direnme kararı bozulmuştur.
+Mahkemece Hukuk Genel Kurulu kararına uyularak, davalı Kattenbeck A.Ş aleyhine açılan davanın reddine, davalı .....T İşletmeleri Genel Müdürlüğü yönünden davanın kısmen kabulüne karar verilmiştir.
+D) Temyiz:
+Kararı davacı vekili ve davalı .....vekili temyiz etmiştir.
+E) Gerekçe:
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalı vekilinin tüm davacı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Hükmüne uyulması yasal zorunluluk olan ve Mahkemece uyulan Hukuk Genel Kurulu'nun 18/11/2015 gün ve 2015/9-1602 E., 2015/2635 K. sayılı direnme kararının bozulmasına ilişkin verilen ilamda açıkça belirtildiği üzere, davacı lehine 01/09/2002-01/10/2002 tarihleri arasındaki çalışmanın karşılığı olarak iki haftalık ihbar tazminatının hesaplanıp hüküm altına alınması gerekirken, ihbar tazminatı talebinin reddi hatalı olup, bozmayı gerektirmiştir.
+
+F) Sonuç:
+Temyiz olunan kararın, yukarıda yazılı nedenden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 03/10/2016 tarihinde oybirliğiyle karar verildi.
