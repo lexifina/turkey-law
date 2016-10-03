@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8056 E. , 2016/8092 K.
+
+"İçtihat Metni"6136 sayılı Yasaya muhalefet, tehdit, yaralama suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 2. Ağır Ceza Mahkemesiyle ... 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Ağır Ceza Mahkemesinin 28/06/2016 gün ve 2016/162 E. 2016/194 K. Sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/10/2016 tarihinde oybirliğiyle karar verildi.
