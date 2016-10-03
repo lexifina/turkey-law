@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/11350 E. , 2016/20402 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Şikayetçi borçlunun diğer fesih nedenlerinin yanında ihaleye fesat karıştırıldığından bahisle ihalenin feshine karar verilmesini talep ettiği, mahkemece istemin reddine karar verilerek borçlu aleyhine para cezasına hükmedildiği anlaşılmaktadır.
+İİK.nun 134/2. maddesi göndermesi ile uygulanması gereken Türk Borçlar Kanunu'nun 281. maddesi uyarınca kanuna veya ahlâka (adaba) aykırı şekilde ihaleye fesat karıştırılmış olması ihalenin feshi sebebidir. İhalenin amacına ulaşmasını ve malın gerçek değerine satılmasını, ihalenin sağlıklı ve normal şartlarda yapılmasını engelleyici, dürüstlük kuralları ile bağdaşmayan davranışlarda bulunulması ve ihaleye katılıma engel olunması ihaleye fesat niteliğindedir. Taraflar fesat nedeni olarak ileri sürdükleri maddi vakıaları tanık dahil her türlü kanıtla ispat edebilir.
+Somut olayda şikayetçinin; ihaleye girecek olan kişilerin aralarında anlaştıklarını, başkalarının ihaleye katılımının engellendiğini ve ihaleye katılacak kişilere para verilmek suretiyle ihaleden vazgeçmelerinin sağlandığını iddia ettiği, 14.11.2015 tarihli delil listesinde de tanık deliline başvurarak bu tanıkların kimlik ve adres bilgilerini bildirdiği ancak bu tanıklar dinlenmeden istemin reddine karar verildiği bunun usul ve yasaya aykırı olduğu görülmüştür.
+O halde mahkemece, borçlunun dilekçesinde bildirdiği tanıklar dinlendikten sonra fesat iddiası konusunda bir değerlendirme yapılıp oluşacak sonuca göre karar verilmesi gerekirken, eksik incelemeyle yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 03.10.2016 gününde oybirliğiyle karar verildi.
