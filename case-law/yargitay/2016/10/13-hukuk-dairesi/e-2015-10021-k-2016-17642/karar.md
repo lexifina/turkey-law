@@ -1,0 +1,18 @@
+13. Hukuk Dairesi 2015/10021 E. , 2016/17642 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalının 27.07.2012 tarihli teklif yazısı ile davalının kulüplerinde görev alan idareci, antrenör, ve sporculardan oluşan 30 kişilik grubun 26.08.2013 - 03.09.2012 tarihlerinde otellerinde konaklayacağının belirtildiğini, 13.08.2012 tarihli sözleşme gereği sözleşmede belirtilen fiyatlar üzerinden 16 oda tahsis edildiğini, davalı kulübe verilen hizmet karşılığı 02.09.2012 tarihli ve 118088 numaralı fatura ile " konaklama bedeli ve ekstralara ilişkin bedeller olarak toplam 15.429 TL'lik fatura düzenlendiğini, ancak davalının değişik tarihlerdeki ödemelerinden bakiye kalan 3.999 TL yi ödemediğini, alacağın tahsili için başlattığı takibe haksız itiraz ettiğini ileri sürerek, itirazın iptali ile takibin devamına karar verilmesini istemiştir.
+Davalı, davaya cevap vermemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dava tarihinde yürülükte bulunan 4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde "Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar" hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileride dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır. Yine anılan yasanın 3/d maddesinde, "hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyet" olarak tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde kanunda tanımlanan taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir.
+4077 sayılı yasanın 23. maddesi, bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketci mahkemelerinde bakılacağını öngörmüştür. Somut olay değerlendirildiğinde konaklama hizmetinin verilmesine ilişkin dava konusu sözleşmenin tarafı olan davalı kulübün tüketici olmadığı anlaşılmaktadır. Hal böyle olunca davaya bakmaya Tüketici Mahkemesi değil, Genel Mahkemeler görevlidir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup, taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili konularda kazanılmış hak söz konusu olamaz. O halde mahkemece görevsizlik kararı verilmesi gerekirken, davanın esasına girilerek hüküm kurulması usul ve yasaya aykırıdır. Bozmayı gerektirir.
+2-Bozma nedenine göre davalının temyiz itirazlarının incelenmesine bu aşamada gerek görülmemiştir.
+SONUÇ: Birinci bentte açıklanan nedenlerle, temyiz edilen kararın BOZULMASINA, ikinci bentte açıklanan nedenlerle davalının temyiz itirazlarının incelenmesine yer olmadığına, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, peşin alınan 351,10 TL harcın istek halinde iadesine, 03/10/2016 gününde oybirliğiyle karar verildi.
