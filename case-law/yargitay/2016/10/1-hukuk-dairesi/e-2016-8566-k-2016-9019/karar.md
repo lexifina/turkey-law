@@ -1,0 +1,32 @@
+1. Hukuk Dairesi 2016/8566 E. , 2016/9019 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU KAYDINDA DÜZELTİM
+
+Taraflar arasında görülen tapu kaydında düzeltim davası sonunda, yerel mahkemece davanın kabulüne ilişkin olarak verilen karar davalı vekili tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi ...'in raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+-KARAR-
+
+Davacı, 112 ada 14, 114 ada 20, 133 ada 39 parsel sayılı taşınmazların maliki Halil Asan'ın isminin Halil İbrahim Asan olarak düzeltilmesini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davacının davasının kabulü ile, dava konusu 112 ada 14, 114 ada 20, 133 ada 39 parsel, sayılı taşınmazların malik kısmında geçen ... oğlu ... isminin ... olarak eklenmesine ve tapuya "... oğlu ..." olarak tesciline, düzeltilmesine karar verilmiştir.
+Dava, tapu kaydına yanlış yazılan kimlik bilgilerinin düzeltilmesi isteğine ilişkin olup, 17.8.2013 tarih ve 28738 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren yeni Tapu Sicili Tüzüğü'nün yürürlüğü zamanında 20.11.2015 tarihinde açılmıştır.
+Hemen belirtilmelidir ki, yeni Tapu Sicili Tüzüğü hükümleri ve özelikle 75. maddesi nazara alındığında, tapu müdürlüklerine oldukça geniş yetkiler verilerek tapudaki hataların daha kısa bir sürede, idari yoldan düzeltilmesine imkân verildiği ve kayıt düzeltmeleri için öncelikle müdürlüklere başvuru yapılmasının zorunlu tutulduğu görülmektedir..
+Bu nedenle, yeni Tapu Sicili Tüzüğünün Resmi Gazete’de yayımlanarak yürürlüğe girdiği 17.8.2013 tarihten itibaren, ilgililerin mahkemeye müracaat etmeden önce, ilk olarak tapu müdürlüklerine yukarıda açıklanan prosedüre uygun şekilde başvurması kaçınılmaz olup, değinilen prosedür izlenmeden mahkeme önüne getirilen davanın dinlenebilme olanağı yoktur.
+Bunun yanında, ilgililerin tapu müdürlüklerine yaptıkları yazılı ya da sözlü düzeltim başvuruları üzerine, tapu müdürlüklerinin Tüzüğün 75. maddesinde belirtilen araştırma ve soruşturmayı yapmadan verdikleri soyut içerikli ret kararları da davayı mahkeme önünde dinlenebilir hale getirmez.
+Diğer taraftan, Tapu Sicili Tüzüğünün 75. maddesine aykırı olarak verilen bu tür ret kararlarına karşı ilgililerin aynı tüzüğün 26. maddesine göre itiraz imkanı bulunmaktadır.
+Hâl böyle olunca, somut olayda, davacının Tapu Müdürlüğüne başvurusu reddedilmişse de, dava konusu 14 ve 20 parsel sayılı taşınmazlar bakımından Tapu Sicili Tüzüğünün 75. maddesine aykırı olarak verilen bu tür ret kararlarına karşı ilgililerin aynı tüzüğün 26. maddesine göre itiraz imkanı bulunmaktadır.
+Bu nedenle, yeni Tapu Sicili Tüzüğünün Resmi Gazete’de yayımlanarak yürürlüğe girdiği 17.8.2013 tarihinden sonra, davacının, mahkemeye müracaat etmeden, öncelikle ilgili tapu müdürlüğüne yukarıda açıklanan prosedüre uygun şekilde başvurması, eğer bu talebinde istediği sonucu alamazsa daha sonra mahkemeye başvurması gerekir. Hal böyle olunca, Tapu Sicili Tüzüğü gereğince öncelikle tapu müdürlüğüne başvurma zorunluluğu getiren yasal prosedür izlenmeden doğrudan dava açıldığından, dava konusu 14 ve 20 parseller açısından davanın usulden reddine karar verilmesi gerekirken, yazılı şekilde kabulüne karar verilmesi doğru değildir.
+Dava konusu 39 parsel sayılı taşınmaz açısından ise: Bilindiği üzere; taşınmazların, kadastro tespiti ya da tapuya tescili sırasında mülkiyet hakkı sahibinin adı, soyadı, baba adı gibi kimlik bilgilerinin kayda eksik ya da hatalı işlenmesi, kayıt düzeltme taleplerinin kaynağını oluşturur. Bu tür işlerde kimlik bilgileri düzeltilirken, taşınmaz malikinin değişmemesi, diğer bir anlatımla mülkiyet aktarımına neden olunmaması gerekir.
+HMK'nin geçici birinci maddesi gereğince “Bu Kanunun yargı yolu ve göreve ilişkin hükümleri, Kanunun yürürlüğe girmesinden önceki tarihte açılmış olan davalarda uygulanmayacağından” kanunun yürürlüğe girdiği 01.10.2011 tarihinden sonra yapılan taleplerin tapu müdürlüğüne ilgili sıfatıyla yöneltilerek yapılması gerekir.
+Bu tür işlerde mahkemece sağlıklı bir inceleme yapılmalı ve kayıt maliki ile ismi düzeltilecek kişinin aynı kişi olduğu kuşkuya yer vermeyecek şekilde saptanmalıdır. Bu saptama yapılırken de aşağıda açıklanan yöntem izlenmelidir:
+1-Kimlik bilgilerinde düzeltme yapılması veya tespiti istenen talep konusu taşınmazların tapu kayıtları (ilk tesis ve tedavülleriyle) ve kadastro tutanakları (tespit ve tescile esas alınan tüm dayanak belgeleriyle) ayrıca taşınmazlar kadastrodan sonra edinilmişse buna ilişkin tüm belgeler ile birlikte getirtilmelidir.
+2-Nüfus müdürlüğünden, talep konusu taşınmazların tapu kayıtlarında malik olarak görünen kişi ile aynı kimlik bilgilerine sahip bir başka kişi veya kişilerin nüfus kayıtlarında bulunup bulunmadığı araştırılmalı, mevcut ise bu kişi veya kişiler duruşmaya çağrılarak talep konusu taşınmazlarda mülkiyet hakkı iddiaları bulunup bulunmadığı kendilerinden sorulmalı, kaydı düzeltilecek kişilerin nüfus kayıtları, tapu kayıtları ve dayanakları ile bağlantı kurulacak şekilde incelenmelidir.
+3-Taşınmazın bulunduğu yerleşim yerinde zabıta aracılığı ile kayıt maliki ile aynı ismi taşıyan başka kişi veya kişilerin bulunup bulunmadığı da araştırılmalıdır.
+4-İstem konusunda tanıklar dinlenmelidir.
+5-Tüm bu araştırmalar sonucu hâlâ kesin bir kanaat oluşmamış ise mahallinde keşif yapılarak; tanıklar ve varsa tespit bilirkişileri taşınmaz başında dinlenmelidir.
+Açıklanan bu hususlar çerçevesinde yapılacak inceleme ve araştırma sonucu, tapu ve nüfus bilgileri arasında bağlantı ve tutarlılık sağlandığında talebin kabulü yoluna gidilmelidir.
+Talebin niteliği gereğince, yargılama harcı ve vekâlet ücreti maktu olarak belirlenmelidir.
+Tapu müdürlüğü ilgili sıfatıyla yasal hasım olduğundan yargılama giderlerinden ve yargılama giderlerinden olan vekâlet ücretinden sorumlu tutulmamalıdır.
+Bu ilkeler ışığında somut olaya bakıldığında; 39 parsel sayılı taşınmaz yönünden yapılan araştırmanın hüküm kurmaya yeterli olduğu söylenemez. Şöyle ki; taşınmazın kimin tasarrufunda olduğunun belirlenmesi amacıyla mahallinde keşif yapılarak mahalli bilirkişi ve intikal olayını bilebilecek yaşlı tanıkların taşınmaz başında dinlenilmesi ve hâsıl olacak sonuca göre bir karar verilmesi gerekirken eksik inceleme ile yetinilerek yazılı olduğu üzere karar verilmiş olması doğru değildir.
+Davalının bu yöne ilişkin temyiz itirazları yerindedir. Kabulü ile hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, 03.10.2016 tarihinde oybirliğiyle karar verildi.
