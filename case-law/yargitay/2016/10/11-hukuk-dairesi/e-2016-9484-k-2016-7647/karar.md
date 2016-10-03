@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2016/9484 E. , 2016/7647 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+Taraflar arasındaki davadan dolayı ... 8. Asliye Ticaret Mahkemesi’nce verilen 16/05/2014 gün ve 2014/132-2014/324 sayılı hükmün Yargıtayca incelenmesi taraf vekilleri tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dosyanın incelenmesinde, davalı ... Sanayi ve Ticaret Ltd. Şti. vekilinin temyiz harç ve masrafları yönünden adli yardım talebinin Dairemizin 15.12.2014 tarih, 2014/12311E.- 19794 Karar sayılı ilamı ile reddedildiği, bu karara davalı tarafça itiraz edilmesi üzerine davalının itirazının HMK'nın 33/2. maddesi uyarınca yapılan inceleme sonucu Yargıtay 12. Hukuk Dairesince reddedildiği, bu kez yerel mahkemesince dosyanın temyiz itirazlarının incelenmesi için Dairemize gönderildiği anlaşılmış ise de, temyiz incelemesinin yapılabilmesi için davalı tarafından gerekli harç ve giderler yatırılmamıştır. Bu durumda, temyiz incelemesi yapılabilmesi için, temyiz harç ve giderlerinin yatırılması hususunda ve HUMK'nın 434/3. maddesi gereğinin yerine getirilmesi için mümeyyiz davalı vekiline usulüne uygun süre verilmesi ve her halükarda davacı vekilinin temyiz itirazlarının incelenmek üzere Dairemize gönderilmesi için dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın yerel mahkemeye GERİ ÇEVRİLMESİNE, 03/10/2016 tarihinde oybirliğiyle karar verildi.
