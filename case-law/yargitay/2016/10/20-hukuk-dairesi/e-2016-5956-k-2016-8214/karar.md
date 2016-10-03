@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2016/5956 E. , 2016/8214 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki davada ... 1. İş ve ... 1. Asliye Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekilince davalılar aleyhine hizmet tespiti ve işçilik alacaklarının tahsili istemi ile iki ayrı dava açılmış, bu davalar mahkemece birleştirilerek her iki davanın kabulüne karar verilmiş, verilen kararın temyiz edilmesi üzerine Yargıtay 21. Hukuk Dairesince her iki davanın ayrı ayrı görülmesi gerektiği gerekçesiyle karar bozulmuş, bozmanın ardından her iki dava ayrılmış, hizmet tespiti davasının reddine karar verilmiş ve bu karar Yargıtay 21. Hukuk Dairesince onanarak kesinleşmiştir.
+İşçilik alacaklarına ilişkin davada ... 1. İş Mahkemesince hizmet tespiti davasının mahkemenin 2012/1065 E - 2014/461 K. sayılı ilâmı ile reddine kararı verildiği, hükmün Yargıtay tarafından onanarak kesinleştiği, davanın niteliği itibariyle iş mahkemelerinin görev alanına girmediği gerekçesiyle görevsizlik kararı verilmiştir.
+... 1. Asliye Hukuk Mahkemesince ise davacı ile davalı taraflar arasında işçi işveren ilişkisinin bulunduğu, bu nedenle konunun 4857 sayılı Kanun kapsamında kaldığı ve iş mahkemelerinin görev alanına girdiği gerekçesiyle görevsizlik kararı verilmiştir.
+Hizmet tespiti davası, kişinin sosyal güvenlik hakkını ilgilendiren bir davadır. Bir kişinin işçi sayılması için mutlak surette sigortalı çalışması gerekmez. Bu nedenle hizmet tespiti davasının reddedilmiş olması davacının işçi sıfatını haiz olmadığı ve taraflar arasında iş ilişkisi bulunmadığı anlamını taşımaz. Bu durumda, taraflar arasında iş akdinden kaynaklanan davanın iş mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince ... 1. İş Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 03/10/2016 gününde oy birliğiyle karar verildi.
