@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2016/18903 E. , 2016/20284 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-Alacaklının temyiz itirazlarının incelenmesinde;
+Tarafların iddia ve savunmalarına, dosya içeriğindeki bilgi ve belgelere ve kararın gerekçesine göre alacaklının temyiz itirazlarının (REDDİNE),
+2-Borçlunun temyiz itirazlarına gelince;
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte borçlu, imzaya itiraz ederek takibin durdurulmasını istemiş, mahkemece borçlunun imzaya itirazının reddine ve alacağın yüzde onu oranında para cezasına hükmedildiği görülmüştür.
+İİK'nun 170/3. maddesinde; “İnkar edilen imzanın borçluya ait olduğu anlaşılırsa ve itiraz ile birlikte takip ikinci fıkraya göre durdurulmuşsa, borçlu sözü edilen senede dayanan takip konusu alacağın yüzde yirmisinden aşağı olmamak üzere inkar tazminatına ve takip konusu alacağın yüzde onu oranında para cezasına mahkum edilir ve itiraz reddedilir” düzenlemesine yer verilmiştir.
+Somut olayda, borçlunun imzaya itirazı üzerine, alacağın yüzde kırkı oranında teminat yatırılması karşılığında takibin geçici olarak durdurulmasına karar verildiği, ancak teminat yatırılmadığından takibin durdurulmadığı anlaşılmaktadır. Takip durdurulmadığından borçlu aleyhine tazminat ve para cezasına hükmedilmesi isabetsiz olup, kararın belirtilen nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi, yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile ... 8. İcra Hukuk Mahkemesi'nin 28.04.2015 tarih ve 2014/486 Esas, 2015/216 Karar sayılı kararının hüküm bölümünün tazminat ve para cezasına ilişkin 3. cümlesinde yer alan; "mahkemece takibin durdurulmasına karar verildiğinden takip konusu alacağın %20si oranında tazminat ile %10u oranında para cezasının davacıdan tahsiline," şeklindeki ifadenin karar metninden tamamen çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 03/10/2016 gününde oybirliğiyle karar verildi.Başkan
