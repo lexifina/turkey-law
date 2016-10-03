@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2016/8909 E. , 2016/7705 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+Taraflar arasındaki davadan dolayı ... 3. Asliye Ticaret Mahkemesi’nce verilen 20/10/2015 gün ve 2015/921-2015/614 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Karar tarihinde yürürlükte bulunan HUMK’un 21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Kanun ile değişik 427/2. maddesi hükmüne göre, miktar veya değeri 1.000,00 TL'yi geçmeyen taşınır mal ve alacak davalarına ilişkin nihai kararlar kesindir. Bu miktar, karar tarihi olan 20.10.2015 tarihi itibariyle 2.080,00 TL'dir. Davacı vekili, nakliyat emtia sigorta poliçesi çerçevesinde sigortalısına ödediği (190,00 Euro) 560,00 TL’nin rücuen davalıdan tahsilini talep etmiş, mahkemece, davanın haksız fiile dayalı tazminat niteliğinde olduğu ve Asliye Hukuk Mahkemelerinin görev alanına girdiği gerekçesiyle görevsizlik kararı verilmiştir. Dava değeri, yukarıda anılan madde hükmüne göre temyiz sınırının altında kalmaktadır. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün, 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da temyiz isteminin reddine karar verilebileceğinden, davacı vekilinin temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin REDDİNE, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 03/10/2016 tarihinde oybirliğiyle karar verildi.
