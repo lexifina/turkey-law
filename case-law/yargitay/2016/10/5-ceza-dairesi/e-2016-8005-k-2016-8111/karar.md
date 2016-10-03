@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8005 E. , 2016/8111 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; Adana 20. Asliye Ceza Mahkemesiyle İstanbul 15. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 20. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 15. Asliye Ceza Mahkemesinin 01/04/2016 gün ve 2016/68 E. 2016/170 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/10/2016 tarihinde oybirliğiyle karar verildi.
