@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2016/6665 E. , 2016/8208 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+Taraflar arasında görülen davada ... 1. Asliye Hukuk ile ... 4. Asliye Ticaret Mahkemelerinin ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, destekten yoksun kalma tazminatı istemine ilişkindir.
+... 1. Asliye Hukuk Mahkemesince, davanın TTK kapsamında düzenlenmiş sigorta hukukundan kaynaklanan ticari dava niteliğinde olduğu gerekçesi ile görevsizlik kararı verilmiştir.
+... 4. Asliye Ticaret Mahkemesince ise eldeki davanın 25/03/2006 tarihinde açılarak açılma tarihine göre 1086 sayılı HUMK'a tâbi olduğu, somut davada uygulanması gerekenin 6762 sayılı eski TTK olduğu gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
+Somut olayda davacıların mirasbırakanı, davalı ...'in sürücüsü olduğu aracın karıştığı kaza neticesinde vefat etmiş olup, davalılardan ... Tekstil San. ve Tic. A.Ş. aracın işletini, ... A.Ş.'de aracın zorunlu mali mesuliyet sigorta ettirenidir. Dava, 15.03.2006 tarihinde açılmıştır.
+Davanın açıldığı tarihte yürürlükte bulunan 1086 sayılı mülga Hukuk Usulü Muhakemeleri Kanununa göre asliye ticaret mahkemeleri, asliye hukuk mahkemesinin görevine giren ticari davaların çözümlendiği mahkemelerdir. Asliye ticaret mahkemesinin görevine giren işler dışında kalan tüm uyuşmazlıklar asliye hukuk mahkemesince çözümlenir. Dava tarihinde yürürlükte bulunan 6762 sayılı TTK'nın 4. maddesinde hangi davaların ticari dava olduğu sayılmıştır. Bundan başka, bir yerde ticaret mahkemesi varsa asliye hukuk mahkemesinin görevi içinde bulunan ve bu Kanunun 4. maddesi hükmünce ticari sayılan davalarla hususi hükümler uyarınca ticaret mahkemesinde görülecek diğer işlere asliye ticaret mahkemesinde bakılacağı düzenlenmiştir (TTK'nın 5/2).
+Asliye ticaret mahkemesi ile asliye hukuk mahkemesi arasındaki ilişki görev değil iş bölümü ilişkisidir (TTK'nın 4 ve 5. maddeleri). Asliye ticaret mahkemesi kanunla belirtilmiş olan ticari davalara bakar. Asliye hukuk mahkemesi ise ticari davalar dışında kalan hukuk davalarına (dar anlamda hukuk davalarına ) bakar.
+Yukarıda açıklanan ilkelere göre; asliye hukuk mahkemesi ile asliye ticaret mahkemesi arasındaki ilişki davanın açıldığı tarihte görev değil, işbölümü ilişkisidir ve işbölümü itirazı, yalnız ilk itiraz olarak ileri sürülebilir. Davalı taraflarca bu konuda usûlünce yapılmış bir ilk itiraz olmamasına rağmen mahkemece re'sen yazılı şekilde karar verilmesi isabetli değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince ... 1. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 03/10/2016 gününde oy birliğiyle karar verildi.
