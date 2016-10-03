@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8022 E. , 2016/8126 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanıklar ... ve ...'nin yapılan yargılanmaları sırasında; ... 35. Asliye Ceza Mahkemesiyle ... 23. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 35. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 23. Asliye Ceza Mahkemesinin 20/04/2016 gün ve 2016/325 E. 2016/354 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/10/2016 tarihinde oybirliğiyle karar verildi.
