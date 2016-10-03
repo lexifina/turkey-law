@@ -1,0 +1,5 @@
+22. Hukuk Dairesi 2016/20294 E. , 2016/22264 K.
+
+"İçtihat Metni"
+Davacı ... adına vekili ... ... ... davalı ... Gıda... İhtiyaç Maddeleri .... .... .... .... adına vekili ... ... aralarındaki dava hakkında ... ......Mahkemesinden verilen.......2014 tarihli... 2011/... esas, 2014/... sayılı kararı Dairenin.......2016 tarihli 2014/34359 esas... 2016/7621 karar sayılı ilamıyla ONANMASINA karar verilmiştir. Davalı avukatınca kararın maddi hataya dayandığı gerekçesiyle ortadan kaldırılması istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü:
+Dosya içeriğine göre, Dairemizce temyiz incelemesi sonucunda verilen kararda maddi hata saptanamadığı gibi, maddi hataya dayandığı ileri sürülen hususun hukuki takdire ilişkin olduğu... 5521 sayılı... Mahkemeleri Kanunu’... ...maddesi gereğince... Mahkemelerinin kararları ... ilgili Yargıtay kararlarına karşı karar düzeltme istenemeyeceği... dikkate alınarak davalı vekilinin dilekçesinin REDDİNE, ......2016 gününde oybirliği ... karar verildi.
