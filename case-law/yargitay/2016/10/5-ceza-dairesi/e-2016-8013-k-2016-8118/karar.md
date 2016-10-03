@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8013 E. , 2016/8118 K.
+
+"İçtihat Metni"Tehdit ve hakaret suçlarından sanık ...'in yapılan yargılanması sırasında; ... 4. Asliye Ceza Mahkemesiyle ... 18. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 18. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 4. Asliye Ceza Mahkemesinin 23/02/2016 gün ve 2016/196 E. 2016/116 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/10/2016 tarihinde oybirliğiyle karar verildi.
