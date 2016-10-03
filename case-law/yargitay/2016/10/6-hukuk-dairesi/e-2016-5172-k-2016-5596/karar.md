@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2016/5172 E. , 2016/5596 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh ... Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı alacak davasına dair karar Dairemizin 02/02/2016 gün ve 2015/9646-2016/604 sayılı ilamı ile bozulmasına karar verilmesi üzerine bu defa davalı şirket tarafından yasal süresinde karar düzeltme isteminde bulunulmuş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Yukarıda gün ve numarası yazılı Dairemiz kararının davalılardan ..., ..., ..., ...'na tebliğ edildiğine dair tebliğ mazbataları dosyada görülememiş olup tebliğ edilmiş olması halinde tebliğ mazbatalarının temini, tebliğe çıkarılmamış olması halinde adı geçenlere bozma ilamının tebliğe çıkarılarak tebliğ mazbatalarının dosya içine konulması gerekmektedir. Öte yandan davacı şirket vekilinin katılma yolu ile karar düzeltme talep ettiği anlaşılmaktaysa da karar düzeltme talebinin süresinde yapılıp yapılmadığının denetimi için gerekli olan davalı şirket vekiline ait karar düzeltme dilekçesinin davacı vekiline tebliğ edildiğine dair varsa tebliğ mazbatasının yoksa tebliğ edildiğine dair ..... kaydının bu dosya içine konulması ve ondan sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 03/.../2016 tarihinde oybirliğiyle karar verildi.
