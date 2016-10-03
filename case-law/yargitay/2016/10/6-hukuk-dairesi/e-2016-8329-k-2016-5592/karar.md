@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2016/8329 E. , 2016/5592 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye ... Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tazminat davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, hasılat kira sözleşmesinden kaynaklanan maddi tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+6100 Sayılı HMK.nun .../...-a maddesinde, Sulh ... Mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın; kiralanan taşınmazların, 09/06/1932 tarihli ve 2004 sayılı İcra ve İflas Kanun'una göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaları görürler, hükmüne yer verilmiştir.
+Dava, hasılat kira sözleşmesinden kaynaklanan maddi tazminat istemine ilişkindir. Bu durumda taraflar arasındaki uyuşmazlığın kira ilişkisine dayandığının kabulü gerekir. Davanın, 6100 Sayılı HMK.nun yürürlüğe girmesinden sonra 29/09/2014 tarihinde Asliye ... Mahkemesinde açıldığı anlaşılmıştır. Görev kamu düzenine ilişkin olup bu hususun yargılamanın her aşamasında re'sen gözetilmesi gerekir. Mahkemece dava dilekçesi görev yönünden ret edilerek görevsizlik kararı ile dosyanın görevli Sulh ... Mahkemesine gönderilmesi gerekirken, işin esasının incelenerek yazılı şekilde karar verilmesi doğru görülmediğinden hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici ....madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA ve bozma nedenine göre temyiz itirazlarının şimdilik incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine 03/.../2016 tarihinde oybirliğiyle karar verildi.
