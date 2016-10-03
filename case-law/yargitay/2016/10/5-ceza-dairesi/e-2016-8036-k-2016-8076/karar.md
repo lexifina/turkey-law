@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/8036 E. , 2016/8076 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve 5607 sayılı Yasaya muhalefet suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 1. Asliye Ceza Mahkemesiyle... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+...Ağır Ceza Mahkemesinin itiraz üzerine verdiği 19/04/2016 gün ve 2016/148 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan İncelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 19/04/2016 gün ve 2016/148 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/10/2016 tarihinde oybirliğiyle karar verildi.
