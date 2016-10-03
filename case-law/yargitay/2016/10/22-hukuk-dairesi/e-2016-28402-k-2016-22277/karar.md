@@ -1,0 +1,8 @@
+22. Hukuk Dairesi 2016/28402 E. , 2016/22277 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Yargıtay Büyük Genel Kurulunun dairelerin iş bölümüne ilişkin 12.02.2016 tarihli ve 2016/1 sayılı kararı, 26 Şubat 2016 tarihli ve 29636 sayılı Resmi Gazete'de yayımlanarak 01.03.2016 tarihinde yürürlüğe girmiştir. Danıştay Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair 6723 sayılı Kanun 23.07.2016 tarih ve 29779 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe girmiştir.
+Dava dosyası, Yargıtay ... 11.06.2012 tarihli bozma ilamına mahkemece uyularak kurulan hüküm sonrası, temyiz incelemesi için Dairemize gönderilmiştir. Anılan tarihte yürürlükte bulunan Yargıtay Büyük Genel Kurulunun kararına göre bozma kararı üzerine gelen dosyaların incelenmesi aynı Daire tarafından yapılır.
+SONUÇ: Taraflar arasındaki uyuşmazlığın niteliğine, Yargıtay Büyük Genel Kurulunun anılan kararı ve Danıştay Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair 6723 sayılı Kanun'un 21. maddesine göre dosyanın ..., 03.10.2016 tarihinde oybirliği ile karar verildi.
