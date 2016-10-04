@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/6078 E. , 2016/11540 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK' nın 85/1, 62/1, 50/4-1.a, 52/4. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin ve katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak;
+1) Sanık hakkında hükmedilen hapis cezasının TCK'nın 50/4. ve 50/1-a. maddesi gereğince paraya çevrilmesi sırasında, adlî para cezasının belirlenmesinde esas alınan tam gün sayısı ile adli para cezasının miktarının belirlenmesi sırasında uygulama maddesinin gösterilmemesi suretiyle, TCK'nın 52/3. ve CMK'nın 232/6. maddesine aykırı davranılması,
+2) Sanığa ait sürücü belgesinin geri alınmasına ilişkin hükümde uygulama maddesi gösterilmeyerek CMK'nın 232/6 maddesine aykırılığa yol açılması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm 1. bendinin 7. paragrafının hükümden çıkarılması ile yerine "Sanığın kişiliği, sosyal ve ekonomik durumu, yargılama sürecinde duyduğu pişmanlık ve suçun işlenmesindeki özellikler dikkate alınarak sanık hakkında taksirli suçtan verilen hapis cezasının 5237 Sayılı TCK’nın 50/1-a-4 maddesi gereğince seçenek yaptırım olan 605 gün adli para cezasına çevrilmesine, sanığın kişiliği, sosyo-ekonomik durumu gözetilerek 5237 sayılı TCK’nın 52/2 maddesi gereğince günlüğü takdiren 20,00 TL’den paraya çevrilerek sanığın 12.100,00 TL adli para cezası ile cezalandırılmasına" paragrafının eklenmesi ile hükmün 2. bendinin başına "TCK'nın 53/6. maddesi gereği" ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün, DÜZELTİLEREK ONANMASINA, 04.10.2016 tarihinde oybirliğiyle karar verildi.
