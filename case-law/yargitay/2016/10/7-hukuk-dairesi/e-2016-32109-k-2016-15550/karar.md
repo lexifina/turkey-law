@@ -1,0 +1,20 @@
+7. Hukuk Dairesi 2016/32109 E. , 2016/15550 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk Mahkemesi
+
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Davacı, davalı asıl işveren ... Dağıtım AŞ de alt işverenler nezdinde güvenlik görevlisi olarak çalıştığını, iş sözleşmesinin haklı neden olmadan işverence fesih edildiğini ileri sürerek, kıdem ve ihbar tazminatı ile bazı işçilik alacaklarının davalıdan tahsilini istemiştir.
+Davalılar, davanın reddini talep etmiştir.
+Mahkemece, davacının ... ilinde davalı şirketlere ait iş yerlerinde çeşitli zamanlarda çalıştığı anlaşıldığından mahkemenin yetkisizliği ile yetkili mahkemenin ... olduğuna karar verilmiştir.
+5521 sayılı İş Mahkemeleri Kanunu'nun 5inci maddesi uyarınca, iş mahkemelerinde açılacak her dava, açıldığı tarihte dava olunanın Türk Medeni Kanunu gereğince ikametgâhı sayılan yer mahkemesinde bakılabileceği gibi, işçinin işini yaptığı yer mahkemesinde de bakılabilir. Bunlara aykırı sözleşme geçerli değildir.
+İş mahkemesinin görevi kapsamında bulunan bir dava, dava tarihinde davalının ikametgâhının bulunduğu veya işçinin işini yaptığı yerdeki iş mahkemesi veya iş davalarına bakmakla görevli asliye hukuk mahkemesinde açılmalıdır.
+Türk Medeni Kanunu'nun 19 uncu maddesi uyarınca, gerçek kişi yönünden yerleşim yeri, sürekli kalma niyetiyle oturulan yerdir. Gerçek kişi işverenin başka bir yerde yerleşmek niyetiyle oturduğu kanıtlanmadığı takdirde, kural olarak nüfusta kayıtlı olduğu yerin ikametgâh olarak kabulü gerekir. Aynı Yasanın 49 uncu maddesi gereğince, tüzel kişinin yerleşim yeri, kuruluş belgesinde başka bir hüküm bulunmadıkça, işlerinin yönetildiği yerdir.
+Yetkili mahkemenin belirlenmesinde önemli olan işin yapıldığı işyeri tanımına, 5521 sayılı Yasada yer verilmemiştir. İşyeri, 4857 sayılı İş Kanununun 2 nci maddesinde düzenlenmiştir. Buna göre, işveren tarafından mal veya hizmet üretmek amacıyla maddi olan ve olmayan unsurlar ile işçinin birlikte örgütlendiği birime işyeri denir. İşverenin işyerinde ürettiği mal veya hizmet ile nitelik yönünden bağlılığı bulunan ve aynı yönetim altında örgütlenen yerler (işyerine bağlı yerler) ile dinlenme, çocuk emzirme, yemek, uyku, yıkanma, muayene ve bakım, beden ve mesleki eğitim ve avlu gibi diğer eklentiler ve araçlar da işyerinden sayılır. İşyeri, işyerine bağlı yerler, eklentiler ve araçlar ile oluşturulan iş organizasyonu kapsamında bir bütündür. Bir yer, ancak işin niteliği ve yürütümü bakımından işyerine bağlı bulunmaktaysa, o işyerinden sayılacaktır.
+İş veya toplu iş sözleşmesinin taraflarının, davalının yerleşim yeri ve işin yapıldığı yer dışındaki bir mahkemenin yetkili olduğuna dair düzenleme yapmaları, 5521 sayılı Kanunun 5 inci maddesinin emredici nitelikteki son cümlesi gereğince geçersizdir.
+İş mahkemesinin yetkisi kamu düzeni ile ilgili olduğundan, davalı tarafça süresinde yetki itirazı yapılmamış olsa bile, mahkeme tarafından bu husus kendiliğinden göz önünde bulundurulmalıdır. Bir başka anlatımla hakim, davanın her aşamasında yetki itirazını dikkate alabileceği gibi, kendisi de res'en yetkisizlik kararı verebilir.
+Somut olayda, davacı en son ...'da çalıştığını bu nedenle ... mahkemelerinin yetkili olduğunu belirtmiştir. Son alt işveren ... Güvenlik Hizmetleri AŞ’ nin adresinin .../... olduğu yine bu şirket tarafından düzenlenen son 2 aylık bordrolar olan 7 ve 8. aylara ait 2014 yılı bordrolarında ise proje adının ... ... olarak geçtiği görülmüştür. Bu nedenle mahkemece tanıklar dinlenerek davacının en son fiili olarak hangi yerde çalıştığı hususu açıklığa kavuşturularak mahkemenin yetkili olup olmadığı konusunda karar verilmesi gerekirken deliller toplanmadan ilk celsede mahkemece eksik araştırma ile yetkisizlik kararı verilmesi hatalıdır.
+O halde davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Temyiz olunan kararın yukarıda yazılı nedenle BOZULMASINA, peşin alınan temyiz harcının istek halinde davacıya iadesine, 04.10.2016 tarihinde oybirliğiyle karar verildi.
