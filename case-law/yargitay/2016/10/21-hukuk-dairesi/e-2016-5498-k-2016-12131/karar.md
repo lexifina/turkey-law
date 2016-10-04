@@ -1,0 +1,25 @@
+21. Hukuk Dairesi 2016/5498 E. , 2016/12131 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+: 2-...
+
+Davacı, sigortalılık başlangıç tarihinin 01.02.1982 olduğunun tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava, davacının sigortalılık başlangıç tarihinin 01.02.1982 tarihi olarak tespiti istemine ilişkindir.
+Mahkemece davanın kabulü ile hükümde yazılı şekilde karar verilmiştir.
+Dosyadaki kayıt ve belgelerden; davacının 03.11.1968 doğumlu olduğu, 01.02.1982 tarihinde davalı işyerinde çalışmaya başladığını gösterir işe giriş bildirgesinin Kuruma verildiği, davacının bu tarihteki çalışmasının Kuruma bildirilmediği, davacının bu tarihteki bildiriminin çırak olarak yapıldığı, davacı tanıklarının çalışmayı doğruladıkları anlaşılmaktadır.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 3. Maddesinin II/B bendine göre “Özel Kanunda tarifi ve nitelikleri belirtilen çıraklar hakkında çıraklık devresi sayılan süre içinde analık, malullük, yaşlılık ve ölüm sigortaları...” uygulanmamaktadır.
+Davada tespiti istenen dönemde 05.07.1977 tarihinde yürürlüğe giren 2089 sayılı Çırak, Kalfa ve Ustalık Yasası yürürlükte olup 19.06.1986 tarihinde yürürlüğe giren 3308 sayılı Çıraklık ve Meslek Eğitimi Yasası yürürlükte değildir. Belirtilen nedenlerle çıraklık ilişkisi, çıraklık sözleşmesini düzenleyen 2089 sayılı Yasa'daki koşullar dikkate alınarak irdelenmelidir. Davada tespiti istenen dönemde yürürlükte bulunan 2089 sayılı Çırak, Kalfa ve Ustalık Yasası'nın 4. maddesinde, bu Kanuna tabi bir sanatı o sanat için düzenlenen tarih ve pratik öğrenim programına göre o işyerinde öğrenmek amacıyla bir çıraklık sözleşmesi ile bir iş yeri sahibinin hizmetine giren kimseye çırak deneceği, 5.maddesinde çırak olabilmek için 18 yaşından büyük olmamak gerektiği, 16.maddesinde ise işyeri sahibi veya temsilcisinin çırak adayını çalıştırmaya başlamadan önce velisi veya kanuni mümessili ile üç örnek yazılı bir çıraklık sözleşmesi yapmaya mecbur olduğu, 20.maddesinde sözleşmenin bir örneğinin mahalli Çıraklık Eğitimi Komitesine, derneğe kayıtlı ise ilgili derneğe veya odaya vermek ve sicil numarasını alarak sözleşmeye yazmak zorunda olduğu bildirilmiştir. Öncelikle bir kimseye çırak denebilmesi için o kimsenin durumunun bu özel kanunda çıraklar hakkında yapılan tarife ve nitelendirmeye uyması gerekir.
+Taraflar arasındaki ilişkinin niteliği belirlenirken, başka bir ifade ile, davacının belirtilen devrede çırak olup-olmadığına karar verilirken, çalışma ilişkisine bakılarak karar verilmelidir. Gerçekten de çıraklık sözleşmesinde, akdi ilişkinin üstün niteliği çalışma olgusu değil, sigortalıya bir meslek ve sanatın öğretilmesidir. Çırak, işyerinde üretimle ilgili çalışmalara bilfiil katılıyor, meslek ve sanat eğitimi arka planda tutuluyorsa, bu durumda çıraklık ilişkisinden söz edilemeyecektir.
+Öte yandan 506 sayılı Yasa'nın 11/12/1981 tarihli 2564 sayılı Yasa ile değiştirilen 60/G maddesinde 18 yaşından önce malullük, yaşlılık ve ölüm sigortalarına tabi olanların sigortalılık sürelerinin 18 yaşını doldurdukları tarihte başlamış kabul edileceği, Geçici 54. maddesinde ise 01/04/1981 tarihinden önce malullük, yaşlılık ve ölüm sigortalarına tescil edilmiş olanlar hakkında 60/G maddesinin uygulanmayacağı bildirilmiştir.
+506 sayılı Yasa’nın 79/10.maddesinde bu tür hizmet tesbiti davalarının kanıtlanması yönünden özel bir yöntem öngörülmemiştir. Kimi ayrık durumlar dışında resmi belge ve yazılı delillerin bulunması sigortalı sayılması gereken sürelerin saptanmasında güçlü delil olmaları itibariyle sonuca etkili olurlar. Ne var ki bu tür kanıtların bulunmaması halinde somut bilgilere dayanması ve inandırıcı olmaları koşuluyla bordro tanıkları veya iş ilişkisini bilen komşu işyeri çalışanları gibi kişilerin bilgileri ve bunları destekleyen diğer tanıklarla dahi sonuca gitmek mümkündür. Bu yön, Yargıtay Hukuk Genel Kurulu’nun 16.9.1999 gün 1999/21-510-527, 30.6.1999 gün 1999/21-549-555, 5.2.2003 gün 2003/21-35-64, 15.10.2003 gün 2003/21-634-572, 3.11.2004 gün 2004/21-480-579 ve 2004/21-479-578, 10.11.2004 gün 2004/21-538 ve 1.12.2004 gün 2004/21-629 sayılı kararlarında da vurgulanmıştır.
+Somut olayda, davacının talep tarihinde 13 yaşında olması, bildirimlerinin çırak olarak yapılması, işyerinin torna atolyesi olup davacının yaşı itibariyle üretime yönelik çalışmasının mümkün olmadığından davanın kabulüne karar verilmesi doğru değildir.
+Yapılacak iş; davacının talep tarihinde çırak olması itibariyle davanın reddine karar vermekten ibarettir.
+O halde, davalı kurumun bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 04.10.2016 gününde oybirliğiyle karar verildi.
+
+M.O
