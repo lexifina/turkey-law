@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2016/8858 E. , 2016/8394 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+Taraflar arasındaki davada ... 4. Asliye Ticaret ve ... 3. Sulh Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, kira akdine dayanan sözleşmeden kaynaklanan tazminat davasıdır.
+... 4. Asliye Ticaret Mahkemesince, taraflar arasındaki uyuşmazlığın kira akdinden kaynaklandığı gerekçesiyle görevsizlik kararı verilmiştir.
+... 3. Sulh Hukuk Mahkemesi ise uyuşmazlığın her iki tarafın da ticari işletmesinden kaynaklandığından davanın ticari dava olduğu gerekçesiyle görevsizlik kararı vermiştir.
+Somut olayda; taraflar arasında ruhsat sahibi olan davacının ... ..., ... köyünde bulunan mermer ocağı işletmesine yönelik 14/11/2013 tarihli rödovans sözleşmesi imzalanarak, ruhsat sahasının davalıya kiralandığı, sözleşme uyarınca davalının ruhsat sahasında 14/11/2013 ila 31/12/2014 tarihleri arasında faaliyet göstereceğinin kararlaştırıldığı, rödovans süresi içinde davalı şirketin ruhsat sahası ve orman izin alanı dışında faaliyet göstermesi sebebiyle ... Bakanlığı ... Genel Müdürlüğünce idari para cezası düzenlendiği, davacı ruhsat sahibi şirketin bu idari para cezasını ödediğini ileri sürerek, ödemiş oldukları para cezası tutarının davalıdan tahsiline karar verilmesini talep ettiği anlaşılmıştır.
+Dava tarihinde yürürlükte bulunan 6100 sayılı HMK'nın 4/1. maddesi gereğince sulh hukuk mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın; kiralanan taşınmazların, 09/06/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dahil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalara bakmakla görevlidir.
+Rödovans, genel olarak, maden ruhsat alanlarının sahibi tarafından sözleşme ile özel veya tüzel bir kişiye bir süre terk edilmesi durumunda, maden ocağının işletilmesini üstlenen özel veya tüzel kişinin ruhsat sahibine ürettiği her bir ton maden için ödemeyi taahhüt ettiği bir tür maden kirası olarak tanımlanabilir.
+Taraflar arasında düzenlenen 14/11/2013 tarihli rödovans sözleşmesi bir tür kira sözleşmesi olduğundan ve idari para cezası verilen bölümün sözleşme kapsamında olup olmadığının da tespiti gerektiğinden, kira ilişkisinden kaynaklandığı anlaşılan uyuşmazlığın sulh hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince ... 3. Sulh Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 04/10/2016 gününde oy birliğiyle karar verildi.
