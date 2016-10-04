@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2016/7440 E. , 2016/7715 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen davada ... 1. Asliye Hukuk Mahkemesi’nce verilen 29/03/2016 tarih ve 2016/156-2016/377 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, ... Mahkemesi 25. Hukuk Dairesi'nin 25 O 512/11 sayılı kararının kesinleştiğini ileri sürerek, tanıma ve tenfizini talep etmiştir.
+Davalı şirket vekili, davanın reddini savunmuştur.
+Mahkemece, tenfiz şartlarının oluştuğu gerekçesi ile davanın kabulüne, ... Cumhuriyeti ... Mahkemesi 25. Hukuk Dairesi'nin 13/12/2012 tarih ve 25 O 512/11 sayılı kararının tanınmasına ve tenfizine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+1-Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin aşağıdaki bent kapsamı dışındaki diğer temyiz itirazları yerinde değildir.
+2- Dava, yabancı mahkeme kararının tenfizi istemine ilişkindir.
+5718 sayılı MÖHUK’un 50/1. maddesi hükmüne göre, yabancı mahkemelerden hukuk davalarına ilişkin olarak verilmiş ve o devlet kanunlarına göre kesinleşmiş bulunan ilamların Türkiye’de icra olunabilmesi, yetkili Türk Mahkemesi tarafından tenfiz kararı verilmesine bağlıdır. Anılan Yasa'nın “Dilekçeye Eklenecek Belgeler” başlığını taşıyan 53. maddesinde tenfiz dilekçesine “Yabancı mahkeme ilâmının o ülke makamlarınca usulen onanmış aslı veya ilâmı veren yargı organı tarafından onanmış örneği ve onanmış tercümesi ile ilâmın kesinleştiğini gösteren ve o ülke makamlarınca usulen onanmış yazı veya belge ile onanmış tercümesi”nin ekleneceği düzenlenmiştir.
+Somut olayda, dava dilekçesine yabancı mahkeme ilamının ilamı veren yargı organı tarafından onanmış örneği eklenmiş, ancak ilamın noter veya konsolosluk tarafından onanmış tercümesi sunulmamıştır. Bu durumda mahkemece, davacı tarafa tenfizi istenilen kararın noter veya konsolosluk tarafından onanmış tercümesini dosyaya sunması için süre verilmesi ve oluşacak sonuç çerçevesinde bir karar verilmesi gerekirken eksik incelemeye dayalı olarak hüküm tesisi doğru görülmemiş, hükmün bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 04/10/2016 tarihinde oybirliğiyle karar verildi.
