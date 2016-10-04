@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/22939 E. , 2016/20443 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu hakkında bonoya dayalı olarak kambiyo senetlerine özgü haciz yolu ile icra takibine başlandığı, örnek 10 numaralı ödeme emrinin tebliği üzerine borçlunun yasal süre içerisinde, takip dayanağı belgenin ödeme emri ekinde gönderilmediğini ileri sürerek icra mahkemesine başvurduğu görülmektedir.
+Takibin şekline göre olayda uygulanması gereken İİK.'nun 168/1. maddesinin 2. cümlesi gereğince; ''İcra memuru senedin kambiyo senedi olduğunu ve vadesinin geldiğini görürse, borçluya senet sureti ile birlikte hemen bir ödeme emri gönderir.''
+Somut olayda, borçlu adına çıkarılan ödeme emri tebliğ evrakında, ''bu zarfta ödeme icra emri vardır'' şerhinin bulunduğu ve takip dayanağı bono suretinin ödeme emri ekinde gönderildiğine ilişkin bir açıklamanın tebligat mazbatası üzerinde yer almadığı görülmektedir. Esasen bu husus, mahkemenin de kabulündedir.
+Bu durumda, mahkemece, yalnız ödeme emri tebliğ işleminin iptaline karar verilmesi ile yetilmesi gerekirken, takibin iptali yönünde hüküm tesisi isabetsizdir.
+Öte yandan, İİK.nun 168/1. maddesine dayalı icra takibinin dayanağı olan belgenin ödeme emri ekinde borçluya gönderilmediğine ilişkin iddia, aynı Kanun'un 16.maddesi kapsamında şikayet niteliğinde olup, İİK.'nun 16. maddesinde; şikayetin kabulü veya reddi durumunda tazminata hükmedileceğine ilişkin bir düzenleme mevcut bulunmadığı halde, istemi kabul edilen borçlu lehine tazminata hükmolunması da doğru değildir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 04/10/2016 gününde oybirliğiyle karar verildi.
