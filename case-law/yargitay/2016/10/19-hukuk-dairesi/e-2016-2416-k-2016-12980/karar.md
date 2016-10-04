@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2016/2416 E. , 2016/12980 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın usulden reddine yönelik olarak verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, davalı ile müvekkili arasında makine alımı konusunda anlaşma olduğunu ve malın bedeli ödenmesine rağmen sevk edilmediğini, satış bedelinin davalıya ... olarak ödendiğini, alacağın tahsili için yapılan icra takibine itiraz edildiğini ileri sürerek, haksız itirazın iptaline, icra inkar tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkili aleyhine başlatılan icra takibine yetki ve borca olmak üzere itiraz ettiğini, davacı ile 12.06.2013 tarihinde x-ray cihazı satmak üzere ticari ilişki kurulduğunu, cihazın davacının talebi üzerine teslim edilmediğini, davacının 2 taksit halinde bedelini ödediği cihazı daha sonra almaktan vazgeçtiğini, kötü niyetli olarak icra takibi başlattığını, davacının dava konusu cihaza ilişkin herhangi bir teslimat ihtarında bulunmadığını, müvekkilde duran cihaza ilişkin olarak yaklaşık 2 yıl sonra cihazın teslim edilmediğinden bahisle icra takibi başlatılması ve sonunda dava ikame etmesinin kötü niyetinin açık bir göstergesi olduğunu, bu nedenle davanın reddi ile dava değerinin %20 sinden az olmamak üzere kötü niyet tazminatına hükmedilmesini istemiştir.
+Mahkemece, taraflar arasında davacı şirketin de imzasının bulunduğu sipariş teyit formunda yetki sözleşmesinin düzenlendiği, bu sözleşmeye göre ... Mahkemelerinin yetkili olduğunun kabul edildiği, yetki sözleşmesine göre takibin yapıldığı... İcra Dairelerinin yetkili icra dairesi olmadığı, yetki sözleşmesi gereğince takibin ... İcra Dairelerinde yapılmasının gerektiği kanaatiyle dava şartı yokluğundan davanın usulden reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 04/10/2016 gününde oybirliğiyle karar verildi.
