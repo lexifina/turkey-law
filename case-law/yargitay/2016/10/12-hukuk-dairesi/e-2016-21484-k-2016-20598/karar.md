@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2016/21484 E. , 2016/20598 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Edirne İcra Hukuk Mahkemesi'nin 14/04/2016 tarih ve 2016/50 Esas-2016/160 Karar sayılı kararının davalı vekili tarafından temyiz edilmesinden sonra davacı vekilinin e-imzalı dilekçesi ile davadan feragat ettiği anlaşıldığından, davadan feragat hakkında mahkemesince bir karar verilmek üzere hükmün bozulması gerekmiştir.
+SONUÇ : Davacı vekilinin davadan feragatı hakkında bir karar verilmek üzere mahkeme kararının İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 04/10/2016 gününde oybirliğiyle karar verildi.
