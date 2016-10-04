@@ -1,0 +1,17 @@
+13. Hukuk Dairesi 2016/16114 E. , 2016/17677 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davalılar avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı ... Oto. San. Ltd. Şti vekili avukat..., ihbar olunan ... Oto. AŞ vekili avukat ... ile davacı vekili avukat ...gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı ... Otomotivden 18.01.2011 tarihinde ... marka araç satın aldığını, iki yıl garantili olduğunu, 05.11.2012 tarihinde aracın motorunun arızalanması nedeniyle çekici ile aracın yetkili servise götürüldüğünü, azami tamir süresi geçmesine rağmen halen tamir edilerek aracın kendisine teslim edilmediğini, bu süre içindeki kullanması için bir araç tahsis edilmediğini ileri sürerek fazlaya ilişkin haklar saklı kalmak kaydıyla davaya konu araç yerine aynı özellikte başka araçla değişimini veya bedel iadesi yapılmasını, araç kiralanması nedeniyle kira bedeli ile araç çekici bedelinin davalılardan tansilini istemiştir.
+Davalılar davanın reddini dilemişlerdir.
+Mahkemece, davalı şirketlerce davacı tüketiciye karşı ayıplı hizmet olduğunun kabülüne, davacının onarım hakkını tercih ettiği ve aracın ücretsiz olarak onarılması gerektiğinin tespitine,
+36.108,00 TL araç kiralama bedelinin davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine karar verilmiş, hüküm davalılar tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle, yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki 2. nolu bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Mahkemece, bilirkişi raporu doğrultusunda davacının araç kiralama bedeline ilişkin talebinin kısmen kabulüne, 36.108,00'nin davalıdan tahsiline karar verilmiştir. Hükme esas alınan bilirkişi, davacı tarafından mahkemeye sunulan 09.05.2014 tarihli 30.600,00 TL'lik (KDV ile birlikte 36.108,00 TL) 12.11.2012 - 09.05.2014 tarihli arasında oto kiralama bedeline ait faturayı dikkate alarak hesaplama yapmıştır. Her dava açıldığı tarihteki koşullara tabi olup 09.05.2014 tarihli faturanın dava açıldıktan sonraki tarihleri kapsadığı anlaşıldığından, bu faturaya esas alarak hesaplama yapan bilirkişi raporu doğrultusunda yazılı şekilde hüküm verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+3-Mahkeme kararı feri müdahil ...tarafından temyiz edilmiş ise de, feri müdahil aleyhine hüküm tesis edilmemiş olmasına göre feri müdahilin temyiz hakkı bulunmadığından temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalıların sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle hükmün davalılar yararına BOZULMASINA, üçüncü bentte açıklanan nedenlerle feri müdahilin temyiz DİLEKÇESİNİN REDDİNE, 1350,00 TL duruşma avukatlık parasının davacıdan alınarak davalı ... Oto. San. ve Tic. Ltd. Şti'ne ödenmesine, peşin alınan harcın istek halinde davalılara iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 04/10/2016 gününde oybirliğiyle karar verildi.
