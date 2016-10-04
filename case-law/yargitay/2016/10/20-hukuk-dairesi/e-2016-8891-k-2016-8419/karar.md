@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2016/8891 E. , 2016/8419 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki davada ... Asliye Ticaret ve ... 2. Asliye Hukuk (Tüketici Mahkemesi sıfatıyla) Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, tazminat istemine ilişkindir.
+... Asliye Ticaret Mahkemesince, taraflar arasında kasko sigortası yapıldığından ve davacı taraf Tüketicinin Korunması Hakkında Kanun kapsamında tüketici olup, yapılan sigorta sözleşmesi, 6502 sayılı Kanunun 1/1. maddesi ile tüketici işlemi olarak kabul edildiğinden görevli mahkemenin tüketici mahkemesi olduğu gerekçesi ile görevsizlik kararı verilmiştir.
+... 2. Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla) ise uyuşmazlık konusu dava, Trafik Sigorta Sözleşmesi yapan davacının araçları ticari olduğundan, ticari dava, niteliğindeki uyuşmazlığın ticaret mahkemesinde görülerek sonuçlandırılması gerekeceği gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
+6502 sayılı Tüketicinin Korunması Hakkında Kanunun 3. maddesine göre tüketici; ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, tüketici işlemi; mal veya hizmet piyasalarında kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekalet, bankacılık ve benzeri sözleşmeler de dahil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.
+6502 sayılı Kanunun 73. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür.
+Bir hukuki işlemin 6502 sayılı Kanun kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir. Eldeki davada, davanın konusu davacı ve davalı ... şirketi arasında davacıya ait aracın ticari nitelikte bir araç olup ticari kasko sigortası ile davalı şirket nezdinde sigortalanması itibariyla sigortalı aracın pert olması ile meydana gelen hasar bedelinin eksik ve geç ödenmesi sebebiyle uğranılan zararın, kasko sigortası kapsamında davalı ... şirketinden tahsili talebidir. Uyuşmazlık konusu davacının aracı ticari olduğundan ve taraflar arasındaki kasko poliçesinin de ticari kasko poliçesi olmasından ticari dava niteliğindeki uyuşmazlığın ticaret mahkemesinde görülerek sonuçlandırılması gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince ... Asliye Ticaret Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 04/10/2016 gününde oy birliğiyle karar verildi.
