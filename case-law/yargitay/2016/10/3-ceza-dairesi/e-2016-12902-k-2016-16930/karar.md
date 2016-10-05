@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2016/12902 E. , 2016/16930 K.
+
+"İçtihat Metni"
+Basit yaralama suçundan sanık ...’nın, 5237 sayılı Türk Ceza Kanununun 86/2, 29, 50/1-a ve 52/2. maddeleri uyarınca 600,00 Türk lirası adli para cezası ile cezalandırılmalarına dair ... Asliye Ceza Mahkemesinin 09/11/2015 tarihli ve 2014/874 esas, 2015/776 sayılı kararına karşı Adalet Bakanlığı'nın 02.06.2016 tarih ve 2016/240104 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 15.06.2016 tarih ve 2016/240104 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre, basit yaralama suçunun mağduru ...'ın, 02/04/2015 tarihli celsedeki beyanında sanık hakkındaki şikayetinden vazgeçmesi sebebiyle, sanığın müştekiye yönelik basit yaralama biçimindeki eyleminden dolayı düşme kararı verilmesi gerektiği gözetilmeksizin, yazılı şekilde ceza tayin olunmasında, isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; ... Asliye Ceza Mahkemesinin 09/11/2015 tarihli ve 2014/874 esas, 2015/776 sayılı kararının 5271 sayılı CMK'nin 309/4.maddesinin (d) bendi gereğince kanun yararına BOZULMASINA, sanık hakkında basit yaralama eyleminden açılan kamu davasının 5237 sayılı Türk Ceza Kanununun 73/4. maddesi delaletiyle 5271 sayılı CMK' nin 223/8. maddesi gereğince mağdur...'ın şikayeti söz konusu olmadığından DÜŞÜRÜLMESİNE; dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 05.10.2016 gününde oybirliğiyle karar verildi.
