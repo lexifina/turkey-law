@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7959 E. , 2016/8202 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; ... 10. Asliye Ceza Mahkemesiyle ... 13. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre ... 10. Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen ... 13. Ağır Ceza Mahkemesinin itirazı yerinde bularak kaldırılmasına karar verdiği, ...'de birden fazla Ağır Ceza Mahkemesi bulunduğu, bu nedenle kararın kanun yararına bozma yoluyla kaldırılmadığı sürece kesin nitelikte olduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının bulunmadığı anlaşıldığından, incelenmeyen dosyanın dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/10/2016 tarihinde oybirliğiyle karar verildi.
