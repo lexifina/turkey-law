@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2016/1653 E. , 2016/16970 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nin 50/6. maddesi, 5237 sayılı TCK'nin 50/1. maddesinde sayılan adli para cezası seçenek yaptırımı dışındaki kısa süreli hapis cezasına seçenek tedbirlere uyulmaması halinde yapılacak uygulamayı düzenlemiş olup, bu tedbirlerin yasal süresi içerisinde yerine getirilmeye başlanmaması ya da yerine getirilmeye başlandığı halde devam edilmemesi halinde 5237 sayılı TCK'nin 50/6. maddesi uyarınca hükmü veren mahkemece hapis cezasının kısmen ya da tamamen infazına dair bir karar verileceği, adli para cezası seçenek yaptırımının yerine getirilmemesi halinde ise 5275 sayılı Kanunun 6545 sayılı Kanunun 81. maddesi ile değişik 106/3. maddesi uyarınca, Cumhuriyet savcısının kararı ile adli para cezasının ödenmeyen kısmına karşılık gelen gün miktarınca hapse çevrileceği ve hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı işte çalıştırılmasına karar verileceği gözetilmeksizin, sanığa 5237 sayılı TCK'nin 50/6. maddesine göre ihtarat yapılarak, 5237 sayılı TCK'nin 50/1-a maddesi uyarınca kısa süreli hapis cezasından çevrilen adli para cezasının ödenmemesi halinde kısa süreli hapis cezasının tamamen veya kısmen infazına karar verileceği belirtilmek suretiyle 5275 sayılı Kanunun 106/3. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 6723 sayılı Kanunun 33. maddesi ile değişik 5320 sayılı Kanunun 8/1 maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hüküm fıkrasından TCK'nin 52/4. maddesi gereği ödenmeyen adli para cezasının hapse çevrileceği hususunun çıkarılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 05/10/2016 gününde oybirliğiyle karar verildi.
