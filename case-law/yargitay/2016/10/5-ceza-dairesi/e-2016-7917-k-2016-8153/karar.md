@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7917 E. , 2016/8153 K.
+
+"İçtihat Metni"Banka veya kredi kartının kötüye kullanılması suçundan sanık ...'in yapılan yargılanması sırasında; ... 2. Asliye Ceza Mahkemesiyle ... 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 02/05/2016 gün ve 2016/609 E. 2016/606 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/10/2016 tarihinde oybirliğiyle karar verildi.
