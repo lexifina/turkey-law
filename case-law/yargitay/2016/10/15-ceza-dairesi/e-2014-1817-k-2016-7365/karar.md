@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2014/1817 E. , 2016/7365 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 43/1, 62, 52/2-4, 51/1-3-7 ve 53/1-2-3. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, o yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılan... A.Ş ile ... Şti sorumlu müdürü olan sanık arasında yapılan sigorta acentelik sözleşmesine göre, sanığın... bölgesindeki sigorta primlerini tahsil ettiği, bu primleri masraf ve komisyonlar düşüldükten sonra katılan şirkete göndermesi gerekirken, 2005-2007 yıllarındaki 27 farklı tarihte toplam 183.216,72 TL primi şirket hesabına aktarmadığı iddia edilen olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, o yer Cumhuriyet savcısının cezanın hatalı hesaplandığına ve alt sınırdan daha fazla uzaklaşılması gerektiğine ilişkin sair temyiz itirazlarının reddine, ancak;
+TCK'nın 155/2. maddesi gereğince temel hapis cezası olarak tayin edilen 1 yıl 8 ay hapis cezasının, aynı kanunun 43/1. maddesi gereğince 1/4 oranında artırılması sırasında “2 yıl 1 ay hapis cezası” yerine “2 yıl 3 ay hapis cezası” belirlenmesi ve belirlenen bu cezadan aynı kanunun 62. maddesi gereğince 1/6 oranında indirim yapılırken “1 yıl 8 ay 25 gün hapis cezası” yerine “1 yıl 10 ay 15 gün hapis cezası” belirlenmiş olması suretiyle, sanık hakkında fazla hapis cezasına hükmedilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılanmayı gerektirmeyen bu hususta, aynı kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasından hapis cezasına ilişkin sırasıyla "2 yıl 3 ay” ve “1 yıl 10 ay 15 gün" hapis cezası terimlerinin tamamen çıkarılarak, yerlerine sırasıyla "2 yıl 1 ay" ve "1 yıl 8 ay 25 gün" hapis cezası ibarelerinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 05/10/2016 tarihinde oybirliğiyle karar verildi.
