@@ -1,0 +1,11 @@
+16. Ceza Dairesi 2016/1222 E. , 2016/4980 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+Hüküm : TCK'nın 268/1 maddesi delaleti ile 267/1, 53/1, 58 maddeleri gereğince mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1-TCK'nın 268. maddesinde tanımlanan suçun oluşması için, failin, işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla başkasına ait kimlik veya kimlik bilgilerini kullanmasının gerektiği, somut olayda; aracıyla seyir ettiği sırada trafik kuralını ihlal etmesi nedeniyle yapılan kolluk uygulamasında hakkında trafik idari para cezası tutanağı düzenlenen sanığın gerçek kimliğini saklayarak müştekiye ait sürücü belgesi bilgilerini vermekten ibaret eyleminin dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 16.09.2014 tarih ve 2013/619 esas, 2014/378 sayılı kararında da belirtildiği üzere TCK’nın 206. maddesinde tanımlanan “Resmî belgenin düzenlenmesinde yalan beyan” suçunu oluşturacağı, müştekinin ... Cumhuriyet Başsavcılığındaki 20.11.2012 tarihli ifadesinde, suça konu trafik cezası tutanağı dışında adına 20.09.2011 tarihli ... plaka sayılı araç üzerinden de trafik idari para cezası tutanağı düzenlendiğini belirttiği ve bu tutanağa ilişkin dosyanın ayrılarak 2012/72394 soruşturma numarasına kaydedildiği anlaşılmakla, TCK'nın 43. maddesinin uygulanma koşullarının oluşup oluşmadığının tartışılması bakımından diğer ceza tutanağına ait soruşturma ve varsa dava dosyasının aslı veya onaylı örneğinin getirtilerek devam ediyor olması halinde dosyaların birleştirilmesi, kesinleşmiş olması halinde ise dosya içerisine alınarak sonucuna göre sanığın hukuki durumunun takdir ve tayininin gerektiği gözetilmeksizin yazılı şekilde hüküm kurulması,
+2-Kabul ve uygulamaya göre de;
+TCK'nın 53. maddesinde düzenlenen hak yoksunluklarının uygulanması bakımından, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararının gözetilmesi lüzumu,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, 05.10.2016 tarihinde oybirliğiyle karar verildi.
