@@ -1,0 +1,11 @@
+19. Ceza Dairesi 2016/6294 E. , 2016/21089 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : 6831 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece bozma üzerine verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Suç tarihinden sonra 01/03/2008 tarihinde yürürlüğe giren 5739 sayılı Kanun'un 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK'nın 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Kanun'un 106. maddesinin 4. ve 9. fıkralarının yeniden düzenlenip, 10. fıkrasının da yürürlükten kaldırılması karşısında, hükümde infaz yetkisini kısıtlayacak şekilde adli para cezasının ödenmemesi durumunda 5275 sayılı Kanun'un 106/3. maddesi uyarınca hapse çevrileceğinin belirtilmesi,
+Kanuna aykırı ve sanıkların temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün BOZULMASINA, 5320 sayılı Kanun'un 8/1. madde ve fıkrası aracılığıyla 1412 sayılı CMUK’nın 322. maddesi uyarınca bu aykırılık, yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte bulunduğundan, temyiz edilen kararın açıklanan noktasının; tebliğnameye uygun olarak, hüküm fıkrasının 1. bendinin 5. paragrafının hükümden çıkarılmak suretiyle suretiyle başkaca yönleri Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 05/10/2016 tarihinde oybirliğiyle karar verildi.
