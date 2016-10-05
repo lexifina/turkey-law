@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7974 E. , 2016/8217 K.
+
+"İçtihat Metni"Hırsızlık ve yaralama suçlarından sanık ...'ın yapılan yargılanması sırasında; Denizli 3. Ağır Ceza Mahkemesiyle Denizli 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 9. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Denizli 3. Ağır Ceza Mahkemesinin 03/06/2016 gün ve 2016/170 E. 2016/200 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, sanığın 28/06/2016, 21/09/2016 ve 27/09/2016 tarihli tahliye talepli dilekçelerinin mahallinde değerlendirilmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/10/2016 tarihinde oybirliğiyle karar verildi.
