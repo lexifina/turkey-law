@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2016/10545 E. , 2016/13204 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ...’nin, 765 sayılı Türk Ceza Kanunu’nun 491/1, 522 ve 647 sayılı Cezaların İnfazı Hakkında Kanun'un 4. maddeleri uyarınca 300.000 Türk lirası ağır para cezası ile cezalandırılmasına dair kapatılan ... Sulh Ceza Mahkemesi'nin 08/03/1999 tarih ve 1999/11 esas, 1999/16 karar sayılı kararına ilişkin adli sicil ve arşiv kaydının silinmesine dair .... Asliye Ceza Mahkemesi'nin 03/04/2015 tarih ve 1999/11 esas, 1999/16 karar sayılı ek kararına karşı, ...Bakanlığı'nın 26.05.2016 gün ve 94660652-105-09-4917-2016-Kyb sayılı yazısı ile kanun yararına bozma ihbarında bulunulduğundan Yargıtay Cumhuriyet Başsavcılığı'nın 16.06.2016 gün ve 2016/235295 sayılı ihbarnamesiyle Dairemize gönderildiği,
+
+MEZKUR İHBARNAMEDE;
+
+5352 sayılı Adlî Sicil Kanunu’nun geçici 2. maddesinin 2. fıkrası uyarınca arşiv kaydının silinmesine karar verilmiş ise de, karar tarihinden önce 11/04/2012 tarihli ve 28261 sayılı Resmî Gazete’de yayımlanarak yürürlüğe giren 6290 sayılı Adlî Sicil Kanunu ile Sporda Şiddet ve Düzensizliğini Önlenmesine Dair Kanunda Değişiklik Yapılması Hakkında Kanun’un 2. maddesi ile değişik 5352 sayılı Kanun'un 12. maddesinin 1. fıkrası (b) bendi ile arşiv kayıtlarının silinmesi koşullarının yeniden düzenlendiği, kaldı ki yapılan değişiklikle arşiv kayıtlarının silinmesi işleminin Adlî Sicil ve İstatistik Genel Müdürlüğünce yapılacağının hükme bağlandığı nazara alındığında, 11/04/2012 tarihinden itibaren adlî sicil ve arşiv kayıtlarının silinmesi işleminin Adlî Sicil ve İstatistik Genel Müdürlüğünce yapılması gerektiği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden anılan kararın bozulması gerektiğinin ihbar olunduğu anlaşılmıştır.
+
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+
+Kanun yararına bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığı'nın ihbar yazısı incelenen dosya kapsamına göre yerinde görüldüğünden kabulü ile hırsızlık suçundan hükümlü ... hakkında ...Asliye Ceza Mahkemesi'nin 03/04/2015 tarih, 1999/11 esas ve 1999/16 karar sayılı ek kararının 5271 sayılı CMK'nın 309. maddesinin 4. fıkrasının (a) bendi gereğince BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalli mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.10.2016 tarihinde oybirliğiyle karar verildi.
