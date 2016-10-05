@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7945 E. , 2016/8188 K.
+
+"İçtihat Metni"Nitelikli yağma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında;... Ağır Ceza Mahkemesiyle Ahlat Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ahlat Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen... Ağır Ceza Mahkemesinin 06/02/2014 gün ve 2014/41 E. 2014/51 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/10/2016 tarihinde oybirliğiyle karar verildi.
