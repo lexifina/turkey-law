@@ -1,0 +1,4 @@
+11. Ceza Dairesi 2016/10795 E. , 2016/6779 K.
+
+"İçtihat Metni"Kamu görevlisinin resmi belgede sahteciliği suçundan sanık ... hakkında yapılan yargılama sonucunda; mahkumiyetine ilişkin ....Ağır Ceza Mahkemesinden verilen 28.04.2011 tarih ve 2010/432-2011/123 E.K sayılı hükmün, sanık müdafii tarafından temyizi üzerine Dairemizin 12.06.2014 gün ve 2013/10063-2014/11541 sayılı düzeltilerek onama kararına karşı Yargıtay Cumhuriyet Başsavcılığı'nın 09.08.2016 gün ve KD-2016/329217 sayılı yazısı ile sanık lehine itirazda bulunulması üzerine dosya yeniden okunarak gereği görüşülüp düşünüldü:
+Dosya içeriği ve Dairemizin kararındaki gerekçeye göre Yargıtay Cumhuriyet Başsavcılığı’nın itirazları yerinde görülmediğinden KARARIN DÜZELTİLMESİNE YER OLMADIĞINA, 6352 sayılı Yasa ile değişik 5271 sayılı CMK'nun 308/3. maddesi uyarınca itiraz konusunda karar verilmek üzere dosyanın Yargıtay Ceza Genel Kurulu’na GÖNDERİLMESİNE , 05.10.2016 gününde oybirliğiyle karar verildi.
