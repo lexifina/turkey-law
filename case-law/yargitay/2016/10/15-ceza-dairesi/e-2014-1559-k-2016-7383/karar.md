@@ -1,0 +1,17 @@
+15. Ceza Dairesi 2014/1559 E. , 2016/7383 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 52/2, 53, 51/1-3 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve şikayetçi vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın şikayetçi ... A.Ş. nin acentası olan ...Ltd. Şirketinin yetkilisi ve müdürü olduğu ve şikayetçi şirkete aralarındaki acentalık sözleşmesi gereği, yaptığı poliçelerle ilgili ödemesi gereken 67.248,78 TL lik primleri ödemediğinin iddia edildiği olayda;
+1-Şikayetçi vekilinin temyiz istemi yönünden yapılan incelemede;
+Kovuşturma evresinde 5271 sayılı CMK'nın 238.maddesi uyarınca, usulüne uygun davetiye tebliğ olunmasına rağmen, davaya katılma isteminde bulunmayan ve katılan sıfatını almayan şikayetçi vekilinin hükmü temyiz yetkisi bulunmadığından, temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması 1412 sayılı CMUK'un 317.maddesi gereğince REDDİNE,
+2- Sanığın temyiz istemi yönünde yapılan incelemede;
+Sanık savunmaları, şikayetçi beyanları ve dosya kapsamından, sanığın atılı hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin sabit olduğu gerekçesiyle verilen mahkumiyet hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+a-5237 sayılı TCK'nın 53/4 maddesi uyarınca kısa süreli hapis cezası ertelenen sanık hakkında aynı yasanın 53/1 maddesinde düzenlenen hak yoksunluklarına hükmedilemeyeceğinin gözetilmemesi,
+b-Hükümlünün denetim süresi içinde kasıtlı bir suç işlemesi hâlinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğine yönelik ihtarın yapılmaması suretiyle TCK'nın 51/7. maddesine ve denetim süresinin iyi hâlli olarak geçirilmesi halinde, cezanın infaz edilmiş sayılacağının bildirilmemesi suretiyle TCK'nın 51/8. maddesine aykırı davranılması,
+c-Hapis cezası alt sınırdan tayin edildiği halde, adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin,aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün, bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususların aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından TCK'nın 53. maddesine ilişkin kısmın tamamen çıkartılması ile hüküm fıkrasına erteleme hükmünden sonra gelmek üzere; TCK'nın 51/7. maddesi gereğince “Hükümlünün denetim süresi içinde kasıtlı bir suç işlemesi hâlinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesinin ihtarına” cümlesi ile TCK'nın 51/8. maddesi gereğince “Denetim süresinin iyi hâlli olarak geçirildiği takdirde, cezanın infaz edilmiş sayılayacağına” cümleleri eklenmesi ayrıca hüküm fıkrasında yer alan ”30 gün" ve ”600 TL" terimlerinin çıkartılarak yerine, sırasıyla "5 gün", "100 TL” ibareleri eklenmesi, suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 05.10.2016 tarihinde oybirliğiyle karar verildi.
