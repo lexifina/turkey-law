@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8060 E. , 2016/8226 K.
+
+"İçtihat Metni"Görevi kötüye kullanma ve edimin ifasına fesat karıştırma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 10. Ağır Ceza Mahkemesiyle ... 36. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 36. Asliye Ceza Mahkemesinin 23/05/2016 gün ve 2016/442 E. 2016/633 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/10/2016 tarihinde oybirliğiyle karar verildi.
