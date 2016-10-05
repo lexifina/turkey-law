@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7943 E. , 2016/8162 K.
+
+"İçtihat Metni"Tehdit, kasten yaralama, hakaret, kişiyi hürriyetinden yoksun kılma ve kötü muamele suçlarından sanık ...'nin yapılan yargılanması sırasında; ... ... 2. Ağır Ceza Mahkemesiyle ... ... 14. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... ... 14. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... ... 2. Ağır Ceza Mahkemesinin 25/04/2014 gün ve 2014/148 E. 2014/147 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/10/2016 tarihinde oybirliğiyle karar verildi.
