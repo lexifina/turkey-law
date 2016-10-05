@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2015/10371 E. , 2016/7510 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :... MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin önceki tarihli geri çevirme kararı ile dava dosyasının dizi pusulasına bağlanması, çekişmeli 1 parsel sayılı taşınmazın ... tespit tutanağı fersude olduğundan, taşınmaza revizyon gören tapu kayıtlarının belirlenmesi için, çekişmeli taşınmazın tespit tutanak örneğinin ... Müdürlüğünden getirtilerek dosya arasına alınması, çekişmeli 1, 5 ve 6 parsel sayılı taşınmazların tespitine esas tüm tapu kayıtlarının belirlenerek tesisinden itibaren tüm tedavüllerinin (tüm paylar, geldi-gitti kayıtları dahil) ve dava konusu taşınmaz dışında başka parsellere revizyon görüp görmediğinin sorularak alınacak cevabi yazının, revizyon görmüş ise söz konusu taşınmazların ... tutanak ile tapu kayıtlarının onaylı örneklerinin ... Müdürlüğünden getirtilerek dosya içine konulması istenildiği halde, geri çevirme kararımız sonrasında istenilen evrakın dosya içine konulmadığı anlaşılmakla;
+1- Dava dosyasının 6100 sayılı Kanun'un Geçici 3. maddesi atfıyla HUMK'nın 433/3. maddesi ve Hukuk Muhakemeleri Kanun'un Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlanması,
+2- Çekişmeli 1 parsel sayılı taşınmazın ... tespit tutanağı fersude olduğundan, taşınmaza revizyon gören tapu kayıtlarının belirlenmesi için, çekişmeli taşınmazın tespit tutanak örneğinin ... Müdürlüğünden getirtilerek dosya arasına alınması ve ... Müdürlüğündeki kayıt ve belgelerden yararlanılarak tutanağın ihyası sağlanarak dosya içine konulması,
+3- Çekişmeli 1, 5 ve 6 parsel sayılı taşınmazların tespitine esas tüm tapu kayıtlarının belirlenerek tesisinden itibaren tüm tedavüllerinin birbirini takip edecek şekilde (tüm paylar, geldi-gitti kayıtları dahil) ve dava konusu taşınmaz dışında başka parsellere revizyon görüp görmediğinin sorularak alınacak cevabi yazının, revizyon görmüş ise söz konusu taşınmazların ... tutanak ile tapu kayıtlarının onaylı örneklerinin Tapu Müdürlüğünden, getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 05.10.2016 gününde oybirliğiyle karar verildi.
