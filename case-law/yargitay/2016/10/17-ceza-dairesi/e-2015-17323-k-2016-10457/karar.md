@@ -1,0 +1,16 @@
+17. Ceza Dairesi 2015/17323 E. , 2016/10457 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme, işyeri dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet, temyiz talebinin reddi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanık hakkında mala zarar verme ve işyeri dokunulmazlığını ihlal suçları yönünden kurulan hükmün yapılan incelemesinde;
+Hükmolunan cezaların miktar ve türüne göre; 21/07/2004 tarihinde yürürlüğe giren 5219 sayılı Kanun'un 3-B maddesiyle değişik 1412 sayılı CMUK'nun 305/1. maddesi gereğince hüküm tarihine göre temyizi olanaklı olmadığından sanıkTuran Demir'in temyiz isteğinin 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 317. maddesi gereğince reddine ilişkin ... Asliye Ceza Mahkemesi'nin 08.04.2009 tarihli 2009/74 Esas sayılı ek kararının tebliğnameye uygun olarak ONANMASINA,
+II)Sanık hakkında hırsızlık suçundan verilen mahkumiyet hükmünün yapılan incelemesinde:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-Cezası ertelenen sanık hakkında belirlenen denetim süresinin hükmolunan ceza süresinden az olamayacağının gözetilmemesi suretiyle TCK'nın 51/3. maddesine aykırı davranılması,
+2-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+3-Yargılama gideri olarak hesaplanan 18,00 TL'nin, CMK'nın 324/4 maddesine 6352 sayılı Kanun'un 100. maddesiyle eklenen değişiklik gözetilerek, terkin edilecek miktar olan 20,00 TL'nin altında kaldığının anlaşılması karşısında, hazineye yükletilmesine karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ...'in temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hükümden "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" cümlesi eklenmesi suretiyle, hüküm fıkrasının erteleme ile ilgili bölümündeki 1 yıl 6 ay olan denetim süresinin 1 yıl 8 ay olarak düzeltilmesi ve hüküm fıkrasından yargılama giderlerinin “sanıktan tahsiline” ilişkin bölüm çıkarılarak, yerine ''6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutardan az olması nedeniyle 5271 sayılı CMK'nın 324/4. maddesi uyarınca Devlet Hazinesine yüklenmesine'' cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 05.10.2016 gününde oybirliğiyle karar verildi.
