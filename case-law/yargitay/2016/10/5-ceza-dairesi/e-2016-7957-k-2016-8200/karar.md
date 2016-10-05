@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7957 E. , 2016/8200 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanık ...'in yapılan yargılanması sırasında; ... 3. Asliye Ceza Mahkemesiyle ...Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ...Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Asliye Ceza Mahkemesinin 19/02/2016 gün ve 2016/55 E. 2016/74 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/10/2016 tarihinde oybirliğiyle karar verildi.
