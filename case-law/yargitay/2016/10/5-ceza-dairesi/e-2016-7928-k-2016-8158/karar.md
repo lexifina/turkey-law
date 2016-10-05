@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7928 E. , 2016/8158 K.
+
+"İçtihat Metni"Hırsızlık, mala zarar verme, birden fazla kişiyle birlikte tehdit, yağmaya teşebbüs, iş yeri dokunulmazlığını ihlal etme ve hakaret suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ... 20. Asliye Ceza Mahkemesiyle ... 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 20. Asliye Ceza Mahkemesinin 06/06//2016 gün ve 2016/438 E. 2016/553 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/10/2016 tarihinde oybirliğiyle karar verildi.
