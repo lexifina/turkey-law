@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2016/8299 E. , 2016/13409 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Hükmün açıklanmasının geri bırakılması, mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanıklar Ersin, Taner ve Tuncay hakkında mala zarar verme suçundan kurulan hükümlere ilişkin temyiz itirazları üzerine yapılan incelemede;
+5271 sayılı CMK'nın 19/12/2006 tarihinde yürürlüğe giren 5560 sayılı kanun ile değişik 231/12.maddesi gereğince hükmün açıklanmasının geri bırakılmasına dair kararlar itirazı kabil kararlardan olup, temyizi mümkün olmadığından sanıklar Ersin ve Taner müdafileri ile sanık ...'ın temyiz dilekçesinin itiraz dilekçesi olarak kabulü ile itirazın merciince incelenmesi için dosyanın incelenmeksizin mahalline İADESİNE,
+2-Sanıklar Ersin, Taner ve Tuncay hakkında hırsızlık suçundan kurulan hükümlere ilişkin temyiz itirazları üzerine yapılan incelemede;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş; mahkemenin sanıklar Ersin ve Taner hakkında hırsızlık suçunun oluştuğuna dair delilleri kabul ve değerlendirmesinde isabetsizlik bulunmadığından tebliğnamedeki bozma düşüncesine iştirak edilmemiş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+a)Sanık ...'ın üzerine atılı hırsızlık suçunu işlediğine dair diğer sanıklar Ersin ve Taner'in soyut suç atması dışında hukuka uygun, kuşkudan uzak, kesin, yeterli ve inandırıcı kanıtlar gösterilip karar yerinde tartışılmadan yerinde ve yeterli olmayan gerekçeyle yazılı biçimde mahkumiyet hükmü kurulması,
+b)Suç tarihinde yürürlükte olan yasal düzenlemelere göre 5237 sayılı TCK'nın 142/2-g maddesinde düzenlenen suçun oluşabilmesi için eylemin, barınak yerlerinde, sürüde veya açık yerlerde bulunan büyük veya küçükbaş hayvan hakkında gerçekleştirilmesi gerektiği; konut ve eklentisi niteliğindeki yerlerden gerçekleşen eylemin ise aynı Kanun'un 142/1-b maddesinde düzenlenen suçu oluşturacağı gözetilerek; hırsızlık eyleminin ne şekilde işlendiği ve gerçekleştiği yerin bağımsız hayvan barınağı ya da konut eklentisi niteliğinde bir yer olup olmadığı hususu, mahallinde keşif yapılarak belirlenip, dosya kapsamındaki diğer delillerle birlikte değerlendirilerek duraksamaya yer bırakmayacak şekilde saptanıp, sonucuna göre suçun niteliğinin belirlenmesi gerekirken, eksik araştırmayla yazılı biçimde sanıklar hakkında 5237 sayılı TCK’nın 142/2-g maddesine göre hüküm kurulması,
+Bozmayı gerektirmiş, sanıklar Ersin ve Taner müdafileri ile sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, 05/10/2016 gününde oybirliğiyle karar verildi.
