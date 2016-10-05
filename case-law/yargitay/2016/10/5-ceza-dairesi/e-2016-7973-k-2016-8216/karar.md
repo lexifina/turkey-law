@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7973 E. , 2016/8216 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'in yapılan yargılanması sırasında; ... 17. Asliye Ceza Mahkemesiyle ... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 17. Asliye Ceza Mahkemesinin 07/05/2014 gün ve 2014/185 E. 2014/489 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/10/2016 tarihinde oybirliğiyle karar verildi.
