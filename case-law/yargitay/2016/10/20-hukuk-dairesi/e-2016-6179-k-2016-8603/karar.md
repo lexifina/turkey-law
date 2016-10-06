@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2016/6179 E. , 2016/8603 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+Taraflar arasındaki alacak davasında ... 11. Asliye Hukuk ve ... 9. Tüketici Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, arsa payı karşılığı katlı otopark ve eski eser kagir yapı inşaatı ve yapım karşılığı uzun süreli kiralama ve işletme sözleşmesine konu taşınmazların tahliye işlemlerinin davalı idare tarafından yürütülmesi gerektiği halde, tahliye ve teslimin gerçekleştirilememesi nedeniyle açılan alacak istemine ilişkindir.
+... 11. Asliye Hukuk Mahkemesince uyuşmazlığın eser sözleşmesinden kaynaklandığı ve tüketici mahkemesinde çözülmesi gerektiği gerekçesiyle görevsizlik kararı verilmiştir.
+... 9. Tüketici Mahkemesi ise taraflar arasındaki hukuki ilişkinin tüketici işlemi sayılamayacağı gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
+28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Kanunun 3. maddesi (I) bendi gerçek veya tüzel kişilerle tüketiciler arasında kurulan eser sözleşmelerini tüketici işlemi kapsamına almıştır. Kanunun 73/1. maddesinde ise tüketici işlemlerinden doğan davalarda tüketici mahkemelerinin görevli olduğu belirlenmiştir. 6502 sayılı Kanunun 3. maddesi gerekçesinde eser sözleşmelerinin kanun kapsamına alınmasına herhangi bir açıklama getirilmemiştir. Ancak kanunun sistematiği nazara alındığında kanunda zikredilen eser sözleşmelerinden kastın; ticari ve mesleki olmayan amaçlarla, salt kişisel ihtiyaçlar için kullanma ve tüketme amacıyla gerçek ve tüzel kişi ile tüketici arasında yapılan eser sözleşmeleri olduğu anlaşılmaktadır.
+Somut olayda, davacı ticari şirket olup, sözleşmenin konusu 5 adet eski ahşap yapının restorasyonu ve katlı otopark yapımı olduğundan ticari bir amaç sözkonusudur. Bu amacın, 6502 sayılı Kanunda tanımlanan tüketici saikinden farklı olduğu gözden kaçırılmamalıdır. 6502 sayılı Kanunda kanun koyucunun salt kullanma ve tüketme amacına yönelik dar kapsamlı eser sözleşmelerini kastettiği, davaya konu sözleşmenin ise bu kapsamda olmadığının kabulü gerekir.
+Bu durumda eldeki davada uyuşmazlık 6502 sayılı Kanun kapsamında kalmadığından, davanın HMK'nın 2. maddesi uyarınca genel hükümlere göre asliye hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince ... 11. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 06/10/2016 gününde oy birliğiyle karar verildi.
