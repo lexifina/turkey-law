@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/7983 E. , 2016/8245 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ...'nun yapılan yargılanması sırasında; ... 46. Asliye Ceza Mahkemesiyle ... 43. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 43. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 46. Asliye Ceza Mahkemesinin 31/03/2016 gün ve 2016/157 E. 2016/304 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/10/2016 tarihinde oybirliğiyle karar verildi.
