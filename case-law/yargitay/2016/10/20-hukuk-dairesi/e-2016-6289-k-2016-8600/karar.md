@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2016/6289 E. , 2016/8600 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+Taraflar arasındaki alacak davasında ... 8. Asliye Hukuk ve ... 1. Tüketici Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, ayıplı araç satışı nedeniyle alacak istemine ilişkindir.
+... 1. Tüketici Mahkemesince, araç satan davalının mesleki amaçla satış yapmadığı ve satıcı tanımına uymadığı, bu nedenle 6502 sayılı Kanun hükümlerinin uygulanamayacağı ve uyuşmazlığın genel mahkemelerde çözülmesi gereğine değinilerek görevsizlik kararı verilmiştir.
+... 8. Asliye Hukuk Mahkemesi tarafından ise davacının tüketici, davalının da satıcı olduğu ve ihtilafın tüketici mahkemelerinde görülmesi gerektiği gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
+28.11.2013 tarihli Resmi Gazetede yayımlanan ve 28.05.2014 tarihinde yürürlüğe giren 6502 sayılı “Tüketicinin Korunması Hakkında Kanunun” (TKHK) 2. maddesinde Kanunun kapsamı “Bu Kanun, her türlü tüketici işlemi ile tüketiciye yönelik uygulamaları kapsar” şeklinde açıklanmıştır. Kanunun “Tanımlar” başlıklı 3/1 maddesinde ise tüketici işlemi, “Mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekalet, bankacılık ve benzeri sözleşmeler de dahil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder” biçiminde tanımlanmıştır.
+Bir hukuki işlemin 6502 sayılı Kanun kapsamında kaldığının kabul edilmesi için kanunun amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir.
+Somut olayda; davacı ile davalı arasında araç satım sözleşmesi bulunduğu; davacının, satılan aracın ayıplı olduğunu ileri sürerek ödediği bedelin iadesini talep ettiği, davalının ticari ve mesleki anlamda profesyonel mal ya da hizmet satan kişi tanımına uymadığı, uyuşmazlığın Tüketicinin Korunması Hakkında Kanun kapsamına girmediği anlaşılmaktadır. Bu nedenle davanın asliye hukuk mahkemesinde görülerek sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince ... 8. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 06/10/2016 gününde oy birliği ile karar verildi.
