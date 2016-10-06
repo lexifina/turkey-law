@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2016/13738 E. , 2016/12141 K.
+
+"İçtihat Metni"
+....Kurumu Başkanlığı adına Av.... ile ... adına Av. ... arasındaki dava hakkında ..... Asliye Hukuk (İş) Mahkemesinden verilen 11/09/2014 günlü ve 2010/258 Esas, 2014/539 Karar sayılı hükmün, davacı Kurum ve davalı vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1-Dosya kapsamının incelenmesinde, ...Kurumu Başkanlığı ..... tarafından düzenlenen 04/04/2012 tarih 1288 Karar numaralı raporunda, kazalı sigortalının, anatomik eksiklik veya fonksiyonel bozukluk bırakmadan iyileşmiş olduğundan sürekli maluliyet oranı tayinine yer olmadığının belirtilmesi karşısında, kuruma müzekkere yazılarak, bu rapora istinaden sürekli iş görmezlik derecesine yönelik her hangi bir değişiklik yapılıp yapılmadığı sorularak, bu hususa ilişkin,
+2-Sigortalı kazalının ...Kurumu raporu nazara alınarak iyileşmiş olduğuna karar verilmiş ise, Kurum tarafından fili ödeme yapılıp yapılmadığı sorularak, fiili ödeme yapılmış ise buna ilişkin, tüm bilgi ve belgeler kurumdan celp edildikten sonra, dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 06.10.2016 gününde oybirliğiyle karar verildi.
