@@ -1,0 +1,15 @@
+21. Hukuk Dairesi 2016/16709 E. , 2016/12168 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+Davacı, Kurum tarafından gönderilen ödeme emrinin ve taşınmazın üzerine konulan haczin iptaline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+1- Dosyadaki yazılara, toplanan delillere, hükmün dayandığı yasal gerektirici nedenlere göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2- Dava, ödeme emrinin iptali istemine ilişkindir.
+Mahkemece, davacının şirketi temsil ve ilzama yetkili olması ve Kurum tarafından düzenlenen ödeme emirlerinin usul ve yasaya uygun olması nedeniyle davanın reddine karar verilmiş olup davacının itirazında haksız olması sebebiyle de 6183 sayılı Yasanın 58. Maddesi uyarınca ödeme emirlerine konu alacağın %10'u oranında tazminata hükmedilmiştir.
+Davanın yasal dayanağını oluşturan 6183 sayılı Kanunun 58. maddesinde ödeme emrine karşı dava açma süresi 7 gün ile sınırlandırılmıştır. İtiraz davası için öngörülen 7 günlük sürenin hak düşürücü nitelikte olduğu konusunda kuşku bulunmamaktadır (Yargıtay Hukuk Genel Kurulunun 10.4.2001 gün ve 2002/21-201-297 ve 24.3.2004 gün ve 2004/10164-170 sayılı Kararları).
+Ödeme emrinin iptaline yönelik dava “menfi tespit” niteliğinde olup, maddede belirtilen; “böyle bir borcu olmadığı”, “kısmen ödendiği” veya “zamanaşımına uğradığı” yönündeki iddialar dışında yeni ve ayrı bir itiraz nedeni ileri sürülemeyecektir. İcra ve İflas Kanununun 72. maddesine koşut bir düzenlemeye 6183 sayılı Kanunda yer verilmemiş olması karşısında, 7 günlük hak düşürücü süreyi geçiren borçlunun, aynı konuda yeni bir menfi tespit davası açma olanağı bulunmamaktadır (Yargıtay Hukuk Genel Kurulunun 03.10.2007 gün ve 2007/21-623- 717 ve 26.04.2006 gün ve 2006/21-198-249 sayılı Kararları).
+Somut olayda, davacının iptalini talep ettiği ödeme emrinin usulüne uygun bir şekilde 06/11/2015 tarihinde tebliğ edildiği, davanın ise 6183 sayılı Kanunun 58. maddesinde düzenlenen 7 günlük dava açma süresi geçtikten sonra 11/01/2016 tarihinde açıldığı anlaşıldığından söz konusu madde gereğince 7 günlük hak düşürücü süre içerisinde açılmayan davanın reddine karar verilmesi gerekirken işin esasına girilerek davacının haksız olduğu belirtilerek davanın reddine karar verilmiş olması ve davacının % 10 oranında tazminat ödemeye mahkum edilmiş olması usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, HMK 370/2. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının 1. bendi tamamen silinerek yerine “1- 6183 sayılı Yasanın 58. maddesi gereğince 7 günlük hak düşürücü süre içerisinde açılmayan davanın reddine,” yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA, 06/10/2016 gününde oy birliğiyle ile karar verildi.
