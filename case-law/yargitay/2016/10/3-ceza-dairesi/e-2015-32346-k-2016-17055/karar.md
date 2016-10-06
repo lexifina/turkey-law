@@ -1,0 +1,23 @@
+3. Ceza Dairesi 2015/32346 E. , 2016/17055 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+HÜKÜM : Mahkumiyet, beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanık ... hakkında kasten yaralama suçundan verilen mahkumiyet hükmünün incelenmesinde;
+Tayin edilen cezanın tür ve miktarına göre; 6217 sayılı Kanunun 26. maddesi ile yapılan değişiklik ile 5320 sayılı Kanuna eklenen ek geçici 2. maddesi ile “..hapis cezasından çevrilenler hariç olmak üzere, sonuç olarak belirlenen 3.000 TL. (dahil) ve altındaki adli para cezalarına ilişkin mahkumiyet hükümleri kesindir" hükmü gereğince, sanığa verilen cezanın türü ve miktarı itibariyle hükmün temyiz edilemez olduğu anlaşıldığından, 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca, katılan sanıklar vekillerinin temyiz talebinin isteme uygun olarak REDDİNE,
+2) Sanık ... hakkında hakkında genel güvenliğin kasten tehlikeye sokulması suçundan kurulan beraat hükmünün incelenmesinde;
+Suçtan doğrudan zarar görmeyen ve davaya katılarak hükmü temyiz etmeye hakkı bulunmayan İlhami ve ... vekilinin temyiz isteklerinin 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’un 317. maddesi gereğince REDDİNE,
+3) Katılanlar ... ve ... vekilinin Sanık ... hakkında 6136 sayılı Yasaya muhalefet etmek suçundan verilen mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+6136 sayılı Kanuna muhalefet suçu yönünden katılanların suçtan zarar gören sıfatı olmadığından, katılanlar ... ve ...'in temyiz hakkı bulunmadığından, katılanlar vekilinin temyiz isteminin 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi gereğince isteme aykırı olarak REDDİNE,
+4) Katılan Sanık ... hakkında 6136 sayılı Yasaya muhalefet etmek suçundan verilen mahkumiyet hükmüne karşı Katılan sanık ... müdafiinin temyiz isteminin incelenmesinde;
+Hapis cezası açısından Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre katılan sanık ... müdafiinin temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA;
+5) Katılan Sanık ... hakkında mala zarar verme, tehdit, silahla tehdit, hakaret suçlarından, Katılan Sanık ... hakkında tehdit suçundan, Sanık ... hakkında mala zarar verme suçundan verilen beraat hükümlerinin incelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre katılan sanıklar müdafiilerinin temyiz itirazlarının reddiyle hükümlerin isteme uygun olarak ONANMASINA;
+6) Katılan Sanık ... hakkında katılan ...'e karşı kasten yaralama suçundan verilen mahkumiyet hükmünün incelenmesinde;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak:
+a) Olayda sanığında yaralandığının anlaşılması karşısında ilk haksız hareketin hangi taraftan geldiği hususunda taraflar arasında farklı beyanlar bulunduğu, Yargıtay Ceza Genel Kurulu'nun 22.10.2002 tarih ve 2002/4-238 Esas, 367 sayılı Kararı uyarınca ve bu kararla uyumlu Ceza Dairelerin yerleşmiş ve süreklilik gösteren kararlarında kabul edildiği üzere, ilk haksız hareketin kimden kaynaklandığı şüpheye yer bırakmayacak şekilde belirlenemediğinde şüpheli kalan bu halin sanık lehine 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik hükümlerinin uygulanmasını gerektiğinin gözetilmemesi,
+b) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas- 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle 5237 sayılı TCK'nin 53. maddesinde belirilen hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan sanıklar müdafiilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; 06.10.2016 gününde oybirliğiyle karar verildi.
