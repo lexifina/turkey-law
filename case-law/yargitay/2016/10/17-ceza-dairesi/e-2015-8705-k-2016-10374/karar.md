@@ -1,0 +1,16 @@
+17. Ceza Dairesi 2015/8705 E. , 2016/10374 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığını ihlal, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle incelenerek, gereği görüşülüp düşünüldü:
+Müştekinin 17.03.2011 tarihli oturumda zararının karşılanmadığını beyan ettiği anlaşılmakla yapılan incelemede:
+I-Sanıklar ... ve ... hakkında hırsızlık suçundan kurulan hükümlerin incelenmesinde:
+5237 sayılı TCK'nın 53. maddesinin uygulanması sırasında aynı maddenin birinci, ikinci ve dördüncü fıkralarındaki bazı sözcüklerin iptaline ilişkin Anayasa Mahkemesi'nin 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayınlanarak yürürlüğe giren 08.10.2015 gün, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının anılan Kanun maddesinin 1. fıkrasındaki ''hapis cezasına mahkumiyetin kanuni sonucu olarak'' hükmü gereğince infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanıklar ... ve ... müdafilerinin temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye aykırı olarak ONANMASINA,
+II-Sanık ... hakkında işyeri dokunulmazlığını ihlal ve mala zarar verme, sanık ... hakkında işyeri dokunulmazlığını ihlal, sanık ... hakkında hırsızlık, sanık ... hakkında hırsızlık, işyeri dokunulmazlığını ihlal ve mala zarar verme suçlarından kurulan hükümlerin incelenmesinde:
+1)Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 16.04.2013 gün, 2012/6-1307 Esas, 2013/151 Karar sayılı kararında da açıklandığı üzere, iddianamedeki olayın anlatım biçimi ve uygulanması istenen yasa maddelerine göre; sanıklar hakkında, işyeri dokunulmazlığını ihlal ve mala zarar verme suçlarından 5271 sayılı CMK'nın 170. maddesine uygun olarak açılmış bir dava bulunmadığı gibi, iddianame de düzenlenmediğinin anlaşılması karşısında; hükmün konusunun iddianamede gösterilen eylemle sınırlı olduğu gözetilmeden, ek savunmayla yetinilip dava konusu dışına çıkılarak 5271 sayılı CMK'nın 225/1. maddesine aykırı davranılması;
+2)UYAP sisteminden alınan nüfus kaydında, sanık ...'un 10.09.2011 tarihinde öldüğünün belirtilmiş olması karşısında, 5271 sayılı CMK'nın 223/8. ve 5237 sayılı TCK'nın 64/1. maddeleri uyarınca sanığın öldüğünün anlaşılması halinde kamu davasının düşürülmesine karar verilmesinde zorunlululuk bulunması,
+3)UYAP sisteminden yapılan sorgulamaya göre, karar tarihinde Ödemiş M tipi Kapalı Ceza İnfaz Kurumu'nda hükümlü olarak bulunduğu anlaşılan sanık ...'un, duruşmadan vareste tutulmak isteyip istemediği sorulmaksızın ve tahliye edilip edilmediği araştırılmaksızın karar oturumunda hazır bulundurulmayarak yokluğunda hükümlülüğüne karar verilmesi suretiyle, 5271 sayılı CMK’nın 193/1. ve 196/5. maddelerine aykırı davranılması, böylece savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, sanıklar ..., ..., ... ve ... müdafilerinin temyiz nedenleri ve tebliğnamedeki düşünce bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin açıklanan nedenlerle tebliğnameye kısmen uygun olarak BOZULMASINA, 06.10.2016 tarihinde oybirliğiyle karar verildi.
