@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2016/6371 E. , 2016/8594 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki davada ... 1. Asliye ve ... Asliye Hukuk Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, staj alacağının tahsili istemine ilişkindir.
+... 1. Asliye Hukuk Mahkemesince, davacının ... Teknik Lisesinde öğrenci olduğu sırada yaptığı staj alacağının istendiği gerekçesiyle yetkisizlik yönünde hüküm kurulmuştur.
+... Asliye Hukuk Mahkemesi tarafından ise kesin yetki kuralının bulunmadığı, yetki itirazı da yapılmadığından davanın ilk açıldığı mahkemenin yetkili olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+6100 sayılı HMK'nın 6. maddesinde "Genel yetkili mahkeme, davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesidir." şeklinde, 19. maddesinde ise ''(1) Yetkinin kesin olduğu davalarda, mahkeme yetkili olup olmadığını, davanın sonuna kadar kendiliğinden araştırmak zorundadır, taraflar mahkemenin yetkisiz olduğunu her zaman ileri sürebilir. (2) Yetkinin kesin olmadığı davalarda, yetki itirazının, cevap dilekçesinde ileri sürülmesi gerekir. Yetki itirazında bulunan taraf, yetkili mahkemeyi; birden fazla yetkili mahkeme varsa seçtiği mahkemeyi bildirir. Aksi takdirde yetki itirazı dikkate alınmaz. (3) Mahkeme, yetkisizlik kararında yetkili mahkemeyi de gösterir. (4) Yetkinin kesin olmadığı davalarda, davalı süresi içinde ve usulüne uygun olarak yetki itirazında bulunmazsa, davanın açıldığı mahkeme yetkili hale gelir'' şeklinde düzenleme sözkonusudur.
+Somut olayda; davanın alacak davası olduğu ve bu tür davalarda yetkinin kesin yetki kuralı olmayıp, tarafların süresinde ve usulüne uygun yetki ilk itirazında bulunmaları halinde mahkemece dikkate alınabileceği, oysa ki, tarafların yasal süresi içerisinde HMK md. 19/2 uyarınca yetki ilk itirazında bulunmadığı halde davanın açıldığı ... 1. Asliye Hukuk Mahkemesince yetkisizlik kararı verildiği açıktır.
+Bu durumda uyuşmazlığın, davanın ilk açıldığı ... 1. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerektiğinden, bu mahkemenin yargı yeri olarak belirlenmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince ... 1. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 06/10/2016 gününde oy birliğiyle karar verildi.
