@@ -1,0 +1,17 @@
+13. Hukuk Dairesi 2016/13184 E. , 2016/17822 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki vekalet sözleşmesinden kaynaklanan davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, avukat olduğunu, 31.05.2015 tarihine kadar davalı kurumun avukatlığını yürüttüğünü, görevinin bu tarih itibariyle son bulmasına rağmen takip edip neticelendirdiği icra dosyaları ve mahkeme dosyalarından hak ettiği vekalet ücretini alamadığını iddia ederek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 600.000,00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte ödetilmesini istemiştir.
+Davalı, davanın reddini dilemişdir.
+Mahkemece, davanın vekalet sözleşmesinden kaynaklandığı, davaya bakma görevinin Tüketici Mahkemesine ait olduğu gerekçesiyle dava dilekçesinin görev yönünden reddine, görevli mahkemenin İzmir Tüketici Mahkemesi olduğuna, kararın kesinleşmesinden sonra istek halinde dosyanın İzmir Tüketici Mahkemesine gönderilmesine karar verilmiş; hüküm, davalı kurum tarafından temyiz edilmiştir.
+6502 Sayılı Tüketicinin Korunması Hakkında Kanunun 3. maddesine göre tüketici; ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, tüketici işlemi; mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.
+6502 sayılı yasanın 73. maddesi, bu kanunun uygulanması ile ilgili her türlü ihtilafa Tüketici Mahkemelerinde bakılacağını öngörmüştür.
+Bir hukuki işlemin sadece 6502 sayılı yasada düzenlenmiş olması tek başına o işlemden kaynaklanan uyuşmazlığın Tüketici Mahkemesinde görülmesini gerektirmez. Bir hukuki işlemin 6502 sayılı yasa kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir. Eldeki davada davacı, ödenmeyen vekalet ücreti alacağının tahsilini istemiştir. Davalı kurum, TTK'nun 18. maddesinin 1. fıkrası gereği tacir statüsünde olup 6502 sayılı yasada tanımlanan tüketici vasfını taşımamaktadırlar. Vekalet sözleşmesinden kaynaklanan uyuşmazlıkların da 6502 sayılı yasa kapsamında olması için mutlak surette taraflardan en az birisinin tüketici vasfını taşıması gerekir. Somut uyuşmazlıkta davalı kurumun, tüketici yasasında tanımı yapılan tüketici kapsamında olmadığından, taraflar arasındaki ilişkinin 6502 sayılı yasa kapsamı dışında kaldığı anlaşılmaktadır. Taraflar arasındaki uyuşmazlık, Tüketicinin Korunması Hakkındaki Kanun kapsamı dışında kaldığına ve dava da mutlak ticari dava niteliğinde bulunmadığına göre davaya bakma hususunda Asliye Hukuk Mahkemesi görevlidir. Öyle olunca mahkemece işin esasına girilerek taraf delilleri sorulup toplandıktan sonra oluşacak sonuca göre bir karar verilmesi gerekirken yanlış değerlendirme ile yazılı şekilde görevsizlik kararı verilmiş olması usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, peşin alınan 29,20 TL harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 06/10/2016 gününde oybirliğiyle karar verildi.
