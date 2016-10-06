@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2016/12144 E. , 2016/17767 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı şirket ile 24/02/2013 tarihinde SA-4687 no'lu devre mülk satış sözleşmesi ve senetleri imzaladığını, 9.750,00-TL'sini ödediğini, devre mülkün tesliminin yapılmadığını, 24/02/2013 tarihinde SA-4687 no'lu sözleşmenin iptalini, 9.750,00-TL'nin ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte iadesini talep etmiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, Davanın kabulü ile taraflar arasında yapılan 24/02/2013 tarihli harici devre mülk satış vadi sözleşmesinin feshine, Davacının bu sözleşme nedeni ile davalıya ödediği 9.750,00-TL nin dava tarihi olan 20/10/2015 tarihinden itibaren avans faizi ile birlikte davalıdan alınarak davacıya verilmesine, karar verilmiş; hükmün davacı ve davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı ve davalının sair temyiz itirazlarının reddi gerekir.
+2-Davacı, 24.02.2013 tarihli SA-4687 no lu devremülk satış sözleşmesinin iptali, ödediği bedelin iadesi istemiyle eldeki davayı açmıştır. Mahkemece, taraflar arasında 24/02/2013 tarihinde devremülk satış vaadi sözleşmesi tanzim edildiği, sözleşme içeriğinden söz konusu sözleşmenin devre tatil satış sözleşmesi olduğu, cayma hakkına ilişkin sürenin tatil hakkı kullanıldıktan sonra işlemeye başlayacak ve bu süre içerisinde sözleşmenin askıda olduğu, davacının sözleşme tanzim edildikten sonra hizmetin ifasından önce her zaman cayma hakkını kullanabileceği, süresinde cayma hakkının kullanıldığı gerekçesiyle davanın kabulüne karar verilmiştir. Oysa ki taraflar arasında imzalanan devremülk satış sözleşmesinin “sözleşmenin konusu” başlıklı 2. maddesinde 'Tapuda, ... İli, .... İlçesi, .... Mevkii, 30-31 Adanın ... Parselinde kayıtlı arsa üzerinde inşa edilecek ... TERMAL TURİZM tesislerinde yer alan ve aşağıda belirtilen, mesken olarak kullanıma tahsis devremülk dairesinin, devremülk olarak satışı ile tapu devrinin şartları ve şeklinin düzenlenmesinden ibarettir.' şeklinde ifade edilen hükümle taraflar arasında devremülk satış sözleşmesi yapıldığı ve söz konusu sözleşmenin resmi şekil şartına tabi olduğu ve taraflar arasında imzalanan sözleşmenin resmi şekilde yapılmadığından geçersiz sözleşmeye dayalı olarak tarafların verdiklerini iade edecekleri gerekçesiyle davanın kabulüne karar verilmesi gerekirken az yukarıda belirtilen hatalı gerekçe ile davanın kabulüne karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+Ne var ki, yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması usulün 438/7 maddesi gereğidir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı ve davalının sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle yerel mahkemenin kararının gerekçesi yönünden DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde iadesine, 06/10/2016 gününde oybirliğiyle karar verildi.
