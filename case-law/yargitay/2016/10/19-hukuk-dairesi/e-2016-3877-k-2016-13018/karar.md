@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2016/3877 E. , 2016/13018 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+DAVACILAR : 1-... 2-... 3-... 4-... 5-... vek. Av. ...
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacılar vek. Av. ... ile davalı asil ... ve vek. Av. ...'un gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan davalı ve taraf vekillerinin sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Davacılar vekili, davalının müvekkilleri aleyhine icra takibi yaptığını, takibe konu bonodaki imzanın davacıların murisi ...'a ait olmadığını, sahte olduğunu, bonodaki imzanın müteveffa ....'a ait olsa bile bononun düzenlenmesine neden olacak herhangi bir ticari veya parasal ilişkinin bulunmaması sebebiyle davacıların davalıya herhangi bir borcu bulunmadığını iddia ederek, davacıların davalıya borçlu olmadığının tespiti ile davalı aleyhine tazminata hükmolunmasını talep ve dava etmiştir.
+Davalı vekili, takibe konu bonodaki imzanın muris ...'a ait olduğunu, davacıların iddialarını yazılı delille ispatlamaları gerektiğini, davacıların kötüniyetli olarak işbu davayı açtıklarını savunarak, davanın reddi ile lehlerine tazminata hükmolunmasını istemiştir.
+Mahkemece iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre, takip ve dava konusu senetteki imzanın davacıların murisi ...'a ait olmadığı, bu nedenle davacıların senetten dolayı borçlu olmadıkları, davalının takibinde haksız ve kötüniyetli olduğu gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacılar yararına takdir edilen 1.350,00 TL. duruşma vekalet ücretinin davalıdan alınarak davacılara ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 06/10/2016 gününde oybirliğiyle karar verildi.
