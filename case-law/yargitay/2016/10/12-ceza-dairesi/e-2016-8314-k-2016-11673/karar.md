@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2016/8314 E. , 2016/11673 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Karar Tarihi : 06.04.2016
+Katılanlar : 1-..., 2-..., 3-...
+Suç : Taksirle Öldürme
+Hüküm : CMK'nın 223/2-e maddesi gereğince beraat
+
+Taksirle öldürme suçundan sanıkların beraatlerine ilişkin hükümler katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, katılanlar vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine ;ancak;
+Türkiye Cumhuriyeti Anayasasının 141 ve 5271 sayılı CMK’nın 34. maddeleri uyarınca bütün mahkeme kararlarının, karşı oy da dahil olmak üzere gerekçeli olarak yazılması zorunludur. Gerekçe, hükmün dayanaklarının, akla, hukuka ve dosya içeriğine uygun açıklamasıdır. Ceza Muhakemesi Kanununun 230/2. maddesinde aynı Kanunun 223. maddesinin ikinci fıkrasında belirtilen hallerden hangisine dayanıldığının delilleri ile birlikte gösterilmesi gerektiği, 232/6. maddesinde ise mahkeme tarafından verilen kararın ne olduğunun, uygulanan kanun maddelerinin, kanun yollarına başvurma ve tazminat isteme olanağının bulunup bulunmadığının, başvuru olanağı varsa süresi ve merciinin tereddüde yer vermeyecek şekilde açıkça gösterilmesinin zorunlu olduğu belirtilmiştir. Yasal, yeterli ve geçerli bir gerekçeye dayanılmadan karar verilmesi, yasa koyucunun amacına uygun düşmeyeceği gibi, uygulamada da keyfiliğe yol açacaktır. Bu itibarla keyfiliği önlemek, tarafları tatmin etmek, sağlıklı bir denetime olanak sağlamak bakımından, hükmün gerekçeli olmasında zorunluluk bulunmaktadır. Hükmün gerekçeyi ihtiva etmemesi ise 1412 sayılı Kanunun 308/7 ve 5271 sayılı CMK’nın 289/1-g bendi uyarınca hukuka kesin aykırılık halini oluşturacaktır. İncelenen dosya kapsamına göre; somut olayda, sanıklar hakkında taksirle öldürme suçundan yapılan yargılamada, sanıkların hangi eylemlerinin ne şekilde taksirle öldürme suçunu oluşturduğu hususunun açıklanmaması suretiyle gerekçesiz hüküm tesisi,
+Kabul ve uygulamaya göre de;
+Mahkemece uyulmasına karar verilen Dairemiz'in 02.10 2015 tarihli ...-... sayılı bozma ilamında, sanıklara atfedilecek kusur bulunmadığından beraatine karar verilmesi gerektiği belirtilmesine ve Mahkemece de hükmün gerekçe kısmında bozma ilamı doğrultusunda sanıkların beraatlerine karar verildiği belirtilmesine rağmen, hüküm fıkrasında sanıkların atılı suçu işlediklerinin sabit olmaması nedeniyle beraatlerine karar verilmek suretiyle çelişki yaratılması;
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı kanunun 8/1. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün isteme aykırı olarak BOZULMASINA; 06.10.2016 tarihinde oybirliğiyle karar verildi.
