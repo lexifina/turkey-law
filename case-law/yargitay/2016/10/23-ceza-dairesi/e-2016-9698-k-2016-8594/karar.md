@@ -1,0 +1,9 @@
+23. Ceza Dairesi 2016/9698 E. , 2016/8594 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : 5271 sayılı CMK'nın 231/11 uyarınca hükmün açıklanması ile sanığın 765 sayılı TCK'nın 516/3, 522 ve 59/2 maddeleri uyarınca 3 ay 10 gün hapis ve 121.00 TL adli para cezası
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın eylemine uyan 765 sayılı TCK'nın 516/3, 522, 102/4 ve 104/2. maddeleriyle, suç tarihinden sonra yürürlüğe giren 5237 sayılı TCK'nın 152/1-a, 66/1-e ve 67/4. maddelerinin bir bütün olarak uygulanması sonucunda 5237 sayılı TCK'nın sanığın daha lehine olduğu,
+Zamanaşımı hükümleri bakımından sanığın lehine olan ve sanığın eylemine uyan 5237 sayılı TCK'nın 152/1-a maddesindeki kamu malına zarar verme suçunun gerektirdiği ceza için aynı kanunun 66/1-e ve 67/4. maddeleri maddeleri uyarınca tespit olunan olağanüstü zamanaşımı süresi ile hükmün açıklanmasının geri bırakılmasına ilişkin kararın kesinleştiği 10/02/2009 tarihi ile ikinci suçun işlendiği tarih olan 31/05/2010 tarihine kadar duran 1 yıl 3 ay 21 günlük zamanaşımı süresi de dikkate alındığında, zamanaşımını kesen en son işlem tarihinden karar tarihine kadar 5237 sayılı yasa kapsamında tespit edilen olağanüstü dava zamanaşımının dolduğu, mahkeme tarafından bu nedenle düşme kararı verilmesi gerekirken mahkumiyet kararı verdildiği anlaşıldığından; 5320 sayılı Kanun’un 6723 sayılı Kanun'un 33. maddesi ile değişik 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca hükmün BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak CMK’nın 223/8. maddesi gereğince sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 06/10/2016 tarihinde oybirliğiyle karar verildi.
