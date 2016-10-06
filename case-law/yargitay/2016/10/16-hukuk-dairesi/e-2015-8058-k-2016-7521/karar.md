@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/8058 E. , 2016/7521 K.
+
+"İçtihat Metni"MAHKEMESİ : ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "tarafların dayanağını oluşturan ...Asliye Hukuk Mahkemesinin 1983/... Esas sayılı elatmanın önlenmesine ilişkin dava dosyasının getirtilmesi, mahallinde keşif yapılarak sözü edilen dosyanın bulunması halinde el atmanın önlenmesi dosyası ve dayanağı haritasının, dosyanın bulunamaması halinde ise el atmanın önlenmesi ilamının uygulanarak nereye ait olduğunun belirlenmesi, davalılar lehine elatmanın önlenmesi ilamı ile oluşan hukuksal olgu göz önünde bulundurularak sonucuna göre karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli 107 ada 32 parsel sayılı taşınmazın 11,32 metrekarelik bölümünün tapu kaydının iptali ile aynı ada son parsel numarası verilerek payları oranında davacılar adına tapuya tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz eden Türk Eğitim Vakfından alınmasına, 06.10.2016 gününde oybirliği ile karar verildi.
