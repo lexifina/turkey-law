@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2016/9172 E. , 2016/8469 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+Taraflar arasında görülen davad ... 4. Tüketici ve ... 1. Tüketici Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+- K A R A R -
+
+Davacı 28.10.2014 tarihli dilekçe ile; ... Tüketici Hakem Heyeti kararının iptali istemiyle ... Tüketici Mahkemesinde dava açmıştır.
+... 4. Tüketici Mahkemesi, "...Tüketicinin yerleşim yeri ve kararına itiraz olunan Tüketici Hakem Heyetinin bulunduğu yer itibariyle 6502 sayılı Kanunun 70/3 ve 73/5. maddeleri uyarınca ... Tüketici Mahkemesinin yetkili olduğu ..." gerekçesiyle yetkisizlik kararı vermiştir.
+... 1. Tüketici Mahkemesi; "...İptali istenen kararın ... Tüketici Hakem Heyeti tarafından verildiği, 6502 sayılı Kanunun 70/3. maddesi uyarınca Tüketici Hakem Heyetinin bulunduğu yerdeki Tüketici Mahkemesinin kesin yetkili olduğu, ... Genel Kurulunun 19.03.2014 tarih 129 sayılı kararı uyarınca ... Tüketici Mahkemesinin yetkili bulunduğu ...."gerekçesiyle yetkisizlik kararı vermiştir.
+6502 sayılı Tüketicinin Korunması Hakkında Kanun 28.05.2014 tarihinde yürürlüğe girmiştir. Dava, 6502 sayılı Kanunun yürürlüğe girmesinden sonra, 28/10/2014 tarihinde açılmıştır. 6502 sayılı Kanun, tüketici hakem heyeti kararlarına itiraz davalarına ilişkin yetki konusunda 4077 sayılı Kanundan farklı bir düzenleme getirmiş; 70/3. maddesinde "Tüketici hâkem heyetinin bulunduğu yerdeki tüketici mahkemesinin yetkili" olduğu kabul edilmiştir.
+... Genel Kurulunun 19.03.2014 tarih 129 sayılı kararı uyarınca ... Tüketici Mahkemelerinin yargı alanı ... Ağır Ceza Mahkemesi ile aynı olup, ..., ... ve ... ilçeleri ... Tüketici Mahkemelerinin yetki alanında bulunmaktadır.
+Somut olayda; iptali istenen karar, ... Tüketici Hâkem Heyeti tarafından verildiğine, dava 28.10.2014 tarihinde açıldığına, ... Genel Kurulunun 19.03.2014 tarih 129 sayılı kararı uyarınca ... ilçesinin ... Tüketici Mahkemelerinin yetki alanında bulunduğuna göre ... 4. Tüketici Mahkemesi kesin yetkilidir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince; ... 4. Tüketici Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 06/10/2016 gününde oy birliği ile karar verildi.
