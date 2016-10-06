@@ -1,0 +1,23 @@
+18. Hukuk Dairesi 2016/9857 E. , 2016/11081 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde,.... sayılı taşınmazın kamulaştırmasız el koyma nedenine dayalı olarak bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bilgi ve belgeler okunup gereği düşünüldü:
+Mahkemece bozma ilamına uyulmuşsa da gerekleri tam olarak yerine getirilmemiştir.
+Şöyle ki;
+1-Bilirkişi raporunda emsal incelemesi ve dava konusu taşınmazla karşılaştırma yapılmaksızın genel nitelikteki değerlendirmelerle bedel tespit edildiği belirtilerek hükmün bozulmasına karar verilmiş, mahkemece bozma ilamına uyularak ek rapor alınmış, bilirkişi kurulu ek raporda, satış tarihleri dava tarihinden sonra olan bozma öncesinde de değerlendirmeye alınan emsalleri esas alarak dava konusu taşınmazın değerini belirlemiş olup, söz konusu ek rapor hükme esas alınmıştır.
+Mahkemece bozmaya uyulduğuna göre, bozma gerekleri yerine getirilmelidir. Yeni alınan raporun bozma ilamına uygunluğu da mahkemece denetlenmelidir. Dava konusu taşınmazın arsa niteliğinde olduğu kabul edildiğine göre; Kamulaştırma Kanununun kıymet takdiri esaslarını gösteren 11.maddesinin 1.fıkrasının özellikle arsalara ilişkin (g) bendi uyarınca, kamulaştırma gününden önce özel amacı olmayan emsal satışlara göre satış değerinin tesbiti ve bedelin tesbitinde etkisi olan diğer unsurlar da dikkate alınarak her unsurun gerekçeleri ve değere katkı oranları ayrı ayrı belirlenip dayanakları gösterilmek suretiyle değerlendirilerek kamulaştırma bedelinin tespiti gerekmektedir.
+Mahkemece taraflara yeniden emsal olabilecek taşınmaz satışlarını bildirmeleri için süre verilmeli, gerektiğinde re'sen tapu müdürlüğünden uygun emsal satışlar istenmelidir. Emsalin kamulaştırılan taşınmazla aynı konumda ve taşınmaza yakın mesafede bulunması, aynı nitelik ve özellikleri taşıması, benzer yüzölçümünde olması veya kamulaştırmaya yakın günlerde satılması zorunlu değildir. Aynı özellik ve nitelikleri taşıyan başka yerlerde bulunan ve kamulaştırma gününden önce satılan taşınmazlar da emsal alınabilir. Bu emsalin satış fiyatına ...
+
+...üretici fiyat endeksi uygulanmak suretiyle değerlendirme tarihinde oluşan fiyatları bulunduktan sonra dava konusu taşınmazla karşılaştırılıp incelenerek aradaki farklılıklar gösterilip üstün ve eksik yönleri açıklanmalı, bu nitelik ve farklılıkların taşınmazın değerine olan etkilerinin ne olduğu belirtilmeli ve bu suretle yapılacak karşılaştırma ile dava konusu taşınmazın değeri tespit edilmelidir.
+Emsal kayıtlar tapu müdürlüğünden getirtildikten sonra bunun imar parseli olup olmadığı da sorulup saptanmalıdır. İncelenen emsal imar parseli olup da dava konusu taşınmazın bu nitelikte olmaması halinde, dava konusu taşınmazın yapılacak karşılaştırmadan sonra bulunacak değerinden, İmar Yasası'nın 18.maddesinin 2. fıkrası gözetilerek, düzenleme ortaklık payına tekabül edecek oranda indirim yapılması gerektiği de dikkate alınmalıdır.
+2942 sayılı Yasa'nın 4650 sayılı Yasa ile değişik 11. maddesinin 1. fıkrasının (d) bendi gereği emlak vergi değerlerinin de dava konusu taşınmazın emsalle karşılaştırılmasında gözönünde tutulması gerekir. Buna göre dava konusu taşınmaz ve emsallerin emlak vergisine esas tutulan asgari m² değerlerinin ilgili belediye başkanlığından 2010 yılı itibarıyla getirtilerek karşılaştırılması ve değerlendirmeye esas alınan oranlar fahiş ölçüde farklı olduğunda bu farklılık ve çelişkinin giderilmiş olması gerekir.
+Mahkemece, dava konusu taşınmazın yer aldığı ilçede emsal olabilecek, özel amacı olmayan, kamulaştırma gününden önceki bir tarihte yapılmış arsa satışlarının bulunmadığı düşünülemeyeceğinden, değerlendirmeye esas alınan bilirkişi kurulu raporunun bozma ilamında belirtildiği gibi yukarıda açıklanan esaslara uygun düşmediği gözetilmeden hükme esas alınarak karar verilmesi,
+2-Kabule göre de; mahkemenin ikinci kararında tespit edilip idarece davalı adına bankaya yatırılan bedel ile bozmadan sonra saptanıp hüküm altına alınan bedel arasındaki farkın davalı tarafça bankadan çekilmesine kadar varsa işlemiş olan mevduat faiziyle birlikte davacı idareye ödenmesine karar verilmesi gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 06.10.2016 gününde oybirliğiyle karar verildi.
