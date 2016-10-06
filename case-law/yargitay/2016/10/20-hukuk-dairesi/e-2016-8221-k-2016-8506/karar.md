@@ -1,0 +1,9 @@
+20. Hukuk Dairesi 2016/8221 E. , 2016/8506 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasında görülen davada ... 1. Asliye Hukuk (Tüketici Mahkemesi sıfatıyla) ile ... 2. Asliye Hukuk (Tüketici Mahkemesi sıfatıyla) Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, tüketici hakem heyeti tarafından verilen kararın iptali istemine ilişkindir.
+... 1. Asliye Hukuk Mahkemesince (Tüketici Mahkemesi sıfatıyla), 6502 sayılı Kanunun 70/3. maddesi gereğince uyuşmazlığın ... Kaymakamlığı Tüketici Sorunları Hakem Heyetinin yargı sınırları içerisinde bağlı bulunduğu ... Asliye Hukuk Mahkemesince (Tüketici Mahkemesi sıfatıyla) görülmesi gerektiği gerekçesiyle yetkisizlik kararı verilmiştir.
+... 2. Asliye Hukuk Mahkemesince (Tüketici Mahkemesi sıfatıyla) ise, kararına itiraz edilen kararın ... Kaymakamlığı Tüketici Sorunları Hakem Heyeti değil ... Kaymakamlığı Tüketici Sorunları Hakem Heyetinin kararı olduğu ve yetkili mahkemenin ... Asliye Hukuk Mahkemesi olduğu gerekçesiyle yetkisizlik yönünde hüküm kurmuştur.
+Dosyanın incelenmesinden, davacı banka vekilinin 20/04/2016 tarihli dilekçesinde davaya konu edilen ... Tüketici Hakem Heyeti Başkanlığı'nın 14/09/2015 tarih 2015/5682 sayılı kararının sehven ... Kaymakamlığı İlçe Tüketici Sorunları Hakem Heyeti Başkanlığının 26/08/2015 tarih ve 2015/84 sayılı kararı olarak belirtildiği bildirildiği halde mahkemece ... Tüketici Hakem Heyeti Başkanlığı'nın 14/09/2015 tarih 2015/5682 sayılı kararının dosya arasına alınmadığı anlaşılmakla ilgili hakem heyeti dosyasının temin edilmek suretiyle dosya arasına konulması sonrasında incelenmek üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 06/10/2016 gününde oy birliğiyle karar verildi.
