@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/6647 E. , 2016/12132 K.
+
+"İçtihat Metni"
+... adına Av.... ile .... adına Av.... arasındaki dava hakkında ... 7. İş Mahkemesinden verilen 30/12/2014 günlü ve 2012/311 Esas, 2014/897 Karar sayılı hükmün, davacı Kurum ve davalı vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosyanın incelenmesinde Peşin Sermaye Değerleri Hesap tablosunda, davacının sürekli iş görmezlik derecesinin %15 olarak belirtildiği, ancak mahkemece, sürekli iş görmezlik derecesi %7,20 kabul edilerek hüküm kurulduğu anlaşılmakla, ilgili kuruma müzekkere yazılarak, sürekli iş göremezlik derecesindeki çelişkinin neden kaynaklandığı, eğer sürekli iş görmezlik derecesinde azalma söz konusu olduysa bunun nedeni sorulmak suretiyle, bu hususa ilişkin tüm bilgi ve belgelerin celbi ile dosyaya eklendikten sonra, dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 06.10.2016 gününde oybirliğiyle karar verildi.
