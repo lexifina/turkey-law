@@ -1,0 +1,21 @@
+22. Hukuk Dairesi 2016/23248 E. , 2016/22922 K.
+
+"İçtihat Metni"
+DAVA : Davacı, ihbar, kıdem tazminatı ... yıllık izin ücret alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde taraflar avukatları tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Davacı isteminin özeti:
+Davacı vekili, müvekkilinin davalı işverenin yurt dışında bulunan şantiyelerinde çalıştığını, sözleşmesinin davalı tarafından haklı sebep olmaksızın feshedildiğini beyanla işçilik alacaklarının davalıdan tahsilini istemiştir.
+Davalı cevabının özeti:
+Davalı vekili, davacının müvekkili şirkette herhangi ... çalışmasının bulunmadığını... sebeple dava konusu alacaklardan sorumlu olmadıklarını, davacının ... alacaklarının ödendiğini beyanla davanın reddini savunmuştur.
+Mahkeme kararının özeti:
+Mahkemece, bozma ilamına uyma kararı verilerek yapılan yargılama sonucunda, toplanan deliller... bilirkişi raporuna dayanılarak, yazılı gerekçeyle davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Karar süresi içinde taraflar vekilleri tarafından temyiz edilmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, tarafların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-... mahkemenin Yargıtay Dairesince verilen bozma kararına uyması sonunda, kendisi için...kararda gösterilen şekilde inceleme... araştırma yaparak, yine...kararda belirtilen hukuki esaslar gereğince hüküm verme yükümlülüğü doğar...Usuli kazanılmış ...” olarak tanımlayacağımız... olgu mahkemeye, hükmüne uyduğu Yargıtay bozma kararında belirtilen çerçevede işlem yapma... hüküm kurma zorunluluğu getirdiği gibi, mahkemenin kararını bozmuş olan Yargıtay Hukuk Dairesince..., sonradan, ... bozma kararı ... benimsemiş olduğu esaslara usuli kazanılmış hakka aykırı ... şekilde ikinci ... bozma kararı verilememektedir (......1960 ... ......9 sayılı Yargıtay İçtihadı Birleştirme Kararı, Hukuk Genel Kurulu’... ......2006 ..., 2006...... E...2006/... sayılı kararı).
+Somut olayda, mahkemece verilen hüküm, davalı temyizi üzerine Dairemizin kararı ... bozulmuştur. Mahkemece uyulmasına karar verilen bozma ilamına göre davalı tarafından bildirilen banka hesap numaralarına ilişkin kayıtlar getirtilmeden, dava konusu alacakların karşılığının bankaya yatırılıp yatırılmadığı tespit edilmeden, hükmüne uyulan bozma gereklerinin yerine getirilmeksizin yazılı şekilde karar verilmesi hatalıdır.
+3-İbra sözleşmesi, ......2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanunu'... düzenlenmiş olup, kabul edilen Kanun... .... maddesi “Borcu doğuran işlem kanunen veya taraflarca belli ... şekle bağlı tutulmuş olsa bile borç, tarafların şekle bağlı olmaksızın yapacakları ibra sözleşmesiyle tamamen veya kısmen ortadan kaldırılabilir” hükmünü getirmiştir. İbranameyle ilgili olarak diğer önemli ... düzenleme ... 6098 sayılı Kanun... .... maddesinde ... almıştır. Sözü edilen hükme göre, işçinin işverenden alacağına ilişkin ibra sözleşmesinin yazılı olması, ibra tarihi itibarıyla sözleşmenin sona ermesinden başlayarak... ...... aylık sürenin geçmiş bulunması, ibra konusu alacağın türünün... miktarının açıkça belirtilmesi, ödemenin ... tutarına nazaran noksansız... banka aracılığıyla yapılması şarttır. ...unsurları taşımayan ibra sözleşmeleri veya ibraname kesin olarak hükümsüzdür. Hakkın gerçek tutarda ödendiğini ihtiva etmeyen ibra sözleşmeleri veya ibra beyanını muhtevi diğer ödeme belgeleri, içerdikleri miktarla sınırlı olarak makbuz hükmündedir. ...hâlde dahi, ödemelerin banka aracılığıyla yapılmış olması zorunludur.
+Somut olayda mahkemece hükme esas alınan raporda değerlendirilen, miktar içeren... 6098 sayılı Türk Borçlar Kanunu'... yürürlüğe girmesinden sonra düzenlen ibranamede yazılı miktarların davacıya banka aracılığı ... ödendiği hususu açıklığa kavuşturulmaksızın hesaplanan alacaklardan mahsubu isabetli olmamıştır.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, ......2016 gününde oybirliğiyle karar verildi.
