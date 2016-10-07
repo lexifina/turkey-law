@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/7906 E. , 2016/11696 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 22/3, 89/3-b, 62, 52/2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın eksik inceleme yapıldığına, kararın usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında hükmedilen adli para cezasının ödenmemesi halinde cezanın hapse çevrileceğinin ihtar edilmesi yerine infazı kısıtlar biçimde hapse çevrileceğine karar verilmesi,
+2-TCK'nın 53/6. maddesi uyarınca "Belli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkûmiyet hâlinde, üç aydan az ve üç yıldan fazla olmamak üzere, bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebilir" açık hükmü karşısında, sanık hakkında sürücü belgesinin geri alınmasına karar verilmesi gerekirken, sürücü belgesine el konulmasına karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasının (1) olarak numaralandırılan kısmının 6. bendinin 2. cümlesinde yer alan "ödenmeyen para cezasının hapse çevrilmesine, sanığa bu konuda ihtarat yapılmasına” cümlesinin çıkarılarak yerine “ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına” cümlesinin eklenmesine, yine ( 2 ) olarak numaralandırılan bölümde yer alan “el konulmasına” ibaresinin çıkarılarak yerine “geri alınmasına” ibaresinin yazılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 07/10/2016 tarihinde oybirliğiyle karar verildi.
