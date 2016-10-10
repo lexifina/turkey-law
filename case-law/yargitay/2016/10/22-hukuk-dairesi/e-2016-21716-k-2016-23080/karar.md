@@ -1,0 +1,12 @@
+22. Hukuk Dairesi 2016/21716 E. , 2016/23080 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+DAVA...Mahkemenin.......2013 tarihli... 2013... esas, 2013/... karar sayılı hükmü, Dairemizin.......2015 tarihli... 2014/ 28708 esas, 2015/13776 karar sayılı ilamı ... bozulmuş ... de, mahkemenin.......2016 tarihli... 2015/... esas, 2016/... sayılı kararı ... direnme kararı vermesi... ...kararı davalı vekilinin kanuni süresi içerisinde temyiz etmesi üzerine dosya yeniden incelendi.
+Davacı vekili, kıdem tazminatı alacağının hüküm altına alınmasını istemiştir.
+Mahkemece, toplanan delillere bilirkişi raporuna dayanılarak davanın kabulüne karar verilmiştir.
+Davalı vekilinin kararı temyizi üzerine, Dairemizin.......2015 tarihli... 2014/28708 esas, 2015/13776 karar sayılı ilamı ... davalı işyerinin davacı emekli olmadan önce özelleştirildiği, ...sebeple davacının ... işveren nezdindeki çalışma süreleri birleştirilemeyeceğinden kıdem tazminatı isteğinin reddine karar verilmesi gerektiğine ilişkin gerekçeyle hükmün bozulmasına karar verilmiştir.
+Bozma sonrasında yapılan yargılama sonunda, mahkemenin kararında "davacı.......2012 tarihinde emekli olmuştur.... Özelleştirme İdaresi Başkanlığının.......2016 tarih... 1266 sayılı cevabi yazısı... ... belgelerden ... Termik Santralleri ... ......2014 tarihinde özelleştiği anlaşılmaktadır. Yani kurum davacı emekli olduğu tarihte kamu kurumu niteliğindedir. ...sebeple davacının ... işveren nezdindeki çalışma süresi birleştirilerek karar verilmesinde usul... kanuna aykırılık bulunmadığı.." gerekçesiyle bozma kararına karşı direnilmiş olup, Dairemizce temyiz incelemesi sırasında işlerin yoğunluğundan dolayı hatalı şekilde özelleştirme tarihinin yanlış belirlendiği... doğrultuda bozma gerekçesi yazıldığı anlaşılmakla, direnme kararının kabulü ... Dairemiz kararının ortadan kaldırılmasına karar verildi.
+Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere... özellikle delillerin takdirinde ... isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddi ... usul... kanuna uygun olan hükmün 5521 sayılı... Mahkemeleri Kanunu’... Geçici... ...maddesi uyarınca ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, ......2016 tarihinde... birliği ... karar verildi.
