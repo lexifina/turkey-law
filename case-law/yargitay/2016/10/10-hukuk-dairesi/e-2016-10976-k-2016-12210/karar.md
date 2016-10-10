@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2016/10976 E. , 2016/12210 K.
+
+"İçtihat Metni"
+.... Başkanlığı adına Av. ... ile .... arasındaki dava hakkında ... ... 10. İş Mahkemesinden verilen 03.03.2016 günlü ve 2014/450-2016/170 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+7201 sayılı Tebligat Kanunu'nun 12. maddesine göre, tüzel kişilere tebligat yetkili temsilcilerine yapılır.
+Gıyabi hükmün dava açılış tarihinden itibaren adresinde bulunmayan davalı şirkete Tebligat Kanununun 35. maddesine göre tebliğ edildiği anlaşılmaktadır. Öncelikle davalı şirketin ünvan bilgileride sorgulanarak faaliyet durumu araştırılmalı, mevcut duruma göre gıyabi hüküm şirketin sicilde kayıtlı adresine, şirket tasfiye halindeyse yetkili tasfiye memuruna, şayet yetkili bir tasfiye memurunun bulunmaması halinde, tasfiye memuru atanmasının sağlanarak atanacak tasfiye memuruna usûlüne uygun olarak tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi gereğince, Hukuk Usûlü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 10.10.2016 gününde oybirliğiyle karar verildi.
