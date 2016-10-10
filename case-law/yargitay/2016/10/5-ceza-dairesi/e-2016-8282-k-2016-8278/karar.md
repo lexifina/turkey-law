@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/8282 E. , 2016/8278 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ...'ın yapılan yargılanması sırasında; Afşin 2. Asliye Ceza Mahkemesiyle Elbistan Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Elbistan Ağır Ceza Mahkemesinin itiraz üzerine verdiği 10/05/2016 gün ve 2016/236 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Afşin 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elbistan Ağır Ceza Mahkemesinin 10/05/2016 gün ve 2016/236 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, sanığın tahliye isteminin mahallinde değerlendirilebileceğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/10/2016 tarihinde oybirliğiyle karar verildi.
