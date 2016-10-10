@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/6585 E. , 2016/7512 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Sanık hakkında TCK'nun 155/1, 62, 52/2, 5 maddeleri gereğince mahkumiyetine,
+
+Güveni kötüye kullanma suçundan sanık ... hakkında mahkumiyetine ilişkin verilen hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan ...'ın oğlu olan ... ile 2009 yılı Haziran ayı içerisinde adına kayıtlı ... plaka sayılı traktör ile ... ilçesine geldiği ancak traktörün mazotu bittiği, katılanın yanında para olmaması nedeniyle traktörü sanık ...'nın garajına koydukları, bir süre sonra almak için geri geldiklerinde ise traktörün yerinde olmadığını gördükleri, yapılan araştırmada söz konusu traktörün ... yönetiminde iken kaza yaptığı daha sonra katılanın traktörü zarar görmüş şekilde teslim aldığı şeklinde gerçekleşen olayda;
+Dosya kapsamına göre; sanığın üzerine atılı suçun, 5237 sayılı TCK'nın 155/1. maddesinde yazılı suç kapsamında olup şikayete tabi olduğu, katılanın 30/12/2009 tarihli duruşmada dosya kapsamındaki sanıklardan ...'dan şikayetçi olmadığı diğer sanıklardan şikayetçi olduğunu belirttiği bu nedenle TCK'nın 73/5. maddesinde "iştirak halinde suç işleyen sanıklardan biri hakkındaki şikayetten vazgeçme, diğerlerini de kapsar'' hükmü uyarınca takibi şikayete bağlı bir suç olan güveni kötüye kullanma suçuna ilişkin olarak, 5237 sayılı TCK.nın 73/6 maddesi uyarınca sanıkların şikayetten vazgeçmeyi kabul edip etmedikleri konusunda beyanlarının saptanarak sonucuna göre hukuki durumlarının değerlendirilmesinde zorunluluk bulunması,Kanuna aykırı olup, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün BOZULMASINA, 10/10/2016 tarihinde oybirliğiyle karar verildi.
