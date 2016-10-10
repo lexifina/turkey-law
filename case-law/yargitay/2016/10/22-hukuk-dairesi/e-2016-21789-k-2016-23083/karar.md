@@ -1,0 +1,11 @@
+22. Hukuk Dairesi 2016/21789 E. , 2016/23083 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+Dava, kıdem, ihbar tazminatı, yıllık izin, fazla mesai, hafta tatili ile ulusal bayram ve genel tatil ücret alacaklarının ödetilmesi istemine ilişkin olup, mahkemece davanın kabulüne ilişkin verilen hükmün Dairemizce 17.03.2016 tarihli, 2015/... esas ve 2016/... karar sayılı ilamı ile bozulduğu anlaşılmıştır.
+02.07.2012 gününde kabul edilip 05.07.2012 günlü Resmi Gazete'de yayınlanarak yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yayın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un 40. maddesi gereğince 5521 sayılı Kanun'a eklenen geçici 2. maddesi ile "Bölge adliye mahkemelerinin 5235 sayılı Kanun'un geçici 2. maddesi uyarınca Resmi Gazete'de ilan edilecek göreve başlama tarihine kadar, Yargıtay'ın bozma kararlarına karşı verilen direnme kararının temyizi halinde dava dosyası, önce kararı veren daireye gönderilir. Direnme kararları daireler tarafından öncelikle incelenir. Kararı veren daire, direnmeyi yerinde görürse kararı düzeltir; yerinde görmezse talebi on gün içinde Yargıtay Hukuk Genel Kurulu'na iletir." şeklinde düzenleme getirilmiştir.
+17.03.2016 tarihli, 2015/.... esas ve 2016/.... karar sayılı bozma ilamına mahkemece direnilmesi üzerine karar davalı vekili tarafından süresi içinde temyiz edilmekle 5521 sayılı Kanun'a 6352 sayılı Kanun'un 40. maddesi ile eklenen Ek 2. maddesi gereğince Dairemizce yapılan incelemede Dairemizin anılan kararının, hafta tatiline ilişkin bozma sebebi yönünden; 30.06.2010 tarihinde davalı iş yerinde çalışmaya başlayan davacı tanık beyanının bir dönem için ispata elveriş olduğu hususunun gözden kaçtığı, ancak kıdem ve ihbar tazminatı ile yıllık izin ücreti alacaklarının belirsiz alacak davasına konu olamayacağına ilişkin kısmının usul ve kanuna uygun olduğu anlaşıldığından, dosyanın temyiz incelemesi için Yargıtay Hukuk Genel Kuruluna gönderilmesine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan sebeple dosyanın YARGITAY HUKUK GENEL KURULUNA GÖNDERİLMESİNE, 10.10.2016 gününde oybirliği ile karar verildi.
