@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2016/9650 E. , 2016/9441 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakkı olmayan yere tecavüz
+HÜKÜM : Hükümlülük ve erteleme
+
+Gereği görüşülüp düşünüldü:
+
+5237 sayılı TCK.nun 7, 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanıklara yüklenen suçun yasa maddesinde öngörülen cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4. maddesinde belirlenen asli dava zamanaşımının 25.09.2006 tarihli mahkumiyet kararından hüküm tarihine kadar gerçekleştiği gözetilmeden, kamu davasının düşürülmesine yerine yargılamaya devamla yazılı şekilde mahkumiyet hükümleri kurulması,
+Yasaya aykırı, sanıkların temyiz itirazları bu nedenle yerinde görüldüğünden sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA) ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanıklar hakkında açılan kamu davalarının gerçekleşen asli dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, CMK.nun 223. maddeleri gözetilerek (DÜŞÜRÜLMESİNE), 10.10.2016 gününde oybirliğiyle karar verildi.
