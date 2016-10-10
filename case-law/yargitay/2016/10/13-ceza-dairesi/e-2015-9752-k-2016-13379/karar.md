@@ -1,0 +1,18 @@
+13. Ceza Dairesi 2015/9752 E. , 2016/13379 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme, konut dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında hırsızlık suçundan kurulan hükmün incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Mağdurun saat 20:00 sıralarında evinden çıktığı, saat 21:30 sıralarında eve geldiğinde hırsızlık eyleminin gerçekleştiğini anladığı, sanığın 17:30 sırlarında bahsedilen ikamete girmiş olduğuna dair anlatımı ve UYAP kayıtlarına göre güneşin ...İlinde olay günü saat 18:11'de batmış olması ve yaz saati uygulaması da dikkate alındığında, TCK'nın 6/1-e maddesine göre, eylemin gece gerçekleştiğine dair kesin delil bulunmadığı halde, şüpheden sanık yararlanır ilkesi gereği hırsızlık eyleminin gündüz vakti işlendiğinin kabul edilmesi gerekirken TCK'nın 143. maddesince artırım yapılıp yazılı şekilde hüküm kurularak sanık hakkında fazla ceza tayin edilmiş olması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, verilen hapis cezası kısa süreli olmaması nedeniyle bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasanın 8/1. maddesi aracılığıyla CMUK’un 322. maddesinin verdiği yetkiye dayanılarak sanık hakkında hırsızlık suçu ile ilgili hüküm fıkrasından TCK'nın 143. maddesine ilişkin bölüm karardan çıkartılması suretiyle; hakimin takdir hakkına dokunulmadan sanık hakkında TCK'nın 142/1-b, 62 ve 168 maddeleri uyarınca sonuç olarak 1 yıl 1 ay 10 gün hapis cezası ile cezalandırılması tümcesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II-Sanık hakkında mala zarar verme ve konut dokunulmazlığını ihlal suçundan kurulan hükümlerin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede, usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Mağdurun saat 20:00 sıralarında evinden çıktığı, saat 21:30 sıralarında eve geldiğinde hırsızlık eyleminin gerçekleştiğini anladığı, sanığın 17:30 sırlarında bahsedilen ikamete girmiş olduğuna dair anlatımı ve UYAP kayıtlarına göre güneşin ... İlinde olay günü saat 18:11'de batmış olması ve yaz saati uygulaması da dikkate alındığında, TCK'nın 6/1-e maddesine göre, eylemin gece gerçekleştiğine dair kesin delil bulunmadığı halde, şüpheden sanık yararlanır ilkesi gereği konut dokunulmazlığını ihlal eyleminin gündüz vakti işlendiğinin kabul edilmesi gerekirken TCK'nın 116/4. maddesince uygulama yapılıp fazla ceza tayin edilmiş olması,
+2- Mağdurun çalınan eşyaların bedeli ve korkuluk demirlerinin kırılması sebebiyle uğramış olduğu zararın soruşturma aşamasında giderildiğine dair beyanda bulunmuş olması karşısında, sanık hakkında mala zarar verme suçundan TCK 168/1.maddesinin uygulanması gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 10.10.2016 tarihinde oybirliği ile karar verildi.
