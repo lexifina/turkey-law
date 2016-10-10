@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2015/4043 E. , 2016/3511 K.
+
+"İçtihat Metni"MAHKEMESİ :. Ağır Ceza Mahkemesi
+SUÇ : Hakaret
+
+TÜRK MİLLETİ ADINA
+
+Yargıtay .Ceza Dairesinin 09/02/2015 tarih ve . Esas, 2015/9421 Karar sayılı kararıyla: "2797 sayılı Yargıtay Kanunu'na 6572 sayılı Kanun'un 27. maddesi ile eklenen Geçici 14. madde uyarınca oluşturulan Birinci Başkanlık Kurulu'nca hazırlanan ve 22/01/2015 tarih ve 29244 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 19/01/2015 tarih ve . sayılı iş bölümü kararı gereğince, dava dosyasının görevli Yargıtay. Ceza Dairesi'ne GÖNDERİLMESİNE" karar verildiği; Yargıtay . Ceza Dairesinin 30/04/2015 tarih ve . Esas, 2015/797 Karar sayılı kararıyla "Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü: İddianamede açıklanan eyleme, Yargıtay Kanununun 14. maddesine, Yargıtay Büyük Genel Kurulunun kararına, tebliğname tarihine ve temyizin kapsamına göre, işin incelenmesi Yüksek . Ceza Dairesinin görevine girdiğinden, dosyanın ilgili Daireye gönderilmesine, 30/04/2015 tarihinde oybirliğiyle" karar verildiği; Yargıtay . Ceza Dairesinin 10/06/2015 tarih ve . Esas, 2015/30820 Karar sayılı kararıyla "Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü: İddianamede açıklanıp hükümde kabul edilen eyleme, Yargıtay Kanunu’nun 14. maddesine, Yargıtay Büyük Genel Kurulunun kararına ve temyizin kapsamına göre, işin incelenmesi Yüksek . Ceza Dairesinin görevine girdiğinden,
+dosyanın ilgili Daireye gönderilmesine, 10.06.2015 tarihinde oybirliğiyle" karar verildiği, bu sebeple görev uyuşmazlığı nedeniyle dosyanın Yüksek Yargıtay Ceza Daireleri Başkanlar Kurulu’na gönderilmesine karar verilmesi ve gönderilmesi gerekirken sehven Dairemize gönderildiği anlaşılmakla,
+Görev uyuşmazlığının çözümü için dosyanın Yargıtay Kanununun 173. maddesi uyarınca Ceza Daireleri Başkanlar Kurulu'na TEVDİİNE, 10/10/2016 gününde oybirliği ile karar verildi.
