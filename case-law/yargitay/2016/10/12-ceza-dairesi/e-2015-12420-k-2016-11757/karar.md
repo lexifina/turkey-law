@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/12420 E. , 2016/11757 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 57,66 TL maddi ve 500 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+21.07.2004 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 5219 sayılı Kanunun 2. maddesi ile değişik 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 427. ve ek 4. maddelerindeki temyiz sınırı ve hükmolunan tazminat miktarına göre, hüküm davalı ... yönünden kesin nitelikte ise de, Dairemizce benimsenen Yargıtay Ceza Genel Kurulu’nun 26.02.2013 gün ve.... Esas,..... sayılı kararında da belirtildiği üzere, dava dilekçesinde talep edilen tazminat miktarının reddedilen bölümünün temyiz sınırının üzerinde olması ve davacı vekili tarafından bu bölümün temyiz edilmesinin davalı ... vekiline hükmü temyiz etme hakkı vereceği, bu kapsamda hükmün davalı ... yönünden de temyizi kabil hale geldiğinin anlaşılması nedeniyle, tebliğnamedeki davalı ... vekilinin temyiz talebinin reddini öneren görüşe iştirak edilmemiş, gerekçeli karar başlığında, ''dava'' yerine ''suç'', ''dava tarihi'' yerine, ''suç tarihi'' ve ''suç yeri'' ibarelerine yer verilmiş olması mahallinde düzeltilebilir yazım yanlışlıkları olarak kabul edilmiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin tazminat miktarına ve vekalet ücretine, davacı vekilinin tazminat miktarına ilişkin temyiz itirazlarının reddiyle hükmün, kısmen isteme uygun olarak ONANMASINA, 10.10.2016 tarihinde oybirliğiyle karar verildi.
