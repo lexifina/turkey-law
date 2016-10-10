@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8324 E. , 2016/8292 K.
+
+"İçtihat Metni"2911 sayılı Yasaya muhalefet suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında;... Asliye Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığı'ndan tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre;... Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen ... 1. Ağır Ceza Mahkemesinin itirazı yerinde bularak kaldırılmasına karar verdiği, ... ilinde birden fazla Ağır Ceza Mahkemesi bulunduğu, bu nedenle kararın kesin nitelikte olduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının bulunmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/10/2016 tarihinde oybirliğiyle karar verildi.
