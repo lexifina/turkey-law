@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/8272 E. , 2016/8268 K.
+
+"İçtihat Metni"Tehdit ve kişiyi hürriyetinden yoksun kılma suçlarından sanıklar ...'ın yapılan yargılanmaları sırasında; ... Asliye Ceza Mahkemesiyle...Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Salihli Ağır Ceza Mahkemesinin itiraz üzerine verdiği 01/06/2016 gün ve 2016/598 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen...Ağır Ceza Mahkemesinin 01/06/2016 gün ve 2016/598 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/10/2016 tarihinde oybirliğiyle karar verildi.
