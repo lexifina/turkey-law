@@ -1,0 +1,15 @@
+9. Hukuk Dairesi 2016/22689 E. , 2016/17694 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA : Davacı, kıdem tazminatı ile yıllık izin ücreti, fazla mesai ücreti, resmi ve genel tatil ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+5521 sayılı İş Mahkemeleri Kanunu'nun 5.maddesine göre iş mahkemesinden verilen kararlar tefhim ve tebliğ tarihinden itibaren 8 gün içinde temyiz olunabilir. Bu süre içinde temyiz dilekçesinin hakime havale edildikten sonra temyiz defterine kaydının yaptırılması ve harcının yatırılması gerekir. 6100 Sayılı HMK geçici 3. Madde 1. Fıkrasına göre; “Bölge adliye mahkemelerinin, 26/9/2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2 nci maddesi uyarınca Resmî Gazete’de ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanunun temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunur.” 2. Fıkrasına göre; Bölge adliye mahkemelerinin göreve başlama tarihinden önce aleyhine temyiz yoluna başvurulmuş olan kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26/09/2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454 üncü madde hükümlerinin uygulanmasına devam olunur.
+5521 sayılı İş Mahkemeleri Kanunu'nun 5.maddesine göre iş mahkemesinden verilen kararlar tefhim ve tebliğ tarihinden itibaren 8 gün içinde temyiz olunabilir. Bu süre içinde temyiz dilekçesinin hakime havale edildikten sonra temyiz defterine kaydının yaptırılması ve harcının yatırılması gerekir. Temyiz süresi içinde temyiz dilekçesi temyiz defterine kaydedilmiş, ancak harç yatırılmamış ise, harç ve temyiz giderlerinin yatırılması için ilgili tarafa HUMK.’nun 434/3. Maddesi gereği 7 günlük kesin süre verilmesi gerekir. 8 günlük süre içinde temyiz edilmeyen(HUMK.432/4), temyiz defterine kaydı yapılmayan(HUMK. 434/2) veya verilen kesin süre içinde temyiz harç ve gideri yatırılmayan(HUMK. 434/3) kararlar kesinleşmiş olur.
+....İş Mahkemesi’nin 2013/160 Esas, 2015/437 Karar ve 01.04.2016 tarihli EK KARARI ile davacı vekilinin dava dilekçesinde bildirmiş olduğu davalı şirket adresinin davalı şirketin Ticaret Sicilinde kayıtlı adresi olduğu,ilk tebligatın iade gelmesi üzerine Ticaret Sicil Kaydında yazılı adrese Tebligat Kanunu'nun 35. maddesine uygun tebligat yapılarak davaya devam olunduğu ve gerekçeli kararın da Tebligat Kanunu'nun 35. maddesine uygun 21.12.2015 tarihinde tebliğ edildiği, davalı vekilinin temyiz talebinin 8 günlük temyiz süresinin son günü olan 29.12.2015 tarihi geçtikten sonra 22.03.2016 tarihinde yapıldığı gerekçesi ile reddedildiği temyiz defterine kayıt ve harç makbuzlarından anlaşıldığından, davalının temyiz talebinin HUMK. nun 432/4. maddesi gereğince süre aşımı nedeniyle REDDİNE dair ek kararın ONANMASINA, 11.10.2016 gününde oybirliği ile karar verildi.
