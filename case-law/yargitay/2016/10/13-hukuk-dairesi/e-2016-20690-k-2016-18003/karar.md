@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2016/20690 E. , 2016/18003 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı ... (...), özel emeklilik fonu olarak üyelerine sosyal hizmetlerde bulunduklarını, bu kapsamda üyesi olan davalıya da konut kredisi yönetmeliği kapsamında kredi kullandırdıklarını ancak davalının kredi kullanmak için ibraz ettiği belgelerin sahte olduğunun ortaya çıktığını ileri sürerek kredi tutarında yapılan takibe vaki itirazın iptalini istemiştir.
+Davalıya, dava dilekçesi ve duruşma günü bildirir meşruhatlı davetiye tebliğ edilmemiştir.
+Mahkemece, Tüketici mahkemelerinin görevli olduğu gerekçesiyle dava dilekçesinin görev yönünden reddine tensiben karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı, özel emeklilik fonu olarak sosyal hizmet kapsamında üyesi olan davalıya kullandırılan kredide, ibraz edilen belgelerin sahteliğinin tespiti nedeni ile başlatılan takibe vaki itirazın iptali istemiyle eldeki davayı açmıştır. Davacının ...n konut kredisi aldığı çekişmesiz olup göreve ilişkin uyuşmazlığın yasal mevzuat kapsamında giderilmesi gerekmektedir. 205 Sayılı Ordu Yardımlaşma Kurumu Kanunu'nun 1.maddesinde: "... Bakanlığına bağlı olmak ve...Kuvvetleri mensuplarına bu konuda yazılı sosyal yardımları sağlamak ve merkezi Ankara'da bulunmak üzere (Ordu Yardımlaşma Kurumu) teşkil edilmiştir..." hükmü yer almaktadır. Yine aynı Kanunun 37.Maddesinde: "Kurumun her çeşit malları ile gelir ve alacakları, Devlet malları hak ve rüçhanlığını haizdir. Bunlara karşı suç işleyenler, Devlet Mallarına suç işleyenler gibi takibata tabi tutulurlar." düzenlemesi mevcuttur. Tüketici Mahkemelerinin görevini tayin eden 4077 Sayılı TKHK'nun 3/f maddesinde Satıcı:"Kamu tüzel kişileri de dahil olmak üzere, ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek ya da tüzel kişileri ifade eder." biçiminde tanımlanmıştır. Yukarıda belirtilen mevzuat hükümleri birlikte değerlendirildiğinde; OYAK'ın, 4077 S.TKHK kapsamındaki "satıcı" sıfatında bulunmayan özel kanunla kurulmuş, Milli Savunma Bakanlığına bağlı ve ...Kuvvetleri mensuplarına bu kanunda yazılı sosyal yardımları sağlamak amacı güden, ticari kazanç maksadı olmayanın ve Tüketici Yasası ile 5411 sayılı yasa kapsamında banka veya finans kuruluşu olmayan bir kuruluş olduğu anlaşılmaktadır.
+Keza, davacının da; bir ordu mensubu olduğu, bulunduğu mesleki statü gereği anılan özel Yasa uyarınca sosyal yardımdan yararlandığı, "tüketici" sıfatının bulunmadığı anlaşılmaktadır. Bu bağlamda; taraflar arasındaki çekişmenin 4077 S.K kapsamına dahil olmadığı, ihtilafın genel hükümler uyarınca genel mahkemelerde çözülmesi gerektiği sonucuna varılarak işin esasına girilerek sonucuna göre hüküm tesisi gerekirken aksine düşüncelerle ve yazılı şekilde Tüketici mahkemesinin görevli olduğundan bahisle görevsizlik kararı verilmesi usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin alınan 29,20 TL harcın istek halinde iadesine, 11/10/2016 gününde oybirliğiyle karar verildi.
