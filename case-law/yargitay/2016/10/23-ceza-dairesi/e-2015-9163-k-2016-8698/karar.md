@@ -1,0 +1,12 @@
+23. Ceza Dairesi 2015/9163 E. , 2016/8698 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 52/2. maddeleri uyarınca hapisten çevrilen 7.300 TL ve doğrudan verilen 4.000 TL adli para cezası
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın kurucu ortaklarından olduğu katılan şirkette 2007 ile 06/04/2009 tarihleri arasında şirketi temsile yetkili müdür olarak görev yaptığı, bu dönem içerisinde çocuğunun okul ve servis giderlerini, şirkete ait olmayan aracın bakım ve tamir masraflarını şirket hesaplarından karşıladığı ve şirket hesapları üzerinde usulsüz olarak tasarrufta bulunduğu anlaşıldığından hizmet nedeniyle güveni kötüye kullanma suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Sanığın, bir suç işleme kararının icrası kapsamında değişik zamanlarda katılan şirket hesapları üzerinde usulsüz tasarrufta bulunmak suretiyle aynı suçu birden fazla işlemesi nedeniyle TCK'nın 43/1. maddesi uyarınca zincirleme suç hükümlerinin uygulanması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulunun 19.06.2007 tarih ve 2007/10-108 E.,2007/152 K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, yeterli ve yasal gerekçe gösterilmeksizin adli para cezasının alt sınırın üzerinde 200 gün olarak tayin edilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 6723 sayılı Kanun'un 33. maddesi ile değişik 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla “200 İŞ GÜNÜ” ve "4.000 TL" ibarelerinin çıkartılarak yerine, sırasıyla "5 GÜN" ve "100 TL" ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 11/10/2016 tarihinde oybirliğiyle karar verildi.
