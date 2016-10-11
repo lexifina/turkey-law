@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2016/2344 E. , 2016/8079 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 28.02.2014 gününde verilen dilekçe ile önalım hakkından kaynaklanan tapu iptali ve tescil istenmesi üzerine yapılan muhakeme sonunda; davanın kabulüne dair verilen 05.11.2015 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 11.10.2016 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... ile karşı taraftan davalılar vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafların sözlü açıklamaları dinlendi duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+KA R A R
+Dava, önalım hakkına dayalı tapu iptali ve tescil isteğine ilişkindir.
+Davacı, paydaşı olduğu 14036 Ada, 1,2,3,4,5,6 Parsellerde kayıtlı taşınmazlarda ...'in 1/5 payını davalılara 26.11.2013 tarihinde 750.000.00 TL bedelle satıldığını, ancak tapuda satış bedelinin önalım hakkının kullanılmasını engellemek amacıyla muvazaalı olarak yüksek gösterildiğini ileri sürerek davalılar adına kayıtlı payların tapu kaydının iptali ile adına tescilini istemiştir.
+Davalılar vekili, davanın reddini savunmuştur.
+Mahkemece, davacının bedelde muvazaa iddiası ispatlanamadığından akitte gösterilen bedel üzerinden önalım davasının kabulüne karar verilmiştir.
+Hükmü, davacı vekili ve davalılar vekili temyiz etmiştir.
+1- Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriğine göre, davacı vekilinin tüm temyiz itirazlarının, davalılar vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiş, reddine karar vermek gerekmiştir.
+2- Davacı, satış bedeli resmi akitte 1.500.000,00 TL olarak gösterilse de dava konusu payın değerinin 750.000,00 TL olduğunu iddia ederek dava dilekçesini bu değer üzerinden harçlandırmış ve bedelde muvazaa iddiasında bulunmuştur. Mahkemece, bedelde muvazaa iddiası kanıtlanamadığından resmi akitte gösterilen satış bedeli ile tapu harç ve masrafları toplamı depo ettirilerek davanın kabülüne karar verilmiştir. Bu durumda iddia olunan bedel ile mahkemenin kabul ettiği önalım bedeli arasındaki fark üzerinden davada kendisini vekille temsil ettiren davalı yararına vekalet ücreti takdiri ile yargılama giderinin bu orana göre paylaştırılması gerekirken satış bedelinin tamamı üzerinden davacı yararına vekalet ücreti takdir olunarak yargılama giderlerinin tümünün davalıdan tahsiline karar verilmesi doğru görülmemiş, hükmün bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin tüm, davalılar vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bent uyarınca davalı vekilinin temyiz itirazlarının kabulü ile hükmün, BOZULMASINA, 1.350,00 TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalıya verilmesine, peşin harcın istek halinde davalı tarafa iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 11.10.2016 gününde oybirliği ile karar verildi.
