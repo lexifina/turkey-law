@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2016/13382 E. , 2016/21165 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+6102 sayılı Türk Ticaret Kanunu'nun 776/1-f maddesi uyarınca; senette düzenlenme yerinin yazılı olması gereklidir. Aynı Kanunun 777/4. maddesinde ise; düzenlendiği yer gösterilmeyen bir bononun, düzenleyenin adının yanında yazılı olan yerde düzenlenmiş sayılacağı hükme bağlanmıştır. Hukuk Genel Kurulu'nun 02.10.1996 gün ve 1996/12-590 sayılı kararında da benimsendiği üzere tanzim yeri olarak idari birim adının (kent, ilçe, bucak, köy gibi) yazılması zorunlu ve yeterlidir.
+Düzenlenme yeri bulunmayan dayanak belgeler bono olarak kabul edilemeyeceğinden, TTK.'nun 776/1-f maddesinde öngörülen koşulu taşımayan bu belgelere dayanılarak borçlu hakkında kambiyo senetlerine özgü haciz yolu ile takip yapılması mümkün değildir.
+İİK.'nun 170/a-2. maddesine göre; “İcra mahkemesi müddetinde yapılan şikayet veya itiraz dolayısıyla, usulü dairesinde kendisine intikal eden işlerde takibin müstenidi olan kambiyo senedinin bu vasfı haiz olmadığı veya alacaklının kambiyo hukuku mucibince takip hakkına sahip bulunmadığı hususlarını re'sen nazara alarak bu fasla göre yapılan takibi iptal edebilir.”
+Somut olayda, takibe dayanak (3) adet bonoda düzenlenme yeri belirtilmediği gibi, düzenleyenin adının yanında da, herhangi bir idari birim adının yazılı olmadığı görülmektedir. Bu durumda, takibe dayanak belgelerin, kambiyo senedi niteliği bulunmamaktadır.
+O halde, mahkemece, İİK.'nun 170/a-2. maddesi gereğince, takibe konu (3) adet belgenin kambiyo senedi vasfı taşımadığı hususu re'sen nazara alınmak suretiyle takibin iptaline karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 11/10/2016 gününde oybirliğiyle karar verildi.
