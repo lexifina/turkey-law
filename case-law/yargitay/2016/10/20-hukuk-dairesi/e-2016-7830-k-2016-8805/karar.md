@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2016/7830 E. , 2016/8805 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+Taraflar arasında görülen davada ... Asliye Hukuk (Tüketici Mah. Sıfatıyla) ve ... 3. Asliye Hukuk Mahkemelerince (Tüketici Mahkemesi sıfatıyla) ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, tüketici hakem heyeti tarafından verilen kararın iptali istemine ilişkindir.
+... Asliye Hukuk Mahkemesince (Tüketici Mahkemesi sıfatıyla), davalının ikametgahının ... olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+... 3. Asliye Hukuk Mahkemesince (Tüketici Mahkemesi sıfatıyla) ise 6502 sayılı Kanunun 70/3. maddesi gereğince uyuşmazlığın ... Tüketici Hakem Heyetinin bağlı bulunduğu ... Asliye Hukuk Mahkemesince (Tüketici Mahkemesi sıfatıyla) görülmesi gerektiği gerekçesiyle yetkisizlik kararı verilmiştir.
+6502 sayılı Tüketicinin Korunması Hakkında Kanunun 70. maddesinin üçüncü fıkrasında "Taraflar, tüketici hakem heyeti kararlarına karşı tebliğ tarihinden itibaren on beş gün içinde tüketici hakem heyetinin bulunduğu yerdeki tüketici mahkemesine itiraz edebilir." şeklinde tüketici hakem heyeti kararlarına karşı itiraz yolunda özel bir düzenleme öngörülmüştür.
+Somut olayda, davanın 27.7.2015tarihinde açıldığı, davacının ... Tüketici Sorunları Hakem Heyetince verilen 22.06.2015 tarihli kararına itiraz ettiği anlaşılmıştır. Bu durumda uyuşmazlığın, ... Asliye Hukuk Mahkemesince (Tüketici Mahkemesi sıfatıyla) çözümlenmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince ... Asliye Hukuk Mahkemesinin (Tüketici Mahkemesi sıfatıyla) YARGI YERİ OLARAK BELİRLENMESİNE 11/10/2016 gününde oy birliğiyle karar verildi.
