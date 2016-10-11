@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2016/7975 E. , 2016/5831 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra ... Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili için başlatılan takibe yönelik itirazın kaldırılması istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
+Mahkeme kararlarında nelerin yazılacağı 6100 sayılı ... Muhakemeleri Kanununun 297/.... maddesinde belirtilmiştir. Buna göre hüküm, tarafların iddia ve savunmalarının özetini, anlaştıkları ve anlaşamadıkları hususları, çekişmeli vakıalar hakkında toplanan delilleri, delillerin tartışılması ve değerlendirilmesini, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebepleri kapsar. Hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir.
+Yukarıda açıklandığı gibi hükümde taraflara yüklenen borç miktarı ve tanınan hakkın infazda güçlük çıkarmayacak biçimde belirtilmesi gerekir. Mahkemece bu husus gözetilmeden davalıdan tahsiline karar verilen ve ret edilen alacak miktarı belirtilmeksizin infazda tereddüt yaratacak şekilde karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici ....madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine .../.../2016 tarihinde oybirliğiyle karar verildi.
