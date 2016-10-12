@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2016/5258 E. , 2016/7730 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kullanım kadastrosu sonucunda ... Köyü çalışma alanında bulunan 155 ada 12 parsel sayılı 633,33 metrekare yüzölçümündeki taşınmaz beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca ... adına orman sınırları dışına çıkarıldığı ve ...Sulh Hukuk Mahkemesi'nin 2009/258 Esas sayılı dosyasında davalı olduğu şerhi verilerek bahçe niteliği ile ... adına tespit ve tescil edilmiştir. Davacı ..., taşınmaz hakkında ... Sulh Hukuk Mahkemesi'nin 2009/258 Esas sayılı dosyasında görülen müdahalenin önlenmesi davasının lehine sonuçlandığını iddia ederek adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli taşınmazın beyanlar hanesine davacının kullanımında olduğu şerhinin eklenmesine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalılar vekilinin sair temyiz itirazları yerinde değildir. Ancak dava, kullanım kadastrosu sonucu oluşan tapu kaydındaki beyanlar hanesinde yer alan mevcut şerhin iptali ile talep doğrultusunda yeni bir şerh verilmesi istemine ilişkin olduğu ve mahkemece gerçek kullanıcı belirlenerek adına şerh verildiği halde beyanlar hanesindeki mevcut şerhin iptal edilmeden infazda tereddüt oluşturacak şekilde hüküm kurulması isabetsiz ve bozma nedeni ise de, bu husus yeniden yargılama yapılmasını gerektirmediğinden kararın hüküm fıkrasının 1. bendinin 2. satırında yer alan "parsel sayılı taşınmazın" ifadelerinden sonra gelmek üzere "beyanlar hanesindeki ... Sulh Hukuk Mahkemesi'nin 2009/258 Esas sayılı dosyasında davalıdır şerhinin kaldırılmasına," ibarelerinin eklenmesine ve hükmün DÜZELTİLEN bu şekli ile ONANMASINA, 12.10.2016 gününde oybirliğiyle karar verildi.
