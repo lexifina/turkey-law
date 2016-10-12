@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2015/4074 E. , 2016/6934 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+I- Sanık hakkında dolandırıcılık suçundan kurulan mahkumiyet hükmünün incelenmesinde;
+5237 sayılı TCK’nun 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II- Sanık hakkında resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmünün incelenmesine gelince;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+1) Yargıtay İBK'nun 14.12.1992 tarih ve 1/5 ile Ceza Genel Kurulu’nun 24.03.1998 gün ve 54/106 sayılı kararlarında açıklandığı üzere, kambiyo senetlerinde yapılan sahteciliğin resmi belgede yapılmış sayılabilmesi için, ilgili kambiyo senedinin Türk Ticaret Kanununda öngörülen bütün unsurlarını taşıması gerekir. Aksi takdirde yasal unsurları taşımayan bir kambiyo senedinde sahtecilik yapılması halinde fiil, özel belgede sahtecilik suçunu oluşturacaktır. Somut olaya göre, suç tarihinde yürürlükte bulunan 6102 sayılı TTK.nun 776. maddesi uyarınca bonoda tanzim(düzenlenme) yerinin yazılı bulunması zorunludur. Dosyada onaysız fotokopisi bulunan bonoda tanzim yerinin bulunmadığının anlaşılması karşısında, suç vasfının tayini amacıyla suça konu senet aslı duruşmaya getirtilerek incelenmesi, özelliklerinin duruşma tutanağına yazılması, tanzim yerinin yazılı olup olmadığı araştırılıp yazılmadığının tespiti halinde sanığın eyleminin özel belgede sahtecilik suçunu oluşturacağı ve denetime olanak sağlanması bakımından da senet aslının dosya içinde bulundurulması gerektiği gözetilmeden eksik inceleme ile yazılı şekilde resmi belgede sahtecilik suçundan karar verilmesi yasaya aykırı,
+2) 5237 sayılı TCK’nun 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 12.10.2016 gününde oybirliği ile karar verildi.
