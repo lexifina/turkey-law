@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8321 E. , 2016/8316 K.
+
+"İçtihat Metni" Nitelikli dolandırıcılık ve kişisel verileri hukuka aykırı olarak ele geçirme suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... ... 7. Ağır Ceza Mahkemesiyle ... ... 60. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... ... 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... ... 60. Asliye Ceza Mahkemesinin 11/05/2016 gün ve 2016/255 E. 2016/268 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/10/2016 tarihinde oybirliğiyle karar verildi.
