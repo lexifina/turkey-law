@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2016/7268 E. , 2016/6129 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+Yargıtay Ceza Genel Kurulunun 20.10.2009 tarih, 2009/11-89 Esas ve 2009/243 sayılı kararında belirtildiği üzere; 5271 sayılı Ceza Yargılaması Yasasının, “sanığın duruşmada hazır bulunmaması” başlığını taşıyan 193. maddesine, 01.06.2005 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 5353 sayılı Yasa ile eklenen 2. fıkrası gerekçesinde, “sanık hakkında, toplanan delillere göre mahkumiyet dışında bir karar verilmesi gerektiği kanısına varılırsa, sorgusu yapılmamış olsa dahi dava gıyabında bitirilebilir. Böylece sanığın lehine bir düzenleme getirilmiş ve gereksiz yere davanın uzaması önlenmek istenmiştir" şeklinde açıklanmış olup, maddenin değişiklik gerekçesinde de belirtildiği üzere, sanık hakkında, mahkumiyet dışında bir karar verileceği hallerde, davanın gereksiz yere uzamaması için sorgusu yapılmadan da davanın bitirilmesi olanaklı hale gelmiştir. Somut olayda, sanığın konutunda kullanmış olduğu elektrik sayacının borcundan dolayı mühürlendiği, suç tarihinde enerjinin sayaçtan geçecek şekilde kullanıldığının tespit edildiğinin anlaşılması karşısında sanık ...'ın savunması alınmadan delil takdirine girilmek suretiyle beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 12.10.2016 gününde oybirliği ile karar verildi.
