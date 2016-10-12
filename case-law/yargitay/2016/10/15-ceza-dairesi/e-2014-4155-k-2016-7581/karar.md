@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2014/4155 E. , 2016/7581 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 62/1, 52/2, 51/1 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın yokluğunda verilen hükmün sanığın kovuşturma aşamasında belirttiği adrese tebliğ edilmeye çalışıldığı, ancak sanığın bu yerden ayrıldığı ve yeni adresi de bilinmediği için iade edildiği, bunun üzerine Tebligat Kanununun 35. maddesine göre mahkemede bildirdiği adresine yapılan tebligatın geçersiz, temyiz talebinin öğrenme üzerine ve süresinde olduğu belirlenerek yapılan temyiz incelemesinde,
+Sanık ...'in katılan ile tanıştıklarında...'ın koruması olduğunu söyleyerek güven telkin ettiği, korumalar için 9 adet cep telefonu alacaklarını söyleyerek müştekiden yardım istediği, ... İletişim firmasından 4000 TL'ye 9 adet cep telefonu ve 6 adet 250 lik kontör kartı satın aldığı, bu paranın 4000 TL'sini sanığın üzerinde para olmaması sebebiyle müşteki ...'ün verdiği, sanığın aynı gün ... İletişim firmasından aldığı cep telefonlarını satmak istediğinin iddia edildiği olayda; sanığın atılı dolandırıcılık suçunu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir sebebe dayanmayan sair temyiz itirazlarının reddine; ancak;
+Hapis cezasının alt sınırdan tayin edilmesine rağmen, adli para cezasının belirlenmesi sırasında, yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeye dayanarak tam gün sayısının asgari hadden uzaklaşılması suretiyle sanığa fazla ceza tayini,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılanmayı gerektirmeyen bu hususta, aynı kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasından adli para cezasına ilişkin sırasıyla "30 gün”, "25 gün” ve "500 TL" adli para cezası terimlerinin tamamen çıkarılarak yerine, sırasıyla "5 gün", "4 gün" ve “80 TL" adli para cezası ibarelerinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA 12.10.2016 tarihinde oybirliğiyle karar verildi.
