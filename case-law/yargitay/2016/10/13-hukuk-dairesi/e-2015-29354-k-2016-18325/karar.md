@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2015/29354 E. , 2016/18325 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalı ile aralarında imzalanmış olan çocuk parkı satım sözleşmesinden doğan alacağının tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-Davanın açıldığı 05.09.2013 tarihi itibari ile ayrı ticaret mahkemesi bulunan yerlerde ticaret mahkemesi ile asliye hukuk mahkemesi arasındaki ilişki görev ilişkisidir. Mahkemenin görevli olup olmadığı hususu kamu düzenine ilişkin olduğundan,taraflarca ileri sürülmese dahi mahkemece yargılamanın her aşamasında re’sen gözetilmesi zorunludur. Dava konusu olay da çocuk oyun grubu satım sözleşmesinden kaynaklanan uyuşmazlık olduğundan,davacının tacir olmadığı, davanın Türk Ticaret Kanunu’nda düzenlenen mutlak ticari dava niteliğinde bulunmadığı gözetildiğinde Türk Ticaret Kanunun 5/3 gereği davanın görüm ve çözüm yerinin Asliye Hukuk Mahkemesi olduğunun kabulü zorunludur. Bu itibarla eldeki davada Asliye Ticaret Mahkemesi tarafından görevsizlik kararı verilmesi gerekirken yazılı şekilde işin esasına girilerek davanın kısmen kabulüne karar vermiş olması usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+2-Bozma nedenine göre davacının temyiz itirazlarının bu aşamada incelenmesine yer olmadığına,
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün BOZULMASINA, 2. bentte açıklanan nedenlerle davacının sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 12/10/2016 gününde oybirliğiyle karar verildi.
