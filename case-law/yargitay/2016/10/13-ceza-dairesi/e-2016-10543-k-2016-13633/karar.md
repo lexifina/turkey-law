@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2016/10543 E. , 2016/13633 K.
+
+"İçtihat Metni"
+
+TÜRK MİLLETİ ADINA
+
+Nitelikli hırsızlık ve konut dokunulmazlığını ihlal etme suçlarından sanık ...’in, 5237 sayılı Türk Ceza Kanunu’nun 142/1-b, 116/2, 119/1-c ve 62. maddeleri uyarınca 1 yıl 8 ay hapis ve 10 ay hapis cezaları ile cezalandırılmasına, cezalarının aynı Kanun’un 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine dair ... Asliye Ceza Mahkemesinin 02/02/2012 tarihli ve 2010/135 esas, 2012/22 sayılı kararına karşı, ... Bakanlığı'nın 31.05.2016 gün ve...2016-Kyb sayılı yazısı ile kanun yararına bozma ihbarında bulunulduğundan Yargıtay Cumhuriyet Başsavcılığı'nın 14.06.2016 gün ve 2016/233389 sayılı ihbarnamesiyle Dairemize gönderildiği,
+MEZKUR İHBARNAMEDE;
+Dosya kapsamına göre, sanığın tekerrüre esas alınan .... Asliye Ceza Mahkemesinin 02/05/2008 tarihli ve 2007/212 esas, 2008/371 sayılı ilamının, bu dosyaya konu suçun işlendiği 04/03/2008 tarihinden sonra, 16/06/2008 tarihinde kesinleşmiş olduğu nazara alındığında, cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilemeyeceği gözetilmeden, yazılı şekilde hüküm kurulmasında isabet görülmediğinden anılan kararın bozulması gerektiğinin ihbar olunduğu anlaşılmıştır.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Kanun yararına bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığının ihbar yazısı, dosya kapsamı ve Yargıtay Kanununun 6545 sayılı Kanun’un 31. maddesi ile değişik 14. maddesi ile Yargıtay Birinci Başkanlık Kurulunun 12.02.2016 gün ve 2016/1 sayılı iş bölümüne ilişkin kararının ceza daireleri ortak hükümler bölümünde "Ceza daireleri, yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderdiği işleri sonuçlandırır." şeklindeki düzenlemesine göre, incelemenin daha önce Yüksek Yargıtay 2. Ceza Dairesinin 03.10.2012 tarih ve 2012/24709 esas, 2012/42640 karar sayılı kararı ile yapıldığı ve dosyanın incelemeyi yapan dairece neticelendirilmesinin gerekmesi sebepleriyle kanun yararına bozma incelemesinin Yüksek Yargıtay 2. Ceza Dairesinin görevine girdiğinden Dairemizin GÖREVSİZLİĞİNE, dosyanın adı geçen Daireye GÖNDERİLMESİNE, 12.10.2016 tarihinde oybirliğiyle karar verildi.
