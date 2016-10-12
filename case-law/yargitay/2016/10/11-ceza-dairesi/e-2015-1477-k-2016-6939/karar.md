@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2015/1477 E. , 2016/6939 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Dosya içeriğine göre sanık ... hakkında dolandırıcılık suçundan zamanaşımı süresi içerisinde kamu davası açılması mümkün görülmüştür.
+I- Sanık ... hakkında kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+1) Ayrıntısı Yargıtay Ceza Genel Kurulu'nun 22.04.2014 gün, 2013/11-397 E., 2014/202 K. sayılı kararında da belirtildiği üzere, 765 sayılı TCK ile 5237 sayılı TCK'nun “Kamu güvenine karşı suçlar” bölümünde düzenlenen ve belgenin gerçeğe aykırı olarak düzenlenmesi ile kamu güveninin sarsıldığı kabul edilerek suç sayılıp yaptırıma bağlanan “resmi belgede sahtecilik” suçlarının hukuki konusunun kamu güveni olması, suçun işlenmesi ile kamu güveninin sarsılması dışında, bir veya birden fazla kişi de haksızlığa uğrayıp suçtan zarar görmesi halinde dahi, suçun mağdurunun toplumu oluşturan bireylerin tamamının, diğer bir ifadeyle kamunun olduğuna dair kabulünün etkilenmeyeceği, eylemin belirli bir kişinin zararına olarak işlenmesi halinde bu kişinin mağdur değil, suçtan zarar gören olacağı da dikkate alındığında, sanığın devam eden alışveriş çerçevesinde iki farklı zamanda katılana toplam 4 adet sahte çek vermesinden ibaret oluşa uygun sübutu kabul edilen eylemlerinin zincirleme şekilde tek bir resmi belgede sahtecilik suçunu oluşturacağı, birden çok sahte belgenin düzenlenmesi/kullanılması olgusunun TCK'nun 61. maddesi uyarınca temel cezanın belirlenmesi sırasında nazara alınabileceği gözetilmeden yazılı şekilde üç kez resmi belgede sahtecilikten hüküm kurulması yasaya aykırı,
+2) Kabule göre de;
+a) Keşidecisi ...... Şirketi olarak görünen çeklerin sahte ciro ile kullanılmasından dolayı zincirleme şekilde resmi belgede sahtecilik suçundan kurulan hükümde, sanık hakkında 5237 sayılı TCK'nun 204/1. maddesi uyarınca belirlenen 3 yıl hapis cezasından aynı Yasanın 43. maddesi uyarınca 1/4 oranında artırım yapılırken ''3 yıl 9 ay hapis'' cezası yerine hesap hatası sonucu ''3 yıl 6 ay'' hapis cezasına hükmolunması yasaya aykırı,
+b) 5237 sayılı TCK’nun 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+II- Sanık ... hakkında kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+Sanığın UYAP kanalıyla mernis üzerinden temin edilen nüfus kayıt örneğine göre, hükümden sonra 08.04.2016 tarihinde vefat ettiği anlaşıldığından, 5237 sayılı TCK'nun 64. maddesi uyarınca kamu davasının düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan sanık ... hakkında kurulan hükmün bu sebeplerle, sanık ... hakkında kurulan hükmün sair yönleri incelenmeksizin, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, sonuç ceza miktarı itibariyle kazanılmış hakkın saklı tutulmasına, 12.10.2016 gününde oybirliğiyle karar verildi.
