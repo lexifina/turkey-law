@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2014/4819 E. , 2016/7674 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 35/2, 62, 52/2, 53. maddele gereğince mahkumiyet
+
+Sanığın dolandırıcılık suçundan mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Mağdurun aranarak kendisini savcı olarak tanıtan bir şahsın mağdura bankada bulunan toplu parasının internet üzerinden terör örgütüne gönderileceğini, konuyu soruşturduklarını, kişileri takip ettiklerini, bu işi yapan kişilerin yakalanması için mağdurdan yardım etmesini istediği, hesaptaki tüm paralarını çekerek bildirilen hesaplara yatırmasını istedikleri, mağdurunda talebi kabul ederek...Şubesine giderek buradaki hesabından ... adına 1.300 TL ve 28.140 TL, ... adına 12.800 TL para havalesi yaptığı, telefondan gelen talimat üzerine...Bankası Şubesine giderek oradan da... isimli şahıs adına da 33.892 TL havale gönderdiği, ayrıca... Bankası Şubesine giderek ... adına 15.866 TL para havalesi yaptığı, sanığın söz konusu 15866 TL'yi çekerken yakalandığı olayda,
+Tefrik edilen soruşturma dosyasının incelenerek birleştirme yönünde değerlendirme yapılması dosya kapsamı gözetilerek suç vasfını değiştirmeyeceğinden tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8. maddesi uyarınca uygulanması gereken CMUK'nın 321. maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasının uygulanmasına ilişkin olarak sırasıyla “20 gün”, ''10 gün'', ''8 gün'' ve “160 TL” adli para cezası terimlerinin tamamen çıkartılarak yerine, sırasıyla “5 gün”, ''2gün'', ''1 gün'' ve “20 TL” adli para cezası ibarelerinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 13/10/2016 tarihinde oybirliğiyle karar verildi.
