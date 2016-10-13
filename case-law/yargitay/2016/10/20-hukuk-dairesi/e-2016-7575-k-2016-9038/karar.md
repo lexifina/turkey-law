@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2016/7575 E. , 2016/9038 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki davada ... 3. Asliye Hukuk ve ... 2. Asliye Ticaret Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeniyle yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, taraflar arasında yapılan sözleşme gereğince kredi kartı alıp kullanan davalının borcunu ödememesi üzerine yapılan icra takibine itirazın iptali istemine ilişkindir.
+... 3. Asliye Hukuk Mahkemesinin 24.03.2014 tarihli 2014/169 E. - 2014/189 K. sayılı kararıyla taraflar arasındaki ihtilafın banka tarafından davalıya kullandırılan kredi kartı borcundan kaynaklandığı, TTK’nın 4/1. maddesi uyarınca davaya bakma görevinin asliye ticaret mahkemesine ait olduğu gerekçesiyle dava dilekçesinin görev yönünden reddine karar verilmiş, karar temyiz edilmeksizin kesinleşmiştir.
+... 2. Asliye Ticaret Mahkemesinin 02.12.2014 tarihli 2014/664 E. - 2014/408 K. sayılı kararıyla 5464 sayılı Kanunun 44/2. maddesinde kart çıkaran kuruluşlar tarafından kart hamilleri aleyhine açılan davalarda 1086 sayılı HUMK’nın görev yetkiye ilişkin hükümlerinin uygulanacağının belirtildiği, asliye hukuk mahkemesinin görevli olacağı gerekçesiyle dava dilekçesinin görev yönünden reddine karar verilmiş, kararın davalı tarafça temyizi üzerine, Yargıtay 19. Hukuk Dairesinin 23/10/2015 gün ve 2015/973 - 13510 sayılı ilâmı ile kararın onandığı anlaşılmıştır. Bu kararın HMK 23/2. maddesi uyarınca mahkemeleri bağlayıcı özelliği vardır.
+6100 sayılı HMK’nın 22/2. maddesinde "İki mahkemenin aynı dava hakkında göreve veya yetkiye ilişkin olarak verdikleri kararlar kanun yoluna başvurulmaksızın kesinleştiği takdirde, görevli veya yetkili mahkeme, ilgisine göre bölge adliye mahkemesince veya Yargıtayca belirlenir." hükmüne yer verilmiştir.
+Bu durumda, davaya bakmakla asliye hukuk mahkemesinin görevli olduğu özel dairenin kabulünde olup, somut olayda mercii tayini koşulları bulunmadığından, uyuşmazlığın asliye hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Bu aşamada yargı yeri belirleme koşulları bulunmayan dosyanın, yargılamaya ... 3. Asliye Hukuk Mahkemesince devam edilmesi için mahalline İADESİNE 13/10/2016 gününde oy birliğiyle karar verildi.
