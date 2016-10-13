@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/14472 E. , 2016/7762 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Mahkemece, dava konusu taşınmazın evveliyatının orman olduğu gerekçesi ile davanın reddine karar verildiği anlaşılmaktadır. Mahkemenin anılan gerekçesi nazara alındığında; taşınmazın 6831 sayılı Yasa'nın 1.maddesi uyarınca orman sayılıp sayılmadığı yönünden inceleme yapılması gerektiğinden Yargıtay Birinci Başkanlık Kurulu'nun 12.02.2016 tarih ve 1 sayılı kararı ile kabul edilen Hukuk Dairelerine ilişkin iş bölümü uyarınca temyiz incelemesi Yargıtay 20. Hukuk Dairesine ait bulunmaktadır. Bu nedenle dosyanın, anılan Daire Başkanlığı'na GÖNDERİLMESİNE, 13.10.2016 gününde oybirliğiyle karar verildi.
