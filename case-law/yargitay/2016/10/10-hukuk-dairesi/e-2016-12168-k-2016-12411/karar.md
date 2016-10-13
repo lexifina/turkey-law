@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/12168 E. , 2016/12411 K.
+
+"İçtihat Metni"
+... adına Av.... ile ... adına Av.... arasındaki dava hakkında ... 1. İş Mahkemesinden verilen 14/04/2016 günlü ve 2015/612 Esas, 2016/290 Karar sayılı hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosyanın incelenmesinde, kurum tarafından verilen 12.04.2016 tarihli cevabi yazıda “borçlanmadan dolayı 6552 Sayılı kanuna istinaden ...'daki sigorta başlangıcınız olan 01/03/1990 tarihinin ....de emekliliğe esas ilk giriş tarihi olarak kabul edileceği” nin belirtildiği, ancak kurumun ilgili yazısından, sigorta başlangıcına yönelik talebin kabul edilip edilmediği tam olarak anlaşılamadığından, mahkemece kuruma müzekkere yazılarak, kurumun sigorta başlangıcına yönelik talebi kabul edip etmediği sorularak, gelen cevabi yazı dosyaya eklendikten sonra, dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 13.10.2016 gününde oybirliğiyle karar verildi.
