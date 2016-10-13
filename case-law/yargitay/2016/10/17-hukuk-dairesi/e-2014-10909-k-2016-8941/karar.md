@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2014/10909 E. , 2016/8941 K.
+
+"İçtihat Metni"...
+2-...
+3-...
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu aracın karıştığı kazada müvekkilinin yaralandığını ve malul kaldığını açıklayıp ıslah ile artırılan 21.406,63 TL maddi, 50.000,00 TL manevi tazminatın tahsiline karar verilmesini talep etmiştir.
+Davalılar davanın reddine karar verilmesini talep etmişlerdir.
+Mahkemece, toplanan delillere göre, davanın kısmen kabulü ile 21.406,63 TL maddi, 5.000,00 TL manevi tazminatın tahsiline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı ...'un yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 1.352,95 TL kalan onama harcının temyiz eden davalıdan alınmasına 13.10.2016 gününde oybirliğiyle karar verildi.
+
+...
