@@ -1,0 +1,11 @@
+21. Ceza Dairesi 2015/8763 E. , 2016/6150 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Düşme, Beraat
+
+1-Sanık ... hakkında verilen hükme yönelik temyiz itirazlarının incelenmesinde;
+Sanığın ölümü üzerine hakkındaki kamu davasının düşürülmesine karar verilmesi gerektiği dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin, yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2-Sanık ... hakkında verilen hükme yönelik temyiz itirazlarına gelince;
+Suç tarihinde... Hastanesi mesul müdürü olarak görev yapan sanığın, ölen diğer sanık ... adına sahte düzenlenen reçete ve muayene evraklarını, sahteliğini bilerek onayladığının iddia olunduğu olayda, her iki sanığın da idari soruşturma sırasında verdikleri ifadelerinde üzerlerine atılı suçu ikrar etmeleri, sanığın açıkça suça konu reçeteleri yönetmelikteki şarta uyum için kendisinin düzenlediğini belirtmesi; ölen sanığın ise suç tarihlerinde Bodrum'da yaşadığını, diplomasını adı geçen özel hastaneye kiraya verdiğini ve bunun karşılığında kendisine aylık 1000 TL ödendiğini savunması karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde belirlenebilmesi bakımından, sanığın idari soruşturma aşamasında ikrar içerir ifadeleride okunarak ayrıntılı savunmasının alınarak ifadeleri arasındaki çelişkilerin giderilmeye çalışılması ve sanığın imza ve yazı örnekleri alınarak suça konu belgeler üzerindeki yazı ve imzaların aidiyeti hususunda bilirkişi raporu alınması, ölen sanığın idari soruşturma aşamasında emekli maaşını aldığı belirtilen...bank şubesinden sanığın suç tarihlerini kapsayacak şekilde ayrıntılı hesap dökümleri istenerek, nerede para çektiği ve hesabına emekli maaşı dışında aylık düzenli bir ödeme yapılıp yapılmadığı araştırılarak sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken eksik araştırma sonucu yazılı şekilde hüküm tesisi;
+Yasaya aykırı, sanık müdafinin ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 13.10.2016 gününde oybirliği ile karar verildi.
