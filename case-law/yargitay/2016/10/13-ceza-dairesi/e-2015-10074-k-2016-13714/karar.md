@@ -1,0 +1,14 @@
+13. Ceza Dairesi 2015/10074 E. , 2016/13714 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Anayasa Mahkemesi'nin 08.10.2015 günlü, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayınlanan kısmi iptal kararı uyarınca, 5237 sayılı TCK 53. madde 1.fıkra b. bendinde düzenlenen “seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına” hükmünün iptal edilmesi nedeniyle uygulanamayacağının gözetilmesi zorunluluğu,
+2- Sanığın tekerrüre esas alınan ....Sulh Ceza Mahkemesinin 2011/1336 esas, 2012/647 sayılı kararı ile kullanmak suçundan uyuşturucu madde bulundurma suçundan 10 ay erteli hapis cezası verildiği, bu cezanın 21/06/2012 tarihinde kesinleştiği anlaşılmıştır.
+6545 sayılı Yasa'nın 85. maddesi ile 5320 sayılı Yasa'ya eklenen geçici 2. maddesinde ''Bu kanun yürürlüğe girdiği tarih itibariyle Türk Ceza Kanununun 191 inci maddesinde tanımlanan suç nedeniyle yürütülen kovuşturmalarda, hakkında daha önce denetimli serbestlik veya tedavi tedbiri uygulanmayan kişilerle ilgili olarak 191 inci madde hükümleri çerçevesinde hükmün açıklanmasının geri bırakılmasına karar verilir.'' denmiştir. Buna göre kesinleşmiş olan hükümlerle ilgili olarak uyarlama yapılıp hükmün açıklanmasının geri bırakılmasına karar verilmesi gerekmekte olup, denetim süresine uyması ve uyduğu taktirde davanın düşmesine hükmolunması ihtimali bulunduğundan, bu mahkûmiyetin tekerrüre esas alınamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...’ün temyiz talepleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “TCK'nın 53. maddesinin uygulanmasına ilişkin bölümden “b” bendinin çıkartılması
+suretiyle ve yine TCK'nın 58. maddesinin uygulanmasına ilişkin bölüm çıkarılarak....Sulh Ceza Mahkemesinin 2011/681 esas ve 2011/1142 sayılı kararı ile almış olduğu 3 ay 22 gün hapis cezasının tekerrüre esas olduğu anlaşıldığından sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve cazasının infazından sonra denetimli serbestlik tedbirinin uygulanmasına şeklinde değiştirilerek diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13/10/2016 tarihinde oybirliği ile karar verildi.
