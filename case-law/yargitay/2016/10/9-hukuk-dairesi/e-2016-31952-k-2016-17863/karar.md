@@ -1,0 +1,36 @@
+9. Hukuk Dairesi 2016/31952 E. , 2016/17863 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İŞ MAHKEMESİ
+DAVALILAR :1-...
+2-... ADLARINA AVUKAT ...
+
+DAVA : Davacı, kıdem tazminatı ile fazla mesai ücreti, izin ücreti, hafta tatili ücreti, bakiye süre ücreti, genel tatil ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hüküm süresi içinde davalılar avukatınca temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+A) Davacı İsteminin Özeti:
+Davacı vekili, davacının Ege Madencilik A.Ş’de hizmet akdi ile 13/04/2010-17/02/2012 tarihleri arasında proje müdürü olarak çalıştığını, sosyal güvenlik sigortasının bu şirketten gösterilmek suretiyle Akan Madencilik A.Ş nezdinde çalıştığını, davalı şirketlerde çalışması devam ederken belirli süreli iş sözleşmesi imzalatıldığını, bu sözleşmeye göre iş akdinin 31/05/2012 tarihinde sonlanması gerekirken sözleşmeye uyulmayarak daha erken sözleşmenin haksız feshedildiğini ileri sürerek, kıdem tazminatı, fazla mesai ücreti, genel tatil ücreti, hafta tatili ücreti, yıllık izin ücreti ve bakiye süre ücreti alacaklarının davalılardan tahsilini istemiştir.
+B) Davalı Cevabının Özeti:
+Davalılar vekili, Uşak yöresinde alınan altın madeni arama ruhsatına bağlı olarak arama işlemini yürütmek üzere davacının da içinde bulunduğu ekiple anlaşma yapıldığını, 2010 ve 2011 yıllarında ekip çalışanlarınca altın rezervi bulunabileceğinin rapor edilmesi üzerine çalışmaların devam ettiğini, 2011 yılı sonunda bölgede altın rezervinin bunamayacağının bildirilmesi üzerine üstlenilen işin tamamlandığını, aynı ekibi Akan Madencilikle imzalanan sözleşme gereği Giresun bölgesinde görevlendirildiklerini, davacının hizmet akdinin sözleşme konusu çalışmanın sona ermiş olması nedeniyle feshedildiğini, belirli süreli iş sözleşmelerinin sona ermesi halinde kıdem tazminatı hak edilemeyeceğini, şirketin fazla mesai konusunda bir talebinin bulunmadığını, iddia edilen fazla mesai çalışmalarının hayatın olağan akışına aykırı olduğunu, çalışanların yıllık ücretli izinlerini kullandıklarını, hafta tatili ve bayram tatili çalışmaları konusunda fazla mesai açıklamalarının geçerli olduğunu, bakiye maaş alacağı konusunda iş bitimi nedeniyle akdin son bulduğunu ve maaş talep edilemeyeceğini savunarak davanın reddini istemiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, toplanan delillere ve bilirkişi raporuna dayanılarak, taraflar arasında yapılan sözleşme konusu yapılacak işin maden arama işi olduğu, işin niteliği gereği belirli süreli iş sözleşmesi yapılmasının mümkün olduğu, davalılar arasında organik bağ bulunduğu, belirli süreli sözleşmenin süresinden önce davalılar tarafından haksız olarak feshedildiği gerekçesiyle, davanın kısmen kabulüne karar verilmiştir.
+D) Temyiz:
+Kararı davalılar vekili temyiz etmiştir.
+E) Gerekçe:
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Uyuşmazlık taraflar arasındaki ilişkinin belirli süreli iş sözleşmesinin unsurlarını taşıyıp taşımadığı noktasında toplanmaktadır.
+Belirli süreli iş sözleşmesinden söz edilebilmesi için sözleşmenin açık veya örtülü olarak süreye bağlanması ve bunun için objektif nedenlerin varlığı gerekir.
+6098 Sayılı Türk Borçlar Kanunu’nun 430 uncu maddesinde, esaslı nedenlerin varlığı yenilemeler için öngörülmüş ve on yıldan uzun süreli belirli süreli iş sözleşmesi yapılamayacağı kabul edilmiştir.
+4857 sayılı İş Kanununun 11 inci maddesinde “İş ilişkisinin bir süreye bağlı olarak yapılmadığı halde sözleşme belirsiz süreli sayılır. Belirli süreli işlerde veya belli bir işin tamamlanması veya belirli bir olgunun ortaya çıkması gibi objektif koşullara bağlı olarak işveren ile işçi arasında yazılı şekilde yapılan iş sözleşmesi belirli süreli iş sözleşmesidir. Belirli süreli iş sözleşmesi, esaslı bir neden olmadıkça, birden fazla üst üste (zincirleme) yapılamaz. Aksi halde iş sözleşmesi başlangıçtan itibaren belirsiz süreli kabul edilir. Esaslı nedene dayalı zincirleme iş sözleşmeleri, belirli süreli olma özelliğini korurlar” şeklinde düzenleme ile bu konudaki esaslar belirlenmiştir. Borçlar Kanunundaki düzenlemenin aksine iş ilişkisinin süreye bağlı olarak yapılmadığı hallerde sözleşmenin belirsiz süreli sayılacağı vurgulanarak ana kural ortaya konulmuştur.
+İş güvencesi hükümlerinin yürürlüğe girmesiyle belirli - belirsiz süreli iş sözleşmesi ayrımının önemi daha da artmıştır (Yargıtay 9. HD. 13.6.2008 gün 2007/19368 E, 2008/15558 K.).
+Belirli bir işin tamamlanması veya belirli bir olgunun ortaya çıkması gibi objektif koşullara bağlı olarak “belirli süreli iş sözleşmesi” yapılabilecektir. 6098 sayılı Türk Borçlar Kanunu’nun 430 uncu maddesinde ilk defa yapılacak olan sözleşmelerde objektif neden öngörülmemiş oluşu, önceki özel kanun olan İş Kanunu’nun 11 inci maddesindeki objektif nedenlerin varlığını ortadan kaldırmaz.
+4857 sayılı İş Kanununun 11 inci maddesinde, esaslı bir neden olmadıkça belirli süreli iş sözleşmelerinin birden fazla üst üste (zincirleme) yapılamayacağı kuralı ile bir ölçüde koruma sağlanmak istenilmiştir. Belirli süreli iş sözleşmesinin yapılması ve yenilenmesi, işçinin iş güvencesi dışında kalması sonucunu doğurmamalıdır. Belirli süreli iş sözleşmelerinde, 4857 sayılı Yasanın 15 inci maddesinde değinilen sürenin aşılmaması koşuluyla deneme süresi konulabilir.
+İşçinin bakiye süre ücretine hak kazanabilmesi için iş sözleşmesinin belirli süreli olması ve haklı bir neden olmaksızın işverence feshedilmiş olması gerekir.
+Diğer taraftan 6098 sayılı Türk Borçlar Kanununun 19 ve 6100 sayılı HMK.’un 33. maddeleri uyarınca yargıç tarafların hukuki nitelendirmesi ile bağlı değildir. Yargıç aradaki sözleşmesel ilişkiyi yorumlar, sözleşme türünü ve içeriğini kendisi belirler. Tarafların gerçek ve ortak iradelerini esas alır. Bu nedenle taraflar arasındaki sözleşmenin iş, vekalet, eser veya ortaklık sözleşmesi olduğunu nitelendirilmesi yargıca aittir.
+Somut uyuşmazlıkta, davacı 14/04/2010 tarihinden itibaren davalı işverenlerin Uşak yöresindeki maden arama işinde jeoloji mühendisi olarak çalışmakta olup, 2011/Ekim başından itibaren de davalıların Giresun yöresindeki maden arama işinde görevlendirilmiştir. Yapılan işin özelliği gereği belli bir süreye bağlı olmaksızın sürekli olarak faaliyet gösterildiği ve bu bağlamda dava konusu somut olayda İş Kanunu'nun 11.maddesi anlamında " Belirli Süreli " sözleşme yapılabilmesi için gerekli olan objektif bir nedenin bulunmadığı ortadadır. Sözleşmeye salt tarih konulması sözleşmenin belirli süreli olduğunu göstermez. Objektif ve esaslı bir neden olmaksızın süreye bağlı kılınan iş sözleşmelerinin belirli süreli olarak kabulü mümkün değildir.
+Tüm bu hususlar birlikte değerlendirildiğinde, iş sözleşmesinin belirsiz süreli olduğunun kabulü ile bakiye süre ücreti alacağı talebinin reddi gerekirken yazılı şekilde karar verilmesi hatalı olup, bozmayı gerektirmiştir.
+F) Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 13.10.2016 tarihinde oybirliğiyle karar verildi.
