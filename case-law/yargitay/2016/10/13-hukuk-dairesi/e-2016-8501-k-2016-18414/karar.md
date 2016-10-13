@@ -1,0 +1,17 @@
+13. Hukuk Dairesi 2016/8501 E. , 2016/18414 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, 05.03.2014 tarihinde .... marka .... tipi aracı sahibinden.com sitesinde gördüğü ilan üzerine satın aldığını, ancak sitede belirtilen özellikleri taşımamakta olduğunu, km ile oynandığını öğrendiğini, seçimlilik haklarının kullanılması yönünde Malatya 3 Noterliğinin 10377 yevmiye no'lu 03.04.2014 tarihli ihtarnamesi ile Tüketici Kanununda belirtilen ayıp oranında bedelden indirim talebinde bulunduğunu, ayıp oranında tenzil ve bilirkişi incelemesi yapılmasını istediğini, bu nedenle fazlaya ilişkin talep ve dava hakları saklı kalmak kaydı 3.000,00 TL'nin davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-6502 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde "Bu kanun, her türlü tüketici işlemi ile tüketiciye yönelik uygulamaları kapsar." hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır. Yine anılan yasanın 3/d maddesinde, "hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyet" olarak tanımlanmıştır.
+Bir hukuki işlemin 6502 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. 6502 sayılı yasanın 73. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür.
+Somut olay değerlendirildiğinde, davalının araç satımını meslek edindiği, bu bağlamda davalının yasada tanımlanan şekilde satıcı olduğu ve taraflar arasındaki ilişkinin 6502 sayılı Yasanın kapsamında olduğu anlaşılmaktadır. Hal böyle olunca davaya bakmaya Tüketici Mahkemesi görevlidir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz. O halde mahkemece tüketici mahkemesi sıfatıyla davaya bakılarak karar verilmesi gerekirken, genel mahkemece hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+2-Bozma nedenine göre, davalının temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle, temyiz edilen kararın BOZULMASINA, ikinci bentte açıklanan nedenlerle, davalının temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan 103,00 TL harcın istek halinde iadesine, 13/10/2016 gününde oybirliğiyle karar verildi.
