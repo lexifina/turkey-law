@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2016/1517 E. , 2016/7625 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Sanıkların TCK’nın 155/2, 62, 52/2, 51 ve 53 maddeleri uyarınca mahkumiyetlerine
+
+Sanıklar hakkında hizmet nedeniyle güveni kötüye kullanma suçundan verilen mahkumiyete ilişkin hükümler o yer Cumhuriyet savcısı, katılan vekili ve sanıklar müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan ...’ın, LPG dolum ve satım işi ile uğraşan ... isimli firmanın ortağı ve yetkilisi olduğu, sanıklardan ...'nun aynı firmada depo sorumlusu, sanık ...'nın şoför, sanık ...'ın ise işçi olarak çalıştıkları, söz konusu firmada 21.03.2009 ve 23.03.2009 tarihinde şirket yetkilileri tarafından tüp deposunda yapılan sayımlarda, 21.03.2009 tarihli sayımda 2 kilogramlık kamp tüplerinden toplam 21 adet, 12 kilogramlık mutfak tüplerinden toplam 154 adet tüpün depoda bulunmadığının belirlendiği, 23.03.2009 tarihinde yapılan sayım neticesi düzenlenen tutanakta ise 2 kilogramlık kamp tüplerinden 21 adet, 12 kilogramlık mutfak tüplerinden 152 adet tüpün depoda mevcut olmadığının anlaşıldığı, sanıkların söz konusu tüpleri bu şekilde kendilerine mal edinerek atılı suçu işlediklerinin iddia edildiği olayda, dosya kapsamına göre sanıkların atılı suçu işlediklerine yönelik mahkumiyetlerine yeterli, kesin ve inandırıcı delil bulunmadığı anlaşılmakla, atılı suçtan beraatleri yerine yazılı şekilde mahkumiyetlerine karar verilmesi,
+Kanuna aykırı olup, o yer Cumhuriyet savcısı, katılan vekili ve sanıklar müdafinin temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükümlerin BOZULMASINA, 13.10.2016 tarihinde oybirliğiyle karar verildi.
