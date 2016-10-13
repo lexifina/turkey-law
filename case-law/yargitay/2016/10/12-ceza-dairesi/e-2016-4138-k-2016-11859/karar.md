@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2016/4138 E. , 2016/11859 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 50/4, 52, 52/4, 53/6. maddeleri gereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin sair temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında hükmedilen 2 yıl 6 ay hapis cezasının adli para cezasına çevrilmesi esnasında hapis cezasının adli para cezasına çevrilmesine yasal dayanak oluşturan TCK'nın 50/1-a maddesinin ve bir gün karşılığı olarak takdir edilen miktarın belirlenmesi sırasında uygulanan Kanun maddesinin ilgili fıkrasının gösterilmemesi,
+2-Sanık hakkında tayin olunan adli para cezasının taksitlendirilmesi sırasında infazı kısıtlar şekilde taksitlendirmede ödenecek miktarın belirlenmesi, ayrıca taksitlerinden birinin zamanında ödenmemesi halinde, geri kalan kısmının tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtaratı ile yetinilmesi gerekirken, “taksitlerden birinin süresinde ödenmemesi halinde geri kalan kısmının tamamının tahsil edilmesine ve ödenmeyen adli para cezasının hapse çevrilmesine” karar verilmesi,
+3-Bozma öncesi hükmün sadece sanık müdafii tarafından temyiz edildiği, bozma ilamının da sanık lehine olduğu gözetilmeksizin, bozmadan sonra yapılan yargılama giderlerinin de sanıktan tahsiline karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının "A-1(d)" bendindeki "5237 S.Y'nın 50/4 maddesi" ibaresinden sonra gelmek üzere "delaletiyle TCK’nın 50/1-a maddesi" ibaresinin getirilmesi, bir sonraki bentte yer alan "5237 sayılı yasanın 52. maddesi" ibaresinin "TCK'nın 52/2. maddesi" şeklinde değiştirilmesi, "f" bendinde yer alan "910,99 TL LİK" ve "tahsil edilmesine ve ödenmeyen adli para cezasının hapse çevrilmesine,"
+
+ibarelerinin çıkartılarak yerlerine sırasıyla "ara ile" ve "tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına" ibarelerinin getirilmesi, hüküm fıkrasının "B" bendindeki "yargıtay bozma sonrası 8 adet tebligat 40 TL olmak üzere toplam 1386,50 TL" ibarelerinin hükümden çıkartılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 13.10.2016 tarihinde oybirliğiyle karar verildi.
