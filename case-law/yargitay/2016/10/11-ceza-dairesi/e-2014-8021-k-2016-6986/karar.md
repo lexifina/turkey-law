@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2014/8021 E. , 2016/6986 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : Sanıklar ... ve ... hakkında: Beraat Sanıklar ..., ..., ..., ..., ... haklarında: Mahkumiyet, Hükmün açıklanmasını geri bırakılması
+
+Şikayetçi ...'in 22/06/2012 tarihli oturumda davaya katılan olarak kabulüne karar verilmesine rağmen karar başlığına katılan olarak isminin yazılmaması, mahallinde düzeltilebilir yazım hatası kabul edilmiştir.
+1)Sanıklar ..., ..., ..., ..., ... hakkındaki "görevi kötüye kullanma" suçundan kurulan hükmün açıklanmasının geri bırakılması kararlarına ilişkin katılanlar ... (T.C. kimlik no: 2491...), ..., ... (T.C. kimlik no:2489...) vekilleri ile katılanlar ..., ...,..., ..., ...'in temyiz itirazlarının incelenmesinde;
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararların 5560 sayılı Yasa ile değişik 5271 sayılı CMK'nun 231/12. maddesi uyarınca temyizinin mümkün olmayıp, itiraza tabi olduğu ve yapılan itirazın 13.07.2012 tarihinde itiraz mercii tarafından karara bağlandığı, itiraz mercii tarafından sanık ... yönünden hükmün açıklanmasının geri bırakılmasına ilişkin kararın kaldırılmasına diğer sanıklar yönünden ise reddine karar verildiği, itirazın kabulüne karar verilen sanık ... hakkında bu aşamada verilmiş bir karar bulunmadığı anlaşılmakla, katılanlar ... (T.C. kimlik no: 2491...), ..., ... (T.C. kimlik no:2489...) vekilleri ile katılanlar ..., ...,..., ..., ...'in vaki temyiz isteminin 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK' nun 317. maddesi uyarınca REDDİNE,
+2)Sanıklar ... ve ... hakkında görevi kötüye kullanma suçundan kurulan beraat hükümlerine ilişkin, katılanlar ... (T.C. kimlik no: 24913...), ..., ... (T.C. kimlik no:24898...) vekilleri ile katılanlar ..., ..., ..., ..., ...'in temyiz itirazlarının incelenmesinde;
+Yüklenen suçun sanıklar tarafından işlendiğinin sabit olmaması nedeniyle CMK'nun 223/2-e maddesi uyarınca beraati gerektiği mahkemece dosya içeriğine uygun şekilde gerekçeleri gösterilerek kabul ve takdir kılınmış olduğundan, katılanlar ... (T.C. kimlik no: 24913...), ..., ... (T.C. kimlik no:24898...) vekilleri ile katılanlar ..., ...,..., ..., ...'in yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, 13.10.2016 gününde oybirliğiyle karar verildi.
