@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/15239 E. , 2016/7672 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Her iki suçtan ayrı ayrı beraat
+
+Sanığın nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Sanığın suç tarihinden önce milletvekili olan katılan ...'a gayri resmi yardımcı olarak çalıştığı, çalıştığı süreçte katılanın odasında bulunan antetli ve imzalı boş kağıdı alarak bono niteliğinde bulunan 20/08/2005 tarihli 85.000 USD bedelli senet olarak düzenlediği, ayrıca.... İcra Müdürlüğü 2006/5151 sayılı kambiyo senedine mahsus takip yolu ile icraya koyduğunun iddia edildiği olayda,
+Suça konu belgenin düzenlenmesinde kullanılan logonun ve milletvekili adının üst sol tarafta yer aldığı antetli kağıdın, nisan 2004 tarihinden itibaren kullanımdan kaldırıldığı, suça konu bononun ise 10/01/2005 tarihinde düzenlendiği, bonoda metin ile katılanın imzası arasında bulunan boşluğun çok fazla olduğu, bu boşluğun kapatılması adına olağan olarak sol alt köşeye yazılması gereken adresin katılan imzasının üstüne yazılması, sanık savunmasında katılana dört yıllık dönem içerisinde borç verdiğini belirttiği, bu nedenle ani doğan bir borç olmamasına rağmen matbu bir bononun neden kullanılmadığının açıklanamaması karşısında, sanığın imzalanmış ve boş olarak ele geçirdiği kağıdı kendisini alacaklı göstererek bono tanzim ettiği ve icra takibine başladığından sanığın eyleminin 5237 sayılı TCK'nın 158/1-d ve 204/1 maddelerinde belirtilen resmi belgede sahtecilik ve nitelikli dolandırıcılık suçunu oluşturduğunun gözetilmemesi,Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükümlerin BOZULMASINA, 13/10/2016 tarihinde oybirliğiyle karar verildi.
