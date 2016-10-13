@@ -1,0 +1,9 @@
+9. Hukuk Dairesi 2016/32705 E. , 2016/17817 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA : Davacı, feshin geçersizliğine, işe iadesine ve yasal sonuçlarına hükmedilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın reddine karar verilmiştir.
+Hüküm süresi içinde davacı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle davacı dava dilekçesinde muvazaa iddiasına dayanarak davasını ....’ye yönlendirmiştir, yargılama sırasında dava ....A.Ş. davaya dahil edilmişse de istisna teşkil eden bazı durumlarda uygulamada dahili dava dilekçesi ile davaya dahil edilme uygulaması söz konusu olmakla birlikte yargılamaya konu olayda davalı ile dahili davalı arasında zorunlu bir dava arkadaşlığından söz edilemeyeceği, aksinin kabulü durumunda yani olayımızda olduğu gibi davanın alt işverene değil de muvazaa iddiasıyla yalnızca asıl işverene karşı açılması halinde işe iade davalarında dava şartı olan 1 aylık hak düşürücü süre geçtikten sonra davacının davasını alt işverene teşmil etmek suretiyle davaya dahil ettirerek yargılamaya devam edileceği gibi sonuç çıkacağı davacının muvazaa iddiasıyla asıl işveren aleyhine dava açtığı, yargılamaya bu iddia üzerinden devam olunarak sonuçlandırılması gerekirken alt işveren olarak görünen şirketin davaya dahil edilerek karar verilmesinin hatalı olduğu, davalı ile dahili davalı arasında muvazaaya dayanmayan hizmet alım sözleşmesi bulunduğu, asıl işverenin işe iadeyle yükümlülüğünün bulunmadığının anlaşılmasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile sonuç itibari ile doğru olan kararın bu gerekçe ile ONANMASINA, aşağıda yazılı temyiz giderinin davacıya yükletilmesine, 13/10/2016 tarihinde oybirliğiyle karar verildi.
