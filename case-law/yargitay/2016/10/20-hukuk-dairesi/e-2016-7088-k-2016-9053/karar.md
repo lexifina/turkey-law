@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2016/7088 E. , 2016/9053 K.
+
+"İçtihat Metni"MAHKEMESİ : 2. Asliye Hukuk Mahkemesi
+Taraflar arasında görülen davada ... 1. Asliye Hukuk (İcra Mahkemesi sıfatıyla) ve ... 2. Asliye Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, davacı tarafından davalı borçlu aleyhine yapılan icra takibine vaki itirazın iptali istemine ilişkindir.
+... 1. Asliye Hukuk (İcra Mahkemesi sıfatıyla) Mahkemesince, dava dilekçesi içeriğinden davanın itirazın iptaline yönelik olduğu gerekçesi ile görevsizlik yönünde hüküm kurulmuştur.
+... 2. Asliye Hukuk Mahkemesince ise davanın itirazın kaldırılmasına ilişkin olduğu belirtilerek görevsizlik kararı verilmiştir.
+Genel haciz yoluyla ilamsız icra takibinde kendisine ödeme emri tebliğ edilen borçlu süresi içinde icra dairesine başvurarak takibe itiraz edebilir. Alacaklı itirazın kaldırılması için icra mahkemesine başvurabileceği gibi itirazın iptali için ödeme emrinin tebliğinden itibaren 1 yıl içerisinde genel mahkemelere başvurabilir. Bu konuda bir seçimlik hakkına sahiptir.
+İtirazın iptali davası, normal bir eda (alacak) davası olup takip alacaklısı tarafından ödeme emrine süresi içinde itiraz etmiş olan takip borçlusuna karşı açılır. İcra ve İflas Kanununun 68-68/a maddesindeki belgelerden birine sahip bulunmayan alacaklı itirazın hükümden düşürülmesini sağlayabilmek ve itiraz ile duran icra takibine devam edilmesini isteyebilmek için yalnız itirazın iptali yoluna başvurabilir. Buna karşılık elinde İcra ve İflas Kanununun 68-68/a maddesinde sayılan belgelerden biri olan alacaklı, itirazın iptali için aynı Kanunun 67. maddesi gereğince bir yıl içinde genel mahkemede dava açmak ya da 68-68/a maddesi gereğince altı ay içinde itirazın kaldırılması için icra mahkemesine başvurmak hususunda bir seçimlik hakka sahiptir. İtirazın iptali davasında görevli mahkeme, genel hükümlere göre belirlenir.
+Somut olayda; alacaklı, icra dosyasına yapılan itirazın iptali istemi ile icra hukuk mahkemesine başvurmuştur. Davacının talebinin, itirazın iptali niteliğinde olduğu anlaşılmakla uyuşmazlığın asliye hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince ... 2. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 13/10/2016 gününde oy birliğiyle karar verildi.
