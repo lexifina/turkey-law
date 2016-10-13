@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2016/8239 E. , 2016/8923 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+Taraflar arasında görülen davada ... 18. Asliye Hukuk ve ... 6. Asliye Ticaret Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Davacı 14.03.2013 tarihli dilekçe ile dava dışı kişiye vize çıkarması için davalıya 4.000 Euro verdiğini, davalınında güvence olarak kendisine çek verdiğini, ancak çekin çalıntı ve karşılıksız olduğunu, alacağının tahsili amacıyla başlattığı ilamsız icra takibine davalının itiraz ettiğini belirterek itirazın iptali, takibin devamı ve icra inkar tazminatı istemleriyle dava açmıştır.
+... 18. Asliye Hukuk Mahkemesi, "...Türk Ticaret Kanununda düzenlenen çeke ilişkin dava açıldığından davaya bakma görevinin asliye ticaret mahkemesine ait olduğu ..." gerekçesiyle görevsizlik kararı vermiş, temyiz edilmeksizin kesinleşmiştir.
+... 6. Asliye Ticaret Mahkemesi ise "...Davacının, sahte ve çalıntı çek sebebiyle zarara uğradığını iddia ederek davalı hakkında ilamsız icra takibi yaptığı, davanın temel dayanağının haksız fiil veya sebepsiz zenginleşme olduğu, davaya bakma görevinin asliye hukuk mahkemesine ait bulunduğu... "gerekçesiyle görevsizlik kararı vermiş, temyiz edilmeksizin kesinleşmiştir.
+Dosya kapsamından; davalının 7.400,00.-TL bedelli çeki davacıya verdiği, çekin çalıntı olduğunun Ağır Ceza Mahkemesince belirlendiği, çalıntı çek sebebiyle uğradığı zararı giderebilmek için davalı hakkında çek bedeli üzerinden ilamsız icra takibi başlattığı, davalının itiraz ettiği, takibin durduğu anlaşılmaktadır.
+Somut olayda; çekin, ödünç alınan paraya teminat olmak üzere verilmesi, çekin çalıntı olduğunun ceza dosyasıyla belirlenmesi, davalı hakkında ilamsız icra yoluyla takipte bulunulması, tarafların tacir olmaması karşısında uyuşmazlığın genel hükümlere göre 6100 sayılı HMK'nın 2. maddesi uyarınca asliye hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince ... 18. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 13/10/2016 gününde oybirliği ile karar verildi.
