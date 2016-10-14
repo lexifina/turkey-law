@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8210 E. , 2016/8363 K.
+
+"İçtihat Metni"Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ... 63. Asliye Ceza Mahkemesiyle ... 19. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 19. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 63. Asliye Ceza Mahkemesinin 04/04/2016 gün ve 2016/72 E. 2016/88 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/10/2016 tarihinde oybirliğiyle karar verildi.
