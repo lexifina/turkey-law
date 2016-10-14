@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8208 E. , 2016/8361 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'nin yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle ... 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225. maddesi hükmüne ve ... 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 13/06/2016 gün ve 2016/186 E. 2016/211 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/10/2016 tarihinde oybirliğiyle karar verildi.
