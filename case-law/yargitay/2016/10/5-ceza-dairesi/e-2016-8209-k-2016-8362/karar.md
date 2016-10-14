@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8209 E. , 2016/8362 K.
+
+"İçtihat Metni"Parada sahtecilik suçundan sanık ...'ın yapılan yargılanması sırasında; ... 3. Ağır Ceza Mahkemesiyle ... 16. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 16. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Ağır Ceza Mahkemesinin 20/05/2016 gün ve 2016/243 E. 2016/251 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/10/2016 tarihinde oybirliğiyle karar verildi.
