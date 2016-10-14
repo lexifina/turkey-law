@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8195 E. , 2016/8350 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; ... 18. Ağır Ceza Mahkemesiyle ... 42. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 18. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 42. Asliye Ceza Mahkemesinin 03/03/2016 gün ve 2013/410 E. 2016/76 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/10/2016 tarihinde oybirliğiyle karar verildi.
