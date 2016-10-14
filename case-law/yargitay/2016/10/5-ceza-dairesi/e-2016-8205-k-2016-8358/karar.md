@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8205 E. , 2016/8358 K.
+
+"İçtihat Metni"Kasten yaralama, hakaret ve mala zarar verme suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; ... 12. Ağır Ceza Mahkemesiyle ... 14. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 12. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 14. Asliye Ceza Mahkemesinin 29/02/2016 gün ve 2016/236 E. 2016/411 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/10/2016 tarihinde oybirliğiyle karar verildi.
