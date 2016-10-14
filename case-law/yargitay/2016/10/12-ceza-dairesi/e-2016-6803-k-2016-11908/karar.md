@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/6803 E. , 2016/11908 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 50/1-a, 52/2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kusur oranına, erteleme ya da hükmün açıklanmasının geri bırakılması kararı verilmesi gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında hükmedilen hapis cezası adli para cezasına çevrilirken gün sayısının belirlenmesi sırasında, yasa maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. ve 5237 sayılı TCK'nın 52/3. maddelerine aykırı davranılması,
+2-TCK'nın 52/4. maddesi gereğince, tayin olunan adli para cezasına ilişkin taksitlerden birinin ödenmemesi halinde, geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtar edilmesi yerine, infazı kısıtlar şekilde ödenmeyen adli para cezasının kamu yararına bir işte çalışma seçenek yaptırımına çevrileceği hususunda ihtarat yapılması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasının 5. bendindeki "910 gün" ibaresinden önce gelmek üzere "TCK'nın 52/3. maddesi gereğince" ibaresinin ve 6. bendinin sonuna "TCK'nın 52/4. maddesi gereğince, tayin olunan adli para cezasına ilişkin taksitlerden birinin ödenmemesi halinde, geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtar edilmesine” ibarelerinin eklenmesi, hüküm fıkrasının 7. bendinin hükümden çıkarılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 14.10.2016 tarihinde oybirliğiyle karar verildi.
