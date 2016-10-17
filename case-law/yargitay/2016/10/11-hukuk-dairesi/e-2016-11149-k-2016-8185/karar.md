@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/11149 E. , 2016/8185 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+Taraflar arasında görülen davada ... 2. Asliye Ticaret Mahkemesi’nce verilen 11/11/2015 tarih ve 2014/2537-2015/1511 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili; müvekkilinin taraflar arasındaki sözleşme uyarınca davalı tarafın teslim ettiği emtianın ...’de muhataba teslim işini yaptığını, davalıların acentesi olduğunu, sözleşme uyarınca Mayıs 2014 dönemi için davacının hak ettiği 20.000 TL ücret ile 3.000 TL ödülün ödenmediğini ileri sürerek fazlaya ilişkin haklar saklı olmak üzere 5.000 TL'nin 01.06.2014 tarihinden itibaren uygulanacak en yüksek faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili; taraflar arasındaki sözleşmenin 27. maddesinde sözleşmenin uygulanmasından doğacak uyuşmazlıklarda ... mahkemelerinin yetkili olacağının düzenlendiğini, yetkili mahkemenin ... Asliye Ticaret Mahkemesi olduğunu belirterek yetkisizlik kararı verilmesini talep etmiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre, 01.01.2014 tarihli Acente Sözleşmesinin 27. ve davacı tarafın sunduğu Acente Sözleşmesinin 26. maddesinde; sözleşmenin uygulanmasından doğacak ihtilaflarda İstanbul mahkemelerinin yetkili olacağının düzenlendiği, 6100 sayılı HMK’nın 17. maddesi gereğince ... Asliye Ticaret Mahkemesinin münhasır yetkili olduğu gerekçesiyle yetki itirazının kabulüne, mahkemenin yetkisizliğine, karar kesinleştiğinde yasal sürede başvuruda bulunulması halinde dosyanın ... Asliye Ticaret Mahkemesi’ne gönderilmesine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara kararın dayandığı deliller ile gerektirici sebeplere göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 17/10/2016 tarihinde oybirliğiyle karar verildi.
