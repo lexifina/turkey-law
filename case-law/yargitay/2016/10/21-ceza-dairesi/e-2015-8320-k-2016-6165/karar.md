@@ -1,0 +1,13 @@
+21. Ceza Dairesi 2015/8320 E. , 2016/6165 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık, görevi kötüye kullanma
+HÜKÜM : Düşme, Mahkumiyet
+
+I-Tüm sanıklar hakkındaki dolandırıcılık ve sanıklar ..., ..., ... ve ... hakkında görevi kötüye kullanmak suçlarından verilen düşme kararlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7. ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri uyarınca; sanıklara yüklenen “ dolandırıcılık ve görevi kötüye kullanma ”suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve lehe olan 765 Sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının suç tarihinden hüküm tarihine kadar gerçekleştiği ve kamu davasının vaki zamanaşımı nedeniyle ortadan kaldırıldığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II-Sanıklar ... ve ... hakkında verilen mahkumiyet hükümlerine yönelik sanıklar müdafinin temyiz istemlerinin incelenmesinde;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazların reddine,
+Ancak;
+5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9/3. maddesi uyarınca suç tarihinde yürürlükte bulunan 765 sayılı Yasa ile 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Yasanın ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle yapılan karşılaştırmada 765 sayılı TCK'nun lehe olduğu kabul edilerek anılan kanununun 339/1 ,80 ve 59.maddeleri gereğince hüküm kurulduğu halde 5237 sayılı TCK'nun 53. maddesinde düzenlenen güvenlik tedbirlerine de hükmedilmek suretiyle karma uygulama yapılması,
+Yasaya aykırı, sanıklar müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin paragrafın tümden çıkartılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 17.10.2016 gününde oybirliğiyle karar verildi.
