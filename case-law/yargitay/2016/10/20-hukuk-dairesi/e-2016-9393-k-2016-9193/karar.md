@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2016/9393 E. , 2016/9193 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi-
+Taraflar arasındaki davada ... Kadastro ve ... Sulh Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belli edilmesi için gönderilen dosya içindeki tüm belgeler incelendi gereği düşünüldü:
+K A R A R
+Dava, kadastro tespitine itiraza ilişkindir.
+... Kadastro Mahkemesince davacının talebinin kadastro tespitinin iptaline yönelik olmadığı, davacının yapılan kadastro tespiti doğrultusunda mirasbırakanı üzerine kayıtlı olan 121 ada 90 parsel sayılı taşınmaza komşu 81 ve 91 parsel sayılı taşınmazlardan geçit hakkı talep ettiği, böylece talebin kadastro mahkemesinin görevsiz olduğu gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
+... Sulh Hukuk Mahkemesi tarafından ise davacının talebinin kendi zilyetliği altında bulunduğu iddiasında olduğu taşınmazın, başka bir şahıs yani davalılar adına kaydedildiğinden bahisle iş bu kısmın tapusundan iptali kendi adına tesciline ilişkin talebin, tapu-tescil davasına konu olabilecek doğrudan mülkiyet hakkına ilişkin bulunduğu, talebin geçit hakkı davasına konu olabilecek hiçbir açısının mevcut olmadığı, uyuşmazlığın asliye hukuk mahkemesinin görev alanına girdiği gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
+HMK’nın 22/2. maddesinde “İki mahkemenin aynı dava hakkında göreve veya yetkiye ilişkin olarak verdikleri kararlar kanun yoluna başvurulmaksızın kesinleştiği takdirde, görevli veya yetkili mahkeme, ilgisine göre bölge adliye mahkemesince veya Yargıtayca belirlenir.” hükmüne yer verilmiştir.
+Somut olayda, mahkemeler arasında karşılıklı olarak verilmiş bir görevsizlik kararı bulunmamakta olup, ... Sulh Hukuk Mahkemesince uyuşmazlığın çözümünde asliye hukuk mahkemesinin görevli olması nedeniyle ortaya çıkan görev uyuşmazlığının çözümü için dosyanın Dairemize gönderildiği anlaşılmıştır. Oysa, olumsuz görev uyuşmazlığından bahsedilebilmesi için kararda görevli olduğu belirtilen ... Asliye Hukuk Mahkemesinin de görevsizlik kararı vermesi ve bu kararın kesinleşmesi gerektiğinden, dosya hakkında karar verilmesine yer olmadığından dosyanın mahalline iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; dosyanın MAHALLİNE İADESİNE 17/10/2016 gününde oy birliğiyle karar verildi.
