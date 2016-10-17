@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2016/10573 E. , 2016/10600 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık müdafi 11.04.2016 tarihli dilekçesi ile sadece konut dokunulmazlığını ihlal suçuna yönelik temyiz talebinde bulunmuş ise de, öncesinde ibraz ettiği 24.03.2016 tarihli süre tutum dilekçesi ile her iki suç yönünden de temyiz iradesini açıkladığı anlaşıldığından, hırsızlık ve konut dokunulmazlığını ihlal suçlarını kapsayacak şekilde yapılan incelemede;
+Hak yoksunluklarına hükmedilirken yanılgılı hüküm kurulmuş ise de, mahkumiyetin kanuni sonucu olarak infaz evresinde resen ve doğru olarak, TCK'nın 53. maddesinin 1 ila 3. fıkralarında öngörüldüğü biçimde uygulanması mümkün görüldüğünden ve Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerek itibariyle infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ... müdafinin temyiz nedeni yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 17/08/2016 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 671 sayılı Kanun Hükmünde Kararname'nin 32. maddesi ile 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'a eklenen geçici madde 6 ile getirilen düzenleme de dikkate alındığında, sanık ... hakkında hükmolunan ceza ve tutuklu kalınan süreye göre TAHLİYESİNE, başka suçtan hükümlü veya tutuklu değilse derhal SALIVERİLMESİNE, 17.10.2016 gününde oybirliğiyle karar verildi.
