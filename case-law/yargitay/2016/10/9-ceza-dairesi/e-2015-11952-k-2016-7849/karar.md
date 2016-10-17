@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2015/11952 E. , 2016/7849 K.
+
+"İçtihat Metni"Mahkemesi : ... Ağır Ceza
+Suç : Uyuşturucu veya uyarıcı madde ticareti yapma, 2313 sayılı Kanun'a muhalefet
+
+Dosya incelenerek gereği düşünüldü :
+1- Sanık hakkında uyuşturucu veya uyarıcı madde ticareti yapma suçundan kurulan hükme yönelik yapılan incelemede;
+Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren ve TCK'nın 53. maddesinin bazı hükümlerini iptal eden Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140-2015/85 sayılı kararının infaz aşamasında dikkate alınması mümkün görülmüştür.
+Yapılan yargılama sonunda aşamalarda ileri sürülen iddia ve savunmanın toplanan tüm delillerle birlikte gerekçeli kararda tartışılıp sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, sanık hakkında cezayı azaltıcı sebebin niteliği takdir kılınmış, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2- Sanık hakkında 2313 sayılı Kanun'a muhalefet suçundan kurulan hükme yönelik yapılan incelemede;
+Yapılan yargılama sonunda aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda tartışılıp sanıkların suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, incelenen dosyaya göre verilen hükümlerde eleştiri ve düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak; Hükmedilen gün para cezasının adli para cezasına çevrilmesi sırasında uygulanan kanun maddesinin 2. fıkrasının gösterilmemesi, Kanuna aykırı olup, hükmün bu nedenle BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün gün para cezasının günlüğü 20 TL'den çevrilmesine ilişkin fıkrasına “TCK'nın 52/2. maddesi gereğince” ibaresinin eklenmesi suretiyle diğer yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 17.10.2016 tarihinde oybirliğiyle karar verildi.
