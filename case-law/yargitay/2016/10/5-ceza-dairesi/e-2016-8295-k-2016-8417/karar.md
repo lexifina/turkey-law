@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8295 E. , 2016/8417 K.
+
+"İçtihat Metni"Yaralama suçundan sanık ...'nin yapılan yargılanması sırasında; ... Ağır Ceza Mahkemesi ile ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 24/03/2016 gün ve 2015/615 E. 2016/238 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/10/2016 tarihinde oybirliğiyle karar verildi.
