@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/12553 E. , 2016/12500 K.
+
+"İçtihat Metni"... adına Av. ... ile ... arasındaki dava hakkında ..... Asliye Hukuk (İş) Mahkemesi’nden verilen 17.02.2015 gün ve 2013/613 E.-2015/184 K. sayılı hükmün, Dairemizin 26.11.2015 tarih ve 2015/13894 Esas, 2015/20766 Karar sayılı ilamı ile onanmasına karar verilmiştir. Davalı tarafından bu kez Dairemizin anılan kararının düzeltilmesi 22.04.2016 havale tarihli dilekçe ile istenilmiş bulunmakla, dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanunu'nun 8. maddesinin son fıkrasında, iş mahkemelerinden verilen hükümlerin Yargıtay tarafından incelenip karara bağlanmasından sonra bu kararlara karşı karar düzeltme yoluna başvurulamayacağı öngörülmüş olup, onama ilâmımızda herhangi bir maddi hata da bulunmadığından, davalının başvurusunun reddi gerekmektedir.
+S O N U Ç : Yukarıda açıklanan nedenle, Dairemizin 26.11.2015 tarih ve 2015/13894 Esas, 2015/20766 sayılı onama ilâmının düzeltilmesi isteminin REDDİNE, 17.10.2016 gününde oybirliği ile karar verildi.
