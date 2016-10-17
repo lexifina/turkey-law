@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8493 E. , 2016/8404 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'un yapılan yargılanmaları sırasında; ... 21. Asliye Ceza Mahkemesiyle ... 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 21. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 5. Asliye Ceza Mahkemesinin 31/05/2016 gün ve 2016/340 E. 2016/336 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/10/2016 tarihinde oybirliğiyle karar verildi.
