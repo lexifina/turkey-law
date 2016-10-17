@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2015/18663 E. , 2016/7839 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında dava konusu 1073 ada 6 parsel sayılı 123.287,18 metrekare yüzölçümündeki taşınmaz tapu kaydına dayanılarak davalı...adına tespit edilmiştir. Davacılar ..., ..., ... kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Mahkemece davanın kabulüne, taşınmazın davacılar adına eşit paylı olarak tapuya tesciline karar verilmiş; hüküm, davalı mirasçıları ...., ...,... ve ... tarafından temyiz edilmiş, karar Yargıtay 7. Hukuk Dairesi'nin 09.12.2011 tarih, 2011/970 Esas, 2011/7877 Karar sayılı ilamı ile "davalı...mirasçılarının usulünce davaya dahil edilerek taraf koşulunun sağlanması" gereğine değinilerek bozulmuştur. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulü ile ... mevkii 1073 ada 6 nolu parselin kadastro tespitinin iptali ile aynı miktar ve vasıflarla toplam 1512 pay kabul edilerek, 504 payın ... oğlu ..., toplam 504 payın davacı ...oğlu ... mirasçılarına olacak şekilde 126 payın davacı ...'ın eşi..., 27 payının ...., 27 payının...., 27 payının ..., 27 payının ...., 27 payının ..., 27 payının ...., 27 payının ... 27 payının..., 27 payının ..., 27 payının ..., 27 payının ..., 27 payının ..., 27 payının ..., 27 payının ...., kalan toplam 504 payın ise davacı ... oğlu ... mirasçılarına olacak şekilde 56 payının ... kızı ..., 56 payının ... oğlu ..., 56 payının ... oğlu ..., 56 payının ... oğlu ..., 56 payının ... oğlu ..., 56 payının ... oğlu ..., 56 payının ... oğlu ..., 56 payının ... kızı ... ve 56 payının ... kızı ... adlarına müştereken tapuya kayıt ve tesciline, karar verilmiş; hüküm, davalılar ... ve ... tarafından temyiz edilmiştir.
+
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz eden davalılardan alınmasına,
+17.10.2016 gününde oybirliği ile karar verildi.
