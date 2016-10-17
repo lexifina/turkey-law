@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8460 E. , 2016/8377 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'ın yapılan yargılanması sırasında; ...1. Ağır Ceza Mahkemesiyle ... 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 6. maddesi hükmüne ve ... 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 18/02/2016 gün ve 2015/248 E. 2016/65 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/10/2016 tarihinde oybirliğiyle karar verildi.
