@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2016/10029 E. , 2016/5927 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra ... Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklının, davalı borçlu hakkında kira alacağı nedeniyle tahliye istekli olarak başlatmış olduğu icra takibi nedeniyle düzenlenen ödeme emrine borçlu tarafından itiraz edilmesi üzerine davacı alacaklı icra mahkemesine başvurarak itirazın kaldırılması, takibin devamı ve tahliye isteminde bulunmuştur. Mahkemece itirazın kaldırılmasına ve kiralananın tahliyesine karar verilmesi üzerine karar davalı vekili tarafından temyiz edilmiştir.
+...-Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgeye, temyiz olunan kararda yazılı gerekçelere göre, davalı borçlunun alacağa ilişkin temyiz itirazları yerinde değildir.
+...-Davalının tahliyeye yönelik temyiz itirazlarına gelince;
+Takibin dayanağı icra dosyasında bulunan Örnek ... ödeme emri uyap üzerinde yapılan sorgulamaya göre davalıya 07.07.2015 tarihinde tebliğ edilmiştir. İ.İ.K.nun 269/....maddesinin göndermesi ile uygulanması gereken Türk Borçlar Kanunu'nun 315/.... maddesinde yer alan yasal ödeme süresi olan 30 günlük süre dolmadan icra mahkemesinden tahliye isteminde bulunulamaz. Bu durumda 05.08.2015 tarihinde açılan dava henüz ödeme süresi dolmadan açıldığından mahkemece, tahliye istemin reddine karar verilmesi gerekirken, yazılı gerekçe ile davanın kabulüne karar verilmesi doğru olmadığından kararın bozulması gerekmiştir
+SONUÇ;Yukarıda ... nolu bentte açıklanan nedenlerle kararın alacağa ilişkin kısmının ONANMASINA, ... nolu bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici ....madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın tahliyeye ilişkin kısmının BOZULMASINA, onanan kısım için aşağıda yazılı temyiz giderinin temyiz edenden alınmasına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, .../.../2016 tarihinde oybirliğiyle karar verildi.
