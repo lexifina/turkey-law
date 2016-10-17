@@ -1,0 +1,9 @@
+20. Hukuk Dairesi 2015/2949 E. , 2016/9270 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacılar vekili 08/11/2012 harç tarihli dilekçesiyle, müvekkillerine miras yoluyla intikal eden, ... ili, ... Köyü, 14 Kasım 2000 tarih, 11 sıra numaralı tapu kaydının kadastro sırasında revizyon görmemesi nedeniyle müvekkillerinin uğradığı zarardan TMK’nın 1007. maddesi uyarınca Hazinenin sorumlu olduğunu iddia ederek şimdilik 500.000,00.-TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı Hazineden tahsiline karar verilmesi isteğiyle dava açmıştır.
+Mahkemece yapılan yargılama sonunda; TMK’nın 1007/3. maddesine göre, davaya bakma yetkisinin tapu sicilinin bulunduğu yer mahkemesi olan ... Asliye Hukuk Mahkemesine ait olduğu gerekçesiyle mahkemenin yetkisizliğine karar verilmiş, hüküm davacılar vekili temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 4721 sayılı TMK'nın 1007. maddesi uyarınca tapu sicilinin tutulmasından kaynaklanan tazminat istemine ilişkindir.
+TMK'nun 1007. maddesinin üçüncü fıkrasında yer alan “Devletin sorumluluğuna ilişkin davalar, tapu sicilinin bulunduğu yer mahkemesinde görülür” hükmü mahkemece re'sen gözetilmesi gereken kesin yetki kuralıdır. Buna göre, tazminat isteğine dayanak tapu kaydının ... ilçesi tapu kütüğüne kayıtlı olduğu nazara alındığında, mahkemece yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığından, davacılar vekilinin yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 17/10/2016 gününde oy birliğiyle karar verildi.
