@@ -1,0 +1,11 @@
+23. Ceza Dairesi 2015/9343 E. , 2016/8875 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, 3516 sayılı Kanun'a muhalefet
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+6545 sayılı Kanun'un 31. maddesiyle, 04/02/1983 tarih ve 2797 sayılı Yargıtay Kanunu'nun 14. maddesinde yapılan değişikliğin, 28/06/2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girdiği dikkate alınarak ve söz konusu Kanun değişikliğine göre, “Ceza dairelerinde, daireler arasındaki işbölümünün belirlenmesinde; mahkeme kararındaki nitelendirme, mahkumiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır, çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” hükmüne yer verildiği,
+Çeşitli suçlara ilişkin açılan davalardan en ağırı saptanırken, hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır kabul edilmeli, üst sınırların eşit olması halinde bu kez alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu sonucuna varılmalıdır. Hapis cezası ile birlikte öngörülen adli para cezaları ise, her iki suça ilişkin hapis cezalarının alt ve üst sınırlarının eşit olması halinde dikkate alınmalıdır.
+Temyiz incelemesine konu suçlardan dolandırıcılık suçunun cezasının yürürlükte bulunan 5237 sayılı TCK'nın 157/1 maddesi uyarınca bir yıldan beş yıla kadar hapis ve beşbin güne kadar adlî para cezası, uluslararası birimler sistemine göre yapılmamış olan veya bu sisteme göre imal edilmiş olmakla beraber nitelikleri bakımından bu Kanun hükümlerine uygun bulunmayan ölçü ve ölçü aletlerini ticaret maksadıyla imal eden, ithal eden, satan, satışa arzeden, satın alan, bulunduran veya bu özelliğini bilerek nakletme suçunun cezasının ise aynı Kanun'un 16/1 maddesi uyarınca bir yıldan altı yıla kadar hapis cezasından ibaret olduğu gözetildiğinde;
+İddianame ve mahkeme kararındaki nitelendirme ve temyiz kapsamına göre, Yargıtay Kanunu'nun Değişik 14. maddesi ve Yargıtay Birinci Başkanlık Kurulu'nun 19.01.2015 tarih ve 2015/8 sayılı iş bölümü kararı gereğince gereğince temyiz incelemesinin (19) Ceza Dairesi'nin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 17.10.2016 tarihinde oybirliği ile karar verildi.
