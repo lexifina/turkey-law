@@ -1,0 +1,21 @@
+18. Ceza Dairesi 2016/13709 E. , 2016/15979 K.
+
+"İçtihat Metni"
+Çevrenin taksirle kirletilmesi suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanunu'nun 182/1-1.cümle, 62/1 ve 52/2. maddeleri uyarınca 500,00 Türk Lirası adli para cezası ile cezalandırılmasına dair ... Asliye Ceza Mahkemesinin 01/04/2015 tarihli ve 2014/234 esas, 2015/206 sayılı kararının, Adalet Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığının, 03/06/2016 gün ve 2016/217253 sayılı istem yazısıyla Dairemize gönderilen dava dosyası incelendi.
+İstem yazısında; “Dosya kapsamına göre, sanığın üzerine atılı suç için uygulanan kanun maddesi nazara alındığında, 5237 sayılı Kanun'un 75. maddesi kapsamına girip ön ödemeye tâbi bulunduğu ve Cumhuriyet Başsavcılığınca usulüne uygun ön ödeme ihtarı yapılmadan kamu davası açılmış olunduğu cihetle, Asliye Ceza Mahkemesince sanığa usulüne uygun şekilde ön ödeme ihtarı yapılıp sonucuna göre kara verilmesi gerektiğinin gözetilmemesinde isabet görülmemiştir.” denilmektedir.
+Hukuksal Değerlendirme:
+5237 sayılı TCK'nın 75.maddesinde;
+“1) Uzlaşma kapsamındaki suçlar hariç olmak üzere, yalnız adlî para cezasını gerektiren veya kanun maddesinde öngörülen hapis cezasının yukarı sınırı üç ayı aşmayan suçların faili;
+a) Adlî para cezası maktu ise bu miktarı, değilse aşağı sınırını,
+b) Hapis cezasının aşağı sınırının karşılığı olarak her gün için yirmi Türk Lirası üzerinden bulunacak miktarı,
+c) Hapis cezası ile birlikte adlî para cezası da öngörülmüş ise, hapis cezası için bu fıkranın (b) bendine göre belirlenecek miktar ile adlî para cezasının aşağı sınırını,Soruşturma giderleri ile birlikte, Cumhuriyet savcılığınca yapılacak tebliğ üzerine on gün içinde ödediği takdirde hakkında kamu davası açılmaz.
+(2) Özel kanun hükümleri gereğince işin doğrudan mahkemeye intikal etmesi halinde de fail, hakim tarafından yapılacak bildirim üzerine birinci fıkra hükümlerine göre saptanacak miktardaki parayı yargılama giderleriyle birlikte ödediğinde kamu davası düşer.
+(3) Cumhuriyet savcılığınca madde kapsamına giren suç nedeniyle önödeme işlemi yapılmadan dava açılması veya dava konusu fiilin niteliğinin değişmesi suretiyle madde kapsamına giren bir suça dönüşmesi halinde de yukarıdaki fıkra uygulanır.
+(4) Suçla ilgili kanun maddesinde yukarı sınırı üç ayı aşmayan hapis cezası veya adlî para cezasından yalnız birinin uygulanabileceği hallerde ödenmesi gereken miktar, yukarıdaki fıkralara göre adlî para cezası esas alınarak belirlenir.
+(5) Bu madde gereğince kamu davasının açılmaması veya ortadan kaldırılması, kişisel hakkın istenmesine, malın geri alınmasına ve müsadereye ilişkin hükümleri etkilemez.” hükmü yer almaktadır.
+TCK'nın 182/1. maddesinde; “Çevreye zarar verecek şekilde, atık veya artıkların toprağa, suya veya havaya verilmesine taksirle neden olan kişi, adlî para cezası ile cezalandırılır. Bu atık veya artıkların, toprakta, suda veya havada kalıcı etki bırakması halinde, iki aydan bir yıla kadar hapis cezasına hükmolunur.” hükmü bulunmaktadır.
+İncelenen somut olayda; sanık hakkında 5237 sayılı TCY’nın 181/1. maddesi uyarınca çevrenin kasten kirletilmesi suçundan cezalandırılmak üzere dava açıldığı, yargılama sonucunda eylemin nitelik değiştirerek taksirle gerçekleştiği ve TCK'nın 182/1-1. cümlesinde belirtilen çevrenin taksirle kirletilmesi suçunu oluşturduğunun kabul edildiği, anılan maddede belirtilen cezanın adli para cezasından ibaret bulunması dolayısıyla fiilin aynı Yasanın 75. maddesi gereği önödemeye tabi bulunduğunun anlaşılması karşısında, mahkemece sanığa yöntemine uygun önödeme tebliğ edilerek sonucuna göre karar verilmesi gerekirken doğrudan maddedeki cezaya hükmedilmesi, hukuka uygun görülmemiştir.
+IV- Sonuç ve Karar:
+Yargıtay Cumhuriyet Başsavcılığının düzenlediği tebliğnamedeki düşünce yerinde görüldüğünden,
+1- Çevrenin taksirle kirletilmesi suçundan sanık ... hakkında, ... Asliye Ceza Mahkemesinin 01/04/2015 tarihli ve 2014/234 esas, 2015/206 sayılı kararın, 5271 sayılı CMK'nın 309. maddesi uyarınca BOZULMASINA,
+2- 5271 sayılı CMK'nın 309/4-b maddesi uyarınca bozma doğrultusunda karar verilmek üzere müteakip işlemlerin mahkemesince yerine getirilmesine, 17.10.2016 tarihinde oy birliğiyle karar verildi.
