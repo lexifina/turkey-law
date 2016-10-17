@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8486 E. , 2016/8397 K.
+
+"İçtihat Metni"5846 sayılı Yasaya muhalefet suçundan sanık ...'ın yapılan yargılanması sırasında; ... 3. Asliye Ceza Mahkemesiyle ... 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Asliye Ceza Mahkemesinin 08/12/2015 gün ve 2015/958 E. 2015/796 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/10/2016 tarihinde oybirliğiyle karar verildi.
