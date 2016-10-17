@@ -1,0 +1,18 @@
+15. Ceza Dairesi 2014/3099 E. , 2016/7710 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, sahtecilik
+HÜKÜM : 1-Sanıklar ... ve ... haklarında dolandırıcılık ve sahtecilik suçlarından beraat
+2-Sanık ... hakkında;
+a)Sahtecilik suçundan; TCK’nın 204/1, 43, 62 ve 53. maddeleri uyarınca mahkûmiyet
+2-Dolandırıcılık suçundan; TCK’nın 158/1-e-son, 43, 35/2, 62, 52/2-4 ve 53. maddeleri uyarınca verilen mahkûmiyet hükmünün açıklanmasının geri bırakılması
+
+Sanık ... hakkında nitelikli dolandırıcılık suçundan verilen hükmün açıklanmasının geri bırakılması kararı ile sahtecilik suçundan mahkumiyetine ilişkin hüküm sanık müdafi tarafından; sanıklar ... ile ... haklarında sahtecilik ve dolandırıcılık suçlarından verilen beraat hükümleri katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü.
+Sanıklardan ...'ün, ...’e ait... Tıp Merkezi’nde doktor olarak görev yaptığı, doktor olan diğer sanık ...'ın ise 04.05.2006 tarihinde görevinden ayrıldığı, bu kapsamda hastanede ... tarafından muayene edilen tanıklar....ve ...’na yapılmadığı halde bazı müdahalelerin yapıldığı gösterilmek suretiyle haksız menfaat elde edilmek istenildiği, ancak düzenlenen fatura bedellerinin ödenmediğinin iddia edildiği olayda;
+1-Sanık ... hakkında dolandırıcılığa teşebbüs suçundan kurulan hükme yönelik yapılan temyiz itirazlarının incelenmesinde;
+5271 sayılı CMK'nın 231. maddesine göre verilen ve davayı sonuçlandırıcı nitelikte olmayan "Hükmün açıklanmasının geri bırakılmasına" ilişkin karara karşı aynı kanunun 231/12. maddesine göre itiraz yolu açık olup temyiz olanağı bulunmadığından 5271 sayılı CMK'nın 264. maddesi uyarınca kabul edilebilir bir başvuruda kanun yolunda merciin belirlenmesinde yanılma, başvuran sanığın haklarını ortadan kaldırmayacağından temyiz dilekçesinin itiraz dilekçesi olarak kabulü ile görevli ve yetkili ilk derece mahkemesince itiraz konusunda inceleme yapılması için, dosyanın incelenmeksizin iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığı’na TEVDİİNE,
+2-Sanıklar ... ve ... haklarında sahtecilik suçlarından kurulan hükümlere yönelik yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, kararın hukuka aykırı olduğuna ilişkin katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+3-Sanık ... hakkında sahtecilik suçundan kurulan hükme yönelik yapılan temyiz itirazlarının incelenmesinde;
+Sahtecilik iddiasının sanığın, muayene ettiği hastalarına uygulamadığı tedavileri yazdığına ilişkin olması da dikkate alındığında, aşamalardaki tüm savunmalarında üzerine atılı suçlamaları kabul etmemesi ile göz hastalıkları uzmanı tarafından düzenlenen bilirkişi raporunda da belirtildiği üzere, bahsi geçen tıbbi işlemlerin hastaya ön bilgi verilmeksizin muayenenin doğal akışı içinde yapılan basit, ağrısız ve iz bırakmayan uygulamalar olması nedeniyle hastaların farkına varamamış olabileceklerinin değerlendirilmesi ile yalnızca maaş karşılığında çalışıp, işlemlerden ekstra bir ücret almayan sanığın herhangi bir menfaatinin de bulunmaması hususları birlikte değerlendirildiğinde, üzerine atılı suçu işlediğine dair, cezalandırılmasına yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği gözetilmeden, beraatı yerine yazılı gerekçelerle mahkûmiyetine hükmolunması,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesine istinaden halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün BOZULMASINA, 17.10.2016 tarihinde oybirliğiyle karar verildi.
