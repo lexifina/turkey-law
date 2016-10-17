@@ -1,0 +1,5 @@
+22. Hukuk Dairesi 2016/29157 E. , 2016/23512 K.
+
+"İçtihat Metni" Yargıtay Büyük Genel Kurulunun dairelerin... bölümüne ilişkin.......2016 tarihli... 2016/...sayılı kararı, ...Şubat 2016 Tarihli... 29636 Sayılı Resmi Gazetede yayımlanarak.......2016 tarihinde yürürlüğe girmiştir. Danıştay Kanunu ... Bazı Kanunlarda Değişiklik Yapılmasına Dair 6723 Sayılı kanun.......2016 tarih... 29779 Sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe girmiştir.
+Taraflar arasındaki uyuşmazlığın niteliğine... Yargıtay Büyük Genel Kurulunun anılan kararına göre 5510 Sayılı ... Sigortalar... Genel ... Sigortası Kanunu'ndan kaynaklanan davalar sonucu verilen hüküm... kararların temyiz incelemesi Yargıtay.... Hukuk Dairesinin görev alanı içerisine girmektedir.
+SONUÇ: Taraflar arasındaki uyuşmazlığın niteliğine,Yargıtay Büyük Genel Kurulunun anılan kararı... Danıştay Kanunu ... Bazı Kanunlarda Değişiklik Yapılmasına Dair 6723 Sayılı kanunun.... maddesine göre dosyanın YARGITAY.... HUKUK DAİRESİNE GÖNDERİLMESİNE.......2016 tarihinde oybirliği ... karar verildi.
