@@ -1,0 +1,16 @@
+23. Ceza Dairesi 2015/9320 E. , 2016/8838 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 52, 53. maddeleri gereğince 1 yıl hapis ve 10.000 TL adli para cezası (her iki sanık hakkında)
+
+Dosya incelenerek gereği düşünüldü:
+1-Sanık ... hakkında kurulan hükme yönelik temyiz itirazlarının incelenmesinde:
+Sanığın yokluğunda verilip savunmasında beyan ettiği MERNİS adresine 04.10.2012 tarihinde tebliğ edilen 17.09.2012 tarihli mahkumiyet hükmüne yönelik, yasal süresi geçtikten sonra yaptığı 07.11.2012 tarihli temyiz inceleme başvurusunun, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 317. maddesi uyarınca REDDİNE,
+2-Sanık ... hakkında kurulan hükme yönelik temyiz itirazlarının incelenmesinde:
+Sanıkların, düşük bir fiyata aldıkları fotoğraf makinesini, değerli olduğunu söyleyerek katılana 3.000 TL'ye sattıkları anlaşıldığından, dolandırıcılık suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Adli sicil kaydına göre tekerrüre esas mahkumiyeti bulunan sanık hakkında TCK'nın 58. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmesi gerektiğinin gözetilmemesi, aleyha temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Yargıtay Ceza Genel Kurulunun 19.06.2007 tarih ve 2007/10-108 E.,2007/152 K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, yeterli ve yasal gerekçe gösterilmeksizin adli para cezasının alt sınırın üzerinde 500 gün olarak tayin edilmesi,
+2- TCK'nın 53/1. maddesinde düzenlenen hak yoksunluklarının, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararı doğrultusunda uygulamanmasının infaz aşamasında gözetilmesi mümkün görülmekle beraber, maddenin (b) fıkrasında yer alan "ve diğer siyasi hakları kullanmaktan" şeklindeki ibarenin Anayasa Mahkemesi tarafından iptal edilmesi nedeniyle bu husus,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 6723 sayılı Kanun'un 33. maddesi ile değişik 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla'' 500 GÜN", "10.000 TL" terimlerinin tamamen çıkartılarak yerine sırasıyla "5 GÜN" ve "100 TL" ibarelerinin eklenmesi; yine TCK'nın 53/1. maddesinin (b) bendinin uygulanmasına ilişkin kısımdaki "ve diğer siyasi hakları kullanmaktan" ibaresinin tamamen çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 17.10.2016 tarihinde oybirliğiyle karar verildi.
