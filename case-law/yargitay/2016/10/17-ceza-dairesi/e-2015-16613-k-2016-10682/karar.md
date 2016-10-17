@@ -1,0 +1,18 @@
+17. Ceza Dairesi 2015/16613 E. , 2016/10682 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme, iftira
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+I-Sanık hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümden çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" cümlesinin eklenmesi suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II-Sanık hakkında mala zarar verme ve iftira suçlarından kurulan hükümlerin temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; iftira suçunun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1)Yargıtay Ceza Genel Kurulu'nun 21.01.2014 gün ve 2013/2-686 Esas ve 2014/19 Karar sayılı kararında da belirtildiği üzere; hırsızlık suçunun konusunu oluşturan aracın direksiyon muhafazasının alt kısmında bulunan kabloların sökülüp, düz kontak yapılmak suretiyle çalıştırıp götürülmesi şeklindeki olayda, suç konusu araçla ilgili olarak hırsızlık eylemini gerçekleştirebilmek için araçtan bağımsız olan başkaca bir mala zarar verme sözkonusu olmayıp bizzat suç konusu olan araç üzerinde meydana gelen bir zarar bulunduğunun anlaşılması karşısında; hırsızlık suçunun yanında, ayrıca mala zarar suçundan da hüküm kurulamayacağının düşünülmemesi,
+2)Hükümden sonra Anayasa Mahkemesi'nin 10.12.2013 tarih ve 28847 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 10.04.2013 tarih ve 2013/14 Esas, 2013/56 sayılı kararı ile TCK'nın 267/5. maddesindeki "...süreli hapis cezasına mahkumiyeti halinde, mahkum olunan cezanın üçte ikisi kadar hapis cezasına..." bölümünün, iptaline karar verilmesi karşısında sanığın hukuki durumunun yeniden takdir ve tayininin gerekmesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 17.10.2016 tarihinde oybirliğiyle karar verildi.
