@@ -1,0 +1,19 @@
+17. Hukuk Dairesi 2014/9997 E. , 2016/9028 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVACILAR : 1-...
+2-...
+DAVALILAR : ...
+2-...
+3-...
+
+-K A R A R-
+
+Mahkemece verilen karar davalı ...Ş. vekilince temyiz edilmiştir. Davalı ...Ş. vekiline gerekçeli karar 03.02.2014 tarihinde tebliğ edilmiş, davalı vekilinin temyiz dilekçesi 21.01.2014 tarihinde havale edilmiş ve maktu temyiz harcı yatırılmıştır. Ancak temyiz harç ve masraflarının eksik yatırıldığı anlaşılmakla, mahkemece 07/03/2014 tarihli muhtırayla davalı ...Ş. vekiline tebliğden itibaren 7 günlük kesin sürede Harçlar Kanununun 32. maddesi gereğince eksik temyiz harcının yatırılması gerektiği, aksi takdirde temyiz talebinden vazgeçmiş sayılacağına karar verileceği ihtar edilmiştir. İşbu ihtarın 31/03/2014 tarihinde davalı ...Ş. vekiline tebliğ edildiği halde muhtırada belirtilen temyiz harcı davalı ...Ş. vekili tarafından verilen 7 günlük kesin süre içinde değil de kesin süreden sonra 14.04.2014 tarihinde yatırılmıştır.
+1086 sayılı HUMK'nın 434/son maddesi “Temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Bunların eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren hakim veya mahkeme başkanı tarafından verilecek yedi günlük kesin süre içinde tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen süre içinde harç ve giderler tamamlanmadığı takdirde, mahkeme kararın temyiz edilmemiş sayılmasına karar verir. Bu
+
+...
+
+kararın da temyiz edilmesi halinde 432'nci maddenin son fıkrası hükmü kıyasen uygulanır.” hükmündedir. Yani temyiz harç ve masraflarının yasal süresi içinde tamamlanmadığının tespiti durumunda mahkemece temyiz isteminden vazgeçilmiş sayılacağına dair bir karar verilmesi gerekir. Dosyanın tetkikinden davalı ... şirketi vekiline çıkartılan muhtıra sonrası harç ve masrafların süresinde tamamlanıp tamamlanmadığı tespit edilmek suretiyle bir karar verilmediği anlaşılmakla, muhtıra, tebligat ve belgeler değerlendirilmek suretiyle bir karar verilmesi, ardından mahkeme kararının taraflara usulüne uygun olarak tebliğ edilerek, bu kararın temyiz edilmesi durumunda ise temyiz istemlerinin incelenebilmesi için iade edilmek üzere dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 17/10/2016 tarihinde oybirliğiyle karar verildi.
