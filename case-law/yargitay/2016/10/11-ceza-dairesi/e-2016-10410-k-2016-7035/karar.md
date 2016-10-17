@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/10410 E. , 2016/7035 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+7201 sayılı Tebligat Kanunu'nun 21/1. maddesine göre yapılacak tebligatın geçerlilik koşulları Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik'in 30. maddesinde gösterilmiş olup, anılan maddeye göre "adres kayıt sistemindeki yerleşim yeri adresine meşruhat verilerek çıkarılan tebligatlar hariç olmak üzere, muhatap veya muhatap adına tebliğ yapılabilecek olanlardan hiçbiri gösterilen adreste sürekli olarak bulunmazsa, tebliğ memurunun, adreste bulunmama sebebini bilmesi muhtemel komşu, yönetici, kapıcı, muhtar, ihtiyar heyeti veya meclisi üyeleri, kolluk amir ve memurlarından araştırarak beyanlarını tebliğ mazbatasına yazıp imzalatması, imzadan çekinmeleri halinde bu durumu yazarak imzalaması" gerekmekte olup; sanığa gönderilen ve 29.05.2012 tarihinde anılan Kanun'un 21. maddesine göre düzenlenen tebligat parçasında, sanığın adreste bulunmama sebebinin gösterilmediği, bu kapsamda anılan Kanun'un 21. ve Yönetmeliğin 30. maddelerine uygun bir tebligat bulunmadığı anlaşılmakla, sanığın 09.05.2014 tarihinde öğrenme üzerine yaptığı temyiz isteminin süresinde olduğu kabul edilerek incelemede;
+İncelenen dosya içeriğine göre, adli emanetin 2009/3545 sırasında kayıtlı bulunan resmi belgede sahtecilik suçuna konu çek aslının denetime olanak verecek şekilde dosya içinde bulundurulmadığı görülmekle, belge aslının dosyaya eklenmesi amacıyla iadesi için mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.10.2016 gününde oybirliğiyle karar verildi.
