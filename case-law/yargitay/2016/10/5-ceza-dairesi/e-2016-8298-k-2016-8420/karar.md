@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8298 E. , 2016/8420 K.
+
+"İçtihat Metni"1086 sayılı Yasaya aykırılık suçundan sanık ...'nın yapılan yargılanması sırasında; ... 8. Asliye Ticaret Mahkemesiyle ... 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 8. Asliye Ticaret Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Sulh Ceza Mahkemesinin 20/01/2014 gün ve 2010/1222 E. 2014/59 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/10/2016 tarihinde oybirliğiyle karar verildi.
