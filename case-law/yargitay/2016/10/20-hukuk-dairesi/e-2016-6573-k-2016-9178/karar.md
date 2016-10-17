@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2016/6573 E. , 2016/9178 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+Taraflar arasındaki alacak davası hakkında ... 6. Asliye Hukuk, ... 1. Tüketici ve ... 2. Asliye Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, tazminat istemine ilişkindir.
+... 6. Asliye Hukuk Mahkemesince, 6502 sayılı Tüketicinin Korunması Hakkında Kanun gereğince görevli mahkemenin Tüketici Mahkemesi olduğu gerekçesiyle görevsizlik kararı verildiği; ... 1. Tüketici Mahkemesinin ise davaya bakmakla görevli mahkemenin ticaret mahkemesi sıfatıyla ... Nöbetçi Asliye Hukuk Mahkemesi olduğu gerekçesiyle görevsizlik kararı verildiği; ... 2. Asliye Hukuk Mahkemesince; önecesinde asliye hukuk ile tüketici mahkemeleri arasında görevsizlik kararı verildiği gerekçesiyle davanın esası hakkında karar verilmesine yer olmadığı kararı vererek ortaya çıkan olumsuz görev uyuşmazlığının çözümü için dosyanın Yargıtay 20. Hukuk Dairesine gönderdiği anlaşılmaktadır.
+HMK’nın 22/2. maddesinde “İki mahkemenin aynı dava hakkında göreve veya yetkiye ilişkin olarak verdikleri kararlar kanun yoluna başvurulmaksızın kesinleştiği takdirde, görevli veya yetkili mahkeme, ilgisine göre bölge adliye mahkemesince veya Yargıtayca belirlenir.” hükmüne yer verilmiştir.
+Somut olayda, mahkemeler arasında karşılıklı olarak verilmiş bir görevsizlik kararı bulunmamakta olup, mahkemece ... 6. Asliye Hukuk Mahkemesinin görevli olduğundan bahisle ortaya çıkan görev uyuşmazlığının çözümü için dosyanın Dairemize geldiği anlaşılmıştır. Oysa, olumsuz görev uyuşmazlığından bahsedilebilmesi için kararda görevli olduğu belirtilen ... 6. Asliye Hukuk Mahkemesinin de (Ticaret Mahkemesi sıfatıyla) görevsizlik kararı vermesi ve bu kararın kesinleşmesi gerektiği nazara alındığında, dosya hakkında karar verilmesine yer olmadığından dosyanın mahalline iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; dosyanın MAHALLİNE İADESİNE 17/10/2016 gününde oy birliğiyle karar verildi.
