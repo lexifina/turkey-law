@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/6927 E. , 2016/12530 K.
+
+"İçtihat Metni"
+.... adına Av. ... ile 1-.... Başkanlığı adına Av. ... 2-... aralarındaki dava hakkında ... 8. İş Mahkemesinden verilen 01/07/2015 günlü ve 2011/987-2015/1014 karar sayılı hükmün, davalılardan ... Başkanlığı Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü;
+Davalı işverenin yokluğunda tefhim olunan hükmün, usulüne uygun olarak tebliği sağlanmadan dosyanın gönderildiği anlaşılmakla, anılan davalının tebligata elverişli adresleri araştırılarak, tespit edilmesi halinde bu adreslere, adreslerin tespit edilememesi halinde, adres kayıt sisteminde bulunan yerleşim yeri adreslerine; bununda mümkün olmaması halinde 7201 sayılı Kanunun 28 ve devamı maddeleri gereğince gazete ilanı yoluyla gıyabi hükmün yöntemince tebliğ edilerek, yasal temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra geri gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 17.10.2016 gününde oybirliğiyle karar verildi.
