@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2016/3034 E. , 2016/6210 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+5320 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMK'nun 311. maddesi hükmüne göre, eski hale getirme istemiyle birlikte temyiz talebinde de bulunulması halinde, inceleme merciinin Yargıtay'ın ilgili dairesi olduğu cihetle; Tebligat Kanununun 22. maddesine göre "muhatap yerine kendisine tebliğ yapılacak kimsenin görüşüne nazaran onsekiz yaşından aşağı olmaması ve bariz bir surette ehliyetsiz bulunmaması lazımdır" amir hükmüne aykırı olarak sanık ...'ın gıyabında verilen kararın sanığın kayden 14 yaşında olan kızına tebliğ edildiği, böylece kendisine tebliğ yapılan kişinin 18 yaşından oldukça küçük ve ehliyetsiz olduğunun anlaşılması karşısında söz konusu tebligatın usulsüz olduğu gözetilerek eski hale getirme talebinin kabulü ile sanık müdafiinin öğrenme üzerine verdiği temyiz dilekçesinin süresinde olduğu değerlendirilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddiyle;
+T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş ise de yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükümden TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" ibaresi eklenmek suretiyle, sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 18.10.2016 gününde oybirliği ile karar verildi.
