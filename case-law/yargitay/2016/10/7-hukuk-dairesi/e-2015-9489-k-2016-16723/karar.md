@@ -1,0 +1,17 @@
+7. Hukuk Dairesi 2015/9489 E. , 2016/16723 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davalının aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-Davacı vekili, davacının (kapatılan) ... İl Özel İdaresi'nde mevsimlik işçi olarak işe başladığını, daha sonra kadrolu işçi olarak çalışmasına devam etmesine rağmen yıllık izinlerini kullanmadığını ve ücretinin de ödenmediğini belirterek yıllık izin alacağı talep etmiştir.
+Davalı vekili ise davanın reddini istemiştir.
+Mahkemece, toplanan deliller ve alınan bilirkişi raporu uyarınca davanın kabulüne karar verilmiştir.
+Dosyada bulunan .... hizmet cetveli ile işe giriş bildirgelerinden davacının sadece 1999 ve 2000 yıllarındaki çalışmasının (342 ve 330 gün olup) 11 ayı geçtiği, daimi kadroya geçtiği 02.02.2001 tarihine kadar diğer yıllardaki çalışmalarının ise 11 ayı (330 gün) bulmadığı anlaşılmaktadır. Yerleşmiş Yargıtay uygulamalarına göre 11 ayı bulan çalışmalar artık mevsimlik olmaktan çıkmakta olup sadece mevsimlik çalışma dahi olsa 11 ayı aşan çalışmalar için yıllık ücretli izin hakkı doğmaktadır.
+Hükme dayanak yapılan bilirkişi raporunda ise, davacının mevsimlik işçilikte geçen tüm çalışmaları ile kadroya geçtikten sonra feshe kadar geçen çalışma süresi esas alınarak ( 19 yıl) yıllık izin ücreti hesap edilmiştir.
+Hal böyle olunca, davacının kadroya geçmeden önceki dönemde sadece çalışmasının 11 ayın üzerine çıktığı yıllar olan 1999 ve 2000 yılı ile kadroya geçtiği dönemden feshe kadar olan tarihler esas alınarak yıllık izin alacağı hesap edilmesi gerekirken tüm çalışma süresi ( mevsimlik ve kadroya geçtikten sonraki çalışma süresi toplamı) üzerinden hesaplanması ve hüküm kurulması hatalıdır.
+3- Mahkemenin 6360 sayılı Yasa'nın 1.maddesine göre tüzel kişiliği sona eren ve tasfiye edilen ... İl Özel İdaresi yerine dava konusu uyuşmazlığı devralan ... Valiliği Yatırım İzleme ve Koordinasyon Başkanlığı hakkında hüküm kurması doğru olmuştur. Ancak, 14.02.1985 tarihli ve 3152 sayılı ... Bakanlığı Teşkilat ve Görevleri Hakkında Kanun'un 28 ve 28/A maddeleri, 12.11.2012 tarihli ve 6360 sayılı On Dört İlde Büyükşehir Belediyesi ve Yirmi Yedi İlçe Kurulması ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun'un 3.maddesi ile 4562 sayılı Organize Sanayi Bölgeleri Kanunu'nun 12.maddesine dayanılarak kurulan, 04.04.2014 tarihli ve 28962 sayılı Resmi Gazete'de yayınlanan Yönetmelik ile görev, yetki ve sorumlulukları ile çalışma usul ve esasları düzenlenen Yatırım ve İzleme Koordinasyon Başkanlıkları Büyükşehir Belediyelerinin bulunduğu illerde valiye bağlı olarak çalışan, genel bütçeye dahil valiliğin bir birimidir. Bu nedenle 492 sayılı Harçlar Kanunu'nun 13/j maddesine göre davalı kurum harçtan muaf olduğu halde harçla sorumlu tutulması da ayrı bir bozma nedenidir.
+O halde davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve karar bozulmalıdır.
+SONUÇ:Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, davalı harçtan muaf olduğundan harç alınmasına yer olmadığına, 18/10/2016 gününde oybirliğiyle karar verildi.
