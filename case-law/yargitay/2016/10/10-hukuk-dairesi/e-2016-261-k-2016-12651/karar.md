@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/261 E. , 2016/12651 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ... Anadolu 21. İş Mahkemesinden verilen 14.10.2015 günlü ve 2014/391 E., 2015/629 K. Sayılı sayılı hükmün, temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya kapsamında, davacının 27.10.2001 tarihinde vefat eden babası ...’ın davalı kurumda bulunan 5510 sayılı Yasanın 4/1-a-b ve c bentleri kapsamında sigortalılık sürelerini gösterir hizmet döküm cetveli ile şahsi dosyasının/tahsis dosyasının tamamının onaylı ve okunaklı bir suretinin davalı kurumdan temini ile iş bu dosya arasına eklendikten ve temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmek üzere dosyanın GERİ ÇEVRİLMESİNE, 18.10.2016 gününde oybirliğiyle karar verildi.
