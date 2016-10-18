@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2016/984 E. , 2016/7875 K.
+
+"İçtihat Metni"Mahkemesi : Kayseri Çocuk
+Suç : Kullanmak için uyuşturucu madde bulundurma
+
+Dosya incelenerek gereği düşünüldü:
+
+Sanık hakkında 01.06.2012 tarihinde verilen mahkumiyet kararından sonra, inceleme tarihine kadar zamanaşımını kesen başkaca bir işlemin yapılmadığı ve 5237 sayılı TCK'nın 66. maddesinin 1/e ve 2. fıkralarında öngörülen 4 yıllık dava zamanaşımı süresinin dolduğu anlaşıldığından; diğer yönleri incelenmeksizin hükmün BOZULMASINA, 5320 sayılı Kanun’un 8/1. ve 1412 sayılı CMUK’nın 322. maddelerinin verdiği yetkiye dayanılarak, 5271 sayılı CMK’nın 223/8. maddesi gereğince sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 18.10.2016 tarihinde oybirliğiyle karar verildi.
