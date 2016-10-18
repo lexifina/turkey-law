@@ -1,0 +1,6 @@
+22. Hukuk Dairesi 2016/17768 E. , 2016/23564 K.
+
+"İçtihat Metni"
+
+DAVA...Taraflar arasındaki kıdem, ihbar tazminatı, fazla mesai ... prim ücret alacaklarının ödetilmesi davasının bozmaya uyularak yapılan yargılaması sonunda; ilamda yazılı sebeplerle gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hüküm süresi içinde temyizen incelenmesi taraflar avukatlarınca istenilmesi... davacı avukatınca duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış... duruşma için.......2016 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü yapılan tebligata rağmen taraflar adına kimse gelmediğinden incelemenin evrak üzerinden yapılmasına karar verildikten sonra duruşmaya ... verilerek, Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+Dosyadaki yazılara, kararın bozmaya uygun olmasına delillerin takdirinde ... isabetsizlik bulunmamasına göre, ... tarafın yerinde görülmeyen bütün temyiz itirazlarının reddi ... usule... kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edenlerden davalıya yükletilmesine, ......2016 gününde oybirliği ... karar verildi.
