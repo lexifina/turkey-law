@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2016/5810 E. , 2016/6186 K.
+
+"İçtihat Metni" Yağma suçundan sanık ...'nin, 5237 sayılı Türk Ceza Kanunu'nun 148/1, 35/2 ve 62/1. maddeleri gereğince 1 yıl 3 ay hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesine göre hükmün açıklanmasının geri bırakılmasına dair ... Ağır Ceza Mahkemesinin 05/02/2016 tarihli ve 2015/169 esas, 2016/43 sayılı kararına yönelik itirazın kabulü ile anılan kararın kaldırılmasına ilişkin ... 2. Ağır Ceza Mahkemesinin 23/02/2016 tarihli ve 2016/250 değişik iş sayılı kararına karşı... Bakanlığının 31/07/2016 gün ve 2016/8214 sayılı kanun yararına bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının 20/09/2016 gün ve KYB/2016/331568 sayılı ihbar yazısı ile infaz dosyası 03/10/2016 tarihinde Dairemize gönderilmekle incelendi:
+
+Anılan Yazıda;
+
+(Dosya kapsamına göre, adı geçen sanığın sabıka kaydında yer alan hükmün açıklanmasının geri bırakılması kararının denetim süresi içinde yargılama konusu yağma suçundan mahkum olduğundan bahisle, 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun ile değişik 5271 sayılı Kanun’un 231/8. maddesinde yer alan "Denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanmasının geri bırakılmasına karar verilemez." şeklindeki düzenleme uyarınca itiraz kabul edilmiş ise de, yargılama konusu suç tarihinin 05/10/2012 olması karşısında, suç tarihinden sonra meydana gelen bu değişikliğin hükmün açıklanmasının geri bırakılması kurumunun maddi ceza hukukuna ilişkin sonuçlar doğuran karma bir yapıya sahip olması sebebiyle, 5237 sayılı Türk Ceza Kanunu'nun 7/2. maddesi uyarınca aleyhine uygulanamayacağı gözetilmeden, itirazın yazılı gerekçe ile kabulüne karar verilmesinde iisabet görülmemiş olduğundan bahisle 5271 sayılı CMK’nın 309. maddesi uyarınca anılan kararın bozulması) Dairemizden istenilmiştir.
+
+TÜ R K M İ L L E T İ A D I N A
+
+Kanun yararına bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığının ihbar yazısı, incelenen dosya içeriğine göre yerinde görüldüğünden kabulü ile, ... 2. Ağır Ceza Mahkemesinin 23/02/2016 tarih, 2016/250 Değişik İş sayılı kararının 5271 sayılı CMK'nın 309.maddesi gereğince BOZULMASINA, yerel Mahkemece kanun yararına bozma kararı doğrultusunda işlem yapılmak üzere dosyanın mahalline gönderilmesine, 18.10.2016 tarihinde oybirliğiyle karar verildi.
