@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2016/13574 E. , 2016/7916 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :... MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... sırasında ... Köyü çalışma alanında bulunan 565 parsel sayılı 224.000 metrekare yüzölçümündeki taşınmaz tarla niteliği ile ... adına tespit edilmiştir. Davacı...tapu kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın adına tescili istemiyle dava açmıştır. Mahkemece usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davacının davasının kabulüne; çekişmeli taşınmazın davacı ... mirasçıları adına payları oranında tapuya tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Mahkemece, davacı taraf yararına kazandırıcı zamanaşımı zilyetliği nedeniyle taşınmaz edinme koşullarının oluştuğu gerekçesiyle davanın kabulüne karar verilmiş ise de varılan sonuç dosya kapsamına ve yasal düzenlemelere uygun düşmemektedir. Davacı ...'ın tutunduğu tapu kaydının çekişmeli taşınmazı kapsamadığı, zilyetlik koşullarının oluştuğu yapılan keşif ve toplanan deliller ile belirlenmiştir. Esasen bu yön mahkemenin de kabulündedir. Ancak yargılama sırasında ölen davacı...belgesiz zilyetlik yolu ile en fazla 100 dönüm miktarında taşınmaz edinebileceği halde, değerlendirmede hataya düşülerek mirasçılarının her birinin 100 dönüm taşınmaz edinme hakkının bulunduğu gerekçesiyle taşınmazın tamamının davacı mirasçıları adına tesciline karar verilmesi isabetsizdir. Hal böyle olunca davacı taraftan tercih hakkı sorularak, tercihte bulunmadıkları taktirde mahkemece resen belirlenecek 100 dönüm miktarındaki taşınmaz bölümünün harita üzerinde gösterilmesi için dosyanın fen bilirkişisine tevdii ile bozma gereği doğrultusunda infaza elverişli rapor alınması, bu şekilde belirlenecek 100 dönüm miktarındaki taşınmaz bölümünün davacı mirasçıları adına; geri kalan bölümünün miktar fazlası olarak davalı ... adına tesciline karar verilmesi gerekir. Mahkemece bu husus göz ardı edilerek taşınmazın tamamının davacı taraf adına
+
+tesciline karar verilmesi isabetsiz olup, davalı Hazinenin temyiz itirazları bu nedenlerle yerinde bulunduğundan kabulü ile hükmün BOZULMASINA, 19.10.2016 gününde oybirliğiyle karar verildi.
