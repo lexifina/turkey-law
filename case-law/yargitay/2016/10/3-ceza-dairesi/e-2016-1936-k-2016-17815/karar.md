@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2016/1936 E. , 2016/17815 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece bozma üzerine verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık ... hakkında katılan ...'e karşı kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik temyiz incelemesinde;
+Sanık hakkında tayin olunan cezanın, karar tarihindeki miktar ve türü itibariyle hükmün, 14.04.2011 tarihinde yürürlüğe giren 6217 sayılı Kanunun 26. maddesi ile 23.03.2005 tarihli ve 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanuna eklenen geçici 2. madde uyarınca kesin nitelikte olup temyiz kabiliyeti bulunmadığından sanık müdafiinin temyiz isteminin 5320 Sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca istem gibi REDDİNE,
+2) Sanıklar hakkında katılan ...'e karşı kasten yaralama suçundan kurulan kurulan mahkumiyet hükümlerine yönelik temyiz incelemesinde;
+a) Sanıkların katılanı yüzde sabit ize neden olacak şekilde yaraladıkları halde hüküm kurulurken yüzde sabit iz yerine uzuv zaafı denilerek uygulama maddesinin TCK'nin 87/1-c maddesi yerine 87/1-a maddesi olarak gösterilmesi,
+b) Dairemizin bozma ilamı ile"Yargıtay Ceza Genel Kurulu'nun 2002/4-238 esas ve 2002/367 sayılı kararında açıklandığı üzere, ilk haksız hareketin kimden kaynaklandığı belirlenemediğinde şüpheli kalan bu halden sanıkların yararlandırılması suretiyle, sanıkların katılanlara yönelik yaralama eylemlerini haksız tahrik altında gerçekleştirdiği kabul edilerek cezasından indirim yapılması gerektiğine dair içtihadı da nazara alınıp, buna göre sanıklar hakkında haksız tahrik hükümlerinin uygulanmasının gerekip gerekmediğinin karar tartışmasız bırakılması" nedeniyle önceki karar bozulmuş ve mahkemece bozma ilamına uyulduğu halde 5237 sayılı TCK'nin 29. maddesi uyarınca asgari oranda (1/4) haksız tahrik indirimi yapılması gerekirken yazılı şekilde (1/2) yarı oranında haksız tahrik indirimi yapılmak suretiyle sanıklar hakkında eksik ceza tayini,
+c) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı resmi gazetede yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas- 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle 5237 sayılı TCK'nin 53. maddesinde belirilen hak yoksunlukları yönünden sanıkların hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafiinin ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden 6723 sayılı Kanunun 33. maddesi ile değişik 5320 sayılı Kanunun 8/1 maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 19/10/2016 gününde oybirliğiyle karar verildi.
