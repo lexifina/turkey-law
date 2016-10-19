@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2016/362 E. , 2016/17781 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Beraate, mahkumiyete dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) O yer Cumhuriyet savcısı ...'ün temyiz itirazlarının incelenmesinde;
+O yerdeki diğer Cumhuriyet savcısı ...'in hazır olduğu 21.01.2014 tarihli karar celsesinde usulüne uygun olarak tefhim edilen hükme karşı, o yer Cumhuriyet savcısı...'ün 1412 sayılı CMUK'un 310. maddesinde gösterilen bir haftalık yasal süre geçtikten sonra 06.03.2014 havale tarihli dilekçe ile yaptığı temyiz isteğinin 1412 sayılı CMUK'un 317. maddesi gereğince REDDİNE,
+2) O yer Cumhuriyet savcısı...'in, sanık ... hakkında müşteki ...'a karşı tehdit ve hakaret suçlarından kurulan beraat hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre o yer Cumhuriyet savcısının temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+3) O yer Cumhuriyet savcısı ...'in, sanık ... hakkında mağdur ...'ı kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+a) Mağdurun sanığa yönelik "sen zaten düşmüşsün, sana Allah vurmuş birde ben vurmayayım" şeklindeki sözleri üzerine maruz kaldığı haksız fiilin meydana getirdiği hiddetin etkisiyle suçu işlediği kabul edilen sanık hakında, 5237 sayılı TCK’nin 29. maddesi uyarınca haksız tahrik indirimi yapılırken, indirim oranının mağdurdan kaynaklanan hareketlerin haksızlık içeriği dikkate alınarak dosya kapsamına uygun olarak belirlenmesi gerektiği gözetilmeden, adalet duygularını zedeleyecek şekilde haksız tahrik indiriminin en üst orandan yapılması suretiyle sanık hakkında eksik cezaya hükmolunması,
+b) 28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun’un 81. maddesi ile 5275 sayılı Kanun’un 106/3. maddesindeki “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” şeklindeki düzenlemeye aykırı olarak, hükümde infaz yetkisini kısıtlayacak şekilde hükmolunan adli para cezasının ödenmemesi durumunda hapse çevrileceğinin ihtarına karar verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısnın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 19.10.2016 gününde oybirliğiyle karar verildi.
