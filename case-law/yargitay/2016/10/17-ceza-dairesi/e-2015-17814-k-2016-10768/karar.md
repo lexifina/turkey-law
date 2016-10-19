@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2015/17814 E. , 2016/10768 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Tebligat Kanunu'nun 19. maddesinde "Mevkuf ve mahkumlara ait tebliğlerin yapılmasını, bunların bulunduğu müessese müdür veya memuru temin eder." düzenlemesinin yer aldığı ve 5271 sayılı CMK’nın 35/3. maddesi uyarınca tebliğ tarihinde serbest olmayan veya tutuklu bulunan kişiye kararın okunup anlatılması gerektiği ancak tebligat sırasında cezaevinde bulunan sanık ...'a hüküm tebliğ edilirken bu usule uyulmayarak sadece kararın tebliği ile yetinildiği bu haliyle 05.05.2009 tarihinde yapılan tebligatın geçersiz olduğu anlaşıldığından, sanığın 12.12.2013 tarihli temyiz istemi süresinde kabul edilerek yapılan incelemede;
+Sanık ... hakkında 5237 sayılı TCK'nın 116/1-4, 119/1-c maddeleri uyarınca, zamanaşımı süresince mahallinde işlem yapılması ve sanık ... hakkında konut dokunulmazlığını ihlal suçundan ek iddianame ile kamu davası açıldığı halde hüküm kurulmamışsa da, mahallinde karar alınması olanaklı görülmüştür.
+Hüküm tarihine kadar yapılan yargılama gideri toplamı, 5271 sayılı CMK'nın 324/4. maddesine atıfta bulunan 6183 sayılı Amme Alacaklarının Tahsil Usulü hakkında Kanunu'n 106. maddesindeki terkin edilmesi gereken tutar olan 20-TL'den az olduğu halde yargılama giderinin sanıklardan tahsiline karar verilmiş ise de, hüküm kesinleşinceye kadar yapılacak yargılama giderlerinin de toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıklardan tahsili gereken yargılama giderinin yukarıda açıklanan terkin miktarından az olması halinde Devlet hazinesi üzerinde bırakılmasının infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ... müdafii ve sanık ...'ın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye kısmen uygun olarak ONANMASINA, 19.10.2016 tarihinde oybirliğiyle karar verildi.
