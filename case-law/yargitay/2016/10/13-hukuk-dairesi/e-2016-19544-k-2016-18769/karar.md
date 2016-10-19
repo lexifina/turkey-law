@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2016/19544 E. , 2016/18769 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı bankadan Konut kredisi kullandığını, davalının kendisinden haksız kesinti yaptığını ileri sürerek, dosya masrafı vs. adı altında tahsil edilen 3.155,00TL asıl alacağını işlemiş faiziyle birlikte icra takibine koyduğunu ancak davalının haksız itiraz ettiğini ileri sürerek, vaki itirazın iptaline, takibin devamına ve davalı aleyhine icra inkar tazminatına hükmedilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davacının davasının kısmen kabulü ile, bilirkişi raporunda tespit edildiği gibi 1.900,00TL istihbarat ücreti ve 750,00TL ekspertiz ücreti olmak üzere toplam 2.650,00TL yönünden itirazın iptaline, bu miktar bakımından takibin devamına, şartlar oluşmamakla inkar tazminatına hükmedilmesine yer olmadığına, karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-28/05/2014 tarihinde yürürlüğe giren 6502 Sayılı Tüketicinin Korunması Hakkında Kanunu'nun 68/1. maddesine göre; değeri iki bin Türk Lirasının altında bulunan uyuşmazlıklarda ilçe tüketici hakem heyetlerine, üç bin Türk Lirasının altında bulunan uyuşmazlıklarda il tüketici hakem heyetlerine, büyükşehir statüsünde bulunan illerde ise iki bin Türk Lirası ile üç bin Türk Lirası arasındaki uyuşmazlıklarda il tüketici hakem heyetlerine başvuru zorunludur. Bu değerlerin üzerindeki uyuşmazlıklar için tüketici hakem heyetlerine başvuru yapılamaz. Yeniden değerleme oranındaki artış nedeniyle 01.01.2015 tarihinden itibaren yasadaki 2.000 TL'lik tutar 2.200 TL'ne, 3000 TL'lik tutar 3.300 TL'ne yükselmiştir. Bu husus dava şartı olup, Tüketici Mahkemelerince re'sen dikkate alınması gerekir.
+Somut olayda davacı kredinin kullanılması sırasında kendisinden tahsil edilen toplam 3.155,00TL masrafa ilişkin talepte bulunmuş; mahkemece davanın kısmen kabulüne karar verilmiştir. Dava tarihi itibariyle 3.155,00TL kredi masrafına bakma görevinin il tüketici hakem heyetine ait olduğu anlaşılmaktadır. Hal böyle olunca mahkemece, dava değerinin 6502 sayılı yasanın 68. maddesi gereğince Tüketici Sorunları Hakem Heyetine başvuruda bulunmasını zorunlu kılan miktarda olduğu ve bu miktar için mahkemeye dava açılmasının yasa gereği mümkün olmadığı gerekçesiyle, davanın dava şartı noksanlığı (HMK 114-b maddesi) nedeniyle usulden reddine karar verilmesi gerekirken, yazılı şekilde işin esasına girilerek davanın kısmen kabulüne karar verilmiş olması, usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre davalının sair temyiz itirazlarının incelenmesine bu aşamada gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan kararın BOZULMASINA,(2) numaralı bentte açıklanan nedenle davalının sair temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 19/10/2016 gününde oybirliğiyle karar verildi.
