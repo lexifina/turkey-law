@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2015/19717 E. , 2016/9804 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Gümrük müdürlüğü adına hazine vekilinin temyiz talebine ilişkin yapılan incelemede;
+Sanığın eyleminin suç tarihi itibariyle 5752 sayılı Yasa ile değişik 4733 sayılı Yasa'nın 8/4. fıkrası kapsamında kaldığı cihetle, suçtan doğrudan zarar görmeyen gümrük idaresinin davaya katılma ve hükmü temyize yetkisinin bulunmadığı gibi katılmasına karar verilmesi de hükmü temyiz yetkisi vermeyeceğinden, gümrük idaresi adına hazine vekilinin vaki temyiz talebinin 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 317. maddesi gereğince REDDİNE,
+2- Sanık ...'nın hakkında kurulan mahkumiyet hükmüne yönelik temyiz talebine ilişkin yapılan incelemede ise;
+Sanık hakkında 5607 sayılı Yasa'ya muhalefet iddiası ile açılan kamu davasının yapılan yargılaması neticesinde, 16.03.2011 tarihli karar hükmün açıklanmasının geri bırakılmasına karar verildiği, bu karara karşı Gümrük İdaresi vekilinin yapmış olduğu itiraz üzerine .... Ağır Ceza Mahkemesinin 28.07.2011 tarih ve 2011-974 sayılı kararı ile kamu zararı giderilmediğinden bahisle hükmün açıklanmasının geri bırakılmasına dair kararın kaldırıldığı sanık hakkında temyize konu 16/02/2012 tarihli hükmün kurulduğu anlaşılmakla,
+Suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, sanığın eyleminin 4733 sayılı yasaya muhalefet suçunu oluşturup bu suçtan doğrudan zarar görenin ise Tütün ve Alkol Piyasası Düzenleme Kurumu olduğu, Gümrük İdaresinin davaya katılma hakkının olmadığı ve mahkemece katılmasına karar verilmesinin de yasa yollarını kullanma hakkını vermeyeceği, bu anlamda hükmün açıklanmasının geri bırakılmasına, ilişkin 16.03.2011 tarihli hükme yönelik Gümrük İdaresinin değil, Tütün ve Alkol Piyasası Düzenleme Kurumu’nun itiraz hakkının bulunduğu, itiraz hakkı bulunmayan gümrük idaresinin itirazı üzerine itiraz merciinin itirazın kabulü ve hükmün açıklanmasına karar verilmesinin mümkün olmadığı gözetilmeden itiraz üzerine verilen karara dayanılarak kamu zararı açıkça ihtar edilen sanık hakkında açıklanması geri bırakılan hükmün, açıklanmasına karar verilerek yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 19.10.2016 günü oybirliği ile karar verildi.
