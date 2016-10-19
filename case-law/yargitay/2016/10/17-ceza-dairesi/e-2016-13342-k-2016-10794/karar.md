@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2016/13342 E. , 2016/10794 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık hakkında kurulan hükümde Dairemizce de benimsenen ve Y.C.G.K.'nın 26.03.2013 günlü, 2012/6-1232 Esas ve 2013/106 Karar sayılı içtihadında belirtildiği üzere, çalınan malın 3. kişiye satılması halinde; 5237 sayılı TCK’nın 168. maddesinin uygulanabilmesi için hırsızlık suçunun failinin, sattığı yeri veya kişiyi söyleyerek çalınan malın, hırsızlık suçunun mağduruna iadesini sağlamasının tek başına yeterli olmadığı, failin bizzat pişmanlık göstererek, satın alan iyiniyetli ise; sattığı yeri veya kişiyi söyleyerek çalınan malın hırsızlık suçunun mağduruna iadesini sağlamasının yanında aynen geri verme veya tazmin suretiyle satın alanın zararını da gidermesi, kötü niyetliyse; satın alandan elde ettiği para veya sağladığı menfaati, kazanç müsaderesine konu edilmek üzere soruşturma makamlarına teslim etmesi gerekir. Sanığın suça konu cep telefonunu sattığı ...'i arayarak karakola çağırması ve ...'in müştekiye ait cep telefonunu polise teslim etmesiyle iadenin sağlandığı olayda, satın alan hakkında TCK'nın 165. maddesinden işlem dahi yapılmadığına göre, iyiniyetli olarak kabul edilmesi gereken ...'in zararının sanık tarafından giderilip giderilmediği araştırılmaksızın, 5237 sayılı TCK'nın 168. maddesiyle uygulama yapılması, aleyhe temyiz bulunmadığından bozma sebebi yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...'nün temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 19.10.2016 tarihinde oybirliğiyle karar verildi.
