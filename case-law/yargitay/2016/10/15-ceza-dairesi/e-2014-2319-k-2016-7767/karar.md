@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/2319 E. , 2016/7767 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : CMK. 223/2-a maddeleri gereğince beraat
+
+Nitelikli dolandırıcılık suçundan sanıklar hakkında verilen beraat hükmü, katılan vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanık ...'un ....A.Ş. nin ortaklarından, diğer sanık ...'in de bu şirkette muhasebe elemanı olarak çalışan olduğu, sanıkların fikir ve eylem birliği içinde çift imza ile düzenlenmesi gerektiğini bildikleri çekleri tek imza ile düzenleyip imzalayıp ...'ne borçlarının silinerek şirket üzerindeki bloke işlemini kaldırmak için farklı zamanlarda verip katılan kurumu dolandırdıkları iddia olunan olayda; ...A.Ş. nin 17.04.2008 tarihi itibariyle vadesi geçmiş toplam 87.919,50 TL borcunun bulunduğu, bahse konu çeklerin önceden doğmuş olan bu borcun mahsubu amacı ile katılan kuruma verildiği, Yargıtay C.G.K'nın 03.03.1998 gün ve 6/8-69 sayılı kararında açıklandığı üzere önceden doğmuş bir zarar veya doğmuş bir borç için hileli davranışlarda bulunulması halinde zarar veya borç, kandırıcı nitelikteki davranışlar sonucu doğmayacağından dolandırıcılık suçunun oluşmayacağının belirtilmesi karşısında, suça konu çekin katılanlara önceden doğan borç nedeni ile sonradan düzenlenerek verildiği, taraflar arasındaki uyuşmazlığın hukuki nitelikte olduğu, dolandırıcılık suçunun unsurlarının oluşmadığı anlaşılmakla, mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin sübutun oluştuğuna dair temyiz itirazlarının reddiyle hükmün ONANMASINA, 19/10/2016 tarihinde oybirliğiyle karar verildi.
