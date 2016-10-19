@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/2285 E. , 2016/7766 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma, tehdit, dolandırıcılık
+HÜKÜM : CMK 223/2-e md gereği beraat
+
+Dolandırıcılık, güveni kötüye kullanma, tehdit suçlarından sanıklar hakkında verilen beraat hükmü katılan tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Katılanın ...isimli iş yeri için emlakçı olan sanık ...'nin kayınbiraderinin .... mahallesindeki dükkanını kiraladığı, sanık ...'ın katılanın iş yerinde çalıtığı, katılanın diğer işleri nedeni ile şehir dışında bulunduğu dönemde sanık ...' nin katılana ait bir kısım mobilya malzemelerini iş yerinden götürerek kendisine mal edindiği ve güveni kötüye kullandığı, diğer sanık ...'nin de katılana haber vermeksizin dükkanı başkasına kiraladığı böylece dolandırdığı, katılanın bu durumu öğrenerek ....' ye geldiğinde sanıklarla durumları konuşmak istediği ancak sanıkların katılanı öldürmekle tehdit ettikleri iddia olunan olayda; ....İcra dairesi 2005/3150 sayılı takip ve buna bağlı haciz tutanakları, tanık beyanları, dikkate alındığında, sanık ...'nin katılanın çalışanı olmadığı, katılanın kiraladığı işyerinde eşyalarına haciz işlemi uygulandığı ve malların ....'iemin olarak... isimli kişiye bırakıldığı bu kapsamda sanık ...'nin güveni kötüye kullanma suçunu işlediği yönünde delil bulunmadığı, emlakçı olan sanık ...'nin iş yerini başkasına kiralamış olması halinin dolandırıcılık suçunun hile unsurunu barındırmadığı, keza sanıkların olanları katılanı ölümle tehdit ettiği yönünde delil bulunmadığı oluş ve dosya kapsamından anlaşılmakla, mahkemenin kabul ve uygulamasında isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılanın temyiz itirazlarının reddi ile hükmün ONANMASINA, 19/10/2016 tarihinde oybirliğiyle karar verildi.
