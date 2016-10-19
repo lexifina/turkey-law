@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2015/7136 E. , 2016/7050 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+1-Sanığın işyeri hakkında birden çok kez mühürleme ve mühür bozma tutanağı düzenlendiği, dosya içerisindeki evraklarda 12. kez mührün bozulduğunun belirtildiği, yapılan UYAP sorgulamasında birden çok dava açıldığı ve yapılan yargılamaların devam ettiği cihetle, her iddianameye kadar olan eylemlerin zincirleme biçimde işlenmiş bir mühür bozma suçunu, iddianameden sonraki eylemlerin ise ayrı suçu oluşturacağı gözetilerek, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi, mükerrer yargılama yapılmaması ve zincirleme suç hükümlerinin değerlendirilmesi açısından; sanık hakkında aynı işyeri ile ilgili olarak mühür bozma suçundan açılmış başka davalar bulunup bulunmadığı araştırılıp varsa bu dosyalar da duruşmaya getirtilip incelenerek davaların aynı işyerine ilişkin olduğunun tespiti halinde mümkünse birleştirilmesi, aksi halde bu davayı ilgilendiren kısımlarının onaylı örnekleri dosya içerisine konulup, hukuki kesintiyi oluşturan iddianamelerin düzenlendiği ve suçun işlendiği tarihler saptanarak, sanığın eylemlerinin ayrı suçları oluşturup oluşturmadığı ya da zincirleme suç niteliğinde olup olmadığının belirlenmesi ve sonucuna göre hukuki durumunun takdir ve tayini gerekirken yazılı şekilde karar verilmesi,
+2-Kendini vekille temsil ettiren katılan idare lehine hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca maktu vekalet ücretine hükmedilmemesi,
+Yasaya aykırı, katılan vekili ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 19.10.2016 gününde oybirliği ile karar verildi.
