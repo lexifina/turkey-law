@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2015/12463 E. , 2016/6035 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra ... Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, itirazın kaldırılması ve kiralananın tahliyesi istemlerine ilişkindir. Mahkemece davanın reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+Davacı alacaklı, .../03/2014 tarihinde başlatmış olduğu haciz ve tahliye istekli icra takibi ile ödenmediği iddia olunan kira bedellerinin tahsilini talep etmiş, otuz gün ödeme süreli ödeme emri davalı borçluya 01/04/2014 tarihinde tebliğ olunmuştur. Davalı borçlu takibe süresinde, 02/04/2014 tarihinde itiraz etmiş ve aynı gün icra müdürlüğünce icra takibinin durdurulması kararı verilmiştir. İİK.nun 269/III maddesi gereğince davacı alacaklı, itirazın tebliği tarihinden itibaren altı ay içinde itirazın kaldırılmasını isteyebilir. İcra dosyasında İİK.nun 59.maddesi uyarınca itiraz dilekçesi davacı alacaklıya tebliğ edilmediğine göre itirazın kaldırılması ve tahliye davasının süresinde açıldığının kabulü gerekir. Bu durumda mahkemece işin esasının incelenerek sonucuna göre bir karar verilmesi için kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici ....madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA ve istek halinde peşin alınan temyiz harcının temyiz edene iadesine, .../.../2016 tarihinde oybirliğiyle karar verildi.
