@@ -1,0 +1,19 @@
+17. Hukuk Dairesi 2014/11240 E. , 2016/9184 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVALILAR : 1-...
+2-...
+3-...
+4-...
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, 23.03.2010 tarihinde meydana gelen trafik kazasında davacı ...'ın yolun karşısına geçmek için beklediği sırada davalılardan ...'in sevk ve idaresindeki ... plakalı aracın, davalılardan ...'ın sevk ve idaresindeki...plakalı araca çarpması sonucu bu aracın davacıya çarptığını, davacının ağır yaralandığını, vücudunda kemik kırıklarının oluştuğunu ve başkalarının bakımına muhtaç hale geldiğini, olayın meydana gelmesinde davacının herhangi bir kusurunun bulunmadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik tedavi, refakatçi, yol gideri ve diğer masraflar için 1.000,00 TL maddi tazminat ile 25.000,00 TL de manevi tazminatın olay tarihinden işleyecek yasal faiziyle birlikte davalılardan müştereken müteselsilen tahsilini talep etmiş, ıslahla maddi tazminat talebini yükseltmiştir.
+Davalılardan ... vekili, dava konusu kazanın meydana gelmesinde müvekkilinin kusurunun bulunmadığını belirterek davanın reddini savunmuştur.
+Diğer davalılar cevap dilekçesi sunmamıştır.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre, davacının maddi tazminat talebi yönünden davasının kabulüne, 100,00 TL tedavi gideri, 100,00 TL yol gideri, 2.125,00 TL refakatçi giderinin olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müşteken müteselsilen alınarak davacıya verilmesine, davacının manevi tazminat talebi yönünden davasının kısmen kabulüne 15.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle
+...
+
+birlikte davalılardan müşteken müteselsilen tahsiline fazlaya ilişkin manevi tazminat isteğinin reddine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına ve özellikle, hükme esas alınan bilirkişi raporundaki kusur dağılımının oluşa uygun olması sebebiyle benimsenmesinde, manevi tazminatın takdirinde B.K.nun 47. maddesindeki özel haller dikkate alınarak hak ve nesafet kuralları çerçevesinde karar verilmesinde bir usulsüzlük bulunmamasına göre, davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 1.178,35 TL peşin harcın onama harcına mahsubuna 20.10.2016 gününde oybirliğiyle karar verildi.
+
+...
