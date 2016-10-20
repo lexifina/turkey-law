@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2016/1931 E. , 2016/7109 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet, ortadan kadırma
+
+I – Sanıklara yüklenen 2002, 2003 ve 2004 takvim yıllarında sahte fatura düzenlemek suçuna yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü uyarınca; sanıklara yüklenen suçların yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımı suç tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının ortadan kaldırıldığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II – Sanıklara yüklenen 2005 takvim yılında sahte fatura düzenlemek suçuna yönelik temyiz itirazlarının incelenmesine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen suçun yasada gerektirdiği cezasının türü ve üst sınırına göre en son düzenlenen fatura tarihinin Nisan 2005 olduğu gözetilerek suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği tarihten hüküm tarihine kadar gerçekleştiği gözetilmeden yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekili ve sanıkların temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı Kanun'un 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 20.10.2016 gününde oybirliğiyle karar verildi.
