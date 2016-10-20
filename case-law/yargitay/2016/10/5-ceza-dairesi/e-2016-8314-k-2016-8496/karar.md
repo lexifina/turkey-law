@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8314 E. , 2016/8496 K.
+
+"İçtihat Metni"Yağma ve suç işlemek amacıyla örgüt kurma suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında;...Ağır Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen...Ağır Ceza Mahkemesinin 12/05/2016 gün ve 2016/113 E. 2016/107 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/10/2016 tarihinde oybirliğiyle karar verildi.
