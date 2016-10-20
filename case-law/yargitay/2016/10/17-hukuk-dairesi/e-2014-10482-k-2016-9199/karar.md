@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2014/10482 E. , 2016/9199 K.
+
+"İçtihat Metni"...
+-K A R A R-
+
+1-Davalı ... şirketinin vekili Av. ...’in vekaleti süreli olup 31.12.2012 tarihine kadar geçerlidir. Davalı ... şirketinin yeni vekilleri ise; Av. ... ve Av. ...’tur. Mahkemece, gerekçeli karar davalı ... şirketinin süresi biten vekalette ismi bulunan Av. ...’e 17.03.2014 tarihinde tebliğ edilmiş ve sehven davalı ... şirketinin vekilleri Av. ... ile Av. ...’a davalı ... vekili olarak gerekçeli karar tebliğ edilmiş, yanlışlığın farkedilmesi üzere davalı ...’e asil olarak da gerekçeli karar tebliğ edilmiştir. Davalı ... süresinde kararı temyiz etmiştir. Yerel mahkeme hükmünün, süresi biten vekaletnamede ismi bulunan vekile tebliğ edildiği, davalı ... şirketinin yeni vekilleri Av. ...'e veya Av. ...’a tebliğine dair belgeye dosyada rastlanılmadığından, adı geçenlere hüküm tebliğ edilmiş ise tebliğ belgesinin dosyaya konulması ya da kayıtlar üzerinde inceleme yapılmak suretiyle tebliğ tarihinin saptanıp bildirilmesi, aksi halde hükmün anılan davalı ... şirketi vekillerine, 6099 sayılı yasanın 3. maddesi ile değişik 7201 sayılı Tebligat Kanunu'nun 10. maddesi de dikkate alınarak usulüne uygun şekilde tebliğ ile temyiz süresinin beklenmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için,
+2-Nisbi harca tabi davalarda, hükmü temyiz eden davalının temyiz ilam harcının 1/4'ünü peşin olarak yatırması gerekmektedir. (10.05.1965 gün ve 1/1 Sayılı İçtihadı Birleştirme Kararı) Temyiz eden davalı ...’in süresinde verdiği temyiz dilekçesinin temyiz defterine
+...
+
+kaydı yapılmış olmasına rağmen, peşin temyiz harcını yatırmadığı anlaşılmaktadır. Bu durumda 25.01.1985 gün ve 5/1 sayılı İ.B.K. gözönünde tutularak, davalı ...’e harcı ikmal etmesi için 6100 Sayılı HMK'nun geçici 3/2 maddesi delaletiyle, 1086 Sayılı HUMK'nun 434. maddesi gereğince süre verilmesi, süresi içerisinde harç yatırılmadığı takdirde aynı madde gereğince işlem yapılması, süresi içerisinde harç yatırıldığı takdirde dosyanın temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 20/10/2016 gününde oybirliğiyle karar verildi.
