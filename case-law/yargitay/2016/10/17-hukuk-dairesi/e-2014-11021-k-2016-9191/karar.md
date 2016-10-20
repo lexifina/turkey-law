@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2014/11021 E. , 2016/9191 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVACILAR : 1-...
+2-...
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacılar vekili, davacıların müşterek çocuğu.... 14/12/2007 tarihinde meydana gelen trafik kazası neticesinde (yaya halinde iken) yaşamını yitirdiğini, davalı ... şirketine tazminat için başvuruları üzerie davalı tarafın bir miktar tazminat ödemesi gerçekleştirmesine rağmen bunun gerçek zararı karşılamadığını, ayrıca cenaze ve defin için bir takım masraflarda yapıldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile her bir davacı için ayrı ayrı 1.000 TL destekten yoksun kalma tazminatı ile 2.000 TL cenaze ve defin gideri olmak üzere toplam 4.000 TL’nin kaza tarihinden itibaren işleyecek reeskont fazi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, 16.01.2014 tarihli ıslah dilekçesi ile dava miktarını toplam 18.480,60 TL olarak arttırmıştır.
+Davalı ... şirketi vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davanın kabulü ile; davacı ... için 5.916,37 TL destekten yoksun kalma tazminatının, davacı ... için 8.564,23 TL destekten yoksun kalma tazminatının ve 4.000 TL cenaze ve defin giderinin temerrüd tarihi olan 20.01.2008 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacılara verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, özellikle oluşa uygun olarak düzenlenen aktüerya bilirkişisi raporunda belirtilen destek tazminatına ilişkin hesaplamanın ve oluşa uygun olarak düzenlenen uzman
+...
+
+bilirkişi raporunda belirtilen kusur oranının hükme esas alınmasında bir usulsüzlük bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı ile cenaze ve defin gideri istemine ilişkindir. Yargıtay’ın yerleşik uygulamaları gereği davalı taraf davacıların meydana gelen trafik kazası sonucu oluşan gerçek ve zorunlu defin gideri zararlarını tazmini ile sorumlu olup davacı tarafın kendi değerlerine, yerel örf ve adetlerine göre yaptığı özel giderlerden sorumlu değildir. Bu bağlamda; taziye teşekkür giderleri, yemek giderleri, mevlit gideri v.s gibi zorunlu olmayan cenaze merasimi giderlerine yönelik istemin reddi gerekirken bu taleplerinde içinde bulunduğu meblağın toplamı üzerinden belirlenen rakama göre yüksek miktarda cenaze ve defin giderine hükmedilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA ve peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 20.10.2016 gününde oybirliğiyle karar verildi.
