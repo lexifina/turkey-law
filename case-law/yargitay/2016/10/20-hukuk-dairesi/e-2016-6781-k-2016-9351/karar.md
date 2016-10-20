@@ -1,0 +1,9 @@
+20. Hukuk Dairesi 2016/6781 E. , 2016/9351 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalılar Hazine ve Orman Yönetimi tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+Çekişmeli taşınmazın bulunduğu yeri kapsayan 1985-1990'lı yıllara ait hava fotoğrafları ve bunlardan elde edilen memleket haritaları bulunduğu yerden getirtilerek dosya içine konulduktan sonra, dava dosyası hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek getirtilen 1985-1990'lı yıllara ait hava fotoğrafları ve bunlardan elde edilen memleket haritalarının ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de memleket haritası ve hava fotoğrafı ölçeğine bilgisayar ortamında (... veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunun çevre parsellerle birlikte memleket haritası ve hava fotoğrafları üzerinde gösterilmesi, hava fotoğraflarının stereoskop aleti vasıtasıyla üç boyutlu incelemesi yapılarak, taşınmaz üzerindeki bitki örtüsünü oluşturan unsurların tek tek sayı olarak tarif edildiği, ağaçların cinsi, ortalama yaşı, kapalılık oranı, hakim ağaç türü ve kullanım şeklinin detaylı olarak incelendiği ek rapor düzenlettirilerek bu dosyaya konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın yerel mahkemeye gönderilmesine 20/10/2016 günü oybirliğiyle karar verildi.
