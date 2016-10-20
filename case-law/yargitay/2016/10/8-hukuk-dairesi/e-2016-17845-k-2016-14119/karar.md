@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2016/17845 E. , 2016/14119 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+KARAR
+Alacaklı tarafından basın yoluyla kişilik hakkına saldırı nedeniyle manevi tazminat ilamına dayanılarak başlatılan takipte, borçlu vekili takip dayanağı ilamın kişiler hukukuna ait olması nedeniyle kesinleşmeden takip konusu yapılamayacağını belirtip takibin iptaline karar verilmesini istemiş; Mahkemece şahsın hukukuna ilişkin ilamın kesinleşmeden infaz edilemeyeceği gerekçesiyle takibin iptaline karar verilmiştir.
+HMK'nun geçici 3. maddesinin atfı ile uygulanması gereken HUMK 443/4 (HMK'nun 367/2.) maddesine göre, aile ve şahsın hukuku ile ilgili ilamlar kesinleşmedikçe icra takibine konu edilemezler. Anılan maddede belirtilen hükümler, Türk Medeni Kanunu'nun "Kişiler Hukuku" ve "Aile Hukuku" kitaplarında yer alan konulara ilişkin tüm hükümler olmayıp, kişinin doğrudan şahsı ya da ailevi yapısı ile ilgili hukuki durumunda değişiklik yaratan ilamlar ile bu ilamların fer'i niteliğindeki hükümlerdir.
+Mahkemece, Dairemizin önceki içtihatları doğrultusunda kişilik haklarına saldırı sebebiyle manevi tazminata hükmedilmesi durumunda kesinleşmeden takip yapılamayacağı gerekçesiyle takibin iptaline karar verilmiştir. Ancak Dairemizin yeniden yaptığı değerlendirmeler ile oluşan içtihat gereğince tarafların şahsı ya da ailevi yapılarına ilişkin hukuki durumlarında bir değişiklik yaratmayan, sonuçları itibariyle ancak tarafların mal varlığını etkileyen ilamların, diğer alacak ilamları gibi kesinleşmeden icraya konulması mümkündür.
+O halde, takip konusu basın yoluyla kişilik hakkına saldırı nedeniyle hükmedilen manevi tazminata ilişkin ilamın takibe konulabilmesi için kesinleşmesi gerekmediğinden şikayetin reddine karar verilmesi gerekirken kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca BOZULMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 29,20 TL peşin harcın istek halinde temyiz edene iadesine 20.10.2016 gününde oybirliğiyle karar verildi.
