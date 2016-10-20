@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8313 E. , 2016/8495 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve 5607 sayılı Yasaya muhalefet suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... ... 1. Ağır Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 14/04/2016 gün ve 2016/101 E. 2016/70 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/10/2016 tarihinde oybirliğiyle karar verildi.
