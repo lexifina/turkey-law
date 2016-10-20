@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2015/18538 E. , 2016/12698 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Mahkemece, ilamında belirtildiği şekilde davanın konusuz kalması sebebiyle esas hakkında karar verilmesine yer olmadığına karar verilmiştir.
+Hükmün, temyizin reddine ilişkin ek kararın davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun Geçici 3'üncü maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 489'uncu maddesinin yollamada bulunduğu, aynı Kanunun 388'inci maddesindeki unsurları içerir biçimde yapılmadığı gibi gerekçeli kararın da tebliğ edilmediği anlaşıldığından, ... Mahkemesi'nin 2012/1034 bireysel başvuru numaralı talep konusunda verdiği, 10 Mayıs 2014 tarihli ve 28996 sayılı Resmi Gazetede yayımlanan 20.03.2014 tarihli kararında yer alan “...başvurucuya ilk derece mahkemesi kararının gerekçesini bilerek ve bu gerekçeye karşı iddialarını sunacak şekilde temyiz başvurusu yapma imkânı verilmesinde hukuki yarar bulunduğu...” şeklindeki gerekçe de dikkate alınmak suretiyle;
+Gerekçeli kararın; yukarıdaki bentte gereğince gerekçeli kararın temyiz eden davalı Kurum vekiline tebliğ edilmediği, kararın 11.6.2015 tarihinde davalı Kurum vekilince temyiz edildiği, dosya kapsamından gerekçeli kararın davalı Kurum tarafından daha öncesinden öğrenildiğine ilişkin belge bulunmadığı dikkate alınarak davalı Kurum vekilinin temyizinin süresinde yapıldığı gözetilerek Mahkemenin 11.6.2015 tarihli “temyiz talebinin reddine” dair ek kararının bozulmasına,
+Hükmün esasına ilişkin temyiz itirazlarının incelenmesinde;
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 20.10.2016 gününde oybirliğiyle karar verildi.
