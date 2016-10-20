@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2016/3551 E. , 2016/4339 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... Mağaza Güvenlik Sistemleri San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 2. Asliye Hukuk Hakimliğince verilen ... gün ve ... sayılı hükmün Yargıtayca incelenmesi davalı ... Mağaza Güvenlik Sistemleri San. ve Tic. Ltd. Şti. vekili tarafından istenilmekle eksiklik nedeniyle mahalline iade edilen dosya ikmâl edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Yerel mahkemenin kararı davalı vekilince 21.01.2014 tarihinde temyiz edilmiş ise de; vekâletnamesi süreli olup 13.06.2012 tarihinde bitmiş, Dairemizin 13.04.2015 tarihli geri çevirme kararı üzerine temyiz eden vekil ve davalı asil adresine mahkeme kararının tebliğ ve temyiz tarihleri itibari ile geçerli olan vekâletname ibraz edilmek üzere meşruatlı davetiye tebliğ edilmesine rağmen temyiz eden vekil adına bu tarih itibari ile geçerli vekâletname ibraz edilmemiştir. Bu hali ile izacet de verilmediğinden temyiz eden vekilinin temyizi yetkisiz olması nedeni ile geçersiz olduğundan, mahkemece bu işlemlerden sonra davalı asil adresine yerel mahkeme kararı tebliğ edilmiş olmakla birlikte 6100 sayılı HMK'nın geçici 3. maddesi yollaması ile uygulanması gerekli 1086 sayılı HUMK'nın 432/I. maddesi hükmünde öngörülen 15 günlük süre içerisinde karar temyiz edilmediği, bu durumda usulünce yapılmış temyiz istemi bulunmadığından dosyanın esas yönünden inceleme yapılmaksızın mahalline GERİ ÇEVRİLMESİNE, 20.10.2016 gününde oybirliğiyle karar verildi.
