@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8222 E. , 2016/8491 K.
+
+"İçtihat Metni"Hizmet nedeniyle güveni kötüye kullanma suçundan sanıklar ... ve ...'nın yapılan yargılanmaları sırasında; ... 72. Asliye Ceza Mahkemesiyle ... 34. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 34. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 72. Asliye Ceza Mahkemesinin 11/04/2016 gün ve 2016/174 E. 2016/193 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/10/2016 tarihinde oybirliğiyle karar verildi.
