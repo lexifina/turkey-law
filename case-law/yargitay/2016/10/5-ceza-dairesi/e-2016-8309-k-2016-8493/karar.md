@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8309 E. , 2016/8493 K.
+
+"İçtihat Metni"Kamu kurum ve kuruluşlarının zararına dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 2. Ağır Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 26/04/2016 gün ve 2016/158 E. 2016/124 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/10/2016 tarihinde oybirliğiyle karar verildi.
