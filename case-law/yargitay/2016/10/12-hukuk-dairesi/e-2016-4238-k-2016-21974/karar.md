@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/4238 E. , 2016/21974 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından genel haciz yolu ile başlatılan ilamsız icra takibinde, örnek 7 nolu ödeme emri tebliğ üzerine borçlunun icra mahkemesine başvurusunda ödeme emrinde faiz başlangıç tarihi, faiz miktarı ve icra dairesinin banka bilgilerinin bulunmadığını ileri sürerek ödeme emrinin iptaline karar verilmesini talep ettiği, mahkemece istenilen faizin oranı ve faiz başlangıç tarihinin gösterilmediği gerekçesi ile ödeme emrinin iptaline karar verildiği görülmüştür.
+İİK'nun 62.maddesi uyarınca, genel haciz yoluyla ilamsız icra takibinde her türlü itirazın ödeme emrinin tebliğinden itibaren yedi günlük sürede icra dairesine bildirilmesi gerekir. İcra müdürlüğü yerine icra mahkemesine yapılan itiraz hukuki sonuç doğurmaz.
+Somut olayda dosyanın incelenmesinde, takip talebi ve ödeme emrinde işlemiş faiz miktarının yazılı olduğu ve takip sonrası işleyecek faizin de takip tarihinden itibaren asıl alacağa işleyecek yasal faiz olarak açıkça istenildiği görülmektedir. Kaldı ki borçlunun icra dairesine itirazında sadece yetkiye itiraz ettiği, faize ve borca itiraz etmediği, bu durumda faizin de itirazsız olarak kesinleştiği anlaşılmıştır.
+O halde mahkemece, şikayetin reddine karar verilmesi gerekirken, yazılı gerekçe ile ödeme emrinin iptali yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 20.10.2016 gününde oybirliğiyle karar verildi.
