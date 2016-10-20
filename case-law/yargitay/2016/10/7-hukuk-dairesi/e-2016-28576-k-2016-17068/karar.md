@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2016/28576 E. , 2016/17068 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+YARGITAY İLAMI
+
+Dairemizce, “Davacıya ait sendika üye kayıt fişleri, varsa üyeliğin işverene bildirildiğine ilişkin tebliğ-tebellüğ belgeleri, uyuşmazlık konusu döneme ilişkin davalı işyerinde yürürlükte bulunan toplu iş sözleşmesi örnekleri ve yine dava konusu döneme ilişkin işyeri ücret bordrolarının tamamının temin edilerek eklenip tekrar Dairemize gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesine” karar verilmişse de; Dairemiz geri çevirme kararı sonrasında davalı işverenlik tarafından dosyaya 2009 yılı ücret bordroları ile 2010 yılına ait bir kısım ücret bordrolarının ve davalı işverenlik ile ... Sendikası arasında 01.03.2009-28.02.2011 dönemi için bağıtlanan 13. Dönem İşletme Toplu İş Sözleşmesinin sunulduğu anlaşılmakla Dairemiz geri çevirme kararında istenilen davacıya ait ... Sendikasına üyelik kayıt fişinin, varsa üyeliğin işverene bildirildiğine ilişkin tebliğ-tebellüğ belgelerinin gönderilmediği ve bu haliyle Dairemiz geri çevirme kararının tam olarak yerine getirilmediği anlaşılmıştır. Dairemiz geri çevirme kararında belirtilen evraklardan özellikle davacıya ait ... Sendikasına üyelik kayıt fişinin, varsa üyeliğin işverene bildirildiğine ilişkin tebliğ-tebellüğ belgelerinin temin edilerek bir daha geri çevirmeye mahal vermeyecek şekilde tekrar Dairemize gönderilmesi için dosyanın mahkemesine İKİNCİ KEZ GERİ ÇEVRİLMESİNE, 20/10/2016 tarihinde oybirliğiyle karar verildi.
