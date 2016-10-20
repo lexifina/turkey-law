@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2015/9866 E. , 2016/9362 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, ... beldesinde bulunan dava dilekçesinde sınırları belirtilen 3500 m2'lik taşınmazın tapuda kayıtlı olmadığını, atalarından kendisine kalan taşınmazı tarım yapmak suretiyle malik sıfatı ile zilyet olarak kullandığını, kazandırıcı zamanaşımı zilyetliği yoluyla mülk edinme koşullarının müvekili yararına oluştuğunu iddia ederek taşınmazın müvekkili adına tapuya tesciline karar verilmesini talep ve dava etmiştir.
+Mahkemece; davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Davacı, TMK'nın 713. maddesine dayalı olarak tapusuz taşınmazın tescili talebi ile dava açmış ise de; yapılan keşif ve bilirkişi incelemesi neticesinde, dava konusu taşınmazın 1651 parsel sayısı altında davalı Hazine adına tapuda kayıtlı olduğu anlaşılmıştır. Bu haliyle dava, zilyetliğe dayalı olarak açılan tapu iptali ve tescil davasıdır.
+Çekişmeli taşınmazın bulunduğu yerde genel arazi kadastrosu işlemi 1971 yılında kesinleşmiş, 6831 sayılı Kanuna göre yapılıp 29/03/1989 tarihinde ilân edilen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, kesinleşen orman kadastrosuna ait harita ve tutanaklar ile arazi kadastrosu paftasının uzman orman ve fen bilirkişiler tarafından uygulanması sonucu, dava konusu taşınmazın 29/03/1989 tarihinde ilân edilip kesinleşen orman kadastrosu sınırları içinde kaldığı, 6831 sayılı Kanunun 11/1. maddesinde öngörülen orman kadastrosunun iptali için öngörülen hak düşürücü sürenin geçtiği gibi 3402 sayılı Kanunun 12. maddesine göre 10 yıllık hak düşürücü sürenin de dolduğu gözetilerek hüküm kurulduğuna göre yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 20/10/2016 tarihinde oy birliği ile karar verildi.
