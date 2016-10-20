@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2016/24538 E. , 2016/21893 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 09.05.2016 tarih, 2016/11685-13654 sayılı daire ilamının müddeti içinde tashihen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı bankanın borçlu aleyhine yaptığı ipoteğin paraya çevrilmesi yolu ile icra takibinde, alacaklıdan 1.132,80 TL cezaevi yapı pulu harcının kesildiği, icra müdürlüğünce İşyurtları Kurumu Daire Başkanlığı'na müzekkere yazılarak, alacaklının ihale konusu menkul malları alacağa mahsuben aldığından cezaevi yapı pulu harcından muaf olması nedeniyle, alacaklı bankaya iadesine karar verildiğinden, banka hesabına iade edilmesinin istendiği görülmektedir.
+İİK'nun 4949 Sayılı Kanunla değiştirilen 363/1. maddesinin son cümlesindeki kesinlik sınırının aynı kanunun ek 1. maddesinin 1. fıkrası uyarınca 01.01.2016 tarihinden itibaren artırılan miktarı dikkate alındığında uyuşmazlık konusu değerin 6.310,00 TL'yi geçmediği ve mahkeme kararının temyiz kabiliyeti olmadığı anlaşıldığından, Dairemizin 09.05.2016 tarih ve 2016/11685 E.- 2016/13654 K. sayılı onama ilâmının kaldırılmasına, Temyiz dilekçesinin (REDDİNE), 20/10/2016 gününde oybirliğiyle karar verildi.
