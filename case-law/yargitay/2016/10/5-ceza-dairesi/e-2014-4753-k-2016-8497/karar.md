@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2014/4753 E. , 2016/8497 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Rüşvet almak ve rüşvet vermek
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Rüşvet suçunun oluşabilmesi için failin görevinin ifasıyla ilgili bir işi yapması veya yapmaması konusunda anlaşmanın sağlanması gerektiği, başka bir anlatımla yapılan işin failin görevine giren bir iş olması ve rüşvet sonucu yapılması istenilen belirli eylem ile failin görevi arasında mutlak bir bağın varlığının bulunması durumunda rüşvet suçundan söz edilebileceği nazara alındığında; suç tarihinde adliyede hizmetli olarak görev yapan sanık ...'in, ... aracılığıyla hakkında idari yaptırım kararı uygulanan sanık ... ile anlaştığı ve mal müdürlüğüne teslimi gereken mezkur idari yaptırım kararını teslim etmemesine rağmen zimmet defterine teslim edilmiş gibi işleyerek cezanın tahsiline engel olduğu olayda, idari yaptırım kararının maliyeye teslimi konusunda hizmetli olarak görev yapan sanık ...'in görevinin bulunmadığı ve kendisine böyle bir görevin verilemeyeceği de gözetilerek, sanık ...'in görevine girmeyen ve yetkili olmadığı bir işi yapabileceği veya yaptırabileceği kanaatini uyandırarak sanık ...'dan yarar sağladığı anlaşılan olayda eyleminin lehine bulunan 6352 sayılı Kanunla değiştirilmeden önceki haliyle TCK'nın 255/1. maddesinde düzenlenen yetkili olmadığı bir iş için yarar sağlama suçunu oluşturduğu, aynı olayda sanık ...'nın ise bu suçun mağduru olup suç tarihi de gözetilerek hakkında beraat kararı verilmesi gerektiği nazara alınmadan suç vasfında yanılgıya düşülerek yazılı şekilde hükümler kurulması,
+Kanuna aykırı, sanık ... ve sanık ... müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 21/10/2016 tarihinde oybirliğiyle karar verildi.
