@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2016/9494 E. , 2016/12105 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Hakimliği
+
+Taksirle yaralama suçundan şüpheli ... hakkında yapılan soruşturma evresi sonucunda ...Cumhuriyet Başsavcılığınca verilen 08/01/2016 tarihli ve 2015/58406 soruşturma, 2016/788 sayılı kovuşturmaya yer olmadığına dair karara karşı yapılan itirazın kabulü ile kovuşturmaya yer olmadığına dair kararın kaldırılmasına dair ...1. Sulh Ceza Hakimliğinin 18/02/2016 tarihli ve 2016/1251 değişik iş sayılı kararını kapsayan dosya incelendi.
+Dosya kapsamına göre, ...Cumhuriyet Başsavcılığınca verilen kovuşturmaya yer olmadığına dair kararın, mağdur ...'a 25/01/2016 tarihinde tebliğini müteakip, ...Sulh Ceza Hakimliğine gönderilmek üzere ...Cumhuriyet Başsavcılığına müşteki vekili Avukat ...tarafından verilen 10/02/2016 havale tarihli dilekçe ile yapılan itirazın süresinde olmadığı gözetilmeden, esastan inceleme yapılarak yazılı şekilde itirazın kabulüne karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'nün 24.06.2016 gün ve 94660652-105-01-6118-2016-Kyb sayılı yazılı istemlerine müsteniden ihbar ve mevcut evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine atfen düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, ...1. Sulh Ceza Hakimliğinin 18/02/2016 tarihli ve 2016/1251 değişik iş sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21/10/2016 gününde oybirliğiyle karar verildi.
