@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/8674 E. , 2016/8542 K.
+
+"İçtihat Metni"Bedelsiz senedi kullanma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 4. Asliye Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... 1. Ağır Ceza Mahkemesinin itiraz üzerine verdiği 30/05/2016 gün ve 2016/523 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 30/05/2016 gün ve 2016/523 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/10/2016 tarihinde oybirliğiyle karar verildi.
