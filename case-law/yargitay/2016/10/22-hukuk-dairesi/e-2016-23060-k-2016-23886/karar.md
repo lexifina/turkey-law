@@ -1,0 +1,33 @@
+22. Hukuk Dairesi 2016/23060 E. , 2016/23886 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+DAVA : Davacı, feshin geçersizliğine ve işe iadesine karar verilmesini istemiştir.
+Mahkeme, isteğin reddine karar vermiştir.
+Hüküm süresi içinde davacı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, müvekkilinin iş sözleşmesinin davalı işveren tarafından haklı ve geçerli sebep olmadan, sendikal sebeple feshedildiğini belirterek feshin geçersizliğine davacının işe iadesine işe başlatılmaması halinde ödenmesi gereken tazminat ve alacaklarının belirlenmesine karar verilmesini talep etmiştir.
+Davalı vekili, davacının iş sözleşmesinin haklı sebeple feshedildiğini belirterek davanın reddini savunmuştur.
+Mahkemece, davacının bölüm değişikliği talebini kabul etmediğini altı işgünü içerisinde yazılı olarak bildirmediği, bu sebeple talebi kabul etmiş sayıldığı, yapmakla ödevli olduğu görevi hatırlatıldığı halde yapmamakta ısrar ettiği belirtilerek feshin haklı sebebe dayandığı gerekçesi ile davanın reddine karar verilmiştir.
+Karar, süresi içerisinde davacı vekili tarafından temyiz edilmiştir.
+Taraflar arasında uyuşmazlık konusu, çalışma şartlarında işçi aleyhine esaslı değişiklik olup olmadığı ve işveren tarafından hatırlatıldığı halde işçinin görevlerini yapmamakta ısrar etmesi sebebiyle iş sözleşmesinin haklı olarak feshedilip feshedilmediği noktasında toplanmaktadır.
+İş hukukunun en tartışmalı alanlarından biri çalışma şartlarının tespiti ile bu şartların uygulanması, değişiklik yapılması, en nihayet işçinin kabulüne bağlı olmayan değişiklik ile işverenin yönetim hakkı arasındaki ince çizginin ortaya konulmasıdır.
+İş hukuku, işçi hakları yönünden sürekli ileriye yönelik gelişimci bir karaktere sahiptir. Bu anlayıştan hareket edildiğinde, işçinin haklarının iş ilişkisinin devamı sırasında daha ileriye götürülmesi, iş hukukunun temel amaçları arasındadır. Çalışma şartları bakımından geriye gidişin işçinin rızası hilafına yapılamaması gerekir.
+İş ilişkisinden kaynaklanan ve işin yerine getirilmesinde tabi olunan hak ve borçların tümü, “çalışma şartları” olarak değerlendirilmelidir.
+4857 sayılı İş Kanunu'nun 22. maddesindeki, “işveren, iş sözleşmesiyle veya iş sözleşmesinin eki niteliğindeki personel yönetmeliği ve benzeri kaynaklar ya da işyeri uygulamasıyla oluşan çalışma şartlarında esaslı bir değişikliği ancak durumu işçiye yazılı olarak bildirmek suretiyle yapabilir. Bu şekle uygun olarak yapılmayan ve işçi tarafından altı işgünü içinde yazılı olarak kabul edilmeyen değişiklikler işçiyi bağlamaz. İşçi değişiklik önerisini bu süre içinde kabul etmezse, işveren değişikliğin geçerli bir sebebe dayandığını veya fesih için başka bir geçerli sebebin bulunduğunu yazılı olarak açıklamak ve bildirim süresine uymak suretiyle iş sözleşmesini feshedebilir. İşçi bu durumda 17. ila 21. madde hükümlerine göre dava açabilir” şeklindeki düzenleme, çalışma şartlarındaki değişikliğin kanuni dayanağını oluşturur.
+4857 sayılı Kanun'un 25. maddesinin (II) numaralı bendinin (h) alt bendinde ise, işçinin hatırlatıldığı halde görevlerini yapmamakta ısrar etmesi durumunda işverenin haklı fesih imkânının bulunduğu hükme bağlanmıştır.
+Dosya içeriğine göre, davalı şirketin ... bölümünde üretim işçisi olarak çalışan davacıya 12.08.2015 tarihli görev değişikliği yazısı ile nutella bölümünde görevlendirildiği bildirilmek istenmiş, ancak davacı değişiklik talebini imzalamaktan imtina etmiş ve önce mazeret izni ardından ... raporları almıştır. Rapor bitiminde 28.08.2015 tarihinde işbaşı yapması gerekirken bir gün devamsızlık yapmış, bu tarihten sonra ilk iş günü olan 01.09.2015 de, görevli olduğu 20:00-08:00 vardiyasında işyerine gitmiştir. Tutanak tanığı olan davalı şahitlerinin anlatımlarına göre, ... bölümünde görevinin başına geçmesi üç kez ihtar edilmesine karşın çalışmaya başlamamış ve sabaha kadar dinlenme alanında oturmuştur. Bunun üzerine iş sözleşmesi hatırlatıldığı halde görevlerini yapmamakta ısrar ettiği gerekçesi ile feshedilmiştir. Ancak davalı şahidi ..., davacının çalıştığı ... bölümünde günde on iki saat ve haftada dört gün çalışıldığını; görevlendirildiği ... bölümünde ise günde sekiz saat ve haftada altı gün çalışılmasının planlandığını, davacının üç vardiyalı sisteme geçmeyi kabul etmediğini beyan etmiştir. Haftada dört gün çalışan davacı bakımından bu sürenin üç vardiya sistemi ile altı güne çıkartılmış olması çalışma şartlarında esaslı değişiklik niteliğindedir. Değişiklik talebinin altı iş günü içerisinde davacı tarafından yazılı olarak kabul edilmemesi sebebi ile bağlayıcılığı bulunmamaktadır. İşverenin değişikliğin geçerli bir sebebe dayandığını veya fesih için başka bir geçerli sebebin bulunduğunu da ortaya koyamamış olması karşısında davacının işe iadesine karar verilmesi gerekirken yazılı gerekçe ile feshin haklı sebebe dayandığı belirtilerek davanın reddedilmesi hatalıdır.
+Davacının iş sözleşmesinin sendikal sebeple feshedildiği yönündeki iddiası yeterli ölçüde delillendirilerek ortaya koyulamadığından, işe başlatmama tazminatının davacının kıdemi ve fesih sebebine göre dört aylık ücreti tutanında belirlenmesi gerekmiştir.
+Belirtilen sebeplerle, 4857 sayılı Kanun'un 20. maddesinin 3. fıkrası uyarınca, hükmün bozulmak suretiyle ortadan kaldırılması ve aşağıdaki gibi karar verilmesi gerekmiştir.
+HÜKÜM: Yukarıda açıklanan gerekçe ile;
+1-Mahkemenin kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2-Feshin GEÇERSİZLİĞİNE ve davacının İŞE İADESİNE,
+3-Davacının kanuni süre içinde başvurusuna rağmen davalı işverence süresi içinde işe başlatılmaması halinde ödenmesi gereken tazminat miktarının davacının kıdemi, fesih nedenine göre takdiren davacının dört aylık brüt ücreti tutarında BELİRLENMESİNE,
+4-Davacı işçinin işe iadesi için işverene süresi içinde müracaatı halinde hak kazanılacak olan ve kararın kesinleşmesine kadar en çok dört aya kadar ücret ve diğer haklarının davalıdan tahsilinin GEREKTİĞİNE,
+5-Karar tarihi itibariyle alınması gerekli olan 29,20 TL karar ve ilam harcından, peşin alınan 27,70 TL harcın mahsubu ile bakiye 1,50 TL karar ve ilam harcının davalıdan tahsili ile hazineye gelir kaydına,
+6-Davacının yapmış olduğu 524,50 TL yargılama giderinin davalıdan tahsili ile davacıya verilmesine, davalının yaptığı yargılama giderinin üzerinde bırakılmasına,
+7-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi Gereğince 1.800,00 TL ücreti vekaletin davalıdan alınarak davacıya verilmesine,
+8-Peşin alınan temyiz harcının isteği halinde ilgilisine iadesine, kesin olarak 24.10.2016 gününde oybirliği ile karar verildi.
