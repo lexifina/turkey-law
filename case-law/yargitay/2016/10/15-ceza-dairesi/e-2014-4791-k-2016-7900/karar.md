@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2014/4791 E. , 2016/7900 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dolandırıcılık suçundan sanıkların beraatine ilişkin hükümler, sanıklar müdafi ve katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü.
+...ilçesi, ... mahallesi, ... ada 2 parsel 4 nolu bağımsız bölümün tapu kaydının sanık ... adına olduğu, bu sanığın diğer sanık ile birlikte emlakçılık yaptığı, suça konu taşınmazının satışı için ortağı ...'a sözlü muvafakat verdiği, katılanın eşi ile birlikte sanıkların emlakçı dükkanına giderek orada bulunan bir çalışanı ile dairenin satımı konusunda 56.000 TL.ye anlaştıkları, katılanın 24.000 TL.yi peşin olarak ödediği, kalan 32.000 TL için de bankaya kredi almak için başvurduğu, ancak taşınmazın 48.000 TL. bankaya ipotek borcu olduğunu öğrenince sanıklardan ipoteğin kaldırılmasını talep ettiği, sanıkların ipoteği kaldıramadıklarından taşınmazın tapusunu katılana veremedikleri, bu şekilde katılanı dolandırdıkları ve üzerlerine atılı suçu işlediklerinin iddia edildiği olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre katılan ve sanıklar müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1136 sayılı Kanun'un 168. ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13.maddesinin 5.fıkrası uyarınca, beraat eden ve kendisini vekille temsil ettiren sanık lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, katılan ve sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 5320 sayılı Kanunun 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321.maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün ilgili kısmına "sanıkların kendisini vekil ile temsil ettirdiği anlaşıldığından, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre belirlenen 1.200 TL vekalet ücretinin hazineden alınarak sanıklara verilmesi" fıkrasının eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 24.10.2016 tarihinde oybirliği ile karar verildi
