@@ -1,0 +1,19 @@
+10. Hukuk Dairesi 2016/13782 E. , 2016/12888 K.
+
+"İçtihat Metni"
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, bozma ilamına uyularak davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı ve davalı ... Belediyesi avukatları tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Davacı Kurum, 05.12.2005 tarihli iş kazası sonucu vefat eden sigortalının hak sahiplerine bağlanan ilk peşin değerli gelirin, fazlaya ilişkin haklarını saklı tutarak şimdilik 24.170,46 TL’sinin rücuan tahsilini talep etmiş olup, bozma ilamından sonra 10.05.2016 tarihli dilekçesiyle talebini ıslah ederek kurum zararının 136.334,10 TL’sinin davalılardan tahsilini talep etmiştir.
+Bozma sonrası ıslah talebinde bulunulamayacağı gözetilmeksizin dosya kapsamına göre, hükme esas alınan hesap raporuna göre talep edilebilecek kurum zararı 130.880,74 TL’nin davalıdan tahsiline karar verilmesi isabetsizdir.
+2-506 sayılı Kanun’da teselsüle ilişkin herhangi bir hüküm yer almadığından, 818 sayılı Borçlar Kanunu’nun 50 ve 51’inci (6098 sayılı Türk Borçlar Kanunu’nun 61 ve 62) maddelerinin uygulanmasında yasal bir engel bulunmamaktadır. Teselsüle dayanan davalarda, Kurum, zararının tümünün tazminini bütün sorumlulardan birlikte veya sorumluların her birinden ayrı ayrı ya da sadece birinden istemek hakkına sahiptir. Tazmin sorumlularından her biri Kuruma karşı zararın tamamından sorumludurlar. Bu nedenle; davacı Kurumun teselsül istemi nazara alınarak, zararlandırıcı sigorta olayının oluşumunda kusurlu olduğu belirlenen ancak devlet memuru sıfatına sahip olduklarından haklarında husumetten red kararı verilen davalıların kusurlarına düşen zarardan da davalı ... Belediyesi’nin teselsül hükümlerine göre sorumlu olduğu gözetilmeksizin yazılı şekilde kusuru oranında sorumluluğuna hükmedilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemesi Kanunu'nun geçici 3. maddesi
+./..
+yollamasıyla uygulanmakta olan Mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: 1-Yukarıda açıklanan nedenlerle gerekçeli kararın son paragrafında bulunan “...husumetten reddine...” kelimelerinden sonra gelen kelimelerinin silinerek yerine “... yönünden 2.803,77 TL, yönünden 133.530,33 TL olmak üzere toplam 136.334,10 TL kurum alacağının fiili ödeme tarihlerinden (2.803,77 TL için 26/11/2006; 133,530,33 TL için 26/05/2014) itibaren işleyecek yasal faiziyle birlikte davalı ... Başkanlığından alınarak davacı kuruma ödenmesine karar vermek gerekmiş ve buna dair aşağıdaki şekilde hüküm fıkrası tesis kılınmıştır.” kelimelerinin yazılmasına,
+2-Hüküm fıkrasının 5. paragrafının silinerek yerine “Davacı kurum tarafından hak sahiplerine ödenen kurum zararından 24.170,46 TL’nin ödeme tarihinden itibaren işleyecek yasal faiziyle birlikte davalı ...’ndan alınarak davacı kuruma ödenmesine,
+3- Hüküm fıkrasının harca ilişkin 7. paragrafında bulunan “8.940,46” rakamlarının silinerek yerine “1.651,08” rakamlarının yazılmasına,
+4-Hüküm fıkrasının yargılama giderlerine ilişkin 8. paragrafında bulunan “1.581,46” rakamlarının silinerek yerine “291,91” rakamlarının yazılmasına,
+5-Hüküm fıkrasının vekalet ücretine ilişkin 9. paragrafında bulunan “13.220.46” rakamlarının silinerek yerine “2900,45” rakamlarının yazılmasına,
+6-Hüküm fıkrasının vekalet ücretine ilişkin 10. paragrafında bulunan “1.800,00” rakamlarının silinerek yerine “11.723,09” rakamlarının yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, temyiz harcının istek halinde davalılardan Belediyesine iadesine, 24.10.2016 gününde oybirliğiyle karar verildi.
