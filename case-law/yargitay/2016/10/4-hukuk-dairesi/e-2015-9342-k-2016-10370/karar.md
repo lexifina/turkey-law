@@ -1,0 +1,17 @@
+4. Hukuk Dairesi 2015/9342 E. , 2016/10370 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 20/01/2011 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 16/03/2015 günlü kararın Yargıtay’ca incelenmesi davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre, davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Diğer temyiz itirazlarına gelince;
+Dava, yangına sebebiyet nedeniyle maddi ve manevi tazminat istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm, davalılar tarafından temyiz edilmiştir.
+Davacı; davalı yönetimin günlük ücretli olarak tuttuğu işçileri olan diğer davalıların dikkatsizliği ve tedbirsizliği nedeni ile çıkan yangında evde bulunan tüm eşyaların yandığını beyanla maddi ve manevi tazminata karar verilmesini talep etmiştir.
+Davalılar davanın reddini savunmuşlardır.
+Mahkemece; yangının sebebi, olaydaki kusur durumu, mal zararı konusunda yapılan bilirkişi incelemeleri sonucunda davanın kısmen kabulüne karar verilmiştir
+Manevi zarar, kişilik değerlerinde oluşan objektif eksilmedir. Duyulan acı, çekilen ızdırap manevi zarar değil onun görüntüsü olarak ortaya çıkabilir. Acı ve elemin manevi zarar olarak nitelendirilmesi sonucu tüzel kişileri, bilinçsizleri ve acılarını içlerinde gizleyenleri tazminat isteme haklarından yoksun bırakmamak için yasalar manevi tazminat verilebilecek olguları sınırlamıştır. Bunlar, kişilik değerlerinin zedelenmesi (TMK 24), isme saldırı (TMK 26), nişan bozulması (TMK 121), evlenmenin feshi (TMK158), bedensel zarar ve ölüme neden olma (TBK 56) durumlarından biri ile kişilik haklarının zedelenmesidir (TBK 58). Bunlardan TMK’nın 24. maddesi ile TBK’nın 58. maddesi daha kapsamlıdır. TMK’nın 24. maddesinin belli yerlere yollaması nedeniyle böyle bir durumun bulunduğu yerde, onu düzenleyen kurallar (örneğin; TMK 26, 174, 287); bunların dışında TBK’nın 58. maddesi uygulanır.
+TMK’nın 24. ve TBK’nın 58. maddesinde belirlenen kişisel çıkarlar, kişilik haklarıdır. Kişilik hakları ise, kişisel varlıkların korunmasıyla ilgilidir. Kişisel varlıklar, bedensel ve ruhsal tamlık ve yaşam ile nesep gibi insanın insan olmasından güç alan varlıklar ya da kişinin adı, onuru ve sır alanı gibi dolaylı varlıklar olarak iki kesimlidir.
+Somut olayda, dosyadaki bilgi ve belgelere göre, davalıların kusurları nedeniyle meydana gelen yangın nedeniyle davacının evindeki mallarında zarar oluşmuştur. Manevi zararın koşullarını düzenleyen TBK'nın 58. maddesine göre eşya zararı kişinin sosyal, fiziki ve kişilik değerlerine saldırı oluşturacak nitelikte bir eylem olmadığından, bu eyleme dair manevi tazminat isteminin reddi gerekirken kısmen kabul edilmesi doğru değildir. Kararın bu nedenlerle bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) no'lu bentte açıklanan nedenlerle BOZULMASINA; diğer temyiz itirazlarının ilk bentte açıklanan nedenlerle reddine ve peşin alınan harcın istek halinda geri verilmesine 24/10/2016 gününde oybirliğiyle karar verildi.
