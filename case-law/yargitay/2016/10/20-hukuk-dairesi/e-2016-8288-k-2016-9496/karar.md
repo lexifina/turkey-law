@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2016/8288 E. , 2016/9496 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki tapu iptali ve tescil ile müdahalenin önlenmesi davasından dolayı yerel mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 17/03/2016 gün ve 2015/6798 - 2016/3229 sayılı ilamıyla düzeltilerek onanmasına karar verilmiş, süresi içinde davacı Orman Yönetimi vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip gereği düşünüldü:
+K A R A R
+Karar düzeltme incelemesi yapılabilmesi için;
+Dava dosyasının, hükme esas alınan raporu düzenleyen Harita Mühendisi ve Orman bilirkişilerine birlikte verilerek;
+Bir örneği dosyada bulunan 07.02.2014 tarihli ek raporu veren Harita Mühendisi ... ve Orman Mühendisi ..., dava konusu ... ili, ... ilçesi, ... mahallesi 165 parsel sayılı çekişmeli taşınmazın kadastrodaki ve tapudaki yüzölçümü 27.887.00 m2 ise de koordinatlarına göre bilgisayar ortamında hesaplanan gerçek yüzölçümünün 26.922.86 m2 olduğunu belirttikleri halde, koordinatlara göre hesaplanan gerçek yüzölçümü esas alınarak orman kadastro sınırları içinde kalan ve orman kadastro sınırları dışında kalan bölümlerinin yüzölçümleri ayrı ayrı belirlenmediğinden, bu kez taşınmazın orman tahdidi içinde ve orman tahdidi dışında kalan bölümlerinin 26.922.86 m2'ye göre hesaplanması ve belirlenmesi, taşınmazın konumu tahdit haritası ile irtibatlı krokide gösterilmesi ve bu konuda düzenlenecek müşterek imzalı rapor kendilerinden alınarak dosya içine konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 24/10/2016 günü oy birliği ile karar verildi.
