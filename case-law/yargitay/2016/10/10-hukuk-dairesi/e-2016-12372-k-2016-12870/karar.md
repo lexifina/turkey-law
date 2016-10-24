@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2016/12372 E. , 2016/12870 K.
+
+"İçtihat Metni"
+... Kurumu Başkanlığı adına Av. ... ile 1-... 2-... Şti. 3-... arasındaki dava hakkında.... Asliye Hukuk (İş) Mahkemesinden verilen 20.09.2011 günlü ve 2008/282-2011/461 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+6099 Sayılı Kanunun 9. maddesi ile değişik 7201 sayılı Kanunun 35. maddesinin dördüncü fıkrasına göre, “Daha önce tebligat yapılmamış olsa bile, tüzel kişiler bakımından resmî kayıtlardaki adresleri esas alınır ve bu madde hükümleri uygulanır.” düzenlemesine yer verilmiştir.
+Somut olaya ilişkin olarak; gıyabi hükmün, aleyhine dava açılarak hüküm kurulan davalılardan ... Şti.'ne, ilanen tebliğ edildiği anlaşılmış ise de, davalı şirketin Ticaret Sicil Müdürlüğü kayıtlarındaki adresinin tespit edilip, bu adrese gıyabi hükmün usulüne uygun olarak tebliğ edilerek; temyiz süresi geçtikten ve gerektiğinde Hukuk Muhakemeleri Kanununun geçici 3.maddesi gereği, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra başkaca bir şey yapılmaksızın gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 24.10.2016 gününde oybirliğiyle karar verildi.
