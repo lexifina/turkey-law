@@ -1,0 +1,4 @@
+21. Ceza Dairesi 2016/10050 E. , 2016/6306 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanık hakkında yapılan yargılama sonucunda; atılı suçlardan sanığın mahkumiyetine ilişkin Yenişehir Asliye Ceza Mahkemesince verilen 02.03.2011 tarih 2008/166 Esas, 2011/72 Karar sayılı hükümlerin sanık ve müdafii tarafından temyizi üzerine Dairemizin 02.12.2015 gün, 2015/9300 Esas ve 2015/5769 Karar sayılı kararına karşı Yargıtay Cumhuriyet Başsavcılığının vaki itirazı nedeniyle dosya dairemize gönderilmekle gereği görüşüldü.
+Dosya içeriği ve Dairemizin kararındaki gerekçeye göre Yargıtay Cumhuriyet Başsavcılığının itirazı yerinde görülmediğinden KARARIN DÜZELTİLMESİNE YER OLMADIĞINA, 6352 sayılı Yasa ile değişik 5271 sayılı CMK'nın 308/3. maddesi uyarınca itiraz konusunda karar verilmek üzere dosyanın YARGITAY CEZA GENEL KURULUNA gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.10.2016 gününde oybirliği ile karar verildi.
