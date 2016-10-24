@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8676 E. , 2016/8520 K.
+
+"İçtihat Metni"Göçmen kaçakçılığı yapma suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 24. Asliye Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 24. Asliye Ceza Mahkemesinin 14/12/2015 gün ve 2015/984 E. 2015/942 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/10/2016 tarihinde oybirliğiyle karar verildi.
