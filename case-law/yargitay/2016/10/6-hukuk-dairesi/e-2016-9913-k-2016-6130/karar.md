@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2016/9913 E. , 2016/6130 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye ... Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağı ile faizinin tahsili istemi ile başlatılan icra takibine vaki itirazın iptali istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+01/.../2011 tarihinde yürürlüğe giren 6100 sayılı HMK'nun .../...-a maddesine göre "Kiralanan taşınmazların, 09/06/1932 tarihli ve 2004 sayılı İcra ve İflas Kanuna göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dahil olmak üzere tüm uyuşmazlıkları konu olan davalar ile bu davalara karşı açılan davalarda" Sulh ... Mahkemesi görevlidir. Mahkemelerin görevi kamu düzenine ilişkin kurallardan olup, yargılamanın her aşamasında istek üzerine, ya da re'sen gözetilmesi gerekir.
+Somut olayda; uyuşmazlık kira sözleşmesinden kaynaklanan kira alacağının tahsili istemine ilişkin olup, dava .../.../2013 tarihinde 6100 Sayılı HMK'nun yürürlüğe girmesinden sonra açıldığına göre görevli mahkeme Sulh ... Mahkemesidir. Mahkemece görevsizlik kararı verilmesi gerekirken yazılı şekilde işin esası incelenerek davanın esastan sonuçlandırılması doğru değildir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici ....madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre sair hususların incelenmesine yer olmadığına istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 24/.../2016 tarihinde oybirliğiyle karar verildi.
