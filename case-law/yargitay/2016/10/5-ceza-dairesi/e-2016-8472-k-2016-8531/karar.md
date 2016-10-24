@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/8472 E. , 2016/8531 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve ...'nın yapılan yargılanmaları sırasında;... Asliye Ceza Mahkemesiyle ...Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+...Ağır Ceza Mahkemesinin itiraz üzerine verdiği 11/05/2016 gün ve 2016/270 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ...Ağır Ceza Mahkemesinin 11/05/2016 gün ve 2016/270 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/10/2016 tarihinde oybirliğiyle karar verildi.
