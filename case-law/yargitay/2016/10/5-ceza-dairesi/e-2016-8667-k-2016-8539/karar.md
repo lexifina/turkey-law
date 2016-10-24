@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8667 E. , 2016/8539 K.
+
+"İçtihat Metni"Hakaret ve iftira suçlarından sanık ...'nun yapılan yargılanması sırasında; ... 2. Asliye Ceza Mahkemesiyle ... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev ve yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Ağır Ceza Mahkemesinin 29/02/2016 gün ve 2016/65 E. 2016/62 K. sayılı GÖREVSİZLİK VE YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/10/2016 tarihinde oybirliğiyle karar verildi.
