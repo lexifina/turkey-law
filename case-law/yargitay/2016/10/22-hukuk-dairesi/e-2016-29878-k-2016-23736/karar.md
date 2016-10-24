@@ -1,0 +1,7 @@
+22. Hukuk Dairesi 2016/29878 E. , 2016/23736 K.
+
+"İçtihat Metni"
+DAVA...Davacı, kıdem tazminatı, yıllık izin, fazla mesai, ulusal bayram... genel tatil ... hafta tatili ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Mahkemece, isteğin kabulüne dair verilen karar sonrası davacı asilin davadan feragat ettiğini belirtir dilekçe ibrazı üzerine, Dairemizin.......2016 tarih 2015/34253 esas 2016/2826 karar sayılı iade kararı sonrasında mahkemece.......2016 tarihli karar ... davanın feragat sebebiyle reddine... davalının temyiz isteminden vazgeçtiğine ilişkin dilekçesi dikkate alınarak temyiz talebinin vazgeçme sebebi ... reddine karar verilmiştir.
+Hüküm süresi içinde davacı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Davacı asilin davadan feragat istemini içerir dilekçe ibrazı üzerine, Dairemizin.......2016 tarih 2015/34253 esas 2016/2826 karar sayılı iade kararı sonrasında mahkemece.......2016 tarihli karar ... davanın feragat sebebiyle reddine... davalının temyiz isteminden vazgeçtiğine ilişkin dilekçesi dikkate alınarak temyiz talebinin vazgeçme sebebi ... reddine karar verildiği anlaşılmaktadır. Temyiz isteminin reddine ilişkin mahkemece verilen karar 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’... .../....../...maddelerine uygun olduğundan... karara yönelik temyiz isteminin reddi ... kararın ONANMASINA, ......2016 tarihinde oybirliği ... karar verildi.
