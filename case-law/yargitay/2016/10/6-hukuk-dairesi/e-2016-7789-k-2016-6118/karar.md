@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2016/7789 E. , 2016/6118 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra ... Mahkemesi
+
+İcra mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın kaldırılması ve tahliye davasına dair karar, davacı ve davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+6100 sayılı HMK'ya 6217 sayılı kanunla eklenen geçici .... Madde hükmü gözetilerek HUMK.un 434/.... Maddesi ile gerekli temyiz harç ve giderlerinin tamamının ödenmesi gerektiği eksik ödenmesi durumda ise mahkeme başkanı tarafından verilecek ... günlük süre içinde tamamlatılması aksi takdirde temyiz isteğinden vazgeçmiş sayılacağı hususunun yazılı olarak bildirileceği, süresinde temyiz harç ve giderleri tamamlanmadığı taktirde ise mahkeme kararının temyiz edilmemiş sayılmasına karar verileceği düzenlenmiştir. Temyiz eden davacı vekili temyiz karar harcını yatırmamıştır. Temyiz karar harcının tamamlatılmasına ilişkin muhtıranın davalıya 30.06.2016 tarihinde tebliğ edilmiş olmasına rağmen davacı vekili tarafından temyiz karar harcının tamamlanmadığı görülmüştür. Bu durumda mahkemece HUMK 434/... maddesi gereğince işlem yapılarak karar verilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 24.....2016 tarihinde oybirliğiyle karar verildi.
