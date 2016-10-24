@@ -1,0 +1,12 @@
+9. Ceza Dairesi 2016/929 E. , 2016/7957 K.
+
+"İçtihat Metni"
+Mahkemesi : ...Ağır Ceza
+
+Kullanmak amacıyla uyuşturucu madde bulundurma suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu’nun 191/1 ve 62. maddeleri uyarınca 10 ay hapis cezası ile cezalandırılmasına, cezasının anılan Kanun'un 51/3. maddesi gereğince ertelenmesine dair Gaziantep 4. Sulh Ceza Mahkemesi'nin 16.07.2008 tarihli ve 2008/441 esas, 2008/860 sayılı kararının kesinleşmesini müteakip, sanığın deneme süresi içerisinde yeni bir suç işlemesi sebebiyle yapılan ihbar üzerine, 16.07.2008 tarihli kararın kesinleşmediği gerekçesiyle 5237 sayılı Türk Ceza Kanunu’nun 51/7. maddesinin uygulanmasına yer olmadığına ilişkin aynı Mahkemenin 10/08/2011 tarihli ve 2008/441 esas, 2008/860 sayılı ek kararına karşı yapılan itirazın reddine dair ... 3. Ağır Ceza Mahkemesi'nin 07.09.2015 tarihli ve 2015/671 değişik iş sayılı kararı ile ilgili olarak;
+
+... 4. Sulh Ceza Mahkemesi'nin 16.07/2008 tarihli kararının sanığın yüzüne tefhim edildiği, yüze karşı verilen kararın tefhiminden sonra 7 gün içinde temyiz edilmediği takdirde kesinleşmiş sayılacağı gözetilmeksizin, Mahkemesince anılan kararın kesinleşmediğinden bahisle 5237 sayılı Türk Ceza Kanunu’nun 51/7. maddesinin uygulanmasına yer olmadığına karar verilemeyeceği gözetilmeksizin, itirazın bu yönden kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Adalet Bakanlığı'nın 24.03.2016 tarih ve 94660652-105-27-15232-2015-Kyb sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığı'nın 19.04.2016 tarih ve 2016/144374 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdii kılınmakla;
+
+Dosya incelenerek gereği düşünüldü:
+
+İddianamedeki sevk ve nitelendirmeye, 6572 sayılı Kanun ile değişik Yargıtay Kanunu'nun 27. maddesi hükmü ile 26.02.2016 tarih ve 29636 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Yargıtay Büyük Genel Kurulu'nun 12.02.2016 tarih ve 2016/1 sayılı kararında Yargıtay Ceza Daireleri İş Bölümü Ortak Hükümler II/A(4)'de yer alan "Ceza Daireleri yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne surette olursa olsun daire dışına gönderilen işleri sonuçlandırır" hükmüne göre, işin incelenmesi Yüksek 20. Ceza Dairesi'ne ait olmakla Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 24.10.2016 tarihinde oybirliğiyle karar verildi.
