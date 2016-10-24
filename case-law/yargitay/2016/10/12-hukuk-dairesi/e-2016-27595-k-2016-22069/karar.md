@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/27595 E. , 2016/22069 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından kambiyo senetlerine özgü haciz yolu ile başlatılan takipte borçlu icra mahkemesine başvurarak, iflasın ertelenmesi davasında verilen tedbir ara kararı nedeniyle takibin iptalini talep etmiş, mahkemece şikayetin kabulü ile takibin iptaline karar verilmiştir.
+... 2. Asliye Ticaret Mahkemesi'nin 2015/636 E. sayılı dosyasından verilen 13.07.2015 tarihli ara kararının 1. maddesi ile; "davacının borçlarına kefil olanlar yönünden devam eden takipler ile İİK. m. 179/b-2 ve 3. fıkralarında yazılı istisnalara ilişkin hükümler hariç olmak kaydıyla, 6183 sayılı kanun ile yapılan takipler de dahil olmak üzere borçlu firma hakkında hangi nedene dayanırsa dayansın her türlü ihtiyati haciz, ihtiyati tedbir ve muhafaza işlemleri de dahil tüm takip işlemlerinin durdurulmasına…." yönelik tedbir kararı verildiği anlaşılmıştır.
+Somut olayda, kambiyo senetlerine mahsus haciz yoluyla icra takibi, sözü geçen tedbir kararından sonra 28.07.2015 tarihinde başlatılmış olup, yukarıda da açıklandığı üzere, ... 2. Asliye Ticaret Mahkemesi'nce yalnızca takip işlemlerinin durdurulması yönünde tedbir kararı verildiği görülmektedir.
+O halde, mahkemece takibin durdurulmasına karar verilmesi gerekirken, takibin iptali yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre alacaklının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 24/10/2016 gününde oybirliğiyle karar verildi.
