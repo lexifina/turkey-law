@@ -1,0 +1,22 @@
+7. Hukuk Dairesi 2016/11725 E. , 2016/17214 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı vekilince istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Davacı vekili, davacı işçinin iş sözleşmesinin davalı işverence geçerli neden olmadan feshedildiğini belirterek feshin geçersizliğine ve işe iadesine, işe başlatmama tazminatı ile boşta geçen süre ücretinin belirlenmesine karar verilmesini talep etmiştir.
+Mahkemece, davacının iş akdinin performans düşüklüğü ve tüm uyarı ve ikazlara rağmen beklenen performansı gösterememesi nedeniyle feshedildiği iddia edilmekle birlikte yargılama süreci içerisinde davalının iddiasını ispatlayamadığı gerekçesiyle davanın kabulüne karar verilmiştir.
+4857 sayılı İş Kanunu'nun 20. maddesi uyarınca iş sözleşmesinin geçerli neden olmadan feshedildiğini ileri süren işçinin, fesih bildiriminin tebliği tarihinden itibaren bir ay içerisinde feshin geçersizliği ve işe iade istemi ile dava açması gerekir. Bu süre hak düşürücü süre olup, davanın her aşamasında resen dikkate alınması gerekir.
+İşveren fesih bildiriminde bulunmuş, ancak bunu tebliğ etmemiş olmasına rağmen, örneğin, işçi, işvereni şikâyet ederek, fesih bildiriminin yapıldığı tarihi kesin olarak belirleyecek bir işlem yapmışsa, artık bu tarihin esas alınması uygun olacaktır. Bu anlamda işverenin fesih bildiriminin tebliğden imtina edildiği tutanakların tutulduğu tarih, tutanak düzenleyicilerinin doğrulaması halinde tebliğ tarihi sayılacaktır. Eylemli fesih halinde dava açma süresi, eylemli feshin yapıldığı tarihten itibaren işler. Fesih bildirimine karşı idari itiraz yolu öngören personel yönetmeliği ya da sözleşme hükümleri, dava açma süresini kesmeyeceği gibi, işçinin bu süre içinde hastalığı nedeni ile rapor alması da bu süreyi durdurmayacaktır. Aynı şekilde ihbar önelli fesih halinde dava açma süresi ihbar önelinin bitimi ile değil ihbar önelli fesih bildiriminin işçiye tebliğ edildiği tarihten itibaren başlayacaktır.
+Somut uyuşmazlıkta davalı işverence, davacı işçiye 01/11.2014 tarihli fesih bildirimi ile, " gösterdiği düşük performans nedeniyle iş sözleşmesinin 31/12/2014 tarihinde sona erdirileceği " bildirilmiştir. Davacının söz konusu bu fesih bildirimine 01.11.2014 tarihini atarak "okudum anladım" yazıp imzaladığı, 1 aylık dava açma süresinin son günü 01.12.2014 tarihi mesai bitimi iken hak düşürücü niteliğindeki bir aylık dava açma süresi geçtikten sonra davanın 23.01.2015 tarihinde açılması nedeniyle süresinde açılmayan davanın reddine karar verilmesi gerekirken yazılı şekilde kabulüne karar verilmiş olması isabetsizdir.
+4857 sayılı İş Yasasının 20/3 maddesi uyarınca Dairemizce aşağıdaki şekilde karar verilmiştir.
+HÜKÜM:Yukarıda açıklanan gerekçe ile;
+1-Mahkemenin kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2-Davanın REDDİNE,
+3-Alınması gereken 29,20 TL harçtan peşin yatırılan harcın tenzili ile bakiye 1,50 TL harç giderinin davacıdan tahsili ile ...'ye gelir kaydına,
+4-Davacının yaptığı yargılama giderinin üzerinde bırakılmasına, davalı tarafça yapılan 65,50 TLyargılama giderinin davacıdan alınarak davalıya verilmesine,
+5-Karar tarihinde yürürlükte bulunan A.A.Ü.T'ne göre 1.800,00 TL avukatlık ücretinin davacıdan alınarak davalıya verilmesine,
+6-Kalan gider ve delil avansının ilgilisine iadesine,
+7-Peşin alınan temyiz harcının istek halinde davalıya iadesine, 24.10.2016 tarihinde oybirliğiyle KESİN olarak karar verildi.
