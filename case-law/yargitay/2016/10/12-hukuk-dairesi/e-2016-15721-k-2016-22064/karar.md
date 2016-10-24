@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/15721 E. , 2016/22064 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 24.03.2016 tarih ve 2015/32802 Esas, 2016/8831 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair karar düzeltme nedenleri yerinde değil ise de;
+Alacaklı tarafından kambiyo senetlerine özgü haciz yoluyla başlatılan takipte, borçlunun, ödeme emrinin tebliğinden itibaren yasal süresi içinde icra mahkemesine müracaat ederek imzaya itiraz ettiği, mahkemece imzaya itirazın kabulü ile takibin iptaline karar verildiği anlaşılmıştır.
+İİK'nun 170/3. maddesine göre, itirazın kabulü kararı ile takip durur. Somut olayda; imza itirazı kabul edildiğine göre; mahkemece, "takibin durdurulması" yerine "takibin iptaline" karar verilmesi isabetsiz olup, mahkeme kararının bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, Dairemizce, kararın bu gerekçe ile düzeltilerek onanması gerekirken, doğrudan onandığı anlaşılmakla alacaklının karar düzeltme isteminin kısmen kabulü gerekmiştir.
+SONUÇ : Alacaklının karar düzeltme isteminin kısmen kabulü ile Gümüşhacıköy İcra Hukuk Mahkemesi’nin 15.07.2015 tarih ve 2014/27 E.-2015/21 K. sayılı kararının (1) no'lu bendinin sonunda yer alan "takibin iptaline" sözcüklerinin karar metninden çıkarılmasına, yerine "takibin durdurulmasına" sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), 24.10.2016 gününde oybirliğiyle karar verildi.
