@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8671 E. , 2016/8540 K.
+
+"İçtihat Metni"Hakaret, tehdit, kasten yaralama ve mala zarar verme suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında;... Asliye Ceza Mahkemesiyle ... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Ağır Ceza Mahkemesinin 03/06/2016 gün ve 2016/286 E. 2016/216 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/10/2016 tarihinde oybirliğiyle karar verildi.
