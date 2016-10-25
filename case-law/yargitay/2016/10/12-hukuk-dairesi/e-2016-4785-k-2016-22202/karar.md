@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2016/4785 E. , 2016/22202 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte, borçlunun icra mahkemesine başvurusunda, yetkiye ve imzaya itiraz ederek takibin durdurulmasını talep ettiği, mahkemece yetki itirazının kabulüne karar verildiği, kararın alacaklı vekilince temyiz edildiği, bozma kararından sonra mahkemece yapılan yargılama sonunda davanın feragat nedeniyle reddine karar verildiği görülmektedir.
+HMK'nun ''Taleple Bağlılık İlkesi'' başlıklı 26. maddesinin birinci fıkrasında; ''Hâkim, tarafların talep sonuçlarıyla bağlıdır, ondan fazlasına veya başka bir şeye karar veremez. Duruma göre, talep sonucundan daha azına karar verebilir'' hükmü yer almaktadır.
+... 15. İcra Hukuk Mahkemesi'nin 2014/1374 Esas 2015/7 Karar sayılı ilamı ile borçlunun yetki itirazı kabul edilerek İstanbul İcra Dairelerinin yetkisizliğine, talep halinde icra dosyasının yetkili ... İcra Dairelerine gönderilmesine karar verilmiştir.
+Borçlu vekilinin 10/02/2015 tarihli dilekçesi ile yalnızca yetki yönünden yaptıkları itirazlarından feragat ettikleri, imzaya ve borca itirazlarının devam ettiği bildirilmiştir.
+Dairemizin 22/06/2015 tarih ve 2015/7515 Esas 2015/17424 Karar sayılı ilâmı ile borçlu vekilinin feragat dilekçesine göre mahkemesince bir karar verilmek üzere kararın bozulmasına karar verilmiş, mahkemece davanın feragat nedeniyle reddine karar verilmiştir.
+Mahkemece, yukarıda da açıklandığı üzere borçlunun yalnızca yetki itirazından feragat etttiği nazara alınarak diğer itirazlarının incelenmesi gerekirken, HMK'nun 26.maddesine aykırı olarak talebi aşar şekilde davanın tümden feragat nedeniyle reddine karar verilmesi isabetsiz olup bozmayı gerektirmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 25/10/2016 gününde oybirliğiyle karar verildi.
