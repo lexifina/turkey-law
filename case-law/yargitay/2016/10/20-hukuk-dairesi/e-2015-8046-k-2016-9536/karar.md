@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2015/8046 E. , 2016/9536 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Çekişmeli .., ..., ... köyü 327 parsel sayılı 1235 m2 yüzölçümündeki taşınmaz, tarla niteliği ile davalılar murisleri adına tapuda kayıtlı olup, davacı ... Yönetimi, 05/11/2008 tarihli dilekçesiyle çekişmeli taşınmazın kesinleşen orman sınırı içinde kaldığı iddiasıyla, tapu kaydının iptali, orman niteliği ile Hazine adına tapuya tescili, elatmanın önlenmesine karar verilmesi istemiyle dava açmıştır.
+Mahkemece, davanın kısmen kabulüne, bilirkişi raporunda (A) harfi işaretli 298 m2 bölümün tapu kaydının iptali ile orman niteliğiyle Hazine adına tesciline, davalıların bu bölüme elatmalarının önlenmesine karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava, kesinleşen tahdide dayalı tapu iptali ve tescil ile elatmanın önlenmesi istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 1945 yılında kesinleşen orman kadastrosu, 22.07.1987 tarihinde ilan edilip kesinleşen 6831 sayılı Kanunun 3302 sayılı Kanunla değişik aplikasyon ve 2/B madde uygulaması, 1957 yılında kesinleşen arazi kadastro çalışması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişiler tarafından kesinleşen orman kadastro haritasının yöntemine uygun biçimde uygulanması sonucunda çekişmeli taşınmazın (A) harfi işaretli bölümünün 3116 sayılı Kanun hükümlerine göre yapılıp kesinleşen orman sınırlama haritası içinde parselin geriye kalan bölümünün tahdit dışında kaldığı belirlenerek yazılı şekilde karar verilmesinde isabetsizlik olmadığına göre davacı ... Yönetiminin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine 25/10/2016 günü oy birliğiyle karar verildi.
