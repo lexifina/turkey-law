@@ -1,0 +1,20 @@
+14. Hukuk Dairesi 2015/4952 E. , 2016/8690 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 27.01.2014 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 08.05.2014 günlü hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+Dava, ortaklığın giderilmesi istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalı ... vekili temyiz etmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan iki taraflı taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın giderilmesi davasını paydaşlardan biri veya birkaçı diğer paydaşlara karşı açar. HMK'nın 27. maddesi uyarınca davada bütün paydaşların yer alması zorunludur. Paydaşlardan veya ortaklardan birinin ölümü halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+7201 Tebligat Kanununda 6099 sayılı Kanun ile yapılan ve 19.01.2011 tarihinde yürürlüğe giren değişiklik uyarınca; "Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır. Şu kadar ki; kendisine tebliğ yapılacak şahsın müracaatı veya kabulü şartıyla her yerde tebligat yapılması caizdir. Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır." (m. 10)
+Tebligat Kanununun değişik 21/2. maddesi gereğince; "Gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine
+veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır."
+Aynı Kanunun 35. maddesi gereğince; “Kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse, adresini değiştirirse, yenisini hemen tebliği yaptırmış olan kaza merciine bildirmeye mecburdur. Bu takdirde bundan sonraki tebliğler bildirilen yeni adrese yapılır.” (m. 35/1)
+"Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır." (m. 35/2)
+Somut olaya gelince; davalı ...kızı ...'ye çıkarılan tebligatın dava dilekçesinde yazılı olan ... Blv. G Blk. No:106/10.... adresine Tebliğat Kanununun 21. maddesine göre tebliğ edildiği, ancak adresin kapalı olduğuna dair bilgisi alınan kişinin beyanı ile ilgili imzası, imzadan imtina ettiği ise buna ilişkin beyanının tebligata yazılmadığı görülmüştür. Gerek dava dilekçesi ve gerekse karar tebliği tarihlerinde davalının adrese dayalı nüfus kayıt sistemindeki adres bilgileri...Nüfus Müdürlüğünden getirtilerek incelendiğinde, davalının 19.09.2007 tarihinden itibaren yurtdışı...... ... adresinde ikamet ettiği anlaşılmıştır. O halde adı geçenin yurt dışı adresi tespit edilmiş olup bu adrese dava dilekçesi tebliğ edilmeden, dolayısıyla taraf teşkili sağlanmadan uyuşmazlığın esasının incelenmesi doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 25.10.2015 tarihinde oybirliğiyle karar verildi.
