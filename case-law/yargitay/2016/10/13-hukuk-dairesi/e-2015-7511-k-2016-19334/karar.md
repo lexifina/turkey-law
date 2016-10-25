@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2015/7511 E. , 2016/19334 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın açılmamış sayılmasına yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, asıl davada; reçete tutarları ödenmemiş olduğundan dolayı davalı hakkında yapılan icra takibine davalının itiraz etmiş olması nedeniyle itirazın iptali ile icra inkar tazminatına hükmedilmesini istemiş, birleşen davada ise 20.490,23 TL reçete bedelinin ödenmediğini ileri sürek davalı kurumdan yasal faiziyle birlikte tahsilini talep etmiştir.
+Davalı, asıl dava ve birleşen davanın reddini dilemiştir.
+Mahkemece, dava dosyasının 08/10/2013 tarihinde müracata bırakıldığı, aradan üç aydan fazla geçmesine rağmen taraflarca takip edilmediğinden, davanın ve birleşen davanın HMK.’nun 150 ve müteakip maddeleri gereğince davanın açılmamış sayılmasına, karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-Mahkemece asıl dava ve birleşen dava için vekalet ücreti yönünden ayrım yapılmadan hüküm kurulmuştur. Davanın açıldığı tarihte yürürlükte bulunan 1086 sayılı HUMK.nun 388/son maddesi gereğince hüküm sonucu kısmında gerekçeye ait herhangi bir söz tekrar edilmeksizin, istek sonuçlarından her biri hakkında verilen hükümle taraflara yüklenilen borç ve tanınan hakların, mümkünse sıra numarası altında birer birer açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir. Yine aynı Kanunun 389 maddesinde de, hüküm kısmında iki tarafa yükletilen hak ve borçların tereddüde yer vermeyecek şekilde belirtilmesi zorunluluğu tekrarlanmıştır. Öte yandan davaların birleştirilmesi durumunda da, asıl ve birleşen davaların birbirinden bağımsız, müstakil davalar olması nedeniyle, birleştirilen dava dosyasının tarafları, iddia, savunma özeti, delilleri kararda belirtilip, değerlendirilip, asıl ve birleşen her bir dava için kararda ayrı ayrı hüküm kurulması gerekir. Mahkemece tek bir vekalet ücretine hükmedilmiş olması usul ve yasaya aykırı olup bozmayı gerektirir. Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması HUMK'un 438/7. maddesi gereğidir.
+SONUÇ: Yukarıda açıklanan nedenlerle mahkemenin gerekçeli kararının hüküm fıkrasına 4. bent olarak "Birleşen davada Avukatlık Asgari Ücret Tarifesi gereğince davalı yararına tayin ve takdir edilen 1.500 TL Ücreti vekaletin davacıdan alınarak, davalıya verilmesine," söz ve rakamlarının, 5. bent olarak "davalı tarafından yapılan yargılama gideri olmadığından bu hususta karar verilmesine yer olmadığına," sözlerinin yazılmasına, sonra gelen bentlerin buna göre teselsül ettirilmesine, hükmün düzeltilmiş bu şekliyle ONANMASINA, 25/10/2016 gününde oybirliğiyle karar verildi.
