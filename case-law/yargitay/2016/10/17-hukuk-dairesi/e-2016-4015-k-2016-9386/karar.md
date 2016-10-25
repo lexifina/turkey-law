@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2016/4015 E. , 2016/9386 K.
+
+"İçtihat Metni"
+
+Davacılar ..., ..., .... ile davalı ...aralarındaki dava hakkında ...Asliye Hukuk Mahkemesinden verilen 26.12.2012 gün ve ...sayılı hükmün Dairenin 15.04.2014 gün ve .... sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 265,00 TL para cezasının davalıdan alınarak ...gelir kaydettirilmesine ve aşağıda dökümü yazılı 8,40 TL kalan red harcının karar düzeltme isteyen davalıdan alınmasına 25/10/2016 tarihinde Üye ...'ın karşı oyu ve oyçokluğuyla karar verildi.
+
+(Karşı Oy)
+
+...
+
+Dava, trafik kazası sonucu desteğin ölümü nedeniyle uğranılan zararın işletenin ... şirketinden tahsili istemine ilişkindir.
+Davalı ... şirketi kusursuz sorumlu olan işletenin hukuki sorumluluğunu üstlenmiştir. Kusursuz sorumluluk hallerinde de tazminat tayin edilirken aksi belirtilmedikçe Borçlar Kanunu'nun kusura dayanan sorumluluk (TBK 49-76. md.) hükümleri uygulanır. Bu nedenle tazminatta indirime sebep olabilen TBK 51-52.maddeleri kusursuz sorumluluk hallerinde takdir edilecek tazminatlarda da indirim sebebi olabilecektir. Nitekim KTK'nın 86/2 maddesinde de işletenin sorumluluğuna bağlı olarak tazminat taktir edilirken zarar görenin kusurunun indirim sebebi olarak nazara alınacağı hükme bağlanmıştır. Destek tazminatı, destek olan adına ileri sürülen bir talep olmayıp bağımsız bir talep ise de bizzat ölenin tazminat talep etmiş olması halinde ortaya çıkacak hukuki sonuçtan daha farklı bir hukuki durum yaratılamayacağından desteğin fiil ve davranışları, TBK 51 ve 52.maddeleri gereğince destek görenlerin tazminat talepleri bakımından gözönünde bulundurulmalıdır. Zarar gören destek, kendisi tazminat talep etme imkanına sahip olsaydı kusur sebebiyle tazminatta indirim yapılacak idiyse, destek görenler lehine takdir edilecek tazminatta da indirim yapılmalıdır. Nasıl ki desteğin ölümü sebebiyle meydana gelen zararın yansıma yoluyla destek görenleri de etkilediği kabul ediliyorsa, desteğin tazminattan indirime sebep olacak davranışları da aynı şekilde destek görenlere yansır. Müterafik kusurun nazara alınmasının, destek tazminatının miras hukukundan bağımsız olmasına dayandırılması doğru olmamaktadır. Zira destek, kendi kusurlu hareketi ile ölümüne sebebiyet vermiş ise bu eylem hukuka aykırı olmadığı gibi teknik anlamda kusurda sayılmadığından ölümünden sorumlu tutulamayacak desteğin, destek olduğu kişilere karşı sorumluluğunun devam ettirilmesi anlamına gelir. Bu da destek görenlerin, mirasçılara karşı da bu talep hakkını yöneltmelerine imkan vermek gibi bir sonuca gider.
+Bu nedenlerle ister bizzat mağdur, isterse ölümü halinde diğer hak sahipleri bu haksız fiilden dolayı tazminat talep ettiklerinde, tazminat miktarının belirlenmesinde mağdurun (desteğin) müterafik kusurunun dikkate alınması gerektiği kanaatinde olduğumdan Sayın Çoğunluğun aksi yöndeki kararına katılmıyorum.
