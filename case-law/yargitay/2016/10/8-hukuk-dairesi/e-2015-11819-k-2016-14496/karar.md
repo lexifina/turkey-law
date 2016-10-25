@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2015/11819 E. , 2016/14496 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki temyiz eden tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+KARAR
+
+Borçlu vekili, müvekkili Belediye aleyhine başlatılan icra takibinde gerçekleştirilen haczin 5393 sayılı Yasanın 15/son maddesi, 6552 sayılı Yasanın 121. maddesi ve geçici 8. maddesi uyarınca usulsüz olduğunu belirterek, hacizlerin kaldırılmasına karar verilmesini talep etmiştir.
+Mahkemece, İcra Müdürlüğü'nün 08.12.2014 tarihli kararında dosyanın infaz edildiği ve dosyadaki hacizlerin kaldırılmasına karar verildiği, bu durumda şikayete konu haczin kaldırılması isteminin konusunun kalmadığı gerekçesi ile şikayetin reddine karar verilmiş, hüküm borçlu vekili tarafından temyiz edilmiştir.
+Şikayete konu icra takip dosyasında, .... Defterdarlığı Milli Emlak Müdürlüğü'ne gönderilen 16.05.2014 tarihli haciz yazısı ile .... Büyükşehir Belediyesi hudutları ve mücavir alan içerisinde bulunan ve Hazine'ye ait taşınmazların satışından 4706 sayılı Kanun uyarınca borçlu Belediyeye düşen paylar üzerine haciz konulduğu, .... Defterdarlığı ... Mal Müdürlüğü'nce dosyaya para gönderildiği, alacaklılara ödeme yapıldığı ve alacaklı vekilinin hacizlerin kaldırılması talebi üzerine İcra Müdürlüğü'nce haczin kaldırılmasına dair yazıların yazıldığı anlaşılmaktadır. Hacizli hesaptan gelen paranın ödenmesi haczedilmezlik şikayetinin esasının incelenmesine engel değildir. Bu nedenle şikayetin esasının incelenip sonucuna göre bir karar verilmesi gerekirken yazılı şekilde hüküm kurulması isabetsizdir.
+SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, taraflarca İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, ve 27,70 TL peşin harcın istek halinde temyiz edene iadesine, 25.10.2016 tarihinde oybirliğiyle karar verildi.
