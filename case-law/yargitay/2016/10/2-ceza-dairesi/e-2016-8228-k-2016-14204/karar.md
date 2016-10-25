@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2016/8228 E. , 2016/14204 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+5237 sayılı TCK'nın 163. maddesine, 6352 sayılı Yasa'nın 83. maddesi ile eklenen 3. fıkra uyarınca, elektriğin, tüketim miktarının belirlenmesini engelleyecek şekilde tüketilip tüketilmediğinin tespiti gerekeceğinden, kuruma kayıtlı olmayan sayacın her türlü müdahaleye ve değiştirmeye müsait olduğu, denetim imkanının bulunmadığı gözetilerek, sanığın, söz konusu sayacı hangi tarihte taktırdığının ve ne kadar süre bu şekilde elektrik kullandığının araştırılması ve tutanak tutulurken sayaçta okunan endeks ile zati sayaç kullanıldığı dönemde işyerinin kurulu gücüne göre tüketmesi gereken elektrik miktarının uyumlu olup olmadığı hakkında bilirkişiden ek rapor alınmasından sonra, sanığın karşılıksız yararlanma kastının bulunup bulunmadığının değerlendirilmesi, suçun sabit olduğunun belirlenmesi halinde 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Kanun'un geçici 2/2. maddesi uyarınca, "yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanık ya da sanıkları hakkında ceza verilmesine yer olmadığı kararı verilerek işin esasına girilmesinin önlenmesi" olduğu değerlendirildiğinde, katılan kurumun cezasız ve vergisiz gerçek zararı da bilirkişiye hesaplattırılıp, sanığa miktar da belirtilmek suretiyle “bilirkişinin hesapladığı kurumun cezasız ve vergisiz gerçek zararını gidermesi durumunda 6352 sayılı Kanun'un geçici 2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine" ilişkin bildirimde bulunulduktan sonra yasal sürenin geçmesi nedeni ile sanığa makul bir süre de tanınıp bu süre beklenilerek, sonucuna göre sanığın hukuki durumunun takdir ve tayininin gerekli olduğu gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, 25/10/2016 gününde oybirliğiyle karar verildi.
