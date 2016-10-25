@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2015/19082 E. , 2016/14498 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının onanmasına dair 30.06.2015 tarih, 2014/13223 Esas, 2015/14202 Karar sayılı Daire ilâmının müddeti içinde tashihen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü:
+
+KARAR
+
+Borçlu vekili, kamulaştırmasız el atmadan doğan alacağın tahsili amacıyla müvekkili hakkında icra takibi yapıldığını, müvekkili belediyenin banka hesaplarına ve taşınmazlarına haciz konulduğunu, hesaplarda, 5779 sayılı Yasa kapsamında dağıtılmakta olan vergi, resim ve harçlara ait kanuni paylar ile 2464 sayılı Yasa kapsamında tahsil edilmekte olan belediye gelirleri bulunduğunu, 5393 sayılı Yasa'nın 15/son maddesi, 6487 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Yasası'nın geçici 6.maddesinin 11.paragrafı uyarınca usulsüz olan hacizlerin kaldırılmasına karar verilmesini talep etmiştir.
+Mahkemece, davanın kısmen kabulü ile, borçluya ait; .... Bankası .... nolu teminat mektupları, .... Bankası nezdindeki 00 158007292708435 nolu personel hak ve alacakları, .... Bankası nezdindeki ... nolu yol harcamalarına katılım payı, .... Bankası nezdindeki .... nolu hal rusümu, ....Bankası nezdindeki .... nolu cezalı hal rusümu hesaplarının haczinin mümkün olmadığı, bu hesaplar yönünden şikayetin kabulüyle, diğer hesaplar yönünden şikayetin reddine karar verilmiş hüküm borçlu vekili tarafından temyiz edilmiştir.
+Dosya kapsamı incelendiğinde; 12.03.2014 havale tarihli bilirkişi raporuna borçlu vekili tarafından 07.04.2014 havale tarihli dilekçe ile itiraz edildiği ve bilirkişi tarafından incelenmeyen, .... Bankası; .... Şubesi'nde bulunan; ... nolu hesapların da incelenmesinin talep edildiği, ancak Mahkemece anılan hesaplar yönünden bir inceleme yapılmadığı anlaşılmaktadır. Bu durumda belirtilen hesaplar yönünden de inceleme yapılmak üzere kararın bozulması gerekirken hükmün onandığı anlaşıldığından, şikayetçi borçlu vekilinin karar düzeltme isteğinin kabulü gerekmiştir.
+SONUÇ: Borçlu vekilinin karar düzeltme isteminin kabulü ile Dairemizin 30.06.2015 tarih 2014/13223 E 2015/14202K. sayılı onama ilamının kaldırılmasına, Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca BOZULMASINA, 57,60 TL peşin harcın istek halinde temyiz edene iadesine 25.10.2016 tarihinde oybirliğiyle karar verildi.
