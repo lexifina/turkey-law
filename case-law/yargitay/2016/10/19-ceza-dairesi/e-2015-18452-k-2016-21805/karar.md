@@ -1,0 +1,14 @@
+19. Ceza Dairesi 2015/18452 E. , 2016/21805 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Yargıtay Ceza Genel Kurulu'nun 2013/11-472 E. 2014/533 K. ve 2014/11-301 E. 2014/551 K. sayılı kararlarında da belirtildiği üzere, dava açan belge olması nedeniyle müşteki tarafından icra ceza mahkemesine verilecek olan şikâyet dilekçesinin, şüpheli veya şüphelilerin isimleri ve şikâyet konusu olaya ilişkin bilgileri taşıması gerekli olmakla birlikte, bu dava dilekçesinin 5271 sayılı CMK’nın 170. maddesinde belirtilen iddianamenin bütün şekil şartlarını içermesi zorunluluğu bulunmamasına göre, somut olayda mahkeme tarafından borçlu .... San. Ve Tic. A.Ş. yetkililerinin tespit edilmeleri karşısında tebliğnamedeki düşünceye iştirak edilmemiştir.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+İİK'nın 345/a maddesindeki suçun oluşabilmesi için, aynı Kanunun 179 ve 6762 sayılı TTK'nın 324. maddesinde öngörülen koşullarda şirketin aktif ve pasif durumunun belirlenerek sonucuna göre şirketin iflasının istenmesi şartlarının bulunup bulunmadığının tespit edilmesi gerektiği, öncelikle borçlu şirkete ait ticari defterler, bilançolar ve banka hesapları zabıta aracılığıyla temin edilip, hakkındaki kesinleşmiş icra takipleri de getirtilerek şirketin pasifine eklendikten sonra üzerlerinde karşılaştırmalı bilirkişi incelemesi yaptırılarak, şikayet tarihi itibariyle şirketin iflasının istenmesi şartlarının oluşup oluşmadığı saptanıp, sonucuna göre hukuki durumunun takdiri gerekirken, şirketin aktif ve pasif durumunu tam olarak belirlemekten uzak, dönem varlıklarının ve borçlarının neler olduğunu açıkça belirtmeyen ve denetime elverişli olmayan sadece 2009 yılına ait kurumlar vergisi bilançosu ve gelir tablosu üzerinden yapılan ve takip tarihi itibariyle mevcut durumu tespit eden bilirkişi raporu esas alınarak eksik inceleme ile yazılı şekilde mahkumiyet kararı verilmesi,
+Kabule göre de,
+Dava ve cezanın İİK'nın 354. maddesinde belirtilen hallerde düşeceğinin karar yerinde gösterilmemesi,
+Kanuna aykırı ve sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye uygun olarak HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, bozmanın kararı temyiz etmeyen sanıklar Onur Özsandıkçı ve ...'na teşmiline, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 25.10.2016 tarihinde oybirliğiyle karar verildi.
