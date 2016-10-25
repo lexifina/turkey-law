@@ -1,0 +1,6 @@
+21. Hukuk Dairesi 2015/11465 E. , 2016/13048 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+Davacı, maluliyet aylığının kesilmesine ilişkin Kurum işleminin iptaline, aylığının ödenmesi gerektiği kuruma borçlu olmadığının tespiti davasının yapılan yargılaması sonunda ; ilamda yazılı nedenlerle davanın reddine ilişkin hükmün süresi içinde temyizen incelenmesi davacı vekilince istenilmesi ve de duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 01/12/2015 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü yapılan tebligata rağmen taraf adına kimse gelmedi. Duruşmaya başlanarak incelemenin evrak üzerinde yapılmasına karar verildi duruşmaya son verilerek bırakılan günde Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+Davalı Kurumdan davacının 5510 sayılı Yasanın 4/1-(a) bendi kapsamındaki sigortalılığına ilişkin güncel hizmet döküm cetveli ekli şahsi sicil dosyası istenerek alınacak yanıt ve belge dosyaya eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 25/10/2016 gününde oybirliğiyle karar verildi.
