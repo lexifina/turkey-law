@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2016/11680 E. , 2016/8414 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+... 2. Asliye Ticaret Mahkemesi’nce verilen 05/06/2015 tarih ve 2015/332-2015/333 D.İş sayılı kararın Yargıtayca incelenmesi ihtiyati hacze itiraz eden (borçlu) tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+İhtiyati hacze itiraz eden, rehinle temin edilmiş alacaklar için ihtiyati haciz kararı verilemeyeceğini, talep eden ile asıl borçlu arasında akdedilen kredi sözleşmesinin müşterek ve müteselsil kefili olduğunu aynı zamanda, maliki bulunduğu taşınmaz üzerinde kefalet borcuna karşılık ve kefalet limiti ile sınırlı olmak üzere ipotek tesis ettiğini, mal kaçırma durumu olmayıp, muayyen bir yerleşim yeri bulunduğundan hakkında ihtiyati haciz kararı verilemeyeceğini, iddia edilen alacağın da likit olmayıp, yargılamayı gerektirdiğini ileri sürerek, ihtiyati haciz kararının kaldırılmasını talep etmiştir.
+İhtiyati haciz talep eden alacaklı, müvekkili ile asıl borçlu arasında akdedilen kredi sözleşmesinin müşterek ve müteselsil kefili olan itiraz edenin vermiş olduğu ipoteğin kefaletin teminatı olarak değil, asıl borçlunun borçlarına teminat olarak verildiğini, ihtiyati haciz talep şartlarının bulunduğunu savunarak, itirazın reddini istemiştir.
+Mahkemece iddia, savunma ve tüm dosya kapsamına göre, İİK’nın 257.maddesinde ihtiyati haciz nedenleri sayılmış olup, rehinle temin edilmemiş ve vadesi gelmiş bir borcun alacaklısının ihtiyati haciz isteyebileceği, itiraz eden tarafından verilen ipoteğin kefilin kefalet ettiği miktar için değil, asıl borçlunun borcunu teminat altına almak için konulduğundan ve itiraz eden kefilin kefaletten kaynaklı borcunun rehinle teminat altına alınmış olduğundan söz edilemeyeceğinden itirazın reddine karar verilmiştir.
+Kararı, ihtiyati hacze itiraz eden temyiz etmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, ihtiyati hacze itiraz eden (borçlu)'nun tüm temyiz itirazları yerinde değildir.
+
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, ihtiyati hacze itiraz eden (borçlu)'nun bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 25/10/2016 tarihinde oybirliğiyle karar verildi.
