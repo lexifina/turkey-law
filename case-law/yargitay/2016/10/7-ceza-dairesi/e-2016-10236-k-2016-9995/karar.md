@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2016/10236 E. , 2016/9995 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, Müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+İş bu birleştirilen dosya içerisinde bulunan incelemeye konu 2012/510 E.-2013/243 K. Sayılı dosyada suç tarihinin 23/06/2012, iddianame düzenleme tarihinin ise 08/11/2012 olduğu, yine bu dosya ile birleştirilen 2013/16 E. - 2013/352 K. Sayılı dosyada suç tarihinin 08/11/2012, iddianame düzenleme tarihinin ise 25/12/2012 olduğu, yine birleştirilen 2013/59 E. - 2013/367 k. Sayılı dosyada suç tarihinin 29/11/2012, iddianame düzenleme tarihinin ise 15/01/2013, 2013/60 E. - 2014-265 K. Sayılı dosyada suç tarihinin 10/12/2012, iddianame düzenleme tarihinin ise 15/01/2013 olduğu, 2013/76 E. - 2013/302 k. Sayılı dosyada suç tarihinin 13/12/2012, iddianame düzenleme tarihinin ise 22/01/2013 olduğu, Dairemizin 2014/7758 Esas sayılı ve 29/03/2016 tarihinde karara çıkan dosyada suç tarihinin 19/11/2012, iddianame düzenleme tarihinin ise 25/02/2013 olması gözetilerek, sanığın eylemlerinin aynı suç işleme icrası kapsamında kalıp kalmadığı, aralarında hukuki kesinti olup olmadığı ve TCK'nun 43/1. maddesinin uygulanıp uygulanmayacağının belirlenmesi bakımından, anılan dosyanın temyiz incelemesine konu bu dosya ile birleştirildikten sonra tüm delilleri birlikte değerlendirilerek sonucuna göre hüküm kurulması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün sair yönleri incelenmeksizin 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 26/10/2016 tarihinde oybirliğiyle karar verildi.
