@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2016/9262 E. , 2016/6163 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı maddi ve manevi tazminat davasına dair karar, davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Yerel mahkeme dosyası daha önce Dairemizin 28.03.2013 gün ve 2012/11505 E., 2013/5676 K. sayılı kararı ile incelenmesine gerek görülen 01.09.2004 başlangıç tarihli ve bir yıl süreli kira sözleşmesinin 2.sayfasının temin edilerek evraka eklenip gönderilmesi için mahalline geri çevrilmiş ise de, yerel mahkemece dosyanın Dairemizin geri çevirme kararının gereği yerine getirilmeden ve istenilen sözleşmesinin 2.sayfasının evraka eklenmeden gönderildiği görülmüştür. Bu kez gecikmeye yol açılmaksızın, ivedilikle incelenmesine gerek görülen 01.09.2004 başlangıç tarihli ve bir yıl süreli kira sözleşmesinin aslının ya da tüm sayfalarının tasdikli örneklerinin taraflardan sorulmak suretiyle temin edilerek evraka eklenmesi ve ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 26/10/2016 tarihinde oybirliğiyle karar verildi.
