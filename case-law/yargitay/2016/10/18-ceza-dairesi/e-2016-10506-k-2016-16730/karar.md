@@ -1,0 +1,19 @@
+18. Ceza Dairesi 2016/10506 E. , 2016/16730 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Görevi yaptırmamak için direnme, hakaret
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-Tehdit fiili, kişinin ruh dinginliğini bozan, iç huzurunu, bilinç ve irade özgürlüğünü ihlal eden bir olgudur. Fiilin mağdur üzerinde ciddi bir korku yaratabilmesi açısından sonuç almaya objektif olarak elverişli, yeterli ve uygun olması gerekir. Ayrıca tehdidin somut olayda muhatap üzerinde etkili olması şart değildir. Bu nedenle mağdurun korkup korkmadığının araştırılması gerekmez.
+Bu açıklamalar ışığında; somut olayda, sanığın müştekilere hitaben söylediği “ ben size bunun hesabını Adnan Müdürle soracağım” şeklinde tehdit ettiğinin mahkemece de kabul edilmesi karşısında, belirtilen sözlerin, objektif olarak kişi üzerinde korku ve endişe meydana getirmeye elverişli olmadığı, müştekilerin Adnan müdür diye birini bile tanımadıkları gözetilmeyerek; "sanığın tehdit içerir beyanlarda bulunarak direnme suçunu işlediği" şeklindeki yasal olmayan ve yetersiz gerekçeyle mahkumiyet kararı verilmesi,
+2- Hakaret fiilinin cezalandırılmasıyla korunan hukuki değer, kişilerin onur, şeref ve saygınlığı olup, bu suçun oluşabilmesi için, davranışın kişiyi küçük düşürmeye matuf olarak gerçekleşmesi gerekmektedir, bir hareketin tahkir edici olup olmadığı bazı durumlarda nispi olup, zamana, yere ve duruma göre değişebilmektedir. Kişilere yönelik her türlü ağır eleştiri veya rahatsız edici sözlerin hakaret suçu bağlamında değerlendirilmemesi, sözlerin açıkça, onur, şeref ve saygınlığını rencide edebilecek nitelikte somut bir fiil veya olgu isnadını veya sövmek fiilini oluşturması gerekmektedir.
+Sanığın, suç tarihinde, arkadaşının karıştığı trafik kazasına müdahale eden müşteki trafik polislerine hitaben söylediği "ben sizi tanıyorum siz beni tanımadınız, yanımıza gelip kedi gibi oluyorsunuz, ben size bunun hesabını Adnan Müdürle soracağım" şeklindeki ifadeler bir bütün olarak değerlendirildiğinde, sanığın müştekilere yönelttiği sözlerin, müştekilerin onur, şeref ve saygınlığını rencide edici boyutta olmayıp, kaba söz niteliğinde olduğu ve hakaret suçunun unsurlarının oluşmadığı gözetilmeden, yasal olmayan ve yerinde görülmeyen gerekçe ile mahkumiyet kararı verilmesi,
+3- Kabule göre; a- Hakaret suçunun aleni ortamda işlendiğinin kabul edilmesi karşısında, TCK'nın 125/4. maddesinin uygulanmaması,
+b- Hakaret suçunun uygulanmasında TCK'nın 62/1 maddesi uyarınca cezada indirim yapılırken hesap hatası sonucu 1 yıl 15 gün yerine 12 ay 15 gün hapis cezası tayin, edilmesi,
+c- Doğrudan TCK'nın 125/3-a maddesi gereğince hüküm kurulması gerekirken, öncelikle aynı Kanunun 125/1. maddesi uyarınca ceza tayin edilerek kademeli ceza uygulanması,
+d- Anayasa Mahkemesi’nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete’de yayımlanan 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı ile TCK’nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının uygulanması zorunluluğu,
+Kanuna aykırı ve Sanık ...'un temyiz nedenleri ile tebliğnamedeki düşünceye kısmen aykırı olarak, HÜKÜMLERİN BOZULMASINA, yeniden hüküm kurulurken 5320 sayılı Kanun'un 8. maddesi gereğince yürürlükte olan 1412 sayılı CMUK'nın 326/son maddesi uyarınca kazanılmış hakkın saklı tutulmasına, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 26/10/2016 tarihinde oy birliğiyle karar verildi.
