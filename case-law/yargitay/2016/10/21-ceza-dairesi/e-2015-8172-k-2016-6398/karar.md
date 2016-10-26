@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2015/8172 E. , 2016/6398 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1-Sanığın savunmalarında, suça konu çekin keşidecisi olan ... Metal İnş. Nak. Petr. Ürün. Gıda Tur. San. Tic. Ltd Şti. ile ticari ilişkilerinin olduğunu, şirket yetkilisi ...'nun kendisinden kredi çekerek ona vermesini istediğini ve kredi çekebilmesi için de suça konu çeki bankaya teminat olarak vermesi için verdiğini,...'ın ricası ile bu çeki alıp karşılığında kredi kullandığını, kullandığı bu krediyi de ...'nun hesabına aktardığını, ... Bankasındaki hesaplarının kontrolü halinde bu durumun anlaşılacağını ve müsned suçu kabul etmediğini beyan etmesi karşısında, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından; çek keşidecisi ... Metal İnş. Nak. Petr. Ürün. Gıda Tur. San. Tic. Ltd Şti. yetkilisi ...'nun duruşmaya celbi ile tanık sıfatıyla dinlenmesi, çekin kendisi tarafından sanığa verilmediğini beyan etmesi halinde, sanığın temsilcisi olduğu ...Klima ... Ltd. Şti. ile ... Metal İnş. Nak. Petr. Ürün. Gıda Tur. San. Tic. Ltd Şti. nin defter,kayıt ve belgeleri getirtilip incelenerek taraflar arasında ticari ilişki bulunup bulunmadığının araştırılması, sanığın savunmasında belirttiği banka kayıtları da araştırılarak iddia ettiği gibi krediyi çektikten sonra ...'nun hesabına para aktarıp aktarmadığının tespiti ile sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+2-Kabule göre de;
+T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 esas ve 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 26.10.2016 günü oybirliği ile karar verildi.
