@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/14062 E. , 2016/12179 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Her iki sanık hakkında; TCK’nın 85/1, 62/1, 50/1-a, 52/2-4. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanık ... müdafii, sanık ... ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ... müdafinin ve sanık ...'in, beton pompasının üretici firması olan firmanın ve ölenin kusurlu olduğuna, katılan vekilinin ise hapis cezasının paraya çevrilmemesi ve sanıklar hakkında TCK'nın 53/6. maddesinin uygulanması gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+Sanıklar hakkında hükmedilen adli para cezasının taksitlendirilmesi sırasında taksitlerden birinin zamanında ödenmemesi, geri kalan kısmının tamamen tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtarı yerine infazı kısıtlar biçimde “taksitlerden birinin ödenmemesi halinde geri kalan kısmının tamamının tahsil edileceğinin ihtarına” karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün A-5 ve B-6. Paragrafındaki “taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmının tamamının tahsil edileceğinin ihtarına” ibaresinin çıkartılarak yerine “taksitlerden birinin zamanında ödenmemesi, geri kalan kısmının tamamen tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtarı” ibarelerinin ilave edilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 26.10.2016 tarihinde oybirliğiyle karar verildi.
