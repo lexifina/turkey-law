@@ -1,0 +1,7 @@
+21. Hukuk Dairesi 2015/18077 E. , 2016/13078 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+KARAR
+1- 7201 Sayılı Yasanın 11.maddesi gereğince avukat ile takip edilen işlerde tebligatın avukata yapılması gerekir. Davalı ...'in vekille temsil edildiği dosya kapsamından anlaşılmaktadır. Hal böyle olunca vekille temsil edilmesine ve vekaletin sona erdiğine ilişkin dosya içerisinde bilgi ve belge bulunmamasına rağmen gerekçeli kararın vekil yerine asile tebliğinin geçersiz olduğu ortadadır.
+Yukarıda açıklanan nedenlerle varsa azil belgesinin eklenmesi yoksa gerekçeli kararın ve davacı vekilinin temyiz dilekçesinin adı geçen davalının istifa etmemiş ve azledilmemiş vekillerinden birine yöntemince tebliğ edilerek temyiz süresi geçtikten sonra ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. ve 433. maddelerindeki prosedür işletildikten sonra,
+2- ... Ticaret Sicili Müdürlüğünün 12.06.2015 tarihli yazısından davalı ... Anonim Şirketi'nin resen terkin edildiği anlaşıldığından adı geçen davalı şirketin ihyasının sağlanması ve tasfiye memurunun atanması için davacıya uygun süre verilerek ihya olunduktan sonra gerekçeli kararın ve davacı vekilinin temyiz dilekçesinin adı geçen davalı şirket tasfiye memuruna yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. (HMK 366.) maddesindeki prosedürün işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 26/10/2016 gününde oybirliğiyle karar verildi.
