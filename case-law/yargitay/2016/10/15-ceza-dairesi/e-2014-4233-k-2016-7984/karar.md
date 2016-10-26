@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/4233 E. , 2016/7984 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Dolandırıcılık suçundan sanık hakkında verilen beraat hükmü katılan vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Suç tarihinde sanığın kardeşi ...'nin intihara teşebbüs ettiği,...i'nin bir sağlık güvencesi ve maddi imkanları olmadığından sanığın diğer kardeşleri...'e ait yeşil kartı ile...i'nin ... Devlet Hastanesi’nin acil polikliniğine götürüp giriş işlemlerini bu kart üzerinden yaptırıp tedavi olmasını sağladığı, ...Bakanlığı’nın 11.05.2000 tarihli Resmi Gazete’de yayımlanan Acil Sağlık Hizmetleri Yönetmeliği’nin 37.maddesinde “... tedavi kuruluşları, acil sağlık hizmetlerinin bedelini hizmet sundukları kişinin ödeme imkanları çerçevesinde tahsil ederler” hükmü, 2008/13 sayılı Başbakanlık Genelgesi’nin; Birinci maddesinde,“Acil sağlık hizmeti vermekle yükümlü bulunan sağlık kuruluşları, acil vakaları hastanın sağlık güvencesi olup olmadığına veya ödeme gücü bulunup bulunmadığına bakmaksızın kabul edecek ve gerekli tıbbi müdahaleyi kayıtsız-şartsız ve gecikmeksizin yapacaktır şeklindeki düzenleme de dikkate alındığında...i’nin, hiçbir sosyal güvencesi ile ödeme gücünün bulunmaması nedeniyle kendisinden acil sağlık hizmet bedellerinin alınamayacağı ve bu nedenle herhangi bir zararın söz konusu olmayacağı, dolandırıcılık suçunun yasal unsurlarının olayda bulunmadığı oluş ve dosya kapsamından anlaşılmakla, mahkemenin kabul ve uygulamasında bir isabetsizlik bulunmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin sübuta dair temyiz itirazlarının reddiyle hükmün ONANMASINA, 26/10/2016 tarihinde oybirliği ile karar verildi.
