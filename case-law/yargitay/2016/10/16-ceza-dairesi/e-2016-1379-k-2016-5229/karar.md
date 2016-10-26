@@ -1,0 +1,12 @@
+16. Ceza Dairesi 2016/1379 E. , 2016/5229 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme
+Hüküm : TCK'nın 314/3 ve 220/6. maddeleri yollamasıyla 314/2, 220/6, 3713 sayılı Kanunun 5, TCK'nın 62, 53, 54, 58/9, 63. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanıkların örgüt adına işledikleri 2911 sayılı Kanuna muhalefet ve görevi yaptırmamak için direnme suçlarının 30.04.2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6459 sayılı Kanunun 8. maddesi ile 3713 sayılı Kanunun 7. maddesine eklenen 4. fıkra kapsamında sayılan suçlardan olmadığı belirlenerek yapılan incelemede;
+Bozmaya uyularak yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedenleri dışında isabetsizlik görülmemiş olduğundan, sanık ... ve sanık ... müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı ile TCK'nın 53. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+2-... Adli emanetinin 2009/140 sırasında kayıtlı olay CD'sinin dosyada delil olarak saklanması yerine TCK'nın 54. maddesi uyarınca müsaderesine karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükümdeki TCK'nın 53. maddesinin uygulanmasına ilişkin kısımlarının bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" ibaresi eklenmek ve hükmün müsadereye ilişkin bölümünde "... Adli emanetinin 2009/140 sırasında kayıtlı olay CD'sinin" ibaresinden sonra "dosyada delil olarak saklanmasına" ibaresi yazılmak suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 26.10.2016 tarihinde oybirliğiyle karar verildi.
