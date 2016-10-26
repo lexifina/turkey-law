@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/9016 E. , 2016/12188 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 65/1, 5237 sayılı TCK'nın 62, 52, 51/1-3, 53. maddeleri uyarınca mahkumiyet, erteleme
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, sanığın hukuka aykırı ve üzerine atılı suçun unsurlarını oluşturacak bir eylemi bulunmadığına, sanık hakkında hükmün açıklanmasının geri bırakılması kararı verilmediğine ilişkin sair temyiz itirazlarının reddine, ancak;
+Hükmolunan 1 yıl 8 ay hapis cezası ertelenen sanığın, 5237 sayılı TCK'nın 51/7. maddesi uyarınca, denetim süresi içinde kasıtlı bir suç işlemesi halinde, ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceği ve aynı Kanunun 51/8. maddesi uyarınca da denetim süresi iyi halli olarak geçirildiği takdirde, cezanın infaz edilmiş sayılacağı hususlarının kararda gösterilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının dokuzuncu paragrafından sonra gelmek üzere hükme, “5237 sayılı TCK'nın 51/7. maddesi uyarınca sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde, ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin ve aynı Kanunun 51/8. maddesi uyarınca da denetim süresi iyi halli olarak geçirildiği takdirde, cezanın infaz edilmiş sayılacağının sanığa ihtarına” cümlesinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 26/10/2016 tarihinde oybirliğiyle karar verildi.
