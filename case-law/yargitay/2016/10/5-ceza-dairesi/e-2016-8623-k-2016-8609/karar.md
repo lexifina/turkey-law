@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8623 E. , 2016/8609 K.
+
+"İçtihat Metni" Resmi belgede sahtecilik suçundan sanık ...'nın yapılan yargılanması sırasında; ... 3. Asliye Ceza Mahkemesiyle ... 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 4. Asliye Ceza Mahkemesinin 14/01/2016 gün ve 2015/172 E. 2016/22 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/10/2016 tarihinde oybirliğiyle karar verildi.
