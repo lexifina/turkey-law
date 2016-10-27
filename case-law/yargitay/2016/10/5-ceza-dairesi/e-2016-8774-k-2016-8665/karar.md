@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8774 E. , 2016/8665 K.
+
+"İçtihat Metni" Özel belgede sahtecilik suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 3. Ağır Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 24/03/2016 gün ve 2014/790 E. 2016/359 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/10/2016 tarihinde oybirliğiyle karar verildi.
