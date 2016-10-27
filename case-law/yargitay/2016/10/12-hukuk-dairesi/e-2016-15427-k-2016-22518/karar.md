@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/15427 E. , 2016/22518 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 27.01.2016 tarih, 2015/24216 E., 2016/2344 K. sayılı daire ilamının müddeti içinde tashihen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair karar düzeltme itirazları yerinde değil ise de;
+Alacaklı tarafından borçlular hakkında başlatılan bonoya dayalı kambiyo senetlerine özgü haciz yolu ile icra takibinde, borçlular, icra mahkemesine başvurularında haczedilmezlik şikayeti ile birlikte takibin kesinleşmesinden sonraki dönemde borcun ödendiğini ileri sürerek itfa itirazında bulunmak suretiyle takibin iptalini talep etmişler, mahkemece haczedilmezlik şikayeti reddedilmiş, itfa itirazının ise beş günlük itiraz süresinden sonra yapıldığından bahisle süreden reddine karar verilmiştir.
+Başvuru bu hali ile İİK.nun 71.maddesine dayalı takibin kesinleşmesinden sonraki döneme ilişkin itfa itirazıdır.
+İİK'nun 71/1. maddesine göre, borçlu, takibin kesinleşmesinden sonraki devrede borcun ve fer'ilerinin itfa edildiğini yahut alacaklının kendisine bir mühlet verdiğini noterden tasdikli veya imzası ikrar edilmiş bir belge ile ispat ederse, takibin iptal veya talikini her zaman icra mahkemesinden isteyebilir. Bir diğer anlatımla takibin kesinleşmesinden sonraki döneme ilişkin itfa itirazı süreye tabi değildir.
+O halde, mahkemece, işin esası incelenerek takibin kesinleşmesinden sonra yapıldığı iddia edilen ödemeler yönünden araştırma yapılmak suretiyle oluşacak sonuca göre karar verilmesi gerekirken yazılı şekilde istemin süreden reddi yönünde hüküm tesisi isabetsiz olup mahkeme kararının bu nedenle bozulması gerekirken Dairemizce onandığı anlaşılmakla borçluların karar düzeltme isteminin kısmen kabulüne karar vermek gerekmiştir.
+SONUÇ : Borçluların karar düzeltme isteminin kısmen kabulü ile Dairemizin 27.01.2016 tarih ve 2015/24216 Esas - 2016/2344 Karar sayılı onama ilamının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 27/10/2016 gününde oybirliğiyle karar verildi.
