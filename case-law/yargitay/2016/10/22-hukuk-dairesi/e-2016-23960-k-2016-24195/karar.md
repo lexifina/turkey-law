@@ -1,0 +1,4 @@
+22. Hukuk Dairesi 2016/23960 E. , 2016/24195 K.
+
+"İçtihat Metni"
+Dava dosyası, dosyanın ... klasör ekinin bulunduğu ancak gönderilmediği anlaşıldığından, dosyanın, ekleri ... birlikte, ... bütün halinde... eksiksiz olarak gönderilmesi için geri çevrilmişse..., mahkemece... dava dosyasına... olan klasörlerin mahkemenin 2014/... esas, 2015/... karar sayılı ilamının arasında olup... dava dosyasınında.......2015 tarihinde Dairemize incelenmek üzere gönderildiği belirtilerek eksiklik giderilmeden temyiz incelemesi için yeniden gönderilmiştir. Mahkemece belirtilen dosya Dairemizin 2015/21958 esas sırasına kayıtlı olup ... konusu klasörlerin... dosya içinde... bulunmadığı anlaşılmıştır. ...sebeple anılan eksiklik giderildikten sonra gönderilmesi için dosyanın mahkemesine İKİNCİ ... GERİ ÇEVRİLMESİNE, ......2016 gününde oybirliği ... karar verildi.
