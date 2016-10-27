@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2016/12831 E. , 2016/12993 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, hizmet süresinin tespiti istemine ilişkindir.
+Mahkemece, bozma ilamına uyularak, hükümde belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
+Hükmün davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davacı vekili, davacının fahri imam olarak 12.02.1955-22.06.2010 tarihleri arasında geçen çalışmalarının tespitini istemiş, mahkemece dava kısmen kabul edilerek, davalı Diyanet İşleri Başkanlığı yönünden davanın husumetten reddine, diğer davalılar yönünden, davacının 01.01.1984-22.06.2010 tarihleri arasında ... Köyünde fahri imamlık yaptığı sabit olduğundan bu dönemdeki hizmetinin tespitine karar verilmiş ise de, dosyada yer alan bilgi ve belgeler karar vermeye elverişli görünmemektedir.
+Davanın yasal dayanağı, 5510 sayılı Yasanın Geçici 7. maddesi kapsamında uygulama alanı bulan 506 sayılı Yasanın 79/10 maddesidir. 506 sayılı Yasanın 6. maddesinde ifade edildiği üzere sigortalı olmak hak ve yükümünden kaçınılamaz ve feragat edilemez. Anayasal haklar arasında yer alan sosyal güvenliğin yaşama geçirilmesindeki etkisi karşısında, sigortalı konumunda geçen çalışma sürelerinin saptanmasına ilişkin davaların, kamu düzenine ilişkin olduğu, bu nedenle özel bir duyarlılık ve özenle yürütülmesinin zorunlu ve gerekli bulunduğunun gözetilmesi zorunludur. Bu bağlamda, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyip, gerek görüldüğünde resen araştırma yapılarak kanıt toplanabileceği de göz önünde bulundurulmalıdır.
+Bu açıklamalar ışığında mahkemece yapılacak iş; kabule konu dönem yönünden davacının imamlık görevini sürekli yapıp yapmadığı usulünce araştırılmalı, bu kapsamda kabul edilen dönemde görev yapmış/yapmakta olan tüm muhtar ve azaların
+tanık sıfatıyla bilgi ve görgülerine başvurulmalı, elde edilecek sonuca göre de çalışmanın varlığı, süresi ve sürekliliği belirlenip, böylece uyuşmazlık konusu husus, hiçbir kuşku ve duraksamaya yer bırakmayacak biçimde çözümlenip; deliller hep birlikte değerlendirilip takdir edilerek, varılacak sonuç uyarınca bir karar verilmelidir.
+Mahkemece bu maddi ve hukuki olgular göz ardı edilerek eksik araştırma ve inceleme sonucu yazılı şekilde karar tesisi usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 27.10.2016 gününde oybirliğiyle karar verildi.
