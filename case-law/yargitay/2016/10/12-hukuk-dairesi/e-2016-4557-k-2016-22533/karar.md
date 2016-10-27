@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2016/4557 E. , 2016/22533 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+... 36. İcra Müdürlüğü'nün 2014/35969 Esas sayılı takip dosyasının aslının birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 27/10/2016 gününde oybirliğiyle karar verildi.
