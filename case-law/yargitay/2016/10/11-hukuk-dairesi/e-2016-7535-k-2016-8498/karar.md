@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/7535 E. , 2016/8498 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen davada ... 2. Asliye Hukuk Mahkemesi'nce verilen 16/06/2015 gün ve 2014/1098 - 2015/795 sayılı kararı bozan Daire'nin 10/02/2016 gün ve 2016/1110 - 2016/1274 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin yönetim kurulu başkanı bulunduğu ... A.Ş.'ye ilişkin olarak, ... tarafından 16/05/2014 tarih ve 2014/2199 sayılı ihtarname ile şirketin iki ay içinde münfesih olma sebeplerinin ortadan kaldırılarak buna ilişkin belgelerin ibraz edilmesi, yine aynı süre içerisinde tasfiye memurunun bildirilmesinin istendiğini, şirket temsilcisinin belirtilen süre içerisinde ilgili evrakları, cevap dilekçesini, adres değişikliğini, Ticaret Sicil Müdürlüğü'ne bildirdiğini, buna rağmen şirket hakkında sicilden terkin işlemine karar verildiğini beyan ederek, şirketin ihyasına karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın kabulüne dair verilen kararın davalı vekilince temyizi üzerine karar Dairemizce bozulmuştur.
+Davalı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebepler ile davalı ...'nün yasal hasım olmayıp, şirketin ticaret sicilinden terkini işleminin re'sen davalı tarafından yapılmış bulunmasına göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme isteminin HUMK 442. maddesi gereğince REDDİNE, alınması gereken 60,80 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca, takdiren 265,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 27/10/2016 tarihinde oybirliğiyle karar verildi.
