@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8770 E. , 2016/8639 K.
+
+"İçtihat Metni"Yaralama ve tehdit suçlarından sanık ...'nin yapılan yargılanması sırasında; ... 12. Ağır Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 12. Ağır Ceza Mahkemesinin 09/06/2016 gün ve 2016/217 E. 2016/249 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/10/2016 tarihinde oybirliğiyle karar verildi.
