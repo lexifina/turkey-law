@@ -1,0 +1,12 @@
+19. Hukuk Dairesi 2016/5923 E. , 2016/14040 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının bozma ilamına uyularak yapılan yargılaması sonucu ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+
+Davacı vekili, müvekkili ile davalı şirket arasında bayilik ilişkisi bulunduğunu, ancak bu hukukî ilişkinin karşılıklı anlaşılarak sona erdirildiğini, makine bedellerine ilişkin olarak verilen iki çekin davalının uhdesinde bulunduğunu, bu çeklerden 10.250,00 TL bedelli çek için davalı tarafça çekilen ihtarnamede bu çeke ilişkin müvekkilinin davalıya 3.500,00 TL eksik parça borcu bulunduğunun belirtildiğini, ancak müvekkilinin eksik parça borcu bulunduğuna dair bir tespitin olmadığını, esasen bu çekin bedelsiz olduğunu belirterek 25.07.2011 keşide tarihli 10.250,00 TL bedelli çekten dolayı müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin davacıdan 3.500,00 TL eksik parça bedelinden dolayı alacağı olduğunu savunarak davanın reddini istemiştir.
+Mahkemece, taraflar arasında sona ermiş bir bayilik ilişkisinin bulunduğu, dava konusu 10.250,00 TL bedelli çekin davacının davalıdan satmak üzere aldığı makinelere ilişkin verilmiş çek olduğu konusunda taraflar arasında uyuşmazlık bulunmadığı, dava dilekçesi ekinde sunulan yazılı belgede belirtilen eksik parçaların davacının kabulünde olduğu, davalı tarafından ise bunun aksi veya daha fazla miktarda eksik parçalar bulunduğunun ispat edilemediği, bu sebeple davacının kabulünde olan eksik parça listesine itibar edilerek yapılan hesaplamaya göre dava tarihi itibariyle KDV dahil eksik parça bedelinin 961,80 TL olduğuna ilişkin bilirkişi raporuna itibar edildiği, bu sebeple 961,80 TL’nin 10.250,00 TL’den mahsubu ile bakiye 9.288,20 TL miktarında davacının davalıya dava konusu çekten dolayı borçlu olmadığı gerekçesiyle davanın kısmen kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 27/10/2016gününde oybirliğiyle karar verildi.
