@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8767 E. , 2016/8657 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanık ...'ın yapılan yargılanması sırasında; ... 6. Ağır Ceza Mahkemesiyle ... 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Ağır Ceza Mahkemesinin 24/05/2016 gün ve 2016/201 E. 2016/185 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/10/2016 tarihinde oybirliğiyle karar verildi.
