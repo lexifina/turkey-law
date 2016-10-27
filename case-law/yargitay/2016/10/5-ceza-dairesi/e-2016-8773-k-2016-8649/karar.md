@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8773 E. , 2016/8649 K.
+
+"İçtihat Metni"Sahteliğini bilmeden kabul ettiği parayı sahte olduğunu bilerek tedavüle koyma, suç delillerini yok etme, gizleme veya değiştirme suçlarından sanık ...'in yapılan yargılanması sırasında; ... 5. Ağır Ceza Mahkemesiyle ... 17. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 17. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 5. Ağır Ceza Mahkemesinin 10/06/2016 gün ve 2016/273 E. 2016/236 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/10/2016 tarihinde oybirliğiyle karar verildi.
