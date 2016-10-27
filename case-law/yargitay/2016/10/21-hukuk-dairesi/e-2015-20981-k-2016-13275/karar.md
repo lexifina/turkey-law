@@ -1,0 +1,10 @@
+21. Hukuk Dairesi 2015/20981 E. , 2016/13275 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+KARAR
+1- Davacının 01/12/2004-04/04/2006 tarihleri arasında bildiriminin yapıldığı anlaşılan 1046981 sicil numaralı işyerinin hangi işverene ait olduğunun tespit edilerek işyeri tescil bilgileri dökümünün Kurumdan getirtilerek cevabı dosya arasına alındıktan sonra gönderilmek üzere,
+2- Davacının 04/11/2009 tarihinde ... Oto. Kir. San. ve Tic. Ltd, Şti. ünvanlı ve 1148761 sicil numaralı işyerinde çalışmaya başladığına dair işe giriş bildirgesi ile yine aynı işyerinden 25/11/2009 tarihinde ayrıldığına dair işten ayrılış bildirgesinin bulunduğu anlaşıldığından davacının 04/11/2009-25/11/2009 tarihleri arasında söz konusu işyerinden yapılan bildirimlerinin bulunup bulunmadığının Kurumdan sorularak cevabı dosya arasına alındıktan sonra gönderilmek üzere,
+3- Davacının 26/11/2009 tarihinde ... San. ve Tic. A.Ş. ünvanlı ve ... sicil numaralı işyerinde çalışmaya başladığına dair işe giriş bildirgesi ile yine aynı işyerinden 30/09/2010 tarihinde ayrıldığına dair işten ayrılış bildirgesinin bulunduğu anlaşıldığından davacının 26/11/2009-30/09/2010 tarihleri arasında söz konusu işyerinden yapılan bildirimlerinin bulunup bulunmadığının Kurumdan sorularak cevabı dosya arasına alındıktan sonra gönderilmek üzere,
+4- Davacının 01/10/2010 tarihinde ... İnşaat Sanayi ve Tic. Ltd. Şti. ünvanlı ve ... sicil numaralı işyerinde çalışmaya başladığına dair işe giriş bildirgesi ile yine aynı işyerinden 03/07/2012 tarihinde ayrıldığına dair işten ayrılış bildirgesinin bulunduğu anlaşıldığından davacının 01/10/2010-03/07/2012 tarihleri arasında söz konusu işyerinden yapılan bildirimlerinin bulunup bulunmadığının Kurumdan sorularak cevabı dosya arasına alındıktan sonra gönderilmek üzere,
+5- Tanık olarak beyanları alınan ..., ..., ..., ...'ın hizmet döküm cetvelleri Kurumdan getirtilerek cevabı dosya arasına alındıktan sonra gönderilmek üzere,
+Dosyanın mahalline GERİ ÇEVRİLMESİNE, 27/10/2016 gününde oybirliğiyle karar verildi.
