@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/4227 E. , 2016/22471 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından iki adet bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, örnek 10 numaralı ödeme emrinin tebliği üzerine borçlunun icra mahkemesine yaptığı başvuruda, ödeme emri tebliğ işleminin usulsüz olduğu şikayeti ile beraber takip dayanağı bonoların protesto edilmediğini de ileri sürerek, tebliğ tarihinin düzeltilmesini ve takibin iptalini talep ettiği, mahkemece, ödeme emrinin, borçluya tebliğ tarihinin 05.8.2015 olarak düzeltilmesine ve takibin iptaline karar verildiği anlaşılmıştır.
+İİK'nun 168/3. maddesi hükmüne göre, borçlunun, takibin müstenidi olan senedin kambiyo senedi vasfını haiz olmadığına yönelik şikayetini 5 günlük süre içerisinde icra mahkemesine yapması zorunludur. Aynı Kanun'un 170/a-1 maddesi uyarınca ise borçlu, alacaklının, kambiyo senetlerine mahsus haciz yolu ile takip hakkının olmadığını aynı sürede ileri sürmelidir.
+Somut olayda, borçlunun mahkemeye başvuru tarihinin 12.8.2015 olduğu, mahkemece, borçlu ...'e gönderilen ödeme emri tebliğ tarihinin ise 05.8.2015 olarak düzeltildiği, buna göre de, borçlunun kambiyo hukuku bakımından yaptığı şikayetin İİK'nun 168/3. maddesinde öngörülen yasal beş günlük süreden sonra olduğu görülmüştür.
+O halde mahkemece, borçlunun kambiyo hukuku bakımından yaptığı şikayetin süre aşımı sebebiyle reddine karar verilmesi gerekirken, işin esasının incelenerek takibin iptali yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 27/10/2016 gününde oybirliğiyle karar verildi.
