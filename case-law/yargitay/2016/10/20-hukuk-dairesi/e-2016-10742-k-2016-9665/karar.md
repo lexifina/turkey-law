@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2016/10742 E. , 2016/9665 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+Taraflar arasındaki davada ... 5. Tüketici ve ... 2. Tüketici Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+- K A R A R -
+Dava, itirazın iptali istemine ilişkindir.
+... 5. Tüketici Mahkemesince; tüketici tarafından açılan itirazın iptali davasına dayanak teşkil eden tüketici sorunları hakem heyeti kararının ... Kaymakamlığı Tüketici Hakem heyeti tarafından verildiği ve ... ilçesinin ... Tüketici Mahkemelerinin yargı alanı içinde kaldığı gerekçesi ile yetkisizlik kararı verilmiştir.
+... 2. Tüketici Mahkemesince ise ... ilçesinin ... Tüketici Mahkemesinin yetki alanında bulunduğu gerekçesi ile yetkisizlik kararı verilmiştir.
+Somut olayda davacı vekilinin, müvekkilinin davalı bankadan kullandığı kredi sebebiyle alınan masrafların iadesi için ... Kaymakamlığı Tüketici Hakem Heyetine başvurduğunu, Tüketici Hakem Heyetince 29/05/2013 tarih ve 2013/1162 K sayılı kararı ile başvurunun kabulü ile alınan masrafın tüketici olan müvekkiline iadesine karar verilerek kararın kesinleştiğini, müvekkilinin alacağının tahsili için başlattığı icra takibine davalının itiraz ettiğini ve takibin durduğunu ileri sürerek, davalı tarafça yapılan itirazın iptalini talep ettiği anlaşılmaktadır.
+Dosya kapsamından davacı tarafından, davalı aleyhine başlatılan icra takibinin ... 6. İcra Müdürlüğünce yürütüldüğü, ...'nın 19/03/2014 tarih ve 129 sayılı kararı gereğince de ... ilçesinin, ... Tüketici Mahkemeleri yetki alanına alındığı anlaşılmakla uyuşmazlığın ... 5. Tüketici Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince; ... 5. Tüketici Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 28/10/2016 gününde oy birliği ile karar verildi.
