@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2016/4574 E. , 2016/3747 K.
+
+"İçtihat Metni"MAHKEMESİ : . Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme
+
+TÜRK MİLLETİ ADINA
+
+Müdafiinin 1 haftalık yasal süre içindeki temyizinden sonra sanığın 02/03/2016 ve 30/05/2016 tarihli dilekçeleriyle hükmün onanmasını talep ettiği, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 05/02/2008 gün ve 1-9/15 sayılı kararına göre CMK.nun 266. maddesi uyarınca bu hususun temyizden vazgeçme niteliğinde bulunduğu anlaşılmakla, katılan vekilinin temyiz itirazları ile sınırlı olarak inceleme yapılmıştır.
+Toplanan deliller karar yerinde incelenip, sanık . maktul ., kasten öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin, cezayı azaltıcı haksız tahrik ve takdiri indirim sebeplerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmediğinden, katılanlar vekilinin ceza miktarına, kararın usul ve yasaya aykırı olduğuna vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, 24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih,. esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin sanık hakkında bu madde ile yaptığı uygulama yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasında yer alan 5237 sayılı TCK.nun 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünceye uygun olarak ONANMASINA, 31/10/2016 tarihinde oybirliğiyle karar verildi.
