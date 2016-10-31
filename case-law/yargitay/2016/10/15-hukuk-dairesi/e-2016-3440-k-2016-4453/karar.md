@@ -1,0 +1,13 @@
+15. Hukuk Dairesi 2016/3440 E. , 2016/4453 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk Mahkemesi (Tük. Mah. Sıf.)
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki taraf vekillerince istenmiş ve temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan zararın tazmini istemiyle açılmış, karşı davada ise, ödenmeyen ilave iş bedeli ile manevi tazminatın tahsili talep edilmiş, mahkemece tüketici mahkemesi sıfatıyla hüküm kurulmuş, karar taraf vekillerince temyiz olunmuştur.
+Asıl ve karşı davanın açıldığı tarihte yürürlükte bulunan 4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun “Amaç” başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun 1.maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiş; yasanın 3.maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. "Satıcı" kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. "Tüketici ise mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek ya da tüzel kişiyi ifade eder.” şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için, yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Somut uyuşmazlıkta, taraflar arasında eser sözleşmesi ilişkisi bulunmakta olup, 4077 sayılı Yasa kapsamında olmayıp, davanın tüketici mahkemesinde görülmesi doğru değildir. Görev hususu kamu düzenine ilişkin olup,yargılamanın her aşamasında mahkemece re'sen nazara alınmalıdır. Bu durumda mahkemece ara kararıyla "Genel Mahkeme" sıfatıyla davaya bakılıp sonuçlandırılması gerekirken, Tüketici Mahkemesi" sıfatıyla bakılması doğru olmamış, kararın bozulması uygun bulunmuştur.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın BOZULMASINA, bozma nedenine göre tarafların diğer temyiz itirazlarının incelenmesine yer olmadığına, ödedikleri temyiz peşin harcının istek halinde temyiz eden taraflara geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 31.10.2016 gününde oybirliğiyle karar verildi.
