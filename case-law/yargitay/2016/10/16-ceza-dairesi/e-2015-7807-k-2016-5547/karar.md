@@ -1,0 +1,11 @@
+16. Ceza Dairesi 2015/7807 E. , 2016/5547 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olamamakla birlikte örgüt adına suç işleme
+Hüküm : TCK’nın 314/3 ve 220/6. maddesi yollamasıyla 314/2, 220/6, 62, 53, 58/9. maddeleri ve 3713 sayılı Kanunun 5. maddesi uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında 5237 sayılı TCK’nın 314/2 ve 220/6. maddeleri uyarınca belirlenen 3 yıl 9 ay hapis cezasından, 3713 sayılı Kanunun 5. maddesi uyarınca yarı oranında artırım yapılırken, cezanın “4 yıl 19 ay 15 gün” yerine “5 yıl 7 ay 15 gün” olarak belirlenmesi, TCK’nın 62. maddesinin uygulanması neticesinde “4 yıl 8 ay 7 gün” olarak hesap edilen sonuç ceza doğru tayin edildiğinden bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan yargılama sonunda, toplanan deliller karar yerinde incelenip sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezaları azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+TCK'nın 53. maddesinde düzenlenen hak yoksunluklarının uygulanması bakımından, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararının gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından TCK'nın 53. maddesinin uygulanmasına ilişkin bölümün bütünüyle çıkarılarak yerine, "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 K. sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" ibaresinin eklenmesi suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 31.10.2016 tarihinde oybirliğiyle karar verildi.
