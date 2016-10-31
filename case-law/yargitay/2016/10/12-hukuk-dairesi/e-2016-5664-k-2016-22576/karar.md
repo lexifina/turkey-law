@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/5664 E. , 2016/22576 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibinde örnek 10 numaralı ödeme emrinin tebliği üzerine borçlu keşidecinin İİK'nun 168/3. maddesinde öngörülen yasal sürede icra mahkemesine yaptığı başvuruda; takip dayanağı 7 adet bono üzerindeki imzanın kendisine ait olmadığını ileri sürerek takibin iptalini istediği, mahkemece, bonolardaki imzanın borçlunun eli ürünü olup olmadığı yönünde bir tespite gidilemediği gerekçesi ile davanın reddine karar verildiği anlaşılmıştır.
+Mahkemece imza incelemesi için dosyanın gönderildiği ... Dairesi'nin düzenlediği 06.10.2015 tarihli raporda; senette atılı imzaların, teşhise götürecek önemli karakteristik materyal, önemli yazı ve tanı unsuru içermeyen, tersimi basit ve polimorf imzalar olmaları nedeniyle, imzaların, ...'in eli ürünü olup olmadığı hususunun tespit edilemediğinin bildirildiği görülmüştür.
+Senetteki imzanın borçluya ait olduğunu ispat külfeti, senet elinde olup takibe başlayan ve imzanın borçluya ait olduğunu iddia eden alacaklıya aittir (HGK. nun 26.04.2006 tarih ve 2006/12-259 esas, 2006/231 karar sayılı kararı).
+...'nca düzenlenen rapor ile bonolardaki imzaların borçluya ait olduğu hususu ispat yükü kendisinde olan alacaklı tarafından ispatlanamadığı gibi, alacaklı tarafından yeni bir bilirkişi incelemesi de talep edilmemiştir.
+O halde mahkemece, imzaya itirazın kabulüne karar verilmesi gerekirken, yazılı gerekçe ile itirazın reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 31/10/2016 gününde oybirliğiyle karar verildi.
