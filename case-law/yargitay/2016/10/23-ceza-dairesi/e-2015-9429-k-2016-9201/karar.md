@@ -1,0 +1,15 @@
+23. Ceza Dairesi 2015/9429 E. , 2016/9201 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 53 maddeleri uyarınca 10 ay hapis ve 1.000 TL adli para cezası
+
+Dosya incelenerek gereği düşünüldü:
+Katılanın, İhlas Finans Kurumundaki döviz hesaplarında 42.778 euro ve 22.870 Amerikan dolarının bulunduğu, kurumun 2000 yılında iflas ederek tasfiyeye girmesi nedeniyle katılanın hesaplarındaki paraları alamadığı, katılanın akrabası olan sanığın söz konusu kurumda tanıdıkları olduğunu söylemesi üzerine katılanın sanığa paraları alıp kendisine vermesi için 19/10/2005 tarihinde vekaletname verdiği ve paranın tamamını aldığında yüzde yirmisini sanığa vereceğini söylediği, sanığın bu vekaletnameye istinaden 21/10/2005 ile 21/02/2006 tarihleri arasında katılana ait tüm parayı çektiği halde ödemelerin hepsinin henüz yapılmadığını söyleyerek katılana yalnızca 21.480 TL verdiği iddia olunan olayda ;
+Oluşa ve tüm dosya kapsamına göre sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan ceza tayin edilmesinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin ve katılan vekilinin yerinde görülmeyen diğer temyiz itirazlarının reddine,
+Ancak;
+1- Yargıtay Ceza Genel Kurulunun 19.06.2007 tarih ve 2007/10-108 E., 2007/152 K. sayılı ilamında da belirtildiği gibi kanun koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, yeterli ve yasal gerekçe gösterilmeksizin adli para cezasının alt sınırın üzerinde 60 gün olarak tayin edilmesi,
+
+2- TCK'nın 53/1. maddesinde düzenlenen hak yoksunluklarının, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararı doğrultusunda uygulanması zorunluluğu,
+Bozmayı gerektirmiş, sanık müdafii ile katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 6723 sayılı Kanun'un 33.maddesi ile değişik 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla "60 GÜN KARŞILIĞI 1200 TL" ve "1.000 TL." terimlerinin tamamen çıkartılarak yerine, sırasıyla "5 GÜN KARŞILIĞI 100 TL" ve " 4 GÜN KARŞILIĞI 80 TL" ibarelerinin eklenmesi; TCK'nın 53/1. maddesinin (b) bendinin uygulanmasına ilişkin kısımdaki "ve diğer siyasi hakları kullanmaktan" ibaresinin tamamen çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 31.10.2016 tarihinde oybirliğiyle karar verildi.
