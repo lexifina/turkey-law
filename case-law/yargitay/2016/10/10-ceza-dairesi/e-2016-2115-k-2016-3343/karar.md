@@ -1,0 +1,13 @@
+10. Ceza Dairesi 2016/2115 E. , 2016/3343 K.
+
+"İçtihat Metni"
+Suç : Uyuşturucu madde ticareti yapma
+Suç Tarihi : 12/10/2004
+Hüküm : Mahkûmiyet
+Temyiz Eden : Sanık müdafii
+
+Dosya incelendi.
+GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile aşağıda belirtilen dışında yaptırımların doğru olarak belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Hükmolunan adli para cezası ile yargılama giderinin, 5083 sayılı Kanun'un 1. maddesi ile hükümden sonra 01.01.2009 tarihinde yürürlüğe giren Bakanlar Kurulu'nun 04.04.2007 tarih ve 2007/11963 sayılı kararının 1. maddesi uyarınca Türk Lirası (TL) olarak belirlenmesinde zorunluluk bulunması
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün BOZULMASINA; ancak bu durumun yeniden yargılama yapılmaksızın CMUK'nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, YTL olarak hükmolunan adli para cezasının ve yargılama giderinin TL'ye dönüştürülmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 31/10/2016 tarihinde oybirliğiyle karar verildi.
