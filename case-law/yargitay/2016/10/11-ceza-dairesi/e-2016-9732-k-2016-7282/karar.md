@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/9732 E. , 2016/7282 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5271 sayılı CMK'nun 5728 sayılı Yasa ile değişik 231/5. maddesi uyarınca 2 yıl veya daha az süreli hapis veya adli para cezasına ilişkin mahkumiyet hükmünün açıklanmasının geri bırakılmasına karar verilebilmesi için, sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması, mahkemece sanığın kişilik özelikleri ile duruşmadaki tutum ve davranışları gözönünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir. İncelenen dosyada, sanığın adli sicil kaydında yer alan ilamın hükmün açıklanmasının geri bırakılmasına ilişkin olduğu ve suç tarihi itibariyle hükmün açıklanmasının geri bırakılmasına engel teşkil etmemesi, katılan kurumun zararını gidermesi ve hakkında bir daha suç işlemeyeceği kanaati ile erteleme hükümlerinin uygulanması karşısında; “ denetim süresi içerisinde işlenen kasıtlı suç nedeniyle tekrar hükmün açıklanmasının geri bırakılması kararı verilemeyeceği” şeklindeki hatalı gerekçe ile CMK'nun 231/5. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 31.10.2016 gününde oybirliği ile karar verildi.
