@@ -1,0 +1,20 @@
+18. Ceza Dairesi 2016/15412 E. , 2016/16811 K.
+
+"İçtihat Metni"KARAR
+Kamu görevlisine görevinden dolayı hakaret ve tehdit suçlarından şüpheli ... hakkında yapılan soruşturma evresi sonucunda, Erzurum Cumhuriyet Başsavcılığınca verilen 20/01/2016 tarihli ve 2015/3046 soruşturma, 2016/701 sayılı kovuşturmaya yer olmadığına dair karara karşı yapılan itirazın süre yönünden reddine dair Erzurum 1. Sulh Ceza Hakimliğinin 10/02/2016 tarihli ve 2016/315 değişik iş sayılı kararının, Adalet Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığının, 27/06/2016 gün ve 2016/259773 sayılı istem yazısıyla Dairemize gönderilen dava dosyası incelendi.
+İstem yazısında; “Dosya kapsamına göre, Erzurum Cumhuriyet Başsavcılığınca verilen kovuşturmaya yer olmadığına dair kararın, 26/01/2016 tarihinde tebliğini müteakip, Erzurum Sulh Ceza Hakimliğine gönderilmek üzere Erzurum Cumhuriyet Başsavcılığına müşteki vekili Avukat ... tarafından verilen 29/01/2016 havale tarihli dilekçenin süresinde olduğu gözetilmeden, esastan inceleme yapmak yerine yazılı şekilde itirazın reddine karar verilmesinde isabet görülmemiştir. ” denilmektedir.
+Hukuksal Değerlendirme;
+Ceza Muhakemesi Kanunu’nun 172. maddesinde, “(1) Cumhuriyet Savcısı, soruşturma evresi sonunda, kamu davasının açılması için yeterli şüphe oluşturacak delil elde edilememesi veya kovuşturma olanağının bulunmaması hâllerinde kovuşturmaya yer olmadığına karar verir. Bu karar, suçtan zarar gören ile önceden ifadesi alınmış veya sorguya çekilmiş şüpheliye bildirilir. Kararda itiraz hakkı, süresi ve mercii gösterilir.” hükmüne yer verilmiştir.
+Aynı Kanunun 6545 sayılı kanunla yapılan değişiklikten sonraki “Cumhuriyet savcısının kararına itiraz” başlıklı 173. maddesinde ise;
+“1) Suçtan zarar gören, kovuşturmaya yer olmadığına dair kararın kendisine tebliğ edildiği tarihten itibaren onbeş gün içinde, bu kararı veren Cumhuriyet savcısının yargı çevresinde görev yaptığı ağır ceza mahkemesinin bulunduğu yerdeki sulh ceza hâkimliğine itiraz edebilir.(2)
+(2) İtiraz dilekçesinde, kamu davasının açılmasını gerektirebilecek olaylar ve deliller belirtilir.
+(3) (Değişik: 18/6/2014-6545/71 md.) Sulh ceza hâkimliği, kararını vermek için soruşturmanın genişletilmesine gerek görür ise bu hususu açıkça belirtmek suretiyle, o yer Cumhuriyet başsavcılığından talepte bulunabilir; kamu davasının açılması için yeterli nedenler bulunmazsa, istemi gerekçeli olarak reddeder; itiraz edeni giderlere mahkûm eder ve dosyayı Cumhuriyet savcısına gönderir. Cumhuriyet savcısı, kararı itiraz edene ve şüpheliye bildirir.
+(4) (Değişik: 25/5/2005 - 5353/26 md.) Sulh ceza hâkimliği istemi yerinde bulursa, Cumhuriyet savcısı iddianame düzenleyerek mahkemeye verir.(2)
+(5) Cumhuriyet savcısının kamu davasının açılmaması hususunda takdir yetkisini kullandığı hâllerde bu madde hükmü uygulanmaz.
+(6) İtirazın reddedilmesi halinde; Cumhuriyet savcısının, yeni delil varlığı nedeniyle kamu davasını açabilmesi, önceden verilen dilekçe hakkında karar vermiş olan sulh ceza hâkimliğinin bu hususta karar vermesine bağlıdır.” hükümleri bulunmaktadır.
+İnceleme konusu somut olayda: Erzurum Cumhuriyet Başsavcılığının kovuşturmaya yer olmadığına dair kararının, 26.01.2016 tarihinde müşteki vekili Hamza Atan'a tebliğ edildiği, 15 günlük itiraz süresi içinde 29.01.2016 tarihli dilekçeyle karara itiraz edildiği görülmektedir. Bu suretle, tebliğ tarihi üzerinden CMK'nın 173/1. maddesinde öngörülen yasal 15 günlük süre geçmediği için, itirazın esastan incelenmesi gerekirken, yasal süresinden sonra yapıldığı gerekçesiyle itirazın reddine karar verilmesi hukuka aykırıdır.
+IV- Sonuç ve Karar:
+Yukarıda açıklanan nedenlerle;
+Yargıtay Cumhuriyet Başsavcılığı’nın kanun yararına bozma isteği doğrultusunda düzenlediği tebliğnamedeki düşünce yerinde görüldüğünden,
+1- Erzurum 1. Sulh Ceza Hakimliğinin 10/02/2016 tarihli ve 2016/315 değişik iş sayılı kararının, 5271 sayılı CMK’nın 309. maddesi uyarınca BOZULMASINA,
+2- Aynı Kanun maddesinin 4-a fıkrası gereğince sonraki işlemlerin mahallinde tamamlanmasına, 31.10.2016 tarihinde oy birliğiyle karar verildi.
