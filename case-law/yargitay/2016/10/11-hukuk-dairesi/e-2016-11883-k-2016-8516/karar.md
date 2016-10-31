@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/11883 E. , 2016/8516 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+... 4. Asliye Ticaret Mahkemesi’nce verilen 10/05/2016 tarih ve 2016/704-2016/704 D.İş sayılı kararın Yargıtayca incelenmesi ihtiyati hacze itiraz eden (borçlu) vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+İhtiyati hacze itiraz eden vekili; müvekkilinin yerleşim yerinin ... olduğunu ve bu durumun ihtiyati hacze konu bonoda da belirtildiğini, ayrıca bonoda yetkili mahkeme olarak ... mahkemelerinin gösterildiğini, ihtiyati hacze konu bonodaki imzanın müvekkiline ait olmadığını ve ihtiyati haczin şartlarını oluşmadığını ileri sürerek ihtiyati haciz kararının kaldırılmasını talep etmiştir.
+Karşı taraf (alacaklı) vekili; ihtiyati haciz kararının diğer borçlu ... aleyhine de verildiğini, ihtiyati haczin diğer borçlunun yerleşim yeri mahkemesinden talep edildiğini ve mahkemenin yetkili HMK’nın 7. maddesi gereğince yetkili olduğunu, diğer itirazların ise İİK’nın 265. maddesinde sayılan sebeplerden olmadığını savunarak itirazın reddini istemiştir.
+Mahkemece, tüm dosya kapsamına göre; aleyhine ihtiyati haciz kararı verilen diğer borçlu ...’nın yerleşim yerinin mahkemenin yargı çevresinde olduğu, borçlular arasında mecburi dava arkadaşlığı bulunduğundan mahkemenin yetkili olduğu, diğer itirazların ise yerinde olmadığı gerekçesiyle ihtiyati hacze itirazın reddine karar verilmiştir.
+Kararı, ihtiyati hacze itiraz eden (borçlu) vekili temyiz etmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, ihtiyati hacze itiraz eden (borçlu) vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, ihtiyati hacze itiraz eden (borçlu) vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 31/10/2016 tarihinde oybirliğiyle karar verildi.
