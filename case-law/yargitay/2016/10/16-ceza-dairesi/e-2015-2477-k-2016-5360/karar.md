@@ -1,0 +1,15 @@
+16. Ceza Dairesi 2015/2477 E. , 2016/5360 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme, Silahlı terör örgütünün propagandasını yapma
+Hüküm : 1-)TCK'nın 220/6. maddesi yollamasıyla 314/2, 220/6, 62, 53, 58/9, 63, 3713 sayılı Kanunun 5. maddeleri uyarınca mahkumiyet
+2-)Silahlı terör örgütünün propagandasını yapma
+suçlarından; 6352 sayılı Kanunun geçici 1-b maddesi uyarınca kovuşturmanın ertelenmesi
+
+Dosya incelenerek gereği düşünüldü:
+1-Sanık hakkında silahlı terör örgütünün propagandasını yapma suçlarından kurulan hükmün incelenmesinde;
+6352 sayılı Kanunun geçici 1. maddesinin 1. fıkrasına göre verilen kovuşturmanın ertelenmesine ilişkin karar anılan maddenin 4. fıkrası ile CMK'nın 223. maddesinin 8. fıkrası 2. cümlesi hükmü karşısında durma kararı niteliğinde itiraza tabi olup CMK'nın 223/1. maddesinde sayılan hüküm niteliğindeki kararlardan olmadığından, temyiz incelemesine yer olmadığına, gereğinin itiraz merciince yapılmak üzere dosyanın mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2-Sanık hakkında silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçundan kurulan hükme yönelik temyize gelince;
+Sanığın örgüt adına işlediği görevi yaptırmamak için direnme suçunun hükümden sonra 30.04.2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6459 sayılı Kanunun 8. maddesi ile 3713 sayılı Kanunun 7. maddesine eklenen 4. fıkra kapsamında sayılan suçlardan olmadığı saptanarak yapılan incelemede;
+Sanığın kabul edilen eylemlerinin çokluğu sebebiyle temel cezanın alt sınırdan uzaklaşılarak tayin edilmemesi ve TCK'nın 220/6. maddesi gereğince indirim yapılırken de üst had yerine makul bir oranda indirim yapılmaması ve ayrıca sanığın çeşitlilik, süreklilik ve yoğunluk gösteren birden çok eyleminin, hiyerarşik yapısına dahil olmak suretiyle örgüte üye olma suçunu oluşturacağı gözetilerek hukukî durumunun takdir ve tayini gerekirken suç vasfında yanılgıya düşülerek silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçundan yazılı şekilde hüküm kurulması TCK’nın 314/3 ve 220/6. maddelerindeki atfın niteliği ve aleyhe temyiz bulunmaması karşısında bozma nedeni yapılmamış; Adli emanetin 2010/222 sırasında kayıtlı eşyalar hakkında her zaman bir karar verilmesi ve Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararının TCK'nın 53. maddesinin uygulanması yönünden infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 31.10.2016 tarihinde oybirliğiyle karar verildi.
