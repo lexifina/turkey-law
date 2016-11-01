@@ -1,0 +1,9 @@
+21. Ceza Dairesi 2016/3755 E. , 2016/6481 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında ..... Cumhuriyet Başsavcılığı'nın .... tarih ve ..... Esas sayılı iddianamesi ile mütalaa ve ekindeki vergi suçu raporuna uygun olarak "2005 takvim yılında sahte fatura düzenlemek”; "2005 takvim yılında sahte fatura kullanmak” suçlarından kamu davası açıldığı, her takvim yılında işlenen sahte fatura düzenlemek ile kullanmak eylemlerinin her bir takvim yılı için birbirinden bağımsız ve ayrı suçları oluşturduğu ve ayrı hüküm kurulması gerektiği, aynı takvim yılında farklı kişi ve kurumlar tarafından değişik zamanlarda düzenlenen faturaların kullanılması veya birden fazla fatura düzenlenmesi halinde teselsül hükümlerinin uygulanması gerektiği gözetilmeden, “2005 takvim yılında sahte fatura düzenlemek ve kullanmak” fiillerinin kendi içinde tek suç olarak kabulüyle zincirleme suç hükümleri uygulanmaksızın yazılı şekilde tek hüküm kurulması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddiyle;
+T.C. Anayasa Mahkemesi'nin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; TCK'nun 53. maddesinin uygulanmasına ilişkin olan tüm kısımların hükümden çıkartılması ile yerine "TCK'nun 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına” ibaresi eklenmek suretiyle, eleştiriler dışında sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 01.11.2016 gününde oybirliği ile karar verildi.
