@@ -1,0 +1,21 @@
+1. Hukuk Dairesi 2014/14268 E. , 2016/9961 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : ELATMANIN ÖNLENMESİ, ECRİMİSİL
+
+Taraflar arasında görülen elatmanın önlenmesi davası sonunda, yerel mahkemece elatmanın önlenmesi isteğinin kabulüne, ecrimisil isteğinin davanın açılmamış sayılmasına ilişkin olarak verilen karar davalı vekili tarafından yasal süre içerisinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 01.11.2016 Salı günü için yapılan tebligat üzerine temyiz eden vekili Avukat ... ile temyiz edilen vekili Avukat ... geldiler duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare Tetkik Hakimi ... tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü:
+
+-KARAR-
+
+Dava, bağımsız bölüme elatmanın önlenmesi ve ecrimisil isteklerine ilişkindir.
+Davacı, maliki olduğu 5060 ada 18 parsel sayılı taşınmazdaki 2 ve 4 nolu bağımsız bölümlerin birleştirilerek davalı tarafından haklı bir neden olmaksızın kullanıldığını ileri sürerek, elatmanın önlenmesi ve ecrimisile karar verilmesini istemiş, yargılama sırasında ecrimisil talepleri takipsiz bırakılmıştır.
+Davalı, iddiaların doğru olmadığını belirterek davanın reddini savunmuştur.
+Mahkemece, müdahalenin sabit olduğu gerekçesi ile elatmanın önlenmesi isteğinin kabulüne, ecrimisil isteğinin takip edilmemesi nedeniyle bu konudaki davanın açılmamış sayılmasına karar verilmiştir.
+Dosya içeriği ve toplanan delillerden, çekişme konusu 2 ve 4 nolu bağımsız bölümlerin satın alma nedeniyle 30.03.2012 tarihinde davacı adına tescil edildiği, ecrimisil isteğinin 18.03.2014 tarihinde takipsiz bırakıldığı anlaşılmaktadır.
+Bilindiği ve TMK'nun 683. maddesinde düzenlendiği üzere “Birşeye malik olan kimse, hukuk düzeninin sınırları içinde, o şey üzerinde dilediği gibi kullanma, yararlanma ve tasarrufta bulunma yetkisine sahiptir. Malik malını haksız olarak elinde bulunduran kimseye karşı istihkak davası açabileceği gibi, her türlü haksız elatmanın önlenmesini dava edebilir.”
+Somut olayda, davalının taşınmazlarda kayıttan ve mülkiyetten kaynaklanan bir hakkı olmadığı gibi, haklı ve geçerli bir nedeni bulunmaksızın anılan taşınmazları kullandığı belirlenmek suretiyle, elatmanın önlenmesi isteği bakımından davanın kabulüne karar verilmiş olması doğrudur. Davalının, elatmanın önlenmesi davasına yönelik temyiz itirazları yerinde değildir. Reddine.
+Davalının diğer temyiz itirazlarına gelince,
+Bilindiği üzere, Avukatlık Asgari Ücret Tarifesinin 7/1. maddesinde; “Görevsizlik veya yetkisizlik nedeniyle dava dilekçesinin reddine, davanın nakline veya davanın açılmamış sayılmasına ön inceleme tutanağı imzalanıncaya kadar karar verilmesi durumunda Tarifede yazılı ücretin yarısına, ön inceleme tutanağı imzalandıktan sonra karar verilmesi durumunda tamamına hükmolunur. Şu kadar ki, davanın görüldüğü mahkemeye göre hükmolunacak avukatlık ücreti, ikinci kısmın ikinci bölümünde yazılı miktarları geçemez.” hükmüyle, davanın açılmamış sayılmasına karar verilmesi halinde ne şekilde vekalet ücreti tayin edileceğini göstermiştir.
+Bu durumda, tarifenin anılan maddesinin gözardı edilmesi ve kendisini vekille temsil ettiren davalı bakımından açılmamış sayılmasına karar verilen ecrimisil isteği yönünden vekalet ücreti hakkında olumlu ya da olumsuz bir karar verilmemesi doğru değildir.
+Hâl böyle olunca; duruşmada kendisini vekil ile temsil ettiren davalı yararına açılmamış sayılmasına karar verilen ecrimisil isteği bakımından karar tarihindeki Avukatlık Asgari Ücret Tarifeleri gereğince vekalet ücreti takdirine karar verilmesi gerekirken, bu hususun gözetilmeyerek yazılı şekilde karar verilmesi isabetsizdir.
+Davalı vekilinin bu yöne değinen temyiz itirazı yerindedir. Kabulüyle hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, 21.12.2015 tarihinde yürürlüğe giren Avukatlık Ücret Tarifesi gereğince gelen temyiz eden vekili için 1.350.00.-TL. duruşma vekâlet ücretinin temyiz edilenden alınmasına, alınan peşin harcın temyiz edene geri verilmesine, 01.11.2016 tarihinde oybirliğiyle karar verildi.
