@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2016/3517 E. , 2016/19744 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı ... Başkanlığı'nın.... Projesinden 09.04.2009 tarihinde imzaladığı sözleşme ile konut satın aldığını sözleşmede teslim süresinin 30 ay olarak belirlendiğini buna göre 09/10/2011 tarihinde teslim edilmesi gereken konutun süresinde teslim edilmediğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 200,00 TL'nin davalıdan tahsilini istemiş ıslah ile dava değerini 7.280,00 TL ye yükseltmiştir.
+Davalı, 30.11.2011 tarihli işgal tutanağı ile davacının bu tarihte konutu teslim aldığını savunarak davanın reddini dilemiştir.
+Mahkemece, davanın kabulü ile 200 TL kira alacağının dava tarihi, 7.080,00 TL'nin ıslah tarihinden itibaren işleyen yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Dava, geç teslim nedeni ile uğranılan kira kaybı alacağının tahsili istemine ilişkindir. Taraflar arasında imzalanan satış sözleşmesinin “gayrimenkulün teslimi ve kullanılması” başlıklı kısmında gayrimenkulün inşaat süresi 30 ay olarak düzenlenmiştir. Her iki tarafa borç yükleyen sözleşmelerde, alacaklı, temerrüde düşen borçludan BK 125. vd. maddeleri çerçevesinde aynen ifa ve gecikmeden dolayı uğradığı zararının veya aynen ifayı reddederek müspet zararının yahut sözleşmeyi feshederek menfi zararının tazminini seçimlik olarak isteyebilir. Somut uyuşmazlıkta davacı, sözleşmeye ayakta tutarak geç teslim nedeni ile uğradığı zararın tazminini istemektedir Bu durumda, gerek sözleşme gerekse BK 125 vd maddelerine göre fiili teslim tarihine kadarki süre için davacı zararını talep etmekte haklıdır. Mahkemece, sözleşme kapsamında belirlenen 09.10.2011 tarihinden 01.03.2013 tarihine kadar hesaplanan süre için kira tazminatına hükmedilmiştir. Ne var ki, davacının taşınmazı eksiklikleri ile birlikte işgal ettiğini belirten 30.11.2011 tarihli tutanakla fiilen teslim aldığı dosya kapsamında anlaşılmaktadır. Öyleyse, mahkemece sözleşme kapsamında teslim edilmesi gereken tarih ile fiili teslim tarihi olan 30.11.2011 tarihine kadar ki dönem için davanın kabulüne karar verilmesi gerekirken davanın tümden kabulüne dair yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup bozma nedenidir.
+SONUÇ: Temyiz edilen kararın açıklanan nedenlerle davalıp yararına BOZULMASINA, peşin alınan 121,00 TL harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 01/11/2016 gününde oybirliğiyle karar verildi.
