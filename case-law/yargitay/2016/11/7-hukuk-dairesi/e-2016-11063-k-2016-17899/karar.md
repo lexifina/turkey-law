@@ -1,0 +1,22 @@
+(Kapatılan) 7. Hukuk Dairesi 2016/11063 E. , 2016/17899 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+İş sözleşmesinin geçerli neden olmadan davalı işveren tarafından feshedildiğini belirten davacı işçi, feshin geçersizliğine ve işe iadesine karar verilmesini talep etmiştir.
+Davalı ise, davacının davacı işçinin uygun olmayan davranışları nedeniyle davacının iş akdinin İş Kanunu'nun 18. maddesi gereğince müvekkili şirket tarafından geçerli sebeple feshedildiğini belirterek davanın reddini istemiştir.
+Mahkemece, feshin geçerli nedene dayanmadığı kabul edilerek davacının işe iadesine, davacının yasal süre içerisinde başvurmasına rağmen davalı işverence süresi içerisinde işe başlatılmaması halinde ödenmesi gereken tazminat miktarının takdiren davacının 5 aylık brüt ücreti tutarında belirlenmesine, davacı işçinin işe iadesi için işverene süresi içerisinde müracaatı halinde hak kazanılacak olan ve kararın kesinleşmesine kadar en çok 4 aya kadar ücrete ve diğer hakların davalıdan tahsili gerektiğinin tespitine karar verilmiştir.
+4857 sayılı İş Kanunu’nun 21. maddesi uyarınca, mahkemece feshin geçersizliğine karar verildiğinde, işçinin başvurusu üzerine işveren tarafından bir ay içinde işe başlatılmaz ise, işçiye ödenmek üzere en az 4, en çok 8 aylık ücreti tutarında tazminatın belirlenmesi gerekir. Dairemizin yerleşik uygulaması gereği, iş güvencesi niteliğindeki bu tazminat işçinin kıdemi, fesih sebebi gibi olgular dikkate alınarak belirlenmelidir. Maddenin alt ve üst sınırları aşılamaz. Üst sınırın aşılmasının tek istisnası 6356 sayılı Kanunu’nun 25. maddesindeki sendikal nedenle yapılan fesihlerdir. Bu kanuna göre sendikal nedenle yapılan fesihlerde tazminat; işçinin başvurusu, işe başlatma ve başlatılmama şartına bağlı olmaksızın işçinin en az bir yıllık ücreti tutarında belirlenecektir. Dairemizin uygulaması bu yöndedir. Dairemiz yıllık ücretli izinle ilgili 53. maddedeki kıdem sürelerini dikkate alarak 6 ay ile 5 yıl arasında kıdemi olan işçi için 4, 5 yıl ile 15 yıl arasında kıdemi olan işçi için 5, 15 yıldan fazla kıdemi olan işçi için 6 aylık ücreti tutarında işe başlatmama tazminatın belirlenmesini öngörmekte, fesih sebebine göre bu miktarlarda azami sınır 8 aya kadar da çıkmaktadır.
+Dosya içeriğine göre somut uyuşmazlıkta davacı işçinin davalı işyerinde 1.1.2014 ve 01.09.2015 yaklaşık 1 yıl 8 ay kadar süreyle çalıştığı, davacının iş akdinin geçerli neden olmadan feshedildiği anlaşıldığından feshin geçersizliğine ve davacının davalı şirketteki işe iadesine karar verilmesi isabetlidir. Bu nedenle davalının diğer temyiz itirazları yerinde değildir. Ancak davacı işçinin kıdemine ve fesih nedenine göre mahkemece işe başlatmama tazminatının davacının 5 aylık ücreti tutarında belirlenmesi doğru bulunmamıştır. Bu tazminatın davacının 4 aylık ücreti oranında belirlenmesi dosya içeriğine uygun düşecektir.
+4857 sayılı İş Yasasının 20/3 maddesi uyarınca Dairemizce aşağıdaki şekilde karar verilmiştir.
+HÜKÜM: Yukarıda açıklanan gerekçe ile;
+1- 2015/318 esas ve 2016/25 karar
+nolu kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2-Davacının davasının KABULÜNE, işverence yapılan feshin GEÇERSİZLİĞİNE, davacının İŞE İADESİNE,
+3 -Davacının yasal süre içerisinde başvurmasına rağmen davalı işverence süresi içerisinde işe başlatılmaması halinde ödenmesi gereken tazminat miktarının takdiren davacının 4 aylık brüt ücreti tutarında belirlenmesine,
+4-Davacı işçinin işe iadesi için işverene süresi içerisinde müracaatı halinde hak kazanılacak olan ve kararın kesinleşmesine kadar en çok 4 aya kadar ücrete ve diğer hakların davalıdan tahsili gerektiğinin tespitine,
+5-Alınması gerekli 29,20-TL ilam harcından peşin olarak yatırılan 27,70 TL'nin mahsubu ile 1,50-TL bakiye ilam harcının davalı taraftan alınarak hazineye irat kaydına,
+6-Davacı tarafça dava açılış masrafı olarak yapılan 59,50 TL, 3 adet tebligat gideri 30,00 TL, posta masrafı 14,50 TL olmak üzere toplam 104,00 TL yargılama giderinin davalı taraftan alınarak davacı tarafa verilmesine,
+7-Davacı yapılan yargılama sırasında kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan göne 1.800,00 TL vekalet ücretinin davalı taraftan alınarak davacıya verilmesine,
+8-Artan gider ve delil avansının ilgilisine iadesine,
+9-Peşin alınan temyiz harcının istek halinde davalıya iadesine, 01/11/2016 gününde oybirliğiyle KESİN olarak karar verildi.
