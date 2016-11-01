@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2015/8285 E. , 2016/10623 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat .. tarafından, davalı ... aleyhine 08/03/2011 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 04/10/2012 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davacının diğer temyiz itirazına gelince;
+Dava, haksız fiil nedeni ile oluşan idare zararının tahsili istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Davacı vekili dava dilekçesinde, hükmedilecek tazminata olay tarihi olan 16/10/2009 tarihinden itibaren yasal faiz işletilmesini talep etmiş, mahkemece; hükmedilen tazminata 16/12/2009 tarihinden itibaren faiz işletilmesine karar verilmiştir.
+Davanın dayanağı olan eylem, haksız fiil niteliğinde olduğundan, olay tarihinden itibaren faiz talep edilebilir. Dosya içeriğindeki suç tutanağına göre, olay tarihinin 16/10/2009 olduğu anlaşılmaktadır. Talep gözetilerek olay tarihinden itibaren faize hükmedilmesi gerekirken, 16/12/2009 tarihinden itibaren faize hükmedilmesi doğru değildir. Kararın bu nedenle bozulması gerekir ise de, belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, mahkeme kararının 6217 sayılı Kanun'un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 438/7. maddesi gereğince düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz edilen kararın, yukarıda (2) numaralı bentte açıklanan nedenlerle, hüküm fıkrasında yer alan "16/12/2009" ibaresinin hükümden çıkartılarak yerine "16/10/2009" ibaresinin yazılmasına, davacının diğer temyiz itirazlarının (1) sayılı bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçimi ile ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 01/11/2016 gününde oybirliğiyle karar verildi.
