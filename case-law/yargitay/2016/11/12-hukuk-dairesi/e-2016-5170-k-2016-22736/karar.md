@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/5170 E. , 2016/22736 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte, borçlulardan .... ......A.Ş'nin borca ve imzaya itiraz ile icra mahkemesine başvurduğu, mahkemece, dosya borcunun ödenmiş olması nedeniyle konusu kalmayan itiraz hakkında karar verilmesine yer olmadığı şeklinde sonuca gidildiği anlaşılmıştır.
+Takip dosyasının incelenmesinde; muteriz borçluya 08/04/2014 tarihinde örnek ... nolu ödeme emrinin tebliğ edildiği, borçlunun, .../04/2014 tarihinde, yasal sürede icra mahkemesine başvurarak imzaya ve borca itiraz ettiği, dosya borcunun ise 07.04.2014 tarihinde takibin diğer borçlusu .... ..... ve Tic.A.Ş tarafından ödendiği görülmektedir.
+Somut olayda, hakkında takibe başlanan ve itiraz eden borçlunun rızaen yaptığı bir ödeme bulunmayıp, takibe konu borç, diğer borçlu ciranta tarafından ödenmiştir. Diğer borçlu tarafından dosya borcunun ödenerek dosyanın infaz edilmiş olması, itiraz eden borçlu yönünden itirazın esasının incelenmesine engel değildir.
+O halde, mahkemece, borçlunun borca ve imzaya itirazlarının esasının incelenerek oluşacak sonuca göre karar verilmesi gerekirken, yazılı gerekçe ile itirazlar hakkında karar verilmesine yer olmadığı şeklinde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren ... gün içinde karar düzeltme yolu açık olmak üzere, 01.....2016 gününde oybirliğiyle karar verildi.
