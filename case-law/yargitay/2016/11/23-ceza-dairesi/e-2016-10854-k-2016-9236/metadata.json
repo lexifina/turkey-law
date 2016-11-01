@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "23. Ceza Dairesi",
+  "chamber_as_listed": "23. Ceza Dairesi",
+  "esas_no": "2016/10854",
+  "karar_no": "2016/9236",
+  "decision_date": "2016-11-01",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=275097000",
+  "source_id": "275097000",
+  "source_sha256": "7817d162ee45de3bba94efcede7b63f84eda7dbb5b3864d86ef68b09e25c3353",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:275097000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
