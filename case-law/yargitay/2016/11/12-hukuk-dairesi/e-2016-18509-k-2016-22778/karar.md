@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/18509 E. , 2016/22778 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından ipoteğin paraya çevrilmesi yoluyla başlatılan ilamlı takipte, ipotek verenin diğer şikayet nedenleri yanında icra emrinde sadece kendisinin gösterildiği diğer borçlular aleyhine takip başlatılmadığını belirterek takibin iptali istemi ile icra mahkemesine başvurduğu, mahkemece şikayetin kabulü ile icra emrinin iptaline karar verildiği kararın borçlu tarafından temyiz edildiği anlaşılmaktadır.
+İİK'nun 149. maddesinde; "İcra memuru, ibraz edilen akit tablosunun kayıtsız şartsız bir para borcu ikrarını ihtiva ettiğini ve alacağın muaccel olduğunu anlarsa, borçluya ve taşınmaz üçüncü şahıs tarafından rehnedilmiş veya taşınmazın mülkiyeti üçüncü şahsa geçmişse ayrıca bunlara birer icra emri gönderir" düzenlemesi mevcut olup, borçlu ile ipotek veren arasında zorunlu takip arkadaşlığının bulunması nedeniyle haklarında birlikte takip yapılması gerekmektedir.
+Somut olayda, alacaklı tarafından ipotek veren ... hakkında ipoteğin paraya çevrilmesi yolu ile ilamlı takip başlatıldığı, ancak İİK'nun 149. maddesine göre, aralarında zorunlu takip arkadaşlığı bulunan asıl borçlu ... .... .... Ltd.Şti hakkında ipoteğin paraya çevrilmesi yoluyla ilamlı takip yapılmadığı görülmektedir.
+Bu durumda mahkemece, asıl borçlu hakkında takip yapılmadığı gözetilerek, şikayetin kabulü ile takibin iptaline karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren ... gün içinde karar düzeltme yolu açık olmak üzere, 01/.../2016 gününde oybirliğiyle karar verildi.
