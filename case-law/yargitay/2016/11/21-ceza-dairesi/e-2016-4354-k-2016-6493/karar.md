@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2016/4354 E. , 2016/6493 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+5237 sayılı Türk Ceza Kanunu'nun 7 ve 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddeleri hükmü karşısında; sanık ...'ya yüklenen "2005 takvim yılında sahte fatura kullanmak" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, 2005 takvim yılı hesabının sadece katma değer vergisi yönünden incelenmesi, kullanılan faturanın tarihine göre suç tarihinin, 3065 sayılı KDV Kanunu'nun 5035 sayılı Kanun'un 48. maddesi ile değişik 41 ve 45. maddeleri uyarınca ..... olacağından, zamanaşımının suç tarihinden karar tarihine kadar gerçekleştiği gözetilmeden kamu davasının zamanaşımı nedeniyle düşürülmesi yerine yargılamaya devamla yazılı şekilde sanığın mahkumiyetine hükmolunması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında "2005 takvim yılında sahte fatura kullanma" suçundan açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2. ve CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 01.11.2016 gününde oybirliğiyle karar verildi.
