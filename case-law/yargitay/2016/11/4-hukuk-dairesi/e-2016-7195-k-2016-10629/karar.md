@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2016/7195 E. , 2016/10629 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 29/05/2015 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın zamanaşımından reddine dair verilen 01/03/2016 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle maddi ve manevi tazminat istemine ilişkindir. Mahkemece, zamanaşımı nedeniyle davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı, davalı tarafından bıçakla ve hayati tehlike geçirecek şekilde yaralandığını belirterek, uğradığı maddi ve manevi zararların tazmini isteminde bulunmuştur.
+Davalı, süresi içinde zamanaşımı defi'nde bulunmuş, esas bakımından da davanın reddi gerektiğini savunmuştur.
+Mahkemece, 6098 sayılı BK’nun 72. maddesine göre zarar görenin zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak 2 yıl ve her halde fiilin işlendiği tarihten başlayarak 10 yılın geçmesiyle tazminat isteminin zamanaşımına uğrayacağı, 2 yıllık zamanaşımı süresinin olay tarihi olan 04/10/2008 tarihinden itibaren başladığı ve davacının olaydan yaklaşık 7 yıl sonra 29/05/2015 tarihinde dava açtığı gerekçesiyle davanın zamanaşımı nedeniyle reddine karar verilmiştir.
+Olay tarihinde yürürlükte bulunan 818 sayılı Borçlar Yasası'nın 60/2. maddesi (6098 sayılı TBK m.72), haksız fiil nedeniyle tazminat davasının zararın ve sorumlunun öğrenildiği tarihten itibaren bir yıl, her halde zararı doğuran olayın gerçekleşmesinden itibaren on yıllık sürede zamanaşımına uğrayacağını düzenlemektedir. Ancak haksız fiil aynı zamanda suç teşkil eden bir eylem ise ve Ceza Kanunu’nda daha uzun zamanaşımı süresi öngörülmüşse haksız fiil sorumluluğunda da bu (uzamış) ceza zamanaşımı süreleri uygulanır.
+Dosyadaki bilgi ve belgelerden; davalının eyleminin olay tarihinde yürürlükte bulunan 5237 sayılı Türk Ceza Kanunu'nun 86/1. maddesinde düzenlenen kasten yaralama suçunu oluşturduğu anlaşılmakta olup, uygulanacak ceza zamanaşımı süresi, aynı Kanun'un 66/e. maddesi uyarınca beş yıldan fazla olmamak üzere hapis veya adli para cezasını gerektiren suçlarda 8 yıldır. Eldeki dava da 29/05/2015 günü açıldığına göre ceza zamanaşımı süresi geçmeden açıldığı kabul edilmelidir.
+Şu halde, açıklanan yönler gözetilerek, davalının zamanaşımı savunmasının reddiyle işin esası incelenip varılacak sonuca göre bir karar verilmesi gerekirken, yerinde olmayan gerekçeyle yazılı biçimde karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 01/11/2016 gününde oybirliğiyle karar verildi.
