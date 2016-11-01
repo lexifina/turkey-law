@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9000 E. , 2016/8712 K.
+
+"İçtihat Metni"Seyirden yasaklı kişinin kolluk kuvvetine müracaat etmemesi suçundan sanık ...'in yapılan yargılanması sırasında; ... 1. Asliye Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 06/04/2016 gün ve 2016/79 E. 2016/301 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/11/2016 tarihinde oybirliğiyle karar verildi.
