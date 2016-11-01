@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2016/18029 E. , 2016/14633 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1-2013 yılının Aralık ayında müştekinin işlettiği kahvehaneye giriş kapısı yanında bulunan pencere sert cisimle zorlanıp girilerek bir adet LCD televizyon ile kumandasının çalındığı, olay gününden bir iki gün önce kahvehaneye müşteri olarak gelen sanıklar ... ... ile ... ...’ın çay içtikleri sırada etrafa şüpheli şekilde baktıkları, hatta müştekiden kameraların çalışıp çalışmadığını sordukları, olaydan yaklaşık iki ay sonra başka kahvehanelerden de televizyon çalan hırsızların yakalandığını öğrenen müştekinin bu olaylara ait internetteki fotoğraflara bakıp sanıkları tanıması üzerine emniyete başvurduğu, ardından suça konu televizyonun hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan beraat kararı verilen sanık ... ...’de bulunarak kolluk tarafından müştekiye iade edildiği, sanık ...’ın televizyonu 2014 yılının Ocak ayı başlarında sanık ... 250 TL alacağını mahsup ederek 100 TL’ye satın aldığını söylediği, temyize gelen sanıklar ... ve ...’ın da aşamalarda alınan savunmalarında, yaklaşık iki üç ay önce birlikte kahvehanede oturdukları sırada açık kimlik ve adres bilgilerini bilmedikleri şahsın yanlarına gelerek kendilerinden suça konu televizyonu satmaları konusunda yardımcı olmalarını istemesi üzerine televizyonu sanık ...’ın işyerine götürerek sattıklarını beyan ettiklerinin anlaşılması karşısında; sanıkların hayatın olağan akışına uygun düşmeyen, inandırıcı ve samimi olmayan kaçamaklı savunmalarına ve tüm dosya içeriğine göre, eylemleri hırsızlık suçunu oluşturduğu halde, eylemin hatalı vasıflandırması ile yazılı şekilde suç eşyasının satın alınması veya kabul edilmesi suçundan mahkumiyet kararı verilmesi,
+2-Beraat eden sanık ... ... hakkında sabıka kaydında gözüken hükmün açıklanmasının geri bırakılmasına ilişkin ilam nedeniyle ilgili mahkemesine bildirimde bulunulmasına karar verilmesi,
+Bozmayı gerektirmiş, sanıklar ... ... ile ... ...’ın temyiz istemleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, CMUK'un 326/son maddesi gereğince sanıkların ceza süresi yönünden kazanılmış haklarının gözetilmesine, 01.11.2016 gününde oybirliğiyle karar verildi.
