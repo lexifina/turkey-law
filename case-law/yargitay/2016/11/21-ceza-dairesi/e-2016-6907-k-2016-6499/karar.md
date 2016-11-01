@@ -1,0 +1,13 @@
+21. Ceza Dairesi 2016/6907 E. , 2016/6499 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı Vergi Usul Kanunu'na muhalefet
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+1- Ayrıntıları Ceza Genel Kurulu’nun 02.03.2010 gün ve 2010/9-47 Esas, 2010/45 Karar sayılı ve benzer nitelikteki yerleşik kararlarında belirtildiği üzere; hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için CMUK'nun 231. maddesinde belirtilen objektif ve sübjektif koşulların bir arada bulunmasının gerektiği, sanığın, 07.07.2014 tarihli duruşmada, vergi dairesi tarafından tahakkuk ettirilen tüm cezaları taksitlendirerek ödediğini savunması, tekrar suç işlemeyeceğine dair mahkemede oluşan kanaate göre TCK'nun 51. maddesi uyarınca hükmolunan hapis cezasının ertelenmesine karar verilmesi karşısında; sahte fatura kullanmak suçu nedeniyle oluşmuş yasanın aradığı anlamda somut kamu zararı bulunup bulunmadığı vergi dairesinden sorularak araştırılıp, sonucuna göre hüküm kurulması gerektiği gözetilmeden, eksik araştırma ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2- 5237 sayılı TCK'nun 51/7 maddesinde "hükümlünün deneme süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin" belirtilmesi karşısında; mahkemece "TCK nın 51/7 fıkrası gereğince sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın tamamen infaz kurumunda çektirilmesine" karar verilerek infazı kısıtlayacak şekilde hüküm kurulması,
+3- T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması,
+4- Sanık hakkında, 2008 takvim yılında sahte fatura kullanma suçundan 213 sayılı VUK’nun 359/b maddesi ve 5237 sayılı TCK’nun 43. maddeleri uyarınca hükmedilen 3 yıl 9 ay hapis cezasından, 5237 sayılı TCK’nun 62. maddesi gereğince 1/6 indirim yapılması sırasında 3 yıl 1 ay 15 gün yerine 2 yıl 13 ay 15 gün hapis cezasına hükmedilerek eksik ceza tayini,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, CMUK'nun 326/son maddesinin gözetilmesine, 01.11.2016 gününde oybirliğiyle karar verildi.
