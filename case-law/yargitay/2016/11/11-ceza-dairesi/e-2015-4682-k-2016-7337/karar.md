@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2015/4682 E. , 2016/7337 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanığın, yetkilisi olduğu özel dershanede stajyer fizik öğretmeni olarak çalışan katılan adına sahte imzalı istifa dilekçesini Milli Eğitim Müdürlüğüne göndermek suretiyle özel belgede sahtecilik suçunu işlediği iddiasıyla açılan kamu davasında,sanığın,katılan tarafından Milli Eğitim Müdürlüğündeki kendi imzasını taşıyan istifa dilekçesinin suça konu olan sahte dilekçe ile değiştirilmiş olabileceğini,zira Milli Eğitim'e gönderdiği katılan'a ait dilekçeyi ibraz ettiği İş Mahkemesin'ce aldırılan bilirkişi raporunda imzanın katılan'a ait olduğunun tespit edildiğini savunması karşısında,sanığın İş Mahkemesine ibraz ettiği suça konu belge ile aynı tarih ve içerikli, adına atılı imzanın katılan eli ürünü olduğu tespit edilen dilekçedeki yazıların da bilirkişi incelemesine tabi tutularak sanık ya da katılan'a aidiyetine ilişkin bilirkişi raporu temin edilip suça konu dilekçe ile aynı nitelikte bulunan ve Milli Eğitim Müdürlüğü'ne gönderilmesi gereken katılan'a ait ıslak imzalı dilekçenin hangi vesile ile elinde bulunduğu da sanığa açıklattırılarak sonucuna göre hukuki durumunun takdir ve tayini gerekirken eksik inceleme ve hatalı gerekçe ile yazılı şekilde beraat hükmü kurulması,
+Yasaya aykırı, katılan vekili ile Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA , 02.11.2016 gününde oybirliğiyle karar verildi.
