@@ -1,0 +1,11 @@
+23. Ceza Dairesi 2016/11614 E. , 2016/9285 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Yargıtay Başkanlar Kurulunun 16/01/2016 tarih ve (1) sayılı kararı ile hazırlanıp Yargıtay Büyük Genel Kurulunca 12.02.2016 tarihinde onaylanan ve 26/02/2016 tarihli Resmi Gazete'de yayımlanarak 01.03.2016 tarihinde yürürlüğe giren Yargıtay Ceza Dairelerinin görevlerini düzenleyen (II) numaralı bölümün ortak hükümler başlığının 7. bendinde, "Ceza Dairelerinin görevlerinin belirlenmesinde, mahkumiyet kararlarında mahkeme hükmündeki, mahkumiyet dışındaki kararların temyiz incelemesinde ise dava açan belgedeki nitelenen suç esas alınır”, 9. bendinde ise “Birden fazla suçun yer aldığı hükümlerin temyiz incelemesi, incelemeye konu suçlardan yaptırımı en ağır olanına bakmakla görevli dairece yapılır. Çeşitli suçlara ilişkin açılan davalardan en ağırı belirlenirken de suçun temel şekline göre hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır, üst sınırların eşit olması halinde ise alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu kabul edilir. Hapis cezası ile birlikte öngörülen adli para cezaları ise, her iki suça ilişkin hapis cezalarının alt ve üst sınırlarının eşit olması halinde nazara alınır” hükümlerine yer verilmiştir.
+İncelenen dosya içeriğine göre; suç tarihinin 01/06/2005 tarihi öncesi ve tebliğnamenin 27/06/2016 tarihinde düzenlenmiş olması karşısında, 19/02/2009 tarihli iddianamede nitelendirilmesi yapılan "resmi belgede sahtecilik" suçunun cezası suç tarihi itibariyle yürürlükte bulunan 765 sayılı TCK'nın 342/1. maddesinde iki yıldan sekiz yıla kadar hapis; nitelikli dolandırıcılık suçunun cezası ise aynı Kanun'un 504/3. maddesi uyarınca iki yıldan beş yıla kadar hapis (5237 sayılı TCK’nın 158/1-e maddesi uyarınca 3 yıldan yedi yıla kadar hapis) cezasından ibaret olduğu gözetildiğinde;
+
+İddianamedeki nitelendirme, temyiz kapsamı ve Yargıtay Kanunu'nun Değişik 14. maddesi gereğince temyiz incelemesinin (21.) Ceza Dairesi'nin görevi dahilinde olduğundan dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye gönderilmesine 02.11.2016 tarihinde oybirliği ile karar verildi.
