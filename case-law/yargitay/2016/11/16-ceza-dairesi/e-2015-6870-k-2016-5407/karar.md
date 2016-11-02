@@ -1,0 +1,13 @@
+16. Ceza Dairesi 2015/6870 E. , 2016/5407 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne yardım etme
+Hüküm : TCK'nın 314/3 ve 220/7. maddeleri yollamasıyla 314/2, 220/7, 3713 sayılı Kanunun 5, TCK'nın 62, 53, 58/9, 63. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Bozmaya uyularak yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanıkların suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde aşağıdaki hususlar dışında bir isabetsizlik görülmemiş olduğundan sanıklar müdafiinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1-Gerekçeli karar başlığında suç adının "silahlı terör örgütüne yardım etme" yerine "silahlı terör örgütüne üye olma" olarak yazılması,
+2- Sanıklar hakkında TCK'nın 62. maddesi uyarınca indirim yapılırken "1 yıl 13 ay hapis cezası" yerine "2 yıl 1 ay hapis cezası" yazılması suretiyle fazla ceza tayin edilmesi,
+3-Silahlı terör örgütüne yardım etme suçundan hüküm tesis edilirken koşulları oluşmayan TCK'nın 58/9. maddesinin uygulanamayacağının gözetilmemesi,
+4-Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile TCK'nın 53/1. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, bu itibarla hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususların aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, karar başlığındaki suç adından "silahlı terör örgütüne üye olma" ibaresi çıkarılarak yerine “silahlı terör örgütüne yardım etme” ibaresinin eklenmesi, hükümlerde TCK'nın 62. maddesinin uygulanmasına ilişkin bölümde "2 yıl 1 ay hapis cezası" ibaresi yerine "1 yıl 13 ay hapis cezası" ibaresinin yazılması, hükümlerden TCK'nın 53. maddesinin uygulanmasına ilişkin kısmın bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 Esas, 2015/85 Karar sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53/1. maddesinin sanık hakkında uygulanmasına" ibaresinin eklenmesi ve ayrıca TCK'nın 58/9. maddesinin uygulanmasına ilişkin kısımların da bütünüyle çıkarılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02.11.2016 tarihinde oybirliğiyle karar verildi.
