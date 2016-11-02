@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/14566 E. , 2016/12350 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK' nın 85/1, 62/1, 50/4-1.a, 52, 52/4, 53/6, 63. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve mağdur vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay nedeniyle yaralanan yaşı küçük mağdur ...'in annesi ... ve babası ...'in 21.03.2013 havale tarihli dilekçeleri ve 30.04.2013 tarihli celsede alınan beyanlarında sanık hakkında şikayetçi olmadıklarını ifade ettikleri, yaşı küçük olan mağdura mahkemece atanan vekilinin de 05.05.2015 tarihli celsede sanıktan şikayetçi olduklarına, davaya katılmak istediklerine dair beyanda bulunmadığı, sadece sanığın cezalandırılmasını talep ettiği ve katılma kararı verilmediği, bu nedenle mağdur vekilinin temyiz hak ve yetkisinin bulunmadığı anlaşılmakla yapılan incelemede;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin bir nedene dayanmayan sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında tayin edilen adli para cezasının taksitlerinden birinin zamanında ödenmemesi halinde, geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtaratı ile yetinilmesi gerekirken, “Taksitlerden birinin zamanında ödenmemesi hâlinde geri kalan kısmın tamamının tahsil edilmesine ve ödenmeyen adlî para cezasının hapse çevrilmesine” karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının taksitlendirmeye ilişkin 4. bendindeki "tahsil edilmesine" ve "hapse çevrilmesine" ibarelerinin sırasıyla "tahsil edileceğinin" ve "hapse çevrileceğinin sanığa ihtarına" şeklinde değiştirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,02.11.2016 tarihinde oybirliğiyle karar verildi.
