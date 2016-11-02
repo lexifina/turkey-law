@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/14790 E. , 2016/12358 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 89/2-a-b-e, 62, 52, 52/4. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kusura, ceza miktarına, hükmün açıklanmasının geri bırakılmasına ve sanığın beraatine hükmedilmesi gerektiğine ilişkin sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmolunan adli para cezasının taksitlendirilmesine ilişkin hüküm fıkrasında, TCK’nın 52/4. maddesinin son cümlesi uyarınca ödenmeyen adli para cezasının hapse çevrileceği hususunun ihtar edilmesi gerekirken, infaz yetkisini kısıtlar biçimde, sanığa verilen adli para cezasının 5275 sayılı Kanunun 106/3. maddesi uyarınca Cumhuriyet Savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verileceği yönünde ihtarda bulunulması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün 5. paragrafının ilk cümlesinden sonraki kısmının tamamen çıkarılarak yerine “taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmının tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına” ibaresinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun olan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 02.11.2016 tarihinde oybirliğiyle karar verildi
