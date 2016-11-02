@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8872 E. , 2016/8727 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 15. Asliye Ceza Mahkemesiyle ... 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 15. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 8. Ağır Ceza Mahkemesinin 06/04/2015 gün ve 2015/143 E. 2015/92 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/11/2016 tarihinde oybirliğiyle karar verildi.
