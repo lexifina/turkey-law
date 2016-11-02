@@ -1,0 +1,15 @@
+16. Ceza Dairesi 2016/5202 E. , 2016/5419 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Suç örgütü kurmak ve yönetmek, Örgüte üye olmak, Suç örgütüne yardım, Hırsızlık, Resmi belgede sahtecilik, Suç eşyasının satın alınması veya kabul edilmesi
+Hüküm : Sanık ...'ın TCK'nın 220/1-3, 62, 53, 58/9, 5275 sayılı Kanunun 108/4. maddesi, TCK'nın 204/1, 62, 53, 58/9, 5275 sayılı Kanunun 108/4. maddesi gereğince 6 kez, TCK'nın 204/1, 43/2, 62, 53, 58/9, 5275 sayılı Kanunun 108/4. maddesi gereğince, TCK'nın 165/1, 62, 52/2-4, 53, 58/9, 5275 sayılı Kanunun 108/4. maddesi gereğince 9 kez mahkumiyetine,
+Sanık ...'nın TCK'nın 220/2, 3, 62, 53, 58/9, 5275 sayılı Kanunun 108/4, TCK'nın 165/1, 62, 52/2-4, 53, 58/9, 5275 sayılı Kanunun 108/4. maddesi gereğince 2 kez, TCK'nın 204/1, 62, 53, 58/9, 5275 sayılı Kanunun 108/4. maddesi gereğince 2 kez, TCK'nın 204/1, 43/2, 62, 53, 58/9, 5275 sayılı Kanunun 108/4. maddesi gereğince mahkumiyetine, Sanık ...'nın TCK'nın 220/2, 3, 62, 53, 58/9, 5275 sayılı Kanunun 108/4, TCK'nın 204/1, 62, 53, 58/9, 5275 sayılı Kanunun 108/4, TCK'nın 165/1, 62, 52/2-4, 53, 58/9, 5275 sayılı Kanunun 108/4. maddesi gereğince 2 kez mahkumiyetine,
+Sanık ...'ın TCK'nın 220/2, 3, 62, 53, 58/9, 5275 sayılı Kanunun 108/4, TCK'nın 165/1, 62, 52/2-4, 53, 58/9, 5275 sayılı Kanunun 108/4, TCK'nın 204/1, 62, 53, 58/9, 5275 sayılı Kanunun 108/4. maddesi gereğince 2 kez, TCK'nın 204/1, 43/2, 62, 53, 58/9, 5275 sayılı Kanunun 108/4. maddesi gereğince mahkumiyetine,
+Sanık ...'ün TCK'nın 220/2, 3, 62, 53, 58/9, 5275 sayılı Kanunun 108/4, TCK'nın 204/1, 62, 53, 58/9, 5275 sayılı Kanunun 108/4. maddesi gereğince 3 kez, TCK'nın 165/1, 62, 52/2-4, 53, 58/9, 5275 sayılı Kanunun 108/4. maddesi gereğince mahkumiyetine,
+Sanık ...'un TCK'nın 220/2, 3, 62, 53, 58/9, 5275 sayılı Kanunun 108/4, TCK'nın 204/1, 62, 53, 58/9, 5275 sayılı Kanunun 108/4. maddesi gereğince mahkumiyetine,
+Sanık ...'ın TCK'nın 220/2, 3, 62, 53, 58/9, 5275 sayılı Kanunun 108/4, TCK'nın 204/1, 62, 53, 58/9, 5275 sayılı Kanunun 108/4, TCK'nın 204/1, 43/2, 62, 53, 58/9, 5275 sayılı Kanunun 108/4. maddesi gereğince mahkumiyetine,
+Sanık ...'in TCK'nın 220/7-2, 3, 7, 62, 53, 58/9, 5275 sayılı Kanunun 108/4, TCK'nın 142/1-e, 62, 53 ve TCK'nın 142/1-e, 143, 62, 53. maddeleri gereğince mahkumiyetine,
+Sanık ...'ün TCK'nın 220/7-2, 3, 7, 62, 53, 58/9, 5275 sayılı Kanunun 108/4, TCK'nın 165/1, 62, 52/2-4, 53, TCK'nın 142/1-e, 62, 53 ve TCK'nın 142/1-e, 143, 62, 53. maddeleri gereğince mahkumiyetine
+
+Dosya incelenerek gereği düşünüldü:
+Sanıklar ... ve ...'e hırsızlık suçundan açılan davalara ilişkin olarak mahkeme kararındaki ve iddianamedeki nitelendirmeye, temyizin kapsamına, tebliğnamenin düzenlendiği tarihe, 2797 sayılı Yargıtay Kanununa 6572 sayılı Kanunun 27. maddesi ile eklenen geçici 14. maddesi hükmüne, 26.02.2016 tarih ve 29636 sayılı Resmi Gazete'de yayımlanan Yargıtay Birinci Başkanlık Kurulunun 12.02.2016 tarih ve 2016/1 sayılı kararındaki iş bölümüne göre, işin incelenmesi Yüksek 2. Ceza Dairesine ait olmakla, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE, 02.11.2016 tarihinde oybirliğiyle karar verildi.
