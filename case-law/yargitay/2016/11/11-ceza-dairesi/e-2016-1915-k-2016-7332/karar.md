@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2016/1915 E. , 2016/7332 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Sanıklar hakkında 2004 takvim yılında sahte fatura düzenlemek suçundan ortadan kaldırılması
+Sanık ... hakkında Defter ve belge ibraz etmemek suçundan beraat, sanık Mehmet Yalçın hakkında mahkumiyet
+
+Katılan vekilinin,temyiz dilekçesi içeriği itibariyle zamanaşımı nedeniyle ortadan kaldırma ve beraat hükümlerine hasren yapılan incelemede;
+1-Katılan vekilinin,sanıklar ... ve ... hakkında “2004 takvim yılında sahte fatura düzenlemek” suçundan kurulan zamanaşımı nedeniyle ortadan kaldırma kararına yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “2004 takvim yılında sahte fatura düzenlemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihlerinden hüküm tarihine kadar gerçekleştiğinden kamu davasının 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca düşürülmesi yerine, 765 sayılı TCK'nun 102/4 ve 104/2. maddeleri gereğince ortadan kaldırılmasına karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Yasanın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan “... ortadan kaldırılmasına” ibaresinin çıkartılarak yerine “765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca düşürülmesine" denilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün istem gibi DÜZELTİLEREK ONANMASINA,
+2-Katılan vekilinin, sanık ... hakkında “defter ve belge ibraz etmemek” suçundan kurulan beraat hükmüne yönelik temyiz itirazlarına gelince;
+Dosya arasında yer alan Gelirler İdaresi Başkanlığı İstanbul Vergi Dairesi Başkanlığı'nın 13.07.2009 günlü mütalaasının sanık ... yönünden “ sahte fatura düzenlemek” suçuna ilişkin olup “defter ve belge ibraz etmemek” suçunu içermediği , 213 sayılı Kanunun 367. maddesi uyarınca dava şartı olan mütalaa alınmadan “defter ve belge ibraz etmemek” suçundan açılan kamu davasına devamla yazılı şekilde karar verilmesi,
+Yasaya aykırı katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepden dolayı 5320 sayılı Yasanın 8/1.maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 02.11.2016 gününde oybirliğiyle karar verildi.
