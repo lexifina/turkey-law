@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/6509 E. , 2016/8231 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık hakkında verilen beraat hükmü katılanlar vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanığın işe girişte kendisine teminat olarak katılanlar tarafından verilen senedin "teminattır" kısmını kesip, vade tarihi "02.09.2009" ve yetkili mahkeme "Serik" ibarelerini eklemek sureti ile tahrifat yolu ile sahtecilik yapıp bu senedi icraya verip katılanları dolandırdığı iddia olunan olayda; gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından, sanığın, katılanlar tarafından aleyhine... İcra mahkemesinde dava açmış olduğunu beyan etmesi karşısında sanıkla katılanlar arasındaki iş bu senede dair başlatılmış icra dosyasında katılanların takibe karşı bir itirazlarının olup olmadığının, itiraz var ise bu konuda icra mahkemelerinde bir dava açılıp açılmadığının araştırılması, dava var ise dosyanın temin edilip incelenip denetime elverişli şekilde onaylı suretinin alınması, sanığın aşamalarda katılanların kendisine olan borçlarından dolayı bu senedi icraya koyduğunu beyan etmesi karşısında, sanıktan senede konu borç ilişkisinin ne olduğunun sorulması ve varsa buna dair belgelerin temininin istenmesinin ardından sanığın kastının tespit edilerek hukuki durumunun tayini gerekirken eksik inceleme ve araştırma ile yazılı şekilde sanığın beraatine hükmedilmesi,
+Bozmayı gerektirmiş olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 02.11.2016 tarihinde oybirliği ile karar verildi.
