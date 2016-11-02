@@ -1,0 +1,14 @@
+16. Ceza Dairesi 2016/2103 E. , 2016/5417 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olma, Silahlı terör örgütünün propagandasını yapma
+Hüküm : 1-Silahlı terör örgütüne üye olma suçundan; TCK'nın 314/2, 62/1, 53/1-3, 58/9, 63, 54/1. maddeleri ve 3713 sayılı Kanunun 5. maddesi uyarınca mahkumiyet
+2-Silahlı terör örgütünün propagandasını yapma suçundan; 6352 sayılı Kanunun Geçici 1/b maddesi uyarınca kovuşturmanın ertelenmesine
+
+Dosya incelenerek gereği düşünüldü:
+Hükmedilen cezanın süresi itibariyle koşulları oluşmadığından sanık müdafiinin duruşmalı inceleme talebinin CMUK’nın 318. maddesi gereğince REDDİNE,
+1-Sanık hakkında, silahlı terör örgütünün propagandasını yapma suçundan 6352 sayılı Kanunun geçici 1/b. maddesi uyarınca verilen kovuşturmanın ertelenmesine dair karar, anılan maddenin 4. fıkrası ile CMK'nın 223. maddesinin 8. fıkra 2. cümlesi hükmü karşısında durma kararı niteliğinde itiraz yasa yoluna tabi olduğundan temyizi mümkün olmadığından temyiz incelemesine yer olmadığına, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2-Sanık hakkında silahlı terör örgütüne üye olma suçundan kurulan hükmün incelenmesinde;
+Bozmaya uyularak yapılan yargılama sonunda toplanan deliller karar yerinde incelenip sanığın suçunun subutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezaları azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 K. sayılı iptal kararı ile TCK'nın 53. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hükümdeki TCK'nın 53. maddesinin uygulanmasına ilişkin kısımlarının bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" ibaresi eklenmek suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02.11.2016 tarihinde oybirliğiyle karar verildi.
