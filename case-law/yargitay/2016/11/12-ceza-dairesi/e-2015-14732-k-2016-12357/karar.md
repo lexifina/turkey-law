@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/14732 E. , 2016/12357 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK' nın 85/1, 22/3, 62/1. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tam kusurlu sanık hakkında temel cezanın TCK'nın 85/1. maddesi gereği 2 yıl hapis cezası olarak belirlenmesine ilişkin 16.02.2012 tarihli hükmün sanık müdafii ve katılanlar vekili tarafından temyizi üzerine Dairemizin 11.03.2014 tarihli ilamıyla "iki sınır arasında temel ceza belirlenirken adalet, hakkaniyet ve nasafet kurallarına uygun, makul bir cezaya hükmedilmesi gerektiği gözetilmeden, asgari hadden ceza tayini" sebepleriyle bozulmasından sonra, mahkemenin Dairemizin bozma ilamına uyarak yeniden yaptığı yargılama sonunda TCK'nın 85/1. maddesi uyarınca temel cezanın bu kez 2 yıl 2 ay hapis cezası olarak tayini Yargıtay bozma ilamını etkisiz hale getirmeye matuf olduğu kanaatini doğurmakta ise de, mahkemenin takdirinin bu yönde olması ve aleyhe temyiz de bulunmadığından, aynı şekilde TCK'nın 85/1 ve 22/3 maddelerinin uygulanması ile hükmedilen 2 yıl 10 ay 20 gün hapis cezasının aynı Yasanın 62/1. maddesi gereği 1/6 oranında indirilmesi ile sonuç cezanın "2 yıl 4 ay 26 gün" olarak tayini yerine "1 yıl 16 ay 26 gün' olarak eksik şekilde tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıstır.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin bilinçli taksire, lehe hükümlere ve hükmün açıklanmasının geri bırakılmasına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 02.11.2016 tarihinde oybirliğiyle karar verildi.
