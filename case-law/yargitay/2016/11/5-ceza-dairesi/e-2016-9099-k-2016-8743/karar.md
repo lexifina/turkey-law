@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9099 E. , 2016/8743 K.
+
+"İçtihat Metni"Banka veya kredi kartının kötüye kullanılması suçundan sanık ...'ün yapılan yargılanması sırasında; ... 13. Asliye Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, ... 13. Asliye Ceza Mahkemesinin yetkisizlik kararı ile ... Asliye Ceza Mahkemesinin yetkili olduğunun belirtildiği ancak, ... Asliye Ceza Mahkemesi tarafından verilmiş bir karşı yetkisizlik kararı bulunmadığından ortada çözümü gereken yetki uyuşmazlığının doğmadığı anlaşılmakla, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/11/2016 tarihinde oybirliğiyle karar verildi.
