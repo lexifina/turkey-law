@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9103 E. , 2016/8747 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ...'ün yapılan yargılanması sırasında;... Asliye Ceza Mahkemesiyle ... 12. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 12. Asliye Ceza Mahkemesinin 30/01/2016 gün ve 2016/68 E. 2016/72 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/11/2016 tarihinde oybirliğiyle karar verildi.
