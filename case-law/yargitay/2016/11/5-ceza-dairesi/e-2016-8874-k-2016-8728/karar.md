@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8874 E. , 2016/8728 K.
+
+"İçtihat Metni"5607 sayılı Yasaya muhalefet, özel belgede sahtecilik, yalan tanıklık ve Vergi Usul Kanununa muhalefet suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 14/01/2016 gün ve 2013/696 E. 2016/42 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/11/2016 tarihinde oybirliğiyle karar verildi.
