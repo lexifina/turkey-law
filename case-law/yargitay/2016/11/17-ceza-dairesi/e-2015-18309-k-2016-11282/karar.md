@@ -1,0 +1,21 @@
+17. Ceza Dairesi 2015/18309 E. , 2016/11282 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+A-Sanık hakkında müşteki ...'e yönelik hırsızlık suçundan kurulan hükmün temyiz incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-5237 sayılı TCK'nın 58/6. maddesinin tatbiki sırasında aynı Yasa'nın 58/5. maddesine aykırı olarak tekerrüre esas alınan ilamda, 18 yaşını doldurmayan sanığın bu ilamının tekerrüre esas alınamayacağının gözetilmemesi,
+2-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında TCK'nın 58/6. maddesinin uygulanmasına ilişkin bölümün çıkartılması ve T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümden çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" cümlesi eklenmesi ile, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+B-Sanık hakkında müşteki ...'na yönelik hırsızlık suçundan kurulan hükmün temyiz incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Olay tutanağına göre sanığın suç ortakları ile birlikte olay günü ... Caddesi girişinde durdurulmak istendiklerinde araçları ile kaçtıkları, yakalandıktan sonra araçlarında müştekiye ait akünün bulunduğu, sanığa sorulduğunda aküyü ... Mahallesi ... Caddesi üzerinde park halinde bulunan... plaka sayılı kamyonetten aldığını belirtmesi karşısında; hırsızlık suçunun tamamlandığı gözetilmeden, teşebbüs aşamasında kaldığı kabul edilerek uygulama yapılması,
+2-Sanığın kolluk görevlileri tarafından yakalandığında aküyü ... plaka sayılı kamyonetten aldığını belirtmesi ve akünün müştekiye teslim edildiğinin anlaşılması karşısında; 5237 sayılı TCK'nın 168/1. maddesinde tanımlanan etkin pişmanlık hükmünün uygulanması gerektiğinin gözetilmemesi,
+3-5237 sayılı TCK'nın 58/6. maddesinin tatbiki sırasında aynı Yasa'nın 58/5. maddesine aykırı olarak tekerrüre esas alınan ilamda 18 yaşını doldurmayan sanığın bu ilamının tekerrüre esas alınamayacağının gözetilmemesi,
+4-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, ceza süresi bakımından 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 326/son maddesi uyarınca sanığın kazanılmış hakkının gözetilmesine, 02.11.2016 tarihinde oybirliğiyle karar verildi.
