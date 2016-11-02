@@ -1,0 +1,10 @@
+13. Hukuk Dairesi 2016/24768 E. , 2016/19876 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ticaret Mahkemesi
+
+KARAR
+
+Taraflar sıfatına ve uyuşmazlığın niteliğine göre kararın temyizen incelenmesi görevi Yargıtay 19. Hukuk Dairesinindir.
+SONUÇ: Dosyanın görevli Yargıtay 19. Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 02/11/2016 gününde oybirliğiyle karar verildi.
