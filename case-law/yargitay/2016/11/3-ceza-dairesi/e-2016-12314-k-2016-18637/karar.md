@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2016/12314 E. , 2016/18637 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Hükmün açıklanmasının geri bırakılması, beraat, mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1)Sanıklar ..., ... ve ... hakkında kasten yaralama, sanık ... hakkında kasten yaralama ve katılan ...'e karşı hakaret suçlarından kurulan hükmün açıklanmasının geri bırakılmasına dair karara yönelik katılan ... vekili,katılan sanık ... müdafii ve sanık ... müdafiinin temyiz itirazlarının incelenmesinde;
+Hükmün açıklanmasının geri bırakılması kararlarına karşı başvurulacak yasa yolu 5271 sayılı CMK'nin 231/12. maddesinde hiçbir istisna öngörülmeksizin “itiraz” olduğu belirtilmekle, itiraz mercii tarafından incelenerek karar verilmek üzere temyizen incelenmeyen dosyanın mahalli mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2)Sanıklar ... ,... ve ... hakkında tehdit, suçundan kurulan beraat, sanık ... hakkında kasten yaralama suçundan kurulan mahkumiyet hükümlerine yönelik katılan ... vekilinin temyiz itirazlarının incelenmesinde;
+Katılan sanık ... müdafiinin yüzüne karşı verilen hükümleri 07/12/2010 tarihli süre tutum dilekçesi ile “sanık müdafii” sıfatıyla temyiz ettiği, 18/01/2011 tarihli gerekçeli temyiz dilekçesi ile diğer sanıklar hakkında kurulan hükümleri de katılan vekili sıfatıyla temyiz ettiği, dilekçenin 1412 sayılı CMUK'un 310. maddesinde öngörülen 1 haftalık yasal temyiz süresi geçirildikten sonra verildiği anlaşılmakla, “katılan vekili” sıfatıyla yapmış olduğu temyiz isteminin CMUK'un 317. maddesi gereğince isteme aykırı olarak REDDİNE,
+3)Sanık ... hakkında katılan ...'a karşı kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafiinin temyiz itirazları ile sanık ... hakkında katılanlar ... ve ...'a karşı kasten yaralama suçlarından kurulan beraat hükümlerine yönelik o yer Cumhuriyet savcısının temyiz itirazlarının incelenmesinde;
+Mahkemenin kabul ve uygulamasında bir isabetsizlik bulunmadığından tebliğnamenin sanık ... hakkındaki bozma talepli düşüncesine iştirak edilmemiştir.
+Sanık ... hakkında, 5237 sayılı TCK'nin 53. maddesi uyarınca hak yoksunluklarına karar verilirken, 5237 sayılı TCK'nin 53/1-c maddesinde belirtilen hakları kendi altsoyu üzerinde koşullu salıverilme tarihine kadar, kendi altsoyu dışındakiler bakımından hapis cezasının infazı tamamlanıncaya kadar kullanamayacağına karar verilmesi gerektiği gözetilmemiş ise de, bu husus Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı resmi gazetede yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas- 2015/85 karar sayılı iptal kararı ile oluşan yeni hukuki durum da gözetilerek infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık ... müdafiinin ve o yer Cumhuriyet savcısının temyiz itirazlarının reddiyle hükümlerin kısmen istem gibi ONANMASINA, 02/11/2016 gününde oybirliğiyle karar verildi.
