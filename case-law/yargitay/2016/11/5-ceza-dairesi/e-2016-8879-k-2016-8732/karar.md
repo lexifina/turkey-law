@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8879 E. , 2016/8732 K.
+
+"İçtihat Metni"Yetkili olmadığı iş için yarar sağlama suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 13. Asliye Ceza Mahkemesiyle ... 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 13. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Asliye Ceza Mahkemesinin 04/05/2016 gün ve 2016/369 E. 2016/414 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/11/2016 tarihinde oybirliğiyle karar verildi.
