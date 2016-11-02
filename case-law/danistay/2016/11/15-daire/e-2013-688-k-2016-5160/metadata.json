@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "15. Daire",
+  "chamber_as_listed": "Danıştay 15. Daire Başkanlığı",
+  "esas_no": "2013/688",
+  "karar_no": "2016/5160",
+  "decision_date": "2016-11-02",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=262207200",
+  "source_id": "262207200",
+  "source_sha256": "bfbf1f1768476131e28e765fb909e7d3295b7950bc326a3d8ac64ab8b8a29d9a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:262207200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
