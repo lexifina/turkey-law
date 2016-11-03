@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2016/29177 E. , 2016/22919 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından borçlu hakkında başlatılan ... adet bonoya dayalı kambiyo senetlerine mahsus haciz yolu ile icra takibinde, borçlunun icra mahkemesine başvurusunda, takip konusu senetlerin taraflar arasında imzalanan kira sözleşmesinin teminatı olarak verildiğini ileri sürerek takibin durdurulmasını istediği, mahkemece itirazın reddine karar verildiği anlaşılmaktadır.
+6102 sayılı Türk Ticaret Kanunu'nun 776/...-f maddesi uyarınca; senette düzenlenme yerinin yazılı olması gereklidir. Aynı Kanun'un 777/.... maddesinde ise; düzenlendiği yer gösterilmeyen bir bononun, düzenleyenin adının yanında yazılı olan yerde düzenlenmiş sayılacağı hükme bağlanmıştır. Hukuk Genel Kurulu'nun 02.....1996 gün ve 1996/...-590 sayılı kararında da benimsendiği üzere tanzim yeri olarak idari birim adının (kent, ilçe, bucak, köy gibi) yazılması zorunlu ve yeterlidir.
+Bu durumda keşide yeri bulunmayan bono zorunlu unsurda eksiklik sebebiyle kambiyo senedi vasfını taşımadığından bu belgeye dayanarak borçlu hakkında kambiyo senetlerine özgü haciz yolu ile takip yapılması mümkün değildir.
+Diğer taraftan, İİK'nun 170/a-.... maddesine göre; “İcra mahkemesi müddetinde yapılan şikayet veya itiraz dolayısıyle, usulü dairesinde kendisine intikal eden işlerde takibin müstenidi olan kambiyo senedinin bu vasfı haiz olmadığı veya alacaklının kambiyo hukuku mucibince takip hakkına sahip bulunmadığı hususlarını re'sen nazara alarak bu fasla göre yapılan takibi iptal edebilir.”
+Somut olayda, takibe dayanak senetlerin tamamında düzenleme yeri bulunmadığı gibi düzenleyenin adının yanında da herhangi bir idari birim adının yazılı olmadığı görülmektedir. Bu durumda, sözü edilen belgelerin kambiyo senedi niteliği bulunmamaktadır.
+O halde, mahkemece, İİK'nun 170/a-.... maddesi gereğince, takibe konu belgelerin kambiyo senedi vasfı taşımadığı hususunun re'sen nazara alınması suretiyle takibin iptaline karar verilmesi gerekirken, bu husus gözardı edilerek yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren ... gün içinde karar düzeltme yolu açık olmak üzere, 03/.../2016 gününde oybirliğiyle karar verildi.
+.
