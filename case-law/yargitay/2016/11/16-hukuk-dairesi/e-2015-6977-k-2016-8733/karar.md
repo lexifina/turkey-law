@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2015/6977 E. , 2016/8733 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Köseler Köyü çalışma alanında bulunan 117 ada 1 parsel sayılı 7.992,36 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle eşit payla davalılar murisleri adına tespit edilmiştir. Davacı Hazine, çekişmeli taşınmazın kaçak ve yitik kişilerden Hazine'ye intikal ettiğini ve Hazine'ye ait tapu kaydı kapsamında olduğunu ileri sürerek çekişmeli taşınmazın tespitinin iptali ile Hazine adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın tespitinin iptali ile mera olarak sınırlandırılmasına karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz eden davalıya iadesine, 03.11.2016 gününde oybirliği ile karar verildi.
