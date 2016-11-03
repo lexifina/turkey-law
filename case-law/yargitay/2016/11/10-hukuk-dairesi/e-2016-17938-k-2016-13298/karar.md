@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2016/17938 E. , 2016/13298 K.
+
+"İçtihat Metni"...
+
+İnceleme konusu karar, trafik kazasından kaynaklanan tazminatın rücuan tahsili isteğine ilişkin olup, dosyanın Yargıtay 17. Hukuk Dairesine GÖNDERİLMESİNE, 03.11.2016 gününde oybirliğiyle karar verildi.
+
+...
+
+...
