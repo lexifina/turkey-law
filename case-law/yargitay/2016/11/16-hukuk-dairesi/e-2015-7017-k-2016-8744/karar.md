@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2015/7017 E. , 2016/8744 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda Darıdere Mahallesi çalışma alanında bulunan dava konusu 109 ada 23 parsel sayılı 798,37 metrekare yüzölçümündeki taşınmaz tapu kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle 2/3 payla davacı ..., 1/3 payla davalı ... adına tespit ve 26.09.2003 tarihinde tescil edilmiştir. Davacı ... 02.06.2014 tarihli dilekçesi ile davalıya ait 1/3 payı 1969 yılında satın aldığını ileri sürerek çekişmeli taşınmazın davalı adına olan 1/3 payının iptali ve adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın 10 yıllık hak düşürücü süre içinde açılmadığı gerekçesiyle reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 03.11.2016 gününde oybirliği ile karar verildi.
