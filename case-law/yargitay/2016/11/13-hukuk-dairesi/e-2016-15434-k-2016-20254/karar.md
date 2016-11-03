@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2016/15434 E. , 2016/20254 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı şirket ile 23/11/2013 tarihinde İD 12171 no'lu devre mülk satış sözleşmesi imzaladığını, 9.000,00 TL ödediğini, devre mülkün tesliminin yapılmadığını belirterek sözleşmenin iptalini, 9.000 TL'nin ödeme tarihinden itibaren işleyecek avans faizi ile birlikte iadesini talep etmiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne, taraflar arasında imzalanan 23/11/2013 tarihli devre mülk satış vaadi sözeşmesinin iptaline, 9.000,00 TL'nin dava tarihinden itibaren avans faizi ile birlikte davalıdan alınarak davacıya verilmesine, karar verilmiş; hükmün, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının sair temyiz itirazlarının reddi gerekir.
+2-Davacı, 23.11.2013 tarihli İD 12171 no'lu devremülk satış sözleşmesinin iptali, ödediği bedelin iadesi istemiyle eldeki davayı açmıştır. Mahkemece, taraflar arasında 23/11/2013 tarihinde devremülk satış vaadi sözleşmesi tanzim edildiği, sözleşme tarihi itibariyle 6502 sayılı yasanın yürürlükte olup, 50.maddenin 9. fıkrasına göre devre tatile konu taşınmazın ön ödemeli satılması durumunda devir veya teslim tarihine kadar tüketicinin herhangi bir gerekçe göstermeden sözleşmeden dönme hakkı düzenlenmiş olduğu, davacı taraf sözleşmenin iptali için dava açtığından henüz devir veya teslim olmadığı gerekçesiyle davanın kabulüne karar verilmiştir. Oysa ki taraflar arasında imzalanan devremülk satış sözleşmesinin “sözleşmenin konusu” başlıklı 2. maddesinde 'Tapuda Hatay İli, Erzin İlçesi, ... Köyü, ... Mevkii, 1. Pafta, 364 ve 365 Parselde kayıtlı arsa üzerinde inşa edilecek “... TERMAL SAĞLIK MERKEZİ” isimli tesiste yer alan ve aşağıda ayrıntıları belirtilen, mesken olarak kullanıma tahsisli olan bağımsız bölümlerin devremülk olarak satışı ile tapu devrinin şartları ve şeklinin düzenlenmesidir.' şeklinde ifade edilen hükümle taraflar arasında devremülk satış sözleşmesi yapıldığı ve söz konusu sözleşmenin resmi şekil şartına tabi olduğu ve taraflar arasında imzalanan sözleşmenin resmi şekilde yapılmadığından geçersiz sözleşmeye dayalı olarak tarafların verdiklerini iade edecekleri gerekçesiyle davanın kabulüne karar verilmesi gerekirken az yukarıda belirtilen hatalı gerekçe ile davanın kabulüne karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+Ne var ki, yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması usulün 438/7 maddesi gereğidir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle yerel mahkemenin kararının gerekçesi yönünden düzeltilerek ONANMASINA, peşin alınan 154,00 TL harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 03/11/2016 gününde oybirliğiyle karar verildi.
