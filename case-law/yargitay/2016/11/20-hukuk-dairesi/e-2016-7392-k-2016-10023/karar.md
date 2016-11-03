@@ -1,0 +1,16 @@
+20. Hukuk Dairesi 2016/7392 E. , 2016/10023 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki davada ... 14. Asliye Hukuk ve ... 9. Tüketici Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı 25/07/2014 tarihli dilekçe ile; davalının işçilik alacaklarının tahsili amacıyla dava açmak ve icra takiplerini yürütmek üzere vekalet verdiğini, gerekli iş ve işlemlerin yapılmasına rağmen vekalet ücretinin ödenmediğini belirterek vekalet alacağının davalıdan tahsili istemiyle dava açmıştır.
+... 14. Asliye Hukuk Mahkemesi ise taraflar arasında vekalet sözleşmesi bulunduğu ve uyuşmazlığa bakma görevinin tüketici mahkemesine ait olduğu gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
+... 9. Tüketici Mahkemesi ise "...Davacının vekil olduğu iş mahkemesindeki davanın işçi ile işveren arasındaki ihtilaftan kaynaklandığı, işçinin mesleki amaçlarla hareket ettiğinden tüketici sayılamayacağı, davaya bakma görevinin asliye hukuk mahkemesine ait olduğu..." gerekçesiyle görevsizlik kararı vermiş, temyiz edilmeksizin kesinleşmiştir.
+28.11.2013 tarihli Resmî Gazetede yayımlanan ve 28.05.2014 tarihinde yürürlüğe giren 6502 sayılı "Tüketicinin Korunması Hakkında Kanunun" (TKHK) 2. maddesinde Kanunun kapsamı "Bu Kanun, her türlü tüketici işlemi ile tüketiciye yönelik uygulamaları kapsar" şeklinde açıklanmıştır. Kanunun "Tanımlar" başlıklı 3. maddesinin (l) bendinde ise tüketici işlemi, "Mal veya hizmet piyasalarında kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekalet, bankacılık ve benzeri sözleşmeler de dahil olmak üzere her türlü sözleşme ve hukukî işlemi ifade eder" biçiminde tanımlanmıştır.
+6502 sayılı TKHK'nın 73. maddesi uyarınca tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğacak uyuşmazlıklara ilişkin davalarda tüketici mahkemesi görevli kılınmıştır. Bunun yanında Kanunun 83. maddesinde de taraflardan birini tüketicinin oluşturduğu işlemler ile ilgili diğer kanunlarda düzenleme olmasının, bu işlemin tüketici işlemi sayılmasını ve bu Kanunun görev ve yetkiye ilişkin hükümlerinin uygulanmasını engellemeyeceği belirtilmiştir.
+Bir hukuki işlemin sadece 6502 sayılı Kanunda düzenlenmiş olması tek başına o işlemden kaynaklanan uyuşmazlığın tüketici mahkemesinde görülmesini gerektirmez. Uyuşmazlığın 6502 sayılı Kanun kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir.
+Eldeki davada; davalıya mesleki faaliyeti sebebiyle vekalet hizmeti sunulmuş olup, davalı mesleki amaçla davacıya vekalet verdiğinden Tüketicinin Korunması Hakkında Kanunda tanımı yapılan tüketici kapsamında bulunmamaktadır. Bu durumda uyuşmazlığın 6100 sayılı HMK'nın 2. maddesi uyarınca genel hükümlere göre asliye hukuk mahkemesinde görülüp, sonuçlandırılması gerekmektedir .
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince; ... 14. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 03/11/2016 gününde oy birliğiyle karar verildi.
