@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2016/10311 E. , 2016/9991 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki davada, ... 4. Asliye Hukuk ve ... Asliye Ticaret Mahkemelerince görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, adi ortaklığın feshi ve payına isabet eden miktarın ödenmesi istemine ilişkindir.
+... 4. Asliye Hukuk Mahkemesince, davanın ticari dava olduğu davaya bakma görevinin Asliye Ticaret Mahkemesine ait olduğu gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
+... Asliye Ticaret Mahkemesi tarafından ise davanın, ticari dava olmadığı, TBK'dan kaynaklandığı gerekçesiyle karşı görevsizlik kararı verilmiştir.
+6102 sayılı TTK'nın 5/1. maddesi uyarınca, ticari davalara bakmak görevi, asliye ticaret mahkemesine aittir. Ticari davalar, mutlak ve nispi ticari davalar olarak ikiye ayrılmaktadır. Nispi ticari davalar, TTK'nın 4/1. maddesinin ilk cümlesinde tarif edilmiş olup, her iki tarafın da "Ticari işletmesiyle ilgili hususlardan kaynaklanan" hukuk davalarıdır. Mutlak ticari davalar ise, tarafların tacir olup olmadıklarına ve uyuşmazlığın tarafların ticari işletmeleri ile ilgili bulunup bulunmadığına bakılmaksızın yasa gereği ticari dava sayılan uyuşmazlıklardır. TTK'nın 4/1-a ve devamı bentlerinde yazılan uyuşmazlıklar ile diğer yasalarda ticari dava olduğu belirtilen uyuşmazlıklar, mutlak ticari davalardır.
+Yine, TTK'nın 11/1 maddesi uyarınca ticari işletme, “Esnaf işletmesi için öngörülen sınırı aşan düzeyde gelir sağlamayı hedef tutan faaliyetlerin devamlı ve bağımsız şekilde yürütüldüğü” işletme olup, 12/1. maddesi uyarınca da, bir ticari işletmeyi “Kısmen de olsa” kendi adına işleten kişi tacir kabul edilmiştir.
+Somut olayda,davacı ve davalının Büyük ... Otopark İşletmeciliği ile ... Kapalı Otopark İşletmeciliğinin %50' sinin davacıya %50' sinin ise davalıya ait olduğuna ilişkin sözleşme düzenledikleri, davacı ve davalı taraf arasındaki adi ortaklıklık ilişkisi olduğu, adi ortaklık sözleşmenin fesh edildiği ve sözleşme gereği davacıya ödenmesi gereken kar payının ödenmemesi nedeniyle dava açıldığı anlaşılmaktadır.
+Dosya Kapsamından; uyuşmazlığa konu işletmenin ve tarafların faaliyetinin esnaf kapsamını aştığı ve ticari işletme olduğu anlaşılmaktadır. Bu haliyle dava konusu işletme “Ticari işletme” niteliğinde olup, ortakları da tacir sıfatına haizdir. Bu durumda, her iki tarafın ticari işletmesi ile ilgili bulunan uyuşmazlık, TTK'nın 4/1. maddesi uyarınca ticari dava niteliğinde olduğundan ihtilafın, asliye ticaret mahkemesince çözümlenmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle, 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince ... Asliye Ticaret Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 03/11/2016 gününde oy birliğiyle karar verildi.
