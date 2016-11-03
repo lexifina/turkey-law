@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2016/17183 E. , 2016/13390 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde isteğin kabulüne karar verilmiştir.
+Hükmün, davalılar Kurum ve ... Kurudere vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağı 506 sayılı Kanunun 79/10. maddesi olup anayasal haklar arasında yer alan ... güvenliğin yaşama geçirilmesindeki etkisi gözetildiğinde, sigortalı konumunda geçen çalışma sürelerinin saptanmasına ilişkin bu tür davalar kamu düzeni ile ilgili olduğundan özel bir duyarlılıkla ve özenle yürütülmeleri zorunludur. Bu bağlamda, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan ... güvenlik hakkının korunabilmesi için, tarafların gösterdiği kanıtlarla yetinilmeyip gerek görüldüğünde kendiliğinden araştırma yapılarak delil toplanabileceği açıktır.
+Eldeki dosyada, davacının 20.01.1987-20.06.1990 tarihleri arasındaki hizmetlerinin tespiti istemli açmış olduğu davada mahkemece, davanın kabulüne karar verilmiştir. Mahkemece, verilen kabul kararı eksik araştırma ve inceleme nedeniyle isabetsizdir. Mahkemece yapılacak iş, davalının birden fazla işyeri olup (kafe, büfe) davacının hangi işyerinde çalıştığı tespit edilerek bu işyerine ait uyuşmazlık konusu dönem bordroları celbedilmeli, dönemsel sigorta primleri bordrosuyla veya aylık prim ve hizmet belgesiyle bildirimleri yapılan sigortalılardan dinlenilmeyenler tanık sıfatıyla dinlenilmeli, Kurum müfettişlerince inceleme yapılıp yapılmadığı sorulmalı, inceleme yapılmışsa belgeler getirtilmeli, yargılama sürecinde dinlenen tanık anlatımlarının değerlendirilmesinde, iş yerinin kapsamı, kapasitesi ve niteliği nazara
+./..
+
+alınmalı, davacının kayıtlarda görünmeyen çalışmalarının hangi nedenlerle kayıtlara geçmediği ya da bildirim dışı kaldığı hususu, çalışmanın varlığı ve kesintili olup olmadığı yöntemince araştırılmalı, tam zamanlı ya da kısmi zamanlı (part-time) çalışma olup olmadığı tespit edilerek, davacının çalışmasının kısmi zamanlı çalışma olduğunun anlaşılması halinde; gerektiğinde uzman bilirkişi görüşü de alınmak suretiyle, hükme konu dönem içinde bir günde kaç saat çalışmış olabileceği, giderek haftalık ve aylık çalışma süreleri belirlenmeli ve yedibuçuk saat çalışma bir günlük çalışma hesabı ile kaç iş gününe karşılık olduğu hususu saptanmalı (Yargıtay Hukuk Genel Kurulu’nun 29.04.2011 gün, 21-130-256 sayılı kararı) toplanan tüm kanıtlar birlikte değerlendirildikten sonra elde edilecek sonuca göre bir karar verilmelidir.
+Mahkemece, açıklanan maddi ve hukuki ilkeler gözetilmeksizin eksik araştırma ve yanılgılı değerlendirme ile yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalılar Kurum ve ... Kurudere vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ... Kurudere'ye iadesine, 03.11.2016 gününde oybirliğiyle karar verildi.
