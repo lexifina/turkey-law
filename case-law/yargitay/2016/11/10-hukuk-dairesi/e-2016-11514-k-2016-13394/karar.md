@@ -1,0 +1,18 @@
+10. Hukuk Dairesi 2016/11514 E. , 2016/13394 K.
+
+"İçtihat Metni". ...
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ve davalı ... vekilleri tarafından temyiz edilmesi üzerine temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, 15.11.2007 tarihinde meydana gelen iş kazası sonucu yaralanan sigortalıya bağlanan gelir ile yapılan ödemelerin tahsili istemine ilişkin olup, davanın yasal dayanağı 506 sayılı Kanunun 26. Maddesidir. 506. sayılı Kanunun 26. madde hükmü, sigortalıya ya da ölümü halinde hak sahiplerine bağlanan gelirler ile yapılan harcama ve ödemelerin işverenden rücuan tahsili koşullarını düzenlenmiş olup; işverenin sorumluluğu için, zarara uğrayanın sigortalı olması, zararı meydana getiren olayın iş kazası veya meslek hastalığı niteliğinde bulunması, zararın meydana gelmesinde işverenin kastının veya sigortalının sağlığını koruma ve iş güvenliği mevzuatına aykırı bir hareketinin ve bu hareket ile meydana gelen iş kazası ve meslek hastalığı arasında illiyet bağının bulunması gerekir. Buradan, işverenin, işçilerin sağlığını koruma ve iş güvenliğine ilişkin mevzuatın kendisine yüklediği, objektif olarak mümkün olan tüm tedbirleri alma yükümlülüğünü yerine getirmemesi ve bu nedenle iş kazası veya meslek hastalığı şeklinde sosyal sigorta riskinin gerçekleşmesi halinde, kusur esasına göre meydana gelen zararlardan ... karşı rücuan sorumlu olduğu sonucu çıkarılmaktadır.
+İş kazası sonucu ölen sigortalının hak sahiplerine bağlanan gelirin ilk peşin sermaye değeri, hak sahiplerinin yaşı, gelirin kesilme olasılığı ve iskonto oranı gözetilerek belirlenen tutarı ifade etmektedir. 506 sayılı Yasa'nın 92. maddesi ise, "Malullük, yaşlılık ve ölüm sigortaları ile iş kazalarıyla meslek hastalıkları sigortasından hak kazanılan aylık ve gelirler birleşirse, sigortalıya veya hak sahibine bu aylık ve gelirlerden yüksek olanın tümü, eksik olanın da yarısı bağlanır. Bu aylık ve gelirler eşitse, iş kazalarıyla meslek hastalıkları sigortasından bağlanan gelirin tümü, malullük, yaşlılık ve ölüm sigortalarından bağlanan aylığın da yarısı verilir." düzenlemesini içermektedir.
+./..
+
+İş kazası sonucu ölen sigortalının hak sahibine bağlanan gelir, 506 sayılı Yasa'nın 92. maddesi uyarınca düşmüştür.
+Dava konusu edilen gelirlerin, 506 sayılı Yasa'nın 92. maddesi uyarınca düştüğü gerçeği karşısında, bu indirimin davalıların tazminle sorumlu olduğu ilk peşin sermaye değerli gelir miktarına da yansıtılması gerektiğinden, ilk peşin sermaye değerli gelirin başlangıç tarihinden itibaren 92. madde gereğince yarıya indirilmiş haline, indirim yapıldığı tarihe kadar fiilen ödenen miktarların yarısıda ilave edilerek bulunan toplam miktara işverenin kusuru oranı uygulanmak suretiyle çıkan miktarın Kurumun rücu alacağını oluşturduğu gözetilmelidir. Bu miktara ilk peşin sermaye değerli gelirin bağlanma onay tarihinden itibaren faiz yürütüleceği unutulmamalıdır.
+Mahkemece, bu maddi ve hukuki olgular gözetilmeksizin eksik araştırma ve inceleme ile karar verilmiş olması, usule ve yasaya aykırı olup, bozma nedenidir.
+O halde, davacı Kurum ve davalı ... vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hükmü temyiz etmeyen diğer davalı yönünden davacı Kurum lehine oluşan usuli kazanılmış hak durumu da nazara alınarak karar verilmek üzere hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalı ...'e iadesine, 03.11.2016 gününde oybirliğiyle karar verildi.
+
+...
