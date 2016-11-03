@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2016/4920 E. , 2016/22935 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından iki adet bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, borçluya örnek (...) numaralı ödeme emrinin tebliği üzerine borçlunun, takibe konu senetlerin bedelsiz kaldığını ileri sürerek borca itiraz ettiği, mahkemece itirazın ispatlanamadığı gerekçesi ile istemin reddine karar verildiği anlaşılmıştır.
+İİK'nun 168/.... maddesi gereğince; kambiyo senetlerine mahsus haciz yolu ile icra takibinde, borca itirazın yasal beş günlük süre içerisinde icra mahkemesine yapılması zorunludur. Bu süre, hak düşürücü nitelikte olup, mahkemece re'sen gözetilmelidir.
+Somut olayda, borçlu ...'ye ödeme emrinin ........2015 tarihinde tebliğ edildiği, yasal beş günlük itiraz ve şikayet süresi 31.....2015 pazartesi günü sona erdiği halde, borçlunun süresinden sonra 01.....2015 tarihinde icra mahkemesine müracaatla itirazda bulunduğu, başvurusunda tebligatın usulsüzlüğüne yönelik bir şikayetinin de bulunmadığı anlaşılmıştır.
+Bu durumda, İİK'nun 168/.... maddesi gereğince talebin süre aşımından reddi gerekirken, işin esasının incelenerek sonuca gidilmesi doğru değil ise de, sonuçta istem reddedildiğinden karar sonucu itibariyle doğrudur.
+Öte yandan; İİK'nun 169/a maddesine göre yapılan borca itirazın yasal hasmı icra takibinin alacaklısı olup, takibin diğer borçlusu lehtar ...'ın da mahkemeye yapılan itirazda hasım olarak gösterilmesi mümkün değildir.
+O halde; borçlu ... yönünden itirazın pasif husumet yokluğu nedeniyle, alacaklı yönünden de süreden reddi gerekirken, mahkemece; re'sen gözetilmesi gereken bu hususlar göz ardı edilerek istemin esastan reddi yönünde hüküm tesisi isabetsiz ise de, sonuçta istem reddedildiğinden, sonucu itibariyle doğru kararın onanması gerekmiştir.
+SONUÇ: Davacı borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 29,... TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren ... gün içinde karar düzeltme yolu açık olmak üzere, 03.....2016 gününde oybirliğiyle karar verildi.
+.
