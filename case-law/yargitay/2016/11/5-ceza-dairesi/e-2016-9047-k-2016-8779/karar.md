@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9047 E. , 2016/8779 K.
+
+"İçtihat Metni"Bilişim sistemindeki verileri bozma, yok etme, erişilmez kılma ve sisteme veri yerleştirme suçundan sanık ...'in yapılan yargılanması sırasında; ... 26. Asliye Ceza Mahkemesiyle...Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 26. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 10/05/2016 gün ve 2016/114 E. 2016/130 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/11/2016 tarihinde oybirliğiyle karar verildi.
