@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9075 E. , 2016/8807 K.
+
+"İçtihat Metni"Çocuk düşürme suçundan sanık ...'un yapılan yargılanması sırasında; ... 49. Asliye Ceza Mahkemesiyle ... 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 49. Asliye Ceza Mahkemesinin 22/03/2016 gün ve 2016/229 E. 2016/199 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/11/2016 tarihinde oybirliğiyle karar verildi.
