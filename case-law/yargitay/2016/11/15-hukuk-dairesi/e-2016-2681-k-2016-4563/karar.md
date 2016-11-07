@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2016/2681 E. , 2016/4563 K.
+
+"İçtihat Metni"
+Davacı ... ile davalı ... arasındaki davadan dolayı .. Hakimliğince verilen .. ve .. sayılı hükmün .. incelenmesi davalı vekili tarafından istenilmiş eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+Dairemizin 21.03.2016 tarihli geri çevirme ilâmında taraflar arasında akdedilen 18.07.2011 tarihli sözleşmenin konusunu oluşturan .. nedeniyle davacı yüklenici ile davalı iş sahibi idare arasında düzenlenmiş ve imzalanmış bulunan tüm hakedişler, bu hakedişlere dayanak teşkil eden tüm belgeler ve varsa hakedişlere itirazların dayanağı dilekçelerin idarece kaydına ilişkin evrakların taraflardan temin edilip dosyasına eklenmesi, dosyanın ondan sonra temyiz incelemesi yapılmak üzere .. gönderilmesi istenilmiş ise de .. geri çevirme ilamı gereği 9 ve 10 nolu hakedişlere ilişkin evrakların gönderildiği ancak 11 nolu hak ediş de dahil diğer hak ediş evrakları varsa bu hak edişlere dayanak teşkil eden tüm belgeler ve varsa hakedişlere itirazların dayanağı dilekçelerin idarece kaydına ilişkin evrakların temin edilip gönderilmediğinden anılan belgelerin gönderilmesi için kalem görevlilerinin dikkati çekilmek suretiyle sözü edilen geri çevirme kararı gereğince işlem yapılmak üzere dosyanın 2. kez mahalline mahalline GERİ ÇEVRİLMESİNE, 07.11.2016 gününde oybirliğiyle karar verildi.
