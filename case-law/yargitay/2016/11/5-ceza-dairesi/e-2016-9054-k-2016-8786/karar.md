@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9054 E. , 2016/8786 K.
+
+"İçtihat Metni"Suç delillerini yok etme, gizleme veya değiştirme suçundan sanık ...'nin yapılan yargılanması sırasında; ... 4. Asliye Ceza Mahkemesiyle ... 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 7. Ağır Ceza Mahkemesinin 15/06/2016 gün ve 2016/252 E. 2016/275 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/11/2016 tarihinde oybirliğiyle karar verildi.
