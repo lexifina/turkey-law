@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9072 E. , 2016/8804 K.
+
+"İçtihat Metni"Terörle mücadelede görev almış kişileri hedef gösterme ve hakaret suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; ... 2. Ağır Ceza Mahkemesiyle ... 13. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 13. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Ağır Ceza Mahkemesinin 10/02/2016 gün ve 2016/42 E. 2016/28 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/11/2016 tarihinde oybirliğiyle karar verildi.
