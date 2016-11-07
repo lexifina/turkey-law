@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2014/4918 E. , 2016/6496 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Sanığın TCK'nın 142/1-b, 143/1, 62. maddeleri gereğince 2 yıl 2 a y 20 gün hapis cezası
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1-Oluş ve dosya kapsamına göre; olay günü gece saatlerinde sanık ...'ın haklarında hükmün açıklanmasının geri bırakılması kararı verilen sanıklar ... ve ... ile birlikte yakınanlar ... ve ...'ın evine geldikleri, sanık ...'un evin yakınındaki araçta beklediği sırada, diğer sanıkların kapıyı kırarak içeri girdikleri, bu yerde ziyaret için bulunan yakınan ...'ı bıçak gösterip, kolundan tutarak götürmeye çalıştıkları, yakınan ...'ın engel olduğu, yaşanan arbedede yatak odasında bulunan yorganın yere düştüğü ve yorgan içerisinde bulunan yaklaşık 2.000.-TL'nin sanık ... tarafından alındığı, arbede sırasında sanıkların mont ve telefonlarının olay yerinde kaldığı, sanıkların çıkıp gittikleri, yaklaşık 20 dakika sonra olay yerinde kalan eşyaları almak için sanıklar ... ve ...'ın olay yerine tekrar geldikleri, evde bulunan ... ile tartıştıkları, sanıkların bu sırada ellerinde silah bulunduğu, sanık ...'un yaralandığı, kısa bir süre sonra olay yerine görevlilerin geldiği, çevrede yaptıkları araştırmada sanık ...'ın elinde döner bıçağı, üzerinde 925.-TL ve av tüfeği fişeği ile yakalandığının anlaşılması karşısında, sanık ...'ın eyleminin yağma suçunu oluşturduğu gözetilmeden yerinde olmayan gerekçeyle yazılı biçimde karar verilmesi,
+2-24.11.2015 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 gün, 2014/140-2015/85 Esas ve Karar sayılı kararı ile TCK'nın 53/1-b maddesinde yazılı, "seçme, seçilme ve diğer siyasi hakları kullanmaktan" ibaresinin iptal edilmiş olması dikkate alınarak yeniden takdiri lüzumu,
+Bozmayı gerektirmiş, sanık ... savunmanının temyiz itirazı ve tebliğnamedeki düşünce bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle BOZULMASINA, sanık hakkında 5320 sayılı Kanun'un 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nın 326/son maddesinin gözetilmesine, 07.11.2016 tarihinde oybirliğiyle karar verildi.
