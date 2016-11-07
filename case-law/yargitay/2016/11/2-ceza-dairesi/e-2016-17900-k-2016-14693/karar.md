@@ -1,0 +1,6 @@
+2. Ceza Dairesi 2016/17900 E. , 2016/14693 K.
+
+"İçtihat Metni"Dosya incelenerek gereği düşünüldü;
+Sanık ... hakkında hırsızlık suçundan kurulan mahkumiyet hükmünün o yer Cumhuriyet savcısı ile sanık müdafii tarafından temyiz edilmesi üzerine, Dairemiz tarafından yapılan temyiz incelemesi sonunda; 30/11/2015 tarihli, 2014/17628 E. ve 2015/21936 K. sayılı karar ile hükmün onanmasına karar verilmiştir.
+Yargıtay Cumhuriyet Başsavcılığı'nın 20/09/2016 tarihli, KD-2016/292517 sayılı itirazı üzerine, dosya Dairemize gönderilmekle, 05/07/2012 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 6352 Sayılı Kanunun 99. maddesi ile 5271 Sayılı Ceza Muhakemesi Kanununun 308. maddesine eklenen 2. ve 3. fıkralar uyarınca yapılan incelemede, itiraz nedenleri yerinde görüldüğünden, Dairemizin 30/11/2015 tarihli, 2014/17628 E. ve 2015/21936 K. sayılı onama kararının KALDIRILMASINA karar verilerek, tebliğnamenin ve itiraz yazısının sanık müdafiine yöntemine uygun olarak tebliğinden sonra yapılan incelemede;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 07/11/2016 gününde oybirliğiyle karar verildi.
