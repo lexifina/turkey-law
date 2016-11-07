@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2016/5618 E. , 2016/6624 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Mahkumiyet
+
+1-Sanığın...Elektrik Nakliyat inşaat Taahhüt San.ve Tic.Ltd Şti'den aldığı 24 adet faturadan KDV hariç 184.226,90 TL'lik kısmını 2005 takvim yılında kurumlar vergisinde kullanarak kaçakçılık suçunu işlediğinden bahisle 08.12.2010 gün ve VDENR-2010-IX-256-45 sayılı vergi suçu ve ekindeki VDENR-2010-IX-256-40 sayılı vergi inceleme raporları ile bunlara atıf yapılarak ''sahte fatura kullanmak'' suçundan Gelir İdaresi Başkanlığı İstanbul Vergi Dairesi Başkanlığı Denetim Grup Müdürlüğü'nün 17.12.2010 gün ve 922 sayılı mütalaasının düzenlendiği, ... Cumhuriyet Başsavcılığının 29.12.2011 gün ve 2010/10245 Esas sayılı iddianamesi ile... Elektrik İnşaat Ltd.Şti yetkilisi olan sanık ... hakkında 2005 ve 2006 takvim yıllarında sahte fatura kullanmak suçundan kamu davası açıldığı anlaşılmakla ;2006 takvim yılından sahte fatura kullanma suçundan kovuşturma şartı olan mütalaanın bulunmadığı gözetilmeden, yazılı şekilde karar verilmesi,
+2-VDENR-2010-IX-256-45 sayılı vergi suçu ve ekindeki VDENR-2010-IX-256-40 sayılı inceleme raporunda sanığın ... Elektrik Nakliyat İnşaat Taahhüt San. ve Tic. Ltd. Şti'den aldığı 24 adet faturayı kurumlar vergisine konu ederek sahte fatura kullandığının belirtilmesine rağmen iddianamede alıntı yapılan 17.09.2010 tarihli vergi tekniği raporunun... şirketine ait olduğu gözetilmeksizin, mütalaa dışına çıkılıp, vergi suçu raporuna konu edilmemiş inceleme raporundaki tespitler üzerinden yargılama yapılarak sanığın mahkumiyetine karar verilmiş olması yasaya aykırı;
+3- T.C. Anayasa Mahkemesi'nin, TCK’nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 07.11.2016 gününde oybirliği ile karar verildi.
