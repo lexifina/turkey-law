@@ -1,0 +1,9 @@
+13. Hukuk Dairesi 2016/19785 E. , 2016/20442 K.
+
+"İçtihat Metni"
+Türkan Ünal vekili avukat ... ile ...Bankası A.Ş. vekili avukat ... aralarındaki dava hakkında .... Asliye Hukuk Mahkemesinden verilen 03/03/2016 gün ve 2015/5062-2016/2005 sayılı hükmün davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+
+KARAR
+Davacı ..., ... İl Tüketici Sorunları Hakem Heyeti'nin 25.03.2015 tarihli kararının itirazen iptaline karar verilmesini istemiş, mahkemece davanın kabulü ile Tüketici Sorunları Hakem Heyeti'nin anılan kararının iptaline, 2.420 TL'nin davalı bankadan tahsiline karar verilmiş; hüküm, davalı banka tarafından temyiz edilmiştir.
+Dava, 6502 Sayılı Tüketicinin Korunması Hakkında Kanun'un 70. maddesi gereğince Tüketici Hakem Heyeti tarafından verilen kararın iptali isteğine ilişkindir. Anılan Yasanın 68/1. maddesine göre; “Değeri iki bin Türk Lirasının altında bulunan uyuşmazlıklarda ilçe tüketici hakem heyetlerine, üç bin Türk Lirasının altında bulunan uyuşmazlıklarda il tüketici hakem heyetlerine, büyükşehir statüsünde bulunan illerde ise iki bin Türk Lirası ile üç bin Türk Lirası arasındaki uyuşmazlıklarda il tüketici hakem heyetlerine başvuru zorunludur. Bu değerlerin üzerindeki uyuşmazlıklar için tüketici hakem heyetlerine başvuru yapılamaz.” Aynı Yasanın 70/5.maddesine göre; “Tüketici hakem heyeti kararlarına karşı yapılan itiraz üzerine tüketici mahkemesinin vereceği karar kesindir.” Karar tarihi itibariyle dava değeri 2.420,00 TL olduğuna göre davalının temyiz hakkı bulunmamaktadır. Bu nedenle davalının temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz dilekçesinin REDDİNE, peşin alınan 165,31 TL harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 07/11/2016 gününde oybirliğiyle karar verildi.
