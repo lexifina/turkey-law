@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "20. Ceza Dairesi",
+  "chamber_as_listed": "20. Ceza Dairesi",
+  "esas_no": "2016/2852",
+  "karar_no": "2016/5424",
+  "decision_date": "2016-11-07",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=276904800",
+  "source_id": "276904800",
+  "source_sha256": "60790b35f8edc5442f80d33dbb0f04bb57b382113461d78ec72e55b2f977e58e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:276904800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
