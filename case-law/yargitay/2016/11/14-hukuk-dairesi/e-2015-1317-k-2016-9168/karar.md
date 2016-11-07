@@ -1,0 +1,22 @@
+14. Hukuk Dairesi 2015/1317 E. , 2016/9168 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 07.08.2012 gününde verilen dilekçe ile geçit hakkı kurulması talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 18.09.2014 günlü hükmün Yargıtayca incelenmesi davalılar ..., ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün evrak incelenerek gereği düşünüldü:
+KA R A R
+Dava, geçit hakkı kurulması isteğine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalılardan ... ile ... temyiz etmiştir.
+Bu tür davalar ülkemizde arazi düzenlenmesinin sağlıklı bir yapıya kavuşmamış olması ve her taşınmazın yol ihtiyacına cevap verilmemesi nedeniyle zorunlu olarak açılmaktadır. Geçit hakkı verilmesiyle genel yola bağlantısı olmayan veya yolu bulunsa bile bu yol ile ihtiyacı karşılanamayan taşınmazın genel yolla kesintisiz bağlantısı sağlanır. Uygulama ve doktrinde genellikle bunlardan ilkine “mutlak geçit ihtiyacı” veya “geçit yoksunluğu”, ikincisine de “nispi geçit ihtiyacı” ya da “geçit yetersizliği” denilmektedir.
+Geçit hakkı verilmesine ilişkin davalarda, bu hak taşınmaz leh ve aleyhine kurulacağından leh ve aleyhine geçit istenen taşınmaz maliklerinin tamamının davada yer alması zorunludur. Ancak, yararına geçit istenen taşınmaz paylı mülkiyete konu ise dava paydaşlardan biri veya birkaçı tarafından açılabilir.
+Geçit tesisi davalarında başlangıçta davacı tarafından öngörülemediğinden dava dilekçesinde talep edilen yer dışındaki güzergahlardan da geçit kurulması gerekebilir. Bu güzergah üzerindeki taşınmazların maliklerine dava dilekçesi ile husumet yöneltilmemiş olması kabul edilebilir bir yanılgıya dayandığından 6100 sayılı HMK’nun 124. maddesi gereğince dürüstlük kuralına aykırı olmayan bu taraf değişikliği talebi
+
+kabul edilerek davacının bu kişilerin harçsız olarak davaya katılmalarını sağlamasına imkan verilmelidir.
+Türk Medeni Kanununun 747/2. maddesi gereğince geçit isteği, önceki mülkiyet ve yol durumuna göre en uygun komşuya, bu şekilde ihtiyacın karşılanmaması halinde geçit tesisinden en az zarar görecek olana yöneltilmelidir. Zira geçit hakkı taşınmaz mülkiyetini sınırlayan bir irtifak hakkı olmakla birlikte, özünü komşuluk hukukundan alır. Bunun doğal sonucu olarak yol saptanırken komşuluk hukuku ilkeleri gözetilmelidir. Geçit ihtiyacının nedeni, taşınmazın niteliği ile bu ihtiyacın nasıl ve hangi araçlarla karşılanacağı davacının sübjektif arzularına göre değil, objektif esaslara uygun olarak belirlenmeli, taşınmaz mülkiyetinin sınırlandırılması konusunda genel bir ilke olan fedakârlığın denkleştirilmesi prensibi dikkatten kaçırılmamalıdır.
+Uygun güzergah saptanırken önemle üzerinde durulması gereken diğer bir yön ise, aleyhine geçit kurulan taşınmaz veya taşınmazlar bölünerek kullanım şekli ve bütünlüğünün bozulmamasıdır. Şayet başka türlü geçit tesisi mümkün değilse bunun gerekçesi kararda açıkça gösterilmelidir.
+Bu genel ilkeler çerçevesinde somut olaya gelince;
+Davacılar davalarını bizzat açmış olup, davacılardan ... 5 ila 10. Celselere, davacılardan ... ise 10 ve 11. celselere herhangibir mazeret bildirmeksizin katılmadığı, bu kişilerce açılan davalar usulüne uygun biçimde yenilenmediği halde 6100 sayılı HMK'nun madde 150 hükmünün kamu düzeni ile ilgili olduğu gözetilmeksizin adı geçenler lehine geçit hakkı tesisine yönelik yazılı şekilde hüküm kurulması doğru görülmemiştir.
+Kabule göre de geçit hakkı davalarında geçit, parsellerin leh ve aleyhine infaza elverişli olarak kurulur. Hükümde hangi parsel lehine ve hangi parseller aleyhine geçit kurulacağı ayrı ayrı yazılmalı, kesintisizlik ilkesi gereği de akdi irtifakın kurulacağı parsellerin de bu belirlemelerde yer alması gerekir.
+Öte yandan, dava konusu taşınmazların kuzeyinde kanal ve yol bulunduğu belirtilmesine rağmen bu ve bununla birlikte başkaca alternatiflerin araştırılıp tartışılmaması da doğru görülmemiş hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin yatırılan harcın istek halinde yatıranlara iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 07.11.2016 tarihinde oybirliği ile karar verildi.
