@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2016/18013 E. , 2016/13541 K.
+
+"İçtihat Metni"
+Mahkemesi : Asliye Hukuk (İş) Mahkemesi
+
+Dava, itibari hizmet süresinin tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın açılmamış sayılmasına karar verilmiştir.
+Hükmün, davalılar avukatları tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+21.12.2011 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren ve karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi’nin 7’nci maddesindeki düzenleme ile “Görevsizlik, yetkisizlik nedeniyle dava dilekçesinin reddine, davanın nakline veya davanın açılmamış sayılmasına; delillerin toplanmasına ilişkin ara kararı gereğinin yerine getirilmesinden önce karar verilmesi durumunda, Tarifede yazılı ücretin yarısına, karar gereğinin yerine getirilmesinden sonraki aşamada ise tamamına hükmolunur. Şu kadar ki, davanın görüldüğü mahkemeye göre hükmolunacak avukatlık ücreti ikinci kısmın ikinci bölümünde yazılı miktarları geçemez.” hükmü getirilmiş olup; delilerin toplanmasından sonra 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 150’nci maddesi hükümleri gereğince “davanın açılmamış sayılmasına” karar verilmesine rağmen, kendisini vekil ile temsil ettiren davalılar lehine red sebebi ortak olmakla, karar tarihi itibariyle yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinde yazılı maktu vekâlet ücretine hükmedilmesi gerekirken yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, temyiz eden davalı Kurum yönünden 6217 sayılı Kanun’un 30’uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen geçici 3’üncü madde atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438’inci maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının üçüncü fıkrasının silinerek yerine “3-Avukatlık Asgari Ücret Tarifesine göre hesaplanan 1.200,00 TL. vekalet ücretinin davacıdan tahsili ile kendisini vekille temsil ettiren davalılara ödenmesine” yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 08.11.2016 gününde oybirliğiyle karar verildi.
