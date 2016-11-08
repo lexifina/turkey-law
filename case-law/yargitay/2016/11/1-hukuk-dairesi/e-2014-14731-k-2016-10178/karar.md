@@ -1,0 +1,18 @@
+1. Hukuk Dairesi 2014/14731 E. , 2016/10178 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen tapu iptali ve tescil davası sonunda, yerel mahkemece davanın kabulüne ilişkin olarak verilen karar davalılar ... ve .... vekili tarafından yasal süre içerisinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 08.11.2016 Salı günü için yapılan tebligat üzerine temyiz edenler vekili Avukat ... geldi, davetiye tebliğine rağmen temyiz edilen davacı ... vekili Avukat, davalı ... gelmediler, yokluklarında duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekilin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare Tetkik Hakimi ... tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü:
+
+-KARAR-
+
+Dava, muris muvazaası hukuksal nedenine dayalı tapu iptal ve tescil isteğine ilişkindir.
+Davacılar, ortak miras bırakanları ...’in maliki olduğu 98 ve 608 parsel sayılı taşınmazları mirasçılarından mal kaçırmak amacıyla oğulları olan davalılar ... ve...e ½ paylı olarak görünürde satış yoluyla temlik ettiğini, temlikin muvazaalı olduğunu, diğer davalı ...’nin davada yer alması için davalı olarak gösterildiğini ileri sürerek çekişmeli taşınmazların davalılar adına olan tapu kaydının iptali ile muris ... adına tescilini istemişlerdir.
+Davalılar ... ve ..., iddianın yersiz olduğunu, 1982 yılında davacının çekişme konusu taşınmazların temlikine yönelik tenkis davası açtığını ve çekişmeli taşınmazlardan hakkını para olarak aldığını, öncelikle kesin hüküm nedeniyle davanın reddini, ayrıca çekişmeli taşınmazların muris tarafından bedeli karşılığında müvekkillerine devredildiğini bildirip davanın reddini savunmuşlardır.
+Davalı ..., davaya cevap vermemiştir.
+Mahkemece, temlikin mirasçılardan mal kaçırma amaçlı ve muvazaalı olduğu gerekçesiyle davanın kabulü ile çekişmeli 98 ve 608 parsel sayılı taşınmazların tapu kayıtlarının iptaline ve muris ... adına tesciline karar verilmiştir.
+Dosya içeriğinden ve toplanan delillerden; muris ...’in 21/05/1982 tarihinde ölümü üzerine davacı ile davalıların mirasçı olarak kaldıkları, murisin maliki olduğu 98 ve 608 parsel sayılı taşınmazları 1/2 paylı olarak davalılar ... ile ...’e 16/10/1981 tarihinde satış yoluyla temlik ettiği, bunun üzere eldeki davanın davacısı ... ile davalı ...’ın çekişmeli taşınmazların anılan temlikine yönelik davalılar ... ve ... aleyhine açtıkları tenkis davasının ... 2. Asliye Hukuk Mahkemesi’nin 03/11/1983 tarihli ve 1982/674 E 1983/574 K sayılı ilamı ile kabul edilerek kesinleştiği kayden sabittir.
+Bu hâliyle davacı tarafından 15/12/1982 tarihinde söz konusu temlik işlemi geçerli kabul edilerek tenkis davası açıldığına ve verilen karar kesinleştiğine göre; artık, davaya konu temlikin geçersizliği iddiasına dayanan muris muvazaasına dayalı eldeki davanın dinlenme olanağı bulunmamaktadır.
+Hâl böyle olunca, davanın reddine karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı şekilde karar verilmesi hatalıdır.
+Davalılar İsmail ve Hüseyin vekilinin temyiz itirazı açıklanan nedenden ötürü yerindedir. Kabulü ile, hükmün açıklanan nedenden ötürü (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, 21.12.2015 tarihinde yürürlüğe giren Avukatlık Ücret Tarifesi gereğince gelen temyiz edenler vekili için 1.350.00.-TL. duruşma vekâlet ücretinin temyiz edilenden alınmasına, alınan peşin harcın temyiz edene geri verilmesine, 08.11.2016 tarihinde oybirliğiyle karar verildi.
