@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2016/20763 E. , 2016/20539 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı bankadan kredi kullandığını, çeşitli adlar altında haksız kesinti yapıldığını ileri sürerek, ıslahen 4.466,29 TL nin faiziyle birlikte tahsiline karar verilmişini istemiştir.
+Davalı, davanın reddini istemiştir.
+Mahkemece, Davanın kabulü ile, 4.466.29 TL'nin 1.300 TL'lik kısmının dava tarihinden, bakiyesinin ıslah tarihi olan 30/03/2016 tarihinden işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı tarafça temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Davacı eldeki dava ile 4.466.29 TL nin davalıdan tahsilini istemiş, mahkemece davanın kabulüne karar verilmekle birlikte, davacı yararına 1.800.00 TL vekalet ücretine hükmedilmiştir. Karar tarihinde yürürlükte bulunan AAÜT 13.maddesinde yer alan " (1) Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için Tarifenin ikinci kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (7 nci maddenin ikinci fıkrası, 9 uncu maddenin birinci fıkrasının son cümlesi ile 10 uncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla) Tarifenin üçüncü kısmına göre belirlenir.(2) Ancak, hükmedilen ücret kabul veya reddedilen miktarı geçemez." hükmü gereğince, AAÜT'nin 2.kısmına göre davacı yararına, Tüketici Mahkemelerinde görülen davalar için öngörülen maktu vekalet ücretine hükmedilmesi gerekirken, yazılı şekilde 1.800 TL vekalet ücretine hükmedilmesi usul ve yasaya aykırı olup, bozmayı gerektirir. Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması HUMK.'nun 438/7. maddesi gereğidir.
+SONUÇ: Yukarıda açıklanan 1. bent gereğince davalının sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenle temyiz edilen kararın "Hüküm" başlıklı bölümünün, 4.nci bendinde yer alan "Davacı vekil ile temsil edildiğinden karar tarihinde yürürlükte bulunan AAÜT uyarınca 1.800-TL vekalet ücretinin davalıdan alınarak davacıya verilmesine." cümlesinin karardan çıkarılarak yerine aynen "Davacı vekil ile temsil edildiğinden karar tarihinde yürürlükte bulunan AAÜT uyarınca 900,00 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine," söz ve rakamlarının yazılmasına, hükmün düzeltilmiş bu şekliyle ONANMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 08/11/2016 gününde oybirliğiyle karar verildi.
