@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2016/1828 E. , 2016/15212 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Elatmanın Önlenmesi ve Ecrimisil
+
+... ve müşterekleri ile ... aralarındaki elatmanın önlenmesi ve ecrimisil davasının kısmen kabulüne ve kısmen reddine dair ...... .... Asliye Hukuk Mahkemesi'nden verilen 05.....2013 gün ve 596/574 sayılı hükmün duruşma yapılması suretiyle ...'ca incelenmesi davacılar vekili duruşma talepsiz olarak davalı vekili tarafından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 08.....2016 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü taraflardan kimse gelmediğinden incelemenin evrak üzerinden yapılmasına karar verildi. Temyiz isteğinin süresi içinde olduğu anlaşıldıktan sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+...-Hüküm, davacılar vekili ile davalı vekili tarafından temyiz edilmiştir. Ancak davacıların temyiz dilekçesinin davalı tarafa tebliğ edildiğine ilişkin tebliğ mazbatası, dosya içerisinde bulunmamaktadır. Davacıların temyiz dilekçesinin davalı tarafa tebliğ edilip edilmediğinin araştırılması, tebliğ edilmişse tebligat evraklarının dosya arasına konulması, tebliğ edilmemişse temyiz dilekçesinin davalı tarafa tebliği ile temyiz süresinin beklenilmesi,
+...-Davalı vekilinin temyiz harçlarını yatırdığına ilişkin makbuz, dosya içerisinde bulunmamaktadır. Davalı tarafça temyiz harçları yatırıldıysa buna ilişkin makbuzun dosya arasına konulması; yatırılmadıysa, davalı vekiline temyiz harçlarını ... gün içinde yatırması için muhtıra çıkarılması, verilecek ... günlük kesin süre içerisinde temyiz harçlarının yatırılması aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde istenen temyiz harçları yatırılmadığı takdirde mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda uyarı yapılması, tebliğ tarihinden itibaren ... günlük kesin sürenin dolmasının beklenilmesi verilen kesin süre içinde harcın tamamlanması halinde, dosyanın temyiz incelemesi için gönderilmesi, tamamlanmaması halinde Mahemece, kararın temyiz edilmemiş sayılmasına karar verilerek, yedi günlük temyiz süresinin beklenmesi, ondan sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın Yerel Mahkemesine GERİ ÇEVRİLMESİNE, 08.....2016 tarihinde oybirliğiyle karar verildi.
