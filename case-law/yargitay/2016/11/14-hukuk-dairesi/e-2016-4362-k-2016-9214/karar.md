@@ -1,0 +1,18 @@
+14. Hukuk Dairesi 2016/4362 E. , 2016/9214 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 06.02.2015 tarihli dilekçesiyle taşınmaz satış vaadi sözleşmesine dayalı tapu iptali ve tescil istenmesi üzerine yapılan muhakeme sonunda; davanın reddine dair verilen 08.12.2015 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı ... vekili tarafından istenilmekle, tayin olunan 08.11.2016 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... ile karşı taraftan davalılar vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+KA R A R
+Davacı vekili 06.02.2015 tarihli dilekçesi ile davalıların murisi ... ile ... Noterliğinin 07.08.1962 tarih ve 7666 yevmiye numaralı satış vaadi ve ferağ vekaleti ile kadastro tespiti sonucu 323 sayılı parsel olarak 5423 m2 bağ cinsli taşınmazda murisin 1/2 payını temlik aldığını, bedelini ödediğini, taşınmazın teslim edildiğinin sözleşmede yazılı olduğunu ve halen zilyet olduğunu, davalılar adına 01.11.2010 tarihinde intikal işlemlerinin yapıldığını ileri sürerek davalıların tapularının iptalini ve adına tescilini istemiştir.
+Davalılar vekili, dava konusu taşınmazın iddia edildiği gibi davacı tarafından kullanılmadığını, yapılacak keşif ve tanık beyanlarıyla bu taşınmazın davacı tarafından kullanılmadığının ortaya çıkacağını, davacının taşınmaz üzerinde ağaçlarının olduğu iddiasının gerçeği yansıtmadığını, taşınmazın sürekli olarak davalıların kontrolünde olduğunu beyanla zamanaşımı yönünden davanın reddini savunmuştur.
+Mahkemece, sadece satış vaadi sözleşmesinde paranın alınıp teslim edildiğinin yazılı olmasının taşınmazın teslimi ve zilyetliğin devri anlamına
+gelmeyeceği, dolayısıyla zamanaşımının başlangıcı açısından davacı tanıklarının beyanlarında da taşınmazın teslimi ve zillyetliğin devrine ilişkin herhangi bir beyana rastlanmadığından taşınmazın teslim edilmemesi ve zilyetliğinin devredilmemesi nedeniyle 10 yıllık zamanaşımı süresinin dolduğu gerekçesiyle davanın reddine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+Dava, taşınmaz satış vaadi sözleşmesine dayalı tapu iptali ve tescil istemine ilişkindir.
+Somut olayda; davacı ve davalıların murisi ... arasında ... Noterliğinde 07.08.1962 tarih ve 7666 sayılı satış vaadi sözleşmesi düzenlenmiştir. Anılan sözleşmede davalıların murisi ... "yarı hissenin tamamını şimdiden kendisine terk ve teslim eyledim. Hissemin tamamında hak ve alakam kalmadığını kabul ve beyan ederim..." şeklinde beyanda bulunmuştur.
+Sözleşme içeriğinden davacının zilyetliği devraldığı anlaşılmakta olup, davalılar resmi sözleşmenin aksini ispatlayacak aynı kuvvette delil ibraz etmemişlerdir.
+Bu durumda; davalı tarafın zamanaşımı savunması Türk Medeni Kanununun 2. maddesinde yer alan dürüst davranma kuralı ile bağdaşmaz.
+Bu durumda; dava konusu 323 parsel sayılı taşınmazın yenileme çalışmaları sonucu 373 ada, 33 parsel numarasını aldığı gözetilip, yeni tapu kaydı getirtilerek, işin esasının incelenmesi ve bir karar verilmesi gerekirken, zamanaşımı süresinin dolduğundan söz edilerek yazılı şekilde hüküm kurulması doğru görülmemiş, hükmün bu nedenle bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz harcının yatırana iadesine, 1.350 TL Yargıtay duruşma vekalet ücretinin davalılardan alınarak davacıya verilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 08.11.2016 tarihinde oybirliği ile karar verildi.
