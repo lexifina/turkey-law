@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8977 E. , 2016/8848 K.
+
+"İçtihat Metni"Yaralama ve 6136 sayılı Kanuna muhalefet suçlarından sanıklar ... ve ...'ün yapılan yargılanmaları sırasında; ... 10. Ağır Ceza Mahkemesiyle ... 63. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 63. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 10. Ağır Ceza Mahkemesinin 02/06/2016 gün ve 2016/224 E. 2016/138 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/11/2016 tarihinde oybirliğiyle karar verildi.
