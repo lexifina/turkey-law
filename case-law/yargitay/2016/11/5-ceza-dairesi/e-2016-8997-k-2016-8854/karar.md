@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8997 E. , 2016/8854 K.
+
+"İçtihat Metni"Tehdit, hakaret ve yaralama suçlarından sanık ...'in yapılan yargılanması sırasında; ... 3. Ağır Ceza Mahkemesiyle ... 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre ...'da birden fazla Ağır Ceza Mahkemesi bulunmakla ... 4. Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kararı kaldıran ... 3. Ağır Ceza Mahkemesi kararı kesin nitelikte olup ortada çözümü gereken bir uyuşmazlık doğmadığı ve sonradan verilen kararın da hukuki değerden yoksun olduğu anlaşılmakla, incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 08/11/2016 tarihinde oybirliğiyle karar verildi.
