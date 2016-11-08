@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/8964 E. , 2016/8842 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve banka veya kredi kartlarının kötüye kullanılması suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 2. Ağır Ceza Mahkemesiyle... Ağır Ceza Mahkemesi arasında oluşan yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve...r Ağır Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen ... 2. Ağır Ceza Mahkemesinin 07/06/2016 gün ve 2016/146 E. 2016/132 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/11/2016 tarihinde oybirliğiyle karar verildi.
