@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2016/17865 E. , 2016/13580 K.
+
+"İçtihat Metni"
+....Başkanlığı adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ....Mahkemesinden verilen 03.05.2016 günlü ve 2015/1248-2016/509 sayılı hükmün, taraflar avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+İş kazası sonucu sigortalıya bağlanan gelirin ilk peşin sermaye değeri, sigortalının yaşı, gelirin kesilme olasılığı ve iskonto oranı gözetilerek belirlenen tutarı ifade etmektedir. 506 sayılı Yasa'nın 92. maddesi ise, "malullük, yaşlılık ve ölüm sigortaları ile iş kazalarıyla meslek hastalıkları sigortasından hak kazanılan aylık ve gelirler birleşirse, sigortalıya veya hak sahibine bu aylık ve gelirlerden yüksek olanın tümü, eksik olanın da yarısı bağlanır. Bu aylık ve gelirler eşitse, iş kazalarıyla meslek hastalıkları sigortasından bağlanan gelirin tümü, malullük, yaşlılık ve ölüm sigortalarından bağlanan aylığın da yarısı verilir." düzenlemesini içermektedir.
+İş kazası sonucu vefat eden sigortalının hak sahiplerine ölüm aylığı bağlanıp bağlanmadığı, bağlanmış ise, kısa vadeli sigorta kolundan hak sahiplerine bağlanan iş kazası ölüm gelirine 506 sayılı Kanunun 92. maddesinin (5510 sayılı Kanunun 54.) uygulanıp uygulanmadığı, uygulanmış ise, gelirin başladığı tarih itibariyle 506 sayılı Kanunun 92. maddesi uygulaması sonucu oluşan ilk peşin sermaye değeri ve 92. maddenin uygulandığı tarihe kadar yapılan fiili ödeme miktarları Kurumdan sorulup, ilgili belgeler denetime elverişli şekilde celp edilip, eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 08.11.2016 gününde oybirliğiyle karar verildi.
+
+...
