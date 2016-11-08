@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/29194 E. , 2016/23142 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte, borçlulardan ..... Ltd. Şti'nin borca itiraz ve şikayetlerini ileri sürerek icra mahkemesine başvurduğu, mahkemece, dosya borcunun diğer takip borçlusu ciranta tarafından ödendiği gerekçesiyle konusu kalmayan dava hakkında karar verilmesine yer olmadığı şeklinde hüküm kurulduğu anlaşılmıştır.
+Takip dosyasının incelenmesinde; muteriz borçluya .../04/2014 tarihinde örnek ... nolu ödeme emrinin tebliğ edildiği, borçlunun, 30/04/2014 tarihinde, yasal sürede icra mahkemesine başvurarak borca itiraz ettiği, dosya borcunun ise takibin diğer borçlusu ... ....Şti. tarafından ....07.2015 tarihinde infaz edildiği görülmektedir.
+Somut olayda, itiraz eden borçlunun rızaen yaptığı bir ödeme bulunmayıp, takibe konu dosya borcunun diğer borçlu ciranta tarafından ödenerek infaz edilmiş olması, hakkında takip yapılıp ödeme emri gönderilen ve bu nedenle itiraz ve şikayette bulunan borçlu yönünden itiraz ve şikayetlerin esasının incelenmesine engel değildir.
+O halde, mahkemece, borçlunun itiraz ve şikayetlerinin esasının incelenerek oluşacak sonuca göre karar verilmesi gerekirken, yazılı gerekçe ile karar verilmesine yer olmadığı şeklinde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren ... gün içinde karar düzeltme yolu açık olmak üzere, 08/.../2016 gününde oybirliğiyle karar verildi.
