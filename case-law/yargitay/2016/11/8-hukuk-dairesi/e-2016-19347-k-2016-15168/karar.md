@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2016/19347 E. , 2016/15168 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+K A R A R
+
+Taraflar arasındaki uyuşmazlık, davacının mülkiyet hakkına dayalı isteme ilişkin olup zilyetliğe dayalı istem veya muhdesatın tespiti talebi bulunmadığına göre, ... Kanunu'nun .... maddesi uyarınca ... Başkanlar Kurulu'nun ....01.2016 tarih, 2016/... sayılı Kararı ile hazırlanıp, ....02.2016 tarihli ve 29636 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren ... Büyük Genel Kurulu'nun ....02.2016 gün 2016/... sayılı Hukuk Daireleri'ne ilişkin iş bölümü uyarınca, hükme yöneltilen temyiz itirazlarının incelenmesi ... (....) Hukuk Dairesi'nin görevine girmektedir. ... Nisan 2015 tarihi itibariyle Resmi Gazete'de yayımlanarak yürürlüğe giren 6644 sayılı Kanun'un .... maddesi ile değişik 2797 sayılı Kanun'un 60. maddesinin .... ve .... fıkraları uyarınca dosyanın görevli Daireyi belirlemek üzere HUKUK İŞBÖLÜMÜ İNCELEME KURULUNA GÖNDERİLMESİNE, 08/.../2016 tarihinde oybirliğiyle karar verildi.
