@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/3245 E. , 2016/8462 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanıkların beraatına ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ...'ın, ... yetkili servisi olarak faaliyet gösteren katılan ... ve Tic A.Ş'de hasar birimi sorumlusu olarak çalıştığı, sanık ...'nün çalışmakta olduğu dönemler içerisinde, hasarlı olarak intikal eden araçların hasar bedellerini sigorta şirketlerine yüksek bildirerek, şirketin imkanlarını kullanmak suretiyle bir kısım masrafları daha ucuza mal edip, sigortadan gelen paranın bir kısmını şirkete gelir olarak kaydettikten sonra kalan kısmını kendisine mal edindiği, ayrıca bir kısım hasarlı araç sahiplerinin il dışından araç hasar bedeli göndermek için sanık ...'den hesap numarası istediklerinde, sanığın şirketin hesap numarası yerine arkadaşı olan diğer sanık ...'in hesap numarasını verdiği ve paranın bu hesaba yatmasını sağladığı, yatan paranın sanık ... tarafından çekildiği ve şirkete gelir olarak kaydedilmeden sanıklar arasında paylaşıldığı, sanıkların bu şekilde şirketi yaklaşık 100.000 TL zarara uğrattıkları iddia edilen olayda;
+Sanık ...'a ait hesaba gönderilen havalelerin katılan şirket alacağı olup olmadığının tespiti bakımından, havaleyi gönderen kişilerin tanık sıfatıyla dinlenmeleri, paraların şirket alacağı olduğunun belirlenmesi durumunda ise, sanıklar tarafından şirkete aktarılıp aktarılmadığının şüpheye yer vermeyecek biçimde saptanması bakımından, şirket defterleri ve kayıtları üzerinde konusunda uzman bilirkişiye inceleme yaptırılarak sonucuna göre sanıkların hukuki durumlarının tayin ve takdiri gerekirken, eksik inceleme ve yetersiz bilirkişi raporuna dayalı olarak yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, hükümlerin bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 09/11/2016 tarihinde oy birliğiyle karar verildi.
