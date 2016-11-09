@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2016/2619 E. , 2016/7442 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+1-Sanık hakkında 2005, 2006 ve 2007 takvim yıllarında sahte fatura kullandığı iddiasıyla açılan kamu davasında,sanığın suçlamayı kabul etmeyerek suça konu faturaların almış olduğu mal ve hizmet karşılığı düzenlendiğini savunması, suça konu faturaları düzenleyen bir kısım şirketler hakkındaki vergi tekniği raporlarının dosyada mevcut olması karşısında; gerçeğin kuşkuya yer vermeyecek biçimde tespiti bakımından, suça konu faturaları düzenleyen firmaların tamamı hakkındaki inceleme raporlarının dosyaya getirtilmesi ve bu kişi ya da firmalar hakkında sahte fatura düzenlemek suçundan dava açılıp açılmadığı, açılmışsa akibeti araştırılıp bu dava ile birleştirilmesi, aksi halde dava dosyaları celp edilip incelenerek özetlerinin duruşma tutanağına geçirilip, bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim ve tesellüm belgeleri, bedelinin ödendiğine dair ticari teamüle uygun, kanıtlama yeterliliği olan banka hesapları ve kasa mevcuduyla uyumlu geçerli belgeler, faturaları düzenleyenlerin yeterli mal girişi veya üretimi olup olmadığı da dikkate alınarak faturaları düzenleyen şirketler ile sanıkların ticari defter ve belgeleri üzerinde gerekli görülmesi halinde karşılıklı bilirkişi incelemesi yaptırılması ve toplanan tüm deliller birlikte değerlendirilip sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik inceleme ile yazılı şekilde hüküm kurulması,
+2-Kabule göre de;
+a)Her bir takvim yılı içersinde farklı tarihlerde birden fazla sahte fatura kullandığı iddia ve kabul olunan sanığın, eylemi zincirleme biçimde işlediği ve cezasının TCK'nun 43. maddesi ile artırılması gerektiğinin gözetilmemesi,
+b) Uzun süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK’nun 53. maddesinin 3. fıkrası gereğince aynı maddenin 1. fıkrasında yazılı hak yoksunluklarına hükmedilmesi gerektiğinin gözetilmemesi,
+c)Suça konu faturaların KDV indiriminde kullanılması nedeniyle, kullanılan son fatura tarihlerine göre 21.01.2006, 21.01.2007 ve 25.10.2007 olan suç tarihlerinin gerekçeli karar başlığında eksik gösterilmesi,
+
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 09.11.2016 gününde oybirliğiyle karar verildi.
