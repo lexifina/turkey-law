@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "16. Ceza Dairesi",
+  "chamber_as_listed": "16. Ceza Dairesi",
+  "esas_no": "2016/5263",
+  "karar_no": "2016/5569",
+  "decision_date": "2016-11-09",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=271961900",
+  "source_id": "271961900",
+  "source_sha256": "0e542a2631e77e78700fdce1532a535b050b896ade7c64979073a2ac3dd2c86c",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:271961900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
