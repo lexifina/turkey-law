@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/15317 E. , 2016/12496 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK 89/1, 50/1-a, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusurunun olmadığına, olayda kastının bulunmadığına, sürücü belgesine el konulamayacağına, sübuta ve sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen kısa süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken, uygulanan kanun maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine ve adli para cezasının belirlenmesine esas tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu hususlarda aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün altıncı paragrafındaki "Sanığa verilen hapis cezasının TCK 50/1-a maddesi uyarınca sanığın sosyal ve ekonomik durumu ve diğer şahsi halleri göz önüne alınarak 3 ay hapis cezasının günü 20,00 TL hesabı ile 1.800,00 TL adli para cezasına çevrilmesine” ibaresinin, “sanık hakkında hükmedilen 3 ay kısa süreli hapis cezasının TCK'nın 50/4. maddesi atfıyla aynı Kanun'un 50/1-a maddesi gereğince 90 gün karşılığı adli para cezasına çevrilmesine, TCK'nın 52/2. maddesi gereğince bir gün karşılığı takdiren 20,00 TL olarak belirlenerek, sonuç olarak sanığın 1.800-TL adli para cezası ile cezalandırlmasına,” şeklinde değiştirilmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09.11.2016 tarihinde oybirliğiyle karar verildi.
