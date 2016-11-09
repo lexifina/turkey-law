@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/13878 E. , 2016/12551 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 1-Sanık ... hakkında; TCK’nın 85/1, 62/1, 50/1-a-4, 52/2-4. maddeleri uyarınca mahkumiyet
+2-Sanık ... hakkında;TCK'nın 85/1, 62, 50/1-a-4, 52/2-4, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanık ... müdafii, sanık ... ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ... müdafinin, inşaatın sorumlu şantiye şefinin olaydan sorumlu olduğuna, sanık ...'ın kusuru bulunmadığına, katılan vekilinin ise cezanın az olduğuna, bilinçli taksir hükümlerinin uygulanması ve cezanın paraya çevrilmemesi gerektiğine ilişkin sair temyiz itirazlarının reddine, ancak;
+TCK'nın 53/6. maddesinde “belirli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkumiyet halinde 3 aydan 3 yıla kadar bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebileceği ve fıkra uyarınca bir mesleğin icrasının yasaklanabilmesi için ruhsatnameye bağlı olarak yürütülmesi gerektiği, dosya içeriğine göre inşaat ustası olarak çalışan sanığın söz konusu işi yapması, ruhsatnameye bağlı olarak yürütülen meslek olmadığı gözetilmeden, 3 ay süre ile yasaklanmasına karar verilmesi,
+Kanuna aykırı olup, sanık ... müdafii ve sanık ...'ın temyiz itirazları bu nedenlerle yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün TCK'nın 53/6. maddesinin uygulanmasına ilişkin 2. bendinin 8. paragrafının hüküm fıkrasından çıkarılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09.11.2016 tarihinde oybirliğiyle karar verildi.
