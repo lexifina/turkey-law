@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2015/18302 E. , 2016/11572 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme, işyeri dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Olayla ilgili tutulan tutanağa göre haber merkezinin hırsızlık anonsu üzerine olay yerine varıldığında müştekinin işyerinin Zambak sokak tarafındaki kapının zorlanarak açıldığı ve olay yeri inceleme raporunda da alüminyum kapı dilinin dışarıda olduğunun belirtildiği anlaşılmakla tebliğnamede mala zarar verme suçundan bozma isteyen görüşe iştirak edilmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-Sanık hakkında kurulan hükümde tekerrüre esas alınan ve sanığın adli sicil kaydına konu olan ilamda kasten yaralama suçundan tayin olunan adli para cezasının miktarı itibariyle 1412 sayılı CMUK'nun 305/2. maddesi gereğince kesin olduğu ve aynı maddenin son fıkrası gereğince tekerrüre esas olmayacağı gözetilmeden 5237 sayılı TCK'nın 58. maddesi gereğince sanık hakkında mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmesi,
+2-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında TCK'nın 58/6. maddesinin uygulanmasına ilişkin bölümün çıkartılması ve T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin
+olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümden çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" cümlesi eklenmesi ile, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 09.11.2016 tarihinde oybirliğiyle karar verildi.
