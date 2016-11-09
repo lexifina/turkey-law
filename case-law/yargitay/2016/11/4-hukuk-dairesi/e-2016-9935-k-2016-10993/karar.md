@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2016/9935 E. , 2016/10993 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve ... vekili Avukat .... tarafından, davalılar ... ve diğerleri aleyhine 17/10/1997 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 21/05/2004 günlü kararın Yargıtay’ca incelenmesi davalılardan ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dairemizin 11/05/2006 tarih, 2006/2183 esas ve 2006/5692 karar sayılı ilamı ile davalılardan ....'un yurt dışı adresine gerekçeli kararın tebliğinin sağlanması için geri çevirme kararı verildiği, geri çevirme kararı sonrasında davalı ....'un vefat ettiğinin anlaşılması üzerine mirasçılarına karar tebliğinin sağlanması için davacı ve davalı tarafa mahkemece yapılan ihtarların sonuçsuz kaldığı ve taraf vekillerince geri çevirme kararının gereğinin yerine getirilmemesi sonrasında mahkemece 08/07/2014 tarihli tutanak tutularak, dosyanın bu haliyle temyiz incelemesinin yapılması için Dairemiz'e gönderildiği anlaşılmakla;
+Karar tarihinden temyiz incelemesinin yapıldığı tarihe kadar geçen on iki yıllık süre içerisinde karar tebliğinin yapılamadığı, davalı ..... yönünden yeniden geri çevirme kararının verilmesi halinde kararın yerine getirilemeyeceğinin anlaşılmış olması ile geçen süre ve usul ekonomisi gözetilerek davalılardan sadece ...'un temyiz itirazları yönünden yapılan incelemede,
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere göre yerinde görülmeyen davalı ...'un bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 09/11/2016 gününde oybirliğiyle karar verildi.
