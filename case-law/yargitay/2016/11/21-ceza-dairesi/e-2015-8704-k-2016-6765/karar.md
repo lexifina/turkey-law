@@ -1,0 +1,7 @@
+21. Ceza Dairesi 2015/8704 E. , 2016/6765 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memurun resmi evrakta sahteciliği
+HÜKÜM : Beraat
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanununun 9. maddeleri hükmü karşısında; sanıklara yüklenen "memurun resmi belgede sahteciliği" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK.nun 102/3. maddesinde öngörülen 10 yıllık asli dava zamanaşımının, sanıklar ... ve ... yönünden kesici son işlem olan sorgularının yapıldığı 06.04.2005 ve 02.05.2006 tarihlerinden, sanık ... yönünden ise, hakkında 5271 sayılı CMK’nın 191. maddesindeki usule uygun yapılmış bir sorgu bulunmadığından kesici son işlem olan 08.02.2005 tarihli iddianamenin düzenlenmesinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/3 ve 5271 sayılı CMK.nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 10.11.2016 gününde oybirliği ile karar verildi.
