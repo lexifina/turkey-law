@@ -1,0 +1,16 @@
+(Kapatılan) 18. Hukuk Dairesi 2016/11068 E. , 2016/12070 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, kamulaştırmasız el koyma nedenine dayalı olarak ... parsel sayılı taşınmaz bedelinin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bilgi ve belgeler okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Bilirkişi kurulunca emsal incelemesi yapılırken emsal kayıtlar tapu müdürlüğünden getirtildikten sonra bunun imar parseli olup olmadığı da sorulup saptanmalıdır. İncelenen emsal imar parseli olup da dava konusu taşınmazın bu nitelikte olmaması halinde, dava konusu taşınmazın yapılacak karşılaştırmadan sonra bulunacak değerinden, İmar Yasası'nın 18. maddesinin 2. fıkrası gözetilerek, düzenleme ortaklık payına tekabül edecek oranda indirim yapılması gerekir. Dairenin geri çevirme kararından sonra getirtilen belediye imar ve tapu müdürlükleri yazılarına göre -hükme esas alınan bilirkişi kurul raporunda- somut emsalin satış tarihi itibariyle İmar Yasası uyarınca düzenleme görmüş imar parseli, dava konusu taşınmazın ise dava tarihi itibariyle kadastro parseli olduğu anlaşılmaktadır. Buna göre bilirkişi kurulunca yapılan değerlendirmede, dava konusu taşınmazın emsalle karşılaştırma sonucu bulunan değerinden düzenleme ortaklık payına karşılık gelecek oranda indirim yapılmaması,
+2-Arsa niteliğindeki bir taşınmaz için ecrimisil bedeli hesaplanırken, bulunduğu mevkideki diğer arsaların dava tarihinden geriye doğru ecrimisil istenen süre içinde kiraya verilip verilmedikleri, veriliyor ise nasıl ve ne şekilde kiralandıkları taraflardan delilleri sorulmak suretiyle tespit edilip, emsal kira sözleşmeleri ibraz ettirilerek emsal karşılaştırması yapılmak suretiyle bedel tespit edilmesi gerekir. Mahkemece, yukarıda belirtilen şekilde inceleme ve araştırma yapılarak bilirkişi raporu alınıp sonucuna göre hüküm kurulması gerekirken, taşınmaza el atma tarihinin tespit edilemediği gerekçesiyle ecrimisil talebinin reddine karar verilmesi,
+3-2942 Sayılı Kamulaştırma Kanununun 6487 sayılı Kanunla değiştirilen geçici 6.maddesinin onikinci ve onüçüncü fıkraları 13.03.2015 tarihli Resmi Gazetede yayımlanan Anayasa Mahkemesinin 13.11.2014 tarih, Esas 2013/95 ve 2014/176 Karar sayılı kararıyla iptal edildiğinden; 04.11.1983 tarihinden sonra elatılan taşınmazlar yönünden, kamulaştırmasız elatma nedeniyle açılan davalarda, mahkeme ve icra harçları ile her türlü vekalet ücretinin nispi olarak uygulanması gerektiği düşünülmeyerek maktu harç ve vekalete hükmedilmesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 10.11.2016 gününde oybirliğiyle karar verildi.
