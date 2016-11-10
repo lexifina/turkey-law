@@ -1,0 +1,16 @@
+20. Hukuk Dairesi 2016/10008 E. , 2016/10348 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki davada ... Asliye Hukuk ve ... Asliye Ticaret Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dava, adi ortaklık sözleşmesinden kaynaklanan alacak istemine ilişkindir.
+... Asliye Hukuk Mahkemesince uyuşmazlığın ticari nitelikli dava olduğu ve ticaret mahkemesinde görülmesi gerektiği belirtilerek görevsizlik yönünde hüküm kurulmuştur.
+... Asliye Ticaret Mahkemesi ise taraflar arasındaki uyuşmazlığın adi ortaklık sözleşmesinden kaynaklandığı, davanın, adi ortaklık sözleşmesinin tarafı olan davacının, sözleşmenin uygulanması ile alakalı diğer ortaklara açtığı alacak istemli dava olduğu, adi ortaklık sözleşmesinin ....'da düzenlendiği ve bu itibarla davanın ticari dava olmadığı, işbu davada görevli mahkemenin davanın ilk açıldığı ... Asliye Hukuk Mahkemesi olduğu gerekçesi ile görevsizlik kararı vermiştir.
+Davacı vekili, müvekkilinin, ... Ortaklığı (... Ticaret) adı altında ....vergi kimlik numarası ile 07.01.2009 tarihinde yapılan yoklama fişine göre 01.01.2009 tarihi itibari ile %25 hisse ile ... - .. - ... - ... ortaklığı olarak faaliyetine devam ettiğini, müvekkili 01.01.2009 tarihi itibari ile bu firmanın %25 ortağı olduğunu, ortaklığının halen devam ettiğini, müvekkilinin bu firmada bilfiil çalıştığı gibi şirkete maddi anlamda kazançta sağladığını, fakat 01.01.2009 'da kurulan bu ortaklığın neticesinde müvekkilinin firmanın kar ve zararlarından hiçbir zaman haberdar edilmediğini, şirket gelir ve giderlerini bilmediğini, bu durumun gizlendiğini, müvekkilinin firmanın banka hesaplarını göremediğini, firmaya ait ticari belgeleri inceleyemediğini, müvekkilinin engellendiğini, davalıların müvekkilinin hak ettiği kar payından hiçbir zaman haberdar olmadığı gibi böyle bir payın da müvekkiline aktarılmadığını ileri sürerek müvekkillerinin adi ortaklığı ortaklık sözleşmesinden doğan %25 ortaklık payına düşen miktarının toplanacak delillere göre uzman bilirkişiye hesaplatılarak ödenmesi gerektiği temerrüt tarihlerinden işletilecek yasal faizleri ile birlikte davalılardan tahsiline karar verilmesini talep etmiştir.
+6100 sayılı HMK'nın 2. maddesinde; "Dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalar ile, şahısvarlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir" hükmüne yer verilmiştir.
+Türk Borçlar Kanununun 620. maddesinde "Adi ortaklık sözleşmesi, iki ya da daha fazla kişinin emeklerini ve mallarını ortak bir amaca erişmek üzere birleştirmeyi üstlendikleri sözleşmedir" hükmüne yer verilmiştir.
+Adi ortaklık TBK'nın 620 ve devam eden maddelerinde düzenlenmiştir. Somut olayda, taraflar tacir olmadığından, adi ortaklık da ...'da düzenlenmediğinden, malvarlığı haklarına ilişkin olan davanın genel hükümlere göre asliye hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince; ... Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 10/11/2016 gününde oy birliğiyle karar verildi.
