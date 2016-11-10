@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9216 E. , 2016/8939 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'in yapılan yargılanması sırasında; ... 5. Ağır Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... 5. Ağır Ceza Mahkemesinin görevsizlik kararına karşı katılan ...Ş. vekili tarafından itiraz edilmiş olduğu, bu itirazın, itiraz mercii olan ... 6. Ağır Ceza Mahkemesince usulünce incelenerek kararın kesinleşmesi sağlanmadan karar verilmesine yer olmadığına şeklinde karar verilerek dosyanın Dairemize gönderildiği, bu haliyle henüz görev ihtilafı oluşmadığı anlaşıldığından, gereği için incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 10/11/2016 tarihinde oybirliğiyle karar verildi.
