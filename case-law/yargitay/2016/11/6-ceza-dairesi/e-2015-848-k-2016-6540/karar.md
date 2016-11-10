@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2015/848 E. , 2016/6540 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma, Kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Yağma suçundan mahkumiyet, Kişiyi hürriyetinden yoksun kılma suçundan 4616 sayılı Yasa gereği kesin hükme bağlanmasının ertelenmesine dair
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; Yargıtay Cumhuriyet Başsavcılığının 05/09/2012 - 23/02/2015 tarihli tebliğnameleri ile Dairemize gönderilerek, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Sanıklar ..., hakkında müşteki ...'e karşı yağma suçunu işledikleri iddiasıyla kamu davası açıldığı, yargılama devam ederken sanık ... hakkındaki davanın yaşının küçük olması sebebiyle tefrik edilerek ... 3. Çocuk Ağır Ceza Mahkemesi'nin 2005/4822 esas sayılı dava dosyasında yürütüldüğü, sanık... hakkındaki dava dosyasının ise hakkındaki yakalama kararının devamı sebebiyle tefrik edilerek aynı mahkemenin 2010/421 esas sayılı dava dosyasına kayıt edildiğinin anlaşılması karşısında; dava dosyaları arasında fiili ve hukuki irtibat bulunduğundan, sanık ... hakkında dava dosyası ile sanıklar ... ve ... hakkındaki bu dava dosyasının birleştirme olanağının araştırılması, sanık.... hakkında ... 3. Çocuk Ağır Ceza Mahkemesinin 2005/4822 Esas sayılı dosyasında da karar verilmiş ve verilen karar kesinleşmiş ise denetime imkan verecek şekilde bu dosyanın aslı ya da onaylı suretinin getirtilip incelenmesi, delillerin birlikte değerlendirilmesi ve sonucuna göre sanıkların hukuki durumlarının belirlenmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanıklar ... ve ... savunmanlarının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, açıklanan nedenlerle hükmün BOZULMASINA, 5320 sayılı Yasanın 8/1. maddesi aracılığı ile 1412 sayılı CMUK’nın 326/son maddesi uyarınca sanıkların kazanılmış haklarının korunmasına, 10/11/2016 tarihinde oybirliğiyle karar verildi.
