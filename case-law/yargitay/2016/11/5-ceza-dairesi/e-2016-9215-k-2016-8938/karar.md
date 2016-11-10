@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9215 E. , 2016/8938 K.
+
+"İçtihat Metni"Dolandırıcılık ve 5809 sayılı Kanuna muhalefet suçlarından sanık ...'ın yapılan yargılanması sırasında; ... 13. Ağır Ceza Mahkemesiyle ... 20. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 20. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 13. Ağır Ceza Mahkemesinin 30/05/2016 gün ve 2016/218 E. 2016/230 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/11/2016 tarihinde oybirliğiyle karar verildi.
