@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2016/9908 E. , 2016/10379 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasında görülen davada ... Asliye Hukuk ve ... Sulh Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeniyle yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, taşınmaz üzerinde bulunan muhtesatın aidiyetinin tespiti istemine ilişkindir.
+... Asliye Hukuk Mahkemesince, uyuşmazlığın ortaklığın giderilmesine ilişkin olduğu gerekçesiyle görevsizlik kararı verilmiştir.
+... Sulh Hukuk Mahkemesi ise dosyada dört davalı bulunduğu, davalılardan sadece ...'in evin davacıya ait olduğuna itirazlarının olmadığını beyan ettiği ancak diğer davalıların cevap dilekçesi sunmadıkları ve beyanda bulunmadıkları bu haliyle diğer davalıların HMK'nın 128. maddesi gereği açılan davayı kabul etmedikleri, dava dilekçesinde ileri sürülen vakıaları inkar etmiş sayıldıkları anlaşıldığından bu haliyle uyuşmazlığın asliye hukuk mahkemesinin görev alanına girdiği gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
+Dosya kapsamından, davaya konu muhtesatın üzerinde bulunduğu 37 ada 3 parsel sayılı taşınmaz hakkında sulh hukuk mahkemenin 2015/172 Esas sayılı dosyasında taraflar arasında görülmekte olan derdest taksim davasının bulunduğu, taşınmaz üzerinde bulunan evin kendisine ait olduğu iddiasıyla davacının eldeki davayı açtığı, dava dilekçesinde dava değeri olarak 10.000,00.-TL gösterildiği anlaşılmıştır.
+HUMK’nın 8. maddesinin II numaralı bendinde değerine bakılmaksızın sulh hukuk mahkemesinde görülecek dava türleri sınırlı olarak belirtilmiş, bunlar arasında tespit davaları sayılmamış olup, muhtesat tespiti davalarının taşınmazın arzı ile ilgisi bulunmadığından bu tür davalarda dava değerine göre mahkemelerin görevinin belirleneceği hususu kuşkusuz ise de somut olayda; dava, 6100 sayılı HMK'nın yürürlüğe girmesinden sonra 23/03/2015 tarihinde harcı yatırılarak açılmıştır.
+Bu durumda, davanın açıldığı tarihte yürülükte bulunan 6100 sayılı HMK'nın geçici 1. maddesi "Bu Kanunun yargı yolu ve göreve ilişkin hükümleri, kanunun yürürlüğe girmesinden önceki tarihte açılmış olan davalarda uygulanmaz" hükmü gereğince görev hususunda 6100 sayılı HMK'nın 2. maddesi uygulanacaktır. Dosya kapsamından davanın malvarlığı haklarına ilişkin olduğu anlaşıldığından, uyuşmazlığın ... Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; HMK'nın 21 ve 22. maddeleri gereğince ... Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 10/11/2016 gününde oy birliğiyle karar verildi.
