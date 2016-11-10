@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2016/2865 E. , 2016/6767 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri ibraz etmemek
+HÜKÜM : Ortadan kaldırma
+
+Sanığın eyleminin defter ve belgeleri ibraz etmeme suçunu oluşturduğu ve suç tarihinin 24.08.2005 olduğu cihetle; 765 sayılı Yasanın uygulanma imkanı bulunmadığı gözetilmeden anılan yasanın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık olağanüstü dava zamanaşımının hüküm tarihinde gerçekleştiği gerekçesiyle yazılı şekilde kamu davasının ortadan kaldırılmasına karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri gözetildiğinde sanığa yüklenen “defter ve belgeleri ibraz etmeme” suçunun öngörülen ceza miktarı itibariyle suç tarihinde tabi bulunduğu 5237 sayılı TCK'nun 66/1-e maddesindeki 8 yıllık asli dava zamanaşımının, kesici son işlem olan iddianamenin düzenlendiği 02.11.2007 tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve yeniden yargılama yapılmasını gerektirmeyen bu hususta 1412 sayılı CMUK'nun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün bulunduğundan, sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle TCK'nun 66/1-e ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 10.11.2016 gününde oybirliği ile karar verildi.
