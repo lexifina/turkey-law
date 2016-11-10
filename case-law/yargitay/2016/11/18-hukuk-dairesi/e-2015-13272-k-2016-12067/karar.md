@@ -1,0 +1,11 @@
+18. Hukuk Dairesi 2015/13272 E. , 2016/12067 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bilgi ve belgeler okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Mahkemece tespit edilen ve davalı adına bankaya yatırtılan kamulaştırma bedelinin hükümle birlikte davalıya ödenmesine karar verildiğinden, dava tarihinden itibaren dört aylık sürenin bitiminden karar tarihine kadar faize hükmedilmesi gerekirken faizin bitiş tarihinin gösterilmemesi,
+2-Kamulaştırma Kanununun 4650 sayılı Kanunla değişik 10. maddesinin 11. fıkrasına göre, kamulaştırması yapılan taşınmaz tahsis edildiği kamu hizmeti itibariyle sicile kaydı gerekmeyen bir niteliğe dönüşmüş ise, istek halinde mahkemece sicil kaydının terkinine karar verileceği, dava dilekçesinde davacı idarenin tescil yanında terkin talebinin de bulunduğu gözetilmeksizin, kamulaştırılan taşınmazın idare adına tesciline karar verildiği halde terkin konusunda bir karar verilmemesi,
+3-Davada kısmi kamulaştırma talebi ve bedelinin tespiti istendiğine ve buna karar verildiğine göre, yalnızca kamulaştırılması talep edilen kısmın tapu kaydının iptali ile davacı idare adına tesciline karar verilmesi gerekirken, maddi hata yapılarak hüküm fıkralarından 1-(A) bendinde taşınmazın tamamının, 1-(B) bendinde ise kamulaştırılması talep edilen kısmın tapu kaydının iptali ile davacı idare adına tesciline karar verilmesi,
+Doğru değil ise de; bu hususların düzeltilmesi yeniden yargılamayı gerektirmediğinden, gerekçeli kararın hüküm fıkrasından 1-(A) bendinin hükümden çıkarılmak ve 1-(B) bendinin sonuna “tapudan yol olarak terkinine” ibaresinin ve hükmün 2. bendindeki “tarihinden itibaren” ibaresinden sonra gelmek üzere “karar tarihine kadar” ibaresinin eklenmek suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438. maddesi uyarınca hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, 10.11.2016 gününde oybirliğiyle karar verildi.
