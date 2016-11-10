@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9033 E. , 2016/8916 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanık ...'ün yapılan yargılanması sırasında; ... 7. Asliye Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... 7. Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen ... 1. Ağır Ceza Mahkemesinin itirazı yerinde bularak kaldırılmasına karar verdiği, ... ilinde birden fazla Ağır Ceza Mahkemesi bulunduğu, kararın kesin nitelikte olduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının bulunmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/11/2016 tarihinde oybirliğiyle karar verildi.
