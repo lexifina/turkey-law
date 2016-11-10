@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/17632 E. , 2016/23322 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayetçinin, ihale bedelinin, sıra cetveli yapılmaksızın ipotek alacaklısına ödenmesinin doğru olmadığını ileri sürerek, icra mahkemesine başvurduğu, sıra cetveli yapılması taleplerinin icra müdürlüğünce reddine ilişkin işlemin iptalini ve sıra cetveli yapılmasını talep ettiği, mahkemece, şikayetin reddine karar verildiği anlaşılmaktadır.
+İİK'nun 140. maddesi gereğince; “Satış tutarı bütün alacaklıların alacağını tamamen ödemeye yetmezse icra dairesi alacaklıların bir sıra cetvelini yapar.” Sıra cetvelini düzenleme yetkisi, ilk haczi koyan icra dairesine aittir. Haczin talimatla uygulanması halinde, sıra cetvelinin, esas icra dairesince düzenlenmesi gerekir.
+İİK'nun 100. maddesi gereğince, borçluya ait paranın veya satılan malın tutarı vezneye girinceye kadar, birden fazla alacaklı tarafından haciz konulması halinde, yukarıda anılan yasa hükmü gereği icra müdürlüğünce derece kararı yapılması gerekir. Derece kararının yapılması için mutlaka satış sonucu para elde edilmesi zorunlu değildir.
+Açıklanan maddelere göre, birden fazla alacaklının bulunduğu böyle durumlarda, icra müdürlüğünce, öncelikle İİK.nun 140. maddesi gereğince sıra cetveli yapılarak alacaklılara, diğer alacaklara yönelik itirazlarını ileri sürme imkanı tanınmalıdır.
+O halde, mahkemece, birden fazla alacaklı bulunması ve ihale bedelinin alacağı karşılamaması nedeniyle, şikayetin kabul edilerek İİK.nun 140. maddesi gereğince, icra müdürlüğünce sıra cetveli yapılmasına karar verilmesi gerekirken, şikayetin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren ... gün içinde karar düzeltme yolu açık olmak üzere, .../.../2016 gününde oybirliğiyle karar verildi.
