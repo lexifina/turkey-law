@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/10806 E. , 2016/12561 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Karar Tarihi : 08/03/2016
+
+Taksirle yaralama ve trafik güvenliğini tehlikeye sokma suçlarından sanık ...'un, 5237 sayılı Türk Ceza Kanunu'nun 89/1, 89/2-b, 22/3, 52/2 ve 179/2. maddesi yollaması ile 179/3 ve 50/4. maddeleri uyarınca 3.600,00 ve 1.800,00 Türk Lirası adli para cezaları ile cezalandırılmasına dair Kocaeli 8. Asliye Ceza Mahkemesinin 08/03/2016 tarihli ve 2015/1052 esas 2016/326 karar sayılı kararını kapsayan dosya incelendi.
+Dosya kapsamına göre;
+1-Sanığın alkollü araç kullanması sonucunda yaralamalı trafik kazasına sebep olması eyleminin tek bir fiil ile gerçekleştiği, 5237 sayılı Türk Ceza Kanununun 44. maddesinde “işlediği bir fiil ile birden fazla farklı suçun oluşmasına sebebiyet veren kişi, bunlardan en ağır cezayı gerektiren suçtan dolayı cezalandırılır” hükmü karşısında sanığın aynı Kanunun 89/1. maddesi uyarınca cezalandırılmasına karar verilmesi ile yetinilmesi gerekirken ayrıca trafik güvenliğini tehlikeye sokmak suçundan da cezalandırılmasına karar verilmesinde,
+2-Kabule göre de, sanık hakkında trafik güvenliğini tehlikeye sokmak suçundan hüküm kurulurken 5237 sayılı Kanun'un 50. maddesinin uygulanmasına yer olmadığına karar verilmesini müteakip, bu kez olayda uygulama yeri olmayan anılan Kanun'un 50/4. maddesi gereğince kısa süreli hapis cezasının adli para cezasına çevrilmesine karar verilerek hükümde çelişki oluşturulmasında, isabet görülmediğinden bahisle, 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'nün 18.08.2016 gün ve 94660652-105-41-6845-2016-Kyb sayılı yazılı istemlerine müsteniden ihbar ve mevcut evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine atfen düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Kocaeli 8. Asliye Ceza Mahkemesinin 08/03/2016 tarihli ve 2015/1052 esas, 2016/326 karar sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10/11/2016 gününde oybirliğiyle karar verildi.
