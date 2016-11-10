@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9012 E. , 2016/8895 K.
+
+"İçtihat Metni"Dolandırıcılık ve sahtecilik suçlarından sanık ...'in yapılan yargılanması sırasında; ... ... 62. Asliye Ceza Mahkemesiyle ... ... 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine, ... ... 62. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... ... 11. Ağır Ceza Mahkemesinin 05/02/2016 gün ve 2016/36 E. 2016/39 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/11/2016 tarihinde oybirliğiyle karar verildi.
