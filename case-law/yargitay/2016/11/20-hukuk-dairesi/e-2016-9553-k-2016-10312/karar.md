@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2016/9553 E. , 2016/10312 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasında görülen dava sırasında davalı vekili tarafından reddi hâkim yoluna başvurulmuştur.
+Red talebini inceleyen merci tarafından verilen kararın Yargıtayca incelenmesi davalı vekili tarafından istenilmiş olmakla, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Taraflar arasında görülen dava sırasında davalı vekili tarafından sunulan 18.02.2016 tarihli dilekçe ile özetle "...faiz oranlarının isimlerini bildirdikleri bankalardan sorulmasını istedikleri halde mahkemenin üç banka ismi bildirilmesini zorunlu tutarak savunma haklarını kısıtladığını, UYAP üzerinden dosyaya sunulan emsal mahiyetteki dosyalara ait banka cevaplarının dosya içine konulmadığını, hakimin tarafsızlığından şüphe edildiğini..." belirterek reddi hakim talebinde bulunmuştur.
+Reddedilen hâkim tarafından, talebin reddinin gerektiği yönünde görüş belirtilmesi üzerine dosyayı inceleyen merci tarafından reddi hakim talebinin reddine ilişkin verilen karar davalı vekili tarafından temyiz edilmiştir.
+HMK'nın 74. maddesine göre reddi hâkim yoluna, taraflardan birisi veya onun adına takip yetkisi bulunan yetkili vekili tarafından, vekâletnamesinde özel yetkisi var ise başvurulabilir.
+Somut olayda, reddi hâkim yoluna başvuran davalının ... 29. Noterliğince düzenlenen 30.10.2013 günlü vekaletname ile Avukat ...'ı vekil olarak atadığı, ancak anılan vekaletnamede hâkimin reddi yoluna başvurulabilmesi için vekile özel yetki verilmediği, Avukat ...'ın da davalı vekili sıfatıyla reddi hakim talebinde bulunduğu anlaşılmaktadır.
+Bu durumda reddi hakim talebini değerlendiren merci tarafından reddi hakim talebinin esastan değil usulden reddine karar verilmesi ve usulden ret kararı verilmesi nedeniyle de reddi hakim talep eden hakkında para cezasına hükmedilmemesi gerekir ise de bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle, hükmün 1 rakamlı bendinin tamamen kaldırılarak bunun yerine “1-Davalı vekilinin vekaletnamesinde reddi hakim talep etme hususunda özel yetkisi olmadığından reddi hakim talebinin usulden reddine,” cümlelerinin yazılması sureti ile düzeltilmesine ve hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA, temyiz harcının istek halinde iadesine 10/11/2016 gününde oy birliği ile karar verildi.
