@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2016/9321 E. , 2016/13660 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde isteğin kısmen kabulüne karar verilmiştir.
+Hükmün, davalı ... vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağı 506 sayılı Kanunun 79/10. maddesi olup anayasal haklar arasında yer alan ... güvenliğin yaşama geçirilmesindeki etkisi gözetildiğinde, sigortalı konumunda geçen çalışma sürelerinin saptanmasına ilişkin bu tür davalar kamu düzeni ile ilgili olduğundan özel bir duyarlılıkla ve özenle yürütülmeleri zorunludur. Bu bağlamda, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan ... güvenlik hakkının korunabilmesi için, tarafların gösterdiği kanıtlarla yetinilmeyip gerek görüldüğünde kendiliğinden araştırma yapılarak delil toplanabileceği açıktır.
+Eldeki dosyada, davacının 01.11.1988-31.07.1997 tarihleri arasındaki hizmetlerinin tespiti istemli açmış olduğu davada mahkemece, davanın kısmen kabulüne karar verilmiştir. Mahkemece, verilen kısmen kabul kararı eksik araştırma ve inceleme nedeniyle isabetsizdir. Mahkemece yapılacak iş, davacının çalışmalarının kesintili olmasına ve davacının kalıpçı olarak çalışmasına göre kalıp işinin özelliği ve yaşı dikkate alınarak çalışma süresi net olarak belirlenmeli, davacının okul durumu araştırılmalı, dönemsel sigorta primleri bordrosuyla veya aylık prim ve hizmet belgesiyle bildirimleri yapılan sigortalılardan dinlenenler dışındakiler tanık sıfatıyla dinlenilmeli, Kurum müfettişlerince inceleme yapılıp yapılmadığı sorulmalı, inceleme yapılmışsa belgeler getirtilmeli, aynı çevrede faaliyet yürüten ve davacının çalışmasını
+./..
+
+bilebilecek durumda olan tarafsız nitelikte başka işverenler ve bordrolu çalışanlar yöntemince saptanarak tanık sıfatıyla dinlenilmeli, işçilik alacaklarına ilişkin dava dosyasının varlığı araştırılarak celbedilmeli ve işçilik hakları davasında dinlenen tanıkların anlatımları ile bu dosyada bilgi ve görgüsüne başvurulan tanıkların anlatımları karşılaştırılmalı, varsa çelişki giderilmeli, yargılama sürecinde dinlenen tanık anlatımlarının değerlendirilmesinde, iş yerinin kapsamı, kapasitesi ve niteliği nazara alınmalı, davacının kayıtlarda görünmeyen çalışmalarının hangi nedenlerle kayıtlara geçmediği ya da bildirim dışı kaldığı hususu, çalışmanın varlığı ve kesintili olup olmadığı yöntemince araştırılmalı, toplanan tüm kanıtlar birlikte değerlendirildikten sonra elde edilecek sonuca göre bir karar verilmelidir.
+Mahkemece, açıklanan maddi ve hukuki ilkeler gözetilmeksizin eksik araştırma ve yanılgılı değerlendirme ile yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalı Ramazan Taşkın Akay vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalı Ramazan Taşkın'a iadesine, 10.11.2016 gününde oybirliğiyle karar verildi.
