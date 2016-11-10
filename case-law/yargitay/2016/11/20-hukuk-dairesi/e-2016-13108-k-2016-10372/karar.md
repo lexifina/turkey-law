@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2016/13108 E. , 2016/10372 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada ... İdare ile ... 3. Asliye Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yolunun belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Uyuşmazlık, tazminat istemine ilişkindir.
+Dosya kapsamından, konu hakkında davacı tarafından ... İdare Mahkemesinin 30.09.2011 tarih ve 2011/1357-1254 sayısı ile açılan davanın görev yönünden reddine karar verildiği ve bu kararın kesinleştiği, daha sonra davacı vekilince bu kez ... 3. Asliye Hukuk Mahkemesine aynı istem ile dava açıldığı, davanın yargı yolu bakımından reddedildiği ve bu kararın temyiz edilmeksizin kesinleştiği, yargı yolu belirlenmesi için dairemize gönderilen dosyada 19.10.2015 gün ve 2015/7862 - 2015/9578 sayılı karar ile adli yargı hukuk mahkemeleri arasında karşılıklı olarak verilmiş ve temyiz edilmeksizin kesinleşmiş görevsizlik kararı da bulunmadığından 6100 sayılı HMK'nın 22. maddesi uyarınca yargı yeri belirleme koşulları bulunmayan dosyanın mahalline iadesine karar verildiği, ... 3. Asliye Hukuk mahkemesince dosyada yeni bir işlem yapılmaksızın 12.10.2016 günü tekrar dairemize gönderildiği anlaşılmıştır.
+2247 sayılı Uyuşmazlık Mahkemesi Kanununun 14. maddesi; "Olumsuz görev uyuşmazlığının bulunduğunun ileri sürülebilmesi için adli, idari veya askeri yargı mercilerinden en az ikisinin tarafları, konusu ve sebebi aynı olan davada kendilerini görevsiz görmeleri ve bu yolda verdikleri kararların kesin veya kesinleşmiş olması gerekir." 15. maddesi ise "Olumsuz görev uyuşmazlıklarında dava dosyaları, son görevsizlik kararını veren yargı merciince, bu kararın kesinleşmesinden sonra, ceza davalarında doğrudan doğruya diğer davalarda ise taraflardan birinin istemi üzerine, ilk görevsizlik kararını veren yargı merciine ait dava dosyası da temin edilerek uyuşmazlık mahkemesine gönderilir ve görevli yargı merciinin belirlenmesi istenir" şeklindedir.
+Somut olayda, olumsuz görev uyuşmazlığının idari yargı ile adli yargı ilk derece mahkemeleri arasında olduğu, yukarıda anılan kanun maddeleri gereğince olumsuz görev uyuşmazlığının çözümünde uyuşmazlık mahkemesinin görevli olduğu, görev uyuşmazlığının çözümü için dosyanın uyuşmazlık mahkemesine gönderilmesi gerekirken, yargı yeri belirlenmesi için dairemize gönderilmesi yerinde değildir.
+SONUÇ: Bu aşamada; 6100 sayılı HMK'nın 22. maddesi uyarınca yargı yeri belirleme koşulları bulunmayan dosyanın mahalline İADESİNE 10/11/2016 gününde oy bilirğiyle karar verildi.
