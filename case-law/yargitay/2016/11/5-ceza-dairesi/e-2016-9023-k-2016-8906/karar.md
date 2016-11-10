@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9023 E. , 2016/8906 K.
+
+"İçtihat Metni"Yaralama suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ... 2. Ağır Ceza Mahkemesiyle ... 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Ağır Ceza Mahkemesinin 25/02/2016 gün ve 2016/47 E. 2016/66 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/11/2016 tarihinde oybirliğiyle karar verildi.
