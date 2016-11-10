@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2016/18641 E. , 2016/15348 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daire'ye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+
+KARAR
+
+6100 sayılı HMK'nun 69. maddesi ve Mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 49-52. maddelerine göre müdahilin de yer aldığı asıl davada hüküm taraflar hakkında verilir. Dava ihbar olunan gerçek ve tüzel kişi, davada taraf sıfatını kazanamaz. Taraf sıfatı bulunmayanların temyiz yoluna gitmesi mümkün olmadığından davada taraf sıfatı bulunmayan ... vekilinin ihbar edileni bağlayıcı nitelikte bulunmayan hükmü temyiz etmesinde hukuki yararı bulunmadığından temyiz dilekçesinin REDDİNE, taraflarca İİK'nun 366/.... maddesi gereğince ... Daire ilamının tebliğinden itibaren ilama karşı ... gün içinde karar düzeltme isteğinde bulunulabileceğine ve 27,70 TL peşin harcın istek halinde temyiz edene iadesine ........2016 tarihinde oybirliğiyle karar verildi.
