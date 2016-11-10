@@ -1,0 +1,24 @@
+21. Hukuk Dairesi 2016/11165 E. , 2016/13991 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, Kuruma borçlu olmadığının tespitine, icra takibinin iptaline, maaşına konulmuş olan haczin tedbiren durdurulmasına karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava, davacının davalı Kurum'a borcu olmadığının tespiti ile davalı Kurum'un başlatmış olduğu icra takibinin iptali ile maaşına konulan haczin tedbiren kaldırılması istemine ilişkindir.
+Mahkemece, davanın kısmen kabulü ile yazılı şekilde hüküm kurulmuştur.
+Uyuşmazlık; dava konusu icra takibinin zaman aşımına uğrayıp uğramadığı noktasında toplanmaktadır.
+Davanın yasal dayanağını oluşturan 506 sayılı Kanun'un 80. maddesinde 3917 sayılı Kanun'la yapılan değişiklik uyarınca, Kurumun süresi içerisinde ödenmeyen prim ve diğer alacaklarının tahsilinde 6183 sayılı Kanun hükümlerinin uygulanması gereği öngörülmüş; 3917 sayılı Kanun'la yapılan bu değişiklik aynı Kanun'un 8. maddesi hükmüne göre 08.12.1993 tarihinde yürürlüğe girmiş; daha sonra, 24.06.2004 tarih ve 5198 sayılı Kanun'la aynı maddede yapılan değişiklik sonucunda Kurum alacaklarının tahsilinde 6183 sayılı Kanun'un 102. maddesinin de uygulanma olanağı bulunmadığı düzenlemesi getirilmiş ve düzenleme 06.07.2004 tarihinde yürürlüğe girmiştir. Bu durumda, zamanaşımı süresi bakımından 3917 sayılı Kanun'un yürürlüğe girdiği 08.12.1993 tarihinden önceki dönemle, 5198 sayılı Kanun'un yürürlüğü sonrasına ilişkin prim ve gecikme zamları yönünden Sosyal Güvenlik Kurumu’nun alacak hakkı, Borçlar Kanunu’nun 125. maddesinde öngörülen 10 yıllık zamanaşımı süresine tabidir. Giderek, zamanaşımının başlangıç tarihi ise yine Borçlar Kanunu’nun 128. maddesi gereğince alacağın muaccel olduğu tarihtir ve zamanaşımının kesilmesi ve durdurulmasına ilişkin Borçlar Kanunu’nun 132. ve ardından gelen maddeleri de burada aynen geçerlidir. 08.12.1993 tarihinde yürürlüğe giren 3917 sayılı Kanun'un getirdiği düzenlemenin geçerli olduğu döneme ilişkin prim ve gecikme zammı alacakları yönünden ise, 6183 sayılı Kanun'un zamanaşımına ilişkin 102. ve ardından gelen maddeleri geçerlidir. Bu yönde 102. madde hükmüne göre zamanaşımı süresi 5 yıl olup, zamanaşımı süresinin başlangıcı ise alacağın vadesinin rastladığı takvim yılını takip eden yılbaşıdır.
+.../...
+
+6183 sayılı Kanun'un 103. maddesinde ise zamanaşımını kesen haller sayılmış olup kesilmenin rastladığı takvim yılını takip eden takvim yılı başından itibaren zamanaşımı yeniden işlemeye başlayacağı belirtilmiştir.
+Dosyadaki kayıt ve belgelerden; no lu takip dosyası kapsamında yer alan ödeme emirlerinin dönemine ait prim ve işsizlik sigorta prim borçları ile idarî para cezası borcundan dolayı davacı adına düzenlenmiş olduğu, ödeme emrinin davacıya 01/07/2014 tarihinde tebliğ edildiği, eldeki davanın süresinde açıldığı, davacının bu takip dosyası kapsamında 5458 sayılı Kanun hükümlerinden yararlanmak için 30/06/2006 tarihinde ve 5510 sayılı Yasa Geçici 25. madde hükümlerinden yararlanmak için 08/09/2008 tarihinde Kurum'a yapılandırma başvurularında bulunduğu, yine Kurum'a yapılan 12/06/2008 tarihli 20 TL lik ödemeye dair tahsil makbuzunun dosyada yer aldığı, davacıya ait taşınmaz kayıtları ve araçlar üzerine Kurum tarafından haciz tesisi işlemlerinin yapıldığı, bu işlemlerin hangi takip no lu icra dosyalarından dolayı yapıldığının anlaşılamadığı, yargılama esnasında alınan bilirkişi raporunun dosyaya sunulduğu anlaşılmaktadır.
+Somut olayda; icra takibinin iptali istenen davaya konu dosya takip no lu icra takip dosyasıdır. Bu takip dosyası kapsamında davacı tarafından Kurum'a yapılan yapılandırma başvurularının, 12/06/2008 tarihli tahsilatın ve hangi icra takip dosyalarından dolayı işlendiği anlaşılamayan gayrimenkul ve araç haciz şerhlerinin bulunmasına göre Kurum'dan icra takibini ilerletmeye yönelik olan haciz şerhi işlenmesine yönelik işlemlerin hangi icra takip dosyalarından dolayı gerçekleştirildiği sorularak alınacak cevabî yazı sonrası toplanan tüm deliller ile birlikte takip konusu Kurum alacağının zaman aşımına uğrayıp uğramadığını yeniden değerlendirmek suretiyle bir sonuca gitmek gerekir iken Mahkemece yazılı şekilde karar verilmesi hatalı olmuştur.
+Mahkemece bu maddî ve hukukî olgular gözetilmeksizin eksik inceleme ve araştırma neticesi yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 10.11.2016 gününde oybirliğiyle karar verildi.
+
+MG
