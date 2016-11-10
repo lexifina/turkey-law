@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9036 E. , 2016/8919 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ...'nin yapılan yargılanması sırasında; ... 2. Ağır Ceza Mahkemesiyle ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Ağır Ceza Mahkemesinin 10/06/2016 gün ve 2016/282 E. 2016/285 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/11/2016 tarihinde oybirliğiyle karar verildi.
