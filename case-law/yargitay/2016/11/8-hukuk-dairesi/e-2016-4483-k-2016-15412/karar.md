@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2016/4483 E. , 2016/15412 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+Yukarıda tarih ve numarası yazılı Mahkeme kararının bozulmasına dair 09.....2015 tarih, 2014/6811 Esas, 2015/20067 Karar sayılı Daire ilâmının müddeti içinde tashihen tetkiki davalılar tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü:
+
+K A R A R
+
+Düzeltilmesi istenen ... ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında karar düzeltme isteği yerinde görülmediği gibi HUMK'nun 440. maddesinde yazılı dört halden hiç birine de uymadığından İİK'nun 366. ve HUMK'nun 442. maddeleri uyarınca REDDİNE, takdiren 261,00 TL para cezasının karar düzeltme isteyenden alınmasına, 60,80 TL peşin harcın red harcına mahsubuna, ........2016 tarihinde oybirliğiyle karar verildi.
