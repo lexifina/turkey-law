@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9014 E. , 2016/8897 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık ve yağma suçlarından sanıklar ... ve ...'in yapılan yargılanmaları sırasında; ... 32. Asliye Ceza Mahkemesiyle ... 13. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 32. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 13. Ağır Ceza Mahkemesinin 23/02/2016 gün ve 2015/459 E. 2016/98 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/11/2016 tarihinde oybirliğiyle karar verildi.
