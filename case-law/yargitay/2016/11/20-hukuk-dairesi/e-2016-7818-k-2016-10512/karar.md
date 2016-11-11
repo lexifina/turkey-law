@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2016/7818 E. , 2016/10512 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davada ... 6. Asliye Ticaret ve ... 4. Asliye Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, trafik kazası sebebiyle maruz kalınan maddi zararın kazaya sebebiyet veren araç işleteni ve sigorta şirketinden tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
+... 6. Asliye Ticaret Mahkemesince, uyuşmazlığın haksız fiilden kaynaklandığı gerekçesi ile görevsizlik kararı verilmiştir
+... 4. Asliye Hukuk Mahkemesince ise uyuşmazlığın sigorta hukukundan kaynaklandığı gerekçesi ile görevsizlik kararı verilmiştir.
+Haksız fiil, 6098 sayılı Türk Borçlar Kanununun 49 ve devamı maddelerinde düzenlenmiş, tazminatın mahiyeti ve kapsamı hakkında çeşitli hükümlere yer verilmiştir.
+Diğer taraftan, dava tarihi itibariyle yürürlükte bulunan 6102 sayılı Türk Ticaret Kanununun 1483/1. maddesinde sigortacıların diğer kanunlardaki hükümler saklı kalmak üzere faaliyet gösterdikleri dalların kapsamında bulunan zorunlu sigortaları yapmaktan kaçınamayacakları belirtilmiş, aynı Kanunun 4/1-a maddesinde de, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işleri ile tarafların tacir olup olmadıklarına bakılmaksızın, bu kanunda öngörülen hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı açıkça düzenlenmiştir.
+Somut olayda; davacı vekili, olay günü dava dışı... adlı kişinin sevk ve idaresinde olan müvekkiline ait ... plakalı araca, davalı şirkete ait olan ve diğer davalı nezdinde zorunlu mali mesuliyet sigortası ile sigortalı bulunan ... plakalı aracın çarpması sonucu, araçta maddi hasar oluştuğunu, bu hasar bedelinin tahsili için başlattıkları icra takibine davalılarca itiraz edildiğini ileri sürerek itirazın iptaline karar verilmesini talep etmiştir. Bu durumda uyuşmazlık, davalı ... şirketi açısından sigorta poliçesindeki miktar ile sınırlı olarak ödeme yapılmasına ilişkin olup, zorunlu sigortanın 6102 sayılı TTK'da düzenlenmesine ve aynı Kanunun 4. maddesi uyarınca bu kanunda düzenlenen işlerden kaynaklanan hukuk davalarının ticari dava niteliğinde olduğunun kabul edilmesine göre, ticari dava niteliğindeki uyuşmazlığın ticaret mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince; ... 6. Asliye Ticaret Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 11/11/2016 gününde oy birliği ile karar verildi.
