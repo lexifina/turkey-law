@@ -1,0 +1,13 @@
+4. Ceza Dairesi 2014/11841 E. , 2016/14257 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-Sanığın, katılanla arasında benzer suçlardan dolayı birden fazla dava bulunduğunu savunması, UYAP üzerinden yapılan sorgulamada, sanık hakkında 15.09.2011 tarihli iddianame ile açılan dava sonucunda Söke 2. Asliye Ceza Mahkemesi’nin 2011/247-2013/79 E-K. sayılı kararı ile katılana yönelik 31.08.2011 tarihindeki hakaret, silahla tehdit ve başka katılanlara yönelik yaralama eylemlerinden mahkumiyet kararı verilip temyiz aşamasında olduğunun, yine 28.09.2011 tarihli iddianame ile açılan dava sonucunda Söke 2. Sulh Ceza Mahkemesi’nin 2011/343-2012/39 E-K. sayılı kararı ile katılana yönelik 12.07.2011 tarihindeki hakaret ve tehdit eylemlerinden mahkumiyet hükümleri kurulup temyiz aşamasında düzeltilerek onanmasına karar verildiğinin, incelemeye konu dosyada ise, 27.09.2011 tarihli iddianame ile açılan dava sonucunda katılanı 17.08.2011 tarihindeki özel işaretle tehdit eyleminden dolayı sanığın mahkumiyetine karar verildiğinin anlaşılması karşısında, eksik ya da fazla cezaya hükmolunmasının önlenmesi için, Söke 2. Asliye Ceza Mahkemesi’nin 2011/247-2013/79 E-K. sayılı dosyası ve Söke 2. Sulh Ceza Mahkemesi’nin 2011/343-2012/39 E-K. sayılı dosyası ile incelemeye konu dosya arasında TCK’nın 43/1. maddesinin uygulanması ihtimali bulunduğunda birleştirilmesinin değerlendirilmesi, kesinleşen dosyanın bu dosya arasına alınması, suç tarihleri ve iddianame yazım tarihlerine göre hukuki veya fiili kesinti olup olmadığının, TCK’nın 43/1. maddesinin uygulanıp uygulanmayacağının tartışılması ve sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiğinin gözetilmemesi,
+2-Anayasa Mahkemesi’nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete’de yayımlanan 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı ile TCK’nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının uygulanması zorunluluğu,
+Bozmayı gerektirmiş ve sanık ...’ın temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 14/11/2016 tarihinde oybirliğiyle karar verildi.
