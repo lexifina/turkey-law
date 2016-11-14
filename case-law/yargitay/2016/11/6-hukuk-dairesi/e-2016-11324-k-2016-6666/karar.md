@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2016/11324 E. , 2016/6666 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (İcra Hukuk)
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, Dairemizin 09/05/2016 gün ve 2016/3775-3796 sayılı ilamı ile bozulmasına karar verilmesi üzerine bu defa davalı tarafından yasal süresinde karar düzeltme isteminde bulunulmuş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı vekili tarafından ibraz olunan 11/10/2016 günlü dilekçeden davacı vekilinin davadan feragat ettiği anlaşıldığından, 6100 Sayılı Hukuk Muhakemeleri Kanun'unun 310 ve devam maddelerine göre, feragat kesin hüküm gibi hukuki sonuç doğurup, hüküm kesinleşinceye kadar her zaman yapılabileceğinden ayrıca temyiz etme hakkına nazaran davadan feragat etme hakkına öncelik verilmesi gerektiğinden, yerel mahkemece davacıların davadan feragatı ile ilgili bir karar verilmesi gerektiği Dairemizin bu defaki incelemesinde anlaşıldığından davacı vekilinin karar düzeltme isteğinin kabulü ile hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme isteğinin kabulü ile Dairemizin 09/05/2016 gün ve 2016/3775-3796 sayılı bozma kararının kaldırılarak yerel mahkemenin 20/01/2015 gün ve 2014/106 esas,2015/7 karar sayılı kararının BOZULMASINA, istek halinde peşin alınan karar düzeltme harcının karar düzeltme isteyene iadesine, 14/11/2016 tarihinde oybirliğiyle karar verildi.
