@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/7169 E. , 2016/12642 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/1-a-4, 52/4, 53/6. maddeleri gereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafii ve katılanlar vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında hükmedilen hapis cezasının adli para cezasına çevrilmesine karar verilirken, bir gün karşılığı olarak takdir edilen miktarın belirlenmesi sırasında uygulanan kanun maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı hareket edilmesi,
+2- Sanık hakkında hükmolunan adli para cezasının taksitlendirilmesine ilişkin hüküm fıkrasında, TCK'nın 52/4. maddesi gereğince tayin olunan adli para cezasına ilişkin taksitlerden birinin ödenmemesi halinde, geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtar edilmesi yerine, ödenmeyen adli para cezasının bir defada sanıktan tahsiline karar verilmesi;
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasının, (4). paragrafındaki, “50/1-a maddesi” ibaresinin "50/1-a ve 52/2. maddeleri" olarak değiştirilmesi, (5). paragraftan “taksitlerden birini zamanında ödenmemesi halinde kalan taksitlerin tamamının bir defada sanıktan tahsiline,” ibaresinin çıkarılarak yerine “taksitlerden birinin süresinde ödenmediği taktirde kalan kısmın tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına,” ibaresinin yazılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 14/11/2016 tarihinde oybirliğiyle karar verildi.
