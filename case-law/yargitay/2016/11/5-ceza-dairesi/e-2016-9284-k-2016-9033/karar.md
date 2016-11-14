@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9284 E. , 2016/9033 K.
+
+"İçtihat Metni"Dolandırıcılık ve güveni kötüye kullanma suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ... 14. Asliye Ceza Mahkemesiyle ... 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 14. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 11. Ağır Ceza Mahkemesinin 06/06/2016 gün ve 2016/274 E. 2016/216 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/11/2016 tarihinde oybirliğiyle karar verildi.
