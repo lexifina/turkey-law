@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2016/2563 E. , 2016/6811 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı Vergi Usul Kanununa muhalefet
+HÜKÜM : Düşme, beraat
+
+1-)Sanık hakkında “2003 ve 2004 takvim yıllarında sahte fatura düzenlemek” suçlarından açılan kamu davasının dava zamanaşımı nedeniyle düşürülmesine ilişkin hükme yönelik incelemede;
+5237 sayılı Türk Ceza Kanunu'nun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2003 ve 2004 takvim yıllarında sahte fatura düzenlemek” suçlarının yasada gerektirdiği cezanın türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının vaki zamanaşımı nedeniyle düşürüldüğü, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2-)Sanık hakkında “2005 takvim yılında sahte fatura düzenleme” suçundan verilen beraat hükmüne yönelik incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; yüklenen “2005 takvim yılında sahte fatura düzenlemek” suçunun, hüküm tarihinden önce yürürlüğe giren 5237 sayılı TCK.nun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, zamanaşımını kesen son işlem olan sanığın savunmasının alındığı 08.01.2008 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış olup, yeniden yargılama yapılmasını gerektirmeyen bu hususta CMUK.nun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının, gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK.nun 66/1-e, 67/4 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 14.11.2016 gününde oybirliğiyle karar verildi.
