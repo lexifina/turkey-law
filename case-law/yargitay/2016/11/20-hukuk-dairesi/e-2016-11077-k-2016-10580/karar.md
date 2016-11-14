@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2016/11077 E. , 2016/10580 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davada ... Asliye Hukuk ve ... Sulh Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeniyle yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+.
+
+Dava, tasfiye halindeki tarımsal kalkınma kooperatifinin kapatılması istemine ilişkindir.
+... Asliye Hukuk Mahkemesince, davanın çekişmesiz yargıya tabi olan bir dava olduğu, HMK'nın 383. maddesinde çekişmesiz yargı işlerinde görevli mahkemenin aksine bir düzenleme bulunmadığı sürece sulh hukuk mahkemesi olduğu gerekçesi ile görevsizlik yönünde hüküm kurulmuştur.
+... Sulh Hukuk Mahkemesi tarafından ise ilgililer arasında hukuki uyuşmazlık bulunmayan bir çekişme olması nedeniyle çekişmesiz yargı işi olduğu ancak aksine bir düzenleme olarak; kooperatiflerin 6102 sayılı TTK'da (madde 43-1-a ve 1 son cümle) düzenlenmiş olması, davanın ticari nitelikte çekişmesiz yargı işi sayılması...madde 4), ticari nitelikte çekişmesiz yargı işlerinin asliye ticaret mahkemelerinde görülmesi (madde 5), asliye ticaret mahkemelerinin bulunmadığı yerlerde bu davaların asliye hukuk mahkemelerince görüleceği gerekçesiyle görevsizlik kararı verilmiştir.
+1163 sayılı Kanunun 81. maddesinde kooperatiflerin dağılma sebepleri düzenlenmiş olup, anılan maddeye göre mahkemeden alınacak karar ile kooperatif dağılır.
+6762 sayılı Türk Ticaret Kanununun 5. maddesinin yürürlükte bulunduğu dönemde asliye hukuk mahkemeleri ile ticaret mahkemeleri arasındaki ilişki iş bölümü ilişkisi iken, 6335 sayılı Kanunun 2. maddesi ile 6102 sayılı Türk Ticaret Kanununun 5. maddesinde yapılan değişiklikle asliye ticaret mahkemesi ile asliye hukuk mahkemesi ve diğer hukuk mahkemeleri arasında ilişki görev ilişkisi olarak değiştirilmiş ve bu durumda göreve ilişkin usul hükümlerinin uygulanacağı hükme bağlanmıştır. Ancak, 6335 sayılı Kanunun 38. maddesi uyarınca 6102 sayılı TTK’ya eklenen geçici 9. madde ile bu Kanunun göreve ilişkin hükümlerinin, bu Kanunun yürürlüğe girdiği 01.07.2012 tarihinden önce açılan davalarda uygulanmayacağı, bu davaların açıldıkları tarihte yürürlükte bulunan kanun hükümlerine tabi olduğu belirtilmiştir. Dava, 01.07.2012 tarihinden sonra açılmış olup, 1163 sayılı Kooperatifler Kanununun 99. maddesi uyarınca ticari dava niteliğini haiz ise de yargı çevresinde asliye ticaret mahkemesi bulunmadığından bu davanın asliye hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda belirtilen nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince ... Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 14/11/2016 tarihinde oy birliğiyle karar verildi.
