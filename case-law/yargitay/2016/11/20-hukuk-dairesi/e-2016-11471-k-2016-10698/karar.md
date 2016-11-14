@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2016/11471 E. , 2016/10698 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki davada ... 7. Asliye Hukuk ve ... 5. Tüketici Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeniyle yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, taşınmaz satışı için yapılan aracılıkta komisyon alacağının ödenmemesi nedeniyle başlatılan icra takibine itirazın iptali istemine ilişkindir.
+... 7. Asliye Hukuk Mahkemesince, uyuşmazlığın tüketici işleminden kaynaklandığı gerekçesiyle görevsizlik kararı verilmiştir.
+... 5. Tüketici Mahkemesi ise taraflar arasındaki sözleşme ve sözleşmeye konu yerin iş yeri niteliğinde oluşu dikkate alındığında davalının tüketici konumunda olmadığı, uyuşmazlığın çözümünde genel mahkemelerin görevli olduğu gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
+Dava tarihi itibariyle yürürlükte bulunan 6502 sayılı Kanunun 2. maddesinde; "Bu Kanunun her türlü tüketici işleri ile tüketiciye yönelik uygulamaları kapsar." denilmekte, aynı Kanunun 3. maddesinde "Tüketici işlemi; eser, taşıma, simsarlık, sigorta, vekalet, bankacılık ve benzeri sözleşmeler de dahil olmak üzere kurulan her türlü sözleşme ve işlemi ifade kapsar." şeklinde yeniden tanımlanmıştır.
+6502 sayılı Kanuna göre, davalı tüketici, taraflar arsında yapılan simsarlık (tellallık) sözleşmesi ise kanunun tanımladığı anlamda tüketici işlemidir.
+6502 sayılı Kanunun; tüketici işlemleri ile tüketiciye yönelik uygulamaların tüketici mahkemelerinde çözümünü öngören 73. maddesi hükmü ile, "Taraflardan birini tüketicinin oluşturduğu işlemler ile diğer kanunlarda düzenleme olması bu işlemin tüketici işlemi sayılmasını ve bu Kanunun göreve ilişkin hükümlerinin uygulanmasını engellemeyeceğini" düzenleyen 83/2. maddesinin açık hükmü nedeniyle somut uyuşmazlığa bakma görevi tüketici mahkemelerinin görev alanına girmiştir.
+Somut olayda, davacı, davalı ile aralarında emlak komisyonculuğu sözleşmesi imzalandığını, dava dışı satıcıyı ile davalıyı bir araya getirerek ön satış sözleşmesi imzalanmasını sağladığını, sözleşmede ücreti hak etmesine rağmen, davalının sözleşme bedelini ödemediğini ileri sürerek ödenmeyen komisyon ücret alacağının tahsili için başlattığı icra takibine yapılan itirazın iptalini istemiştir. Dosya içeriğinden emlak komisyonculuğu sözleşmesine konu yerin işyeri olduğu anlaşılmaktadır. Hal böyle olunca, davacı emlak komisyoncusunun mesleki faaliyette bulunan kişi konumunda, davalının da işyeri satın alan kişi olduğu, tarafların tüketici olmadıkları nazara alındığında uyuşmazlığın genel mahkemede görülüp sonuçlandırılması gerekir.
+SONUÇ:Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince ... 7. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 14/11/2016 gününde oy birliğiyle karar verildi.
