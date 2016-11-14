@@ -1,0 +1,6 @@
+(Kapatılan) 6. Hukuk Dairesi 2016/8891 E. , 2016/6651 K.
+
+"İçtihat Metni"
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davalı ve davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Her ne kadar Dairemizin 16/05/2016 gün, 2015/9433 – 3923 sayılı ilamı ile dosyanın Mahalli Mahkemesine geri çevrilmesine karar verilmiş ise de geri çevirme gereğinin yerine getirilmediğinin anlaşılmasına göre, karar katılma yolu ile davacı ... vekili tarafından temyiz edilmesine rağmen dosyada davacı vekilinden temyiz harcı alındığına ve katılma yolu ile temyiz dilekçesinin hangi tarihte temyiz defterine kaydedildiğine ilişkin bir belge ve kayda rastlanmadığından, temyiz harcı yatırılmış ise harç tahsil makbuzunun evraka eklenmesi ve temyiz dilekçesi temyiz defterine kaydedilmiş ise kayıt tarihinin tespit edilmesi, temyiz defterine kayıt tarihi itibariyle temyizin süresinde yapılıp yapılmadığının belirlenmesi, temyiz süresinde yapılmış, ancak temyiz harcı yatırılmamış ise davacıya muhtıra gönderilerek temyiz harcının ve giderlerinin tamamlattırılmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 14/11/2016 tarihinde oybirliğiyle karar verildi.
