@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2015/10623 E. , 2016/15160 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın eylemine uyan ve zamanaşımı bakımından lehine olan 765 sayılı TCK'nın 492/1. maddesindeki hırsızlık suçunun gerektirdiği cezanın türü ve üst sınırına göre; aynı Yasanın 102/4. ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık olağanüstü dava zamanaşımı süresine tabi olduğu ancak sanık hakkında 2009/109 E ve 2009/249 K sayılı ve 08.04.2009 tarihli hükümle verilen hükmün açıklanmasının geri bırakılması ile birlikte 5 yıllık denetim süresini içeren hükmün kesinleşme tarihi olan 17.04.2009 tarihinden hükmün açıklanmasına neden olan ihbara konu kesinleşen mahkumiyetin dayanağı suçun tarihi olarak bildirilen 28.07.2011 tarihleri arasındaki sürede dava zamanaşımının durduğu ve duran süreler düşüldükten sonra suç tarihi olan 28.12.2003 tarihinden karar tarihine kadar 7 yıl 6 aylık zamanaşımı süresinin dolmuş bulunması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak sanık hakkındaki hırsızlık suçundan açılan kamu davasının 5271 sayılı CMK'nın 223/8. maddesi uyarınca zamanaşımı nedeniyle DÜŞMESİNE, 14/11/2016 gününde oy birliğiyle karar verildi.
