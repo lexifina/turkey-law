@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2015/3919 E. , 2016/10615 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ve davalı Hazine vekilleri tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacılar vekili, 26/05/2014 havale tarihli dilekçesiyle; müvekkilinin maliki olduğu 2043 sayılı parselin kıyı kenar çizgisi içinde kaldığı gerekçesiyle tapu kaydının 2013 yılında kesinleşen mahkeme kararıyla iptal edilmesi nedeniyle müvekkilinin uğradığı zarardan TMK’nın 1007. maddesi uyarınca Hazinenin sorumlu olduğunu belirterek şimdilik 500.000,00.-TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı Hazineden tahsiline karar verilmesi isteğiyle dava açmıştır.
+Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne ve toplam 180.190,00.-TL tazminatın dava tarihi olan 26/05/2014 tarihinden itibaren işleyecek ve hesaplanacak yasal faiziyle beraber davalı Hazineden alınarak davacı ...’a ödenmesine karar verilmiş, hüküm davacı ile davalı Hazine vekilleri tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini isteğine ilişkindir.
+Tazminat isteğine dayanak 2043 parsel sayılı taşınmaz avlulu Kargir ev niteliğiyle ve 47,00 m² yüzölçümüyle davacı adına tapuda kayıtlı iken, ... Asliye Hukuk Mahkemesinin 01/12/2011 gün ve 2011/91 - 2011/78 sayılı kararı ile 2043 sayılı parselin kıyı kenar çizgisi içinde kaldığı gerekçesiyle tapu kaydının iptali ile tapudan terkinine ve üzerinde bulunan avlulu kargir evin yıkılmak suretiyle müdahalenin önlenmesine karar verilmiş ve bu karar Yargıtay denetiminden geçerek 27/06/2013 tarihinde kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanunun 16. maddesi ile 3402 sayılı Kanuna eklenen 36/A maddesi gereğince aşağıda yazılı onama harcının davacı gerçek kişiye yükletilmesine, Hazineden harç alınmasına yer olmadığına 14/11/2016 gününde oy birliği ile karar verildi.
