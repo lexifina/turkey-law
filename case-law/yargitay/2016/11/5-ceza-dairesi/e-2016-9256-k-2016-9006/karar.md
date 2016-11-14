@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9256 E. , 2016/9006 K.
+
+"İçtihat Metni"Hakaret ve tehdit suçlarından sanık ...'ın yapılan yargılanması sırasında; ... 11. Asliye Ceza Mahkemesiyle ... 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 11. Asliye Ceza Mahkemesinin 07/04/2016 gün ve 2016/457 E. 2016/455 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/11/2016 tarihinde oybirliğiyle karar verildi.
