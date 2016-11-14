@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9186 E. , 2016/8975 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve 5607 sayılı Yasaya muhalefet suçlarından sanık ...'in yapılan yargılanması sırasında; ... 34. Asliye Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 34. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 27/01/2016 gün ve 2016/27 E. 2016/25 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/11/2016 tarihinde oybirliğiyle karar verildi.
