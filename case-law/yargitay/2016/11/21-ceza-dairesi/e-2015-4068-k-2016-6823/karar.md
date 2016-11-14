@@ -1,0 +1,9 @@
+21. Ceza Dairesi 2015/4068 E. , 2016/6823 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+2297 sayılı Yargıtay Yasası'nın 6110 sayılı Yasa ile değişik 14. maddesinde “Ceza Dairelerinde, Daireler arasındaki işbölümünün belirlenmesinde, dava açılan belgedeki nitelendirme esas alınır. Açıklama ile sevk maddelerinin uyumsuz olduğu durumlarda, açıklamaya itibar edilir.” hükmü yer almaktadır. Yasa, sevk maddelerine değil, iddianamedeki tavsife ağırlık tanımıştır. Bu nedenle Ceza Dairelerinin görevinde Ceza Daireleri Başkanlar Kurulu'nun yerleşik kararlarında da belirtildiği üzere tavsif esas alınmalıdır. Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir.” hükmü uyarınca; Yargıtay Ceza Daireleri Başkanlar Kurulu'nun 22.12.2015 gün ve 2015/Bşk-280 Esas, 2015/591 sayılı kararında; "TCK'nun 204/3. maddesinin temel ceza değil artırım içerdiği, ceza dairelerinin görevlerinin belirlenmesinde artırım maddelerinin dikkate alınamayacağı" belirtilmiştir.
+....Cumhuriyet Başsavcılığı’nın 25.06.2009 gün ve 2009/1347 sayılı iddianamesi ile sanıkların, kamu kurumlarından trafik tescil müdürlüğünün maddi varlıklarından olan sahte düzenlenmiş sürücü belgesi ile araç kiralayıp, müştekiye satmak suretiyle resmi belgede sahtecilik ve dolandırıcılık suçlarını işlediklerinin iddia olunması karşısında, 5237 sayılı TCK'nun 204/1-3 ve 158/1-d maddelerinde öngörülen "resmi belgede sahtecilik ve kamu kurum ve kuruluşlarını araç olarak kullanmak suretiyle dolandırıcılık" suçu tavsif edilerek dava açılmıştır.
+Bu itibarla, iddianamedeki anlatıma, temyizinin kapsamına, Başkanlar Kurulu kararlarına ve Yargıtay Kanunu'nun 14. maddesine göre temyiz inceleme görevinin Yüksek 15. Ceza Dairesi'ne ait olduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 14.11.2016 tarihinde oybirliğiyle karar verildi.
