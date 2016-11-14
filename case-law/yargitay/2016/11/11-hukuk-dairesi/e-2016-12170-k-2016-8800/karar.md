@@ -1,0 +1,16 @@
+11. Hukuk Dairesi 2016/12170 E. , 2016/8800 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... .... Asliye Ticaret Mahkemesi’nce verilen .../02/2016 tarih ve 2015/233-2016/180 sayılı kararın Yargıtayca incelenmesi davalı vekili, fer'i müdahil ... vekili ve fer'i müdahil ... vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili; müvekkilinin 1999 tarihinde ..... A.Ş’nin banka çalışanlarının yanlış yönlendirmesi neticesinde banka nezdindeki off shore hesabına ....500,00 TL yatırdığını, bankaya el konulması sonrasında müvekkiline parasının ödenmediğini, banka yöneticilerinin paravan kıyı bankası kurarak suç işleme amacına yönelik planlı ve kasıtlı şekilde mevduat sahiplerini dolandırdıklarının ceza yargılamasında açığa çıktığını, davalı bankanın ..... A.Ş'nin halefi olması nedeniyle oluşan zarardan sorumlu olduğunu ileri sürerek ....500,00 TL’nin mevduata uygulanan en yüksek faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı ...Ş. vekili; borcun asıl sorumlusunun ... olduğunu savunarak davanın reddini istemiştir.
+Fer'i müdahil ... vekili; davacının serbest iradesiyle parasını devlet güvencesi altında olmayan off shore hesabına yatırdığını ve bu nedenle sonuçlarına katlanması gerektiğini savunarak davanın reddini istemiştir.
+Fer'i müdahil ... vekili; dava konusu alacağa ilişkin müvekkilinin herhangi bir sorumluluğunun bulunmadığını savunarak davanın reddini istemiştir.
+Mahkemece, tüm dosya kapsamına göre; uyuşmazlığın bankacılık işleminden kaynaklandığı ve 6502 sayılı Kanun'un .../k-l ve 73. maddeleri gereğince tüketici mahkemesinin görev alanına girdiği gerekçesiyle mahkemenin görevsizliğine karar verilmiştir.
+Kararı, davalı vekili, feri müdahil ... vekili ve feri müdahil ... vekili temyiz etmiştir.
+...-Mahkemece verilen kararı temyiz eden fer'i müdahil ...'ın dilekçesi süresinde sunulmuş olmakla birlikte, temyiz defterine kaydedilmediği ve temyiz harcının yatırıldığına dair makbuzun da dosya kapsamında bulunmadığı tespit edilmiştir. Temyiz dilekçesinin verilme usulü HUMK 434. maddesinde açıklanmış olup, buna göre temyiz dilekçesinin temyiz defterine kayıt ettirilip, yasal süre içerisinde temyiz harcının yatırılmış olması gerekmektedir. Bu itibarla, fer'i müdahil ... vekilinin yukarıda belirtilen işlemler yapılmaksızın verilmiş temyiz dilekçesinin incelenme kabiliyeti bulunmaması nedeniyle temyiz isteminin reddine karar verilmesi gerekmiştir.
+...-Dosyadaki yazılara kararın dayandığı delillere gerektirici sebeplere göre, davalı vekilinin, fer'i müdahil ... vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda (...) nolu bentte açıklanan nedenlerle, fer'i müdahil ... vekilinin temyiz istemlerinin REDDİNE, (...) nolu bentte açıklanan nedenlerle davalı vekilinin, fer’i müdahil ... vekilinin tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, fer'i müdahil ...'den harç alınmasına yer olmadığına, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, .../.../2016 tarihinde oybirliğiyle karar verildi.
