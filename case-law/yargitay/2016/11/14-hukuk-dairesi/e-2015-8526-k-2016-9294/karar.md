@@ -1,0 +1,11 @@
+14. Hukuk Dairesi 2015/8526 E. , 2016/9294 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+Davacı vekili tarafından, davalı aleyhine 08.07.2014 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 24.03.2015 günlü hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesi isteğine ilişkindir.
+Mahkemece, davanın kabulü ile ortaklığın aynen taksim suretiyle giderilmesine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve dosya kapsamına göre davacı vekilinin aşağıdaki bendin kapsamı dışındaki temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2- Davacı vekilinin diğer temyiz itirazlarına gelince; mahkemece davanın kabulü ile ortaklığın aynen taksim suretiyle giderilmesine karar verilmesinde bir isabetsizlik bulunmamakta ise de, aynen taksim halinde tahsili gereken harç miktarı ile harcın kimden ne oranda alınacağının gösterilmemiş olması ve ortaklığın aynen taksim suretiyle giderilmesine rağmen satış bedelinin dağıtılmasına ve satış memuru görevlendirilmesine ilişkin hükümler kurulması doğru görülmemiştir. Ancak, anılan bu hususlar kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK'nın 438/7. maddesi gereğince hüküm sonucunun aşağıdaki şeklinde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle davacı vekilinin temyiz itirazlarının reddine, (2) numaralı bent uyarınca davacı vekilinin temyiz itirazının kabulü ile, hüküm sonucunun; (b) ve (c) bentlerinin hüküm fıkrasından çıkarılmasına, (d) bendinin hükümden çıkartılarak yerine "taksim edilen taşınmazın değeri üzerinden alınması gerekli binde 4,55 oranındaki harcın taraflardan tapu kaydındaki payları oranında alınarak hazineye irat kaydına’’ ibaresinin eklenmesine, hükmün DÜZELTİLMİŞ ve değiştirilmiş bu şekli ile ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 14.11.2016 tarihinde oybirliği ile karar verildi.
