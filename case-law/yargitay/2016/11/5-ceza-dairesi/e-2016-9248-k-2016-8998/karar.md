@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9248 E. , 2016/8998 K.
+
+"İçtihat Metni"Hükümlü veya tutuklunun kaçması suçundan sanık ...'nın yapılan yargılanması sırasında; ... Asliye Ceza Mahkemesiyle ... 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 7. Asliye Ceza Mahkemesinin 23/06/2016 gün ve 2015/618 E. 2016/455 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/11/2016 tarihinde oybirliğiyle karar verildi.
