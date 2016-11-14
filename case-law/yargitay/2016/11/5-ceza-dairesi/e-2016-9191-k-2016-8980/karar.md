@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9191 E. , 2016/8980 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 11. Ağır Ceza Mahkemesiyle ... 28. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 28. Asliye Ceza Mahkemesinin 14/04/2016 gün ve 2008/266 E. 2016/189 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/11/2016 tarihinde oybirliğiyle karar verildi.
