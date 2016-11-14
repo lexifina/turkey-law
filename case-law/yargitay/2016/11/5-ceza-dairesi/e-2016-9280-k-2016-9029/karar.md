@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9280 E. , 2016/9029 K.
+
+"İçtihat Metni"Kasten yaralama ve 6136 sayılı Yasaya muhalefet suçlarından sanık ...'ın yapılan yargılanması sırasında; ... 18. Asliye Ceza Mahkemesiyle ... 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 18. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Ağır Ceza Mahkemesinin 06/06/2016 gün ve 2016/225 E. 2016/244 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/11/2016 tarihinde oybirliğiyle karar verildi.
