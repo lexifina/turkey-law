@@ -1,0 +1,13 @@
+23. Ceza Dairesi 2015/9588 E. , 2016/9633 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 62, 52/2 ve 50. maddeleri uyarınca 6.000 TL ve 2.000 TL adli para cezasına ilişkindir.
+
+Dosya incelenerek gereği düşünüldü:
+Sanık ve katılan Ankara Ulus'ta bulunan.... otelinde kalmakta iken katılanın emeklilik sorunlarını mali müşavir olduğunu söyleyen sanıkla paylaştığı, sanık konunun mahkemelik olmadığını, sosyal güvenlik kurumu ile yapılacak görüşmelerde sorunun çözüme kavuşacağını söylediği ve masraf olarak 500 TL aldığı, daha sonra katılan sorunun hala çözülmemiş olması nedeniyle tekrar katılanla irtibata geçtiği, bu kez sanığın sorunun çözümü için Malatya'ya gelmesi gerektiğini ve masrafını karşıladığı takdirde gelebeliceğini söylemesi üzerine katılanın sanığın hesabına 40 TL para gönderdiği, ancak sanığın Malatya'ya gelmediği, katılanın bahsettiği sorunları çözmediği gibi katılanın mali müşavir de olmadığı, bu şekilde sanığın dolandırıcılık suçunu işlediği iddia ve kabul olunan olayda ;
+Katılanın anlatımı, banka ekstreleri, vodafondan gelen yazı cevapları ve tüm dosya kapsamına göre sanığın eyleminin dolandırıcılık suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+
+Yargıtay Ceza Genel Kurulunun 19.06.2007 tarih ve 2007/10-108 E., 2007/152 K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, yeterli ve yasal gerekçe gösterilmeksizin adli para cezasının alt sınırın üzerinde 120 gün olarak tayin edilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 6723 sayılı Kanun’un 33. maddesi ile değişik 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla "120 GÜN", "100 GÜN" ve "2.000 TL" ibarelerinin tamamen çıkartılarak yerine, sırasıyla "5 GÜN", "4 GÜN" ve "80 TL" eklenmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 14.11.2016 tarihinde oybirliğiyle karar verildi.
