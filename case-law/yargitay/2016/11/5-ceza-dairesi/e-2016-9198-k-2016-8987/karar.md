@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9198 E. , 2016/8987 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma, konut dokunulmazlığını ihlal, tehdit, hakaret ve 6136 sayılı Yasaya muhalefet suçlarından sanık ... ve suç ortaklarının yapılan yargılanmaları sırasında; ... 13. Ağır Ceza Mahkemesiyle ... 15. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 13. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 15. Asliye Ceza Mahkemesinin 14/04/2016 gün ve 2016/254 E. 2016/198 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/11/2016 tarihinde oybirliğiyle karar verildi.
