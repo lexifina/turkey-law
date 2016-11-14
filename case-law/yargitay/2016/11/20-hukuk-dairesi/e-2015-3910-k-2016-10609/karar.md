@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2015/3910 E. , 2016/10609 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar ile davalı Hazine vekilleri tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacılar vekili, 11/04/2014 havale tarihli dilekçesiyle; müvekkillerinin maliki olduğu 2182 sayılı parselin kıyı kenar çizgisi içinde kaldığı gerekçesiyle tapu kaydının 2013 yılında kesinleşen mahkeme kararıyla iptal edilmesi nedeniyle müvekkillerinin uğradığı zarardan TMK’nın 1007. maddesi uyarınca Hazinenin sorumlu olduğunu belirterek şimdilik 1.000.000,00.-TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı Hazineden tahsiline karar verilmesi isteğiyle dava açmıştır.
+Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne ve toplam 430.048,00.-TL tazminatın davalı Hazineden alınarak, 107.512,00.-TL'sinin davacılardan ...'e; 161.268,00.-TL'sinin davacılardan ... ...'e ve 161.268,00.-TL'sinin davacılardan ...'a dava tarihi olan 11/04/2014 tarihinden itibaren işleyecek ve hesaplanacak yasal faiziyle beraber ödenmesine karar verilmiş, hüküm davacılar ile davalı Hazine vekilleri tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini isteğine ilişkindir.
+Tazminat isteğine dayanak 2182 parsel sayılı taşınmaz Ahşap ev niteliğiyle ve 89,00 m² yüzölçümüyle davacılar adına tapuda kayıtlı iken, ... Asliye Hukuk Mahkemesinin 24/11/2011 gün ve 2011/31 – 2011/76 sayılı kararı ile 2182 sayılı parselin kıyı kenar çizgisi içinde kaldığı gerekçesiyle tapu kaydının iptali ile tapudan terkinine ve üzerindeki ahşap evin yıkılmak suretiyle müdahalenin önlenmesine karar verilmiş ve bu karar Yargıtay denetiminden geçerek 27/06/2013 tarihinde kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının davacı gerçek kişilere yütletilmesine, Hazineden harç alınmasına yer olmadığına 14/11/2016 günü oy birliği ile karar verildi.
