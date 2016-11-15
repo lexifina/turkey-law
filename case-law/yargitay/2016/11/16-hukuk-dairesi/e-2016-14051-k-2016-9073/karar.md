@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2016/14051 E. , 2016/9073 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+...
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... sonucu ... Köyü çalışma alanında bulunan temyize konu 109 ada 14 ve 112 ada 1 parsel sayılı 5.174,92 ve 3.690,62 metrekare yüzölçümündeki taşınmazlardan 109 ada 14 parsel sayılı taşınmaz tapu kaydı, taksim ve kazandırıcı zamanaşımı zilyetliği nedeni ile ... adına 112 ada 1 parsel sayılı taşınmaz ise tapu kaydı ve kazandırıcı zamanaşımı zilyetliği nedeni ile 1/3 payla ... çocukları ... ve ... adına tescil edilmiş, daha sonra tapuda ...'in payı miras yolu ile ... ve...'in payları ise satış yolu ile ... mirasçısı ...'e intikal etmiştir. Davacı ..., dava konusu taşınmazın müşterek muris ...'den geldiği ve kendisinin de mirasçısı olduğu iddiası ile miras payı oranında tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulü ile çekişmeli 109 ada 14 parsel sayılı taşınmazın tapu kaydının miras hissesi oranında iptali ile 6/24 payın davacı ... adına tapuya tesciline, geri kalan payın davalı ... üzerine bırakılmasına, 112 ada 1 parsel ... mirasçıları... ve ... yönünden husumetten reddine, davalı ...'in satın alma yolu ile devraldığı hisseler yönünden husumetten reddine, diğer davalılar ... ...'in intikalle gelen toplam 1/3 hisse yönünden davanın kabulü ile davacının miras payı oranında davalıların hissesinin iptaline, davacı ... hissesinin 6/72 pay olarak tapuya tesciline, kalan 66/72 diğer davalılar ..., ve ... üzerine iştiraken bırakılmasına karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 15.11.2016 gününde oybirliği ile karar verildi.
