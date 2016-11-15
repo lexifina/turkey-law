@@ -1,0 +1,10 @@
+7. Hukuk Dairesi 2016/34508 E. , 2016/19390 K.
+
+"İçtihat Metni"
+
+Mahkemesi :İş Mahkemesi
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen Direnme kararı süresi içinde davalı vekili tarafından temyiz edilmekle temyiz isteğinin süresinde olduğu ve Dairemizin 6352 sayılı Kanun'un 40 ıncı maddesi ile eklenen 5521 sayılı İş Mahkemeleri Kanunu'nun Geçici 2 nci maddesi uyarınca öncelikle inceleme yetkisi olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü;
+Dairemiz ile yerel mahkeme arasındaki uyuşmazlık, davacının çalışmalarının mevsimlik iş kapsamında olup olmadığı ve buna bağlı olarak yıllık izin ücretine hak kazanıp kazanmadığı noktasında toplanmaktadır.
+Dairemizin “...Dairemizce temyiz incelemesine tabi tutulan karar ile içerik olarak örtüşen çok sayıda kararın da temyiz incelemesi yapılmış olup davacı ile benzer işte çalışan işçilerin mevsimlik olarak çalıştıkları sonucuna varılmıştır. Bilindiği üzere mevsimlik işçilerin yıllık izne hak kazanmaları mümkün değildir. Ancak bu kuralın iki istisnası söz konusudur. İlk olarak eğer işçinin bir takvim yılı içerisinde 11 ayı (330 gün) aşan çalışması var ise yalnızca o yıl yıllık izne hak kazanır. İkinci olarak ise işin mahiyetine göre her yıl çalışma dönemi olarak belirlenen dönem (mevsim) dışında çalışma söz konusu ise o yıl ile kısıtlı çalışma süresi yıllık izin ücreti hesabında nazara alınır. Mahkemece tüm çalışma süresi aralıklı çalışma kabul edilerek yıllık izin ücretine hükmedilmiştir. Mahkemece yapılacak iş işyerindeki çalışma mevsimini belirleyip davacının mevsim dışında çalışması olan yıllardaki çalışma süreleri ile 11 ayı aşan çalışması olan yıllardaki çalışma sürelerini yıllık izin hesabında dikkate alarak karar vermektir. Eksik araştırma ile hüküm kurulması isabetsizdir.“ gerekçesi ile verdiği bozma kararının usul ve yasaya uygun olmasına, yerleşik uygulamanın da bu yönde bulunmasına göre direnme kararının yerinde olmadığı anlaşıldığından, temyiz incelemesi yapılmak üzere dosyanın 5521 sayılı İş Mahkemeleri Kanununun Geçici Ek 2 nci maddesi uyarınca yetkili ve görevli YARGITAY HUKUK GENEL KURULU'NA GÖNDERİLMESİNE, 15/11/2016 tarihinde oybirliğiyle karar verildi.
