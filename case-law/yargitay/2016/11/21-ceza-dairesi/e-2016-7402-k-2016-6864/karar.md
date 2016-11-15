@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2016/7402 E. , 2016/6864 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı Vergi Usul Kanunu'na muhalefet
+HÜKÜM : Beraat
+
+Sanığın 2002-2003 takvim yıllarına ait yasal defterleri usulüne uygun şekilde yapılan tebligata rağmen ibraz etmediğinin iddia edildiği somut olayda, sanığın 2002 ve 2003 yılına ilişkin ticari defterlerinin şirketin merkezini taşıdığı sırada aracında meydana gelen yangın sırasında yandığından ibraz edemediğini savunması, bozma üzerine yapılan yargılamada getirtilen ... Asliye Ticaret Mahkemesinin 2003/445 Esas sayılı kararının incelenmesinde "davanın kısmen kabul kısmen reddi ile 2002-2003 takvim yıllarına ait mal çıkış faturaları ve irsaliyeler ile mal giriş faturalarının meydana gelen sel baskınında zayi olduğunun tespit edilmesi nedeniyle zayi belgesinin verilmesine, işletme defteri, envanter defteri ve yevmiye defteri ile ilgili zayi belgesi verilmesi talebinin ise reddine" karar verildiğinin anlaşılması karşısında; incelenmesi talep edilen yasal defterlerin zayi olduğuna ilişkin alınmış bir karar bulunmadığından eyleminin, 213 sayılı V.U.K.nun 359/a-2. madde ve fıkrası uyarınca mahkumiyeti gerektirdiği gözetilmeden ... 1. Asliye Ticaret Mahkemesinin yukarıda belirtilen kararından bahisle yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 6723 sayılı Yasa ile değişik 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 15.11.2016 gününde oybirliğiyle karar verildi.
