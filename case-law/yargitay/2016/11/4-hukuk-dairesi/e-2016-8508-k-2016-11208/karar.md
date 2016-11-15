@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2016/8508 E. , 2016/11208 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 04/07/2013 gününde verilen dilekçe ile alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın zamanaşımından reddine dair verilen 19/03/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, yersiz ödenen vergi borçlarının davalıdan tahsili istemine ilişkindir. Mahkemece, davanın zamanaşımı nedeniyle reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı vekili, taşınmazlarının satılarak devredilmiş olduğundan devir tarihinden itibaren çöp ve emlak vergilerinin devralan şahıslara tahakkuk ettirilmesi gerektiğini, devir işleminin belediyeye bildirilmiş olmasına rağmen 7 yıl boyunca vergilerin davacı Vakfa tahakkuk ettirildiğini, bir kısmının elden, bir kısmının ise banka hesaplarına haciz konularak tahsil edildiğini belirterek, davalı Belediyece yersiz tahsil edilen çöp ve emlak vergilerinin davalıdan tahsilini talep etmiştir.
+Davalı, zamanaşımı ve esas yönünden davanın reddini savunmuştur.
+Davalı ... bir kamu tüzel kişiliği olup kural olarak, eylem ve işlemleri kamusal nitelik taşır. Dava konusu olayda; davacı, davalı ... tarafından yersiz olarak tahsil edilen vergi borçlarının iadesini istemiştir. O halde istem, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 2/1-b maddesi hükmüne göre tam yargı davasının konusunu oluşturmaktadır. Bu tür davaların idare hukuku kuralları çerçevesinde ve idari yargı yerinde görülmesi gerektiği açıktır. Görev sorunu, kamu düzenine ilişkin olup açıkça veya hiç ileri sürülmese de yargılamanın her aşamasında mahkemelerce kendiliğinden gözetilir.
+Mahkemece, açıklanan olgular gözetilerek, yargı yolu bakımından mahkemenin görevsizliği nedeniyle dava dilekçesinin reddine karar verilmesi gerekirken, yazılı şekilde karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre davacının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 15/11/2016 gününde oybirliğiyle karar verildi.
