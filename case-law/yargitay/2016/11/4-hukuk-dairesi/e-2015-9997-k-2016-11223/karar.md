@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2015/9997 E. , 2016/11223 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı .. aleyhine 19/12/2006 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 23/10/2014 günlü kararın Yargıtay'ca duruşmalı olarak incelenmesi davalı vekili, duruşmasız olarak incelenmesi de davacı vekili tarafından istenilmekle, daha önceden belirlenen 15/11/2016 duruşma günü için yapılan tebligat üzerine davalı vekili Avukat ... ile karşı taraftan davacı vekilleri Avukat ... ve Avukat .. geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hâkimi tarafından hazırlanan rapor ile dosya içerisindeki kâğıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davacı yararına takdir olunan .. TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının .. TL'sinin davalıya, .. TL'sinin de davacıya yükletilmesine, peşin alınan harçların bundan mahsubuna 15/11/2016 gününde oybirliğiyle karar verildi.
