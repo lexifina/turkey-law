@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2015/1667 E. , 2016/7588 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında, sürücü belgesi alma şartlarını taşımadığı halde sahte diploma fotokopisine istinaden sürücü belgesi aldığı iddiasıyla açılan kamu davasında; davanın tefrik edildiği ...i 1. Ağır Ceza Mahkemesinin 2009/56 Esas, 2012/304 karar sayılı ana dava dosyasında, sürücü kursunun sahibi, yöneticisi, çalışanı ve öğretmenleri olan sanıklar ile sürücü belgesi alma şartlarını taşımadıkları halde sahte belgelere istinaden sürücü belgesi alan sanıklar hakkında kurulan mahkumiyet hükümlerinin, Dairemizin 23.12.2013 gün 2013/17803-19740 E/K sayılı ilamı ile sanıklar hakkında mevcut olan başkaca soruşturma evraklarının akıbetinin araştırılıp sürücü kursunda öğretmen olarak çalışan sanıklar hakkında da soruşturma izni alınması gerekliliği nedeniyle bozularak iade edildiğinin anlaşılması karşısında,gerçeğin ve suç vasfının kuşkuya yer vermeyecek biçimde tespiti bakımından, belirtilen dava dosya akıbeti araştırılıp mümkünse mevcut dava ile birleştirilmesi, aksi halde özetinin duruşma tutanağına geçirilip, bu davayı ilgilendiren onaylı örneklerinin dosyaya intikal ettirilerek sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden yazılı şekilde eksik inceleme sonucu hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 16.11.2016 gününde oybirliği ile karar verildi.
