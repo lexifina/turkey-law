@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/5697 E. , 2016/12734 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Uygulama : TCK 179/3-2, 53. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+5271 sayılı CMK'nın 5728 sayılı Kanunun 562. maddesiyle değişik 231. maddesindeki "hükmün açıklanmasının geri bırakılması"na ilişkin düzenlemenin sanık hakkında uygulanıp uygulanmamasına karar verilirken, dosyaya yansıyan bilgi ve kanıtlar birlikte ve isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle takdir hakkında kullanılması ve sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak, yeniden suç işleyip işlemeyeceği hususunda ulaşılacak kanaate göre, hükmün açıklanmasının geri bırakılmasının gerekip gerekmediğine karar verilmesi gerekirken, somut olayda, 19/03/2015 tarihli ilk duruşmada pişmanlığını dile getiren, atılı suçu ikrar eden, tayin olunan hapis cezası, kişiliği, sosyal ve ekonomik durumu ile suçun işlenmesindeki özelliklere göre sabıkasız olan sanığın, dosyaya yansıyan zapta geçirilmiş olumsuz davranışları bulunmadığı gözetilmeden “sanığın pişmanlık hali tespit olunmadığından ve kişilik özellikleri nazara alınarak cezasının ertelenmesi veya hükmün açıklanmasının geri bırakılmasına karar verilmeyerek” şeklinde isabetsiz ve çelişkili gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi;
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 16.11.2016 tarihinde oybirliğiyle karar verildi.
