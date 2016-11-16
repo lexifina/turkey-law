@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2016/1944 E. , 2016/8290 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza
+
+Kullanmak için uyuşturucu veya uyarıcı madde satın alma suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu’nun 191/1, 62/1 ve 52. maddeleri uyarınca 6.000 Türk lirası adli para cezası ile cezalandırılmasına, aynı Kanun’un 191/2. maddesi gereğince hakkında 1 yıl süreyle denetimli serbestlik tedbiri uygulanmasına dair ... Sulh Ceza Mahkemesi’nin 07.10.2011 tarihli ve 2010/1472 esas, 2011/1569 sayılı kararını müteakip, hükümlünün denetimli serbestlik tedbirine uyması sebebiyle açılan kamu davasının düşürülmesine ilişkin ... Asliye Ceza Mahkemesi’nin 09.11.2015 tarihli ve 2010/32 esas, 2011/12 sayılı ek kararı ile ilgili olarak;
+
+1-Sanık hakkında verilen 09.11.2015 tarihli düşme kararından önce, 28.06.2014 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 6545 sayılı Kanun ile 5237 sayılı Kanun'un 191. Maddesinde değişiklik yapıldığı cihetle sanığın hukuki durumunun yeniden belirlenmesi gerektiği gözetilmeksizin yazılı şekilde karar verilmesinde,
+
+2-5237 sayılı Türk Ceza Kanunu’nun 191/7. maddesi uyarınca, sanığın tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması hâlinde mahkûm olduğu cezanın infaz edilmiş sayılacağı ve Cumhuriyet savcılığınca sadece yerine getirme fişi tanzim edilmesi gerektiği gözetilmeden, sanığın tedavi ve denetimli serbestlik tedbirine uyduğundan bahisle kamu davasının düşürülmesine karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Adalet Bakanlığı’nın 14.10.2016 tarih ve 94660652-105-34-7033-2016-Kyb sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığı’nın 25.10.2016 tarih ve 2016/381752 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdii kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran bu gerekçelerle yerinde görüldüğünden, .... Asliye Ceza Mahkemesi’nin 09.11.2015 tarihli ve 20132 - 2011/12 Ek karar sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığı’na TEVDİİNE, 16.11.2016 tarihinde oybirliğiyle karar verildi.
