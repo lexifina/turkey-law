@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2015/5662 E. , 2016/7614 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Sahtecilik suçlarında yapılan sahteciliğin belli bazı kişilere karşı değil, objektif olarak herkese karşı aldatıcılık niteliğine sahip olması gerektiği cihetle; dağlık araziden Türkiye'ye girip minibüsle Iğdır iline giderken yol kontrol noktasında suç tarihinde yakalanan sanıkların görevli memurlara ibraz ettikleri pasaportların sahte olduğunun iddia olunması, Kriminal Laboratuvarının 15.06.2012 tarihli raporu ile yapılan sahteciliğin ilk nazarda ve kolaylıkla farkedilemeyecek nitelikte olduğundan aldatma yeteneği bulunduğunun belirlenmesi, mahkemece yapılan gözlemde fotoğraf ve kimlik bilgilerinin bulunduğu 2. sayfa yüzeylerinin ve giriş çıkış mühürlerinin sahte olduğu kanaati uyandıran bir tespite yer verilmemesi, 7. celsede dinlenen bilirkişinin bazı gümrük müdürlüklerinde çalışan personelin dahi sahteliği tespit edemeyeceğini belirtmesi, asılları dosya arasında bulunan suça konu pasaportların üzerinde heyetimizce yapılan gözlemde de, değişikliğin ilk bakışta dikkat çekmediği ve belgelerin aldatıcılık niteliğinin bulunduğunun tespit edilmesi karşısında, sanıkların savunmaları alındıktan sonra hukuki durumlarının takdir ve tayini gerekirken hatalı gerekçe ile yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca istem gibi BOZULMASINA, 16.11.2016 gününde oybirliği ile karar verildi.
