@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2016/9593 E. , 2016/7586 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+1- Sanık hakkında 2005 takvim yılında sahte fatura düzenlediği iddiasıyla açılan kamu davasında;sahte fatura düzenleme suçunda suçun maddi konusunun fatura olması ve 213 sayılı Vergi Usul Kanunu'nun 227. maddesinin 3. fıkrasındaki ''Bu Kanuna göre kullanılan veya bu Kanun'un Maliye ve Gümrük Bakanlığına verdiği yetkiye dayanılarak kullanma mecburiyeti getirilen belgelerin, öngörülen zorunlu bilgileri taşımaması halinde bu belgeler vergi kanunları bakımından, hiç düzenlenmemiş sayılır'' şeklindeki düzenlemeye göre de faturaların Vergi Usul Kanunu'nun 230. maddesinde öngörülen zorunlu bilgileri içermesinin gerekmesi ve 2005 takvim yılında düzenlendiği iddia olunan son sahte fatura tarihinin dava zamanaşımı yönünden de önemli bulunması karşısında, gerçeğin kuşkuya yer vermeyecek bir biçimde belirlenebilmesi için; 2005 takvim yılında düzenlendiği iddia olunan suça konu fatura asıllarından kanaat oluşturacak sayıda temin edilip dosya arasına konulmasından sonra incelenerek, Kanunda öngörülen şekil şartlarını taşıyıp taşımadığının tespit edilmesi ve sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde mahkumiyet kararı verilmesi,
+2-Kabule göre de;
+a)5237 sayılı TCK'nun 43. maddesine göre "bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi" halinde zincirleme suç hükümlerinin uygulanması gerektiği; somut olayda sanığın 2005 takvim yılı içinde farklı tarihlerde birden fazla sahte fatura düzenlediğinin iddia ve kabul olunmasına karşın hakkında zincirleme suç hükümlerinin uygulanmaması,
+b) 5237 sayılı TCK’nun 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş,sanık ile katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 16.11.2016 gününde oybirliği ile karar verildi.
