@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2016/5534 E. , 2016/6718 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davalılar ve davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, ödenmeyen kira bedelinin tahsili için yapılan takibe vaki itirazın iptali istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmesi üzerine karar taraf vekilleri tarafından temyiz edilmiş ise de davacı vekili 29/07/2016 tarihli dilekçesi ile davadan feragat ettiklerini bildirmiştir. Dosyada mevcut vekaletnamede davacı vekilinin feragat yetkisinin olduğu görülmüştür. 01/10/2011 tarihinde yürürlüğe giren 6100 Sayılı Hukuk Muhakemeleri Kanununun 310 ve devamı maddelerine göre feragat kesin hüküm gibi hukuki sonuç doğurur ve hüküm kesinleşinceye kadar her zaman yapılabilir. Bu durumda mahkemece davacının feragati hakkında bir karar verilmek üzere hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin davadan feragat etmesi nedeniyle yerel mahkemece bir karar verilmek üzere hükmün ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edenlere iadesine, 16/11/2016 tarihinde oybirliğiyle karar verildi.
