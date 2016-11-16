@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2016/10646 E. , 2016/12713 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62/1, 53/6, 63. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü, sanığın idaresindeki aracı ile gündüz vakti meskun mahal dışında yer alan iki yönlü yolda seyrettiği esnada direksiyon hakimiyetini kaybederek karşı yönde seyreden araca karşı şerit içinde çarpması sonucu 5 kişinin ölümüne, 3 kişinin ise nitelikli şekilde yaralanmalarına neden olduğu olayda, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. ve 22/4. maddelerinde yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın asli kusurlu olduğunun mahkemece de kabul edildiği somut olayda, temel cezanın asgari hadden daha fazla uzaklaşılarak belirlenmesi gerektiğinin gözetilmemesi ile kendilerini üç ayrı vekaletname ile aynı vekille temsil ettiren katılanlar lehine üç ayrı vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, sanığın olayda kusurunun bulunmadığına, önüne aniden köpek çıkması sonucu direksiyon hakimiyetini kaybettiğine, yeterli araştırma yapılmadan sanığın asli kusurlu olarak değerlendirildiğine ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 16.11.2016 tarihinde oybirliğiyle karar verildi.
