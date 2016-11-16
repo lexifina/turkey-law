@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2016/2909 E. , 2016/10383 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere, aracın müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Sanık ...’ın temyiz itirazları üzerine yapılan incelemede;
+Hükmün açıklanmasının geri bırakılması müessesesine objektif koşullar bakımından engel hali bulunmadığı anlaşılan sanığın hükmün açıklanmasının geri bırakılmasını talep ettiği ve karar yerinde 5271 sayılı CMK'nın 231/6-(b) bendinde düzenlenen sübjektif şarta ilişkin bir değerlendirmede yapılmadığı nazara alınarak; sanığın aracında olduğu anlaşılan 100 litre kaçak ve ulusal marker seviyesi geçersiz akaryakıt için kaçak eşyaya mahsus tespit varakası düzenlettirilmesinin ardından tespit edilecek gümrük vergi miktarının sanığa kamu zararı olarak bildirilmesi sonucunda sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden, kamu zararının ödenmemesi nedeniyle başka gerekçe de gösterilmeden ve diğer objektif ve sübjektif değerlendirmeler yapılmadan hükmün açıklanmasının geri bırakılmasına yer olmadığına hükmedilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün, 5320 sayılı Yasa'nın 8/1 maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA,
+II- Sanık ...’ın temyiz itirazları üzerine yapılan incelemede;
+Her ne kadar Olay Yeri Yakalama Üst Arama Tutanağında sanık ...’ın kullandığı ... plaka sayılı çekicinin mazot almak için sırada beklediği belirtilmiş ise de, sanık ...’nin suçlamayı kabul etmediğine dair aşamalardaki samimi ve istikrarlı beyanları karşısında, yukarıda bahsedilen tutanak haricinde mahkumiyetine konu suçu işlediğine ilişkin başkaca delil bulunmadığı halde beraat kararı verilmesi gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün, 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA,
+III- Sanık ... müdafıinin temyiz itirazları üzerine yapılan incelemede;
+5271 sayılı CMK'nın 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine objektif koşullar bakımından engel hali bulunmadığı anlaşılan sanığın savunmasında hükmün açıklanmasının geri bırakılmasını kabul ettiği ve zararı taksitler halinde ödeyebileceğini beyan ettiği gözetilmekle, karar yerinde hükmün açıklanmasının geri bırakılmasının koşulları arasında sayılan ve 5271 sayılı CMK'nın 231/6-(b) bendinde düzenlenen sübjektif şarta ilişkin olumlu veya olumsuz bir değerlendirme yapılmadığı da nazara alınarak, gerektiğinde 5271 sayılı CMK'nın 231/9. fıkrası da gözetilerek bir karar verilmesi gerekirken, sanığa kamu zararını ödemediğinden dolayı hükmün açıklanmasının geri bırakılmasına yer olmadığına hükmedilmesi,
+Yasaya aykırı, sanık müdafıinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 16/11/2016 günü oybirliğiyle karar verildi.
