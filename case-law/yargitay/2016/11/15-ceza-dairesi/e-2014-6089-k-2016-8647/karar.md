@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/6089 E. , 2016/8647 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK 158/1-h, 52, 53 md gereği mahkumiyet
+
+Dolandırıcılık suçundan sanık hakkında verilen mahkumiyet hükmü o yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanık ...'in...Sokak üzerinde bulunan... Konut Kooperatifi üzerinden yaptığı daireyi peşin fiyatına katılana sattığı, ayrıca katılanı kooperatif ortaklığına aldığı, söz konusu daireyi 17 ay sonra teslim edeceğini tahahhüt etmesine karşın daireyi teslim etmediği, tapusunu vermediği ve başka bir şahsı kiracı olarak oturttuğu bu suretle katılanı dolandırdığı iddia olunan olayda; sanığın beyanında katılanın kooperatif borçlarını ödemediği için ortaklıktan çıkarıldığı ve bu sebeple kendisine daire verilmediğini beyan etmesi ve katılanın da sanığa doğrudan kooperatif aidatı şeklinde verdiği paralar dışında senet karşılığında tapu bedeli trafo bedeli vs. çokça ödeme yaptığını, buna dair belgelerin tarafında olduğunu beyan etmesi karşısında, gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından; ilgili kooperatifin defter ve kayıtları ile katılandaki belgelerin tamamının temin edilip alanında uzman bilirkişilerce inceleme yaptırılması, sanık dışında adı geçen kooperatifin yetkili ve sorumlularının tespiti ile beyanlarının alınması, sanık hakkında aynı kooperatif sebebi ile mağdur olanların olup olmadığının araştırılması sonunda sanık hakkında hüküm kurulması gerekirken eksik inceleme ve araştırma ile sanığın mahkumiyetine hükmedilmesi,
+Kanuna aykırı olup, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 16.11.2016 tarihinde oybirliği ile karar verildi.
