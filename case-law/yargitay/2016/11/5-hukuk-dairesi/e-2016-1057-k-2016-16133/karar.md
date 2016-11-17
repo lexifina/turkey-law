@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2016/1057 E. , 2016/16133 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı Hazine adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalılar vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Davalı vekili Av. ...'ın temyiz dilekçesinde kararı tüm davalılar adına temyiz ettiği halde, davalılardan ...'ın vekiline verdiği vekaletnameye dosya arasında rastlanmadığından varsa eklendikten,
+Sonra, birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 17/11/2016 gününde oybirliğiyle karar verildi.
