@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2015/10033 E. , 2016/9114 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sonucu ... Mahallesi çalışma alanında bulunan 161 ada 318 parsel sayılı 6.305,69 metrekare yüzölçümündeki taşınmaz... intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit ve tescil edildikten sonra 05.12.2006 tarihinde satış nedeniyle davalı .... adına tescil edilmiştir. Davacı ..., çekişmeli taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasına dayanarak tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda husumet yokluğu nedeniyle davanın usulden reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Mahkemece, davalı ....i’nin 02.01.2012 tarihinde dava açılmadan önce öldüğü, davacının kabul edilebilir mazereti olmaksızın ölü kişiye karşı dava açtığı gerekçesiyle dava şartı yokluğundan davanın usulden reddine karar verilmiş ise de, varılan sonuç yasaya uygun düşmemektedir. 6100 sayılı HMK'nın 124/4 maddesi gereğince; “Dava dilekçesinde tarafın yanlış veya eksik gösterilmesi kabul edilebilir bir yanılgıya dayanıyorsa, hâkim karşı tarafın rızasını aramaksızın taraf değişikliği talebini kabul edebilir.” Somut olayda, çekişmeli 161 ada 318 parsel sayılı taşınmazın tapu malikinin .... olduğu ve tapu kaydında ölü olduğuna dair bir şerh de bulunmadığına göre, davacı Hazinenin, davalı olarak ....’yi göstermiş olması kabul edilebilir yanılgı olarak değerlendirilerek, mirasçılarını davaya dahil etmek üzere süre verilmesi gerekirken, ölü kişiye karşı dava açıldığı gerekçesiyle davanın usulden reddine karar verilmesi isabetsiz olup, davacı ... vekilinin temyiz itirazları açıklanan nedenle yerinde bulunduğundan kabulüyle hükmün BOZULMASINA, 17.11.2016 gününde oybirliğiyle karar verildi.
