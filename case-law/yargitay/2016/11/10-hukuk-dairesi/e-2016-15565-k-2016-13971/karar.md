@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/15565 E. , 2016/13971 K.
+
+"İçtihat Metni" ... adına Av. ... ile 1- ... Apartmanı Yöneticiliği adına Av. ... 2-... adına Av. ... arasındaki dava hakkında... 37. İş Mahkemesinden verilen 08/06/2016 günlü ve 2016/607 E., 2016/233 K. sayılı hükmün, davalılar vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı işveren vekilinin karar sonrası 21.10.2016 tarihli UYAP'tan gönderilen dilekçesi ile temyizden feragat ettiği anlaşılmakta olup, sözkonusu dilekçe ve ekleri dosya arasında yer almadığından, davalı işveren ... Apartmanı Yöneticiliğinden temyizden feragat dilekçesi ve ekleri temin edilerek, dosyaya eklendikten sonra gönderilmek üzere dava dosyasının mahalline GERİ ÇEVRİLMESİNE, davalılar vekillerinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 17.11.2016 gününde oybirliğiyle karar verildi.
