@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2014/9491 E. , 2016/9064 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhaleye fesat karıştırma, edimin ifasına fesat karıştırma, kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : Sanıklar ..., ... ve ...'in edimin ifasına fesat karıştırma suçundan beraatlerine, üzerlerine atılı ihaleye fesat karıştırma suçunun görevi kötüye kullanma suçunu oluşturduğu kabul edilerek bu suçtan ve sanıklar ...'ın kamu görevlisinin resmi belgede sahteciliği suçundan mahkumiyetlerine, ..., ... ve ...'ın beraatlerine
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+2797 sayılı Yargıtay Kanununa 6572 sayılı Kanunun 27. maddesi ile eklenen geçici 14. madde uyarınca oluşturulan Yargıtay Birinci Başkanlık Kurulu tarafından hazırlanan ve 22/01/2015 tarih, 29244 sayılı Resmi Gazete de yayımlanarak yürürlüğe girip 02/02/2015 tarihi itibariyle uygulanmaya başlanan 19/01/2015 tarih ve 2015/8 sayılı iş bölümü kararına ve bu kararda Yargıtay Ceza Daireleri iş bölümünü düzenleyen ortak hükümlerde yer alan "Daireler arasında iş bölümünün belirlenmesinde, 28/06/2014 tarihinden önce düzenlenen tebliğnameler bakımından iddianame veya iddianame yerine geçen belgedeki nitelendirmeye göre görevli daire belirlenir. Bu tarihten sonra düzenlenen tebliğnameler bakımından ise mahkeme kararındaki nitelendirme, mahkumiyet dışındaki kararlarda da iddianame veya iddianame yerine geçen belgedeki nitelendirme esas alınır. " düzenlenmesine, iddianame içeriğine, sevke, temyizin kapsamına, mahkumiyet kararı verilen kamu görevlisinin resmi belgede sateciliği suçunun en ağır cezayı gerektirmesine
+ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 11. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE, 17/11/2016 tarihinde oybirliğiyle karar verildi.
