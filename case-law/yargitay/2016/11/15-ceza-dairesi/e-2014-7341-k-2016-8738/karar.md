@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/7341 E. , 2016/8738 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK 155/2, 52/2-4, 53/1 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanıkların mahkumiyetine ilişkin hükümler, sanık ... müdafii, sanık ... müdafii ve sanık ... tarafından temyiz edilmekle, mahkemenin eylemin kül halinde hizmet nedeniyle güveni kötüye kullanma suçu kabul edilerek verilen hüküm ile ilgili dosya incelenerek gereği düşünüldü:
+Sanık ...'un suça konu yağları kamyonu ile Gaziantep'e taşınmak üzere teslim aldığı, yağların Gaziantep'teki alıcısı olan ...'nın yağların kendisine ulaşmaması üzerine sanık ...'un taşıma sözleşmesinden kaynaklanan ve kendisine duyulan güveni kötüye kullanarak suça konu yağları yine kendisi gibi şoförlük yapan sanık ... vasıtasıyla ve onun temin ettiği fatura ile birlikte sanık ...'a getirdikleri, sanık ...'ın diğer sanıklarla birlikte hareket ederek suça konu yağları satarak yok etmek amacıyla fikir ve eylem birliği içerisinde hareket ederek kül halinde hizmet nedeniyle güveni kötüye kullanmak suçunu işledikleri gerekçesine dayanan mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık ... müdafiinin sanığın atılı suçu işlemediğine, yağların satışına yardımcı olmadığına, verilen cezanın fahiş olduğuna ilişen, sanık ... müdafiinin sübuta,sanık ...'ın sübuta, mahkemenin hatalı değerlendirmeleri sonucu ceza verildiğine, atılı suça iştirak etmediğine, hakkında çalıntı malı satın almak suçundan dolayı yargılama yapılması gerektiğine ilişkin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 17.11.2016 tarihinde oybirliğiyle karar verildi.
