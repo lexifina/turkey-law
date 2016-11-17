@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2016/2347 E. , 2016/7661 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+1-Sanık hakkında 2005 takvim yılı içerisinde sahte fatura düzenlemek suçundan kurulan hükme yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+Elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2-Sanık hakkında 2005 takvim yılı içerisinde sahte fatura düzenlemek suçundan kurulan hükme yönelik katılan vekilinin temyiz itirazlarının incelenmesine gelince;
+Dairemizin 10.02.2014 gün ve 2012/22625 Esas, 2014/2122 Karar sayılı bozma ilamına uyulmasına karar verilmesine rağmen söz konusu bozma ilamı gereğince, vergi tekniği ve vergi suçu raporlarında bahsedilen suça konu faturaların, gerçek alım-satım karşılığı düzenlenip düzenlenmediğinin belirlenmesi bakımından, mal ve para akışını gösteren taşıma ve sevk irsaliyeleri, teslim-tesellüm belgeleri, bedellerinin ödendiğine dair ticari teamüle uygun kanıtlama yeteneği olan banka hesapları ve kasa mevcudu ile uyumlu geçerli belgeler olup olmadığı ve faturaları kullananlar hakkında karşıt inceleme yapılıp yapılmadığı, yapılmışsa düzenlenen raporlar, açılmışsa dava dosyaları getirilip incelenerek özeti duruşma tutanağa geçirilip bu dosyayı ilgilendirilen delilerin onaylı örnekleri dosyaya aktarılıp, suça konu faturaları kullanan şirket yetkilileri veya kişiler dinlenilerek söz konusu faturaları hangi hukuki ilişkiye dayanarak aldıkları, sanığı tanıyıp tanımadıkları araştırılıp, sanığın savunmaları da dikkate alınarak şirkete ait belgeler ve faturalarda yazı ve imza incelemesi yapılarak sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken bozma ilamının gereğinin yerine getirilmeyerek eksik inceleme ile yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 17.11.2016 gününde oybirliğiyle karar verildi.
