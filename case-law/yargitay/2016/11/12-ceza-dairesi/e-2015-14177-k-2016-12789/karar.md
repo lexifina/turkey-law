@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/14177 E. , 2016/12789 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Karar Tarihi : 26.06.2015
+Suç : Taksirle Öldürme
+Hüküm : TCK'nın 85/1, 62/1, 51/1-3-8. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak;
+5237 sayılı TCK'nın 51/7. maddesi uyarınca denetim süresi içinde sanığın kasıtlı bir suç işlemesi ve kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine, denetim süresi içerisinde işlenecek ikinci suçtan dolayı hüküm veren mahkeme tarafından karar verileceği gözetilmeden, infazı kısıtlar şekilde, denetim süresi içinde kasıtlı bir suç işlenmesi halinde cezanın tamamen infaz kurumunda çektirilmesine karar verilmesi, yine TCK'nın 51/8. maddesi gereğince sanığın belirlenen denetim süresini iyi halli olarak geçirmesi halinde cezanın infaz edilmiş sayılacağı ihtarı yerine, infazı kısıtlar şekilde ''cezanın infaz edilmiş sayılmasına'' karar verilmesi;
+Kanuna aykırı olup, hükmün 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA,ancak bu hususun yeniden yargılama yapılmaksızın CMUK'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan,aynı maddenin verdiği yetkiye istinaden, hükmün 8. ve 9. paragrafları hükümden çıkarılarak yerine ''5237 sayılı TCK'nın 51/7. maddesi uyarınca denetim süresi içinde sanığın kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin, TCK'nın 51/8. maddesi gereğince sanığın belirlenen denetim süresini iyi halli olarak geçirmesi halinde cezanın infaz edilmiş sayılmasına karar verileceğinin sanığa ihtarına" şeklinde değiştirilmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 17.11.2016 tarihinde oybirliğiyle karar verildi.
