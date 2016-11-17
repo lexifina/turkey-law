@@ -1,0 +1,12 @@
+15. Hukuk Dairesi 2016/2175 E. , 2016/4716 K.
+
+"İçtihat Metni"
+Davacı-birleşen dosya davalısı ... ve Tic. A.Ş. ile davalı davalı-birleşen dosya davacısı .... ve Tic. A. Ş. arasındaki davadan dolayı ... 1. Asliye Ticaret Mahkemesince verilen 21/01/2016 tarih ve 2015/1419-2016/122 sayılı bozmaya uyularak verilen hükmün duruşmalı olarak temyizen tetkiki davalı-birleşen dosya davacısı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı-birleşen dosya davalısı vekili Avukat ... ile davalı-birleşen dosya davacısı vekili Avukat ... geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+Yapılan incelemede;
+1-Dava dosyasının tamamı, birleşen dava dosyası ve dosya ekleri tümü ile Dairemize gönderilmemiş olup, gönderilmeyen dava dosyası, birleşen dava dosyası ve dosyaların eklerinin birlikte gönderilmesi,
+2-Asıl ve birleşen davalar birleştirilmiş olsa dahi müstakil dava niteliğini muhafaza ettiklerinden temyiz edilmeleri halinde temyiz edilen her davadaki karar için temyiz edenin sıfatına ve davanın niteliğine göre maktu ya da nispi temyiz ilâm harcı, temyiz yoluna başvurma harcının ayrı ayrı yatırılması zorunludur.
+Davalı-birleşen dosya davacısı yüklenici tarafından sunulan temyiz dilekçesinin içeriğinden asıl ve birleşen davada verilen kararların temyiz edildiği fakat sadece asıl davada kısmen kabul olunan kısımla ilgili nispi temyiz karar harcı ve temyiz yohuna başvurma harcı yatırıldığı, birleşen davada verilen ret kararı ile ilgili temyiz harcı ve temyiz yoluna başvurma harcının yatırılmadığı anlaşılmıştır.
+Bu durumda mahkemece eksik harç yatırılması halinde temyiz incelemesi yapılamayacağından davalı-birleşen dosya davalısı yükleniciden birleşen dosyada verilen kararın temyizi ile ilgili 29,20 TL maktu karar temyiz harcı, 143,50 TL temyiz yoluna başvurma harcı olmak üzere toplam 172,70 TL noksan harcın tamamlanması için 6100 sayılı HMK'nın geçici 3. maddesi yollamasıyla HUMK'nın 434/3. maddesi uyarınca işlem yapılması için dosyanın mahalline geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde dosyanın eksik gönderilen eklerinin tamamlanması ve HUMK'nın 434/3. maddesi uyarınca işlem yapılmak üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 17.11.2016 gününde oybirliğiyle karar verildi.
