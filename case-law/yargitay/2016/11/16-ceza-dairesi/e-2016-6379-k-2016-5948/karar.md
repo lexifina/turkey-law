@@ -1,0 +1,12 @@
+16. Ceza Dairesi 2016/6379 E. , 2016/5948 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Hükümlü veya tutuklunun kaçması
+Hüküm : TCK'nın 292/1, 293/1, 53, 58. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak,
+1-Suç tarihinin “17.10.2015” yerine “15.10.2015” yazılması,
+2-TCK'nın 53. maddesinde düzenlenen hak yoksunluklarının uygulanması bakımından, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 K. iptal kararının gözetilmesi lüzumu,
+3-Tekerrüre esas olan mahkumiyetlerden en ağır olanının kararda belirtilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, suç tarihinin “17.10.2015” yazılması, TCK'nın 53. maddesinin uygulanmasına ilişkin kısmının bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 K. sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" ibaresinin eklenmesi ve hüküm fıkrasının 8. bendi çıkarılarak yerine, "Sanık hakkında tekerrüre esas olan ... Asliye Ceza Mahkemesi'nin 09.04.2015 kesinleşme tarihli, 2014/639 E. 2015/260 K. sayılı, 1 yıl hapis cezası içeren mahkumiyet hükmünün tekerrüre esas alınmasına, sanık hakkında mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına, 5320 sayılı Kanunun 8. maddesi uyarınca halen yürürlükte bulunan 1412 sayılı CMUK'nın 326/son maddesi uyarınca sanığın aleyhe değiştirmeme ilkesi gözetilerek 5275 sayılı Kanunun 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın ... Asliye Ceza Mahkemesinin 2010/167 E. 2011/20 K. sayılı kararı ile verilen ceza miktarı esas alınarak belirlenmesine” yazılması suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 17.11.2016 tarihinde oybirliğiyle karar verildi.
