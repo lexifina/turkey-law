@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/15083 E. , 2016/12775 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+15.02.2013 günü saat 03:00 sıralarında sanık sürücü ...'nin yönetimindeki çekici ve buna bağlı yarı römork aracı ile yerleşim yeri içinde, 9.40 metre genişliğinde, tek yönlü, iki şeritli, aydınlatmanın olduğu, tehlikeli virajlı, asfalt kaplama, ıslak zeminli yolda, yağmurlu havada, ...istikametinden ...istikametine seyir halinde iken, daha önceden aynı istikamette sol şeritte meydana gelen trafik kazasına müdahale edip gerekli tedbirleri alan ve sol şeritte duraklama halinde olan kara yollarına ait araca arkadan çarptığı, çarpmanın etkisiyle kara yolları aracının önünde bulunan yine aynı kazaya müdahale eden emniyet müdürlüğüne ait polis aracına arkadan çarptığı, çarpmanın etkisiyle polis aracının savrularak daha önceden kaza yapmış olan araca arkadan çarpması ile ...'nin basit tıbbi müdahale ile giderilecek şekilde, ...'in ise 2. derece kemik kırığına neden olacak şekilde yaralandığı olayda, sanığın taksirinin yoğunluğu ve iki kişinin nitelikli şekilde yaralandığı gözetilerek, alt sınır aşılarak hak ve nesafete uygun bir ceza tayini yerine, asgari hadden ceza tayin edilmesi, temyiz edenin sıfatına göre bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusura, olay yerinde gerekli önlemlerin alınmadığına ve sair temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 17/11/2016 tarihinde oybirliğiyle karar verildi.
