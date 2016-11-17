@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2016/13634 E. , 2016/8913 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ticaret Mahkemesi
+.
+
+Taraflar arasındaki dava, eser sözleşmesinden kaynaklanmaktadır.
+Uyuşmazlığın niteliğine ve tarafların sıfatına göre, dosyanın temyiz incelemesi Yargıtay .... Hukuk Dairesi'nin görevine girmektedir.
+SONUÇ: Yukarıda açıklanan sebeplerle, dosyanın görevli Yargıtay .... Hukuk Dairesi Başkanlığı’na GÖNDERİLMESİNE, .../.../2016 tarihinde oybirliğiyle karar verildi.
