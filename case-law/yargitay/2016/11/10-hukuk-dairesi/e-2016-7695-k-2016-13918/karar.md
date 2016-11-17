@@ -1,0 +1,17 @@
+10. Hukuk Dairesi 2016/7695 E. , 2016/13918 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkeme, ilamında yazılı şekilde davanın kabulüne karar vermiştir.
+Hükmün, davalı ... Tur. Tic. Ltd. Şti vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava; 21.10.1998 tarihli trafik-iş kazasında vefat eden sigortalının hak sahiplerine bağlanan gelirlerden oluşan Kurum zararının tahsili istemine ilişkin olup, 5510 sayılı Yasanın 21. maddesiyle yeniden getirilen “sigortalı veya hak sahiplerinin işverenden isteyebilecekleri tutarlarla sınırlı” tazmin hükmünün, 5510 sayılı Yasanın yürürlüğü öncesinde gerçekleşen iş kazalarından kaynaklanan rücuan tazminat davalarında uygulanmasına olanak veren bir düzenleme bulunmadığı gözetildiğinde, davanın yasal dayanağı 506 sayılı Yasanın 26. maddesidir. Anılan madde kusur sorumluluğu esasına dayanmaktadır.
+Zamanaşımı defi davanın esası hakkında her türlü muameleye manidir. Bu sorun halledilmeden davanın esası incelenemez. (11.1.1940 tarihli 15/70 sayılı İçt. Bir. Kararı)
+Borcu ortadan kaldırmamakla birlikte, yerine getirmekten kaçınma yetkisi veren zamanaşımı defi, ancak, bunu ileri süren taraf yönünden sonuç doğurmakta, bir başka anlatımla, mahkemece kendiliğinden gözetilemeyen zamanaşımı defi, yasal süresinde ileri sürüldüğü takdirde değerlendirmeye alınabilmektedir. 2918 sayılı ...Trafik Kanunu’nun 109’uncu maddesinde; motorlu araç kazalarından doğan maddi zararların tazminine ilişkin istemlerin, zarar görenin, zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yıl ve herhalde, kaza gününden başlayarak on yıl içinde zamanaşımına uğrayacağı; tazminat yükümlüsüne karşı kesilen zamanaşımının, sigortacıya karşı da kesilmiş olacağı hüküm altına alınmıştır.
+Anlaşılacağı üzere maddedeki zamanaşımı süresi, zararın ve eylemi gerçekleştirenin (failin) öğrenildiği tarihten itibaren işlemeye başlamakta olup, Kurumca zararın öğrenilme tarihinin, giderlerin sarf ve ödeme günü olduğu açıktır. Tazminat yükümlüsünün öğrenilme tarihine ilişkin olarak ise, Kurumun yetkili organının faili öğrendiği tarih esas alınmalıdır. Bu kapsamda; ceza mahkemesince
+./..
+
+yargılanıp hakkında cezalandırma kararı verilen üçüncü kişi yönünden, Kurumun, ceza kararının kesinleştiği tarihte faili öğrendiği kabul edilmeli, cezalandırma kararının söz konusu olmadığı durumlarda ise yöntemince yapılacak araştırma sonunda tazminat yükümlüsünün kim olduğunun öğrenilme tarihi açıklıkla saptanmalıdır. Önemle belirtilmelidir ki, zamanaşımı süresinin, hem zararın, hem de tazminat yükümlüsünün öğrenildiği tarihten itibaren, bir başka anlatımla, ancak, her iki olgu gerçekleştikten sonra işlemeye başlayacağı dikkate alınmalıdır.
+Davaya konu somut olayda; 21.10.1998 tarihinde meydana gelen trafik kazası nedeniyle, davalı ... Tur. Tic. Ltd. Şti hakkında 26.3.2013 tarihinde açılan davada, kaza gününden başlayarak on yıllık zamanaşımı süresinin geçtiği gözetilmeksizin, davalı ... Tur. Tic. Ltd. Şti hakkında hüküm kurulmuş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarda açıklanan nedenlerle BOZULMASINA, temyiz harcının istem halinde davalıya iadesine, 17.11.2016 gününde oybirliğiyle karar verildi.
