@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2016/16641 E. , 2016/13951 K.
+
+"İçtihat Metni"
+... adına Av. ... ile davalılar 1)..... adına Av. ... 2).... arasındaki dava hakkında .....Mahkemesinden verilen 07.06.2016 günlü ve 2014/1133 Esas 2016/351 Karar sayılı hükmün davalı ... Başkanlığı vekili tarafından temyizen incelenmesi, üzerine gereği konuşulup düşünüldü.
+Davacı vekili 23.08.2016 havale tarihli temyiz dilekçesinin harcının yatırılmadığı anlaşılmaktadır.
+Hukuk Usulü Muhakemeleri Kanununun 434. maddesi ile ilgili 25.01.1985 gün ve 5/1 Sayılı İçtihadı Birleştirme Kararı “temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, karar veren Hâkim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.” hükümlerini içermektedir.
+Davada ise, yukarıda sözü edilen yasa ve İçtihadı Birleştirme Kararına aykırı olarak hükmü temyiz eden davacı vekili tarafından, temyiz dilekçesinin verildiği sırada ve yasal temyiz süresi içerisinde gerekli harç ve giderlerin tamamı ödenmemiş bulunmaktadır. Böyle olunca da, Hukuk Usulü Muhakemeleri Kanununun anılan maddesinde öngörülen prosedür işletildikten, şayet temyiz dilekçesinin reddi yönüne gidilirse davacı vekiline tebliğ edilerek temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde ise doğrudan iade edilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 17.11.2016 tarihinde oybirliğiyle karar verildi.
+
+....
