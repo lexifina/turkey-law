@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2013/17139 E. , 2016/9066 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Rüşvet alma ve verme, resmi belgede sahtecilik
+HÜKÜM : Sanıklar ..., ... ve ...'nın eylemlerinin icrai davranışla görevi kötüye kullanma olarak kabulüyle mahkumiyetlerine, sanık ... hakkında hükmün açıklanmasının geri bırakılmasına, sanıklar ... ve ...'nın resmi belgede sahtecilik suçundan mahkumiyetlerine ve diğer sanıkların atılı suçlardan beraatlerine
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıklar hakkında rüşvet alma ve verme suçundan kamu davasının açıldığı, 3628 sayılı Yasanın 17 ve 18. maddelerine göre Hazinenin bu suçun zarar göreni olduğu, bu sıfatının gereği olarak CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için ... Bakanlığı Baş Hukuk Müşavirliği ve ... Genel Müdürlüğünün duruşmadan haberdar edilmesi gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre de kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanların müdahil olmasalar dahi kanun yollarına başvurma haklarının bulunduğu gözetilerek; hükmün bildirilmesinin gerektiği ancak dosyada Hazinenin duruşmadan haberdar edildiğine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; davanın Hazineye haber verildiğini ve hükmün tebliğ edildiğini gösteren bilgi ve belgeler var ise dosya içine konulması, aksi halde anılan tebligat noksanlığının giderilerek alınacak tebligat parçaları ile verildiği takdirde temyiz ve cevap dilekçeleri
+eklendikten ve bu hususta ek tebliğname düzenlendikten sonra iadesi için esası incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 17/11/2016 tarihinde oybirliğiyle karar verildi.
