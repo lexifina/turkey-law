@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2015/11956 E. , 2016/8883 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ...(Kapatılan) .... Asliye Ticaret Mahkemesi'nce verilen 02/04/2014 gün ve 2013/128 - 2014/87 sayılı kararı onayan Daire'nin .../06/2015 gün ve 2014/12185 - 2015/8455 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin dava dışı ...... A.Ş’ye kredi kullandırdığını, kredinin teminatı olarak anılan şirketin depolarında bulunan zeytinyağı ve prina yağının rehnedildiğini, davalı ......... Şti. ve müvekkili ile dava dışı kredi borçlusu ...... A.Ş. arasında yapılan sözleşmeye göre rehnedilen bu malların davalı şirket tarafından muhafaza ve denetiminin yapılacağının kararlaştırıldığını, kredi borçlusu dava dışı firmanın borcunu ödememesi nedeniyle hesabının kat edildiğini, alacağın tahsili için icra takibi yapıldığını, bu arada dava dışı firmanın iflasın ertelenmesi için mahkemeye başvurduğunun öğrenildiğini, bu dava devam ederken, davalı şirkete muhafaza ve denetim için bırakılan yağ tanklarının mühürlerinin kırılarak zorla tankların boşaltıldığının anılan davalı tarafından müvekkiline bildirildiğini, davalı ... şirketinin de bu yağlar üzerinde hırsızlık rizikolarına karşı teminat verdiğini, davalı ......... Şti’nin denetim görevini yerine getirmemesi nedeniyle oluşan zarardan davalı ... ile birlikte sorumlu olduğunu ileri sürerek, ....372.287,68 TL tazminatın davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
+Davalı ......... Şti. vekili, davanın reddini istemiştir.
+Davalı ... vekili, davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen karar davacı vekilinin temyizi üzerine Dairemizce onanmıştır.
+Davacı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye ...,... TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/.... maddesi hükmü uyarınca takdiren 265,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, .../.../2016 tarihinde oybirliğiyle karar verildi.
