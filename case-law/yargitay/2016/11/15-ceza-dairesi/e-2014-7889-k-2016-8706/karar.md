@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2014/7889 E. , 2016/8706 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Sanıklar hakkında ayrı ayrı; TCK’nın 155/2, 43/1, 62, 53/1, 63 maddeleri uyarınca mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanıkların mahkûmiyetine ilişkin hükümler, sanıklar müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan şirket bünyesinde çalışan sanıkların, müşterilerden tahsilatı nakit olarak yapmalarına rağmen, kredi kartı ile tahsilat yapılmış gibi göstermek için kendi yakınlarına ait kredi kartları ile şirket tarafından kendilerine verilen Pos Makinasından çekim yaptıkları ancak daha sonra kredi kartı ile yapılan slip çekimlerini iptal edip ve yapılan iptal işlemlerini gün sonu makbuzlarında belirtmeyerek tahsilatın kredi kartı ile yapılıp katılan şirket hesabına girmiş gibi göstermek suretiyle tahsil ettikleri paraları katılan şirkete vermeyerek atılı suçu işlediklerinin iddie edildiği olayda;
+Sanıkların, müşterilerden tahsil ettikleri paraları katılan şirkete intikal ettirdiklerini zarar var ise bedelini ödeyebileceklerini savunmaları, yine katılan şirkete ait olup sanıkların uhdesinde bulunan miktarın kesin ve net olarak belirlenmemiş olması karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından, iddia ve savunma beyanlarının doğruluğunun tespiti açısından, katılan şirkete ait suç dönemini kapsayan defter ve belgelerin temin edilerek alanında uzman bilirkişiye tevdi edilerek sanıkların uhdelerine para geçirip geçirmedikleri, geçirdiler ise miktarının net olarak tespit edilerek sonucuna göre sanıkların hukuki durumunun tayin ve takdiri gerekirken, eksik inceleme ve araştırma sonucu yazılı şekilde hüküm kurulması,
+Kabule göre de;
+TCK'nın 155/2. maddesinde hapis cezasının yanında adli para cezası da öngörüldüğü halde, sadece hapis cezasına hükmedilmesi suretiyle eksik ceza tayini,Kanuna aykırı olup, sanıklar müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesine istinaden halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükümlerin BOZULMASINA, aynı Kanunun 326. maddesi gereğince sonuç ceza miktarı yönünden sanıkların kazanılmış haklarının gözetilmesine, 17.11.2016 tarihinde oy birliğiyle karar verildi.
