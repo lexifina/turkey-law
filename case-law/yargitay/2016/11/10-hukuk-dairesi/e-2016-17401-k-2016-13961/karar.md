@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/17401 E. , 2016/13961 K.
+
+"İçtihat Metni"SGK Başkanlığı adına Av. ... ile ...vasisi ... adına Av. ... aralarındaki dava hakkında, ... 1. Asliye Hukuk Mahkemesinden verilen 09.03.2016 günlü ve 2015/864 E., 2016/165 K. sayılı hükmün, davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Rücuan tazminat istemine ilişkin olan davada; 20.08.2007 tarihli trafik kazası sonucu ölen Emekli Sandığı iştirakçisi sigortalı ...'ın hak sahipleri tarafından, tazminat sorumluları aleyhine açılmış tazminat davasının olup olmadığı taraflardan ve/veya hak sahiplerinden sorularak belirlenip, varlığı halinde ilgili tazminat dosyasının usulünce celbi ile eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 17.11.2016 gününde oybirliğiyle karar verildi.
