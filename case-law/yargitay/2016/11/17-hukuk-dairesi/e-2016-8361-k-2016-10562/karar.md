@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2016/8361 E. , 2016/10562 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+-K A R A R-
+Davalı ...'ın adresi ...K-2 Cezaevi olarak gösterilmiş gerekçeli karar işyerinde daimi memur ... imzasına tebliğ edilmiş ise de bu tebligat usulüne uygun olarak yapılmış bir tebligat değildir. Zira söz konusu tebligat infaz koruma memuru imzasına tebliğ edilmiş davalı imzası bulunmamaktadır. Bununla birlikte davalı ...'ın cezaevinde bulunma nedeninin hükümlülüğe ya da tutukluluğa ilişkin olduğu hususunda herhangi bir bilgi bulunmamaktadır. Bu durumda davalı ...'ın cezaevinde hükümlü mü tutuklu mu olduğu hususunun araştırılarak, hükümlü olması halinde belirlenmiş olan veya belirlenecek vasisine, hali hazırda tutuklu olması halinde ise bizzat kendisine gerekçeli kararın Tebligat Kanunu'nun hükümlerine göre usulüne uygun tebliği ile temyiz süresinin beklenilmesi, ondan sonra incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 17/11/2016 tarihinde oybirliğiyle karar verildi.
