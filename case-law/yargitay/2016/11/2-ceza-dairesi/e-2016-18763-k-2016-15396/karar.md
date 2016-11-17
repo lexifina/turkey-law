@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2016/18763 E. , 2016/15396 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Bozmadan önce verilen karar Yargıtay 13. Ceza Dairesi'nin 02/11/2015 gün, 2014/30280 Esas – 2015/16877 Karar sayılı ilamı ile incelenip sonuçlandırılmış olması nedeniyle, işin incelenmesi Yüksek 13. Ceza Dairesine ait olduğundan; Dairemizin GÖREVSİZLİĞİNE ve dosyanın ilgili Daireye gönderilmesine, 17/11/2016 tarihinde oybirliğiyle karar verildi.
