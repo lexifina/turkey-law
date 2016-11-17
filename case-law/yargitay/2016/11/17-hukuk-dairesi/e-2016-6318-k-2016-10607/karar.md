@@ -1,0 +1,4 @@
+17. Hukuk Dairesi 2016/6318 E. , 2016/10607 K.
+
+"İçtihat Metni"Davacı ... A.Ş ile davalı ... Tic.A.Ş aralarındaki dava hakkında... 3. Asliye Ticaret Mahkemesinden verilen 24.06.2014 gün ve 2012/67-2014/157 sayılı hükmün Dairenin 12.11.2015 gün ve 2015/3725-2015/12006 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalı tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, Gereği düşünüldü:
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 265,00 TL para cezasının davalıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 60,80 TL peşin harcın karar düzeltme harcına mahsubuna 17/11/2016 tarihinde oybirliğiyle karar verildi.
