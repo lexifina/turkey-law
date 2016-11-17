@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/17286 E. , 2016/10602 K.
+
+"İçtihat Metni"Davacı ... A.Ş ile davalılar ...Sigorta A.Ş., birleşen 2010/792 Esas sayılı dava dosyasının davalısı ...A.Ş aralarındaki dava hakkında ... 5.Asliye Ticaret Mahkemesinden verilen 13.2.2014 gün ve 2010/776 2014/57 sayılı hükmün Dairenin 9.4.2015 gün ve 2014/10220 2015/5573 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde birleşen dosya davalısı Birlik Sigorta A.Ş tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 265,00 TL para cezasının birleşen dosya davalısı ... A.Ş'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 3,20 TL kalan red harcının karar düzeltme isteyen birleşen dosya davalısı ... A.Ş'den alınmasına 17.11.2016 tarihinde oybirliğiyle karar verildi.
