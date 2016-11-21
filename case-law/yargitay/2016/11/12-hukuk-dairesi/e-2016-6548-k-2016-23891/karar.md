@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/6548 E. , 2016/23891 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı vekili tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, borçluya örnek (...) numaralı ödeme emrinin tebliği üzerine, borçlu vekilinin icra mahkemesine başvurarak, ödeme emrine ve borca itiraz ettiği ,mahkemece borçlunun şikayetinin yasal beş günlük süreden sonra olduğundan bahisle istemin reddine karar verildiği anlaşılmıştır.
+İİK'nun .../.... fıkrası gereğince bir müddetin sonuncu günü resmi bir tatil gününe rastlarsa müddet tatili takip eden günde biter. Müddet son günün tatil saatinde bitmiş sayılır. İİK’nun 168/....maddesi ile borca ve ödeme emrine itiraz için sebepleri ile birlikte beş gün içinde icra mahkemesine başvurulacağı şeklinde düzenleme yapılmıştır.
+Somut olayda alacaklının başlattığı takipte ödeme emri borçluya ....01.2016 tarihinde tebliğ edilmiş, İİK'nun 168/....maddesinde belirtilen yasal beş günlük sürenin son günü tatile rastladığından ....01.2016 tarihinde icra mahkemesine itiraz edilmiş olmakla itiraz yasal beş günlük sürede olup mahkemece şikayetin esasının incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken, istemin süre aşımı nedeniyle reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren ... gün içinde karar düzeltme yolu açık olmak üzere, ........2016 gününde oybirliğiyle karar verildi.
