@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/7201 E. , 2016/8824 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, güveni kötüye kullanma
+HÜKÜM : Müşteki ...'a yönelik fiili sebebiyle TCK'nın 155/2, 168/1, 52/2, 53 maddeleri uyarınca mahkumiyet
+Müşteki...'a yönelik eylemi sebebiyle TCK'nın 157/1, 52/1, 53 maddeleri uyarınca mahkumiyet
+
+Dolandırıcılık ve güveni kötüye kullanma suçlarından sanık hakkında verilen temyiz talebinin reddi kararı sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık hakkında verilen mahkumiyet hükümleri, sanığa usulune uygun olarak 03.08.2012 tarihinde tebliğ edildiği, sanığın temyiz dilekçesini yasal temyiz süresi geçtikten sonra verdiğinden bahisle mahkeme tarafından 12.09.2012 tarihli ek kararı ile temyiz talebinin reddine karar verildiği, sanığa bu kararın 20.09.2012 de tebliğ edilerek, sanık tarafından aynı tarihte eski hale getirme dilekçesi verildiği, mahkemenin 02.10.2012 tarihli ek kararı ile temyize ilişkin eski hale getirme talebi hakkında karar verme yetkisinin Yargıtay’ın ilgili dairesine ait olduğu belirtilerek, infazın durdurulmasına karar verildiği ve dosyanın dairemize gönderilmesi sonucu yapılan incelemede;
+Sanığın yokluğunda verilen hükme dair gerekçeli kararın, sanığın 09/02/2012 günlü sorgusunda bildirdiği, bilinen en son adresi, aynı zamanda mernis adresi olan "... Mahallesi ... Caddesi ..." adresinde 7201 sayılı Tebligat Kanunu'nun 10 ve 21. maddeleri ile Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 16 ve 31. maddelerine uygun şekilde tebliğ edildiği, hüküm fıkrasındaki yasa yolu bildirimin 5271 sayılı CMK’nın 232/6 madde ve fıkrasına uygun olduğu,süresinde yapılmayan ve yerinde görülmeyen usulsüz tebligat nedeniyle temyiz süresinin kaçırılmasına dayalı eski hale getirme talebinin REDDİNE ve 03/08/2012 tarihli tebliğe göre 1412 sayılı CMUK'un 310/1-2 maddesindeki 1 haftalık süreden sonra, 12/09/2012 tarihinde yapılan temyiz başvurusuna ilişkin 1412 sayılı CMUK'un 315. maddesi gereğince mahkemesince verilen ret kararının usul ve yasaya uygun olması nedeniyle ONANMASINA, 21/11/2016 tarihinde oybirliğiyle karar verildi.
