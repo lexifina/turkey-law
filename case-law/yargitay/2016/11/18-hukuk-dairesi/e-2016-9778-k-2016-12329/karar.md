@@ -1,0 +1,14 @@
+18. Hukuk Dairesi 2016/9778 E. , 2016/12329 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bilgi ve belgeler okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Dava konusu taşınmazın bulunduğu yörede 2013 yılında meydana gelen ani ısı düşüklüğü sebebiyle verimde azalma olduğu bilirkişi raporunda açıklandığına göre, ilçe tarım müdürlüğünün kiraz için bildirdiği son üç yılın, sulu şartlardaki (2011-2012-2013 yılları) verim, fiyat ve üretim giderlerinin ortalaması alınmak suretiyle kirazın bulunduğu arazinin m² değerinin belirlenmesi gerekirken, 2012-2013 yıllarına ait verimde aritmetik ortalamaya göre hesaplama yapıldığı belirtilmek suretiyle kirazın verimini 600 kg, satış fiyatını 4,25 TL, masrafını ise 940 TL üzerinden hesaplayan bilirkişi raporuna göre karar verilmesi,
+2-Dava konusu taşınmazların bulunduğu yer, konumu ve bilirkişi raporunda belirtilen objektif değer artışına etki eden hususlar dikkate alındığında, %125 oranında objektif değer artışı uygulanması gerekirken, bu oranı %30 olarak uygulayan bilirkişi raporunun hükme esas alınması,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar ve bozmadan önceki davacının müktesap hakkı gözetilmek suretiyle karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 21.11.2016 gününde oybirliğiyle karar verildi.
