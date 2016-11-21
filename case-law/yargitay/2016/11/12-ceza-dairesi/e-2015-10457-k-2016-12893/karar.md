@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2015/10457 E. , 2016/12893 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Davacılar : 1- ..., 2- ...
+Dava : 466 sayılı Kanun gereğince tazminat
+Hüküm : ... lehine; 5.000 TL manevi tazminatın
+davalıdan alınarak davacıya verilmesine
+... lehine; 3.000 TL manevi
+tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacıların tazminat taleplerinin kısmen kabulüne ilişkin hüküm, davalı vekili ve mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekili ve mahalli Cumhuriyet savcısının sair temyiz itirazlarının reddine, ancak;
+1- Dava, 466 sayılı Kanun hükümlerine dayalı tazminat istemine ilişkin olup; Ceza Genel Kurulunun 23/03/2010 tarih ve 2009/256 esas ve 2010/57 sayılı kararında, 466 sayılı Kanunun 2. maddesindeki üç aylık sürenin başlangıcı için 21/04/1975 tarih ve 3-5 sayılı Yargıtay İçtihadı Birleştirme Kararına atıf yapılarak kesinleşen beraat kararından davacının haberdar olmasının arandığı, ancak adı geçen kararda tazminat davasının ne zamana kadar açılması gerektiğine dair bir açıklama bulunmamakla birlikte hiçbir hakkın sonsuza dek dava konusu yapılamayacağı, özel hukuk kapsamında değerlendirilmesi gereken bu talebin de makul bir süre içinde dava konusu edilmesi gerektiği ve Dairemizce benimsenen Yargıtay Ceza Genel Kurulunun 06.05.2014 tarih, 2014/141 esas, 2014/229 sayılı kararında da belirtildiği üzere beraat veya kovuşturmaya yer olmadığına dair kararların Yazı İşleri Yönetmeliğine göre süresinde tebliğ edilip kesinleşme tarihinden itibaren her halükarda 10 yıl, kesinleşmiş kararların tebliğinden itibaren ise 3 ay içinde tazminat davalarının açılması gerektiği ve dava süresi açısından Borçlar Kanununun 60. maddesindeki sürenin kabulü ve her koşulda davanın 10 yıllık süre içinde açılması gerektiği kabul edilmekle kanun dışı yakalanan veya tutuklananlar hakkında beraat hükmünün verilmesinden itibaren 10 yıl dolduktan sonra 466 sayılı Kanuna göre tazminat istenemeyeceği bu kapsamda, incelemeye konu olan tazminat davasına dayanak teşkil eden Diyarbakır 1. Ağır Ceza Mahkemesinin, 28.03.1991 tarih, 1982/147 Esas – 1991/62 Karar sayılı beraat kararının 18.07.1991 tarihinde kesinleştiği, tazminat davasının ise 19.03.2012 tarihinde, 10 yıl dolduktan sonra açıldığının anlaşılması karşısında, süresinde açılmayan davanın reddine karar verilmesi gerekirken, yazılı şekilde kısmen kabulüne karar verilmesi,
+2- Gerekçeli karar başlığında 19.03.2012 olan dava tarihinin ''suç tarihi: 11.04.2012'' şeklinde yazılması ile suç yeri ibaresine yer verilmesi,
+Kanuna aykırı olup, davalı vekilinin ve mahalli Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 21.11.2016 tarihinde oybirliğiyle karar verildi.
