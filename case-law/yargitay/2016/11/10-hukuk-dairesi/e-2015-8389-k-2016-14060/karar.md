@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/8389 E. , 2016/14060 K.
+
+"İçtihat Metni".. adına Av. ... ile ... aralarındaki dava hakkında ... 19. İş Mahkemesinden verilen 19.12.2014 günlü ve 2013/160-2014/513 sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacı Kurum'un süre tutum dilekçesi tarihsiz ve havalesiz olup, uyaptan yapılan kontrolde evrakın onaylandığı tarihin 22.12.2014 olduğu, Yargıtay'a dosya gönderme kontrol formunda ise davacı Kurum 'un temyiz tarihinin 20.12.2014 olarak belirtildiği anlaşılmış olup, bu itibarla temyiz isteminin süresinde yapılıp yapılmadığı denetlenememektedir. Mahkemece, davacı Kurum'un temyiz tarihi açıklığa kavuşturulduktan sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum avukatının temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 21.11.2016 günü oybirliği ile karar verildi.
