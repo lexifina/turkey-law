@@ -1,0 +1,21 @@
+10. Hukuk Dairesi 2016/9439 E. , 2016/14034 K.
+
+"İçtihat Metni".....
+
+Dava, prime esas kazanç tespiti istemine ilişkindir.
+Mahkemece, ilamından sonra belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davacı, davalı işverene ait işyerinde 20/07/2000-11/09/2009 tarihleri arasında çalıştığı süre zarfındaki gerçek ücretinin tespitini talep etmiştir. Mahkemece davacının prime esas ücretinin Ağustos 2009 tarihi itibariyle 2.365,16 TL olduğunun tespitine karar verilmiştir.
+Prime esas kazanç tutarının tespiti davasının 5510 sayılı ....Geçici 7. maddesi uyarınca yasal dayanağı 506 sayılı.... 77 ve 5510 sayılı Kanunun 80. maddesidir. Bu kapsamda davacı işçinin, işin ve işyerinin kapsam ve niteliği dikkate alınarak, ücretinin ve davalı.... davalı işveren/işverenler tarafından ödenen ve ödenmesi gereken primlerin miktarının belirlenebilmesi amacıyla, prime esas kazancın tespitinde, gerçek ücretin esas alınması koşuldur.
+Gerçek ücret; sigortalının kıdemi, yaptığı işin özelliği ve niteliğine göre ödenmesi gereken ücrettir. Hizmet akdinin tarafları görünüşte bir ücret belirlemiş olabilirler, ancak bu ücret tarafların aralarında kararlaştırdıkları gerçek ücret olmayabilir. Uygulamada bazen taraflar arasında kararlaştırılmış olan gerçek ücret (örneğin ....primlerini daha az ödemek amacıyla) bordroya yansıtılmamakta, daha düşük (örneğin asgari ücret) gösterilmektedir. Bu gibi durumlarda yargıç tarafından gerçek ücretin saptanması yoluna gidilmelidir (....).
+Davanın niteliği gereği, çalışma olgusunun her türlü delille ispatlanabilmesine karşılık ücretin ispatında bu denli bir serbestlik söz konusu değildir. Çalışma olgusunun her türlü delille kanıtlanması olanağı bulunmakla birlikte; Hukuk Genel
+./..
+
+Kurulu’nun 2005/21-409 E., 2005/413 K. sayılı kararında da belirtildiği üzere, Hukuk Muhakemeleri Kanunu’nun 288. maddesindeki yazılı sınırları aşan ücret alma iddialarının yazılı delille kanıtlanması zorunluluğu bulunmaktadır.
+Ücret miktarı HMK’nun Geçici 1. maddesinin ikinci fıkrası delaletiyle HUMK 288. maddesinde belirtilen sınırları aşıyorsa, tespiti gereken gerçek ücretin; hukuksal geçerliliğe haiz olarak düzenlenmiş bulunmaları kaydıyla, işçinin imzasının bulunduğu aylık ücreti gösteren para makbuzları, banka kayıtları, ticari defter kayıtları gibi delillerle sigortalının imzasını taşıyan ücret bordroları veya hizmet sözleşmesinde yazılı olan ücretin gerçek olmadığı kanıtlanabilir. Yazılı delille ispat sınırın altında kalan miktar için yine HMK’nun Geçici 1. maddesinin ikinci fıkrası delaletiyle HUMK’nun 289. maddesi gereğince tanık dinletilebilir. Tespiti istenen miktar sınırı aşıyor olsa bile varlığı iddia edilen çalışmanın öncesine ve sonrasına ait yazılı delil başlangıcı sayılabilecek belgeler bulunuyorsa tanık dinletilmesi mümkündür.
+506 sayılı Kanunun 78. maddesinde ve 5510 sayılı Kanunun 82. maddesinde prime esas günlük kazançların alt ve üst sınırlarının ne olacağı gösterilmiştir. Günlük kazancın alt sınırı HUMK’nun 288. maddesinde belirtilen sınırı aşıyorsa ücretin yazılı delille saptanması gereğinin pratikte bir önemi kalmayacaktır. Zira 506 sayılı Kanunun 78. maddesine göre, “...günlük kazançları alt sınırın altında olan sigortalılar ile ücretsiz çalışan sigortalıların günlük kazançları alt sınır üzerinden hesaplanır”. 82. madde de bu düzenlemeye paralel bir hüküm içermektedir. Ücretin alt sınırla tespit edilen miktardan fazla olması halinde ise günlük kazancın hesaplanmasında asgari ücret esas alınır.
+Tespite karar verilen sürede davacının aldığı aylığın tespitinde, kesinleşen işçi alacağı davası esas alınarak hüküm kurulmuşsa da, yukarıdaki esaslar dahilindeki deliller celp edilip, değerlendirildikten sonra, sonucuna göre karar verilmesi gerekirken, eksik araştırma sonucu, yazılı şekilde hüküm kurulması isabetsizdir.
+O halde, taraf vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istem hâlinde davacıya ve davalı şirkete iadesine, 21.11.2016 gününde oybirliğiyle karar verilmiştir.
+
+....
