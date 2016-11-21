@@ -1,0 +1,12 @@
+16. Ceza Dairesi 2016/5832 E. , 2016/5815 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Hükümlü veya tutuklunun kaçması
+Hüküm : TCK’nın 292/1, 62, 52/2 ve 52/4. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Sanık hakkında TCK'nın 292/1. maddesi uyarınca uygulama yapılırken bu hükme yollama yapan 5275 sayılı Kanunun 97/1. maddesinin gösterilmemesi,
+2- Sanık hakkında TCK’nın 292/1 ve 62. maddeleri uyarınca belirlenen hapis cezası seçenek yaptırım olarak adli para cezasına çevrilirken uygulama maddesi olan TCK’nın 50/1-a maddesinin gösterilmemesi,
+3- 28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Kanunun 81. maddesi ile değişik 106/3. maddesi uyarınca adli para cezalarının ödenmemesi halinde kamuya yararlı bir işte çalışma kararı verileceği de gözetilerek, hükümde infaz yetkisini kısıtlayacak şekilde hapisten çevrilen ve ödenmeyen adli para cezasının hapse dönüştürüleceği hususunun sanığa ihtar edilmesine karar verilmesi,
+Kanuna aykırı olup, hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususların aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hüküm fıkrasının 1. bendine " sanığın eylemine uyan" ibaresinden sonra gelmek üzere "5275 sayılı Kanunun 97/1. maddesi yollamasıyla" ve 3. bendine “5237 sayılı Yasanın” cümlesinden sonra “50/1-a” ibaresinin eklenmesi ve TCK'nın 52/4. maddesine ilişkin fıkrasındaki “ödenmeyen adli para cezasının hapse çevrileceği konusunda sanığın ihtarına (ihtarat yapılamadı )” ve “5- Sanığın, Cumhuriyet savcılığınca yapılan ödeme emri tebliğine rağmen, 30 günlük süre içerisinde infaza başlamaması veya başlayıp da taksitlerden birini süresinde ödememesi halinde, kalan miktarın bir defada tahsil edileceği ve ödenmeyen kısma denk gelen adli para cezasının hapse çevrileceği, infazının ertelenmeyeceği ve koşullu salıverilmenin uygulanmayacağı, hapis yattığı günlerin dışındaki günlere karşılık gelen parayı öderse, hapisten çıkartılacağı hususlarının CGTİHK’nın 106. maddesi gereğince ihtarına, (ihtarat yapılamadı)” bölümlerinin karardan çıkartılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 21.11.2016 tarihinde oybirliğiyle karar verildi.
