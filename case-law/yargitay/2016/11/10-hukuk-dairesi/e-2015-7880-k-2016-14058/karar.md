@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/7880 E. , 2016/14058 K.
+
+"İçtihat Metni"SGK Başkanlığı adına Av. ... ile 1-... Uluslararası ... A.Ş. adına Av. ... 2-... adına Av. ... ve İhbar Olunan: ... Sigorta A.Ş. aralarındaki dava hakkında İzmir 2. İş Mahkemesinden verilen 24.12.2014 günlü ve 2011/384-2014/736 sayılı hükmün, temyizen incelenmesi davacı ve davalılardan... Uluslararası... Profüksiyon A.Ş. Avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Tazminat dosyası olan ... 5. İş Mahkemesi 'nin 2005/538 esas karar sayılı dosyasının aslı yada onaylı suretinin celbi ile iş bu dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 21.11.2016 gününde oybirliğiyle karar verildi.
