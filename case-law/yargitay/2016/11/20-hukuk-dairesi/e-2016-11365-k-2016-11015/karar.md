@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2016/11365 E. , 2016/11015 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davası hakkında... 16. Asliye Hukuk,... 19. Asliye Hukuk ve... 8. Asliye Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, dava konusu 421 ada 286 parsel sayılı taşınmazın ihale süreçlerinin yürütülmesinin durdurulması hakkında verilen kararlar nedeniyle mesnetsiz kalan ihale nedeniyle tapu kayıtlarında davalılar tarafından yapılan tasarrufların iptali istemine ilişkindir
+... 16. Asliye Hukuk Mahkemesince, 3533 sayılı Kanunun 1. maddesi gereğince, davanın taraflarının kamu kurumu olmaları sebebi ile davanın hakem sıfatıyla görülmesi gerektiğinden ve... Adliyesi Asliye Hukuk Mahkemeleri arasındaki iş bölümü gereğince... 19. Asliye Hukuk Mahkemesi olduğu gerekçesiyle gönderme kararı verildiği;
+.... 19. Asliye Hukuk Mahkemesince, 3533 sayılı Kanunun gereğince, bu davalara en yüksek dereceli hukuk mahkemesi hâkimi tarafından bakılması gerektiğinden ... 8. Asliye Hukuk Mahkemesi olduğu gerekçesiyle gönderme kararı verildiği;
+.... 8. Asliye Hukuk Mahkemesi ise uyuşmazlığın mecburi tahkim usulüne göre çözümlenmesi mümkün olmadığı, davaya bakmakla görevli mahkemenin... Asliye Hukuk Mahkemesi olduğu gerekçesiyle görevsizlik ve gönderme kararı vererek ortaya çıkan olumsuz görev uyuşmazlığının çözümü için dosyanın Yargıtay 20. Hukuk Dairesine gönderdiği anlaşılmaktadır.
+HMK’nın 22/2. maddesinde "İki mahkemenin aynı dava hakkında göreve veya yetkiye ilişkin olarak verdikleri kararlar kanun yoluna başvurulmaksızın kesinleştiği takdirde, görevli veya yetkili mahkeme, ilgisine göre bölge adliye mahkemesince veya Yargıtayca belirlenir." hükmüne yer verilmiştir.
+Somut olayda, mahkemeler arasında karşılıklı olarak verilmiş bir görevsizlik kararı bulunmamakta olup,... 16. Asliye Hukuk Mahkemesince,... 19. Asliye Hukuk Mahkemesinin görevli olduğundan bahisle gönderme kararı verildiği;... 19. Asliye Hukuk Mahkemesince,... 8. Asliye Hukuk Mahkemesinin görevli olduğundan bahisle gönderme kararı verilerek ortaya çıkan görev uyuşmazlığının çözümü için dosyanın Dairemize geldiği anlaşılmıştır. Oysa, olumsuz görev uyuşmazlığından bahsedilebilmesi için... 19. Asliye Hukuk Mahkemesinin görevsizlik kararı vermesi ve bu kararın kesinleşmesi gerektiği nazara alındığında, dosya hakkında karar verilmesine yer olmadığından dosyanın mahalline iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; dosyanın MAHALLİNE İADESİNE 21/11/2016 gününde oy birliğiyle karar verildi.
