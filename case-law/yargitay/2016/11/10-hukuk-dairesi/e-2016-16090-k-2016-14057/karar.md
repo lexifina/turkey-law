@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/16090 E. , 2016/14057 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile 1-... İnş. San. Tic. A.Ş. adına Av. ... 2-... adına Av. ... 3-... vasisi ... aralarındaki dava hakkında ... 1. Asliye Hukuk (İş) Mahkemesinden verilen 18.11.2014 günlü ve 2011/591-2014/521 sayılı hükmün, temyizen incelenmesi davalılardan ... Tic. A.Ş. ve ... Avukatları tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1-28.01.2015 tarihli ek kararın, davalı ... vasisi ... a'ya yöntemince tebliğ edilmesi
+2-Yine gerekçeli kararın davalı ... vasisi ... 'ya yöntemince ve uygun bir şerhle tebliğ edilmesi sağlanarak, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten; iade edilmesini teminen dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 21.11.2016 gününde oybirliğiyle karar verildi.
