@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2015/9459 E. , 2016/7701 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanığın, ... tarafından sahte olarak düzenlenen 10.10.2006 tarihli müstahsil makbuzunu ... İlçe Tarım Müdürlüğü'ne ibraz ederek bal destekleme parası aldığının iddia olunması, sanığın suçlamayı kabul etmeyerek bal satışının gerçek olduğunu savunması karşısında, maddi gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından, ...'dan suça konu müstahsil makbuzunun sanık tarafından satılan bal karşılığında kendisi tarafından tanzim edilip edilmediği ve belgenin sahih olup olmadığının sorulması, sanığın suç tarihinde müstahsil makbuzunda belirtilen miktarda bal üretimi ya da stoğunun olup olmadığı, aynı dönemde başka kişilere bal satışlarının bulunup bulunmadığının tespit edilmesi, suça konu müstahsil makbuzunu düzenleyen ... hakkında sahte belge düzenlemek suçundan mahkemenin 2010/49 Esas sayılı dosyası ile sanık hakkında nitelikli dolandırıcılık suçundan ... Ağır Ceza Mahkemesi'nin 2010/282 Esas 2011/61 Karar sayılı dosyasında yürütülen yargılama akibetlerinin araştırılıp mümkünse dosyaların birleştirilmesi, değilse dosyaları getirtilip incelenerek bu davayı ilgilendiren belgelerin onaylı örneklerinin dava dosyasına alınması ve eylemin sübutu halinde 5237 sayılı Yasanın 207. maddesinde düzenlenen "özel belgede sahtecilik" suçunu oluşturacağı da dikkate alınarak hüküm kurulması gerektiğinin gözetilmemesi,
+Yasaya aykırı, katılan temsilcisinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 21.11.2016 gününde oybirliğiyle karar verildi.
