@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2015/12948 E. , 2016/6853 K.
+
+"İçtihat Metni"
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili için başlatılan takibe itirazın kaldırılması ve kiralananın tahliyesi istemlerine ilişkindir. Mahkemece, davanın kabulü ile davalının itirazının kaldırılmasına ve davalının kiralanandan tahliyesine karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
+Ancak mahalli mahkemece 18.05.2015 tarihli ek karar ile; “dosyanın tetkikinden kararın kesin olarak verilmiş olduğu görülmekle HUMK 432-426/F maddelerine göre temyiz talebinin reddine” karar verilmiştir. Mahkemece her ne kadar kararın kesin olduğundan bahisle temyiz istemi reddedilmiş ise de, karar temyiz isteminde bulunan davalıya 26.02.2015 tarihinde tefhim olunmuş, temyiz dilekçesi on günlük yasal süre geçtikten sonra 11.05.2015 tarihinde verilmiş olduğundan, mahkemece temyiz talebinin süresinde olmadığı gerekçesiyle temyiz isteminin süreden reddine karar vermek gerekirken yazılı şekilde karar verilmesi doğru değil ise de bu hususta yeniden yargılamaya gerek bulunmadığından sonucu itibariyle doğru olan ek kararın değiştirilmiş ve düzeltilmiş bu gerekçe ile DÜZELTİLEREK ONANMASINA, ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına, 21.11.2016 tarihinde oybirliğiyle karar verildi.
