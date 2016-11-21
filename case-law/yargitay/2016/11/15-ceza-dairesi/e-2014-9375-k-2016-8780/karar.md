@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2014/9375 E. , 2016/8780 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK’nın 155/2, 43/1, 62/1, 52,51,53. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın ... ilçe merkezinde iş takipçiliği yaptığı, katılan ...’e ait emeklilik işlemlerinin takibi ile ilgili olarak katılanlar ile aralarında anlaşma sağladığı, sanığın bu anlaşma çerçevesinde katılan ...’ın emeklilik işleminin takibi esnasında yapılacak masraflara karşılık olarak katılanlardan peyder pey olmak üzere toplamda 26,000 Amerikan doları aldığı fakat sanığın bu anlaşmaya riayet etmeyerek parayı kendi ihtiyaçları için harcadığı ve emeklilik işleminin takibini yapmadığı ve bu şekilde hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia ve kabul olunan olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, sanığın atılı suçu ikrar etmesi nedeniyle mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre katılanlar vekilinin atılı eylemin dolandırıcılık suçunu oluşturduğuna ve sanığa verilen cezanın az olduğuna yönelik temyiz itirazlarının reddine, ancak;
+1136 sayılı Kanun'un 168. ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13.maddesinin 1. fıkrası uyarınca, mahkumiyet kararı verilmesi halinde, kendisini vekille temsil ettiren katılanlar lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321.maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına "katılanların kendisini vekil ile temsil ettirdiği anlaşıldığından, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre belirlenen 1.200 TL vekalet ücretinin sanıktan alınarak katılanlara verilmesi" fıkrasının eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 21/11/2016 tarihinde oybirliği ile karar verilmiştir.
