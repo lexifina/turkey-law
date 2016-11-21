@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2016/14818 E. , 2016/19238 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyetlerine dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Oluşa ve tüm dosya kapsamına, dosya içindeki tutanaklara göre, olay günü sanık ...'ın ifade veremeyecek derecede alkollü olduğu, sanık ... ile katılan sanık ...'in anlatımı ile sanık ...'ın beyanlarının farklı olduğu, sanık ...'ın teşhiste belirttiği kişilerden ...'nin kendini darp etmediği yönünde beyanını değiştirmesi ve sanıklar ...,... ve ...'nin üzerlerine atılı suçlamayı ısrarla kabul etmemeleri karşısında; mahkemece yalnızca sanık ..., .., ... ve ... hakkında değerlendirme yapılarak sanık ... ve katılan sanık ... hakkında hiç bir değerlendirme yapılmadığı görülmekle;
+Mahkûmiyet hükümlerinin gerekçesinde, iddia ve savunmada ileri sürülen görüşlerin, delillerin tartışılıp değerlendirilmemesi, yargılama sonucu ulaşılan kanaatin belirtilmemesi, sanıklar ve katılan sanığın suç oluşturduğu fiilinin sabit görülme nedenlerinin gösterilmemesi ve nitelendirilmesinin TCK'nin 25, 27 maddelerinde düzenlenen meşru müdafaa ve sınırın aşılması ve TCK'nin 29. maddesinde düzenlenen haksız tahrik hükümlerinin uygulanıp uygulanmayacağını da kapsayacak şekilde yapılmaması suretiyle Türkiye Cumhuriyeti Anayasasının 141. maddesi ile 5271 sayılı CMK'nin 34/1, 230 ve 232/3. maddelerine aykırı davranılarak yetersiz gerekçe ile yazılı şekilde hükmün kurulması,
+Bozmayı gerektirmiş, sanıklar ..., ..., ..., sanık ... müdafii, sanık ... ve müdafii ile katılan sanık ...'in temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 21/11/2016 gününde oybirliğiyle karar verildi.
