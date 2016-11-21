@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2015/12951 E. , 2016/9244 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sonucu .... Köyü çalışma alanında bulunan 110 ada 6 parsel sayılı 3.075,21 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalıların murisi ..... adına tespit ve tescil edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliği nedenine dayanarak çekişmeli taşınmazın bir bölümünün adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonucunda davanın kabulüne, çekişmeli 110 ada 6 parsel sayılı taşınmazın tapu kaydının iptaline, teknik bilirkişi tarafından tanzim edilip dosyaya ibraz edilen 29.09.2014 havale tarihli bilirkişi raporuna ekli krokide (A) harfi ile gösterilen 1.537,60 metrekare yüzölçümlü taşınmazın tarla vasfı ile davalılar murisi ... adına, (B) harfi ile gösterilen 1.537,61 metrekare yüzölçümlü taşınmazın tarla vasfı ile davacı ... adına tesciline karar verilmiş; hüküm, davalılardan ... tarafından temyiz edilmiştir.
+Davacı ..., karar tarihinden sonra 11.08.2016 havale tarihli dilekçe ile davadan feragat ettiğini bildirmiştir. 6100 sayılı HMK'nın 310. maddesinde davadan feragatin, hüküm kesinleşinceye kadar her zaman yapılabileceği, 311. maddesinde ise feragatin kesin hüküm gibi hukuki sonuç doğuracağı hükme bağlanmıştır. Karar kesinleşinceye kadar davadan feragat mümkün bulunmaktadır. Mahkemece bir karar verilip, davadan el çekildikten sonra temyiz aşamasında davacı tarafından davadan feragat edildiğine ve bu aşamada feragat hakkında karar verme yetkisi yerel mahkemeye ait bulunduğuna göre, davacının davadan feragat beyanı hakkında bir karar verilmek üzere hükmün bozulması gerekmektedir. Davalı ...’ün temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulü ile davacının feragati ile ilgili karar verilmek üzere hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edene iadesine, 21.11.2016 gününde oybirliğiyle karar verildi.
