@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2016/1017 E. , 2016/19247 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanığın borç alınıp verilmesi konusunda çıkan tartışmada mağdurun küfrettiğini ve bunun üzerine birbirlerine vurduklarını, yanlarındaki arkadaşlarının kendilerini ayırdığını, ilk olay sonrasında aynı gün tekrar karşılaşmaları üzerine mağduru konuşmak için yanına çağırdığını ve konuşma sırasında mağdurun yeniden hakaret etmesi üzerine tahrik altında bıçak ile mağduru yaraladığını savunması ve savunmasının dosya kapsamı ile doğrulanması karşısında, sanık ile mağdurun arkadaş olmaları, olayın öncesinde aralarında öldürmeyi gerektirecek herhangi bir husumetin bulunmayışı, darbenin tek bir adet oluşu, sanığın herhangi bir kişinin ayırması söz konusu olmaksızın eylemine kendiliğinden son vermesi göz önüne alındığında, mağdura karşı aniden gelişen eyleminin öldürmeye yönelik olduğu hususunun kuşkuda kalması karşısında, sanığın eyleminin kasten yaralama suçunu oluşturması nedeniyle; ayrıca sanık ile mağdur arasında gelişen iki olayda da mağdurun sanığa küfretmesi ve sanığın da yaralanmış olması karşısında sanığın cezasında yapılan haksız tahrik indirim oranında isabetsizlik görülmediğinden, tebliğnamenin bu yöndeki bozma düşüncesine iştirak olunmamıştır.
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas-2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA, 21/11/2016 gününde oybirliğiyle karar verildi.
