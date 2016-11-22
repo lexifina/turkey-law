@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2015/12198 E. , 2016/8847 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme, hakaret, görevi yaptırmamak için direnme
+HÜKÜM : 1-5237 Sayılı TCK'nın 125/3-a, 43/2, 62, 52/2-4 maddeleri gereğince mahkumiyet
+2-5237 Sayılı TCK'nın 152/1-a, 62, 58, 53/1 maddeleri gereğince mahkumiyet
+3-5237 Sayılı TCK'nın 265/1, 62, 58, 53/1 maddeleri gereğince mahkumiyet
+
+Sanık hakkında kamu malına zarar verme, hakaret ve görevi yaptırmamak için direnme suçlarından verilen mahkumiyet hükümleri sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Görevi yaptırmamak için direnme suçunun sanık tarafından birden fazla polis memuruna karşı cebir ve şiddet göstererek hukuksal anlamda tek bir fiil ile gerçekleştirilmesi nedeniyle aynı nev'iden fikri içtimaın koşulları gerçekleşmiş bulunduğundan sanık hakkında anılan suçtan tayin olunan cezanın 5237 sayılı TCK'nın 43/2. maddesi ile arttırılması sanığın tekerrüre esas sabıkası bulunması nedeniyle seçimlik ceza düzenlenen hakaret suçundan hapis cezasına hükmedilmesi gerektiği gözetilmeden eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Sanığın başka bir suç nedeniyle polis merkezine getirildiği, sanığın getirildiği andan itibaren müşteki polis memurlarına "bana sigara vermezseniz sizi ve ailenizi sinkaf ederim, kendime ve size zarar veririm" diyerek hakaret ettiği, nezarethane bölümüne girmek istemediği, 3.numaralı nezarethaneye konulduğu, nezarethanenin güvenlik kamerasını kırdığı, kameranın camı ile kendine zarar vermeye çalıştığı, bunun üzerine nezarethanenin kapısının açıldığı, elinden cam parçaları zorlukla alınıp nezarethane dışına çıkarıldığı, bu sırada müşteki polis memuru ...'a elindeki cam parçası ile saldırdığı, tekme attığı, giysilerini çekiştirerek yırttığı, onun yüzünden ve ensesinden basit tıbbi müdahale ile iyileşebilecek derecede yaraladığı ve "ben sizi kaldıracağım, sizi dışarıda gördüğüm zaman kafanıza sıkacağım, öldüreceğim" diyerek polis memurlarını tehdit ettiği, bu şekilde üzerine atılı suçları işlediğinin iddia edildiği olayda, dosya kapsamına göre sanık hakkında verilen mahkumiyet hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 22.11.2016 tarihinde oybirliğiyle karar verildi.
