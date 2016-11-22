@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2014/8261 E. , 2016/8826 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Sanık hakkında TCK' nın 155/2, 62, 52/2, 51/1, 53 maddeleri gereğince mahkumiyet
+
+Güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın,katılanın yetkilisi olduğu ... Ltd. Şti.'den...'de bulunan ....temizlik A.Ş.'ye gönderilmek üzere aldığı 24.640 adet 750 Cc lik pet şişeyi götürmeyip mal edindiği şeklinde gerçekleşen eyleminin güveni kötüye kullanma suçunu oluşturduğuna ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, yerinde görülmeyen sair temyiz itirazlarının reddine ancak;
+Yargıtay Ceza Genel Kurulu'nun 06.04.2010 tarih ve 2010/4-71 E, 2010/76 K sayılı ilamında belirtildiği gibi; 5237 sayılı TCK’nın 51. maddesiyle, ceza infaz kurumu haline getirilip, sadece hapis cezasıyla sınırlı olarak kabul edilen ertelemede, maddenin 3. fıkrası uyarınca mahkemece bir deneme süresinin belirlenmesi zorunlu olup, bu sürenin belirlenmemesi veya eksik belirlenmesinin, aleyhe bozma yasağı kapsamında değerlendirilemeyeceği, yine zikredilen maddenin 3. fıkrasında, denetim süresinin mahkûm olunan hapis cezası süresinden az olamayacak şekilde belirlenmesi gerektiğinden hareketle, hapis cezası ertelenen sanık hakkında, 5237 sayılı TCK’nın 51/3. maddesi gereğince denetim süresi belirlenmemesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hapis cezasının ertelenmesine ilişkin bölümde yer alan “1 yıl 8 ay denetim süresi belirlenmesine” ibaresinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 22/11/2016 tarihinde oybirliğiyle karar verildi.
