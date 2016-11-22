@@ -1,0 +1,12 @@
+21. Ceza Dairesi 2016/5174 E. , 2016/7017 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı Vergi Usul Kanunu'na muhalefet
+HÜKÜM : Mahkumiyet
+
+Sanık ... hakkında 2005 ve 2006 takvim yıllarında sahte fatura düzenleme suçundan verilen hükümlere yönelik incelemede;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre hükümlerde düzeltme nedeni dışında bir isabetsizlik bulunmadığından sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+1-5237 sayılı TCK'nun 61. maddesi uyarınca hakim somut olayda; suçun işleniş biçimini, suçun işlenmesinde kullanılan araçları, suçun işlendiği zaman ve yeri, suç konusunun önem ve değerini, meydana gelen zarar veya tehlikenin ağırlığını, failin kast veya taksire dayalı kusurunun ağırlığını ve failin güttüğü amaç ve saiki göz önünde bulundurarak, işlenen suçun kanuni tanımında öngörülen cezanın alt ve üst sınırı arasında temel cezayı belirler. 5237 sayılı TCK''nun "Adalet ve kanun önünde eşitlik ilkesi" başlıklı 3/1. maddesi uyarınca suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur. Bu itibarla; kanunda öngörülen alt ve üst sınır arasında temel cezayı belirlemek hakimin takdir ve değerlendirme yetkisi içindedir. Ancak, Anayasa'nın 141, 5271 sayılı CMK'nun 34, 230 ve 289. maddeleri uyarınca, hükümde bu takdirin denetimine olanak sağlayacak biçimde, hak ve nesafet kurallarına uygun, dosya içeriği ile uyumlu yasal ve yeterli gerekçesinin gösterilmesi zorunludur. Yasa metinlerindeki ifadelerin tekrarı bu metinlerdeki genel nitelikli ölçütler somut olaya ve failine özgülenmediği müddetçe yeterli bir gerekçe değildir. Bu açıklamalar ışığında, sanık hakkında yasal ibarelerin tekrarı ile yetinilip somut dosya içeriğine uygun bir gerekçe gösterilmeden alt sınırdan uzaklaşılarak ceza tayin edilmesi,
+2-T.C. Anayasa Mahkemesi'nin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 22.11.2016 gününde oybirliğiyle karar verildi.
