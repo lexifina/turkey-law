@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2016/15609 E. , 2016/15723 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+1- Sanık hakkında karşılıksız yararlanma suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı “Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki” Kanun'un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde, "yapılan değişiklikle amaçlananın bu kapsam dahilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanık ya da sanıkları hakkında ceza verilmesine yer olmadığı kararı verilerek işin esasına girilmesinin önlenmesi" olduğu değerlendirilip, anılan Kanun'un geçici 2. maddesi gereğince; katılan kurumun 16.01.2014 tarihli belgesine göre sanık hakkında ... İcra Müdürlüğünün 2010/8934 nolu dosyasında icra takibinin başlattıldığı ve sanığın 03.10.2012 tarihinde 3.500.00 TL ödediğinin belirtildiği gözetildiğinde ödediği toplam miktarın bilirkişinin belirlediği zararın cezasız ve vergisiz kısmını karşılaması karşısında, sanık hakkında ceza verilmesine yer olmadığı kararı verilmesi gerekli olduğu gözetilmeden, yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları ile tebliğnamedeki düşünce bu bakımdan yerinde görülmüş olduğundan hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, 6352 sayılı Kanun'un geçici 2/2 ve 5271 sayılı CMK'nın 223/4-a maddeleri uyarınca sanık hakkında CEZA VERİLMESİNE YER OLMADIĞINA,
+2- Sanık hakkında mühür bozma suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Fiilin suç oluşturmaması nedeniyle derhal beraat kararı verilmesi dışında, delillerin takdir ve tayini gereken durumlarda sanığın sorgusu yapılıp savunması saptanmadan karar verilemeyeceği gözetilmeden, 5271 sayılı CMK'nın 193/2. maddesine yanlış anlam verilerek aynı Kanun'un 191. ve 147. maddeleri gereğince sanığın sorgusu yapılmadan hakkında beraat kararı verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan bu sebeplerden dolayı diğer yönleri incelenmeyen hükmün istem gibi BOZULMASINA, 22.11.2016 gününde oybirliğiyle karar verildi.
