@@ -1,0 +1,11 @@
+23. Ceza Dairesi 2015/16130 E. , 2016/9874 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, kasten yaralama, trafik güvenliğini tehlikeye sokma.
+HÜKÜM : TCK'nın 86/2, 86/3-e ve 53. maddeleri gereğince 6 ay hapis, TCK'nın 151/1 ve 53. maddeleri gereğince 4 ay hapis, TCK'nın 179/2 ve 53. maddeleri gereğince 4 ay hapis cezası.
+
+Dosya incelenerek gereği düşünüldü:
+Olay gecesi katılan ...'nın... plakalı araçla seyir halinde olduğu sırada aynı istikamette seyir halinde olan sanığın idaresindeki... plakalı aracın sağa sola manevralar yaparak katılanın geçişine izin vermediği, bu olayın akabinde ise katılan ...'nın idaresindeki... plakalı motorsikletle aynı istikamette seyir halinde olduğu, sanığın bu katılanın motorsikletinin geçişine de izin vermediği, ancak katılanın sanığın aracını geçtiği, yaklaşık 4-5 km sonra sanığın gelerek katılan ...'nın idaresindeki motorsikleti solladığı sırada iyice sağa yanaştığı ve motorsiklete sağ tarafından çarparak motorsikletin kaza yapmasına sebep olduğu, kaza sonucu katılan ...'nın basit tıbbi müdahale ile giderilebilir nitelikte yaralandığı, bu suretle daha önceden alkollü olarak araç kullandığı için sürücü belgesi 2 yıl süre ile geri alınan ve suç tarihi itibarıyla sürücü belgesiz araç kullanan sanığın katılanlara yönelik olarak gerçekleştirdiği eylemi ile kişilerin hayatı, sağlığı ve mal varlığı açısından tehlike yaratarak trafik güvenliğini tehlikeye sokma, katılan ...'ya karşı silahtan sayılan araçla kasten basit yaralama ve mala zarar verme suçlarını işlediği tüm dosya kapsamından anlaşıldığından mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+
+TCK'nın 53/1. maddesinde düzenlenen hak yoksunluklarının, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararı doğrultusunda uygulamasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 22/11/2016 tarihinde oybirliği ile karar verildi.
