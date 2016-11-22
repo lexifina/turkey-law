@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2015/19185 E. , 2016/13110 K.
+
+"İçtihat Metni"MAHKEMESİ :TÜKETİCİ MAHKEMESİ-
+
+Taraflar arasında birleştirilerek görülen itirazın iptali davalarının mahkemece yapılan yargılaması sonucunda, asıl davanın reddine, birleşen davanın kabulüne yönelik olarak verilen hükmün, duruşmalı olarak incelenmesi davacı – birleşen davada davalı tarafça istenilmekle, daha önceden belirlenen 22.11.2016 duruşma günü için tebligat üzerine temyiz eden davacı – birleşen davada davalı vekili Av. ...geldi. Aleyhine temyiz olunan davalı – birleşen davada davacı asil ... geldi. Açık duruşmaya başlandı ve hazır bulunanların sözlü açıklamaları dinlenildikten sonra işin incelenerek karara bağlanması için saat 14:00' e bırakılması uygun görüldüğünden, belli saatte dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle HMK'nun 304. maddesi uyarınca hükümdeki hesap hatasının mahkemece resen veya taraflardan birinin talebi üzerine düzeltilebilecek olmasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 1.645,40 TL bakiye temyiz harcının temyiz edene yükletilmesine, HUMK'nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 22.11.2016 gününde oybirliğiyle karar verildi. -
