@@ -1,0 +1,18 @@
+21. Hukuk Dairesi 2016/3453 E. , 2016/14430 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle 24.342.15 TL maddi ve manevi tazminatın yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davalı vekilince istenilmesi ve de duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 22/11/2016 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı vekili Avukat ... ile karşı taraf vekili Avukat ... geldiler. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, kararın dayandığı delillere, kanuni gerektirici nedenlere göre, davalının aşağıdaki bentlerin kapsamı dışında kalan sair temyiz itirazlarının reddine,
+2-Dava, zararlandırıcı sigorta olayı sonucu sürekli iş göremezliğe uğrayan sigortalının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, maddi ve manevi tazminat istemlerinin kabulüne karar verilmiştir.
+Dosya kapsamından, kaza tarihinin: 26/03/2003, dava tarihinin 07/01/2010 olduğu, davacının dava dilelçesi ile 500,00 TL maddi tazminat talep ettiği, 15/10/2015 tarihinde davacı sigortalının davasını ıslah ederek mahkemeden sonuç olarak 19.342,15 TL maddi tazminat talep ettiği, ıslah dilekçesinin davalı vekiline okunduğu celsede, ıslah talebine karşı davalı tarafın zamanşımı def‘inde bulunduğu anlaşılmaktadır.
+İş kazası sonucu sürekli iş göremezlik nedeniyle uğranılan zararın giderilmesi amacıyla açılan maddi ve manevi tazminat davalarında; zamanaşımı süresi gerek olay tarihinde yürürlükte bulunan Borçlar Kanunu'nun 125. maddesi ve gerekse yürürlükteki 6098 sayılı yasanın 146. maddesi gereğince haksız fiilin meydana geldiği tarihten itibaren 10 yıldır.
+Uyuşmazlık bu tür davalarda uygulanmakta olan 10 yıllık zaman aşımı süresinin hangi tarihte başlatılması gerektiği noktasında toplanmaktadır.
+Uygulama ve öğretide kabul edildiği üzere, zamanaşımı failin ve zararın öğrenildiği tarihten başlatılmalıdır. Zarar görenin zararı öğrenmesi demek, zararın varlığı, mahiyeti ve esaslı unsurları hakkında bir dava açma ve davanın gerekçelerini göstermeye elverişli bütün hal ve şartları öğrenmiş olması demektir. Vücut bütünlüğünün ihlalinden doğan zarar, ancak bakım ve tedavi sonucunda düzenlenen hekim raporuyla belirli bir açıklığa kavuşur. Bedensel zararın gelişim, gösterdiği durumlarda zamanaşımına başlangıç olarak hastalık seyrinin yani gelişimin tamamlandığı tarihin esas alınması gerekir.
+Dava konusu olayda, davacı bakımından değişen ve gelişen bir durumun söz konusu olmadığı, giderek olayla birlikte zararın öğrenildiği ve zaman aşımının başlangıç tarihinin olay tarihi olduğu ortadadır. Hal böyle olunca, maddi tazminat isteminin artırılmasına ilişkin ıslaha karşı süresi içerisinde ileri sürülen zamanaşımı def'i nin kabul edilerek, ıslahla artırılan maddi tazminat isteminin reddi yerine, yazılı şekilde ıslah konusu maddi tazminat istemini de kapsar biçimde, maddi tazminat isteminin kabulüne karar verilmesi hatalı olmuştur.
+O halde, davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz eden davalıya iadesine, Davalı yararına takdir edilen 1.350.00TL duruşma Avukatlık parasının karşı tarafa yükletilmesine,
