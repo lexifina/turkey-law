@@ -1,0 +1,8 @@
+18. Hukuk Dairesi 2016/9351 E. , 2016/12441 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bilgi ve belgeler okunup gereği düşünüldü:
+Davacı vekili, ... 3. Asliye Hukuk Mahkemesinin 2011/262 Esas sayılı tasarrufun iptali davasında verilen yetki uyarınca ...'nin ihyasını istemiş, davalı olarak ... gösterilmiş, son yönetim kurulu üyeleri ile ... İl Dernekler Müdürlüğü davaya dahil edilmiş, mahkemece yapılan yargılama sonucunda davanın kabulüne karar verilmiştir.
+Dosya içindeki bilgi ve belgelerin incelenmesinden; ... 23.05.2011 tarihinde yapmış olduğu olağanüstü genel kurul toplantısı ile kendini fesh ettiği, tasfiyesi yapılarak İl Dernekler Müdürlüğünde bulunan kaydının da terkin edildiği anlaşılmaktadır. Bu durumda derneğin tüzel kişiliği ortadan kalkmıştır. Tüzel kişiliği sona ermiş olan derneğe husumet yöneltilerek davanın görülmesi olanağı bulunmamaktadır. Derneğin ihyasının gerçekleştirilebilmesi için dernek son yönetim kurulunun davadan haberdar edilerek taraf teşkilinin sağlanması gerektiğinden mahkemece bu nedenle son yönetim kurulu üyeleri davaya dahil edilmişse de bu suretle İl Dernekler Müdürlüğü' nün de kendisine husumet düşmediği halde davaya dahil edilmesi ile ... hakkında husumetten red kararı verilmemesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edenlerden ... vd. iadesine, 22.11.2016 gününde oybirliğiyle karar verildi.
