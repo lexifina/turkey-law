@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2016/18359 E. , 2016/19855 K.
+
+"İçtihat Metni"
+
+Mahkemesi :İş Mahkemesi
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere, bu delillerin takdirinde bir isabetsizlik görülmemesine, özellikle temyiz edenin sıfatına ve temyiz nedenlerine ve ayrıca 4857 sayılı İş Kanununun 19.maddesine göre: “Hakkındaki iddialara karşı savunmasını almadan bir işçinin belirsiz süreli iş sözleşmesi, o işçinin davranışı veya verimi ile ilgili nedenlerle feshedilemez. Ancak, işverenin 25'nci maddenin (II) numaralı bendi şartlarına uygun fesih hakkı saklıdır.” Bu hükümle, işçinin savunmasının alınması, işçinin davranışı veya verimi ile ilgili nedenlerle iş sözleşmesinin feshi için bir şart olarak öngörülmüş ve salt işçinin savunmasının alınmamasının tek başına, süreli feshin geçersizliği sonucunu doğuracağı ifade edilmiştir. İşverene savunma alma yükümlülüğünü, sadece iş sözleşmesinin feshinden önce yüklemektedir. Davalı işverence yapılan fesih bildiriminde davacının işyerinde ihbar önelini 6 hafta aşacak şekilde rapor aldığı gerekçesiyle işçinin yeterliliğinden ve davranışlarından kaynaklanan geçerli nedenle iş akdinin feshedildiği açıklanmış, ancak davacıdan savunma alınmamıştır. Savunma alınmaması nedeniyle fesih geçersiz hale gelmiştir. Bu nedenle davalının yerinde bulunmayan tüm temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün bu ilave gerekçe ile ONANMASINA, davalıdan temyiz harcı peşin alındığından yeniden alınmasına yer olmadığına, 22/11/2016 gününde oybirliğiyle KESİN olarak karar verildi.
