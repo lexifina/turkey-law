@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9393 E. , 2016/9119 K.
+
+"İçtihat Metni"Haksız koruma tedbiri nedeniyle tazminat istemi üzerine yapılan yargılama sırasında; ... 4. Ağır Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, ... 4. Ağır Ceza Mahkemesinin yetkisizlik kararı ile ... Ağır Ceza Mahkemesinin yetkili olduğunun belirtildiği ancak, ... Ağır Ceza Mahkemesi tarafından verilmiş bir karşı yetkisizlik kararı bulunmadığından ortada çözümü gereken yetki uyuşmazlığının doğmadığı anlaşılmakla, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/11/2016 tarihinde oybirliğiyle karar verildi.
