@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2015/15037 E. , 2016/12918 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma, 6136 Sayılı Yasaya Aykırılık
+Hüküm : 1- Sanık ... hakkında; 6136 sayılı yasanın 15/1, TCK'nın 62/1, 50, 52/2-4. maddeleri gereğince mahkumiyet
+2- Sanık ... hakkında; TCK'nın 179/2, 62/1, 50, 52/2-4. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanık ...'ün, 6136 sayılı yasaya aykırılık suçundan sanık ... Güven'in mahkumiyetine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ... hakkında atılı suçu nedeni ile 6136 sayılı sayılı yasanın 15/1. maddesi uyarınca hapis cezası ile birlikte, ayrıca gün karşılığı adli para cezasına da hükmedilmesi gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni olarak gösterilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ...'ün eksik inceleme ile hüküm kurulduğuna ilişkin, sanık ...'un da suçun unsurlarının oluşmadığına, eksik inceleme ile hüküm verildiğine ilişkin ve yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1-Her iki sanık hakkında hükmedilen adli para cezasının ödenmemesi halinde TCK'nın 52/4. maddesi son cümlesi uyarınca "taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceği" hususuna da yer verilmesi gerektiğinin gözetilmemesi,
+2-Sanık ...'un atılı suçu nedeni ile kurulan hüküm fıkrasında, müsadereye dair uygulama maddesinin gösterilmemesi sureti ile CMK'nın 232/6. maddesine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, her iki sanık hakkında hükmolunan adli para cezalarının taksitlendirilmesine ilişkin (4) numaralı hüküm fıkralarının devamı olmak üzere "taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edilmesine ve ödenmeyen adli para cezasının hapse çevrilmesine" ve sanık ... Güven hakkındaki hükme “TCK'nın 54. maddesi uyarınca adli emanetin 2014/256 sırasında kayıtlı eşyanın müsaderesine” cümlelerin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 23.11.2016 tarihinde oybirliğiyle karar verildi.
