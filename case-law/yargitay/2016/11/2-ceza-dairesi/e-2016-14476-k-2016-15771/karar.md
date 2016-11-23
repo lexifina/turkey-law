@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2016/14476 E. , 2016/15771 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+1- 15/12/2009, 09/06/2010, 24/11/2010 tarihli kaçak su kullanma tutanaklarında; sanığın borcundan dolayı sözleşmesinin iptal olduğu ve kolon sistemine ilave yapılarak kaçak su kullanıldığı (sayaçlı) tespitinin yapıldığı, sayaç bilgilerinin de tutanağa yazıldığı nazara alınarak, tutanak düzenleyicileri tanık sıfatıyla dinlenilerek tutanaklarda belirtilen sayacın kuruma kayıtlı olup olmadığı ve sanığın sayaç haricinde ilave kolon ile su kullanıp kullanılmadığı hususları sorularak suçun sabit olduğunun belirlenmesi halinde 02/07/2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazete'de yayımlanan ve 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, katılan kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, katılan kurumun uğradığı gerçek zararın, vergisiz ve cezasız olarak normal tarifeye göre bilirkişiye hesaplattırılmasının ardından, mahkemece ödeme için makul bir süre de belirlenerek sanığa “katılan kurumun bilirkişi tarafından belirlenen zararını verilen süre içerisinde gidermesi halinde 6352 sayılı Kanun'un geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunulduktan sonra sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden, eksik inceleme ve araştırma sonucu yazılı şekilde hüküm kurulması,
+2- Gerekçeli karar başlığında suç tarihinin "15/12/2009, 09/06/2010, 24/11/2010" olarak yazılması gerekirken "15/12/2009" olarak yazılması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı isteme aykırı olarak BOZULMASINA, 23/11/2016 gününde oybirliğiyle karar verildi.
