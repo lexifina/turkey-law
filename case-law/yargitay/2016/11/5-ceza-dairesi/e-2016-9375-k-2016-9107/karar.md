@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9375 E. , 2016/9107 K.
+
+"İçtihat Metni"Kasten yaralama ve hakaret suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; ... 2. Asliye Ceza Mahkemesiyle ... Komutanlığı... Askeri Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile Daireye verilmekle incelenerek gereği düşünüldü:
+2247 sayılı Uyuşmazlık Mahkemesinin Kuruluş ve İşleyişi Hakkında Kanunun 14/1. maddesi gereğince farklı yargı mercileri arasında oluşan olumsuz görev uyuşmazlığının çözüm yerinin Uyuşmazlık Mahkemesi olduğu anlaşılmakla; incelenmeyen dosyanın Uyuşmazlık Mahkemesine gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/11/2016 tarihinde oybirliğiyle karar verildi.
