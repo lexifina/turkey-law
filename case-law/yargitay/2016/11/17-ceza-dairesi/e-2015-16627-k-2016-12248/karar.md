@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2015/16627 E. , 2016/12248 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve suçların nitelendirilmesinde usûl ve yasaya aykırılık bulunmadığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Sanık hakkında 5237 sayılı TCK'nın 58/6-7. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmasına karar verilirken, 5275 sayılı Yasa'nın 108/2. maddesi gereğince, en ağır cezayı içeren bir tek hükümlülüğün tekerrüre esas alınması gerektiği gözetilmeden, sanık hakkında birden çok cezayı içeren Simav Asliye Ceza Mahkemesi'nin 2000/88-172 E-K sayılı ilamındaki tüm cezaların tekerrür uygulamasına esas alınması,
+2-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'nin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hükümden sanık hakkında TCK'nın 58. maddesinin uygulanmasına ilişkin kısım çıkarılarak yerine “... Asliye Ceza Mahkemesi'nin 06/06/2000 gün, 2000/88-172 Esas ve Karar sayılı ilamıyla verilip içinde birden çok cezayı içeren ilamında yer alan hırsızlık suçundan verilen 1 yıl 9 ay hapis cezası esas alınarak, TCK'nın 58/6-7. maddesi uyarınca cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra hakkında denetimli serbestlik tedbirinin uygulanmasına” cümlesinin ve T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; TCK'nın 53. maddesinin uygulanmasına ilişkin olan kısmın
+hükümden çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" cümlesinin eklenmesi suretiyle, usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 23.11.2016 tarihinde oybirliği ile karar verildi.
