@@ -1,0 +1,11 @@
+16. Ceza Dairesi 2016/3947 E. , 2016/6042 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Hükümlü veya tutuklunun kaçması
+Hüküm : TCK'nın 292/1, 62/1, 53, 58. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, kanuni ve yeterli olarak açıklanan gerekçeye göre sanığın sair temyiz itirazları yerinde görülmediğinden REDDİ, ancak;
+1- Sanığın adli sicil kayıtlarında yer alan ve sanık hakkında tekerrür hükümlerinin uygulanmasını gerektir mahkumiyet kayıtlarından yalnızca en ağır cezayı içeren ... Asliye Ceza Mahkemesinin 20.06.2012 kesinleşme tarihli, 2008/471 esas 2008/899 karar sayılı ilamı tekerrüre esas alınması gerekirken, birden fazla mahkeme hükmünün tekerrüre esas alınması,
+2- Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 esas, 2015/85 karar sayılı iptal kararı ile TCK'nın 53. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, hükmün 5320 sayılı CMK'nın Yürürlük ve Uygulama Şekli Hakkında Kanunun 8/1.maddesi uyarınca halen yürürlükte bulunan 1412 sayılı CMUK'nın 321.maddesi gereğince BOZULMASI, ancak bu hususlar yeniden yargılamayı gerektirmediğinden, aynı Kanunun 322. maddesi uyarınca, hüküm fıkrasında tekerrür hükümlerinin uygulanmasına ilişkin bölümdeki "Sanığın ... 7. Asliye Ceza Mahkemesinin 21/02/2013 tarihinde kesinleşen, 2006/216 Esas, 2007/244 Karar sayılı ilamı ile tekerrüre esas teşkil edecek suçtan hüküm giydiği ve hapis cezası ile cezalandırıldığı" ibaresinin çıkarılması ve TCK'nın 53. maddesinin uygulanmasına ilişkin kısımlarının hükümden bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 esas, 2015/85 karar sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" cümlesinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 23.11.2016 tarihinde oybirliğiyle karar verildi.
