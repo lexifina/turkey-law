@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2015/7211 E. , 2016/7747 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1-Sanıkların temyiz dilekçelerinde aynı ve benzer eylemleri nedeniyle ...2. Asliye Ceza Mahkemesinde yargılanıp ceza aldıklarını beyan ettikleri, UYAP sistemi üzerinden yapılan araştırmada, haklarında benzer eylemleri nedeniyle mahkûmiyetlerine karar verildiği, ilgili dosyanın dairemizce yapılan temyiz incelemesi sonucunda bozma kararı verilmiş olduğu anlaşılmakla, ayrıntıları Yargıtay Ceza Genel Kurulu'nun 22.04.2014 gün ve 2013/11-397-2014/202 sayılı kararında açıklandığı üzere, belgelerde sahtecilik suçunun hukuki konusunun kamu güveni olduğu ve fiil tarihleri de dikkate alınarak; sanıkların fiillerinin her biri yenilenen kasıtla işlenmiş ayrı suçları mı, yoksa bir suç işleme kararıyla kanunun aynı hükmünün kısa zaman aralıkları içerisinde, birkaç kez ihlal etmek suretiyle zincirleme şekilde işlenmiş tek suçu mu oluşturduğunun değerlendirilmesi açısından, bu dosyanın ...2. Asliye Ceza Mahkemesinin 2009/153 Esas-2015/543 sayılı dosyası ile birleştirilmesi,mümkün olmazsa özetlerinin duruşma tutanağına geçirilip, bu davayı ilgilendiren onaylı örneklerinin dosyaya intikal ettirilerek sonucuna göre sanıkların hukuki durumlarının tayin ve takdiri gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+2-Kabule göre de: sanıklar hakkında hükmedilen hapis cezalarının kanuni sonucu olarak 5237 sayılı Türk Ceza Kanunu'nun 53. maddesinde sayılan hak yoksunluklarının uygulanmasına karar verilmemesi,
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 23.11.2016 gününde oybirliği ile karar verildi.
