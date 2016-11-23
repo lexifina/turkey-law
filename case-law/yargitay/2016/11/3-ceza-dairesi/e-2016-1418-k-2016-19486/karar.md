@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2016/1418 E. , 2016/19486 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Beraat, mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1)Sanıklar ... ve ... haklarında kasten yaralama suçundan kurulan beraat hükümlerine yönelik temyiz incelemesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre katılanın temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA,
+2)Sanıklar ... ve ... haklarında kasten yaralama suçundan kurulan mahkumiyet hükümlerine yönelik temyiz incelemesinde;
+a)Sanık ... hakkında iddianamenin sevk ve anlatım kısmında bulunmayan 5237 sayılı TCK'nin 86/1, 87/3 maddelerinin ek savunma hakkı verilmeden uygulanması suretiyle 5271 sayılı CMK'nin 226.maddesine aykırı davranılması,
+b)Adli tıp kriterleri açısından kemik kırıklarının hayat fonksiyonlarına etkisinin hafif (1) ile ağır (6) derece şeklinde sınıflandırılması ve 5237 sayılı TCK'nin 87/3. maddesinde kemik kırığının hayat fonksiyonlarına etkisine göre cezanın en fazla 1/2 oranında artırılması öngörülmüş olması karşısında, katılanın adli raporunda vücudundaki kemik kırığının hayat fonksiyonlarına etkisinin hafif (1) derece olduğunun belirtilmesine rağmen, TCK'nin 3. maddesine göre orantılılık ilkesine aykırı olarak sanıkların cezalarından (1/3) oranında artırım yapılması suretiyle sanıklara fazla ceza verilmesi,
+c)28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun’un 81. maddesi ile 5275 sayılı Kanun’un 106/3. maddesindeki “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” şeklindeki düzenlemeye aykırı olarak, hükümlerde infaz yetkisini kısıtlayacak şekilde hükmolunan adli para cezalarının ödenmemesi durumunda hapse çevrileceğinin ihtarına karar verilmesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin, sanık ...'ın ve katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden 6723 sayılı Kanunun 33. maddesi ile değişik 5320 sayılı Kanunun 8/1 maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, 23/11/2016 gününde oybirliğiyle karar verildi.
