@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9126 E. , 2016/9102 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma, kişisel verilerin hukuka aykırı olarak kaydedilmesi suçlarından sanık ... hakkında yapılan yargılama sırasında; ... Ağır Ceza Mahkemesiyle... Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen... Ağır Ceza Mahkemesinin 02/12/2015 gün ve 2015/280 E. 2015/305 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/11/2016 tarihinde oybirliğiyle karar verildi.
