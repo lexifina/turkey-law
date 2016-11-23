@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2015/15409 E. , 2016/12929 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK 89/4, 22/3, 62/1, 50/1-a, 52/2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanık ...'in mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin bir sebebe dayanmayan temyiz itirazlarının reddine, ancak;
+1-Hükmün A bendinin 2. maddesinde bilinçli taksire ilişkin TCK'nın 22/3. maddesinin gösterilmemesi suretiyle, CMK'nın 232/6. maddesine aykırı hareket edilmesi,
+2-Sanık hakkında hükmedilen kısa süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken uygulanan kanun maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine ve adli para cezasının belirlenmesine esas tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi,
+3-TCK'nın 52/4. maddesi gereğince, tayin olunan adli para cezasına ilişkin taksitlerden birinin ödenmemesi halinde, geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtarı ile yetinilmesi gerekirken, taksitlerden birinin ödenmemesi durumunda tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrilmesine karar verilmesi;
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, yeniden yargılamayı gerektirmeyen bu hususlar aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün A bendinin 2. maddesinde “takdiren” ibaresinden önce gelmek üzere “TCK'nın 22/3 maddesi uyarınca” ibaresinin eklenmesi, hükmün A bendinin 5. maddesinin hükümden çıkartılarak, yerine “Sanığa verilen 10 ay kısa süreli hapis cezasının sanığın kişiliği, sosyal ve ekonomik durumu, suçun işlenmesindeki özellikler nazara alınarak TCK'nın 50/1-a maddesi gereğince adli para cezasına çevrilmesine; TCK'nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 300 tam gün olarak belirlenmesine; TCK'nın 52/2.
+
+maddesi gereğince sanığın ekonomik ve diğer şahsi halleri göz önünde bulundurularak bir gün karşılığı adli para cezasının takdiren 20 TL olarak hesabıyla 6.000,00.-TL adli para cezası ile cezalandırılmasına”,hükmün A bendinin 7. maddesindeki “hapse çevrilmesine” ibaresinin çıkarılarak yerine “hapse çevrileceğinin sanığa ihtarına” ibaresinin yazılması suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 23.11.2016 tarihinde oybirliğiyle karar verildi.
