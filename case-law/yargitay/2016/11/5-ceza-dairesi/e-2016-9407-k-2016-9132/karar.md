@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9407 E. , 2016/9132 K.
+
+"İçtihat Metni"Tefecilik, 5464 sayılı Banka Kartları ve Kredi Kartları Kanununa muhalefet suçlarından sanık ... hakkında yapılan yargılama sırasında;... Asliye Ceza Mahkemesiyle ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 20/11/2015 gün ve 2015/723 E. 2015/300 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/11/2016 tarihinde oybirliğiyle karar verildi.
