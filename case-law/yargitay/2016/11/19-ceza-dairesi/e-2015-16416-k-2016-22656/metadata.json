@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "19. Ceza Dairesi",
+  "chamber_as_listed": "19. Ceza Dairesi",
+  "esas_no": "2015/16416",
+  "karar_no": "2016/22656",
+  "decision_date": "2016-11-23",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=271477000",
+  "source_id": "271477000",
+  "source_sha256": "c662c8226d178c3677bc865df1388d1d802b7f55c916f9f0760de3150a5c05e7",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:271477000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
