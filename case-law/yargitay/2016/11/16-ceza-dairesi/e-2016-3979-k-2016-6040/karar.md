@@ -1,0 +1,13 @@
+16. Ceza Dairesi 2016/3979 E. , 2016/6040 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Hükümlü veya tutuklunun kaçması
+Hüküm : TCK'nın 292/1, 62/1, 53, 58. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Gerekçeli karar başlığında suç tarihinin "29/06/2013" yerine 27/06/2013" olarak yazılması,
+2- Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 K. sayılı iptal kararı ile TCK'nın 53. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+3- Tekerrüre esas alınan ilamda 5237 sayılı TCK'nın 58. maddesinin uygulandığı ve 5275 sayılı Kanunun 108/3. maddesi gereğince ikinci kez tekerrür hükümlerinin uygulanması durumunda hükümlünün koşullu salıvermeden yararlanamayacağı cihetle; ikinci kez mükerrir olan sanık hakkında hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı BOZULMASINA, ancak bu hususların yeniden duruşma yapılmaksızın CMUK'nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, gerekçeli karar başlığında suç tarihinin "29.06.2013" olarak yazılması, hükümdeki TCK'nın 53. maddesinin uygulanmasına ilişkin kısımların bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 K. sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" ibaresi eklenmek ve hükümden TCK'nın 58/6. maddesinin uygulanmasına ilişkin bölüm bütünüyle çıkarılarak yerine "sanığın Kemalpaşa Asliye Ceza Mahkemesinin 2011/28 esas, 2012/789 karar sayılı ilamı ile hırsızlık suçundan mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilen 2 yıl 6 ay hapis cezasına ilişkin mahkumiyeti nazara alınarak, hakkında hükmolunan cezanın 5237 sayılı TCK'nın 58/6-7 ve 5275 sayılı Kanunun 108/3.
+maddeleri uyarınca ikinci kez mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" yazılmak suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 23.11.2016 tarihinde oybirliğiyle karar verildi.
