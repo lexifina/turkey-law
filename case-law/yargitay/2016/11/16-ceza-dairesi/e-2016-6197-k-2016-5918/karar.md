@@ -1,0 +1,14 @@
+16. Ceza Dairesi 2016/6197 E. , 2016/5918 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Suç işlemek amacıyla örgüt kurma, yönetme
+Hüküm : 1-Sanıklar ..., ..., ... ve ... hakkında; TCK'nın 220/1-3, 62, 53, 58, 54, 63. maddeleri uyarınca mahkumiyet,
+2-Sanık ... hakkında; beraat
+
+Dosya incelenerek gereği düşünüldü:
+Sanık ... müdafiinin temyizin kapsamına göre vekalet ücreti ile sınırlı olarak yapılan incelemede;
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanıklar ..., ..., ... ve ...'in suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasıfları tayin edilmiş, cezaları azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde aşağıdaki hususlar dışında bir isabetsizlik görülmemiş olduğundan, sanıklar müdafiilerinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-Suç örgütünün kurucusu ve yöneticisi olmaktan mahkum olan sanıklar hakkında yalnızca TCK'nın 58/9. maddesinin uygulanması gerektiği gözetilmeden, TCK'nın 58/2-a ve 58/9. maddelerinin birlikte uygulanmasına karar verilmesi,
+2-Avukatlık Asgari Ücret Tarifesinin 13. maddesinin 5. fıkrası uyarınca beraat eden ve kendisini vekil ile temsil ettiren sanık ... yararına, Hazine aleyhine maktu vekalet ücreti tayin edilmesi gerektiğinin gözetilmemesi,
+3-Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı ile TCK'nın 53. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+Bozmayı gerektirmiş olup, hükümlerin bu nedenle BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın CMUK’nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, mahkumiyet hükümlerindeki TCK'nın 53. maddesinin uygulanmasına ilişkin kısımların bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanıklar hakkında uygulanmasına" ibaresi eklenmek ve hükümlerden tekerrüre ilişkin bölümler çıkartılarak yerlerine ''sanıklar hakkında TCK'nın 58/9. maddesi uyarınca mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına'' ibareleri yazılmak ve sanık ... hakkındaki hüküm fıkrasına "karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre 3.000 TL vekalet ücretinin Hâzineden alınarak sanığa verilmesine" ifadesinin eklenmesi suretiyle diğer yönleriyle usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 24.11.2016 tarihinde oybirliğiyle karar verildi.
