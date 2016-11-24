@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2016/11493 E. , 2016/10049 K.
+
+"İçtihat Metni"
+Dolandırıcılık suçundan sanıklar ... ve...’ın, 5237 sayılı Türk Ceza Kanunu’nun 157/1, 62/1 ve 52/1-2. maddeleri uyarınca 10 ay hapis ve 820,00 Türk Lirası adli para cezaları ile cezalandırılmalarına, aynı Kanun’un 51/1. maddesi gereğince cezalarının ertelenmesine, 53/1. maddesindeki haklardan yoksun bırakılmalarına dair...1. Asliye Ceza Mahkemesinin 09/03/2011 tarihli ve 2007/502 esas, 2011/56 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 03/05/2016 gün ve 1549-2016-kyb sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 30/05/2016 gün ve 2016/200446 sayılı yazısıyla dairemize gönderilmekle okundu.
+Kanun yararına bozma isteminde;
+1- 5237 sayılı Türk Ceza Kanunu’nun 53/4. maddesinde yer alan “Kısa süreli hapis cezası ertelenmiş veya fiili işlediği sırada onsekiz yaşını doldurmamış olan kişiler hakkında birinci fıkra hükmü uygulanmaz.” şeklindeki düzenleme karşısında, cezası ertelenen sanıklar hakkında, aynı Kanun’un 53/1. maddesindeki haklardan yoksun bırakılmalarına karar verilmesinde,
+2- Sanıklar hakkında hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeden, tam gün sayısının asgari hadden uzaklaştırılması suretiyle belirlenerek fazla ceza tayininde, isabet görülmediğinden 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+5237 sayılı TCK'nın 51. maddesine göre ancak hapis cezasının ertelenebileceği, adli para cezasının ertelenemeyeceği gözetilmeden herhangi bir ayrım yapmaksızın sanıklara verilen cezaların tümünün ertelenmesine karar verildiği anlaşıldığından,
+Kanun yararına bozma sebeplerinin incelenebilmesi için bu hususun da incelemesinde zorunluluk bulunması karşısında; bu hususla ilgili olarak da kanun yararına bozma isteminde bulunulup bulunulmayacağının takdiri için dosyanın Adalet Bakanlığı'na sunulmak üzere Yargıtay Cumhuriyet Başsavcılığı'na GÖNDERİLMESİNE, 24/11/2016 tarihinde oybirliğiyle karar verildi.
