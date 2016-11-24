@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2015/18484 E. , 2016/12280 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+UYAP'tan yapılan incelemede sanığın, tebligat tarihi olan 14.01.2014 tarihinde cezaevinde olmadığı, 15.01.2014 tarihinde ... Nolu T Tipi Cezaevinde olduğu, hükmün açıklandığı oturumda da cezaevinde olmadığı anlaşıldığından tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+5237 sayılı TCK'nın 61. maddesinde “Hâkim, somut olayda; a)Suçun işleniş biçimini, b)Suçun işlenmesinde kullanılan araçları, c)Suçun işlendiği zaman ve yeri, d)Suçun konusunun önem ve değerini, e)Meydana gelen zarar veya tehlikenin ağırlığını, f)Failin kast veya taksire dayalı kusurunun ağırlığını, g)Failin güttüğü amaç ve saiki, göz önünde bulundurarak, işlenen suçun kanunî tanımında öngörülen cezanın alt ve üst sınırı arasında temel cezayı belirler." hükmü amirdir.
+Sanık hakkında atılı hırsızlık suçundan hüküm kurulurken temel cezanın alt sınırdan belirlendiği, suçun gece vakti işlenmesi nedeniyle de takdiren azami had üzerinden 1/3 oranında arttırım yapılarak yazılı şekilde karar verildiği, her bir sevk maddesinin kendi içinde ayrı ayrı değerlendirilmesi gerektiği ve TCK'nın 143. maddesi ile uygulama yapılırken azami had üzerinden arttırım yapılması ile ilgili olarak mahkeme kararında bir isabetsizlik bulunmadığı anlaşılmakla bu yönde bozma talep eden tebliğnamedeki düşünceye iştirak edilmemiştir.
+Hak yoksunluklarına hükmedilirken yanılgılı hüküm kurulmuş ise de, mahkumiyetin kanuni sonucu olarak infaz evresinde resen ve doğru olarak, TCK'nın 53. maddesinin 1 ila 3. fıkralarında öngörüldüğü biçimde uygulanması mümkün görüldüğünden ve Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...'un temyiz nedeni yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün tebliğnameye aykırı olarak ONANMASINA, 17.11.2016 tarihinde oybirliği ile karar verildi.
