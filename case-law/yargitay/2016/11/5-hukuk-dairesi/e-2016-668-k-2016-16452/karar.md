@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2016/668 E. , 2016/16452 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki imar uygulaması sırasında bedele dönüştürülen davacı payı nedeniyle davacı lehine tesis edilen ipotek karşılığının arttırılması davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacılar vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+
+Dava, imar uygulaması sırasında bedele dönüştürülen davacı payı nedeniyle davacı lehine tesis edilen ipotek karşılığının arttırılması istemine ilişkindir.
+Mahkemece, uyulan bozma kararı gereğince davanın kabulüne karar verilmiş; hüküm, davacılar vekilince temyiz edilmiştir.
+1- 20.08.2016 tarihinde kabul edilerek 07.09.2016 gün 29824 sayılı Resmi Gazete'de yayımlanan 6745 sayılı Kanunun 35.maddesi ile 2942 sayılı Yasaya eklenen geçici 12.maddesi uyarınca;
+(24/02/1984 tarihli ve 2981 sayılı İmar ve Gecekondu Mevzuatına Aykırı Yapılara Uygulanacak Bazı İşlemler ve 6785 sayılı İmar Kanununun Bir Maddesinin Değiştirilmesi Hakkında Kanun hükümlerine göre yapılan imar uygulamalarından doğan idarelerin taraf olduğu her türlü alacak ve bedel artırım davalarında taşınmazın değeri; uygulamanın tapuda tescil edildiği tarih değerlendirme tarihi olarak esas alınmak ve o tarihteki nitelikleri gözetilmek suretiyle tespit edilir. Tespit edilen bu bedel, Türkiye İstatistik Kurumu tarafından açıklanan Yurt İçi Üretici Fiyat Endeksi tablosu esas alınmak suretiyle dava tarihi itibariyle güncellenir ve ortaya çıkan gerçek bedel hak sahibine ödenir.) hükmü getirilmiş olup, söz konusu yasal düzenleme açıkça ipotek borçlusunun" kamu idareleri olması haline ilişkin olup, 2981 sayılı Kanun hükümleri uyarınca yapılan imar uygulamalarında, ipotek borçlusunun belediye, valilik gibi kamu idareleri değil, şahıslar olması halinde bedele dönüşen hissenin düzenlemeye tabi tutulmasındaki amaç kamu hizmetine tahsis olmadığından, bahsedilen yasal düzenlenmenin de dava konusu somut olayda uygulama imkanı yoktur.
+Bu nedenle, arsa niteliğindeki taşınmaza dava tarihindeki değerine göre; emsal karşılaştırması yapılarak üstün ve eksik yönleri ile oranları belirtilmek suretiyle değer biçilmesi gerektiği gibi,
+2- 13.03.2015 gün ve 29294 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 13.11.2014 gün ve 2013/95-2014/176 sayılı kararı ile; 6487 sayılı Yasanın 21. maddesi ile 2942 sayılı Kamulaştırma Kanununun başlığı ile birlikte değiştirilen geçici 6. maddesinin on üçüncü fıkrası "09.10.1956 ile 04.11.1983 tarihlerini kapsayan dönemde oluşan mağduriyetlerin giderilmesi amacıyla getirilen ve malikler aleyhine bir takım hükümler içeren bu istisnai düzenlemenin 04.11.1983 tarihinden sonraki dönem içinde uygulanmasının hukuk güvenliğini zedeleyeceği" gerekçesiyle Anayasanın 2 ve 35. maddelerine aykırı bulunarak iptal edilmiştir.
+Bu durumda nispi harç ve nispi vekalet ücretine hükmedilmesi gerektiğinden,
+Mahkeme kararının açıklanan nedenle davacılar vekilinin temyiz itirazı doğrultusunda BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 24/11/2016 gününde oybirliğiyle karar verildi.
