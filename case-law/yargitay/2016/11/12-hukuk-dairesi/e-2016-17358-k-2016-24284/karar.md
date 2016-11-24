@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2016/17358 E. , 2016/24284 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takipte, borçlu .... ... Ltd. Şti.'nin, icra müdürlüğünün yetkisine, imzaya ve borca itiraz ettiği, mahkemece yetki itirazının kabulüne karar verildiği anlaşılmaktadır.
+İİK'nun 50/.... maddesine göre, para ve teminat borçlarına ilişkin icra takiplerinde yetkili icra dairesi, HMK'nun 447/.... maddesi atfıyla HMK'nun yetkiye dair hükümleri kıyas yoluyla uygulanmak suretiyle belirlenir. Ayrıca, takip dayanağı akdin yapıldığı icra dairesi de takibe yetkilidir.
+Buna göre, çeke dayalı takip, genel yetkili yer olan borçlunun yerleşim yerindeki icra dairesinde (HMK. ....md.), muhatap bankanın bulunduğu yer, ödeme yeri sayıldığından buradaki icra dairesinde (HMK. ....md.) ve ayrıca İİK'nun 50/.... maddesi uyarınca çekin keşide edildiği yerdeki icra dairesinde yapılabilir.
+Öte yandan, borçlu birden fazla ise, HMK'nun .../.... maddesinin birinci cümlesine göre, borçlulardan birinin yerleşim yeri icra dairesinde takip yapılabilir. Bu durumda, diğer borçlular yetki itirazında bulunamazlar. Ancak, anılan hüküm, borçlulardan birinin, onun için genel yetkili yerleşim yeri icra dairesinde takip yapılması ve onun hakkındaki yetkinin kesinleşmiş olması hali içindir.
+Somut olayda, takip dayanağı çekin keşide yeri ve muhatap bankanın bulunduğu yer ... ..., borçlu şirketin adresi de ... ...ise de; alacaklı tarafından, takip borçlularından ... .....'a ödeme emrinin ... adresinde ........2016 tarihinde tebliğ edildiği, anılan borçlunun, icra müdürlüğünün yetkisine itiraz ettiğine dair dosyada bilgi ve belge bulunmadığı gibi, böyle bir iddianın da olmadığı, diğer bir ifade ile anılan borçlu yönünden icra müdürlüğünün yetkisinin ........2016 tarihinde kesinleştiği, itiraz eden borçlu .... .. ... Ltd. Şti.'nin ise, borçlu .... .... yönünden ... İcra Müdürlüğü'nün yetkisi kesinleştikten sonra 31.....2016 tarihinde yetki itirazı ile icra mahkemesine başvurduğu görülmektedir.
+Bu durumda yukarıda açıklanan sebeple HMK'nun .../.... maddesi gereğince itiraz eden borçlu .... ... Ltd. Şti yönünden ... İcra Müdürlüğü'nde takip yapılmasında yasaya uymayan bir yön bulunmamaktadır.
+
+O halde mahkemece, yetkiye itirazın reddi ile borçlunun sair şikayet ve itirazlarının esasının incelenerek sonucuna göre karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren ... gün içinde karar düzeltme yolu açık olmak üzere, ........2016 gününde oybirliğiyle karar verildi.
+.
