@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2016/18789 E. , 2016/24231 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalı ... tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Temyiz eden tarafından ihalenin feshine ilişkin olarak süresi içerisinde yapılmış bir şikayet olmaksızın, şikayetçi borçlunun, yapmış olduğu şikayetten vazgeçmesi sebebiyle istemin reddi kararına dayalı olarak davalı ...'in ihalenin feshini talep edemeyeceğinin anlaşılmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 29,... TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren ... gün içinde karar düzeltme yolu açık olmak üzere, ........2016 gününde oybirliğiyle karar verildi.
