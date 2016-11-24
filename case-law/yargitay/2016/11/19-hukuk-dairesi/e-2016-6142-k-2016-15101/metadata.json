@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "19. Hukuk Dairesi",
+  "chamber_as_listed": "19. Hukuk Dairesi",
+  "esas_no": "2016/6142",
+  "karar_no": "2016/15101",
+  "decision_date": "2016-11-24",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=280941800",
+  "source_id": "280941800",
+  "source_sha256": "df28481571f5ad65d2c3f8b43f7e902a58eaf7485f879968e7737e00784f36fb",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:280941800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
