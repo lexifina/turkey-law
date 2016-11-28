@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2016/8864 E. , 2016/11260 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki 6831 sayılı Kanunun 2/B uygulamasına itiraz davasından dolayı yerel mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 12/04/2016 gün ve 2016/4199 - 2016/4407 sayılı ilâmıyla oy çokluğuyla bozulmasına karar verilmiş, süresi içinde davalılar ... ve ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip gereği düşünüldü:
+
+K A R A R
+
+Dairemiz kararı, karar düzeltme dilekçesinde değinilen hususlara cevap teşkil edecek nitelikte olduğu gibi, usûl ve kanuna da uygundur.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK'nın 440. maddesinde yazılı hallerden hiçbirine uymayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442. maddesi uyarınca takdiren 262.00.- TL para cezasının düzeltme isteyen davalılar ... ve Orman ve Su İşleri Bakanlığından alınmasına 28/11/2016 gününde oy birliği ile karar verildi.
