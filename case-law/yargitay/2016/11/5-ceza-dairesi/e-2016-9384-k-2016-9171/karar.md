@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9384 E. , 2016/9171 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik, nitelikli dolandırıcılık, özel belgede sahtecilik ve başkasına ait kimlik bilgilerinin kullanılması suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; ... 1. Ağır Ceza Mahkemesiyle ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 13/01/2016 gün ve 2016/8 E. 2016/7 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2016 tarihinde oybirliğiyle karar verildi.
