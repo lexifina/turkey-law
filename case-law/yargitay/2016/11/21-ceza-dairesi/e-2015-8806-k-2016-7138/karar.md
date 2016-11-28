@@ -1,0 +1,9 @@
+21. Ceza Dairesi 2015/8806 E. , 2016/7138 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1-) Sanığın suça konu Bulgaristan pasaportu, kimliği ve sürücü belgesi ile ... havaalanından yurtdışına çıkış yapmak isterken bu belgelerin sahte olduğunun tespit edilmesi üzerine başlatılan soruşturma sonucunda üzerine atılı resmi belgede sahtecilik suçunu işlediğinin iddia ve kabul olunduğu somut olayda; her ne kadar 09.07.2012 tarihli ekspertiz raporunda “söz konusu pasaportun kimlik sayfasının sahte olarak düzenlendiği, kimlik ve sürücü belgesinin de tamamen sahte olarak düzenlendiği ve iğfal kabiliyetine haiz oldukları” tespit edilmiş ise de; bu pasaport, kimlik ve sürücü belgesinin orijinal örneklerinin ellerinde olmadığını da belirtmesi karşısında; gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından Bulgaristan pasaportunun, kimliğinin ve sürücü belgesinin orijinal örnekleri temin edilerek söz konusu belgelerin sahte olup olmadığı konusunda mahkeme tarafından belgeler üzerinde karşılaştırmalı olarak gözlem yapılıp özelliklerinin duruşma zaptına geçirilerek suça konu belgelerin sahte olup olmadığı ve iğfal kabiliyetine haiz olup olmadıkları kesin olarak tespit edilerek bunun sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik inceleme ile yazılı şekilde mahkumiyet hükmü kurulmuş olması,
+2-) T.C. Anayasa Mahkemesi'nin, TCK’nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş, sanığın ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 28.11.2016 gününde oybirliği ile karar verildi.
