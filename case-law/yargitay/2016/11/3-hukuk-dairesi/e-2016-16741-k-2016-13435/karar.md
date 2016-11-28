@@ -1,0 +1,17 @@
+3. Hukuk Dairesi 2016/16741 E. , 2016/13435 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki itirazın iptali davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, borçlunun 2605275 sayılı aboneliğe ait elektrik faturalarını ödemediğini ,başlatılan icra takibine haksız itiraz ettiğini ileri sürerek itirazın iptaline ve icra inkar tazminatı ödenmesine karar verilmesini talep ve dava etmiştir .
+Davalı ,davanın reddini istemiştir .
+Mahkemece; itirazın iptaline ,takibin devamına, icra inkar tazminatına yer olmadığına dair karar verilmiş,hüküm davalı tarafından temyiz edilmiştir .
+Uyuşmazlık, elektrik aboneliğine ait ödenmeyen alacak için başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir.
+11.09.2014 tarihli ve 29116 mükerrer sayılı Resmi Gazete’de yayımlanarak, öngörülen istisnaları haricinde aynı tarih itibariyle yürürlüğe giren İş Kanunu ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılması ile Bazı Alacakların Yeniden Yapılandırılmasına Dair 6552 sayılı Kanunun geçiçi madde 2: gereği davaya konu uyuşmazlık, 6552 sayılı kanun kapsamında yapılandırmaya tabidir.
+6552 sayılı kanunun geçici 2. Maddesinin 2/f fıkrasına göre: Bu Kanunun yayımlandığı tarihten önce dava konusu edilmiş ve/veya icra takibi başlatılmış alacaklar için, borçlunun bu fıkra hükümlerinden yararlanmak üzere başvuruda bulunması hâlinde, asıl borçlular ve kefiller hakkında sürdürülen davalar sonlandırılır, icra ve takip işlemleri durdurulur. Bu takdirde, borçluların mahkeme masraflarını, icra masraflarını ve vekâlet ücretini ilk taksit tutarı ile birlikte ilk taksit ödeme süresi içinde veya yasal faizi birlikte ilk taksit ödeme süresini izleyen ayın sonuna kadar
+Taraflar arasında 31/12/2014 tarihinde 2605275 nolu abonelik borcu için taksitlendirme anlaşması yapılmış,borç taksitlendirilmiş, ilk taksit tarihi ise 02/02/2015 tarihi olarak belirlenmiştir .Mahkeme ise 21/01/2015 tarihinde anılan kararı vermiştir . Davacı icra takibine 20/06/2013 tarihinde başvurmuş, itirazın iptali davasını 13/12/2013 tarihinde açmış, anılan yasa ise 11/09/2014 tarihinde yürürlüğe girmiş , yapılandırma taslosuna göre de taraflar ilk taksitin 02/02/2015 tarihinde ödeneceğinde anlaşmışlardır . Dava tarihi itibari ile davacının davayı açmakta hukuki yararı olsa da yargılama devam ederken borç yapılandırılmış ve temyiz incelemesine konu itirazın iptali davası konusuz kalmıştır . Diğer bir anlatım ile aboneliğe konu alacağa ait yapılandırmanın ilk taksiti 02/02/2015 tarihinde olduğundan mahkeme kararının verildiği 21/01/2015 tarihinde borç henüz muaccel de değildir .
+Anılan nedenler ile dava konusuz kaldığından karar verilmesine yer olmadığına dair karar verilmesi gerekir iken yazılı şekilde karar verilmesi isabetli bulunmamıştır .
+SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, HUMK'nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 28.11.2016 tarihinde oybirliğiyle karar verildi.
