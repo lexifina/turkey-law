@@ -1,0 +1,7 @@
+21. Ceza Dairesi 2016/8469 E. , 2016/7161 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Temyizin reddi
+
+Sanık hakkında takdir ve tayin olunan 3.000 TL adli para cezası miktar ve nevi itibariyle karar tarihinde yürürlükte bulunan 5320 sayılı Yasaya 6217 sayılı Yasanın 26. maddesi ile eklenen geçici 2. maddesi gereğince kesin olup temyizi mümkün bulunmadığı cihetle, sanığın temyiz dilekçesinin aynı Yasanın 315. maddesi uyarınca reddine ilişkin aynı mahkemenin ek kararı usul ve yasaya uygun görüldüğünden sanığın bu karara yönelik temyiz itirazlarının reddiyle 11.03.2016 günlü ek kararın istem gibi ONANMASINA, 28.11.2016 tarihinde oybirliğiyle karar verildi.
