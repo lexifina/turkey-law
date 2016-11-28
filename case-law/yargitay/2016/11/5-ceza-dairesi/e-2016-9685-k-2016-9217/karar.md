@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9685 E. , 2016/9217 K.
+
+"İçtihat Metni"Hakaret suçundan şüpheli ... hakkında verilen son soruşturmanın açılmasına yer olmadığına dair karara yönelik itiraz üzerine yapılan yargılama sırasında; ... 3. Ağır Ceza Mahkemesi, ... Ağır Ceza Mahkemesi ve ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, şüphelinin üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, ... 3. Ağır Ceza Mahkemesi ve ... 1. Ağır Ceza Mahkemesi kararlarındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 13/01/2016 gün ve 2016/8 Değişik iş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2016 tarihinde oybirliğiyle karar verildi.
