@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/15360 E. , 2016/14285 K.
+
+"İçtihat Metni"... adına Av. ... ile 1- ... Sigorta A.Ş. Tasfiye Memuru ... adına Av. ... 2- ... adına Av. ... 3- ... Tic. Ltd. Şti. 4- ... adına Av. Birol Karalay aralarındaki dava hakkında ... İş Mahkemesinden verilen 04/05/2016 günlü ve 2015/254-2016/170 sayılı hükmün temyizen incelenmesi davacı ve davalılardan ... tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü,
+Davalı ... Sigorta A.Ş vekilinin temyiz talebinin reddine dair ek kararın tebligat parçasının dosya içinde bulunmadığı anlaşılmış olup, ek kararın davalı ... Sigorta A.Ş tasfiye memuruna tebliğ edilerek temyiz süresi geçtikten sonra doğrudan iade edilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 28.11.2016 gününde oybirliğiyle karar verildi.
