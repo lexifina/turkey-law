@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9430 E. , 2016/9185 K.
+
+"İçtihat Metni"Nitelikli yağma suçundan sanık ... hakkında yapılan yargılama sırasında; ... 2. Ağır Ceza Mahkemesinin görevsizlik kararı sonrasında olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... 2. Ağır Ceza Mahkemesinin görevsizlik kararı ile ... Asliye Ceza Mahkemesinin görevli olduğunun belirtildiği ancak, ... Asliye Ceza Mahkemesi tarafından verilmiş bir karşı görevsizlik kararı bulunmadığından ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşılmakla, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2016 tarihinde oybirliğiyle karar verildi.
