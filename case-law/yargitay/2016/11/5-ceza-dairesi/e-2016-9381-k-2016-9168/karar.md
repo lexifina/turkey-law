@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9381 E. , 2016/9168 K.
+
+"İçtihat Metni"5015 sayılı Yasaya muhalefet suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; ...1. Asliye Ceza Mahkemesiyle Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ...1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Asliye Ceza Mahkemesinin 18/01/2016 gün ve 2015/223 E. 2016/5 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2016 tarihinde oybirliğiyle karar verildi.
