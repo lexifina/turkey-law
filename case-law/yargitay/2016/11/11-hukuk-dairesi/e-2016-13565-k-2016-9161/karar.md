@@ -1,0 +1,18 @@
+11. Hukuk Dairesi 2016/13565 E. , 2016/9161 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :TİCARET MAHKEMESİ
+.
+
+Taraflar arasında görülen davada ... .... Asliye Ticaret Mahkemesi’nce verilen .../06/2016 tarih ve 2015/161-2016/469 sayılı kararın Yargıtayca incelenmesi ..... A.Ş. ve ihbar olunan ve fer'i müdahilleri kabul edilen ... ve ... vekilleri tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili tarafından ... A.Ş’ye yatırılan ....200,00 TL’nin .../.../1999 tarihinden itibaren vade sonuna kadar %81 akdi faiz ve vade sonundan itibaren 3095 sayılı Kanun'un .../... maddesi gereğince akdi faizden az olmamak üzere en yüksek temerrüt faizi ile tahsilini talep etmiştir.
+Davalı vekili, hak düşürücü sürenin geçirildiğini, müvekkili banka ile ... .... .....'in farklı tüzel kişiliklere sahip kuruluşlar olduğunu, başka bir kuruluş nezdindeki alacak için müvekkili bankaya husumet yöneltilemeyeceğini, davanın zamanaşımına uğradığını, ...'nin borcu üstlenmesi sebebi ile müvekkilinin sorumlu olmadığını savunarak, davanın usulden ve esastan reddini istemiştir.
+İhbar olunan ... vekili, davanın hak düşürücü süre geçtikten sonra açıldığını, müvekkiline husumet yöneltilemeyeceğini, davanın zamanaşımına uğradığını savunarak, davanın reddini istemiştir.
+İhbar olunan ... vekili, müvekkilinin borcu üstlenmediğini bu nedenle davanın asıl muhatap olan ...'ye tevcih edilmesi gerektiğini savunarak, davanın usulden ve esastan reddini istemiştir.
+Mahkemece, iddia, savunma, toplanan deliller ve tüm dosya kapsamına göre; 6502 sayılı Tüketicinin Korunması Hakkındaki Kanun'un .../k-l maddesi uyarınca; tüketici ile banka arasındaki işlemlerden doğan ihtilafların aynı Kanunun 73. maddesine göre tüketici mahkemesinde görülmesi gerektiği gerekçesiyle, mahkemenin görevsizliği sebebiyle davanın usulden reddine karar verilmiştir.
+Kararı, .... .... ve ihbar olunan ve feri müdahillikleri kabul edilen ... ve ... vekilleri temyiz etmiştir.
+...- İhbar olunan ... vekilinin temyize cevap ve temyiz dilekçesinin temyiz defterine kaydedilmediği ve temyiz harcının da yatırılmadığı ayrıca, ihbar olunan ...'a karşı husumet yöneltilerek açılan bir dava bulunmadığı gibi, mahkemece verilen kararda da anılanlar ihbar olunan sıfatı ile karar başlığında gösterilmiş olup, ihbar olunanlar aleyhine herhangi bir hüküm tesis edilmemiştir. O halde, ihbar olunan ...'ın süresinde usulünce yapılmış temyiz istemi bulunmadığı gibi, aleyhinde verilmiş bir hüküm bulunmayan ve karar başlığında da ihbar olunan sıfatı ile gösterilmiş olan ...’ın hükmü temyiz etmekte hukuki yararı da bulunmadığından ihbar olunan ... vekilinin temyiz istemlerinin reddine karar vermek gerekmiştir.
+...- Dosyadaki yazılara, kararın dayandığı delillere, gerektirici sebeplere göre, davalı .... ....A.Ş ve feri müdahil ... vekilinin tüm temyiz itirazlarının reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle, ihbar olunanlar ... vekilinin temyiz istemlerinin REDDİNE, (...) numaralı bentte açıklanan nedenlerle, davalı ....... A.Ş ve feri müdahil ... vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, ödediği temyiz peşin harcın isteği halinde temyiz eden davalıya iadesine, fer'i müdahil ...'den harç alınmasına yer olmadığına, 28/.../2016 tarihinde oybirliğiyle karar verildi.
+.
