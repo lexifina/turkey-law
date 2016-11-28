@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9435 E. , 2016/9190 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu veya uyarıcı madde satın alma, kabul etme, bulundurma ve kullanma suçundan sanık ... hakkında yapılan yargılama sırasında; ... 11. Asliye Ceza Mahkemesiyle ... 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 11. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 7. Ağır Ceza Mahkemesinin 02/06/2016 gün ve 2016/226 E. 2016/151 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2016 tarihinde oybirliğiyle karar verildi.
