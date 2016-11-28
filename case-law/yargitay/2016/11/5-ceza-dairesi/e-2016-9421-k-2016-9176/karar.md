@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9421 E. , 2016/9176 K.
+
+"İçtihat Metni"El koyma işleminin onanması istemi üzerine yapılan yargılama sırasında; ... 9. Sulh Ceza Hakimliğiyle ... 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, ... 5. Ağır Ceza Mahkemesinin görevsizlik kararına karşı itiraz edilmiş olduğu, bu itirazın itiraz mercii olan ... 6. Ağır Ceza Mahkemesince usulünce incelenerek kararın kesinleşmesi sağlanmadan, karar verilmesine yer olmadığına şeklinde karar verilerek dosyanın Yargıtay'a gönderildiği, bu haliyle henüz görev ihtilafı oluşmadığı anlaşıldığından, gereği için incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2016 tarihinde oybirliğiyle karar verildi.
