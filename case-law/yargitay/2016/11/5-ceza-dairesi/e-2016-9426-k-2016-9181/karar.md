@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9426 E. , 2016/9181 K.
+
+"İçtihat Metni"Mala zarar verme, tehdit, 6136 sayılı Yasaya muhalefet ve korku, kaygı veya panik yaratabilecek tarzda silahla ateş etme suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 60. Asliye Ceza Mahkemesiyle ... 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 60. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 9. Ağır Ceza Mahkemesinin 14/06/2016 gün ve 2016/196 E. 2016/279 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2016 tarihinde oybirliğiyle karar verildi.
