@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9443 E. , 2016/9198 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; ... 10. Ağır Ceza Mahkemesiyle ... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... 3. Ağır Ceza Mahkemesinin görevsizlik kararı ile ... 10. Ağır Ceza Mahkemesinin görevli olduğunun belirtildiği ancak, ... 10. Ağır Ceza Mahkemesi tarafından verilmiş bir karşı görevsizlik kararı bulunmadığından ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşılmakla, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/11/2016 tarihinde oybirliğiyle karar verildi.
