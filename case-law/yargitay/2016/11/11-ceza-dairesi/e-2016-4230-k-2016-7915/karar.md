@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2016/4230 E. , 2016/7915 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+I- Sanık ...'in temyiz itirazlarının incelenmesinde,
+Sanığın, yokluğunda verilen ve 21.01.2014 tarihinde usulüne uygun tebliğ edilen hükmü 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 310. maddesinde öngörülen bir haftalık yasal süre geçtikten sonra 14.04.2014 tarihli dilekçe ile temyiz ettiği anlaşıldığından, vaki temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE,
+II- Sanık ...'ın temyiz itirazlarının incelenmesine gelince;
+1- Sanık hakkında, 2006 takvim yılında sahte fatura kullanmak suçundan açılan kamu davasında, sahte fatura kullanmak suçunun oluşabilmesi için sahte faturaların 213 sayılı VUK'nun 230. maddesinde sayılan zorunlu unsurları taşıması gerektiği aksi takdirde ilgili Kanunun 227/3. maddesine göre hiç düzenlenmemiş sayılacağı cihetle, öncelikle suça konu faturaların asılları veya onaylı suretleri dosya içerisine konulup incelenerek, kanunda öngörülen şekil şartlarını taşıyıp taşımadığının tespit edilmesi, sahte olduğu iddia olunan faturaları düzenleyen mükellefler hakkında inceleme raporları düzenlendiği anlaşılmakla, sahte fatura düzenleyen ilgili mükellefler hakkında düzenlenen raporlar getirtilerek, sorumluları hakkında dava açılmış olup olmadığının araştırılması, açıldığının tespiti halinde dava dosyaları getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, faturaları düzenleyen kişiler dinlenerek sözü edilen faturaları hangi hukuki ilişkiye dayanarak düzenledikleri ve sanığı tanıyıp tanımadıklarının sorulması, ayrıca sanığın şirket faaliyeti ile ilgili beyanname, fatura veya belge düzenleyip düzenlemediğinin araştırılması, gerekirse imza ve yazı incelemesi yaptırılması ve sonucuna göre sanığın hukuki durumunun taktir ve tayini gerekirken eksik soruşturma ile yazılı şekilde hüküm kurulması, yasaya aykırı,
+2- 5237 sayılı TCK’nun 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 28.11.2016 gününde oybirliği ile karar verildi.
