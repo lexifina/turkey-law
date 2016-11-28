@@ -1,0 +1,7 @@
+13. Hukuk Dairesi 2015/30543 E. , 2016/22087 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı asıl davanın kabulüne birleşen davanın reddine yönelik olarak verilen hükmün davalılar-k.davacılar avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı ... Oto San. AŞ vekili avukat ..., diğer davalı ... vekili avukat ...., İhbar Olunan:... Oto Servis Tic. AŞ vekili avukat .... avukat ...'nın gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+KARAR
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan bütün temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 1350,00 TL duruşma avukatlık parasının davalılar-k.davacılardan alınarak davacı-k.davalıya ödenmesine, aşağıda dökümü yazılan 3.710,30 TL kalan harcın ... Finans. AŞ'den, 3.734,00 TL kalan harcın..... Oto. Tic. AŞ'den alınmasına, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 28/11/2016 gününde oybirliğiyle karar verildi.
