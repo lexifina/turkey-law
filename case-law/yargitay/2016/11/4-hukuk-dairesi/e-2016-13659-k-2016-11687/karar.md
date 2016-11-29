@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2016/13659 E. , 2016/11687 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 28/12/2015 gününde verilen dilekçe ile önceki borcu nedeniyle su abeneliği yapılmadığından oturamadığı evin 4 ay kirasını ödemek zorunda kalması nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın yargı yolu nedeniyle usulden reddine dair verilen 09/06/2016 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, önceki kiracının borcundan dolayı davalı .. tarafından su aboneliğinin yapılmaması sebebiyle uğradığı maddi ve manevi zararın tazmini istemine ilişkindir. Mahkemece davanın, idarenin eyleminden kaynaklandığı ve idari yargı alanına girdiği gerekçesiyle yargı yolu nedeniyle usulden reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Türk Ticaret Kanunu'nun 18. maddesinde; kendi kuruluş yasaları gereğince özel hukuk hükümlerine göre idare edilmek veya ticari biçimde işletilmek üzere devlet, vilayet, belediye gibi kamu tüzel kişilerince kurulan teşekkül ve müesseselerin tacir sayılacakları belirtilmiş, aynı Kanun'un 12/11. maddesinde de su, gaz, elektrik dağıtım, telefon, radyo ile haberleşme ve yayın yapma gibi işlerle uğraşan müesseselerin ticarethane sayılacakları düzenleme altına alınmıştır.
+2560 sayılı İstanbul Su ve Kanalizasyon İdaresi Genel Müdürlüğü Kuruluş ve Görevleri Hakkında Kanun'da, İSKİ Genel Müdürlüğü'nün genel kurul, yönetim kurulu ve genel müdürlük ile yönetileceği, denetçileri vasıtasıyla denetleneceği, yıllık çalışma ve yatırımlarının bilançolarda belirlenerek genel kurulun onayına sunulacağı ve bütçesinin kamu iktisadi teşebbüslerinde uygulanan formülüne göre düzenleneceği belirtilmiştir.
+Yukarıda gösterilen kanuni düzenlemenin ek 5. maddesinde '' .. '' hükmü bulunmaktadır. Bu kapsamda .. de 2560 sayılı Kanun kapsamında bir kamu kurumu olduğu ve kamu hizmeti yaptığı ancak, çalışmalarının özel hukuk hükümlerine bağlı bulunduğu ve tacir sıfatını taşıdığı kabul edilmelidir. Davalının haksız eylem niteliğindeki tutumundan kaynaklanan bu uyuşmazlığın da, yerleşik yargısal uygulamalarda görüldüğü gibi, adli yargı yerinde çözümlenmesi gerekir .
+
+Yukarıda gösterilen yönler gözetilerek; işin esası incelenip, varılacak sonuca göre bir karar verilmesi gerekirken, yerinde olmayan yazılı gerekçe ile yargı yolu nedeniyle davanın usulden reddine karar verilmiş olması usul ve yasaya uygun düşmediğinden, kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarı açıklanan nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 29/11/2016 gününde oybirliğiyle karar verildi.
