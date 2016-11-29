@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2015/7693 E. , 2016/14358 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+506 sayılı Kanunun 26. maddesine dayanan rücu davalarında kusurun belirlenmesinde, mahkemece, öncelikle dosya içeriğindeki tüm deliller takdir olunarak, varsa çelişki giderilerek belirlenmeli ve kabul edilen maddi olgular doğrultusunda, kusur oran ve aidiyeti konusunda bilirkişi incelemesine gidilmelidir.
+Dava; 19.09.2005 tarihinde meydana gelen iş kazası sonucu vefat eden sigortalının hak sahiplerine bağlanan ilk peşin sermaye değerli gelir ve cenaze giderlerinin rücuan tahsiline ilişkin olup, aynı olay nedeniyle yürütülen ceza dava dosyasında ... 5/8, ... 3/8 oranında kusurlu bulunarak verilen ceza Yargıtay incelemesinden geçerek kesinleşmiş, işbu dava dosyasında alınan raporda ise, ... Apartman Yönetiminin %30, … Ltd Şti’nin %30, ...’nun %10, ...’nin %20 oranında kusurlu bulunduğu anlaşılmış ise de, hükme esas alınan bilirkişi raporunda ceza dava dosyasındaki rapor dikkate alınmadığından mevcut çelişkinin giderilmesi için, İşçi Sağlığı ve İş Güvenliği ile iş kazasının vuku bulduğu iş kolunda uzman bilirkişi heyetinden; kusur oran ve aidiyeti konusunda yeniden rapor alınarak, varılacak sonuca göre hüküm kurulmalıdır.
+Kabule göre de, davanın yasal dayanaklarından 506 sayılı Kanunun 26. maddesi ile birlikte 10. maddesinin de uygulanması gerektiğinde, maddedeki “26. maddede yazılı sorumluluk halleri aranmaksızın” ibarelerinden yola çıkılıp gelir ve giderlerin tümü üzerinden 818 sayılı Borçlar Kanununun 43. ve 44. (6098 sayılı Türk Borçlar Kanununun 51-52.) maddeleri gereğince sigortalının kusurunun yarısından az olmamak üzere hakkaniyet indirimi yapılarak işverenin sorumlu tutulacağı tutarlar belirlenmesi gerektiğinden, 506 sayılı Yasanın 10. maddesi kapsamındaki sorumluluğun sadece işveren ... Ltd. Şti. ile işveren vekili ...’ya ait olacağının gözetilmemesi isabetsizdir.
+Mahkemece; yukarıda açıklanan maddi ve hukuki ilkeler uyarınca araştırma yapılarak karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme ile yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, taraf vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, temyiz harcının istek halinde davalılara iadesine, 29.11.2016 gününde oybirliği ile karar verildi.
