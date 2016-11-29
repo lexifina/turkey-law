@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/30805 E. , 2016/24560 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından genel haciz yoluyla başlatılan ilamsız icra takibinde, borçlunun, ödeme emri ekinde borcun dayanağı olabilecek belgelerin eklenmediği, borcun sebebinin anlaşılamadığı gerekçesiyle yasal sürede icra mahkemesine ödeme emrinin iptali için başvurduğu, mahkemece şikayetin reddine karar verildiği anlaşılmaktadır.
+İİK'nun 58/.... maddesi gereğince; alacak bir belgeye dayanmakta ise, belge aslının veya alacaklı yahut mümessili tarafından tasdik edilmiş borçlu sayısından bir fazla örneğinin takip talebi anında icra dairesine verilmesi ve ayrıca Hukuk Genel Kurulu'nun ........2000 tarih ve 2000/...-50 E., 2000/47 K. sayılı kararında da açıklandığı üzere İİK'nun 61/l. maddesi (...). cümlesi gereğince takip bir belgeye dayanıyor ise, belgenin onaylı bir örneğinin ödeme emri ile birlikte borçluya gönderilmesi zorunludur.
+Somut olayda ödeme emri tebligat parçasının incelenmesinde üzerinde sadece "Örnek ... ödeme emri vardır" ibaresinin yazılı olduğu, borcun sebebi olarak gösterilen dayanak faturaların, ödeme emri ile birlikte borçluya tebliğ edilmediği anlaşılmaktadır.
+Bu durumda, mahkemece, yukarıda değinilen yasal düzenlemeler gereğince, ödeme emri tebliğ işleminin iptaline karar verilmesi gerekirken, yazılı şekilde şikayetin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren ... gün içinde karar düzeltme yolu açık olmak üzere, 29/.../2016 gününde oybirliğiyle karar verildi.
