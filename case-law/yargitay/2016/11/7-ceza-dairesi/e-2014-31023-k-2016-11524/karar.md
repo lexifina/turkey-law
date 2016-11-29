@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2014/31023 E. , 2016/11524 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı Kanuna Muhalefet
+HÜKÜM : Hükümlülük, Müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Sanık ...’ın ... İşletmesinde çalışan olduğu, işletmenin sahibinin ise ... olduğu, anılan şahıs hakkında ayrıca soruşturma yapılıp kamu davası açılıp açılmadığının araştırılması, kamu davası açılmış ise sanıklar hakkındaki dava ile birleştirilmesi ve delillerin birlikte değerlendirilip sonucuna göre sanıkların hukuki durumunun tayin ve takdir edilmesi gerektiği gözetilmeden eksik araştırma ile yazılı şekilde hüküm tesisi,
+2-CMK’nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine objektif koşullar yönünden engel hali bulunmayan, savunmalarında hükmün açıklanmasının geri bırakılmasına karar verilmesini beyan eden ve dosyada KEMT varakası bulunmadığından kamu zararından haberdar olmayan sanıklara, sanık ... için 36 litre, sanık ... için 264 litre kaçak eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarı olan miktarın kamu zararı olduğunun bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunun'un 231/9 fıkrası da gözetilerek bir karar verilmesi gerektiği nazara alınmadan “Sanıkların geçmişleri ve kastlarının yoğunluğu dikkate alınarak tekrar suç işlemeyeceği yönünde mahkememizde olumlu kanaat oluşmadığından” şeklindeki yasal olmayan ve yetersiz gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+3- 24.11.2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK.nın 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı olup, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 29/11/2016 tarihinde oybirliğiyle karar verildi.
