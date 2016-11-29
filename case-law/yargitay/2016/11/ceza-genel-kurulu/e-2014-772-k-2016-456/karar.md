@@ -1,0 +1,23 @@
+Ceza Genel Kurulu 2014/772 E. , 2016/456 K.
+
+"İçtihat Metni"Yargıtay Dairesi : 3. Ceza Dairesi
+Mahkemesi :Sulh Ceza
+Günü : 22.01.2014
+Sayısı : 384-17
+Orman alanını işgal ve faydalanma suçundan sanık ...'in beraatine ilişkin, İnebolu (Kapatılan) Sulh Ceza Mahkemesince verilen 18.03.2011 gün ve 317-298 sayılı hükmün katılan vekili tarafından temyiz edilmesi üzerine dosyayı inceleyen Yargıtay 3. Ceza Dairesince 04.06.2013 gün 27132-23021 sayı ile;
+“Mahallinde yapılan keşif sonucu düzenlenen orman bilirkişi raporunda suça konu yerin kesinleşen orman sınırları içinde kaldığının bildirmesine, orman kadastro sınırlarının bağlayıcı olduğu ve herkes tarafından bilinmesi gerektiğine göre sanığın, kendi özel ihtiyacı için ormanlık alanda bulunan suyu kaptaj içine alıp, bir kısmı ormanlık alanda kalacak şekilde döşediği hortumla kendi arazisine taşıdığı, eylemin orman alanını işgal ve faydalanma suçunu oluşturacağının ve tesisin de müsaderesi gerekeceğinin gözetilmemesi" isabetsizliğinden bozulmasına karar verilmiştir.
+İnebolu (Kapatılan) Sulh Ceza Mahkemesi ise 22.01.2014 gün ve 384-17 sayı ile;
+"...Yargıtay 3. Ceza Dairesinin aynı mahiyetteki iki olaya ilişkin olarak, farklı içtihatlarının bulunduğu dikkate alındığında, usul ve yasaya uygun bulunmayan bozma ilamına direnilmesi gerektiği" gerekçesiyle, sanığın önceki hükümdeki gibi beraatine karar vermiştir.
+Bu hükmün de katılan vekili tarafından temyiz edilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığının 05.05.2014 gün ve 119720 sayılı “bozma” istekli tebliğnamesi ile Yargıtay Birinci Başkanlığına gönderilen dosya, Ceza Genel Kurulunca değerlendirilmiş ve açıklanan gerekçelerle karara bağlanmıştır.
+TÜRK MİLLETİ ADINA
+CEZA GENEL KURULU KARARI
+Özel Daire ile yerel mahkeme arasında oluşan ve Ceza Genel Kurulunca çözümlenmesi gereken uyuşmazlık; sanığın üzerine atılı orman alanını işgal ve faydalanma suçunun oluşup oluşmadığının belirlenmesine ilişkin ise de, Yargıtay İç Yönetmeliğinin 27. maddesi uyarınca öncelikle, aleyhe olan bozma kararına karşı sanığın beyanı alınmadan direnme hükmü verilip verilemeyeceğinin değerlendirilmesi gerekmektedir.
+İncelenen dosya kapsamından;
+Yerel mahkemece, bozmadan sonra yapılan yargılamada sanığa bozma kararı ve duruşma günü davetiyesinin tebliğ edildiği, sanığın tebliğe rağmen duruşmaya gelmemesi üzerine sanıktan aleyhe bozmaya karşı diyecekleri sorulmadan önceki hükümde direnilmesine karar verildiği anlaşılmaktadır.
+1412 sayılı CMUK'nun 5320 sayılı Kanunun 8. maddesi uyarınca karar tarihi itibarıyla uygulanması gereken 326/2. maddesine göre, hükmün aleyhe bozulması halinde davaya yeniden bakacak mahkemece, sanıktan bozmaya karşı diyeceğinin sorulması zorunlu olup müdafiin dinlenilmesi ile de yetinilemez. Aynı kurala 5271 sayılı CMK'nun 307/2. maddesinde de yer verilmiş olup anılan bu kanun hükümleri uyarınca sanığa, bozmada belirtilen ve aleyhinde sonuç doğurabilecek olan hususlarda beyanda bulunma, kendisini savunma ve bu konudaki delillerini sunma imkânı tanınmalıdır. Bu düzenleme, savunma hakkının sınırlanamayacağı ilkesine dayandığından, uyulmasında zorunluluk bulunan emredici kurallardandır.
+Bu zorunluluk beraat hükmünde direnilmesi halinde de geçerlidir. Zira Ceza Genel Kurulunca yapılacak inceleme sonucunda Özel Dairenin aleyhe bozması isabetli bulunup yerel mahkeme hükmünün bozulması mümkündür. 1412 sayılı CMUK'nun 5320 sayılı Kanunun 8. maddesi uyarınca karar tarihi itibarıyla uygulanması gereken 326/3. maddesine göre ısrar üzerine Yargıtay Ceza Genel Kurulunca verilen kararlara uymak mecburidir. Bu durumda sanıktan aleyhe bozmaya karşı diyeceği sorulmadan beraat hükmünde direnilebileceğinin kabulü savunma hakkının kısıtlanması sonucunu doğurabilecektir. Savunma hakkı sanığın en önemli hakkı olup bu hakkın sınırlanması 1412 sayılı CMUK'nun 308/8. maddesi uyarınca mutlak bozma nedenidir. Nitekim Ceza Genel Kurulunun duraksamasız uygulamaları da ısrar edilen önceki hüküm beraat dahi olsa sanıktan aleyhe bozmaya karşı diyecekleri sorulmadan direnme kararı verilemeyeceği yönündedir.
+Bu itibarla, yerel mahkeme direnme hükmünün, aleyhe olan bozmaya karşı sanığın beyanı alınmadan yargılamaya devam edilerek hüküm kurulması isabetsizliğinden sair yönleri incelenmeksizin bozulmasına karar verilmelidir.
+SONUÇ:
+Açıklanan nedenlerle;
+1- İnebolu (Kapatılan) Sulh Ceza Mahkemesinin 22.01.2014 gün ve 384-17 sayılı direnme hükmünün, aleyhe olan bozmaya karşı sanığın beyanı alınmadan yargılamaya devam edilerek hüküm kurulması isabetsizliğinden sair yönleri incelenmeksizin BOZULMASINA,
+2- Dosyanın, mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.11.2016 tarihinde yapılan müzakerede oybirliğiyle karar verildi.
