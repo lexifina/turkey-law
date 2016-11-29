@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2014/16389 E. , 2016/10673 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAZMİNAT, ELATMANIN ÖNLENMESİ
+
+Taraflar arasındaki davadan dolayı ... 4.Asliye Hukuk Mahkemesinden verilen 28.05.2014 gün ve 179-183 sayılı karar asıl dava davacıları karşı davada davalılar tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 29.11.2016 Salı günü için yapılan tebligat üzerine temyiz edenler vekili Avukat ... ile temyiz edilen vekili Avukat ... geldiler duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Dosya incelenerek gereği görüşülüp düşünüldü:
+
+-KARAR-
+492 sayılı Harçlar Kanunu'na bağlı (I) sayılı tarifenin yargı harçları başlığını taşıyan bölümünün karar ve ilam harcı başlıklı III. kısmının 1. fıkrasında, konusu belli bir değerle ilgili bulunan davalarda esas hakkında karar verilmesi halinde hüküm altına alınan anlaşmazlık konusu değer üzerinden tarifede gösterilen oranda nispi karar ve ilam harcı; 2-a fıkrasında ise, 1. fıkra dışında kalan davalarla, taraf teşkiline imkan bulunmayan davalarda verilen esas hakkındaki kararlar ve davanın reddi kararlarında maktu karar ve ilam harcı; IV. kısmında da, temyiz başvuru harcı alınacağı hükme bağlanmıştır.
+Öte yandan, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK'nın) geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun(HUMK'nın) 434. maddesinde, temyiz dilekçesi verilirken gerekli harcın tamamının ödenmesi gerektiği belirtilmiş; harcın tamamının ödenmemesi halinde yapılacak işlemin usul ve esasları gösterilmiş; 10.05.1965 tarihli ve 1/1 sayılı İçtihadı Birleştirme Kararıyla da, peşin ödenmesi gerekli temyiz harcının, hüküm altına alınan karar ve ilam harcının dörtte biri olacağı kabul edilmiştir.
+Somut olayda, hem asıl davadaki hem de karşı davadaki hükmü temyiz eden asıl davada davacılar, karşı davada davalılardan, mahkemece hükmedilen ( karşı davada ) karar ve ilam harcının dörtte biri oranında nispi temyiz harcı alınması yerine maktu temyiz harcı alınmak suretiyle dosyanın temyiz incelemesine gönderildiği anlaşılmaktadır.
+Bu durumda, eksik kalan temyiz harcının 1086 sayılı HUMK'nın 434. maddesi gözetilmek suretiyle tahsil edilmesi, ondan sonra gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 29.11.2016 tarihinde oybirliğiyle karar verildi.
