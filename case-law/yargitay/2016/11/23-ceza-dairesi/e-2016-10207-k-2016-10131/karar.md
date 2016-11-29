@@ -1,0 +1,11 @@
+23. Ceza Dairesi 2016/10207 E. , 2016/10131 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, geceleyin konut dokunulmazlığını ihla etme
+HÜKÜM : TCK'nın 116/4, 50/1-a, 52/2 maddeleri gereğince 7.300 TL adli para cezası,
+TCK'nın 151/1, 52/2 maddeleri gereğince 2.400 TL adli para cezası
+
+Dosya incelenerek gereği düşünüldü:
+Yargıtay Başkanlar Kurulunun 16/01/2016 tarih ve (1) sayılı kararı ile hazırlanıp Yargıtay Büyük Genel Kurulunca 12.02.2016 tarihinde onaylanan ve 26/02/2016 tarihli Resmi Gazete'de yayımlanarak 01.03.2016 tarihinde yürürlüğe giren Yargıtay Ceza Dairelerinin görevlerini düzenleyen (II) numaralı bölümün ortak hükümler başlığının 7. bendinde, "Ceza Dairelerinin görevlerinin belirlenmesinde, mahkumiyet kararlarında mahkeme hükmündeki, mahkumiyet dışındaki kararların temyiz incelemesinde ise dava açan belgedeki nitelenen suç esas alınır” , 9. bendinde ise “Birden fazla suçun yer aldığı hükümlerin temyiz incelemesi, incelemeye konu suçlardan yaptırımı en ağır olanına bakmakla görevli dairece yapılır. Çeşitli suçlara ilişkin açılan davalardan en ağırı belirlenirken de suçun temel şekline göre hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır, üst sınırların eşit olması halinde ise alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu kabul edilir. Hapis cezası ile birlikte öngörülen adli para cezaları ise, her iki suça ilişkin hapis cezalarının alt ve üst sınırlarının eşit olması halinde nazara alınır” hükümlerine yer verilmiştir.
+İncelenen dosya içeriğine göre; tebliğnamenin 31.03.2016 tarihinde düzenlenmiş olması karşısında, 05/11/2013 tarihli mahkumiyet hükmünde nitelendirilmesi yapılan "mala zarar verme" suçunun cezası TCK'nın 151/1 maddesinde dört aydan üç yıla kadar hapis; "geceleyin konut dokunulmazlığını ihlal etme" suçunun cezası ise aynı Kanun'un 116/4. maddesi uyarınca bir yıldan üç yıla kadar hapis cezasından ibaret olduğu gözetildiğinde;
+Mahkeme kararındaki nitelendirme, temyiz kapsamı ve Yargıtay Kanunu'nun 6545 sayılı Kanun'la Değişik 14. maddesi gereğince temyiz incelemesinin (18.) Ceza Dairesinin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 29/11/2016 tarihinde oybirliği ile karar verildi.
