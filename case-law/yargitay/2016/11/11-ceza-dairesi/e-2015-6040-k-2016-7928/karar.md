@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2015/6040 E. , 2016/7928 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1-Sanığın sürücü belgesi almak için gerekli olan suça konu öğrenci belgesinide okul müdürü ve müdür yardımcısının yerine imza atarak İl Emniyet Müdürlüğü’ne verdiğinin kabul edildiği olayda; sanığın aşamalardaki savunmalarında ... Teknik ve Endüstri Meslek Lisesi’nin öğrencisi olduğunu, ehliyet alabilmek için İl Emniyet Müdürlüğü’ne ibraz etmek üzere okuldan öğrenci belgesi istediğini, belgenin kendisine imzalatmak üzere verildiğini bilmediği için müdür ve müdür yardımcısı yerine sehven imza atarak emniyet müdürlüğüne verdiğini, sahtecilik kastının bulunmadığını savunması, okulda görev yapan müdür ile müdür yardımcısının da bu savunmayı doğrulaması karşısında; sanığın suç tarihinde adı geçen okulun öğrencisi olup olmadığı ve belgedeki bilgilerin doğruluğu araştırılarak; resmi belgede sahtecilik suçu bakımından suç işleme kastının olup olmadığı ve eylemin "faydasız sahtecilik" kapsamında değerlendirilip değerlendirilemeyeceğinin tartışılması; sanığın suç işleme kastının bulunduğuna kanaat getirilmesi halinde eyleminin 5237 sayılı TCK 211. maddesi kapsamında "gerçek bir durumun belgelenmesi amacıyla resmi belgede sahtecilik" niteliğinde olup olmadığının ve indirim maddesinden yararlanıp yararlanamayacağının takdir ve değerlendirilmesi gerekliliği,
+2-5237 sayılı TCK’nun 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08/10/2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı ilamı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 29.11.2016 gününde oybirliği ile karar verildi.
