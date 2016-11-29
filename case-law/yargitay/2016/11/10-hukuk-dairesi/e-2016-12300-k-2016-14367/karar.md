@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2016/12300 E. , 2016/14367 K.
+
+"İçtihat Metni"...
+
+Dava, davacı murisinin 07.04.2009-19.04.2009 tarihleri arasında 4/1-a kapsamında sigortalı olduğunun tespiti ile murisin 19.04.2009 tarihinde geçirdiği kazanın iş kazası olduğunun tespiti istemine ilişkindir.
+Mahkemece, bozmaya uyularak davalı kooperatif yönünden davanın reddine, diğer davalılar yönünden davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum ve davalı ... vekillerince temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Bir önceki bozma ilamımızda, davacılar murisinin tarımsal faaliyetinin muafiyet kapsamında kalıp kalmadığının yöntemince araştırılması belirtilmiş, mahkemece, ziraat odası başkanlığından alınan cevabi yazıya göre hüküm kurulduğu anlaşılmıştır.
+2926 sayılı Yasanın 4. maddesinin (c) bendinin “ (Mülga: 24/7/2003-4956/56 md.; Yeniden düzenleme: ...) Yıllık tarımsal faaliyet gelirlerinden bu faaliyete ilişkin masraflar düşüldükten sonra kalan tutarın aylık ortalamasının, 16 yaşından büyükler için tespit edilen asgari ücret tutarından az olduğunu beyan eden veya belgeleyenler. Sigortalı Sayılmazlar” hükmü ile 01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Yasanın “Sigortalı Sayılmayanlar” başlığını taşıyan 6. maddesinin (ı) bendinin “Kamu idarelerinde ve Kanunun ek 5 inci maddesi kapsamında sayılanlar hariç olmak üzere, tarım işlerinde veya orman işlerinde hizmet akdiyle süreksiz işlerde çalışanlar ile tarımda kendi adına ve hesabına bağımsız çalışanlardan; tarımsal faaliyette bulunan ve yıllık tarımsal faaliyet gelirlerinden, bu faaliyete ilişkin masraflar düşüldükten sonra kalan tutarın aylık ortalamasının, bu Kanunda tanımlanan prime esas günlük kazanç alt sınırının otuz katından az olduğunu (Değişik ibare:13.02.2011-6111 S.K./25.mad) belgeleyenler ile 65 yaşını dolduranlardan talepte bulunanlar, … 4 üncü ve 5 inci maddelere göre sigortalı sayılmaz.” hükmü gözetilerek, davacının tarımsal faaliyetten elde ettiği gelir
+./..
+
+belirlenerek, 5510 sayılı Yasanın 82. maddesi uyarınca ... Birliğinden ihtilaflı dönemde sahip olduğu taşınmaz miktarı ve niteliğine göre bu taşınmazlarda bulunulan tarımsal faaliyete ilişkin masraflar düşüldükten sonra kalan gelirin aylık ortalamasının 01.10.2008 öncesi 16 yaşından büyükler için tespit edilen asgari ücret tutarından az olduğunun, 01.10.2008 sonrası ise prime esas günlük kazanç alt sınırının 2008 yılı için 15, 2009 yılı için 16 katından az olup olmadığı sorularak, davacının 2926 sayılı Yasanın 4 ve 5510 sayılı Yasanın 6/1-ı bendi kapsamına girip girmediği belirlenmesi gerekmekte olup, Mahkemece, murisin tarımsal faaliyetinin muafiyet kapsamına girip girmediği hususu... sorulması gerekirken, ... cevabi yazısı dikkate alınıp sonucuna göre hüküm kurulması yerinde görülmemiştir.
+O hâlde, davalılar Kurum ve ... vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ...'ne iadesine, 29.11.2016 gününde oybirliğiyle karar verildi.
+
+...
