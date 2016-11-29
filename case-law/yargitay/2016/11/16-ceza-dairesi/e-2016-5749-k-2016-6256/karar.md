@@ -1,0 +1,11 @@
+16. Ceza Dairesi 2016/5749 E. , 2016/6256 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Hükümlü veya tutuklunun kaçması
+Hüküm : 5275 sayılı Kanunun 105/A-8. maddesi yollamasıyla TCK'nın 292/1, 62/1, 53,58/6. maddeleri gereğince mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanığın sabıka belgesinin incelenmesinde, 11.06.2015 tarihinde kesinleşen Bursa 17. Asliye Ceza Mahkemesinin 03.06.2015 tarih ve 2015/41 E. - 2015/426 K. sayılı ilamı ile verilen kullanmak amacıyla uyuşturucu madde bulundurma suçuna ilişkin 10 ay hapis cezasının tekerrüre esas alınması gerektiği gözetilmeden, daha hafif cezayı içeren Bursa 23. Asliye Ceza Mahkemesinin 2014/616 - 283 sayılı hükmünün tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan tekerrüre ilişkin kısmın hüküm fıkrasından çıkartılarak yerine
+"sanık hakkında adli sicil kaydındaki tekerrüre esas Bursa 17. Asliye Mahkemesinin 03.06.2015 tarih ve 2015/41 esas, 2015/426 karar sayılı ilamı nedeniyle, 5237 sayılı TCK'nın 58/6-7. maddesi gereğince mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına, 5320 sayılı Kanunun 8. maddesi uyarınca halen yürürlükte bulunan 1412 sayılı CMUK'nın 326/son maddesi uyarınca kazanılmış hak ilkesi gözetilerek 5275 sayılı Kanunun 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın Bursa 23. Asliye Ceza Mahkemesinin 2014/616 esas, 2014/283 karar sayılı ilamındaki hapis cezası süresinin esas alınarak belirlenmesine" ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 29.11.2016 tarihinde oybirliğiyle karar verildi.
