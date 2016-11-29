@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/8139 E. , 2016/9052 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama
+HÜKÜM : Sanık ... hakkında 245/1,62,52/2,53;sanık ... hakkında 245/1,62,52/2,53,58 maddeleri gereğince mahkumiyet
+
+Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçunda sanıkların mahkumiyetine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Ceza Daireleri Başkanlar Kurulu'nun 29/05/2012 gün ve 2012/Bşk-28 Esas ve 2012/28 Karar sayılı kararında da belirlendiği gibi 2797 sayılı Yargıtay Yasasının görevlerini düzenleyen 14. maddesinin 3. fıkrasının (a) bendinde; “Daireler arasında iş bölümünün belirlenmesinde dava açılan belgedeki nitelendirme esas alınır. Açıklama ile sevk maddelerinin uyumsuz olduğu durumlarda, açıklamaya itibar edilir,” hükmüne yer verilmiştir.
+Katılanın... önündeki ATM cihazından bankamatik kartı ile işlem yapmak istediği sırada kartın sıkıştığını, yanına gelen iki kişinin yardım edeceğinden bahisle müdahale ederek kartı çıkartarak kendisine verdiklerini, bir müddet sonra kartı kontrol ettiğinde ... ve ... adlı şahıslara ait olduğunu, kendisi ve oğlu ... ya ait kartların ise bu kişiler tarafından hileli şekilde değiştirilmiş olduğunu, daha sonra bankada yaptığı kontrolde katılanın hesabında parasının olmadığı ancak hesabına 2800 TL havale yapılarak bu paradan bir kısmının çekildiğini ve hesabında ise 186 TL paranın kaldığı iddia edilmiş olması karşısında, katılanın elinden aldığı kartları kullanmak şeklindeki eylemlerinin, 5237 sayılı TCK'nın 245/1 maddesine göre banka ve kredi kartlarının kötüye kullanılması suçunu oluşturduğu anlaşılmakla,
+İddianamedeki anlatım, tavsifin ağırlığı ve Yargıtay Kanununun Değişik 14. maddesi gereğince temyiz incelemesi Yüksek (8.) Ceza Dairesinin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, görevli dairenin belirlenmesi için dosyanın Yargıtay Ceza Daireleri Başkanlar Kuruluna gönderilmesine, 29/11/2016 tarihinde oybirliğiyle karar verildi.
