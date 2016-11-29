@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2016/18265 E. , 2016/14296 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, 5434 sayılı Yasa’nın 121’inci maddesi kapsamında yersiz ödemelerin tahsili istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın reddine karar verilmiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davacı Kurum, 14.10.1993 tarihinde vefat eden ve milletvekili olarak bir dönem görev yapan sigortalısı üzerinden, hak sahipliği nedeniyle 01.11.1997 tarihinden itibaren 5434 sayılı Yasa kapsamında yetim aylığı bağlanmış olan davalılar murisi Bahar Conkar’ın 29.12.2009 tarihinde vefat etmesine rağmen 01.01.2010-28.02.2010 tarihleri arasındaki maaşlarının bankadan çekilerek kurumun zarara uğradığı iidası ile eldeki davayı açmış olup, 5510 sayılı Yasa'nın Geçici 4. maddesinde, “Bu Kanunun yürürlüğe girdiği tarih itibarıyla 08.06.1949 tarihli ve 5434 sayılı Yasaya göre; aylık, tazminat, harp malûllüğü zammı, diğer ödemeler ve yardımlar ile 08.02.2006 tarihli ve 5454 sayılı Yasa’nın 1 inci maddesine göre ek ödeme verilmekte olanlara, bu Yasayla yürürlükten kaldırılan hükümleri de dahil 5434 sayılı Yasa'da kendileri için belirtilmiş olan şartları haiz oldukları müddetçe bunların ödenmesine devam olunur. Ancak, 5 ilâ 10 yıl arasında fiili hizmet süresi olan iştirakçilerden dolayı dul ve yetim aylığı almakta olanların, aylık ve diğer ödemeleri, bu Yasa’nın 32'nci, 34'üncü ve 37'nci maddelerindeki şartları haiz oldukları müddetçe devam edilir.
+Bu madde kapsamına girenlerin aylıklarının bağlanması, artırılması, azaltılması, kesilmesi, yeniden bağlanması, toptan ödemeleri, ilgi devamı, ihya ve borçlanmaları, diğer ödemeler ve yardımlar ile emeklilik ikramiyeleri hakkında bu Yasayla yürürlükten kaldırılan hükümleri de dahil 5434 sayılı Yasa hükümlerine göre işlem yapılır ve bu maddenin uygulanmasında mülga 2829 sayılı Yasa hükümleri ayrıca dikkate alınır…” hükmüne yer verilmiştir.
+
+İş Mahkemeleri, 5521 sayılı Yasa ile kurulmuş istisnai nitelikte özel mahkemelerdir.
+Eldeki davada, 5434 sayılı Yasa kapsamında bağlanan yetim aylığının bankadan alınmaması gerekirken alınması nedeniyle oluşan kurum zararının dayanağı işlem ve olayların meydana geldiği tarih itibariyle yürürlükte bulunan 5434 sayılı Yasa’dan kaynaklanmakta olup, uyuşmazlığın çözümü görev alanına girmediğinden İş Mahkemelerinde çözümlenmesi mümkün değildir.
+Öte yandan, 2577 sayılı İdari Yargılama Usulü Kanunu’nun 2’nci maddesine göre kimler aleyhine idari yargıda dava açılabileceği açıklanmış olup, gerçek kişiler ile özel hukuk tüzel kişileri hakkında idari yargı yerinde dava açılamayacağı ve dava konusu uyuşmazlığın çözümünde genel mahkemelerin görevli olduğu nazara alınmaksızın, işin esasına girilerek davanın reddine karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davacı Kurum avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 29.11.2016 gününde oybirliğiyle karar verildi.
