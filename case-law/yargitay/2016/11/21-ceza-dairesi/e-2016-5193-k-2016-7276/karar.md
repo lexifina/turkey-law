@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2016/5193 E. , 2016/7276 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı Vergi Usul Kanunu'na muhalefet
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında 2005 ve 2006 takvim yıllarında sahte fatura düzenleme suçlarından kamu davası açıldığının anlaşılması karşısında, farklı takvim yıllarında işlenen sahte fatura düzenleme eylemlerinin her bir takvim yılı için birbirinden bağımsız ve ayrı suçları oluşturduğu, aynı takvim yılında birden fazla fatura düzenlenmesi halinde teselsül hükümlerinin uygulanması gerektiği gözetilmeden, anılan suçlarla ilgili; ayrı ayrı hüküm kurulması ve her takvim yılında birden fazla fatura düzenlenmesi sebebiyle zincirleme suç hükümlerinin uygulanması gerekirken eylemlerin tek suç kabul edilerek zincirleme suç hükümleri de uygulanmaksızın eksik ceza tayini ve ... 1. Asliye Ceza Mahkemesinin 2002/124-395 esas-karar sayılı ilamı tekerrüre esas olan sanık hakkında 5237 sayılı 58. maddesinin uygulanmaması aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre hükümde düzeltme ve eleştiri nedenleri dışında bir isabetsizlik bulunmadığından sanığın yerinde görülmeyen sair temyiz itirazlarının reddiyle;
+T.C. Anayasa Mahkemesi'nin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olması,
+Bozmayı gerektirmekte ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından TCK'nun 53. maddesinin uygulanmasına ilişkin tüm kısımların çıkarılması ile yerine “TCK'nun 53. maddesinin Anayasa Mahkemesinin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına” ibaresi eklenmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün istem gibi DÜZELTİLEREK ONANMASINA, 29.11.2016 gününde oybirliğiyle karar verildi.
