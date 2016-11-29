@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2016/11545 E. , 2016/14289 K.
+
+"İçtihat Metni"
+.............adına Av. ... ile ... Başkanlığı adına Av. ... arasındaki dava hakkında .......... İş Mahkemesi tarafından verilen 17.05.2016 günlü ve ....... E. - .... K. sayılı hükmün temyizen incelenmesi davalı Kurum vekili tarafından istenilmesi üzerine, dosya incelendi, gereği konuşulup düşünüldü.
+1-Davacının davalı kurumdaki 4/a ve 4/b maddeleri kapsamındaki sigortalılık sürelerini gösterir şekilde şahsi sicil dosyalarının onaylı ve okunaklı bir suretlerinin,
+2-Davacının 4/a bendi kapsamında geçen sigortalılık süreleri bakımından çalışmaların geçtiği işyerlerini de belirtir şekilde ayrıntılı işyerlerine ait bilgilerinin,
+3-Davacının ortaklık durumu ile ilgili olarak dosyada adları geçen şirketler nezdindeki otaklık sürelerinin ticaret sicilinden sorulması ile, vergi ve ortaklık durumunu gösterir belgelerin davalı kurum bünyesinde mevcudiyeti halinde davalı Kurumdan, aksi halde vergi dairesinden ve ilgili diğer yerlerden sorulması ile, özellikle davacının Kurumca kabul edilen sigortalılık süreleri ile kabul edildiği halde prim borcunun varlığı nedeni ile 1479 sayılı Yasa'nın Ek 19 veya 5510 sayılı Yasa'nın geçici 17 ve geçici 63. maddeleri çerçevesinde talebinin varlığı da araştırılarak durdurulan ve bu kapsamda davacı tarafından ihya edilebilecek sigortalılık süreleri Kurum'dan sorularak, celp edilecek evrakın, iş bu dosyaya eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 29.11.2016 gününde oybirliğiyle karar verildi.
