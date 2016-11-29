@@ -1,0 +1,12 @@
+23. Ceza Dairesi 2015/17905 E. , 2016/10136 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama, hakaret, mala zarar verme
+HÜKÜM : Hakaret suçundan TCK'nın 125/1, 125/3-a, 43, 53, 62. uyarınca 1 yıl 15 gün hapis cezası, kasten yaralama suçundan; 86/2, 3-c, 35, 53, 62.uyarınca 2 ay 15 gün hapis cezası, mala zara verme suçundan;152/1-a, 168/2,53, 62. uyarınca 5 ay hapis cezası. TCK'nın 58. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanması
+
+Dosya incelenerek gereği düşünüldü:
+... E Tipi Kapalı İnfaz Kurumunda hükümlü olarak bulunan sanığın, olay günü telefon görüşmesi yapmak üzere kabine girdiği, görüşme sırasında sinirlenerek kabindeki telediyofonu kırdığı, müdahale etmek isteyen infaz koruma memuru mağdur ...'a yumruk ile vurmak üzere saldırdığı, ancak mağdurun engel olması nedeniyle eylemini tamamlayamadığı, sonrasında ise infaz koruma memuru olarak görev yapan mağdurlara “beni buradan gönderin lan, a...a koyarım, ibneler” şeklinde sözler söylediği anlaşıldığından, kamu görevlisine karşı görevinden dolayı hakaret, kasten yaralama ve kamu malına zarar verme suçlarının oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+TCK'nın 53/1. maddesinde düzenlenen hak yoksunluklarının, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararı doğrultusunda uygulanmasının infaz aşamasında gözetilmesi mümkün görülmekle beraber, maddenin (b) fıkrasında yer alan "ve diğer siyasi hakları kullanmaktan" şeklindeki ibarenin Anayasa Mahkemesi tarafından iptal edilmesi nedeniyle bu husus,
+
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 6723 sayılı Kanun’un 33. maddesi ile değişik 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, TCK'nın 53/1. maddesinin (b) bendinin uygulanmasına ilişkin kısımdaki "ve diğer siyasi hakları kullanmaktan" ibaresinin tamamen çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 29/11/2016 tarihinde oy birliğiyle karar verildi.
