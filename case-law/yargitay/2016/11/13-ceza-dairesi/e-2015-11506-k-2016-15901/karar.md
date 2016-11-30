@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2015/11506 E. , 2016/15901 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Çalınan bakır kalıpların değeri gözetilerek temel cezanın alt sınırdan uzaklaşmak suretiyle belirlenmesi gerektiğinin düşünülmemesi karşı temyiz olmadığından bozma sebebi yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1- Sanık hakkında 5237 sayılı TCK'nın 51/3. maddesi gereğince belirlenecek denetim süresinin alt sınırının mahküm olunan cezanın alt sınırından az olamayacağının düşünülmemesi,
+2-Anayasa Mahkemesi'nin 08.10.2015 günlü, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayınlanan kısmi iptal kararı uyarınca, 5237 sayılı TCK 53. madde 1.fıkra b. bendinde düzenlenen “seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına” hükmünün iptal edilmesi nedeniyle uygulanamayacağının gözetilmesi zorunluluğu ve kasten işlemiş olduğu suç dolayısıyla hapis cezasıyla mahkûmiyetin yasal sonucu olarak sanığın, 5237 sayılı TCK’nın 53/1. maddesinin (a), (c), (d) ve (e) bentlerinde yazılı haklardan aynı maddenin 2. fıkrası uyarınca cezanın infazı tamamlanıncaya kadar, yoksun bırakılmasına karar verilmesi gerektiği gözetilmeden, yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısının temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “TCK'nın 51. maddesine göre belirlenen 1 yıllık denetim süresi ve aynı kanunun 53. maddesine ilişkin bölümün ” çıkartılarak, yerine “ Sanık hakkında 1 yıl 8 aylık hapis cezasının ertelenmesi sebebiyle 1 yıl 8 aylık denetim süresi belirlenmesine ve Kasten işlemiş olduğu suç için hapis cezasıyla mahkûmiyetin yasal sonucu olarak sanığın, 5237 sayılı TCK’nun 53/1. maddesinin (a), (c), (d) ve (e) bentlerinde yazılı haklardan aynı maddenin 2. fıkrası uyarınca cezanın infazı tamamlanıncaya kadar, yoksun bırakılmasına ” cümlesinin eklenmesi suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 30.11.2016 gününde oybirliğiyle karar verildi.
