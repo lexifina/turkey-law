@@ -1,0 +1,11 @@
+21. Ceza Dairesi 2016/8685 E. , 2016/7312 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Resmi belgede sahtecilik suçu yönünden yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddiyle;
+1-Dolandırıclık suçu yönünden; sanığın suça konu sahte bonoları önceden doğmuş borç nedeni ile müştekiye verdiğinin iddia ve kabul edildiği olayda, ayrıntıları Yargıtay Ceza Genel Kurulunun 03.03.1998 gün ve 6/8-69 sayılı kararında da açıklandığı üzere, önceden doğmuş bir borç için hileli davranışlarda bulunulması halinde borç, kandırıcı nitelikteki davranışlar sonucu doğmayacağından dolandırıcılık suçunun oluşmayacağı cihetle; sanığın, unsurları oluşmayan atılı suçtan beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+2-Resmi belgede sahtecilik suçu yönünden ise; kambiyo senetlerinde yapılan sahteciliğin resmi belgede yapılmış sayılabilmesi için, ilgili kambiyo senedinin Türk Ticaret Kanununda öngörülen bütün unsurları taşıması gerekir. Yasal unsurları taşımayan bir kambiyo senedinde sahtecilik yapılması halinde fiil, özel belgede sahtecilik suçunu oluşturacaktır. Türk Ticaret Kanunu’nun 688/6 ve 689/4. (suç tarihinden sonra yürürlüğe giren 6102 sayılı TTK'nun 776 ve 777.) maddeleri uyarınca bonoda düzenleme tarihinin yazılı bulunması zorunludur. Sahte olarak düzenlendiği iddia olunan iki adet senette de düzenleme tarihi bulunmadığından, kambiyo senedi vasfında olmadıkları, bu nedenle sanığın eyleminin özel belgede sahtecilik suçunu oluşturacağı gözetilmeden, suç vasfında yanılgıya düşülerek yazılı şekilde resmi belgede sahtecilik suçundan hüküm kurulması,
+3-T.C. Anayasa Mahkemesi'nin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca kısmen istem gibi BOZULMASINA, 30.11.2016 gününde oybirliği ile karar verildi.
