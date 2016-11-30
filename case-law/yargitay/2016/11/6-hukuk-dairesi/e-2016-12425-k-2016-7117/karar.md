@@ -1,0 +1,13 @@
+(Kapatılan) 6. Hukuk Dairesi 2016/12425 E. , 2016/7117 K.
+
+"İçtihat Metni"
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, yeni malikin iş yeri ihtiyacı sebebiyle kiralananın tahliyesi istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Davacı dava dilekçesi ve yargılama sırasındaki beyanı ile, taşınmazı 11.11.2013 tarihinde işyeri olarak kullanmak üzere satın aldığını, kendisinin de kurucu üyesi ve sahibi olduğu tarafından üretilen gömleklerin perakende satış mağazası olarak kullanacağından bahisle kiralananı tahliyesini talep etmiştir. Davalı vekili ihtiyacın samimi ve gerçek olmadığını belirterek davanın reddini istemiştir. Davacı tanığı ise davacının ve kendisininde ortağı olduğu dava konusu dükkanın şirket tarafından üretilen gömleklerin perakende satış mağazası olarak kullanılacağını beyan etmişlerdir.
+Dairemizin 16/03/2016 günlü geri çevirme kararı doğrultusunda yapılan araştırma neticesinde davacı ...'ın .Şti.'nin ortağı ve 26/07/2016 tarihi itibariyle münferiden yetkilisi olduğu anlaşılmaktadır.
+İhtiyaç iddiasına dayalı davalarda tahliyeye karar verilebilmesi için ihtiyacın gerçek, samimi ve zorunlu olduğunun kanıtlanması gerekir. Devamlılık arzetmeyen geçici ihtiyaç tahliye nedeni yapılamayacağı gibi henüz doğmamış veya gerçekleşmesi uzun bir süreye bağlı olan ihtiyaç da tahliye sebebi olarak kabul edilemez. Davanın açıldığı tarihte ihtiyaç sebebinin varlığı yeterli olmayıp, bu ihtiyacın yargılama sırasında da devam etmesi gerekir.
+Bu durumda davacı ...'ın yukarıda sözü edilen şirkette ortak ve aynı zamanda şirketi münferiden temsile yetkili olarak çalıştığı subuta erdiğinden, ihtiyaçlının sabit bir işinin bulunduğunun ve bu işin başka iş yapmasına imkan vermediğinin kabulü gerekir. Bu durum ise, davacının işsiz ve boşta olmadığını göstermektedir.Türk Borçlar Kanunu zorunlu ihtiyacı tahliye nedeni olarak kabul etmiştir. Faal bir işi bulunan ve o işi bırakmayan kişinin başka bir iş yerine zorunlu ihtiyacı olduğu kabul edilemez. Bu sebeple zorunlu, gerçek ve samimi ihtiyaca dayanmayan davacının davasının reddine karar verilmesi gerekirken yazılı gerekçe ile davanın kabulüne karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+./..
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 30/11/2016 tarihinde oybirliğiyle karar verildi.
