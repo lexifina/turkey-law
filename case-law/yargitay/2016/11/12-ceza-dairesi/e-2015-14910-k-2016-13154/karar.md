@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2015/14910 E. , 2016/13154 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Her iki sanık hakkında; TCK’nın 85/1, 62/1, 51/1-3. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanıkların mahkumiyetine ilişkin hükümler, sanıklar müdafileri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1- Sanık ... hakkındaki mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+... metro inşaatı işini ihale ile alan ... Adi Ortaklığı şirketinin, ... metro inşaatı şantiyesinde, şirkete ait kamyona yüklenen çelik boruların yüksekliğinin kamyon kasasını aşması nedeni ile halat ile kamyona sabitlenmek istendiği sırada, boruların dağılarak ölenin üstüne düşmesi sonucu meydana gelen olayda; vardiya mühendisi olan sanığın yükleme işinin denetim ve kontrolü ile tehlikeli olan yükleme bölgesine kişilerin girmesini engellemediğinden asli kusurlu olduğunun anlaşılması karşısında; iki sınır arasında temel ceza belirlenirken adalet, hakkaniyet ve nesafet kurallarına uygun makul bir cezaya hükmedilmesi gerektiği gözetilmeden, asgari hadden yeterince uzaklaşılmaksızın ceza tayini ile sanık hakkında TCK'nın 85/1. maddesi uyarınca hükmedilen 2 yıl 2 ay hapis cezasından, TCK'nın 62. maddesi uyarınca 1/6 oranında indirim yapıldığı sırada, 1 yıl 9 ay 20 gün hapis cezası yerine, hesap hatası sonucu 11 ay 20 gün hapis cezasına hükmedilmek suretiyle eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin eksik incelemeye ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA,
+2- Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesine gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin sanığın kusuru bulunmadığına, eksik incelemeye ilişkin temyiz itirazlarının reddine, ancak;
+
+Güvenlik tedbiri olması nedeniyle kazanılmış hak oluşturmayacağından, 1 yıl 8 ay hapis cezasına mahkum edilen ve bu cezası ertelenen sanık hakkında 5237 sayılı TCK'nın 51/3. maddesi uyarınca tayin edilecek denetim süresinin, ceza süresinden az olamayacağının gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden sanık hakkındaki hüküm fıkrasının 1. bendinin 4. paragrafındaki “1 yıl” ibaresinin “1yıl 8 ay” ibaresi olarak değiştirilmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 30.11.2016 tarihinde oybirliğiyle karar verildi.
