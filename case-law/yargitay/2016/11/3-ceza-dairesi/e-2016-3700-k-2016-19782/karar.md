@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2016/3700 E. , 2016/19782 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) Sanık hakkında TCK'nin 86/2, 86/3-e, 62. maddeleri uyarınca belirlenen 225 gün para cezasının aynı yasanın 52/2. maddelerine göre günlüğü 20 TL'den adli para cezasına çevrilmesi esnasında sonuç cezanın "4500 TL adli para cezası" yerine "5500 TL adli para cezası "olarak belirlenmesi suretiyle fazla ceza tayini,
+2) 28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun’un 81. maddesi ile 5275 sayılı Kanun’un 106/3. maddesindeki “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” şeklindeki düzenlemeye aykırı olarak, hükümde infaz yetkisini kısıtlayacak şekilde hükmolunan adli para cezasının ödenmemesi durumunda hapse çevrileceğinin ihtarına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 6723 sayılı Kanunun 33. maddesi ile değişik 5320 sayılı Kanunun 8/1 maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu hususlar yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince,hüküm fıkrasının 5237 sayılı TCK'nin 52/2. maddeleri ile ilgili kısmındaki "5500TL" ibaresinin "4500TL" şeklinde değiştirilmesi, hüküm fıkrasının 5237 sayılı TCK'nin 52/4. maddesinin uygulanmasına ilişkin kısmından "ve ödenmeyen adli para cezasının hapse çevrilmesine" ibaresinin karar metninden çıkarılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 30/11/2016 gününde oybirliğiyle karar verildi.
