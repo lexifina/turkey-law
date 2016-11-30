@@ -1,0 +1,34 @@
+Danıştay 15. Daire Başkanlığı 2016/9100 E. , 2016/5780 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONBEŞİNCİ DAİRE
+Esas No : 2016/9100
+Karar No : 2016/5780
+
+Temyiz Eden (Davacı) :
+Vekili :
+
+Karşı Taraf (Davalı) :
+İstemin Özeti : ... İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı kararının hukuka uygun olmadığı ileri sürülerek temyizen incelenerek bozulması istenilmektedir.
+Savunmanın Özeti :Savunma verilmemiştir.
+
+Düşüncesi : 2918 sayılı Yasa uyarınca, uyuşmazlığın çözümü İdari Yargı'nın görevinde olduğundan, davanın görev yönünden reddi yolunda verilen İdare Mahkemesi kararının bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onbeşinci Dairesi'nce; gereği görüşüldü:
+Dava; davacı tarafından, 31/12/2015 tarihinde sürücüsü olduğu otobüsle ... istikametinde ilerlediği sırada yolun buzlu ve kaygan olduğundan zincirleme trafik kazasına karışmasında yolun yapım, onarım ve bakımından sorumlu idarenin kusurlu olduğundan bahisle ...-TL maddi ve ...-TL manevi olmak üzere toplam ...-TL tazminatın yasal faiziyle birlikte tazmini istemiyle açılmıştır.
+.... İdare Mahkemesi'nce; 2918 sayılı Karayolları Trafik Kanunu'nun 6099 sayılı Yasa ile değişik 110. maddesi uyarınca uyuşmazlığın görüm ve çözümünde adli yargının görevli olduğu gerekçesiyle 2577 sayılı İdari Yargılama Usulü Kanunu'nun 15/1-a maddesi uyarınca görev yönünden davanın reddine karar verilmiştir.
+Davacı tarafından, hukuka aykırı olduğu ileri sürülerek anılan İdare Mahkemesi kararının temyizen incelenerek bozulması istenilmektedir.
+Konunun açıklığa kavuşturulabilmesi için öncelikle ilgili mevzuatın incelenmesi gerekmektedir:
+5216 sayılı Büyükşehir Belediye Kanunu'nun 7. maddesinin (g) bendinde; Büyükşehir belediyesinin yetki alanındaki mahalleleri ilçe merkezine bağlayan yollar, meydan, bulvar, cadde ve ana yolları yapmak, yaptırmak, bakım ve onarımı ile bu yolların temizliği ve karla mücadele çalışmalarını yürütmek; kentsel tasarım projelerine uygun olarak bu yerlere cephesi bulunan yapılara ilişkin yükümlülükler koymak; ilân ve reklam asılacak yerleri ve bunların şekil ve ebadını belirlemek; meydan, bulvar, cadde, yol ve sokak ad ve numaraları ile bunlar üzerindeki binalara numara verilmesi işlerini gerçekleştirmek büyükşehir belediyesinin görev, yetki ve sorumlulukları arasında sayılmıştır. Büyükşehir belediyesinin anılan idari işlem ve eylemlerinden doğan uyuşmazlıkların da Anayasanın 125. maddesi ve 2577 sayılı Yasanın 2. maddesine göre idari yargı yerinde çözümlenmesi gerektiği konusunda duraksama bulunmamaktadır.
+2918 sayılı Yasanın 11.1.2011 tarihli ve 6099 sayılı Yasanın 14. maddesi ile değişik "Görevli ve Yetkili Mahkeme" başlıklı 110. maddesinde "İşleteni veya sahibi Devlet ve diğer kamu kuruluşları olan araçların sebebiyet verdiği zararlara ilişkin olanları dâhil, bu Kanundan doğan sorumluluk davaları, adli yargıda görülür. Zarar görenin kamu görevlisi olması, bu fıkra hükmünün uygulanmasını önlemez. Hemzemin geçitte meydana gelen tren-trafik kazalarında da bu Kanun hükümleri uygulanır. Motorlu araç kazalarından dolayı hukuki sorumluluğa ilişkin davalar, sigortacının merkez veya şubesinin veya sigorta sözleşmesini yapan acentenin bulunduğu yer mahkemelerinden birinde açılabileceği gibi kazanın vuku bulduğu yer mahkemesinde de açılabilir." kuralı yer almaktadır.
+Anılan yasa hükmünde, "bu kanundan doğan sorumluluk davaları" ifadesiyle 2918 sayılı Yasada yer alan hukuki sorumluluğa ilişkin kuralların uygulanacağı davalarla sınırlı biçimde görevli yargı yerinin belirlendiği vurgulanmaktadır. Dolayısıyla, görevli yargı yeri belirlenirken, söz konusu Yasa'da motorlu taşıt araçlarının verdiği zararlarla sınırlı biçimde düzenlenen sorumluluk kurallarının, dava konusu uyuşmazlığa uygulanıp uygulanmayacağının saptanması gerekir.
+2918 sayılı Yasanın hukuki sorumluluk ve sigorta başlıklı sekizinci kısmında; araç işleticisinin bağlı olduğu teşebbüs sahibinin hukuki sorumluluğu, bir başka deyişle motorlu araçların karıştığı trafik kazaları sonucu ortaya çıkan zarar nedeniyle araç sahiplerinin ve işletenlerin hukuki sorumluluğu düzenlenmiştir.
+2918 sayılı Yasanın hukuki sorumluluğa ilişkin sekizinci kısmında yer alan hükümler birlikte değerlendirildiğinde; Devlet ve diğer kamu kuruluşlarına ait motorlu araçların karıştığı kazalar nedeniyle araç işleticisi sıfatıyla kamu idareleri ve kuruluşlarına karşı açılacaklar da dahil bütün araç sahibi ve işleticilerine karşı açılan davaların görüm ve çözümü adli yargının görev alanına girmektedir. Fakat kamu idareleri ve kuruluşlarının, trafik güvenliği ve düzenini sağlamak amacıyla gerek kendi kuruluş yasaları, gerekse 2918 sayılı Karayolları Trafik Kanununa göre yürüttükleri hizmetlerin, kamu hizmeti niteliğini taşımaları ve 2918 sayılı Yasada da görevlendirilen kamu idare ve kuruluşlarının sorumluluklarının ayrıca düzenlenmemiş olması karşısında; trafik düzeni ve güvenliği hizmetlerinden kaynaklandığı öne sürülen zararların tazmini istemiyle, ilgili idarelere karşı açılan davaların görüm ve çözümü idari yargının görev alanına girmektedir.
+Sonuç olarak Büyükşehir Belediye Kanunu'nda belirlenen, 2918 sayılı Yasa'da tekrarlanan görevlerinden, yani; yol yapım, bakım, işletme, trafik güvenliğini sağlama şeklinde yürüttüğü kamu hizmetinden kaynaklanan hukuki sorumluluğunun idare hukuku ilke ve kurallarına göre belirlenmesi, bu sebeple açılacak tam yargı davalarının da idari yargı yerinde çözümlenmesi gerekmektedir.
+Dava dosyasının incelenmesinden; davalı Büyükşehir Belediyesi'nin bakım ve sorumluluğunda olan karayolunda yeterli tedbir alınmadığından bahisle meydana geldiği ileri sürülen olaydan kaynaklanan zararın ödenmesi istemiyle temyizen incelenmekte olan davanın açıldığı anlaşılmaktadır.
+Bu haliyle bakılan uyuşmazlık, özel hukuktaki araç işletenin hukuki sorumluluğundan değil, 5216 sayılı Yasada büyükşehir belediyesinin yetki alanındaki mahalleleri ilçe merkezine bağlayan yollar, meydan, bulvar, cadde ve ana yolları yapmak, yaptırmak şeklinde öngörülen görevlerin tam ve eksiksiz yerine getirilmediği, dolayısıyla yürütülen hizmetlerin kusurlu işletildiği, meydana gelen zararda hizmet kusuru bulunduğu iddiasından kaynaklanmakta olup, buna göre davanın görüm ve çözümü idare mahkemelerine aittir.
+
+Bu durumda, idare mahkemesince uyuşmazlığın esası incelenerek bir karar verilmesi gerekirken, görev yönünden davanın reddi yolunda verilen kararda hukuki isabet görülmemiştir.
+Açıklanan nedenlerle, ... İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA, yeniden bir karar verilmek üzere dosyanın adı geçen mahkemeye gönderilmesine, 2577 sayılı Kanunun 18.06.2014 gün ve 6545 sayılı Kanunla eklenen Geçici 8. maddesinin 1. fıkrası ve 54. maddesinin 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen günden itibaren onbeş gün içinde karar düzeltme yolu açık olmak üzere, 30/11/2016 tarihinde oybirliğiyle karar verildi.
