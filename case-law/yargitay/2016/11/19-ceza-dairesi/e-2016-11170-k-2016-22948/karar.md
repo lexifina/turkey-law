@@ -1,0 +1,8 @@
+19. Ceza Dairesi 2016/11170 E. , 2016/22948 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 1. Fikrî ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet
+
+7. Ceza Dairesinin 09.12.2013 tarih ve 2013/3552 Esas - 2013/24014 sayılı kararına karşı Yargıtay Cumhuriyet Başsavcılığı'nın 11/02/2015 tarih ve 2014/407622 sayılı itirazda bulunulduğu, 7. Ceza Dairesinin 27.02.2015 tarih ve 2015/3548 Esas - 2015/10956 sayılı kararı ile Yargıtay Büyük Genel Kurulunun iş bölümüne ilişkin 19.01.2015 tarih ve 8 sayılı kararı gereğince dava dosyasının Yargıtay 19. Ceza Dairesine GÖNDERİLMESİNE karar verildiği, 19. Ceza Dairesinin 10.05.2016 tarih ve 2015/16427 Esas - 2016/17735 sayılı kararı ile hükmün konusuna, Yargıtay Kanunu'nun 14. maddesine ve Yargıtay Büyük Genel Kurulunun 12.02.2016 ve 2016/1 sayılı kararı gereğince dava dosyasının Yargıtay 7. Ceza Dairesine GÖNDERİLMESİNE karar verildiği, 7. Ceza Dairesinin 20.06.2016 tarih ve 2016/11765 Esas - 2016/8510 sayılı kararı ile 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun'un 31. maddesi ile değişik 2797 sayılı Kanun'un 14'üncü maddesi uyarınca mahkeme kararındaki nitelendirme ve Yargıtay Büyük Genel Kurulu'nun iş bölümüne ilişkin kararı ile Yargıtay Büyük Genel Kurulu'nun 12/02/2016 gün ve 2016/1 sayılı kararı gereğince görev uyuşmazlığın çözümü için dosyanın Yargıtay Ceza Daireleri Başkanlar Kurulu'na GÖNDERİLMESİNE, karar verildiği halde sehven Dairemize gönderildiği anlaşılmakla,
+Dosyanın Yargıtay Ceza Daireleri Başkanlar Kuruluna GÖNDERİLMEK üzere, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30/11/2016 tarihinde oybirliğiyle karar verildi.
