@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2016/9279 E. , 2016/7311 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+Sanığın, icra kanalıyla satın aldığı petrol istasyonunda gizli yeraltı tankı bulunması ve bu tankın pompalarla bağlantısının olması nedeniyle iş yerindeki pompaların 5015 sayılı Petrol Piyasası Kanunu’nun 20. maddesine göre 01.05.2013 tarihinde mühürlenmesine rağmen, 18.12.2013 günü yapılan kontrolde mühürlenen pompaların sökülerek istasyonun arka tarafında bir bölüme bırakıldığının tespit edildiği, bu suretle yüklenen suçu işlediğinin iddia ve kabul olunduğu olayda; aşamalarda benzin istasyonunu mühürlemeden sonra aldığını, mühürleme işleminden haberdar olmadığını, herhangi bir mühür de görmediğini savunması, söz konusu istasyonun tapuda sanık üzerine tescil edilme tarihinin 19.11.2012 olmasına rağmen, 01.05.2013 tarihli mühürleme tutanağı ve aynı gün düzenlenen iş yeri arama, araştırma, tespit, el koyma ve teslim tutanağından iş yerini işletenin halen ...... olduğunun anlaşılması, ayrıca ...... İcra Dairesi’nin ..... Tlmt. sayılı dosyasından bu iş yerinin sanığa satılmış olması nedeniyle boşaltılması için gönderilen tahliye emri tarihinin de 22.11.2013 olması karşısında; sanığın savunması aksine mahkumiyetine yeterli kesin, somut ve her türlü şüpheden uzak her hangi bir delil elde edilmediği gözetilmeden, beraati yerine yazılı şekilde mahkumiyetine hükmolunması,
+Yasaya aykırı, sanık müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 30.11.2016 gününde oybirliği ile karar verildi.
