@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9568 E. , 2016/9285 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık, resmi belgede sahtecilik suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; ... 1. Ağır Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 15/04/2016 gün ve 2016/156 E. 2016/190 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/11/2016 tarihinde oybirliğiyle karar verildi.
