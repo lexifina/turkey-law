@@ -1,0 +1,12 @@
+19. Hukuk Dairesi 2016/415 E. , 2016/15351 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, taraflar arasında araç satışına ilişkin harici sözleşmeler yapıldığını, davalının müvekkillerinden mükerrer senet aldığını, davalının bedelsiz senetlere dayanarak müvekkilleri aleyhine takip başlattığını ileri sürerek, müvekkillerinin takip nedeniyle borçlu olmadıklarının tespitine ve davalı aleyhine %40 oranında tazminata hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, davacıların araç satışından kaynaklanan borçlarına karşılık müvekkiline 24 adet senet verdiklerini, senet bedellerinin ödenmemesi üzerine takip başlatıldığını savunarak davanın reddini ve davacılar aleyhine %40 oranında tazminata hükmedilmesini istemiştir.
+Mahkemece, yapılan yargılama ve toplanan delillere göre, davacıların davalıdan ... sayılı aracı 21.000,00 TL bedelle satın aldıkları, satış bedelinin bir kısmına 24 ay sıralı senetlerin düzenlendiği ve bir kısmına karşılık davacılara ait aracın satış olarak devredildiği, ancak bir süre sonra 30.04.2012 tarihinde davacılarca alınan aynı aracın bu kez davalıya 18.000,00 TL bedelle tekrar satışının kararlaştırıldığı, son 30.04.2012 tarihli sözleşmede ise davacıların ilk alımından kaynaklanan 12.350,00 TL senetlerinin iade edilmesinin kararlaştırıldığı, ancak iade edilmesi kararlaştırılan senetlerin takibe konulduğu gerekçesiyle davanın kabulüne, asıl alacağın %20 oranındaki tazminatın davalıdan tahsili ile davacılara verilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle taraflar arasındaki motorlu araç satışlarının noter dışında yapılmış olmasına, 2918 sayılı Karayolları Trafik Kanunu'nun 20/d maddesi uyarınca tescilli araçların noter dışındaki satış ve devirlerinin geçersiz olmasına, geçersiz satışlarda herkesin aldığını aynen iade ile yükümlü bulunmasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 30/11/2016 gününde oybirliğiyle karar verildi.
