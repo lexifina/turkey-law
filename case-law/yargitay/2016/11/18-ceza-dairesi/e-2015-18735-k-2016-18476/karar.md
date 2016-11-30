@@ -1,0 +1,11 @@
+18. Ceza Dairesi 2015/18735 E. , 2016/18476 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Mahkemece kabul edilen, mağdur ve katılan polis memurları uygulama yaptıkları sırada sanığı ters istikamete araç kullanması nedeni ile cezai işlem uygulamak amacıyla durdurdukları, katılan ....’nın sanıktan evraklarını istediği sırada sanığın, ....’ya hitaben «sen beni durduruyorsun, daha önce de ceza yazdın, beni tanıdığın halde beni yine durdurdun, benim gazeteci akrabam var, seni basına vereceğim seni takip edip uygunsuz fotoğraflarını çekip ihbar edeceğim, senin tayinini çıkarttıracağım» gibi sözler söylediği, bunu duyan mağdur İsa’nın sanığa müdahale ederek kollarından tutarak sıktığı ve kendisini uzaklaştırmak istediği, İsa’nın bu eylemi sonucu sanığın aldırılan doktor raporuna göre basit bir tıbbi müdahale ile giderilebilecek biçimde yaralandığının tespit edildiği, bunun üzerine sanığın her iki polis memuruna hitaben «sizin açığınızı bulurum bana bilerek ceza yazıyorsunuz, sizin açığınızı bulup sizi buradan sürdüreceğim, ikinizle de görüşeceğiz» diyerek tehdit etmek suretiyle direndiği, şeklindeki olayda, sanık savunması, katılan ve mağdurun beyanları ile olay tutanağı içeriği de incelendiğinde, sanığın görevli polis memurlarını şikâyet edeceğine ve görevlerinden sürdüreceğine yönelik olarak bu sözleri söylemiş olduğu, sanığın polis memurlarının görev yerini değiştirme konusunda herhangi bir yetki ve gücü bulunmayıp, anılan sözlerinin tartışmanın bütünü ve söylendiği bağlam içinde değerlendirildiğinde tehdit niteliğinde olmadığı ve görevi yaptırmamak için direnme suçunu oluşturmadığının gözetilmemesi,
+Kanuna aykırı ve sanık ....’in temyiz nedenleri yerinde görüldüğünden, tebliğnamedeki isteme aykırı olarak HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 30.11.2016 tarihinde oy birliğiyle karar verildi.
