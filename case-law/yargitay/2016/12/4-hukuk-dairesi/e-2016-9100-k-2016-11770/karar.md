@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2016/9100 E. , 2016/11770 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 12/03/2013 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 22/04/2016 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara ve mahkemece uyulan bozma gereğince karar verilmiş olmasına göre davacının tüm temyiz itirazları reddedilmelidir.
+2- Davalının temyiz itirazına gelince;
+Dava, kişilik haklarına saldırı nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmiştir.
+Karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 10/3 maddesi gereğince; manevi tazminat davasının tümden reddine karar verilmesinde, avukatlık ücreti, tarifenin ikinci kısmının ikinci bölümüne göre hükmolunur. Yerel mahkemece dava tümden reddedildiğine göre yukarıdaki yasal düzenlemeler göz önüne alınarak davalı lehine maktu vekalet ücretine hükmedilmesi gerekirken, vekalet ücretine hiç hükmedilmemiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de, belirlenen bu yanılgıların giderilmesi yeniden yargılamayı gerektirmediğinden, Hukuk Usulü Muhakemeleri Kanunu’nun 438/7. maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasının 4. bendinin tümden silinerek yerine "Davalı kendisini vekil ile temsil ettirdiğinden Avukatlık Asgari Ücret Tarifesi gereğince hesaplanan 1.800,00 TL maktu vekalet ücretinin davacıdan alınarak davalıya verilmesine," biçimindeki tümcenin yazılmasına; davacının tüm temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın davalı yararına düzeltilmiş bu biçiminin ONANMASINA ve aşağıda yazılı onama harcının davacıya yükletilmesine, peşin alınan harcın bundan mahsubuna ve davalıdan peşin alınan harcın istek halinde geri verilmesine 01/12/2016 gününde oybirliğiyle karar verildi.
