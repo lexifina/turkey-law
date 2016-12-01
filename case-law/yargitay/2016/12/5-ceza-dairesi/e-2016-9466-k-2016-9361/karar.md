@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9466 E. , 2016/9361 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; ... 31. Asliye Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... 31. Asliye Ceza Mahkemesinin yetkisizlik kararına karşı müşteki vekili tarafından itiraz edilmiş olduğu, bu itirazın, itiraz mercii olan ... 1. Ağır Ceza Mahkemesince usulünce incelenerek kararın kesinleşmesi sağlanmadan karar verilmesine yer olmadığına şeklinde karar verilerek dosyanın Dairemize gönderildiği, bu haliyle henüz yetki ihtilafı oluşmadığı anlaşıldığından, gereği için incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 01/12/2016 tarihinde oybirliğiyle karar verildi.
