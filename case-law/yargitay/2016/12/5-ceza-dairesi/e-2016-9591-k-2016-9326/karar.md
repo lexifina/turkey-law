@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9591 E. , 2016/9326 K.
+
+"İçtihat Metni"2911 sayılı Kanuna muhalefet, mala zarar verme, halkı kin ve düşmanlığa alanen tahrik etme suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; ...2. Asliye Ceza Mahkemesiyle ...Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Dosyanın incelenmesinde; birleştirilmesine karar verilen ...Ağır Ceza Mahkemesinin 2015/154 Esas sayılı dosyasına rastlanmadığı anlaşıldığından, anılan dosyanın aslı veya onaylı örneğinin temin edilerek eklenmesinden sonra iade edilmek üzere, esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/12/2016 tarihinde oybirliğiyle karar verildi.
