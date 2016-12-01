@@ -1,0 +1,22 @@
+3. Hukuk Dairesi 2016/11929 E. , 2016/13780 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK (TİCARET) MAHKEMESİ
+
+Taraflar arasındaki kayıp kaçak bedelinin iadesi davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili dilekçesinde; abonelik sözleşmesine aykırı olarak 01/01/2013 tarihinden dava tarihine kadar müvekkilinden kayıp kaçak bedeli altında tahsil edilen tutardan fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL'nin dava tarihinden itibaren işleyecek ticari avans faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili; husumetin taraflarına ait olmayıp EPDK'ya ait olduğunu, ayrıca elektrik dağıtım işiyle sorumlu olan kurumun ... olduğunu, kayıp kaçak bedeli olarak alınan ücretin zorunlu olarak alınmasından dolayı iadesinin istenilemeyeceğini ve kısmı dava açılamayacağını belirterek reddine karar verilmesini talep etmiştir.
+Mahkemece; davanın kabulüne, 2.369,73 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, karar verilmiş, hüküm süresi içinde davalı vekili tarafından temyiz edilmiştir.
+1-) TTK'nun 4.maddesinde ticari davalar tanımlanmıştır. Anılan maddenin 1.fıkrasında "her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile tarafların tacir olup olmadıklarına bakılmaksızın; bu Kanunda..." sayılan davaların ticari dava olduğu öngörülmüştür.
+6102 sayılı Türk Ticaret Kanunu'nun 12. maddesinde "Bir ticari işletmeyi, kısmen de olsa, kendi adına işleten kişiye tacir denir" hükmünü içermektedir.
+
+26/06/2012 tarihinde kabul edilen ve 30 Haziran 2012 tarihli Resmi Gazete'de yayınlanan 6335 sayılı yasanın 2.maddesinde, "6102 sayılı Kanun'un 5.maddesinin başlığı "2. ticari davalar ve çekişmesiz yargı işlerinin görüleceği mahkemeler" şeklinde, 1. fıkrasında yer alan "davalara" ibaresi ise davalar ve ticari nitelikteki "çekişmesiz yargı işlerine" şeklinde 3.ve 4. fıkraları aşağıdaki şekilde değiştirilmiştir.
+Asliye Ticaret Mahkemesi ile Asliye Hukuk Mahkemesi ve diğer hukuk mahkemeleri arasındaki ilişki görev ilişkisi olup, bu durumda göreve ilişkin usul hükümleri uygulanır". şeklinde düzenlenmiştir.
+TTK'nun 19.maddesinde "Bir tacirin borçlarının ticari olması asıldır. Ancak, gerçek kişi olan bir tacir, işlemi yaptığı anda bunun ticari işletmesiyle ilgili olmadığını diğer tarafa açıkça bildirdiği veya işin ticari sayılmasına durum elverişli olmadığı takdirde borç adi sayılır. Taraflardan yalnız biri için ticari iş niteliğinde olan sözleşmeler, Kanunda aksine hüküm bulunmadıkça, diğeri için de ticari iş sayılır" hükmü bulunmaktadır.
+Görevle ilgili düzenlemeler kamu düzenine ilişkin olup, taraflar ileri sürmese dahi yargılamanın her aşamasında re'sen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz. Mahkeme duruşma yapmadan, yani taraflara tebligat yapıp onları dinlemeden dosya üzerinden de görevsizlik kararı verebilir. Taraflar da yargılama bitinceye kadar görev itirazında bulunabilirler. Görev itirazı yapılmış ise veya yapılmamış olsa bile re'sen mahkeme, ilk önce görevli olup olmadığını inceleyip, karara bağlamalıdır.
+Bu açıklamalar ışığında somut olaya bakıldığında ise; davaya konu uyuşmazlığın tarımsal sulama abonesi davacının ödemiş olduğu kayıp kaçak bedelinin iptali istemine ilişkin olduğu, bu haliyle uyuşmazlığın çözümünün yukarıdaki yasa hükümleri de gözetildiğinde Asliye hukuk Mahkemesinin görevi içinde olduğu anlaşılmaktadır.
+Bu durumda mahkemece, Asliye hukuk Mahkemesi'nin görevli olduğu düşünülerek, davaya Asliye Hukuk Mahkemesi olarak bakılarak karar verilmesi gerekirken, davaya Asliye Ticaret Mahkemesi sıfatıyla bakılarak hüküm tesisi usul ve yasaya aykırı olup, bu husus bozmayı gerektirmiştir.
+2-)Bozma nedenine göre, sair temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda 1 nolu bentte gösterilen nedenlerle temyiz olunan hükmün hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 2 nolu bentte gösterilen nedenle davalı vekilinin sair temyiz itirazlarının incelenmesine yer olmadığına, , peşin alınan temyiz harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 01/12/2016 gününde oybirliğiyle karar verildi.
