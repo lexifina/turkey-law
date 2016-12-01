@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2016/12783 E. , 2016/9559 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :... MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... sırasında ... Köyü çalışma alanında bulunan 109 ada 18 parsel sayılı 654.55 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına, 109 ada 21 parsel sayılı 4.058,29 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına, 109 ada 22 parsel sayılı 1.692.42 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına, 109 ada 24 parsel sayılı 1.506.39 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına, 109 ada 25 ve 27 parsel sayılı 4.597.51 ve 380.90 metrekare yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ... ve arkadaşları, tapu kaydına dayanarak 109 ada 18, 21, 22, 24, 25 ve 27 parsel sayılı taşınmazlar için, birleşen 2007/243 Esas sayılı dosya davacısı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak 109 ada 27 parsel sayılı taşınmaz için dava açmışlardır. Mahkemece yapılan yargılama sonunda temyize konu davacı ... ve arkadaşları tarafından açılan davanın reddine, çekişmeli 109 ada 18, 21, 22, 24 ve 25 parsel sayılı taşınmazların tespit gibi tescillerine, davacı ...'ın davasının kısmen kabulüne, 109 ada 27 parsel sayılı taşınmazın tespitinin iptaliyle payları oranında davacı ... ve davalı ... adlarına tesciline karar verilmiş; hüküm, davacı ... ve arkadaşları vekili tarafından temyiz edilmiştir.
+
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 01.12.2016 gününde oybirliği ile karar verildi.
