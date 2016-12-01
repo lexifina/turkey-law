@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2015/13580 E. , 2016/10999 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Kumar oynanması için yer ve imkan sağlama
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+
+Dosya kapsamına göre mahkemenin takdir ve uygulamasında bir isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın sübuta yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 01.12.2016 gününde oybirliğiyle karar verildi.
