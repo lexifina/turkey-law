@@ -1,0 +1,15 @@
+20. Hukuk Dairesi 2016/10990 E. , 2016/11608 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki davada .... Asliye Hukuk ve .... Asliye Ticaret Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, icra takibine vaki itirazın iptali istemine ilişkindir.
+.... Asliye Hukuk Mahkemesince, uyuşmazlığın ticari iş niteliğinde olduğu gerekçesiyle görevsizlik kararı verilmiştir.
+.... Asliye Ticaret Mahkemesi tarafından ise davacı bakımından yapılan teslimin ticari bir iş olmadığı gibi kendisi esnaf ya da tacirde olmadığına göre uyuşmazlığın asliye hukuk mahkemesinde görülüp sonuçlandırılması gerektiği gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
+Davacı vekili, müvekkili ile davalının 377 adet kapının teslimi karşılığında .... ilçesi, ... mevkiinde kain 403 ada 2 sayılı parselde kayıtlı 4 nolu bağımsız bölümün davacıya devri konusu anlaştıklarını, müvekkilinin 140 adet kapıyı protokol gereği teslim ettiğini ancak müvekkilinin alacaklarını alamadığından diğer kapıları teslim edemeyeceğini anlayınca protokolde belirtilen daireyi devir almadığını, müvekkilinin teslim ettiği 140 adet kapının iadesi yada bedelinin ödenmesi yönünde ihtarname gönderdiğini ancak ödeme yapılmadığını, davalı borçlu aleyhine .... İcra Müdürlüğünün 2015/528 E. sayılı dosyası ile takip başlattıklarını ancak davalı borçlunun ödeme emrine itiraz ederek takibin durduğunu, davalının yapmış olduğu itirazın haksız olduğunu ileri sürerek itirazın iptaline karar verilmesini talep ve dava etmiştir.
+Türk Ticaret Kanununun 4. maddesinde, bu kanundan doğan hukuk davalarının ticari dava sayıldığı, aynı Kanunun 5. maddesinin ikinci fıkrasında, bir yerde ticaret mahkemesi varsa asliye hukuk mahkemesinin vazifesi içinde bulunan ve bu Kanunun 4. maddesi hükmünce ticari sayılan davalara ticaret mahkemesinde bakılacağı hususları düzenlenmiştir.
+Türk Ticaret Kanununun 3. maddesinde, "Bu Kanunda düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bütün işlem ve fiîller ticari işlerdendir." düzenlemesi getirilmiştir.
+Bir hukukî işlemin veya fiîlin TTK'nın kapsamında kaldığının kabul edilmesi için Kanunun amacı içerisinde yukarıda tanımları verilen bu kanunda düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bir hukukî işlemin veya fiilin olması gerekir.
+Somut olayda dava; davalıya kapı teslim edecek olan davacının, yapılan işin bedelinin davalı tarafından ödenmediğini iddia ederek, bedelin tahsili için yaptığı ilâmsız takibe vaki itirazın iptali istemine ilişkindir. Her ne kadar davalı tacir ise de davanın mutlak ticari dava değil davacının gerçek kişi olup tacir durumunda olmadığından davacının ticari işletmesi ile ilgili olmayan uyuşmazlığın asliye hukuk mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince .... Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 01/12/2016 gününde oy birliğiyle karar verildi.
