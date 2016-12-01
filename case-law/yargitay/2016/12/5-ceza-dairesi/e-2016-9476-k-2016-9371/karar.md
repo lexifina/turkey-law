@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9476 E. , 2016/9371 K.
+
+"İçtihat Metni"Terör örgütü propagandası yapma suçundan sanık ... hakkında yapılan yargılama sırasında; ... 2. Ağır Ceza Mahkemesiyle ... ... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... ... 2. Ağır Ceza Mahkemesinin 16/05/2016 gün ve 2016/193 E. 2016/145 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/12/2016 tarihinde oybirliğiyle karar verildi.
