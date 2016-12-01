@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2016/5785 E. , 2016/24784 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-Borçlunun temyiz itirazlarının incelenmesinde,
+Tarafların iddia ve savunmalarına, dosya içeriğindeki bilgi ve belgelere ve kararın gerekçesine göre borçlunun temyiz itirazlarının (REDDİNE),
+2-Alacaklının temyiz itirazlarının incelenmesinde,
+Alacaklı tarafından bonoya dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yoluyla icra takibinde, borçlunun, icra mahkemesine başvurusunda işlemiş faize itiraz ettiği ve yargılama sırasında ek beyanda bulunarak faiz oranına itirazda bulunduğu, mahkemece, işlemiş faize itirazın kabulü ile, fazlaya ilişkin işlemiş faize dair ödeme emrinin iptaline karar verildiği ve ayrıca işleyecek faize itirazın da kabulü ile, takip tarihinden itibaren asıl alacağa 3095 Sayılı Yasa'nın 4 A maddesine göre belirlenecek faiz oranı ile faiz tahsili olarak ödeme emrinin düzeltilmesine karar verildiği, alacaklının işleyecek faiz oranına yönelik karar yönünden temyiz isteminde bulunduğu anlaşılmıştır.
+Kambiyo senetlerine mahsus haciz yolu ile takipte borçlunun, borca, faize, faiz oranına yönelik itirazlarını İİK’nun 168/5 maddesi gereğince ödeme emrinin tebliğinden itibaren beş günlük yasal süre içerisinde icra mahkemesine bildirmesi gerekmektedir. Bu süre, hak düşürücü nitelikte olup, mahkemece re'sen gözetilmelidir.
+Somut olayda, takip dosyasından gönderilen ödeme emrinin borçluya 19/03/2015 tarihinde tebliğ edildiği, borçlunun bu tarihten sonra beş günlük yasal süre içerisinde 24/03/2015 tarihinde işlemiş faize itiraz ettiği ancak faiz oranına yönelik itirazlarını ise beş günlük yasal süre geçtikten sonra itiraz hakkında ek beyanlarını içeren 18/06/2015 havale tarihli dilekçe ile bildirdiği, bu durumda işleyecek faiz oranına yapılan itirazın süresinde olmadığı faiz oranının kesinleştiği anlaşılmaktadır.
+O halde mahkemece, borçlunun işleyecek faiz oranına itirazının süre aşımından reddine karar verilmesi gerekirken, işin esası incelenerek yazılı gerekçe ile hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 01/12/2016 gününde oybirliğiyle karar verildi.
