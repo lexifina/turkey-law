@@ -1,0 +1,10 @@
+13. Hukuk Dairesi 2016/29447 E. , 2016/22742 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Tüketici Mahkemesi
+
+KARAR
+
+Dava, kararı veren mahkemenin sıfatına nitelendirmesine ve sözleşme ilişkisi bulunup bulunmadığına bakılmaksızın geçersiz sözleşmeden (sebepsiz zenginleşmeden) kaynaklanan uyuşmazlığa ilişkindir. Davanın açıklanan niteliğine ve 3. Hukuk Dairesinin bozma kararına göre hükmü temyizen inceleme görevi, yürürlükte bulunan işbölümü uyarınca Yargıtay 3. Hukuk Dairesinindir.
+SONUÇ: Dosyanın görevli Yargıtay 3. Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 05/12/2016 gününde oybirliğiyle karar verildi.
