@@ -1,0 +1,19 @@
+17. Hukuk Dairesi 2014/8522 E. , 2016/11149 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki rücuen tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle, davanın zamanaşımı nedeniyle reddine ilişkin verilen hüküm, davacı vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davacı şirket tarafından sigortalanan konutta, davalının maliki olduğu daireden sızan sular nedeniyle 06.09.2011 ve 30.06.2012 tarihlerinde hasar meydana geldiğini, sigortalılarına toplam 7.380,00 TL. hasar bedeli ödediklerini, üst kattaki daireyi kullanan .... aleyhine açılan davada 28.03.2013'te yapılan keşifle, davalının zarara sebep olan dairenin maliki olduğunu öğrendiklerini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla, sigortalılarına ödenen bedellerin ödeme tarihlerinden işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiştir.
+Davalı ..., davanın zamanaşımına uğradığını, kendisine ait dairede damadı ....'in oturduğunu ve zarardan da bu kişinin sorumlu olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, yapılan yargılama ve toplanan delillere göre; TTK'nun 1472. maddesi gereği ve BK'nun 58. maddesindeki yapı malikinin sorumluluğuna dayanan davada, BK'nun 60. maddesindeki 1 yıllık zamanaşımı süresi içinde davanın açılmadığı gerekçesiyle, davanın zamanaşımı nedeniyle reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+1-Dava, konut sigorta poliçesi gereği sigortalısına ödeme yapan davacının ödediği bedelin, yapı maliki olan davalıdan rücuen tahsili istemine ilişkindir.
+Davacı ... şirketi, bu davayı sigortalısının halefi olarak açtığına göre, görevli mahkemenin tayininde sigortalı ile davalı arasındaki ilişkinin hukuki mahiyeti nazara alınır. Yargıtay İçtihadı Birleştirme Genel Kurulu'nun 22.03.1944 tarihli 37 Esas ve 9 Karar sayılı kararında bu husus “sigortacının sorumlu kişi aleyhine açacağı dava, sigorta poliçesinden doğan bir dava değildir. Bu nedenle, halefiyet davası bir ticari dava sayılamaz. Bu dava, aynen sigortalı kimsenin sorumlu kişiye karşı açmış olduğu bir dava gibidir. Sigortalının muhtelif mahkemelerde dava açma hakkı varsa aynı hak, sigortacının halefiyet hakkına dayanan rücu davası için de söz konusudur” şeklinde vurgulanmaktadır.
+Dava, kat mülkiyeti kurulmuş olan ana taşınmazda, davalının maliki olduğu bağımsız bölümden sızan suların, sigortalı konutta sebep olduğu iddia olunan hasar nedeniyle, sigorta tarafından ödenen bedelin, davalıdan rücuen tahsili istemine ilişkindir.
+634 sayılı Kat Mülkiyeti Kanunu'nun 19. maddesinde, her kat malikinin anagayrimenkule ve diğer bağımsız bölümlere, kusuru ile verdiği zarardan dolayı diğer kat maliklerine karşı sorumlu olduğu hüküm altına alınmıştır. Aynı Kanun'un Ek 1. maddesinde ise kat mülkiyetinden kaynaklanan her türlü uyuşmazlığın değerine bakılmaksızın Sulh Hukuk Mahkemesi'nde çözümleneceği öngörülmüştür.
+Görev kuralları, kamu düzenine ilişkin olup yargılamanın her aşamasında mahkemece re'sen gözetilmesi gereken hususlardandır. Bu durumda mahkemece, davanın HMK 114/1-c maddesi gereğince mahkemenin görevli olmaması nedeniyle HMK 115/2.maddesi gereğince dava şartı yokluğundan usulden reddine karar verilmesi gerekirken, yazılı olduğu biçimde işin esasının incelenerek hüküm tesisi doğru görülmemiş ve bozmayı gerektirmiştir.
+2-Bozma neden ve şekline göre, davacı vekilinin sair temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA; (2) nolu bentte açıklanan nedenlerle, davacı vekilinin sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 05/12/2016 gününde oybirliğiyle karar verildi.
