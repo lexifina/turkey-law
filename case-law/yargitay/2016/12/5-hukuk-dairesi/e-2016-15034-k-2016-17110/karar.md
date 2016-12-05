@@ -1,0 +1,21 @@
+5. Hukuk Dairesi 2016/15034 E. , 2016/17110 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+1-Bilirkişi incelemesi yaptırılmıştır. Alınan rapor ve yapılan inceleme hüküm kurmaya elverişli değildir. Şöyle ki;
+Torul Belediye Başkanlığından gelen 09/10/2013 yazı cevabında dava konusu taşınmazın belediye hizmetlerinden yararlanmadığı ve imar planı içinde olmadığı belirtilmesine rağmen bilirkişi raporunda taşınmazın belediye hizmetlerinden yararlandığından bahisle taşınmaz arsa olarak kabul edildiğinden Torul Belediyesinin yazı cevabı ve bilirkişi raporundaki çelişki giderilecek şekilde; dava konusu taşınmazın değerlendirme tarihi olan 09.09.2013 gününde 1/1000 ölçekli uygulama imar planı içinde olup, olmadığı, değilse belediye veya mücavir alan sınırları dahilinde bulunup bulunmadığı, belediye hizmetlerinden yararlanıp yararlanmadığı ve etrafının meskun mahal olup olmadığı, en yakın yerleşim birimlerine, kamu kurum ve kuruluşlarına olan uzaklığının ne olduğu hususları Belediye Başkanlığından sorulup, alınacak yazı cevabına göre, taşınmazın vasfı belirlendikten sonra taşınmazın niteliğine göre oluşturulacak bilirkişi eşliğinde mahallinde keşif yapılarak;
+Arsa ise Kamulaştırma Kanununun 11/1-g maddesi uyarınca yakın tarihte satışı yapılan emsallerle dava konusu taşınmazın üstün ve eksik yönleri belirtilmek suretiyle mukayese yapılarak,
+a) Dava konusu taşınmaz ile bilirkişi kurulunca emsal kabul edilecek taşınmazların, Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından belirlenen 2013 yılı emlak vergisine esas olan m² değerleri de ilgili Belediye Başkanlığından istenip, dava konusu taşınmazın emsal taşınmazlara göre üstünlük oranı yönünden bilirkişi kurulu raporu denetlenerek,
+b) Dava konusu taşınmazın değerlendirme tarihinde, bilirkişi kurulunca somut emsal kabul edilecek taşınmazın ise satış tarihi itibariyle fiili imar uygulaması sonucu oluşan imar parselleri mi yoksa imar planına dahil olmakla birlikte olduğu gibi bırakılan kadastro parselleri mi olduklarının ilgili Belediye İmar Müdürlüğü ile Tapu Müdürlüğünden sorulup düzenleme ortaklık payı düşülüp düşülmeyeceği hususunda bilirkişi raporu denetlenerek,
+Tarım arazisi ise aynı Yasanın 11/1-f maddesi uyarınca; o yörede mutad olarak ekilen münavebeli ürünleri ve münavebeye alınan ürünlerin dekar başına verim miktarları İl/İlçe Tarım Müdürlüğünden, değerlendirme tarihi olan 2013 yılı dekar başına üretim masrafları ile hasat dönemindeki ortalama toptan kg. satış fiyatlarının da ilgili resmi kuruluşlardan sorulmasından sonra taşınmazın olduğu gibi kullanılması halinde getireceği net gelirine göre bedel belirlenerek,
+Hüküm kurulması gerekirken, bu yönteme uyulmadan değer takdiri,
+2-2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca, dava dört ay içerisinde sonuçlandırılamadığından, Anayasa Mahkemesi'nin 19.12.2013 tarih ve 2013/817 başvuru numaralı 1.bölüm karar da göz önüne alınarak, kamulaştırma bedeline 10.01.2014 tarihinden karar tarihine kadar geçen süre için yasal faiz işletilmesi gerekirken, infazda sorun oluşturacak şekilde kamulaştırma bedeline faiz işletilmesi şeklinde karar verilmesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 05/12/2016 gününde oybirliğiyle karar verildi.
