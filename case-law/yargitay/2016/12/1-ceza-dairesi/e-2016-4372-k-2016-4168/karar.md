@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2016/4372 E. , 2016/4168 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+Taksirle ölüme sebebiyet vermek suçundan sanık ...'nin, 5237 sayılı Türk Ceza Kanunu'nun 85/1 ve 62/1. maddeleri uyarınca 1 yıl 10 ay 15 gün hapis cezası ile cezalandırılmasına, aynı Kanunun 51. maddesi gereğince hapis cezasının ertelenmesine, 2 yıl süre ile denetime tabi tutulmasına dair ... 13. Asliye Ceza Mahkemesinin 30/11/2011 tarihli ve 2011/510 esas, 2011/626 sayılı kararının kesinleşmesini müteakip, sanığın deneme süresi içerisinde suç işlediğinden bahisle ihbarda bulunulması üzerine sanık hakkında verilen hapis cezasının aynen infazına ilişkin aynı Mahkemenin 14/01/2016 tarihli 2011/519-626 sayılı ek kararına vaki itirazın kabulü ile anılan kararın kaldırılmasına dair merci ... 5. Ağır Ceza Mahkemesinin 23/02/2016 tarihli ve 2016/119 değişik iş sayılı kararı ile ilgili olarak;
+Dosya kapsamına göre, mercii tarafından, sanığın 2 yıllık denetim süresinin önemli bir kısmını kasıtlı suç işlemeksizin iyi halli olarak geçirdiği, aynen infaz kararı verilmesinin hakkaniyete aykırılık teşkil edeceği cihetle itirazın kabulüne karar verilmiş ise de 5271 sayılı Ceza Muhakemesi Kanunu'nun 271/2. maddesi uyarınca, itirazı yerinde gören merciin aynı zamanda itiraz konusu hakkında da bir karar vermesi gerektiği gözetilmeden, yazılı şekilde hüküm kurulmasında isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu'nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 31/05/2016 gün ve 94660652-105-07-4159-2016-Kyb sayılı yazılı istemlerine müsteniden Yargıtay Cumhuriyet Başsavcılığının tebliğnamesi ile Dairemize ihbar ve dava evrakı gönderilmekle, incelenerek gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+Kanun yararına bozma talebine dayanılarak Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamedeki bozma isteği incelenen dosya
+kapsamına göre yerinde görüldüğünden, ...5. Ağır Ceza Mahkemesinin 23/02/2016 tarihli ve 2016/119 değişik iş sayılı kararının 5271 sayılı CMK'nun 309. maddesi uyarınca KANUN YARARINA BOZULMASINA, diğer işlemlerin yapılabilmesi için dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05/12/2016 gününde oybirliği ile karar verildi.
