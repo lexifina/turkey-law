@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2016/17045 E. , 2016/9602 K.
+
+"İçtihat Metni"
+MAHKEMESİ :... MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin önceki tarihli geri çevirme kararı ile davacılar ..., ..., ... ve ...’e ait nüfus kayıt örneği getirtilmesi, sağ olduklarının anlaşılması halinde davacılara, ölü olduklarının tespiti halinde ise mirasçıları belirlenerek, mirasçılardan gerekçeli karar tebliğ edilmeyenler bulunması halinde bu kişilere, 7201 sayılı Tebligat Kanunu ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde mahkeme hükmü tebliğ edilerek temyiz süresinin beklenilmesi, dava konusu 215 parsel sayılı taşınmaza komşu olan 206, 207, 208, 209, 213, 214, 216 ve 217 parsel sayılı taşınmazlara ait kesinleşme durumlarını gösterecek şekilde ... tutanak örnekleri ile dayanak kayıtlarının (... öncesi eski tapu ve vergi kaydı) getirtilmesi, davacıların dayanağı olan Şubat 1955 tarih ve 29. sıradan 37. sıraya kadar (37. sırada dahil) olan tapu kayıtlarının tesislerinden itibaren tüm tedavülleri ile birlikte getirtilmesi istenildiği halde, geri çevirme kararımız sonrasında istenilen evrakın dosya içine konulmadığı anlaşılmakla;
+1- Davacılar ... mirasçısı ..., ..., ... mirasçısı ...'a gerekçeli karar tebliğ edilmemiştir. 7201 sayılı Tebligat Kanunu ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde mahkeme hükmü tebliğ edilerek temyiz süresinin beklenilmesi,
+2- Dava konusu 215 parsel sayılı taşınmaza komşu olan 206, 207, 208, 209, 213, 214, 216 ve 217 parsel sayılı taşınmazlara ait kesinleşme durumlarını gösterecek şekilde ... tutanak örnekleri ile dayanak kayıtlarının (... öncesi eski tapu ve vergi kaydı) getirtilmesi,
+3- Davacıların dayanağı olan Şubat 1955 tarih ve 29. sıradan 37. sıraya kadar (37. sırada dahil) olan tapu kayıtlarının tesislerinden itibaren tüm tedavülleri ile birlikte getirtilmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 05.12.2016 gününde oybirliğiyle karar verildi.
