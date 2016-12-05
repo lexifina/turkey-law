@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9780 E. , 2016/9441 K.
+
+"İçtihat Metni"Dolandırıcılık ve özel belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; ... Asliye Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 01/07/2016 gün ve 2016/201 E. 2016/216 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/12/2016 tarihinde oybirliğiyle karar verildi.
