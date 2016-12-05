@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2015/9220 E. , 2016/14517 K.
+
+"İçtihat Metni"
+... Başkanlığı adına Av. ... ile 1.... 2-... aralarındaki dava hakkında ... İş Mahkemesinden verilen 04.02.2015 günlü ve 2013/394-2015/90 sayılı hükmün, temyizen incelenmesi davacı Avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+6099 Sayılı Kanunun 9. maddesi ile değişik 7201 sayılı Kanunun 35. maddesinin dördüncü fıkrasına göre, “ Daha önce tebligat yapılmamış olsa bile, tüzel kişiler bakımından resmî kayıtlardaki adresleri esas alınır ve bu madde hükümleri uygulanır.” düzenlemesine yer verilmiştir.
+Somut olaya ilişkin olarak; gıyabi hükmün, aleyhine dava açılarak hüküm kurulan davalılardan...’ye Tebligat Kanununun 35. maddesi hükmüne göre tebliğ edildiği anlaşılmış ise de, davalı şirketin Ticaret Sicil Müdürlüğü kayıtlarındaki adresinin tespit edilip, bu adrese gıyabi hükmün usulüne uygun olarak tebliğ edilerek; temyiz süresi geçtikten ve gerektiğinde Hukuk Muhakemeleri Kanununun geçici 3.maddesi gereği, Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra başkaca bir şey yapılmaksızın gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 05.12.2016 gününde oybirliğiyle karar verildi.
