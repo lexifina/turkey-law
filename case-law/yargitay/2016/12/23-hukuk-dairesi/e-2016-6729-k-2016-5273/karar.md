@@ -1,0 +1,9 @@
+23. Hukuk Dairesi 2016/6729 E. , 2016/5273 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İcra Hukuk Mahkemesi
+
+-KARAR-
+Dairemizin 30.05.2016 tarih ve 2015/4828 E., 2016/3311 K. sayılı geri çevirme kararı ile, gerekçeli kararın ve birleşen dosyada şikayet olunan ... vekilinin temyiz dilekçesinin, birleşen dosyada şikayetçi vekiline, 7201 sayılı Tebligat Kanunu ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun tebliği istenmiş ise de, gerekçeli kararın ve temyiz dilekçesinin Tebligat Kanunu'nun 17. ve 20. madde hükümlerine aykırı olarak, tebliğ belgesinde, muhatabın tevziat saatinde işyerinde bulunmadığına ve aynı gün döneceğine ilişkin bir tespite yer verilmeden, evrak memuru ....e tebliğ edildiği anlaşılmıştır. Tebligat Kanunu'nun tevziat saatinde o yerde bulunmayıp, aynı gün tevziat saatinden sonra dönmeyeceği belirlenen muhataplar için düzenleme içeren 20. ve Yönetmeliği'nin 29. maddesinde aranan, anılan belirlemeye ilişkin bir açıklama da Tebliğ belgesinde bulunmamaktadır. Bu tebligat, Tebligat Kanunu'nun 17 ve 20; tebliğ tarihinde yürürlükte olan Yönetmeliğin 26 ve 29. madde hükümlerine uygun yapılmış değildir. Bu nedenle, gerekçeli kararın ve birleşen dosyada şikayet olunan ... vekilinin temyiz dilekçesinin, birleşen dosyada şikayetçi.... vekiline usulüne uygun şekilde tebliğ edilip, temyize cevap süresinin beklenmesi ve temyize cevap verilmesi halinde bu dilekçenin de eklenmesi için dosyanın yerel mahkemesine ikinci kez geri çevrilmesi gerekmiştir.
+Geri çevirme kararının gereklerinin yerine getirilmemesi, dosyanın sürüncemede kalmasına ve adaletin gecikmesine neden olduğundan bu kez geri çevirme gereklerinin yerine getirilmesi hususunda daha dikkatli ve itinalı davranılması, aksi halin sorumluluk doğuracağının bilinmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine İKİNCİ KEZ GERİ ÇEVRİLMESİNE, 05.12.2016 tarihinde oybirliğiyle karar verildi.
