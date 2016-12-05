@@ -1,0 +1,12 @@
+23. Ceza Dairesi 2015/11385 E. , 2016/10346 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 168/1, 62, 50/1-a, 52 maddeleri uyarınca 2.000 TL ve 1.000 TL adli para cezası
+
+Dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında 26.03.2010 olan suç tarihinin 2009 yılı Nisan ayı olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Katılanın, muhasebeci olan sanıkla anlaşmaları üzerine, sanığa, şirkete ait sosyal güvenlik kurumu primleri ve vergi borçlarını ödemesi amacıyla 27.000 TL para verdiği, sanığın bu parayı ilgili yerlere yatırmayarak kendi yararına kullandığı, bu şekilde hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia olunan olayda;
+Sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Serbest muhasebecilerin 3568 sayılı Kanun’un 2. maddesinde belirtilen görevleri arasında sigorta primi yatırmak gibi bir görevleri olmadığı gibi, Türkiye Serbest Muhasebeciler Mali Müşavirler ve Yeminli Mali Müşavirler Odaları Birliği’nin Mecburi Meslek Kararlarına ilişkin 26.01.1996 tarihli Resmi Gazete’de yayınlanan 1996/1 sayılı genelgesinin 1 inci maddesinde yer alan “meslek mensupları, müşteri adına üçüncü kişilere ödeme yapmak üzere her ne isim altında olursa olsun mali değerler alamazlar” şeklindeki hükmü karşısında sanığın, işçi sigorta primlerinin ve vergi borçlarının ödenmesi için katılan tarafından verilen paraları ilgili kurumlara yatırmayarak özel işlerinde kullandığının iddia ve kabul olunması karşısında; eyleminin göreviyle ilgisi bulunmayıp, TCK'nın 155/1 maddesindeki suçu oluşturduğu, sanığın bu şekildeki eyleminin 2009 yılı nisan ayında katılan tarafından fark edildiği, katılan tarafından fail ve fiilin öğrenildiği tarihin 2009 yılı nisan ayı olmasına rağmen katılan vekili tarafından şikayetin 26.03.2010 tarihinde yapıldığı, belirtilen iki tarih arasında TCK'nın 73/1. maddesindeki 6 aylık şikayet süresinin geçmesi nedeniyle TCK'nın 73/4, CMK'nın 223/8. maddeleri uyarınca, sanık hakkında kamu davasının düşmesine karar verilmesi gerekirken mahkumiyet kararı verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 6723 sayılı Kanun’un 33. maddesi ile değişik 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 05.12.2016 tarihinde oybirliği ile karar verildi.
