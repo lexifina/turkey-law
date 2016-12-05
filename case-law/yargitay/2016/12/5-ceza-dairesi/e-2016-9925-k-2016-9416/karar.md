@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9925 E. , 2016/9416 K.
+
+"İçtihat Metni"5809 sayılı Yasaya muhalefet suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 43. Asliye Ceza Mahkemesiyle ... 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 43. Asliye Ceza Mahkemesinin 16/05/2016 gün ve 2016/753 E. 2016/558 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/12/2016 tarihinde oybirliğiyle karar verildi.
