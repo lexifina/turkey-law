@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2016/9467 E. , 2016/11873 K.
+
+"İçtihat Metni"
+MAHKEMESİ :.....
+DAVALILAR : 1-... 2-... vekilleri Avukat ...
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve ... aleyhine .... gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 06/01/2016 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı ... vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davacının tüm, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince;
+Dava, 2330 sayılı Nakdi Tazminat ve Aylık Bağlanması hakkındaki kanundan kaynaklanan rücuen alacak istemine ilişkindir. Mahkemece, istemin kısmen kabulüne karar verilmiş; karar, davacı vekili ve davalı ... vekili tarafından temyiz olunmuştur.
+21 Aralık 2015 tarihli Resmi Gazete'de yayınlanarak yürürlüğe giren ve karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi 3. maddesinde müteselsil sorumluluk da dahil olmak üzere, birden fazla davalı aleyhine açılan davanın reddinde, ret sebebi ortak olan davalılar vekili lehine tek, ret sebebi ayrı olan davalılar vekili lehine ise her ret sebebi için ayrı ayrı avukatlık ücretine hükmolunacağı düzenlenmiş olup, somut olayda davalı ... hakkında açılan dava, dava dışı polis memuruna karşı bir eylemi olmadığı gerekçesiyle reddedilmiş, davalı ... yönünden ise istemin kısmen kabul kısmen reddine karar verilmiştir. Bu durumda; davalılar yönünden red sebepleri ayrı olduğuna göre, hakkındaki istem kısmen reddedilen davalı ... yararına da reddedilen kısım üzerinden ayrıca vekalet ücretine hükmedilmesi gerekirken, yanılgılı değerlendirme ile adı geçen davalı yararına vekalet ücretine hükmedilmemesi usul ve yasaya uygun olmamış, bu durum kararın bozulmasını gerektirmiştir.
+SONUÇ : Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenlerle davalı ... yararına BOZULMASINA, davacının tüm, davalının diğer temyiz itirazlarının ilk bentte gösterilen nedenlerle reddine ve davalıdan peşin alınan harcın istek halinde geri verilmesine 05/12/2016 gününde oybirliğiyle karar verildi.
