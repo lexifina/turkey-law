@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9825 E. , 2016/9454 K.
+
+"İçtihat Metni"2911 sayılı Yasaya muhalefet ve görevi yaptırmamak için direnme suçlarından sanık ... hakkında yapılan yargılama sırasında; ...Asliye Ceza Mahkemesiyle Ağrı Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ...Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ağrı Ağır Ceza Mahkemesinin 24/06/2016 gün ve 2016/199 E. 2016/159 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/12/2016 tarihinde oybirliğiyle karar verildi.
