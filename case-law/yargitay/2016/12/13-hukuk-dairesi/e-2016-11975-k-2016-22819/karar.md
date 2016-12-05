@@ -1,0 +1,11 @@
+13. Hukuk Dairesi 2016/11975 E. , 2016/22819 K.
+
+"İçtihat Metni"
+... vekili avukat ... ile ... vekili avukat ... aralarındaki dava hakkında ... 19. Asliye Hukuk Mahkemesinden verilen 10.7.2014 tarih ve 2013/80-2014/341 sayılı hükmün Dairenin 2.2.2016 tarih ve 2015/128-2016/2694 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde taraflar avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+KARAR
+Davacı,eldeki davası ile protokole dayalı 221.000 USD alacağının tahsili istemi ile başlattığı takibe vaki itirazın iptalini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın reddine dair verilen karar Dairemizin 02/02/2016 tarih ve 2015/128 Esas – 2016/2694 Karar sayılı kararı ile onanmış, davacı ve davalı bu kez karar düzeltme talebinde bulunmuştur.
+1-Tarafların karar düzeltme istemi yönünden; Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, HUMK.'nun 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmayan her iki taraf karar düzeltme taleplerinin reddi gerekir.
+2-Maddi hatanın düzeltilmesi yönünden; Dosyanın incelenmesinde, Mahkemenin 10/7/2014 tarihli karar ile davanın reddine karar verdiği, kararın tarafların temyizi üzerine Dairemizin 02/02/2016 tarihli ilamı ile hükmün onanmasına, onama metninde 5020,60 TL kalan harcın davalıdan, 4,00 TL nin davacıdan alınmasına karar verildiği aşağıda ise tam tersi davalıdan 4,00 TL davacıdan ise 5045,80 TL kalan harç dökümü yapıldığı anlaşılmıştır. Her iki taraftan 4,00 TL alınmasına karar verilmesi gerekirken zuhulen yapılan bu yanlışlık mahkeme üst yazısı üzerine anlaşılmakla 4,00 TL harcın her iki taraftan alınmasına, onama ilamındaki maddi hataya dayalı bu yanlışlığın düzeltilmesine karar verilmesi gerekmiştir.
+SONUÇ: Birinci bentte açıklanan nedenlerle tarafların karar düzeltme taleplerinin reddine, ikinci bentte açıklanan nedenlerle Dairemizin 02/02/2016 tarih ve 2015/128 Esas – 2016/2694 Karar sayılı onama ilamında yer alan “5.020,60 TL kalan harcın ....'dan...” söz ve rakamlarının ilamdan çıkarılarak yerine “4,00 TL kalan harcın ” söz ve rakamlarının yazılmasına, aşağıda dökümü yazılı 4,00 TL. kalan harcın davalı ve davacıdan alınmasına, 05/12/2016 gününde oybirliğiyle karar verildi.
