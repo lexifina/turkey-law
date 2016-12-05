@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2016/4477 E. , 2016/11106 K.
+
+"İçtihat Metni"
+6136 sayılı Yasaya aykırılık ve kasten yaralama suçlarından sanık ... hakkında 07.09.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. ile 5237 sayılı TCK.nun 86/1-2 madde ve fıkraları uyarınca hükümlülüğüne dair; ... . Asliye Ceza Mahkemesinin 14.05.2014 gün ve 2014/255 esas, 2014/383 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Yargılama giderlerine ilişkin terkin işleminin temyiz aşamasındaki yargılama gideri de gözetilerek infaz aşamasında nazara alınması mümkün görüldüğünden, bozma nedeni yapılmamış; 5237 sayılı TCK.nun 53. maddesindeki hak yoksunluklarının; Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 esas, 2015/85 karar sayılı iptal kararı gözetilerek infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin, ikinci ilamın tekerrüre esas olmadığına bu nedenle hükmün açıklanmasına da neden olmayacağına, yaralama suçlarında eylemin meşru müdafaa sınırları içinde kaldığına, eksik inceleme ile karar verildiğine, haksız tahrikten dolayı indirimin miktarına, sanık hakkında 6136 sayılı Yasaya aykırılık suçundan ceza tayininin hatalı olduğuna ilişkin ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 05.12.2016 gününde oybirliğiyle karar verildi.
