@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2015/8659 E. , 2016/14485 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, itirazın iptali ,icra takibinin kaldığı yerden devamı ve icra inkar tazminatı istemine ilişkindir.
+Mahkemece; ilamında belirtildiği şekilde, yetkisizlik kararı verilmiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+5521 sayılı İş Mahkemeleri Kanunun yetki konusunun düzenlendiği 5’nci maddesinde; “ İş mahkemelerinde açılacak her dava, açıldığı tarihte dava olunanın Türk Medeni Kanunu gereğince ikametgahı sayılan yer mahkemesinde bakılabileceği gibi, işçinin işini yaptığı işyeri için yetkili mahkemede de bakılabilir. Bunlara aykırı sözleşme muteber sayılmaz.” hükmü öngörülmüştür. Söz konusu düzenleme, uyuşmazlığın iş akdi veya İş Kanunundan kaynaklanması halinde geçerli bir kuraldır.
+5510 sayılı Kanunun “Uyuşmazlıkların çözüm yeri” başlığını taşıyan 101. maddesinde, bu Kanunda aksine hüküm bulunmayan durumlarda, bu Kanun hükümlerinin uygulanmasıyla ilgili ortaya çıkan uyuşmazlıkların iş mahkemelerinde görüleceği belirtilerek görev konusu açıklanmış olmasına karşın, Kanunda yetkiye ilişkin herhangi bir genel düzenleme yapılmamıştır. 5521 sayılı Kanunun 15’nci maddesinde, “Bu yasada açıklık bulunmayan hususlarda Hukuk Usulü Muhakemeleri Kanununun hükümleri uygulanır” düzenlemesi uyarınca yetki konusunun (Hukuk Muhakemeleri Kanununun 447’nci maddesindeki atıf gereği) Hukuk Muhakemeleri Kanununda yer alan genel hükümlere göre belirlenmesi gerekir.
+6100 sayılı Hukuk Muhakemesi Kanunu'nun 6. maddesi (mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 9'uncu maddesi) uyarınca ilke olarak bir dava, davalının ikametgâhı mahkemesinde açılabileceği gibi, 6100 sayılı Hukuk Muhakemesi Kanunu'nun 16. maddesi (mülga 1086 Sayılı Hukuk Usulü Muhakemeleri Kanununun 21'inci maddesi) uyarınca davacıya tanınan seçimlik hak kapsamında haksız fiilin vuku bulduğu yer mahkemesinde de açılabilir.
+Somut olayda, trafik kazası haksız fiil niteliğindedir. Söz konusu haksız fiilin meydana geldiği yer kaza tespit tutanağına göre Karaman /merkez, mahkemenin kabulüne göre ise Konya il sınırları içerisinde meydana geldiğinin belirtildiği anlaşılmakla 6100 sayılı HMK 'nın 16.maddesi de irdelenmek suretiyle kazanın meydana geldiği yer açık ve net biçimde belirlenerek sonucuna göre hüküm kurulması gerekirken, yazılı şekilde karar verilmesi usûl ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 05.12.2016 gününde oybirliğiyle karar verildi.
