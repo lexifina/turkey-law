@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2016/12052 E. , 2016/11679 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasında görülen davada ... 2. Asliye Hukuk (Tüketici Mahkemesi sıfatıyla) Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+
+Dava, tüketici hakem heyeti kararının iptali istemine ilişkindir.
+... 3. Tüketici Mahkemesince, kararına itiraz olunan Tüketici Sorunları Hakem Heyetinin ... olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+... 2. Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla) tarafından ise itiraz edilen kararın ... Tüketici İlçe Hakem Heyeti Başkanlığının kararı olduğu ve itirazda yetkili mahkemenin ... 3. Tüketici Mahkemesi olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+6502 sayılı Tüketicinin Korunması Hakkında Kanunun 70. maddesinin üçüncü fıkrasında, "Taraflar, tüketici hakem heyeti kararlarına karşı tebliğ tarihinden itibaren on beş gün içinde tüketici hakem heyetinin bulunduğu yerdeki tüketici mahkemesine itiraz edebilir." düzenlemesi mevcuttur. Anılan madde hükmü emredici nitelikte olup, madde ile, tüketici hakem heyeti kararlarına karşı itiraz yoluna ilişkin olarak, kararı veren tüketici hakem heyetinin bulunduğu yerdeki tüketici mahkemesinin yetkisi, kesin yetki olarak düzenlenmiştir.
+Somut olayda, davacı vekili, dava dilekçesinde ... Tüketici Sorunları Hakem Heyeti kararına itiraz ettiğini yazmışsa da daha sonraki beyanlarında dava dilekçesinde sehven ... Tüketici Sorunları Hakem Heyeti kararından bahsedildiğini, itiraza konu kararın ... Tüketici Sorunları Hakem Heyetince verilen 04.12.2015 tarihli karar olduğunu bildirmiştir. 6502 sayılı Tüketicinin Korunması Hakkında Kanunun 70. maddesinin üçüncü fıkrasında kararı veren tüketici hakem heyetinin bulunduğu yerdeki tüketici mahkemesinin yetkisi, kesin yetki olarak düzenlendiğinden ... ilçesinin bağlı olduğu ... Asliye Hukuk Mahkemesince (Tüketici Mahkemesi sıfatıyla) verilmiş bir yetkisizlik kararı yoksa da ... 3. Tüketici Mahkemesi ve ... 2. Asliye Hukuk Mahkemesinin (Tüketici Mahkemesi sıfatıyla) verdikleri yetkisizlik kararları ile davadan el çektikleri ve işin görülmesinin sürüncemede bırakılmaması ve Yargıtayca yargı yeri belirlenmesi gerektiği anlaşılmakla uyuşmazlığın ... Nöbetçi Asliye Hukuk Mahkemesinde (Tüketici Mahkemesi sıfatıyla) görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince ... Nöbetçi Asliye Hukuk Mahkemesinin (Tüketici Mahkemesi Sıfatıyla) YARGI YERİ OLARAK BELİRLENMESİNE 05.12.2016 tarihinde oy birliğiyle karar verildi.
