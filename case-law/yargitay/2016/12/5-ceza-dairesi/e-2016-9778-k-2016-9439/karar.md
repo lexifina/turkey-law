@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9778 E. , 2016/9439 K.
+
+"İçtihat Metni"Kasten yaralama, tehdit, hakaret ve korku, kaygı veya panik yaratabilecek tarzda silahla ateş etme suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; ... Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 20/06/2016 gün ve 2016/243 E. 2016/264 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/12/2016 tarihinde oybirliğiyle karar verildi.
