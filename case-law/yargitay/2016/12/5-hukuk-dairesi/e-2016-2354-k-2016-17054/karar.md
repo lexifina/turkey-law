@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2016/2354 E. , 2016/17054 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın göl alanı olarak terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın göl alanı olarak terkini istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor hüküm kurmaya elverişli değildir. Ancak, davacı idare vekilinin tüm, davalı vekilinin ise aşağıdaki bentlerin kapsamı dışında kalan sair temyiz itirazları yerinde değildir. Şöyle ki;
+1-Belediye başkanlığından gönderilen yazı cevabına göre ; dava konusu taşınmaz, arsa niteliğindedir. Kamulaştırma Kanununun 11/1-g maddesi uyarınca, arsalara kamulaştırma gününden önceki özel amacı olmayan satışlara göre değer biçilmesi gerekir.
+Bu durumda taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde resen emsal celbi yoluna gidilmesi, dava konusu taşınmazın, değerlendirme tarihi itibariyle, emsal alınacak taşınmazın ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerekirken taşınmaza tarım arazisi ve genel deyimlerle arsa olarak değer belirleyen bilirkişi raporuna göre zemini bakımından arazi ve arsa karşılığının mükerrer tespiti ile fazlaya karar verilmesi,
+2-Dava konusu taşınmaz üzerinde bulunan bina kısmen kamulaştırılmıştır. Hükme esas alınan bilirkişi raporunda binanın 15,96 m²’lik kamulaştırılan bölümü itibariyle bedel tespiti yapılmıştır. Kamulaştırılan binanın arta kalan 36,44 m²’lik kısmının kullanılıp kullanılamayacağı, kullanılacaksa kısmen kamulaştırmadan arta kalan bölümü yönünden tamirat tadilat masrafları ve değer düşüklüğü yönünden Kamulaştırma Kanununun 12. maddesi gereğince araştırma yapılıp, belirtilen hususlarda bilirkişi kurulundan ek rapor almadan eksik inceleme ile karar verilmesi,
+Doğru görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, davacı idare harçtan muaf olduğundan harç alınmamasına, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 05/12/2016 gününde oybirliğiyle karar verildi.
