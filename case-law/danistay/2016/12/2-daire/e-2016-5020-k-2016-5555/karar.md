@@ -1,0 +1,31 @@
+Danıştay 2. Daire Başkanlığı 2016/5020 E. , 2016/5555 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2016/5020
+Karar No : 2016/5555
+
+Temyiz İsteminde Bulunan (Davacı) :
+Vekili :
+
+Karşı Taraf (Davalı) :
+Vekili :
+
+İsteğin Özeti : ... İdare Mahkemesince verilen ... günlü, E:..., K:... sayılı kararın, dilekçede yazılı nedenlerle 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesi uyarınca temyizen incelenerek bozulması isteminden ibarettir.
+Cevabın Özeti : Temyizi istenen kararın yöntem ve yasaya uygun olduğu, bu nedenle istemin reddi gerekeceği yolundadır.
+Danıştay Tetkik Hâkimi :
+Düşüncesi : Mahkeme kararının husumet yönünden bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+
+Hüküm veren Danıştay İkinci Dairesince, Danıştay Dava Daireleri arasındaki işbölümünün belirlendiği Danıştay Başkanlık Kurulunun 01/08/2016 tarihli ve E:2016/32 sayılı kararı sonucu dosyanın Danıştay Beşinci Dairesinden iletildiği görülerek işin gereği düşünüldü:
+Dava; 6360 sayılı Kanun uyarınca tüzel kişiliği kaldırılan ... İl Özel İdaresinde kamu işçisi olarak çalışmakta iken ... Büyükşehir Belediye Başkanlığına devredilen davacı tarafından, norm kadro ve ihtiyaç fazlası personel olarak tespitine ilişkin Devir, Tasfiye ve Paylaştırma Komisyonunun 14/08/2014 günlü, 147 sayılı işlemi ile Milli Eğitim Bakanlığı emrine sürekli işçi olarak atanmasının bildirimine ilişkin İl Mahalli İdareler Müdürlüğünün 20/11/2014 günlü, 13910 sayılı işleminin iptali ve dava konusu işlemler nedeniyle yoksun kaldığı mali ve sosyal haklarının yasal faizi ile birlikte ödenmesine hükmedilmesi istemiyle açılmıştır.
+... İdare Mahkemesince; ... Büyükşehir Belediye Başkanlığında münhal işçi kadrosunun bulunmadığı, devre tabi personel olan davacının norm kadro ve ihtiyaç fazlası personel olarak belirlenmesi işleminin hukuka uygun olduğu gerekçesiyle Devir, Tasfiye ve Paylaştırma Komisyonunun 14/08/2014 tarih ve 147 sayılı işlemi yönünden davanın reddine; davacının Milli Eğitim Bakanlığı emrine atanmasının bildirimi niteliğinde olduğu, kesin ve yürütülmesi gerekli bir işlem niteliğinde bulunmadığı gerekçesiyle İl Mahalli İdareler Müdürlüğü'nün 20/11/2014 tarih ve 65191134-250/13910 sayılı işlemi yönünden ise davanın incelenmeksizin reddine karar verilmiştir.
+Davacı, dava konusu işlemin hukuka aykırı olduğunu ileri sürmekte ve İdare Mahkemesi kararının temyizen incelenerek bozulmasını istemektedir.
+2577 sayılı Yasanın 14. maddesinde, dava dilekçelerinin ilk inceleme sırasında "husumet" yönünden de inceleneceği ve ilk incelemedeki hususların daha sonra tespit edilmesi halinde de, davanın her safhasında 15. madde hükmünün uygulanacağı; 15. maddesinin 1. fıkrasının (c) bendinde ise, davanın yanlış hasım gösterilerek açılması halinde dava dilekçesinin mahkemece tespit edilecek gerçek hasma tebliğine karar verileceği kurala bağlanmıştır.
+06/12/2012 tarih ve 28489 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6360 sayılı On Dört İlde Büyükşehir Belediyesi ve Yirmi Yedi İlçe Kurulması ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanunun 1. maddesi ile bir kısım belediyeler ile birlikte ... Büyükşehir Belediyesinin sınırları il mülki sınırları olarak belirlenmiş ve İl Özel İdarelerinin tüzel kişiliği kaldırılmıştır.
+Anılan Kanunun Geçici 1. maddesinin 1. fıkrasında, bu Kanundan kaynaklanan devir, tasfiye ve paylaştırma işlemlerini yürütmek üzere vali tarafından, bir vali yardımcısının başkanlığında, valinin uygun göreceği kurum ve kuruluş temsilcilerinin ve ilgili belediye başkanlarının katılımıyla devir, tasfiye ve paylaştırma komisyonu kurulacağı; 6. fıkrasında tüzel kişiliği kaldırılan İl Özel İdareleri personelinin, komisyon kararıyla ilgisine göre yatırım izleme ve koordinasyon başkanlığı, büyükşehir belediyesi, bağlı kuruluşu veya ilçe belediyesine devredileceği; 9. fıkrasında da belediye ve bağlı kuruluşlara devredilen personelden norm kadro ve ihtiyaç fazlası olanların, ilgili belediye ve bağlı kuruluş tarafından en geç üç ay içinde valiliğe bildirilmesi üzerine, Komisyonun, ilgili idarelerden gönderilen listeleri 03/07/2005 tarihli ve 5393 sayılı Belediye Kanununun 49. maddesindeki oranlar, kurumun bütçe dengesi, norm kadrosu ve yürütmekle görevli olduğu hizmetin gereği ile nüfus kriterlerini değerlendirmek suretiyle, 45 gün içerisinde ihtiyaç fazlası personelin tespitini yaparak, oluşturulan listeleri valinin onayına sunacağı ve vali tarafından onaylanan listelerin, on gün içerisinde İçişleri Bakanlığına; İçişleri Bakanlığınca da atama teklifleri yapılmak üzere Devlet Personel Başkanlığına bildirileceği hususları düzenlenmiştir.
+Dosyanın incelenmesinden, ... İl Özel İdaresinde işçi olarak çalışan davacının, 6360 sayılı Kanunun 1. maddesiyle il özel idarelerinden bir kısmının ve bu kapsamda ... İl Özel İdaresinin tüzel kişiliğinin kaldırılması üzerine, aynı Kanunun Geçici 1. maddesinin 6. fıkrası uyarınca ... Büyükşehir Belediye Başkanlığına devrinin yapıldığı; ... Büyükşehir Belediye Başkanlığı tarafından da norm kadro ve ihtiyaç fazlası personel olarak ... Valiliğine bildirildiği; Devir,Tasfiye ve Paylaştırma Komisyonunun 14/08/2014 tarih ve 147 sayılı kararı ile devredilecek personel olarak belirlenmesi üzere ... İl Milli Eğitim Müdürlüğü emrine atandığı anlaşılmaktadır.
+Bu durumda, Devir, Tasfiye ve Paylaştırma Komisyonu kararının dayanağı olan işlemin, davacının ihtiyaç ve norm kadro fazlası personel olarak bildirmesine ilişkin ... Büyükşehir Belediye Başkanlığının 27/06/2014 tarih ve 2145 sayılı işlemi olması sebebiyle, İdare Mahkemesince ... Büyükşehir Belediye Başkanlığının da hasım mevkiine alınması gerekirken, dosyanın yalnızca ... Valiliği husumetiyle tekemmül ettirilmesi suretiyle karar verilmesinde usul hükümlerine uyarlık görülmemiştir.
+Açıklanan nedenlerle; davacının temyiz isteminin kabulüyle, ... İdare Mahkemesince verilen ... günlü, E:..., K:... sayılı kararın; 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinin 1/c fıkrası uyarınca bozulmasına; aynı maddenin 3622 sayılı Kanunla değişik 3. fıkrası gereğince ve yukarıda belirtilen hususlar da gözetilerek yeniden bir karar verilmek üzere dosyanın adı geçen Mahkemeye gönderilmesine, tebliğ tarihini izleyen onbeş gün içinde Danıştaya kararın düzeltilmesi yolu açık olmak üzere, 06/12/2016 tarihinde oybirliğiyle karar verildi.
