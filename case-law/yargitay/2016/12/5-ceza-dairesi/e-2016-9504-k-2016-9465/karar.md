@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9504 E. , 2016/9465 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 12. Ağır Ceza Mahkemesiyle ... 16. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 12. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 16. Ağır Ceza Mahkemesinin 30/05/2016 gün ve 2016/245 E. 2016/200 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/12/2016 tarihinde oybirliğiyle karar verildi.
