@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9757 E. , 2016/9497 K.
+
+"İçtihat Metni"İlamın infazındaki tereddütün giderilmesi istemi üzerine yapılan yargılama sırasında; ... Asliye Ceza Mahkemesiyle...(...) İnfaz Hakimliği arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan...(...) İnfaz Hakimliğiyle ... Asliye Ceza Mahkemesi arasında meydana gelen olumsuz görev uyuşmazlığının çözüm yerinin CMK'nın 4/2. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/12/2016 tarihinde oybirliğiyle karar verildi.
