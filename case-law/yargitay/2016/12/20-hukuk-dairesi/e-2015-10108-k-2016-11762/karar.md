@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2015/10108 E. , 2016/11762 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili ... Asliye Hukuk Mahkemesine hitaben verdiği 15.07.2011 havale tarihli dava dilekçesi ile ... ilçesi ... köyünde bulunan 1080 m2'lik taşınmazın adına tesciline karar verilmesini talep etmiştir.
+Mahkemece, davanın kabulüne karar verilmiş, hüküm davalılar Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava, tapusuz taşınmazın zilyetliğe dayanılarak tescil talebine ilişkindir.
+Yörede 1950 yılında yapılan genel arazi kadastro çalışması ve 1969 yılında 6831 sayılı Kanuna göre yapılıp kesinleşen orman kadastrosu uygulaması bulunmaktadır.
+Taşınmaz 1950 yılında yapılan genel arazi kadastro çalışması sırasında devletin hüküm ve tasarrufu altındaki yerlerden olduğundan bahisle tespit harici bırakılmıştır.
+06.12.2012 tarihli Resmî Gazetede yayımlanarak yürürlüğe giren 6360 sayılı Kanunun 1. maddesi ile büyükşehir statüsündeki illere bağlı ilçelerin mülki sınırları içerisinde yer alan köy ve belde belediyelerinin tüzel kişiliği kaldırılmış, köyler mahalle olarak, belediyeler ise belde ismiyle tek mahalle olarak bağlı bulundukları ilçenin belediyesine katılmıştır. Aynı Kanunun geçici 1. maddesinin onüçüncü fıkrasında 1. maddeye göre tüzel kişiliği kaldırılan belediye ve köylerin mahkemelerde süren davalarında katıldıkları ilçe belediyesinin taraf olacağı belirtilmektedir. Somut olaya gelince; davalı taşınmazların bulunduğu ... köyünün, 6360 sayılı Kanunun yukarıda belirtilen ilgili maddeleri uyarınca, mahalle olarak bağlı bulunduğu ilçe belediyesine katıldığı ve tüzel kişiliğinin son bulduğu, başka bir deyişle, davada aktif husumet ehliyetinin kalmadığı anlaşılmaktadır. İncelenen dosya kapsamından ise ilçe ve bağlı olduğu Büyükşehir Belediyesinin davadan haberdar edilmediği, dava dilekçesi ve duruşma günlerinin tarafına tebliğ edilmeksizin davalı tarafın savunma hakkının kısıtlanarak bu şekilde karar verildiği, ilçe belediyesinin davadan gerekçeli kararın kendilerine tebliğ edilmesiyle haberdar oldukları anlaşılmaktadır.
+Bu durumda mahkemece, 6360 sayılı Kanunun geçici 1. maddesinin onüçüncü fıkrası gereğince davalı ... köyünün bağlı bulunduğu İlçe Belediye Başkanlığının ve ilgili Büyükşehir Belediye Başkanlığının davaya katılımı sağlanarak taraf teşkili sağlanmalı, ondan sonra, davanın esası hakkında bir karar verilmelidir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davalılar Hazine ve Orman Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, temyiz harcının istek halinde iadesine 06/12/2016 günü oy birliği ile karar verildi.
