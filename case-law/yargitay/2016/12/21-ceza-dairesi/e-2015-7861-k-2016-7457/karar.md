@@ -1,0 +1,13 @@
+21. Ceza Dairesi 2015/7861 E. , 2016/7457 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1-)Sanıkların fikir ve eylem birliği içerisinde .....plakalı aracın motorlu araç trafik ve tescil belgelerini ve plakalarını sahte olarak oluşturup kullanmak suretiyle üzerilerine atılı resmi belgede sahtecilik suçunu işlediklerinin iddia ve kabul olunduğu somut olayda; sanıkların yapmış oldukları savunmalarında üzerilerine atılı suçlamayı kabul etmediklerini beyan etmeleri, sahte plaka ve belgelerin düzenlendiği aracın da ...'in hakimiyetindeyken yakalanması ve araç içerisinde sanıkların bulunmadığının anlaşılması karşısında; her ne kadar sanıklar hakkında göçmen kaçakçılığı suçundan yargılama yapılıp mahkumiyet hükmü kurulmuş ise de; resmi belgede sahtecilik ve göçmen kaçakçılığı suçlarının unsurlarının farklı olduğu sanıkların göçmen kaçakçılığı suçunu işlemiş olmalarının resmi belgede sahtecilik suçunuda işledikleri anlamına gelmeyecegi bu haliyle sanıkların üzerine atılı resmi belgede sahtecilik suçunu işlediklerine dair göçmen kaçakçılığı suçundan verilen mahkumiyet kararı dışında somut delillerin nelerden ibaret olduğu gösterilip resmi belgede sahtecilik suçunun ne şekilde oluştuğunun karar yerinde tartışılması suretiyle sanıkların hukuki durumlarının belirlenmesi gerektiği gözetilmeden eksik inceleme ile yazılı şekilde hükümler kurulması,
+2-)Sanık ... hakkında tayin edilen hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve infazından sonra denetimli serbestlik hükümlerinin uygulanmasına karar verilirken esas alınan ve birden fazla hükmü içeren ilamdaki hangi hükmün ve cezanın esas alındığının gösterilmemesi suretiyle, CMK’nun 232/6. maddesine aykırı davranılması,
+3-)Sanık ...’ın tekerrüre esas sabıkası olmadığı halde, TCK’nun 58. maddesi uyarınca mükerrirlere özgü infaz rejiminin ve denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+4-)Sanıklar hakkında kasten işlemiş oldukları suçtan dolayı hapis cezasına mahkumiyetin kanuni sonucu olan ve kazanılmış hakka konu edilemeyen TCK’nun 53. maddesinin uygulanmaması isabetsizliği,
+5-)Adli emanetin.... sırasında kayıtlı suça konu belgelerin dosyada delil olarak saklanmasına karar verilmesi gerektiğinin gözetilmemesi,
+
+Yasaya aykırı, sanık ... müdafiinin ve sanık ...’ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 06.12.2016 gününde oybirliğiyle karar verildi.
