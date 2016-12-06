@@ -1,0 +1,18 @@
+21. Hukuk Dairesi 2016/4906 E. , 2016/14741 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle, 62.159,97 TL maddi ve manevi tazminatın yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi taraf vekillerince istenilmesi ve davalı vekilince de duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 06/12/2016 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı vekili Avukat ... ile karşı taraf vekili Avukat ... geldiler. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre; davacının tüm, davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine,
+2- Dava, zararlandırıcı sigorta olayı sonucu sürekli iş göremezliğe uğrayan sigortalının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, maddi tazminat isteminin kabulüne, manevi tazminat isteminin ise kısmen kabulüne karar verilmiştir.
+Dosyadaki kayıt ve belgelerin incelenmesinden, davacı sigortalının kaza tarihinindeki yaşının 23, sigortalı olarak ilk işe giriş tarihinin 19/08/2004, davalı iş yerinde işe giriş tarihinin 23/12/2005 tarihi olduğu, kazanın davalı işyerinde çalışmaya başladıktan 9 gün sonra gerçekleştiği, davacının sigortalı olarak ilk çalışmaya başladığı 2004 yılından kaza tarihine kadar sigortalı olarak 99 günlük çalışmasının bulunduğu, davacının iş müfettişine verdiği ifadesinde düz işçi olduğu yönünde açık beyanının bulunduğu anlaşılmaktadır.
+Uyuşmazlık maddi zararın belirlenmesi noktasında toplanmaktadır. Zararlandırıcı sigorta olayına maruz kalan sigortalının maddi zararının hesabında, gerçek ücretin esas alınması koşuldur. Gerçek ücretin ise işçinin imzasının bulunduğu ücret tediye bordrolarından saptanacağı, işçinin imzasının bulunmadığı işyeri ve sigorta kayıtlarının nazara alınamayacağı, işçinin imzasının bulunduğu ücret tediye bordrolarının bulunmaması durumunda işçinin yaşı, kıdemi, mesleki durumu dikkate alınarak, emsal işi yapan işçilerin aldığı ücret gözönünde tutularak belirlenmesi gerektiği, Dairemizin giderek Yargıtay'ın yerleşmiş görüşlerindendir.
+Somut olayda, davacının sigortalı olarak ilk çalışmaya başladığı 2004 yılından kaza tarihine kadar sigortalı olarak 99 günlük çalışmasının bulunduğu, davacının iş müfettişine verdiği ifadesinde düz işçi olduğu yönünde açık beyanının bulunduğu hususları dikkate alındığında bilirkişi hesap raporunda asgari ücret üzerinden yapılan hesaplamaya itibar edilmesi gerekirken yazılı şekilde net asgari ücretin 2,36 katına isabet eden ücrete göre yapılan hesaplamanın hükme esas alınması hatalı olmuştur.
+Mahkemece bu maddi ve hukuki olgular nazara alınmaksızın yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz eden taraflardan davalıya iadesine, aşağıda yazılı temyiz harcının temyiz eden taraflardan davacıya yükletilmesine, Davalı yararına takdir edilen 1.350.00TL duruşma Avukatlık parasının karşı tarafa yükletilmesine, 06/12/2016
+gününde oybirliğiyle karar verildi.
