@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2014/8959 E. , 2016/9232 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, katılan vekili ve Cumhuriyet savcısı tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+1)Cumhuriyet savcısının temyiz talebinin incelenmesinde;
+Cumhuriyet savcısının, 03/05/2012 tarihinde verilen hükmü, 1412 sayılı CMUK’un 310/3. maddesinde belirlenen bir aylık süre geçtikten sonra temyiz ettiği anlaşılmakla, vaki temyiz isteminin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 317. maddesi uyarınca REDDİNE,
+2)Katılan vekilinin sanık hakkında kurulan beraat kararına ilişkin temyiz talebinin incelenmesinde;
+Katılan ... Anonim Şirketi ile sanık arasında yapılan finansal kiralama sözleşmesi uyarınca kendisine teslim edilen testere bileme makinesi,.... sv,Kaplama giyotin makinesinin sanığa teslim edildiği, sanığın kira borcunu ödemeyerek, sözleşmedeki yükümlülüklerini yerine getirmemesi sebebiyle, katılan şirketin, önce ihtarname gönderdiği sanığın söz konusu ihtarnameyi tebliğ aldığı ancak edimini yerine getirmemesi nedeniyle sanığın temerrüde düştüğü bu ihtarnameyle, sözleşmeye konu malın iadesinin talep edilmesine rağmen sanığın malı teslim etmediği, böylece sanığın, kendisine teslim edilen eşyayı iade etmeyerek hizmet nedeniyle güveni kötüye kullanmak suçunu işlediğinin iddia edildiği olayda;
+Katılanın şikayet dilekçesinde bahsettiği sanığın borcunu ödememesinden dolayı suça konu makinenin teslim edilmesini içerdiği iddia edilen ihtarnamenin, denetime olanak verecek şekilde dosya içerisine alınıp sanığın usulüne uygun ihtarname gönderilip gönderilmediğinin tespit edilip sonucunda sanığın finansal kiralama sözleşmesine aykırı davrandığından dolayı sözleşmenin feshedildiği ve usulüne uygun ihtarnameye rağmen suça konu makinelerin ihbarnamenin tebliğini müteakip 60 gün içerisinde şirketin gösterdiği adrese iade etmediği, bunun için yasal bir gerekçe göstermediği ve kiralanan malların tesliminden hukuka aykırı olarak kaçındığının tespiti halinde sanık hakkında 5237 sayılı TCK'nın 155/2 maddesi uyarınca hizmet nedeniyle güveni kötüye kullanma suçundan mahkumiyetine hüküm verilmesinin gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+Kanuna aykırı olduğundan, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 06/12/2016 tarihinde oybirliğiyle karar verildi.
