@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2015/5738 E. , 2016/9658 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi süresinde duruşmalı olarak istenmiştir. Yargıtay duruşması için gerekli tebligat giderlerinin ödenmemesi nedeniyle duruşma isteminin reddine, incelemenin evrak üzerinde yapılmasına karar verildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sonucu ...Mahallesi çalışma alanında bulunan 282 ada 16 parsel sayılı 640.21 metrekare yüzölçümündeki taşınmaz tapu kaydı nedeniyle ...adına tespit ve tescil edildikten sonra satış suretiyle kayden ... adına tapuya tescil edilmiştir. Davacı, kendisine ait 282 ada 21 parsel sayılı taşınmaza dahil olan bir bölümün, kadastro sırasında yapılan yanlışlık sonucu davalıya ait parsel içerisinde ölçüldüğü iddiasına dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece verilen önceki tarihli hüküm Yargıtay 8. Hukuk Dairesi'nin 1.7.2013tarih ve 2013/9746, 10311 Esas, Karar sayılı ilamı ile davanın, Kadastro Kanunu'nun 12/3 maddesindeki 10 yıllık hak düşürücü süre içerisinde açıldığı dikkate alınmaksızın hak düşürücü süreden ret kararı verilmesinin hatalı olduğu gerekçesiyle bozulmuş; Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve TMK'nın 1023. maddesinin "tapu kütüğündeki tescile iyi niyetle dayanarak mülkiyet veya bir başka ayni hak kazanan üçüncü kişinin bu kazanımı korunur" hükmü uyarınca; çekişmeli taşınmazı kadastro tespitinin kesinleşmesinden sonra kayden satın alan davalının kötü niyetli olduğu davacı Mehmet Nuri Kaplanoğlu tarafından iddia ve ispat edilemediğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 06.12.2016 gününde oybirliğiyle karar verildi.
