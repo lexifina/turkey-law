@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2016/7609 E. , 2016/7238 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı alacak davasına dair kararın temyiz incelemesi duruşmalı olarak davacılar ve davalı tarafından süresi içinde istenilmekle gün tayin edilerek taraflara gönderilen davetiyelerin tebliğ edilmesi üzerine belli günde davacılar vekili Av. ... ile davalı vekili Av.....geldiler. Hazır bulunanların sözlü beyanları dinlendikten sonra, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, bozma gereklerine uygun şekilde karar verilmiş olmasına ve delillerin takdirinde de bir isabetsizlik bulunmamasına göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna ve bozma gereklerine uygun olan hükmün ONANMASINA, Yargıtay duruşması için kendisini vekille temsil ettiren davacılar yararına takdir olunan 1.350.-TL vekalet ücretinin davalıdan alınarak davacılara verilmesine keza kendisini vekille temsil ettiren davalı yararına takdir olunan 1.350.-TL vekalet ücretinin davacılardan alınarak davalıya verilmesine ve aşağıda yazılı temyiz giderlerinin temyiz eden davalıdan alınmasına, aşağıda yazılı temyiz giderlerinin davacıya iade edilmesine, 06/12/2016 tarihinde oybirliğiyle karar verildi.
