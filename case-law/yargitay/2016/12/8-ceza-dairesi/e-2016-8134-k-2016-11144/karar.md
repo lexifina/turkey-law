@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2016/8134 E. , 2016/11144 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakkı olmayan yere tecavüz
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+
+Sanığa yüklenen suçun yasa maddesinde öngörülen cezasının türü ve üst sınırı itibariyle 5237 sayılı TCK.nun 66/1-e maddesinde belirlenen 8 yıllık asli dava zamanaşımının, aynı Yasanın 67/2-a maddesinde belirtilen zamanaşımını kesici son işlem olan sanığın sorgusunun yapıldığı 26.06.2008 tarihten, inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan Hazine vekilinin temyiz itirazları bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen asli dava zamanaşımı nedeniyle 5237 sayılı TCK.nun 66/1-e, 67/2-a ve CMUK.nun 223. maddeleri gözetilerek DÜŞÜRÜLMESİNE, 06.12.2016 gününde oybirliğiyle karar verildi.
