@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9791 E. , 2016/9518 K.
+
+"İçtihat Metni"Resmi belgenin düzenlenmesinde yalan beyan suçundan sanık ... hakkında yapılan yargılama sırasında; ...3. Asliye Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; yetki uyuşmazlığından söz edebilmek için iki ayrı mahkemece verilmiş karşılıklı yetkisizlik kararları olması gerekirken, sadece ...3. Asliye Ceza Mahkemesinin kararıyla ... Asliye Ceza Mahkemesinin görevli olduğunun belirtildiği, bu itibarla ortada çözümü gereken bir uyuşmazlık olmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/12/2016 tarihinde oybirliğiyle karar verildi.
