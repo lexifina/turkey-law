@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9746 E. , 2016/9568 K.
+
+"İçtihat Metni"İlamın infazındaki tereddütün giderilmesi istemi üzerine yapılan yargılama sırasında; ... (...) İnfaz Hakimliğiyle Karapınar Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan ... (...) İnfaz Hakimliğiyle Karapınar Asliye Ceza Mahkemesi arasında meydana gelen olumsuz görev uyuşmazlığının çözüm yeri 5271 sayılı CMK'nın 4/2. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/12/2016 tarihinde oybirliğiyle karar verildi.
