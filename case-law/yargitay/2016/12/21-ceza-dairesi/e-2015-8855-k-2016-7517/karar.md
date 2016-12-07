@@ -1,0 +1,9 @@
+21. Ceza Dairesi 2015/8855 E. , 2016/7517 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanık ... hakkında, yargılama sırasında açık kimliği tespit edilemeyen şahsa, katılanın kimlik bilgileri kullanılarak mahalle muhtarı ...'a sahte nüfus cüzdanı talep belgesi düzenletmek suretiyle resmi belgede sahtecilik suçunu işlediğinin iddia ve kabul olunması, sanığın söz konusu şahsın gerçek kimliğini bilmediği ve yardımcı olmak amacıyla beraber muhtarlığa gittiği şeklindeki savunması birlikte değerlendirildiğinde; ....İlçe Nüfus Müdürlüğüne suça konu nüfus cüzdanı talep belgesine istinaden nüfus cüzdanı alınıp alınmadığının sorulması ve nüfus cüzdanı alınmamış ise o ana kadarki eyleminin TCK 206/1. maddesinde yer alan "resmi belgenin düzenlenmesinde yalan beyan" kapsamında düşünülmesi, ayrıca belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri hakime ait olduğu cihetle, suça konu sahte belge aslının duruşmaya getirtilip incelenmek suretiyle, özelliklerinin duruşma tutanağına yazılması, aldatıcı nitelikte olup olmadığının kararda tartışılması ve denetime imkan verecek şekilde dosya içine konulması gerektiğinin gözetilmemesi, toplanan deliller birlikte değerlendirilip varılacak sonuca göre sanığın hukuki durumun takdir ve tayini gerekirken eksik incelemeyle yazılı şekilde karar verilmesi, yasaya aykırı;
+Kabule göre de; T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş olup, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 6723 sayılı yasayla değişik 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 07.12.2016 gününde oybirliği ile karar verildi.
