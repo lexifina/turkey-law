@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2016/18277 E. , 2016/16614 K.
+
+"İçtihat Metni"
+
+Hırsızlık suçundan sanık ...’in, 5237 sayılı Türk Ceza Kanunu'nun 142/2-h ve 143. maddeleri uyarınca 7 yıl 6 ay hapis cezası ile cezalandırılmasına dair Burhaniye 2. Asliye Ceza Mahkemesinin 25/02/2015 tarihli ve 2014/785 esas, 2015/162 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 27/07/2016 gün ve 4236/2016 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 19/09/2016 gün ve 2016/342682 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre, sanığa yüklenen 28/06/2014 tarihli ve 6545 sayılı Kanun ile değişik 5237 sayılı Kanun’un 142/2-h ve 143. maddelerinde öngörülen suçun gerektirdiği cezanın alt sınırı dikkate alınarak, 5271 sayılı Ceza Muhakemesi Kanunu’nun 150/3. maddesi uyarınca, sanığa zorunlu müdafii atanması gerektiği gözetilmeden, savunma hakkının kısıtlanması suretiyle yargılamaya devam edilerek hüküm kurulmasında isabet görülmediğinden 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Yargıtay Ceza Genel Kurulunun 22.11.2016 gün ve 2016/950 Esas, 2016/436 Karar sayılı kararı ile 5237 sayılı TCK'nın 142. maddesinde 6545 sayılı Kanun'un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, TCK'nın 142/2-h, 143. maddeleri gereğince cezalandırılması istemiyle yargılanan sanığa, 5271 sayılı CMK'nın 150/3. maddesi uyarınca zorunlu müdafii atanmasına gerek olmadığına karar verildiği de gözetilerek (BURHANİYE) 2. Asliye Ceza Mahkemesinin, 25.02.2015 gün ve 2014/785 E., 2015/162 K. sayılı kararına yönelik kanun yararına bozma isteminin REDDİNE, 07.12.2016 tarihinde oybirliğiyle karar verildi.
