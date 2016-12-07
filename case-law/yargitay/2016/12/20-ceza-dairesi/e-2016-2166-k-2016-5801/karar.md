@@ -1,0 +1,13 @@
+20. Ceza Dairesi 2016/2166 E. , 2016/5801 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2016/194969
+Yüksek Adalet Bakanlığı'nın, kullanmak için uyuşturucu madde bulundurma suçundan hükümlü ... hakkında .... Sulh Ceza Mahkemesi'nce 17.06.2014 tarihinde 2011/255 esas ve 2013/59 sayılı kararı ile verilen kamu davasının düşmesine ilişkin ek kararın kanun yararına bozulması talebi üzerine, ... Cumhuriyet Başsavcılığı’nca 16.05.2016 tarihli ihbar yazısı ekinde dosyanın Dairemize gönderildiği anlaşıldı.
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+... dosyadan;
+a)...Sulh Ceza Mahkemesi'nce 17.01.2013 tarihinde 2011/255 esas ve 2013/59 karar sayı ile verilen, hükümlü ...’un TCK'nın 191. maddesinin 1. fıkrası ve 62/1 maddesi gereğince 10 ay hapis cezası ile cezalandırılmasına, ayrıca aynı Kanun'un 191. maddesinin 2. fıkrası uyarınca tedavi ve denetimli serbestlik tedbirine tabi tutulmasına, 191/6 maddesi gereğince hakkında hükmolunan cezanın infazının ertelenmesine ve tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması halinde cezanın infaz edilmiş sayılmasına ilişkin hükmün temyiz edilmeksizin kesinleştiği;
+b) Hükümlünün, denetimli serbestlik tedbirinin gereklerini yerine getirmesi üzerine, ...Sulh Ceza Mahkemesi'nce 17.06.2014 tarihinde 2011/255 esas ve 2013/59 karar sayılı ek karar ile hükümlünün denetimli serbestlik tedbirine uyduğu gerekçesiyle, TCK'nın 191. maddesinin 5. fıkrası uyarınca «kamu davasının düşürülmesine» karar verildiği,
+Anlaşılmıştır.
+Kanun yararına bozma talebi ve ihbar yazısında, «5237 sayılı Türk Ceza Kanunu’nun 191/7. maddesi uyarınca, sanığın tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması hâlinde mahkûm olduğu cezanın infaz edilmiş sayılacağı ve Cumhuriyet Savcılığınca sadece yerine getirme fişi tanzim edilmesi gerektiği gözetilmeden, sanığın tedavi ve denetimli serbestlik tedbirine uyduğundan bahisle kamu davasının düşürülmesine karar verilmesinde isabet görülmemiştir.» denilerek, ...Sulh Ceza Mahkemesi'nin 17.06.2014 tarihli ek kararının bozulması istenmiştir.
+Denetimli serbestlik tedbirinin gereklerine uygun davranması nedeniyle hükümlünün cezasının infaz edilmiş sayılacağı gözetilmeden, davanın düşmesine karar verilmesi kanuna aykırı olup, kanun yararına bozma talebi yerinde görüldüğünden; .... Sulh Ceza Mahkemesi’nin 17.06.2014 tarihli ve 2011/255 esas, 2013/59 sayılı ek kararının 5271 sayılı CMK'nın 309. maddesinin 3. fıkrası gereğince kanun yararına BOZULMASINA, aynı Kanun'un 309. maddesinin 4. fıkrasının (a) bendi uyarınca gerekli işlemin yapılması için, dosyanın Adalet Bakanlığı'na iletilmek üzere ... Cumhuriyet Başsavcılığı'na gönderilmesine,
+07.12.2016 tarihinde oybirliğiyle karar verildi.
