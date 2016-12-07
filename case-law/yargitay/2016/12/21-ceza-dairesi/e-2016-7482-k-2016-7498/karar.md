@@ -1,0 +1,9 @@
+21. Ceza Dairesi 2016/7482 E. , 2016/7498 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı Vergi Usul Kanunu'na muhalefet
+HÜKÜM : Mahkumiyet
+
+Katılan vekilinin sanık ... hakkında verilen mahkumiyet kararına yönelik temyiz isteminin bulunmadığı kabul edilerek yapılan incelemede:
+5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesi uyarınca, suç tarihinden sonra yürürlüğe giren 5728 sayılı Yasanın 276. maddesiyle, 213 sayılı Vergi Usul Kanununun 359/a-2. maddesinde yapılan değişiklikten önceki haliyle 213 sayılı VUK'nun hükümleri olaya ayrı ayrı uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle lehe Yasanın tespiti gerektiği, Vergi Usul Kanununun 359/a-2. maddesinde yapılan değişiklikten önceki hali lehe kabul edildiği takdirde hükmolunan hapis cezasının paraya çevrilmesinde hapis cezasının her bir günü için sanayi sektöründe çalışan onaltı yaşından büyük işçiler için hüküm tarihinde yürürlükte bulunan asgari ücretin bir aylık brüt tutarının yarısının esas alınması gerektiği gözetilmeden, temel cezanın 5728 sayılı Yasayla yapılan değişiklikten önceki haliyle 6 ay hapis cezası olarak belirlenip, paraya çevirmede TCK’nun 50. maddesinin esas alınması suretiyle karma uygulama yapılması ve tekerrüre esas geçmiş hükümlülüğü bulunan sanık hakkında TCK'nun 58. maddesinin uygulanmaması isabetsizliği aleyhe temyiz bulunmadığından bozma sebebi yapılmamıştır.
+Toplanan deliller karar yerinde incelenip sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı takdiri indirim nedeninin varlığı takdir kılınmış ve incelenen dosyaya göre verilen hükümde eleştiriler dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 07.12.2016 gününde oybirliği ile karar verildi.
