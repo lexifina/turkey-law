@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2016/17456 E. , 2016/20190 K.
+
+"İçtihat Metni"
+
+Basit yaralama suçundan sanık ...'nun, 5237 sayılı Türk Ceza Kanunu’nun 86/2, 86/3-a, 29 ve 62/2. maddeleri gereğince 2 ay 15 gün hapis cezası ile cezalandırılmasına, anılan Kanun'un 51. maddesi uyarınca cezasının ertelenmesine dair... Sulh Ceza Mahkemesinin 09/10/2007 tarihli ve 2007/574 Esas, 2007/723 sayılı Kararının infazını müteakip, hükümlünün talebi üzerine adli sicil arşiv kaydının silinmesine ilişkin ... Sulh Ceza Mahkemesinin 02/03/2016 tarihli ve 2007/574 Esas, 2007/723 sayılı Kararına karşı Adalet Bakanlığı'nın 07.11.2016 tarih ve 2016/10442 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 18.11.2016 tarih ve 2016/388949 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre; adli sicil kaydından çıkarılarak arşiv kaydına alındığı anlaşılan ilama ilişkin adli sicil arşiv kaydı ile ilgili olarak, 5352 sayılı Adli Sicil Kanunu’nun 6290 sayılı Kanunla değişik geçici 2/3. maddesi gereğince 11/04/2012 tarihinden itibaren bu tür kayıtların şartları oluştuğu takdirde Adalet Bakanlığı Adli Sicil ve İstatistik Genel Müdürlüğünce silinebileceği gözetilmeden, yazılı şekilde karar verilmesinde, isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; ... Sulh Ceza Mahkemesinin 02/03/2016 tarihli ve 2007/574 Esas, 2007/723 sayılı Kararının 5271 sayılı CMK'nin 309/4. maddesi gereğince kanun yararına BOZULMASINA; müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 07.12.2016 gününde oybirliğiyle karar verildi.
