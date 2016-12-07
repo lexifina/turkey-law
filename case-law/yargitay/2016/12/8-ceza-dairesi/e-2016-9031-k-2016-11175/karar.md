@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2016/9031 E. , 2016/11175 K.
+
+"İçtihat Metni"
+Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ... hakkında 21.05.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 245/1. madde ve fıkrası uyarınca hükümlülüğüne dair; ... 2. Asliye Ceza Mahkemesinin 11.12.2014 gün ve 2014/414 esas, 2014/515 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suçun sabit olmadığına yönelik temyiz itirazlarının reddine, ancak;
+Banka veya kredi kartlarının kötüye kullanılması suçundan sanık hakkında temel hapis cezası alt sınırdan tayin edildiği halde, aynı gerekçeyle adli para cezasına esas birim gün sayısının alt sınırın üstünde belirlenmesi suretiyle hükümde çelişkiye neden olunması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususların, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, TCK.nun 245/1. madde ve fıkrası uyarınca hapis cezası yanında tayin olunan adli para cezasına esas alınan 60 günün 5'er güne, TCK.nun 168/2. maddesi uyarınca belirlenen 30 günün 2'şer güne ve aynı yasanın 62. maddesi gereğince 25 günün 1 güne, aynı Yasanın 52/2. maddesi uyarınca tayin olunan 500,00 TL adli para cezasının ise 20,00 TL'ye indirilmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 07.12.2016 gününde oybirliğiyle karar verildi.
