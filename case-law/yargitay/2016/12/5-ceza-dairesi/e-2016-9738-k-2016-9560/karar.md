@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9738 E. , 2016/9560 K.
+
+"İçtihat Metni"5607 sayılı Yasaya muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; ... 1. Asliye Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeye ... 1. Asliye Ceza Mahkemesinin 12/02/2016 gün ve 2016/82 E. 2016/90 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/12/2016 tarihinde oybirliğiyle karar verildi.
