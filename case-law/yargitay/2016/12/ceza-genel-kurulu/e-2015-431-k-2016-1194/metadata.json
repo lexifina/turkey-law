@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "Ceza Genel Kurulu",
+  "chamber_as_listed": "Ceza Genel Kurulu",
+  "esas_no": "2015/431",
+  "karar_no": "2016/1194",
+  "decision_date": "2016-12-07",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=269093900",
+  "source_id": "269093900",
+  "source_sha256": "53516d571da1f95e0d3ec6dc314d62b8de77b1b281e5475b9c2cc0c529b3db6e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:269093900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
