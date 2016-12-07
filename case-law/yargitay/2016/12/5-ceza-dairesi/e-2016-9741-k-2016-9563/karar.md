@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9741 E. , 2016/9563 K.
+
+"İçtihat Metni"Dolandırıcılık, resmi belgede sahtecilik ve kaybolmuş ya da hata sonucu ele geçmiş eşya üzerinde tasarruf suçlarından sanık ... hakkında yapılan yargılama sırasında; ... Ağır Ceza Mahkemesiyle ... 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 03/06/2016 gün ve 2016/160 E. 2016/238 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/12/2016 tarihinde oybirliğiyle karar verildi.
