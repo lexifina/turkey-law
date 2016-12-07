@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2016/17455 E. , 2016/20188 K.
+
+"İçtihat Metni"
+
+Basit yaralama suçundan sanık ...'nin mahkumiyetine dair ... Sulh Ceza Mahkemesinin 04/02/2009 tarihli ve 2008/1233 Esas, 2009/77 sayılı Kararının infazını müteakip, hükümlünün adli sicil arşiv kaydının silinmesi talebi üzerine, 5352 sayılı Adli Sicil Kanunu'nun geçici 12/2-c maddesi uyarınca arşiv kaydının silinmesine ilişkin ... Asliye Ceza Mahkemesinin 15/12/2015 tarihli ve 2015/176 Değişik İş sayılı Kararına karşı Adalet Bakanlığı'nın 01.11.2016 tarih ve 2016/7055 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 18.11.2016 tarih ve 2016/386306 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre; adli sicil kaydından çıkarılarak arşiv kaydına alındığı anlaşılan ilama ilişkin adli sicil arşiv kaydı ile ilgili olarak, 5352 sayılı Adli Sicil Kanunu’nun 6290 sayılı Kanun’la değişik geçici 2/3. maddesi gereğince 11/04/2012 tarihinden itibaren bu tür kayıtların şartları oluştuğu takdirde Adalet Bakanlığı Adli Sicil ve İstatistik Genel Müdürlüğünce silinebileceği gözetilmeden, yazılı şekilde karar verilmesinde, isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; ... Asliye Ceza Mahkemesinin 15/12/2015 tarihli ve 2015/176 Değişik İş sayılı Kararının 5271 sayılı CMK'nin 309/4. maddesi gereğince kanun yararına BOZULMASINA; müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 07.12.2016 gününde oybirliğiyle karar verildi.
