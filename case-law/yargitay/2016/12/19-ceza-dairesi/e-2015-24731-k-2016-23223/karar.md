@@ -1,0 +1,13 @@
+19. Ceza Dairesi 2015/24731 E. , 2016/23223 K.
+
+"İçtihat Metni"MAHKEMESİ : İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre;
+1) Sanıklar ..., ... ve ... hakkında kurulan hükümlere yönelik incelemede;
+... Ticaret Sicil Müdürlüğü’nün 23.10.2013 tarih ve 2013/656 sayılı yazısına göre, sanıkların borçlu şirketin yetkilisi olmadıkları anlaşılmakla, haklarında suçun unsurlarının oluşmaması nedeniyle beraat kararı verilmesi yerine yazılı şekilde şikayet hakkının düşürülmesine karar verilmesi,
+Kanuna aykırı ve şikayetçi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükümlerin BOZULMASINA, bozma sebebi 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi uyarınca, yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte bulunduğundan, hüküm fıkrasından “...İİK'nın 347/6. maddesi gereğince şikayet hakkının düşürülmesine” ibaresi çıkarılarak “ ...sanıklar ..., ... ve ...’nün beraatine” ibaresi eklenmek suretiyle başkaca yönleri kanuna uygun bulunan hükümlerin tebliğnameye aykırı olarak DÜZELTİLEREK ONANMASINA,
+2) Sanıklar ... ve ... hakkında kurulan hükümlere yönelik incelemede;
+Ticaret şirketi yetkilisi olan sanıklara isnat edilen suçun oluşabilmesi için tacirin fiili olarak ticareti terk etmesi bu durumu onbeş günlük süre içerisinde kayıtlı olduğu ticaret siciline bildirmemesi, bütün aktif ve pasifi ile alacaklılarının isim ve adreslerini içeren bir mal beyannamesi vermemesinin gerekmesi nedeniyle, borçlu ticaret şirketinin ticareti terk edip etmediği yönünde kayıtlı bulunduğu ... Ticaret Sicil Müdürlüğün’den İİK’nın 44. maddesine uygun mal beyanı dilekçesi verilip verilmediği ve adresi sorularak, bildirilecek adreste ve ... Vergi Dairesi Müdürlüğü’nden gelen “...” adresinde zabıta araştırması yaptırılarak, sonucuna göre hukuki durumunun takdir edilmesi gerekirken, eksik kovuşturma ile yazılı şekilde şikayet hakkının düşürülmesine karar verilmesi,
+Kanuna aykırı ve şikayetçi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye aykırı olarak HÜKÜMLERİN, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 08.12.2016 tarihinde oybirliğiyle karar verildi.
