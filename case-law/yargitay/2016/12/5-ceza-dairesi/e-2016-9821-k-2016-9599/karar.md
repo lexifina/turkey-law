@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/9821 E. , 2016/9599 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve suç ortakları hakkında yapılan yargılama sırasında; ... Ağır Ceza Mahkemesiyle ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... Ağır Ceza Mahkemesinin itiraz üzerine verdiği 27/06/2016 gün ve 2016/638 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 27/06/2016 gün ve 2016/638 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/12/2016 tarihinde oybirliğiyle karar verildi.
