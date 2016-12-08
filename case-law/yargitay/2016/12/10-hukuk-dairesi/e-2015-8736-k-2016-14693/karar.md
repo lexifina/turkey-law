@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/8736 E. , 2016/14693 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... İnş. Turz. ve Tic. A.Ş. adına ..., 2-.../... Şubesi arasındaki dava hakkında, ... 3. İş Mahkemesinden verilen 06.03.2014 günlü ve 2010/854-2014/50 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+26.07.2012 tarihli celsede, davalılardan .../... Şubesi hakkındaki davadan feragat eden davacı Kurum vekili Av. ...'nın, davadan feragat yetkisi olup olmadığı araştırılarak, davadan feragat yetkisi yoksa feragate Kurum yetkili organının onay verip vermediği ve buna ilişkin belgeler dosya içine konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 08.12.2016 günü oybirliğiyle karar verildi.
