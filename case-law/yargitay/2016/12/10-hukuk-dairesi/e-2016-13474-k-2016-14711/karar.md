@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2016/13474 E. , 2016/14711 K.
+
+"İçtihat Metni"
+... Güvenlik Kurumu Başkanlığı adına Av. ... ... vasisi ... aralarındaki dava hakkında ...1. Asliye Hukuk Mah. (İş Mah Sıf.) verilen 21.4.2016 günlü ve 2015/470 E. - 2016/332K sayılı hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1-Davacı Kurum vekili, 29.04.2014 tarihli süre tutum dilekçesi ile süresinde kararı temyiz ettiği, 29.07.2016 tarihli dilekçesi ile temyizden vazgeçtiği, temyizden vazgeçme yetkisi olmayan vekilin dilekçe ekinde usulune uygun vazgeçme olurunun yer almadığı anlaşılmakta olup, davalı Kurumdan temyizden vazgeçme yetkisi veren olurun celp edilmesine,
+2- Davalı ... vasisi ...'e gıyabi hüküm 13.06.2016 tarihinde tebliğ edilmiş ise de, anılan tarihte davalının cezaevinde olup olmadığı tespit edilmemiş olup, 13.06.2016 tarihi itibariyle davalının cezaevinde olup olmadığı araştırılarak, cezaevinden tahliye edilmiş ise davalı asil ...'e gerekçeli kararın usulüne uygun tebliğ edilerek temyiz süresi geçtikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 08.12.2016 gününde oybirliğiyle karar verildi.
