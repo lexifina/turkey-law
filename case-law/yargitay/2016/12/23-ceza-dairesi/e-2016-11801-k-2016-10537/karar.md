@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2016/11801 E. , 2016/10537 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, mala zarar verme
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Yargıtay Başkanlar Kurulunun 16/01/2016 tarih ve (1) sayılı kararı ile hazırlanıp Yargıtay Büyük Genel Kurulunca 12.02.2016 tarihinde onaylanan ve 26/02/2016 tarihli Resmi Gazete'de yayımlanarak 01.03.2016 tarihinde yürürlüğe giren Yargıtay Ceza Dairelerinin görevlerini düzenleyen (II) numaralı bölümün ortak hükümler başlığının 7. bendinde, "Ceza Dairelerinin görevlerinin belirlenmesinde, mahkumiyet kararlarında mahkeme hükmündeki, mahkumiyet dışındaki kararların temyiz incelemesinde ise dava açan belgedeki nitelenen suç esas alınır” , 9. bendinde ise “Birden fazla suçun yer aldığı hükümlerin temyiz incelemesi, incelemeye konu suçlardan yaptırımı en ağır olanına bakmakla görevli dairece yapılır. Çeşitli suçlara ilişkin açılan davalardan en ağırı belirlenirken de suçun temel şekline göre hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır, üst sınırların eşit olması halinde ise alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu kabul edilir. Hapis cezası ile birlikte öngörülen adli para cezaları ise, her iki suça ilişkin hapis cezalarının alt ve üst sınırlarının eşit olması halinde nazara alınır” hükümlerine yer verilmiştir.
+İncelenen dosya içeriğine göre; iddianamede anlatılan ve sevk maddeleri gösterilen "mala zarar verme" suçunun cezası TCK'nın 151/1. maddesinde dört aydan üç yıla kadar hapis; "silahla tehdit" suçunun cezası ise aynı Kanun'un 106/2-a maddesi uyarınca iki yıldan beş yıla kadar hapis cezasından ibaret olduğu gözetildiğinde,
+Temyiz kapsamına, iddianamedeki sevk maddelerine ve gerekçeli karardaki nitelendirmeye göre, Yargıtay Kanunu'nun Değişik 14. maddesi ve Yargıtay Başkanlar Kurulu'nun 26/02/2016 tarihli işbölümü uyarınca temyiz incelemesinin 4. Ceza Dairesi'nin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 08/12/2016 tarihinde oybirliği ile karar verildi.
