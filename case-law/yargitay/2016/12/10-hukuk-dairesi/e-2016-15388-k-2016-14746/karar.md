@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2016/15388 E. , 2016/14746 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre davacı vekilinin tüm, davalı vekilinin aşağıda belirtilen temyiz itirazları dışında kalan sair temyiz itirazlarının reddine,
+2-Davanın yasal dayanağı 1479 sayılı Kanunun 63. maddesidir. Anılan madde kapsamında Kuruma tanınan rücu hakkı halefiyet esasına dayanmayan, kanundan doğan bağımsız rücu hakkı niteliğindedir. 63. madde de “yapılan yardımların ilk peşin değeri için Kurum rücu eder” dendiğine göre yasanın buyurucu nitelikte olan bu hükmünün aksine kural olarak ilk peşin değerin altında bir rücu alacağına hükmolunamaz. Ancak, Kurumun, sigortalı veya hak sahiplerine bağladığı ilk peşin değerli gelirden fazlasını isteme hakkı bulunmadığı gibi; bağlanan aylığın kesildiği veya kesilmesi gereğinin yargılama sürecinde ortaya çıktığı durumlarda, Kurumun ödemediği veya ödemeyecek olduğu ilk peşin değer kesimini rücuan isteyemeyeceği yönü de, tazmine yönelik davada gözetilmesi gereken genel ilkeler arasında bulunmaktadır.
+Davaya konu somut olayda, hak sahiplerinden ...’in 19.12.2006, ...’nin ise 08.10.2008 tarihinde evlenmeleri nedeniyle aylıklarının fiili ödemeye dönüştüğü gözetilmemiştir. Öncelikle davacı kurumdan anılan hak sahiplerine yapılan fiili ödeme miktarları sorulmalı ve yapılacak değerlendirmede, ilk peşin sermaye değerli gelirin kusur karşılığı, fiili ödeme miktarından düşük ise o takdirde ilk peşin sermaye değerine itibar edilmesi; aksine fiili ödeme miktarı ilk peşin değerden düşük ise o takdirde de fiili ödeme miktarının esas alınması gerekmektedir. Ayrıca hak sahiplerine yapılan evlenme ödeneğinin de Kurum zararı içinde olduğu dikkate alınmalıdır.
+Mahkemenin, yukarıda açıklanan maddi ve hukuki esaslar doğrultusunda yargılama yaparak, elde edilecek sonuca göre karar vermesi gerekirken, eksik inceleme sonucu yazılı şekilde hüküm kurması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 08.12.2016 gününde oybirliğiyle karar verildi.
