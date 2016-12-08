@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9833 E. , 2016/9603 K.
+
+"İçtihat Metni"Kasten yaralama, hakaret, mala zarar verme ve 6136 sayılı Yasaya muhalefet suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; ... 1. Ağır Ceza Mahkemesiyle ... 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 20/04/2016 gün ve 2016/139 E. 2016/192 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/12/2016 tarihinde oybirliğiyle karar verildi.
