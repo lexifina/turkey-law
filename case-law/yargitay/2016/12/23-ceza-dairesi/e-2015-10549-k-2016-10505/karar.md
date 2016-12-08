@@ -1,0 +1,13 @@
+23. Ceza Dairesi 2015/10549 E. , 2016/10505 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 62, 50/1-a ve 52 maddeleri gereğince hapisten çevrili 6.000 TL adli para cezası ve doğrudan verilen 500 TL adli para cezası ile mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+İnternet üzerinden okey oynadığı sırada katılan ile tanışan sanığın, katılanla İzmir'de buluştuklarında kendisini Denizli'de görevli doktor Cenk Güven olarak tanıtarak, evlenme niyeti olmamasına rağmen, önce duygusal bağ kurduğu, ardından da evleneceği hususunda katılanın inanmasını sağlayarak, İzmir'de bulunan özel hastanede çalışmaya başlayabilmesi için harç yatırması gerektiğini söyleyerek katılandan 2.700 TL para aldığı, ancak katılanın bir süre sonra sanığın doktor olmadığı öğrendiği, sanığın bu surette hileli eylemlerle haksız menfaat temin ettiği, sanığın tevil yollu ikrar içeren savunması, katılan beyanı, mesaj tespit tutanağı ve tüm dosya kapsamından anlaşıldığından, mahkemenin suç vasfına ve sübuta yönelik kabulünde bir isabetsizlik görülmemiş olup,
+Sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1) 02/12/2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı Kanun'un 253. maddesinin (b) bendine eklenen 6. alt bendi ile TCK'nın 157. maddesinde düzenlenen basit dolandırıcılık suçunun uzlaştırma kapsamına alınmış olması ve bu düzenlemenin sanık lehine olması karşısında; söz konusu kanun değişikliğine göre, sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+2) Kabule göre de, Yargıtay Ceza Genel Kurulunun 19.06.2007 tarih ve 2007/10-108 E., 2007/152 K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, yeterli ve yasal gerekçe gösterilmeksizin sanık hakkında hükmolunan adli para cezasının alt sınırın üzerinde “30 gün” olarak tayin edilmesi,
+3) Mahkeme masrafı olarak yapılan toplam 16,00 TL yargılama giderinin 6183 sayılı Kanun'un 106/1. maddesinde belirlenen 20 TL'den az olması nedeniyle 6352 sayılı Kanun'un 100. maddesi ile eklenen 5271 sayılı CMK'nın 324/4 maddesi gereğince Devlet Hazinesine yükletilmesi yerine sanıktan tahsiline karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 6723 sayılı Kanun'un 33. maddesi ile değişik 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMK'nın 321. maddesi uyarınca BOZULMASINA, 08/12/2016 tarihinde oybirliğiyle karar verildi.
