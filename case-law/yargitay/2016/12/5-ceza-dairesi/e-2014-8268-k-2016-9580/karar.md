@@ -1,0 +1,14 @@
+5. Ceza Dairesi 2014/8268 E. , 2016/9580 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhmali davranışla görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Her ne kadar suç tarihi 28/11/2005 olarak kabul edilmiş ise de katılan hakkında verilen ... Ağır Ceza Mahkemesinin 09/12/2004 tarih, 2004/358 sayılı kararının sanığa tebliğ edildiği tarih ile bu tebliğe göre kararın kesinleşme tarihi araştırılıp suç tarihi kesin olarak belirlendikten sonra sonucuna göre sanığın hukuki durumunun tayin ve takdiri ile hakkında zamanaşımı hükümlerinin tatbik edilip edilmeyeceğinin tespiti gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+5271 sayılı CMK'nın 231/5. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması kararının verilebilmesi için, aynı maddenin 6. fıkrasında zararın ödenmesi koşulu öngörülmüş ise de, bu koşulun aranabilmesi için suçun niteliği veya işleniş biçimine ve doğurduğu sonuçlarına göre ortada maddi bir zararın bulunmasının zorunlu olduğu, Yargıtay Ceza Genel Kurulunun, Dairemizce de benimsenen 03/02/2009 tarih ve 2008/11-250 Esas, 2009/13 sayılı Kararında da açıklandığı üzere, CMK'nın 231/6-c maddesinde düzenlenen "giderilmesi gereken zarar" kavramının, somut, belirlenebilir maddi zarar olduğu, buna karşın dava konusu edilen eylem itibariyle, katılanın giderilmesi gereken somut ve maddi bir zararının belirlenmediği gözetilerek, CMK'nın 231. maddesinin uygulanmasına engel sabıkası bulunmayan sanığın kişilik özellikleri ve duruşmadaki tutum ve davranışları irdelenerek yeniden suç işleyip işlemeyeceği hususunda ulaşılacak kanaate göre, hükmün açıklanmasının geri bırakılmasının gerekip gerekmediğine karar verilmesi gerekirken, 231/6. maddedeki objektif ve subjektif koşullar
+değerlendirilmeksizin, "katılanın belirlenemeyen maddi zararının söz konusu olması" şeklindeki yasal ve yeterli olmayan gerekçelerle CMK'nın 231/5. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Yüklenen suçu TCK'nın 53/1-e maddesindeki hak ve yetkiyi kötüye kullanmak suretiyle işleyen ve adli para cezası ile cezalandırılmasına karar verilen sanık hakkında, 53/5. maddesi gereğince hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321 ve 326/son maddeleri uyarınca BOZULMASINA, 08/12/2016 tarihinde oybirliğiyle karar verildi.
