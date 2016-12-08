@@ -1,0 +1,19 @@
+4. Hukuk Dairesi 2016/9671 E. , 2016/11985 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Sanayi Bölge Müdürlüğü vekili Avukat ... tarafından, davalı ... ... Tesisleri A.Ş. aleyhine 13/11/2013 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 22/10/2014 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davalının diğer temyiz itirazları yönünden;
+Dava, 2004 sayılı İcra İflas Kanunu’nun 67. maddesine dayalı itirazın iptali ve icra inkar tazminatı istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş; karar davalı tarafından temyiz edilmiştir.
+Davacı, davalının aidat borcunu ödememesi nedeniyle davalı aleyhine ... 2. İcra Müdürlüğünün 2013/1140 esas dosyasıyla icra takibi başlatıldığını, davalının yapılan takibe itiraz ettiğini belirterek davalının itirazının iptaline ve icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
+Davalı, davanın reddedilmesi gerektiğini savunmuştur.
+Mahkemece, bilirkişi raporu benimsenerek davanın kısmen kabulüne karar verilmiş; ayrıca asıl alacak miktarı üzerinden davacı lehine %20 oranında icra inkar tazminatına hükmedilmiştir.
+İcra İflas Kanunu’nun 67/2. maddesi gereğince itirazın iptali davalarında borçlunun icra inkâr tazminatı ile sorumlu tutulabilmesi için itirazında haksız ve alacağın likit olması zorunludur.
+İcra inkar tazminatının kanuna konuluş amacı borçlu olduğu miktarı bilebilecek veya bu miktarı tayin edebilecek durumda olan borçlunun, ödeme emrinin tebliği üzerine borcunu inkar etmesini önlemektedir.
+İcra inkar tazminatına hükmedilebilmesi için takibe konu alacağın likit olması zorunludur. Likit bir alacaktan söz edilebilmesi için ise; ya alacağın gerçek miktarının belli ve sabit olması ya da borçlusu tarafından belirlenebilmesi için bütün unsurların bilinmesi veya bilinmesinin gerekmekte olması; böylece, borçlunun borç tutarını tahkik ve tayin etmesinin mümkün bulunması; başka bir ifadeyle, borçlunun bizzat kendisinin ne kadar borçlu olduğunu tespit edebilir durumda olması gerekir. Bu koşullar yoksa, likit bir alacaktan söz edilemez.
+Somut olayda; dava konusu alacağın varlığı ve miktarı yargılama yapılarak toplanan deliller ve bilirkişi raporu alınarak yapılan hesaplamalar sonucu saptanmış, davacının davasının kısmen kabulüne karar verilmiş olduğundan, dava konusu alacak likit değildir.
+Dolayısıyla itirazın iptali halinde alacaklının icra inkar tazminatı isteyebilmesi için gerek uygulamada, gerekse öğretide öngörülen alacaktaki "likit olma" yani muayyenlik ve belirlenebilirlik koşulu somut olayda gerçekleşmemiştir.
+Hal böyle olunca mahkemece, takip konusu alacak miktarının tespiti yargılamayı gerektirdiğinden, mahkemece yasal koşulları bulunmadığı halde, icra inkar tazminatına hükmedilmesi usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasının icra inkar tazminatına ilişkin (2) numaralı paragrafının hüküm fıkrasından çıkarılmasına, davalının diğer temyiz itirazlarının (1) nolu bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 08/12/2016 gününde oybirliğiyle karar verildi.
