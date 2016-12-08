@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2016/8365 E. , 2016/14736 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, sigorta başlangıç tarihinin tespiti istemine ilişkindir.
+Mahkemece, Hukuk Muhakemeleri Kanununun 150. maddesinin 5. fıkrası gereği davanın açılmamış sayılmasına karar verilmiştir.
+Hükmün, davacı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun “Tarafların Duruşmaya Gelmemesi, Sonuçları ve Davanın Açılmamış Sayılması” başlığını taşıyan 150. maddesinin 1. fıkrasında “Usulüne uygun şekilde davet edilmiş olan taraflar, duruşmaya gelmedikleri veya gelip de davayı takip etmeyeceklerini bildirdikleri takdirde dosyanın işlemden kaldırılmasına karar verilir.” hükmüne, 4. fıkrada “Dosyası işlemden kaldırılmış olan dava, işlemden kaldırıldığı tarihten başlayarak üç ay içinde taraflardan birinin dilekçe ile başvurusu üzerine yenilenebilir. Yenileme dilekçesi, duruşma gün, saat ve yeri ile birlikte taraflara tebliğ edilir. Dosyanın işlemden kaldırıldığı tarihten başlayarak bir ay geçtikten sonra yenileme talebinde bulunulursa, yeniden harç alınır, bu harç yenileyen tarafça ödenir ve karşı tarafa yüklenemez. Bu şekilde harç verilerek yenilenen dava, eski davanın devamı sayılır.” hükmüne yer verilmiştir.
+Aynı Kanunun 320. maddesinde ise, "(...4) Basit yargılama usulüne tabi davalarda, işlemden kaldırılmasına karar verilmiş olan dosya, yenilenmesinden sonra takipsiz bırakılırsa, dava açılmamış sayılır." düzenlemesine yer verilmiştir.
+Mahkemece, verilen kararda dosyanın 13.02.2014 tarihinde davacı tarafından takip edilmemesi üzerine işlemden kaldırıldığı, davacının yenileme dilekçesi üzerine yargılamaya devam edildiği, ancak bir önceki oturumda hazır bulunan davacının 04.02.2016 tarihli celseye katılmadığı, mazeret de bildirmemesi nedeniyle davanın açılmamış sayılmasına karar verilmiş ise de, davacının 13.02.2014 tarihli duruşmaya katıldığı, ilk kez 04.02.2016 tarihli duruşmaya mazeret bildirmeksizin katılmadığı
+anlaşılmakla, açılmamış sayılmasına karar verilmesi şartlarının gerçekleşmediği gözetilmeksizin, yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 08.12.2016 gününde oybirliğiyle karar verildi.
