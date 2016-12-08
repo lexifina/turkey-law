@@ -1,0 +1,16 @@
+19. Ceza Dairesi 2016/227 E. , 2016/23230 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre,
+1 ) İİK’nın 333/a maddesine aykırılıktan kurulan hükümlere yönelik incelemede,
+Sanıklara isnat edilen “ticari işletme yöneticisinin alacaklıları zarara sokmak kastı ile borcu ödmemesi” suçunun oluşması için, takibin kesinleştiği tarih itibariyle şirketin borcu ödeme gücüne sahip olması ve şirketin hukuken veya fiilen yönetim yetkisine sahip olan şirket yetkilisinin alacaklıyı zarara uğratmak kastıyla şirket borcunu ödememesi gerekmekte olup, takibin kesinleştiği tarih itibariyle şirketin borcu ödeme gücüne sahip olup olmadığının tespiti için borçlu şirket defter ve belgeleri ile banka hesapları üzerinde karşılaştırılmalı olarak bilirkişi marifeti ile inceleme yaptırılıp, sonucuna göre sanığın hukuki durumlarının takdiri gerekirken, takibin kesinleştiği tarih itibariyle şirketin ödeme gücünü belirlemekten uzak, sadece 2009 yılına ait kurumlar vergisi beyannamesi ve ekindeki bilançoya göre düzenlenmiş yetersiz bilirkişi raporu dayanak yapılarak yazılı şekilde sanığın mahkumiyetine karar verilmesi,
+2 ) İİK’nın 345/a maddesine aykırılıktan kurulan hükümlere yönelik incelemede,
+İİK’nın 345/a maddesindeki suçun oluşabilmesi için, aynı Kanun'un 179 ve 6762 sayılı TTK'nın 324. maddesinde öngörülen koşullarda şirketin aktif ve pasif durumunun belirlenerek sonucuna göre şirketin iflasının istenmesi şartlarının bulunup bulunmadığının tespit edilmesi gerektiği cihetle, borçlu şirkete ait ticari defterler ve kayıtlar temin edilip, hakkındaki kesinleşmiş icra takipleri de getirtilerek, şirketin pasifine eklendikten sonra bilançolar ve banka hesapları da esas alınarak karşılaştırılmalı bilirkişi incelemesi yaptırılıp, şikayet tarihi olan 2010 yılı itibariyle şirketin iflasının istenmesi şartlarının oluşup oluşmadığı saptanıp, sonucuna göre hukuki durumunun takdiri gerekirken, şirketin aktif ve pasif durumunu tam olarak belirlemekten uzak, dönem varlıklarının ve borçlarının neler olduğunu açıkça belirtmeyen ve denetime elverişli olmayan ve suç tarihiyle ilgisi bulunmayan 2008 yılına ait kurumlar vergisi bilançosu ve gelir tablosu üzerinden yapılan bilirkişi raporu esas alınarak eksik kovuşturma ile yazılı şekilde mahkumiyet kararı verilmesi,
+Kabule göre de;
+İİK'nın 345/a maddesinde "...on günden üç aya kadar hapis cezası ..." öngörüldüğü halde, sanığın 3 aya kadar hapis ile cezalandırılmasına ve doğrudan adli para cezası öngörülmediği halde adli para cezasına hükmedilmesi,
+Kanuna aykırı ve şikayetçi vekili, sanık ... müdafii ve sanık ...’ün temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye uygun olarak HÜKÜMLERİN, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 08.12.2016 tarihinde oybirliğiyle karar verildi.
