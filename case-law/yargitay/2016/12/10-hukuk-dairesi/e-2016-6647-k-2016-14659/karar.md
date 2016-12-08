@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/6647 E. , 2016/14659 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... ... adına Av. ... 2-.... 3-.... 4-... aralarındaki dava hakkında ...Asliye Hukuk (İş) Mahkemesinden verilen 22.10.2015 günlü ve 2015/424-2015/546 sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+7201 sayılı Tebligat Kanunu'nun 12. maddesine göre, tüzel kişilere tebligat yetkili temsilcilerine yapılır. Gıyabi hükmün davalılardan “....’nin” Ticaret sicilinden faaliyet durumu sorularak, sicilde kayıtlı bulunan adresine mevzuat hükümlerine ve usûlüne uygun olarak tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi gereğince, Hukuk Usûlü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 08.12.2016 gününde oybirliğiyle karar verildi.
