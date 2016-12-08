@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2015/18881 E. , 2016/12973 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanık hakkında kuruma abone olmadan kayıtsız sayaçtan elektrik kullanıldığına dair kaçak tespit tutanaklarının düzenlenmesi karşısında; sanığın işyerinde kullanılan elektrik sayacının tüketimi eksik gösterip göstermediği veya sayaca tüketim miktarının belirlenmesini engelleyecek şekilde müdahale edilip edilmediğinin tespit edilebilmesi için kuruma kaydı bulunmayan sayacın kullanıcı tarafından istenildiği zaman değiştirilmesinin mümkün olduğu da dikkate alınarak; sanığın suça konu yerde ne kadar süredir çalıştığının ve kaçak ya da usulsüz kullanımın ne zaman başladığının kesin olarak saptanması, sanık suça konu yerde halen çalışıyor ise keşif yapılıp kurulu güç belirlenmek suretiyle; çalışmıyor ise tespit tutanağında belirtilen devreden geçen akım miktarına göre ve sanık hakkında düzenlenen tutanaklardan hareket edilerek her tutanak için ayrı ayrı kullanılan elektrik miktarı ile endeks değerinin uyumlu olup olmadığı ve usulsüz kullanım bedelleri konusunda teknik bilirkişiden rapor alınıp, sanığın karşılıksız yararlanma kastıyla hareket edip etmediği değerlendirilmeden, eksik inceleme ve araştırma sonucu yazılı şekilde karar verilmesi,
+2-Suç kastının varlığı halinde, 02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanun'un Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığın kurumun zararını giderip gidermediği sorularak, gidermediğinin tespiti halinde, “bilirkişi tarafından her tutanak için ayrı ayrı tespit edilecek vergiler dahil cezasız kaçak kullanım bedeline ilişkin zarar miktarını gidermeleri halinde 6352 sayılı Yasa'nın Geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre, karar verilmesi gerektiğinin düşünülmemesi,
+
+.../...
+
+Bozmayı gerektirmiş, sanık ...'nun temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı tebliğnameye uygun olarak BOZULMASINA, 08.12.2016 gününde oy birliğiyle karar verildi.
