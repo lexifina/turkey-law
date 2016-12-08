@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/17940 E. , 2016/14714 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-... 2-... 3- ... İnş. Gıda Pet. Ürün. Paz. San. Ve Tic. Ltd. Şti arasındaki dava hakkında ... Asliye Hukuk Mah. (İş Mah. Sıf) verilen 7.4.2015 günlü ve 2015/8 E.- 2015/190 K. sayılı hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dava, rucüan tahsil istemine ilişkin olup, mahkemece, davacı Kurum vekilinin 07.07.2015 tarihli celsede alacağı tahsil ettik yönündeki beyanları doğrultusunda, kurumdan tahsil edilen miktar ve tahsil tarihi sorulmaksızın yazılı şekilde karar verildiği anlaşılmaktadır.
+Gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin; davalı Kurumdan alacağın hangi tarihte ne kadar ve kimin tarafından ödendiğinin sorularak ödeme belgesi ve makbuzların onaylı suretinin davalı Kurumdan celbedilip, eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 08.12.2016 gününde oybirliğiyle karar verildi.
