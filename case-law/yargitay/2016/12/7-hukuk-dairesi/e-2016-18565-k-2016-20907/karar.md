@@ -1,0 +1,5 @@
+(Kapatılan) 7. Hukuk Dairesi 2016/18565 E. , 2016/20907 K.
+
+"İçtihat Metni" Mahkemesi :İş Mahkemesi
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle işverence 6 iş günlük hak düşürücü süre içerisinde iş akdinin feshedilip edilmediği dosya içeriğinden anlaşılamamakta ise de fesih tarihi itibariyle taraflar arasındaki güven ilişkisinin zedelendiği ve iş ilişkisinin devamının beklenemeyeceği ve en azından feshin geçerli bir nedeni olduğu, 6 iş günü içerisinde feshin gerçekleşip gerçekleşmediğinin ileride açılması muhtemel alacak davasında tartışılması gerektiği anlaşıldığından davacının yerinde bulunmayan tüm temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davacıdan temyiz harcı peşin alındığından yeniden alınmasına yer olmadığına, 09.12.2016 gününde oybirliğiyle KESİN olarak karar verildi.
