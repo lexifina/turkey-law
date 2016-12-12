@@ -1,0 +1,16 @@
+(Kapatılan) 18. Hukuk Dairesi 2016/10687 E. , 2016/12891 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca,... parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesinin duruşmalı olarak yapılması davalılar vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan 05.05.2015 gününde temyiz edenlerden davalı vekili Av.... ile davacı vekili Av.... geldiler. Gelen vekillerin sözlü açıklamaları dinlendikten sonra dosya eksiklik nedeniyle mahalline geri çevrilmiş olup bu kez iade edilmekle dosyadaki bilgi ve belgeler okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+A-Davacı vekilinin temyiz itirazlarının incelenmesinde;
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu'nun 14/3. maddesi uyarınca kamulaştırma davalarında paydaşlar arasında zorunlu dava arkadaşlığı yoktur. Temyize konu miktar her bir paydaş açısından karar tarihi itibariyle 1.890,00 TL.sını geçmemektedir. HUMK.nun 5219 sayılı Yasa ile değişik 427. maddesinin ikinci fıkrası uyarınca miktar veya değeri 1.890,00 TL'yi geçmeyen kararlar kesin olduğundan miktar yönünden temyiz dilekçesinin REDDİNE,
+B- Davalı vekilinin temyiz itirazlarının incelenmesinde;
+1-Dava konusu taşınmazın bulunduğu yörede 2013 yılında meydana gelen ani ısı düşüklüğü sebebiyle verimde azalma olduğu bilirkişi raporunda açıklandığından ilçe tarım müdürlüğünün zeytin için bildirdiği son üç yılın, kuru şartlardaki (2011-2012-2013 yılları) verim, fiyat ve üretim giderlerinin ortalaması alınmak suretiyle zeytinin bulunduğu arazinin m² değerinin belirlenmesi gerekirken, 2012-2013 yıllarına ait verimde aritmetik ortalamaya göre hesaplama yapıldığı belirtilmek suretiyle zeytinin verimini 580 kg, satış fiyatını 3 TL, masrafını 696 TL üzerinden hesaplayan bilirkişi raporuna göre hüküm kurulmuş olması,
+2-Dava konusu taşınmazın bulunduğu yer, konumu ve bilirkişi raporunda belirtilen objektif değer artışına etki eden hususlar dikkate alındığında, %125 oranında objektif değer artışı uygulanması gerekirken, %3 objektif artış veren bilirkişi raporunun karara esas alınması,
+3-Mahkemece tespit edilen 978,97 TL kamulaştırma bedeli ile ... 2. Asliye Hukuk Mahkemesinin 2013/65 E. 2013/155 K. sayılı kararında tespit edilen 797,54 TL bedel arasındaki fark olan 181,43 TL nin davalılara ödenmesine karar verilmesi gerekirken, farkın davalılardan alınarak davacıya verilmesine karar verilmesi, ayrıca aradaki 181,43 TL fark için dava tarihinden itibaren dört aylık sürenin dolduğu tarihi takip eden tarihten, karar tarihine kadar faiz uygulanması gerekirken uygulanmamış olması,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, Yargıtay duruşmasında vekille temsil edilen davalı yararına takdir edilen 1.350,00 TL vekalet ücretinin davacıdan alınarak davalı tarafa verilmesine, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 12.12.2016 gününde oybirliğiyle karar verildi.
