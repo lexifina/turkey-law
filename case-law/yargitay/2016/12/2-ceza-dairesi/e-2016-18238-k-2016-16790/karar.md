@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2016/18238 E. , 2016/16790 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Oluşa ve dosya içeriğine göre mahkemenin kabul ve değerlendirmesinde bir isabetsizlik görülmediğinden, tebliğnamenin suçun teşebbüs aşamasında kaldığından bahisle hırsızlık suçundan kurulan hükme ilişkin bozma isteyen düşüncesine katılınmamış, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydında yer alan ve daha ağır cezayı içeren Alaşehir 1. Asliye Ceza Mahkemesi'nin 14/03/2014 tarih ve 46-166 sayılı kararının tekerrüre esas alınması gerekirken, Alaşehir Ağır Ceza Mahkemesi'nin 29/03/2011 tarih ve 8-65 sayılı kararının mükerrirliğe esas alınması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 1412 sayılı CMUK’nun 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, sanık hakkında Alaşehir 1. Asliye Ceza Mahkemesi'nin 14/03/2014 tarih ve 46-166 sayılı kararına konu silahla tehdit suçundan verilen 5 yıl hapis cezasına ilişkin mahkumiyet kararının mükerrirliğe esas alınmasına, ancak karşı temyiz bulunmaması nedeniyle 1412 sayılı CMUK'nun 326/son maddesi uyarınca sanığın kazanılmış hakkı korunarak, 5275 sayılı Kanun'un 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın, Alaşehir Ağır Ceza
+Mahkemesi'nin 14/03/2014 tarih ve 46-166 sayılı kararına konu 4 yıl 2 ay hapis cezası esas alınarak belirlenmesine karar verilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 12/12/2016 gününde oybirliğiyle karar verildi.
