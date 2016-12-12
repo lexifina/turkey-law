@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2015/8840 E. , 2016/7575 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Ayrıntısı Yargıtay Ceza Genel Kurulu'nun 30.03.1992 gün ve 80/98 sayılı kararında da belirtildiği üzere, belgede sahtecilik suçlarında, "ilgilinin rızası" hukuka uygunluk nedeni değilse de önceden verilen rızanın suç kastını etkileyebileceğinin kabul edilmesi gerektiği, söz konusu rızanın açık veya zımni olabileceği cihetle; sanığın eşinin imzasını taklit ederek ve tarih ve bedel kısımlarında tahrifat yaparak suça konu iki adet çeki katılanlara vermek suretiyle resmi belgede sahtecilik suçunu işlediği iddia ve kabul edildiği; sanığın aşamalarda eşi adına çek keşide etme hususunda kendisinden vekaletname aldığını savunmuş ve söz konusu vekaletnameyi temyiz aşamasında dosyaya sunmuş olması, sanığın eşi olan ...'un kendisi adına çek imzalama hususunda sanığa vekaletname verdiğini ifade etmiş olması karşısında sanığın eşi olan .....'nin bilgisi ve rızası dahilinde suça konu çekleri düzenlediğinin kabulü gerekeceği, dolayısıyla sanığın üzerine atılı suçun kast unsuru yönünden oluşmadığı ve suça konu çeklerin dosya içerisinde bulunan fotokopilerinden yapılan gözlemde üzerlerinde yapılmış olan tahrifatların aldatma kabiliyetine haiz bulunmadığı görülmekle sanığın unsurları itibariyle oluşmayan suçtan beraatine karar verilmesi gerektiği gözetilmeden, yazılı şekilde mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasa'nın 8/1. madesi uyarınca isteme aykırı olarak BOZULMASINA, 12.12.2016 gününde oybirliği ile karar verildi.
