@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2016/19583 E. , 2016/16793 K.
+
+"İçtihat Metni"
+
+Suç eşyasının satın alınması veya kabul edilmesi suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanun’un 165/1, 62/1 ve 52/2. maddeleri uyarınca 3.000,00 Türk lirası adlî para cezası ile cezalandırılmasına dair SOMA 2. Asliye Ceza Mahkemesinin 08/10/2015 tarihli ve 2015/208 esas, 2015/885 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 26/10/2016 gün ve 2016/Kyb sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 25/11/2016 gün ve 2016/391140 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre, Soma Cumhuriyet Başsavcılığınca düzenlenen 17/02/2015 tarihli iddianamede, sanık hakkında hırsızlık suçundan cezalandırılması için kamu davası açılmadığı halde, 5271 sayılı Ceza Muhakemesi Kanunu’nun 225/1. maddesinde yer alan, "Hüküm, ancak iddianamede unsurları gösterilen suça ilişkin fiil ve faili hakkında verilir." şeklindeki düzenlemeye aykırı olarak, hakkında açılmış dava bulunmayan ve iddianamede anlatılış tarzına göre unsurları gösterilmeyen 5237 sayılı Kanun'un 165/1. maddesinde düzenlenen suç eşyasının satın alınması veya kabul edilmesi suçundan sanığın cezalandırılmasına karar verilmesinde isabet görülmediğinden 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+5237 sayılı TCK'nın 165. maddesinde hapis cezası yanında adli para cezası da öngörüldüğü halde, hapis cezası yanında ayrıca adli para cezasına hükmedilmemesi hususu da belirlenmiş olup, bu yönden de kanun yararına bozma isteminde bulunulup bulunulmayacağının takdiri için dosyanın Adalet Bakanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 12.12.2016 tarihinde oybirliğiyle karar verildi.
