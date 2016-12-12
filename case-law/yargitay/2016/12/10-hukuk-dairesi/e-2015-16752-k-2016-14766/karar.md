@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2015/16752 E. , 2016/14766 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, hak sahibi konumunda yer alan davacıya bağlanan ölüm aylığının 5510 sayılı Kanun hükümleri gereğince kesilmesi yönündeki davalı SGK Başkanlığı işleminin iptali ile borçlu olmadığının tespiti istemine ilişkindir.
+Mahkemece, ilâmında belirtilen gerekçelerle davanın görev yönünden reddine karar verilmiş ancak yargılama giderleri ile ilgili hüküm kurulmamıştır. Kararın temyiz edilmeksizin kesinleşmesi üzerine davalı Kurum’un talebiyle, ek karar verilerek yargılama giderleri davacı üzerinde bırakılarak, davalı Kurum lehine vekalet ücretine hükmedilmiştir.
+Söz konusu ek kararın, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Hukuk Muhakemeleri Kanununun 331. maddesinin 2. fıkrasında “Görevsizlik, yetkisizlik veya gönderme kararından sonra davaya bir başka mahkemede devam edilmesi hâlinde, yargılama giderlerine o mahkeme hükmeder. Görevsizlik, yetkisizlik veya gönderme kararından sonra davaya bir başka mahkemede devam edilmemiş ise talep üzerine davanın açıldığı mahkeme dosya üzerinden bu durumu tespit ile davacıyı yargılama giderlerini ödemeye mahkûm eder.” Hükmüne yer verilmiş, anılan Kanunun 20. maddesinde de görevsizlik ve yetkisizlik kararı verilmesi halinde yapılacak olan işlemler belirlenmiştir.
+Yargı yolunun caiz olmaması nedeni ile dava şartı bulunmadığı gerekçesi ile davanın usulden reddine dair verilen karar görevsizlik kararı niteliğinde değildir ve bu halde yapılması gereken işlemler İdari Yargılama Usulü Kanununda belirlenmiş olup 2577 sayılı İYUK 3 ve devamı maddelerine göre, Mahkemece eldeki davada idari yargı düzenindeki hangi mahkemenin görevli olduğuna ve dava dosyasının o mahkemeye gönderilmesine karar verilmesi ise mümkün değildir.
+Hâl böyle olunca, eldeki davada yargılama giderlerinin ve bu kapsamdaki vekalet ücretinin görevsizlik kararının verildiği asıl hükümle karara bağlanması gerekirken Mahkemece, ek kararla yargılama giderleri ve vekalet ücretine hükmedilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle 12.05.2014 tarihli ek kararın BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 12.12.2016 gününde oybirliğiyle karar verildi.
