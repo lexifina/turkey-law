@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/9084 E. , 2016/14828 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına Av. ... 2-SGK Başkanlığı adına Av. ... araslarndaki dava hakkında ... 1. Asliye Hukuk (İş) Mahkemesinden verilen 19.12.2014 günlü ve 2013/103-2014/930 sayılı hükmün, temyizen incelenmesi davacı Avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Mahkemece, davacı vekiline temyiz harç ve masraflarını yatırması için verilen 7 günlük kesin süreye rağmen temyiz harç ve masraflarının yatırılmadığı gerekçesiyle temyiz isteğinin reddine 16.03.2015 tarihli ek karar ile karar verildiği ancak anılan kararın tebligat parçasının dosya içerisinde bulunmadığı anlaşılmakla; ek kararın tebligat parçası dosya arasına celbedildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 12.12.2016 gününde oybirliğiyle karar verildi.
