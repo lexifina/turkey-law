@@ -1,0 +1,15 @@
+4. Hukuk Dairesi 2016/12827 E. , 2016/12073 K.
+
+"İçtihat Metni"
+MAHKEMESİ :....
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine .... gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın zamanaşımı nedeniyle reddine dair verilen 06/04/2016 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, hakaret yoluyla kişilik haklarına saldırıdan kaynaklanan manevi tazminat istemine ilişkindir. Mahkemece, davanın zamanaşımı nedeniyle reddine karar verilmiş; karar, davacı vekili tarafından temyiz edilmiştir.
+Davacı; davalı ile komşu olduklarını, aralarında önceye dayalı husumet bulunduğunu, olay günü de yanından geçerken arabasının camını açarak kendisine hakaret ettiğini, bu durumun kişilik haklarına saldırı niteliğinde olduğunu iddia ederek, uğranılan zararın tazmini isteminde bulunmuştur.
+Davalı, cevap dilekçesiyle istemin zamanaşımından ve esastan reddi gerektiğini savunmuştur.
+Mahkemece, manevi tazminat davalarında zamanaşımının haksız fiil tarihinden itibaren iki yıl olduğu, fail ve fiilin öğrenilmesinden itibaren iki yıl içerisinde davanın açılması gerektiği, davacının talebine konu olayın 18/03/2010 tarihinde gerçekleştiği, davanın 06/11/2015 tarihinde açıldığı, davacının haksız fiil sebebiyle manevi tazminat talebine ilişkin davasının zamanaşımına uğramış olduğu gerekçesiyle davanın zamanaşımı nedeniyle reddine karar verilmiştir.
+Olay tarihinde yürürlükte bulunan BK'nın 60/2. maddesinde (TBK.72) tazminat isteminin, ceza kanunlarının daha uzun bir zamanaşımı süresini öngördüğü cezayı gerektiren bir fiilden doğmuş olması halinde bu zamanaşımı süresinin uygulanacağı düzenlenmiştir.
+5237 sayılı Türk Ceza Kanunu 125. maddesinde bir kimseye onur, şeref ve saygınlığını rencide edebilecek nitelikte somut bir fiil veya olgu isnat eden veya sövmek suretiyle bir kimsenin onur, şeref ve saygınlığına saldıran kişinin, üç aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılacağı düzenlenmiştir. Aynı Yasa 66. maddesinde ise hakaret suçu yönünden dava zamanaşımı süresi sekiz yıl olarak belirlenmiştir.
+Davaya konu olayda; haksız fiil 18/03/2010 tarihinde gerçekleşmiş olup, olay sebebiyle davalı hakkında ..... Mahkemesi'nin ..... esas sayılı dosyasında kamu davası açılmış, yapılan yargılama sonunda .... cezası ile cezalandırılmasına ve hükmün açıklanmasının geri bırakılmasına karar verilmiştir.
+Şu halde; yukarıda belirtilen yasa maddeleri gereği davacının haksız fiil tarihinden itibaren sekiz yıl içinde tazminat davası açma hakkı vardır. Mahkemece, davanın esastan incelenerek bir karar verilmesi gerekirken eksik inceleme ve yanılgılı değerlendirme ile istemin zamanaşımından reddi doğru olmamış, bu durum kararın bozulmasını gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle davacı yararına BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 12/12/2016 gününde oybirliğiyle karar verildi.
