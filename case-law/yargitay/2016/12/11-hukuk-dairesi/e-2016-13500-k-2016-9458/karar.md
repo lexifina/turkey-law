@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2016/13500 E. , 2016/9458 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... (Kapatılan) 14. Asliye Ticaret Mahkemesi’nce verilen 01/10/2013 gün ve 2013/30-2013/72 sayılı hükmün Yargıtayca incelenmesi davalı ... ... Nakliyat ve Tic. A.Ş. vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Mahkemece verilen karar davalı .. .. ve Tic. A.Ş. vekili tarafından temyiz edilmiş ise de, yapılan incelemesinde, Dairemizin 14/09/2015 tarihli ilamı ile aleyhine hüküm kurulan ve yerleşme yeri yurtdışında olan davalı .... şirketine gerekçeli kararın tebliği ve temyiz süresinin beklenilmesinden sonra her halükarda mümeyyiz davalı vekilinin temyiz itirazlarının incelenmek üzere gönderilmesi için dosyanın mahalline geri çevrilmesine karar verildiği, geri çevirme kararı sonrası mahkemece, gerekçeli kararın Adalet Bakanlığı aracılığıyla davalı .... şirketine tebliğe çıkartıldığı ancak tebliğ evraklarının davalının belirtilen adreste bulunmadığı gerekçesiyle bila tebliğ iade edilmesi üzerine herhangi bir işlem yapılmaksızın dosyanın yeniden Dairemize gönderilmiş olduğu anlaşılmıştır.
+Bu itibarla, mahkemece, Dairemiz geri çevirme kararında da belirtildiği üzere, adı geçen davalıya gerekçeli kararın 7201 sayılı Tebligat Kanunu ve Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümleri gereğince usulüne uygun tebliği sağlanarak, yasal temyiz süresinin beklenilmesinden sonra her halükarda mümeyyiz davalı vekilinin temyiz itirazlarının incelenmek üzere Dairemize gönderilmesi için dosyanın mahalline geri çevrilmesine karar verilmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 12/12/2016 tarihinde oybirliğiyle karar verildi.
