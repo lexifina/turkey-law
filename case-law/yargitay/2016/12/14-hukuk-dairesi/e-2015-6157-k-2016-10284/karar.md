@@ -1,0 +1,11 @@
+14. Hukuk Dairesi 2015/6157 E. , 2016/10284 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVALILAR : ... v.d.
+
+Davacı vekili tarafından, davalılar aleyhine 12.09.2014 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 03.02.2015 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle dosya ve içerisindeki bütün evrak incelenerek gereği düşünüldü:
+K A R A R
+Hükmü temyiz eden tarafa ilamın tebliğ edildiği gün ile temyiz dilekçesinin mahkemeye veriliş günü arasında yasada öngörülen temyiz süresi geçmiştir. Mahkemece bu yön saptanmak suretiyle verilen temyiz isteminin reddine ilişkin kararda bir isabetsizlik bulunmamaktadır. Bu nedenle yerinde olmayan temyiz itirazlarının reddi ile temyiz isteminin reddine ilişkin hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 12.12.2016 tarihinde oybirliği ile karar verildi.
+
+....
