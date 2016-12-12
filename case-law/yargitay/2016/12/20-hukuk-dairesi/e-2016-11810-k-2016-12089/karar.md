@@ -1,0 +1,16 @@
+20. Hukuk Dairesi 2016/11810 E. , 2016/12089 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki davada ... ... 28. Asliye Hukuk ve ... ... 7. Tüketici Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeniyle yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dava, gayrimenkul satış vaadi ve kat karşılığı inşaat sözleşmesinden kaynaklanan tazminat istemine ilişkindir.
+... ... 28. Asliye Hukuk Mahkemesince, taraflar arasındaki ilişki 6502 sayılı Kanunun 3/1-(1) maddesinde sayılan Eser sözleşmesinden kaynaklanan ilişkidir. Tüketici olan davalı ile, ücret karşılığı bina inşa etme (eser) hizmeti sunmayı taahhüt eden davacı arasındaki eser sözleşmesinden doğan masraf ve zararların tahsiline ilişkin talep 6502 sayılı Kanunun 3/1-(1) maddesinde tanımlanan tüketici işleminden dağan talep olup, aynı Kanunun 73/1. maddesi uyarınca tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğabilecek uyuşmazlıklara ilişkin davalarda tüketici mahkemeleri davaya bakmakla görevli olduğu gerekçesiyle görevsizlik kararı verilmiştir.
+... ... 7. Tüketici Mahkemesi ise arsa payı karşılığı inşaat sözleşmeleri 818 sayılı BK'nın 155 vd. maddelerinde düzenlenen eser sözleşmelerinin kendine özgü bir türü olup, sözleşmenin bir tarafı arsa sahibi diğer tarafı yüklenicidir. Bu tür sözleşmelerde, arsa sahibinin, Tüketici Kanununda 3/1-(k) maddesindeki tüketici tanımına uymadığı gerekçesiyle görevsizlik kararı vermiştir.
+28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Kanunun 3/1-(l) maddesi "Gerçek veya tüzel kişilerle tüketiciler arasında kurulan eser sözleşmelerini" tüketici işlemi kapsamına almıştır. Kanunun 73/1. maddesinde ise tüketici işlemlerinden doğan davalarda tüketici mahkemelerinin görevli olduğu belirlenmiştir.
+6502 sayılı Kanunun 3. maddesi gerekçesinde eser sözleşmelerinin kanun kapsamına alınmasına herhangi bir açıklama getirilmemiştir. Ancak, kanunun sistematiği nazara alındığında kanunda zikredilen eser sözleşmelerinden kastın; ticari ve mesleki olmayan amaçlarla, salt kişisel ihtiyaçları için kullanma ve tüketme amacıyla gerçek ve tüzel kişi ile tüketici arasında yapılan eser sözleşmeleri olduğu anlaşılmaktadır. Arsa payı karşılığı inşaat sözleşmeleri, 818 sayılı BK'nın 155 vd. maddelerinde düzenlenen eser sözleşmelerinin kendine özgü bir türüdür. Bu sözleşmelerin bir tarafı arsa sahibi diğer tarafı yüklenicidir. Bu tür sözleşmelerde arsa sahibinin Tüketici Kanununda 3/1-(k) maddesindeki tüketici tanımına uymadığı anlaşılmaktadır.
+Arsa payı karşılığı inşaat sözleşmelerinde arsa sahibi açısından güdülen amaç, kullanmak için konut edinmek değil arsasını değerlendirmektir. Bu nedenle, arsa sahibinin arsa payı karşılığı inşaat sözleşmesi imzalarken güttüğü saikin 6502 sayılı Kanunda tanımlanan tüketicinin saikinden farklı olduğu gözden kaçırılmamalıdır.
+Bu durumda, davalılar, 6502 sayılı Kanunun 3/1-(k) maddesi uyarınca tüketici sayılamayacağından, eldeki davada uyuşmazlığın, HMK'nın 2. maddesi uyarınca genel hükümlere göre asliye hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince ... ... 28. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 12/12/2016 gününde oy birliğiyle karar verildi.
