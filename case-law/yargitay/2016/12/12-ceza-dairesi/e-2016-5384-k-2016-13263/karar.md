@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2016/5384 E. , 2016/13263 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 50, 52/2-4, 58/6-7. maddeleri gereğince
+mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, mahalli Cumhuriyet savcısının sair temyiz itirazlarının reddine, ancak;
+TCK'nın 58/6. maddesinde tekerrür halinde hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirileceği ve ayrıca mükerrir hakkında cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağının öngörüldüğü, mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbirlerinin yer aldığı 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 108. maddesinde ise, yalnızca mükerrirler hakkında tayin olunan özgürlüğü bağlayıcı ceza olan hapis cezalarının ne şekilde infaz edileceği belirtilmiş olup, bu maddede adli para cezasının infazı konusunda her hangi bir düzenlemenin bulunmadığı, 5275 sayılı Kanunun 106. maddesinde adli para cezasının infazı düzenlenmiş olup, bu maddede mükerrirler hakkında hükmolunan adli para cezasının infazına ilişkin bir düzenlemeye yer verilmediği, bu durumda, 5237 sayılı TCK'nın 58, 5275 sayılı Kanunun 106 ve 108. maddeleri birlikte değerlendirildiğinde, sanık hakkında hükmedilen kısa süreli hapis cezasının, adli para cezasına çevrilmesi karşısında, TCK'nın 58. maddesi gereğince tekerrür hükümlerinin uygulanamayacağı gözetilmeksizin, neticeten 1.200-TL adli para cezası ile cezalandırılmasına karar verilen sanık hakkında TCK'nın 58. maddesinin uygulanmasına karar verilmesi,
+Kanuna aykırı olup, mahalli Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün
+bulunduğundan, aynı maddenin verdiği yetkiye istinaden; tekerrür hükümlerinin uygulamasına ilişkin (8). paragrafın hüküm fıkrasından çıkarılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 12/12/2016 tarihinde oybirliğiyle karar verildi.
