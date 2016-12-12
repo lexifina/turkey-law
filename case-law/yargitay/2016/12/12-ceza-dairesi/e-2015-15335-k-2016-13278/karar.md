@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/15335 E. , 2016/13278 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 50/1-a-4, 52/2-4, 53/6, 63. maddeleri gereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanık müdafii ve katılan vekilinin, yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmolunan adli para cezasının taksitlendirilmesine ilişkin hüküm fıkrasında, TCK’nın 52/4. maddesinin son cümlesi uyarınca taksitlerden birinin süresinde ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceği, ödenmeyen adli para cezasının hapse çevrileceğinin ihtarı gerekirken, infaz yetkisini kısıtlar biçimde, sanığa tayin olunan adli para cezasının, zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının 5275 sayılı Yasanın 106/3. maddesi gereğince kamuya yararlı bir işte çalıştırma tedbirine çevrileceği hususununda ihtarat yapılması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün 5. bendinden “defaten tahsiline, adli para cezasının ödenmemesi halinde 5275 sayılı yasanın 106/3 maddesi gereğince Cumhuriyet Savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarının hapis cezasına çevrileceğinin ve sanığın iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verileceğinin ihtaratına,” ibaresinin çıkarılarak yerine “tahsil edileceği ve ödenmeyen adli para cezalarının hapse çevrileceğinin sanığa ihtarına" ibaresinin yazılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 12/12/2016 tarihinde oybirliğiyle karar verildi.
