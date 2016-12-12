@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2015/10750 E. , 2016/7373 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Alacak
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı alacak davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, sözleşmenin feshinin haksız olduğunun tespiti ve çekişmenin giderilmesi mümkün olmadığı taktirde alacak istemine ilişkindir. Mahkemece davanın reddine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Davacı vekili dava dilekçesinde; sözleşmenin feshinin hukuka aykırı olduğunu, fesih bildirimi süresine uyulmadığını, fesih haksız olduğundan davalının sözleşmeye uyması yönünde muarazanın giderilmesini, sözleşmenin feshinin haksız olduğunun tespitini, rödovans sözleşmesinin uygulanmasının ve maden siciline tescilinin hüküm altına alınmasına karar verilmesini aksi kanaatte olunması halinde fazlaya ilişkin hakları saklı kalmak kaydıya BK nun 286.maddesi gereğince tazminat,19.000,00 TL maden ruhsat sahibi için yapılan faydalı masraflar ve 50.000,00 TL ruhsat sahibi için yapılan ödemenin ödeme tarihinden itibaren en yüksek ticari faiz ile birlikte tahsiline karar verilmesini istemiştir. Davalı vekili ; davanın reddini savunmuştur.
+1- Dosya kapsamına, toplanan delillere,mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Davalı vekilinin vekalet ücretine yönelik temyiz itirazlarına gelince ; Davacı vekilinin 69.000,00 TL dava değeri üzerinden harç yatırmış olduğu anlaşılmıştır. Mahkemece davanın reddine karar verilmiş olmasına göre, Avukatlık Asgari Ücret Tarifesinin 13. Maddesi gereğince tarifenin üçüncü kısmına göre hesap edilecek nispi vekalet ücretine hükmedilmesi gerekirken yazılı şekilde vekalet ücreti takdir edilmesi doğru değildir. Hüküm bu nedenle bozulmalıdır.
+SONUÇ: Yukarıda (2) nolu bentte açıklanan nedenle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün vekalet ücretine hasren BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 12/12/2016 tarihinde oybirliğiyle karar verildi.
