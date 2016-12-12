@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/8756 E. , 2016/14824 K.
+
+"İçtihat Metni"SGK Başkanlığı adına Av. ... ...ile ... A.Ş. adına Av. ... aralarındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesinden verilen 26.02.2015 günlü ve 2010/19-2015/76 sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1-Hükmün davalı ...'ye tebliğ edilmiş ise, tebliğe ilişkin tebligat parçasının dosyasında bulunmadığı anlaşılmakla tebliğ belgesinin dosyasına konulması,
+2-Şayet tebliğ edilmemiş ise, davalı ...'ye yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra dosyanın Yargıtay incelemesine gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 12.12.2016 gününde oybirliğiyle karar verildi.
