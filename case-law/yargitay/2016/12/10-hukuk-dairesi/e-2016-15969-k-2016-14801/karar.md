@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2016/15969 E. , 2016/14801 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, davacının davalı işveren yanındaki çalışmaları kapsamında itibari hizmet süresinin tespiti ve sigortalılık sürelerine eklenmesi istemine ilişkindir.
+Mahkemece, hükümde belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalı İşveren vekili ile fer’i müdahil Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı İşveren vekili ile fer’i müdahil Kurum vekilinin sair temyiz itirazlarının reddi gerekir.
+2-11.09.2014 tarihli Mükerrer Resmi Gazetede yayımlanarak yürürlüğe giren 6552 sayılı Kanunun 64'üncü maddesi ile 5521 sayılı Kanunun 7'inci maddesine üç ve dördüncü fıkra olarak “31.05.2006 tarihli ve 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ile diğer sosyal güvenlik mevzuatından kaynaklanan uyuşmazlıklarda, hizmet akdine tabi çalışmaları nedeniyle zorunlu sigortalılık sürelerinin tespiti talepleri hariç olmak üzere, dava açılmadan önce Sosyal Güvenlik Kurumuna müracaat edilmesi zorunludur. Diğer kanunlarda öngörülen süreler saklı kalmak kaydıyla yapılan müracaata altmış gün içinde Kurumca cevap verilmezse talep reddedilmiş sayılır. Kuruma karşı dava açılabilmesi için taleplerin reddedilmesi veya reddedilmiş sayılması şarttır. Kuruma başvuruda geçirilecek süre zamanaşımı ve hak düşürücü sürelerin hesaplanmasında dikkate alınmaz.
+Hizmet akdine tabi çalışmaları nedeniyle zorunlu sigortalılık sürelerinin tespiti talebi ile işveren aleyhine açılan davalarda, dava Kuruma resen ihbar edilir. İhbar üzerine davaya davalı yanında ferî müdahil olarak katılan Kurum, yanında katıldığı taraf başvurmasa dâhi kanun yoluna başvurabilir. Kurum, yargılama sonucu verilecek kararı kesinleştikten sonra uygulamakla yükümlüdür.” hükmü eklenmiştir.
+Eldeki davada, davacıya ait çalışmaların Kuruma bildirilmiş olduğu ve bu nedenle itibari hizmet süresinin tespitine ilişkin uyuşmazlığın, 6552 sayılı Kanunun 64. maddesi ile 5521 sayılı Kanunun 7. maddesine eklenen 4. fıkradaki, hizmet akdine tabi çalışma nedeniyle zorunlu sigortalılık sürelerinin tespiti niteliğinde bulunmadığı gözetildiğinde, Sosyal Güvenlik Kurumunun usulünce davada davalı sıfatı ile yer almasının sağlanması gerekirken, hatalı değerlendirme ile Kuruma davada fer’i müdahil sıfatı ile yer verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı işveren vekili ile fer’i müdahil Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 12.12.2016 gününde oybirliğiyle karar verildi.
