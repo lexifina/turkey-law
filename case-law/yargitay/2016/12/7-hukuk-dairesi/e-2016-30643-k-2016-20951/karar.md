@@ -1,0 +1,7 @@
+(Kapatılan) 7. Hukuk Dairesi 2016/30643 E. , 2016/20951 K.
+
+"İçtihat Metni"Mahkemesi : Adana 5. İş Mahkemesi
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşılmakla, dosya incelendi, gereği görüşüldü:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle temyiz edenin sıfatına ve temyiz nedenlerine göre davalının yerinde bulunmayan tüm temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davalıdan temyiz harcı peşin alındığından yeniden alınmasına yer olmadığına, 12/12/2016 gününde oybirliğiyle kesin olarak karar verildi.
