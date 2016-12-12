@@ -1,0 +1,43 @@
+9. Hukuk Dairesi 2016/759 E. , 2016/21824 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA :Davacı, feshin geçersizliğine, işe iadesine ve yasal sonuçlarına hükmedilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kabulüne karar verilmiştir.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+A) Davacı İsteminin Özeti:
+Davacı vekili, davacının davalı şirkette 18/12/2014- 15/06/2015 tarihleri arasında kalifiye elaman olarak çalıştığını, işveren tarafından yapılan yazılı fesih ihbarnamesiyle, hiçbir neden göstermeden iş akdinin feshedildiğini, 6 aylık çalışma süresini doldurmasına birkaç gün kala hiçbir sebep gösterilmeden yapılan fesih, iş güvencesi hükümlerinden faydalanmasını önlemek için yapılan kötüniyetli bir fesih olduğunu, haksız ve gerekçesiz olarak işten çıkarılan davacının işe iadesine karar verilmesini talep etmiştir.
+B) Davalı Cevabının Özeti:
+Davalı vekili, davacının 18.12.2014 tarihinde davalı işyerinde proje yönetim uzmanı olarak çalışmaya başladığını 15.06.2015 tarihinde iş sözleşmesi 4857 sayılı İş Kanunu'nun 18.maddesine göre feshedildiğini, davacının fesih bildirimini imzalamaktan imtina ettiğini, fesih bildiriminin altına derkenar olarak tutanak tutulduğunu, davacının imzadan imtina etmesi üzerine Büyükçekmece 7.Noterliği'in 15.06.2015 tarih ve 20183 yevmiye numaralı ihtarnamesi ile fesih bildiriminin davacıya gönderildiğini, feshe bağlı olan hakları Haziran 2015 bordrosunda tahakkuk edildiğini ve davacıya ödendiğini, 4857 sayılı İş Kanunu'nun 18 ve 19.maddekeri uyarınca işe iade davası açmanın ön koşullarından birisi de çalışanın işyerinde en az 6 aylık kıdeme sahip olması gerektiğini, davacının 6 aylık çalışma süresini doldurmadığından işe iade davası açamayacağını savunmuştur.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, davacının 6 aylık kıdemini doldurmasına 2 -3 gün kala yapılan feshin hiç bir gerekçeye dayanmamış olması da nazara alınarak davacının iş güvencesi hükümlerinden faydalanmasının engellemeye yönelik olduğu bu nedenle 6 aylık kıdeminin dolduğu kabul edilerek davacının işe iade davasının 6 aylık kıdem yönünden kabulünün gerekeceği gerekçesi ile davacının işe iadesine karar verilmiştir.
+D) Temyiz:
+Kararı davalı vekili yasal süresi içinde temyiz etmiştir.
+
+E) Gerekçe:
+4857 sayılı İş Kanunu'nun 18. maddesi uyarınca işçinin iş güvencesi hükümlerinden yararlanabilmesi için fesih bildirimin yapıldığı tarihte aynı işverene ait işyeri veya işyerlerinde fasılalı da olsa iş ilişkisine dayalı kıdeminin en az altı ay olması gerekir.
+İşçinin 6 aylık kıdem hesabına deneme ve askıda kalan süreler de dahil edilir. Başka bir anlatımla bu hesapta fiili çalışma süreleri mutlak olarak aranmaz. Aynı Kanunun 66’ncı maddesinde belirtilen çalışma süresinden sayılan haller altı aylık kıdemin sayılmasında dikkate alınacaktır. İşçinin feshe karşı koruyan hükümlerden yararlanabilmesi için, altı aylık kıdem süresini aynı işveren nezdinde iş sözleşmesine dayanan iş ilişkisi içersinde geçirmiş olması zorunludur.
+Altı aylık süre zarfında iş sözleşmesinin feshinde 18’nci maddede düzenlenen geçerli sebepler aranmaz. Süreli fesih yoluyla iş sözleşmesinin feshi mümkündür. Ancak, işçinin iş güvencesi hükümlerinden yararlanmasını engellemek amacıyla, işverenin iş sözleşmesini altı aylık sürenin bitimine bir kaç gün kala feshetmesi, dürüstlük kuralına aykırılıktan dolayı geçersiz kılınabilir.
+Bireysel veya toplu iş sözleşmesi ile altı aylık sürenin kısaltılması ya da tamamen kaldırılması mümkündür. Çünkü bu hüküm nisbi emredicidir. Söz konusu sürenin, işverenin bildirim süresine ait ücreti peşin vermek suretiyle iş sözleşmesini feshetmesi durumunda 17’nci maddedeki ihbar süreleri ile doldurulması mümkün değildir.
+Kanunda kıdemin esas alındığı haklarda, kıdem tazminatı ve yıllık ücretli izinlerde kıdem başlangıcı için, iş sözleşmesinin yapıldığı tarih değil; işçinin eylemli olarak işe başladığı tarih gözönünde tutulduğu için iş güvencesine ilişkin kıdemin başlangıcında da işe başlama tarihinin dikkate alınması uygun olacaktır. İşverenin işi kabulde temerrüde düşmesi veya işçinin hastalanması, kıdem süresinin başlangıcını engellemez, kıdem işlemeye başlar. Ancak, işçi, kusuruyla işe geç başlarsa, fiilen işe başladığı tarih, altı aylık sürenin başlangıcı olarak kabul edilmelidir.
+Kanun altı aylık kıdemi olan işçilerin iş güvencesinden yararlanacaklarını öngördüğüne göre, bu sürenin fesih bildiriminin işçiye ulaştığı tarihte doldurulmuş olması şarttır. Sürenin bildirim önelleri sonunda dolacak olması, güvenceden yararlanabilmek için yeterli değildir. Dairemizin uygulaması bu yöndedir. (05.05.2008 gün ve 2007/33471Esas, 2008/11128 Karar sayılı ilamımız).
+Bu sürenin tamamı iş sözleşmesine dayalı olarak geçirilmiş olmalıdır. Bu açıdan, Kanun’daki aylık kıdem şartını, “altı aylık işçilik kıdemi” şekilde anlamak gerekir. Bu nedenle işçinin iş ilişkisinden önce işverenle vekalet, ortaklık ilişkilerindeki süreler bu sürenin hesabında dikkate alınmamalıdır.
+Geçici iş ilişkisiyle (ödünç iş ilişkisiyle) çalışan işçinin altı aylık kıdemi, 4857 sayılı İş Kanunun 7’ni maddesinden hareketle, işçinin başka işverende (ödünç alan) geçen süresi, işverende (ödünç veren) geçirilmiş gibi sayılır. Söz konusu işçinin daha sonra ödünç alan işverenin işyerinde yeni bir iş ilişkisi kapsamında istihdam edilmesi hâlinde, onun nezdinde ödünç iç ilişkisi kapsamında geçirilmiş süreler, yeni iş ilişkisindeki altı aylık kıdem süresinin hesabında dikkate alınmaz.
+Çıraklık ilişkisi, İş Kanunu’nun 4’üncü maddesindeki istisnalar arasında sayıldığından, altı aylık kıdem süresinin hesabında dikkate alınmaz. Buna karşılık stajyer olarak geçirilen süre, stajyerliğin İş Kanunu’nun 2’nci maddesinin 1’nci fıkrasında anlamında iş ilişkisi kapsamında gerçekleştirilmiş olması hâlinde sürenin hesabında dikkate alınacaktır.
+4857 sayılı Kanun’da bu şekilde bir şart getirilmediğinden aynı işverenin bir veya değişik işyerlerinde iş ilişkisi hukuken kesintiye uğramış olsa dahi, işçinin o işverene bağlı işyerlerinde geçen hizmet süreleri birleştirilmelidir. Değişik işyerlerinde geçirilen sürelerin toplanması, işverenin aynı olması koşuluna bağlıdır. Altı aylık kıdemin hesabında, otuz işçi ölçütü ile ilgili düzenlemeden farklı olarak açıkça bir düzenleme yer almadığından daha önce çalışılan işyerlerinin aynı işkolunda bulunması şart değildir.
+İş Kanunu’nun 6’ncı maddesinin 2’nci fıkrası uyarınca işyerinin devrinde devralan işveren, hizmet süresi ile ilgili haklarda işçinin devreden işveren yanında çalışmaya başladığı tarihe göre işlem yapmak zorunda olduğundan, devirle işverenin değişmesi altı aylık kıdem süresini etkilemeyecektir. Bu bağlamda, bir işyerinin, işvereni tarafından, bir şirkete sermaye olarak konulması halinde de, İş Kanunu’nun 6’ncı maddesi anlamında işyerinin devri olarak kabul edilmeli kıdem süreleri birlikte hesaplanmalıdır.
+Altı aylık kıdem şartı öngören düzenleme, İş Kanunu’nun 21’nci maddesinin son fıkrası uyarınca sözleşme ile aksi kararlaştırılamayacak hükümler arasında sayılmadığından, bu süreyi kısaltan veya tamamen ortadan kaldıran sözleşme hükümlerini geçerli kabul etmek gerekir.
+Sendika işyeri temsilcileri için 6 aylık kıdem koşulu aranmamalıdır. (Dairemizin 21.07.2008 gün ve 2008/25552 Esas, 2008/20932 Karar sayılı ilamımız).
+Somut uyuşmazlıkta davacı işçinin işyerinde 18.12.2014 tarihinde iş sözleşmesi ile çalışmaya başladığı, işveren tarafından iş sözleşmesinin feshinin 15.06.2015 tarihinde davacı işçiye bildirildiği, bu tarihe göre davacı işçinin davalı işveren nezdinde hizmetinin altı aydan az olduğu, bu nedenle iş güvencesi hükümlerinden yararlanması mümkün olmadığından mahkemece davacının kıdeminin iş güvencesi hükümlerinden yararlanmasına yeterli görülmesi ve davalı işverenin iş güvencesi hükümlerinden yararlanmaya engel olmak için davrandığının ispat edilememesine rağmen davanın kabul edilmesi hatalı olup bozmayı gerektirmiştir.
+4857 sayılı İş Yasasının 20/3 maddesi uyarınca Dairemizce aşağıdaki şekilde karar verilmiştir.
+HÜKÜM : Yukarda açıklanan gerekçe ile;
+1. Mahkemenin kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2. Davanın REDDİNE,
+3. Harç peşin alındığından yeniden alınmasına yer olmadığına,
+4. Davacının yaptığı yargılama giderinin üzerinde bırakılmasına, davalının yaptığı 100.00 TL yargılama giderinin davacıdan tahsili ile davalıya ödenmesine,
+5.Karar tarihinde yürürlükte bulunan tarifeye göre 1.800.00 TL ücreti vekaletin davacıdan alınarak davalıya verilmesine,
+6. Peşin alınan temyiz harcının isteği halinde davalıya iadesine,
+Kesin olarak 12.12.2016 gününde oybirliği ile karar verildi.
