@@ -1,0 +1,23 @@
+22. Hukuk Dairesi 2015/14219 E. , 2016/26799 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin iş sözleşmesinin işverenler tarafından haksız olarak feshedildiğini, çalıştığı süre boyunca işyerinde haftanın yedi günü bayramlarda dahil olmak üzere 07:00-22:00 saatleri arasında çalıştığını, fazla mesai, hafta tatili ve ulusal bayram ve genel tatil ücretinin ödenmediğini, çalıştığı sürede hiçbir ücret alacağının ödenmediğini ileri sürerek ihbar tazminatı, hafta tatili, fazla mesai, ulusal bayram genel tatil ücreti ile ücret alacaklarının davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı...İnş. vekili, davacının istifa etmek sureti ile iş sözleşmesini sonlandırdığını, davacı ile altı ay çalışması için anlaşıldığını ancak davacının bu süre bitmeden Türkiyeye dönmesi ile yapılan gidiş dönüş masraflarının ve davacının çalışabilmesi için alınan bir kısım belgelere ilişkin harcamaların davacının alacaklarından düşüldüğünü, davacının çalışma iznini doldurup vizesiz ...da kalması sebebi ile yapılan cezai işleme ilişkin ödemeninde davacının alacaklarından düşüldüğünü, nadirende olsa yapmış olduğu fazla çalışmaların kendisine ödendiğini bu nedenle haksız olarak açılmış olan davanın reddini istemiştir.
+Diğer davalı davaya cevap vermemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak, davalı ... Şti. hakkında dava atiye terk edildiğinden karar verilmesine yer olmadığına, diğer davalı hakkında davanın kabulüne karar verilmiştir.
+Temyiz:
+Karar davalı...... İnş. A.Ş. vekili tarafından temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere göre, davalı vekilinin aşağıdaki bendlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Fazla çalışma, hafta tatili ve genel tatil ücreti alacağı bulunduğunu iddia eden işçi bu iddiasını ispatla yükümlüdür. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp ispatlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışma, ve genel tatil alacağının ispatı konusunda iş yeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, iş yeri iç yazışmaları, delil niteliğindedir. Ancak, bu çalışmalarının bu tür yazılı belgelerle ispatlanamaması durumunda tarafların dinletmiş oldukları şahit beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada gözönüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre bu çalışmaların olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında, fazla çalışma ulusal bayram ve genel tatil ücreti alacağı ücretlerinin ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille söz konusu olabilir. Buna karşın, bordroların imzalı ve ihtirazi kayıtsız olması durumunda dahi, işçinin geçerli bir yazılı belge ile bordroda yazılı olandan daha fazla çalışmayı yazılı delille ispatlaması gerekir.
+Somut olayda fazla çalışma, hafta tatili ve ulusal bayram ve genel tatil ücret alacakları konusunda, kendileri de işverene karşı dava açmış olan tanıkların anlatımı ile sonuca gidilmiştir. Sözkonusu edilen alacaklar için sadece işverene dava açan tanıklarla ispat yoluna gidildiğinde bu durumdaki tanıkların beyanını destekleyen başkaca somut deliller veya işin mahiyetinin gerektirdiği durumlar ve yahutta herkesçe bilinecek maddi olguların bulunup bulunmadığının dikkate alınması gerekir. Açıklanan bu durum karşısında işverenle husumetli durumda bulunan tanıklar dışında başkaca bir delil bulunmadığından, somut olarak fazla çalışma, hafta tatili ve ulusal bayram ve genel tatil alacağı ispat edilemediğinden reddi yerine mahkemece kabulüne karar verilmesi hatalı olup bozma sebebidir.
+4-Dosya içeriğinden, davalı işverenlikçe dosyaya ücret ödemelerine ilişkin ödeme makbuzları ve dekontlar sunulduğu anlaşılmaktadır. Mahkemece, bu kapsamda dosyaya sunulan 26.12.2012-24.10.2012 tarihli ödemenin dikkate alınmadığı anlaşılmakla, eksik inceleme ile hüküm kurulması hatalı olup bozmayı gerektirmiştir.
+Sonuç: Temyiz olunan kararın yukarıda yazılı sebeplerle BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 12.12.2016 gününde oybirliğiyle karar verildi.
