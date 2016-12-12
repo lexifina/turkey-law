@@ -1,0 +1,12 @@
+21. Ceza Dairesi 2016/10025 E. , 2016/7553 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine,
+Ancak;
+1- 5271 sayılı CMK'nun 225. maddesi uyarınca hükmün konusu, duruşmanın neticesine göre iddianamede gösterilen fiilden ibaret olup, her ne kadar sevk maddesi kısmında 43. madde gösterilmiş ise de davaya esas teşkil eden 14.05.2013 tarihli iddianame ile 09.03.2013 tarihli fek eylemi sebebiyle sanık hakkında mühür bozma suçundan kamu davası açıldığı,başka herhangi bir fek eyleminden iddianamede bahsedilmediği gözetilmeden sanığın atılı suçu farklı zamanlarda birden fazla kez işlediğinden bahisle zincirleme suç hükümleri uygulanmak suretiyle ve dosya kapsamına uymayan gerekçe ile sanık hakkında fazla ceza tayini,
+2- Kabule göre de;
+5271 sayılı CMK'nun 5728 sayılı Yasa ile değişik 231/5. maddesi uyarınca 2 yıl veya daha az süreli hapis veya adli para cezasına ilişkin mahkumiyet hükmünün açıklanmasının geri bırakılmasına karar verilebilmesi için, sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları gözönünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir. İncelenen dosyada, duruşmada gözlemlenen olumlu hal ve hareketi gerekçe gösterilerek sanık hakkında takdiri indirim maddesi uygulandığı, adli sicil kaydına göre kasıtlı bir suçtan sabıkasının bulunmadığı ve yüklenen mühür bozma suçundan kaynaklanan somut bir zararın da bulunmadığı, gözetilerek, sanığın hukuksal durumunun belirtilen yasal ölçütlere göre değerlendirilmesi yerine "sanığın şahsi halleri ve adli sicil kaydı göz önüne alınarak” denilmek suretiyle yasal olmayan gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 12.12.2016 gününde oybirliği ile karar verildi.
