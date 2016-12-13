@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2015/10183 E. , 2016/9477 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, tehdit, 6136 sayılı kanuna muhalefet
+HÜKÜM : TCK:nun 151/1, 106/2-a-c, 6136 Sayılı Kanunun 13/1.maddeleri ile mahkumiyet
+
+Sanıkların mala zarar verme, tehdit ve 6136 Sayılı Kanuna aykırılık suçlarından mahkumiyetlerine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Birinci Başkanlık Kurulu'nun 19/01/2015 tarih ve 2015/8 sayılı kararının Yargıtay Ceza Daireleri işbölümünü düzenleyen II nolu bölümün, ortak hükümler başlığının 3. bendinde, "Daireler arasındaki işbölümünün belirlenmesinde, 28.06.2014 tarihinden önce düzenlenen tebliğnameler bakımından iddianame veya iddianame yerine geçen belgedeki nitelendirmeye göre görevli daire belirlenir. Bu tarihten sonra düzenlenen tebliğnameler bakımından ise mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda da iddianame veya iddianame yerine geçen belgedeki nitelendirme esas alınır.” hükmüne yer verilmiştir.
+Çeşitli suçlara ilişkin açılan davalardan en ağırı saptanırken, hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır kabul edilmeli, üst sınırların eşit olması halinde bu kez alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu sonucuna varılmalıdır. Hapis cezası ile birlikte öngörülen adli para cezaları ise, her iki suça ilişkin hapis cezalarının alt ve üst sınırlarının eşit olması halinde dikkate alınmalıdır.
+Temyiz incelemesine konu suçlardan mala zarar verme suçunun cezası TCK'nın 151/1 maddesinde dört aydan üç yıla kadar; tehdit suçunun cezası aynı kanunun 106/2 maddesi uyarınca iki yıldan beş yıla yıla kadar, 6136 Sayılı Kanuna muhalefet suçunun cezası ise 6136 Sayılı Kanunun 13/1.maddesi uyarınca bir yıldan üç yıla kadar hapis ve 450 TL adli para cezasından ibaret ve tebliğname tarihinin de 20.05.2015 olduğu gözetildiğinde;
+Mahkumiyet kararındaki nitelendirme ve Yargıtay Kanunu'nun Değişik 14. maddesi gereğince temyiz incelemesi Yüksek (4.) Ceza Dairesi'nin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye TEVDİİNE, 13/12/2016 tarihinde oybirliğiyle karar verildi.
