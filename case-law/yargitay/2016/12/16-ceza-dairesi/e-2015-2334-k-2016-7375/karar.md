@@ -1,0 +1,13 @@
+16. Ceza Dairesi 2015/2334 E. , 2016/7375 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgtüne üye olmamakla birlikte örgüt adına suç işlemek
+Hüküm : 5237 sayılı TCK'nın 314/3 ve 220/6 maddeleri yollamasıyla 314/2, 3713 sayılı Kanunun 5 maddesi, TCK'nın 220/6, 62/1, 53/1 ve 58/9. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Olay ve yakalama tutanağı ile tutanak tanıklarının beyanına göre, taşlı ve moloflu saldırıların gerçekleştiği 19.04.2011 günü gerçekleşen olaylarda yüzünü puşi ile kapattığı anlaşılan sanık hakkında, 6352 sayılı Kanunun geçici 1-b maddesi kapsamında olmayan silahlı terör örgütünün propagandasını yapmak ve 2911 sayılı Kanunun 33/1. maddesine muhalefet suçlarından zamanaşımı süresince dava açılması mümkün görülmüştür.
+Örgüt adına suç işlemeden tayin olunan temel cezaya TCK'nın 220. maddesinin 6. fıkrasının 2. cümlesindeki indirim uygulandıktan sonra devamında 3713 sayılı Kanunun 5. maddesi gereğince artırım yapılması gerekirken, yazılı şekilde uygulama yapılması sonuç ceza değişmediğinden bozma nedeni yapılmamıştır.
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip sanığın suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezaları azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde aşağıdaki husus
+dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine ancak;
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile TCK'nın 53/1. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, bu itibarla belirtilen hükümlerin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hüküm fıkrasından TCK'nın 53. maddesinin uygulanmasına ilişkin kısımlar bütünüyle çıkarılarak yerlerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 Esas, 2015/85 Karar sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53/1. maddesinin uygulanmasına" ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 13.12.2016 tarihinde oybirliğiyle karar verildi.
