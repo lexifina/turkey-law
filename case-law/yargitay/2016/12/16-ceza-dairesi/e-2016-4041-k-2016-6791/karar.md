@@ -1,0 +1,7 @@
+16. Ceza Dairesi 2016/4041 E. , 2016/6791 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Hüküm : Mahkemenin 21.10.2008 gün ve 2008/69 esas 2008/241 karar sayılı hükmünün CMK'nın 231/11 maddesi gereğince açıklanması, TCK'nın 267/1, 269/2, 53/1. maddeleri gereğince mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında iftira suçundan 21.10.2008 tarihinde hükmün açıklanmasının geri bırakılmasına karar verildikten sonra, denetim süresi içinde yeniden suç işlemesi nedeniyle ele alınarak hükmün açıklanması suretiyle sanığın mahkumiyetine karar verilen dosyada; sanık müdafiinin 28.10.2008 hakim havale tarihli dilekçe ile hükmün açıklanmasının geri bırakılmasına dair kararı temyiz ettiği, mahkemece 12.01.2009 gün ve 2008/69 E 2008/241 K sayılı ek karar ile temyiz talebinin reddine ve karar kesinleştiğinde itiraz hususunda karar vermek üzere dosyanın itiraz mercii olan Vezirköprü Ağır Ceza Mahkemesine gönderilmesine karar verildiği, dosyanın itiraz merciine gönderildiğine dair hiçbir belgenin ve itiraz merciince verilen kararın dosya kapsamında bulunmadığının anlaşılması karşısında, dosyanın itiraz merciince incelenerek karar verilip verilmediğinin tetkiki ile buna ilişkin evrakların ve itirazın değerlendirilmesine ilişkin kararın temini ile denetime olanak sağlanması bakımından ... veya onaylı örneklerinin dosyaya konulduktan sonra gönderilmesinin temini için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.12.2016 tarihinde oybirliğiyle karar verildi.
