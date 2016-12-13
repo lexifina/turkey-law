@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/747 E. , 2016/9548 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 4. Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 25/06/2015 tarih ve 2015/77-2015/506 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkiline ait ... ... Şubesindeki yatırım hesabına ait şifre kırılmak suretiyle 27.06.2005 tarihinde girildiği ve hesaptan 146.000,00 TL hazine bonosu, b tipi likit fon ve döviz bozdurulduğu, bu paralardan 70.000,00 TL'lik kısmının ... Tur. Ltd. Şti'ye 20.560,00 TL... hesabına ve 8.000,00 TL'sinin ise sahte kimlikli ... ... kişi hesabına aktarılarak çekilmiş olduğunu, uğranılan bu zararın davalı tarafından tazmin edilmesi gerektiğini ileri sürerek, fazlaya ilişkin hakları saklı tutulmak suretiyle 3.000,00 TL zararın davalıdan 27.06.2005 tarihinden itibaren reeskont faizi ile tahsiline karar verilmesini talep ve dava etmiştir. Davacı vekili 27.10.2011 tarihli ıslah dilekçesi ile talebini 95.560,00 TL'ye yükseltmiştir.
+Davalı vekili, müvekkilinin kusurunun bulunmadığını, şifresini saklayamayan davacının kusurlu olduğunu savunarak davanın reddini istemiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama, iddia, savunma ve tüm dosya kapsamına göre, davacının dava konusu ettiği miktar kadar zararının doğduğunun dosya kapsamı ile ispatlamış olduğu gerekçesiyle, davanın kabulü ile, 98.560,00 TL’nin 29/08/2005 tarihinden itibaren işleyecek reeskont faiziyle davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 5.048,63 TL temyiz ilam harcının temyiz edenden alınmasına, 13/12/2016 tarihinde oybirliğiyle karar verildi.
