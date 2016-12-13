@@ -1,0 +1,15 @@
+15. Ceza Dairesi 2014/10499 E. , 2016/9454 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Sanıklar ... ve ...’ın her iki suçtan beraatine
+Sanık ...’ın 5237 sayılı TCK’nın 158/1- f-son, 204/1, 52/2-4 ve 53 maddeleri gereğince mahkumiyetine
+
+Sanıklar hakkında nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından verilen mahkumiyet ve beraate ilişkin hükümler katılan vekili ile sanıklar ..., ... müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan ...’a ait suça konu çekin 15.09.2007 tarihinde otomobilinden boş bir vaziyette çalındığı, bu çekin bir şekilde sanıkların eline geçtiği, sanık ... ve...’nin ortak olarak ... isimli işyerini çalıştırdıkları ancak işyerinin resmiyette ...’ın eşi sanık ... üzerine kayıtlı olduğu, sanıkların fikir ve eylem birliği içerisinde katılan ...’den yaptıkları alışveriş karşılığında suça konu çeki 9650 TL olarak hazırlayıp veya hazırlatıp katılana verdikleri ve bu şekilde üzerlerine atılı suçu işlediklerinin iddia edildiği olayda,
+1-Sanık ... hakkında nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından beraat hükümleri ile sanık ... hakkında nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından verilen mahkumiyete ilişkin hükümlere yönelik temyiz incelemesinde,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin ve sanık ... müdafinin temyiz itirazlarının reddi ile hükümlerin ONANMASINA,
+2-Sanık ... hakkında nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından verilen beraat hükümlerine yönelik temyiz incelemesinde,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1136 sayılı Kanun'un 168. ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13.maddesinin 5.fıkrası uyarınca, beraat eden ve kendisini vekille temsil ettiren sanık lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321.maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün ilgili kısmına "sanık ...’ın kendisini vekil ile temsil ettirdiği anlaşıldığından, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre belirlenen 2400 TL vekalet ücretinin hazineden alınarak sanığa verilmesi" fıkrasının eklenmesi suretiyle 5320 sayılı Kanun'un 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 322.maddesi uyarınca hükmün DÜZELTİLEREK ONANMASINA, 13.12.2016 tarihinde oybirliğiyle karar verildi.
