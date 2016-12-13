@@ -1,0 +1,19 @@
+14. Hukuk Dairesi 2016/4032 E. , 2016/10337 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVACILAR : ... v.d.
+DAVALILAR : ... v.d.
+
+Taraflar arasındaki tapu iptal ve tescil davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 03.12.2015 gün ve... sayılı ilamı ile bozulmasına karar verilmişti. Süresi içinde davacılar vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içerisindeki bütün evrak incelenerek gereği düşünüldü:
+K A R A R
+Dava, kadastrodan önceki nedenlere dayalı tapu iptali ve tescil isteğine ilişkindir.
+Davacılar vekili, davalıların murisi ...tarafından davacıların murisi ....harici satış sözleşmesi ile .... bulunan 4 adet taşınmazın satıldığını ve zilyetliğin devredildiğini, tüm bedelinin ödendiğini, taşınmazları nizasız ve fasılasız olarak kullandıklarını belirterek dava konusu taşınmazların tapu kaydının iptali ile davacılar adına tesciline karar verilmesini talep etmiştir.
+Davalı ... Avcı, davayı kabul etmiş; bir kısım davalılar, davanın reddini savunmuşlardır.
+Mahkemece, davanın kabulüne karar verilmiş, hükmü bir kısım davalılar vekilinin temyiz etmesi üzerine Dairemizin 03.12.2015 tarihli ve....sayılı ilamı ile".. dava konusu taşınmazların bulunduğu ....tapulama işlemleri 1962 yılında yapılmıştır. Tespitin kesinleştiği günden dava tarihine kadar 3402 sayılı Kadastro Kanununun 12/3 maddesinde yazılı 10 yıllık hak düşürücü süre geçmiş bulunmaktadır. Bu açıklamalar karşısında kadastro yoluyla oluşan kesinleşmiş sicile karşı açılmış bulunan davanın hak düşürücü süre yönünden reddine karar verilmelidir. Davalılardan .... davayı kabul etmiş ise de aynı davada olumsuz dava koşulu olan hak düşürücü süre ile kabul beyanının karşılaşması halinde uyuşmazlığın kabul beyanı çerçevesinde çözüme kavuşturulması gerekir. Davalı tapu kaydına göre taşınmazın 1/4 payının elbirliği ortaklarındandır. Elbirliği mülkiyetinde kabul beyanının geçerli olabilmesi için aynı ortaklıkta yer alan tüm mirasçıların davayı kabul etmeleri gerektiği ..." belirtilerek bozulmuştur.
+...
+
+Davacılar vekili kararın düzeltmesini istemiştir.
+Somut olayda davacılar tarihsiz harici satım sözleşmesine dayanarak tapu iptal ve tescil isteminde bulunmuştur. Dava konusu taşınmazların bulunduğu.... tapulama işlemleri 1962 yılında yapılmış, dava ise 28.06.2013 tarihinde açılmıştır. Tespitin kesinleştiği günden dava tarihine kadar 3402 sayılı Kadastro Kanununun 12/3 maddesinde yazılı 10 yıllık hak düşürücü süre geçmiş bulunmaktadır. Bu açıklamalar karşısında kadastro yoluyla oluşan kesinleşmiş sicile karşı harici satım sözleşmesine dayalı tapu iptal ve tescil talebinin reddine karar verilmelidir.
+Ayrıca davacının .... maddesi hükmü uyarınca zilyetliğe dayalı tapu iptal tescil talebine gelince; dava konusu payın davacıların ve davalıların kök muris.... ait olduğu, harici satış sözleşmesinin davacıların murisi.... ile davacıların ve davalıların kök murisi .... arasında yapıldığı anlaşılmıştır. Mirasçılar arasında kazanmayı sağlayan zilyetlik işlemeyeceğinden, davacıların ve davalıların tapuda adına pay kayıtlı bulunan .....irasçısı olduğu gözetilerek zilyetliğe dayalı tapu iptal ve tescil talebinin de reddine karar verilmesi gerekir.
+Dairemizce, hükmün yukarıda yazılı gerekçelerle bozulması gerekirken sadece davanın hak düşürücü sürenin dolmuş olması nedeniyle reddi gerektiği belirtilerek bozulmasının maddi hatadan kaynaklandığı anlaşılmış olduğundan davacılar vekilinin karar düzeltme isteminin kabulü ile Dairemizin bozma ilamının kaldırılarak hükmün yukarıda belirtilen gerekçe ile bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin karar düzeltme isteminin kabulü ile Dairemizin 03.12.2015 tarih ve .... Karar sayılı ilamının KALDIRILMASINA, hükmün yukarıda yazılan nedenlerle BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 13.12.2016 tarihinde oybirliği ile karar verildi.
