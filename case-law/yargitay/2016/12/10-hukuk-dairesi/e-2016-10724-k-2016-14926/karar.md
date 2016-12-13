@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/10724 E. , 2016/14926 K.
+
+"İçtihat Metni"... mirasçıları 1-..., 2-..., 3-..., 4-... ... adlarına Av. ... ile ... Başkanlığı adına Av. ... arasındaki dava hakkında ... 2. İş. Mahkemesinden verilen 21/10/2015 günlü ve 2011/140 E.. 2015/592 K. sayılı hükmün, davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Muris ...’ya ait veraset ilamının ikmali, davacılardan ... kendi adına ilgili vekile vekalet vermiş ise de, ...’dan almış olduğu vekaletnameye dayalı olarak ilgili vekile vekalet vermediği, yine davacı olarak gösterilen ...’nün davacı olarak gösterilmesine dayanak belgelerin dosya kapsamında bulunmadığı anlaşılmakla, belirtilen evrakların ikmali için dosyanın mahalline GERİ ÇEVRİLMESİNE, 13.12.2016 gününde oybirliğiyle karar verildi.
