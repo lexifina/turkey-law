@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2016/261 E. , 2016/7494 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın kaldırılmasına dair karar davalı tarafından süresi içinde temyiz edilmediğinden, mahkemece 18.05.2015 tarih ve 2014/19-2015/94 sayılı ek kararla temyiz dilekçesi reddedilmiş, red kararı yasal süre içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira sözleşmesinin icra takibine yapılan itirazın kaldırılması istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir. Mahkemece, 18.05.2015 tarihli ek karar ile temyiz başvurusunun süresinde olmadığı belirtilerek temyiz isteminin reddine karar verilmesi üzerine davalı tarafından temyiz isteminin reddine ilişkin ek karar süresi içinde temyiz edilmiştir.
+Davalının temyiz istemi, mahkemece süre yönünden reddedilmiş ise de hükmün davalıya 27.04.2015 tarihinde usulsüz olarak tebliğ edildiğinden bu durumda davalının 08.05.2015 tarihinde sunmuş olduğu temyiz dilekçesinin süresinde olduğu görülmekle temyiz isteminin reddine ilişkin 18.05.2015 tarih ve 2014/19 esas 2015/94 karar sayılı ek kararın kaldırılmasına oy birliği ile karar verildi. İşin esası incelendi;
+İ.İ.K.nun 4949 Sayılı Kanunla değiştirilen 363. maddesinin 1.fıkrasının son cümlesi ve İ.İ.K.na 4949 Sayılı Kanunla eklenen Ek madde 1 uyarınca yeniden değerleme oranı nazara alınarak uyuşmazlık konusu değerin karar tarihi itibariyle 5980. TL’yi geçmediği anlaşıldığından mahkeme kararının temyiz kabiliyeti yoktur. Bu nedenle temyiz dilekçesinin REDDİNE, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 14.12.2016 tarihinde oybirliğiyle karar verildi.
