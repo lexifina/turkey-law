@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2015/6480 E. , 2016/8425 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+I- 5237 sayılı TCK'nun 43. maddesine göre "Bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi ya da aynı suçun birden fazla kişiye karşı tek bir fiille işlenmesi" durumunda zincirleme suç hükümlerinin uygulanması mümkün olup, aynı anda işlenen eylemlerde zincirleme suça ilişkin hükümlerin uygulanma olanağı bulunmadığı cihetle; suça konu belgelerin aynı anda müştekiye verilmiş olması karşısında zincirleme suç hükümlerinin uygulanma olanağı bulunmadığı, sanığın eyleminin bütün halinde 5237 sayılı TCK'nun 207/1. maddesinde düzenlenen tek bir özel belgede sahtecilik suçunu oluşturacağı ancak belge sayısının ve çeşitliliğinin TCK'nun 61. maddesi uyarınca temel cezanın tayininde nazara alınması gerektiği gözetilmeden temel cezanın TCK'nun 43. maddesi uyarınca artırılması suretiyle fazla ceza tayini yasaya aykırı,
+II- Uzun süreli hapis cezası ertelenen sanık hakkında, 5237 sayılı TCK’nun 53. maddesinin 3. fıkrası uyarınca, aynı maddenin 1. fıkrasının c bendinde yer alan hak yoksunluğunun sanığın kendi alt soyu üzerindeki yetkileri bakımından uygulanamayacağı, diğer kişiler yönünden ise hapis cezasının infazı tamamlanıncaya kadar uygulanması gerektiğinin gözetilmemesinin Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, sonuç ceza miktarı itibariyle kazanılmış hakkın saklı tutulmasına, 14.12.2016 gününde oybirliğiyle karar verildi.
