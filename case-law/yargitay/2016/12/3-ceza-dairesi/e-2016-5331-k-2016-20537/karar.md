@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2016/5331 E. , 2016/20537 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER :Mahkumiyetlerine dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanık ...'nın kemik kırığına neden olan yaralama eyleminde; meydana gelen kırığın hayat fonksiyonlarına etkisinin orta (2.) derece olduğu anlaşılmakla,temel ceza üzerinden 5237 sayılı TCK'nin 87/3. maddesine göre TCK'nin 3. maddesi gereği işlenen fiilin ağırlığı ile orantılı olacak şekilde (1/6) oranında artırım yapıldığından tebliğnamedeki eleştiriye iştirak edilmemiştir.
+1)Tarla paylaşımı meselesi yüzünden aralarında çıkan tartışma sonrasında tarafların birbirlerine hakaret ve tehdit içeren sözler söylemelerine ve kavgayı başlatanın hangi taraf olduğunun kesin olarak belirlenememesi karşısında Yargıtay CGK’nin 2002/4-238 esas ve 2002/367 sayılı kararında açıklandığı üzere, ilk haksız hareketin kimden kaynaklandığı belirlenemediğinden, şüpheli kalan bu halden sanıkların yararlandırılması suretiyle haksız tahrik hükümlerini düzenleyen 5237 sayılı TCK'nin 29. maddesinin sanıklar lehine uygulanıp uygulanmayacağı hususunun tartışılması gerektiğinin gözetilmemesi,
+2)28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun’un 81. maddesi ile 5275 sayılı Kanun’un 106/3. maddesindeki “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” şeklindeki düzenlemeye aykırı olarak, sanık ... hakkında kurulan hükümde infaz yetkisini kısıtlayacak şekilde hükmolunan adli para cezasının ödenmemesi durumunda hapse çevrileceğinin ihtarına karar verilmesi,
+3)Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas- 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle 5237 sayılı TCK'nin 53. maddesinde belirilen hak yoksunlukları yönünden sanık ...'nın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden 6723 sayılı Kanunun 33. maddesi ile değişik 5320 sayılı Kanunun 8/1 maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, 14/12/2016 gününde oybirliğiyle karar verildi.
+
+.
