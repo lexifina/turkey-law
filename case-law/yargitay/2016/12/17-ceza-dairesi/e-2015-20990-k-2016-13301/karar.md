@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2015/20990 E. , 2016/13301 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; atılı suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-Dosyada mevcut tutanağa göre, sanığın olay günü saat 19.15 sıralarında suç üstü yakalandığının belirtildiği, suç tarihinde güneşin yaz saati uygulaması dikkate alındığında, 19.01'de battığı, saat 20.01'e kadar olan zaman diliminin gündüz olarak kabul edilmesi gerektiğinin anlaşılması karşısında, hırsızlık eyleminin gündüz vakti işlendiğinin kabulü ile hüküm kurulması gerekirken, sanık hakkında atılı suç nedeniyle 5237 sayılı TCK'nın 143. maddesince artırım yapılmak suretiyle, fazla ceza tayin edilmiş olması,
+2-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...’ın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından TCK'nın 143. maddesinin uygulanmasına ilişkin kısmın çıkarılması ile sonuç cezanın “1 yıl 3 ay hapis cezası ” şeklinde düzeltilmesi ve T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümden çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" cümlesi eklenmek suretiyle, usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 14.12.2016 tarihinde oybirliğiyle karar verildi.
