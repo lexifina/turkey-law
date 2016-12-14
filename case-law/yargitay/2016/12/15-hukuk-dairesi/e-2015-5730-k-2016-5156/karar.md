@@ -1,0 +1,11 @@
+15. Hukuk Dairesi 2015/5730 E. , 2016/5156 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+
+Davada eser sözleşmesi uyarınca fazla imalât bedelinin tahsiline karar verilmesi istenmiş, davalı reddini savunmuş, mahkemece davanın reddine karar verilmiş, karar, davacı vekilince temyiz edilmiştir.
+Taraflar arasında düzenlenen 04.11.2013 tarihli sözleşmeyle davacı, spor salonu yapım işini 780.000,00 TL anahtar teslimi götürü bedelle yapmayı yükümlenmiştir. Eldeki davada sözleşme kapsamı dışında, imalât sırasında ortaya çıkan yeraltı suyunun drenajına ilişkin ek imalât ile mantolama imalâtına ilaveten yaptığı fazla iş bedelinin tahsiline karar verilmesi istenilmiştir. Sözleşmenin 8. maddesinde sayılan ekler arasında Yapım işleri Genel Şartnamesi de bulunmaktadır. Bu Şartname'nin 22. ve 23. maddelerinde, proje dışı veya ilave imalât yapılması halinde bedelin ne şekilde hesaplanacağı gösterilmiştir. Alınan bilirkişi raporunda her iki imalâtında proje ve sözleşme eki mahal listesi dışında gerçekleşen imalât olduğu belirtilerek piyasa fiyatlarıyla tutarı hesaplanmıştır. Az yukarıda değinilen Yapım İşleri Genel Şartnamesi hükümlerince fazla imalât bedelinin hesaplanması gerekirken piyasa fiyatlarıyla iş bedeli hesabı doğru olmamıştır. O halde mahkemece yapılması gereken iş, bilirkişiden ek rapor alınarak fazla imalâtın sözleşme eki Şartname hükümlerince tutarı Yargıtay denetimine elverişli biçimde hesaplattırılıp bu miktarı hüküm altına almaktan ibarettir. Anılan Şartname hükümleri gözetilmeden ve davalı iş sahibince de imalâtın yaptırılıp kabul edildiği de dikkate alınmadan istemin tümüyle reddine karar verilmesi usul ve yasaya aykırı olmuş, kararın bozulması uygun bulunmuştur.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının reddiyle hükmün davacı yararına BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 14.12.2016 gününde oybirliğiyle karar verildi.
