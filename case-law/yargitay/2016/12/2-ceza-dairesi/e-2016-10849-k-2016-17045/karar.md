@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2016/10849 E. , 2016/17045 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+Dosya incelenerek gereği düşünüldü;
+6352 sayılı Kanun'un yürürlüğe girmesinden sonra işlenen suçlar yönünden, TCK'nın 168. maddesinin aynı kanun ile eklenen 5. fıkrasında, zararın soruşturma tamamlanmadan giderilmesi halinde kamu davası açılmayacağının öngörülmesi karşısında, katılan kurumun 10.03.2014 tarihli yazısından 05.03.2014 tarihinde taksitlendirilen kaçak elektrik bedelinin 230 TL’sinin 27.03.2013’de, 117 TL’sinin ise 10.06.2013’de ödendiği, 20.12.2013 tarihli iddianame kabul tarihinden önce ödenen bu miktarın bilirkişinin hesapladığı cezasız ve vergisiz kullanım bedelini karşıladığı anlaşılmakla; kurum zararının soruşturma tamamlanmadan giderilmesinin 5271 sayılı CMK'nın 223/8. maddesi uyarınca kovuşturma koşulu olarak kabul edilip zararın giderilmesiyle kovuşturma koşulu gerçekleşmediğinden düşme kararı verilmesi gerekirken yazılı şekilde sanığın mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görüldüğünden, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının TCK'nın 168/5. ve CMK'nın 223/8. maddesi gereğince DÜŞÜRÜLMESİNE, karar kesinleştiğinde bir suretinin Adli Sicil Kanunu'nun 6/2. maddesi uyarınca mahsus siciline kaydı için Adalet Bakanlığı Adlî Sicil ve İstatistik Genel Müdürlüğüne mahkemesi tarafından gönderilmesine, 14.12.2016 gününde oybirliğiyle karar verildi.
