@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "Ceza Genel Kurulu",
+  "chamber_as_listed": "Ceza Genel Kurulu",
+  "esas_no": "2016/802",
+  "karar_no": "2016/1719",
+  "decision_date": "2016-12-14",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=271425300",
+  "source_id": "271425300",
+  "source_sha256": "53fdb22ad7780b9a6be429d8140f8fe1c061ee57be2a56bf57bc1d68cee6f11b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:271425300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
