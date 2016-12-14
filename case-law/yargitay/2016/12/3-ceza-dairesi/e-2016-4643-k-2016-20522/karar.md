@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2016/4643 E. , 2016/20522 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanık hakkında, 5237 sayılı TCK'nin 53. maddesi uyarınca hak yoksunluklarına karar verilirken, 5237 sayılı TCK'nin 53/1-c maddesinde belirtilen hakları kendi altsoyu üzerinde koşullu salıverilme tarihine kadar, kendi altsoyu dışındakiler bakımından hapis cezasının infazı tamamlanıncaya kadar kullanamayacağına karar verilmesi gerektiği gözetilmemiş ise de, bu husus Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı resmi gazetede yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas- 2015/85 karar sayılı iptal kararı ile oluşan yeni hukuki durum da gözetilerek infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında tekerrüre esas alınan ... Ağır Ceza Mahkemesinin 2007/22 Esas 2008/133 Karar sayılı ilamının sanığın çocukken işlediği bir suça ilişkin olmasına göre, 5237 sayılı TCK'nin 58/5. maddesi uyarınca fiili işlediği sırada 18 yaşını doldurmamış kişilerin işlediği suçların tekerrüre esas alınamayacağı, ancak sanığın adli sicil kaydında bulunan ... Asliye Ceza Mahkemesinin 2008/95 esas 2009/159 karar sayılı ilamı ile 5237 sayılı TCK'nin 142/1-b,143,35. maddeleri gereğince verilen 2 yıl hapis cezasına ilişkin mahkumiyetinin tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hüküm fıkrasının tekerrür uygulamasına ilişkin paragrafının çıkartılarak yerine "
+... Asliye Ceza Mahkemesinin 2008/95 esas 2009/159 karar sayılı ilamı ile 5237 sayılı TCK'nin 142/1-b,143,35. maddeleri gereğince verilen 2 yıl hapis cezasına ilişkin mahkumiyetinin hükmünün tekerrüre esas alınmasına, sanık hakkında 5237 sayılı TCK'nin 58/6.maddesi uyarınca mükerrirlere özgü infaz rejimi ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına," cümlesinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 14/12/2016 gününde oybirliğiyle karar verildi.
