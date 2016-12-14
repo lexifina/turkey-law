@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2014/13431 E. , 2016/9486 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik ve nitelikli dolandırıcılık
+HÜKÜM : TCK'nın 158/1-f-son, 62, 52/2, 58/6, 53/1, TCK'nın 210/1 yollaması ile 204/1, 62, 58/6, 53/1 maddeleri gereğince mahkumiyet
+
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık hakkında verilen mahkumiyet hükümleri sanık müdafi tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Müşteki ...'a ait olup ait iş yerinden boş olarak çalınan suça konu... Bankası ... Şubesine ait çekin sanık ... tarafından üzeri sahte olarak doldurtulup ciro edilerek mal karşılığı müdahil ...'na verildiği bu suretle sanığın resmi belgede sahtecilik yapıp katılanı dolandırdığı oluş ve dosya kapsamından anlaşılmakla mahkemenin sübutu kabulünde isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında her iki suçtan kurulan hükümlerde,...Asliye Ceza Mahkemesinin 28.12.2006 tarih ve 2005/110 esas,2006/198 karar sayılı ilamı ile doğrudan verilen ve kesin nitelikte olup bu özelliği sebebi ile tekerrüre esas alınmayacak 60-TL para cezasının tekerrüre esas alınarak sanık hakkında TCK 58/6 maddesinin uygulanması ile dolandırıcılık suçuna ilişkin hükümde adli para cezasının taksitlendirilmesine ilişkin olarak dayanak kanun maddesi olan TCK'nın 52/4 maddesinin gösterilmeyerek CMK'nın 232/6 maddesine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak, yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından tekerrür uygulanmasına dair kısmın çıkarılması ile dolandırıcılık suçundan hükmedilen adli para cezasının taksitlendirilmesine ilişkin hüküm fıkrasındaki "birer aylık 24 eşit taksitte" ibaresinden önce gelmek üzere "TCK'nın 52/4 maddesi gereğince" ibaresinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 14.12.2016 tarihinde oybirliğiyle karar verildi.
