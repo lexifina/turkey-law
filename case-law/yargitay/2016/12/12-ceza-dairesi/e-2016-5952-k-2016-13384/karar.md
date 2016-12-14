@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2016/5952 E. , 2016/13384 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62/1, 50/3-1-a maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, mahkumiyet kararının kanuna aykırı olduğuna ilişkin temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında hükmedilen adli para cezasının, TCK'nın 52/4. maddesi gereğince, ödenmeyen adli para cezasının hapse çevrileceğinin ihtar edilmesi yerine, TCK'nın 50/6. maddesinin tedbirlerle sınırlı olduğunun gözetilmeksizin TCK'nın 50/6. maddesi gereğince ihtarına karar verilmesi,
+2- Sanık hakkında hükmedilen 2 ay 15 gün hapis cezasının adli para cezasına çevrilmesi esnasında adli para cezasının belirlenmesine esas tam gün sayısının ve kanun maddelerinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine ve TCK'nın 52/3. maddesine aykırı davranılması,
+3-TCK'nın 50/3. maddesinde, 30 gün ve 30 günden az süreli hapis cezalarının anılan maddede belirtilen koşulların varlığı halinde adli para cezasına çevrilme zorunluluğu olduğunun belirtildiği halde sanık hakkında tayin edilen 2 ay 15 gün hapis cezasının 50/3-1-a maddeleri belirtilerek adli para cezasına çevrilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 8. paragrafının hükümden çıkartılarak yerine ''TCK'nın 52/4. maddesi gereğince, ödenmeyen adli para cezasının hapse çevrileceğinin ihtar edilmesine'' cümlesinin eklenmesi ile hükmün 5. paragrafındaki ''30-TL ibaresinden önce gelmek üzere'' TCK'nın 52/2. maddesi gereğince'' ibaresinin eklenmesi ve yine paragrafta yer alan ''75 gün'' ibaresinden önce gelmek üzere ''TCK'nın 52/3. maddesi gereğince'' ibaresinin eklenmesi ve hükmün 4. paragrafından yer alan ''TCK'nın 50/3. maddesi uyarınca'' ibaresinin anılan paragraftan çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 14.12.2016 tarihinde oybirliğiyle karar verildi.
