@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "Hukuk Genel Kurulu",
+  "chamber_as_listed": "Hukuk Genel Kurulu",
+  "esas_no": "2016/1804",
+  "karar_no": "2016/2750",
+  "decision_date": "2016-12-14",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=274473300",
+  "source_id": "274473300",
+  "source_sha256": "a097d4ad27463f1658eb4cff90ed5784403d8ce89a42964f1dd1035c2e78edc2",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:274473300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
