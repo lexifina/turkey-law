@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2016/1890 E. , 2016/1985 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki “kooperatif ortaklığından ihraç kararının iptali” davasından dolayı, bozma üzerine direnme yoluyla Antalya 2. Asliye Ticaret Mahkemesinden verilen 27.04.2012 gün ve 2012/122 E.-2012/253 K. sayılı kararın ilave ile bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 29.01.2016 gün ve 2014/23-390 E, 2016/121 K sayılı kararın, karar düzeltme yoluyla incelenmesi davacı vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Temyiz ilamında yer alan açıklamalara göre 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanununa eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 261,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, gerekli temyiz ilam harcı peşin alındığından başkaca harç alınmasına gerek olmadığına, 14.12.2016 gününde oybirliği ile kesin olarak karar verildi.
