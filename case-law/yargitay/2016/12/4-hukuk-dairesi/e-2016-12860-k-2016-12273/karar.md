@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2016/12860 E. , 2016/12273 K.
+
+"İçtihat Metni"
+MAHKEMESİ :....
+DAVALILAR : 1- ... 2- ... vekili Avukat ... 3- ... vekili Avukat ... 4- ... vekili Avukat ... 5- ... 6- ...
+7- ... 8- ... 9- ...
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine ... gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 25/05/2016 günlü kararın Yargıtay’ca incelenmesi davacı vekili ile davalılardan ... vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalıya yükletilmesine 15/12/2016 gününde oybirliğiyle karar verildi.
