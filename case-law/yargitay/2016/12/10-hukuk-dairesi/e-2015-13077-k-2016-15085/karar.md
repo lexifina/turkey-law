@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/13077 E. , 2016/15085 K.
+
+"İçtihat Metni"... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında ... İş Mahkemesince verilen 26.03.2015 günlü ve 2014/642 E. - 2015/137 K. sayılı hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dava, ödeme emrinin iptali istemine ilişkin olup, Mahkemece, prim borçlarının dava dışı ... Spor Kulübü Başkanlığı tarafından 29.12.2014 tarihli dilekçesi ile 6552 sayılı Yasa doğrultusunda yapılandırma başvurusunda bulunduğu gerekçesiyle yazılı şekilde karar verildiği anlaşılmaktadır.
+Gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin; davalı Kurumdan, dava dışı ... Spor Kulübü Başkanlığı tarafından 29.12.2014 tarihinde yapılan yapılandırma başvurusunun devam edip etmediği, yapılandırma başvurusu gereğince borcun ödenip ödenmediğinin sorularak, ödenmiş ise ödeme belgelerinin onaylı suretinin davalı Kurum'dan celbedilip, eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 15.12.2016 gününde oybirliğiyle karar verildi.
