@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2016/14666 E. , 2016/10114 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :... MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 05.05.2016 günlü geri çevirme kararı gereği tam olarak yerine getirilmemiştir. Bu nedenle;
+1- Çekişmeli 120 ada 24 parsel sayılı taşınmaza ait tutanağın aslı dosya içerisinde bulunmamaktadır. ... davalarında tutanak aslının dosyada bulunması zorunludur. Bu nedenle tutanak aslının, başka dosyada davalı ise dava dosyalarının,
+2- Çekişmeli taşınmaza komşu 120 ada 22, 23 ve 25 parsel sayılı taşınmazların ... tutanaklarının onaylı suretleri ile varsa dayanağını oluşturan kayıtlar ve ... tespitleri kesinleşmiş ise ... sonucu oluşan tapu kayıtlarının, hükmen kesinleşmeler varsa mahkeme ilamları ile Yargıtay ilamlarının onaylı suretlerinin getirtilerek dosya içine konulması, eksikliklerin ikmal edildiğinin yetkili hakim tarafından denetlenmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 15.12.2016 gününde oybirliğiyle karar verildi.
