@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/22828 E. , 2016/15086 K.
+
+"İçtihat Metni"... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av.... arasındaki dava hakkında ... 8. İş Mahkemesince verilen 07.09.2015 günlü ve 2014/1719 E.-2015/1133 K. sayılı hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin; dava dışı ... Giyim ve Tekstil Ürünleri San Tic. Ltd Şti'nin prim borçlarıyla ilgili davacı hakkında takip yapılıp ödeme emri tebliğ edilip edilmediğinin davalı Kurumdan sorularak, varsa davacıya ait ödeme emirleri, tebligat alındısı ve takibin dayanakları ile birlikte okunaklı onaylı suretlerinin davalı Kurumdan celbedilip, eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 15.12.2016 gününde oybirliğiyle karar verildi.
