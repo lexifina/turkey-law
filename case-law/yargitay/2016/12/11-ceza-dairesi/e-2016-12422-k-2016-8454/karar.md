@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2016/12422 E. , 2016/8454 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+2797 sayılı Yargıtay Yasası'nın 6545 sayılı Yasa ile değişik 14. maddesinde “Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır.” hükmü ile 26.02.2016 tarih ve 29636 sayılı Resmi Gazete’de yayımlanarak 01.03.2016 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulu'nun işbölümüne ilişkin 12.02.2016 tarih ve 2016/1 sayılı kararının Yargıtay Ceza Daireleri İş Bölümü ortak hükümlerin 4. maddesindeki “ceza daireleri yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır. İşin birden fazla dairece temyiz incelemesinin yapıldığı hallerde ise temyiz incelemesi işi daire dışına gönderen dairece yapılır.” şeklindeki düzenleme, mahkumiyet kararına, temyizin kapsamına, davaya daha önce Yüksek 15. Ceza Dairesince bakılarak 03.03.2016 gün ve 2016/606 esas, 2016/2379 karar sayılı bozma kararının verilmiş olmasına ve Yargıtay Kanunu'nun 14. maddesine göre temyiz inceleme görevinin Yüksek 15. Ceza Dairesi'ne ait olduğu anlaşıldığından dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 15.12.2016 gününde oybirliği ile karar verildi.
