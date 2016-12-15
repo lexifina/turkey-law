@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2016/10531 E. , 2016/17611 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılarak üzerine pilon ve trafo dikilip enerji nakil hattı geçirilen taşınmazın, pilon ve trafo yeri bedeli ile irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+Dava, kamulaştırmasız el atılarak üzerine pilon ve trafo dikilip enerji nakil hattı geçirilen taşınmazın, pilon ve trafo yeri bedeli ile irtifak hakkı karşılığının tahsili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Arsa niteliğindeki taşınmaza emsal karşılaştırması yapılarak değer biçilmesi yöntem itibariyle doğrudur. Ancak;
+1)Bilirkişi kurulunca somut emsal alınan taşınmazların, satışına ilişkin akit tablosu Tapu Müdürlüğünden istenilip, dava konusu taşınmaz ile emsal taşınmazların 2014 yılında, Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından resen belirlenen emlak vergisine esas olan m² değerleri ilgili Belediye Başkanlığı Emlak Müdürlüğünden getirtilip, dava konusu taşınmazın değerlendirme tarihi itibariyle; hükme esas alınan bilirkişi raporunda somut emsal kabul edilen taşınmazların ise bilirkişilerce değerlendirmeye esas alınan satış tarihi itibariyle fiili imar uygulaması sonucu oluşan imar parselleri mi, yoksa imar planına dahil olmakla birlikte olduğu gibi bırakılan kadastro parselleri mi oldukları ilgili Belediye İmar Müdürlüğü ile Tapu Müdürlüğünden ayrı ayrı sorulup, alınacak cevaplara göre bilirkişi kurulu raporu denetlenmeden eksik inceleme ile karar verilmesi,
+2)Muş Belediye Başkanlığının 31.03.2016 tarihli yazı cevabına göre dava konusu 341 ve 456 parsel sayılı taşınmazların el atmadan arta kalan bölümlerine yapılaşma yönünden kısıtlama getirilmediği anlaşıldığından; dava konusu 341 sayılı parselin pilon dikmek suretiyle el atılan bölümlerinin zemin bedeli ile aynı parselden enerji nakil hattı geçirilmek suretiyle el atılan kısımların irtifak bedeline, 456 sayılı parselin pilon dikmek ve trafo binası yapmak suretiyle el atılan bölümlerinin zemin bedeli ile aynı parselde enerji nakil hattı geçirilmek suretiyle el atılan kısımların irtifak bedeline hükmedilmesi gerektiği gözetilmeden, yazılı şekilde 341 ve 456 parsel sayılı taşınmazların tamamının zemin bedeline hükmedilmesi,
+3)Ecrimisile hükmedilebilmesi için taşınmazın bulunduğu mevkideki diğer arsaların kiraya verilip verilmedikleri, veriliyor ise, nasıl ve ne şekilde kiraya verildiklerinin taraflardan delilleri sorulmak suretiyle tespit edilmesi, varsa emsal kira sözleşmeleri ibraz ettirilerek yalnız bu yönden mahallinde keşif yapılarak alınacak rapor doğrultusunda karar verilmesi gerektiği gözetilmeden, dava konusu taşınmazın bulunduğu yerden farklı bir yerdeki taşınmaza ait kira sözleşmesini esas alarak Euro hesabı üzerinden ecrimisil bedeli tespit eden rapora göre eksik inceleme ile hüküm kurulması,
+4)Dava konusu taşınmazlara fiilen hangi tarihte (ay, gün ve yıl olarak) el atıldığı taraflardan sorularak, el atma tarihine ilişkin tüm belgelerin getirtilmesi gerektiği düşünülmemesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K'nun 428. maddesi gereğince BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 15/12/2016 gününde oybirliğiyle karar verildi.
