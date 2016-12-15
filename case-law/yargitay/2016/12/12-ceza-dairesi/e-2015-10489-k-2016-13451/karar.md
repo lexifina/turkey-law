@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/10489 E. , 2016/13451 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+...Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunun 08/10/1997 tarih ve 1991 sayılı kararı ile 1. derece arkeolojik sit alanı olarak tescilli, ... ve Kalesinin güney eteği bitişiğinde, tescilsiz parsel içerisinde 3,30 metre derinliğinde kaçak kazı yapıldığının tespit edildiği, kolluk kuvvetlerine yapılan ihbarın, sanığın sit alanı bitişiğindeki evinden tünel kazmak suretiyle define aradığı ve kaleye doğru tünel kazdığı şeklinde olduğu, sanığın savunmasında, dedesine ait eve yaklaşık olarak iki yıl önce taşındığını, çukur içerisinde hayvan pislikleri olduğunu, temizlik amacıyla pislikleri aldığını, fakat çukuru kendisinin kazmadığını, temizlik yaptığı esnada hayvan pislikleri ile birlikte bir miktar toprağın da yeryüzüne çıktığını, çocuk düşmesin diye çukurun üzerini tahta ile kapattığını beyan ettiği anlaşılmakla, mahkemece, mahallinde arkeolog ve inşaat bilirkişiler marifetiyle keşif icra edilip, sanık savunması ile kazı eyleminin örtüşüp örtüşmediği ve toprak yapısının savunmaya uygun olup olmadığı hususlarının tespiti ile, sonucuna göre sanığın hukuki durumunun takdir ve tayin edilmesi gerektiği gözetilmeksizin, eksik inceleme ile yazılı şekilde hüküm tesis edilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 15/12/2016 tarihinde oybirliğiyle karar verildi.
