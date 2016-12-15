@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2014/9342 E. , 2016/11555 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, sigortalısı olan şirketin maliki olduğu otelde 05/08/2011 tarihinde voltaj dalgalanması sonucunda muhtelif eşyanın hasarlanması nedeniyle hasar bedellerinin sigortalısına ödendiğini, müvekkili sigortacının hasar bedelinin ödemekle TTK 1472 maddeye göre sigortalısının haklarına halef olduğunu, sigortalısına 14/09/2011 tarihinde toplam 11.389,50 TL ödeme yapılıp, bunun zarar sorumlusu olan davalıdan ihtarname ile talep edilmesine rağmen ödenmemesi üzerine davalı borçlu hakkında ... 11. İcra Müdürlüğünün 2011/11065 E. sayılı dosyasında icra takibine giriştiklerini, davalı borçlunun haksız olarak borca itiraz ettiğini belirterek davalının haksız itirazının iptali ile takibin devamına ve %20'den az olmamak üzere inkar tazminatına hükmolunmasını talep ve dava etmiştir.
+Davalı vekili, sigortalının kendisine ait trafosu ve alçak gerilim tesisi ve branşman hattı bulunduğunu, sigortalının özel trafolu abone olup, bu abonelerin hat ve trafolarının bakım onarımlarının ve mülkiyetinin kendilerine ait olduğunu, bahsi geçen zararın da sigortalının kendi tesisinden ve kusurundan kaynaklandığını belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre, davanın kabulü ile; davalı borçlunun ... 11. İcra Müdürlüğünün 2011/11065 esas sayılı dosyasına yönelik itirazının iptaline, takibin 11.389,50 TL asıl alacak, 416,57 TL işlemiş faiz olmak üzere toplam 11.806,07 TL alacak üzerinden ve asıl alacağa takip tarihinden itibaren yıllık %15 ve değişen oranlarda avans faizi uygulanmak suretiyle
+devamına, davacının icra inkar tazminatı talebinin reddine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 604,82 TL kalan onama harcının temyiz eden davalıdan alınmasına 15/12/2016 gününde oybirliğiyle karar verildi.
