@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2016/8208 E. , 2016/10187 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :... MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın onanmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi ... ve ... tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu GEREĞİ GÖRÜŞÜLDÜ:
+... sırasında ...Köyü çalışma alanında bulunan 106 ada 43 parsel sayılı 21.087,25 metrekare yüzölçümündeki taşınmaz davalı ..., 106 ada 47 parsel sayılı 52.634,59 metrekare yüzölçümündeki taşınmaz 172 paylı olarak davalılar ... ve ... adına tespit edilmiştir. Davacılar ... ve arkadaşları, kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazların mirasçılar adına tescili istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonucunda davanın kabulüne, çekişmeli taşınmazların payları oranında ... mirasçıları adına tapuya tesciline karar verilmiş; davalılar ... ve ... vekili tarafından temyiz edilen hüküm, Dairemizin 27.01.2015 tarih, 2014/14216 Esas, 2015/245 Karar sayılı ilamı ile onanmış, davalılar ... ve ... vekili bu kez karar düzeltme yoluna başvurmuştur.
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre davalılar ... ve ... vekilinin Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmayan sair karar düzeltme istekleri yerinde değildir. Ancak, lehine tescil kararı verilen ...ve ...'nun anne ad..., baba adı ... olmasına rağmen hüküm bölümünde anne adının... baba adının ...olarak yazılması isabetsiz ve bozma nedeni ise de; yapılan bu yanlışlığın düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün 1. fıkrasının 6, 7, 8, 9, 10, 11 ve 12. bentlerinde yer alan "...'dan" sözcüklerinin hükümden çıkarılarak yerine "Hasan ve Hatun'dan" sözcüklerinin yazılarak hükmün düzeltilmiş bu şekli ile düzeltilerek onanmasına karar verilmesi gerekirken sehven onandığı anlaşıldığından, davalılar ... ve ... vekilinin karar
+
+düzeltme isteminin kabulü ile Dairemizin 27.01.2015 tarih, 2014/14216 Esas, 2015/245 Karar sayılı onama kararının kaldırılmasına, hükmün açıklanan nedenlerle DÜZELTİLEREK ONANMASINA, aşağıda yazılı karar düzeltme ve temyiz harcının istek halinde davalılara iadesine, 19.12.2016 gününde oybirliğiyle karar verildi.
