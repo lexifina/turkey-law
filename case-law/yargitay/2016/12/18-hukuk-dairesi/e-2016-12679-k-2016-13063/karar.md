@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2016/12679 E. , 2016/13063 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, ... parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bilgi ve belgeler okunup gereği düşünüldü:
+Kamulaştırma Yasasının 11. maddesi hükmüne göre, bedel tespit davalarında öncelikle kamulaştırılan taşınmazın değerlendirme tarihindeki vasfının (arsa veya arazi) belirlenmesi, arsa vasfında ise değerlendirme tarihinden önce özel amacı olmayan emsal satışlara göre satış değeri, taşınmaz arazi vasfında ise değerlendirme tarihindeki mevki ve şartlara göre olduğu gibi kullanılması halinde getireceği net geliri esas alınmak suretiyle değerinin belirlenmesi gerekir.
+Dosya içerisinde yer alan ... Belediye Başkanlığının 24.05.2016 tarihli yazısına göre dava konusu taşınmazın değerlendirme tarihi olan 24.07.2012 gününden önce imar planı dışında kaldığı belediye yol hizmetinden yararlandığı, parselin etrafında meskûn saha olmadığı, parsel nazım planı ve 1/1000 uygulama imar planı içinde olmadığı açıklanmıştır.
+Bakanlar Kurulunun Yargıtay'ca da kısmen benimsenen 28.02.1983 gün ve 1983/6122 sayılı kararı uyarınca, imar planında yer almayan bir taşınmazın arsa sayılabilmesi için belediye veya mücavir alan sınırları içinde olmakla beraber, belediye hizmetlerinden (belediyece meskûn olduğu veya hale getirileceği için sunulan yol, su elektrik, ulaşım, çöp toplama, kanalizasyon, aydınlatma vd.) yararlanan ve meskûn yerler arasında yer alması gerekir. Dava konusu taşınmazın 1/1000 ve 1/5000 ölçekli imar planı dışında kaldığı, belediye hizmetlerinden tam olarak yararlanmadığı anlaşıldığına göre; Bakanlar Kurulu Kararının 1.maddesi (b) bendinde de belirtildiği gibi fiilen meskûn halde bulunmadığından belirlenen özellikleri nedeniyle “arsa” niteliğinde kabulüne olanak yoktur. Bu nedenle taşınmazın tarım arazisi olarak değerlendirilmesi gerekirken arsa olarak değerlendiren bilirkişi raporuna göre hüküm kurulmuş olması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 19.12.2016 gününde oybirliğiyle karar verildi.
