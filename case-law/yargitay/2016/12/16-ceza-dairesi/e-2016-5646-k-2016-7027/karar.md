@@ -1,0 +1,9 @@
+16. Ceza Dairesi 2016/5646 E. , 2016/7027 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Suç üstlenme
+Hüküm : TCK'nın 270/1, 62/1, 53, 58. maddeleri uyarınca
+mahkumiyet, temyiz talebinin reddi
+
+Dosya incelenerek gereği düşünüldü:
+Hükmün 1412 sayılı CMUK'nın 310. maddesinde öngörülen yasal süreden sonra temyiz edilmesi nedeniyle, temyiz talebinin reddine ilişkin karar usul ve kanuna uygun bulunduğundan, sanığın anılan karara karşı yaptığı başvurunun reddiyle redde ilişkin kararın ONANMASINA, 19.12.2016 tarihinde oybirliğiyle karar verildi.
