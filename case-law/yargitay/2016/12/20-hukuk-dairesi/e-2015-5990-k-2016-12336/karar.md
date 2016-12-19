@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2015/5990 E. , 2016/12336 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... ve davalı Hazine vekilleri tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili 02/02/2010 tarihli dilekçesiyle; müvekkilinin hisseli maliki olduğu 20 parsel sayılı taşınmazın tapu kaydının kesinleşen mahkeme kararıyla iptal edilmesi nedeniyle müvekkilinin uğradığı zarardan TMK’nın 1007. maddesi uyarınca Hazinenin sorumlu olduğunu belirterek şimdilik 16.125,00.-TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı Hazineden tahsili isteğiyle dava açmıştır.
+Mahkemece yapılan yargılama sonunda; davanın reddine karar verilmiş, davacı vekilinin temyizi üzerine, hüküm Yargıtay 20. Hukuk Dairesinin 11/10/2011 tarih ve 2011/9679 - 2011/11356 sayılı kararı ile bozulmuştur.
+Hükmüne uyulan bozma kararında özetle; “Taşınmazın niteliği belirlenip arsa olması halinde emsal karşılaştırması, arazi olması halinde net gelir metoduna göre değeri belirlenip oluşacak sonuca göre karar verilmesi gerekirken, yerinde olmayan gerekçeler ile davanın reddine karar verilmesinin” doğru olmadığına değinilmiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama sonunda, davanın kısmen kabulüne ve 5.332,00.-TL maddi tazminatın, dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı Hazineden alınarak davacıya verilmesine karar verilmiş, hüküm davacı ... ve davalı Hazine vekilleri tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini isteğine ilişkindir.
+Tazminat isteğine dayanak ... köyü (mahallesi), 20 parsel sayılı 31.810,00 m² yüzölçümündeki taşınmaz, tapuda “Zeytin ağaçlı tarla” vasfıyla 215/31810 hissesi (215,00 m²) davacı adına diğer hisseleri dava dışı gerçek kişiler adına kayıtlı iken, Orman Yönetimi tarafından açılan tapu iptal ve tescil istemli dava nedeniyle ... 8. Asliye Hukuk Mahkemesinin 26/02/2008 tarih ve 2005/410 – 2008/53 sayılı kararı ile tapu kaydının iptali ile taşınmazın orman vasfıyla Hazine adına tesciline karar verilmiş, verilen bu karar Yargıtay denetiminden geçerek 20/01/2009 tarihinde kesinleşmiştir.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda onama harcının ...'e yükletilmesine, Hazineden harç alınmasına yer olmadığına 19/12/2016 gününde oy birliği ile karar verildi.
