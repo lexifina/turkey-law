@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/10124 E. , 2016/9757 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ... hakkında yapılan yargılama sırasında; ... 5. Ağır Ceza Mahkemesiyle ... 22. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225. maddesi hükmüne ve ... 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 22. Asliye Ceza Mahkemesinin 23/11/2015 gün ve 2015/803 E. 2015/857 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/12/2016 tarihinde oybirliğiyle karar verildi.
