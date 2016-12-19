@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2016/8779 E. , 2016/17185 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Gerekçeli kararın sanığın sorgusunda bildirmiş olduğu son adresinden farklı adrese tebliğ edilmesi nedeniyle tebligatın usulsüz olduğu gözetilerek, sanığın öğrenme üzerine yapmış olduğu temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+Kaçak elektrik tespit tutanağı içeriğinde, sayacın içinde film bulunduğunun belirtilmesi karşısında, mahallinde keşif yapılarak ve bilirkişi incelemesi yaptırılarak, tutanak öncesi tüketimin ikametteki kurulu güç ile uyumlu olup olmadığı araştırılarak, sanığı atılı suçu işlediğinin tespiti halinde, sanığın temyiz dilekçesinde ödediğini beyan ettiği 750 TL'nin katılan kuruma böyle bir ödemenin yapılıp yapılmadığının tespiti ile, kurumun normal tarifeye göre vergisiz ve cezasız zararı bilirkişiye hesaplattırılıp, bu dosya için yapılan ödemelerin bilirkişi tarafından hesaplanacak vergiler ve cezalar hariç gerçek kurum zararını karşılaması halinde sanık hakkında 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince ceza verilmesine yer olmadığı kararı verilerek, bilirkişi tarafından hesaplanacak gerçek kurum zararının sanıkça giderilmediğinin anlaşılması halinde ise, yapılan kısmi ödeme mahsup edilerek, sanığa “bilirkişi tarafından hesaplanan katılan kurumun vergisiz ve cezasız zararının makul süre içerisinde giderilmesi halinde 6352 sayılı Kanun'un geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığı kararı verileceğine” dair bildirimde bulunularak sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden, eksik inceleme ve soruşturma sonucu yazılı biçimde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, 19/12/2016 gününde oybirliğiyle karar verildi.
