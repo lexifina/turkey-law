@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/12230 E. , 2016/15208 K.
+
+"İçtihat Metni"Sosyal Sigortalar Kurumu Genel Müdürlüğü adına Av. ... ile ... adına Av. ... aralarındaki dava hakkında ... 1. İş Mahkemesinden verilen 12.05.2016 günlü ve 2015/297 E., 2016/162 K. sayılı hükmün, temyizen incelenmesi davalı vekili tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü:
+Dosyadaki kayıt ve belgelerden;davacıya ait 22.09.1978 işe başlangıç tarihli işe giriş bildirgesindeki doğum tarihi ve cilt ve hane no’larına ilişkin kimlik bilgileri ile davacıya ait nufus kaydındaki doğum tarihi ve cilt ve hane no’larına ilişkin kimlik bilgilerinin uyumlu olmadığı görülmektedir.
+Davacıya ait 22.09.1978 işe başlangıç tarihli işe giriş bildirgesindeki ,kimlik bilgilerine sahip başka kimsenin olup olmadığı(hem nizasız doğum yerinde hem de Türkiye çapında araştırma ve tarama yapılmak suretiyle)nufus müdürlüğünden sorulmalı ,gelen yazı cevapları eklenerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 19.12.2016 gününde oybirliğiyle karar verildi.
