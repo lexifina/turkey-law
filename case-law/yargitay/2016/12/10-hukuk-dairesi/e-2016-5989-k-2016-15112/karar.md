@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2016/5989 E. , 2016/15112 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, ölümünden sonra muris hak sahibinin banka hesabından atm kartı ile çekilen aylıklarının tahsili için başlatılan takibe yapılan itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
+Mahkeme, ilamında belirtildiği şekilde davanın reddine karar vermiştir.
+Hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Görev konusu, kamu düzeniyle ilgili olup, mahkemelerce, yargılamanın her aşamasında re'sen ele alınması gereken bir husustur.
+İş Mahkemeleri, 5521 sayılı Kanunla kurulmuş olan istisnai nitelikte özel mahkemelerdir. 5510 sayılı Kanunun 101 inci maddesi, bu Kanunun uygulanmasından doğan uyuşmazlıkların iş mahkemelerinde görüleceğini kurala bağlamıştır.
+Somut olayda, mahkemenin görevini belirlerken, taraflar arasındaki uyuşmazlığın hangi hukuki sebebe dayandığına bakmak gerekir.
+Eldeki davadaki uyuşmazlık, murisin vefatından sonra çekilen aylığının tahsilinden kaynaklanmaktadır. Davanın, olayın özelliğine göre, sebepsiz zenginleşmeden ya da haksız fiilden kaynaklandığı kabul edilebilir. Bu hukuki sebeplerden herhangi birine dayanılması imkan dahilinde olup, bu durumda hakların yarışmasından (telahukundan) bahsedilir. (..., Borçlar Hukukunun Umumi Kısmı, C.Edege Çevirisi 1983, Sahife 452 ve 453;, Dr. ... Sebepsiz İktisap Davasının Genel Şartlan 1961 sahife 42 ve sonrası, ....; Borçlar Hukuku Genel Hükümler, C. III, 4. B., ...,1994, sayfa 14)
+Yukarıda belirtilen hukuki ve fiili durumlar ışığında, somut olayda, uyuşmazlığın, haksız fiilden kaynaklandığı, sosyal güvenlik hukukundan kaynaklanmadığı belirgin olup, bu yönde, davada 5510 sayılı Kanunun uygulama yeri bulunmadığı gibi, uyuşmazlığın 5510 sayılı Kanunun uygulanmasından kaynaklandığını ortaya koyacak başka bir hüküm de mevcut değildir. Bu nedenle, asıl davanın İş Mahkemesinde değil, genel mahkemede görülmesi gerekir.
+O halde, davacı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 19.12.2016 gününde oybirliğiyle karar verildi.
