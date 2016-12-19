@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2016/5350 E. , 2016/4350 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA)
+
+Silahla yağma suçundan ... 1. Ağır Ceza Mahkemesinin 05/10/2007 tarihli ve 2007/229 esas, 2007/268 sayılı ilamıyla 6 yıl 8 ay hapis cezasına hükümlü ...'in, bu cezalarının infazı sırasında 08/01/2012 tarihinden itibaren geçerli olmak üzere şartla salıverilmesine dair...Ağır Ceza Mahkemesinin 05/01/2012 tarihli ve 2012/9 değişik iş sayılı kararını müteakip, hükümlünün deneme süresinde işlediği kasıtlı bir suç nedeniyle ... 3. Ağır Ceza Mahkemesinin 10/04/2014 tarihli ve 2013/72 esas, 2014/71 sayılı Kararıyla hapis cezasına mahkum olduğu gerekçesiyle, ikinci suçun işlendiği 11/07/2013 ile bihakkın tahliye tarihi olan 30/03/2014 tarihleri arasındaki sürenin aynen infazına ilişkin...Ağır Ceza Mahkemesinin 16/03/2015 tarihli ve 2015/190 değişik iş sayılı kararı ile ilgili olarak;
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 107. maddesinin 15. fıkrasında yer alan "Koşullu salıverilme kararının geri alınmasına;
+a) Hükümlü geri kalan süre içinde işlediği kasıtlı bir suçtan dolayı hapis cezasına mahkûm edilirse, hükmü veren ilk derece mahkemesi veya bölge adliye mahkemesi tarafından,
+b) Hükümlünün bağlı tutulduğu yükümlülükleri yerine getirmemesi hâlinde koşullu salıverilme kararına esas teşkil eden hükmü veren ilk derece mahkemesi veya bölge adliye mahkemesi veya koşullu salıverilme kararını vermiş olan mahkeme tarafından,
+Dosya üzerinden karar verilir. Bu kararlara karşı itiraz yolu açıktır." şeklindeki düzenlemeler karşısında, ... 1. Ağır Ceza Mahkemesince koşullu salıverilme kararının geri alınmasına karar verilmesi yerine,...Ağır Ceza Mahkemesince koşullu salıverilme kararının geri alınmasına karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'nün 20/07/2016 gün ve 94660652-105-51-1089-2016-Kyb sayılı yazılı istemlerine müsteniden Yargıtay Cumhuriyet Başsavcılığının tebliğnamesi ile Dairemize ihbar ve dava evrakı gönderilmekle, incelenerek gereği düşünüldü;
+
+.ÜRK MİLLETİ ADINA
+
+Kanun yararına bozma talebine dayanılarak Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden,...Ağır Ceza Mahkemesinin 16/03/2015 tarihli ve 2015/190 değişik iş sayılı Kararının 5271 sayılı CMK'nun 309. maddesi uyarınca KANUN YARARINA BOZULMASINA, diğer işlemlerin yapılabilmesi için dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19/12/2016 gününde oybirliği ile karar verildi.
