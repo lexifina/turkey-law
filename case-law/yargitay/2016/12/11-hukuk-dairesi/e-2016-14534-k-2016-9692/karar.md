@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2016/14534 E. , 2016/9692 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Sulh Hukuk Mahkemesi'nce verilen 21.11.2014 tarih ve 2010/130/2014/871 sayılı kararın temyizi üzerine Daire'nin 2015/5001 esas 2016/1088 karar sayılı ilamında maddi hata düzeltilmesine dair davacının dilekçe verdiği anlaşılmakla, dosya için düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı dilekçesinde, ... 2. Sulh Hukuk Mahkemesi'nin 2010/130 e. - 2014/871 k. sayılı kararının Dairemizin 08.02.2016 tarih 2015/5001 e. - 2016/1088 k. sayılı ilamı ile davalı ... yönünden temyiz itirazları reddedilerek diğer davalı yönünden bozulduğunu, 2016 yılı karar numarası verilen ilamda karar tarihinin 08.02.2015 olarak yazıldığını belirterek maddi hatanın düzeltilmesini talep etmiştir.
+Davacının talebi HMK 304. maddesine dayalı maddi hata düzeltimine ilişkindir. Dava dosyası getirtilmiş, Dairemiz ilamı ve diğer kayıtlar incelenmiş olup Dairemizin 2015/5001 esas 2016/1088 karar sayılı ilamında karar tarihinde maddi hata yapıldığı, 08.02.2016 tarihi yerine maddi hata sonucu 08.02.2015 tarihinin yazıldığı anlaşılmakla ilamdaki maddi hatanın düzeltilmesine karar vermek gerekmiştir.
+SONUÇ: Davacının maddi hata düzeltimi talebinin kabulü ile, Dairemizin 2015/5001 esas - 2016/1088 karar sayılı ilamının sonuç kısmının son satırında "08.02.2015" olarak yazılan karar tarihinin "08.02.2016" tarihi olarak düzeltilmesine, işbu maddi hata düzeltim ilamının Dairemizin yukarıda belirtilen ilamına eklenmesine, 19/12/2016 tarihinde oybirliğiyle karar verildi.
