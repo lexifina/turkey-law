@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/14619 E. , 2016/13484 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 22/3, 62/1, 53/6. maddeleri gereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen cezanın alt ve üst sınırları arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken; sanığın asli kusurlu şekilde, bir kişinin ölümüne, bir kişinin de nitelikli şekilde yaralanmasına sebebiyet verdiği somut olayda, sanığın taksirinin yoğunluğu ve meydana gelen zararın ağırlığı gözetilerek, alt sınırdan daha fazla uzaklaşılıp, hak ve nesafete uygun bir ceza tayini yerine, teşdidin derecesinde yanılgıya düşülerek eksik ceza tayini,
+2-Sanık müdafinin 23/10/2014 tarihli mazeret dilekçesinde, duruşmanın bırakıldığı aynı gün ve saatte Şanlıurfa 3. Ağır Ceza Mahkemesi'nin 2014/270 E sayılı dosyasının duruşmasında hazır bulunacağından bahisle mazeretini sunmasına rağmen, yerinde görülmeyen yetersiz gerekçeyle sanık müdafinin mazeretinin reddine karar verilerek, aynı tarihte yapılan duruşma sonucu yazılı şekilde hüküm tesisi suretiyle, savunma hakkının kısıtlanması,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince tebliğnamedeki isteme uygun olarak BOZULMASINA, aynı Kanun'un 326/son maddesi uyarınca ceza miktarı yönünden sanığın kazanılmış hakkının saklı tutulmasına, 19/12/2016 tarihinde oybirliğiyle karar verildi.
