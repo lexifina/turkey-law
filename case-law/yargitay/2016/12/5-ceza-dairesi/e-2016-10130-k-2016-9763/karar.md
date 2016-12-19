@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/10130 E. , 2016/9763 K.
+
+"İçtihat Metni"Yaralama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 9. Ağır Ceza Mahkemesiyle ... 24. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 24. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 9. Ağır Ceza Mahkemesinin 23/05/2016 gün ve 2016/176 E. 2016/259 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/12/2016 tarihinde oybirliğiyle karar verildi.
