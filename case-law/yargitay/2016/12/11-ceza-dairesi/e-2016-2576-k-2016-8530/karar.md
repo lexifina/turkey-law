@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/2576 E. , 2016/8530 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+Sanıkların 2005 takvim yılında sahte fatura kullanmak suçunu işledikleri iddia edilen olayda, KDV indiriminde kullanılan suça konu faturaları düzenleyen mükellef yönünden vergi tekniği raporu düzenlenip yetkilileri hakkında ... (...) 1. Asliye Ceza Mahkemesinin 2011/18 esas sayılı dosyasında yargılama yapıldığının anlaşılması karşısında; faturaları düzenleyen şirket yetkilileri hakkındaki dava dosyasının celp edilip incelenmesi, bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgelerinin bulunup bulunmadığının ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile faturaları düzenleyen mükellefin yeterli üretimi, mal girişi ya da stoğu olup olmadığı da araştırılıp, gerektiğinde karşılaştırmalı bilirkişi incelemesi yaptırılması ve toplanan tüm deliller değerlendirilip sonucuna göre sanıkların hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 19.12.2016 gününde oybirliğiyle karar verildi.
