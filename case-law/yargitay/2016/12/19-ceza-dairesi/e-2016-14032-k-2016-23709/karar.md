@@ -1,0 +1,13 @@
+19. Ceza Dairesi 2016/14032 E. , 2016/23709 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 6831 Sayılı Kanuna Aykırılık
+Yerel Mahkemece bozma üzerine verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Davanın dayanağını oluşturan 6831 sayılı Kanun'un 82. maddesi gereğince aksi sabit oluncaya kadar geçerli bulunan suç tespit tutanağı ve olay yeri tutanağında, sanığın emvali ... yolunda üretim sahasından yüklediğini, ağaç kesmediğini beyan ettiği, alınan bilirkişi raporunda emvalin yol güzergahının genişletilmesi için orman idaresi tarafından kesilip; yol kenarında depoya nakledilmek üzere bırakılmış olan emval olduğunun belirtilmesi karşısında; sanığın eyleminin kaçak orman emvali nakletmek suçunu oluşturduğu ve 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 12. maddesi ile TCK'nın 75. maddesinde yapılan değişiklik ve ekleme sonucu 6831 sayılı Kanun'un 108/1. maddesinde öngörülen suçun ön ödeme kapsamına alınması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Kabule göre de;
+Avukatlık Asgari Ücret Tarifesinde vekalet ücreti, maktu ve nisbi olmak üzere belirlenmiştir.
+Maktu vekalet ücreti, davanın konusunun para olmadığı veya para ile ölçülemediği hallerde belirlenen ücret, nisbi vekalet ücret ise davanın konusunun para olması veya para ile ölçülebilir olması halinde bu değer üzerinden belirlenen ücrettir.
+5271 sayılı Ceza Muhakemesi Kanununda 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 365/2. maddesinin aksine ceza davalarında şahsi hak talebi halinde mahkemece bu hususta da karar verilmesi gerektiği yolunda bir düzenleme bulunmaması ve 6831 sayılı Orman Kanunu'nun 112, 113 ve 114. maddeleri hükümleri karşısında; davada kendisini vekille temsil ettiren katılan İdare lehine hüküm tarihinde yürürlükte olan avukatlık asgari ücret tarifesine göre maktu vekalet ücretine hükmedilmesi gerekirken ayrıca müsaderesine karar verilen değer üzerinden nisbi vekalet ücretine de hükmedilmesi,
+Kanuna aykırı ve sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye uygun olarak HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 19/12/2016 tarihinde oybirliğiyle karar verildi.
