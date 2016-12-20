@@ -1,0 +1,11 @@
+21. Ceza Dairesi 2015/8961 E. , 2016/7831 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+1- Mahkeme tarafından bir daha suç işlemeyeceği hususunda olumlu kanaat hasıl olduğundan bahisle sanığa verilen cezanın 5237 sayılı TCK'nun 51. maddesi gereğince ertelenmesine karar verildiği halde; Yargıtay Ceza Genel Kurulu'nun 03.02.2009 gün, 2008/11-250 Esas, 2009/13 sayılı kararında belirtildiği üzere 5237 sayılı Kanun döneminden önce 765 sayılı TCK döneminde işlenip, 3682 sayılı Kanunun 8. ve 5352 Sayılı Kanunun Geçici 2. maddesi uyarınca adli sicilden silinme koşulları oluşmuş olan mahkumiyetlerle, ertelenmiş ve esasen vaki olmamış sayılmasına karar verilen mahkumiyetlerin kasıtlı bir suçtan hükmün açıklanmasının geri bırakılmasına yasal engel oluşturmayacağı, sanığın adli sicil kaydında yer alan ...... Asliye Ceza Mahkemesinin ..... Esas, ..... ve ..... Esas, .... sayılı kararların, 01.06.2005 tarihinden öncesine ait erteli mahkumiyete ilişkin olması, deneme süresinin geçmesi ile vaki olmamış sayılacakları nazara alındığında, sanığın adli sicil kaydında yer alan ilamlarların kesinleşme şerhi verilmiş örnekleri getirtilip, aynen infaz olunup olunmadığı araştırılıp, suç tarihi olan 27.11.2012 tarihinde esasen vaki olmamış sayıldıklarının tespiti halinde hükmün açıklanmasının geri bırakılmasına engel teşkil etmeyecekleri gözetilmeksizin, sanığın sabıkası bulunduğundan, şartları oluşmadığından bahisle CMK'nun 231. maddesinin uygulanmasına yer olmadığına karar verilmesi
+2- T.C. Anayasa Mahkemesi'nin, TCK’nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 6723 sayılı Yasa ile değişik 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 20.12.2016 gününde oybirliğiyle karar verildi.
