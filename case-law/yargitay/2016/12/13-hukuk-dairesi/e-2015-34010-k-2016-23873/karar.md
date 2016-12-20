@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2015/34010 E. , 2016/23873 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde taraflardan gelen olmadığından incelemenin evrak üzerinde yapılmasına karar verildikten sonra temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı ile aralarında imzalanan adi yazılı gayrimenkul satış vaadi sözleşmesine göre bir daire satın aldığını, bu sözleşme gereğince davalıya 32.750,00 TL peşinat ödediğini, ancak davalının daireyi üçüncü kişilere sattığını, davalının ediminin imkansız hale gelmesi nedeniyle peşinat olarak verilen paranın tahsili için davalı aleyhine icra takibi başlatmasına rağmen davalının haksız itiraz ettiğini ileri sürerek, itirazın iptaline, takibin devamına ve icra inkar tazminatına hükmedilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, açılan davanın kabulüne, davalının ... 6. İcra Müdürlüğü'nün 2013/9115 sayılı dosyasına yaptığı itirazın iptaline, takibin devamına, takip konusu alacağın % 20'si oranında icra inkar tazminatının davalıdan alınarak davacıya ödenmesine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine,
+2-Dosya kapsamı incelendiğinde, davacının davalı aleyhine başlattığı icra takibinde, 32.720,00 TL asıl alacakla birlikte 8.286,71 TL işlemiş faizi takibe koyduğu anlaşılmaktadır. Oysa davacı, davalıyı takipten önce temerrüde düşürdüğünü ispat edememiştir. Bu nedenle takipten önce temerrüt olmadığından işlemiş faiz istenemez. O halde, mahkemece sadece asıl alacak için itirazın iptaline ve takibin devamına karar verilmeliyken, işlemiş faiz alacağını da içine alacak şekilde hüküm tesisi usul ve yasaya aykırı olup, bozma nedenidir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 20/12/2016 gününde oybirliğiyle karar verildi.
