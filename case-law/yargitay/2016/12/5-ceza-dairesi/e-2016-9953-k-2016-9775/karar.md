@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9953 E. , 2016/9775 K.
+
+"İçtihat Metni"6136 sayılı Yasaya muhalefet, mala zarar verme, hakaret, tehdit ve kasten öldürmeye teşebbüs suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; ... ... 5. Ağır Ceza Mahkemesiyle ... ... 20. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... ... 20. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... ... 5. Ağır Ceza Mahkemesinin 04/04/2016 gün ve 2016/104 E. 2016/160 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/12/2016 tarihinde oybirliğiyle karar verildi.
