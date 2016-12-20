@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2014/12783 E. , 2016/9681 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : 5237 sayılı TCK’nın 155/2, 62, 52/2, 51 ve 53 maddeleri gereğince mahkumiyet
+
+Sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan verilen mahkumiyete ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 155/2 maddesinde hapis cezasının alt sınırı 1 yıl olmasına karşın sanığa 6 ay üzerinden hapis cezası verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Sanığın ... adlı işyerinin bulunduğu ve kurumlar adına fatura tahsilatı yaptığı, müştekinin suç tarihinde bu işyerine gittiği, elektrik faturası için 37,14 TL, ... faturası için 64,75 TL ve Türk Telekom faturası içinde 23.25 TL parayı sanığa verdiği, ancak sanığın bu paraları ilgili kurumlara ödemeyip işyerini kapattığı, bu şekilde üzerine atılı suçu işlediğinin iddia edildiği olayda,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine; Ancak;
+5237 Sayılı TCK’nın 53/4. maddesi gereğince, kısa süreli hapis cezası ertelenen sanık hakkında 5237 sayılı aynı Kanunun 53/1.maddesi maddesinde gösterilen hak yoksunluklarına hükmedilemeyeceğinin gözetilmemesi ve hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı yasanın 8.maddesi uyarınca uygulanması gereken CMUK'un 321.maddesi gereğince BOZULMASINA; Fakat, bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından, adli para cezasının uygulanmasına ilişkin olarak sırasıyla "12 gün", "10 gün" ve "200 TL" adli para cezası terimlerinin tamamen çıkartılarak yerine, sırasıyla "5 gün", "4 gün", "80 TL" adli para cezası ibaresinin eklenmesi ve hüküm fıkrasından “”TCK 53.madde gereğince sanık hakkında güvenlik tedbirlerine hükmedilmesine” ilişkin kısmın çıkartılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 20.12.2016 tarihinde oybirliğiyle karar verildi.
