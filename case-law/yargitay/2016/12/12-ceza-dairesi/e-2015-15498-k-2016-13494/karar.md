@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/15498 E. , 2016/13494 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62, 50/1-a, 52/2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kastının bulunmadığına, ceza miktarına,, sanık müdafinin ise eksik inceleme yapıldığına, taksit miktarına ilişkin temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında tayin edilen hapis cezasının adli para cezasına çevrilmesi sırasında 5237 sayılı TCK'nın 50/4 . maddesinin gösterilmemesi,
+2-Adli para cezasının taksitlendirilmesine ilişkin hüküm fıkrasında, TCK’nın 52/4. maddesinin son cümlesi uyarınca taksitlerden birinin süresinde ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceği, ödenmeyen adli para cezasının hapse çevrileceğinin ihtarı gerekirken infaz yetkisini kısıtlar biçimde, 5275 sayılı Kanunun 6545 sayılı yasanın 81. maddesi ile değişik 106/3. maddesi uyarınca sanığa tayin olunan adli para cezasının, zamanında ödenmemesi halinde zorunlu olarak kamuya yararlı bir işte çalıştırma seçenek yaptırımına çevrileceği hususunun ihtar edilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, (1) olarak numaralandırılan hüküm fıkrasının 5. bendinde yer alan "TCK.nın 50/1-a maddesi" ibaresinin çıkarılarak yerine "TCK'nın 50/4. maddesi delaletiyle TCK'nın 50/1-a maddesi" ibaresinin yazılması, yine (1) olarak numaralandırılan hüküm fıkrasının 6. bendinin 2. cümlesinin çıkarılarak yerine “taksitlerden birinin süresinde ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına” ibarelerinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 20/12/2016 tarihinde oybirliğiyle karar verildi.
