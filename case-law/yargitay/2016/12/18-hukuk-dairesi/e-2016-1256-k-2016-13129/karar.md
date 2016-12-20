@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2016/1256 E. , 2016/13129 K.
+
+"İçtihat Metni" Davacı ... ile davalılar ... vd. arasındaki eğitim öğretim giderlerinden kaynaklanan alacak davasına dair ... 7. Asliye Hukuk Mahkemesinden verilen 26.06.2014 günlü ve 2013/15 E-2014/367 K sayılı hükmün bozulması hakkında Dairece verilen 08.10.2015 günlü ve 2014/22814-2015/13966 sayılı ilama karşı davalılar vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davalı ... vd. vekilinin karar düzeltme istemi üzerine dosya ve eklerinin yeniden incelenmesi sonucunda; 25.07.2016 tarihinde kabul edilerek 31.07.2016 günlü Resmi Gazete'de yayımlanan 669 Sayılı Kanun Hükmünde Kararnamenin 105/2. maddesi gereği, "Bu Kanun Hükmünde Kararnamenin yürürlüğe girdiği tarihe kadar herhangi bir sebeple Türk Silahlı Kuvvetlerine bağlı askeri okullardan ayrılan veya çıkarılan askeri öğrencilere ilgili mevzuatı uyarınca borç çıkarılmaz, çıkarılmış borçlar tahsil edilmez ve başlatılmış işlemler durdurulur. Bunlardan bu amaçla yapılmış olan tahsilatlar iade edilmez. (Ek cümle: 15/8/2016-KHK-670/10 md.) Açılmış olan davalarda yargılama giderleri ve vekalet ücretlerine hükmolunmaz, hükmolunanlar tahsil edilmez." yönünde düzenleme getirildiği bu kez yapılan incelemeden anlaşıldığından davalılar vekilinin karar düzeltme isteminin kabulüne, Dairemizin 08.10.2015 günlü ve 2014/22814 Esas 2015/13966 Karar sayılı bozma kararının kaldırılmasına karar verilip dosyadaki bilgi ve belgelerin yeniden incelenmesi sonucunda;
+Karar tarihinden sonra yürürlüğe giren 669 sayılı Kanun Hükmünde Kararnamenin 105/2.maddesindeki düzenleme gözetilerek yapılacak inceleme ve araştırma sonucu bir karar verilmek üzere mahkeme kararının BOZULMASINA, karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 20.12.2016 gününde oybirliğiyle karar verildi.
