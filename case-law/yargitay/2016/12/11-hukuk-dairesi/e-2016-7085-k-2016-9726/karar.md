@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2016/7085 E. , 2016/9726 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 24/03/2015 tarih ve 2014/1537-2015/249 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin 07.10.1999 tarihinde ... A.Ş'nin ... Şubesi'nde açtığı hesaba 3.000 TL'yi vadeli olarak yatırdığını, 22.12.1999 tarihinde ise söz konusu bankanın yönetimine BDDK tarafından el konulduğunu, yapılan araştırmada müvekkilinin bankaya yatırdığı mevduatın, banka yönetimi tarafından KKTC'de kurulan ... Off Shore Bank Ltd. adlı bankaya aktarıldığının, müvekkilinin bankaya olan güveninin kötüye kullanılarak ve iradesi sakatlanarak havale talimatı imzalatıldığının, bu şekilde toplanan paranın ... A.Ş. yönetimi tarafından ... grubu şirketlere ve hayali şirketlere kredi verilmek suretiyle tüketildiğinin tespit edildiğini, banka yönetimine el konulmasından sonra müvekkilinin hesabındaki paranın kendisine ödenmediğini, davalının müvekkilinin zararından sorumlu bulunduğunu ileri sürerek, 3.000 TL'nin, bankaya yatırıldığı tarih olan 07.10.1999 tarihinden itibaren işleyecek avans faiziyle tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini savunmuştur.
+Fer'i müdahil davanın reddini istemiştir.
+Mahkemece, uyulan bozma ilamı doğrultusunda, davalı ... Bank A.Ş. aleyhine açılan davanın kabulü ile 3.000 TL alacağın 07/10/1999 tarihinden itibaren işleyecek avans faiziyle birlikte davalı ... Bank A.Ş.'den tahsili ile davacıya ödenmesine, davalı TMSF aleyhine açılan davanın husumet yokluğundan reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına ve ''davalı TMSF yönünden davanın husumetten reddine'' şeklindeki hükmün, ''... A.Ş'ye izafeten TMSF yönünden davanın husumetten reddine'' biçiminde anlaşılacak olmasına göre davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 20/12/2016 tarihinde oybirliğiyle karar verildi.
