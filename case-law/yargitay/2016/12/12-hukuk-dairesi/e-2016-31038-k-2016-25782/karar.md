@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2016/31038 E. , 2016/25782 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-Borçlu ...'un temyiz isteminin incelenmesinde;
+Borçlu ...'un itirazının, ... 2. İcra Hukuk Mahkemesi'nin 12/06/2012 tarih ve 2011/1135 E. - 2012/622 K. sayılı kararı ile itirazın süresinde olmadığı gerekçesiyle reddedildiği, kararın temyiz edilmesi üzerine de Dairemizin 19/02/2013 tarihli ilâmı ile temyiz itirazlarının reddine karar verildiği ve bu konudaki mahkeme kararının kesinleşmiş olduğu anlaşılmakla adı geçenin temyiz dilekçesinin REDDİNE,
+2-Borçlu ... Akaryakıt Tic. Ltd. Şti'nin temyiz itirazlarına gelince;
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte, borçlunun yasal süre içerisinde icra mahkemesine başvurarak borca itiraz ettiği, mahkemece davanın reddine ve borçlu aleyhine icra inkar tazminatına hükmedildiği anlaşılmaktadır.
+Borca itiraz hakkında uygulanması gereken İİK'nun 169/a maddesinin 6. fıkrasında; borca itirazın esasa ilişkin nedenlerle reddi halinde, takibin muvakkaten durdurulmuş olması koşuluyla, alacaklının isteği üzerine borçlunun takip konusu alacağın yüzde yirmisinden aşağı olmamak üzere tazminata mahkum edileceği hükme bağlanmıştır.
+Mahkemece, tensiben, %15 teminat karşılığı takibin durdurulmasına karar verildiği halde, teminatın yatırılmadığı ve takibin geçici olarak durdurulmadığı anlaşılmaktadır.
+Bu durumda, mahkemece, itirazı reddedilen borçlunun yukarıda açıklanan yasal düzenlemeye aykırı olarak tazminatla sorumlu tutulması isabetsiz olup, hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından mahkeme kararının düzeltilerek onanması gerekmiştir.
+SONUÇ : Borçlu ... Akaryakıt Tic.Ltd.Şti'nin temyiz itirazlarının kısmen kabulü ile ... 2. İcra Hukuk Mahkemesi'nin 17/09/2015 tarih ve 2015/773 E. - 2015/1088 K. sayılı kararının hüküm bölümünün “2” nolu bendinde yer alan tazminata ilişkin “İİK 169/a-6 maddesi gereğince icra takibi üzerinden durma kararı verilen 8.576,00 TL'nin %20'si olan 1.715,20 TL tazminatın davacı ... Şirketinden alınarak davalıya verilmesine,” şeklindeki cümlenin tamamının silinerek karar metninden çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 20/12/2016 gününde oybirliğiyle karar verildi.
