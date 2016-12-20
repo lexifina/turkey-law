@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2015/7465 E. , 2016/8625 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Dairemizin 14.11.2013 gün, 2012/16758 Esas, 2013/16889 Karar sayılı bozma kararına uyulmasına ve bozma gerekçesinde "gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi ve suç unsurlarının tespiti bakımından; belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdirinin mahkemeye ait olduğu göz önüne alınıp, öncelikle sahte olduğu iddia edilen çek aslının duruşmaya getirtilip incelenmek suretiyle, özellikleri duruşma tutanağına yazıldıktan ve denetime olanak verecek şekilde dosyada bulundurulduktan sonra, yasal unsurları taşıyıp taşımadığı ve iğfal kabiliyetinin bulunup bulunmadığı yöntemince araştırılıp iğfal kabiliyetinin bulunduğunun anlaşılması halinde, sanık ... ile temyiz dışı sanık ...'ın duruşmada usulünce imza ve yazı örnekleri alınıp, suç tarihi öncesine ait tatbike medar imza ve yazı örneklerini içerir belge asılları da bulundukları yerlerden getirtilerek, suça konu çek aslının ön ve arka yüzündeki tüm yazı, rakam ve imzaların aidiyeti yönünden yeniden bilirkişi incelemesi yaptırılmasından sonra sonucuna göre sanığın hukuki durumunun belirlenmesi" gerektiği belirtilmesine rağmen, uyulmasına karar verilen bozmanın gereği yerine getirilmeden eksik araştırma ile yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 20.12.2016 tarihinde oybirliğiyle karar verildi.
