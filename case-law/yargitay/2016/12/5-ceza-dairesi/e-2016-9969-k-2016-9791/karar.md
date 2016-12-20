@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9969 E. , 2016/9791 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında;... Asliye Ceza Mahkemesiyle ... 14. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre;... Asliye Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan ... 14. Asliye Ceza Mahkemesinin yetkisizlik kararıyla ... Asliye Ceza Mahkemesinin yetkili olduğunun belirtildiği ancak ... Asliye Ceza Mahkemesi tarafından verilmiş karşı bir yetkisizlik kararı bulunmadığı, bu itibarla ortada çözümü gereken bir uyuşmazlık olmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/12/2016 tarihinde oybirliğiyle karar verildi.
