@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2016/10317 E. , 2016/7808 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+5271 sayılı CMK'nun 225. maddesi uyarınca hükmün konusu, duruşmanın neticesine göre iddianamede gösterilen fiilden ibaret olup sanıkların, katılana ait... plaka sayılı araca sahte plaka düzenlediklerinin iddia olunması karşısında; sahte plaka düzenleme eyleminin, suç tarihinde yürürlükte bulunan 765 sayılı TCK'nun 333/1. maddesi kapsamında kaldığı gözetilmeden, iddianame dışına çıkılmak suretiyle dava konu yapılmayan sahte vekaletname düzenlemek suçundan mahkumiyetlerine hükmolunması yasaya aykırı ise de;
+5237 sayılı Türk Ceza Kanunu’nun 7 ve 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun’un 9. maddeleri hükümleri karşısında; sanıklara yüklenen “plakada sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden hüküm tarihine kadar gerçekleştiği anlaşılmış, Cumhuriyet savcısı, sanık ..., sanık ... ve müdafiilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 6723 sayılı Yasa ile değişik 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 20.12.2016 gününde oybirliği ile karar verildi.
