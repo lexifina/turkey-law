@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2016/13685 E. , 2016/12402 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki davada ... Asliye Ticaret ve ... Tüketici Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+Dava, trafik kazası sonucu sigortalı araçta oluşan hasar bedelinin ZMMS sigorta poliçesi ve genişletilmiş kasgo poliçesi kapsamında sigorta şirketinden tahsili istemine ilişkindir.
+... Asliye Ticaret Mahkemesince; uyuşmazlığın 6502 sayılı Tüketici Kanunundan kaynaklandığı gerekçesi ile görevsizlik kararı verilmiştir.
+... Tüketici Mahkemesince ise; uyuşmazlığın tüketici mahkemesinde görülmesine yasal olanak bulunmadığı gerekçesi ile görevsizlik kararı verilmiştir.
+Somut olayda, davacı vekili, müvekkilinin kayıt maliki bulunduğu ve davalı ...Ş' ye kaza tarihini kapsayan 98868048 sayılı 24/04/2015 sigorta başlangıç tarihi KTK zorunlu mali sorumluluk poliçesi ve ... Tüm Sigorta Poliçesi Genişletilmiş Kasko ile sigortalı bulunan ... plaka sayılı 2006 model ... marka damperli kamyon 27/04/2015 tarihinde maddi hasarlı kaza geçirdiğini, müvekkilinin kazayı TTK 1446.maddesine uygun olarak durumu gecikmeksizin sigortacıya bildirdiğini, müvekkilinin söz konusu olayla ilgili hiçbir kusurunun bulunmadığını, sigorta şirketinin hem poliçe hem de TTK hükümlerine aykırı davranarak hasar bedelini ödemediğini, müvekkilinin araçtaki bütün zararları kendisinin karşıladığını ileri sürerek 20.000 TL maddi zararlarının kaza tarihinden itibaren reeskont faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Dava tarihi itibariyle yürürlükte bulunan 6102 sayılı Türk Ticaret Kanununun 1483/I. maddesinde sigortacıların diğer kanunlardaki hükümler saklı kalmak üzere faaliyet gösterdikleri dalların kapsamında bulunan zorunlu sigortaları yapmaktan kaçınamayacakları belirtilmiş, aynı Kanunun 4/I-a maddesinde de, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işleri ile tarafların tacir olup olmadıklarına bakılmaksızın, bu kanunda öngörülen hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı açıkça düzenlenmiştir.
+Bu durumda uyuşmazlık, zorunlu sigortanın 6102 sayılı TTK'da düzenlenmesine ve aynı Kanunun 4. maddesi uyarınca bu kanunda düzenlenen işlerden kaynaklanan hukuk davalarının ticari dava niteliğinde olduğunun kabul edilmesine ve ayrıca sigortalı aracın da damperli hafriyat kamyonu olduğu nazara alındığında, ticari dava niteliğindeki uyuşmazlığın Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince; ... Asliye Ticaret Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 20/12/2016 gününde oy birliği ile karar verildi.
