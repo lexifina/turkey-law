@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/10097 E. , 2016/9827 K.
+
+"İçtihat Metni"Silahla tehdit ve yaralama suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 10. Asliye Ceza Mahkemesiyle ... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 10. Asliye Ceza Mahkemesinin 17/03/2016 gün ve 2013/384 E. 2016/167 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/12/2016 tarihinde oybirliğiyle karar verildi.
