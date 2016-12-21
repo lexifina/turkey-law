@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2015/13098 E. , 2016/16063 K.
+
+"İçtihat Metni"Asıl ve birleşen davalarda davacı vekili Av...., asıl ve birleşen davalarda davalı vekili Av...., birleşen davalarda davalı vekilleri Av...., Av...., Av...., Av.... ..., Av...., Av...., birleşen davada davalı ... A.Ş ... Şubesi aralarındaki asıl ve birleşen menfi tespit davası hakkında ... 1.Asliye Hukuk Mahkemesi'nden verilen 31/03/2015 gün ve 2012/300 Esas 2015/1126 Karar sayılı hükmün davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+- K A R A R -
+
+1- Gerekçeli kararın birleşen 2012/301 esas sayılı dava dosyası davalısı ... AŞ'ye tebliğ edildiğine dair bilgi ve belgeye dosya kapsamında rastlanılmamıştır. Belirtilen davalıya tebligat yapılmış ise belgesinin dosyaya eklenmesi, tebligat yapılmamış ise, gerekçeli karar tebliği sağlanarak gerekli sürenin dolmasının beklenmesi,
+2- Davacı tarafından sunulan temyiz dilekçesinin davalı ...'a tebliğ edildiğine dair bilgi ve belgeye dosya kapsamında rastlanılmamıştır. Belirtilen davalıya tebligat yapılmış ise belgesinin dosyaya eklenmesi, tebligat yapılmamış ise, temyiz dilekçesinin tebliği sağlanarak gerekli sürenin dolmasının beklenmesi,
+3- Temlik alan .. ... Yönetim AŞ vekili Av.... tarafından dosyasına ibraz edilen vekaletnamenin süreli olduğu ve vekalet süresinin 31/12/2013 tarihinde dolduğu, bu tarihten sonrası için vekaletin devam ettiğine dair dosyada bilgi bulunmadığı anlaşıldığından davalıyı temsil eden avukata yeni vekaletname verilmiş ise temin edilerek gönderilmesi, verilmemiş ise gerekli işlemlerin yapılması,
+4- ... vekili Av.... , ... A.Ş vekili Av.... ... tarafından dosyaya sunulmuş vekaletnameye dosya kapsamında rastlanılmamış olup, adı geçen vekiller yönünden vekalet eksikliği giderilerek dosyaya eklenmesi gerekmektedir.
+SONUÇ: Yukarıda 1, 2, 3 ve 4 sayılı bentlerde belirtilen eksikliklerin giderilmesinden sonra temyiz incelemesi için Dairemize gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 21/12/2016 gününde oybirliğiyle karar verildi.
