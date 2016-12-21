@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/10109 E. , 2016/9839 K.
+
+"İçtihat Metni"Başkasına ait kimlik veya kimlik bilgilerini kullanmak suretiyle iftira suçundan sanık ... hakkında yapılan yargılama sırasında; ... ... 66. Asliye Ceza Mahkemesiyle ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... ... 66. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 23/02/2016 gün ve 2016/117 E. 2016/156 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/12/2016 tarihinde oybirliğiyle karar verildi.
