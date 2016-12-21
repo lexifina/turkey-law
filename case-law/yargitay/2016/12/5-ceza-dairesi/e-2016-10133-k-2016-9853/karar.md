@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/10133 E. , 2016/9853 K.
+
+"İçtihat Metni"Suç eşyasının satın alınması veya kabul edilmesi suçundan sanık ... hakkında yapılan yargılama sırasında; ... 4. Asliye Ceza Mahkemesiyle...Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve...Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 4. Asliye Ceza Mahkemesinin 18/05/2016 gün ve 2016/222 E. 2016/401 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/12/2016 tarihinde oybirliğiyle karar verildi.
