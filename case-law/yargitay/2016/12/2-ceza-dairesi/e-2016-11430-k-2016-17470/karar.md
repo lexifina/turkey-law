@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2016/11430 E. , 2016/17470 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın işyerinde yapılan denetimde düzenlenen kaçak elektrik tespit tutanağında “kuruma kayıtlı olmayan sayaç ile elektrik kullanıldığının” belirtilmesi karşısında; kuruma kaydı bulunmayan sayacın kullanıcı tarafından istenildiği zaman değiştirilmesi mümkün olduğu da dikkate alındığında, karşılıksız yararlanma kastının bulunup bulunmadığı yönünden, sanığın hangi tarihten itibaren bu işyerini kullandığı konusunda kolluk araştırması yaptırılıp, suça konu sayacın ne zaman takıldığı araştırılarak, kaçak kullanım süresi belirlendikten sonra, mahallinde keşif yapılmak suretiyle bilirkişi aracılığıyla tutanak öncesi tüketim değerleri ile tutanak sonrası tüketim değerlerinin uyumlu olup olmadığı tespit edilerek, sayaca herhangi bir müdahalenin bulunup bulunmadığı da belirlendikten sonra, sonucuna göre sanığın hukuki durumunun tayini ve takdiri gerekirken ve suç tutanağı öncesi ve sonrası elektrik tüketimlerinin uyumsuz olması halinde ise suç tarihi de dikkate alındığında, katılan kurumun atılı eylem nedeniyle oluşan vergisiz ve cezasız gerçek zararı bilirkişiye hesaplattırılarak, sanığa “şikayetçi kurumun atılı eylem nedeniyle oluşan ve bilirkişi tarafından hesaplanan gerçek zararını gidermesi durumunda 6352 sayılı Kanun'un geçici 2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine" ilişkin bildirimde bulunulduktan sonra kendisine ödemede bulunulması için makul bir süre de verilmesi gerektiği gözetilmeden, eksik araştırma ve inceleme ile yazılı şekilde beraat kararı verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, 21/12/2016 gününde oybirliğiyle karar verildi.
