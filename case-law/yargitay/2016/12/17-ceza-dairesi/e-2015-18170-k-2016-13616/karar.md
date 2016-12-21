@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2015/18170 E. , 2016/13616 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Kırıkkkale 1. Asliye Ceza Mahkemesi'nin 13.07.2011 gün, 2011/257 Esas ve 2011/333 Karar sayılı ilamıyla 5237 sayılı TCK'nın 141/1, 35, 62 maddeleri uyarınca verilen 5 ay hapis cezasının tekerrüre esas alındığı ve hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanun'u ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 141. maddesinde tanımı yapılan hırsızlık suçunun da uzlaşma kapsamına alınması karşısında, uzlaştırma işlemleri yerine getirildikten sonra, uzlaştırmanın sonuçsuz kalması halinde anılan ilamın, aksi halde adli sicil kaydında yer alan Delice Asliye Ceza Mahkemesi'nin 03.10.2013 gün, 2012/246 Esas ve 2013/396 Karar sayılı ilamıyla kamu malına zarar verme suçundan verilen 3 ay 10 günlük hapis cezasına ilişkin hükmün tekerrüre esas alınmasının infaz aşamasında değerlendirilmesi ve Anayasa Mahkemesi'nin 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının kapsam ve içerik itibarıyla mahallinde gözetilmesi olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...'ın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 21.12.2016 tarihinde oybirliğiyle karar verildi.
