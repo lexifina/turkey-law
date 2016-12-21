@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/12759 E. , 2016/9743 K.
+
+"İçtihat Metni"MAHKEMESİ : Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan sanıkların beraatına ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanıklardan ...'ın, rahatsızlığı nedeniyle tedavi olmak amacıyla ... Devlet Hastanesi’ne müracaat ettiği, sanığın herhangi bir sosyal güvencesi olmaması nedeniyle tedavi giderlerini karşılayamayacağı düşüncesiyle sosyal güvencesi olan ağabeyi sanık....’a ait nüfus cüzdanını hastane kayıt işlemlerinde kullandığı, bu şekilde sanığın 13/02/2012 tarihinde 5231 protokol numarası ile hastanede yatarak tedavi görmeye başladığı, 16/02/2012 tarihinde durumun hastane yetkilisi ... tarafından fark edilerek polise ihbarda bulunulduğu, sanık ...'ın hileli davranışlarla tedavisi nedeniyle 808,47 TL kamu zararına neden olduğu iddia edilen olayda;
+Sanık ...'ın, hastane yetkililerini aldatabilecek nitelikte hile oluşturacak biçimde bir davranışının bulunmadığı gibi, muayene için gelen kişilerin ibraz ettiği belgedeki kişi olup olmadığını denetleme görevinin öncelikle hastane yetkilileri ile görevli doktora ait olduğu, rahatsızlığı nedeniyle acil servise müracaat eden sanığın, mağdur kurumun aldatılmasına ve haksız yarar sağlamaya yönelik kasıtlı bir eyleminin bulunmadığı, durumun görevlilerce ilk bakışta yapılacak inceleme ile bariz şekilde fark edilebileceği, ayrıca sanık ...'in hiçbir sosyal güvencesinin olmaması ve ödeme gücünün bulunmaması nedeniyle kendisinden acil sağlık hizmet bedellerinin alınamayacağı ve bu nedenle herhangi bir kurum zararının söz konusu olmayacağı gerekçesiyle, sanıklar hakkında verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suçun unsurlarının oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, atılı suçun sübut bulduğuna ve sanıkların cezalandırılmaları gerektiğine ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükümlerin ONANMASINA, 21/12/2016 tarihinde oy birliğiyle karar verildi.
