@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2015/12020 E. , 2016/24032 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı mahkemenin yetkisizliğine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı şirket, ... Hastanesi'nin sahibi olduğunu, şirketin .... ile sağlık hizmeti satın alma sözleşmesi imzaladığını, ancak ... tarafından şirkete 07/02/2011 tarihli yazı gönderildiğini, yazı da şirketin .... isimli hastalara ait bazı işlemlerin bir kez yapılmasına rağmen iki kez faturalandığını, ayrıca davalının hastanenin her fatura döneminde %30'un üzerinde ilave ücret aldığı gerekçesiyle aralarındaki sözleşmenin bazı maddelerini ihlal ettiği gerekçesiyle, 250.000,00 TL cezai şart uyguladığını, davalı kurumun bazı hastaların operasyonlarının hastanede kayıtlı olmayan hekimler tarafından yapıldığını ve hastanede kayıtlı doktorlar üzerinden kayıt ettirildiğini iddia ederek şirketten 40.000 TL cezai şart ve faiz olarak 12.137,63 TL ödemesini ve bu ödemenin alacaklarından mahsup edileceğini bildiren yazı gönderdiğini, davalı kurumun hak sahiplerinin tedavilerinde kullanılan medikal malzemenin bedelinin Medula sistemine KDVsiz girilmesi gerektiği halde bazı hastaların tedavisinde kullanılan medical malzemelerin KDV'li olarak sisteme girildiğini belirterek şirketten anılan hastalar için fazla ödenen 67.559,10 TL'yi müvekkil şirketin alacaklarından mahsup edeceğini ileri sürerek, davalı kurum ile şirket arasında imzalanan sözleşme gereğince talep edilen 141.145,80 TL ödeme borcunun olmadığının tespit edilmesine karar verilmesini istemiştir.
+Davalı, yetki itirazında bulunmuş, esastan da davanın reddini dilemiştir.
+Mahkemece, Ankara Asliye Hukuk Mahkemelerinin yetkili olduğu gerekçe gösterilerek dava dilekçesinin yetki yönünden reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-HMK.nun 331/2. maddesinde görevsizlik, yetkisizlik veya gönderme kararından sonra davaya bir başka mahkemede devam edilmesi halinde yargılama giderlerine o mahkemece hükmedileceği gösterilmiştir. Buna göre, mahkemece, yetkisizlik kararı ile birlikte davalı yararına yargılama giderlerinden olan vekalet ücretine hükmedilmesi usule aykırı olup, bozmayı gerektirir. Nevar ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması HUMK.nun 438/7.maddesi gereğidir.
+SONUÇ: Yukarıda birinci bent gereğince davacının sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle hüküm fıkrasının 2. bendi hükümden çıkartılarak yerine "Yargılama giderlerinin yetkili mahkemede karara bağlanmasına" sözlerinin yazılmasına, hükmün düzeltilmiş bu şekliyle ONANMASINA, peşin alınan 24,30 TL harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 21/12/2016 gününde oybirliğiyle karar verildi.
