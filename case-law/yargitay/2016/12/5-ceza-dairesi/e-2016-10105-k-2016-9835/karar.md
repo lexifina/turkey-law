@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/10105 E. , 2016/9835 K.
+
+"İçtihat Metni" Nitelikli dolandırıcılık suçundan sanıklar ... hakkında yapılan yargılama sırasında; ... 3. Ağır Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, ... Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan ... 3. Ağır Ceza Mahkemesinin yetkisizlik kararı ile ... Ağır Ceza Mahkemesinin yetkili olduğunun belirtildiği ancak ... Ağır Ceza Mahkemesi tarafından verilmiş karşı bir yetkisizlik kararı bulunmadığı, bu itibarla ortada çözümü gereken bir uyuşmazlık olmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/12/2016 tarihinde oybirliğiyle karar verildi.
