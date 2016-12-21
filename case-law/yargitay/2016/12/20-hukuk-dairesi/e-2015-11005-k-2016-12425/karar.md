@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2015/11005 E. , 2016/12425 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+.
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hüküm Yargıtayca incelenmesi davalılar ... vekili ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı 07/12/2001 havale tarihli dava dilekçesinde sınırlarını bildirdiği ... Kasabası Yalı mevkiinde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek, Medenî Kanunun 713. maddesi hükmüne göre adına tescilini istemiş, mahkemece, 21/04/2003 tarihli fen bilirkişi raporunda (A) harfi ile gösterilen 1737.70 m² yüzölçümündeki taşınmaz hakkındaki davanın kabulü ile davacı adına tapuya tesciline, fazlaya ilişkin talebin reddine karar verilmiş, hüküm davacı vekili ile davalılar Orman Yönetimi ve ... vekili tarafından temyiz edilmiş, Dairemizin 2008/16523 E. ve 2008/17549 K. sayılı kararıyla mahkemece yapılan araştırma ve incelemenin hüküm kurmaya yeterli olmadığından bahisle bozulmuş, bozmaya uyularak yapılan yargılama sonucunda mahkemece davanın kısmen kabulüne, ... ili, ... ilçesi, ... Beldesinde bulunan harita ve kadastro mühendisi ...'in 16/04/2012 tarihli rapor ve krokisinde (A) harfi ile gösterdiği 1707,85 m²'lik tescil harici yerin susuz tarım arazisi niteliği ile davacı adına tapuya kayıt ve tesciline, fazlaya ilişkin talebin reddine karar verilmiş, karar davalılar ... vekili ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medenî Kanunun 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 3302 sayılı Kanuna göre 24/11/1988 tarihinde ilânı yapılarak dava tarihinde kesinleşen orman kadastrosu ve 2/B uygulaması vardır. Genel arazi kadastrosu işlemi 15/05/1956 tarihinde yapılmış ve sonuçları 22/09/1956 – 22/10/1956 tarihleri arasında ilân edilmiş ve kesinleşmiştir.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı harcın Orman Yönetimine iadesine, Hazineden harç alınmasına yer olmadığına 21/12/2016 gününde oy birliği ile karar verildi.
