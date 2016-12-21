@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2016/6892 E. , 2016/17408 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- 02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı “Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki” Kanun'un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde, "yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanık ya da sanıkları hakkında ceza verilmesine yer olmadığına karar verilerek işin esasına girilmesinin önlenmesi" olduğu değerlendirilip, anılan Kanun'un geçici 2. maddesi gereğince; sanığa, “şikâyetçi kurumun bilirkişi tarafından tespit edilen vergi ve cezalardan arındırılmış gerçek zararını gidermesi halinde hakkında ceza verilmesine yer olmadığı kararı verileceği” hususunda bildirimde bulunulduktan sonra yasal sürenin geçmesi nedeni ile sanığa makul bir süre de tanınıp bu süre beklenilerek, sonucuna göre sanığın hukuki durumunun takdir ve tayininin gerekli olduğu gözetilmeden, yazılı şekilde karar verilmesi,
+2- Sanığın aynı suç işleme kararının icrası kapsamında 22/12/2010 tarihi ile 14/03/2013 tarihleri arasında kaçak su kullanmak biçimindeki eyleminin zincirleme suç oluşturduğu ve hükmedilen cezanın TCK’nın 43. maddesine göre arttırılması gerektiğinin gözetilmemesi,
+3- 23/01/2012 tarihli tespit tutanağında, borcundan dolayı 03/03/2010 tarihinde kesilen suya müdahale edilmek suretiyle açılarak kullanıldığının tespit edilmesi karşısında 03/03/2010 tarihli tutanağın dosya içerisinde bulunmadığı anlaşıldığından bu tutanağının aslı veya onaylı suretinin getirtilip, denetime olanak sağlayacak şekilde dosyaya konularak sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken, yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, karşılıksız yararlanma suçundan 5320 sayılı Yasa'nın 8/1 maddesi yollamasıyla 1412 sayılı CMUK'nın 326/son maddesi uyarınca yeni hüküm kurulurken bozma öncesi hükmolunan yaptırımın (cezanın) ve sonuçlarının ağırlaştırılamayacağı kuralının gözetilmesine, 21/12/2016 gününde oybirliğiyle karar verildi.
