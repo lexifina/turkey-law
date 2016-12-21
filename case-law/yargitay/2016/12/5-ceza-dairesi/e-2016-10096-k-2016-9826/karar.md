@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/10096 E. , 2016/9826 K.
+
+"İçtihat Metni"Tehdit, yaralama, hırsızlık, hakaret ve konut dokunulmazlığının ihlali suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 4. Ağır Ceza Mahkemesiyle... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen... Asliye Ceza Mahkemesinin 28/04/2016 gün ve 2016/177 E. 2016/491 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/12/2016 tarihinde oybirliğiyle karar verildi.
