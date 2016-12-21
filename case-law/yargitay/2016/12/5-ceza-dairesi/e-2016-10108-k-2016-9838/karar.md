@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/10108 E. , 2016/9838 K.
+
+"İçtihat Metni"Dolandırıcılığa teşebbüs suçundan sanık ... hakkında yapılan yargılama sırasında; ... ... 12. Ağır Ceza Mahkemesiyle ... ... 75. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... ... 75. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... ... 12. Ağır Ceza Mahkemesinin 13/06/2016 gün ve 2016/265 E. 2016/285 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/12/2016 tarihinde oybirliğiyle karar verildi.
