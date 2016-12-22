@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/10054 E. , 2016/9902 K.
+
+"İçtihat Metni"İş yeri dokunulmazlığını ihlal etme suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; ... 2. Ağır Ceza Mahkemesiyle ... 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Ağır Ceza Mahkemesinin 10/05/2016 gün ve 2016/56 E. 2016/162 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/12/2016 tarihinde oybirliğiyle karar verildi.
