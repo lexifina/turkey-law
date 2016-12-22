@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2014/36596 E. , 2016/17583 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının ve hüküm tarihine kadar yapılan yargılama gideri toplamı, 5271 saylı CMK’nın 324/4. maddesinde atıfta bulunulan 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun’un 106. maddesindeki terkin edilmesi gereken tutar olan 20 TL’den az olduğu halde yargılama giderinin sanıktan tahsiline karar verilmiş ise de, hüküm kesinleşinceye kadar yapılacak yargılama giderlerinin de toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıktan tahsili gereken yargılama giderinin yukarıda açıklanan terkin edilmesi gereken miktardan az olması halinde Devlet Hazinesi üzerine bırakılmasının infaz aşamasında değerlendirilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak ;
+1-Yakınanın soruşturma evresindeki beyanında olay günü saat 19.00 sıralarında hırsızlık yapıldığını belirtmesi, sanığın da müştekiyi doğrulaması ve suç tarihinde yaz saati uygulaması dikkate alındığında güneşin saat 18.00'da batması nedeniyle 5237 sayılı TCK'nın 6/1-e maddesi uyarınca gece vaktinin saat 19.00'dan sonra başlaması karşısında; olayın meydana geldiği saat ile gece vaktinin başlama saati birlikte değerlendirildiğinde, “kuşkudan sanık yararlanır” kuralı uyarınca eylemin gündüz gerçekleştirildiğinin kabulü gerektiği gözetilmeden ve suçun gece işlendiğine ilişkin kanıtlar denetime olanak verecek biçimde gösterilmeden, sanık hakkında hırsızlık suçundan hükmolunan cezanın 5237 sayılı TCK'nın 143. maddesiyle artırılması,
+2-Kabule göre de;
+Sanık hakkında hırsızlık suçundan kurulan hükümde 5237 sayılı TCK'nın 143. maddesinin uygulanması sırasında, 3 yıl 6 ay hapis cezası yerine, 3 yıl hapis cezasına hükmedilmesi suretiyle eksik ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı isteme aykırı olarak BOZULMASINA, bozma sonrası kurulacak hükümde 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, 22/12/2016 tarihinde oybirliğiyle karar verildi.
