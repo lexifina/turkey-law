@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/17393 E. , 2016/15407 K.
+
+"İçtihat Metni"... ile 1-... adına Av.... 2-... arasındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesince verilen 15.11.2015 günlü ve 2015/121 E.- 2015/117 K. sayılı hükmün, davacı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin; davalı ... adına talep konusu 8.8.1985-8.12.1985 tarihleri arası değirmen veya başka adla işyeri kaydı olup olmadığı davalı kurumdan sorularak, varsa işyeri kaydı, dönem bordroları ve işyerinde denetim yapılmış ise denetim raporlarının okunaklı onaylı suretlerinin davalı Kurumdan celbedilip, eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 22.12.2016 gününde oybirliğiyle karar verildi.
