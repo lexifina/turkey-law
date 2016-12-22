@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2016/15733 E. , 2016/12500 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve ...vekili Avukat ... tarafından, davalı ... aleyhine 07/07/2015 gününde verilen dilekçe ile haksız fiil nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın usulden reddine dair verilen 23/02/2016 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız fiil nedeniyle maddi ve manevi tazminat istemine ilişkindir. Mahkemece yargı yolu bakımından davanın usulden reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+Davacılar, 25/11/2011 tarihinde grip tanısı konulan çocukları ...'un iğnesini yaptırmak için gittikleri ... Devlet Hastanesinde görevli sağlık personeli davalı tarafından iğnenin hatalı enjekte edildiğini, bu nedenle çocuklarının ayağının sakat kalmasına sebebiyet verildiğini ileri sürerek maddi ve manevi tazminat isteminde bulunmuşlardır.
+Mahkemece, hizmet kusuru nedeniyle davanın idari yargı yerinde görülmesi gerektiği belirtilerek davanın usulden reddine karar verilmiştir.
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 2. maddesi gereğince, idari yargı yerlerinde ancak ilgili idare kurumu dava edilebilir. Bu yasal düzenlemeye göre, gerçek kişiler ve özel hukuk tüzel kişileri aleyhine idare mahkemelerinde dava açılamaz. Şu halde, gerçek kişi aleyhine açılan eldeki davanın görüm ve çözüm yeri idari yargı olmayıp adli yargı yeridir. Mahkeme kararının gerekçesinde belirtilen Anayasa'nın 129/5. maddesi, kamu görevlilerinin hizmet kusurları nedeniyle açılacak davalarda husumeti düzenlemektedir. Davalı gerçek kişi bakımından anılan yasal düzenleme uyarınca husumet konusunda değerlendirme yapma görevi de mahkemeye aittir. Bu nedenle yargı yolu bakımından davanın usulden reddine karar verilmesi usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 22/12/2016 gününde oybirliğiyle karar verildi.
