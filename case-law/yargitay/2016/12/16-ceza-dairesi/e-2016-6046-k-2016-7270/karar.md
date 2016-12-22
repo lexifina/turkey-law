@@ -1,0 +1,12 @@
+16. Ceza Dairesi 2016/6046 E. , 2016/7270 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Hükümlü veya tutuklunun kaçması
+Hüküm : TCK'nın 292/1, 50/1-d maddeleri gereğince mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1-Afyonkarahisar Açık Cezaevinde hükümlü olarak kalmakta iken şartla tahliye tarihine kadar denetimli serbestlik tedbiri uygulanmak üzere serbest bırakılan sanığın, denetimli serbestlik tedbiri uygulanmaya başlanmasından sonra işlediği iddia olunan suçlardan dolayı soruşturma başlatıldığı gerekçesiyle 5275 sayılı Kanunun 105/A maddesinin 7. fıkrasının "c" bendine aykırılık nedeniyle İzmir 1. İnfaz Hakimliğinin 21.03.2013 tarih, 2013/1894 Esas ve 2013/1912 Karar sayılı ilamı ile kapalı ceza infaz kurumuna gönderilmesine karar verildiği ve sanık hakkında kararın tebliğine rağmen iki gün içinde Cumhuriyet Başsavcılığına teslim olmadığından, anılan Kanun maddesinin 8. fıkrası yollaması ile hükümlünün kaçması suçundan mahkumiyet kararı verildiği tüm dosya kapsamından anlaşılmış ise de; 5275 sayılı Kanunun 105/A maddesinin 7. fıkrasının "b ve c" bendinin, hükümden önce 09.01.2014 tarihli ve 28877 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 26.12.2013 tarihli kararı ile iptal edilmesi karşısında sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+2-Kabul ve uygulamaya göre de;
+Kısa süreli hapis cezasının, TCK'nın 50/1-d maddesinde yer alan, “belirli yerlere gitmekten veya belirli etkinlikleri yapmaktan yasaklanma” seçenek
+yaptırımına çevrilebilmesi için, hükmedilen seçenek yaptırımın, işlenen suçla bağlantılı olması, ayrıca suç işlemeye yönelten sosyal, psikolojik veya çevresel etkenlerle sanık arasındaki bağı ortadan kaldırarak, sanığın yeniden suç işlemesini önlemeye yönelik olması gerektiği gözetilmeden, hükümlü veya tutuklunun kaçması suçundan verilen hapis cezasının, gerçekleştirilen eylemle herhangi bir bağlantısı bulunmayan “cezanın yarısı kadar süre ile her türlü alkollü içki satan, kumar oynamaya imkan tanıyan kahve, gazino, bar vb dinlenme, eğlenme yerlerine, dükkanlara gitmeme, böyle yerde oturmama, alkollü içkileri almama, birşeye sarılı olsa da taşımama, evde veya başka yerde içmeme ve kumar olsun olmasın kumara dönüşebilecek oyun oynamama” tedbirine çevrilmesi,
+Kanuna aykırı, sanığın temyiz itirazı bu nedenle yerinde görüldüğünden, hükmün bu sebepten dolayı BOZULMASINA, 22.12.2016 tarihinde oybirliğiyle karar verildi.
