@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/21437 E. , 2016/15386 K.
+
+"İçtihat Metni"... adına Av. ... ile SGK Başkanlığı adına Av.... arasındaki dava hakkında ... 16. İş Mahkemesinden verilen 13.04.2015 günlü ve 2013/1646 E. - 2015/558 K. sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Yeniden geri çevirmeye neden olunmayacak şekilde davacının aylık için yurda kesin dönüş şartlarının denetimine imkan verecek şekilde ... ve ...’daki sigortalılık durumunun tamamını gösterir yeni tarihli TR 4 ve yurtdışı (...) çalışma belgesi getirtilip, dosyaya konulduktan sonra, gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 22.12.2016 gününde oybirliğiyle karar verildi.
