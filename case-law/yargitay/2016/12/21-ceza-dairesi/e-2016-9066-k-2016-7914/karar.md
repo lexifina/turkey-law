@@ -1,0 +1,16 @@
+21. Ceza Dairesi 2016/9066 E. , 2016/7914 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, Başkasına ait kimlik ve kimlik bilgilerini kullanma
+HÜKÜM : Mahkumiyet
+
+1-Sanığın, hakkında resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelen temyiz itirazlarının incelenmesinde;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya içeriğine göre sanığın, yerinde görülmeyen sair temyiz itirazlarının reddine;
+Ancak:
+T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, sanık hakkında resmi belgede sahtecilik suçundan kurulan hüküm fıkrasından TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına” ibaresi yazılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+2-Sanığın, hakkında "başkasına ait kimlik veya kimlik bilgilerinin kullanılması" suçundan kurulan mahkumiyet hükmüne yönelen temyiz itirazlarının incelenmesine gelince;
+a) ... plakalı aracı kullanan şahısların hırsızlık yaptıkları ve çaldıkları malzemelerin de araçta bulunduğuna ilişkin isimsiz ihbar üzerine, kolluk görevlilerince yapılan yol kontrolü sonucunda, ihbarda belirtilen araç durdurularak içerisinde bulunan sanıktan kimliği istendiğinde, sanığın ... adına düzenlemiş üzerinde kendisine ait fotoğraf bulunan sahte sürücü belgesini ibraz edip kendisini bu isimle tanıtması şeklinde gerçekleşen eylemde, 24.07.2006 tarihli yakalama tutanağı ve tüm dosya kapsamından, yapılan ihbar içeriğinin doğru olduğuna, ihbara konu araçta herhangibir çalıntı eşyanın ele geçirildiğine ve sürücü belgesi adına düzenlenen ... hakkında hırsızlık suçundan soruşturma yapıldığına dair bilgi ve belgenin bulunmaması karşısında; sanığın işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engelleyip başkasının kimliğini ya da kimlik bilgilerini kullanarak kendisini suçsuz, diğer kişiyi ise işlemediği bir suçun faili olarak göstermediği cihetle, 5237 sayılı TCK'nun 268. maddesinde düzenlenen iftira suçunun unsurlarının oluşmadığı gözetilmeden, yazılı şekilde mahkumiyetine karar verilmesi yasaya aykırı,
+b)Kabule göre de;
+T.C. Anayasa Mahkemesi'nin TCK'nın 53. maddesine ilişkin olan 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 22.12.2016 gününde oybirliğiyle karar verildi.
