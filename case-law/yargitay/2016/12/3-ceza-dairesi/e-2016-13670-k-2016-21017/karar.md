@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2016/13670 E. , 2016/21017 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1)5271 sayılı CMK'nin 231/5. maddesi uyarınca açıklanması geri bırakılan hükmün, kasten yeni bir suç işlenmesi halinde 5271 sayılı CMK'nin 231/11. maddesi uyarınca açıklanmasına dair kararın, 5271 sayılı CMK'nin 223. maddesi kapsamında mahkumiyet hükmü niteliğinde olup hükmün gerekçesinde, iddia ve savunmada ileri sürülen görüşlerin gösterilmesi, delillerin tartışılıp değerlendirilmesi, hükme esas alınan ve reddedilen delillerin gösterilmesi suretiyle hükmün açıklanması gerektiğinin gözetilmemesi suretiyle Anayasanın 141/3, 5271 sayılı CMK'nin 34, 223 ve 230/1. maddelerine aykırı davranılması,
+Kabule göre;
+2)Sanık hakkındaki hükmün açıklanmasının geri bırakılması kararından sonra, sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi nedeniyle 5271 sayılı CMK'nin 231/11 maddesi gereğince önceki hükmün aynen açıklanması ile yetinilmesi gerekirken, sanığa verilen kısa süreli hapis cezasının 5237 sayılı TCK'nin 50/1-a maddesi uyarınca adli para cezasına çevrilmesine karar verilmesi,
+3)Son sözün sanığa verilmemesi suretiyle CMK'nin 216/3.maddesine aykırı davranılması,
+4)28/06/2014 tarihinde Resmi Gazetede yayınlanarak yürürlüğe giren 6545 sayılı Kanun’un 81. maddesi ile 5275 sayılı Kanun’un 106/3. maddesinde; “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” şeklindeki düzenlemeye aykırı olarak, hükümde infaz yetkisini kısıtlayacak şekilde verilen adli para cezasının ödememesi durumunda hapse çevrileceğine karar verilmesi,
+Bozmayı gerektirmiş o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepden dolayı 6723 sayılı kanun'un 33. maddesiyle 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca (sanığın kazanılmış hakkı 1412 sayılı CMUK'un 326/son maddesi gereğince saklı tutularak)istem gibi BOZULMASINA, 22/12/2016 gününde oybirliğiyle karar verildi
