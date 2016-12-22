@@ -1,0 +1,14 @@
+23. Ceza Dairesi 2016/12532 E. , 2016/11076 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme,
+Kamu görevlisine görevinden dolayı hakaret
+HÜKÜM : 1-TCK'nın 152/1-a, 168/1, 62, 58/6, 53/1 maddeleri uyarınca 5 ay hapis,
+2-TCK'nın 125/3-a, 43/2, 62, 58, 53/1 maddeleri uyarınca 1 yıl 1 ay 10 gün hapis, mükerrir
+
+Dosya incelenerek gereği düşünüldü:
+Sanık ... ve temyiz dışı sanık ...’in İzmir Buca Kapalı Ceza İnfaz Kurumunda hükümlü, şikayetçi ve mağdurların ise Buca Cezaevi Jandarma Bölük Komutanlığında görevli er ve erbaş oldukları, suç tarihinde sanıklarında aralarında bulunduğu Buca Kapalı Ceza İnfaz Kurumunda hükümlü/tutuklu olarak bulunan toplam 14 kişiyi muayene ve tedavileri için Atatürk Eğitim ve Araştırma Hastanesine götürdüklerinde meydana gelen olaylarda sanıkların kamu görevlisi sayılan jandarma görevlilerine "şişt, lan askerler bizi tuvalete çıkarın" "bunların hepsi it" "hepiniz şerefsizsiniz, yavşaklar" demek suretiyle görevlerinden ötürü hakaret ettikleri; "uzaktan ziyaretçim gelecek, benim işlerimi erken bitirin ve öğle vaktinde cezaevine geri götürün" "benim ayda yılda bir ziyaretçim geliyor, ona da yetişemezsem, burada arıza çıkartırım, valla, hem kendimi hem buraları yakarım, o zaman görürsünüz" "illaki birilerine zarar mı verelim, benim jandarmada tanıdığım yüksek rütbeli komutanlar var, avukatlarım var, cezaevine gidince onları arayacağım, onlarla görüşeceğim, sizi sürdürmezsem ben neyim, siz ancak buralarda görev yaparsınız, aslında dağdaki teröristler size az bile yapıyor" "bizi bu saate kadar boşuna beklettiniz, sizin insanlığınız bu kadar, siz elbet çarşı iznine çıkarsınız, o zaman sizinle görüşürüz" şeklinde sözler söylemek suretiyle sair tehditte bulundukları ve Sanık ...'ün jandarma görevlilerine direnip olay sırasında ...'nin nezaret bölümünde bulunan plastik sandalyeleri kırmak suretiyle kamu malına zarar verme suçunu işlediği iddia olunan somut olayda;
+Sanığın savunması, şikayetçi ve mağdur beyanları, tanık anlatımları, tutanak içeriği ve tüm dosya kapsamına göre mahkemenin suç vasfına ve sübuta yönelik kabulünde bir isabetsizlik görülmemiştir.
+Sanık hakkında mala zarar verme suçundan kurulan hükümde “TCK’nın 168/2” yerine “TCK’nın 168/1” olarak yazılması mahallinde düzeltilebilir maddi hata olarak kabul edilmiştir.
+TCK'nın 53/1. maddesinde düzenlenen hak yoksunluklarının, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararı doğrultusunda infaz aşamasında uygulanması mümkün görülmüştür.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 22/12/2016 tarihinde oybirliğiyle karar verildi.
