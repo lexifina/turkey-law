@@ -1,0 +1,21 @@
+20. Hukuk Dairesi 2016/14071 E. , 2016/12498 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki davada ... 3. Asliye Hukuk ve ... Asliye Ticaret Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dava, kambiyo senedinden kaynaklı menfi tespit istemine ilişkindir.
+... 3. Asliye Hukuk Mahkemesi, davanın ticari dava niteliğinde olduğu, HSYK'nın 23.07.2015 tarih 1157 sayılı kararıyla ...'de müstakil asliye ticaret mahkemesinin kurulup 07.09.2015 tarihinde faaliyete geçtiğinden davaya bakma görevinin asliye ticaret mahkemesine ait olduğu..." gerekçesiyle görevsizlik kararı vermiş, temyiz edilmeksizin kesinleşmiştir.
+... Asliye Ticaret Mahkemesi ise; "...davanın 6102 sayılı Kanunun yürürlüğe girdiği 01.07.2012 tarihinden önce asliye hukuk mahkemesinde açıldığı, ticaret mahkemesi ile asliye hukuk mahkemesi arasındaki ilişkinin işbölümü ilişkisi olduğu, davalıların işbölümü itirazında bulunmadıklarından davaya bakma görevinin asliye hukuk mahkemesine ait bulunduğu..." gerekçesiyle görevsizlik kararı vermiş, temyiz edilmeksizin kesinleşmiştir.
+Somut olayda, davalı yanca başlatılan ... 1. İcra Müdürlüğünün 2011/3493 E. sayılı dosyası ve icra dosyasındaki 30/05/2010 vade 4.000,00.-TL 30/06/2010 vade 4.000,00.-TL ve 30/06/2010 vade 1.900,00.-TL bonolar nedeniyle davacının borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Dava tarihinde yürürlükte bulunan 6762 sayılı Kanunun 5. maddesinde "...Aksine hüküm olmadıkça, dava olunan şeyin değerine göre asliye hukuk veya sulh hukuk mahkemesi ticari davalara dahi bakmakla vazifelidir.
+Şu kadar ki; bir yerde ticaret mahkemesi varsa, asliye hukuk mahkemesinin vazifesi içinde bulunan ve bu Kanunun 4. maddesi hükmünce ticari sayılan davalarla hususi hükümler uyarınca ticaret mahkemesinde görülecek diğer işlere ticaret mahkemesinde bakılır.
+İkinci fıkrada yazılı hallerde, münhasıran iki tarafın arzularına tabi olmayan işler hariç olmak üzere, bir davanın ticari veya hukuki mahiyeti itibariyle mahkemenin iş sahasına girip girmediği yalnız iptidai itiraz şeklinde taraflarca dermeyan olunabilir. İtiraz varit görüldüğü takdirde dosya ilgili mahkemeye gönderilir; bu mahkeme davaya bakmaya mecburdur; ancak, davanın mahiyetine göre tatbiki gerekli usûl ve kanun hükümlerini tatbik eder. Ticari bir davanın hukuk mahkemesi, ticari olmayan bir davanın ticaret mahkemesi tarafından görülmesi hükmün bozulması için yalnız başına kafi bir sebep teşkil etmez.
+Vazifesizlik sebebiyle dava dilekçesinin reddi halinde yapılacak muamelelere ve bunların tabi oldukları müddetlere dair usûl hükümleri, iş sahasına ait iptidai itirazın kabulü halinde de tatbik olunur.” hükmüne yer verilmiştir.
+Dava tarihi itibariyle yürürlükteki 6762 sayılı TTK uyarınca ayrı ticaret mahkemesi bulunan yerlerdeki ticaret mahkemesi ile asliye hukuk mahkemesi arasındaki ilişki (görev değil) işbölümüne ilişkindir. Dava tarihinde ...'de ayrı ticaret mahkemesi bulunmayıp, HSYK'nın
+23.07.2015 tarih 1157 sayılı kararıyla ...'de müstakil asliye ticaret mahkemesi kurulup 07.09.2015 tarihinde faaliyete geçmiştir. Dava tarihinde müstakil asliye ticaret mahkemesi bulunmadığından iş bölümü itirazından sözedilemez.
+Ancak 6102 sayılı TTK'nın geçici 9. maddesinde "Bu Kanunun göreve ilişkin hükümleri, bu Kanunun yürürlüğe girdiği tarihten önce açılmış olan davalarda uygulanmaz. Bu davalar, açıldıkları tarihte yürürlükte bulunan Kanun hükümlerine tabidir.” hükmüne yer verilmiştir.
+Somut olayda davanın açıldığı 02.05.2012 tarihinde asliye hukuk ile asliye ticaret mahkemeleri arasındaki ilişkinin görev değil, işbölümü ilişkisi olduğu, davalılar tarafından süresinde işbölümü itirazında bulunulmadığı ve iş bölümüne yönelik itirazda bulunulmadan verilen görevsizlik kararının bu nedenle bağlayıcı olmadığı anlaşılmakla, davanın, ilk açıldığı ... 3. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince; ... 3. Asliye Hukuk Mahkemesinin (Ticaret Mahkemesi sıfatıyla) YARGI YERİ OLARAK BELİRLENMESİNE 22/12/2016 gününde oy birliğiyle karar verildi.
