@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/10078 E. , 2016/9879 K.
+
+"İçtihat Metni"Tehdit, hakaret ve mala zarar verme suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; ... 7. Asliye Ceza Mahkemesiyle...Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan ... 7. Asliye Ceza Mahkemesi ile ...Asliye Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yerinin CMK'nın 17. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/12/2016 tarihinde oybirliğiyle karar verildi.
