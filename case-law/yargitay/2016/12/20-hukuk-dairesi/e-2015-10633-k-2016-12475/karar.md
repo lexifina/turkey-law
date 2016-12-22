@@ -1,0 +1,16 @@
+20. Hukuk Dairesi 2015/10633 E. , 2016/12475 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalı Hazine vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) İncelenmesine gerek görülen ve çekişmeli taşınmazın bulunduğu yörede 1981 yılında yapıldığı anlaşılan orman tahdidine ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneğinin,
+2) Dava konusu taşınmaza komşu taşınmazlar belirlenerek bu taşınmazlara ait kesinleşme şerhleri de bulunan tutanak örnekleri ile varsa tespite esas alınan tapu ve vergi kayıtlarının; itirazlı olmaları halinde ilgili dava dosyalarının; tapu kayıtları mahkeme kararı sonucu oluşmuş ise kesinleşme şerhlerini içerir karar örneklerinin,
+3) 1957 tarihli memleket haritasının dayanağı olan hava fotoğrafının getirtilmesi,
+4) 1990 ve 1995 yıllarına ait hava fotoğrafları ile memleket haritalarının getirtilmesi,
+5) Dava dosyası yeminleri tahtında hükme esas raporları sunan fen ve orman bilirkişilerine verilerek
+a- Keşifte uygulandığı bildirilen 1957 tarihli memleket haritası ve memleket haritasının dayanağı hava fotoğrafı ile, 1990 ve 1995 yıllarına ait hava fotoğrafları ile memleket haritalarının ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de memleket haritaları ve hava fotoğrafı ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın çevre parsellerle birlikte memleket haritaları ve hava fotoğrafları üzerinde gösterilmesi, hava fotoğraflarının stereskop vasıtasıyla üç boyutlu incelemesi yapılarak, taşınmaz üzerindeki bitki örtüsünü oluşturan unsurların tek tek sayı olarak tarif edildiği, ağaçların cinsi, ortalama yaşı, kapalılık oranı, hakim ağaç türü ve kullanım şeklinin detaylı olarak incelendiği,
+b- Kesinleşmiş orman kadastrosu, varsa aplikasyon ve 2/B madde haritaları ile tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek değişik açı ve uzaklıklarda olan, en az (4) ya da (5) orman tahdit sınır (OTS) noktası görülecek biçimde dava konusu taşınmazın ve komşu taşınmazların orman kadastrosu ve aplikasyon hattına göre konumu, orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları kadastro paftası üzerinde ayrı renkli kalemlerle çizilmek suretiyle müşterek imzalı, açıklamalı krokili ek rapor alınıp, bu dosya içine konulması;
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın yerel MAHKEMEYE GÖNDERİLMESİNE 22/12/2016 günü oybirliğiyle karar verildi.
