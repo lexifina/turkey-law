@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2016/5847 E. , 2016/18145 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 08.10.2015 gün ve 2015/11720 Esas - 2015/16511 Karar sayılı ilama karşı davalı idare vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+- K A R A R –
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin davada mahkemece davanın kabulüne dair verilen karar taraf vekillerinin temyizi üzerine Dairemizce bozulmuş, bu karara karşı davalı idare vekilince karar düzeltme isteminde bulunulmuştur.
+Dava konusu taşınmaza 04.11.1983 tarihinden sonra el atıldığından davacı taraf lehine nisbi vekalet ücretine hükmedilmesi gerektiğinden bahisle de hüküm bozulmuş ise de; dosyada bulunan kanıt ve belgelere göre dava konusu taşınmaza 04.11.1983 tarihinden önce el atılması sebebiyle davacı taraf lehine maktu vekalet ücretine hükmedilmesinin doğru olduğu bu kez yapılan incelemede anlaşıldığından,
+Davalı idare vekilinin karar düzeltme isteminin kabulü ile, Dairemizin 08.10.2015 gün ve 2015/11720-16511 sayılı bozma ilamının 3. bendinin kaldırılmasına karar verildikten sonra işin esasının incelenmesinde;
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Arsa niteliğindeki taşınmaza emsal karşılaştırması yapılarak değer biçilmesi yöntem itibariyle doğrudur. Ancak;
+1)Dava konusu taşınmaz ile emsal taşınmazın Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından belirlenen emlak vergisine esas olan m2 değerlerinin karşılaştırılmasında; dava konusu taşınmaz emsal taşınmazdan daha değerli olduğu halde, bilirkişi raporunda dava konusu taşınmazın emsal taşınmazdan daha değersiz olduğu kabul edilerek değer biçildiği gibi, her iki taşınmaz da, kadastro parseli oldukları halde emsal incelemesi yapılarak bulunan bedelden düzenleme ortaklık payı indirilerek bedel tespit edildiğinden alınan rapor inandırıcı değildir.
+Bu durumda; taraflara dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde resen emsal celbi yoluna gidilmesi, dava konusu taşınmazın, değerlendirme tarihi itibariyle, emsal alınacak taşınmazın ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+2)Bedeline hükmedilen taşınmazın hazine yerine, davalı idare adına tapuya tesciline karar verilmesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, davacıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 22/12/2016 gününde oybirliğiyle karar verildi.
