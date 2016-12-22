@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2015/751 E. , 2016/10261 K.
+
+"İçtihat Metni"
+MAHKEMESİ :... MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Av. ...'ün adına feragat beyanı sunduğu davacılar ..., ... ve ...’e ait vekaletnameleri dosyada bulunmamaktadır. Bu halde öncelikle Av. ...'ün davacılar ..., ... ve ...’e ait onaylı vekaletnamelerini sunmasının istenilmesi, vekaletler sunulmadığı takdirde kararın davacıların adlarına 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi,
+2- Dosyada müdahil ... vekili Av. ...’ya ait vekaletname bulunmamaktadır. Bu halde öncelikle Av. ...’nun müdahil ...’na ait onaylı vekaletnamesini sunmasının istenilmesi, vekalet sunulmadığı takdirde kararın müdahilin adına 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi,
+3- Hükmün, aleyhine hüküm verilen davalı...ye tebliğine ilişkin bir belge veya bilgi bulunmamaktadır. Karar, adı geçene tebliğ edilmişse buna ilişkin tebliğ belgelerinin dosyaya eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemişse, kararın, adı geçene 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi,
+4-Hükmün, müdahil ...’ye tebliğine ilişkin bir belge veya bilgi bulunmamaktadır. Karar, adı geçene tebliğ edilmişse buna ilişkin tebliğ belgelerinin dosyaya eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemişse, kararın, adı geçene 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 22.12.2016 gününde oybirliğiyle karar verildi.
