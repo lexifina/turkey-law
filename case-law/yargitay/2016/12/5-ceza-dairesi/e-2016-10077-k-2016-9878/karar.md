@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/10077 E. , 2016/9878 K.
+
+"İçtihat Metni"Nitelikli yağma suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 15. Asliye Ceza Mahkemesiyle ... 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve 6763 sayılı Kanunun 14. maddesi ile 5237 sayılı Kanunun 158. maddesine eklenen "1" fıkrasına göre yerinde görülmeyen ... 10. Ağır Ceza Mahkemesinin 10/06/2015 gün ve 2015/271 E. 2015/139 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/12/2016 tarihinde oybirliğiyle karar verildi.
