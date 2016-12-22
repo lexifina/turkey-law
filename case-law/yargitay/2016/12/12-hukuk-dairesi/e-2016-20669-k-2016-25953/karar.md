@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2016/20669 E. , 2016/25953 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine özgü haciz yolu ile başlatılan takipte alacaklının, ihaleye teminatsız katılıp, taşınmazı alacağa mahsuben almasına rağmen icra müdürlüğü tarafından ihale bedelini ödemek için tarafına on günlük süre tanındığını, süresinde ihale bedeli ödenmediği gerekçesiyle de ihale kararının kaldırılmasına ve ikinci sırada en yüksek pey süren kişiye muhtıra çıkarılmasına karar verildiğini ileri sürerek icra müdürlüğü işleminin iptalini talep ettiği, mahkemece şikayetin süre aşımından reddine karar verildiği görülmektedir.
+İcra memuru işleminin yasaya veya olaya uygun bulunmaması nedeniyle icra mahkemesine başvurarak şikayet yolu ile kaldırılmasının istenmesi kural olarak yedi günlük süreye tâbidir. Şikayet süresi, şikayet konusu işlemin öğrenildiği günden başlar (İİK'nun 16/1). Bu kuralın iki önemli istisnası vardır.
+1-Bir hakkın yerine getirilmemesinden veya sebepsiz sürüncemede bırakılmasından dolayı her zaman şikayet olunabilir (m.16/2). Bu hükmün amacı, ilgilileri icra memurunun bir hakkı yerine getirmekten kaçınmasına karşı korumaktır.
+2-Kamu düzenine aykırı olan işlemlere karşı da süresiz şikayet yoluna gidilebilir. Anılan ilke doktrinde benimsenmiş ve Yargıtay uygulamalarında da kabul edilmiştir.
+Somut olayda talep konusu bir hakkın yerine getirilmemesine ilişkin olduğundan İİK'nun 16/2. maddesi uyarınca süresiz şikayete tâbidir. Anılan konuda icra mahkemesine her zaman şikayet olunabilir.
+O halde mahkemece, şikayetin esası incelenerek, oluşacak sonuca göre karar verilmesi gerekirken, yazılı gerekçe ile istemin süre aşımı nedeniyle reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22.12.2016 gününde oybirliğiyle karar verildi.
