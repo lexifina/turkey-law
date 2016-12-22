@@ -1,0 +1,17 @@
+(Kapatılan) 18. Hukuk Dairesi 2016/6629 E. , 2016/13140 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca,... parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bilgi ve belgeler okunup gereği düşünüldü:
+Mahkemece bozma ilamına uyularak karar verilmişse de gerekleri tam olarak yerine getirilmemiştir.
+A-Mahkemece verilen önceki hüküm; dava konusu taşınmaza emsal olarak incelenen taşınmazın bilirkişi kurulu raporunda belirtildiği gibi bir satışının olmadığı, bu taşınmazın dava konusu taşınmazın değerinin tespitinde geçerli bir emsal olamayacağı, mahkemece tarafların bildireceği ya da re'sen bulunacak emsal taşınmazlara ait tapu kayıtları getirtilip bilirkişi kurulundan bunlara göre inceleme yapan ek rapor alınması gerektiği belirtilerek bozulmuştur. Mahkemece bozma ilamı doğrultusunda yeni bir emsal alınmış ancak;
+1-Değerlendirmeye esas alınan emsal satışının tarafları, niteliği vs gibi nedenlerle uygun emsal olup olmadığını denetlemek amacıyla somut emsal olarak değerlendirilen satışa ilişkin alıcı, satıcı ve satış bedelini gösteren tapu kaydı ve resmi satış akit tablosunun onaylı örneğinin tapu müdürlüğünden getirtilip denetlenmemesi,
+2-İncelenen emsalin imar parseli, dava konusu taşınmazın bu nitelikte olmaması halinde, dava konusu taşınmazın yapılacak karşılaştırmadan sonra bulunacak değerinden, İmar Yasası'nın 18. maddesinin 2. fıkrası gözetilerek düzenleme ortaklık payına tekabül edecek oranda indirim yapılması gerekebileceği dikkate alınarak somut emsal olarak değerlendirilen taşınmazın satış tarihleri dava konusu taşınmazın ise değerlendirme tarihi itibariyle imar düzenlemesi sonucu meydana gelen imar parseli olup olmadığının, imar parseli ise düzenleme ortaklık payının düşülüp düşülmediğinin, düşülmüş ise oranının belediye imar ve tapu müdürlüklerinden sorularak ve tedavüllü tapu kayıtları getirtilerek bilirkişi raporları denetlenmeden karar verilmesi,
+3-2942 sayılı Yasanın 4650 sayılı Yasa ile değişik 11. maddesinin 1. fıkrasının (d) bendi gereği emlak vergi değerlerinin de dava konusu taşınmazın emsalle karşılaştırılmasında gözönünde tutularak değerlendirmeye esas alınan oranlar fahiş ölçüde farklı olduğunda bu farklılık ve çelişkinin giderilmesi gerektiğinden, dava konusu taşınmaz ile somut emsal olarak incelenen taşınmazın bulundukları cadde veya sokak itibariyle belediyece belirlenen 2011 yılı emlak vergisine esas m² değerlerinin belediye başkanlığından sorulup bilirkişi raporları belirtilen şekilde denetlenmeden eksik incelemeyle hüküm kurulması,
+B-Dava konusu taşınmaz üzerinde bulunan yapıların değerlendirilmesi bozma konusu yapılmadığı halde mahkemece bozma kapsamı dışına çıkılarak bu yapılara ilişkin yeniden değerlendirme yapan bilirkişi raporunun hükme esas alınması,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 22.12.2016 gününde oybirliğiyle karar verildi.
