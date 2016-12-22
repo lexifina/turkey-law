@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/11576 E. , 2016/15392 K.
+
+"İçtihat Metni"..., ... (...) adlarına Av. ... ile ... adına Av. ... arasındaki dava hakkında ... 33. İş Mahkemesince verilen 5.4.2016 günlü ve 2016/831 E.- 2016/131 K. sayılı hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin; davacılar ... (...) hakkında takip yapılıp ödeme emri tebliğ edilip edilmediğinin davalı Kurumdan sorularak, varsa davacılar ... ... ve ... (...'a) ait ödeme emirleri, tebligat alındısı ve takibin dayanakları ile birlikte okunaklı onaylı suretlerinin davalı Kurumdan celbedilip, eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 22.12.2016 gününde oybirliğiyle karar verildi.
