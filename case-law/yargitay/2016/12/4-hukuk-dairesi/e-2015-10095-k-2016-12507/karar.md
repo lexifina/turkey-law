@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2015/10095 E. , 2016/12507 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalılar ..ve ... aleyhine 07/09/2004 gününde verilen dilekçe ile haksız fiil nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 14/04/2015 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeni ile uğranılan maddi zararın ödetilmesi istemine ilişkindir. Mahkemece davanın reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+Davacı, davalılardan .. ait 390 parsel sayılı taşınmaz üzerindeki hayvan besi çiftliğinde, işçi diğer davalı tarafından ot ve saman atıklarının yakılması sonucu çıkan ateşin, komşu 784 parsel sayılı kendi arazilerine sirayet etmesiyle muhtelif yaşta ağaçları ile tarladaki saman yığını ve sulama borularının yandığını beyanla, oluşan zararın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
+Davalılar, davanın reddini savunmuşlardır.
+Mahkemece, yangının çıktığı yerin kesin ve net bir şekilde tespit edilmemesi gerekçesiyle davanın reddine karar verilmiştir.
+Dava dosyasının incelenmesinde; davalılardan .. hakkında .. sayılı dosyasında yapılan yargılama sırasında toplanan delillere göre; 02/07/2004 tarihinde meydana gelen orman yangını nedeniyle aynı tarihte ilçe jandarma görevlileri tarafından tutulan olay yeri tesbit tutanağında; yangının başlangıç noktasının davalılardan .. ait hayvan çiftliği olduğu, çiftlikteki hayvan atıklarının ormana bitişik yerde yakılması sonucu yangının sirayet ettiğinin belirtildiği, yine olayın görgü tanıkları ve diğer bir kısım tanıkların olayın oluş biçimini doğrular mahiyette beyanda bulundukları, orman idaresince düzenlenen 06/07/2004 tarihli suç tutanağı ile olaydan sonra .. 2004/16 değişik iş sayılı dosyasında yapılan tesbit ve alınan bilirkişi raporları ile mahkemece yapılan keşif sonrası alınan bilirkişi raporları ve dosyada mevcut diğer tüm bilgi ve belgeler birlikte değerlendirildiğinde; davalılardan .. ait ve diğer davalının çalıştırıldığı çiftlikte yakılan ateşin, gerekli tedbirlerin alınmamış olması nedeniyle önce bitişikteki ormana ve daha sonra davacılara ait taşınmaza sirayet etmesi sonucu bu yangın sebebiyle davacıların zararının oluştuğu anlaşılmaktadır.
+Bu durumda, mahkemece davalıların kusur durumları da araştırılarak, zararın kapsamının belirlenerek sonuca gidilmesi gerekmektedir.
+
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle davacılar yararına BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 22/12/2016 gününde oybirliğiyle karar verildi.
