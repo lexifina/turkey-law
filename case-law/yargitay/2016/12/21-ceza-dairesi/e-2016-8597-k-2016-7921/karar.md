@@ -1,0 +1,12 @@
+21. Ceza Dairesi 2016/8597 E. , 2016/7921 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi Belgenin Düzenlenmesinde Yalan Beyan
+HÜKÜM : Mahkumiyet
+
+Gerekçeli karar başlığına yanlış yazılan suç adının “Resmi belgenin düzenlenmesinde yalan beyan” olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine;
+Ancak;
+1- Adli sicil kaydında tekerrüre esas sabıkaları bulunan sanık hakkında, daha ağır olan mahkumiyet kararı yerine daha hafif olanın tekerrüre esas alınması, yasaya aykırı
+2- Anayasa Mahkemesi'nin, TCK’nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususların 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından tekerrüre ilişkin kısımların çıkartılarak yerine “Sanığın ...... Asliye Ceza Mahkemesinin ..... Esas-Karar sayılı ilamı ile tekerrüre esas 1 yıl 8 ay erteli hapis cezası ile mahkum olduğu anlaşıldığından TCK'nun 58/1. maddesi uyarınca sanık hakkında tekerrür hükümlerinin uygulanmasına ve TCK'nun 58/6. maddesi uyarınca adı geçen sanığa verilen hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına,” yazılmak ve hüküm fıkrasından 53. maddesinin uygulanmasına ilişkin kısımların hükümden çıkartılması ile yerine "TCK'nun 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına'' ibaresinin eklenmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, aleyhe temyiz bulunmadığından 1412 sayılı CMUK'nun 326/son ve 5275 sayılı Yasa'nın 108/2. maddeleri gereğince koşullu salıverilmeye eklenecek sürenin, hatalı uygulama sonucu hükümde gösterilen ilam nedeniyle koşullu salıverilmeye eklenecek süreden fazla olmayacağı hususunun infaz aşamasında gözetilmesine, 22.12.2016 gününde oybirliğiyle karar verildi.
