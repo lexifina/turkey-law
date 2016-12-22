@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/5113 E. , 2016/13642 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Sanıklar ..., ..., Bahattin İpteş, ... ve ... hakkında; Beraat.
+Sanık ... hakkında; 2863 sayılı Kanunun 67, TCK'nın 62, 50, 52/4, 54, 63. maddeleri gereğince mahkumiyet.
+
+Kültür varlığı ticaretine aykırılık suçundan sanık ...'ın, kültür varlığı bulmak amacıyla izinsiz kazı yapmak suçundan sanıklar ..., ..., ..., ..., ... ve ...'nun beraatlerine ilişkin hüküm ile, sanık ...'ın kültür varlığı ticaretine aykırılık suçundan mahkumiyetine ilişkin hüküm, katılan vekili ve sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizin 24/12/2014 tarih, 2014/2210 Esas, 2014/26573 Karar sayılı ilamında, dosya kapsamı itibariyle yapılan incelemede, sanık ... ile aynı suçtan hakkında hükmün açıklanmasının geri bırakılmasına karar verilen sanık ...'ın Şanlıurfa 1. Sulh Ceza Mahkemesi'nin 29/06/2007 gün, 2007/806 müteferrik sayılı kararı ile 29/06/2007-11/07/2007 tarihleri arasında iletişimlerinin dinlenilmesine karar verilmiş olmasına karşın, bu karar ve sanıklara ait telefonların iletişim kayıtlarının tümünün dosyada bulunmadığı görülmekle, Şanlıurfa Cumhuriyet Başsavcılığı'nın 2007/6973 sayılı soruşturma dosyasında olduğu anlaşılan söz konusu evrakların temin edilip, ilgili soruşturma dosyası veya dava açılmış ise dava dosyasının getirtilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına tevdiine karar verildiği, anılan kararda Şanlıurfa Cumhuriyet Başsavcılığı'na ait dosya numarası 2007/6963 yerine sehven 2007/6973 yazıldığından, incelemeye esas dosya ile ilgisi bulunmayan evrakların gönderilmiş olduğu anlaşılmakla, Şanlıurfa Cumhuriyet Başsavcılığı'nın 2007/6963 sayılı soruşturma dosyası veya dava açılmış ise dava dosyasının getirtilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22/12/2016 tarihinde oybirliğiyle karar verildi.
