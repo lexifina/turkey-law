@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "13. Daire",
+  "chamber_as_listed": "Danıştay 13. Daire Başkanlığı",
+  "esas_no": "2016/2009",
+  "karar_no": "2016/4348",
+  "decision_date": "2016-12-23",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=291439700",
+  "source_id": "291439700",
+  "source_sha256": "f7f85b1d623aa4862b579ce2fc539cada4cd229fa4bbc6ef150b6cf7714249bb",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:291439700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
