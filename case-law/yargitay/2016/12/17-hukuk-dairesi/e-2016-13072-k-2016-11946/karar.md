@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2016/13072 E. , 2016/11946 K.
+
+"İçtihat Metni"
+Davacı ... ile davalı .... aralarındaki dava hakkında ... 1. Asliye Ticaret Mahkemesinden verilen 31.10.2013 gün ve 2012/440 E. 2013/392 K. sayılı hükmün Dairenin 09.12.2015 gün ve 2014/1398 E. - 2015/13673 K. sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere, davalı tarafından ödeme makbuzu sunulmuş isede, mahkemece 29.05.2013 tarihli yazı ile ibraname istenmiş isede 10.06.2013 tarihli cevabı yazıyla başkaca belge olmadığının bildirilmiş olmasına, KTK.111.madde kapsamında düzenlenen ibranamenin ibraz edilmemiş olmasına göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 265,00 TL para cezasının davalı ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 60,80 TL peşin harcın karar düzeltme harcına mahsubuna 26/12/2016 tarihinde oybirliğiyle karar verildi.
