@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2016/18434 E. , 2016/15498 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, rucüan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalı ... tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağı 506 sayılı Yasanın 39. maddesi olup, 29.05.2002 tarihinde meydana gelen trafik kazası sonucu sigortalının yaralandığı, Kurumca yapılan tedavi gideri ile geçici iş göremezlik ödemelerinin tahsili istemine ilişkindir.
+Trafik kazası nedeniyle sağlık hizmet sunucularınca verilen tedavi hizmet bedellerinin tamamının Sosyal Güvenlik Kurumu tarafından karşılanması esasının getirilmesi amacıyla 25.02.2011 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 13.02.2011 tarih 6111 sayılı Yasanın 59.maddesi ile 2918 sayılı Karayolları Trafik Kanununun 98. maddesi değiştirilmiş, anılan değişiklik ile “Trafik kazaları sebebiyle üniversitelere bağlı hastaneler ve diğer bütün resmî ve özel sağlık kurum ve kuruluşlarının sundukları sağlık hizmet bedelleri, kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın Sosyal Güvenlik Kurumu tarafından karşılanır. ” hükmü getirilmiştir.
+6111 sayılı Kanunun, yayımı tarihinde yürürlüğe giren geçici 1. maddesi ile de "Bu Kanunun yayımlandığı tarihten önce meydana gelen trafik kazaları nedeniyle sunulan sağlık hizmet bedelleri Sosyal Güvenlik Kurumu tarafından karşılanır. Söz konusu sağlık hizmet bedelleri için bu Kanunun 59 uncu maddesine göre belirlenen tutarın % 20’sinden fazla olmamak üzere belirlenecek tutarın üç yıl süreyle ayrıca aktarılmasıyla anılan dönem için ilgili sigorta şirketleri ve Güvence Hesabının yükümlülükleri sona erer.” hükmü öngörülmüştür.
+O halde, ... Yönetmeliği'nin hesaba başvurulabilecek hallerin düzenlendiği 9. maddenin ç) bendi ''Sigorta şirketinin malî bünye zaafiyeti nedeniyle sürekli olarak bütün branşlarda ruhsatlarının iptal edilmesi ya da iflası halinde ödemekle yükümlü olduğu maddi ve bedensel zararlar için,'' hükmü uyarınca güvence hesabına husumet yöneltilerek, 6111 sayılı Yasanın geçici 1. maddesi de gözetilmek suretiyle karar verilmesi gerekirken yazılı şekilde hüküm kurulması isabetsizdir.
+Mahkemece, bu maddi ve hukuki olgular gözetilmeksizin eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı ...'ın bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ...'a iadesine, 26.12.2016 gününde oybirliğiyle karar verildi.
