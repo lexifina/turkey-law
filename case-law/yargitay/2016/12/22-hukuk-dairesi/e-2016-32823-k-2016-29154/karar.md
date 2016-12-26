@@ -1,0 +1,8 @@
+22. Hukuk Dairesi 2016/32823 E. , 2016/29154 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere göre, yerinde bulunmayan ve sebepleri bildirilmiş olmayan bozma isteğinin reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 26.12.2016 gününde oybirliği ile karar verildi.
