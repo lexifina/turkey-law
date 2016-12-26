@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/11192 E. , 2016/15417 K.
+
+"İçtihat Metni"... adına Av. ... ile SGK Başkanlığı adına Av. ... aralarındaki dava hakkında ... 6. İş Mahkemesinden verilen 19.04.2016 günlü ve 2015/578-2016/229 sayılı hükmün, SGK Başkanlığı Avukatı tarafından temyizen incelenmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacının, dava dilekçesi ekinde sunduğu, 28.11.2014 tarihli ve 8.887 TL miktarlı, 28.11.2014 tarihli ve 1.978 TL miktarlı dekontlardaki, borcun kaynağının ne olduğu , dava dışı şirketin Kurum ‘a ait bir borcuna ilişkin olup olmadığı daha açık bir ifadeyle ödme emirlerine ilişkin borca ait olup olmadığı Kurum’dan sorularak dava dosyası içerisine celbi sağlandıktan sonra gönderilmek üzere, dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 26.12.2016 gününde oybirliğiyle karar verildi.
