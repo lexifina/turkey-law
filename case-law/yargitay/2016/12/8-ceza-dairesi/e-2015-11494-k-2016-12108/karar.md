@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2015/11494 E. , 2016/12108 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+
+Sanığın yokluğunda verilen kararda, öncelikle bilinen en son adresine gerekçeli kararın tebliğ edilmesi gerekirken; MERNİS adresine yapılan 20.03.2015 tarihinde Tebligat Kanununun 21. maddesi gereğince yapılan tebligatın usulsüz ve sanık müdafiinin öğrenme üzerine yaptığı temyiz başvurusunun süresinde olduğu cihetle; yerel mahkemenin sanık müdafiinin temyiz talebinin süre yönünden reddine ilişkin 20.04.2015 tarihli ek kararı kaldırılarak esas hükme yönelik olarak yapılan incelemede,
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, suçun unsurlarının oluşmadığına ve lehe hükümlerin uygulanması gerektiğine yönelik temyiz itirazları yerinde görülmediğinden reddine, ancak:
+Sanığın tekerrüre esas başka sabıkası bulunduğu halde, 647 sayılı Yasanın 6. maddesiyle erteli olup 765 sayılı TCK.nun 95/2. maddesi uyarınca hüküm tarihinden suç tarihine kadar 5 yıllık yasal sürenin geçmesi nedeniyle esasen vaki olmamış sayılması gereken Isparta Ağır Ceza Mahkemesinin 2008/150 esas, 220 karar sayılı ilamının tekerrüre esas alınması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümden sanık hakkında 5237 sayılı TCK.nun 58. maddesinin uygulanmasına ilişkin bölüm çıkarılarak yerine "Sanığın, Kırşehir Ağır Ceza Mahkemesi'nin 21.12.2004 gün ve 2004/146 esas, 209 karar sayılı ilamının tekerrüre esas alınmasına, sanığa verilen cezanın TCK.nun 58/6. madde ve fıkrası gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine ve infazdan sonra denetimli serbestlik tedbirinin uygulanmasına, ancak 5275 sayılı Yasanın 108. maddesinin uygulanması yönünden kazanılmış hakkı gözetilerek tekerrür nedeniyle koşullu salıverilme süresine eklenecek miktar açısından, mahkemece tekerrüre esas alınan ilamda yer alan 1 yıl 5 ay 15 gün hapis ve 183 TL adli para cezasının esas alınmasına" yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 26.12.2016 gününde oybirliğiyle karar verildi.
