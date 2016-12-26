@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/10318 E. , 2016/15514 K.
+
+"İçtihat Metni"Sosyal Sigortalar Kurumu Genel Müdürlüğü adına Avukat ... ile ... aralarındaki dava hakkında ... 21. İş Mahkemesinden verilen 17.03.2016 günlü ve 2015/297 E, 2016/135 K sayılı hükmün, temyizen incelenmesi davacı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü:
+Dosyadaki kayıt ve belgelerden;davacı ...’e, aylık bağlanmasına ilişkin 03.02.2012 tarihli olur yazısının dayanağı olan belgelerin,aylığın kesilmesine ilişkin kurum işlemi ve dayanağı belgelerin ve yersiz aylık ödemesini gösterir tahakkuk belgelerinin, Kurum raporunda yazılı ifadesi alındığı belirtilen ... ve ...’in ifade tutanaklarının dosya kapsamında olmadığı analşılmaktadır.
+Davacı ...’e ,aylık bağlanmasına ilişkin 03.02.2012 tarihli olur yazısının dayanağı olan belgelerin,aylığın kesilmesine ilişkin kurum işlemi ve dayanağı belgelerin ve yersiz aylık ödemesini gösterir tahakkuk belgelerinin,Kurum raporunda yazılı ifadesi alındığı belirtilen ... ve ...’in ifade tutanaklarının Kurumdan celbi ile eklenerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 26.12.2016 gününde oybirliğiyle karar verildi.
