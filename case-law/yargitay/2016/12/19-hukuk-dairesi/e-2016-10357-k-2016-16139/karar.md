@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2016/10357 E. , 2016/16139 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit ve alacak davasının bozma kararı üzerine yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı, davalı vekilince duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek. Av. ... ile davalı vek. Av. ......'nun gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçelerinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine ve özellikle davacının dava konusu senette avalist olup, icrada borcu kabul ve ödeme taahhüdünde bulunmasına göre taraf vekillerinin yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, vekili Yargıtay duruşmasında hazır bulunan taraflar yararına takdir edilen 1.350,00'şer TL duruşma vekalet ücretinin tarafların bir diğerinden alınıp yek diğerine verilmesine, aşağıda yazılı onama harcının temyiz edenlerden davalıdan alınmasına, 26/12/2016 gününde oybirliğiyle karar verildi.
