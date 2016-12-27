@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/9759 E. , 2016/9954 K.
+
+"İçtihat Metni"... 3. İdare Mahkemesinin 20/04/2016 gün ve 2016/187 Esas sayılı görevlilik kararıyla davalı ....'nin görev itirazının reddine ve uyuşmazlık çıkartılması için kararın tebliğinden itibaren 15 gün içinde yetkili makam olan Yargıtay Cumhuriyet Başsavcılığına sunulmak üzere dilekçe verilmesi gerektiğine ilişkin karar verildiği, davalı şirket vekili tarafından ... 3. İdare Mahkemesine verilen dilekçe üzerine, uyuşmazlık çıkartılarak dosyanın Uyuşmazlık Mahkemesine tevdii istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+2247 sayılı Kanunun 10, 12 ve 13. maddelerine göre Yargıtay Cumhuriyet Başsavcılığı tarafından yapılacak inceleme ve değerlendirmenin sonucuna göre işlem tesisi gerekmekte olduğundan Dairemizin GÖREVSİZLİGİNE, gereği yapılmak üzere dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 27/12/2016 tarihinde oybirliğiyle karar verildi.
