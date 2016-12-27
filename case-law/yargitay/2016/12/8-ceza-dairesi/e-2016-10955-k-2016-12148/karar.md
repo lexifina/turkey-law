@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2016/10955 E. , 2016/12148 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 20.11.2008 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/3. madde ve fıkrası uyarınca hükümlülüğüne dair; ... 18. Asliye Ceza Mahkemesinin 31.05.2016 gün ve 2016/150 esas, 2016/342 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Emanetin 2008/58 sırasında kayıtlı suça konu tabancanın zoralımıyla ilgili mahallinde karar verilmesi mümkün görülmüştür.
+Yapılan yargılama, toplanan kanıtlara, hükmün dayandığı gerekçe ve takdire göre yerinde görülmeyen sair itirazların reddine, ancak;
+1- Suç tarihi itibari ile sanık hakkında hapis cezası yanında tayin edilen adli para cezasının 5252 sayılı Yasanın 5/2. madde ve fıkraları uyarınca 450,00 TL'den fazla olamayacağı gözetilmeden, suç tarihinden sonra yürürlüğe giren 5728 sayılı Yasa ile değişik 6136 sayılı Yasanın 13/3. maddesi uyarınca yazılı şekilde karar verilmesi,
+2- Hükmün gerekçesinde, hükmün açıklanmasının geri bırakılması kararının kesinleşme tarihinin 10.02.2009 yerine 16.02.2009 olarak ve ihbara konu suç tarihinin ise 23.05.2012 yerine 18.12.2012 olarak yazılması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususların. 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, sanık hakkında6136 sayılı Kanunun 13/3. madde ve fıkrası uyarınca hapis cezası yanında hükmolunan adli para cezasına esas alınan 25 gün yerine 450,00 TL, TCK.nun 62. maddesi uyarınca 1/6 oranında indirim yapılarak hükmolunan 20 gün yerine 375,00 TL yazılması ve 1 gün karşılığı takdiren 20,00 TL'den hükmolunan 400,00 TL adli para cezası tayin edilmesine ilişkin bölümün karardan çıkartılması ve yine hükmün gerekçesinde, kesinleşme tarihinin 10.02.2009 olarak ve suç tarihinin ise 23.05.2012 olarak düzeltilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 27.12.2016 gününde oybirliğiyle karar verildi.
