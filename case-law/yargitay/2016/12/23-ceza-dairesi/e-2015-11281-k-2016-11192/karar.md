@@ -1,0 +1,9 @@
+23. Ceza Dairesi 2015/11281 E. , 2016/11192 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 52/2 maddeleri uyarınca 1 yıl hapis ve 1.000,00 TL adli para cezası, hapis cezasının ertelenmesi, 1 yıl denetim süresi
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın, engelli çocuğuna maaş bağlatılması için girişimde bulunan katılanı telefonla arayarak, kurumda çalıştığı izlenimini uyandırmak suretiyle, dosyanın Ankara'ya geldiğini, kendisinin de dosya ile birlikte Ankara'ya gelmesi gerektiğini söylediği, katılanın gelemeyeceğini beyan etmesi üzerine, masraflar için 500 TL para göndermesi gerektiğini, aksi halde işlemin yapılmayacağını söylediği ve bu şekilde katılanın zor durumda olmasından faydalanarak 500 TL haksız menfaat temin ettiği iddiasıyla kamu davasının açılmış olması ve “ kişinin kendisini kamu görevlisi veya banka, sigorta ya da kredi kurumu çalışanı olarak tanıtması veya bu kurum ve kuruluşlarla ilişkili olduğunu söylemesi suretiyle” dolandırıcılık suçunun, 02.12.2016 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Kanunun 14. maddesi ile TCK'nın 158. maddesine ve “l” bendi olarak eklenmiş olması ve bu düzenlemenin sanık lehine olması karşısında; sanığın eyleminin 5237 sayılı Türk Ceza Kanununun 158/1-b-l maddelerinde öngörülen nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi yerine, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanun'un 6723 sayılı Kanun'un 33. maddesi ile değişik 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMK'nın 321. maddesi uyarınca BOZULMASINA, 27/12/2016 tarihinde oy birliği ile karar verildi.
