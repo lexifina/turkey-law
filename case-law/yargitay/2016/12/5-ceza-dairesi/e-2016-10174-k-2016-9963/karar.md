@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/10174 E. , 2016/9963 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Ağrı Ağır Ceza Mahkemesiyle Patnos Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Patnos Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ağrı Ağır Ceza Mahkemesinin 01/06/2016 gün ve 2016/175 E. 2016/150 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/12/2016 tarihinde oybirliğiyle karar verildi.
