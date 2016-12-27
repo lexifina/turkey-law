@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/10183 E. , 2016/9972 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve Mahabathan Usmanova hakkında yapılan yargılama sırasında; Trabzon 5. Asliye Ceza Mahkemesiyle Hopa 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve Trabzon 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hopa 1. Asliye Ceza Mahkemesinin 02/12/2015 gün ve 2015/658 E. 2015/825 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/12/2016 tarihinde oybirliğiyle karar verildi.
