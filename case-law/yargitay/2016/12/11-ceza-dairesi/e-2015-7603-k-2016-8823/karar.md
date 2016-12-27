@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2015/7603 E. , 2016/8823 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+Sanığa yüklenen suçun unsurlarının oluşmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 27.12.2016 tarihinde oybirliği ile karar verildi.
