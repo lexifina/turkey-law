@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/8226 E. , 2016/26174 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından ipoteğin paraya çevrilmesi yoluyla ilamlı icra takibine başlandığı, borçlunun, takipten önce bir ihtarname keşide edilmeden, ödeme emri yerine icra emri gönderilemeyeceğini ve borcun ödenip kapandığını ileri sürerek icra mahkemesine başvurduğu, mahkemece, alacaklı tarafından borçluya ihtarname tebliğ edilmediğinden ipotek alacağının kesinleşmediği gerekçesiyle davanın kabulü ile takibin iptaline karar verildiği anlaşılmıştır.
+İİK'nun 149. maddesinde; ''İcra memuru, ibraz edilen akit tablosunun kayıtsız şartsız bir para borcu ikrarını ihtiva ettiğini ve alacağın muaccel olduğunu anlarsa, borçluya ve taşınmaz üçüncü şahıs tarafından rehnedilmiş veya taşınmazın mülkiyeti üçüncü şahsa geçmişse, ayrıca bunlara birer icra emri gönderir'' hükmüne yer verilmiştir.
+Somut olayda; takip dayanağı 22.06.2012 tarihli ipotek akit tablosu içeriğine göre, ... tarafından ...'den aldığı 30.000.00 TL mukabilinde borca karşılık ... lehine 30 ay süre ile 642 ada 11 parsel sayılı taşınmaz üzerinde ipotek tesis edildiği anlaşılmaktadır.
+İncelenen akit tablosu içeriğine göre, 22.06.2012 tarihinde 30 ay süreyle ipotek tesis edildiği kararlaştırıldığından takip tarihinde alacağın muaccel olduğu görülmektedir. İcra müdürünün muaccel olan ipotek nedeniyle icra emri göndermesinde isabetsizlik yoktur.
+O halde, mahkemece, yukarıda ifade edilen yasal düzenleme ve açıklamalar gözetilerek borçlunun ödeme iddiası yönünden inceleme yapılarak sonuca gidilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 27.12.2016 gününde oybirliğiyle karar verildi.
