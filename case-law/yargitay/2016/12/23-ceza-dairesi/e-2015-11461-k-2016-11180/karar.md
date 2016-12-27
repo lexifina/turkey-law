@@ -1,0 +1,12 @@
+23. Ceza Dairesi 2015/11461 E. , 2016/11180 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 62, 52/2, 53 maddeleri gereğince 10 ay hapis ve 500 TL adli para cezası
+
+Dosya incelenerek gereği düşünüldü:
+Katılan ile sanığın katılan adına kayıtlı olan taşınmazı, sanığın Didim ilçesinde bulunan dairesi ile takas yapmak üzere anlaştıkları ve buna ilişkin gayrimenkul alım-satım ve komisyon sözleşmesini imzaladıkları, katılanın kendi taşınmazının devri için sanığa vekaletname verdiği, sanığın bu vekaletnameye istinaden taşınmazı başka bir şahsa sattığı, kendi taşınmazının devrini de katılana vermediği gibi tapu masrafı altında katılandan 6.400 TL para aldığı, sonrasında ise sanığın katılanın ulaşmasını engellemek amacıyla telefon numaralarını değiştirdiği, bu suretle dolandırıcılık suçunu işlediği tüm dosya kapsamından anlaşıldığından mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak ;
+1-02/12/2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı Kanun'un 253. maddesinin (b) bendine eklenen 6. alt bendi ile TCK'nın 157. maddesinde düzenlenen basit dolandırıcılık suçunun uzlaştırma kapsamına alınmış olması ve bu düzenlemenin sanık lehine olması karşısında; söz konusu kanun değişikliğine göre, sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+2-Kabule göre de; Yargıtay Ceza Genel Kurulunun 19.06.2007 tarih ve 2007/10-108 Esas, 2007/152 Karar sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, yeterli ve yasal gerekçe gösterilmeksizin adli para cezasının alt sınırın üzerinde 30 gün olarak tayin edilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 6723 sayılı Kanun’un 33. maddesi ile değişik 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 27/12/2016 tarihinde oybirliği ile karar verildi.
