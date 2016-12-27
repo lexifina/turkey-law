@@ -1,0 +1,14 @@
+13. Ceza Dairesi 2016/6429 E. , 2016/17170 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hükümden sonra 02.12.2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve 5237 sayılı TCK'nın 141. maddesinde tanımı yapılan hırsızlık suçunun da uzlaşma kapsamına alındığı belirtilmiş ise de; Mahkemece, şartları oluştuğu ve bozma öncesi 03.09.2013 tarihli kararda da uygulandığı halde, bozma sonrası 31.03.2016 tarihli kararda sanık hakkında TCK'nın 143. maddesi uygulanmamış olsa da, sanığın üzerine atılı eylemin TCK'nın 141. maddesinin yanı sıra aynı yasanın 143. maddesine de uyduğunun ve eylemin bu haliyle uzlaşma kapsamında olmadığı kabul edilerek, yapılan incelemede;
+Suç tarihi 28.01.2010 olduğu halde, 5271 sayılı CMK nın 232/2-c maddesine aykırı olarak 29.01.2010 olarak gösterilmesi mahallinde düzeltilebilir yazım hatası olarak kabul edilmiştir.
+Dosya kapsamına göre hırsızlık eyleminin geceden sayılan saat 20:30'da gerçekleştirildiğinin anlaşılması karşısında, sanık hakkında atılı suç nedeniyle hükmolunan cezadan aynı yasanın 143. maddesi uyarınca artırım yapılması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye, hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+28.06.2014 tarihinde 29044 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 81. maddesi ile değişik 5275 Sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 106/3. maddesi ile “hükümlü adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile kamuya yararlı bir işte çalıştırılmasına karar verileceği, buna uymaması halinde kalan kısmın tamamının açık ceza infaz kurumunda yerine getirileceği” düzenlemesi getirildiği halde, anılan düzenleme dikkate alınmaksızın yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz istemi bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından sanık hakkında “ödenmeyen adli para cezasının hapse çevrilmesine” ilişkin ibarenin çıkartılması suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 27.12.2016 gününde oy birliğiyle karar verildi.
