@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/21412 E. , 2016/26139 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı ve ihale alıcısı 3.kişi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayetçi borçlu tarafından, şikayete konu 55 ada 33 parsel sayılı taşınmaza ilişkin olarak gerçekleştirilen ihalenin feshi talebiyle icra mahkemesine başvurulduğu görülmektedir.
+Bilindiği üzere, ihalenin feshi istemlerinde, şikayet dilekçesinde ileri sürülmeyen bir husus, kamu düzenine ilişkin olmadıkça icra mahkemesince re'sen nazara alınamaz. Öyleyse, belirtilen istisna dışında, hakim, şikayetçinin şikayet dilekçesinde bildirdiği vakıalarla bağlı olup, şikayetçinin bildirmediği vakıaları kendiliğinden gözetemez.
+Bu durumda, borçlunun satış ilanı tebliğ işleminin usulsüz olduğuna yönelik bir iddiası mevcut bulunmadığı halde, mahkemece, anılan tebligatın usulüne uygun yapılıp yapılmadığının kendiliğinden dikkate alınıp değerlendirilmesi suretiyle sonuca gidilmesi doğru olmadığı gibi, şikayetçinin ihalenin feshi istemine dayanak yaptığı iddiaları konusunda inceleme yapılmadan hüküm kurulması da yerinde değildir.
+O halde, mahkemece, borçlunun şikayet dilekçesinde ileri sürdüğü ihalenin feshi nedenlerinin esasının incelenerek oluşacak sonuca göre karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+Kabule göre de; satış ilanı, icra evresinde borçlu ...'u temsil eden vekili Av. ...'in bizzat kendisine 19.02.2016 tarihinde usulüne uygun olarak tebliğ edildiği halde, mahkemece adı geçen borçlu vekiline satış ilanının tebliğ edilmediğinden bahisle ihalenin feshine karar verilmesi de doğru görülmemiştir.
+SONUÇ : Alacaklı ve ihale alıcısı 3. kişinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 27/12/2016 gününde oybirliğiyle karar verildi.
