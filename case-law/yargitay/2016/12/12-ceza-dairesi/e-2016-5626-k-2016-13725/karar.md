@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2016/5626 E. , 2016/13725 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Uygulama : TCK'nın 179/3-2, 50/1-a, 52/4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında hükmedilen kısa süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken uygulanan kanun maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine ve adli para cezasının belirlenmesine esas tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi,
+2-TCK'nın 52/4. maddesi gereğince, tayin olunan adli para cezasına ilişkin taksitlerden birinin ödenmemesi halinde, geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtar edilmesi yerine, infazı kısıtlar şekilde ödenmeyen adli para cezasının hapse çevrilmesine karar verilmesi;
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, yeniden yargılamayı gerektirmeyen bu hususlar aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün 4. fıkrasının çıkartılarak, yerine “Sanığa verilen 3 ay kısa süreli hapis cezasının sanığın şahsi ve sosyal durumu, suçun işlenmesindeki özellikler nazara alınarak TCK'nın 50/1-a maddesi gereğince adli para cezasına çevrilmesine; TCK'nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 90 tam gün olarak belirlenmesine; TCK'nın 52/2. maddesi gereğince sanığın ekonomik ve diğer şahsi halleri göz önünde bulundurularak bir gün karşılığı adli para cezasının takdiren 30 TL olarak hesabıyla 2.700.-TL adli para cezası ile cezalandırılmasına” ibaresinin yazılması, hüküm fıkrasının taksitlendirmeye ilişkin 5.fıkrasından “tahsiline, TCK’nın 52/son maddesi uyarınca ödenmeyen adli para cezasının hapse çevrilmesine,” ibarelerinin çıkartılarak, yerine, “tahsil edileceğinin ve ödenmeyen para cezasının hapse çevrileceğinin sanığa bildirilmesine, (ihtarat yapılamadı),” ibaresinin yazılması suretiyle, sair yönleri usul ve kanuna uygun olan hükmün istem gibi DÜZELTİLEREK ONANMASINA, 27/12/2016 tarihinde oybirliğiyle karar verildi.
