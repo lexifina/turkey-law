@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/10172 E. , 2016/9961 K.
+
+"İçtihat Metni"5809 sayılı Yasaya muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Çatalca Asliye Ceza Mahkemesiyle ... 60. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 60. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çatalca Asliye Ceza Mahkemesinin 18/04/2016 gün ve 2016/183 E. 2016/292 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/12/2016 tarihinde oybirliğiyle karar verildi.
