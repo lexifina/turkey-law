@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2015/11752 E. , 2016/7874 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın iptali
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar, davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili için başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş, hüküm davalılar tarafından temyiz edilmiştir.
+1- Dosya kapsamına, toplanan delillere mevcut deliller mahkemece taktir edilerek karar verilmiş olmasına ve taktirde de bir isabetsizlik bulunmamasına göre davalı kiracının temyiz itirazları yerinde değildir.
+2- Davalı kefilin temyiz itirazlarına gelince; Davada dayanılan ve hükme esas alınan 20/05/2013 başlangıç tarihli, 1 yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık yoktur. Kira sözleşmesini davalılardan ... müşterek ve müteselsil kefil sıfatıyla imzalamıştır. TBK.nun 583 maddesinde "Kefalet sözleşmesi, yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azamî miktar ile kefalet tarihi belirtilmedikçe geçerli olmaz. Kefilin, sorumlu olduğu azamî miktarı, kefalet tarihini ve müteselsil kefil olması durumunda, bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısıyla belirtmesi şarttır." hükmü bulunmaktadır. Takibe konu kira sözleşmesinde TBK.nun 583.maddesinde belirtilen şekil şartına uyulmadığından kefalet sözleşmesi geçersizdir. Bu durumda mahkemece davalı kefil hakkındaki davanın reddine karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru değildir.
+Hüküm bu nedenlerle bozulmalıdır.
+SONUÇ :Yukarıda 1 nolu bentte açıklanan nedenlerle davalı kiracı ...'ın temyiz itirazlarının reddi ile adı geçen yönünden usul ve yasaya uygun olan hükmün ONANMASINA, 2 nolu benttte açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca davalı kefil ... yönünden hükmün BOZULMASINA, onanan kısım için aşağıda yazılı temyiz giderinin temyiz eden ...'dan alınmasına, 27/12/2016 tarihinde oybirliğiyle karar verildi.
