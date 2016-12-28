@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2016/12721 E. , 2016/8879 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+1-Sanık hakkında dolandırıcılık suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Sanık hakkında dolandırıcılık suçundan verilen 15/10/2007 tarih ve 2004/287 (E) ve 2007/249 karar sayılı mahkumiyet hükmünün temyiz edilmesi üzerine Yargıtay 11. Ceza Dairesi'nin 10.02.2014 gün 2012/19453E, 2014/217510 K sayılı ilamı ile zamanaşımı süresinin dolması nedeniyle düşürülmesine karar verildiği ve yeniden hüküm kurulmadığı cihetle; temyize konu olabilecek herhangi bir hüküm bulunmadığından sanık müdafiinin dolandırıcılık suçuna ilişkin temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nın 317. maddesi uyarınca REDDİNE,
+2-Sanık hakkında resmi belgede sahtecilik suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü uyarınca; sanığa yüklenen “resmi belgede sahtecilik” suçunun 01.06.2005 tarihinde yürürlüğe giren ve lehe olan 5237 sayılı TCK’nın 204/1. maddesinde öngörülen cezasının miktarı ve üst sınırı itibariyle tabi olduğu aynı kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK’nın 66/1-e, 67/4 ve 5271 sayılı CMK’nın 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 28.12.2016 gününde oybirliği ile karar verildi.
