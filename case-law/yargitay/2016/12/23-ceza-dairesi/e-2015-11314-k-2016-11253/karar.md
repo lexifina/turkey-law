@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2015/11314 E. , 2016/11253 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : ...'e yönelik eylemi nedeniyle TCK'nın 157/1, 62, 52 ve 51. maddeleri gereğince 10 ay hapis cezasının ertelenmesi ve 80 TL adli para cezası, ....'na yönelik eylemi nedeniyle TCK'nın 157/1, 62, 52 ve 53/1. maddeleri gereğince 2 yıl 6 ay hapis ve 16.600 TL adli para cezası, ...'a yönelik eylemi nedeniyle TCK'nın 157/1, 62, 52 ve 51. maddeleri gereğince 1 yıl 8 ay hapis cezasının ertlenmesi ve 8.320 TL adli para cezası
+
+Dosya incelenerek gereği düşünüldü:
+Katılanları telefon ile arayıp kendisini emniyet müdürü veya polis memuru olarak tanıtan sanığın katılanlara haklarında tutuklama kararı bulunduğunu, adlarına faturalar düzenlendiğini, borca sokulduğunu, kredi kartının boşaltıldığını veya terör örgütü tarafından hesaplarına girildiğini ve hesabından para çekildiğini ya da telefonlarının savcılık tarafından dinlendiğini, bu nedenlerle vereceği hesap numarasına para göndermeleri gerektiğini söylediği, katılanların da değişik miktarlardaki paraları sanığın adına olan banka hesabına havale ettikleri iddia olunan olayda;
+“Kişinin kendisini kamu görevlisi veya banka, sigorta ya da kredi kurumu çalışanı olarak tanıtması veya bu kurum ve kuruluşlarla ilişkili olduğunu söylemesi suretiyle” dolandırıcılık suçunun, 02.12.2016 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Kanunun 14. maddesi ile TCK’nın 158. maddesine “l” bendi olarak eklenmiş olması, 5235 sayılı Kanunun 11. maddesi gereğince bu maddede yazılı suçlarla ilgili davaya bakma görevinin asliye ceza mahkemesine ait olmayıp üst dereceli ağır ceza mahkemesine ait ve bu düzenlemenin sanık lehine olması karşısında, görevsizlik kararı verilmesi lüzumu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Kanun'un 6723 sayılı Kanun'un 33. maddesi ile değişik 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMK'nın 321. maddesi uyarınca BOZULMASINA, 28/12/2016 tarihinde oybirliği ile karar verildi.
