@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2016/15156 E. , 2016/12039 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın usulden reddine dair verilen hükmün süresi içinde davalı ... Taah. İnş. Mim. Müh. Dek. San. ve Tic. Ltd. Şti. vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkiline sigortalı konutun davalılar tarafından inşa edildiğini, davalılar tarafından inşa edilen konutun bulunduğu binanın elektrik mevzuatına uygun olmaması sebebi ile gerçekleşen yangında konutun zarar gördüğünü açıklayıp sigortalıya ödenen hasar bedelinin davalıdan tahsilini talep etmiştir.
+Mahkemece, haksız fiile dayalı talep hakkında asliye hukuk mahkemelerinin görevli olduğu gerekçesi ile dava dilekçesinin görev yönünden reddine karar verilmiş; hüküm, davalı ... Taah. İnş. Mim. Müh. Dek. San. ve Tic. Ltd. Şti. vekili tarafından temyiz edilmiştir.
+Dava, konut sigorta poliçesinden kaynaklanan tazminat istemine ilişkindir.
+28.05.2014 tarihinde yürürlüğe giren 6502 sayılı “Tüketicinin Korunması Hakkında Kanun’un (TKHK) 2. maddesinde Kanun'un kapsamı “bu Kanun, her türlü tüketici işlemi ile tüketiciye yönelik uygulamaları kapsar” şeklinde açıklanmıştır. Kanun'un “tanımlar” başlıklı 3. maddesinin (l) bendinde ise tüketici işlemi, “Mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder” biçiminde tanımlanmıştır.
+6502 sayılı TKHK'nın 73. maddesi uyarınca tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğacak uyuşmazlıklara ilişkin davalarda tüketici mahkemesi görevli kılınmıştır.
+Bunun yanında Kanun'un 83. maddesinde de taraflardan birinin tüketicinin oluşturduğu işlemler ile ilgili diğer kanunlarda düzenleme olmasının, bu işlemin tüketici işlemi sayılmasını ve bu Kanun'un görev ve yetkiye ilişkin hükümlerinin uygulanmasını engellemeyeceği belirtilmiştir.
+Davacının sigortalısı ile davalılar arasında kurulan eser sözleşmenin 6502 sayılı TKHK'nın 3. maddesi anlamında bir tüketici işlemi olduğu, davacının somut olayda eser sözleşmesine dayalı olarak davalıların inşa ettiği konutta meydana gelen hasarın rücuan tahsili talebinde görevli mahkemenin Tüketici Mahkemesi olduğu, mahkemece tarafların iddia ve savunmalarına göre davanın esasına girilerek sonucuna göre karar verilmesi gerekirken davanın görevsizlik nedeni ile usulden reddine karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ... Taah. İnş. Mim. Müh. Dek. San. ve Tic. Ltd. Şti. vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalı ... Taah. İnş. Mim. Müh. Dek. San. ve Tic. Ltd. Şti'ye geri verilmesine 28/12/2016 gününde oybirliğiyle karar verildi.
