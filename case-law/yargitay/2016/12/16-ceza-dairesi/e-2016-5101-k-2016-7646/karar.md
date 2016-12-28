@@ -1,0 +1,11 @@
+16. Ceza Dairesi 2016/5101 E. , 2016/7646 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Suç üstlenme
+Hüküm : 5237 sayılı TCK'nın 270/1, 38/2, 62, 53 ve 58. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın sair temyiz itirazlarının reddine; ancak,
+1-Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile TCK'nın 53/1. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+2-Adli sicil kaydında bulunan ve tekerrüre esas olan mahkumiyetlerden en ağır olanının kararda belirtilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, bu itibarla belirtilen hükümlerin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hükmün 8. maddesinden TCK'nın 58/6 maddesinin uygulanmasına ilişkin kısımlarının bütünüyle çıkarılarak yerine, "Sanık hakkında Diyarbakır 2. Ağır Ceza Mahkemesinin 2005/358 esas, 2006/28 karar sayılı kararı ile verilmiş ve 14.09.2006 tarihinde kesinleşip, 22.11.2009 tarihinde infaz edilmiş mahkumiyeti nedeniyle TCK'nın 58/6-7 madde ve fıkraları gereğince hakkında mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına," cümlesinin eklenmesi suretiyle ve TCK'nın 53. maddesinin uygulanmasına ilişkin kısımlar bütünüyle çıkarılarak yerlerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 esas, 2015/85 karar sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53/1. maddesinin uygulanmasına" ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 28.12.2016 tarihinde oybirliğiyle karar verildi.
