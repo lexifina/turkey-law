@@ -1,0 +1,6 @@
+22. Hukuk Dairesi 2016/30844 E. , 2016/29399 K.
+
+"İçtihat Metni"
+Y A R G I T A Y K A R A R I
+
+5521 sayılı İş Mahkemeleri Kanunu'nun 8. maddesi hükmünce iş mahkemelerinin kararlarına ilişkin Yargıtay kararlarına karşı karar düzeltme istenemeyeceği cihetle davalı vekilinin dilekçesinin REDDİNE, 28.12.2016 tarihinde oybirliği ile karar verildi.
