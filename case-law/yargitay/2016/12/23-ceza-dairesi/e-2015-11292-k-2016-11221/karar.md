@@ -1,0 +1,10 @@
+23. Ceza Dairesi 2015/11292 E. , 2016/11221 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : CMK'nın 223/2-a-e maddesi gereğince beraat
+
+Dosya incelenerek gereği görüşülüp düşünüldü:
+Sanığın polis kimlik kartı ile Zincirlikuyu Metrobüs durağında ücretsiz geçiş yapmak isterken tavırlarından şüphelenen Güven Timleri Şube Müdürlüğü ekibi tarafından yapılan kontrolde kartın sahte olarak düzenlenmiş olduğunu tespit ettikleri, ayrıca sanığın üzerinde bir adet de polis rozetinin bulunduğu ve sanığın bu şekilde dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediği iddia olunan olayda;
+Sanık savunmaları, olay tutanağı, bilirkişi raporu ve tüm dosya kapsamından sanıktan kimliğini çıkarmasını isteyen görevlilerin düzenlediği 12.06.2012 tarihli tutanakta ibraz edilen polis kimlik kartının gözle görülebilir şekilde orijinal polis kimlik kartı olmadığının ve renkli fotokopi vasıtasıyla oluşturulmuş olduğunun belirtildiği, 25.06.2012 tarihli kriminal raporda kartın renkli fotokopi ve sahte olduğunun tespit edildiği, aynı raporda her ne kadar kartın aldatma kabiliyetini haiz olduğu belirtilmiş ise de mahkeme tarafından 06.12.2012 tarihli oturumda yapılan incelemede suça konu polis kimliğinin renklerinin soluk olduğu, başka bir kartın ön ve arka yüzüne polis kimliğinin taklit edilerek yapıştırılmış basit nitelikte olduğu, polis rozetinin ise polislere verilen seri numarası bulunan rozetlerden olmayıp piyasada satılan rozetlerden olduğunun gözlemlendiği, sanığın katılan kurum banka hesabına usulsüz kullanım ücreti olarak 140 TL yatırdığı anlaşıldığından unsurları itibariyle oluşmayan dolandırıcılık suçundan verilen beraat kararlarında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 28/12/2016 tarihinde oybirliği ile karar verildi.
