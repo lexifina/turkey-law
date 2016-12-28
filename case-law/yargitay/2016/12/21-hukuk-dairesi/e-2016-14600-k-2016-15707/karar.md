@@ -1,0 +1,11 @@
+21. Hukuk Dairesi 2016/14600 E. , 2016/15707 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+KARAR
+
+1- Davalı ... İnş. A.Ş.ye gerekçeli kararın usulüne uygun tebliğ edilmediği anlaşıldığından ilgili Ticaret Sicil Memurluğu'na yazı yazılarak davalı ... İnş. A.Ş.nin son sicil kaydının istenmesi, adı geçen davalı şirketin faaliyette olup olmadığının, sicilden terkin edilip edilmediğinin sorularak yazı cevabı eklendikten,
+a) Ticaret Sicil Memurluğunca davalı şirketin sicilden terkin edilmediğinin bildirilmesi halinde, gerekçeli kararın davalı şirketin ticaret sicilinde kayıtlı en son adresine yöntemince tebliğ edildikten,
+b) Davalı şirketinin tasfiye halinde olduğu bildirildiği takdirde tasfiye işlemi tamamlanmamışsa, tasfiye memurunun kimlik ve adres bilgilerinin sorulması ve gerekçeli kararın tespit edilen tasfiye memuruna yöntemince tebliğ edildikten,
+c) Tasfiye işlemi tamamlanmış ve tasfiye sonu kararı ile şirket ticaret sicilinden terkin edilmiş, tüzel kişiliği son bulmuşsa davalı şirketin ihyasının sağlanması ve tasfiye memurunun atanması için davacıya uygun süre verilerek ihya olunduktan sonra gerekçeli kararın adı geçen davalı şirket tasfiye memuruna yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. (HMK 366.) maddesindeki prosedürün işletildikten,
+2- Davalılar ... A.Ş., Limak İnş. ... A.Ş., ...A.Ş.nin ortak vekillerinin hükmü her üç müvekkili açısından da temyiz ettiğinin anlaşılmasına rağmen dosya içinde yapılan inceleme ve sistem üzerinden yapılan araştırmada her bir müvekkili açısından ayrı ayrı yatırılması gereken nispi temyiz harcının eksik yatırıldığı gibi, eksik yatırılan bu nispi temyiz harçlarının sonradan tamamlandığına dair makbuza rastlanmaması, harçların yatırılmaması halinde temyiz eden davalılara gerekli harç ve giderlerin yatırılması için mahkemece çıkarılmış bir muhtıranın da bulunmaması karşısında, mahkemece varsa yatırılmış temyiz harçlarına dair makbuzların dosyaya eklenmek suretiyle, harçların yatırılmamış olması durumunda her bir davalı açısından ayrıı ayrı 6100 sayılı ...nun 344, 346 ve 366. maddeleri ile, Hukuk ve Ticaret mahkemeleri Yazı İşleri Yönetmeliğinin 53. maddesi gereğince işlem yapılıp temyiz süresi dolduktan sonra gönderilmesi için dosyanın mahalli mahkemesine GERİ ÇEVRİLMESİNE, 28/12/2016 gününde oybirliğiyle karar verildi.
