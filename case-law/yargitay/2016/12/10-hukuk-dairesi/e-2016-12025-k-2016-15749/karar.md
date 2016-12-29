@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/12025 E. , 2016/15749 K.
+
+"İçtihat Metni"... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında ... 14. İş Mahkemesince verilen 29.03.2016 günlü ve 2015/449 E.- 2016/120 K. sayılı hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dava, ödeme emrinin iptali istemine ilişkin olup, Mahkemece, davalı Kurumun, alacağın ... Spor Kulubü hakkında yapılan icra takibi sonucu tahsil edildiği şeklindeki yazılı cevabı doğrultusunda, kurumdan tahsil tarihi sorulmaksızın yazılı şekilde karar verildiği anlaşılmaktadır.
+Gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin; davalı Kurumdan 2015/20526 ve 2015/20527 sayılı ödeme emirlerine konu alacağın hangi tarihte ne kadar tahsil edildiğinin sorularak ödeme belgelerinin onaylı suretinin davalı Kurumdan celbedilip, eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 29.12.2016 gününde oybirliğiyle karar verildi.
