@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/32835 E. , 2017/73 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki dava sonucu mahkemece verilen hükmün Dairemizce bozulması üzerine, yukarıda tarih ve numarası yazılı direnme kararına ilişkin dava dosyası, 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Yasa'nın 45. maddesi ile 6100 sayılı HMK'na eklenen geçici 4/1.maddesi uyarınca Dairemize gönderilmiş olmakla, Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlunun takibe konu teminat senedinin dayanağı olan sözleşmedeki edimlerin alacaklı tarafından yerine getirilmediği, senede istinaden 5000,00 TL ödeme yapıldığı ileri sürülerek takibin iptali istemi ile icra mahkemesine başvurduğu; mahkemece, istemin reddine dair kararın Dairemizce bozulduğu, mahkemece söz konusu Dairemiz bozma kararına karşı direnildiği görülmektedir.
+Somut olayda takibe dayanak 15.000,00 TL bedelli senedin tarafların kabulünde olan ve 12.10.2014 tarihli sözleşmedeki borçlu ediminin teminatı değil ifası amacıyla verildiği, öte yandan borçlu tarafından iddia edilen ödemenin de kanıtlanamadığı anlaşıldığından, mahkemece itirazın reddine dair 07/05/2015 tarihli 2015/98 Esas - 2015/513 Karar sayılı kararının onanması gerekirken Dairemizce maddi hataya dayalı olarak bozulduğu anlaşılmakla, mahkeme kararının onanmasına karar vermek gerekmiştir.
+SONUÇ : 1- Dairemizin 14/03/2016 tarih ve 2015/33123 E. - 2016/7451 K. sayılı BOZMA kararının kaldırılmasına,
+2- Borçlunun temyiz itirazlarının reddi ile ... 3. İcra Hukuk Mahkemesi'nin 07/05/2015 tarihli 2015/98 Esas - 2015/513 Karar sayılı mahkeme kararının İİK'nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 04/01/2017 gününde oybirliğiyle karar verildi.
