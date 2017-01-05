@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/32858 E. , 2017/92 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki dava sonucu mahkemece verilen hükmün Dairemizce bozulması üzerine, yukarıda tarih ve numarası yazılı direnme kararına ilişkin dava dosyası, 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Yasa'nın 45. maddesi ile 6100 sayılı HMK'na eklenen geçici 4/1. madde uyarınca Dairemize gönderilmiş olmakla, Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayetçi borçlu ..., icra mahkemesine başvurarak, ihalenin feshini talep etmiş, mahkemece, istemin reddine dair verilen kararın temyizi üzerine, Dairemiz, sair temyiz itirazlarını reddederek ihale bedelinin, muhammen bedelin %40’ı ile satış masrafları toplamını karşılamadığı gerekçesiyle ihalenin feshine karar verilmesi gerektiği yönünde mahkeme kararının bozulmasına hükmetmiştir. Mahkeme, ilk kararında direnmiştir.
+İİK.nun 129. maddesinin 6352 sayılı kanun ile değişiklik yapılmasından önceki halinde, 2. arttırmada ihale bedelinin, muhammen bedelin %40’ı ile satış masrafları toplamını karşılaması gerektiği düzenlenmiştir.
+Somut olayda, satış karar tarihi itibariyle, İİK.nun 129. maddesinin 6352 sayılı Kanun ile değişiklik yapılmasından önceki halinin uygulanması gerektiği, buna göre de, taşınmazın muhammen bedelinin %40’ının 250.000 TL, satış için yapılan masrafların 3.655,36 TL olup ihale bedeli (260.000 TL) bu bedellerin toplamı üzeridedir.
+Buna göre, ... 1. İcra Hukuk Mahkemesi’nin ihalenin feshi isteminin reddine dair 19/07/2012 tarihli 2012/246 Esas - 2012/1042 Karar sayılı kararının onanması gerekirken Dairemizce maddi hataya dayalı olarak bozulduğu anlaşılmakla, mahkeme kararının onanmasına karar vermek gerekmiştir.
+SONUÇ : 1- Dairemizin 10/12/2012 tarih ve 2012/25986 E.- 2012/37106 K. sayılı BOZMA kararının kaldırılmasına,
+2- Borçlunun temyiz itirazlarının reddi ile ... 1. İcra Hukuk Mahkemesi’nin 19/07/2012 tarihli 2012/246 Esas - 2012/1042 Karar sayılı mahkeme kararının İİK'nun 366 ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 05/01/2017 gününde oybirliğiyle karar verildi.
