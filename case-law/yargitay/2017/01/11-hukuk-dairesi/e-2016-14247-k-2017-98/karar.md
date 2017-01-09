@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2016/14247 E. , 2017/98 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Hasımsız olarak görülen davada ... Asliye Hukuk Mahkemesi’nce verilen 17/06/2015 tarih ve 2014/188-2015/139 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, bazı noksanlıkların ikmali için dosya mahalline gönderilmişti. Bu noksanlıkların giderilerek dosyanın gönderildiği anlaşılmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili; ... Gıda Turizm Hayvancılık ve İnşaat Sanayi Ltd. Şti. tarafından keşide edilen ve müvekkilinin hamili bulunduğu 21.000,00 TL bedelli 13/09/2014 keşide tarihli çekin zayi olduğunu ileri sürerek çekin iptaline karar verilmesini talep ve dava etmiştir.
+Mahkemece, tüm dosya kapsamına göre; davacının çekin arka yüzüne adını ve telefon numarasını yazarak imza ile çeki ... isimli şahsa ciro ettiği, bu haliyle davacının çekin rızası dışında elinden çıktığına dair inandırıcı deliller sunamadığı, öte yandan, çekin son hamili ...’in kambiyo senetlerine özgü haciz yolu ile icra takibine başladığı ve takip sırasında çek bedelinin ... Gıda Turizm Hayvancılık ve İnşaat Sanayi Ltd. Şti. tarafından ödendiğinin anlaşıldığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 3,70 TL temyiz ilam harcının temyiz edenden alınmasına, 09.01.2017 tarihinde oybirliğiyle karar verildi.
