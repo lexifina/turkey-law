@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2014/27278 E. , 2017/15 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+I-Sanıklar hakkında mala zarar verme suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Doğrudan hükmolunan adli para cezalarının miktar ve türüne göre; 14.04.2011 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Yasa'nın 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 2. maddesi gereğince doğrudan hükmolunan 3.000 TL dahil adli para cezasına ilişkin mahkumiyet hükmünün temyizi mümkün olmadığından sanıklar müdafiilerinin temyiz isteğinin 1412 sayılı CMUK'nın 317. maddesi gereğince istem gibi REDDİNE,
+II-Sanıklar hakkında hırsızlık ve işyeri dokunulmazlığının ihlali suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+Suç tarihinde 18 yaşını doldurmuş olan sanıkların üzerlerine atılı suçların yargılaması sırasında zorunlu müdafiilik durumunun olmadığı ve mahkemesinde savunmalarının alındığı duruşmada sanıklara; müdafi seçme haklarının bulunduğu müdafii seçebilecek durumda değiller ise kendilerine müdafii görevlendirileceği ancak görevlendirilecek müdafiiye yapılacak ödemelerin yargılama giderlerinden sayılacağı ve mahkumiyetleri halinde kendilerinden tahsil edileceği hususunun açıklandığı ve sanıkların da kabul ettiğinin anlaşılması karşısında tebliğnamedeki bozma düşüncesine iştirak edilmemiş; sanıklar hakkında konut dokunulmazlığının ihlali suçundan 5237 sayılı TCK'nın 116/1. maddesiyle hükmolunan 1 yıl 6 ay hapis cezasının aynı Kanun'un 119/1-c maddesiyle bir kat artırılması sırasında 2 yıl 12 ay hapis cezası yerine 3 yıl hapis cezasına karar verilmesi usul ve yasaya aykırı ise de bu hatanın sonraki uygulamayla düzeltilmesi karşısında bozma nedeni yapılmamış; 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA, 09/01/2017 gününde oybirliğiyle karar verildi.
