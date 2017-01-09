@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2016/8611 E. , 2017/11 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+1- Oluşa, katılanın beyanına, sanıkların savunmalarına ve tüm dosya kapsamına göre; Suç tarihinde katılan ...'nun cep telefonuna "düzenli kredi kartı ödemelerinizden dolayı 1000 TL indirim kazandınız ...'i arayarak bu indirimi gerçekleştirin" şeklinde mesaj gönderilmesi üzerine katılanın ... Pazarlama ve ... İletişim Turizm Pazarlama şirketinin kimliği tespit edilemeyen satış elamanı ile ürün satışına ilişkin telefon görüşmesi yaptığı, satış elamanın piyasa değeri 200 TL olan iki adet cep telefonu ve mini uydu alıcısını 2000 TL' ye katılana satarak, katılanın kredi kartından para çekimini gerçekleştirdiğinin anlaşıldığı olayda, katılanın ... kredi kartı ile ilgili istenen tüm bilgileri satış elamanına rızası ile vermesi ve satışların da 3D güvenlikli sistem ile yapıldığının 13.12.2013 tarihli ... yazısı ile sabit olması karşısında, sanıkların eyleminin TCK.nun 157 maddesinde tanımlı Dolandırıcılık suçunu oluşturacağı gözetilmeden, suç vasfında yanılgıya düşülerek yazılı şekilde TCK.nun 245/1. madde ve fıkrasında tanımlanan banka veya kredi kartlarının kötüye kullanılması suçundan mahkumiyetine hükmedilmesi,
+II- Kabul ve uygulamaya göre de;
+1- Sanıkların adli sicil kayıtlarında yer alan hükmün açıklanmasının geri bırakılmasına ilişkin kararların mahkumiyet niteliğinde bulunmadığı gözetilerek engel sabıkası bulunmayan suç tarihi itibariyle 6545 sayılı Yasanın 72. maddesi ile değişik CMK.nun 231. maddesinin 8. fıkrasının uygulanması imkanı bulunmayan sanıklar hakkında hüküm tarihinde yürürlükte bulunan 5728 sayılı Kanunun 562. maddesiyle değişik 5271 sayılı Ceza Muhakemesi Kanunu’nun 231. maddesi ve bu maddenin 6. fıkrasına 25.07.2010 tarihinde yürürlüğe giren 6008 sayılı Yasanın 7. maddesi ile eklenen cümle gözetilerek hükmün Açıklanmasının geri bırakılması yönünde değerlendirme yapılması gerektiğinin gözetilmemesi,
+2- Sanıklar hakkında temel hapis cezası alt sınırdan tayin olunduğu halde, aynı gerekçe ile adli para cezasına esas alınan tam gün sayısının alt sınırdan uzaklaşılarak tayini suretiyle çelişkiye neden olunması,
+Yasaya aykırı sanıklar müdafıinin, temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi uyarınca BOZULMASINA, 09.01.2017 gününde oybirliğiyle karar verildi.
