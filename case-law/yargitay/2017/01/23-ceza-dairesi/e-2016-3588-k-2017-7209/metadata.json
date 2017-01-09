@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "23. Ceza Dairesi",
+  "chamber_as_listed": "23. Ceza Dairesi",
+  "esas_no": "2016/3588",
+  "karar_no": "2017/7209",
+  "decision_date": "2017-01-09",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=311907900",
+  "source_id": "311907900",
+  "source_sha256": "922d1272332029f0e5557587065afda11b0cd418365de7b346cf58e84b2aa09a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:311907900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
