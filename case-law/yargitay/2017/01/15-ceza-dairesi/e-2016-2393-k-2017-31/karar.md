@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2016/2393 E. , 2017/31 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanıklar hakkında, TCK’nın 158/1-h, 62, 52/2-4 ve 53. maddeleri uyarınca mahkûmiyet
+
+Nitelikli dolandırıcılık suçundan sanıkların mahkûmiyetlerine ilişkin hükümler, sanıklar tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanıkların, katılanın elindeki malın satımına ilişkin çektiği güçlükten yararlanarak onunla birlikte birçok kişiyi dolandırmak amacıyla bir araya geldikleri, çeşitli illerde meyveleri satın alma bahanesi ile çiftçilerden malları aldıktan sonra ya ortadan kaybolmak veya zarar ettiklerini belirtmek suretiyle ödemeyi vadettikleri parayı ödemedikleri, katılanın üzümlerini 30.000,00 TL'ye satın alma konusunda anlaşmış gibi yapıp, katılana ilk başta 500,00 TL verip geri kalanı da akşam veririz dedikleri, akşam geldiklerinde ise sadece 9.000,00 TL verip geri kalan parayı vermeden onun yerine katılanın dikkatsizliğinden yararlanarak alacaklı olarak da kendilerini gösterdikleri bir senet verip ortadan kaybolduklarının anlaşıldığı olayda;
+TCK’nın 158/1-h maddesinde yer alan suçun oluşabilmesi için, öncelikle bir şirketin olması, failin ise o şirketin yöneticisi veya şirket adına hareket etmeye yetkili temsilcisi, şirket müdürü olması ve suçun, şirketin faaliyeti sırasında ve yine bu faaliyetle ilgili olarak üçüncü kişilere karşı işlenmesinin gerektiği dikkate alınarak, sanıkların tacir veya ticari şirketi yöneticisi olup olmadıklarının araştırılıp, ilgili belgelerin dosyaya konulmasından sonra, eylemin nitelikli dolandırıcılık kapsamında kalıp kalmadığının karar yerinde tartışılması gerektiği gözetilmeden, eksik inceleme ve yetersiz gerekçeyle yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, sanıkların temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükümlerin BOZULMASINA, 09.01.2017 tarihinde oybirliğiyle karar verildi.
