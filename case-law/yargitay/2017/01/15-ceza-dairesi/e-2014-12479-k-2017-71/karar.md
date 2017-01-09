@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/12479 E. , 2017/71 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK’nın 157/1, 168, 62/1, 50/1-a, 52, 53/1 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, "sahibinden.com" adlı internet sitesine verdiği bir ilan ile Iphone marka cep telefonunu satılığa çıkardığı katılanın belirtilen telefonu satın almak üzere ilandaki numarayı arayarak 500 TL karşılığında satış konusunda anlaşmaya vardıkları, sanığın önce 500 TL'nin kendisine gönderilmesini isteyip akabinde cep telefonunu göndereceğini belirttiği, katılanın da bankamatikten 500 TL parayı sanık tarafından bildirilen Gaziantep ilinde bulunan hesaba gönderdiği, akabinde sanığın 200 TL daha para göndermesini istediği ancak, katılanın bunu kabul etmediği, aradan geçen süreye rağmen cep telefonunun gönderilmediği, sanığın cep telefonunu kapatarak katılanın kendisine ulaşmasını engellediği sanığın bu şekilde dolandırıcılık suçunu işlediğinin iddia edildiği olayda, sanığın eyleminin 5237 sayılı TCK'nın 158/1-f, maddesi gereği "bilişim sistemlerinin araç olarak kullanılması suretiyle dolandırıcılık" suçunu oluşturacağı gözetilmeden, suç vasfında yanılgıya düşülerek yazılı şekilde aynı kanunun 157/1 maddesi gereğince basit doladırıcılık suçundan hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, CMK'nın 326/son maddesi gereğince sanığın ceza miktarı bakımından kazanılmış hakkının saklı tutulmasına, 09.01.2017 tarihinde oybirliği ile karar verildi.
