@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2016/8995 E. , 2017/86 K.
+
+"İçtihat Metni"Parada sahtecilik suçundan sanık ... hakkında 01.05.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 197/2. madde ve fıkrası uyarınca hükümlülüğüne dair; NİZİP 1. Asliye Ceza Mahkemesinin 17.02.2016 gün ve 2015/739 esas, 2016/153 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yüzüne karşı verilen hükmü, sanığın CMUK.nun 310. maddesinde belirtilen bir haftalık yasal süreden sonra 25.02.2016 günü temyiz ettiğinin anlaşılması karşısında; mahkemece süresinden sonra yapılan temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi gereğince reddine karar verilmesinde bir isabetsizlik görülmediğinden, sanığın temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan temyiz isteminin reddine ilişkin ek kararın ONANMASINA, 09.01.2017 gününde oybirliğiyle karar verildi.
