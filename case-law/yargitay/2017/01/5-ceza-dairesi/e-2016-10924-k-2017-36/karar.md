@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2016/10924 E. , 2017/36 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Şanlıurfa 2. Ağır Ceza Mahkemesiyle Patnos Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanık ...'ın üzerine atılan suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Patnos Ağır Ceza Mahkemesinin 2016/178 Esas sayılı dava dosyası ile Şanlıurfa 2. Ağır Ceza Mahkemesinin 2016/344 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, Patnos Ağır Ceza Mahkemesinin kararındaki gerekçeye göre Şanlıurfa 2. Ağır Ceza Mahkemesinin 2016/344 Esas sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Şanlıurfa 2. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/01/2017 tarihinde oybirliğiyle karar verildi.
