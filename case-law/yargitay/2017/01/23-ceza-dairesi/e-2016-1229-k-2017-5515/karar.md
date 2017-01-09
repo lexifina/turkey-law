@@ -1,0 +1,7 @@
+(Kapatılan) 23. Ceza Dairesi 2016/1229 E. , 2017/5515 K.
+
+"İçtihat Metni" T.C.
+YARGITAY
+23. CEZA DAİRESİ
+
+30.12.2016 tarih ve 29934 sayılı Resmi Gazete Yayımlanarak yürürlüğe giren Birinci Başkanlık Kurulunun 21.12.2016 tarih ve 398 sayılı kapatılmasına karar verilen Daireler ve yeniden belirlenen iş bölümünde " Kapatılan Yirmiüçüncü Ceza Dairesinin bakmakta olduğu tüm işlerin Onbeşinci Ceza Dairesine UYAP Bilişim Sistemi üzerinden devrine" şeklinde kararı gereğince dosyanın Onbeşinci Ceza Dairesine GÖNDERİLMESİNE 09.01.2017 tarihinde karar verildi.
