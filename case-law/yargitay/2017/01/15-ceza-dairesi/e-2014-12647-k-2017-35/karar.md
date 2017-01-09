@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/12647 E. , 2017/35 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 168/2, 62, 50/1-a 52/2-4. maddeler gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, mağdura tanıdıkları olduğunu ve kendisine bu vesileyle ehliyet aldırabileceğini söyleyerek mağdurdan 900 TL almak suretiyle ortadan kaybolduğu, böylece dolandırıcılık suçunu işlediğinin iddia edildiği olayda,
+Hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un 34. maddesiyle 5271 sayılı CMK’nın 253/1. maddesinde yapılan değişikliğe göre, TCK’nın 157/1. maddesinde düzenlenen dolandırıcılık suçunun uzlaşma kapsamına alınması karşısında; sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, sair yönleri incelenmeyen hükmün BOZULMASINA, 09/01/2017 tarihinde oybirliğiyle karar verildi.
