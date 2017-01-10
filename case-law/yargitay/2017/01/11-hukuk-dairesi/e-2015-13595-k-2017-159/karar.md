@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2015/13595 E. , 2017/159 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Hukuk Mahkemesi'nce verilen 18/04/2014 gün ve 2014/85 - 2014/133 sayılı kararı bozan Daire'nin 21/04/2015 gün ve 2015/793 - 2015/5609 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkili şirketin 2006 yılı Mayıs ayından, 2007 yılı Aralık ayına kadar davalı şirkete, inşaat malzemesi taşıdığını, müvekkili şirketin bu taşıma işini 2007 yılı Aralık ayı sonu itibariyle sonlandırdığını, davalı şirketin 2006 yılına ait nakliye (taşıma) ile ilgili fatura karşılığında müvekkili şirkete ödeme yaptığını, ancak taşıma ile ilgili irsaliye ve açık fatura mevcut olduğu ve müvekkil şirketin nakliyeyi gerçekleştirdiği konusunda davalı şirketin hiçbir itirazı olmadığı ve 2007 yılına ait taşımalarla ilgili faturaları itirazsız kabul etmiş olmasına rağmen, müvekkili şirkete davalının ödeme yapmadığını ileri sürerek, 2007 yılı içinde yapılan nakliyeden doğan alacağından fazlaya ilişkin dava ve talep hakkı saklı kalmak üzere 100.000,00 TL'nin davalı şirketten tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne dair verilen karar davacı vekilinin temyizi üzerine Dairemizce bozulmuştur.
+Bu kez davalı vekili, karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 7,80 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 275,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 10/01/2017 tarihinde oybirliğiyle karar verildi.
