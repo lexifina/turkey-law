@@ -1,0 +1,6 @@
+14. Hukuk Dairesi 2016/9427 E. , 2017/92 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı vekili tarafından, davalı aleyhine 03.03.2015 gününde verilen dilekçe ile önalım hakkından kaynaklanan tapu iptali ve tescil istenmesi üzerine yapılan muhakeme sonunda; davanın kabulüne dair verilen 17.02.2016 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davalı vekili tarafından istenilmekle tayin olunan 10.01.2017 günü için yapılan tebligat üzerine temyiz eden davalı vekili Av. ... ile karşı taraftan davacı vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+1- Dosya arasında bulunan fen bilirkişisi raporunda dava konusu 1845, 2021, 2017, 2018, 2001, 787, 620, 624, 790, 665, 642 ve 807 parsel sayılı taşınmazların toplulaştırmaya konu olduğu bildirildiğinden dava konusu taşınmazların güncel tapu kayıtlarının tapu sicil müdürlüğünden getirtilerek, Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 10.01.2017 tarihinde oybirliği ile karar verildi.
