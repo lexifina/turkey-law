@@ -1,0 +1,8 @@
+14. Hukuk Dairesi 2016/7499 E. , 2017/90 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 21.05.2015 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan muhakeme sonunda; davanın kabulüne dair verilen 23.12.2015 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi bir kısım davalılar vekili tarafından istenilmekle, tayin olunan 10.01.2017 günü için yapılan tebligat üzerine bir kısım davalılar vekili Av. ... geldi. Başka gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+KA R A R
+
+Arsa sahibi ile yüklenici arsasında düzenlenen ... Noterliği'nin 03.08.2010 tarihli 19651 yevmiye numaralı gayrimenkul satış vaadi ve kat karşılığı inşaat sözleşmesinde genel iskan belgesinin alınmasının yükleniciye ait olduğu kararlaştırılmış olup gerekçeli kararda davalı yüklenicinin arsa sahibine düşen bağımsız bölümler yönünden yapı kullanma izin belgesini ve taşınmazın tamamı yönünden genel iskan belgesini de almak suretiyle edimini yerine getirdiği belirtilerek davanın kabulüne karar verilmiş ise de dosya içerisinde sadece C Bloğa ilişkin genel iskan belgesi mevcut olup dosya içerisinde inşaatın tümü (A,B,D,E,F Bloklarla) ile ilgili genel iskan belgesine rastlanamadığından ilgililerinden temin edilerek Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 10.01.2017 tarihinde oybirliği ile karar verildi.
