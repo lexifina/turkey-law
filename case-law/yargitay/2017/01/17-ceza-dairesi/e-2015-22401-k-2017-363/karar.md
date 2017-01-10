@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2015/22401 E. , 2017/363 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Sanıkların eyleminin TCK'nın 142/1-e bendine uyan hırsızlık suçunu oluşturduğu halde, aynı Yasa'nın 141/1. maddesi ile uygulama yapılması aleyhe temyiz olmadığından; her ne kadar hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 141. maddesinde tanımı yapılan hırsızlık suçu da uzlaşma kapsamına alınmış ise de atıfet kuralı uyarınca Yargıtay Ceza Genel Kurulu’nun 04.03.2008 gün, 2008/6-47 Esas ve 2008/43 sayılı Kararı ışığında, sanıkların yanılgılı uygulama nedeniyle ortaya çıkacak sonuçtan ikinci kez yararlandırılmasının hakkaniyete aykırı sonuçlar doğmasına, adalet ve eşitlik ilkelerinin sakatlanmasına yol açacağı değerlendirildiğinden bozma nedeni yapılmamıştır.
+Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı Kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+Sanıkların birlikte sebebiyet verdikleri yargılama giderlerinden ayrı ayrı, ortak yargılama giderlerinden ise eşit olarak sorumlu tutulmalarına karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanıklar ... ve ... müdafiinin temyiz talebi bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322.
+maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından "Sarfına sebebiyet verilen 3 adet davetiye gideri 24,00 TL'nin sanıklardan eşit olarak tahsiline" cümlesinin çıkarılarak yerine "Sanıkların birlikte sebebiyet verdikleri yargılama giderlerinden ayrı ayrı, ortak yargılama giderlerinden ise eşit olarak sorumlu tutulmalarına" cümlesinin eklenmesi suretiyle eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 10.01.2017 tarihinde oybirliği ile karar verildi.
