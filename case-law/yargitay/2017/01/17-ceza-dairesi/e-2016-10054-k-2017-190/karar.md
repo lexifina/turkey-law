@@ -1,0 +1,17 @@
+17. Ceza Dairesi 2016/10054 E. , 2017/190 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+A-Sanık hakkında hırsızlk suçundan kurulan hükmün temyiz incelemesinde;
+Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/ 85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının, (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibariyla infaz aşamasında mahallinde gözetilebileceğinden, sanığın adli sicil kaydında yazılı olan Denizli 6. Asliye Ceza Mahkemesi’nin 26.04.2007 gün ve 2006/806-2007/157 sayılı kararına konu mahkumiyet hükmü esas alınarak hakkında 5237 sayılı TCK’nın 58/6-7-8. maddesi uyarınca, mükerrirlere özgü infaz sisteminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanması gerektiğinin gözetilmemesi, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...'in temyiz nedeni yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+B-Sanık hakkında mala zarar verme suçundan kurulan hükmün temyiz incelemesinde;
+Sanığın adli sicil kaydında yazılı olan Denizli 6. Asliye Ceza Mahkemesi’nin 26.04.2007 gün ve 2006/806-2007/157 sayılı kararına konu mahkumiyet hükmü esas alınarak hakkında 5237 sayılı TCK’nın 58/6-7-8. maddesi uyarınca, mükerrirlere özgü infaz sisteminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanması gerektiğinin gözetilmemesi, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+1-Sanık hakkında mala zarar verme suçundan 5271 sayılı CMK’nın 170/3 ve 225/1. maddelerinde öngörülen yönteme ve biçime uygun olarak açılmış bir dava bulunmadığı halde, bu suç için ek iddianame düzenlettirilmeden, ek savunma hakkı tanınması ile yetinilerek hükümlülük kararı verilmesi,
+2-Kabul ve uygulamaya göre de;
+a-Yargıtay Ceza Genel Kurulu'nun 21.01.2014 gün, 2013/2-686 Esas ve 2014/19 Karar sayılı kararında da belirtildiği üzere; sanığın, hırsızlık suçunun konusunu oluşturan aracın direksiyon alt mahafaza ve kablolarını kopartıp, düz kontak yöntemiyle çalıştırdıktan sonra aracı götürmesi şeklindeki olayda, suç konusu araçla ilgili olarak hırsızlık eylemini gerçekleştirebilmek için araçtan bağımsız olan başkaca bir mala zarar vermesi söz konusu olmayıp bizzat suç konusu olan araç üzerinde meydana gelen bir zarar bulunduğunun anlaşılması karşısında; hırsızlık suçunun yanında, ayrıca mala zarar suçundan da hüküm kurulamayacağının düşünülmemesi,
+b-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'in temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, 10.01.2017 tarihinde oybirliği ile karar verildi.
