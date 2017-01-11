@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/16483 E. , 2017/214 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62/1, 50/4-1-a, 52/2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, erteleme ve hükmün açıklanmasının geri bırakılması hükümlerinin uygulanması gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen adli para cezasının taksitlendirilmesi sırasında TCK'nın 52/4. maddesi gereğince, taksitlerden birinin ödenmemesi halinde, geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtarı ile yetinilmesi yerine, hüküm kesinleştikten sonra Cumhuriyet Başsavcılığınca yapılan tebligata rağmen 30 gün içinde taksitlerin ödenmeye başlanmaması veya ödemeye başlanıp da devam edilmemesi halinde 5237 sayılı Kanun'un 52/4. maddesi uyarınca geri kalan kısmın tamamının sanıktan tahsiline ve ödenmeyen para cezasını hapis cezasına çevrilmesine karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün 4. paragrafındaki ''hapse çevrilmesine'' ibaresinin çıkartılarak yerine “hapse çevrileceğinin ihtarına“ ibaresinin eklenmesi ile ''hükümdeki'' Hüküm kesinleştikten sonra Cumhuriyet Başsavcılığınca yapılan tebligata rağmen 30 gün içinde taksitlerin ödenmeye başlanmaması veya ödenmeye başlanıp da devam edilmemesi hâlinde'' ibaresinin hükümden çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 11.01.2017 tarihinde oybirliğiyle karar verildi.
