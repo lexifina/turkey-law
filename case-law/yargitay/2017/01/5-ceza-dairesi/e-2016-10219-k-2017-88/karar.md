@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/10219 E. , 2017/88 K.
+
+"İçtihat Metni"
+Suç işlemek için kurulan örgüte üye olma ve nitelikli dolandırıcılık suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Bakırköy 14. Ağır Ceza Mahkemesiyle Bakırköy 45. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 14. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 45. Asliye Ceza Mahkemesinin 01/02/2016 gün ve 2015/308 E. 2016/137 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, 34 GF 1555 plakalı araç üzerindeki tedbir kaydının kaldırılması talebini içerir Sabri Tekin'e ait 25/11/2016 havale tarihli dilekçeye ilişkin işin esasını inceleyecek mahkemesince bir karar verilmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/01/2017 tarihinde oybirliğiyle karar verildi.
