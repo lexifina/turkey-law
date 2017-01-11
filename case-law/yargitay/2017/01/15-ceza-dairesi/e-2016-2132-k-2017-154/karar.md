@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2016/2132 E. , 2017/154 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜM : TCK'nın 142/1-a, 143/1, 168/1, 62 ve 53/1-2-3.
+maddeleri gereğince mahkumiyet (Sanık ... hakkında ayrıca TCK'nın 58/6-7. maddesi)
+
+Nitelikli hırsızlık suçundan sanıkların mahkumiyetine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanıkların, sanık ... 'ün kiraladığı araç ile ... Beldesine giderek hırsızlık yapmaya karar verdikleri, gece saat: 00.30'a kadar belde içerisinde araçla gezdikten sonra, sanık ... 'ün bina dışında gözcü olarak kaldığı, diğer sanıkların ise ... Belediye binasının batı cephesinde bulunan yazı işleri odasındaki pencereye sert bir cisimle zarar vererek içeriye girdikleri ve tahsilat odasında bulunan çelik kasayı sert bir cisim kullanarak kırıp açtıktan sonra kasa içerisinde bulunan yaklaşık 1.500 TL ile 50 Euro parayı aldıkları, bu şekilde çaldıkları para ve malzemeleri paylaşan sanıkların beldeden ayrılarak kiraladıkları araçla Konya iline doğru hareket ettikleri, ... önünde arama yapan güvenlik kuvvetlerini görmeleri üzerine uygulama noktasına yaklaşırken sanıklar ... ve ...'in çaldıkları malzemeleri koydukları poşetlerle araçtan inerek yolun karşısına doğru yürümeye başladıkları, kontrol noktasındaki görevlilerin durumu fark etmeleri üzerine yakalandıkları, sanıklardan ...'ın, ... beldesinde hırsızlık yaptıklarını ve belediyeye ait binaya girdiklerini ikrar etmesi üzerine, sanıkların üzerlerinden çıkan paralara el konularak emanete alındığı ve kararla birlikte adı geçen belediyeye iadesine karar verildiği anlaşılmakla; sanıkların eylemlerinin nitelikli hırsızlık suçunu oluşturduğunu takdir eden mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanıkların atılı suçu işlemediklerine ilişkin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 11/01/2017 tarihinde oy birliğiyle karar verildi.
