@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2017/84 E. , 2017/179 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki alacak davasından dolayı mahkemece verilen yukarıda tarih ve numarası yazılı davanın usulden reddine dair hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmiş olmakla, dava dosyası mahallinden Dairemize gönderilmiş olup, bu aşamada mümeyyiz davacı vekili Av. ... tarafından verilen 22.08.2016 tarihli dilekçe ile temyiz isteminden vazgeçildiği bildirilmiş ise de Dairemizin 26.09.2016 tarih ve 2016/3526 Esas, 2016/7513 Karar sayılı kararıyla mümeyyiz davacı vekilinin vekaletnamesinde yetki eksikliği nedeniyle dosyanın yerel mahkemeye iade edildiği gözlenmiş olup yerel mahkemece bu kez davacı asilin feragat beyanı üzerine dosyanın Dairemize gönderildiği anlaşılmakla dosya re'sen ele alındı, içindeki kağıtlar okundu, gereği görüşülüp düşünüldü.
+Feragat, HMK’nun 307. maddesi uyarınca istemde bulunanın talep sonucundan vazgeçmesidir. Mümeyyiz davacının 21.12.2016 tarihli tarihli dilekçesi temyiz talebinden vazgeçme mahiyetinde ve usulen tevsik olunmakla sonuç doğurucu niteliktedir. Bu itibarla, davacı yanın temyiz isteminin feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı yanın temyiz isteminin feragat nedeniyle REDDİNE, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 11/01/2017 tarihinde oybirliğiyle karar verildi.
