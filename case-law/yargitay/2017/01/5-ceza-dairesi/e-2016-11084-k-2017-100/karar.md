@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/11084 E. , 2017/100 K.
+
+"İçtihat Metni"
+Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Mardin 2. Ağır Ceza Mahkemesiyle Diyarbakır 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Diyarbakır 5. Ağır Ceza Mahkemesinin 2016/92 Esas sayılı dava dosyası ile Mardin 2. Ağır Ceza Mahkemesinin 2016/109 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE davanın Mardin 2. Ağır Ceza Mahkemesi dosyası üzerinden yürültülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/01/2017 tarihinde oybirliğiyle karar verildi.
