@@ -1,0 +1,16 @@
+15. Hukuk Dairesi 2016/4529 E. , 2017/115 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk Mahkemesi
+Vek. Av....
+
+Yukarıda tarih ve numarası yazılı bozmaya uyularak verilen hükmün temyizen tetkiki taraf vekillerince istenmiş ve temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan bakiye iş bedelinin tahsili için yapılan icra takibine vâki itirazın iptâli, takibin devamı ve %40 icra inkâr tazminatına hükmedilmesi istemine ilişkindir. Mahkemece davanın kabulü ile davalının sayılı takip sayılı dosyasına vâki itirazının iptâline, takibin devamına, icra inkâr tazminatı talebinin reddine karar verilmiş, karar taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekilinin tüm, davalı vekilinin aşağıdaki bendin kapsamı dışındaki sair temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-İcra takip talebinde 21.530,00 TL asıl alacak ile 1.622,01 TL işlemiş faizden oluşan toplam 23.152,01 TL alacağın takip tarihinden itibaren asıl alacağa uygulanacak %13,75 temerrüt faiziyle tahsili istenmiş, davalı borçlu tarafından borcun tamamına itiraz edilmiştir. Dava dilekçesinde harca esas değer 21.530,00 TL olarak gösterilmiş ve bu miktar üzerinden harç yatırılmıştır. Harç yatırılan miktar takip talebindeki asıl alacağa karşılık geldiğinden ve sonradan harç ikmâli de yapılmadığından eldeki davanın takip talebindeki asıl alacakla sınırlı olarak açıldığının kabulü gerekir. Takip talebindeki faiz alacağı ile ilgili olarak harcı yatırılmak ya da sonradan tamamlanmak suretiyle usulen açılmış bir dava bulunmamaktadır. HMK'nın 26. maddesi uyarınca hakim tarafların talep sonucuyla bağlı olup ondan fazlasına karar veremeyeceğinden mahkemece talebin aşılarak işlemiş faiz alacağı yönünden de hüküm kurulması doğru olmamıştır.
+Anılan nedenlerle kararın bozulması gerekirse de yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın HMK'nun 3. maddesi yollaması ile 1086 sayılı HUMK'nın 438/VII. maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+
+SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davacı vekilinin tüm, davalı vekilinin sair temyiz itirazlarının reddine, 2. bentte yazılı nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile kararın hüküm kısmının 2. fıkrasında yer alan “Davalı borçlunun sayılı icra dosyasında itirazının iptâline, takibin devamına,” cümlesinin çıkarılmasına, yerine "Davalı borçlunun ayılı icra dosyasına vâki itirazının iptâline, takibin 21.530,00 TL asıl alacak bakımından devamına, asıl alacağa takip tarihinden itibaren %13,75 oranını geçmeyecek şekilde faiz uygulanmasına" cümlesinin yazılmasına, kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı bakiye 2,20 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 11.01.2017 gününde oybirliğiyle karar verildi.
