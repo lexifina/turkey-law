@@ -1,0 +1,14 @@
+5. Ceza Dairesi 2016/1492 E. , 2017/112 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle dosya incelendi;
+Ceza Genel Kurulunun 12/02/2008 günlü 2007/9-230 Esas, 2008/23 sayılı Kararı gereğince sanık müdafiin duruşmalı inceleme talebinin sonuç ceza miktarı itibariyle 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 318. maddesi uyarınca reddiyle incelemenin duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+Anayasa Mahkemesinin hükümden sonra yürürlüğe giren 08/10/2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı TCK'nın 53. maddesinde yer alan bazı ibarelerin iptaline ilişkin kararının infaz aşamasında nazara alınması mümkün bulunmuş, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Suçu TCK'nın 53/1-a maddesindeki hak ve yetkiyi kötüye kullanmak suretiyle işlediği kabul edilen sanık hakkında aynı Yasanın 53/5. maddesi uyarınca "cezanın infazından sonra işlemek üzere hükmolunan cezanın yarısından bir katına kadar 53/1-a maddesindeki hak ve yetkileri kullanmasının yasaklanmasına" karar verilmesi yerine, "Birinci fıkrada sayılan hak ve yetkilerden birinin kötüye kullanılması suretiyle işlenen suç dolayısıyla hükmolunan cezanın yarısı olan 1 yıl 6 ay 22 gün süreyle bu hak ve yetkilerin kötüye kullanılmasının yasaklanmasına" şeklinde hüküm kurulması,
+Sanık hakkında mahkumiyet hükmü kurulmuş olması karşısında, kamu davasında kendisini vekille temsil ettiren katılan ... lehine Avukatlık Asgari Ücret Tarifesi gereğince vekalet ücretine hükmedilmemesi,
+Kanuna aykırı, katılan vekili ve sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu cihetlerin yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan
+Mahkemenin ceza tayinine ilişkin uygulaması da gözetilerek sanık hakkında resmi belgede sahtecilik suçundan kurulan hüküm fıkrasına “Suçun TCK'nın 53/1-a maddesindeki hak ve yetkilerin kötüye kullanılması suretiyle işlenmesi gözetilerek sanığın aynı Kanunun 53/5. maddesi gereğince cezanın infazından sonra işlemek üzere takdiren 1 yıl 6 ay 23 gün süreyle bu hak ve yetkileri kullanmaktan yasaklanmasına” ve “katılan ... kendisini vekil ile temsil ettirdiğinden Avukatlık Asgari Ücret Tarifesine göre takdir edilen 3.000,00 TL vekalet ücretinin sanıktan alınarak katılan ... Müdürlüğüne verilmesine” ibarelerinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 11/01/2017 tarihinde oybirliğiyle karar verildi.
