@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2015/13809 E. , 2017/210 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Hukuk Mahkemesi’nce verilen 07/03/2014 gün ve 2012/24-2014/304 sayılı kararı onayan Daire’nin 22/06/2015 gün ve 2014/11527-2015/8598 sayılı kararı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacılar vekili, davalının %20 payı davacıya ait iken 29/10/2004 tarihli ıskat kararı nedeniyle payların davalı şirkete intikal ederek üçüncü kişilere satıldığını, ıskat işlemine karşı açılan davada mahkemenin işlemine iptaline karar verildiğini, bu hükümler ile birlikte pay defterinin düzeltilmesi gerekirken payların satılması nedeniyle bunun mümkün olmadığını ileri sürerek, davacıların %20 paylarını kullanamamaları nedeniyle kar payının tespitini, şimdilik 20.000 TL'nin davalıdan tahsilini, davalı şirketin paylarının ve müvekkillerinin pay değerlerinin tespiti ile şimdilik 100.000 TL'nin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve benimsenen bilirkişi raporuna göre, davacılar ... ve ... yönünden açılan davanın husumet yönünden reddine, davacı ... Ticaret ve Sanayi Odası yönünden açılan davanın reddine dair verilen kararın davacılar vekili ve katılma yoluyla davalı şirket vekilince temyizi üzerine karar Dairemizce onanmıştır.
+Davacılar vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacılar vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacılar vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 7,80 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 275,00 TL para cezasının karar düzeltilmesini isteyenlerden alınarak Hazine'ye gelir kaydedilmesine, 12/01/2017 tarihinde oybirliğiyle karar verildi.
