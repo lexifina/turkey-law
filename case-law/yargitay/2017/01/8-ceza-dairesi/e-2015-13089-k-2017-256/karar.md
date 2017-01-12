@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2015/13089 E. , 2017/256 K.
+
+"İçtihat Metni"Kumar oynanması için yer ve imkan sağlama suçundan sanık ... hakkında 21.03.2012 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 228/1. madde ve fıkrası uyarınca hükümlülüğüne ve ertelemeye dair; ... 15. Asliye Ceza Mahkemesinin 19.06.2013 gün ve 2013/367 esas, 2013/465 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+1- Sanığa TCK.nun 228/1. maddesi uyarınca tayin olunan temel hapis ve adli para cezalarının yasal gerekçelerle alt sınırdan uzaklaşılaşılarak hükmolunmasında bir isabetsizlik yok ise de, fiilin ağırlığı göz önünde bulundurulmadan hak ve nesafet kuralları ile orantılılık ilkesi gözardı edilerek temel hapis cezasının üst sınırdan tayin edilmesi suretiyle TCK.nun 3 ve 61. maddelerine aykırı davranılması,
+2- Denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında CMK.nun 231/11. maddesine aykırı olarak tayin edilen hapis cezasının ertelenmesi,
+Yasaya aykırı, Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 12.01.2017 gününde oybirliğiyle karar verildi.
