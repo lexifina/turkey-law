@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2016/5646 E. , 2017/223 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 65/1, 5237 sayılı TCK'nın 62/1, 51/1-3, 52, 53. maddeleri uyarınca mahkumiyet, erteleme
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+2863 sayılı Kanunun 65. maddesinin, 20/08/2016 tarihinde kabul edilip, 07/09/2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6745 sayılı Kanunun 25. maddesi ile değiştirildiği ve anılan değişikliğin, “izinsiz inşai ve fiziki müdahale” fiili yönünden, 2863 sayılı Kanunun 6498 sayılı Kanun ile değişik 65. maddesine göre aleyhe bir düzenleme getirdiği dikkate alınarak yapılan incelemede;
+Gerekçeli karar başlığında suç tarihinin “02/03/2001” şeklinde gösterilmesi, mahallinde düzeltilebilir yazım yanlışlığı olarak kabul edilmiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan sair temyiz itirazlarının reddine, ancak;
+Dairemizin 15/09/2015 tarih ve 2015/118 - 2015/13462 sayılı bozma ilamından sonra dosya kapsamına alınan Antalya Büyükşehir Belediyesi'nin 11/12/2015 tarihli cevabi yazısında, belediye bünyesindeki koruma uygulama ve denetim bürosunun, 02/03/2011 suç tarihi itibariyle suça konu yerde yetkili olmadığı belirtilmiş ise de; Kültür ve Turizm Bakanlığı Kültür Varlıkları ve Müzeler Genel Müdürlüğünce Dairemize gönderilen 18/10/2016 tarih ve 185334 sayılı cevabi yazı eki listelerde sayılan koruma uygulama ve denetim bürosunun faaliyet gösterdiği idari birimler arasında, 17/05/2006 tarihi itibariyle Antalya Büyükşehir Belediyesi'nin de bulunduğu, suç tarihinden sonra yürürlüğe giren 12/11/2012 tarih ve 6360 sayılı Kanuna göre 30/03/2014 tarihi itibariyle büyükşehir belediyesi sınırlarının il mülki sınırları olarak belirlendiği ve büyükşehir belediyesi bünyesinde kurulan koruma uygulama ve denetim bürosunun yetkisinin, idari sınırları içindeki koruma uygulama ve denetim bürosu bulunmayan tüm ilçelerde geçerli olduğu, sözü edilen kanun değişikliğinin, ceza uygulamasında sanık lehine sonuç doğurduğu anlaşılmakla; sanığın, eylemin niteliği ve suç kastının yoğunluğu dikkate alınmak suretiyle, 2863 sayılı Kanunun 6498 sayılı Kanun ile değişik 65/4. maddesi uyarınca mahkumiyetine karar verilmesi gerektiği gözetilmeksizin, hatalı değerlendirme ile aynı Kanunun 65/1. maddesine göre hüküm tesisi,
+
+Kabule göre de;
+Hükmolunan 1 yıl 8 ay hapis cezası ertelenen sanığın, 5237 sayılı TCK'nın 51/8. maddesi uyarınca denetim süresini iyi halli olarak geçirdiği takdirde, cezanın infaz edilmiş sayılacağı hususunun kararda gösterilmemesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince hükmün isteme aykırı olarak BOZULMASINA, 12/01/2017 tarihinde oybirliğiyle karar verildi.
