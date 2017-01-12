@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2015/14879 E. , 2017/209 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 12. Asliye Ticaret Mahkemesi’nce verilen 07/10/2013 gün ve 2008/35-2013/246 sayılı kararı bozan Daire’nin 16.04.2015 gün ve 2014/7858-2015/5378 sayılı kararı aleyhinde davacı ... vekili ve davalı müflis ... İflas İdaresi vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalıların müvekkili şirketin yönetim kurulu üyeleri ve denetçisi olduklarını, görev yaptıkları süre içinde şirketin alacaklarını tahsil etmemeleri nedeniyle şirketi zarara uğrattıklarını ileri sürerek, ıslah ile artırılmış olarak 7.538.108,53 TL’nin temerrüt faizi ile birlikte davalılardan tahsilini talep ve dava etmiş, yargılama sırasında ... alacağı temlik almıştır.
+Davalı ... vekili ile ... vekili ve davalı ..., davanın reddini istemiştir.
+Diğer davalı, davaya cevap vermemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davanın kabulüne, davalılar ..., ... ve ... yönünden tahsilde tekerrür olmamak üzere 7.538.108,53 TL’nin dava tarihinden itibaren avans faiziyle birlikte bu davalılardan tahsiline, davalı müflis ... yönünden anılan bedelin iflas masasına kayıt ve kabulüne dair verilen kararın davalı ... ... ile davalı ... İflas İdaresi vekillerince temyizi üzerine karar Dairemizce davalı ... yararına bozulmuştur.
+Davacı ... vekili ve davalı müflis ... İflas İdaresi, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı ... vekili ve davalı müflis ... İflas İdaresi vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı ... vekili ve davalı müflis ... İflas İdaresi vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 7,80 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 275,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, davacı ...'den harç ve ceza alınmasına mahal olmadığına, 12.01.2017 tarihinde oybirliğiyle karar verildi.
