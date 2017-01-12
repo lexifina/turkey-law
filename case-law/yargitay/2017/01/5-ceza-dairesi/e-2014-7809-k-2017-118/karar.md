@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2014/7809 E. , 2017/118 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Ticari sır, bankacılık sırrı veya müşteri sırrı niteliğindeki bilgi veya belgelerin açıklanması,
+sistemi engelleme, bozma, verileri yok etme veya değiştirme
+HÜKÜM : Eylemin ticari sır, bankacılık sırrı veya müşteri sırrı niteliğindeki bilgi veya belgelerin açıklanması
+olarak kabulü ile mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelendi;
+Ticarî sır, bankacılık sırrı veya müşteri sırrı niteliğindeki bilgi veya belgelerin açıklanması ile sistemi engelleme, bozma, verileri yok etme veya değiştirme suçlarından açılan kamu davasında eylemin bir bütün olarak TCK'nın 239. maddesindeki ticarî sır, bankacılık sırrı veya müşteri sırrı niteliğindeki bilgi veya belgelerin açıklanması suçunu oluşturduğu kabul edilerek kurulan hükmün katılan vekili tarafından temyiz edildiği anlaşılmakla tebliğnamedeki temyiz isteminin reddini isteyen düşünceye iştirak edilmeyerek sanık müdafii ve katılan vekilinin temyiz itirazlarına hasren inceleme yapılmasına karar verildikten sonra gereği düşünüldü:
+Suç tarihinde, katılan şirket bünyesinde mühendis olarak çalışmakta olan sanığın, şirketin ana bilgisayara güvenlik sistemini devre dışı bırakıp uzaktan girerek kendi bilgisayarına veri transferi yaptığı ve 2490 adet dosyayı şifreleyerek ZIP formatında harici belleğe kopyalayıp yeni işe başladığı firmanın ana bilgisayarına aktardığı iddia edilen olayda sanık ve müdafiin, kopyalandığı iddia edilen verilerin ticari sır veya müşteri sırrı niteliğinde olmadığını beyan ederek atılı suçlamayı kabul etmedikleri, katılan tarafın ise söz konusu bilgilerin ticari sır niteliğinde olduğunu beyan ettikleri, dosya arasında mevcut kayıtların teknik bilgi ve tecrübeyi gerektiren konulara ilişkin olduğu nazara alınarak; kopyalanan kayıtlarda yer alan bilgilerin ticari sır veya müşteri sırrı niteliğinde olup olmadığı hususlarında konusunda uzman bilirkişilerden rapor alınması ve hasıl olacak sonuca göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik inceleme ve yetersiz bilirkişi raporuna dayanılarak yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafii ve katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321 maddesi uyarınca BOZULMASINA, 12/01/2017 tarihinde oybirliğiyle karar verildi.
