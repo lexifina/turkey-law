@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/11117 E. , 2017/153 K.
+
+"İçtihat Metni"
+Uyuşturucu veya uyarıcı madde imal ve ticareti suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 3. Ağır Ceza Mahkemesiyle İzmir 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İzmir 9. Ağır Ceza Mahkemesinin 2015/309 Esas sayılı dava dosyası ile İzmir 3. Ağır Ceza Mahkemesinin 2016/6 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İzmir 3. Ağır Ceza Mahkemesinin 2016/6 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/01/2017 tarihinde oybirliğiyle karar verildi.
