@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/10549 E. , 2017/147 K.
+
+"İçtihat Metni"
+İdari para cezasına itiraz üzerine yapılan yargılama sırasında; İstanbul 7. Sulh Ceza Hakimliğiyle Şile Sulh Ceza Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, İstanbul 7. Sulh Ceza Hakimliğinin 26/02/2016 tarih ve 2016/1350 D. İş sayılı yetkisizlik kararı vererek dava dosyasını gönderdiği Şile Sulh Ceza Hakimliğinin 15/04/2016 gün ve 2016/89 D.İş sayılı yetkisizlik kararı ile İstanbul Anadolu Sulh Ceza Hakimliğinin yetkili olduğu belirtilmiş, ancak İstanbul Anadolu Sulh Ceza Hakimliğince verilmiş bir karşı yetkisizlik kararı bulunmadığından ortada çözümü gereken yetki uyuşmazlığı doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/01/2017 tarihinde oybirliğiyle karar verildi.
