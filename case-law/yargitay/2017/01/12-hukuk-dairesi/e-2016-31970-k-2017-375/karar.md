@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/31970 E. , 2017/375 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından genel haciz yolu ile aciz vesikasına dayalı olarak başlatılan ilamsız takipte, borçlunun itirazı üzerine duran takibin devamı istemiyle icra mahkemesine başvurduğu, mahkemece, tüketici mahkemelerinin görevli olduğu gerekçesi ile görevsizlik kararı verildiği görülmüştür.
+İİK'nun 68. maddesinde; "Talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmi dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenitse, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın kaldırılmasını isteyebilir. Bu süre içerisinde itirazın kaldırılması istenilmediği takdirde yeniden ilamsız takip yapılamaz.
+Borçlu itirazını varit gösterecek hiçbir belge ibraz edemezse, icra mahkemesi itirazın kaldırılmasına karar verir.
+İtiraz birinci fıkrada gösterilen senet veya makbuz yahut belgeye müstenit ise itirazın kaldırılması talebi reddolunur" hükmü yer almaktadır.
+Somut olayda; mahkemece, aciz vesikası İİK 68 anlamında belge olup alacaklının itirazın kaldırılması talebini anılan madde uyarınca inceleyerek işin esası hakkında bir karar vermesi gerekirken, ayrıca belirtilen bu konuları inceleyerek karara bağlanmasının da görevi dahilinde olduğu hususu dikkate alınmaksızın yanılgılı değerlendirme ile yazılı şekilde görevsizlik kararı verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 16.01.2017 gününde oybirliğiyle karar verildi.
