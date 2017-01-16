@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2017/468 E. , 2017/96 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Uyuşmazlık, asıl davada; mirasbırakanın 21 nolu dairesini önce davalıya vasiyette bulunduğu, sonrasında ise bu dairesi ile iki adet taşınmazını muvazaalı olarak davalıya satış yoluyla devrettiği iddiasıyla, 21 nolu daireye ilişkin vasiyetnamenin iptali, olmadığı takdirde tenkis, diğer iki taşınmaz yönünden ise muris muvazaası hukuksal nedenine dayalı olarak tapu iptali ve tescil istemine, birleşen davada ise, mirasbırakanın 21 nolu daire ile bir başka taşınmazını davalıya satış yoluyla devrettiği iddiasıyla, muris muvazaası hukuksal nedenine dayalı olarak tapu iptali ve tescil istemine ilişkin olup, mahkemece asıl ve birleşen davanın reddine dair verilen hüküm, davacı tarafça muris muvazaası hukuksal nedenine dayalı olarak tapu iptali ve tescil istemleri yönünden temyiz edilmiştir.
+Davanın açıklanan bu niteliğine göre, temyiz inceleme görevi Yüksek Yargıtay 1. Hukuk Dairesinindir.
+Ne var ki dosya, Yargıtay Hukuk İşbölümü İnceleme Kurulunun 29.09.2016 günlü ve 2016/41782 E. 2016/37058 K. sayılı ilamı ile dosya tetkiksiz olarak Dairemize gönderilmiş olduğundan, 23.07.2016 tarihinde yürürlüğe giren 6723 Sayılı Yasanın 21. maddesi ile değiştirilen 2797 Sayılı Yargıtay Kanununun 60/3 maddesi uyarınca temyiz incelemesini yapacak daire belirtilmek üzere dosyanın Hukuk İşbölümü İnceleme Kuruluna gönderilmesine, 16.01.2017 gününde oybirliğiyle karar verildi.
