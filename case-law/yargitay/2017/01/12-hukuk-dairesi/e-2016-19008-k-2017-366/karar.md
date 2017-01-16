@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2016/19008 E. , 2017/366 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının bozulmasını mutazammın 23/03/2016 tarih, 2015/29134 Esas - 2016/8636 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu hissesinin taşınmazın 1/4'üne tekabül etmesi alabileceği evin değerinin de 1/4'ünü isteyebileceği sonucunu doğurmayacağının tabii bulunmasına, düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında tarafların karar düzeltme isteği yerinde görülmediği gibi HUMK'nun 440. maddesinde yazılı dört halden hiç birine de uymadığından İİK'nun 366. ve HUMK'nun 442. maddeleri uyarınca (REDDİNE), takdiren 275,00'er TL para cezasının karar düzeltme isteyenlerden alınmasına, 65,40'ar TL karar düzeltme harcından, evvelce alınan harç varsa mahsubu ile eksik harcın karar düzeltme isteyenlerden tahsiline, 16/01/2017 gününde oybirliğiyle karar verildi.
