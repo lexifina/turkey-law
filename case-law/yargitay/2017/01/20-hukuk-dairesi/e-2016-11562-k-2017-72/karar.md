@@ -1,0 +1,15 @@
+20. Hukuk Dairesi 2016/11562 E. , 2017/72 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davada ... Sulh Hukuk ve ... 1. Asliye Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, kat mülkiyeti kurulu taşınmazın arsa pay oranlarının düzeltilmesi istemine ilişkindir.
+... Sulh Hukuk Mahkemesi, dava konusu taşınmazın 17 Ağustos 1999 depreminde yıkıldığı, bu durumda taşınmazın artık arsa niteliğinde olduğu, buna göre projede gösterildiği şekilde arsa payı oranlarının tespitinin mümkün olmadığı, sonuç olarak davanın arsa payları düzeltim davası olduğu, miktara göre bu davanın asliye hukuk mahkemesinde görülmesi gerektiğigerekçesiyle görevsizlik yönünde hüküm kurmuştur.
+... 1. Asliye Hukuk Mahkemesi ise dava konusu uyuşmazlığın 634 sayılı KMK kapsamında tartışılıp değerlendirilmesi gerektiğinden, bu görevin de Sulh Hukuk Mahkemesine ait olduğu gerekçesi ile görevsizlik yönünde hüküm kurmuştur.
+634 sayılı Kanunun 35/b maddesinde "Anagayrimenkulün gayesine uygun olarak kullanılması, korunması, bakımı ve onarımı için gereken tedbirlerin alınması" hükmüne, 16. maddesinde "Kat malikleri anagayrimenkulün bütün ortak yerlerine, arsa payları oranında, ortak mülkiyet hükümlerine göre malik olurlar." hükmüne yer verilmiş, diğer yandan aynı Kanunun Ek 1. maddesi ile de "Bu Kanunun uygulanmasından doğacak her türlü anlaşmazlık sulh mahkemelerinde çözümlenir." düzenlemesine yer verilmiştir.
+Somut olayda davacı vekili 1999 yılında meydana gelen deprem sonucu yıkılan, müvekkilinda kat maliki olduğu taşınmazın bulunduğu binanın arsa paylarının gerçeği yansıtmadığını, arsa paylarının yanlış olarak hesaplanarak tapuya tescil edildiğini ileri sürerek tapuda kayıtlı taşınmazın arsa pay oranlarının düzeltilmesini talep etmiştir.
+634 sayılı Kat Mülkiyeti Kanununun 3. maddesine göre, arsa paylarının bağımsız bölümlerin değerleri ile oranlı olarak tahsis edilmediği hallerde her kat maliki veya kat irtifakı sahibi arsa paylarının yeniden düzenlenmesi için mahkemeye başvurabilir. Dava konusu yerde kat mülkiyetli veya kat irtifaklı bağımsız bölümlerden bahsedilemeyeceğine göre uyuşmazlığa Kat Mülkiyeti Kanununun 3. maddesini uygulamak mümkün değildir. Çünkü ortada değerleri belirlenecek bağımsız bölümler bulunmamaktadır. Arsa paylarının yeniden düzenlenmesine ilişkin davalar anayapının kat irtifakı veya kat mülkiyeti statüsünü koruduğu sürece açılabilir.
+Bu durumda; dava, değere ilişkin malvarlığı davası olarak 6100 sayılı HMK'nın yürürlük tarihinden önce 05/07/2001 tarihinde açılmış olduğuna göre, davanın açıldığı 2001 yılında sulh hukuk mahkemelerinin dava değeri olarak görev sınırı 1.560.000.-TL'dir.
+Buna göre, uyuşmazlığın Asliye hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince ... 1. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 16/01/2017 gününde oy birliğiyle karar verildi.
