@@ -1,0 +1,11 @@
+21. Ceza Dairesi 2015/9304 E. , 2017/160 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, Dolandırıcılık, Tehdit
+HÜKÜM : Mahkumiyet
+
+6572 sayılı Kanunun 27. maddesi ile 2797 sayılı Yargıtay Kanununa eklenen Geçici 14. madde uyarınca yeniden oluşturulan Yargıtay Birinci Başkanlık Kurulu tarafından kabul edilerek 22.01.2015 gün ve 29244 sayılı Resmî Gazetede yayımlanıp 02.02.2015 tarihinde yürürlüğe giren 19.01.2015 gün ve 2015/8 sayılı işbölümü kararının "Yargıtay Ceza Daireleri İşbölümü Ortak Hükümler" bölümünde de; "Daireler arasında iş bölümünün belirlenmesinde 28.06.2014 tarihinden önce düzenlenen tebliğnameler bakımından iddianame veya iddianame yerine geçen belgedeki nitelendirmeye göre görevli daire belirlenir. Bu tarihten sonra düzenlenen tebliğnameler bakımından mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda da iddianame veya iddianame yerine geçen belgelerdeki nitelendirme esas alınır" hükmü kabul edilmiştir.
+Bu bakımdan, Yargıtay Kanununun Ceza Dairelerinin görevlerini düzenleyen 14. maddesinin üçüncü fıkrasının (a) bendinde 6545 sayılı Kanunla yapılan değişikliğin yürürlük tarihi olan 28.06.2014 tarihinden önce düzenlenen tebliğnameler bakımından uygulanması mümkün olmayıp, uyuşmazlığın tebliğname tarihinde yürürlükte bulunan işbölümüne ilişkin hükümler uyarınca çözümlenmesi gerekmektedir.
+Buna göre;
+17.06.2014 olan tebliğname tarihinde ceza dairelerinin görevlerinin belirlenmesinde esas alınması gereken iddianamede yargılamaya konu eylem; "şüpheli ...’ın suça konu sahte çekleri ...’ye verdiği ve bunun karşılığında suça konu bonoyu aldığı ondan almış olduğu bonoyu da alacaklı ... adına ciro yaparak ...’a verdiği bu şekilde sahtecilik ve dolandırıcılık suçunu işlediği” şeklinde anlatılarak banka veya kredi kurumlarının araç olarak kullanılması suretiyle nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından kamu davası açıldığı anlaşılmaktadır.
+Bu itibarla, tebliğname tarihine, iddianamedeki tavsife, temyizin kapsamına ve Yargıtay Kanunu'nun 14. maddesine göre temyiz inceleme görevinin Yüksek 15. Ceza Dairesi’ne ait olduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, Dairemiz ile 15. Ceza Dairesi arasında doğan görev uyuşmazlığının giderilmesi için dosyanın Ceza Daireleri Başkanlar Kuruluna gönderilmesine, 16.01.2017 gününde oybirliği ile karar verildi.
