@@ -1,0 +1,20 @@
+3. Hukuk Dairesi 2017/498 E. , 2017/84 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK (TÜKETİCİ) MAHKEMESİ
+
+Taraflar arasındaki davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hüküm, süresi içinde davacı vekili tarafından temyiz edilmiş, mahkemece ek karar ile temyiz isteminin reddine karar verilmesi üzerine, davacı vekili bu defa asıl hükümle birlikte red kararını temyiz etmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Dava, 6502 sayılı Tüketicinin Korunması Hakkında Kanun'un 70. maddesi gereğince, tarafından verilen kararın itirazen iptali isteğine ilişkindir.
+6502 sayılı Tüketicinin Korunması Hakkında Kanun, 28.11.2013 tarih ve 28835 sayılı Resmi Gazetede yayınlanmış ve aynı kanunun 87.maddesine göre yayımından itibaren 6 ay sonrasında yürürlüğe girmiştir. Anılan kanunun 68/ (1).maddesine göre; ''Değeri ikibin Türk Lirasının altında bulunan uyuşmazlıklarda Heyetlerine, üçbin Türk lirasının altında bulunan uyuşmazlıklarda, büyükşehir statüsünde bulunan illerde ise ikibin Türk Lirası ile üçbin Türk Lirası arasındaki uyuşmazlıklarda il tüketici hakem heyetlerine başvuru zorunludur. Bu değerlerin üzerindeki uyuşmazlıklar için tüketici hakem heyetlerine başvuru yapılamaz."hükmüne yer verilmiş olup aynı maddenin müteakip (4).bendinde ise " Bu maddede belirtilen parasal sınırlar her takvim yılı başından itibaren geçerli olmak üzere, o yıl için 4/1/1961 tarihli ve 213 sayılı Vergi Usul Kanununun mükerrer 298 inci maddesi hükümleri uyarınca tespit ve ilan edilen yeniden değerleme oranında artırılarak uygulanır. Bu artışların hesabında on Türk Lirasının küsuru dikkate alınmaz." hükmü ile belirlenen bu miktarların yıllar itibariyle artırılması düzenlenmiştir.
+
+./..
+
+-2-
+
+Aynı yasanın 70/5 maddesine göre; " kararlarına karşı yapılan itiraz üzerine tüketici mahkemesinin vereceği karar kesindir.".
+6502 sayılı Tüketicinin Korunması Hakkında Kanun'un 72. ve 84. maddeleri uyarınca hazırlanan Yönetmeliği, 27.11.2014 tarih ve 29188 sayılı Resmi Gazetede yayımlanmış olup, bu yönetmeliğin 22/6.maddesine göre; "Tüketici hakem heyeti kararı, yalnızca verildiği uyuşmazlık için hüküm ifade eder.".
+Mahkemece, yukarıda belirtilen parasal değerin altındaki uyuşmazlıkla ilgili, Yasanın 70. maddesi gereğince yapılan inceleme sonucu verilen karar kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece de temyiz isteminin reddine karar verilebilir.
+Mahkemece, hükmün, kesin olarak verildiği saptanmıştır.
+Bu nedenle temyiz isteminin reddi ile yasaya uygun bulunan red kararının ONANMASINA, 2,20 TL bakiye temyiz harcının temyiz edene yükletilmesine, HUMK'nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 16.01.2017 gününde oybirliğiyle karar verildi.
