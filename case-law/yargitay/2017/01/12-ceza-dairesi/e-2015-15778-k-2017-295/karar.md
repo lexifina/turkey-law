@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2015/15778 E. , 2017/295 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Katılanlar : 1-..., 2- ...
+Suç : Görevi kötüye kullanma
+Hüküm : TCK'nın 257/2, 62/1, 50/1-a, 52/2-4. maddeleri gereğince mahkûmiyet
+
+Görevi kötüye kullanma suçundan sanıkların mahkûmiyetlerine ilişkin hükümler, sanıklar müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü
+Gerekçeli Karar başlığının "SUÇ" bölümüne, “Görevi Kötüye Kullanma” suçu yerine, “Taksirle Ölüme Neden Olma” suçu yazılmış ise de, bu husus mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiştir.
+İncelenen dosya kapsamına göre; sanıkların, Muğla Devlet Hastanesinde ebe olarak görev yaptıkları, 25.03.2012 tarihinde anılan hastanede normal yolla doğan ...'in 26/03/2012 günü saat 05:00 sıralarında öldüğü, ölüm nedeninin, perinatal pnomoni ve amnion sıvı aspirasyonu olduğunun tespit edildiği olayda; Adli Tıp Kurumu 1. İhtisas Kurulu raporunda da belirtildiği üzere, sanıkların, yenidoğan bebeğin takibi sırasında gözlem kağıdına ateş, nabız, solunum vb. vital bulguları içerir parametreleri tespit edip kayıt etmeleri ve sonuçlarına göre vaktinde nöbetçi hekimi haberdar etmeleri gerekirken, ihmali davranışla bunu yapmadıkları anlaşıldığından, Dairemiz'in bozma ilamı doğrultusunda, sanıkların eylemlerinin ihmali davranışla görevi kötüye kullanma suçu kapsamında değerlendirilmesi suretiyle TCK'nın 257/2. maddesi gereğince cezalandırılmalarına ilişkin mahkemenin kabul ve uygulamasında isabetsizlik görülmediğinden tebliğnamede bu hususta bozma öneren görüşe iştirak edilmemiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin, ceza miktarına; sanıklar müdafisinin, kusura ve sanıkların suç işleme kasıtlarının olmadığına ilişkin temyiz itirazlarının reddine, ancak;
+Sanıklar hakkında hükmolunan adli para cezasının taksitlendirilmesine ilişkin hüküm fıkrasında,TCK'nın 52/4. maddesi gereğince, tayin olunan adli para cezasına ilişkin taksitlerden birinin ödenmemesi halinde, geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtar edilmemesi,
+
+Kanuna aykırı olup, hükmün 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA; ancak, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının taksitlendirmeye ilişkin (5). fıkrasına “taksitlerden birinin süresinde ödenmediği taktirde kalan kısmın tamamının tahsil edileceğinin ve ödenmeyen para cezasının hapse çevrileceğinin sanıklara bildirilmesine,” ibaresinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 16/01/2017 tarihinde oybirliğiyle karar verildi.
