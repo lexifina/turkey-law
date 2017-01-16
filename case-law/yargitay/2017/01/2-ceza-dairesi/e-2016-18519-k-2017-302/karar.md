@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2016/18519 E. , 2017/302 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5271 sayılı CMK'nın 231/8. maddesinde, hükmün açıklanmasının geri bırakılması halinde, denetim süresi içinde dava zamanaşımının duracağı ve maddenin 11. fıkrasında, denetim süresi içinde kasten yeni suç işlenmesi halinde mahkemece hükmün açıklanacağı düzenlenmiş olup, duran zamanaşımının, denetim süresi içinde işlenen suçtan dolayı verilen hükümlülük kararının kesinleşmesi koşuluyla suçun işlendiği tarihte yeniden işlemeye başlayacağı kabul edilerek yapılan incelemede;
+24/12/2009 tarihli karar ile sanığın konut dokunulmazlığını bozma suçundan cezalandırılmasına; ancak hükmün açıklanmasının geri bırakılmasına ve 5 yıl denetim süresine tabi tutulmasına karar verildiği, hükmün 04/01/2010 tarihinde kesinleşmesinden sonra 13/10/2010 tarihinde kasten yeni bir suç işlemesi nedeniyle sanığın yargılanarak mahkumiyetine karar verildiği ve mahkumiyet kararının 05/06/2014 tarihinde kesinleştiği belirlenmekle;
+Sanığın mağdura ait ikamete mağdurun rızası dışında girmesi şeklinde gerçekleşen olayda, sanığın eylemine uyan 765 sayılı TCK'nın 193/2 maddesindeki konut dokunulmazlığını bozma suçu için öngörülen cezanın türü ve üst sınırına göre, aynı Kanun'un 102/4 ve 104/2. maddelerinde belirtilen 7 yıl 6 aylık genel dava zamanaşımının (hükmün açıklanmasının geri bırakılması nedeniyle oluşan 9 ay 9 günlük durma süreside çıkartılarak) suçun işlendiği 22/03/2005 gününden hüküm tarihine kadar geçmiş bulunduğu gözetilmeden, sanık hakkındaki kamu davasının zamanaşımı nedeniyle düşürülmesi yerine yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle istem gibi BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında konut dokunulmazlığını bozma suçundan açılan kamu davasının 5271 sayılı CMK'nın 223/8. maddesi gereğince istem gibi DÜŞÜRÜLMESİNE, 16/01/2017 gününde oybirliğiyle karar verildi.
