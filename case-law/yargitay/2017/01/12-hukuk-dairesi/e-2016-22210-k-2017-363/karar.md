@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2016/22210 E. , 2017/363 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalılar tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+6100 sayılı HMK'nun 20. maddesinde; görevsizlik veya yetkisizlik kararı verilmesi halinde, bu karar verildiği anda kesin ise bu tarihten, süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten; kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren iki hafta içinde taraflardan birinin kararı veren mahkemeye başvurarak, dava dosyasının görevli ya da yetkili mahkemeye gönderilmesini talep etmesi gerektiği, aksi takdirde, bu mahkemece davanın açılmamış sayılmasına karar verileceği hükme bağlanmıştır.
+İİK'nun 134/4. maddesine göre, ihalenin feshine ilişkin şikayet, görevsiz veya yetkisiz icra mahkemesi veya mahkemeye yapılırsa, mahkemece evrak üzerinde inceleme ile başvuru tarihinden itibaren en geç on gün içinde görevsizlik veya yetkisizlik kararı verilir. Bu kararlar kesindir.
+... 14. İcra Hukuk Mahkemesinin 07.09.2015 tarih ve 2015/822 E.-715 K. sayılı yetkisizlik kararı üzerine tarafların dosyanın yetkili ... İcra Hukuk Mahkemesine gönderilmesi yönünde talebi bulunup bulunmadığı tespit edilerek birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 16/01/2017 gününde oybirliğiyle karar verildi.
