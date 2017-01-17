@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/10383 E. , 2017/155 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Bursa 1. Ağır Ceza Mahkemesiyle Yalova Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Bursa 1. Ağır Ceza Mahkemesinin 2014/298 Esas sayılı dava dosyası ile Yalova Ağır Ceza Mahkemesinin 2011/216 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Yalova Ağır Ceza Mahkemesinin dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/01/2017 tarihinde oybirliğiyle karar verildi.
