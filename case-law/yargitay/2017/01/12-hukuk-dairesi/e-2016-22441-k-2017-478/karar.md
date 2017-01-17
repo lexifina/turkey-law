@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/22441 E. , 2017/478 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi hissedar ... ve ihale alıcısı hissedar ... tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayetçilerin sulh hukuk mahkemesine başvurularında kıymet takdiri işlemlerinin usulsüz olduğunu, ihaleye teminat yatırılmadan girildiği, ihaleye fesat karıştırıldığı iddialarıyla ihalesinin feshini istedikleri, mahkemece, şikayetin reddine karar verildiği anlaşılmıştır.
+Ortaklığın giderilmesi ilamı nedeniyle yapılan satışlara ilişkin ihalenin feshi davalarında alıcı ile birlikte hissedarların tamamının hasım olarak gösterilmeleri gerekir. Somut olayda hissedarlara hissedarların tamamının davaya dahil edilmeden karar verildiği görülmüştür.
+Bu durumda, mahkemece ortaklığın giderilmesi ilamının taraflarının ve taşınmaz hissedarlarının tamamına usulüne uygun şekilde dava dilekçesi ve duruşma günü tebliğ edilerek iddia ve deliller toplandıktan sonra oluşacak sonuca göre karar verilmesi gerekirken taraf teşkili sağlanmadan yargılamanın sonuçlandırılması da doğru görülmemiştir.
+SONUÇ : Şikayetçi hissedar ...'ın temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ihale alıcısı hissedar ...'ın temyiz itirazlarının, bozma nedenine göre şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17/01/2017 gününde oybirliğiyle karar verildi.
