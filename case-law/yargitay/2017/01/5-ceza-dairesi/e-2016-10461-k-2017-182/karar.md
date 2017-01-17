@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/10461 E. , 2017/182 K.
+
+"İçtihat Metni"
+Tehlikeli maddeleri izinsiz olarak bulundurma veya el değiştirme suçundan sanık ... hakkında yapılan yargılama sırasında; Küçükçekmece 14. Asliye Ceza Mahkemesiyle Tavşanlı 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre Tavşanlı 1. Asliye Ceza Mahkemesinin yetkisizlik kararı ile Küçükçekmece 14. Asliye Ceza Mahkemesinin yetkili olduğunun belirtildiği, Küçükçekmece 14. Asliye Ceza Mahkemesi tarafından ise Ankara Asliye Ceza Mahkemesinin yetkili olduğunun belirtildiği ancak Ankara Asliye Ceza Mahkemesi tarafından verilmiş bir karşı yetkisizlik kararı bulunmadığından ortada çözümü gereken yetki uyuşmazlığının doğmadığı anlaşılmakla, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/01/2017 tarihinde oybirliğiyle karar verildi.
