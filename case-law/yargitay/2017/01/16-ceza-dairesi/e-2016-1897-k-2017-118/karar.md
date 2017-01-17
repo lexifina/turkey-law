@@ -1,0 +1,9 @@
+16. Ceza Dairesi 2016/1897 E. , 2017/118 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Yalan tanıklık
+Hüküm : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Avukatlık Asgari Ücret Tarifesinin 13/5. maddesinde yer alan "Beraat eden ve kendisini vekil ile temsil ettiren sanıklar yararına Hazine aleyhine maktu avukatlık ücretine hükmedilir." biçimindeki düzenleme ile Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 16.10.1978-2/324-350 sayılı Kararında belirtildiği üzere; Avukatlık Asgari Ücret Tarifesi, vekalet ücretinin tayininde esas ilke olarak sanıkların adedi ya da sanığın birden çok suç işlemiş olmasını değil, usulünce açılan ve avukat tarafından takip edilen davaların adedini esas aldığı ve taraflara yükletilecek avukatlık parasının her dava için ayrı ayrı tayinini öngördüğü, buna göre, ayrı ayrı dava açılmadıkça ücreti vekaletin de ayrı ayrı tayin ve takdiri mümkün bulunmadığı da nazara alınarak kendisini aynı vekille temsil ettiren ve beraatlerine karar verilen sanıklar ... ve ... yararına olmak üzere tek vekalet ücretine hükmedilmesi gerekirken sanık sayısınca vekalet ücretine hükmedilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının vekalet ücretine ilişkin kısmındaki "her bir sanık yararına", ibaresi yerine “sanıklar yararına”, “ sanığa ödenmesine,” ibaresi yerine de “sanıklara ödenmesine,” ibareleri yazılması suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 17.01.2017 tarihinde oybirliğiyle karar verildi.
