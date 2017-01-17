@@ -1,0 +1,17 @@
+16. Ceza Dairesi 2015/7082 E. , 2017/103 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme, 2911 sayılı Kanuna aykırılık, Görevi yaptırmamak için direnme, Terör örgütünün propagandasını yapma
+Hüküm : 1- TCK'nın 314/3, 220/6. maddeleri delaletiyle 314/2, 220/6-son, 62, 53/1-3, 58/9, 3713 sayılı Kanunun 5. maddeleri uyarınca mahkumiyet
+2- 2911 sayılı Kanunun 32/1, TCK'nın 62, 50/1-a, 52/2-4. maddeleri uyarınca mahkumiyet
+3- 2911 sayılı Kanunun 33/1, TCK'nın 33/1, 50/1-a, 52/2-4. maddeleri uyarınca mahkumiyet
+4- TCK'nın 265/1-3, 62, 50/1-a, 52/2-4, 3713 sayılı Kanunun 5. maddeleri uyarınca mahkumiyet
+5- 3713 sayılı Kanunun 7/2, TCK'nın 62, 50/1-a, 52/2-4. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Görevi yaptırmamak için direnme suçunu TCK'nın 6/1-f maddesi kapsamında silahtan sayılan taşla işleyen sanık hakkında tayin olunan cezanın TCK'nın 265/4. maddesi uyarınca artırılması gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde
+aşağıdaki hususlar dışında bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1-2911 sayılı Kanuna aykırılık, görevi yaptırmamak için direnme ve terör örgütünün propagandasını yapma suçlarından hükmolunan adli para cezasının yerine getirilmemesi halinde 6545 sayılı Kanunla değişik 5275 sayılı Kanunun 106/3. maddesi uyarınca infaz aşamasında resen uygulama yapılabileceği nazara alındığında hüküm fıkrasında TCK 52/4. maddesi gereğince ihtarat yapılması,
+2- Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçundan kurulan hükümde Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 esas, 2015/85 karar sayılı iptal kararı ile TCK'nın 53/1. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, bu itibarla hükümlerin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususların aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçundan kurulan hükümdeki TCK'nın 53. maddesinin uygulanmasına ilişkin kısmın bütünüyle çıkarılarak yerlerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 esas, 2015/85 karar sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53/1. maddesinin sanık hakkında uygulanmasına" ibaresinin eklenmesi ve 2911 sayılı Kanuna aykırılık, görevi yaptırmamak için direnme ve terör örgütünün propagandasını yapma suçlarından kurulan hükümlerin ilgili bölümlerindeki "ve ödenmeyen adli para cezasının hapse çevrileceğinin SANIĞA İHTARINA (ihtarat yapıldı)" ifadelerinin çıkarılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 17.01.2017 tarihinde oybirliğiyle karar verildi.
