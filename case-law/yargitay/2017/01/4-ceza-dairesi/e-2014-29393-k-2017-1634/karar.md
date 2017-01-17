@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2014/29393 E. , 2017/1634 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre, dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede,
+1-Sanığın müşteki ...’a yönelik eyleminden dolayı kurulan hükümde, 02/12/2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesiyle değişik 5271 sayılı CMK’nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaştırma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK’nın 106/1 maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunduğu anlaşılmış olmakla,5237 sayılı Türk Ceza Kanunu’nun 2 ve 7. maddeleri de gözetilerek,uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+2-Sanığın müşteki ...’a yönelik eyleminden dolayı kurulan hükümde; iddianamede, sanığın, müştekileri kastederek, tanık ... ...’ya "... terk edip gitsinler, yoksa vururum" diyerek tehdit ettiğinin belirtilmesi karşısında, sanığın eyleminin takibi şikayete bağlı olmayan TCK'nın 106/1-1. cümlesi kapsamındaki tehdit suçunu oluşturacağı ve 02/12/2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesiyle değişik 5271 sayılı CMK’nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaştırma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK’nın 106/1 maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunduğu anlaşılmış olmakla,5237 sayılı Türk Ceza Kanunu’nun 2 ve 7. maddeleri de gözetilerek,uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ...’ın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin HÜKÜMLERİN 5320 sayılı Kanunun8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321.maddesi uyarınca BOZULMASINA,yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 1412 sayılı CMUK'un 326/son. maddesi gereği sanığın ceza süresi yönünden kazanılmış hakkının gözetilmesine, 17/01/2017 tarihinde oybirliğiyle karar verildi.
