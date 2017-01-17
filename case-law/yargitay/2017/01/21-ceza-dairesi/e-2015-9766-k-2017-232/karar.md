@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2015/9766 E. , 2017/232 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Mahkumiyet
+
+Olay tarihinde başka bir suçtan aranan sanık ...’un, polis ekiplerinin kimlik sorduklarında, kimliğinin olmadığını ve isminin ... olduğunu beyan etmek sureti ile resmi belgenin düzenlenmesinde yalan beyan suçunu işlediği kabul edilen kamu davasında, TCK'nun 206. maddesinde düzenlenen suçun oluşması için, kişinin açıklamaları üzerine yetkili kamu görevlisi tarafından resmi bir belgenin düzenlenmesi ve düzenlenen resmi belgenin, beyanın doğruluğunu ispat edici bir güce sahip olması gerektiği, ancak dosya içerisinde kolluk görevlilerince bu şekilde düzenlenmiş bir belge olmadığı anlaşılmakla, sanığın eyleminin Kabahatler Kanunu'nun 40. maddesinde düzenlenen kabahati oluşturacağı gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak sanığın lehine bulunan ve eylemine uyan 5326 sayılı Yasanın 40/1. maddesinde öngörülen idari para cezasının miktarına göre aynı Yasanın 20/2-c maddesinde yazılı soruşturma zamanaşımının eylemin gerçekleştiği 28/08/2012 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşıldığından yeniden yargılama yapılmasını gerektirmeyen bu hususta 1412 sayılı CMUK’nun 322 ve Kabahatler Kanununun 24. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan Kabahatler Kanununun 20/1. maddesi uyarınca sanık hakkında İDARİ PARA CEZASI VERİLMESİNE YER OLMADIĞINA, 17/01/2017 gününde oybirliğiyle karar verildi.
