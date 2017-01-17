@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2015/13982 E. , 2017/374 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 23.09.2013 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; KARŞIYAKA 1. Ağır Ceza Mahkemesinin 22.06.2015 gün ve 2015/187 esas, 2015/255 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanıkta 6136 sayılı Yasa kapsamına giren bıçak ve tabancanın ele geçirilmiş olması karşısında; hakkında TCK.nun 3. ve 61/1. maddeleri uyarınca alt sınırdan uzaklaşılarak ceza tayini gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin, bir sebebe dayanmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 17.01.2017 gününde oybirliğiyle karar verildi.
