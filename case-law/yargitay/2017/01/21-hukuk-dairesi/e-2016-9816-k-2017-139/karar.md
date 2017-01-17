@@ -1,0 +1,20 @@
+21. Hukuk Dairesi 2016/9816 E. , 2017/139 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, Tarım Bağ-Kur sigortalılığının 01/08/1994 olduğunun tespitine, 6111 sayılı Yasa'dan faydalandırılmasına karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava, davacının 01/08/1994 tarihinin 2926 sayılı Yasa kapsamında sigortalılık başlangıç tarihinin tespiti ile 6111 sayılı Yasa kapsamında sigortalı olduğunun tespiti istemine ilişkindir.
+Dairemizin 27/11/2012 tarihli, 2012/19159 E. 2012/21299 K. sayılı bozma kararı üzerine, Mahkemece, davanın kısmen kabulü ile davacının 01/08/1996-30/01/2010 tarihleri arasında zorunlu tarım sigortalısı olduğu hususunun tespitine, dvacının 12/07/2006-31/12/2007 tarihleri arasında zorunlu tarım sigortalısı olduğu hususunun tespitine, davacının 6111 sayılı yasanın 1. maddesi uyarınca 2010 yılı kasım ayı ve önceki aylara ilişkin sigorta primleri dahil olmak üzere birikmiş prim borçlarını yapılandırma ve ödeme kolaylığından yararlanmaya hak kazandığı hususunun tespitine karar verilmiştir.
+Yargıtay'ın ve giderek Dairemizin yerleşmiş kararları; Kurumun prim alacaklarını Bakanlar Kurulu kararı ile ürün bedellerinden tevkifat suretiyle tahsil etmesi halinde, Bağ-Kur’un prim ödenmesine rağmen, sigortalıyı re’sen kayıt ve tescil etmemesi, yasanın kendisine yüklediği re’sen tescil yükümlülüğüne aykırılık teşkil ettiğinden, prim tevkifatının yapıldığı tarihi izleyen aybaşından itibaren sigortalı olarak kabulü gerektiği yönündedir.
+İlk prim kesintisini izleyen yıllarda prim kesintisi veya ürün tesliminin gerçekleştiğinin belirlendiği durumlarda, bu yıllar için de tespit kararı verilmesi gerekmektedir.
+Tarım Bağ-Kur sigortalılığının temel koşulu 2926 sayılı Yasanın 2/1 ve 3/b maddelerinde belirtildiği gibi, tarımsal faaliyette bulunmaktır. Prim tevkifatına dayalı tespit davasında, salt ziraat odası ve kooperatif kaydı gibi belgelerin bulunması, davanın kabulü için yeterli değildir. Tarımsal faaliyetin sürdüğünün, faaliyete ilişkin olarak hangi tarımsal ürünlerin üretildiği, nereye satıldığı veya teslim edildiği gibi hususlar da somutlaştırılarak belirlenmelidir. Prim tevkifatı ve ürün tesliminin, iki yıla kadar olan süre dışında süreklilik arzettiği hallerde de, tarımsal faaliyetin sürekli olduğu kabul edilebilir.
+Öte yandan,HMK'nun 297. maddesi uyarınca taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında açık şüphe ve tereddüt uyandırmayacak şekilde karar yerinde gösterilmesi gereklidir. Bunun yanında hakim somut olayın özelliğine göre infazda duraksamaya yer bırakmayacak biçimde karar yazmak durumundadır.
+Somut olayda, davacının 01/08/1996-31/12/1996 tarihleri arasında ve 01/01/2008 tarihinden itibaren 2926 sayılı Yasa kapsamında Tarım Bağ-Kur sigortalısı olarak tescil kaydının bulunduğu, teslim ettiği ürün bedellerinden 1996/7. ay ve 2006/11. ayda prim kesintisi yapıldığı anlaşılmasına rağmen, bu tarihten sonra prim kesintisi veya ürün teslimi bulunup bulunmadığı araştırılmadığı gibi, infada tereddüt oluşturacak şekilde yazılı şekilde hüküm kurulması hatalı olmuştur.
+Yapılacak iş, davacının 1996 ve 2006 yılları haricinde ürün teslimi veya prim kesintisi bulunup bulunmadığını araştırarak, bunlara ilişkin belgeleri getirtmek, bu tarihten sonra prim kesintisi veya ürün teslimi bulunmaması halinde davacının 01/12/2006-31/12/2007 tarihleri arasında Tarım Bağ-Kur sigortalısı olduğunun tespitine karar vermek, bulunması halinde ise, yukarıda anlatılan ilkeler ışığında ve infazda tereddüte yer vermeyecek şekilde davacının Tarım Bağ-Kur sigortalısı olduğu süreleri tespit etmekten ibarettir.
+O halde, davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 17/01/2017 gününde oybirliğiyle karar verildi.
