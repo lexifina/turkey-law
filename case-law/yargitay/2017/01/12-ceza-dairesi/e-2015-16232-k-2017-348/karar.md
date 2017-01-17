@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/16232 E. , 2017/348 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/1, 62, 50/1-a, 52/2-4, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet savcısı ve sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılama sonucu verilen kararın, hüküm kısmının birinci paragrafında sanık hakkında "cezanın alt sınır aşılmak suretiyle tayini ile takdiren ve artırılarak" denilmesine rağmen artırma yapılmaksızın alt sınırdan temel ceza belirlenmesi sureti ile hükümde çelişki oluşturulması,
+Kanuna aykırı olup, mahalli Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 17.01.2017 tarihinde oybirliğiyle karar verildi.
