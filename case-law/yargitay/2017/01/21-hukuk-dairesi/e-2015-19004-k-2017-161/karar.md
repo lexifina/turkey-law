@@ -1,0 +1,5 @@
+21. Hukuk Dairesi 2015/19004 E. , 2017/161 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Dosya kapsamındaki kayıt ve belgelerden, davalılardan ...Tic. Aş.'nin önce ünvan değiştirerek ... Ür. ve Tic. Aş olduğu, sonrasında bu şirketi .... Aş'nin devraldığı, nihai kararda davalı ...Tic. Aş ( .... Ür. AŞ) aleyhine de karar verildiği, Av. ..., Av....ğ'ın ...Aş. adına vekaletname ibraz etmiş olmalarına karşın yerel mahkeme kararını ...i Ür. Aş adına dosya kapsamında adı geçen şirket tarafından verilmiş vekaletnamesi ya da yetki belgesi bulunmayan Av. ...'ın temyiz ettiği, gerekçeli kararın da ...Tic. Aş ( .... Ür. AŞ) adına Av....'a tebliğ edilmiş olduğu, bu kapsamda karar tebliğinin de usulsüz olduğu anlaşılmakla, vekaletname eksikliğinin giderilmesi, şayet Av. ... vekaletname veya yetki belgesi ibraz edemezse, gerekçeli kararın vekaletname ibraz eden Av. ... veya Av. ...'a yöntemince tebliğ edilerek temyiz süresi geçtikten sonra ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 17/01/2017 gününde oybirliğiyle karar verildi.
