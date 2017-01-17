@@ -1,0 +1,13 @@
+15. Hukuk Dairesi 2016/4803 E. , 2017/194 K.
+
+"İçtihat Metni"
+Yukarıda tarih ve numarası yazılı bozmaya uyularak verilen hükmün temyizen tetkiki davacı-karşı davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Asıl dava, eser sözleşmesinden kaynaklanan bakiye iş bedelinin tahsili, karşı dava eksik ve ayıpların giderilme bedeli ile uğranılan diğer zararların tazmini ve manevi tazminat talebinden ibarettir. Davacı-karşı davalı yüklenici, davalı-karşı davacı ise; iş sahibidir. Mahkemece yapılan yargılama sonucunda verilen karar, yasal süresi içerisinde davacı-karşı davalı vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara ve mahkemece uyulan bozma kararı gereğince inceleme yapılarak hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve bozmanın şümulü dışında kalarak kesinleşen cihetlere ait temyiz itirazlarının incelenmesinin artık mümkün olmamasına göre davacı-karşı davalının sair temyiz itirazlarının reddi gerekmiştir.
+2-Yargıtay'ın bozma kararına uyan mahkeme, bozma kararı uyarınca işlem yapmak ve hüküm vermek zorundadır. Çünkü, mahkemenin bozma kararına uyması ile, bozma kararı lehine olan taraf yararına bir usulü müktesep hak doğmuştur. Mahkemece 27.12.2013 tarihli celsede bozma ilâmına uyulmuş ve bozma ilâmına uyan mahkeme bozma doğrultusunda bilirkişi heyetinden ek rapor almış ise de; alınan ek raporun bozmaya uygun olarak düzenlendiği söylenemez. Alınan ek raporda iş bedelinden mahsubu gereken eksik iş ve gizli ayıpların tespiti yönünden yeterli değildir. Bu haliyle hükmüne uyulan bozma ilâmına uygun, uyuşmazlığın çözümüne yeter inceleme ve değerlendirme yapıldığından söz edilemez.
+O halde mahkemece yapılması gereken iş; 6100 sayılı HMK'nın 266 ve devamı madde hükümlerine uygun olarak seçilecek ahşap konusunda uzman bir marangozun bilirkişi heyetine eklenerek HMK'nın 281/3. maddesi gereğince bozma ilâmına uygun düzenlenecek, mahkemenin ve Yargıtay'ın denetimine elverişli rapor alınarak, sonucuna göre bozma doğrultusunda usulü kazanılmış hak ilkelerine de uygun şekilde hüküm kurmaktan ibaret olmalıdır.
+
+SONUÇ: Yukarıda 1. bentte açıklanan sebeplerle davacı-karşı davalı vekilinin sair temyiz itirazlarının reddine, 2. bent uyarınca diğer temyiz itirazlarının kabulü ile kararın BOZULMASINA, 5766 sayılı Kanun'un 11. maddesi ile yapılan değişiklik gereğince alınması gereken 114,30 TL temyiz başvurma harcının temyiz eden davacı-karşı davalıdan alınmasına, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 17.01.2017 gününde oybirliğiyle karar verildi.
