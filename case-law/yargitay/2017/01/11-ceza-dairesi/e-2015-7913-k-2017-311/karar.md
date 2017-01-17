@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2015/7913 E. , 2017/311 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, iftira
+HÜKÜM : Mahkumiyet
+
+1- Sanık hakkında resmi belgede sahtecilik suçundan kurulan hükme yönelik sanığın temyizinin incelenmesinde;
+Sanık hakkında TCK'nın 204/1. maddesi uyarınca temel ceza belirlenirken suç işleme kastının yoğunluğu, suça konu belge sayısı dikkate alınarak aynı Kanun'un 61. maddesi gereğince alt sınırdan uzaklaşılması gerekirken alt sınırdan uygulama yapılarak eksik cezaya hükmedilmesi; tekerrüre esas sabıkası bulunan sanık hakkında TCK'nın 58. maddesinin uygulanmamış olması, aleyhe temyiz olmadığından bozma nedeni yapılmamış; TCK’nın 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi ve Adli emanetin 2006/6546 sırasında kayıtlı eşyaların akıbeti hakkında mahallinde bir karar verilmesi mümkün görülmüştür.
+Toplanan deliller karar yerinde incelenip yüklenen suçların sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebebin nitelik ve derecesi takdir kılınmış, incelenen dosyaya göre eleştiri dışında hükümde bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2- Sanık hakkında iftira suçundan kurulan hükme yönelik sanığın temyizinin incelenmesinde;
+TCK'nın 267/1. maddesinde tanımlanan “iftira” suçunun oluşması için, yetkili makamlara ihbar veya şikayette bulunmak suretiyle işlemediğini bildiği halde hakkında soruşturma ve kovuşturma başlatılmasını ya da idari yaptırım uygulanmasını sağlamak için bir kimseye hukuka aykırı bir fiil isnat etmesi gerektiği dikkate alındığında, somut olayda sahtecilik sebebiyle yakalanan sanığın suça konu çekler sebebiyle 06.03.2006 tarihinde alınan kolluk ifadesinde suça konu sahte çekleri ...’dan aldığını beyan etmekten ibaret sözlerinin ...’a açık bir suç isnadı içermediği ve savunma hakkı kapsamında kaldığı, bu nedenle iftira suçunun yasal unsurlarının oluşmadığı gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 17.01.2017 tarihinde oybirliği ile karar verildi.
