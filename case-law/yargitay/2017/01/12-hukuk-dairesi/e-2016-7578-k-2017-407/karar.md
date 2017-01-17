@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/7578 E. , 2017/407 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından genel haciz yoluyla başlatılan takipte, borçluya örnek 7 numaralı ödeme emri tebliği üzerine borçlu vekilinin ödeme emri tebliğ işleminin usulsüzlüğünü ileri sürerek tebliğ tarihinin 03.12.2015 olarak düzeltilmesini talep ettiği, mahkemece istemin kabulü ile ödeme emrinin 03.12.2015 tarihinde tebliğ edilmiş sayılmasına karar verildiği anlaşılmıştır.
+Ödeme emri tebliğ işleminin usulsüzlüğü iddiasının yasal dayanağı İİK'nun 16. maddesi olup, bu yöndeki şikayet, aynı maddenin 1.fıkrası uyarınca usulsüz tebliğ işleminin öğrenildiği tarihten itibaren 7 günlük sürede yapılmalıdır (HGK. 05.06.1991 tarih ve 1991/12-258 E., 1991/344 K.).
+Somut olayda, ödeme emrinin borçluya 31.08.2015 tarihinde tebliğ edildiği, icra takip dosyasından düzenlenen 103.madde davetiyesinin ise 16.10.2015 tarihinde tebliğ edildiği; borçlu, sadece 31.08.2015 tarihli ödeme emri tebliğ işlemini şikayet konusu yapmış olup, 103 davetiyesi tebliğ işleminin usulsüzlüğüne yönelik bir iddiada bulunmadığına göre, en geç anılan davetiyenin tebliğ edildiği 16.10.2015 tarihte takibi öğrendiğinin kabulü gerekir.
+Buna göre öğrenme tarihi olan 16.10.2015 tarihine göre borçlunun 07.12.2015 tarihinde icra mahkemesine taptığı şikayet İİK'nun 16/1. maddesinde öngörülen 7 günlük yasal süreden sonradır.
+O halde mahkemece, şikayetin süre aşımı nedeniyle reddi gerekirken, esasının incelenerek kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17/01/2017 gününde oybirliğiyle karar verildi.
