@@ -1,0 +1,15 @@
+15. Ceza Dairesi 2014/7941 E. , 2017/551 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 1- Katılan ...'ya yönelik eylemi nedeniyle TCK'nın 157/1, 62, 52/2 ve 53/1-2-3. maddeleri gereğince mahkumiyet
+2- Katılan ...'a yönelik eylemi nedeniyle TCK'nın 157/1, 43/1, 62, 52/2 ve 53/1-2-3. maddeleri gereğince mahkumiyet
+3- Müşteki ...'e yönelik eylemi nedeniyle TCK'nın 157/1, 43/1, 62, 52/2 ve 53/1-2-3. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ...'in, “www.sahibinden.com'' adlı internet sitesine satılık araç ilanı verdiği, katılan ...'nın bu ilan üzerine kendisini ... olarak tanıtan kişi ile araç alım satımı konusunda iribat kurduğu, yapılan görüşme sonucunda katılanın sanığa ait posta çeki hesabına 100 TL kapora gönderdiği, varılan anlaşma üzerine katılanın aracı almak üzere ..'ya gittiği; ancak, buluşma yerine gelen olmadığı,
+Yine sanığın aynı internet sitesindeki satılık araç ilanı üzerine, katılan ...'ın ilanda belirtilen cep telefonunu arayarak kendisini ... olarak tanıtan kişi ile görüştüğü ve araç alım satımı hususunda varılan anlaşma kapsamında sanığa ait hesap numarasına, 23/12/2008-29/12/2008 tarihleri arasında değişik zamanlarda toplam 8.150 TL gönderdiği, aracın ...'da teslim edileceğinin kendisine söylenmesine rağmen, telefonda görüştüğü şahsın kendisi ile bir daha irtibat kurmadığı,
+Müşteki ...'in de, aynı internet sitesindeki satılık araç ilanı ile ilgili olarak irtibat kurduğu ... adını kullanan kişinin bildirdiği ve sanığa ait posta çeki hesabına değişik zamanlarda toplam 3.000 TL yatırdığı; ancak, şahısla bir daha irtibat kuramadığı, sanığın bu şekilde atılı suçları işlediği iddia edilen olaylarda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın sair temyiz itirazlarının reddine, ancak;
+Bilişim sistemlerinin aynı anda birçok kişiye ulaşmasındaki çabukluk ve sağladığı kolaylığa dayanarak "....com" adlı internet sitesinde araç satışı için ilan vererek menfaat temin eden sanığın eylemlerinin, Yargıtay Ceza Genel Kurulu'nun 08/03/2016 gün ve 2015/1100-2016/110 sayılı kararında da belirtildiği üzere, 5237 sayılı TCK'nın 158/1-f maddesinde düzenlenen "bilişim sistemlerinin araç olarak kullanılması suretiyle dolandırıcılık" suçunu oluşturacağı gözetilmeden, suç vasfında yanılgıya düşülerek yazılı şekilde aynı kanunun 157/1. maddesi gereğince basit doladırıcılık suçundan hükümler kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, aynı kanunun 326/son maddesi gereğince ceza miktarı bakımından kazanılmış hakkın gözetilmesine, 18/01/2017 tarihinde oy birliğiyle karar verildi.
