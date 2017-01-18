@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/160 E. , 2017/385 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : Mahkumiyet, Direnme
+
+02.12.2016 gün ve 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 38. maddesi ile 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanuna; "(1) Bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlarla ilgili Yargıtay ceza daireleri tarafından verilen bozma kararları üzerine mahkemelerce verilen direnme kararları, kararına direnilen daireye gönderilir. (2) Bu Kanunun yürürlüğe girdiği tarih itibarıyla Yargıtay Ceza Genel Kurulunda bulunan dosyalar kararına direnilen daireye gönderilir. (3) Daire, mümkün olan en kısa sürede direnme kararını inceler ve yerinde görürse kararını düzeltir; görmezse dosyayı Yargıtay Ceza Genel Kuruluna gönderir" biçiminde geçici 10. madde eklenerek direnme üzerine gelen, halen Ceza Genel Kurulunda bulunan ve henüz karara bağlanmamış olan dosyaların da kararına direnilen daireye gönderileceğinin belirtilmiş olması nedeniyle, Yargıtay Ceza Genel Kurulu'nca Dairemize gönderilen dosya yeniden okunarak gereği görüşülüp düşünüldü;
+Dosya içeriği ve Dairemizin kararındaki gerekçeye göre Afyonkarahisar 1. Ağır Ceza Mahkemesinin 19.04.2016 tarih ve 2016/73-153 direnme kararı yerinde görülmediğinden, 6763 sayılı Kanunun 38. maddesi ile eklenen 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un geçici 10. maddesi gereğince direnme konusunda karar verilmek üzere dosyanın Yargıtay Ceza Genel Kuruluna GÖNDERİLMESİNE, 18.01.2017 gününde oybirliği ile karar verildi.
