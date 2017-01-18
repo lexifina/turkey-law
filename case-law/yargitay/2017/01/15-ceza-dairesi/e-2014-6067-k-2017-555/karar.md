@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/6067 E. , 2017/555 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 62, 52/2-4 ve 53/1-2-3. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanıkların mahkumiyetine ilişkin hükümler, sanık ... müdafii ile sanıklar ... ve ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+1- Sanıkların ... Gazetesine araç satışı için ilan verdikleri, ilanda irtibat numarası olarak, sanıklar ... ve ...'ın ortak olarak işlettikleri emlakçı dükkanında bulunan telefon numarasını verdikleri, müştekinin gazetedeki ilanı görüp belirtilen irtibat numarasını aradığı ve kendisini ... olarak tanıtan şahısla görüştüğü, yapılan pazarlık sonucunda aracın alım satımı hususunda anlaşmaya vardıkları ve müştekinin kendisinden istenen 500 TL kaporayı sanık ...'ya ait hesaba havale ettiği, ertesi gün buluşma yerine gittiğinde kimseyi bulamadığı, bu şekilde sanıkların üzerlerine atılı dolandırıcılık suçunu işlediklerinin iddia ve kabul olunması karşısında; eylemin TCK'nın 158/1-g maddesinde düzenlenen "basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle dolandırıcılık” suçunu oluşturup oluşturmadığına ilişkin delilleri takdir ve tartışmanın üst dereceli Ağır Ceza Mahkemesi'ne ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken duruşmaya devamla yazılı şekilde hüküm kurulması,
+2- Sanıklardan ...'nın hükümden sonra 13/10/2013 tarihinde öldüğünün UYAP üzerinden MERNİS'ten temin edilen nüfus kaydından anlaşılması karşısında, hakkında açılan kamu davasının 5237 sayılı TCK'nın 64/1. maddesi uyarınca düşürülmesine karar verilip verilmeyeceğinin mahkemesince değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafii ile sanıklar ... ve ...'nın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, aynı kanunun 326/son maddesi gereğince kazanılmış hakkın gözetilmesine 18/01/2017 tarihinde oy birliğiyle karar verildi.
