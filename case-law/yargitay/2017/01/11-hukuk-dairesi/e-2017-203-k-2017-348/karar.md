@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2017/203 E. , 2017/348 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki dava, ticari senet nedeniyle menfi tespit istemine ilişkindir.
+Uyuşmazlığın niteliğine ve tarafların sıfatına göre, dosyanın temyiz incelemesi Yargıtay 19. Hukuk Dairesi'nin görevine girmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın görevli Yargıtay 19. Hukuk Dairesi Başkanlığı'na GÖNDERİLMESİNE, 18/01/2017 tarihinde oybirliğiyle karar verildi.
