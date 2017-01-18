@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2016/20518 E. , 2017/306 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Silahla yağma suçu nedeniyle tutuklu bulunduğu ... L Tipi Kapalı Ceza İnfaz Kurumundan 17.02.2014 tarihinde tahliye olan sanığa 06/05/2014 tarihli gerekçeli kararın, tebligat parçasının üzerine de yazılmış olan ve bilinen son adresi olan ... adreste tebliğ edilmesi, bu adrese çıkartılacak tebligatın bila tebliğ dönmesi halinde ise, 6099 sayılı Yasa ile değişik 7201 sayılı Yasa'nın 21/2.maddesi uyarınca mernis adresine tebligat yapılması gerekirken, bu hususa uyulmadan yapılan tebligat usulsüz olduğundan, temyizin süresinde olduğu anlaşılmakla, yapılan temyiz incelemesinde;
+1- Suç tarihinde, haber merkezinin bandrolsüz sigara satıldığına dair anonsu üzerine, eşgale uyduğu belirtilen sanığın yanında bulunan ağaçta asılı duran montun kol içlerinde 26 paket bandrolsüz sigara ele geçirilmesi şeklinde gerçekleşen olayda, sanığın sigaralar ile bir ilgisinin olmadığını belirttiği ve eylemin sübutu yönünden şüpheden uzak, kesin ve inandırıcı somut bir kanıtta bulunmaması nedeniyle sanığın beraati yerine mahkumiyetine karar verilmesi,
+2- Kabule göre de;
+a- 01.03.2008 tarihinde yürürlüğe giren 5739 sayılı Yasa'nın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK'nun 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasanın 106. maddesinin 4. ve 9., yine 18.06.2014 tarihli 6545 sayılı Yasanın 81. maddesi ile 3. ve 8. fıkralarındaki değişiklikler ve 10. fıkrasının yürürlükten kaldırılmış olması göz önüne alındığında, hükümde infaz yetkisini kısıtlayacak şekilde, verilen adli para cezasının ödenmemesi durumunda ve taksitlerden birinin zamanında ödenmemesi durumunda hapse çevrileceğinin belirtilmesi,
+b- 24.11.2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK.nun 53.maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+c-Suçta ele geçen eşyanın TCK'nun 54. maddesi gereğince müsaderesine karar verilirken, hüküm fıkrasında müsadere hükmüne atıf yapan 5607 sayılı Kanunun 13/1. maddesinin gösterilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, başka suçtan tutuklu veya hükümlü değilse bu suçtan salıverilmesine, 18.01.2017 tarihinde oybirliğiyle karar verildi.
