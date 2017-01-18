@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2014/35020 E. , 2017/519 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı iptal kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydında bulunan ve tekerrüre esas alınan Ankara 3. Sulh Ceza Mahkemesinin 01/02/2010 tarihli ve 2009/1114 esas, 2010/55 karar sayılı kararına konu suçu işlediği sırada sanığın on sekiz yaşını tamamlamadığı, 5237 sayılı TCK'nın 58/5. maddesi hükmüne göre anılan karar nedeniyle sanığın mükerrir sayılamayacağı ve sanığın suç tarihi itibari ile de adli sicil kaydında tekerrüre esas alınabilecek başkaca mahkumiyet kaydının bulunmadığı gözetilmeden, 5237 sayılı TCK'nın 58/6. maddesi gereğince sanık hakkında mükerrirlere özgü infaz rejiminin ve buna bağlı olarak denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, ancak bu aykırılığın aynı Yasa'nın 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün çıkarılmasına karar verilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18/01/2017 gününde oybirliğiyle karar verildi.
