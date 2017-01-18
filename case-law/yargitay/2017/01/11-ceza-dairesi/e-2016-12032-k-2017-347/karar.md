@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2016/12032 E. , 2017/347 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+1-Sanık hakkında 2006 takvim yılında sahte fatura düzenlemek suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafii ve katılan vekilinin temyiz itirazlarının incelenmesinde;
+5237 sayılı TCK’nın 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak yapılan yargılamada, toplanan deliller karar yerinde incelenip sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış,savunması inandırıcı gerekçelerle reddedilmiş incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanık müdafii ve katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2-Sanık hakkında 2007 takvim yılında sahte fatura düzenlemek suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafii ve katılan vekilinin temyiz itirazlarına gelince;
+a)Sahte fatura düzenlemek ve kullanmak suçunda suçun maddi konusunun fatura olması, 213 sayılı Vergi Usul Kanununun 227. maddesinin 3. fıkrasındaki ''Bu Kanuna göre kullanılan veya bu Kanunun Maliye ve Gümrük Bakanlığına verdiği yetkiye dayanılarak kullanma mecburiyeti getirilen belgelerin, öngörülen zorunlu bilgileri taşımaması halinde bu belgeler vergi kanunları bakımından hiç düzenlenmemiş sayılır'' şeklindeki düzenlemeye göre de faturaların Vergi Usul Kanununun 230. maddesinde öngörülen zorunlu bilgileri içermesinin gerekmesi, 2007 takvim yılında düzenlendiği iddia olunan faturaların dosya içine konulmadığının anlaşılması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından; suça konu fatura asıllarından kanaat oluşturacak sayıda temin edilip dosya arasına konulması, incelenerek kanunda öngörülen şekil şartlarını taşıyıp taşımadığının tespit edilmesi ve sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken eksik kovuşturma ile yetinilerek mahkumiyet kararı verilmesi,
+b) 5237 sayılı TCK’nın 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafii ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 18.01.2017 gününde oybirliği ile karar verildi.
