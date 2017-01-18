@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2015/15080 E. , 2017/251 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı avukat, davalının vekili sıfatıyla davalı adına bir kısım davayı takip ettiğini, davaların sonuçlandığını ancak vekalet ücretinin ödenmediğini, başlatılan takibe davalının haksız yere itiraz ettiğini ileri sürerek; itirazın iptaline ve %40 icra inkar tazminatına hükmedilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Davacı, davalının vekili sıfatıyla takip ettiği davaları sonuçlandırmasına karşın vekalet ücretinin ödenmemesi üzerine başlattığı takibe vaki itirazın iptali istemiyle eldeki davayı açmıştır. Taraflar arasında yazılı bir ücret sözleşmesinin düzenlenmediği dosya kapsamından anlaşılmaktadır. 1136 sayılı Avukatlık Kanununun 164/4 maddesinde, avukatlık ücretinin kararlaştırılmamış olduğu veya taraflar arasında yazılı ücret sözleşmesinin bulunmadığı yahut ücret sözleşmesinin belirgin olmadığı veya tartışmalı olduğu veya ücret sözleşmesinin ücrete ilişkin hükmünün geçersiz sayıldığı hallerde; değeri para ile ölçülebilen dava ve işlerde asgari ücret tarifelerinin altında olmamak koşuluyla ücret itirazlarını incelemeye yetkili merci tarafından avukatın emeğine göre ilâmın kesinleştiği tarihteki müddeabihin değerinin yüzde onu ile yüzde yirmisi arasındaki bir miktar avukatlık ücreti olarak belirleneceği hükmü öngörülmüştür. Avukatlık ücreti, işin niteliği, zorluk derecesi, işe harcanan zaman ve sarf edilen emek ve mesaiye göre Kanunda öngörülen oranlar dâhilinde takdir edilmelidir. Mahkemece, ... 5. Asliye Hukuk Mahkemesi’nin 2007/150 E sayılı dosyası ile açılan kira alacağına ilişkin alacak davası nedeniyle Avukatlık Kanunu’nun 164. maddesine göre dava değerinin %20’si oranında vekalet ücretine hak kazandığı kabul edilmiş ise de, üst sınırdan ücret takir edilmesine ilişkin gerekçe belirtilmemiştir. Davacı avukatın verdiği hizmet nedeniyle takdir edilen %20 oranındaki vekalet ücretinin yeterli gerekçe ile desteklenmeden kabulü hatalı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle temyiz olunan kararın davalı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 18/01/2017 gününde oybirliğiyle karar verildi.
