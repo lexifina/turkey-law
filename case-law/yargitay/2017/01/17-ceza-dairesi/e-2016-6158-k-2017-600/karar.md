@@ -1,0 +1,24 @@
+17. Ceza Dairesi 2016/6158 E. , 2017/600 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığını ihlal, mala zarar verme
+HÜKÜM : Mahkumiyet, temyiz isteminin reddine
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık ... hakkında müşteki ...'e yönelik mala zarar verme eylemleri nedeniyle zamanaşımı süresi içinde karar verilmesi mümkün görülmüştür.
+I-Sanık ... hakkındaki hükümlere yönelik vasisi ...'ın temyiz talebinin incelenmesinde;
+Yasal süre içinde temyiz başvurusunda bulunmayan sanık vasinin bu konudaki talebinin, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE,
+II-Sanık ...'ın hakkındaki hükümlerle ilgili olarak temyiz talebinin incelenmesinde;
+Denizli 4. Asliye Ceza Mahkemesi'nin 30/09/2014 tarih, 2012/913 Esas ve 2014/464 Karar sayılı kararının sanığın savunmasında belirttiği adrese 18/11/2014 tarihinde usulüne uygun olarak tebliğ edildiği halde sanığın CMUK'nun 310. maddesinde öngörülen bir haftalık süre geçtikten sonra 20/03/2015 tarihinde hükmü temyiz ettiği anlaşılmakla, sanığın Denizli 4. Asliye Ceza Mahkemesi'nin 12/03/2015 tarih, 2012/913 Esas ve 2014/464 Karar sayılı ek kararına karşı yaptığı temyiz isteminin CMUK'nun 317. maddesi uyarınca reddiyle usul ve kanuna uygun bulunan temyiz isteminin reddine dair hükmün ONANMASINA,
+III-Sanık ... hakkındaki işyeri dokunulmazlığını ihlal, hırsızlık ve mala zarar verme suçlarından kurulan hükümlerle ilgili olarak temyiz talebinin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1)Sanığın tekerrüre esas alınan mahkumiyet hükmünde, yaş küçüklüğü nedeniyle 5237 sayılı TCK’nın 31/3. maddesinin uygulanmış olması karşısında; anılan TCK’nın 58. maddesinin 5. fıkrası gereğince, aynı maddenin 6 ve 7. fıkralarının uygulanamayacağının gözetilmemesi,
+2)T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'nun temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından tekerrür ile ilgili bölümlerin çıkartılması ve yine hüküm fıkrasından “T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümden çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" cümlesinin eklenmesi suretiyle, eleştiri dışında, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA,
+IV-Sanık ... hakkında işyeri dokunulmazlığını ihlal, hırsızlık ve mala zarar verme suçlarından kurulan hükümlerle ilgili olarak temyiz talebinin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Hakkında çıkarılan yakalama emri üzerine savunması alınan ve adli sicil kaydı okunmayan sanık ... hakkında CMK'nın 226/2. maddesi uyarınca ek savunma hakkı verilmeden iddianamede uygulanması talep edilmeyen TCK'nın 58. maddesinin uygulanması suretiyle savunma hakkının kısıtlanması,
+2-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 18.01.2017 tarihinde oybirliğiyle karar verildi.
