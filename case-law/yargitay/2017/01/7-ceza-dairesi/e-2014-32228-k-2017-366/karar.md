@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2014/32228 E. , 2017/366 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine objektif koşullar yönünden engel hali bulunmayan, savunmasında hükmün açıklanmasının geri bırakılmasına karar verilmesini talep eden sanığa, dava konusu eşyanın ithalinde öngörülen ... vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarı olan 48.178,72 TL'nin kamu zararı olduğunun bildirilmesi gerekirken ... Müdürlüğü' nün eşyanın muhafaza, yükleme, boşaltma ve diğer sair giderler toplamı olarak belirttiği 15.760,00 TL' nin kamu zararı olduğunun bildirildiği ve kamu zararının karşılanmadığı gerekçesiyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verildiği anlaşılmış ise de; sanığın daha az miktarda bildirilen zararı karşılamayacağını ifade etmesi nedeniyle bu husus bozma nedeni yapılmamıştır.
+1- 24.11.2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK.nun 53.maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+5237 sayılı Türk Ceza Kanunu nun 53/4. maddesinde yer alan "Kısa süreli hapis cezası ertelenmiş veya fiili işlediği sırada onsekiz yaşını doldurmamış olan kişiler hakkında birinci fıkra hükmü uygulanmaz" hükmüne aykırı olarak, sanık hakkında erteli 10 ay hapis cezasına hükmolunduğu halde TCK 53/1.maddesi gereğince hak yoksunluklarına hükmedilmemesi,
+2- Sanık hakkında tayin olunan gün para cezasının adli para cezasına çevrilmesi sırasında uygulama maddesi olarak TCK 52/2 maddesinin gösterilmemesi suretiyle CMK'nun 232/6 maddesine muhalefet edilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi gereğince,
+1-Hükümden TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün çıkarılması, yerine “24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek 5237 sayılı TCK’nun 53/1-2-3 madde fıkralarının tatbikine,” ifadesinin eklenmesi,
+2- Hükmün 3. fıkrasında "52/1" ibaresinden sonra gelmek üzere "TCK; 52/2" ibaresinin eklenmesi ve diğer kısımlarının aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 18.01.2017 günü oybirliği ile karar verildi.
