@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2016/18328 E. , 2017/221 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan sanık ...’ın, 765 sayılı Türk Ceza Kanunu'nun 456/2, 457/1, 59 ve 40. maddeleri gereğince 2 yıl 2 ay 20 gün hapis cezası ile cezalandırılmasına dair, Diyarbakır 4. Asliye Ceza Mahkemesinin 20/10/1998 tarihli ve 1998/200 esas, 1998/700 sayılı kararına ilişkin adli sicil arşiv kaydının silinmesine dair aynı Mahkemenin 30/03/2016 tarihli ve aynı sayılı ek kararına karşı Adalet Bakanlığı'nın 15.11.2016 tarih ve 2016/10349 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 05.12.2016 tarih ve 2016/392554 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+5352 sayılı Adli Sicil Kanunu’nun 12. maddesi uyarınca arşiv kaydının silinmesine karar verilmiş ise de, 11/04/2012 tarihinden itibaren adli sicil ve arşiv kayıtlarının silinmesi işleminin münhasıran Adli Sicil ve İstatistik Genel Müdürlüğünce yapılması gerektiği gözetilmeden yazılı şekilde karar verilmesinde, isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; Diyarbakır 4. Asliye Ceza Mahkemesinin 30/03/2016 tarihli ve 1998/200 esas, 1998/700 sayılı ek kararının 5271 sayılı CMK'nin 309/4.maddesi gereğince kanun yararına BOZULMASINA; dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 18.01.2017 gününde oybirliğiyle karar verildi.
