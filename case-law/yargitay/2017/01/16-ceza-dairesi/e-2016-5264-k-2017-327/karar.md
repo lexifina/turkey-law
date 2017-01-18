@@ -1,0 +1,14 @@
+16. Ceza Dairesi 2016/5264 E. , 2017/327 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Başkalarına ait kimlik veya kimlik bilgilerini kullanma, 6136 sayılı Kanuna muhalefet
+Hüküm : 1-TCK'nın 268/1 maddesi delaletiyle 267/1, 62, 53 ve 58. maddeleri uyarınca mahkumiyet
+2- 6136 sayılı Kanunun 13/4, TCK'nın 62 ve 52.
+maddeleri uyarınca adli para cezası
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararı ile TCK'nın 53. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+2-Sanığın, sabıka kaydında yer alan ilamlardan en ağır cezayı içeren, Adana 11. Asliye Ceza Mahkemesinin, 28.07.2010 tarih ve 2010/600 E - 2010/1095 K. sayılı ilamındaki 1 yıl 13 ay hapis cezası tekerrüre esas alınması gerekirken, Kozan Ağır Ceza Mahkemesinin, 29.07.2011 tarih ve 2011/116 E - 2011/120 K. sayılı ilamındaki 1 yıl 6 ay 21 gün hapis cezasının tekerrüre esas alınmış olması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması
+gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükümdeki TCK'nın 53. maddesinin uygulanmasına ilişkin kısımlarının bütünüyle çıkarılarak, yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" ve tekerrür uygulanmasına ilişkin kısımların bütünüyle çıkarılarak, yerine “Sanığın sabıka kaydında yer alan ilamlardan, Adana 11. Asliye Ceza Mahkemesinin, 28.07.2010 tarih ve 2010/600 E - 2010/1095 K. sayılı ilamı içerisindeki 1 yıl 13 ay hapis cezası tekerrüre esas alınarak, sanığın TCK'nın 58/6. maddesi gereğince mükerrir sayılmasına ve cezasının infazından sonra hakkında denetimli serbestlik tedbiri uygulanmasına, CMUK'un 326/son maddesi uyarınca kazanılmış hak ilkesi gözetilerek, 5275 sayılı Kanunun 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverilme süresine eklenecek miktarın, Kozan Ağır Ceza Mahkemesinin, 29.07.2011 tarih ve 2011/116 E - 2011/120 K. sayılı ilamı içerisindeki 1 yıl 6 ay 21 gün hapis cezasının miktarının esas alınarak belirlenmesine” ibarelerinin eklenmesi suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18.01.2017 tarihinde oybirliğiyle karar verildi.
