@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/6379 E. , 2017/320 K.
+
+"İçtihat Metni"Davacılar ..., ..., Müflis ... Ltd. Şti. İflas İdaresi Adına Yetkili ... ile davalı ... Sigorta A.Ş (Eski Ünvanı:... Sigorta A.Ş) aralarındaki dava hakkında ... 1.Asliye Ticaret Mahkemesinden verilen 29.1.2013 gün ve 2012/208 2013/46 sayılı hükmün Dairenin 27.10.2014 gün ve 2013/19675-2014/14367 sayılı kararı ile düzeltilerek onanmasına karar verilmiş olup, süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 275,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 7,80 TL kalan red harcının karar düzeltme isteyen davacıdan alınmasına 19.1.2017 tarihinde oybirliğiyle karar verildi.
