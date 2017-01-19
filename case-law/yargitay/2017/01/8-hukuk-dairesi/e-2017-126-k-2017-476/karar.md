@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2017/126 E. , 2017/476 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Nüfus Kaydının İptali
+
+Kaydının iptali istenilen ...ın nüfusa tesciline dair tüm belgelerin (dosya içerisinde bulunan doğum tutanağı her ne kadar aslı gibidir onaylı ise de, tutanakta doğum olayını görenlerin imzası bulunmadığı gibi hastane baştabipliği tarafından onaya ilişkin bir bilgi de görülmediğinden açıklanan bu bilgilerin mevcut olup olmadığı da açıklanarak) nüfus müdürlüğünden getirtilerek dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine Geri Çevrilmesine karar verilmiş, ...Kaymakamlığı Nüfus Müdürlüğü yanıtında, Krd.Ereğli Nüfus Müdürlüğü tarafından ilgilinin doğum tutanağı aslından örnek düzenlenerek onaylanıp Alaplı Nüfus Müdürlüğüne gönderildiği ve tescil işlemlerinin de bu belgelere göre yapıldığı bildirilmiş, mahkemece Krd.Ereğlisi'nden belgeler getirtilmeden dosya iade edilmiştir. Mahkemece ...'ın nüfusa tesciline dair tüm belgelerin asıllarının yada onaylı örneklerinin tescili yapan ilk kurumdan temini ile dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine tekrar GERİ ÇEVRİLMESİNE, 19.01.2017 tarihinde oybirliğiyle karar verildi.
