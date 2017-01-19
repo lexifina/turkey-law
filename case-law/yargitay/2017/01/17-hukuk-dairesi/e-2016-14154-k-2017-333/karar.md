@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2016/14154 E. , 2017/333 K.
+
+"İçtihat Metni"
+Davacılar ..., ..., ... ile davalılar... Sigorta A.Ş, ..., ..., ... ve ... aralarındaki dava hakkında .... 14. Asliye Hukuk Mahkemesinden verilen 14.11.2013 gün ve 2011/554-2013/456 sayılı hükmün Dairenin 11.02.2016 gün ve 2014/7248-2016/1562 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalı ...Ş, ... ve davacılar vekilleri tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+1-Dosya içeriğine, belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre kararın gerekçesinde de gösterildiği üzere ...'in destek tazminatının 27.854,76 TL, ...'in destek tazminatının 32.230,35 TL olmasına, işletenin hukuki sorumluluğunu üstlenen davalı HDİ Sigortanın da poliçedeki 150.000.-TL limiti aşmamak koşuluyla bu meblağlardan sorumlu olmasına, mahkemenin hüküm fıkrasının 3 nolu bendinin bu şekilde anlaşılması gerekmesine göre davalı ...ve davalı ...'ın tüm karar düzeltme itirazlarının reddi gerekmiştir.
+2-Davacıların karar düzeltme itirazlarına gelince;
+Davacılar, dava dilekçesinde manevi tazminattan sigorta dışındaki davalıların sorumlu olmasını talep ettiklerinden davalı ... yararına manevi tazminat için vekalet ücreti taktir edilmemesi yerinde olduğundan davacılar vekilinin bu yöne ilişkin karar düzeltme itirazının kabulüyle, Dairemiz bozma ilamının (3) nolu bendinin ilamdan çıkartılmasına karar vermek gerekmiştir.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenle davalılar ... ve sigorta şirketi vekilinin karar düzeltme itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenle davacılar vekilinin karar düzeltme itirazlarının kabulüyle Dairemizin 2014/7248 Esas-2016/1562 Karar sayılı ilamının 3 nolu bendinin ilamdan çıkartılmasına, 1 nolu bendine ise "davalı ...nin tüm temyiz itirazlarının reddine" karar verildiğinin dercine, 275,00 TL para cezasının davalılar ... ve ...den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 56,20 TL fazla alınan tashihi karar peşin harcının davalılar ... ve ...ye geri verilmesine ve tashihi karar peşin harcının istek halinde davacılara geri verilmesine, 19/01/2017 tarihinde oybirliğiyle karar verildi.
+
+.
