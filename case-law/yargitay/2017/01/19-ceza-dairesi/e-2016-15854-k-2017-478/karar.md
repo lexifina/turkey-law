@@ -1,0 +1,8 @@
+19. Ceza Dairesi 2016/15854 E. , 2017/478 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Sanığın üzerine atılı bulunan mal ve kazançtaki artışı bildirmemek eylemi, 2004 sayılı İİK'nın 339. maddesi uyarınca disiplin hapsi cezası ile yaptırım altına alınmış olup, aynı Kanun'un 353. maddesinin birinci fıkrasına göre disiplin veya tazyik hapsi olan suçlardan dolayı verilen kararların itiraz yasa yoluna tabi olması nedeniyle, 03.02.2016 havale tarihli temyiz talebi itiraz olarak değerlendirilerek, şikayetçi vekilinin dilekçesi hakkında itirazı inceleyecek mercii tarafından karar verilmek üzere dosyanın incelenmeksizin iadesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 19/01/2017 tarihinde oybirliğiyle karar verildi.
