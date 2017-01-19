@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2016/18783 E. , 2017/310 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı mahkemenin görevsizliğine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalıların işleteni, sürücüsü ve zorunlu mali sorumluluk sigortacısı olduğun aracın kazasında müvekkilinin yaralandığını ve malul kaldığını açıklayıp maddi-manevi tazminatın tahsiline karar verilmesini talep etmiştir.
+Mahkemece, davalılar arasında zorunlu mali sorumluluk sigortacısının bulunduğu, düzenlenen sigorta poliçesinin Türk Ticaret Kanunu’nun 1483 vd. maddelerinde düzenlendiğinden ticari dava olduğu, davaya bakma görevinin ticaret mahkemesine ait olduğu gerekçesiyle mahkemenin görevsizliğine, karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava trafik kazasından kaynaklanan cismani zarara dayalı tazminat istemine ilişkindir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine, karar vermek gerekmiştir.
+2-6100 sayılı HMK'nın 331/2.maddesinde düzenlenen “Görevsizlik, yetkisizlik veya gönderme kararından sonra davaya bir başka mahkemede devam edilmesi hâlinde, yargılama giderlerine o mahkeme hükmeder. Görevsizlik, yetkisizlik veya gönderme kararından sonra davaya bir başka mahkemede devam edilmemiş ise talep üzerine davanın açıldığı mahkeme dosya üzerinden bu durumu tespit ile davacıyı yargılama giderlerini ödemeye mahkûm eder.” hükmü karşısında mahkemece davalı
+lehine vekalet ücretine hükmedilmemesi gerekirken yazılı olduğu şekilde karar verilmesi doğru değil, bozma sebebi ise de bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3/2 maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7 maddesi uyarınca hükmün düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının REDDİNE, 2 nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasında yer alan 4. bendin tümden hükümden çıkarılarak hükmün bu şekli ile DÜZELTİLEREK ONANMASINA ve peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 19.1.2017 gününde oybirliğiyle karar verildi.
