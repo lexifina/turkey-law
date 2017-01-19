@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2016/16882 E. , 2017/345 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVACILAR : ... mirasçıları; 1-... 2-... 3-... 4-... 5-... vekilleri Avukat ...
+
+Taraflar arasındaki dava sonucunda mahkemece kurulan hükmün Dairemizce bozulması üzerine, verilen direnme kararına ilişkin dava dosyası 02/12/2016 tarihinde yürürlüğe giren 6763 sayılı Kanunun 45. maddesi ile 6100 sayılı HMK’ na eklenen geçici 4/2. maddesi uyarınca Yargıtay Hukuk Genel Kurulu tarafından Dairemize gönderilmiş olmakla, dosyadaki kağıtlar okunup gereği düşünüldü:
+Dava, haksız fiil nedeniyle manevi tazminat istemine ilişkindir. Mahkemenin, davanın kısmen kabulüne dair 14/12/2011 gün, 2010/155 esas, 2011/653 karar sayılı ilk kararı, Dairemizin 04/03/2013 gün, 2012/3802 esas, 2013/3748 karar sayılı ilamı ile; "..gerçekleşen zamanaşımı nedeniyle davanın reddine karar verilmesi gerektiği..." gerekçesiyle bozulmuştur.
+Mahkemece; harç makbuzuna göre davanın 25/02/2010 tarihinde açıldığı ve zamanaşımına uğramadığı gerekçesi ile önceki kararda direnilmesine karar verilmiştir.
+Dosyanın yeniden yapılan incelemesinde; olay tarihinin 02/03/2005, dava tarihinin ise; 25/02/2010 olduğu, uzamış ceza zamanaşımı süresinin dava tarihi itibariyle dolmadığı, Dairemizce dava tarihinin tespitinde maddi hata yapıldığı, açıklanan nedenlerle direnme kararının yerinde olduğu anlaşıldığından 6763 sayılı Kanun'un 45. maddesi ile 6100 sayılı HMK'na eklenen geçici 4/4. maddesi uyarınca Dairemiz kararının düzeltilerek, yerel mahkeme kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Kararın onanması gerekir ise de, bozulmuş bulunduğundan Dairemizin 04/03/2013 gün ve 2012/3802 esas, 2013/3748 karar sayılı ilamının yukarıda yazılı olan gerekçe ile kaldırılmasına, dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalıların yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 19/01/2017 gününde oybirliğiyle karar verildi.
