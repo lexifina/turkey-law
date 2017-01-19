@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2016/8821 E. , 2017/315 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+Sanık hakkında, 25.07.2011 tarihinde borcundan dolayı elektriğin kesilerek sayacın mühürlendiği ve 10.12.2012 tarihinde yapılan kontrol sırasında mühür fekki yaparak kullandığının iddia edilmesi, suç tutanağında, sayacın mahallinde mühürlendiğine ilişkin bir ibarenin olmaması ve mühürleme tutanağının dosya içerisinde mevut olmaması nedeniyle, gerçeğin kuşkuya yer bırakmayacak şekilde belirlenmesi ve suç unsurlarının tespiti bakımından; 5237 sayılı TCK'nun 203/1. maddesinde düzenlenen mühür bozma suçunun oluşması için önceden yapılmış usulüne uygun mühürleme ve tutanağın bulunması gerektiği cihetle, katılan kurumdan 25.07.2011 tarihli mühürleme işlemine dayanak oluşturan mühürleme belgesinin aslı veya onaylı örneğinin getirtilmesi, mühürleme işlemini yapan tutanak mümzilerinin mahallinde sayaç üzerinde fiilen mühürleme işlemi yapılıp yapılmadığı hususunda tanık olarak beyanları alınarak mühürleme işleminin ilgilisine tebliğinin suçun unsurunu oluşturmadığı da gözetilerek sanığın hukuki durumunun tayin ve takdiri yerine, eksik inceleme ve özelleştirmenin mühürlemeden sonra yapıldığı gözetilmeksizin mühürlemeyi yapan kurumun özelleştiğinden bahisle yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 19.01.2017 gününde oybirliği ile karar verildi.
