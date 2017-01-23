@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/27940 E. , 2017/826 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlular aleyhine kambiyo senetlerine mahsus haciz yolu ile icra takibine geçildiği, borçlulardan ...'ın, icra mahkemesine başvurusunda; borcunun olmadığını, senet üzerindeki borç miktarında yazı ve rakam arasında fark olduğunu, yazıyla belirtilen miktara itibar olunması gerektiğini ileri sürerek takibin iptalini talep ettiği, mahkemece, senedin yazı kısmında "otuzbeş TL” yazdığından bahisle istemin kısmen kabulüne karar verildiği görülmektedir.
+6102 sayılı TTK'nun 778. maddesi göndermesi ile bonolar hakkında da uygulanması gereken aynı Kanun'un 676/1. maddesine göre; senet bedeli hem yazı hem de rakamla gösterilir ve iki bedel arasında fark bulunursa yazı ile gösterilen bedele itibar olunur.
+Dayanak bononun incelenmesinde; senet bedelinin, rakam kısmında "35.000", yazı kısmında ise "otuzbeş" olarak belirtildiği görülmektedir. Her ne kadar TTK'nun 676/1. maddesi uyarınca, yazı ile gösterilen miktarın dikkate alınacağı hükme bağlanmışsa da, senedin düzenlenme tarihindeki Türk Lirasının değeri gözönüne alındığında hiçbir alım gücü olmayan 35 TL üzerinden bono düzenlenmesi hayatın olağan akışına uygun düşmediği gibi, bu yöndeki kabul, aşırı şekilcilik olup, ağır hak kaybına neden olacaktır.
+O halde, mahkemece borçlunun itirazının reddine karar verilmesi gerekirken, yazılı gerekçeyle istemin kısmen kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 23/01/2017 gününde oybirliğiyle karar verildi.
