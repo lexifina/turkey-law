@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2016/9746 E. , 2017/653 K.
+
+"İçtihat Metni"Genel güvenliği tehlikeye sokacak şekilde kasten silahla ateş etme suçundan sanık ... hakkında 26.06.2008 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce Bozulması üzerine TCK.nun 170/1-c. madde ve fıkrası uyarınca hükümlülüğüne dair; İNEGÖL 1. Asliye Ceza Mahkemesinin 09.05.2016 gün ve 2016/175 esas, 2016/324 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+1- Oluşa ve tüm dosya kapsamına göre; Sanık ... ile inceleme konusu olmayan diğer sanıklar ... ve ...’in olay tarihinde mağdur ...'iyi darp ettikten sonra sanık ...’in av tüfeğini evden alarak mağduru korkutmak amacıyla mağdurun evine doğru bir el ateş ettiği olayda, sanığın eyleminin TCK.nun 106/2-a madde ve fıkrasında tanımlanan silahla tehdit suçunu oluşturup oluşturmayacağı tartışılmadan yazılı şekilde genel güvenliğin kasten tehlikeye sokulması suçundan mahkumiyet hükmü kurulması,
+2- Kabul ve uygulama göre de: Bozmadan önce 14.04.2014 tarihli karar ile sanık hakkında verilen hapis cezası adli para cezasına çevrilmekle aleyhe temyiz yasa yoluna başvuru bulunmadığı gözetilip, kazanılmış hak nedeniyle infazın 3000 TL adli para cezası üzerinden yapılması yerine yazılı şekilde hüküm kurulması,
+Yasaya aykırı sanığın, temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321 ve 326/son maddeleri uyarınca BOZULMASINA, 23.01.2017 gününde oybirliğiyle karar verildi.
