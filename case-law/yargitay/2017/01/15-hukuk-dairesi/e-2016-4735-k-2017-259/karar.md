@@ -1,0 +1,29 @@
+15. Hukuk Dairesi 2016/4735 E. , 2017/259 K.
+
+"İçtihat Metni"
+Mahkemesi :Ticaret Mahkemesi
+Vek. Av. ...
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanmakta olup, davacı taşeronun davalı yüklenici ile yaptığı gemi techiz, imalât ve montaj işleri sözleşmesi gereğince hakedişlerden yapılan teminat kesintisi alacağının tahsili istemine ilişkindir.
+Mahkemece taraflar arasındaki sözleşmenin 37. maddesindeki düzenleme gereğince, davalı süresi içinde tahkim ilk itirazında bulunduğu ve itirazında haklı olduğundan HMK'nın 413/1 ve 116/1-b maddesi gereğince tahkim itirazının kabulüne ve davanın usulden reddine dair verilen karar, davacı vekilince temyiz edilmiştir.
+Gerçek ya da tüzel kişiler arasında çıkan uyuşmazlıklarda asıl olan uyuşmazlığın devletin bünyesindeki yargı organları-mahkemeler tarafından çözülmesidir. Alternatif uyuşmazlık çözüm yolları arasında sayılan arabulucuk, tahkim, hakem, bilirkişi vs. gibi yollarla uyuşmazlıkların çözümü tarafların serbest iradesi ya da bu yola başvurmayı zorunlu kılan yasa hükmünün varlığına bağlıdır.
+Tahkim yolu, uyuşmazlıkların çözümünde tarafların devlet yargısı yerine hakem olarak adlandırılan özel kişileri görevli ve yetkili kılmalarını ifade eder. Bunun sonucu olarak tahkim çözüm yoluna gidilebilmesi için tarafların tahkim sözleşmesi yapmaları ya da düzenledikleri sözleşmede tahkim şartının bulunması gerekir. Tahkim anlaşması veya tahkim şartındaki uyuşmazlığın hakem veya hakemler kurulunca çözümlenmesine ilişkin irade beyan ve açıklaması tahkim şartı sözleşmesinin temel unsurudur. Tahkim şartı veya anlaşmasının geçerli olabilmesi için yanların tahkim iradesini açıkladıkları tahkim şartı ya da sözleşmede tartışma ve karışıklığa neden olmayacak biçimde açık ve kesin olarak belirtmiş olmaları zorunludur. Dairemiz ve yerleşik Yargıtay içtihatlarında geçerli bir tahkim şartı varlığı veya tahkim anlaşmasının geçerli sayılabilmesi için uyuşmazlığın kesin olarak hakemde çözüleceğinin kararlaştırmış olması gerektiği kesin iradeyi ortadan kaldıran ya da zayıflatan kayıtların tahkim sözleşmesi veya şartını geçersiz-hükümsüz kılacağı kabul edilmektedir. Taraflar sözleşmeden kaynaklanan uyuşmazlıkların tümünün tahkim yoluyla çözülebileceğini kararlaştırabilecekleri gibi sadece bir bölümünün tahkim yoluyla çözülebileceğini de kararlaştırabilirler.
+Bu açıklamalardan sonra somut olaya gelince, taraflar arasında imzalanan 03.09.2007 tarihli kapağında 079/2007-4 tarih ve tersane inşaat numarası yazılı sözleşmenin
+.
+
+anlaşmazlıkların çözümü başlıklı 37. maddesinde aynen "şirketle yüklenici arasında bu sözleşmenin uygulanmasından doğabilecek her türlü anlaşmazlıklar hakemlik yoluyla çözülecektir. Tarafların seçecekleri hakemler kendi aralarında kabul edecekleri üçüncü kişiyi seçecekler ve bu kurulun vereceği karar geçerli olacaktır. Hakemler . üyesi olacaklar ve hakemlik masrafları yüklenici tarafından karşılanacaktır. Hakemlik yoluyla çözülmesi mümkün olmayan hususlarda ve sözleşme ve eklerinde belirtilen durumlarda başvuru makamı İstanbul mahkemeleri ve icra daireleridir. " denilmek suretiyle sözleşmeye tahkim şartı konulmuştur.
+Az yukarıda belirtildiği gibi taraflar sözleşmenin bir kısmının uygulanmasından çıkan uyuşmazlıkların tahkim yoluyla çözülmesini kararlaştırabilirlerse de; eldeki davanın dayanağı sözleşmenin tahkim şartını içeren 37. maddesinin birinci fıkrasında sözleşmenin uygulanmasından doğabilecek her türlü anlaşmazlıklar hakemlik yoluyla demek suretiyle sözleşmeden doğan uyuşmazlıkların tümünün tahkim yoluyla çözümünü kararlaştırdıktan sonra, üçüncü fıkrasında hususlarda ve kelimelerinden sonra "sözleşme ve eklerinde belirtilen durumlarda başvuru makamı İstanbul mahkemeleri ve icra daireleri" demek suretiyle tahkim şartının sözleşmenin bir kısmıyla ilgili olmadığı ve bu hallerde mahkemelerin ve icra dairelerinin görevli olduğunu belirtmek suretiyle tahkim iradelerinin mutlak ve kesin olmadığını ortaya koymuşlardır.
+Bu durumda mahkemece sözleşmenin uygulanmasından doğan tüm uyuşmazlıkların tahkim yoluyla çözümlenmesi kararlaştırıldıktan sonra sözleşme ve eklerinde belirtilen durumlarda başvuru makamlarının İstanbul mahkemeleri ve icra daireleri olduğu kabul edilmek suretiyle şeklinde konulan kaydın tahkim iradesinin mutlak ve kesin olmadığı ve bu kaydın tahkim şartını hükümsüz kıldığı kabul edilerek tahkim ilk itirazı reddedilip işin esası incelendikten sonra sonucuna uygun bir karar verilmesi yerine, yanlış değerlendirme yapılarak davanın usulden reddi doğru olmamış, kararın bozulması uygun bulunmuştur.
+SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile kararın yararına BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, karar düzeltme yolu kapalı olmak üzere 23.01.2017 gününde oyçokluğuyla karar verildi.
+.
+
+- K A R Ş I O Y -
+
+6100 sayılı HMK'nın 412/1 maddesine göre "Tahkim Sözleşmesi, tarafların, sözleşme veya sözleşme dışı bir hukuki ilişkiden doğmuş veya doğabilecek uyuşmazlıkların tamamı veya
+.
+
+bir kısmının çözümünün hakem veya hakem kuruluna bırakılması hususunda yaptıkları anlaşmadır. Sözleşmenin 37. maddesinde .... sözleşmenin uygulanmasından doğabilecek her türlü anlaşmazlıklar hakemlik yoluyla çözülecektir.... Hakemlik yoluyla çözülmesi mümkün olmayan hususlarda ve sözleşmelerinde belirtilen durumlarda başvuru makamı.Daireleridir." şeklindeki ayrık durumlar Hakemde çözülmesi mümkün olmayan kısma ilişkin olup hakem şartını ortadan kaldırmayacağından HMK'nın 412/1. maddesindeki uyuşmazlığın kısmen dahi tahkim yoluyla çözülmesine imkân veren hükme aykırı düşeceği kanaatıyla çoğunluk görüşüne katılamıyoruz.
