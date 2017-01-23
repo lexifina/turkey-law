@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2014/32417 E. , 2017/648 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık ... yönünden yapılan temyiz incelemesinde:
+İncelemeye konu Osmaniye 1. Asliye Ceza Mahkemesi'nin 2012/548 E. 2012 / 571 K. Sayılı dosyası ile Nurdağı Asliye Ceza Mahkemesi'nin 2012/1318 E. - 2012/829 K. sayılı dosyalarında sanık hakkında aynı neviden suç nedeniyle kamu davasının açılmış olduğu anlaşıldığından, bu suçlar arasında iddianame ile kesinti bulunmadığı gibi Yargıtay Ceza Genel Kurulu'nun 08.04.2014 gün ve 2013/7-591 E. - 2014/171 Karar sayılı kararında belirtildiği şekilde, suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işlendikleri yer ve işlenme tarih aralıkları, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler birlikte değerlendirildiğinde sanık hakkında TCK.nun 43. maddesinin uygulanıp uygulanmayacağının karar yerinde tartışılması gerekli olup, söz konusu dava dosyaları ve varsa başka benzer dosyaları araştırılıp birleştirilerek delillerin birlikte değerlendirilmesi gerektiğinin gözetilmemesi,
+Sanık ... yönünden yapılan temyiz incelemesinde:
+Ele geçen eşyanın niteliğine ve suç tarihine göre, sanığın 5752 sayılı Yasa ile değişik 4733 sayılı Yasa'nın 8/4. maddesi uyarınca cezalandırılması gerektiği gözetilmeksizin yazılı şekilde hüküm tesisi,
+Sanığın talimat yoluyla alınan savunmasında, hakkında hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmasını talep etmesi ve hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmasına engel halin bulunmaması hususları nazara alınarak kovuşturma aşamasında alınan ve sanığın lehine olan bilirkişi raporunda belirtilen cif değeri esas alınarak düzenletilecek kaçak eşyaya mahsus tespit varakası talimat evrakına eklenmek suretiyle ...'nce tespit edilen eşyanın ithalinde öngörülen ... vergileri ve diğer eş etkili vergiler ile mali yükler toplamından oluşan ... vergilerinin kamu zararı olduğunun sanığa bildirilmesi ve sonucuna göre gerektiğinde 5271 sayılı CMK'nun 231/9 maddesi hükümleri gözetilerek bir karar verilmesi gerekirken bu eksiklik
+giderilmeden ve zarar usulünce bildirilmeden, zarar giderilmediğinden bahisle hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Adli para cezasının bir gün karşılığının saptanması sırasında uygulama maddesi olan TCK.nun 52/2. maddesi yerine TCK.nun 50/1. maddesinin yazılması suretiyle CMK.nun 232/6. maddesine aykırı davranılması,
+Suçtan doğrudan zarar görmeyen ve katılma hakkı bulunmayan ...'nin davaya katılan olarak kabul edilip lehine vekalet ücretine hükmolunması,
+Yasaya aykırı, sanıkların, o yer Cumhuriyet Savcısının ve malen sorumlunun temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 23.01.2017 günü oybirliğiyle karar verildi.
