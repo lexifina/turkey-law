@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/324 E. , 2017/826 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan sanığın beraatine ilişkin hüküm, C.Savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ile babası olan ve vefat eden ...'nin, katılan bankadan 26.000 TL kredi aldıkları, bahse konu kredinin ödemesinin yapılmaması nedeniyle katılan banka tarafından sanık hakkında icra takibi yapıldığı ve bu takip kapsamında yapılan yazışmalarda, kredi alınmasına esas belge içeriklerinin gerçeği yansıtmadığının öğrenildiği zira kredi alınmasında, sanık ve babası adına taşınmazlar bulunduğunun bildirilmesine rağmen, icra takibi kapsamında yapılan yazışmada, bahse konu taşınmazların bulunmadığının belirtildiği, sanığın kendisinin ve babasının taşınmazı bulunmadığı halde varmış gibi belgelerin teminlerinin sağlanarak kredinin tahsisinin yapılmasına neden olduğu ve menfaat sağladığı, sanığın bu şekilde nitelikli dolandırıcılık suçunu işlediği iddia olunan olayda; sanığın ibraz ettiği kayıtların tapusuz taşınmazlarla ilgili olduğu, başvuruya dayanak yapılan belgenin aksinin rahatlıkla tespit edilebileceği ayrıca söz konusu kredi için alınan traktör üzerine de rehin konulduğu ve söz konusu kredi bedelinin 18/04/2011 tarihinde sanık tarafından defaten ve derhal ödenmiş olması karşısında dolandırıcılık suçunun yasal unsurlarının oluşmadığı gerekçesine dayanan mahkemenin kabulünde isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suç yönünden gerekçesi gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, C.Savcısının beraat kararının usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün ONANMASINA, 23/01/2017 tarihinde oybirliğiyle karar verildi.
