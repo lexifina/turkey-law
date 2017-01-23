@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2015/12556 E. , 2017/422 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 4. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 10/07/2015 tarih ve 2014/285-2015/157 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili; müvekkilinin “...” ibareli tescilli tanınmış seri markaların sahibi olduğunu, davalının müvekkili markalarıyla iltibas yaratacak ve haksız yarar sağlayacak şekilde 2012/75292 numaralı “... ... Yöresel” ibareli ve 29. sınıf malları içeren marka tescil başvurunda bulunduğunu, başvurusunun ilanı üzerine iltibas ve tanınmışlık vakıalarına dayalı olarak itirazlarının önce Markalar Dairesi ve nihai olarak da YİDK tarafından reddedildiğini ileri sürerek YİDK kararının iptaline ve dava konusu marka tescil talebinin reddine karar verilmesini talep ve dava etmiştir.
+Davalı ... vekili; YİDK kararının hukuka uygun olduğunu savunarak davanın reddini istemiştir.
+Davalı şirket vekili; müvekkili başvurusu ile davacı markalarının benzer olmadığını savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre; dava konusu başvuru ile davacı markaları arasında biçim, düzenleme ve tertip tarzı itibariyle görsel, sescil ve anlamsal olarak ortalama tüketicileri iltibasa düşürecek derecede bir benzerlik olmadığı, başvuru ile davacı markaları arasında işletmesel bağlantıyı tesis eden herhangi bir unsurun bulunmadığı, ayrıca davacının markalarının tanınmış olduğu iddiasını kanıtlanmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 3,70 TL temyiz ilam harcının temyiz edenden alınmasına, 23/01/2017 tarihinde oybirliğiyle karar verildi.
