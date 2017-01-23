@@ -1,0 +1,13 @@
+19. Hukuk Dairesi 2016/6467 E. , 2017/289 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Ticaret Mahkemesi Sıfatıyla )
+
+Taraflar arasındaki ayıplı malın iadesi ve alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R-
+Davacı vekili, müvekkilinin pasta fırını işlettiğini, davalı firmadan işi gereği ihtiyaç duyduğu fırını ve iki adet tepsisini 21.650,00.-TL'ye satın aldığını, parasının tümünü ödediğini, fırının randımanlı çalışmamasından dolayı 4 kez servis çağrıldığını fakat arızanın giderilemediğini, arızanın imalattan kaynaklı giderilemeyecek bir arıza olduğuna kanaat getirerek sözleşmeden dönme ve bedel iadesi talep hakkını kullandıklarını, davalının talebi karşılamadığını, yapılan ödemenin, ödeme tarihinden itibaren avans faizi ile iadesini talep ve dava etmiştir.
+Davalı vekili, yetkiye ve göreve itiraz etmiş, davanın davalının ikametgahı mahkemesinin yetkili bulunduğunu, tarafların tüketici olmayıp tacir olduğunu, uyuşmazlığın ticaret mahkemesinde görülmesi gerektiğini, esas yönden ise bu malın ayıplı olması halinde süresinde ihbar yükümlülüğünün yerine getirilmediğini, ürünün davacıya teslim tarihinin faturadan da önce olup faturaya göre dahi talebin zamanaşımına uğradığını belirterek, davanın reddini istemiştir.
+Mahkemece yapılan yargılama ve benimsenen bilirkişi raporuna göre, ürünün taahhüt edilen teknik şartları taşımadığı, fırının gizli ayıplı olduğu gerekçesiyle fırının davalıya iadesine, davalıya ödenen paranın yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+TTK.'nın 23/1-c maddesindeki “ malın ayıplı olduğu teslim sırasında açıkça belli ise alıcı iki gün içinde durumu satıcıya ihbar etmelidir. Açıkça belli değilse alıcı malı teslim aldıktan sonra sekiz gün içinde incelemek veya incelettirmekle ve bu inceleme sonucunda malın ayıplı olduğu ortaya çıkarsa, haklarını korumak için durumu bu süre içinde satıcıya ihbarla yükümlüdür. Diğer durumlarda, Türk Borçlar Kanunu'nun 223 üncü maddesinin ikinci fıkrası uygulanır.” düzenlemesi gereğince mahkemece ayıp ihbarının süresinde yapılıp yapılmadığı araştırılarak sonucuna göre karar verilmesi gerekirken eksik inceleme sonucunda yazılı şekilde karar verilmesi doğru görülmemiş, hükmün bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 23/01/2017 gününde oybirliğiyle karar verildi.
