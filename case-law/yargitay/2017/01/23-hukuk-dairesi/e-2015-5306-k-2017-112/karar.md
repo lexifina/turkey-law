@@ -1,0 +1,17 @@
+23. Hukuk Dairesi 2015/5306 E. , 2017/112 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : Asliye Ticaret Mahkemesi
+
+Davacıların açmış olduğu iflasın ertelenmesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde müdahil ... .... A.Ş. vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili dava dilekçesinde; 2008 yılında meydana gelen ekonomik krizin davacı şirketleri iflasın eşine getirdiğini, nakit akışlarının durduğunu, alınmış olan yeni işler bulunduğunu ve bu işlerden sağlanacak gelirlerle müvekkil şirketlerin borçlarının yapılandırmasının sağlanacağını, davacı şirketlerin tüm borçlarını ödeyecek vadeli alacaklarının olduğunu, davacı şirketlerin zora düştüklerini ve borca batık hale geldiklerini ileri sürerek, davacı şirketlerin İİK'nın 179. maddesi gereğince iflaslarının bir yıl süre ile ertelenmesine karar verilmesini talep etmiştir.
+Müdahiller, davanın reddini istemiştir.
+Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; davacı şirketlerin borca batık durumda oldukları, iyileştirme projelerinin ciddi ve inandırıcı olduğu ve buna göre borca batıklıktan kurtulmalarının mümkün olduğu, şirketlerin mevcut iş hacmi itibariyle iflasının ertelenmesinin alacaklıların durumunu kötüleştirmeyeceği, erteleme sonucunda alacaklıların alacaklarına kavuşma ihtimalinin daha da artacağı gerekçesiyle, davanın kabulüne karar verilmiştir.
+Karar, müdahil ... .... A.Ş. vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, müdahil vekilinin davacı ... .... ve .... .... Sanayi ve Ticaret Ltd. Şti'ne yönelik temyiz itirazları yerinde görülmemiştir.
+2-Davacılar .... .... ... ....i ve Ticaret A.Ş. İle ... .... Sanayi ve Ticaret A.Ş.'ye yönelik temyiz itirazlarına gelince; mahkemece bu şirketlerin de borca batık olduğu ve iyileştirme projesine göre borca batıklıktan kurtulma ihtimallerinin olduğu gerekçesiyle iflaslarının 1 yıl süreyle ertelenmesine karar verilmiş ise de şirketlerin borca batıklığının tespitinde izlenen yöntem doğru olmamıştır. Davacı şirketlerin grup şirketler olduğu dikkate alındığında, grup şirketler açısından kefalet ilişkisi borca batıklığın tespiti açısından kötüye kullanabilmekte ve bir
+.
+borca ilişkin kefaletin birden fazla şirketin pasif hesabında gösterilmesi nedeniyle bir borçtan dolayı grup şirketlerin tamamı şirketler kayden borca batık hale gelmektedir. Bu durumda, grup şirketlerde borcun asıl borçlu şirket pasifinde gösterilmesi, ayrıca borca kefil olan grup şirketin pasifinde kefil olunan bu borca yer verilmeden borca batıklığın hesaplanması ve grup şirketlerin bu şekilde yapılan hesaplama sonucu borca batık olmadığı tespit edilirse bu şirketler bakımından davanın reddine karar verilmesi gerekirken, yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, müdahil ... ..... A.Ş. vekilinin davacı ... ....ve .... ....Ltd. Şti.'ne yönelik temyiz itirazlarının reddiyle, hükmün ONANMASINA, (2) numaralı bentte açıklanan nedenlerle, diğer davacılara yönelik temyiz itirazlarının kabulü ile hükmün, anılan müdahil yararına BOZULMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere, 23.01.2017 tarihinde oybirliğiyle karar verildi.
