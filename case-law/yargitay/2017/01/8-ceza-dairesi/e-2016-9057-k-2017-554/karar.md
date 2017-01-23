@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2016/9057 E. , 2017/554 K.
+
+"İçtihat Metni"Genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme suçundan sanık ... hakkında 13.07.2010 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 170/1-c madde ve fıkrası uyarınca hükümlülüğüne dair; GEBZE 3. Asliye Ceza Mahkemesinin 01.12.2014 gün ve 2008/714 esas, 2010/748 ek karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+
+Oluşa ve tüm dosya kapsamına göre; Kız kardeşi ...'ın, olay tarihinde mağdur ...'ın yeğeni olan ... ile kaçması nedeniyle sinirlenip akrabası ...'ın evinde bulunan av tüfeğini aldıktan sonra mağduru korkutmak amacıyla mağdurun evine doğru üç el ateş eden sanığın eyleminin TCK.nun 106/2-a madde ve fıkrasında tanımlanan silahla tehdit suçunu oluşturacağı gözetilmeden, suç vasfında yanılgıya düşülerek yazılı şekilde genel güvenliğin kasten tehlikeye sokulması suçundan mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321 ve 326/son maddeleri uyarınca BOZULMASINA, 23.01.2017 gününde oybirliğiyle karar verildi.
