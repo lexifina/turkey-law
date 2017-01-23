@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2016/19436 E. , 2017/640 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü :
+Katılan vekilinin, yalnızca katılan kurum lehine vekalet ücreti verilmemesini temyiz ettiği, hükmün diğer yönleriyle ilgili herhangi bir temyiz isteminin bulunmadığı anlaşılmakla;
+Yargıtay Ceza Genel Kurulu'nun 22/10/2013 tarihli, 2012/11-1322 E. ve 2013/421 K. sayılı kararında açıklandığı gibi, hükmün yalnız katılan ya da vekili tarafından vekalet ücretine hükmedilmediğinden bahisle temyiz edilmesi durumunda, temyiz incelemesi de yalnızca vekalet ücreti ile sınırlı olarak yapılacağından, katılan vekilinin “vekalet ücretine hükmedilmesi gerektiğine” ilişkin talebi ile sınırlı olarak yapılan incelemede;
+Kamu davasına katılma üzerine, vekili bulunan katılan lehine hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin ikinci kısım ikinci bölümünde belirlenen avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları ve tebliğnamedeki düşünce bu bakımdan yerinde görüldüğünden hükmün bu sebepten dolayı 1412 sayılı CMUK'nın 321. maddesi gereğince istem gibi BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücreti Tarifesinin 13/1. maddesi gereğince 1.500,00 TL maktu vekalet ücretinin sanıktan alınarak katılana verilmesine karar verilmek suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 23/01/2017 tarihinde oybirliğiyle karar verildi.
