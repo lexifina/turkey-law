@@ -1,0 +1,16 @@
+20. Hukuk Dairesi 2016/14297 E. , 2017/429 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki davada ... 7. Asliye Hukuk ve ... 3. Tüketici Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+Dava, kat karşılığı inşaat sözleşmesinin feshi, sözleşmenin tapudan terkini ve tazminat istemine ilişkindir.
+... 7. Asliye Hukuk Mahkemesince; uyuşmazlığın tüketici işleminden kaynaklandığı gerekçesi ile görevsizlik kararı verilmiştir.
+... 3. Tüketici Mahkemesince ise; davacının tüketici tanımına uymadığı gerekçesi ile görevsizlik kararı verilmiştir.
+28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Kanunun 3/1. maddesinin (l) bendinde "gerçek veya tüzel kişilerle tüketiciler arasında kurulan eser sözleşmelerini" tüketici işlemi kapsamına almıştır. Kanunun 73/1. maddesi ise tüketici işlemlerinden doğan davalarda tüketici mahkemelerinin görevli olduğunu belirlemiştir.
+6502 sayılı Kanunun 3. maddesi gerekçesinde eser sözleşmelerinin kanun kapsamına alınmasına herhangi bir açıklama getirilmemiştir. Ancak, kanunun sistematiği nazara alındığında kanunda zikredilen eser sözleşmelerinden kastın; ticari ve mesleki olmayan amaçlarla, salt kişisel ihtiyaçları için kullanma ve tüketme amacıyla gerçek ve tüzel kişi ile tüketici arasında yapılan eser sözleşmeleri olduğu anlaşılmaktadır. Arsa payı karşılığı inşaat sözleşmeleri 818 sayılı BK'nın 155 vd. maddelerinde düzenlenen eser sözleşmelerinin kendine özgü bir türüdür. Bu sözleşmelerin bir tarafı arsa sahibi diğer tarafı yüklenicidir. Bu tür sözleşmelerde arsa sahibinin, Tüketici Kanununda 3/1. maddesinin (k) bendindeki tüketici tanımına uymadığı anlaşılmaktadır.
+Arsa payı karşılığı inşaat sözleşmelerinde arsa sahibi açısından güdülen amaç, kullanmak için konut edinmek değil, arsasını değerlendirmektir. Bu nedenle, arsa sahibinin arsa payı karşılığı inşaat sözleşmesi imzalarken güttüğü saikin, 6502 sayılı Kanunda tanımlanan tüketicinin saikinden farklı olduğu gözden kaçırılmamalıdır.
+Somut olayda davacı müvekkilinin hissedarı bulunduğu ... ili ... ilçesi ... mahallesinde kain 2151 ada 4 parsel sayılı taşınmaz üzerinde hissedar davacı ile davalı arasında imzalanan, ... 30. Noterlik Dairesinin 25/03/2011 tarih ve 10830 yevmiye sayılı "Düzenleme Şeklinde Kat Karşılığı İnşaat Sözleşmesinin taşınmazın tapu kütüğüne şerh verildiğini, söz konusu taşınmaz üzerinde yapılması düşünülen ve akdedilen anılan inşaat sözleşmesi uyarınca davalı yüklenicinin işe başlamadığını, inşaatın yapılmadığını, yüklenicinin iflas ettiğini ileri sürerek, sözleşmenin geriye etkili olarak feshine ve tapuya verilen şerhin kaldırılmasına, 20.000,00 TL tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Tüm dosya kapsamı değerlendirildiğinde, davacının 6502 sayılı Kanunda belirtilen “Tüketici”tanımına girmediği, arsasını değerlendirme amacının olduğu anlaşılmakla, Tüketicinin Korunması Hakkında Kanun kapsamında bulunmayan uyuşmazlığın genel hükümlere göre ... 7. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince ... 7. Asliye Hukuk Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 24/01/2017 gününde oy birliğiyle karar verildi.
