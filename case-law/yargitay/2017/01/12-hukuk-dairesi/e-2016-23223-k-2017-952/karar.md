@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2016/23223 E. , 2017/952 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Borçlunun, taşınmaz satış ilanının, kıymet takdirine itiraz davasında da yer alan vekili var iken asil olarak kendisine tebliğ edilmesinin usul ve yasaya aykırı olduğunu ileri sürerek, 12/04/2016 tarihinde yapılan taşınmaz ihalesinin feshi istemiyle icra mahkemesine başvurduğu, mahkemece, ihalenin yapıldığı talimat dosyasında borçlunun vekil ile temsil edildiğine ilişkin belge bulunmadığı gerekçesiyle talebin reddine karar verildiği görülmüştür.
+7201 sayılı Tebligat Kanunu'nun 11 ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 18. maddeleri gereğince vekil ile takip edilen işlerde, tebligatın vekile yapılması zorunludur.
+Somut olayda; borçlu vekili Av. ...'ın, . İcra Hukuk Mahkemesi'nin 21/01/2016 tarih ve 2015/1104 Esas 2016/94 Karar sayılı kıymet takdirine itiraz davasında borçlu vekili olduğu ve ilgili kararın talimat dosyası içeriğinde yer aldığı görülmektedir. Bu durumda, yukarıda açıklanan maddeler gereğince, satış ilanının vekile tebliği gerekir. Talimat icra dosyasına ayrıca vekaletname sunulmamış olması, borçlunun takipte vekille temsil edildiği gerçeğini ortadan kaldırmaz. Ayrıca, vekilin satış kararından önce azledildiğine veya vekalet görevinden çekildiğine dair bir belge de bulunmamaktadır.
+Emredici nitelikteki düzenlemelerden kaynaklanan yasal zorunluluğa aykırı olarak, vekili varken asile gönderilen satış ilanı tebligatı yok hükmünde olup sonuç doğurmaz.
+İİK'nun 127. maddesi uyarınca satış ilânının bir suretinin borçluya, borçlu vekille temsil edilmekte ise vekiline tebliği zorunlu olup, bu zorunluluğun yerine getirilmemesi tek başına ihalenin feshi nedenidir.
+O halde, mahkemece, İİK'nun 127. maddesi gereğince ihalenin feshine karar verilmesi gerekirken, talebin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 24.01.2017 gününde oybirliğiyle karar verildi.
