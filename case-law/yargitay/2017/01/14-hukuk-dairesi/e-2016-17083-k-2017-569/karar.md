@@ -1,0 +1,6 @@
+14. Hukuk Dairesi 2016/17083 E. , 2017/569 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı vekili tarafından, davalılar aleyhine 18.03.2013 gününde verilen dilekçe ile satış vaadi sözleşmesinden kaynaklanan tapu iptali ve tescil, mümkün olmaz ise tazminat istenmesi üzerine yapılan muhakeme sonunda; davacının tapu iptal ve tescile ilişkin davasının reddine, davacının bedele ilişkin davasının kısmen kabulü ile, 63.600,00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı...Kooperatifinden alınarak davacıya verilmesine, diğer davalılara ilişkin talebin reddine dair verilen 14.10.2015 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı ... vekili tarafından istenilmekle, tayin olunan 24.01.2017 günü için yapılan tebligat üzerine taraflardan gelen olmadı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 24.01.2017 tarihinde oybirliği ile karar verildi.
