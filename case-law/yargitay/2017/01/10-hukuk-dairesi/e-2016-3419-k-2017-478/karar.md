@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2016/3419 E. , 2017/478 K.
+
+"İçtihat Metni"
+... adına Av. ... ile SGK Başkanlığı adına Av. ... arasındaki dava hakkında Ankara 5. İş Mahkemesinden verilen 16.11.2015 günlü ve 2015/186-2015/1402 sayılı hükmün, temyizen incelenmesi davalı Kurum Avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1479 sayılı Yasa kapsamındaki sigortalılığın tespiti istemine ilişkin olan davada; 28.04.1993-28.09.1993 tarihleri arası dönem sigortalılığın belirlenmesi açısından;
+Dava dilekçesi ekinde yer alan 17.12.2014 gün 27612,24842,38605 sayılı Ankara Vergi Dairesi Başkanlığı yazılarında 28.04.1993-31.08.1993, 01.09.1993-30.03.1996, 31.03.1996-25.12.2001 ve 18.01.2002-25.08.2003 tarihleri arası vergi mükellefiyet süresi olarak görünürken, dava dosyası içerisinde yer alan vergi daireleri yazılarında bu sürelerin 06.01.1993-01.03.1993, 01.06.1993-30.03.1996, 31.03.1996-25.12.2001 ve 18.01.2002-25.08.2003 arası olarak görünmesi karşısında; anılan çelişkili durumun giderilmesi amacıyla, davacı ...’ın tüm vergi kayıt sürelerinin (mükellefin işe başlama ve terk tarihlerinin) vergi dairesinden sorularak celbi ile eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 24.01.2017 günü oybirliği ile karar verildi.
