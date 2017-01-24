@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2014/11461 E. , 2017/511 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacı vekili, dava dışı şirketin sahibi olduğu ''.... Otel''in müvekkili şirkete sigortalı olduğunu, sigortalı otelde voltaj dalgalanması sonucu muhtelif elektronik cihazlarda çeşitli hasarlar oluştuğunu, sigortalısına 24/03/2011 tarihinde 3.234,60 Euro hasar tazminatı ödendiğini, ödenen hasar tazminatının TL karşılığı olan 4.997,80 TL'nin davalıdan rücuen tahsili için davalı aleyhine başlatılan icra takibine davalının haksız itirazının iptali ile takibin devamını, asgari %20 icra inkar tazminatına hükmedilmesini talep etmiştir.
+Davalı vekili, idari yargının görevli olduğunu, davanın zamanaşımına uğradığını, belirtilen tarihlerde müvekkili şirkete ait hatlarda herhangi bir voltaj dalgalanması meydana gelmediğini, turizm işletmelerinde meydana gelen elektronik arıza ve motor arızalarının harmonik kaynaklı olmasının kuvvetle muhtemel olduğunu, harmoniklerden oluşabilecek gerilim dalgalanmaları enterkonnekte sistemden kaynaklanabileceği gibi işletmenin kendi iç tesisatından da kaynaklanabildiğini, bu tür işletmelerde özel trafo ve hat bulunduğunu, bu durumda sorumluluğun işletmeye ait olacağını, özel trafoların voltajı dengeleme, voltajı ve gerilimi düşürme gibi özellikleri bulunduğunu, sigorta şirketinin hasarı ödeme zorunluluğu bulunmadığı halde ödeme yaptığını, elektrik dalgalanması iddiasının davacı yanca ispatı gerektiğini beyanla davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre, davalı şirketin oluşan hasardan sorumlu olmadığından bahisle davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 6,20 TL kalan onama harcının temyiz eden davacıdan alınmasına 24.1.2017 gününde oybirliğiyle karar verildi.
