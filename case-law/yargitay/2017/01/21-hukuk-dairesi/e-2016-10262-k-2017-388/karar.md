@@ -1,0 +1,19 @@
+21. Hukuk Dairesi 2016/10262 E. , 2017/388 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, sigorta başlangıç tarihinin 01/11/1986 olduğunun tespitine karar verilmesini istemiştir.
+Mahkeme bozmaya uyarak ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+K A R A R
+
+Dava, davacının sigortalılık başlangıç tarihinin 01/11/1986 olduğunun tespiti istemine ilişkindir.
+Mahkemece, Dairemizin 09/04/2015 gün ve 2014/19506 E.-2015/7630 K. sayılı bozma kararına uyulmasına karar verilerek yapılan yargılama sonucunda davanın reddine karar verilmiştir.
+Somut olayda, anılan bozma kararı ile " ... işyerinden Kuruma intikal ettirilen dönem bordrosu bulunmadığından, ... ilgili il müdürlüğünden, gerekirse zabıta, vergi dairesi ve meslek odası aracılığı ve muhtarlık marifetiyle işyerine o tarihte (1986 yılı ) komşu olan diğer işyerlerinde uyuşmazlık konusu dönemde çalıştığıtitizlikle tespit edilen kayıtlı komşu iş yeri çalışanlarının; yoksa işyeri sahipleri araştırılıp tespit edilerek çalışmanın niteliği ile gerçek bir çalışma olup olmadığı yönünde yöntemince beyanlarını almak, tanık beyanları arasındaki çelişkiyi gidermek ve davacının işe giriş ve çıkış sürelerini net belirlemek,davacının sigorta sicil numarasının kurumun hangi ünitesince verildiği ve hangi yılın ve ayın serilerinden olduğunu sormak, gerektiğinde sigortalı işe giriş bildirgesindeki imzanın davacıya ait olup olmadığını belirlemek amacıyla bilirkişi incelemesi yaptırmak, davacının işe giriş ve çıkış sürelerini net belirlemek ve gerçek çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde 506 sayılı Yasanın 2, 6, 9 ve 79/10 maddeleri gereğince ortaya koyduktan sonra sonucuna göre karar verilmesi" gerektiğinin bildirildiği ve Yerel Mahkemece bozmaya uyulduğu halde, bozma gerekleri tam olarak yerine getirilmediği anlaşılmaktadır. 9.5.1960 gün ve 21/9 sayılı İçtihadı Birleştirme Kararı uyarınca bozma kararına uyan mahkeme artık bozma kararı gereğince işlem yapmak ve hüküm vermek zorundadır.
+Bozma sonrası yeterli araştırma yapılmadan ve bozma gereği yerine getirilmeden eksik inceleme ve araştırma sonucu verilen karar usul ve yasaya aykırı olup bozma nedenidir.
+Yapılacak iş; Dairemizin 09/04/2015 gün ve 2014/19506 E.-2015/7630 K. sayılı bozma ilamında belirtilen şekilde, SGK ilgili il müdürlüğünden, gerekirse zabıta, vergi dairesi ve meslek odası aracılığı ve muhtarlık marifetiyle işyerine o tarihte (1986 yılı ) komşu olan diğer işyerlerinde uyuşmazlık konusu dönemde çalıştığı titizlikle tespit edilen kayıtlı komşu iş yeri çalışanlarının; yoksa işyeri sahipleri araştırılıp tespit edilerek çalışmanın niteliği ile gerçek bir çalışma olup olmadığı yönünde yöntemince beyanlarını almak, davacının sigorta sicil numarasının Kurumun hangi ünitesince verildiği ve hangi yılın ve ayın serilerinden olduğunu sormak, gerektiğinde sigortalı işe giriş bildirgesindeki imzanın davacıya ait olup olmadığını belirlemek amacıyla bilirkişi incelemesi yaptırmak ve gerçek çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde 506 sayılı Yasanın 2, 6, 9 ve 79/10 maddeleri gereğince ortaya koyduktan sonra sonucuna göre karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular gözönünde tutulmaksızın eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz edene iadesine
+24/01/2017 gününde oybirliğiyle karar verildi.
