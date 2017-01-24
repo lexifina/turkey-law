@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "14. Daire",
+  "chamber_as_listed": "Danıştay 14. Daire Başkanlığı",
+  "esas_no": "2015/1938",
+  "karar_no": "2017/259",
+  "decision_date": "2017-01-24",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=284100700",
+  "source_id": "284100700",
+  "source_sha256": "6e323be2e38e230c213461a4566a933b73dffd357748b3ab04623c7ab52f475b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:284100700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
