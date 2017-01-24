@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2016/4750 E. , 2017/619 K.
+
+"İçtihat Metni"MAHKEMESİ : .. Asliye Ceza Mahkemesi
+SUÇLAR : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Beraat.
+
+Mahalli mahkemece verilen hükümlerin temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1- Sanıklar hakkında mühür bozma suçundan kurulan hükümlerin temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre katılan vekilinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+2- Sanıklar hakkında karşılıksız yararlanma suçundan kurulan hükümlerin temyiz incelemesinde;
+Sanıklar hakkında kayıtlı sayaç ile su kullandığına dair kaçak tespit tutanağının düzenlenmesi karşısında; sanıkların meskenlerinde kullanılan sayacın tüketimi eksik gösterip göstermediği veya sayaca tüketim miktarının belirlenmesini engelleyecek şekilde müdahale edilip edilmediğinin tespit edilebilmesi için; sanıkların suça konu yerde ne kadar süredir oturduklarının ve kaçak ya da usulsüz kullanımın ne zaman başladığının kesin olarak saptanması ve sanıklar suça konu yerde halen oturmakta iseler keşif yapılıp kullanılabilecek su miktarı belirlenmek suretiyle; oturmuyorlar ise tespit tutanağında belirtilen tüketim değerlerine göre yine tespit tutanağında belirtilen sayaç endeksinin uyumlu olup olmadığı ve usulsüz kullanım bedeli konusunda teknik bilirkişiden rapor alınmadan eksik inceleme ve araştırma ile uygulama yapılması,
+3- Alınan bilirkişi raporu sonucunda, sanıkların karşılıksız yararlanma kastıyla hareket ettiğinin tespiti halinde, katılan kurumun normal tarifeye göre vergili ve cezasız gerçek zararının ne olduğunun bilirkişiye hesaplattırılarak, sanıklar hakkında kamu davası açılmadan önce katılan kurum tarafından talep edilen zararı soruşturma aşamasında tazmin eden sanıklar hakkında kamu davası açılamayacağından CMK'nın 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle sanıklar hakkındaki kamu davasının düşürülmesi, zarar karşılanmıyor ise sanıklara kaçak elektrik kullanım bedelini hükümden önce ödemeleri halinde TCK'nın 168/5. maddesi uyarınca etkin pişmanlıktan yararlanabileceği hususu hatırlatılıp, talep etmeleri halinde zararı gidermeleri için kendilerine süre verilerek sonucuna göre sanıkların hukuki durumlarının değerlendirilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 24.01.2017 gününde oy birliğiyle karar verildi.
