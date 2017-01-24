@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/16446 E. , 2017/128 K.
+
+"İçtihat Metni"MAHKEMESİ : ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 21.06.2016 gün ve saatte temyiz eden ... vekili Avukat ... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirilip, süresinde yapılan inceleme sonucu verilen geri çevirme kararı ile istenilen belgeler de getirtilip dosyasına konulduktan sonra yeniden inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sırasında ... Mahallesi çalışma alanında bulunan ... ada ... parsel sayılı 2.234,01 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit ve tescil edilmiştir. Davacı ... adına tescil edilen dava dışı ... ada ... parsel sayılı taşınmaz ile çekişmeli taşınmaz arasındaki ortak sınırın hatalı belirlenmesi nedeniyle adına tescil edilen taşınmazın eksik yüzölçümü ile tespit edildiğini, mevcut eksikliğin çekişmeli taşınmazda kaldığını öne sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli ... ada ... parsel sayılı taşınmazın 29.12.2014 havale tarihli fen bilirkişi ek raporunda (K) harfi ile gösterilen 41,35 metrekare yüzölçümündeki bölümünün tapu kaydının iptaliyle davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına,
+24.01.2017 gününde oybirliği ile karar verildi.
