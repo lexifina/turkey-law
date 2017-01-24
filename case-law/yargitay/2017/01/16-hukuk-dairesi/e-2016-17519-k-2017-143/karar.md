@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/17519 E. , 2017/143 K.
+
+"İçtihat Metni"MAHKEMESİ : KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan ... ada ... parsel sayılı 36,11 metrekare yüzölçümündeki taşınmaz satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit edilmiştir. Davacı ..., dava konusu taşınmazın bir kısmı hakkında kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın teknik bilirkişi tarafından düzenlenen 20.11.2012 hakim havale tarihli raporda (A) harfi ile gösterilen 16,36 metrekare yüzölçümündeki kısmın davacılar ... ve ... adına tapuya kayıt ve tesciline ve (B) harfi ile gösterilen 19,75 metrekare yüzölçümündeki kısmın ise tespit gibi davalı ... mirasçıları adına tesciline karar verilmiş; hüküm, bir kısım davalılar ... ve müşterekleri vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenlerden alınmasına, 24.01.2017 gününde oybirliği ile karar verildi.
