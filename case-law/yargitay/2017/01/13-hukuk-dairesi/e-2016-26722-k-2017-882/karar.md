@@ -1,0 +1,11 @@
+13. Hukuk Dairesi 2016/26722 E. , 2017/882 K.
+
+"İçtihat Metni" ... vekili avukat ... ile ... vekili avukat ... aralarındaki dava hakkında .... 6. Tüketici Mahkemesinden verilen 06/01/2016 gün ve 2015/382-2016/90 sayılı hükmün davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+
+KARAR
+
+Davacı, davalı bankadan konut kredisi kullandığını, kredi kullanımı sırasında kendisinden dosya masrafı adı altında çeşitli masraflar alındığını, fazlaya dair haklarını saklı tutarak 3.426,75 TL.nin kesintinin yapıldığı tarih itibariyle avans faizi ile iadesi yönünde karar verilmesini istemiştir
+Davalı, davanın reddini dilemiştir.
+Mahkemece, kısmen kabulü ile 2.180 TL'nin dava tarihinden itibaren yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davacı tarafça temyiz edilmiştir.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK.nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL, 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2016 tarihinden itibaren 2.190,00 TL'ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı karan uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Davacı tarafından temyizi istenen ve mahkemece reddedilen miktar 1.246,75 TL olup karar tarihi (26.01.2016) itibariyle 2.190,00 TL’yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427. maddesinin 2. fıkrası gereğince davacının temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin davacı tarafın temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz dilekçesinin REDDİNE, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 25/01/2017 gününde oybirliğiyle karar verildi.
