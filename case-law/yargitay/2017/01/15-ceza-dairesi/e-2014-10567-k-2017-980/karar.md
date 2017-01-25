@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/10567 E. , 2017/980 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar hakkında verilen beraat hükümleri, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanıklardan ...'nın ... Sağlık Gurubu Özel Hastane Hizmetleri A.Ş’nin kurucusu ve yönetim kurulu başkanı, ... ve ...'in de yönetim kurulu üyeleri oldukları, sanıklar ... ve ...'nin de aynı hastanede doktor olarak çalıştıkları, Sosyal Güvenlik Kurumu Özel Sağlık Hizmeti sunucularından Sağlık Hizmeti Satın Alma Sözleşmesine ve Sağlık Uygulama Tebliği (SUT)'a aykırı olarak, 05/11/2010 ile 15/11/2011 tarihleri arasında hastanede yatarak tedavi olmayan ..., ile 31/12/2010 ile 02/01/2011 tarihleri arasında hastanede yatarak tedavi olmayan ...'i belirtilen tarihlerde yatarak tedavi olduklarından bahisle hasta yatış dosyaları düzenledikleri, ayrıca ...'in 19/04/2011 tarihinde Üroloji ve Genel Cerrahi uzmanlarına muayene olmadığı halde muayene olmuş gibi belge düzenlendikleri, adı geçen şahısların muayene ve yatış işlemlerini sanıklar ... ve ...'nin yaptıkları, diğer sanıklarında yapılan bu sahtecilik ve dolandırıcılıklara kayıtsız kalarak iştirak ettikleri, bu şekilde sanıkların resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işledikleri iddia edilen olayda;
+Temyiz incelemesine konu suçlardan, doktor olan sanıkların atılı resmi belgede sahtecilik suçunun 5237 sayılı TCK'nın 210/2. maddesi atfıyla 204/2. maddesi kapsamında kalacağı ve anılan madde uyarınca bu suç için 3 yıldan 8 yıla kadar hapis cezası öngörüldüğü, nitelikli dolandırıcılık suçunun cezasının ise aynı kanunun 158/1-e maddesi uyarınca 3 yıldan 7 yıla kadar hapis cezasından ibaret olduğu gözetildiğinde;
+İddianamedeki anlatım ve nitelendirmeye göre, Yargıtay Kanunu'nun Değişik 14. maddesi gereğince temyiz incelemesi Yüksek (11.) Ceza Dairesi'nin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye TEVDİİNE, 25/01/2017 tarihinde oy birliğiyle karar verildi.
