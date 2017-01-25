@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "18. Hukuk Dairesi",
+  "chamber_as_listed": "18. Hukuk Dairesi",
+  "esas_no": "2016/7814",
+  "karar_no": "2017/15280",
+  "decision_date": "2017-01-25",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=325619800",
+  "source_id": "325619800",
+  "source_sha256": "2a228d1bed6070f29809602825b76a4b5ab2d93ac0b58ae9374e0bc0c2461ae9",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:325619800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
