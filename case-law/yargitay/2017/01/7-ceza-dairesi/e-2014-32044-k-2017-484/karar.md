@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2014/32044 E. , 2017/484 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasa'ya Muhalefet
+HÜKÜM : Hükümlülük, Erteleme, Müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1) 04.11.2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK.nın 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+2) Hükümden önce 01/03/2008 tarihinde yürürlüğe giren 5739 sayılı Yasa'nın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6 madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasa'nın 106. maddesinin 4 ve 9. fıkralarının yeniden düzenlenip, 10. fıkrasınında yürürlükten kaldırılması karşısında, hükümde infaz yetkisini kısıtlayacak şekilde doğrudan verilen adli para cezasının ödenmemesi durumunda 5275 sayılı Yasa'nın 106/3. maddesi uyarınca hapse çevrileceğinin belirtilmesi ve bu durumun sanığa ihtar edilmesine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi gereğince, hükümden TCK.nın 53. maddesinin uygulanmasına ilişkin bölümün çıkatılarak yerine "24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK'nın 53/1-2-3 madde fıkralarının tatbikine, "ifadesinin eklenmesi ve hükmün adli para cezasının ödenmemesi halinde 5275 sayılı Yasa'nın 106/3. maddesine göre paraya çevrilmesine ilişkin kısmın hükümden çıkartılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 25/01/2017 tarihinde oybirliğiyle karar verildi.
