@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2016/7035 E. , 2017/805 K.
+
+"İçtihat Metni" MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Karar tarihinde yürürlükte bulunan 5219 sayılı Kanunla değişik H.U.M.K’nun 427. maddesi uyarınca, 2.080,00-TL'den az olan taşınır mal ve alacak davalarına ilişkin hükümler kesindir.
+Bu nedenle davalı idare vekilinin temyiz dilekçesinin REDDİNE, 26/01/2017 gününde oybirliğiyle karar verildi.
