@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/9131 E. , 2017/1154 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından genel haciz yoluyla başlatılan ilamsız icra takibine karşı borçlunun, örnek 7 numaralı ödeme emri tebliğ işleminin usulsüz olduğunu, icra takibinden 10.12.2015 tarihli kıymet takdiri sırasında haberdar olduğunu ileri sürerek, şikayet yoluyla icra mahkemesine başvurduğu görülmektedir.
+Tebliğ işleminin usulsüzlüğü iddiasının yasal dayanağı İİK'nun 16. maddesi olup, bu yöndeki şikayetin, aynı maddenin 1. fıkrası uyarınca usulsüz tebliğ işleminin öğrenildiği tarihten itibaren yedi gün içerisinde yapılması zorunludur. Bu nedenle, mahkemece, öncelikle borçlunun, takibi ve usulsüz olduğunu iddia ettiği ödeme emri tebligatını öğrenme tarihinin tespiti gerekir.
+Somut olayda, borçluya 27.11.2015 tarihinde 103 davetiyesinin tebliğ edildiği görülmekte olup, borçlu, icra mahkemesine yaptığı 14.12.2015 tarihli şikayet başvurusunda, bu tebliğ işleminin de usulsüz olduğunu ileri sürmemiştir.
+O halde, borçlunun hakkındaki takipten 103 davetiyesinin tebliğ tarihi olan 27.11.2015'te haberdar olduğu anlaşılmakla mahkemece, şikayetin süre aşımından reddi gerekirken, işin esasının incelenerek istemin reddi doğru değil ise de, sonuçta istem reddedildiğinden sonucu doğru mahkeme kararının onanması gerekmiştir.
+SONUÇ: Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA), alınması gereken 31,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26.01.2017 gününde oybirliğiyle karar verildi.
