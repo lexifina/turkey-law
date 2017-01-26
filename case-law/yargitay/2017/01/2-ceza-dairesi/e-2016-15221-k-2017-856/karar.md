@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2016/15221 E. , 2017/856 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1-Katılan kurumun 14/01/2014 tarihli yazısında, sanığın kaçak bedelini 7 taksit yaptırarak 6 taksidini ödediğinin bildirildiği anlaşılmakla; 02/07/2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazete'de yayımlanan ve 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, katılan şirketin zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, katılan şirketin uğradığı gerçek zararın, vergisiz ve cezasız olarak normal tarifeye göre bilirkişiye hesaplattırılmasının ardından, ödenen miktarın bilirkişinin tespit edeceği miktarı karşılaması halinde ceza verilmesine yer olmadığına dair karar verilip verilmeyeceğinin tartışılması gerektiği, ödenen miktarın bilirkişinin tespit edeceği miktarı karşılamaması halinde ise; mahkemece kalan miktarı ödeme için makul bir süre de belirlenerek sanığa “katılan şirketin bilirkişi tarafından belirlenen zararını verilen süre içerisinde gidermesi halinde 6352 sayılı Kanun'un geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunulduktan sonra sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden, eksik inceleme sonucu yazılı şekilde hüküm kurulması,
+2-Kabule göre de; Yargıtay Cumhuriyet Başsavcılığının 17/07/2012 tarihli iade yazısından önce verilen 16/12/2010 tarihli kararla hükmolunan 4.000 TL adli para cezasının 1412 sayılı CMUK'nın 326/son maddesi uyarınca sanık lehine kazanılmış hak teşkil ettiği gözetilmeden yazılı şekilde fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, 26/01/2017 tarihinde oybirliğiyle karar verildi.
