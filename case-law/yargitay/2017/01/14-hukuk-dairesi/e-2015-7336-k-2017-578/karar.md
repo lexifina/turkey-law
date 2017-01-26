@@ -1,0 +1,6 @@
+14. Hukuk Dairesi 2015/7336 E. , 2017/578 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+Taraflar arasındaki davadan dolayı mahal mahkemesinden verilen hüküm davalı ... tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+K A R A R
+Alacaklı ...’a ...İcra Hukuk Mahkemesi'nin 2012/9 D.İş sayılı kararı ile, ...İcra Müdürlüğü'nün 2008/1044 Esas sayılı dosya borcundan dolayı ve 2012/10 D.iş sayılı kararı ile, ...İcra Müdürlüğü'nün 2008/1045 Esas sayılı dosya borcundan dolayı İİK'nun 121. maddesi gereğince ortaklığın giderilmesi davası açmak için yetki verildiği; alacaklı ...’e ...İcra Hukuk Mahkemesi'nin 2012/11 D.İş sayılı kararı ile, ...İcra Müdürlüğü'nün 2008/1046 Esas sayılı dosya borcundan dolayı İİK'nun 121. maddesi gereğince ortaklığın giderilmesi davası açmak için yetki verildiği ve bu yetki kararlarına dayanılarak ortaklığın giderilmesi davası açıldığı anlaşılmakla; alacaklıların yetki belgesi aldığı ...İcra Müdürlüğünün 2008/1044, 2008/1045, 2008/1046 Esas sayılı dosyaların kapak hesaplarının icra müdürlüğüne ayrı ayrı hesaplattırılıp getirtildikten sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE 26.01.2017 tarihinde oybirliği ile karar verildi.
