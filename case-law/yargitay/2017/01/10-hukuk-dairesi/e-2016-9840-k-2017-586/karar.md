@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2016/9840 E. , 2017/586 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, davanın açılmamış sayılmasına karar verilmiştir.
+Hükmün, davacı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Hüküm İş Mahkemesinden verilmiştir. 5521 sayılı İş Mahkemeleri Kanununun 8.maddesi hükmüne göre, İş Mahkemelerinden verilmiş bulunan nihai kararların 8 gün içinde temyiz olunması gerekir.
+Olayda hüküm, 19.09.2015 tarihinde davacıya yöntemince tebliğ edilmiş, temyiz ise 01.10.2015 tarihinde vuku bulmuştur. Şu duruma göre, davada 8 günlük temyiz süresi geçtiğinden 01.06.1990 gün ve 1989/3 Esas - 1990/4 Karar sayılı Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu Kararı da gözönünden tutularak davacı asilin temyiz dilekçesinin süre aşımı yönünden REDDİNE, 26.01.2017 gününde oybirliğiyle karar verildi.
