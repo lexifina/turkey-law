@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2016/15449 E. , 2017/568 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 30/01/2014 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; dava dilekçesinin görev yönünden reddine dair verilen 20/09/2016 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara ve mahkemece uyulan bozma gereğince karar verilmiş olmasına göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Diğer temyiz itirazına gelince;
+Dava, rücuen tazminat istemine ilişkindir. Mahkemece, dava dilekçesinin görev yönünden reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+01/10/2011 günü yürürlüğe giren 6100 sayılı HMK'nın 331. Maddesindeki " Görevsizlik, yetkisizlik veya gönderme kararından sonra davaya bir başka mahkemede devam edilmesi hâlinde, yargılama giderlerine o mahkeme hükmeder. Görevsizlik, yetkisizlik veya gönderme kararından sonra davaya bir başka mahkemede devam edilmemiş ise talep üzerine davanın açıldığı mahkeme dosya üzerinden bu durumu tespit ile davacıyı yargılama giderlerini ödemeye mahkûm eder” hükmü uyarınca görevsizlik nedeni ile dava dilekçesinin reddine dair verilen kararlarda, yargılama giderlerine hükmolunamaz ise de; bu yanılgı yeniden yargılama yapılmasını gerektirmediğinden HUMK'nın 438/7. maddesi uyarınca kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda (2) numaralı bentte gösterilen nedenlerle hüküm fıkrasının yargılama giderlerine ilişkin 2. 3. ve 4. bentlerinin hükümden çıkartılarak, yerine "2-Harç, vekalet ücreti ve yargılama giderleri hususunun görevli mahkemece değerlendirilmesine" ifadelerinin yazılmasına, davacının diğer temyiz itirazlarının (1) numaralı bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 26/01/2017 gününde oybirliğiyle karar verildi.
