@@ -1,0 +1,14 @@
+19. Hukuk Dairesi 2016/10886 E. , 2017/493 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kefaletlerin iptali istemine ilişkin davanın yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacılar vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmiştir. Belli günde, davacılar vekili Av. ... gelmiş diğer taraftan kimse gelmemiş olduğundan onların yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten sonra ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacılar vekili, davalı banka ile davalı şirket arasında akdedilen kredi sözleşmesine müvekkillerinin eşleri olan davalılar ... ve ...'ın davacıların rıza ve muvafakatı dışında kefil olduklarını, söz konusu kefaletin usul ve yasaya aykırı olduğunu, buna rağmen davacı bankanın davalılar aleyhine icra takipleri yaptığını iddia ederek, icra takibinin iptaline karar verilmesini talep ve dava etmiştir.
+Davalı banka vekili, müvekkili bankanın kullandırdığı kredinin ticari kredi olduğunu, kredi borçlusu olan davalı şirketin ortakları olan diğer davalıların kefaleti için eş muvafakatı alınmasının zorunlu olmamasına rağmen davacıların muvafakat verdiklerini, davanın usul ve esas yönünden reddi gerektiğini savunmuştur.
+Diğer davalılar, davaya cevap vermemişlerdir.
+Mahkemece iddia, savunma ve toplanan delillere göre, TTK'nun 584. maddesinin son fıkrası gereğince, ticaret siciline kayıtlı ticari işletmenin sahibi veya ticaret şirketinin ortak yada yöneticisi tarafından işletme veya şirketle ilgili olarak verilecek kefaletler, mesleki faaliyetlerle ilgili olarak esnaf ve sanatkarlar siciline kayıtlı esnaf veya sanatkarlar tarafından verilecek kefaletleri, 27/12/2006 tarihli ve 5570 sayılı Kamu Sermayeli Bankalar tarafından Yürütülen Faiz Destekli Kredi Kullandırılmasına Dair Kanun kapsamında kullanılacak kredilerde verilecek kefaletler ve tarım kredi, tarım satış ve esnaf ve sanatkarlar kredi ve kefalet kooperatifleriyle, kamu kurum ve kuruluşlarınca kooperatif ortaklarına kullandırılacak kredilerde verilecek kefalet için eşin rızası hükmü aranmaz hükmü dikkate alınarak limited şirket ortağı olan davalıların işleriyle ilgili kefil olurken eşlerinin muvafakatlarını almalarına gerek olmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacılar vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 26/01/2017 gününde oybirliğiyle karar verildi.
