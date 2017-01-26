@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/7364 E. , 2017/168 K.
+
+"İçtihat Metni"MAHKEMESİ : ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Mahallesi çalışma alanında bulunan ... ada ... ve ... parsel sayılı 1.129.67 ve 1.090,06 metrekare yüzölçümündeki taşınmazlar, zilyetliğin terki nedeniyle Hazine adına tespit ve tescil edilmiştir. Davacı ..., irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli ... ada ... parsel sayılı taşınmazın fen bilirkişi raporunda (41-B) harf ve rakamı ile gösterilen 501,78 metrekarelik bölümü ile çekişmeli ... ada ... parsel sayılı taşınmazın fen bilirkişi raporunda (49-A) harf ve rakamı ile gösterilen 590,65 metrekarelik bölümünün tapu kaydının iptali ile davacı ... adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 26.01.2017 gününde oybirliği ile karar verildi.
