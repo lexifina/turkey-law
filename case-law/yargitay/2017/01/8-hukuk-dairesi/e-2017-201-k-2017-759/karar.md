@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2017/201 E. , 2017/759 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Vakıf Senedinde Yapılan Değişikliğiklerin Tescili
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün Vakıflar Genel Müdürlüğü vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Dava dilekçesinde, ... İlçesinde ... Sanat Vakfı senedinde yapılan değişikliğin tesciline karar verilmesi istenmiş, mahkemece davanın kabulüne karar verilmiştir.
+1-Mahkemece vakıf senedindeki değişikliğin kabulüne ve tesciline karar verilmiştir. Vakıf senedinde vakfedenin arzusuna ve iradesine aykırı düşecek şekilde değişiklik yapılamaz. Eğer durum ve koşullardaki değişmeler vakıf senedindeki değişikliği zorunlu kılıyor ise vakfedenin amacına ve iradesine açıkça ters düşmeyecek şekilde değişiklik mümkündür. Amacın gerçekleşmesini önemli ölçüde güçleştiren veya engelleyen koşulların ve yükümlülüklerin kaldırılmasında veya değiştirilmesinde de aynı ilkeler geçerlidir. Vakıf senedinin 3 ve 7 maddelerinde yapılan değişiklikler vakfın kuruluş senedine ve kurucu iradeye aykırı olup vakfın amacının genişletilmesi niteliğindedir. Bu durumda 3. ve 7. maddelerdeki değişikliğin tesciline ilişkin isteğin reddi gerekirken yetersiz gerekçe ile değişikliklerin kabulü ile tesciline karar verilmiş olması,
+2-Vakıf senedinin 9. maddesinde “ileride vakfa 5.000. Amerikan Doları değerinde menkul veya gayri menkul bağışlayanlardan dileyenlerin yönetim kurulunun tensibi ile mütevelli heyetine seçilmeleri mümkündür.”şartına bağlanmış olup gerek olmadığı halde “Ayrıca 5.000. Amerikan Doları şartı aranmaksızın mütevelli heyet üyeliğine başvurmak için en az beş mütevelli heyet üyesinin yazılı teklifi gerekir. Başvuruları kabul edilen kişilerin genel kurula katılanların 2/3 (üçte ikisinin) oyu ile mütevelli heyet üyeliğine kabul edilir. Oylamalar gizli oy açık tasnif şeklinde yapılır.” biçimde 9. maddedeki şartın gerçekleştirilmesine ilişkin değişikliğin tescili,
+3- Türk Medeni Kanunu’nun 112-113 ve Vakıflar Yönetmeliği’nin 14. maddeleri gereğince değişiklik senedi olarak düzenlenen 20.05.2014 günlü senetle ilgili olarak Vakıflar Genel Müdürlüğü’nün görüşü alınmadan karar verilmiş olması, doğru görülmemiştir.
+Mahkemece yapılacak iş; davacı tarafa yukarıda belirtilen hususların yerine getirilmesi için süre verilip yeniden düzenleme şeklinde noter senedi hazırlatılması ve Türk Medeni Kanunu’nun 112-113 ve Vakıflar Yönetmeliği’nin 14. maddeleri gereğince Vakıflar Genel Müdürlüğü’nün de görüşü alındıktan sonra oluşacak sonuca göre bir karar vermektir.
+SONUÇ: Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, taraflarca HUMK'nun 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve peşin harcın istek halinde iadesine 26.01.2017 tarihinde oybirliğiyle karar verildi.
