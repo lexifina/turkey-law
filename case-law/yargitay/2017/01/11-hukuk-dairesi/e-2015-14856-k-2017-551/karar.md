@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2015/14856 E. , 2017/551 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Asliye TicaretMahkemesi’nce verilen 14/11/2014 gün ve 2014/592-2014/252 sayılı kararı onayan Daire’nin 05/10/2015 gün ve 2015/3419-2015/9899 sayılı kararı aleyhinde fer'i müdahil ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Fer'i müdahil sıfatıyla karar düzeltme isteminde bulunan ..., mülga HUMK 57 ve HMK'nın 66 ve devamı maddeleri uyarınca yanında katıldığı tarafla birlikte hareket etmek zorunda olup, tek başına karar düzeltme hakkı bulunmadığından karar düzeltme dilekçesinin bu nedenle reddi gerektiği gibi Hukuk Usulü Muhakemeleri Kanunu’nun 5219 sayılı Kanun ile değişik 440/III-1. maddesi uyarınca 01.01.2014 tarihinden itibaren karar düzeltme sınırının 11.530 TL’ye yükseltilmiş olmasına ve somut olayda ise 5.100 TL'nin hüküm altına alınmasına, bu miktarın yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kalmasına göre Dairemizin 05.10.2015 tarihli kararına yönelik karar düzeltme dilekçesinin bu yönden de reddi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle feri müdahil ... vekilinin karar düzeltme dilekçesinin REDDİNE, 26/01/2017 tarihinde oybirliğiyle karar verildi.
