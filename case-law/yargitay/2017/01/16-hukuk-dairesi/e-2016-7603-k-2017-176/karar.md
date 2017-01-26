@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/7603 E. , 2017/176 K.
+
+"İçtihat Metni"MAHKEMESİ : ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "dava konusu taşınmaz bölümünün ne zaman imar-ihyasına başlandığı, imar-ihyasının ne şekilde sürdürüldüğü ve ne zaman bittiği hususlarının açıklığa kavuşturulması için ziraat mühendisi, fen bilirkişisi ile jeodezi ve fotogrametri mühendisinden oluşan üç kişilik uzman bilirkişi aracılığı ile hava fotoğrafı incelemesi yapılması" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli ... ada ... parsel sayılı taşınmazın, fen bilirkişi raporunda (A) harfi ile gösterilen 10.658,83 metrekarelik bölümün tapu kaydının iptali ile davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 26.01.2017gününde oybirliği ile karar verildi.
