@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/9029 E. , 2017/1067 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, örnek 10 ödeme emrinin tebliği üzerine borçlunun imzaya itiraz ettiği, mahkemece 14.10.2015 tarihli celsede taraflarca takip edilmeyen dosyanın HMK'nun 150. maddesi gereğince işlemden kaldırılmasına karar verilmesinin ardından 3 aylık yasal sürede yenilenmeyen davanın HMK'nun 320/son maddesi gereğince 15.01.2016 tarihi itibariyle açılmamış sayılmasına karar verildiği anlaşılmaktadır.
+HMK.'nun 150. maddesinin birinci ve ikinci fıkralarında; tarafların usulüne uygun şekilde davet edilmiş olmaları koşuluyla dosyanın işlemden kaldırılmasına karar verileceği hükme bağlanmıştır.
+Somut olayda, 03.06.2015 tarihli duruşmada mahkemece borçlunun mazeretinin kabul edilmesine ve dosyada yeterli gider avansı bulunmasına rağmen, 14.10.2015 tarihli yeni duruşma gününün borçluya tebliğ edilmediği görülmektedir.
+Bu durumda, borçlunun dava dilekçesinde gösterdiği adresine usulüne uygun olarak duruşma davetiyesi tebliğ edilmeden, borçlunun duruşma gününden haberdar olmadığı halde duruşmaya gelmediğinden bahisle dosyanın işlemden kaldırılması ve akabinde davanın açılmamış sayılmasına karar verilmesi, HMK.'nun 150/1. maddesindeki koşullar oluşmadığından isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26/01/2017 gününde oybirliğiyle karar verildi.
