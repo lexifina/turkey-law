@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2016/15005 E. , 2017/682 K.
+
+"İçtihat Metni"Davacı ... Reklam San. ve Tic. A.Ş. ile ..., ... (Birleşen dava ... 3.Asliye Hukuk Mahkemesi'nin 2012/193 E-2012/225 K), davalı ... aralarındaki dava hakkında ... 10.Asliye Hukuk Mahkemesinden verilen 27.11.2015 gün ve 2015/259 2015/463 sayılı hükmün Dairenin 19.4.2016 gün ve 2016/603 2016/5011 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde birleştirilen davada davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 275,00 TL para cezasının birleştirilen davada davalı ... Tilkci'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 4,60 TL kalan red harcının karar düzeltme isteyen birleştirilen davada davalı ... Tilki'den alınmasına 27.1.2017 tarihinde oybirliğiyle karar verildi.
