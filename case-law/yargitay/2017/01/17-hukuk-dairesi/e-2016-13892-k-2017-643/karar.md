@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2016/13892 E. , 2017/643 K.
+
+"İçtihat Metni"Davacılar ..., ..., ..., ..., ..., ..., ..., ... ile davalılar ... LPG Dağ. Tic. ve San. A.Ş, ..., ... Sigorta A.Ş, ... İç ve Dış Tic. San. A.Ş., ... Gıda Uluslararası Nak.ve Pet. Ür.İnş.Paz.Ltd.Şti., ... Uluslararası Nak. ve Pet. Ür. İnş.Paz.Ltd.Şti., ... Karoser Tanker İmalat Ltd.Şti.
+aralarındaki dava hakkında ... 4. Asliye Hukuk Mahkemesinden verilen 20.03.2014 gün ve 2007/341-2014/274 sayılı hükmün Dairenin 03.05.2016 gün ve 2014/12283-2016/5405 sayılı kararı ile düzeltilerek onanmasına karar verilmiş olup, süresi içinde davalı ... LPG Dağ. Tic. ve San. A.Ş vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 275,00 TL para cezasının davalı ... LPG Dağ. Tic. ve San. A.Ş'nden alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 56,20 TL fazla alınan karar düzeltme peşin harcının davalı ... LPG Dağ. Tic. ve San. A.Ş'ne geri verilmesine, 27/01/2017 tarihinde oybirliğiyle karar verildi.
