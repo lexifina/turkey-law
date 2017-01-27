@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/2285 E. , 2017/233 K.
+
+"İçtihat Metni"MAHKEMESİ : KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan ... ada ... ve ... ada ... parsel sayılı 13.524,85 ve 13.008,72 metrekare yüzölçümündeki taşınmazlar tapu kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına, ... ada ... parsel sayılı 1.478,60 metrekare yüzölçümündeki taşınmaz ham toprak vasfıyla davalı Hazine adına tespit edilmiştir. Davacı ..., ... ada ... ve ... ada ... parseller için tapu kaydı ve paylaşmaya dayanarak 1/2 payının tespitinin iptali ile adına tescili istemiyle, ... ada ... parsel sayılı taşınmaz için tapu kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak tespitinin iptali ve tamamının adına tescili istemiyle ayrı ayrı dava açmıştır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davanın reddine çekişmeli taşınmazların tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... mirasçıları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 27.01.2017 gününde oybirliği ile karar verildi.
