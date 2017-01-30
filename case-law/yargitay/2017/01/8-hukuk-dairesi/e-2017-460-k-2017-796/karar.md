@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2017/460 E. , 2017/796 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın Kaldırılması ve Tahliye
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kısmen kabul, kısmen reddine karar verilmiş olup hükmün davalılardan ... Tic.Ltd Şti vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Davacı alacaklı tarafından, davalı borçlu hakkında, kira alacağının tahsili amacıyla tahliye istekli olarak başlatılan icra takibi nedeniyle, düzenlenen ödeme emrine davalı borçlunun itiraz etmesi üzerine, davacı alacaklı İcra Mahkemesi'ne başvurarak itirazın kaldırılması ve tahliye isteminde bulunmuştur. Mahkemece, itirazın kaldırılması isteminin kısmen kabulüne ve tahliyeye karar verilmesi üzerine, karar, davalı tarafından temyiz edilmiştir.
+Takibe dayanak yapılan ve karara esas alınan 01.07.2013 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Davacı 09.01.2015 tarihinde başlattığı icra takibinde 14.661,00 kira bedeli ve 1.010,06 TL işlemiş faiz olmak üzere toplam alacağın davalı kiracıdan tahsilini talep etmiş, bu istek üzerine düzenlenen 13 örnek no’lu ödeme emri davalıya tebliğ edilememiştir. Bu husus, dava dilekçesinde davacı tarafından bilirkişi raporunda bilirkişi tarafından ve karar gerekçesinde ise Mahkemece belirtilmiştir.
+İİK’nun 269. maddesinde, ödeme emrinin tebliği üzerine borçlunun itiraz sebeplerini icra dairesine bildirmesi üzerine, yasal ödeme süreleri geçtikten sonra alacaklının merciden tahliye isteyebileceği ayrıca borçlunun itiraz sebeplerini icra dairesine bildirmesi üzerine yasal ödeme süreleri geçtikten sonra alacaklının merciden tahliye isteyebileceği öngörülmüştür. Borçlu kiracıya ödeme emri tebliğ işlemi yapılmadığından, anılan maddedeki süreler işlemez. Borçlunun haricen takibi öğrenip, icra dairesine itiraz etmesi, yasanın emredici hükümleri karşısında sonuca etkili değildir. Bu durumda, davacı alacaklının itirazın kaldırılması ve tahliye talebinde bulunması anılan yasal düzenlemeye aykırı olup istemin reddine karar vermek gerekirken yazılı gerekçe ile istemin kabulüne karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK’nun 366 ve HUMK’nun 428. maddeleri uyarınca BOZULMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin harcın istek halinde temyiz edene iadesine, 30.01.2017 tarihinde oybirliğiyle karar verildi.
