@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2015/7875 E. , 2017/771 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+Sanıkta ele geçen kuru-sıkı tabancanın Kriminal Polis Laboratuvarının raporunda namlusu içerisinde dairesel bir gaz ayırıcı parçasının mevcut olduğu, ancak bu haliyle özel nitelikteki ateşli silah fişeği durumuna dönüştürülmüş fişekleri atabildiği, mekanik aksamında, özellikle namlu içerisinde ve ortasında boşluk bulunan gaz ayırıcı parçası gibi teknik özelliklerinde sonradan değişiklik yapıldığını gösterir nitelikte herhangi bir bulgu ve emarenin (herhangi bir parçanın çıkartılması, değiştirilmesi, kısmen tesil edilmesi vb. şekilde) görülmediği belirtilmesi, Bilim Sanayi ve Teknoloji Bakanlığının 20.02.2014 tarihli yazısında, suça konu tabancanın üretimine ilişkin kayıtlarında bilgi bulunmadığının, silahın namlu çapındaki boşluğun fişek çekirdeği veya saçma tabir edilen herhangi bir maddenin dışarı atılması maksadı ile olmayıp gaz çıkışının sağlanması ve kurusıkı fişeğin ucundaki plastik parçaların dışarı atılabilmesi için zorunlu olarak bırakılması gereken bir boşluk olduğunun bildirilmesi, sanığın savunmasında tabancanın kurusıkı olduğunu ileri sürmesi ve özel nitelikte fişek de ele geçirilmemesi karşısında, suça konu tabancanın vasıflarını bilerek bulundurduğuna ilişkin mahkumiyetine yeterli her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı halde, bizatihi suç teşkil eden 6136 sayılı Yasa kapsamındaki tabancanın müsaderesi ve sanığın beraati yerine yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 30.01.2017 gününde oybirliğiyle karar verildi.
