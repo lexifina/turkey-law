@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2014/16360 E. , 2017/734 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki, trafik kazası sonucu oluşan cismani zarar nedeniyle maddi ve manevi tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle, davanın kısmen kabulüne ilişkin verilen hüküm, davacı vekili, davalı ...Ş. vekili, davalı ..., davalı ... tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu aracın, davacının idaresindeki motorsiklete çarpmasıyla oluşan kazada, davacının kemik kırığı oluşacak şekilde yaralandığını, amatör futbolcu olarak bir spor kulübünde lisanslı oyuncu olan davacının, vücudundaki kırıklar nedeniyle futbol hayatının sona erdiğini, ajanstan aldığı mankenlik teklifini de değerlendiremediğini belirterek, fazlaya ilişkin hakları saklı kalmak ve davalı sigortacı sadece maddi tazminattan sorumlu olmak kaydıyla, 10.000,00 TL. çalışma ve işgücü kaybı ile gelecekteki kazanç kaybı zararından oluşan maddi tazminatın, 50.000,00 TL. manevi tazminatın kaza tarihinden işleyecek yasal faiziyle birlikte davalılardan müteselsilen tahsilini talep etmiştir.
+Davalı ... şirketi vekili, davadan önce şirketlerine yapılan başvuru olmadığından temerrüde düşürülmediklerini, poliçe limitiyle sınırlı olarak ve sigortalının kusuru oranında zarardan sorumlu olduklarından, kazadaki kusur oranlarının belirlenmesi gerektiğini belirterek davanın reddini savunmuştur.
+Davalı ..., kazada kusuru olmadığını, yola kontrolsüz giren davacının asli kusurlu olduğunu, istenen tazminatların fahiş olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece, kararda yazılı gerekçelerle ve benimsenen bilirkişi raporuna göre; davanın kısmen kabulü ile 4.392,75 TL. maddi tazminatın kaza tarihinden işleyecek yasal faiziyle birlikte davalılardan tahsiline; 5.000,00 TL. manevi tazminatın kaza tarihinden işleyecek yasal faiziyle birlikte sigorta şirketi dışındaki davalılardan tahsiline karar verilmiş; hüküm, davacı vekili, davalı ...Ş. vekili, davalı ..., davalı ... tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, özellikle oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranlarının ve maddi tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına, manevi tazminatın takdirinde TBK'nun 56. maddesindeki (818 sayılı BK'nun 47. md.) özel haller dikkate alınarak hak ve nesafet kuralları çerçevesinde hüküm kurulmuş olmasına göre; davacı vekili, davalı ...Ş. vekili, davalı ..., davalı ...'ın yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 6,20 TL kalan onama harcının davacıdan ve aşağıda dökümü yazılı 294,35 TL kalan onama harcının temyiz eden davalılardan alınmasına 30/01/2017 gününde oybirliğiyle karar verildi.
