@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2015/6022 E. , 2017/192 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, 6136 sayılı Yasaya muhalefet.
+HÜKÜM : TCK.nun 81, 29, 62, 53. maddeleri uyarınca 12 yıl 6 ay hapis cezası,
+6136 sayılı Yasanın 13/1, TCK.nun 62, 53. maddeleri uyarınca 1 yıl 3 ay hapis ve 1000.TL adli para cezası.
+
+TÜRK MİLLETİ ADINA
+
+Oluşa, tüm dosya içeriğine göre, maktulün, sanığa olan borcunu ödememesi suretiyle zor durumda bırakması ve olay günü sanığa ve çocuklarına küfür etmesinden dolayı maktulü öldürdüğü anlaşılan olayda 12 yıl ile 18 yıl arasında ceza öngören TCK.nun 29. maddesinin uygulaması sırasında asgari indirimin yeterli olduğu gözetilmeden yazılı şekilde 15 yıl takdir edilmek suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanık ...'nin maktul ...'ı kasten öldürme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezaları azaltıcı haksız tahrik ve takdiri indirim sebeplerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri ve düzeltme nedeni dışında bir isabetsizlik görülmediğinden, sanık müdafiinin, delillerin değerlendirilmesine, haksız tahrik indiriminin azami hadden yapılması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, 24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin sanık hakkında bu madde ile yaptığı uygulamalar yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkralarında yer alan 5237 sayılı TCK.nun 53. maddesinin uygulanmasına ilişkin bölümlerin "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükümlerin tebliğnamedeki düşünceye uygun olarak ONANMASINA, 30/01/2017 tarihinde oybirliğiyle karar verildi.
+30/01/2017 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı...'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...'ün yokluğunda 02/02/2017 gününde usulen ve açık olarak anlatıldı.
