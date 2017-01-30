@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/7721 E. , 2017/354 K.
+
+"İçtihat Metni"MAHKEMESİ : KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davalılardan ... TC kimlik numaralı ..., ... TC kimlik numaralı ..., ... TC kimlik numaralı ... ve ... TC kimlik numaralı ...’e hükmün tebliğ edildiğini gösteren tebligat parçaları dosyada bulunmamaktadır. Hüküm tebliğ edilmiş ise, buna ilişkin tebliğ belgelerinin dosyaya eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; karar tebliğ edilmemiş ise, gerekçeli kararın adı geçenlere 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenilmesi,
+2- Dava konusu taşınmazlara komşu ..., ... ve ... parsel sayılı taşınmazların kadastro tutanaklarının tasdikli suretleri ile dayanağını oluşturan kayıt ve belgelerin tesisinden itibaren tüm tedavüllerinin, kadastro tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler bu hususta düzenlenecek dosya inceleme tutanağının, hükmen kesinleşenlere ait mahkeme kararları ile Yargıtay ilamlarının onaylı suretlerinin,
+3- Dava konusu taşınmazlara komşu ..., ..., ..., ..., ..., ..., ... , ..., ..., ... ada ..., ..., ... ve ... parsel sayılı taşınmazların kadastro tespiti kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, hükmen kesinleşmiş iseler dava dosyalarının getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 30.01.2017 gününde oybirliğiyle karar verildi.
