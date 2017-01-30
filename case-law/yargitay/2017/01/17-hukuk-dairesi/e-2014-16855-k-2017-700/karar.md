@@ -1,0 +1,20 @@
+17. Hukuk Dairesi 2014/16855 E. , 2017/700 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki trafik kazasından kaynaklanan maddi tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili; davalı ... şirketine ZMMS poliçesi ile sigortalı aracın davacı yayaya çarpması sonucu davacının yaralandığını, davacının geçici ve kalıcı maluliyeti nedeniyle zarara uğradığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.000,00 TL maddi tazminatın 25/01/2012 tarihinden itibaren işleyecek avans faizi ile birlikte tahsilini talep etmiştir.
+Davalı vekili; sigortalı araç sürücüsünün kusuru ve gerçek zararla poliçe limiti ile sınırlı sorumlu olduklarını, olayın meydana gelmesinde davacının müterafik kusurunun bulunduğunu, 6111 sayılı Yasa gereği davacının varsa tedavi gideri ve geçici işgöremezliğe ilişkin taleplerinin reddi gerektiğini belirterek davanın reddini talep etmiştir.
+Mahkemece, davanın kısmen kabulü ile 3.886,01 TL geçici ve kısmı sürekli iş göremezlik/maddi tazminatın 31/01/2012 temerrüt tarihinden itibaren avans faizi ile birlikte davalıdan tahsili ile davacıya ödenmesine karar verilmiş; hüküm davacı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine, karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan yaralanma nedeniyle maddi tazminat istemine ilişkindir.
+“Cismani Zarar Halinde Lazım Gelen Zarar ve Ziyan” başlığı altında düzenlenen TBK'nın 46. maddesinde, bedensel zarara uğranılması nedeni ile talep edilebilecek zarar türleri belirtilmekdir.
+Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebinin bulunması halinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının belirlenmesi gerekmektedir.
+Söz konusu belirlemenin ise ... Kurumu İhtisas Dairesi veya Üniversite Hastanelerinin ... Anabilim Dalı bölümleri gibi kuruluşların çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikayetler dikkate alınarak oluşturulacak uzman doktor heyetinden, haksız fiilin gerçekleştiği tarihte yürürlükte olan Sosyal Sigortalar Sağlık İşlemleri Tüzüğü veya Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri dikkate alınarak yapılması gerekmektedir.
+Somut olayda mahkemece; davacının kaza nedeniyle meydana gelen işgücü kaybı hususunda ... Üniversitesi Tıp Fakültesi ... Ana Bilim Dalı Başkanlığı'ndan alınan raporu hükme esas alınmış ise de rapor kaza tarihinde yürürlükte bulunmayan Sosyal Sigortalar Sağlık İşlemleri Tüzüğüne göre düzenlenmiştir. Kaza, 09.12.2012 tarihinde gerçekleşmiş olup maluliyet oranının tespiti açısından kaza tarihi itibari ile Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği yürürlüktedir.
+Davacının trafik kazası nedeniyle işgücü kaybı oranının kesin olarak belirlenmesi için kaza tarihinde yürürlükte bulunan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği'ne göre rapor alınarak sonucuna göre karar vermek gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması isabetli bulunmamıştır.
+3- Bozma neden ve şekline göre, davacı vekilinin vekalet ücreti ve yargılama giderlerine ilişkin temyiz itirazlarının incelenmesine gerek görülmemiştir
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, (3) nolu bentte açıklanan nedenlerle davacı vekilinin vekalet ücreti ve yargılama giderlerine ilişkin temyiz itirazlarının
+incelenmesine yer olmadığına, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 30/01/2017 gününde oybirliğiyle karar verildi.
