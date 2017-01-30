@@ -1,0 +1,11 @@
+21. Ceza Dairesi 2016/10338 E. , 2017/350 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı Vergi Usul Kanunu'na muhalefet
+HÜKÜM : Mahkumiyet
+
+1- Sanığın üzerine atılı "2005 takvim yılında sahte fatura kullanmak" suçunu işlediğinin iddia ve kabul olunduğu olayda; sanığın kullandığı ve sahte olduğu iddia olunan faturaları düzenleyen firmalar hakkında sahte fatura düzenlemek suçundan dava açılıp açılmadığı, açılmış ise akıbeti araştırılıp dava dosyası celp edilip incelenerek özetinin duruşma tutanağına geçirilmesi, faturaların gerçek alım satım karşılığı olup olmadığının, mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile, faturaları düzenleyen mükelleflerin yeterli üretimi, mal girişi ya da stoğu olup olmadığı dikkate alınarak faturaları düzenleyen ile kullanan mükellefin ticari defter ve belgeleri üzerinde karşılaştırmalı bilirkişi incelemesi yaptırılması, gerekirse faturaları düzenleyen şirket yetkilileri dinlenerek sözü edilen faturaları hangi hukuki ilişki karşılığında düzenlediklerini, sanıkla muhatap olup olmadıklarının sorulduktan sonra toplanan tüm deliller değerlendirilip sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik soruşturma sonucu yazılı şekilde hüküm kurulması,
+Kabule göre de;
+2- Gerekçeli karar başlığında yanlış yazılan suç tarihinin, suça konu sahte faturaların en son Aralık 2005 dönemine ait KDV beyannamesinde kullanılması nedeniyle “21.01.2006” olacağının gözetilmemesi yasaya aykırı,
+3- T.C. Anayasa Mahkemesi'nin, TCK’nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 30.01.2017 gününde oybirliği ile karar verildi.
