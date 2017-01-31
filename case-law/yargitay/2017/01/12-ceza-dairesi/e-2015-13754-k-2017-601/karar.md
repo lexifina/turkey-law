@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/13754 E. , 2017/601 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Katılanlar : 1- ..., 2- ...
+Suç : Taksirle öldürme
+Hüküm : CMK'nın 223/2-c maddesi uyarınca beraat
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Olayın meydana geldiği terzi dükkanını işleten sanığın, olay tarihinde, iş yerinde bulunmadığı bir sırada, sanığın oğlu olup 12 yaşından küçük olduğu için hakkında ek kovuşturmaya yer olmadığına dair karar verilen ...'ın kapaksız şekildeki rafta, kumaşlar arasında bulunan, babasına ait ruhsatsız tabancayı alarak iş yeri içerisinde bulunan arkadaşıyla şakalaşmak amacıyla oynamaya başladığı, bu sırada silahın ateş alması sonucu silahtan çıkan merminin ölene isabet ederek ölümüne sebebiyet verdiği olayda, sanığın savunmasında silahı dükkanında rafta bulundurduğunu beyan ettiği, sanık ile iş yeri komşusu olan ölenin amcası tanık ...'in sanığın oğlu olan ...'ın hemen hemen her gün dükkanda bulunduğu, hatta olay günü dükkanı... n açtığı, sanığın dükkana uğramadığı, suça konu silahı daha önceden de babasından habersiz olarak başka kişilere de doğrulttuğunu duyduğunu beyan etmesi, dosya arasında bulunan olay yeri görüntülerini içeren CD'nin izlenmesinde, silahın, olayın meydana geldiği terzi dükkanında güvenli şekilde saklanmasına olanak sağlayacak bir tertibatın bulunmaması, silahın kolaylıkla ulaşılabilecek bir yerde bulunması, içerisinde de mermi bulunması karşısında, sanığın küçük yaştaki çocuğunun gelip gittiği iş yerinde suça konu silahı önlemsiz şekilde ve içerisinde mermi olacak şekilde bulundurmak suretiyle üzerine atılı taksirle öldürme suçunu işlediği, eylem ile ölüm olayı arasında illiyet bağının olduğu gözetilmeden, müsnet suçtan mahkumiyeti yerine beraatına karar verilmesi,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 31/01/2017 tarihinde oybirliğiyle karar verildi.
