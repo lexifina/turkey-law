@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2015/6693 E. , 2017/530 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1- Cep telefonu bayii işleten sanığın, katılan adına sahte abonelik sözleşmesi ile GSM hattı çıkarttığının iddia olunduğu olayda, suça konu abonelik sözleşmesinin sanığa ait işyerinde düzenlenmesi ve bundan doğan menfaatin sanığa ait olması karşısında abonelik sözleşmelerinin düzenlenmesinin de sanık tarafından sağlandığının kabulü gerekeceği cihetle, hükümden sonra 19.02.2014 tarih ve 28918 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 6518 sayılı Kanunun 104 ve 105. maddeleri ile değişik 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 4. fıkrasındaki "Kişinin bilgisi ve rızası dışında işletmeci veya adına iş yapan temsilcisi tarafından abonelik tesisi, işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz ve yaptırılamaz, bu amaçla gerçeğe aykırı evrak düzenlenemez, evrakta değişiklik yapılamaz ve bunlar kullanılamaz" ve 5. fıkrasındaki "Gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükmü karşısında; özel hüküm niteliğinde bulunan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki düzenleme de gözetilip, sonucuna göre sanığın hukuki durumunun takdir ve tayininde zorunluluk bulunması,
+2- Kabule göre de ;
+a)Mahkum olduğu kısa süreli hapis cezası ertelenen sanık hakkında, 5237 sayılı TCK'nın 53/4. maddesi uyarınca anılan Yasanın 53/1. maddesindeki hak yoksunluklarına hükmedilemeyeceğinin gözetilmemesi,
+b) Sarf edilen yargılama giderinin 6183 sayılı Kanunun 106/1. maddesinde belirlenen 20 TL’den az olması nedeniyle 6352 sayılı Kanunun 100. maddesi ile eklenen 5271 sayılı CMK'nın 324/4 maddesi gereğince Devlet Hazinesine yüklenmesi yerine sanıktan tahsiline karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafii, Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 31.01.2017 tarihinde oybirliği ile karar verildi.
