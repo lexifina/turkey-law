@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2016/6293 E. , 2017/624 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : CMK'nın 231/11. maddesi uyarınca hükmün açıklanması ile TCK'nın 179/3-2, 62/1, 53/1-3. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanunu'nun 179/3-2, 62/1.maddeleri gereğince 25 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Samsun 7. Sulh Ceza Mahkemesinin 12.06.2014 tarihli ve 2014/212 esas, 2014/154 sayılı kararının 15.07.2014 tarihinde kesinleşmesini müteakip sanığın denetim süresi içerisinde aynı suçu işlediği ve Samsun 7. Asliye Ceza Mahkemesi’nin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 25.12.2014 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair aynı Mahkemenin 02.03.2015 tarihli ve 2015/18 esas, 2015/304 sayılı kararını kapsayan dosya incelendi;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+1-5271 sayılı CMK'nın 231/11. maddesi uyarınca kendisine yüklenen yükümlülükleri yerine getiremeyen kişiler hakkında koşullarının varlığı halinde cezanın ertelenmesine veya seçenek yaptırımlara çevrilmesine karar verilerek yeni bir mahkumiyet hükmü kurabileceği, belirlenen denetim süresi içerisinde kasten yeni bir suç işlenmesi durumunda ise açıklanması geri bırakılan hükmün aynen açıklanması dışında mahkemeye bir imkan tanınmadığı gözetilmeden, sanık hakkında, aleyhe temyiz olmamasına rağmen, ilk hükümde verilen ceza miktarından fazla cezaya hükmolunması,
+2-Sanık hakkında TCK'nın 53. maddesi tatbik edilirken, Anayasa Mahkemesinin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının gözetilmesinde zorunluluk bulunması,
+
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 31.01.2017 tarihinde oybirliğiyle karar verildi.
