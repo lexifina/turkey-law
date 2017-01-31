@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2015/9095 E. , 2017/364 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanıklar hakkında, katılanla birlikte ortak oldukları şirketin karar defterindeki sermaye arttırımı konulu 24.05.2010 tarihli 17 sayılı ve 31.05.2010 tarihli 18 sayılı kararlarda katılan yerine imza atarak özel belgede sahtecilik suçunu işledikleri iddiasıyla açılan kamu davasında; sanıkların atılı suçlamayı kabul etmediklerini, katılanın defteri notere bırakmalarını, noterde kararı imzalayacağını söylediğini, defteri noterden aldıklarında katılanın ismi altının imzalandığını gördüklerini savunmaları, suça konu belgelerdeki katılan adına atılı imzaların sanıklar ve katılanın eli ürünü olmadığının tespit edilmesi karşısında; ticaret sicil memurluğundan Gener Doğalgaz Makina İnşaat Müteahhitlik Taahhüt San. ve Tic. Ltd. Şti.’ne ait tüm belgelerin aslı veya onaylı örneklerinin celp edilmesi, Denizli 7. Noterliği’nden suça konu kararların tasdik işlemlerinin noterlikçe yapılıp yapılmadığının, işlemlerin kim tarafından takip edildiğinin sorulması, işlem tarihinde görevli noter çalışanlarının olayla ilgili tanık sıfatıyla beyanlarının alınmasından sonra toplanan tüm deliller birlikte değerlendirilip sanıkların hukuki durumlarının tayin ve takdiri gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde hükümler kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 6723 sayılı yasa ile değişik 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 31.01.2017 gününde oybirliği ile karar verildi.
