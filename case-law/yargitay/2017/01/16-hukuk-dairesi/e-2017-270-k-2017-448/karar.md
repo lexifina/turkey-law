@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2017/270 E. , 2017/448 K.
+
+"İçtihat Metni"MAHKEMESİ : ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan ... ada ... parsel sayılı 9.205,93 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve taşınmazın 6.358,18 metrekarelik kısmının Kanlıca Orman İşletme Müdürlüğü'nün 12.7.2010 tarih ve 6424 sayılı yazılarına istinaden eylemli orman olduğu şerhi yazılarak ağaçlık vasfıyla Hazine adına tespit edilmiştir. Davacı ... vekili, çekişmeli taşınmazın bir bölümünün kendi fiili kullanımında olduğu ve orman vasfının bulunmadığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 31.01.2017 gününde oybirliği ile karar verildi.
