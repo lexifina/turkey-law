@@ -1,0 +1,11 @@
+9. Hukuk Dairesi 2015/9955 E. , 2017/1013 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA :Taraflar arasındaki, kıdem tazminatı, ihbar tazminatı ile maaş, ikramiye, genel tatil ücreti, yıllık izin ücreti, fazla mesai ücreti alacaklarının ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde duruşmalı olarak temyizen incelenmesi davalı avukatınca istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 31/01/2017 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı adına Avukat ... ile karşı taraf adına Avukat ... geldiler. Duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi tarafından düzenlenen rapor sunuldu, dosya incelendi gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+1- Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, ispat yükü üzerine bulunan işverenin feshin haklı nedene dayandığını da ispatlayamadığı dikkate alınarak davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Davada red edilen kısım 4.677,27 TL olup karar tarihinde yürürlükte olan AAÜT. nin 12. maddesine göre davalı lehine 1.500,00 TL vekalet ücretine hükmedilmesi gerekirken, 549,00 TL vekalet ücretine hükmedilmesi hatalı olup bozma sebebi ise de bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden hükmün HMK. nun geçici 3. maddesi yollaması ile HUMK. nun 438/7. maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+F)Sonuç:
+Hüküm fıkrasından davalı yararına vekalet ücretine ilişkin olan 11 numaralı bendin tamamen çıkartılarak, yerine;
+“ 11-Davalı vekille temsil edildiğinden, reddedilen dava değeri üzerinden karar tarihinde yürürlükte bulunan AAÜT. nin 12. maddesi hükümlerine göre hesaplanan, 1.500,00 TL vekalet ücretinin davacıdan tahsili ile davalıya verilmesine," yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, davalı yararına takdir edilen 1.450.00 TL duruşma avukatlık parasının karşı tarafa yükletilmesine, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 31/01/2017 tarihinde oybirliğiyle karar verildi.
