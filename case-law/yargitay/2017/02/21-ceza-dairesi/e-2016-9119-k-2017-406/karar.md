@@ -1,0 +1,8 @@
+(Kapatılan)21. Ceza Dairesi 2016/9119 E. , 2017/406 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+Sanık hakkında, Osmaniye Merkez R. .... sayılı adresinde faaliyet gösteren Göktuğ Ltd. Şti. yetkilisi ve müdürü olduğu, borcundan dolayı 04.09.2002 tarihinde kapatılıp mühürlenen elektrik sayacını, 08.12.2007 tarihinde elektriği sayaçtan geçecek şekilde kullandığı ve bu şekilde mühür bozma suçunu işlediği iddia edilmiş; dosyanın incelenmesinde, suça konu yerle ilgili önceden Menderes Demir hakkında Osmaniye 2. Asliye Ceza Mahkemesinin 2009/630 esas sayılı dosyasında yargılama yapılmış ve 04.09.2002 tarihli ve 08.12.2007 tarihli tutanakların da söz konusu dosyada mevcut olduğu görülmüş olup, maddi gerçeğin açığa çıkması amacıyla öncelikle Osmaniye 2. Asliye Ceza Mahkemesinin 2009/630 esas dosyasının getirtilerek suça konu mühürleme ve mühür bozma tutanaklarının asıllarının veya okunaklı ve onaylı örneklerinin dosya arasına alınması ve sanığın o dosyada tanık sıfatıyla verdiği beyanı da kendisine hatırlatılarak yeniden ifadesine başvurulmasından sonra tüm deliller birlikte değerlendirilerek, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden, eksik araştırmayla ve mühürleme tutanağının sanığa usulüne uygun olarak tebliğ edilmediğinden yine mühürleme tutanağının özel şirket elemanları tarafından yapıldığından bahisle hatalı gerekçelerle yazılı şekilde beraat kararı verilmesi;
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 6723 sayılı yasayla değişik 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 01.02.2017 gününde oybirliği ile karar verildi.
