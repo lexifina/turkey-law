@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/6362 E. , 2017/663 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 52/2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında hükmedilen 3 ay hapis cezasının adli para cezasına çevrilmesi esnasında, adli para cezasının tespitine esas tam gün sayısının ve yasal dayanağının belirtilmemesi suretiyle TCK'nın 52/3. ve 50/1-a maddelerine aykırı davranılması,
+2- Sanık hakkında tayin edilen adli para cezasının taksitlerinden birinin zamanında ödenmemesi halinde, geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtaratı ile yetinilmesi gerekirken, “Taksitlerden birinin zamanında ödenmemesi hâlinde geri kalan kısmın tamamının tahsil edilip, ödenmeyen adlî para cezasının hapse çevrilmesine” karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün hapis cezasının paraya çevrilmesine ilişkin 3. paragrafın "Sanığa verilen 3 ay hapis cezasının TCK'nın 50/1-a. ve 52/3. maddeleri gereğince 90 gün adli para cezasına çevrilmesine, 52/2. maddesi gereğince günlüğü 20 TL'den olmak üzere 1.800 TL adli para cezası ile cezalandırılmasına" şeklinde değiştirilmesi ile hüküm fıkrasının taksitlendirmeye ilişkin 4. paragrafındaki "tahsil edilip" ve "hapse çevrilmesine" ibarelerinin sırasıyla "tahsil edileceğinin" ve "hapse çevrileceğinin sanığa ihtarına" şeklinde değiştirilmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün, DÜZELTİLEREK ONANMASINA 01.02.2017 tarihinde oybirliğiyle karar verildi.
