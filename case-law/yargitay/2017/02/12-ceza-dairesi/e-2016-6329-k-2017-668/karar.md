@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2016/6329 E. , 2017/668 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : Beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosyada bulunan 23/06/2014 tarihli kolluk tutanağına göre sanığın 21.45 sıralarında idaresindeki otomobil ile seyir halindeyken trafik polisi tarafından durdurularak alkol muayenesi yapıldığı, dosyadaki alkolmetre çıktısına göre 104 promil alkollü olduğunun tespit edildiği, buna ilişkin olarak alkol tutanağı düzenlendiği, sonrasında Şanlıurfa M. Akif İnan Eğitim ve Araştırma Hastanesine götürüldüğü ve alkol muayenesi yapıldığı, 22.45 sıralarında düzenlenen doktor raporuna göre 0.86 promil alkollü olduğunun tespit edildiği, mahkemece yapılan yargılama sonucu hastanede alınan rapora göre güvenli sürüş yeteneğinin bozulduğu sabit olmadığından beraat kararı verildiği anlaşılmış ise de; olayın oluş ve seyri, sanığın ikrarı, sanığın ilk olarak polis memurları tarafından yakalandığı ve yapılan işlem seyrine göre alkol oranlarındaki farkı Adli Tıp Kurumu 5. İhtisas Kurulu'nun, vücuttaki alkol oranının 1 saatte 0.15 promil düşeceği yönündeki bilimsel tespitleri karşısında; azalmasının uygun olduğu anlaşılmakla,
+İncelenen dosyada; 1.04 promil alkollü olarak araç kullandığı tespit edilen sanığın, güvenli sürüş yeteneğini kaybettiği ve dolayısıyla atılı suçtan mahkumiyetine karar verilmesi gerektiği halde, beraatine karar verilmesi isabetsiz olup, mahalli Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca, beraate ilişkin hükmün isteme uygun olarak BOZULMASINA, 01.02.2017 tarihinde oybirliğiyle karar verildi.
