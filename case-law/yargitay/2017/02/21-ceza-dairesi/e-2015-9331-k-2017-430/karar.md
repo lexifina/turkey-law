@@ -1,0 +1,8 @@
+21. Ceza Dairesi 2015/9331 E. , 2017/430 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Bakırköy Cumhuriyet Başsavcılığının 27.01.2010 tarihli iddianamesi ile, sanığın ağabeyinin borcuna karşılık olmak üzere müşteki ...'e verdiği, borçlusu katılan ... olan 9 adet senedi sahte olarak düzenlediğinin iddia olunması, sanığın savunmasında suçlamayı kabul etmeyerek suça konu senetleri beraber iş yaptığı ve alacaklı olduğu ... tarafından kendisine verildiğini, birlikte iş yaptıklarından bu kişinin kendisine ait şirketi lehdar olarak senetlere yazdırmış olduğunu, anılan şahsın ... Boru Plastik isimli firmanın eski müdürlerinden olduğunu, aynı zamanda Zeytinburnu'nda toptan doğalgaz malzemeleri sattığını ifade etmesi karşısında, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından, savunmada adı geçen .... isimli şahsın belirtilen adreslerden araştırılıp gerçek kişi olup olmadığı belirlendikten sonra, sonucuna göre tanık olarak ifadesine başvurulması ve yazı ve imzaların aidiyeti hususunda bilirkişi incelemesi yaptırılması, aksi durumda senetlerin arkasında ilk ciranta olarak sanığın şirketine ait ciroların bulunması ve kendi cirolarında yer alan imzaların dahi sanığın kendi eli mahsulü olmadığının tespit edilmesi de nazara alınmak suretiyle sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden eksik araştırma sonucu yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, 01.02.2017 gününde oybirliği ile karar verildi.
