@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/6808 E. , 2017/693 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 62/1, 50/1-a, 52/2. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanığın eksik incelemeye, trafiği tehlikeye düşürecek bir davranışının olmadığına, mahkumiyetine karar verilmesinin usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddine; ancak;
+1- Sanık hakkında hükmedilen 3 ay 10 gün hapis cezasının adli para cezasına çevrilmesi sırasında uygulanan kanun maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı davranılması,
+2-Sanık hakkında hükmedilen adli para cezasının ödenmemesi halinde TCK’nın 52/4. maddesi gereğince ödenmeyen adli para cezasının hapse çevrileceği ihtaratının yapılmaması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak; yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, hükmün üçüncü paragrafının hükümden çıkarılarak yerine "Sanığa verilen 3 ay 10 gün hapis cezası suçun işlenmesindeki özellikler, sanığın kişiliği, sosyal ve ekonomik durumu, yargılama süresindeki tutumuna göre pişmanlık olarak kabul edilen durumu dikkate alınarak, TCK'nın 50/1-a maddesi gereğince adli para cezasına çevrilmesine, TCK'nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 100 tam gün olarak belirlenmesine; TCK'nın 52/2. maddesi gereğince sanığın ekonomik ve sosyal durumu gözetilerek, bir günlüğü taktiren 20,00 TL üzerinden paraya çevrilerek sanığın, 2.000,00-TL ADLİ PARA CEZASI İLE CEZALANDIRILMASINA, TCK’nın 52/4. maddesi gereğince ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına" ibarelerinin yazılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 02.02.2017 tarihinde oybirliğiyle karar verildi.
