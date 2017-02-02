@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2014/16942 E. , 2017/956 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, 07/04/2011 tarihinde meydana gelen trafik kazasında; davalıya zorunlu sigorta ile sigortalı bulunan .....plakalı otomobilin, davacının eşi .....’a çarparak ölümüne neden olduğunu; böylece davalının eşinin desteğinden mahrum kaldığını, davalının zorunlu sigorta olarak destekten yoksun kalma tazminatından sorumlu bulunduğunu belirterek; fazlaya dair haklarını saklı tutmak suretiyle, 1.000,00 TL destekten yoksun kalma tazminatının dava tarihinden itibaren işleyecek yasal faiziyle davalıdan tahsilini talep etmiş, bilahare ıslah yoluyla talebini 24.516,72 TL'ye yükseltmiştir.
+Davalı vekili; davanın reddini istemiştir.
+Mahkemece, iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre; davanın kabulü ile 24.516,72 TL’nin dava tarihi olan 19/03/2012 tarihinden itibaren işleyecek yasal faiziyle davalıdan tahsiline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin aşağıdaki bent kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
+6100 sayılı HMK.'nun 331/2. maddesinde "görevsizlik, yetkisizlik veya gönderme kararından sonra davaya bir başka mahkemede devam edilmesi halinde yargılama giderlerine o mahkemece hükmedileceği..." düzenlenmiştir.
+Dava, .... 11. Asliye Hukuk Mahkemesinde açılmış, davalı ... şirketi vekil marifetiyle temsil edilmiş, mahkemenin yetkisizlik kararı üzerine davaya .... Anadolu 20. Asliye Hukuk Mahkemesince devam edilmiştir. Eldeki davada, mahkemece, davalı lehine HMK.'nun 331/2 maddesi gereğince vekalet ücreti tayini gerekirken, yazılı şekilde yetkisizlik kararı nedeniyle vekalet ücretine hükmedilmemiş olması doğru değil bozma nedeni ise de; bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden 6100 sayılı HMK'nun geçici 3/2 maddesi delaletiyle 1086 sayılı HUMK.'nun 438/7 maddesi uyarınca hükmün düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, 2 numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasına 5.bentten sonra gelmek üzere “Davalı ... şirketi, yetkisizlik kararı verilen dosyada kendisini vekille temsil ettirmiş olduğundan, hüküm tarihinde yürürlükte bulunan AAÜT. gereğince 1.500 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine” bendinin eklenmesine ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 02/02/2017 gününde oybirliğiyle karar verildi.
