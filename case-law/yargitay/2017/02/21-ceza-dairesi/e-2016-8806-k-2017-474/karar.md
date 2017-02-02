@@ -1,0 +1,8 @@
+(Kapatılan)21. Ceza Dairesi 2016/8806 E. , 2017/474 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+Sanıklar hakkında, 02.12.2011 tarihinde borcundan dolayı elektriğin kesilerek sayacın mühürlendiği ve 13.04.2013 tarihinde yapılan kontrol sırasında mühür fekki yaparak kullandıklarının iddia edilmesi, suç tutanağında, sayacın mahallinde mühürlendiğine ilişkin bir ibarenin olmaması ve mühürleme tutanağının dosya içerisinde mevut olmaması nedeniyle, gerçeğin kuşkuya yer bırakmayacak şekilde belirlenmesi ve suç unsurlarının tespiti bakımından; 5237 sayılı TCK'nun 203/1. maddesinde düzenlenen mühür bozma suçunun oluşması için önceden yapılmış usulüne uygun mühürleme ve tutanağın bulunması gerektiği cihetle, katılan kurumdan 02.12.2011 tarihli mühürleme işlemine dayanak oluşturan mühürleme belgesinin aslı veya onaylı örneğinin getirtilmesi, mühürleme işlemini yapan tutanak mümzilerinin mahallinde sayaç üzerinde fiilen mühürleme işlemi yapılıp yapılmadığı hususunda tanık olarak beyanları alınarak mühürleme işleminin ilgilisine tebliğinin suçun unsurunu oluşturmadığı da gözetilerek sanıkların hukuki durumunun tayin ve takdiri yerine, eksik inceleme ve özelleştirmenin mühürlemeden sonra yapıldığı gözetilmeksizin mühürlemeyi yapan kurumun özelleştiğinden bahisle yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 02.02.2017 gününde oybirliği ile karar verildi.
