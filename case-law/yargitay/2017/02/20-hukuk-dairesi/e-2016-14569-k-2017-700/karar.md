@@ -1,0 +1,16 @@
+20. Hukuk Dairesi 2016/14569 E. , 2017/700 K.
+
+"İçtihat Metni"MAHKEMESİ : Tüketici Mahkemesi
+
+Taraflar arasında görülen davada ... Asliye Hukuk ile ... Tüketici Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dava, vekalet sözleşmesinden kaynaklanan alacak davasıdır.
+... Asliye Hukuk Mahkemesince, ... Tüketici Mahkemelerinin yargı çevresinin ... Ağır Ceza Mahkemelerinin yargı çevresi ile sınırlı olduğu, ... ilçesinde müstakil bir Ağır Ceza Mahkemesi olmadığı ve ... Ağır Ceza mahkemesinin yargı çevresinin ... ilçesini de kapsadığı gerekçesiyle görevsizlik kararı verilmiştir.
+... Tüketici Mahkemesince ise 6502 sayılı Tüketicinin Korunması Hakkında Kanunun geçici 1/1.maddesinde yer alan “Bu Kanunun yürürlüğe girdiği tarihten önce açılmış olan davalar, açıldıkları mahkemelerde görülmeye devam eder” hükmü karşısında davanın açılış tarihi itibariyle, taraflar arasındaki hukuki ilişkinin 4822 sayılı Kanun ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanun kapsamında değerlendirilmesine olanak bulunmadığı gerekçesiyle görevsizlik kararı verilmiştir.
+Dava tarihinde yürürlükte bulunan 4822 sayılı Kanunla değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde kanunun amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Kanunun 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları, hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise "Bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek ya da tüzel kişiyi ifade eder" şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı Kanun kapsamında kaldığının kabul edilmesi için kanunun amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir.
+6502 Sayılı Tüketicinin Korunması Hakkında Kanunun geçici 1/1. maddesine göre “Bu Kanunun yürürlüğe girdiği tarihten önce açılmış olan davalar, açıldıkları mahkemelerde görülmeye devam eder.”
+Somut olayda, davacı vekili, davalı avukat ile müvekkili arasında imzalanan vekalet sözleşmesine aykırı olarak davalı tarafça tahsil edilen 140.026,30.-TL alacağın 18/06/2013 tarihinden itibaren yasal faizi ile davalıdan tahsilini talep etmiştir. Davanın açıldığı 08.04.2014 tarihinde yürürlükte bulunan 4822 sayılı Kanunla değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun kapsamında kalmayan vekalet sözleşmesine ilişkin uyuşmazlığın genel hükümlere göre asliye hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince ... Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 02/02/2017 tarihinde oy birliğiyle karar verildi.
