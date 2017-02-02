@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2014/17277 E. , 2017/966 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili; müvekkili ....'in dava konusu trafik kazasında annesini kaybeden ...'in vasisi olduğunu, vesayet altındaki ... müteveffa annesi .... ve ....'nin nüfusa kayıtlı olmayan çocuğu .... ile birlikte 22.08.2001 tarihinde davalının mülkiyetinde ...'ın sevk ve idaresindeki .... plakalı araçta kaza geçirdiklerini, kazada .... ve o tarihte 5 aylık olan .....'un vefat ettiğini bu nedenle 16.000,00 TL maddi, 14.000,00 TL manevi tazminatın kaza tarihi olan 22.08.2001 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
+Davalı vekili; davanın reddini istemiştir.
+Mahkemece, iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre; davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+2918 sayılı KTK'nın hükümlerine göre, trafik kaydı "işleteni" kesin olarak gösteren bir karine değilse de, onun kim olduğunu belirleyen güçlü bir kanıt niteliğindedir. Ancak, trafik kaydına rağmen işletenliğin 3.kişi üzerinde bulunmasını engelleyen bir yasa hükmü yoktur.
+Aynı Yasa'nın 3. maddesinde, "İşleten: Araç sahibi olan veya mülkiyeti muhafaza kaydıyla satışta alıcı sıfatıyla sicilde kayıtlı görülen veya aracın uzun süreli kiralama, ariyet veya rehin gibi hallerde kiracı, ariyet veya rehin alan kişidir. Ancak, ilgili tarafından başka bir kişinin aracı kendi hesabına ve tehlikesi kendisine ait olmak üzere İşlettiği ve araç üzerinde fiili tasarrufu bulunduğu ispat
+edilirse, bu kimse işleten sayılır." şeklinde tanımlanmıştır. Aynı Kanun'un 85. maddesinde ise, "Bir motorlu aracın işletilmesi, bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olursa, motorlu aracın bir teşebbüsün unvanı veya işletme adı altında veya bu teşebbüs tarafından kesilen bilet ile işletilmesi halinde, motorlu aracın işleteni ve bağlı olduğu teşebbüsün sahibi, doğan zarardan müştereken ve müteselsilen sorumlu olurlar." hükmüne yer verilmiştir.
+2918 Sayılı Kanunun 3. maddesine göre araç sahibi; “araç için adına yetkili idarece tescil belgesi verilmiş veya sahiplik veya satış belgesi düzenlenmiş kişidir” Araç mülkiyeti, resmi sözleşmenin yapılış tarihinde geçmektedir. Trafik siciline tescil edilmiş olan motorlu araçların mülkiyeti, trafik siciline tescil ile değil, noter tarafından düzenleme yoluyla yapılan satış veya devir işlemi ile devralana geçer (2918/m.20-d) Noterlerce yapılmayan her çeşit satış ve devirler geçersizdir. (GÖKCAN, Hasan Tahsin. Hukuki Sorumluluk Tazminat Sigorta ve Rücu Davaları syf: 35)
+Somut olayda; aracın satışı resmi şekilde yapılmadığından ve kaza tarihinde davalının kayden malik görüldüğünden, sorumluluğunun bulunduğunu kabul etmek gerekirken, yazılı gerekçelerle davanın reddine karar verilmiş olması bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulüyle hükmün BOZULMASINA, aşağıda dökümü yazılı 6,20 TL kalan onama harcının temyiz eden davacıdan alınmasına 02/02/2017 gününde oybirliğiyle karar verildi.
