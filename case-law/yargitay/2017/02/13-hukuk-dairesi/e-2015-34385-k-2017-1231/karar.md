@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2015/34385 E. , 2017/1231 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili avukat ... ile davalı ... vekili avukat ...'in gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, ... tarafından kurulan spor kulübünde 2012-2013 sezonunda hentbol oyuncusu olarak oynadığını, ncak ücretini alamadığını, alacağın tahsili amacıyla başlattığı takibe haksız itiraz edildiğini ileri sürerek, haksız itirazın iptali ile takibin devamına ve inkar tazminatına hükmedilmesini istemiştir.
+Davalı ... Başkanlığı, davacının belediye çalışanı olmadığını, ... Gençlik ve Spor Kulübü Derneğinin ayrı bir işletme olduğunu herhangi bir hukuki bağlarının bulunmadığını ileri sürerek davanın husumet yönünden reddine karar verilmesini dilemiştir.
+Mahkemece, ... hakkındaki davanın husumetten reddine karar verilmiş; hüküm, davacı tarafça temyiz edilmiştir.
+Davacı eldeki dava ile sözleşmeden kaynaklanan ücret alacağının tahsilini istemiş, davalı ... Belediye Başkanlığı ise davacının belediye çalışanı olmadığını, diğer davalı spor kulübünün ayrı bir tüzel kişiliğinin olduğunu savunarak davanın husumetten reddini dilemiştir. Mahkemece, davacının sözleşme imzaladığı spor kulübü ile davalı ... arasında hukuki ve fiili irtibat bulunmadığından davanın reddine karar verilmiştir. Davacının hentbol sporcusu olarak çalıştığı, ücretlerinin ... tarafından ödendiği ve sporcuların antremanlarını yaptıkları yerin temininin ... tarafından sağlandığı, davalı spor kulübü ile spor kulübü iktisadi işletmesinin ...ne ait olduğu, böylece davalı ile dava dışı kulüp arasında hukuki ve organik bağ bulunduğu anlaşılmıştır. Bu nedenle de sözleşmede kararlaştıran ücretin ödenmesinden davalı ... Belediye Başkanlığınında sorumlu tutulması gerekmektedir. Hal böyle olunca işin esasına girilerek karar verilmesi gerekirken husumet yönünden davanın reddine karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına BOZULMASINA, 1480,00 TL duruşma avukatlık parasının davalıdan alınarak davacıya ödenmesine, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 02/02/2017 gününde oybirliğiyle karar verildi.
