@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/7531 E. , 2017/461 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... (...) Köyü çalışma alanında bulunan 174 parsel sayılı 5.400,00 metrekare yüzölçümündeki taşınmaz ...'un zilyetliğinde olduğu; ancak zilyetlikle iktisap şartları gerçekleşmediği gerekçesiyle Hazine adına tespit edilmişken, davalının itirazı kadastro komisyonunca kabul edilerek taşınmazın ... mirasçıları adına miras payları oranında tespitine karar verilmiştir. Davacı Hazine, çekişmeli taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazın ... mirasçılarını gösteren Kadastro Mahkemesince verilme 21.08.2014 tarih ve 2014/39-61 D.İş ve Karar sayılı ilamdaki mirasçıları adına, miras paylarına göre tapuya tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 02.02.2017 gününde oybirliği ile karar verildi.
