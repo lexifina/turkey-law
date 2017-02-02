@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2016/10344 E. , 2017/1194 K.
+
+"İçtihat Metni"MAHKEMESİ : 1. Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Yargıtay 22. Ceza Dairesi'nin 11/04/2016 tarih, 2015/13005 E. - 2016/5571 K. sayılı ilamında da belirtildiği üzere, hükümlü.... ile dosyanın diğer hükümlüsü ... ve bir kısım diğer sanıkların yer aldıkları dosyaların hukuki ve fiili irtibat nedeniyle 1999/612 Esas sayılı dosyada birleştirildiği, 2002/308 numarasıyla karara çıkartıldığı ve temyiz incelemesi aşamasında ana dosyanın ve birleşen bazı dosyaların kaybolduğunun tutanak altına alındığı, dosyanın incelenmesinde; uyarlama yargılamasına konu hükmün verildiği 1999/612 esas sayılı ana dosyanın ve bu dosya ile birleşen 1999/619 ve 1999/622 esas sayılı dosyaların incelenen işbu dosya içerisinde bulunmadığı, ayrıca uyarlamanın yapıldığı işbu dosyada müştekilere duruşma davetiyesinin çıkartıldığının zabıtlarda belirtildiği ancak tebligat parçalarının aslının veya onaylı örneğinin bulunmadığı, uyarlama yargılamasında da tarafların duruşmadan usulüne uygun haberdar edilme ve yargı yoluna başvurma hakları bulunduğu gözetilerek; öncelikle dosyada birden fazla sanığın yargılandığı da nazara alınarak 1999/612, 619 ve 622 esas sayılı dosyaların, diğer sanıkların dosyaları da araştırılmak suretiyle aslının veya onaylı örneklerinin temininin sağlanması, ardından ise uyarlama yargılamasının yapıldığı işbu dosyada müştekilere yapılan tebligat parçalarının denetime olanak verecek şekilde teminininden sonra incelenmek üzere Dairemize gönderilmesi için dosyanın incelenmeksizin mahalline İADESİNE, 02/02/2017 tarihinde oybirliğiyle karar verildi.
