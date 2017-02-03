@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/7610 E. , 2017/536 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 121 ada 24 parsel sayılı 11.284,42 metrekare yüzölçümündeki taşınmaz tapu kaydı nedeniyle davalı ... ve müşterekleri adına tespit edilmiştir. Davacı ..., satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne; çekişmeli 121 ada 24 parsel sayılı taşınmazın tapu kaydının iptali ile davacı ... adına tesciline karar verilmiş; hüküm, davalılardan ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı ... vekilinin sair temyiz itirazları yerinde değildir. Ancak, dava; kadastro tespitine itiraz davası olup "çekişmeli taşınmazın kadastro tespitinin iptaline" karar verilmesi gerekirken "çekişmeli taşınmazın tapu kaydının iptaline" şeklinde hüküm kurulması isabetsiz olup bozmayı gerektirmekte ise de; bu hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden kararın hüküm fıkrasının 2. bendinin 1. cümlesinde yer alan "121 ada 24 nolu parselin" ibaresinden sonra gelen "tapusunun iptaline" kelimelerinin hükümden çıkarılarak yerine "kadastro tespitinin iptaline" kelimelerinin eklenerek hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz eden davalıya iadesine,
+03.02.2017 gününde oybirliğiyle karar verildi.
