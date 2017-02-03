@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2017/78 E. , 2017/506 K.
+
+"İçtihat Metni"MAHKEMESİ : 9. İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanıklar ... ve ...'in beraatlerine karar verilmiş, hüküm şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay Cumhuriyet Başsavcılığının sanık ... hakkında düzeltilerek onama, sanık ... yönünden bozma istemli tebliğnamesiyle dosya gönderilmekle, Dairemizce yapılan inceleme sonunda 29/05/2012 tarih ve 2012/2274-4697 sayılı kararı ile sanık ... hakkındaki hükmün düzeltilerek onanmasına; sanık ... hakkındaki hükmün bozulmasına dair kararımıza karşı mahkemesince direnilmesi üzerine dosyanın gönderildiği Yargıtay Ceza Genel Kurulunca bu kez 6763 sayılı Ceza Muhakemesi Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 36. maddesi ile 5271 sayılı CMK'nın 307. maddesinin üçüncü fıkrasının ikinci cümlesinde yapılan değişiklik uyarınca 14/12/2016 tarih, 2014/687 Esas, 2016/1798 sayılı gönderme kararıyla direnme kararı incelenmek üzere dosyanın Dairemize gönderilmesi nedeniyle, dosyadaki belgeler okunarak; GEREĞİ GÖRÜŞÜLDÜ:
+Mahkemece verilen direnme kararında belirtilen konu hakkında, Yargıtay Ceza Genel Kurulu'nda emsalleri tartışılarak verilmiş ve yerleşmiş kararlar bulunmaktadır.
+Açıklanan nedenle direnme kararının yerinde bulunmadığından, dosyanın görevli Yargıtay Ceza Genel Kurulu Başkanlığına GÖNDERİLMESİNE, 03.02.2017 tarihinde oybirliğiyle karar verildi.
