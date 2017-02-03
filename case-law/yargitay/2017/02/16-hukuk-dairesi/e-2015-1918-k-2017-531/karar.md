@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/1918 E. , 2017/531 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 11.12.2014 tarihli geri çevirme kararının gerekleri tam olarak yerine getirilmemiştir. Bu nedenle;
+1- Tarafların dayanağı olan Mezarlık yanı mevkii 1289 yoklama tarih 152, ... Mevkii 1289 yoklama tarih 153, ... Mevkii 1289 yoklama tarih 154, ... Mevkii 1289 yoklama tarih 156, Eylül 1307 tarih 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35 ve 36 sıra numaralı tapu kayıtlarının tesisinden itibaren tüm tedavülleri ile birlikte okunaklı örneklerinin yerel Tapu Müdürlüğünden tercüman vasıtası ile çıkarttırılarak ve ayrıca Tapu ve Kadastro Genel Müdürlüğü ... Dairesi Başkanlığından da getirtilerek dosyasına konulması,
+2- Bu tapu kayıtlarının kadastro sırasında revizyon görüp görmediğinin yerel Tapu Müdürlüğünden mercilerinden sorularak varsa revizyon gördüğü taşınmazlara ait kesinleşme durumunu gösterir şekilde onaylı kadastro tutanak örneklerinin ve tutanakları kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının getirtilerek dosyasına konulması, geri çevirme kararında sözü edilen eksikliklerin titizlikle takip edilmesi, geri çevirme kararının tam olarak yerine getirilmemesinde ihmali ya da kusuru bulunanlar hakkında yasal sorumluluğun doğacağı hususunun unutulmaması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 03.02.2017 gününde oybirliğiyle karar verildi.
