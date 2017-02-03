@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/12151 E. , 2017/522 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında .../... Mahallesi çalışma alanında bulunan 167 ada 5 parsel sayılı 216,07 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı, taşınmaz ve üzerindeki 2 katlı binanın 10 yıldan beri ... oğlu ...'nin fiili kullanımında bulunduğu şerhi yazılarak bahçe vasfıyla ... adına tespit ve tescil edilmiştir. Davacı ..., beyanlar hanesinde baba isminin hatalı yazıldığı iddiasıyla dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 167 ada 5 parsel sayılı taşınmazın tespit gibi ... adına tapuya tesciline, tapu kaydının beyanlar hanesine taşınmazın bahçe ve üzerinde 2 katlı ... bina olarak 10 yıldan beri ...'dan olma ...'nin fiili kullanımında bulunduğu şerhinin yazılmasına karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 03.02.2017 gününde oybirliği ile karar verildi.
