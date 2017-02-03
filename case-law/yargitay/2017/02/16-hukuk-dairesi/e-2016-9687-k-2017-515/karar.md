@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/9687 E. , 2017/515 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “Mahkemece eksik inceleme sonucu karar verilmesinin isabetsiz olduğu belirtilerek yöntemince orman araştırması yapılmak suretiyle çekişmeli taşınmazların zilyetlikle kazanılacak yerlerden olup olmadığı ve dava tarihine kadar davacı yararına zilyetlik ile kazanma koşullarının oluşup oluşmadığının saptanması, tüm deliller değerlendirilerek oluşacak sonuca göre karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davacı ...'nın çekişmeli 441 ada 3 parsel sayılı taşınmaza yönelik davasının reddine, taşınmazın tespit gibi tapuya tesciline, 441 ada 7 parsel sayılı taşınmaza yönelik davasının kabulüne, çekişmeli taşınmazın kadastro tespitinin iptali ile davacı ... adına tapuya tesciline karar verilmiş; hüküm, davacı ... vekili ile davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 03.02.2017
+gününde oybirliği ile karar verildi.
