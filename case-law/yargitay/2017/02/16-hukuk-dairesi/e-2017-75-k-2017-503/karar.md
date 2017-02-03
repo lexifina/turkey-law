@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2017/75 E. , 2017/503 K.
+
+"İçtihat Metni"MAHKEMESİ : 9. İCRA MAHKEMESİ
+
+Ticaret şirketi yetkililerinin alacaklıları zarara uğratmak kastiyle ticari işletmenin borcunu kısmen ya da tamamen ödememesi suçundan sanıklar ... ve ...'nun beraatlerine karar verilmiş; hüküm şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay Cumhuriyet Başsavcılığının onama istemli tebliğnamesiyle dosya gönderilmekle Dairemizce yapılan inceleme sonunda 22/11/2011 tarih, 2011/7104-7788 sayılı karar ile mahkeme hükmünün bozulmasına dair kararımıza karşı mahkemesince direnilmesi üzerine dosyanın gönderildiği Yargıtay Ceza Genel Kurulunca 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 36. maddesi ile 5271 sayılı CMK'nın 307 maddesinin üçüncü fıkrasının ikinci cümlesinde yapılan değişiklik uyarınca 07/12/2016 tarih, 2014/42 Esas, 2016/475 sayılı gönderme kararıyla dosyanın Dairemize gönderilmesi nedeniyle, dosyadaki belgeler okunarak; GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizce yapılan inceleme sonunda direnme kararı yerinde bulunmadığından, dosyanın görevli Yargıtay Ceza Genel Kurulu Başkanlığına GÖNDERİLMESİNE, 03.02.2017 tarihinde oybirliğiyle karar verildi.
