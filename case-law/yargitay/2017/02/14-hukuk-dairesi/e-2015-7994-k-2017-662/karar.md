@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2015/7994 E. , 2017/662 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 19.09.2012 gününde verilen dilekçe ile önalım nedeniyle tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 05.02.2015 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+Dava önalım hakkından kaynaklanan tapu iptal ve tescil istemine ilişkindir.
+Davacı vekili, davalının eski 1209 parsel yeni 116 ada 1 parsel sayılı taşınmazda 1/30 hisseyi 25.10.2011 tarihinde satın aldığını, dava konusu payın satış bedelinin önalım hakkını engellemek amacıyla resmi senette 30.000,00 TL olarak gösterilmek suretiyle davalıya satıldığını, gerçek satış bedelinin mahkemece yapılacak keşifte belirlenmesini talep ederek önalım hakkına dayalı tapu iptali ve tescil isteğinde bulunmuştur.
+Davalı, tapuda gösterilen değerin gerçek değer olduğunu savunmuştur.
+Mahkemece, dava konusu payın keşfen belirlenen değerine dayanılarak davacıların bedelde muvazaa iddiasına itibar edilmek suretiyle davanın kabulüne karar verilmiştir.
+Hükmü, davalı vekili temyiz etmiştir.
+Davacı, önalım bedelinin tapuda gösterilen değerden az olduğunu ileri sürerek bedelde muvazaa iddiasında bulunması halinde bu iddiasını kanıtlamalıdır. Davacı satış sözleşmesinin tarafı olmadığından bedelde muvazaa iddiasını her türlü delille ispatlayabilir. Ancak keşif tek başına bedelde muvazaa iddiasını kanıtlamaya yeterli değildir.
+Somut olayda, 116 ada 1 parsel sayılı taşınmazda 1/30 pay 25.10.2011 tarihli satış ile davalıya 30.000,00 TL bedelle satılmıştır. Davacı, satış bedelini miktar belirtmeksizin daha düşük olduğunu, önalım hakkına engel olmak için bedelin muvazaalı olarak yüksek gösterildiğini iddia etmiştir. Ancak 30.000.00 TL üzerinden harç yatırmıştır. Bilirkişi raporunda 116 ada 1 parsel sayılı taşınmazda 1/30 hissenin değerinin satış tarihi itibariyle 13.014.00 TL olduğunu saptamıştır. Davacı tarafından bedelde muvazaa iddiasını ispata yarayan başka bir kanıt sunulmamıştır. Keşfen belirlenen değer bedelde muvazaa iddiasını kanıtlamaya tek başına yeterli bulunmadığından, davacının muvazaa iddiasına itibar edilemez.
+Mahkemece, bedelde muvazaa iddiası ispatlanamadığından dava konusu payların tapuda gösterilen satış bedeli ile ödenmesi zorunlu harç ve masrafın toplamından oluşan önalım bedelinin TMK’nın 734. maddesi uyarınca hükümden önce belirlenecek uygun bir zaman içinde depo edilmesi için süre verilerek sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatıranlara iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 06.02.2017 tarihinde oybirliği ile karar verildi.
