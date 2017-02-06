@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2017/268 E. , 2017/626 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucunda ... Mahallesi çalışma alanında bulunan 1994 ada 10 parsel sayılı 370,34 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve taşınmaz üzerindeki 2 katlı kargir binanın 15 yıldan beri ... evlatları .., ..., ..., ..., ... ve ...'in müşterek kullanımında bulunduğu şerhi yazılarak bahçe vasfıyla Hazine adına tespit ve tescil edildikten sonra 16.01.2014 tarihinde 6292 sayılı Yasa gereğince satış yapılarak davalı ... adına tescil edilmiştir. Davacı ..., çekişmeli taşınmazın tutanağının beyanlar hanesinde adına kullanıcı şerhi verilen ...'in kendi kardeşleri olmadığını ve taşınmazda kullanımı bulunmadığını öne sürerek bu kişi adına verilen kullanım şerhinin iptalini istemiştir. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 06.02.2017 gününde oybirliği ile karar verildi.
