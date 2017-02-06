@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/10591 E. , 2017/321 K.
+
+"İçtihat Metni"Ses ve görüntülerin kayda alınması suçundan sanık ... Keleş hakkında yapılan yargılama sırasında; ... ... 1. Aile Mahkemesiyle ... 76. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... ... 1. Aile Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 76. Asliye Ceza Mahkemesinin 18/02/2016 gün ve 2014/348 E. 2016/151 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/02/2017 tarihinde oybirliğiyle karar verildi.
