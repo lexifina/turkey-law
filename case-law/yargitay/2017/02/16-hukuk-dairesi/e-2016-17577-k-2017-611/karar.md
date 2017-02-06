@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/17577 E. , 2017/611 K.
+
+"İçtihat Metni"MAHKEMESİ : 1. ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 114 ada 13 parsel sayılı 145,61 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı şerhi yazılarak bahçe vasfıyla Hazine adına tespit ve tescil edilmiştir. Davacı ..., çekişmeli taşınmazın murisi ... tarafından satın alındığı ve kendisi ve diğer mirasçıların kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 114 ada 13 parsel sayılı taşınmazın beyanlar hanesine "Bu taşınmaz 1995 yılında ... tarafından satın alınmış olup, onun ölümü üzerine de 5/20 payı ... ve 3/20'şer payı da ... ..., ... ... ve ...'ın zilyetliğindedir." şerhinin yazılmasına karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 06.02.2017 gününde oybirliği ile karar verildi.
