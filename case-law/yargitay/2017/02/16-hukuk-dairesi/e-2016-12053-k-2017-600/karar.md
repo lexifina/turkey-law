@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/12053 E. , 2017/600 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro Müdürlüğü'nce 3402 sayılı Kadastro Kanunu'nun 41. maddesi uyarınca re'sen yapılan düzeltme işlemi sırasında ... Mahallesi çalışma alanında bulunan ve tapuda ... ve arkadaşları adına kayıtlı olan 158 parsel sayılı 20.000,00 metrekare yüzölçümündeki taşınmaz, 25.046,81 metrekare yüzölçümlü olarak belirlenerek tapu kaydında düzeltme yapılmasına karar verilmiştir. Davacı Hazine, yapılan düzeltme işleminin hatalı olduğunu ileri sürerek işlemin iptali ile yüzölçümü fazlalığının Hazine adına tescili istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı Hazine temsilcisi ve bir kısım davalılar ..., ...met ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davalılardan alınmasına, 06.02.2017 gününde oybirliği ile karar verildi.
