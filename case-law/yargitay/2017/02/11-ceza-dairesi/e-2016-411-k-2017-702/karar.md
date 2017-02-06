@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/411 E. , 2017/702 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Düşme
+
+Sanık ... hakkında “muhteviyatı itibariyle yanıltıcı belge düzenlemek” suçundan 213 sayılı Kanunun 367. maddesine göre dava şartı olan mütalaa verilmeyeceği bildirilmiş ise de zamanaşımının olumsuz bir muhakeme şartı olarak kovuşturmaya engel olduğu anlaşılmakla;
+Bozmaya uyularak yapılan yargılamada, 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “muhteviyatı itibariyle yanıltıcı belge düzenlemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca düşürülmesi yerine, dava şartı olan mütalaa düzenlenmediğinden 213 sayılı Vergi Usul Kanununun 367 ve CMK'nun 223/8. maddesi uyarınca düşürülmesine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Yasanın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan “dava şartı olan mütalaa düzenlenmediğinden 213 Sayılı Vergi Usul Kanununun 367 ve CMK'nun 223/8” ibaresinin çıkartılarak yerine “765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca düşürülmesine" denilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 06.02.2017 gününde oybirliğiyle karar verildi.
