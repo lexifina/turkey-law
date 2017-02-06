@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2016/26525 E. , 2017/1215 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Borçlu aleyhine ipoteğin paraya çevrilmesi yolu ile başlatılan ilamlı icra takibinde borçlu; öne sürdüğü nedenlerle takibin iptali istemiyle icra mahkemesine başvurmuş, mahkemece, davanın kabulü ile takibin iptaline karar verilmiş olmakla, kararın yasal dayanağı olan İİK'nun 150/ı maddesinde tazminat öngörülmediği halde alacaklı aleyhine tazminata hükmedilmesi isabetsiz olup, kararın belirtilen nedenle bozulması gerekir ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından mahkeme kararının düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... İcra Hukuk Mahkemesi'nin 08/06/2016 tarih ve 2016/7 E.-2016/7 K. sayılı kararının hüküm bölümünün 2. maddesinde yer alan “Asıl alacak miktarı olan 24.490,20 TL'nin İİK 67/2 maddesi uyarınca %20'si olarak hesaplanan 4.898,00 TL tutarındaki haksız takip tazminatının davalıdan alınarak davacıya verilmesine,” şeklindeki cümlenin silinerek karar metninden tamamen çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 06/02/2017 gününde oybirliğiyle karar verildi.
