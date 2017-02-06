@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2015/10742 E. , 2017/694 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı ...Ş. vekili Avukat ... tarafından, davalı ...Ş. aleyhine 05/07/2011 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; itirazın iptaline ve takibin devamına dair verilen 27/10/2014 günlü kararın ve davalının temyiz isteminden vazgeçmiş sayılmasına dair verilen 12/02/2015 tarihli ek kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Hükmü temyiz eden davalı ...vekiline eksik yatırılan nispi temyiz karar harcının tamamlanması için muhtıra gönderilmesine rağmen, davalı tarafından temyiz harcı tamamlanmamıştır. Mahkemece bu yön belirlenmek suretiyle verilen 12/02/2015 tarihli davalının temyiz isteminden vazgeçmiş sayılmasına ilişkin kararda bir isabetsizlik bulunmamaktadır. Bu nedenle davalının yerinde olmayan temyiz itirazlarının reddi ile temyiz isteminden vazgeçilmiş sayılmasına ilişkin ek kararın ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine, 06/02/2017 gününde oybirliğiyle karar verildi.
+
+.
