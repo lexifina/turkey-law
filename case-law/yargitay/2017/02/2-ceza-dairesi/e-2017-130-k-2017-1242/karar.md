@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2017/130 E. , 2017/1242 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Dairemizin 10/03/2014 gün ve 2013/36349 esas, 2014/6297 karar sayılı bozma kararına karşı mahkemesince direnme kararı verilmesi üzere dosyanın gönderildiği Yüksek Ceza Genel Kurulunun 14/12/2016 gün ve 2015/1098 esas, 2016/1362 karar sayılı gönderme kararı ile dosyanın dairemize gönderilmesi üzerine 5271 sayılı CMK’nın 6763 sayılı Kanun ile değişik 307. maddenin 3. fıkrası uyarınca yapılan inceleme sonucu her ne kadar mahkemesince direnme kararı verildiği belirtilmiş ise de, direnme kararında bozmadan önce verilen kararda yer verilmeyen yeni gerekçeler gösterildiği ve bu itibarla mahkemenin verdiği kararın direnme kararı olmayıp bozmaya uyularak verilmiş bir karar olduğu belirlenerek yapılan inceleme de;
+Bozma kararımızda belirtildiği üzere; 05.07.2012 tarihinde 28344 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde, “yapılan değişiklikle amaçlananın bu kapsam dahilindeki suçlar bakımından, kurum zararının ödenmesi halinde, suçun sanık veya sanıkları hakkında ceza verilmesine yer olmadığı kararı verilerek işin esasına girilmesinin önlenmesi” olduğu değerlendirilip, anılan Kanun'un geçici 2. maddesi uyarınca; öncelikle, sanığa “bilirkişi tarafından normal tarifeye göre belirlenen 67.5 TL kurum zararını giderdiği taktirde hakkında ceza verilmesine yer olmadığı kararı verileceği” hususunda bildirimde bulunularak sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken, eksik inceleme ile yazılı şekilde mahkumiyet kararı verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, 06/02/2017 gününde oybirliğiyle karar verildi.
