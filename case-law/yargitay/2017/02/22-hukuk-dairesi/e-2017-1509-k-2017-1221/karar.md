@@ -1,0 +1,24 @@
+22. Hukuk Dairesi 2017/1509 E. , 2017/1221 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davacı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+1-Dosyadaki yazılara, hükmüne uyulan bozma ilamı doğrultusunda karar verilmiş olmasına göre, davacının aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-6100 sayılı Hukuk Muhakemeleri Kanunu'nun 297. maddesi uyarınca, mahkeme kararlarının;
+a)Hükmü veren mahkeme ile hâkim veya hâkimlerin ve zabıt kâtibinin ad ve soyadları ile sicil numaraları, mahkeme çeşitli sıfatlarla görev yapıyorsa hükmün hangi sıfatla verildiğini,
+b)Tarafların ve davaya katılanların kimlikleri ile Türkiye Cumhuriyeti kimlik numarası, varsa kanuni temsilci ve vekillerinin ad ve soyadları ile adreslerini,
+c)Tarafların iddia ve savunmalarının özetini, anlaştıkları ve anlaşamadıkları hususları, çekişmeli vakıalar hakkında toplanan delilleri, delillerin tartışılması ve değerlendirilmesini, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebepleri,
+ç)Hüküm sonucu, yargılama giderleri ile taraflardan alınan avansın harcanmayan kısmının iadesi, varsa kanun yolları ve süresini,
+d)Hükmün verildiği tarih ve hâkim veya hâkimlerin ve zabıt kâtibinin imzalarını,
+e)Gerekçeli kararın yazıldığı tarihi, içermesi, hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi zorunludur. Bu biçim yargıda açıklık ve netlik prensibinin gereğidir. Aksi hal, hükmün infazında zorluklara ve tereddütlere, yargılamanın ve davaların gereksiz yere uzamasına, davanın tarafı bulunan kişi ve kurumların mağduriyetlerine sebebiyet verecek ve kamu düzeni ve barışını olumsuz yönde etkileyecektir.
+Hükmün bir kısmının bozma kapsamı dışında bırakılması bu kısımların bağımsız bir şekilde onandığını göstermez, hükmün bir kısmının bozma kapsamı dışında bırakılmasının amacı bu kısımların doğru olduğunu belirlemek, bozmanın sınırlarını çizmek ve bu şekilde usulü kazanılmış hakları oluşturup, korumaktır.
+Bozma kararı üzerine önceki hüküm tamamen ortadan kalkar. Bu sebeple bozma kararından sonra mahkemece 6100 sayılı Kanun'un 297. maddesinde belirtilen unsurları içeren yeni bir karar verilmek zorundadır.
+Somut olayda, hükmüne uyulan bozma ilamı doğrultusunda fazla mesai ücreti alacağının reddine karar verilmesi isabetlidir. Ancak bozma kapsamı dışında bırakılan, kıdem, ihbar tazminatı ve hafta tatili ücreti alacakları yönünden bozma öncesi olduğu gibi ve açıkça hüküm kurulması gerekirken, karar verilmesine yer olmadığına karar verilmiş olması hatalıdır.
+3-Davacı ve davalı arasındaki diğer uyuşmazlık davalı ... vekili lehine hükmedilen vekalet ücretinin miktarı konusundadır.
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret tarifesinin 3/2. maddesi; "Müteselsil sorumluluk da dahil olmak üzere, birden fazla davalı aleyhine açılan davanın reddinde, ret sebebi ortak olan davalılar vekili lehine tek, ret sebebi ayrı olan davalılar vekili lehine ise her ret sebebi için ayrı ayrı avukatlık ücretine hükmolunur." düzenlemesini,
+7/2. maddesi "Davanın dinlenebilmesi için kanunlarda öngörülen ön şartın yerine getirilmemiş olması ve husumet nedeniyle davanın reddine karar verilmesinde, davanın görüldüğü mahkemeye göre Tarifenin ikinci kısmının ikinci bölümünde yazılı miktarları geçmemek üzere üçüncü kısımda yazılı avukatlık ücretine hükmolunur." ve
+13/1. maddesi; "Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için Tarifenin İkinci Kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla,) Tarifenin üçüncü kısmına göre belirlenir." hükmünü içermektedir.
+Dosya içeriğine göre, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret tarifesinin 3/2. maddesi doğrultusunda ret sebebi ayrı olan davalı ... vekili lehine ayrı vekalet ücreti taktir edilmiş olması isabetlidir. Ancak anılan davalı yönünden, davanın husumet yokluğu sebebi ile reddine karar verilmesinden sonra, lehine, tarifenin 7/2 ve 13. maddeleri gereğince, maktunun üzerine çıkmayacak şekilde nispi vekalet ücreti hesaplanması gerekirken yazılı şekilde hüküm kurulması hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Hükmün yukarıda açıklanan sebeplerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 06.02.2017 tarihinde oybirliği ile karar verildi.
