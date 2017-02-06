@@ -1,0 +1,25 @@
+22. Hukuk Dairesi 2017/1925 E. , 2017/1339 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı isteminin özeti:
+Davacı vekili, davacının fazla çalışma, hafta tatili ve ulusal bayram ve genel tatil ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı cevabının özeti:
+Davalı davanın reddine karar verilmesini istemiştir.
+Mahkeme kararının özeti:
+Mahkemece, davalı temyizi üzerine fazla çalışma ve hafta tatili yönünden yapılan bozma ilamına uyularak davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Karar davalı vekilince temyiz edilmiştir.
+Gerekçe:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiştir.
+2-Taraflar arasında fazla çalışma ve hafta tatili ücret alacağı uyuşmazlık konusudur.
+Somut olayda, mahkemece hükmüne uyulan bozma ilamında özetle, fazla çalışmanın haftalık hesaplama yerine günlük hesaplanmasının hatalı olduğu, davacının cumartesi-pazar ve hafta içi bir kaç saat yapılan çalışmasının hafta tatili çalışması gösterilmesinin nedeninin açıklanmadığı, denetime elverişli rapor alınması gerektiği belirtilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda aldırılan ek rapora itibar edilerek ve usuli kazanılmış hakların korunduğu belirtilerek fazla çalışma ve hafta tatili ücreti alacağı hüküm altına alınmıştır. Bilirkişi raporunda davalı işyerinde haftanın 5 gününün iş günü olduğu ve cumartesi ve pazar günleri çalışıldığında bu çalışmanın hafta tatili çalışması olduğu kabul edilerek hesaplama yapılmıştır. Mahkemece hafta tatili çalışmalarının fazla mesai çalışmalarında olduğu gibi saat ücretinin %50 fazlası ile hesaplanması hatalı ise de bu hesaplama yöntemi davacı aleyhine olup kararı davacı temyiz etmediğinden davalı yararına usuli kazanılmış hak oluştuğunun kabul edilmesinde bir isabetsizlik bulunmamaktadır. Ancak bilirkişi raporunda benimsenen haftalık iş günü ve dolayısıyla fazla çalışma ve hafta tatili hesap yöntemi daha önce Yargıtay incelemesine tabi tutulan pek çok emsale de aykırıdır. (Örneğin 2017/2014 ve 1967 Esas sayılı dosyalar).
+Dosya içeriği ve aynı gün temyiz incelemesine tabi tutulan dava dosyaları birlikte değerlendirildiğinde, işyerinde normalde cumartesi günleri çalışılması veya çalışılmaması işverenin yönetim hakkından kaynaklanmakta olup eğer bireysel veya toplu iş sözleşmesinde cumartesi gününün açıkça hafta tatili(akdi tatil) olduğu düzenlenmemişse o gününün işgünü sayılması gerektiği bu nedenle davalı işyerinde ise haftanın 6 gününün iş günü, 1 gününün hafta tatili olduğunun kabulü gerektiği sonucuna varılmıştır. Şu halde mahkemece cumartesi ve pazar günü olmak üzere iki günün hafta tatili olarak kabul edilmesi hatalıdır.
+Hafta tatili izni kesintisiz en az yirmidört saattir. Bunun altında bir süre haftalık izin verilmesi durumunda, usulüne uygun şekilde hafta tatili izni kullandığından söz edilemez. Hafta tatili bölünerek kullandırılamaz. Buna göre hafta tatilinin yirmidört saatten az olarak kullandırılması halinde hafta tatili hiç kullandırılmamış sayılır. Davacının 7 gün kesintisiz çalışıp çalışmadığı tespit edilmeli bir haftada kesintisiz en az yirmidört saat izin kullanıldığının anlaşılması halinde hafta tatili izninin o hafta için kullandırıldığı kabul edilmelidir. Bu yön gözetilmeden hesaplama yapılması yerinde bulunmamıştır.
+Açıklanan nedenler ile hafta tatili hesabı hatalı olduğu gibi fazla çalışma alacağının da yeniden hesaplanması gerekecektir. Mahkemece davalının usulü kazanılmış hakkı da dikkate alınarak fazla çalışma ücreti yeniden hesaplatılmalıdır. Ancak, yapılacak hesaplamada fazla çalışma ücret alacağının miktarının şimdi kabul edilenden fazla çıkması halinde, davacının fazla çalışma alacağının şimdiki hesaplamada hafta tatili alacağı içerisinde hesaplanmış olduğu, bu nedenle davacının fazla çalışma yönünden kararı temyiz etmemiş olmasının davalı yararına usuli kazanılmış hak oluşturmayacağı gözden kaçırılmamalı ve ıslah dilekçesi de bir bütün olarak değerlendirilerek davacının şimdi belirtilen hesaplama yöntemine göre çıkması muhtemel fark fazla çalışma alacağının hafta tatili alacak kalemi içerisinde ıslah yolu ile talep edilmiş olduğu dikkate alınmalıdır.
+Mahkemece bu yönler gözetilmeden fazla çalışma ve hafta tatili ücret alacağının hesaplanmış olması hatalı olup bozma nedenidir.
+Sonuç:
+Temyiz olunan kararın, yukarıda yazılı nedenlerle BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgililere iadesine, 06.02.2017 gününde oybirliğiyle karar verildi.
