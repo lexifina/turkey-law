@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/391 E. , 2017/5548 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 62, 52, 51 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın "sahibinden.com" isimli internet sitesine ilan vererek "...." isimli kuşları satma konusunda katılanı aldatması olayı ile ilgili sanık hakkında TCK'nın 157/1 maddesinden yargılamanın yapılması için iddianame düzenlendiği, Beypazarı Asliye Ceza Mahkemesince eylemin TCK'nın 158/1-f kapsamında kaldığı değerlendirilerek görevsizlik kararı verildiği, görevsizlik kararı üzerine davayı görmekle görevli Sincan 1. Ağır Ceza Mahkemesince de eylemin TCK'nın 157/1 maddesi kapsamında kaldığı değerlendirilerek görevsizlik kararı verildiği ve dosyanın ... 5. Ceza Dairesine gönderildiği, ... 5. Ceza Dairesince Beypazarı Asliye Ceza mahkemesinin davaya bakmakla görevli olduğu kararı verildiği, 1942/26 Esas, 1942/16 Karar sayılı 10/06/1942 tarihli ... İçtihadı Birleştirme kararı ve ... Ceza Genel Kurulunun 2010/1-158 Esas, 2011/296 Karar, 27/12/2011 tarihli kararı gereğince, görevli mahkemenin belirtildiği merci tayini kararları kesin olup tekrar değerlendirilme konusu yapılamayacağından, yargılamanın Beypazarı Asliye Ceza mahkemesince yapılarak, somut olayda eylemin TCK'nın 158/1-f maddesinde belirtilen nitelikli dolandırıcılık suçunu oluşturduğu halde, yerel mahkemece TCK'nın 157/1 maddesinde belirtilen basit dolandırıcılık suçundan yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, aynı Kanun'un 326/son maddesi uyarınca kazanılmış hakkın saklı tutulmasına, 06/02/2017 tarihinde oybirliğiyle karar verildi.
