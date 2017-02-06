@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2017/130 E. , 2017/799 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanıkların, idareye ait binalara yer altından gömülü şekilde ulaşan elektrik kablolarını çıkartıp, kesmek suretiyle çalmaya teşebbüs ettiklerinin anlaşılması karşısında, eylemlerinin TCK'nın 142/1-e maddesinde düzenlenen suçu oluşturacağı gözetilmeksizin yazılı şekilde mahkumiyet kararları verilmesi, sonuca etkili görülmediğinden, sanık ... mükerrirliğe esas mahkumiyetinin, TCK'nın 191/1. maddesi gereğince kullanmak için uyuşturucu madde bulundurma suçuna ilişkin olup, 28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Kanun ile değişik TCK'nın 191. maddesinin 5. fıkrasında, “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlal nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz” şeklinde düzenleme getirmesi ayrıca aynı Kanun'la 5320 sayılı Kanun'a eklenen geçici 7/2. maddesi uyarınca koşulları oluştuğu takdirde "davanın düşmesi" ve “hükmün açıklanmasının geri bırakılması” seçeneklerine de yer verilmesi nedeniyle lehe olan bu düzenleme ve TCK’nın 7/2. maddesi uyarınca sözü edilen hükümlülüğün tekerrüre esas alınamayacağının gözetilmemesi ise infaz aşamasında gözetilmesi olanaklı görüldüğünden bozma nedeni görülmemiştir.
+Dosya ve duruşma tutanakları içeriğine, kararın dayandığı gerekçeye ve takdire göre, sanık ... ... ile o yer Cumhuriyet Savcısının temyiz itirazı yerinde görülmemiş olduğundan reddiyle eleştiri dışında usul ve kanuna uygun ve takdire dayalı bulunan hükümlerin tebliğname gibi ONANMASINA, 06.02.2017 tarihinde oybirliği ile karar verildi.
