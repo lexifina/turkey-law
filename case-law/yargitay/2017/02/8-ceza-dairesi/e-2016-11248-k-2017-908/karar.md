@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2016/11248 E. , 2017/908 K.
+
+"İçtihat Metni"
+6136 sayılı Yasaya aykırılık ve genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme suçlarından sanık ... hakkında 06.04.2010 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. ile 5237 sayılı TCK.nun 170/1-c maddeleri ve fıkraları uyarınca hükümlülüğüne ve müsadereye dair; KONYA 4. Asliye Ceza Mahkemesinin 13.11.2014 gün ve 2014/476 esas, 2014/586 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık ve müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanık hakkında 6136 sayılı Yasaya aykırık ve genel güvenliği kasten tehlikeye sokma suçlarından kurulan hükümlere yönelik temyiz incelemesinde;
+Yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- Oluşa ve tüm dosya kapsamına göre; sanığın tartışma sırasında korkutmak amacıyla ruhsatsız tabancası ile havaya ateş etmekten ibaret eyleminin TCK.nun 106/2-a maddesinde düzenlenen silahla tehdit suçunu oluşturacağı gözetilmeden, yazılı şekilde genel güvenliğin kasten tehlikeye sokulması suçundan mahkumiyet hükmü kurulması,
+2- Ceza Genel Kurulu'nun 09.02.2016 tarih ve 2014/71 esas, 2016/42 sayılı ilamı da gözetildiğinde, bozmadan önce verilen 17.10.2007 tarihli kararda hükmedilen hapis cezalarının TCK.nun 51. maddesine göre ertelenmesine karar verildiği, bu kararın da sanık müdafii tarafından temyiz edildiği gözetilmeden, bozma sonrası verilen mahkumiyet hükümlerinde hapis cezalarının ertelenmesine karar verilmemesi suretiyle, CMUK.nun 326/son maddesinde yer alan kazanılmış hak kuralının ihlal edilmesi,
+Yasaya aykırı, sanığın ve sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321 ve 326/son maddeleri gereğince ceza miktarı yönünden kazanılmış hak saklı kalmak kaydıyla BOZULMASINA, 06.02.2017 gününde oybirliğiyle karar verildi.
