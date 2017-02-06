@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2017/501 E. , 2017/799 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasından dolayı yerel mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 12/11/2014 gün ve 2014/5082 - 2014/9396 sayılı ilamıyla Bozulmasına karar verilmiş, süresi içinde birleştirilen dosya davacıları ... ve Ark. vekili ile davacı ... vekili, asli müdahil ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip gereği düşünüldü:
+
+K A R A R
+
+Karar düzeltme incelemesi yapılabilmesi için;
+1) Keşifte bilirkişiler tarafından uygulandığı bildirilen 1989 tarihli memleket haritasının dayanağı olan hava fotoğrafı ile çekişmeli taşınmazın bulunduğu yöreye ilişkin dava tarihinden 20 yıl öncesine (1980'li yıllara) ait hava fotoğrafı ve memleket haritası ilgili yerlerden getirtildikten sonra, dava dosyası hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek orijinal-renkli (renkli fotokopi) memleket haritalarının (1/10000 ve 1/25000 ölçekli olarak ayrı ayrı) ve hava fotoğraflarının ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ve hava fotoğrafları ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine ablike edilmek suretiyle, çekişmeli taşınmazların konumunu [(B), (C), (D), (E), (F), (G) ve (H) harfleri ile gösterilen bölümler ayrı ayrı)] çevre parsellerle birlikte tüm memleket haritaları ve hava fotoğrafları üzerinde renkli olarak gösterilmesi, ayrıca hava fotoğraflarının stereskop aleti vasıtasıyla üç boyutlu incelemesi yapılarak taşınmaz üzerindeki bitki örtüsünün cinsi, yaşı, adedi, dağılımı ve kapalılık oranı ile taşınmazın niteliği ve kullanım durumunun saptanması, bu konularda düzenleyecekleri müşterek imzalı rapor kendilerinden alınarak dosya içine konulması,
+2) Yargıtayca incelenmesine gerek görülen ... Asliye Hukuk Mahkemesinin 2012/19 Esas ve yine aynı mahkemenin 2004/182 sayılı dosyasının eldeki dosya içerisinde bulunmadığı gözlenmiştir, anılan dosya ve belgelerin bu dosyada yeralması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel mahkemeye gönderilmesine 06/02/2017 günü oy birliğiyle karar verildi.
