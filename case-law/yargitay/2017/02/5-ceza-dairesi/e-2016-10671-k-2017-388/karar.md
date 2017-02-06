@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/10671 E. , 2017/388 K.
+
+"İçtihat Metni"
+Haksız koruma tedbiri nedeniyle tazminat istemi üzerine yapılan yargılama sırasında; İstanbul 19. Ağır Ceza Mahkemesiyle Mardin 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Mardin 2. Ağır Ceza Mahkemesinin yetkisizlik kararı vererek dava dosyasını gönderdiği İstanbul 19. Ağır Ceza Mahkemesinin 22/07/2016 gün ve 2016/261 E. 2016/298 K. sayılı yetkisizlik kararı ile İstanbul Anadolu Ağır Ceza Mahkemelerinin yetkili olduğu belirtilmiş, ancak İstanbul Anadolu Ağır Ceza Mahkemelerince verilmiş bir karşı yetkisizlik kararı bulunmadığından ortada çözümü gereken yetki uyuşmazlığı doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/02/2017 tarihinde oybirliğiyle karar verildi.
