@@ -1,0 +1,24 @@
+1. Hukuk Dairesi 2014/19202 E. , 2017/655 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen tapu iptali, tescil davası sonunda, yerel mahkemece davanın kabulüne ilişkin olarak verilen karar davalı tarafından yasal süre içerisinde temyiz edilmiş olmakla, Tetkik Hakimi ... tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü:
+
+-KARAR-
+
+Davacı, mirasbırakanı Rukiye Kapılı’nın, 4 parsel numaralı taşınmazdaki payını diğer mirasçılardan mal kaçırma amaçlı ve muvazaalı olarak davalı yeğenine ölünceye kadar bakma akti ile temlik ettiğini, devrin muvazaalı yapıldığını ileri sürerek, davalı adına olan tapu kaydının miras payı oranında iptali ile adına tesciline karar verilmesini istemiştir.
+Davalı, mirasbırakının hasta ve bakıma muhtaç olduğunu, kendi isteği ile yanına taşındığını, davacının mirasbırakanın bakımı ile ilgilenmediğini, gerçek bir temlik olduğunu belirterek, davanın reddini savunmuştur.
+Mahkemece; temlik işleminin muvazaalı olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Dava, muris muvazaası hukuksal nedenine dayalı tapu iptali ve miras payı oranında tescil isteğine ilişkindir.
+Dosya içeriğinden ve toplanan delillerden; çekişme konusu 4 parsel sayılı taşınmazın 1/2 payının mirasbırakan tarafından ölünceye kadar bakma akti ile 18.06.1987 tarihinde davalıya temlik edildiği, sonra davalı ve mirasbırakanın paylarını dava dışı ...’ya 29.08.12009 tarihinde satış suretiyle devrettiklerini, daha sonra ...’nın 01.06.2009 tarihinde mirasbırakana temlik ettiği ve son olarak mirasbırakan tarafından 02.06.2009 tarihinde taşınmazın 1/2 payının ölünceye kadar bakma akti ile davalıya devredildiği anlaşılmaktadır.
+Bilindiği üzere; 6098 sayılı Türk Borçlar Kanununun (TBK) 611. maddesine göre ölünceye kadar bakıp gözetme sözleşmesi, taraflarına karşılıklı hak ve borçlar yükleyen bir akittir (818 s. Borçlar Kanununun (BK) m. 511). Başka bir anlatımla ivazlı sözleşme türlerindendir. Bu sözleşme ile bakım alacaklısı, sözleşme konusu malın mülkiyetini bakım borçlusuna geçirme; bakım borçlusu da bakım alacaklısına yasanın öngördüğü anlamda ölünceye kadar bakıp gözetme yükümlülüğü altına girer (TBK m. 614, BK m. 514).
+
+./..
+
+Hemen belirtmek gerekir ki, bakıp gözetme koşulu ile yapılan temliki işlemin geçerliliği için sözleşmenin düzenlendiği tarihte bakım alacaklısının özel bakım gereksinimi içerisinde bulunması zorunlu değildir. Bu gereksinmenin sözleşmeden sonra doğması ya da alacaklının ölümüne kadar çok kısa bir süre sürmüş bulunması da sözleşmenin geçerliliğine etkili olamaz.
+Kural olarak, bu tür sözleşmeye dayalı bir temlikin de muvazaa ile illetli olduğunun ileri sürülmesi her zaman mümkündür. En sade anlatımla muvazaa, irade ile beyan arasında kasten yaratılan aykırılık olarak tanımlanabilir. Böyle bir iddia karşısında, asıl olan tarafların akitteki gerçek ve müşterek amaçlarının saptanmasıdır (TBK m. 19, BK m. 18). Şayet bakım alacaklısının temliki işlemde bakıp gözetilme koşulunun değil de, bir başka amacı gerçekleştirme iradesini taşıdığı belirlenirse (örneğin mirasçılarından mal kaçırma düşüncesinde ise), bu takdirde akdin ivazlı (bedel karşılığı) olduğundan söz edilemez; akitte bağış amacının üstün tutulduğu sonucuna varılır. Bu halde de Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 1.4.1974 gün ve 1/2 sayılı İçtihadı Birleştirme Kararı olayda uygulama yeri bulur.
+Mirasbırakanın, ölünceye kadar bakıp gözetme karşılığı yaptığı temlikin muvazaa ile illetli olup olmadığının belirlenebilmesi için de, sözleşme tarihinde murisin yaşı, fiziki ve genel sağlık durumu, aile koşulları ve ilişkileri, elinde bulunan mal varlığının miktarı, temlik edilen malın, tüm mamelekine oranı, bunun makul karşılanabilecek bir sınırda kalıp kalmadığı gibi bilgi ve olguların göz önünde tutulması gerekir.
+Somut olayda, mahkemece hükme yeterli bir araştırma yapıldığını söyleme olanağı yoktur.
+Hâl böyle olunca, yukarıda açıklanan ilkeler gözetilmek suretiyle mirasbırakanın asıl irade ve amacının duraksamaya yer bırakmayacak biçimde belirlenmesi için mahallinde keşif yapılarak çekişmeli taşınmazın ve mirasbırakan adına kayıtlı taşınmazların değerinin uzman bilirkişiler aracılığıyla saptanması, temlik edilen taşınmazın değerinin mirasbırakanın toplam mal varlığına oranı, temlikin makul sınırlar içinde kalıp kalmadığı saptanarak, sonucuna göre bir karar verilmesi gerekirken, yanılgılı değerlendirme ve eksik soruşturma ile yetinilerek, yazılı olduğu şekilde hüküm kurulması isabetsizdir.
+Davalının temyiz itirazı açıklanan nedenden ötürü yerindedir. Kabulü ile, hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 06.02.2017 tarihinde oybirliğiyle karar verildi.
