@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/10713 E. , 2017/354 K.
+
+"İçtihat Metni"
+Özel belgede sahtecilik suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Akyurt Asliye Ceza Mahkemesiyle Ankara 16. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan Akyurt Asliye Ceza Mahkemesiyle, Ankara 16. Asliye Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yerinin CMK'nın 17. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğu, bu itibarla Ankara 12. Ağır Ceza Mahkemesi tarafından Ankara 16. Asliye Ceza Mahkemesinin yetkili olduğuna dair verilen kararın kesin nitelikte olup ortada çözümü gereken yetki uyuşmazlığının bulunmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/02/2017 tarihinde oybirliğiyle karar verildi.
