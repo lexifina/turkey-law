@@ -1,0 +1,15 @@
+22. Hukuk Dairesi 2017/1223 E. , 2017/1435 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraflar vekilleri tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı vekili; davacının iş sözleşmesinin haksız feshedildiğini ileri sürerek kıdem ve ihbar tazminatının davalıdan tahsiline karar verilmesini istemiştir.
+Davalı cevabında; davacının şirkete ait fabrikada yaptığı işin hatalı üretilen sigaraların paketlerinin açılıp, maddeleri ayırmak ve ayrılanları makineye atmak olduğunu, çalışmasının kısmi süreli olduğunu, davalı şirketin bu iş için çağrı üzerine çalışma yaptırdığını, bu çalışmayı da yardımcı hizmet sözleşmesi yaptığı ... A.Ş.'nin sağladığını, asıl işverenin bu şirket olduğunu bildirerek davanın reddine karar verilmesini istemiştir.
+Mahkemece davanın kabulüne dair verilen karar davalı vekilinin temyizi üzerine Dairemizin 06.03.2014 tarihli ilamı ile '' ...Mahkemece davacının sözleşme içeriği, çalışma şekli, hizmet cetveli birlikte değerlendirilerek taraf ve tanıklarının beyanlarına tekrar başvurarak çalışma şartları, şekli, işe çağrılmaları ve ayrılmaları tam olarak ortaya konularak, çalışmanın kısmi süreli veya çağrı usulü bir çalışma olup olmadığı netleştirildikten sonra alacak isteklerinin değerlendirilmesi'' gerekçesiyle bozulmasına karar verilmiştir. Mahkemece bozma ilamına uyulmasına karar verilerek yapılan yargılamada davacının davalı işyerinde çağrı usulüne göre çalıştığı ve çalıştığı günler toplamına göre iş akdinin ihbar öneline uyulmadan ve tazminatı ödenmeden sona erdirildiği gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Karar taraf vekillerince süresinde temyiz edilmiştir.
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davacının tüm, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasında davacının kıdem tazminatına hak kazanıp kazanmadığı hususunda uyuşmazlık söz konusudur.
+Somut olayda mahkemenin de kabulünde olduğu üzere, davacı işçi çağrı usulü çalışma şekline göre çalışmakta, yıllardan beri iş yeri uygulaması ile iş olduğunda işe çağrılmakta ve çağrıldığı günler için ücret ödenmekte ve SSK primi de çalışılan süreye göre yatırılmaktadır. Davacı işçi iş verilmediği günlerde zamanını iş yerinde geçirmemektedir. Bu nedenle bu tür çalışmada çalışılmayan günlerin kıdemden sayılması mümkün değildir. Davacıya ait hizmet döküm cetveli incelendiğinde; davacının 26.08.2005-01.11.2008 tarihleri arasında çalıştığı gün süresinin toplam 85 gün olduğu anlaşılmaktadır. Bu durumda işçi çalışma süresinin 1 yılın altında olması nedeni ile kıdem tazminatına hak kazanamayacaktır. Yazılı gerekçe ile talebin kabulü hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, peşin alınan harcın istek halinda ilgililere iadesine, 07.02.2017 gününde oybirliğiyle karar verildi.
