@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/32164 E. , 2017/1322 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından 9 adet bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibine karşı borçlunun icra mahkemesine yaptığı başvuruda, senet keşidecisinin protesto edilmediğini ileri sürerek takibin iptali isteğinde bulunduğu, ayrıca sair itirazlarını bildirdiği anlaşılmaktadır.
+TTK'nun 778. maddesi göndermesi ile bonolar hakkında da uygulanması gereken aynı Kanun'un 714 ve 730/1-b maddeleri uyarınca, hamilin, cirantaya müracaat edebilmesi, yasal süresi içerisinde, senet keşidecisinin protesto edilmesine bağlıdır.
+Somut olayda, muteriz borçlu ... A.Ş. takip dayanağı bonoların ikinci cirantası olup, adı geçen hakkında takip yapılabilmesi için keşideciye protesto keşide edilmesi zorunludur. İncelenen icra dosyasında, keşidecinin protesto edildiğine ilişkin bir belge bulunmadığı gibi, 02.07.2016 tarihli yazı ile 22.11.2016 tarihli muhtıranın tebliğine rağmen alacaklı vekili de herhangi bir protesto evrakı ibraz etmemiştir. Bu durumda, alacaklı hamil tarafından keşideciye ödememe protestosu gönderilmediği sabit olup; alacaklı hamil, 2. cirantaya karşı TTK'nun 730/1-b maddesi gereğince müracaat hakkını yitirmiştir.
+Hal böyle olunca, mahkemece, alacaklı hamil, borçlu cirantayı takip edemeyeceğinden muteriz borçlu hakkındaki takibin İİK'nun 170/a maddesi gereğince iptaline karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 07.02.2017 gününde oybirliğiyle karar verildi.
