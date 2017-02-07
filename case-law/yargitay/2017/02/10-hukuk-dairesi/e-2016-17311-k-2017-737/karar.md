@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2016/17311 E. , 2017/737 K.
+
+"İçtihat Metni"
+... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında ... İş Mahkemesinden verilen 13/07/2016 günlü ve 2016/412 E. 2016/724 K. sayılı hükmün taraf vekilleri tarafından temyiz edilmesi üzerine doysa incelendi, gereği konuşulup düşünüldü,
+Davacı vekili olarak davayı takip eden ve hüküm tebliğ edilen Av. ...’na, anılan davacı tarafından verilmiş vekaletname veya yetki belgesi aslı/onaylı örneği dosya içerisinde bulunmamaktadır.
+Hal böyle olunca, Hukuk Muhakemeleri Kanunu’nun 77. maddesi gereğince, anılan avukata davacının vekili olduğunu gösterir vekaletname ibrazı, aksi takdirde davacıya, yapılan işlemleri kabul ettiğini dilekçe ile bildirmesi için kesin süre içerir muhtıra ile tebliğ edilip, ibrazı halinde dosyanın aynen, aksi halinde gıyabi hükmün, davacı’ya yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde (6100 sayılı HMK'nın geçici 3. maddesi gereğince) Hukuk Usulü Muhakemeleri Kanununun 432. maddesinde ki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 07.02.2017 gününde oybirliğiyle karar verildi.
