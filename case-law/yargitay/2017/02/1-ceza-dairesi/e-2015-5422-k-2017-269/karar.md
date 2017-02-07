@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2015/5422 E. , 2017/269 K.
+
+"İçtihat Metni"MAHKEMESİ :. Ağır Ceza Mahkemesi
+SUÇ : Silahla tehdit
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık . silahlı tehdit suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddiyle,
+Sanık hakkında Dairemizin bozma ilamına konu 18.01.2012 tarihli hükümle genel güvenliğin kasten tehlikeye sokulması suçundan kurulan ve sanığın sonuç olarak 5 ay hapis cezası ile cezalandırılmasına ilişkin hükmün yalnızca sanık müdafii tarafından temyiz edilmesi karşısında; sanık hakkında ilk hükümde tayin olunan 5 ay hapis cezasının CMUK'nun 326/son maddesi uyarınca karşı temyiz bulunmaması nedeniyle aleyhe değiştirilemeyeceğinin gözetilmemesi ve Anayasa Mahkemesinin 08.10.2015 tarih, . esas ve 2015/85 sayılı Kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında bu madde ile yapılan uygulama kanuna aykırı ise de; bu hususlar yeniden yargılama yapılmasını gerektirmediğinden CMUK'nun 322. maddesinin tanıdığı yetkiye dayanılarak hüküm fıkrasının mahsus bölümünde yer alan "1 yıl 8 ay hapis cezası ile cezalandırılmasına" ibaresinin çıkarılarak yerine "sanık hakkında 18.01.2012 tarihli hüküm ile tayin olunan ceza aleyhe değiştirilemeyeceğinden sonuç cezanın CMUK'nun 326/son maddesi uyarınca
+5 ay hapis olarak belirlenmesine" ibaresinin eklenmesine ve TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3 maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmesi suretiyle DÜZELTİLEN, hükmün tebliğnamedeki düşünceye uygun olarak ONANMASINA, 07/02/2017 gününde oybirliği ile karar verildi.
