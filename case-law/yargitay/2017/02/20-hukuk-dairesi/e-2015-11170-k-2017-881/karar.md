@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2015/11170 E. , 2017/881 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalılar Hazine ve Devlet Su İşleri Genel Müdürlüğü tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1990 yıllarına ait memleket haritası ile bu haritaların dayanağını oluşturan hava fotoğraflarının ve 1950 ve 1970 yılına ait hava fotoğrafları ile 1990'dan sonraki bir tarihe ait hava fotoğraflarının bulundukları yerden getirtildikten sonra dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişi kuruluna verilerek; getirtilen memleket haritası ile hava fotoğrafının ölçeklerini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ve hava fotoğrafı ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunu çevre parsellerle birlikte memleket haritası ve hava fotoğrafı üzerinde gösterecekleri ayrıca hava fotoğrafı, stereoskop aletiyle üç boyutlu incelenip, çekişmeli taşınmazın niteliğinin, bu belgelerde ne şekilde görüldüğünün, davacı tarafından dava konusu yerin kullanılıp kullanılmadığı, kullanım sınırları ile tasarruf sınırlarının bulunup bulunmadığı, ayrıca üzerinde ağaç bulunuyorsa ağaçların cinsi, yaşı, dağılımı, kapalılık oranı yönünden ek rapor alınarak, bu raporun dosyaya konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın yerel MAHKEMEYE GÖNDERİLMESİNE 07/02/2017 günü oybirliğiyle karar verildi.
