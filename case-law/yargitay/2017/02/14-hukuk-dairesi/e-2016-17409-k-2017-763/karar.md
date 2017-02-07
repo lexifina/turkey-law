@@ -1,0 +1,8 @@
+14. Hukuk Dairesi 2016/17409 E. , 2017/763 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+..
+
+Davacı vekili tarafından, davalılar aleyhine 09.12.2013 gününde verilen dilekçe ile tapu iptali ve tescil, mümkün değilse tazminat istenmesi üzerine yapılan muhakeme sonunda; davacının tapu iptali ve tescil davasının reddine, davacının terditli rayiç bedel istemli tazminat davası kapsamında davalı ... Tic. Ltd. Şti aleyhine açtığı davanın kısmen kabulüne, fazlaya ilişkin talebin reddine, diğer davalılar aleyhine açılan davanın pasif dava ehliyeti yokluğundan reddine, dair verilen 20.10.2015 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı ... vekili tarafından istenilmekle, tayin olunan 07.02.2017 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... ile karşı taraftan bir kısım davalılar ... ve ...geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen taraflatın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+KA R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 1.480 TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak bir kısım davalılar ... ve .... Kooperatifine verilmesine, davacı tüketici harçtan muaf olduğundan harç alınmasına yer olmadığına, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 07.02.2017 tarihinde oybirliği ile karar verildi.
