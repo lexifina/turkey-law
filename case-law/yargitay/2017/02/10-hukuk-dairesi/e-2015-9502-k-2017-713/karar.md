@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/9502 E. , 2017/713 K.
+
+"İçtihat Metni"
+... adına Av. ... ile .... Tic. Ltd. Şti. adına Av. ... aralarındaki dava hakkında .. İş Mahkemesinden verilen 13.11.2014 günlü ve ...-... sayılı hükmün, temyizen incelenmesi davacı avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü;
+Davalı avukatının temyiz dilekçesinin değerlendirilmesi sonucu, 25.02.2015 tarihinde mahkemece verilen davalının vaki temyizden feragatı nedeniyle temyiz talebinin reddine dair ek kararın tebliğine ilişkin belgenin dosya içerisinde bulunmaması nedeniyle; tebliğ edilmiş ise ilgili tebliğ mazbatasının konulması, tebliğ edilmemiş ise, davalı vekiline yöntemince tebliğ edilerek ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi yollamasıyla Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 07.02.2017 gününde oybirliğiyle karar verildi.
