@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2014/24014 E. , 2017/1098 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı borçlular ... ve ... hakkında takip yapıldığını, alacaklılarından mal kaçırmak amacıyla, ... taşınmazını önce kızı ...’ye o da dava dışı ...’e, borçlu ... ise adına kayıtlı taşınmazını önce davalı kardeşi ...’ye onun da dava dışı Gülten’e sattığını belirterek, davalılar ... ve... yönünden davayı İİK'nun 283/2 madde gereğince nakden tazminatla sorumluluğuna, dava bedel üzerinden açıldığından şimdilik taşınmazın tapudaki bedelleri üzerinden, davalılar ... ve...’nin taşınır, taşınmaz malları ile üçüncü kişilerdeki hak ve alacakları üzerinde ihtiyati haciz kararı verilmesini talep etmiştir.
+Mahkemece 13.11.2014 tarihli kararı ile, İİK’nun 257.maddesindeki ihtiyati haciz kararı için anılan maddenin 1.fıkrası gereğince öngörülen bir alacağının bulunmadığı alacağın varlığı ve miktarı yargılamayı gerektirdiği, İİK’nun 281/2 maddesine göre ise tasarruf konusu mal ve haklar üzerinde alacaklının talebi ile ihtiyati haciz kararı verilebileceği dosya kapsamı mevcut duruma göre talep konusu taşınır ve taşınmaz mallar üzerinde ihtilaf bulunmadığı, alacağın varlığı ve miktarı yargılamayı gerektirdiğinden bahisle talebin reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+Dava İİK 277 ve devamı maddeleri gereğince açılmış tasarrufun iptali istemine ilişkindir.
+../...
+
+-2-
+2014/24014
+2017/1098
+
+Aynı Yasanın 281/1.maddesi iptal davalarının basit yargılama usulü ile görülüp hükme bağlanacağını ve bu davalara ilişkin itilafların hal ve şartlar göz önünde tutularak serbestçe takdir ve halledileceğini, 2 fıkra ise, hakimin iptale tabi tasarrufun konusunu olan mallar hakkında alacaklının talebi üzerine ihtiyati haciz kararı verebileceğini, teminatın lüzum ve miktarının mahkemece takdir ve tayin olunacağını, ancak davanın elden çıkarılmış mallar yerine kaim olan kıymete taalluku halinde, teminat göstermeksizin ihtiyati haciz kararı verilemeyeceğini hüküm altına almıştır.
+Somut olayda, davacı vekili dava konusu taşınmazların üçüncü kişiler ... ve... tarafından dava dışı şahıslara satıldığından İİK 283/2 madde gereğince nakten tazminat davası olarak ve tapudaki değeri ile sınırlı olarak anılan davalıların malları üzerine ihtiyaten haczini talep etmiş davacının ihtiyati haciz isteminin reddine karar verilmiştir. Oysa, İİK 281/2 madde davanın bedele dönüşmesi halinde teminat karşılığı davalı 3.kişinin mal varlığıyla ilgili ihtiyati haciz kararı verilebileceğini hüküm altına aldığından ve davanın kabulü halinde davalılar ... ve... taşınmazların bedelleri ile sorumlu olacaklarından, davacının talebinin anılan madde uyarınca uygun görülecek teminat karşılığı kabulü ve davalılar ... ve...’nin üzerine kayıtlı mal varlıkları ve hakları üzerine taleple bağlı kalınarak ... İçin 200.000,00 TL... için ise 4.500,00 TL ile sınırlı olarak ihtiyati haciz konulmasına karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetli görülmemiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 07.02.2017 tarihinde karar düzeltme yolu kapalı olarak oybirliğiyle karar verilmiştir.
