@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/14967 E. , 2017/5640 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK'nın 158/1-f, 37/2, 62, 52/2-4 ve 53 maddeleri uyarınca mahkumiyet
+
+Sanık hakkında nitelikli dolandırıcılık suçundan verilen mahkumiyete ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın mobilya işi ile iştikal ettiği, katılan ...’dan sürekli mobilya aldığı, devam eden bu ticari ilişkilerinde genellikle çek kullandıkları, suça konu çekin de daha önce mobilya alımı konusunda anlaşmaları nedeniyle anlaşmaya konu mobilyanın tesliminden önce sanığın katılan ile olan telefon görüşmesinde suça konu çeki kardeşi ... ile göndereceğini belirttiği ve çeki gönderdiği, ...’in çekin arkasını ciro ederek katılana verdiği, karşılığında da anlaşmaya konu mobilyayı aldığı, sonrasında çekin bankaya ibrazında karşılıksız çıktığı, yaptırılan bilirkişi incelemesinde çekteki keşideci imzasının sanığa ait olmadığının anlaşıldığı, sanığın bu şekilde üzerine atılı suçu işlediğinin iddia edildiği olayda, gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından, dosyada mevcut sağlık raporuna göre akıl hastası olan ..... hakkında düşüncelerini serbestçe ifade edip edemeyeceğine yönelik rapor aldırılması, ifade yeteneği olması durumunda olay ile ilgili olarak tanık olarak beyanın alınması ve mahkemece gözlem yapılıp hastalığının dışardan fark edilip edilmediğinin tespiti ile yazı ve imza örnekleri alınıp, suça konu çekte ...’e ait yazı veya imza bulunup bulunmadığına yönelik bilirkişi incelemesi yaptırılması sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün BOZULMASINA, 07.02.2017 tarihinde oybirliğiyle karar verildi.
