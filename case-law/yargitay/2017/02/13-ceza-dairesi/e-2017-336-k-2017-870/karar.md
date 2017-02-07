@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2017/336 E. , 2017/870 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, işyeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+02.12.2016 gün ve 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 36. maddesiyle, 5271 sayılı CMK’nın 307. maddesinin üçüncü fıkrasının ikinci cümlesi değiştirilerek;
+"Direnme kararları, kararına direnilen daireye gönderilir. Daire, mümkün olan en kısa sürede direnme kararını inceler ve yerinde görürse kararını düzeltir; görmezse dosyayı Yargıtay Ceza Genel Kuruluna gönderir”...şeklindeki düzenleme karşısında, Yargıtay Ceza Genel Kurulunca, yerel mahkemece verilen direnme kararı üzerine Ceza Genel Kuruluna gönderilen ve öncelikle dairesince incelenmesinde zorunluluk bulunan dosyanın, Yargıtay 22. Ceza Dairesine gönderilmesi gerekmekte ise de, Yargıtay Birinci Başkanlık Kurulunun 26.07.2016 tarih ve 263 sayılı kararı ile; 22. Ceza Dairesinin kapatılmasına ve bu daireye ait işlerin 1/3 oranında 2, 13 ve 17. Ceza Dairelerine sıralı olarak devrine karar verildiğinden, belirtilen karar uyarınca dosya Dairemize gönderilmekle;
+Yargıtay Ceza Genel Kurulu'nun 22.11.2016 gün ve 2016/950 Esas ve 2016/436 Karar sayılı kararında belirtilen zorunlu müdafii atanmasında temel cezanın esas alınacağı, nitelikli halin dikkate alınmayacağı görüşü Dairemizce de benimsendiğinden, Yargıtay 22. Ceza Dairesinin 22.10.2015 tarihli ve 2015/18154 Esas, 2015/5848 Karar sayılı bozma kararına karşı mahkemesince verilen direnme kararının kabulü ile Konya 19. Asliye Ceza Mahkemesinin 18.12.2015 tarihli ve 2015/849 Esas, 2015/814 Karar sayılı hükümlerine yönelik yapılan incelemede,
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...'ın temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükümlerin tebliğnameye aykırı olarak ONANMASINA, 07.02.2017 tarihinde oybirliği ile karar verildi.
