@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2015/6906 E. , 2017/302 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki kooperatif üyeliğinden ihraç kararının iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı; 06.05.2013 tarihli yönetim kurulu kararıyla ihracına karar verildiğini, ihraç kararı kesinleşene kadar hak ve yükümlülüklerinin devam ettiği halde ortaklıktan çıkarılma kararı kesinleşmiş gibi ... 2013 tarihinde yapılan genel kurul toplantısına çağrılmadığını, üyeliğinin devam ettiği halde genel kurul toplantısına katılmasının engellendiğini ileri sürerek, genel kurul kararlarının iptali ile ihraç kararının tedbiren durdurulmasına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, kooperatif üyelerinin usule uygun bir şekilde toplantıya çağrıldığını, alınan ihraç kararının da usulüne uygun tebliğ edildiğini savunarak, davanın reddini istemiştir.
+Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre; davacılara genel kurul kararları doğrultusunda aidatların ödenmemesi nedeniyle usule uygun ihtarlar gönderildiği, buna rağmen aidat borçlarının ödenmediği, bunun üzerine 06.05.2013 tarihli yönetim kurulu kararıyla ihracına karar verildiği, genel kurulda ihraçların oylanarak onandığı, davacıların muhalefet şerhi olmadığı, bu nedenle kooperatif tarafından alınan ihraç kararının anasözleşmeye ve yasaya uygun olduğu gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+1-Dava, kooperatif genel kurul kararının iptali istemine ilişkindir. Davacı ile birlikte 7 ortak genel kurul toplantısına çağırılmadıklarından bahisle, genel kurul kararının iptalini talep ve dava etmişler, mahkemecede birlikte açılan bu davalar ayrılarak karara bağlanmıştır. Kooperatif Kanunu’nun 53/3-3. maddesi uyarınca genel kurul kararının iptali konusunda açılan davaların birleştirilerek görülmesi gerektiği hükmünü içerir. Gerek toplantı gerek karar nisaplarının değerlendirilmesi açısından da kanunun açık hükmüne göre davaların birlikte görülmesi gerekir. Bu nedenle aynı genel kurulun iptaline yönelik tüm davaların birlikte görülmesi gerekirken ayrı ayrı görülmesi doğru görülmemiştir.
+2-Bozma nedenine göre, davacı vekilinin diğer temyiz sebeplerinin şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA, (2) numaralı bentte açıklanan nedenlerle, davacı vekilinin diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin harcın istek halinde iadesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 08.02.2017 tarihinde oybirliğiyle karar verildi.
