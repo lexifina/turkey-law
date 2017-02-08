@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2017/21 E. , 2017/662 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+... 9. Asliye Ticaret Mahkemesi’nce verilen 14/07/2016 tarih ve 2016/201-2016/201 D.İş sayılı kararın Yargıtayca incelenmesi karşı taraf (alacaklı) vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Karşı taraf (alacaklı) vekili borçlulardan 14/05/2016 düzenlenme, .../05/2016 vade tarihli, 200.000,00 TL bedelli senetten kaynaklanan alacağının vadesinde ödenmediğini, borcun rehinle temin edilmediğini, 200.000 TL. alacağının temini için borçluların taşınır ve taşınmaz malları ile üçüncü kişilerdeki hak ve alacaklarının ihtiyaten haczine karar verilmesini talep etmiştir.
+İhtiyati hacze itiraz eden SS. ... Motorlu Taşıtlar Koop. vekili, müvekkilinin bir kooperatif olduğunu, ikametgahının ...... adresi olduğunu, senette de ihtilaf vukuunda .../ ... mahkemelerinin yetkili kılındığı ayrıca ihtiyati haciz talep edenin alacaklı sıfatını taşıması gerektiği oysa talepte bulunanın senette adının dahi geçmediğini savunarak ihtiyati haciz kararının iptalini talep etmiştir.
+Mahkeme kararında, ihtiyati hacze itiraz edenin ikametgahının Yenişehir/... olduğu, senet ile ihtilaf vukuunda .../... Mahkemelerinin yetkili kılındığı dikkate alınarak itiraz edenin talebinin kabulüne, itiraz eden yönünden ihtiyati haciz kararının iptaline karar verilmiştir.
+Kararı karşı taraf (alacaklı) vekili temyiz etmiştir.
+Talep, ihtiyati hacze itiraz istemine ilişkindir.
+Mahkemece, ihtiyati haciz istemine dayanak olan bonodaki yetki sözleşmesinde ... mahkemelerinin yetkili kılınması ve aleyhine talepte bulunulanların yerleşim yerinin ... olduğu gerekçesiyle, yetkisizlik nedeniyle itirazın kabulüne karar verilmiştir. Her ne kadar davalıların ikametgahı mahkemesinin yetkili olduğuna ilişkin gerekçe yerinde değilse de HMK 17. Maddesi uyarınca yetki sözleşmesinde aksi kararlaştırılmadıkça dava sadece sözleşme ile belirlenen mahkemede açılabileceğinden, ... mahkemelerinin taleple ilgili bu nedenle yetkili olduğu anlaşıldığından hükmün onanmasına karar verilmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün ONANMASINA, istek halinde aşağıda yazılı ...,90 TL harcın temyiz edene iadesine, 08/02/2017 tarihinde oybirliğiyle karar verildi.
