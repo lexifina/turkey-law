@@ -1,0 +1,16 @@
+15. Ceza Dairesi 2014/17437 E. , 2017/5740 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 43/1, 62/1, 52/2, 51/1-3-6 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, katılan vekili ve sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1-Katılan vekilinin temyiz isteminin incelenmesinde;
+Katılan vekilinin 27/11/2012 tarihli duruşmada yüze karşı verilen hükmü 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 310. maddesinde öngörülen bir haftalık yasal süre geçtikten sonra 05.12.2012 tarihinde temyiz ettiği anlaşıldığından, temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE,
+2-Sanık müdafiinin temyiz isteminin incelenmesinde;
+Sanığın katılan şirkette satış temsilcisi olarak çalıştığı dönemde müşterilerden tahsil ettiği paralar ve stok sayımında tespit edilen açık ile birlikte toplam 88,338,43 TL’yi uhdesinde tutarak katılan şirkete teslim etmediğinin iddia edildiği olayda, sanığın atılı suçu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin sair temyiz itirazlarının reddine, ancak;
+1-Hapis cezasının alt sınırdan tayin edilmesine rağmen, adli para cezasının belirlenmesi sırasında, yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeye dayanarak tam gün sayısının asgari hadden uzaklaşılması suretiyle sanığa fazla ceza tayini,
+2-... Ceza Genel Kurulu'nun 06.04.2010 tarih ve 2010/4-71 E, 2010/76 K sayılı ilamında belirtildiği gibi; 5237 sayılı TCK’nın 51. maddesiyle, ceza infaz kurumu haline getirilip, sadece hapis cezasıyla sınırlı olarak kabul edilen ertelemede, maddenin 3. fıkrası uyarınca mahkemece bir deneme süresinin belirlenmesi zorunlu olup, bu sürenin belirlenmemesi veya eksik belirlenmesinin, aleyhe bozma yasağı kapsamında değerlendirilemeyeceği, yine zikredilen maddenin 3. fıkrasında, denetim süresinin mahkûm olunan hapis cezası süresinden az olamayacak şekilde belirlenmesi gerektiğinden hareketle, hapis cezası ertelenen sanık hakkında, 5237 sayılı TCK’nın 51/3. maddesi gereğince eksik denetim süresi belirlenmesi,
+
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususların aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hapis cezasının ertelenmesine ilişkin bölümden sonra gelmek üzere “TCK'nın 51/3 maddesi gereğince 1 yıl 15 gün denetim süresi belirlenmesine” ibaresi ile, hüküm fıkrasından adli para cezasına ilişkin sırasıyla "500 gün”, "625 gün” ve "520 gün" "1040 TL’adli para cezası terimlerinin tamamen çıkarılarak yerine, sırasıyla "5 gün", "6 gün" ve “4 gün " “80 TL "adli para cezası ibarelerinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 08/02/2017 tarihinde oybirliğiyle karar verildi.
