@@ -1,0 +1,9 @@
+21. Ceza Dairesi 2015/9115 E. , 2017/601 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Beraat
+
+Resmi belgenin düzenlenmesi sırasında yalan beyan suçunun oluşması için, kişinin açıklamaları üzerine yetkili bir kamu görevlisi tarafından resmi bir belgenin düzenlenmesi ve düzenlenen resmi belgenin, beyanın doğruluğunu ispat edici bir güce sahip olması gerekir. Yalan beyanın tek başına kanıtlama gücünün bulunmadığı, bu beyana rağmen görevlinin, beyan edilen hususların doğruluğunu araştırıp da belgeyi sonra düzenlenmesinin gerekli olduğu takdirde, belgeye dayanak oluşturan bilgi yalan beyan olmayıp görevlinin araştırması sonucu ulaştığı bilgi olduğundan yine beyan olunan bilgiler ilgili memur ya da makamın başkaca araştırma yapmasını, belge incelemesini gerektirirse veya yalan beyan üzerine memurun kandırılamaması neticesinde doğru şekilde belge oluşturulması durumunda anılan suçun oluşmayacağı açıktır.
+Yukarıdaki açıklamalar ışığında, sanık hakkında yapılan icra takibine ilişkin haciz işlemi sırasında, üzerinde kimliğinin olmadığını ve ismini ... olduğunu beyan etmek ve imza atmak suretiyle resmi belge niteliğindeki haciz tutanağını düzenlemekle görevli icra müdürüne yalan beyanda bulunduğu iddia edilmiş ise de, icra müdürünün haciz tutanağına icra kefili olarak başkasını gösterdiği iddia edilen borçlu sanığın kimliğini kontrol etmesi gerekirken, beyanla yetinerek doğruluğunu araştırmadan haciz tutanağını düzenlenmesi karşısında tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yüklenen suçun yasal unsurları itibariyle oluşmadığı anlaşıldığından, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle sonucu itibariyle doğru olan beraat hükmünün ONANMASINA, 08.02.2017 gününde oybirliği ile karar verildi.
