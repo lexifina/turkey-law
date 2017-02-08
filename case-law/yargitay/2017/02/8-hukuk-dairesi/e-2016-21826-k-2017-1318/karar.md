@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2016/21826 E. , 2017/1318 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kısmen kabulüne, kısmen reddine dair verilen karar, temyiz incelemesi sonucunda Dairemizce bozulmuş bozma kararı üzerine Mahkemece direnme kararı verilmiş olup hükmün davalı ... ... A.Ş. vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Davacı üçüncü kişi vekili, 12.07.2012 tarihinde haczedilen menkulün müvekkili şirkete ait olduğunu, borçlu ile ilgisinin bulunmadığını belirterek istihkak iddiasının kabulü ile haczin kaldırılmasına karar verilmesini talep ve dava etmiştir.
+Davalı alacaklı vekili, haczin borçlunun faaliyet adresinde yapıldığını, bu sırada borçluya ait belgelerin ele geçtiğini, üçüncü kişinin istihkak iddiasını kanıtlamaya yönelik delilleri sunamadığını belirterek, davanın reddine ve tazminata karar verilmesi gerektiğini savunmuştur.
+Davalı borçlu, usulüne uygun davetiye tebliğine rağmen duruşmalara katılmadığı gibi cevap da vermemiştir.
+Mahkemece toplanan delillere göre; dava konusu haczin ödeme emrinin tebliğ edildiği yerde değil üçüncü kişinin faaliyet adresinde yapıldığı, İİK’nun 97/a maddesindeki mülkiyet karinesinin üçüncü kişi yararına kabul edilmesi gerektiği, ispat yükü altında olan alacaklının karinenin aksini kanıtlamaya elverişli delilleri sunamadığı, buna karşın üçüncü kişinin sunduğu delillerle mahcuzların kendisine ait olduğunu kanıtladığı gerekçesi ile davanın kabulüne karar verilmiş; verilen karar Dairemizin 10.06.2013 gün, 2013/5231 Esas, 2013/8747 Karar sayılı ilamı ile bozulmuş, Mahkemece önceki hükümde direnilmesine karar verilmesi üzerine, anılan direnme kararı davalı alacaklı vekilince temyiz edilmiştir. 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Kanun'un 45. maddesi ile 6100 sayılı HMK'na eklenen geçici 4/1. maddesi uyarınca, inceleme yapılmak üzere, dosya Dairemize gönderilmiştir.
+SONUÇ: Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, Mahkemece verilen direnme hükmünün yerinde bulunduğu anlaşıldığından, Mahkemenin anılan kararının bozulmasına ilişkin Dairemizin 10.06.2013 gün, 2013/5231 Esas, 2013/8747 Karar sayılı ilamının kaldırılmasına, davalı alacaklı vekilinin temyiz itirazlarının reddiyle usul ve kanuna uygun olan 22.11.2012 gün 2012/788 Esas 2012/1162 Karar sayılı hükmün ONANMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 504,23 TL peşin harcın onama harcına mahsubu ile kalan 386,77 TL'nin temyiz eden davalı ... ... A.Ş.'den alınmasına 08.02.2017 tarihinde oybirlğiyle karar verildi.
