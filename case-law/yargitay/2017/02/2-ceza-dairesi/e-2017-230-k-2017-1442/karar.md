@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2017/230 E. , 2017/1442 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Dairemizin 17/12/2014 gün ve 2014/18275-30457 sayılı bozma kararına karşı mahkemesince direnme kararı verilmesi üzere dosyanın gönderildiği Yüksek Ceza Genel Kurulunun 14/12/2016 gün ve 2015/719-2016/1314 sayılı gönderme kararı ile dosyanın dairemize gönderilmesi üzerine 5271 sayılı CMK’nın 6763 sayılı Kanun ile değişik 307. maddenin 3. fıkrası uyarınca yapılan inceleme sonucu her ne kadar mahkemesince direnme kararı verildiği belirtilmiş ise de, direnme kararında bozmadan önce verilen kararda yer verilmeyen yeni gerekçeler gösterildiği ve bu itibarla mahkemenin verdiği kararın direnme kararı olmayıp bozmaya uyularak verilmiş bir karar olduğu belirlenerek yapılan incelemede;
+25.12.2007 tarihli kaçak elektrik tespit tutanağında sanığın idareye kayıtlı olmayan sayaçtan elektrik enerjisi kullandığının belirtildiği, kuruma kaydı bulunmayan sayacın kullanıcı tarafından istenildiği zaman değiştirilmesinin mümkün olduğu gözetildiğinde faydalanma kastının bulunup bulunmadığının tespiti bakımından sayacın hangi tarihte takıldığı belirlenerek mahallinde keşif yapılmak suretiyle meskendeki kurulu güç ile sayaçtaki tüketim miktarının sayacın takıldığı tarihe göre karşılaştırması yapılarak tüketim miktarının orantılı olup olmadığı, sayaca herhangi bir müdahalede bulunup bulunulmadığı belirlenerek ve bilirkişi tarafından hesaplanacak, normal tarifeye göre vergisiz ve cezasız kaçak kullanım bedelini ödeyerek şikayetçi kurumun zararını gidermesi halinde 6352 sayılı Kanun'un geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik inceleme ve araştırma sonucu yazılı şekilde beraatine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları ile tebliğnamedeki düşünce bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle istem gibi BOZULMASINA, 08.02.2017 tarihinde oybirliğiyle karar verildi.
