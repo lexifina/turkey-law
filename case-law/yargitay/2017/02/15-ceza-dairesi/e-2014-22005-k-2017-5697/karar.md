@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/22005 E. , 2017/5697 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanık hakkında; TCK'nın 157/1, 62, 52/2-4, 53 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın müştekinin kapı zilini çalarak 7 yıldan sonra çocuğu olduğunu, 7 ayrı evden şeker toplayıp mevlüt okutacağını söylediği,müştekininde sanığa şeker verdiği, daha sonra su içmek için sanığın evin içerisine kadar girdiği, müştekiden fal bakma bahanesi ile yumurta istediği, yumurtanın içerisinden sinek çıkarsa çocuğun ölecek, muska çıkarsa çocuğun iyi olacak dediği, yumurtayı kırdığı ve içinden muska çıktığı, sanığın 9 adet altın getir büyüyü bozayım dediği, müştekinin 28 adet cumhuriyet altını ve 11 adet bileziğini sanığa verdiği, sanığın el çabukluğu ile altınları aldığı, müştekiye bohçayı bağlayarak kaldırmasını bir odaya kilitlemesini iki saat sonra açmasını istediği, müştekinin sanık gittikten iki saat sonra bohçayı açtığı, bohçanın içerisinde bulunan altınların alınmış olduğunu gördüğü iddia edilen olayda; eylemin TCK'nın 158/1-a maddesinde düzenlenen “dini inanç ve duyguların istismarı suretiyle dolandırıcılık” suçunu oluşturup oluşturmayacağına ilişkin delillerin takdir ve değerlendirmesinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde sanığın mahkûmiyetine hükmolunması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, sair yönleri incelenmeyen hükmün bu nedenle 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış haklarının saklı tutulmasına, 08.02.2017 tarihinde oybirliğiyle karar verildi.
