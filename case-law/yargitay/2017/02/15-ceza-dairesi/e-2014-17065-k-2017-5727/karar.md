@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/17065 E. , 2017/5727 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeni ile güveni kötüye kullanma
+HÜKÜM : TCK 155/2, 62, 52, 51 md uyarınca mahkumiyet
+
+Hizmet nedeni ile güveni kötüye kullanma suçundan sanık hakkında verilen mahkumiyet hükmü sanık tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Yurtdışında öğrenim görecek öğrencilerle ilgili olarak aracılık faaliyetinde bulunan .... Hiz. Turz. Tic. San. Ltd. Şti.'nin ortağı ve yetkilisi olan sanık ...'in katılan ...'nın kızı .....'nın İngiltere'de göreceği dil öğrenimine dair organizasyon için 2011 yılı Şubat içerisinde katılandan 8.100 İngiliz sterlini aldığı halde İngiltere'deki okul için ödemesi gereken 6.100 İngiliz sterlini ödemeyerek uhdesine geçirdiği iddia olunan olayda; sanığın, daha önceden katılanın oğlunu da aynı şekilde yurt dışına eğitim için göndermiş olması ve bu konuda önceden sorun yaşanmamış bulunması, sanığın, şirketin mali durumu bozulunca gerekli ödemeyi gerçekleştiremediğine ve yine sanıkla katılanın bu ödeme yapılamayınca katılana bu değerde senet verdiğine ve icra takibi başlatıldığına dair birbirleriyle örtüşür beyanları, yine sanığın aynı şekilde evinin de bu borcun ödenmesi için ipotek edilmiş olduğunu beyan etmesi karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından sanık aleyhine başlatılmış icra takibi olup olmadığının, yapılmış bir ipoteğin bulunup bulunmadığının tespitinin ardından, sanığın kastının varlığının tartışılarak sonucuna göre hukuki durumunun tayin edilmesi gerekirken eksik inceleme ve araştırma ile sanığın mahkumiyetine hükmedilmesi,
+Kanuna aykırı olup, sanığın sübuta dair temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 08.02.2017 tarihinde oybirliğiyle karar verildi.
