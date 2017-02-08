@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2017/383 E. , 2017/682 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen şirket müdürünün idare ve temsil yetkisinin kaldırılması davasından dolayı... 4. Asliye Ticaret Mahkemesi’nce verilen ve yukarıda tarih-numarası yazılı olup davanın reddine ilişkin hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosya Dairemize gönderilmiş, bu aşamada mümeyyiz davacı vekilinin sunduğu dilekçe ile temyiz isteminden vazgeçtiğini bildirdiği, Dairemizin 05.12.2016 tarih ve 2016/12296-9354 sayılı kararıyla mümeyyiz davacı vekilinin vekaletnamesindeki özel yetki eksikliği nedeniyle dosyanın yerel mahkemeye iade edildiği gözlenmiş olup yerel mahkemece bu kerre davacı asilin aynı hususta beyanı alınmak suretiyle dosyanın yeniden Dairemize gönderildiği anlaşılmakla dosya re’sen ele alındı, içindeki kağıtlar okundu, gereği görüşülüp düşünüldü:
+Feragat, HMK’nın 307. maddesi uyarınca istemde bulunanın talep sonucundan vazgeçmesidir. Mümeyyiz davacı asilin 23.01.2017 tarihli dilekçesi temyiz talebinden vazgeçme mahiyetinde olmakla sonuç doğurucu niteliktedir. Bu itibarla, davacı yanın temyiz isteminin feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı yanın temyiz isteminin feragat nedeniyle REDDİNE, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 08/02/2017 tarihinde oybirliğiyle karar verildi.
