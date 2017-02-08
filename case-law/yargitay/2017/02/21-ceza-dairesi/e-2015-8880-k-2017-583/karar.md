@@ -1,0 +1,7 @@
+21. Ceza Dairesi 2015/8880 E. , 2017/583 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye...Ceza...Mahkemesi
+SUÇ : Resmi...belgede...sahtecilik
+HÜKÜM : Beraat
+
+5237...sayılı...Türk...Ceza...Kanununun...7...ve...5252...sayılı...Türk...Ceza...Kanununun...Yürürlük...ve...Uygulama...Şekli...Hakkında...Kanunun...9. maddeleri...hükmü...karşısında; sanıklara...yüklenen “resmi...belgede...sahtecilik” suçunun...suç...tarihinde...yürürlükte...olan...5237...sayılı...TCK'nun...204/1. maddesindeki...cezasının...miktarı...itibariyle...tabi...olduğu...aynı...Yasanın...66/1-e maddesinde...öngörülen...sekiz...yıllık...dava...zamanaşımı...süresinin, kesici...en...son...işlem...olan...... Asliye...Ceza...Mahkemesi...20.09.2007...tarihli......Esas.......Karar...numaralı...mahkumiyet...hükmünden, inceleme...tarihine kadar...dolduğu...anlaşılmış...ve...katılan...vekilinin...temyiz...itirazları...bu...itibarla...yerinde...görülmeyen...ve...sair...yönleri...incelenmeyen...hükmün...5320...sayılı...Kanunun...8/1...maddesi...gereğince...uygulanması...gereken...1412...sayılı...CMUK.nun...321. maddesi...uyarınca...BOZULMASINA, ancak...yeniden...yargılama...yapılmasını...gerektirmeyen...bu...hususta...aynı...kanunun...322. maddesinde...öngörülen...yetkiye...dayanılarak...karar...verilmesi...mümkün...olduğundan, sanık...hakkındaki...kamu...davasının, gerçekleşen...zamanaşımı...nedeniyle...5237...sayılı...TCK.nun...66/1-e, 67/4...ve...5271...sayılı...CMK'nun...223/8. maddeleri...uyarınca...DÜŞÜRÜLMESİNE, 08.02.2017...gününde...oybirliği...ile...karar...verildi.
