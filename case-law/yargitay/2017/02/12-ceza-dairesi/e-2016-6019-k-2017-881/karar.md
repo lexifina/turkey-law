@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/6019 E. , 2017/881 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Her iki sanık hakkında; 2863 sayılı Kanunun 74/1, 5237 sayılı TCK'nın 62, 53/1, 63. maddeleri uyarınca mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanık ... müdafii ile sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesi'nin, 5237 sayılı TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24/11/2015 günlü Resmi Gazete'de yayımlanan 08/10/2015 tarihli, 2014/140 Esas, 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Dosya kapsamında mevcut 20/01/2009 tarihli müze uzman raporu ile 05/05/2014 tarihli bilirkişi raporunda, Antalya Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu'nun 04/11/2004 tarih ve 111 sayılı kararı ile tescilli 1. derece arkeolojik sit alanı içerisinde gerçekleştirilen kazı fiili sonucu, alandaki taşınmaz kültür varlıklarının zarar gördüğünün belirtilmesi karşısında, sanıkların eyleminin, 5237 sayılı TCK'nın 44/1. maddesi gereği 2863 sayılı Kanunun 6498 sayılı Kanun ile değişik 65/1. maddesi kapsamında kaldığı anlaşılmış ise de, sanıklar hakkında düzenlenen 23/12/2009 tarihli iddianamede, kültür varlıkları bulmak amacıyla kazı yapıldığından söz edilip, 1. derece arkeolojik sit alanında meydana getirilen tahribattan ve dolayısıyla zarar oluşumundan bahsedilmemesi ve aleyhe temyiz bulunmaması nedeniyle, 2863 sayılı Kanunun 74/1. maddesi uygulanarak hüküm tesisi, bozma sebebi yapılmamıştır.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ...'in bir nedene dayanmayan; sanık ... müdafinin, sanığın, kazı yapanları görmesinin, onlara sesini duyurabilmesinin imkansız olduğuna, bu hususun keşif sırasında denetlenmediğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 08/02/2017 tarihinde oybirliğiyle karar verildi.
