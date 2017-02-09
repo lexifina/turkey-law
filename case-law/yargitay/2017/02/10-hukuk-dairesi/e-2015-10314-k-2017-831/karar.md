@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2015/10314 E. , 2017/831 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinini süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davacı Kurum, 18.06.2010 tarihli iş kazasında vefat eden sigortalının hak sahiplerine bağlanan peşin değerli gelirler, tedavi ve cenaze masrafları nedeniyle uğranılan Kurum zararının davalıdan tahsili istemine ilişkin olup, davanın yasal dayanağı olay tarihinde yürürlükte bulunan ve 01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunudur.
+Sigortalıya bağlanan gelirin ilk peşin sermaye değeri, sigortalının yaşı, gelirin kesilme olasılığı ve iskonto oranı gözetilerek belirlenen tutarı ifade etmektedir. 5510 sayılı Yasa'nın 54. maddesi ise, "malullük, yaşlılık ve ölüm sigortaları ile iş kazalarıyla meslek hastalıkları sigortasından hak kazanılan aylık ve gelirler birleşirse, sigortalıya veya hak sahibine bu aylık ve gelirlerden yüksek olanın tümü, eksik olanın da yarısı bağlanır. Bu aylık ve gelirler eşitse, iş kazalarıyla meslek hastalıkları sigortasından bağlanan gelirin tümü, malullük, yaşlılık ve ölüm sigortalarından bağlanan aylığın da yarısı verilir." düzenlemesini içermektedir.
+Dava konusu edilen gelirlerin, 5510 sayılı Yasa’nın 54. madde uyarınca indirildiği anlaşılmakta olup, davalının tazminle sorumlu olduğu ilk peşin sermaye değerli gelir miktarı; gelirin başladığı tarih itibariyle 5510 sayılı Yasa’nın 54. madde uyarınca indirilmiş hali üzerinden hesaplanan ilk peşin sermaye değerli gelir miktarına, indirme tarihine kadar yapılan fark fiili ödeme miktarının da eklenmesi suretiyle bulunan tutar ile yarıya indirilmemiş tam gelir üzerinden hesaplanan ilk peşin sermaye değerinin karşılaştırılması sonucu düşük olan esas alınarak belirlenmelidir. Buna göre, ilk rücu davasında hükmolunan miktar mahsup edilerek .hasıl olacak sonuca göre, davalıların tazminle sorumlu olduğu rücu alacağının bulunup bulunmadığının belirlenmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davalı avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 09.02.2017 gününde oybirliğiyle karar verildi.
