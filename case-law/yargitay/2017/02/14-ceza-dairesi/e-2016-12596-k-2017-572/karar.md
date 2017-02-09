@@ -1,0 +1,9 @@
+14. Ceza Dairesi 2016/12596 E. , 2017/572 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Mahkûmiyet
+
+İlk derece mahkemesince verilen hükümler temyiz edilmekle dosya incelendi.
+1412 sayılı CMK'nın 260/1. maddesine göre katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için kanun yolunun açık olduğu, suçtan zarar gören mağdur ...'un şikayetçi olup sanıklar haklarında kurulan hükümleri temyiz ederek açıkça katılma iradesini ortaya koyduğu, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 19.10.2010 gün ve 2010/9-149 Esas, 2010/205 sayılı Kararında da belirtildiği üzere, mağdurun katılan sıfatını alabilecek surette suçtan zarar gördüğü konusunda araştırma yapmayı gerektirecek bir tereddüt bulunmadığı görülmekle, aynı Kanunun 237/2. maddesi uyarınca suçtan zarar gören mağdur ...'un davaya katılmasına ve sanıklar haklarında katılana yönelik kişiyi hürriyetinden yoksun kılma suçundan açılan davalarda, bu suçtan müdahil sıfatını alabilecek surette doğrudan zarar görmesi söz konusu olmayan ve hakkında verilen hükmün açıklanmasının geri bırakılmasına dair karara da itiraz etmediği anlaşılan katılanın babası ... sanıklar haklarında kurulan hükümleri temyize hakkı bulunmadığından, vaki temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK'nın 317. maddesi uyarınca reddiyle, incelemenin sanıklar ile katılan ...'un temyizleriyle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Delillerle iddia ve savunma; duruşma göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanıklar ile katılanın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 09.02.2017 tarihinde oybirliğiyle karar verildi.
