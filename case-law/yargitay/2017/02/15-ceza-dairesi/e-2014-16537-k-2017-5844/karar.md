@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2014/16537 E. , 2017/5844 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nun 155/2,52/2,51,53/1-3 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılanın .....isimli şirketin operasyon görevlisi olduğu, sanığın ise aynı şirkette kiralık olarak çalıştırılan araç şoförlüğünü yaptığı, sanığın çalışmış olduğu firmanın yapmış olduğu program dışına çıkarak ve firmaya ait aracı kendi şahsi çıkarları için kullandığı bu suretle sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediği gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre,sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Kısa süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK 53/4 maddesi uyarınca 53/1 maddesinin uygulanamayacağının gözetilmemesi,
+Hapis cezası ertelenen sanık hakkında, denetim süresi içinde kasıtlı bir suç işlemesi hâlinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğine yönelik ihtarın yapılmaması suretiyle TCK'nın 51/7. maddesine ve denetim süresinin iyi hâlli olarak geçirilmesi halinde, cezanın infaz edilmiş sayılacağının bildirilmemesi suretiyle TCK'nın 51/8. maddesine aykırı davranılması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından sanık hakkında 5237 sayılı TCK 53/1 maddesinin uygulanmasına ilişkin kısım çıkarılarak , erteleme hükmünden sonra gelmek üzere; “TCK'nın 51/7. maddesi gereğince hükümlünün denetim süresi içinde kasıtlı bir suç işlemesi hâlinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesinin ihtarına” ve “TCK'nın 51/8. maddesi gereğince denetim süresinin iyi hâlli olarak geçirildiği takdirde, cezanın infaz edilmiş sayılayacağına” cümleleri eklenmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 09.02.2017 tarihinde oy birliğiyle karar verildi.
