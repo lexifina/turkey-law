@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2016/7082 E. , 2017/1123 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+
+Başkasına ait banka hesabıyla ilişkilendirilerek sahte banka veya kredi kartı üretilmesi, satılması, devredilmesi, satın alınması veya kabul edilmesi TCK.nun 245/2. maddesinde, sahte banka veya kredi kartını kullanarak kendisine veya bir başkasına yarar sağlanması ise anılan maddenin 3. fıkrasında birbirinden bağımsız ve ayrı ayrı suçları oluşturduğu, değişik bankalara ait kredi kartlarının manyetik şerit bilgilerini kopyalamak ve elde edilen kart bilgileri ile sahte kartları üretip yarar sağlanması halinde suçtan zarar gören ilgili bankalar olup, kartları kopyalanan banka sayısınca TCK.nun 245/2. maddesi ile aynı bankanın birden fazla kartının değişik zamanlarda kopyalanması halinde 43. maddesinin, sahte olarak üretilen kartların alışverişte kullanılması halinde ise banka sayısınca TCK.nun 245/3. maddesi ile aynı bankaya ait birden fazla kart ile veya bir kart ile değişik zamanlarda para çekilmesi veya harcama yapılması halinde ise TCK.nun 43. maddesinin uygulanması gerektiği cihetle, dosya kapsamına göre sanıkların benzer eylemleri nedeniyle hakkında başka davaların da bulunduğunun anlaşılması karşısında; mükerrir cezalandırılmanın önlenmesi bakımından sanıklar hakkında açılan benzer davaların mümkünse birleştirilmesi, aksi halde getirtilip incelenerek dosya içerisine alınıp bu davaları ilgilendiren delillerin onaylı örneklerinin dosyaya konulduktan sonra tüm delillerin birlikte değerlendirilerek sanıkların hukuki durumunun buna göre takdir ve tayini gerektiği gözetilmeden, eksik incelemeyle yazılı biçimde hüküm kurulması,
+Yasaya aykırı, katılan kurum vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi uyarınca BOZULMASINA, 09.02.2017 gününde oybirliğiyle karar verildi.
