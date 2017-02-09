@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2016/14432 E. , 2017/780 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 10/01/2013 gününde verilen dilekçe ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 04/12/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının, aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacının diğer temyiz itirazına gelince;
+Dava, rücuen tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 3/2. maddesinde; müteselsil sorumluluk da dahil olmak üzere, birden fazla davalı aleyhine açılan davanın reddinde, ret sebebi ortak olan davalılar vekili lehine tek, ret sebebi ayrı olan davalılar vekili lehine ise her ret sebebi için ayrı ayrı avukatlık ücretine hükmolunacağı düzenlenmiştir.
+Mahkemece dava, tüm davalılar yönünden esastan reddedilmiş olup ret sebebi ortaktır. Belirtilen yasal düzenlemeye göre; kendisini vekil ile temsil ettiren davalılar yararına tek vekalet ücretine hükmedilmesi gerekirken, ayrı ayrı vekalet ücretine karar verilmesi doğru değildir. Ne var ki; belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası'nın 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz edilen kararın, yukarıda (2) numaralı bentte gösterilen nedenlerle, hüküm fıkrasının 6, 7, 8, 9 ve 10. bentlerinin silinerek yerine “Davalılar ..., ..., ..., ..., ... ve ... mirasçıları kendilerini vekil ile temsil ettirdiklerinden, hüküm tarihinde yürürlükte bulunan AAÜT'ye göre hesaplanan 2.269,60 TL vekalet ücretinin davacıdan tahsili ile bu davalılara verilmesine” ifadelerinin yazılmasına, davacının diğer temyiz itirazlarının (1) numaralı bentte gösterilen nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 09/02/2017 gününde oybirliğiyle karar verildi.
