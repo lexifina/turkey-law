@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2015/3467 E. , 2017/1053 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Asliye Ceza Mahkemesi
+SUÇLAR : Karşılıksız yararlanma ve mühür bozma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1- Sanık hakkında karşılıksız yararlanma suçundan kurulan hükmün temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre katılan vekilinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+2- Sanık hakkında mühür bozma suçundan kurulan hükmün temyiz incelemesinde;
+5237 Sayılı TCK'nın 203/1. maddesinde düzenlenen mühür bozma suçunun şekli bir suç olması ve mührün konuluş amacına aykırı davranılması durumunda da oluşması, iddianamede yargılamaya konu sayacın 16.03.2011 tarihinde katılan kurum görevlileri tarafından mühürlenip elektriğin kesildiğinin belirtilmiş olması ve sanık hakkında aynı suç nedeniyle ... Başsavcılığı'nın iddianamesiyle açılmış olan aynı ... 2011/1373 Esas sayılı dosyasında yargılama yapıldığının anlaşılması, farklı tarihlerde işlenen mühür bozma suçlarının, düzenlenen ilk iddianame tarihine kadar zincirleme şekilde tek mühür bozma suçunu oluşturabileceği hususları da dikkate alınarak, gerçeğin şüpheye yer vermeyecek şekilde açığa çıkartılması, zincirleme suç hükümlerinin uygulama yerinin tespiti ile varsa mükerrer cezalandırılmanın önüne geçilmesi yönüyle, tespit edilen bahse konu dava dosyasının ve varsa başka yakın tarihli eylemlere dair dosyaların ilgili yerlerden getirtilip incelenerek zapta geçirilmesi, gerektiğinde birleştirilmeleri hususunun düşünülmesi, mümkün olmadığı taktirde bu davayı ilgilendiren delillerin onaylı örneklerinin dosya içine konulmasından sonra, gerekli görülürse tutanak tanıklarının da dinlenilmesi ile birlikte sanığın olayın meydana gelmesindeki sorumluluğu ve mühürleme amacını ortadan kaldıracak şekilde herhangi bir davranışı bulunup bulunmadığı da araştırılıp değerlendirilerek, sonucuna göre sanığın hukuki durumunun belirlenmesi gerekeceği gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı tebliğnameye uygun olarak BOZULMASINA, 09.02.2017 gününde oybirliğiyle karar verildi.
