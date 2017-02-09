@@ -1,0 +1,28 @@
+3. Hukuk Dairesi 2016/5650 E. , 2017/1063 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki istirdat davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı; elektrik aboneliği nedeniyle düzenlenen faturalarda , ....735,85 TL kayıp-kaçak bedelinin haksız olarak davalı tarafından tahsil edildiğini ileri sürerek, söz konusu bedelin ödeme tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı, davanın reddini istemişlerdir.
+Mahkemece, ....01.2014 tarih ve 2013/513 E. 2014/... K. sayılı karar ile davanın reddine dair verilen hüküm; davacı vekili tarafından temyiz edilmiş ve Dairemizin 26.02.2015 günlü ve 2014/9686 E. 2014/3130 K. sayılı ilamı ile; (... mahkemece, yukarıda anılan ilkeler ve ... Genel Kurulunun kararı gözetilerek, davalının kayıp-kaçak bedeli tahakkuku uygulamasının yerinde olmadığı nazara alınmalı, dava konusu kayıp-kaçak bedeli hakkında inceleme ve araştırma yapılıp, davacının talebine konu kayıp-kaçak bedeli miktarı bilirkişiye hesaplattırılmalı ve sonucu dairesinde bir hüküm kurulmalıdır.)
+Gerekçesiyle hükmün bozulmasına karar verilmiştir.
+Bozma ilamına uyan mahkemece; davanın kabulüne karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+...-Dava, elektrik abonelerinden tahsil edilen kayıp-kaçak bedelinin istirdatı istemine ilişkindir.
+Yukarıda da açıklandığı üzere; mahkemece, Dairemizin bozma ilamına uyularak karar verilmiştir.
+Bu aşamada usulü kazanılmış hak müessesinin açıklanmasında yarar bulunmaktadır.
+
+Bir mahkemenin ... Dairesince verilen bozma kararına uyması sonunda, kendisi için o kararda gösterilen şekilde inceleme ve araştırma yaparak, yine o kararda belirtilen hukuki esaslar gereğince hüküm verme yükümlülüğü doğar. Usulü kazanılmış hak olarak tanımlayacağımız bu olgu mahkemeye, hükmüne uyduğu ... bozma kararında belirtilen çerçevede işlem yapma ve hüküm kurma zorunluluğu getirmektedir (09.05.1960 gün ve .../... sayılı YİBK).
+Mahkemenin bozmaya uymasından, eş söyleyişle usulü kazanılmış hakkın doğmasından sonra o konuda yeni bir kanun çıkması karşısında, ... bozma ilamına uyulmuş olmakla oluşan usulü kazanılmış hak, hukukça değer taşımayacaktır. Bir başka ifadeyle, sonradan çıkan yeni kanunun, mahkemelerde ve ...’da görülmekte olan bütün dava ve işlere uygulanması, dolayısıyla usulü kazanılmış hakkın gerektirdiği yönde değil, yeni kanun kapsamında inceleme yapılarak hüküm verilmesi gerekecektir(... ... Genel Kurulunun 27.....2010 günlü 2007/...-... E. 2010/541 K., 27.....2010 günlü 2008/...-... E. 2010/545 K. sayılı ilamları da aynı yöndedir).
+Nitekim, uyuşmazlığın temyiz yolu ile Dairemize geldiği aşamada geçmişede etkili olan ....06.2016 Tarih 29745 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6719 sayılı Elektrik Piyasası Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un .... maddesi ile 6446 Sayılı Elektrik Piyasası Kanunu'nun ".... maddesinin birinci, üçüncü ve dördüncü fıkraları ile altıncı fıkrasının (a), (ç), (d) ve (f) bentleri değiştirilmiş ve aynı maddeye eklenen .... bend ile; "Kurum tarafından gelir ve tarife düzenlemeleri kapsamında belirlenen bedellere ilişkin olarak yapılan başvurularda ve açılan davalarda; ... heyetleri ile mahkemelerin yetkisi, bu bedellerin, Kurumun düzenleyici işlemlerine uygunluğunun denetimi ile sınırlıdır." hükmü genişletilerek yukarıda sözü edilen bedeller maliyet unsuru kapsamına dahil edilmiştir.
+Yine, 6719 sayılı kanunun 26. maddesi ile 6446 sayılı Elektrik Piyasası Kanunu'na eklenen;
+Geçici madde ...; "Bu maddeyi ihdas eden Kanunla öngörülen düzenlemeler yürürlüğe konuluncaya kadar, Kurul tarafından yürürlüğe konulan mevcut yönetmelik, tebliğ ve Kurul kararlarının bu Kanuna aykırı olmayan hükümlerinin uygulanmasına devam olunur." hükmünü,
+Geçici madde ...; "Kurul kararlarına uygun şekilde tahakkuk ettirilmiş dağıtım, sayaç okuma, perakende satış hizmeti, iletim ve kayıp-kaçak bedelleri ile ilgili olarak açılmış olan her türlü ilamsız icra takibi, dava ve başvurular hakkında ... nci madde hükümleri uygulanır." hükmünü içermektedir.
+
+Görüldüğü üzere, artık usulü kazanılmış hakkın gerektirdiği yönde değil, sonradan çıkan ve ....06.2016 tarihinde yürürlüğe giren 6719 sayılı “Elektrik Piyasası Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun” çerçevesinde inceleme yapılarak sonuca gidilmesi gerektiği açıktır.
+Karar tarihinden sonra yürürlüğe girmiş bulunan ve dava konusu yapılan kayıp-kaçak dağıtım, sayaç okuma, perakende satış hizmeti, iletim bedelleri ile ilgili olarak halen devam eden davalarda da uygulanması gereken hükümler içeren 6446 sayılı Elektrik Piyasası Kanunu'nun ...., geçici .... ile .... maddelerinin, somut olaya etkisinin bulunup bulunmadığının yerel mahkemece değerlendirilmesi ve sonucuna göre karar verilmesi gerekmekte olup, hükmün bu sebeple bozulması gerekmiştir.
+...- Bozma nedenine göre, davalı tarafın diğer temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün HUMK.nun 428. maddesi gereğince davalı yararına BOZULMASINA, ikinci bentte açıklanan nedenle davalı tarafın diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde ... atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 09.02.2017 gününde oybirliğiyle karar verildi.
