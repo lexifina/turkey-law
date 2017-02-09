@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2016/5509 E. , 2017/825 K.
+
+"İçtihat Metni"
+.... Tic. San. Ltd. Şti adına Av.... ile... Müdürlüğü adına Av.... aralarındaki dava hakkında .... Asliye Hukuk Mahkemesinden verilen 20.11.2015 günlü ve ... sayılı hükmün, davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Uyuşmazlığın, .... asfalt kaplama yol yapım işi sözleşmesinden doğan fiyat farkının hesaplatılarak iş bitim tarihi olan 5.7.2014 tarihinden itibaren işleyecek ticari temerrüt faizi ile birlikte tahsili istemli davanın taraflar arasındaki eser sözleşmesinden kaynaklandığı belirgin olup, bu yönde, davada 5510 sayılı Kanunun uygulama yeri bulunmadığı gibi, uyuşmazlığın 5510 sayılı Kanunun uygulanmasından kaynaklandığını ortaya koyacak yasada başka bir hüküm de mevcut değildir. Aksine, eser sözleşmesinden kaynaklı bu davanın yasal dayanağı Borçlar Kanununun maddeleri olduğu, davanın genel görevli asliye hukuk mahkemesinde görülmesi ve Yargıtay Hukuk ve Ceza Daireleri İş Bölümü Onbeşinci Hukuk Dairesi Başlılıklı 1. bendinde “...eser sözleşmesinden kaynaklanan ....hüküm ve kararlar ” belirtildiğinden ve konunun yol yapım işi olan eser sözleşmesini ilgilendirdiğinden, dosyanın .... Hukuk Dairesinin görev dahilinde bulunduğu anlaşılmakta olup, dosyanın ... Hukuk Dairesine GÖNDERİLMESİNE, 09.02.2017 gününde oybirliğiyle karar verildi.
