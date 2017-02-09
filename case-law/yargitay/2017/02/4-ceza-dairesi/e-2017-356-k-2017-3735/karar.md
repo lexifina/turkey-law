@@ -1,0 +1,19 @@
+4. Ceza Dairesi 2017/356 E. , 2017/3735 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevde yetkiyi kötüye kullanma
+HÜKÜM : Beraat (Direnme)
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi, kararın niteliği ile suç tarihine göre dosya görüşüldü:
+02.12.2016 tarihinde yürürlüğe giren Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair 6763 sayılı Kanun’un 38. maddesiyle 5320 sayılı Kanun’a eklenen geçici 10. madde gereğince direnme kararı Dairemize gönderilmiş ise de;
+Daha önce Dairemizce bakılmakta olan TCY'nin 257 nci maddesinde düzenlenen görevi kötüye kullanma suçu, Yüksek Yargıtay Büyük Genel Kurulu'nun 2012/1 sayı ve 09.02.2012 günlü kararıyla Yüksek Yargıtay 5. Ceza Dairesince temyiz incelemesi yapılmasına karar verilmiştir.
+2012 işbölümünün ceza daireleri ortak hükmüne göre (m.1) bu işbölüme tebliğnamesi bu tarihten sonra (09.02.2012) düzenlenen işler için geçerli olacaktır. Anılan iş bölümünün 2 nci maddesinde bozma ile daire dışına gönderilen (yani 09.02.2012'den önce bozmayla gönderilen) işlerden geri gelenlere önceki dairenin bakmaya devam etmesine yer verilmiştir.
+Dairemizce, 2012 işbölümü kararının yürürlüğe girmesinden sonra 03.04.2012 tarihli bozma kararına karşı esas mahkemesince 22.05.2013 günü direnilmiş ve temyiz üzerine tebliğnamesi 17.11.2015 tarihinde düzenlenmiştir.
+Dolayısıyla 2012 tarihli işbölümü kararından sonraki bozma ve yine bu tarihten sonra düzenlenmiş tebliğname söz konusudur.
+Yüksek Yargıtay Daireleri arasında 19.01.2015 tarih ve 8 sayılı Yüksek Büyük Genel Kurulu kararı ile yeniden işbölümü belirlenirken; ceza daireleri ortak hükümlerinin ilk paragrafında, “Bu iş bölümü kararı, Resmi Gazete'de yayın tarihinden itibaren on gün geçtikten sonra uygulanmaya başlanır” denildikten sonra, ikinci cümlede, “Yeni uygulama başlayıncaya kadar önceki işbölümüne ilişkin hükümler aynen uygulanmaya devam olunur” denilmiştir. Ancak, bu işbölümünde yine dairelerin görevleri belirlendiği gibi, ortak hükümlerin beşinci paragrafında “bu işbölümüyle konusu bakımından başka daireye verilen ve bozma veya başka nedenlerle Yargıtay incelemesinden geçmiş bulunan dosyaların tekrar Yargıtay'a gelmesi halinde yeni işbölümüne göre görevli daire tarafından incelenir” düzenlemesine yer verilmiştir.
+Yüksek Yargıtay Büyük Genel Kurulunca kabul edilen 12/02/2016 gün ve 1 sayılı işbölümünün Ceza Daireleri ortak Hükümlerinin 4 nolu paragrafında da, Yargıtay incelemesinden geçmiş dosyaların yeni işbölümüne göre incelemenin görevli daire tarafından yapılacağına yer verilmiştir.
+Tüm bunlar dikkate alındığında, her yıl yeniden belirlenen dairelerin işbölümlerinin, işe yeniden bakacak dairenin, önceki dairelerden bozmayla geçen dosyalara da bakacağına istikrarlı şekilde işaret edilmiştir.
+Somut olayımızda Dairemizce verilen bozma kararının 03.04.2012 ve tebliğnamenin 17.11.2015 tarihli olması karşısında; beş yıl sonra, üye ve tetkik hakimi profili değişmiş ve bu süre içerisinde yeni işbölümüyle işe bakan ve uzmanlaşmış dairenin dava dosyasına bakmasının, davanın tarafları yönünden de doğru olacağı düşünülmüştür.
+Diğer yandan; 5271 sayılı Ceza Muhakemesi Kanunu'nun 307 nci maddesinin 3 ncü fıkrasında yer alan, “Direnme kararları, kararına direnilen daireye gönderilir” düzenlemesindeki “daireyi” 2797 sayılı Yargıtay Kanununun 14. maddesi gereğince verilen yetkiyle dairelerin işbölümünü belirleyen Yüksek Yargıtay Büyük Genel Kurulunca o davaya bakmaya yetkili olan “yeni daire” olarak anlamak gerekmektedir.
+Bu nedenle;
+İddianamede açıklanan eylemlere, Yargıtay Kanunu’nun 14. maddesine, Yargıtay Büyük Genel Kurulunun kararına ve temyizin kapsamına göre, işin incelenmesi Yüksek 5. Ceza Dairesinin görevine girdiğinden, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 09/02/2017 tarihinde oybirliğiyle karar verildi.
