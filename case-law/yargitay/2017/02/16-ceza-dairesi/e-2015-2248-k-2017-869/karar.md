@@ -1,0 +1,18 @@
+16. Ceza Dairesi 2015/2248 E. , 2017/869 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne bilerek ve isteyerek yardım etme
+Hüküm : TCK'nın 220/7 ve 314/3. maddesi yollamasıyla TCK'nın 314/2, 3713 sayılı Kanunun 5, TCK'nın 62, 53, 58/9, 54. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+A-Sanık ... hakkında kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Hükmedilen cezaların süresi itibariyle koşulları oluşmadığından sanık müdafiinin duruşmalı inceleme talebinin CMUK’nın 318. maddesi gereğince REDDİNE,
+Bozmaya uyularak yapılan yargılama sonunda toplanan deliller karar yerinde incelenerek, örgüt mensupları ile irtibat kurup, kırsala gidecek üç kişiyi diğer sanıklara teslim etmekten ibaret eyleminin sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde aşağıdaki hususlar dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak,
+1-Eylemi gerçekleştiren sanığın örgütün hiyerarşik yapısına dahil olmaksızın fiili gerçekleştirdiği kabul edilmesine rağmen örgüt mensupları hakkında uygulama imkanı bulunan TCK'nın 58/9. maddesinin uygulanması,
+2-Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile TCK'nın 53/1. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, olmakla hükmün bu sebeplerle 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususların aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hükümdeki TCK'nın 53. maddesinin uygulanmasına ilişkin kısmın bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 Esas, 2015/85 Karar sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53/1. maddesinin sanık hakkında uygulanmasına" ibaresinin eklenmesi ve TCK'nın 58/9. maddesinin uygulanmasına ilişkin kısımlarının bütünüyle çıkarılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+B-Sanıklar ... ve ... hakkında kurulan hükme yönelik temyiz itirazlarının incelenmesinde ise;
+1-Oluş ve dosya kapsamına göre; araçlarda yapılan aramada kullandıkları tırların kasasında taşıdıkları çimentoların arasına açılan bölümde silahlı terör örgütünün dağ kadrosuna gitmek isteyen şahısları sakladıkları ve yapılan fiziki takip neticesinde Habur sınır kapısında yakalandıkları olayda, eylemlerinin teşebbüs aşamasında kaldığı gözetilmeden yazılı şekilde hüküm kurulması,
+2-Eylemi gerçekleştiren sanığın örgütün hiyerarşik yapısına dahil olmaksızın fiili gerçekleştirdiği kabul edilmesine rağmen örgüt mensupları hakkında uygulama imkanı bulunan TCK'nın 58/9. maddesinin uygulanması,
+3-Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile TCK'nın 53/1. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı BOZULMASINA, 09.02.2017 tarihinde oybirliğiyle karar verildi.
