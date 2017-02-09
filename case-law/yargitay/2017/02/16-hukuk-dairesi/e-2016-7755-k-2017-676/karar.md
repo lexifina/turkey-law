@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/7755 E. , 2017/676 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Mahallesi çalışma alanında bulunan 104 ada 47, 112 ada 156, 118 ada 52, 138 ada 68 ve 166 ile 166 ada 8 parsel sayılı 15.793.70, 5.490.08, 5.590.89, 32.301.06, 10.260.94 ve 1.310,80 metrekare yüzölçümündeki taşınmazlar irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına, 117 ada 6 parsel sayılı 4.062,10 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle dava dışı ... adına, 145 ada 110 parsel sayılı 38.260,54 metrekare yüzölçümündeki taşınmaz ise kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit edildikten sonra hükmen davalı ... adına tescil edilmiştir. Davacı ..., miras yoluyla gelen hakka dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 09.02.2017 gününde oybirliği ile karar verildi.
