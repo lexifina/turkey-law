@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2016/10588 E. , 2017/1168 K.
+
+"İçtihat Metni"
+Kumar oynanması için yer ve imkan sağlama suçundan sanık ... hakkında 04.02.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 228/1. madde ve fıkrası uyarınca hükümlülüğüne ve müsadereye dair; ERZURUM (Kapatılan) 1. Sulh Ceza Mahkemesinin 22.04.2014 gün ve 2013/1000 esas, 2014/287 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında temel hürriyeti bağlayıcı cezanın alt sınırdan belirlenmesine karşın, aynı gerekçeyle adli para cezasına esas alınan birim gün sayısının alt sınırdan uzaklaşılarak tayini suretiyle çelişkiye neden olunması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hapis cezası yanında hükmolunan adli para cezasına esas alınan 30 günün 5 güne, TCK.nun 62. maddesinin uygulanması sonucu bulunan 25 günün 4 güne indirilmesi, 5237 sayılı Kanunun 52.maddesi gereği bir gün karşılığı takdir olunan 20 TL ile sonuç gün sayısının çarpılması sonucu bulunan 500 TL adli para cezasının 80 TL'ye indirilmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 09.02.2017 gününde oybirliğiyle karar verildi.
