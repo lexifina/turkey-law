@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/11930 E. , 2017/691 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Mahallesi çalışma alanında bulunan 207 ada 6 parsel sayılı 389.607,52 metrekare yüzölçümündeki taşınmaz kamu orta malı niteliğinde mera vasfıyla sınırlandırılmıştır. Davacı ..., irsen intikal ve tapu kaydına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda keşif gideri yatırılmadığından davanın esastan reddine, çekişmeli taşınmazın tespit gibi mera vasfıyla sınırlandırılmasına, karar verilmiş; hüküm, davacı ... ile davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı ...’un sair temyiz itirazları yerinde değildir. Ancak; davacının davasının reddine karar verildiğine ve davalı Hazine yargılama sırasında kendisini vekille temsil ettirdiğine göre davalı Hazine lehine vekalet ücreti takdiri gerekirken bu hususta hüküm kurulmaması isabetsiz olup, davalı Hazine vekilinin temyiz itirazları açıklanan nedenle yerinde görüldüğünden kabulü ile hükmün vekalet ücreti yönünden BOZULMASINA, 09.02.2017 gününde oybirliğiyle karar verildi.
