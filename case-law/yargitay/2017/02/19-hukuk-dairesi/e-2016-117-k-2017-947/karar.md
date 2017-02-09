@@ -1,0 +1,13 @@
+19. Hukuk Dairesi 2016/117 E. , 2017/947 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekili ve katılma yoluyla davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, müvekkilinin maaş hesabının davalı bankada bulunduğunu, müvekkilinin davalı bankadan ayrıca kredi kartı ve tüketici kredileri kullandığını, davalı bankanın müvekkilinin Ekim ve Kasım ayı 2013 yılı maaş hesabından emekli maaşının hepsine el konulduğunu ileri sürerek, yapılan kesintilerin el koyma işleminin yapıldığı tarihten itibaren faiziyle birlikte tahsilini talep ve dava etmiştir.
+Davalı vekili, taraflar arasında bankacılık hizmetleri sözleşmesi ve kredi kartı sözleşmeleri bulunduğunu, sözleşmelerde müvekkili bankaya alacağına mahsuben takas mahsup hakkı tanındığını, ayrıca davacının müvekkiline verdiği talimat ile borçlarının hesabından tahsilini talep ettiğini savunarak, davanın reddini istemiştir.
+Mahkemece, davacının davalı bankanın mevduat hesaplı ve kredi hesaplı müşterisi olduğu, davalı bankanın 2013 yılı Ekim ve Kasım aylarında davacının emekli maaşına bloke koyarak kendi alacaklarına mahsup ettiği, sözleşmede buna izin veren hükmün 6502 sayılı kanunun 5. maddesi uyarınca haksız şart olduğu, ayrıca emekli maaşının haczedilemeyeceği gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekilince ve katılma yoluyla davacı vekili tarafından temyiz edilmiştir.
+Dava, davacının bankadaki mevduat hesabından yapılan tahsilatın iadesi istemine ilişkindir. Davacının davalı bankaya kredi kartından ve tüketici kredilerinden doğan borcunun bulunduğu ve kredi borcunun kararlaştırılan şartlara uygun olarak süresinde ödenmediği, bankanın da alacağına mahsuben davacının bankada bulunan maaş hesabından Ekim 2013 ve Kasım 2013 aylarında kesinti yaptığı, hesap üzerine bloke koyduğu anlaşılmaktadır. Sözleşmelerin takas ve hapis hakkının düzenlendiği maddelerde davacı bankaya bu yetkiyi tanımış, ayrıca talimat da vermiştir. Kredi teminatı olarak maaş hesabından kesinti yapılmasına yönelik davacı kredi borçlusu tarafından bankaya verilen talimatın ve böyle bir kesintiye rıza göstermesinin haksız şart olarak kabul edilmesi mümkün değildir. Mahkemece bu sözleşme hükmünün haksız şart olarak kabul edilerek davanın kabul edilmesi doğru olmamış, kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, bozma nedenine göre davacının temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin harcın istek halinde iadesine, 09/02/2017 gününde oybirliğiyle karar verildi.
