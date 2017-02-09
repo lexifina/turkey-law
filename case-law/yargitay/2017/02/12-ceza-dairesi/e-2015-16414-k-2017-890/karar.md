@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/16414 E. , 2017/890 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : TCK'nın 85/1,62,50/1-a,52/2-4,53/6,63 maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafi tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+04/03/2014 tarihli duruşma tutanağının ilk sayfasında zabıt katibi imzası yok ise de; ilk sayfanın hakim, diğer sayfanın da hakim ve zabıt katibi tarafından imzalandığının anlaşılması karşısında, bu husus sonuca etkili görülmemiş; 26/09/2014 tarihli hüküm duruşmasına katılan Cumhuriyet Savcısı'nın isminin gerekçeli karar başlığında farklı yazılması mahallinde düzeltilmesi mümkün yazım hatası olarak kabul edilmiş; sanık hakkında 2 yıl olarak belirlenen temel hapis cezasından TCK'nın 62. maddesi gereğince 1/6 oranında indirim yapılması akabinde bulunan 1 yıl 8 ay hapis cezasının gün adli para cezasına çevrilmesi sırasında, 1 yılın 365 gün yerine 360 gün olarak belirlenmesi suretiyle, hesap hatası yapılarak sonuç cezanın 12.100 TL yerine 12.000 TL adli para cezası olarak eksik hesaplanması, yine kendisini vekaletnameli vekille temsil ettiren katılan lehine vekalet ücretine hükmolunmaması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak;
+Sanık hakkında hükmolunan uzun süreli hapis cezasının adli para cezasına çevrilmesi sırasındaki uygulama maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı davranılması;
+İsabetsiz olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, ancak; yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 3. paragrafındaki ''50/1-a'' ibaresinden önce gelmek üzere ''50/4 ve'' ibaresinin eklenmesi suretiyle sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 09.02.2017 tarihinde oybirliğiyle karar verildi.
