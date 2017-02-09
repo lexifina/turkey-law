@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2015/16726 E. , 2017/945 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/4, 50/1-a, 52/2-4, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5271 sayılı CMK’nın 5728 sayılı Kanun’un 562. maddesiyle değişik 231. maddesindeki “hükmün açıklanmasının geri bırakılması”na ilişkin düzenlemenin sanık hakkında uygulanıp uygulanmamasına karar verilirken, dosyaya yansıyan bilgi ve kanıtlar birlikte ve isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle takdir hakkının kullanılması gerektiği gözetilmeden, olayda tali kusurlu olduğu, ölenin yakınlarının şikayetten vazgeçtikleri anlaşılan ve adli sicil kaydında silinme koşulları oluşmuş suça ilişkin kayıttan başka sabıkası bulunmayan sanık hakkında “Sanığın daha önce kasıtlı suçtan mahkumiyetinin bulunması nedeniyle şartları oluşmayan CMK'nın 231. maddesinin uygulanmasına yer olmadığına” şeklindeki yasal ve yeterli olmayan gerekçe ile sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kabul ve uygulamaya göre;
+1-Sanık hakkında tayin edilen hapis cezasının adli para cezasına çevrilmesi sırasında 5237 sayılı TCK'nın 50/4 . maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine ve adli para cezasının belirlenmesine esas tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi,
+2-Sanık hakkında hükmolunan adli para cezasının taksitlendirilmesi akabinde taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmının tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceği ihtarı yapılması gerekirken, infazı kısıtlar biçimde ''taksitlerden birisi süresinde ödenmediği taktirde kalan ayların taksitlerinin tamamının bir defada sanıktan alınmasına” karar verilmesi ve hükümde ödenmeyen adli para cezasının hapse çevrileceği ihtarına yer verilmemesi suretiyle TCK'nın 52/4. maddesine aykırı davranılması,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, hükmün isteme uygun olarak BOZULMASINA, 09.02.2017 tarihinde oybirliğiyle karar verildi.
