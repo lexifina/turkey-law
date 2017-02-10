@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/12874 E. , 2017/731 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucunda ... Mahallesi çalışma alanında bulunan 109 ada 3 ve 4 parsel sayılı 227,74 metrekare ve 132,01 metrekare yüzölçümündeki taşınmazlar kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve sırasıyla ... ile ...'in fiili kullanımında bulunduğu şerhi yazılarak bahçe vasfıyla hükmen Hazine adına tespit ve tescil edilmiştir. Davacı ..., 109 ada 3 parsel sayılı taşınmazın bir bölümünün kendi fiili kullanımında bulunduğu iddiasına dayanarak bu bölümün kendisine ait 109 ada 4 parsel sayılı taşınmaza ilave edilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda 6100 sayılı HMK'nın 114/1-i ve 115/2 maddeleri gereğince davanın kesin hüküm nedeniyle usulden reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 10.02.2017 gününde oybirliği ile karar verildi.
