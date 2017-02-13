@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2015/2045 E. , 2017/936 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Adli emanetin 2012/4442 sırasında kayıtlı senetler hakkında mahallinde bir karar verilmesi; gerekçeli karar başlığında 2012 şeklinde eksik yazılan suç tarihinin 02.04.2012 olarak mahallinde tamamlanması mümkün görülmüştür.
+Suça konu bonoların site yöneticileri katılanlar tarafından iki imza atılmak suretiyle düzenlendiği anlaşılmakla, bonoda borçtan sorumlu olmak için keşidecinin tek imzası yeterli olup birden fazla imza atılmasına gerek bulunmadığından ve 6762 sayılı TTK'nın 612. maddesi uyarınca açığa atılan ikinci imza aval olarak kabul edilip bu imza sahibi borçtan avalist sıfatıyla da şahsen sorumlu olacağı dikkate alındığında, sanığın katılanların düzenlediği bonolara yine katılanların kimlik ve adres bilgilerini yazarak icraya vermesi eyleminde, sahteciliğin “faydasız sahtecilik” olarak nitelendirilmesi gerektiği dolayısıyla atılı resmi belgede sahtecilik suçunun unsurlarının oluşmadığı cihetle, tebliğnamenin "sanığın site yöneticisi olan katılanların imzaladıkları senet üzerinde, senedin hukuki niteliğini etkileyecek şekilde bir tahrifat ve değiştirme yapmadığı, katılanların imzalarının yanına isimlerinin sonradan sanık tarafından eklenmesinin, senedin hukuki niteliğini kaybettirmediği, imza ve borç hususunda bir ihtilafında bulunmadığı anlaşıldığından, suça konu senette sahtecilik yapılmadığından sanığın beraatine karar verilmesi" gerektiğine ilişen eleştirisine iştirak edilmemiştir.
+Yüklenen suçun yasal unsurları itibariyle oluşmadığı mahkemece dosya içeriğine uygun şekilde gerekçeleri gösterilerek kabul ve takdir kılınmış olduğundan katılanlar vekillerinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 13.02.2017 gününde oybirliğiyle karar verildi.
