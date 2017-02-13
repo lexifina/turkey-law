@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/6573 E. , 2017/784 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 901 parsel sayılı 167,57 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 2010 tarihinden itibaren ...'ın fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacı ..., taşınmazın kendi fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Yargılama sırasında Hazine davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda; davanın kabulüne, çekişmeli taşınmazın tespit gibi tapuya tesciline, tapu kütüğünün beyanlar hanesine "bu taşınmaz 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarılmıştır. Taşınmaz 1990 tarihinden itibaren ...'ın kullanımındadır." şerhinin yazılmasına karar verilmiş; hüküm, davalı ... vekili ve dahili davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davalı ...'dan alınmasına, 13.02.2017 gününde oybirliği ile karar verildi.
