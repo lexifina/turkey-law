@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/613 E. , 2017/883 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik ve dolandırıcılık
+HÜKÜM : Asıl Karar; Mahkumiyet
+Ek Karar; Temyiz talebinin reddi ve eski hale getirme
+
+2797 sayılı Yargıtay Yasası'nın 6545 sayılı Yasa ile değişik 14. maddesindeki "Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkumiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelindirme esas alınır. Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir" hükmü ile tebliğname tarihinde uygulanacak olan ve 26.02.2016 ve 29636 sayılı resmi Gazete'de yayımlanarak 01.03.2016 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulu'nun işbölümüne ilişkin 12.02.2016 tarih ve 2016/1 sayılı kararının Yargıtay Ceza Daireleri İş Bölümü Ortak Hükümlerin 2. maddesindeki "Bu işbölümündeki düzenlemeler yürürlüğe girdiği tarih dahil olmak üzere tebliğnamesi bu tarihten sonra tanzim olunan işler için geçerli olup temyiz incelemesi bu işbölümüne göre görevli bulunan ceza dairesi tarafından yapılır" şeklindeki düzenleme, sanığın sahte çek kullanmak suretiyle dolandırıcılık suçunu işlediğinin iddia olunması ve mahkeme tarafından bu şekilde kabul edilerek hüküm kurulmuş olması karşısında; tebliğname tarihine, hükümlerin konusuna temyizin kapsamına ve Yargıtay Kanunu'nun 14. maddesine göre temyiz inceleme görevinin Yüksek 15. Ceza Dairesi'ne ait olduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmesine, 13.02.2017 gününde oybirliğiyle karar verildi.
