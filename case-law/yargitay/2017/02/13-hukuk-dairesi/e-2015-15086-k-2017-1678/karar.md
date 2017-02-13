@@ -1,0 +1,17 @@
+13. Hukuk Dairesi 2015/15086 E. , 2017/1678 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi (Ticaret Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı galeriden 07/12/2010 tarihinde dava konusu ikinci el aracı 20.000 TL bedelle satın aldığını ancak aracın pert olduğunu daha sonra öğrendiğini ileri sürerek, ödediği 20.000 TL’nin reeskont faizi ile davalıdan tahsilini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davaya Ticaret Mahkemesi Sıfatı ile bakılarak, davanın kısmen kabulü ile 19.500,00 TL'nin dava tarihinden itibaren işleyecek reeskont faizi ile davalıdan tahsiline karar verilmiş, hüküm davalı yanca temyiz edilmiştir.
+1-Dava tarihinde yürürlükte bulunan 4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi, Hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti sağlayıcı; Kamu tüzel kişileri de dahi olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye hizmet sunan gerçek veya tüzel kişileri ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir.
+Somut uyuşmazlıkta, davalı, mesleki ve ticari amaçla sıfır km ve ikinci el araç satışı yapan bir şirket olup, davacıda bu şirketten hususi araç satın alan tüketici vasfındadır.
+4077 sayılı yasanın 23. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz. Mahkemece Tüketici Mahkemesi sıfatı ile karar verilmesi gerekirken yazılı şekilde Ticaret Mahkemesi sıfatı ile hüküm tesisi usul ve yasaya aykırıdır.
+2-Bozma nedenine göre davalının sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenle kararın davalı yararına BOZULMASINA, 2. bentte gösterilen nedenle davalının diğer temyiz itirazlarının incelenmesine gerek olmadığına, peşin alınan 333,00 TL harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 13/02/2017 gününde oybirliğiyle karar verildi.
