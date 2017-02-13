@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2016/16882 E. , 2017/957 K.
+
+"İçtihat Metni"
+SGK Başkanlığı adına Av. ... ile 1-... Sigorta A.Ş. adına Av. ... 2-... Tarım Satış Koop. Birliği adına Av. ... 3-... 4-... Tarım Satış Koop. aralarındaki dava hakkında Nizip 1. Asliye Hukuk (İş) Mahkemesinden verilen 13.07.2010 günlü ve 2008/162-2010/494 sayılı hükmün, temyizen incelenmesi davacı Avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Yapılan geri çevirme sonrası, gıyabi hükmün tebligatının, davalı ... Tarım Satış Kooperatifi’nin kapandığı gerekçesiyle iade olduğu, yapılan emniyet araştırması tutanağına göre ise, kooperatifin faaliyette olmadığının belirlendiği ve başkaca işlem yapılmaksızın dosyanın gönderildiği anlaşılmaktadır. Kooperatifin ticaret sicil kayıtları getirtilerek, faaliyetine devam edip etmediği belirlenmeli sonuca göre de,
+1-)Kooperatif tasfiye hâlinde ise; gıyabi hükmün anılan kooperatifin yasal temsilcisi olan adı geçen tasfiye memurunun bilinen adresine tebliğ edilmesi,
+2-)Tasfiye hâli sona ermiş ve terkin olmuşsa kooperatifin ihyası sağlanarak ve temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesindeki düzenleme gereği, gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 13.02.2017 gününde oybirliğiyle karar verildi.
