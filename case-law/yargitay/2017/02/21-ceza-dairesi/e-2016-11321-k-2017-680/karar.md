@@ -1,0 +1,8 @@
+(Kapatılan)21. Ceza Dairesi 2016/11321 E. , 2017/680 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Özel belgede sahtecilik suçundan sanık hakkında yapılan yargılama sonucunda; atılı suçtan sanığın beraatine ilişkin Kocaeli 4. Asliye Ceza Mahkemesince verilen 04.10.2012 tarihli hükmün katılan vekilinin temyizi üzerine Dairemizin 21.01.2016 gün, 2015/5847 Esas ve 2016/564 sayılı ilamıyla, hükümden sonra 19.02.2014 tarih ve 28918 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 6518 sayılı Kanunun 104 ve 105. maddeleri ile değişik 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 4. fıkrasındaki değişiklik sonucunda özel hüküm niteliğinde bulunan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. Maddesindeki düzenleme gözetilerek karar verilmesi gerektiğinden bahisle verilen bozma kararına karşı yerel mahkemenin direnmesi üzerine 02.12.2016 gün ve 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 36. maddesiyle, 5271 sayılı CMK'nun 307. maddesinin üçüncü fıkrasının ikinci cümlesi uyarınca dosya Ceza Genel Kurulunca dairemize gönderilmekle gereği görüşüldü:
+Kocaeli 4. Asliye Ceza Mahkemesinin 04.10.2012 tarih, 2012/410 Esas ve 2012/815 sayılı kararında; sanığa yüklenen suçun yasal unsurları itibariyle oluşmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek kabul ve takdir kılınmış olduğundan, Dairemizin 21.01.2016 gün, 2015/5847 Esas ve 2016/564 sayılı bozma ilamı kaldırılarak hükmün ONANMASINA, 13.02.2017 gününde oybirliği ile karar verildi.
