@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2016/4963 E. , 2017/943 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+Sanıklar hakkında 2007 takvim yılında işledikleri suç nedeniyle zamanaşımı süresi içerisinde kamu davası açılması mümkün görülmüştür.
+1- “Sahte fatura düzenlemek” ve “sahte fatura kullanmak” suçlarının birbirinden ayrı ve bağımsız suçlar olduğu, 5271 sayılı CMK.nun 225. (1412 sayılı CMUK.nun 257 ve 150.) maddesi uyarınca hükmün konusu, duruşmanın neticesine göre iddianamede gösterilen fiilden ibaret olup, iddianamede sanıkların 2004-2005-2006 takvim yıllarında sahte fatura kullanmak suçlarından cezalandırılmalarının talep edildiği, Gelir İdaresi Başkanlığı mütalaasının ve vergi suçu raporu,vergi tekniği raporlarının ise sahte fatura düzenlemek suçu ile ilgili olduğu anlaşılmakla; sahte fatura düzenlemek suçundan Cumhuriyet Başsavcılığı'na ihbarda bulunulup dava açılması halinde birleştirilerek sonucuna göre karar verilmesi gerekirken, yazılı şekilde "sahte fatura kullanmak" suçundan yazılı şekilde karar verilmesi,
+2- Türkiye Cumhuriyeti Anayasasının 141/3, 5271 sayılı Ceza Muhakemesi Kanunu'nun 34/1, 230, 232 ve 289. maddeleri gereğince mahkeme kararlarının Yargıtay denetimine olanak verecek biçimde açık ve gerekçeli olması ve Yargıtay'ın bu işlevini yerine getirmesi için gerekçede iddia ve savunmada ileri sürülen görüşlerin belirtilmesi, mevcut delillerin tartışılması ve değerlendirilmesi, hükme esas alınan ve reddedilen delillerin açıkça gösterilmesi bu delillere göre ulaşılan sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eylemlerinin ve yüklenen suçların unsurlarının nelerden ibaret olduğunun, zincirleme suç hükümlerinin hangi nedenle uygulandığının, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması, delillerle sonuç arasında bağ kurulması gerektiği gözetilmeden Anayasa ve 5271 sayılı Kanun'un amir hükümlerine aykırı şekilde gerekçesiz hüküm kurulması,
+3- Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olan 5237 sayılı TCK'nun 53. maddesinde düzenlenen hak yoksunluklarının uzun süreli hapis cezası ertelenen sanıklar hakkında uygulanmaması,
+
+Yasaya aykırı, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebeplerden dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 13.02.2017 gününde oybirliğiyle karar verildi.
