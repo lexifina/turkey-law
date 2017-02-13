@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2015/11584 E. , 2017/803 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davacı ... ve müştereklerinin dayandığı Mart 1280 tarih 21 ve 22 sıra numaralı tapu kayıtlarının Tapu Kadastro Genel Müdürlüğü ... Dairesi Başkanlığından sorulup getirtilerek dosyasına konulması,
+2- Dava konusu taşınmazın batı komşusu olan 13, 17, 18, 21, 62, 63, 600 ve 601 parsel sayılı taşınmazlara revizyon gören tapu kayıtlarının geldileri olan 23.11.1931 tarih 77, 04.12.1930 tarih 8, Mayıs 1926 tarih 81, Eylül 1972 tarih 18, Mart 1970 tarih 60, Mart 1970 tarih 59, Mayıs 1954 tarih 47, 07.12.1945 tarih 13, 19.03.1946 tarih 77 ve 01.09.1969 tarih 1 sıra numaralı tapu kayıtlarının tesisinden itibaren tüm tedavüllerini gösterir şekilde ayrıntılı kayıtlar (köy, mahalle, mevki, cins, sınırlar, yüzölçümü, malik, hisse, geldi, gitti ve revizyona ilişkin tüm bilgileri içerir ve okunaklı şekilde) ile varsa tesis ve ifraz haritalarının Mahalli Tapu Müdürlüğünden (eski yazı tapu kayıtları varsa Tapu Kadastro Genel Müdürlüğü ... Dairesi Başkanlığından) ayrı ayrı sorulup getirtilerek dosyasına konulması,
+3- Dava konusu taşınmazın komşusu olan ve ... Köyü çalışma alanında bulunan 67 parsel sayılı taşınmaz ile ... Köyü çalışma alanında bulunan 737 parsel sayılı taşınmazların kadastro tespit tutanaklarının onaylı örneklerinin, varsa tespit dayanağı belgelerinin (tüm tesis ve tedavülleri ile birlikte), tutanaklar kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının onaylı örnekleri ile tescil ilamı sonucu tapuya tescil edilen taşınmazlar varsa tescil dava dosyalarının getirtilmesi,
+4- Dava konusu taşınmazın komşusu olan ... Köyü çalışma alanında bulunan 738 ve 740 parsel sayılı taşınmazların tapu kayıtlarının hükmen oluştuğu anlaşılmakla tapu kayıtlarının oluşumuna esas olan dava dosyasının getirtilerek dosyasına konulması,
+5- ... 2. Sulh Hukuk Mahkemesi'nin 2015/492 Esas, 2016/366 Karar sayılı dosyasının getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 13.02.2017 gününde oybirliğiyle karar verildi.
