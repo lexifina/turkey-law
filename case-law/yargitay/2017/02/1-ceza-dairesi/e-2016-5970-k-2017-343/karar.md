@@ -1,0 +1,22 @@
+1. Ceza Dairesi 2016/5970 E. , 2017/343 K.
+
+"İçtihat Metni"
+(KANUN YARARINA BOZMA İSTEMİ)
+
+Hırsızlık suçundan hükümlü .,.. Asliye Ceza Mahkemesinin . esas, 2009/623 sayılı kararı ile verilen 2 yıl hapis cezasının infazı sırasında, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 105/A maddesi gereğince cezasının koşullu salıverilme tarihine kadar olan kısmının denetimli serbestlik tedbiri uygulanmak suretiyle infaz edilmesine dair .. İnfaz Hakimliğinin 10/02/2015 tarihli ve . esas, 2015/381 sayılı kararını müteakip, hükümlünün denetim planında belirlenen yükümlülüklerine uymamakta ısrar ettiği gerekçesiyle, .,. Denetimli Serbestlik Şube Müdürlüğünün 6291 sayılı Kanunun 6. maddesinin b bendi gereğince hükümlünün koşullu salıverilme tarihine kadar kalan cezasının infazı için kapalı ceza infaz kurumuna gönderilmesi talebinin kabulüne ilişkin ... İnfaz Hakimliğinin 21/10/2015 tarihli ve . esas, 2015/1809 sayılı kararına karşı yapılan itirazın kabulüne, anılan kararın kaldırılmasına dair .. . Ağır Ceza Mahkemesinin 10/11/2015 tarihli ve . değişik iş sayılı kararı ile ilgili olarak;
+Dosya kapsamına göre;
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 105/A maddesinin 6. fıkrasında yer alan;
+"Hükümlünün;
+a) Ceza infaz kurumundan ayrıldıktan sonra, talebinde belirttiği denetimli serbestlik müdürlüğüne üç gün içinde müracaat etmemesi,
+b) Hakkında belirlenen yükümlülüklere, denetimli serbestlik müdürlüğünün hazırladığı denetim ve iyileştirme programına, denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerileriyle hakkında hazırlanan denetim planına uymamakta ısrar etmesi,
+c) Ceza infaz kurumuna geri dönmek istemesi,
+Halinde, denetimli serbestlik müdürlüğünün talebi üzerine, koşullu salıverilme tarihine kadar olan cezasının infazı için kapalı ceza infaz kurumuna gönderilmesine, infaz hakimi tarafından karar verilir." şeklindeki düzenleme ile,
+Denetimli Serbestlik Hizmetleri Yönetmeliğinin hükümlünün uyarılması başlıklı 44. maddesinde yer alan;
+"(1) Yükümlülüğün yerine getirilmesi için uyulması gereken kurallar ile karara uygun olarak hazırlanan programa ve denetimli serbestlik personelinin bu kapsamdaki uyarı ve çağrılarına uyulmaması yükümlülüğün ihlali sayılır. Yükümlülüğün ihlal
+edilmesi durumunda vaka sorumlusunun teklifi üzerine yükümlü, komisyon tarafından veya kanunda yazılı hallerde komisyonun önerisi üzerine ilgili hakim tarafından uyarılır.
+(2) Uyarı bir yazı ile yükümlüye tebliğ edilir. Gerektiğinde yükümlü, müdürlüğe davet edilerek yükümlülüklerine ilişkin hususlar ve ihlalin sonuçları vaka sorumlusu tarafından kendisine sözlü olarak da açıklanır. Yükümlünün gelmemesi durumunda daha önce yapılmış olan yazılı uyarı yeterli sayılır.
+(3) Denetimli serbestlik kararlarının infazında, yükümlülüğün bir yıl içerisinde iki defa ihlal edilmesi yükümlülüğe uymamada ısrar etme sayılır. Yükümlünün uyarılmasının ardından bir yıl içerisinde ikinci ihlalin tespit edilmesi halinde infaza son verilerek kayıt kapatılır." şeklindeki düzenlemeler karşısında, somut olayda 11/02/2015 tarihi itibari ile hükümlü hakkında denetim planı hazırlanarak infazına başlanıldığı, hükümlünün 20/02/2015, 27/03/2015 ve 29/03/2015 tarihlerinde imza yükümlülüğünü zamanında yerine getirmemesi nedeniyle komisyon kararına istinaden 14/04/2015 tarihinde uyarılmasına rağmen 07/10/2015 tarihinde belgelendirilebilir ve geçerli bir mazereti bulunmaksızın grup çalışmasına katılmayarak denetimli serbestlik kapsamında belirlenen yükümlülüğü ikinci kez ihlal ettiği gözetilmeden, itirazın reddi yerine yazılı şekilde kabulüne karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 02/11/2016 gün ve 94660652-105-34-8605-2016-Kyb sayılı yazılı istemlerine müsteniden Yargıtay Cumhuriyet Başsavcılığının tebliğnamesi ile Dairemize ihbar ve dava evrakı gönderilmekle, incelenerek gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+Kanun yararına bozma talebine dayanılarak Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden,.. Ağır Ceza Mahkemesinin 10/11/2015 tarihli ve . değişik iş sayılı kararının 5271 sayılı CMK'nun 309. maddesi uyarınca KANUN YARARINA BOZULMASINA, diğer işlemlerin yapılabilmesi için dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13/02/2017 gününde oybirliğiyle karar verildi.
