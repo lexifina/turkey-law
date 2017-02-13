@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/12830 E. , 2017/946 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Beraat
+
+Bozmaya uyularak yapılan yargılamada, dairemizin 23.05.2013 gün, 2012/91 esas, 2013/8487 sayılı ilamında; suç tarihinde sanığın ortağı olduğu ... şirketinin sorumlu müdürünün diğer sanık ... olduğunun anlaşılması karşısında, sahte fatura düzenleme eylemine sanığın iştirak edip etmediğinin belirlenmesi için sanık tarafından şirket faaliyetleriyle ilgili beyanname, fatura, şirkete ait bir belge düzenleyip düzenlemediği müdür veya ortak sıfatıyla şirketten bir maaş yada pay alıp almadığı araştırılıp bu konuda fatura verilen kişiler tespit edilip tanık sıfatıyla dinlenerek faturaları hangi şahıstan aldıkları ticari ilişkiyi kiminle gerçekleştirdikleri hususunda bilgilerinin sorulması ve gerekli görüldüğü takdirde faturalardaki el yazısı ve imzaların sanığa ait olup olmadığının bilirkişi aracılığıyla saptanmasından sonra toplanan delillere göre sanığın hukuki durumunun taktir ve tayini gerekirken eksik soruşturma ile yazılı şekilde karar verilmesi yasaya aykırı olduğundan bozulmasına dair karar verildiği, mahkemece bozma ilamına uyulduğu belirtilmesine rağmen sadece sanığın savunması alınarak, bozma ilamında belirtilmiş olan hususlar araştırılmadan yazılı şekilde beraat hükmü tesisi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 13.02.2017 gününde oybirliğiyle karar verildi.
