@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2016/4550 E. , 2017/5897 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanıkların beraatine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ...’ın boş çek koçanlarının çalındığı gerekçesiyle şikayette bulunduğu, çalınan bu çeklerden üç tanesinin, alınan mal karşılığında katılana gönderildiği, malların, ...’ın kardeşi olan temyiz dışı sanık ... tarafından teslim alındığı, çeklerin ise kargo yolu ile katılana gönderildiği, çekleri gönderen kişilerin kendilerini ..., ... olarak tanıttıkları, çeklerin gönderildiği kargoda gönderen kişi olarak sanık ... adının yazıldığı, buna göre, sanıkların, çekleri gönderip katılandan mal almalarına rağmen imza inkarında bulunup ödememe kastıyla hareket ederek çeklerle ilgili ödemeden men talimatı koymak suretiyle nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediklerinin iddia edildiği olayda, çekteki yazı ve imzaların sanıklara ait olmadığı, sanıklar ile katılan arasında çeklerin verilmesine esas bir hukuksal ilişki bulunduğunun ispatlanamadığı, çekteki yazı ve imzaların başkasına ait çıktığı ve katılan tarafından gönderilen malların başkası tarafından teslim alındığı dikkate alınarak, sanıkların suçları işlediklerine dair mahkumiyete yeter kesin ve inandırıcı delil bulunmadığı anlaşılmakla mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılama sonunda, yüklenen suçun unsurlarının oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, beraat hükümlerinin kanuna aykırı olduğuna ve eylemin suç teşkil ettiğine ilişkin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 13/02/2017 tarihinde oybirliğiyle karar verildi.
