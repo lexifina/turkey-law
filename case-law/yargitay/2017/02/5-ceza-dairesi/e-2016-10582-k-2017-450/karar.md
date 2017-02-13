@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/10582 E. , 2017/450 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; Konya 3. Ağır Ceza Mahkemesiyle Konya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Konya 1. Ağır Ceza Mahkemesinin 2016/375 Esas sayılı dava dosyası ile Konya 3. Ağır Ceza Mahkemesinin 2016/261 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Konya 3. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/02/2017 tarihinde oybirliğiyle karar verildi.
