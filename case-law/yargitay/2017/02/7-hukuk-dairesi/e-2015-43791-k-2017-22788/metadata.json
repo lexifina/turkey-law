@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "7. Hukuk Dairesi",
+  "chamber_as_listed": "7. Hukuk Dairesi",
+  "esas_no": "2015/43791",
+  "karar_no": "2017/22788",
+  "decision_date": "2017-02-14",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=316454700",
+  "source_id": "316454700",
+  "source_sha256": "05c4309e4cf3a1a56e6aceda6501a5ec61cba73e469bd41f7986afcbdf94e82f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:316454700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
