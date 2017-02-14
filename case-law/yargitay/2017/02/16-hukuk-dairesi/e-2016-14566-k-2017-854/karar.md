@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/14566 E. , 2017/854 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 188 ada 4 parsel sayılı 289,86 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı şerhi yazılarak bahçe vasfıyla Hazine adına tespit ve tescil edilmiştir. Davacı ..., çekişmeli taşınmazın babası İsmail tarafından 1990 tarihinde satın alındığı ve o tarihten beri tasarrufunda olduğu, ölümü ile de taşınmazın tüm mirasçılarına kalmakla birlikte diğer mirasçılardan hisselerini noter senedi ile devraldığı iddiasına dayanarak taşınmazın beyanlar hanesine fiili kullanıcı olarak kendi isminin yazılması istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne çekişmeli taşınmazın beyanlar hanesine 1990 tarihinden beri ...'nin fiili kullanımında bulunduğunun şerh verilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 14.02.2017 gününde oybirliği ile karar verildi.
