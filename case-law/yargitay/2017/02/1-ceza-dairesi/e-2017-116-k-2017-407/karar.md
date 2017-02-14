@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2017/116 E. , 2017/407 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : TCK.nun 86/1-3-e, 87/1-d-son, 29, 62. maddeleri uyarınca 3 yıl 1 ay 15 gün hapis cezası
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... hakkında mağdur...'yı kasten öldürmeye teşebbüs suçundan yapılan yargılama sonunda; kasten nitelikli yaralama suçundan mahkumiyetine dair Kütahya 1. Ağır Ceza Mahkemesinden verilen 15/12/2011 gün ve 2011/213 esas, 2011/249 karar sayılı hükmün sanık müdafii ve mağdur tarafından temyizi üzerine, Dairemizin 25/11/2013 gün ve 2012/2089 esas, 2013/6812 karar sayılı kararı ile "suçta kullanılan aletin öldürmeye elverişliliği, hedef alınan vücut bölgeleri, sağ karın bölgesindeki darbenin şiddeti, yaraların nitelikleri ve engel halin varlığı dikkate alındığında, eylemine bağlı olarak ortaya çıkan kastının öldürmeye yönelik olduğu anlaşılan sanık ...'in meydana gelen zarar ve tehlikenin ağırlığı birlikte değerlendirilerek “öldürmeye teşebbüs” suçundan makul bir ceza ile cezalandırılması yerine, suçun niteliğinde yanılgıya düşülerek, yazılı biçimde “kasten yaralama” suçundan cezalandırılmasına karar verilmesi" gerekçesiyle hükmün bozulduğu, bozma kararı üzerine yerel mahkemece suç vasfının kasten nitelikli yaralama olduğundan bahisle eski hükümde direnilmesine karar verildiği görülmekle, 6763 sayılı Ceza Muhakemesi Kanununun 36. maddesiyle değişik 5271 sayılı CMK’nun 307. maddesi ve aynı Kanunun 38. maddesi ile değişik 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanuna eklenen geçici 10. maddesi uyarınca yapılan incelemede,Dairemizce verilen bozma kararı usul ve yasaya uygun olup yerel mahkemenin direnme gerekçesi yerinde görülmediğinden dosyanın itiraz konusunda karar verilmek üzere Yargıtay Ceza Genel Kuruluna gönderilmesi amacıyla Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14/02/2017 gününde oybirliğiyle karar verildi.
