@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2016/5439 E. , 2017/966 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, görevi kötüye kullanmak
+HÜKÜM : Sanık ... hakkında ölüm nedeniyle: Düşme Sanık ... hakkında zaman aşımı nedeniyle: Düşme Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... haklarında: Beraat
+
+1- Sanık ... hakkındaki görevi kötüye kullanma suçundan açılan kamu davasının sanığın ölümü nedeniyle düşürülmesine ilişkin hüküm ile sanık ... hakkında görevi kötüye kullanma suçundan açılan kamu davasının zamanaşımı sebebiyle düşürülmesine ilişkin hükümlere yönelik katılan vekilinin temyiz talebinin incelenmesinde;
+Sanık ...’ın 08.06.2013 tarihinde vefat ettiği dosyada bulunan nüfus kaydından anlaşıldığından, hakkındaki kamu davasının 5237 sayılı TCK'nın 64/1. maddesi uyarınca düşürülmesi gerektiği; 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında, ...’a yüklenen suçun yasada gerektirdiği cezasının türü ve üst sınırı itibarıyla tabi olduğu suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımı, suçun işlendiği tarihten hüküm tarihine kadar gerçekleştiğinden, kamu davasının vaki zamanaşımı nedeniyle ortadan kaldırıldığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA,
+2- Katılan vekilinin sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... hakkında kamu görevlisinin resmi belgede sahteciliği suçundan, sanıklar ..., ..., ..., ..., ..., ..., ..., ... ve ... hakkında görevi kullanma suçundan verilen beraat kararlarına yönelik temyiz talebinin incelenmesinde;
+Elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 14.02.2017 tarihinde oybirliği ile karar verildi.
