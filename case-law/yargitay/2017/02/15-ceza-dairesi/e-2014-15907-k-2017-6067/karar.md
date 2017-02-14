@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/15907 E. , 2017/6067 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Bedelsiz senedi kullanma
+HÜKÜM : Sanıkların ayrı ayrı TCK'nın 156/1, 52 ve 53. maddeleri gereğince mahkumiyetlerine
+
+Bedelsiz senedi kullanma suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanıklar .... ve .... ile sanık ... müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılanın borcuna karşılık sanık ...'e verdiği 7.000 TL bedelli suça konu senedi, ödemesine rağmen sanık ... tarafından senedin katılana iade edilmediği ve ciro yolu ile diğer sanıklara vererek sanık ... tarafından katılan aleyhine icra takibi başlatılarak bedelsiz kalan suça konu senedi tahsil etmeye çalıştığı, sanıkların bu surette bedelsiz senedi kullanma suçunu işledikleri iddia ve kabul olunan somut olayda,
+Sanıklara yüklenen ve TCK 156. madde de düzenlenen “bedelsiz senedi kullanma” suçunun takibinin şikayete bağlı bulunduğu, TCK 73. maddesinde de şikayet süresinin “fiil ve failin öğrenildiği günden itibaren 6 ay” olduğu ve şikayetin süresi içerisinde yapılıp yapılmadığının yargılama şartı olarak kabul edildiği, bu açıklamalar ışığında somut olay değerlendirildiğinde, suça konu senet ilgili olarak sanık ... tarafından icra takibi başlatıldığı ve ödeme emrinin de katılana 08/07/2009 tarihinde tebliğ edildiği, dolayısıyla katılanın en geç bu tarihte bedelsiz kalan senedin aleyhine olarak icra takibine konulduğunu öğrenmiş sayılacağı, bu şekilde yapılan icra takibinden haberdar olan katılanın, altı aylık şikayet süresi geçtikten sonra 24/08/20011 tarihinde sanıklar hakkında şikayetçi olduğu dikkate alınarak, şikayetin süresinde yapılmadığı gerekçesiyle kamu davasının düşmesine karar verilmesi gerektiği gözetilmeden, yargılamaya devam etmek suretiyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanıklar ...,....ile sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca hükmün BOZULMASINA, 14/02/2017 tarihinde oybirliğiyle karar verildi.
