@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/15246 E. , 2017/862 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 1237 parsel sayılı 11.552,13 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ...'nun fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit ve tescil edildikten sonra yeni mahalle kurulması sonucunda ... Mahallesi 101 ada 34 parsel numarası almıştır. Davacı ..., çekişmeli taşınmazın kendi fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 101 ada 34 parsel nolu taşınmazın 29.03.2016 tarihli bilirkişi heyet raporu ve ekindeki krokide sarıya taralı (A) harfi ile gösterilen 613,64 metrekare yüzölçümlü bölümünün davalı ... zilyetliğinde olduğuna yönelik şerhin iptali ile bu bölüm üzerinde davacı lehine tapuya zilyetlik şerhi verilmesine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı fazla yatırılan bakiye temyiz karar harcının temyiz edene iadesine, 14.02.2017 gününde oybirliği ile karar verildi.
