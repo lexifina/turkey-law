@@ -1,0 +1,10 @@
+22. Hukuk Dairesi 2017/2349 E. , 2017/2207 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+1-Dosyadaki yazılara, hükmüne uyulan bozma ilamı doğrultusunda karar verilmiş olmasına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Somut olayda, reddedilen dava değerinin 4.527,04 TL olmasına göre, kendisini vekille temsil ettiren davalı lehine, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 13. maddesi uyarınca 1.800,00 TL vekalet ücretine hükmedilmesi gerekirken, 50,00 TL vekalet ücretine hükmedilmesi hatalı olmuştur. Bu husus bozma sebebi ise de, yeniden yargılamayı gerektirmediğinden, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Hüküm fıkrasının "Yargıtay emsal kararlarına göre fazla çalışma, hafta tatili ile ulusal bayram ve genel tatil ücretlerinden yapılan indirimler sebebiyle reddedilen miktarlar yönünden davalı yararına avukatlık ücreti takdirine yer olmadığına, ancak diğer reddedilen taleplerden dolayı 50,00 TL avukatlık ücretinin davacıdan alınarak davalıya verilmesine" bendinin çıkarılarak yerine “Davada davalı kendisini vekille temsil etmiş olması nedeni ile karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi uyarınca 1.800,00 TL vekalet ücretinin davacıdan tahsili ile davalı tarafa verilmesine" bendinin eklenmesine, hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 14.02.2017 gününde oybirliğiyle karar verildi.
