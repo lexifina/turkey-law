@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2016/7209 E. , 2017/867 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ......Başkanlığına izafeten ....Başkanlığı ve diğerleri aleyhine 27/03/2009 (asıl dava) - 07/04/2009 (birleşen dava) günlerinde verilen dilekçeler ile basın yoluyla kişilik haklarına saldırı nedeniyle tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın reddine dair verilen 22/12/2015 günlü kararın Yargıtay'ca duruşmalı olarak incelenmesi davacı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 14/02/2017 duruşma günü için yapılan tebligat üzerine duruşmalı temyiz eden davacı vekili Avukat.... ..... geldi. Karşı taraftan davalılar adına gelen olmadı. Davalılardan .... vekili Avukat ...'ün mazeret dilekçesi gönderdiği, kararın onanmasını istediği görüldü. Okundu, dosyasına konuldu. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hâkimi tarafından hazırlanan rapor ile dosya içerisindeki kâğıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 14/02/2017 gününde oybirliğiyle karar verildi.
