@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/11378 E. , 2017/485 K.
+
+"İçtihat Metni"
+Görevi kötüye kullanma suçundan sanık ... hakkında yapılan yargılama sonunda; Aybastı Sulh Ceza Mahkemesince verilen 17/01/2012 gün ve 2011/88 Esas, 2012/10 Karar sayılı hükmün sanık müdafii tarafından temyiz edildiği, Dairemizin 26/02/2014 günlü 2012/14309 Esas ve 2014/2086 Karar sayılı ilamı ile bozma yönündeki kararına karşı mahkemece 20/05/2014 gün ve 2014/48 E. 2014/134 K. sayılı karar ile direnildiği, Yargıtay Cumhuriyet Başsavcılığının 19/12/2016 tarih ve 2014/41680 sayılı tebliğnamesi ile dairemize gönderilmesi üzerine yapılan incelemede;
+Dairemizin 26/02/2014 günlü bozma kararı usul ve yasaya uygun olduğu ve yeniden yapılan inceleme sonucunda kararda bir isabetsizlik bulunmadığı anlaşılmakla 6763 sayılı Kanunun 38. maddesi ile 5320 sayılı Kanuna eklenen geçici 10. maddesi uyarınca, dosyanın direnme konusunda karar verilmek üzere Yargıtay Ceza Genel Kuruluna gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/02/2017 tarihinde oybirliğiyle karar verildi.
