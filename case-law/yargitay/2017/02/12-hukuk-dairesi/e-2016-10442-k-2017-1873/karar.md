@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/10442 E. , 2017/1873 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1)İşin niteliği bakımından temyiz tetkikatının duruşmalı olarak yapılmasına HUMK.’nun 438. ve İİK.’nun 366. maddeleri hükümleri müsait bulunmadığından bu yoldaki isteğin reddi oybirliğiyle kararlaştırıldıktan sonra işin esası incelendi;
+2)Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından bonoya dayalı olarak borçlu hakkında başlatılan kambiyo senetlerine mahsus haciz yolu ile icra takibine karşı borçlunun icra mahkemesine yaptığı başvuruda, takip konusu bono üzerindeki imzanın kendisine ait olmadığını ileri sürerek takibin iptali isteğinde bulunduğu anlaşılmaktadır.
+Borçlunun başvurusu bu hali ile İİK.'nun 168/4. maddesine dayalı imzaya itiraz niteliğindedir. Bu durumda, itiraz hakkında İİK.'nun 170. maddesinin uygulanması gerekmekte olup; anılan maddenin 3. fıkrasında “İtirazın kabulü kararı ile takip durur.” hükmüne yer verilmiştir.
+Hal böyle olunca, mahkemece, borçlunun imzaya itirazı kabul edildiğine göre, İİK.'nun 170/3. maddesi uyarınca takibin durdurulmasına karar verilmesi gerekirken; takibin iptali yönünde hüküm tesisi isabetsiz olup, hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... İcra Hukuk Mahkemesi'nin 28/01/2016 tarih ve 2015/48 E. - 2016/5 K. sayılı kararının hüküm bölümünün 1 numaralı bendinde yer alan, "İPTALİNE" sözcüğünün karar metninden çıkarılmasına, yerine "DURDURULMASINA" sözcüğünün yazılmasına, kararın yukarıda (2) no'lu bentte yazılı nedenlerle düzeltilmiş bu şekliyle İİK. 366. ve HUMK.’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 14.02.2017 gününde oybirliğiyle karar verildi.
