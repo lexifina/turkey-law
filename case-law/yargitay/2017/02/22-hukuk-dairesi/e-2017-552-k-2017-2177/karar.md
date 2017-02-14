@@ -1,0 +1,14 @@
+22. Hukuk Dairesi 2017/552 E. , 2017/2177 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : İŞE İADE
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı işçi, iş sözleşmesinin davalı işveren tarafından sendikal sebeple haksız olarak feshedildiğini ileri sürerek; feshin geçersizliğine ve işe iadesine karar verilmesini, işe başlatılmama halinde ödenmesi gereken tazminat ile boşta geçen süre ücretinin belirlenmesini istemiştir.
+Davalı işveren, davacının iş sözleşmesinin feshinin geçerli sebebe dayandığını belirterek, davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkemece, iş sözleşmesinin geçerli sebeple feshedilmediği ve feshin sendikal sebebe dayandığı gerekçeleri ile davanın kabulüne karar verilmiştir.
+Kararı davalı vekili temyiz etmiştir.
+Dosya içeriğine göre iş sözleşmesi davalı işverence feshedilmiş olup, feshin geçerli sebebe dayandığı ispatlanamadığından mahkemece feshin geçersizliğine ve davacının işe iadesine karar verilmiş olması dosya içeriğine uygun olduğundan, davalının bu yöne ilişkin temyiz itirazları yerinde görülmemiştir.
+Somut olayda, mahkemece davacının iş sözleşmesinin feshedildiği tarih itibariyle sendikal sebeple fesih şartlarının mevcut olup olmadığı araştırılmaksızın emsal kabul edilen dosyadaki sendika yazısı esas alınarak davacının iş sözleşmesinin sendikaya üye olması nedeniyle feshedildiği kabul edilmiş ise de; sendikal tazminatının hüküm altına alınabilmesi için, feshin sendikal sebebe dayandığı hususunun kuşkuya yer vermeyecek şekilde ispatlanması zorunludur. İşyerinde fesih tarihinden önceki altı ay ve fesih tarihinden sonraki altı ay içerisinde işyerine yeni işçi alınıp alınmadığı, alınmış ise hangi görevlere alındığı, işyerindeki sendikal örgütlenmeye ilişkin işyerindeki sendikalı işçi sayısı, çıkarılan işçilerin sendikalı işçilerden olup olmadığı, sendikaya üye olup da halen çalışmaya devam eden işçi olup olmadığı hususları dosya içeriğinden anlaşılamamaktadır. Feshin sendikal sebebe dayanıp dayanmadığı hususunun kuşkuya yer vermeyecek şekilde açıklığa kavuşturulması için belirtilen yönlerden gerekli araştırmaya gidilmeli ve gerektiği takdirde yeniden bilirkişi incelemesi yapılarak toplanacak deliller dosya içeriği ile yeniden bir değerlendirmeye tabi tutularak sonucuna göre bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi hatalı olup bozmayı gerektirmiştir.
+Sonuç: Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 14.02.2017 tarihinde oybirliğiyle kesin olarak karar verildi.
