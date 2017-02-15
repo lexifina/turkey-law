@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2016/18855 E. , 2017/1365 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu'nun 86/2, 62/1 ve 52/1-2. maddeleri gereğince 2.000,00 Türk lirası adli para cezası ile cezalandırılmasına dair Hatay 7. Asliye Ceza Mahkemesinin 14/06/2016 tarihli ve 2015/1295 esas, 2016/998 sayılı kararına karşı Adalet Bakanlığı'nın 07.12.2016 tarih ve 2016/12329 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 19.12.2016 tarih ve 2016/398375 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre, mağdur ....'ın 13/06/2016 tarihli dilekçesi ile sanık hakkındaki şikayetinden vazgeçtiğinin anlaşılması karşısında, sanığa hakkındaki şikayetten vazgeçmeyi 5237 sayılı Kanun'un 73/4-6. maddesi gereğince kabul edip etmediği sorularak kabul etmesi halinde hakkındaki ceza davasının düşürülmesine karar verilmesi gerekirken yazılı şekilde karar verilmesinde; isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; Hatay 7. Asliye Ceza Mahkemesinin 14/06/2016 tarihli ve 2015/1295 esas, 2016/998 sayılı kararının 5271 sayılı CMK'nin 309/4. maddesi gereğince kanun yararına BOZULMASINA; müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 15.02.2017 gününde oybirliğiyle karar verildi.
