@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2015/19593 E. , 2017/1775 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanığın yurt dışında yaşadığını belirttiği halde, bu hususta kolluk araştırması yapılarak suça konu yerde, suç tarihinde kimin oturduğu tespit edilmeden ve ayrıca eğer burada sanık oturuyorsa mahallinde keşif yapılmak suretiyle kurulu güç tespit edilip, abonesiz dönemde normal kullanıma göre tüketebileceği ortalama su miktarı bilirkişiye hesaplattırılarak, kayıtlı sayaçtan geçirilen tüketim miktarıyla uyumlu olup olmadığına dair bilirkişiden rapor alındıktan sonra, sanığın karşılıksız yararlanma kastıyla hareket edip etmediği değerlendirilerek sonucuna göre, sanığın hukuki durumunun tayini gerekirken ve suçun sübutu halinde ise suç tarihleri de dikkate alındığında, katılan kurumun 13/06/2008 tarihli tutanak nedeniyle oluşan vergiler dahil ve cezasız gerçek zararı bilirkişiye hesaplattırılarak, sanığa “şikayetçi kurumun 13/06/2008 tarihli tutanak nedeniyle oluşan ve bilirkişi tarafından hesaplanan zararını gidermesi durumunda 6352 sayılı Kanun'un geçici 2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine" ilişkin giderilmesi gerekli zarar miktarlarını açıkça içeren nitelikte bildirimde bulunulduktan sonra yasal sürenin geçmesi nedeni ile makul bir süre de tanınıp bu süre beklenilerek, sonucuna göre, hakkında 6352 sayılı Kanun'un geçici 2. maddesi gereğince ceza verilmesine yer olmadığına karar verilip verilmeyeceğinin değerlendirilmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan ... vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı tebliğnameye uygun olarak BOZULMASINA, 15.02.2017 gününde oybirliği ile karar verildi.
