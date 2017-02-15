@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2017/702 E. , 2017/874 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Dava, 297 sayılı parsel içerisinde kalan bölümde mülkiyet iddiası ile açılmış olup, Yargıtay Birinci Başkanlık Kurulu'nun 20.01.2017 tarih ve 1 sayılı kararı ile kabul edilen Hukuk Dairelerine ilişkin iş bölümü uyarınca temyiz incelemesi Yargıtay 20. Hukuk Dairesine ait bulunmaktadır. Bu nedenle dosyanın, anılan Daire Başkanlığı'na GÖNDERİLMESİNE, 15.02.2017 gününde oybirliğiyle karar verildi.
