@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2016/11629 E. , 2017/1386 K.
+
+"İçtihat Metni" Parada sahtecilik suçundan sanık ... hakkında 27.03.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 197/2. madde ve fıkrası uyarınca hükümlülüğüne dair; ADANA 1. Ağır Ceza Mahkemesinin 24.12.2014 gün ve 2014/99 esas, 2014/598 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Sanığa yüklenen suçun yasa maddesinde öngörülen cezalarının türü ve üst sınırı itibariyle tabi olduğu 5237 sayılı TCK.nun 66/1-e maddesinde belirlenen kesintili dava zamanaşımının, hükmün açıklanmasının geri bırakılmasına karar verilen dönemdeki durma süresi de belirtilen olağanüstü zamanaşımı süresine eklendikten sonra suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazları bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK.nun 66/1-e ve CMK.nun 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, 15.02.2017 gününde oybirliğiyle karar verildi.
