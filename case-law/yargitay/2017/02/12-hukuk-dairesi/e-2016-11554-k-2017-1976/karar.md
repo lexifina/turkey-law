@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/11554 E. , 2017/1976 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklının tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de,
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takibe karşı borçlunun; takibe konu bonodaki imzanın yetkisiz kişi tarafından atıldığı itirazıyla icra mahkemesine başvurduğu, mahkemece, davanın kabulüne, davacı hakkındaki takibin iptaline ve tazminat talebinin reddine hükmedildiği anlaşılmaktadır.
+Borçlunun icra mahkemesine başvurusu, İİK'nun 168/5, 169 ve 169/a maddeleri kapsamında borca itiraz niteliğinde olduğundan, mahkemece, aynı Kanun'un 169a/5. maddesi uyarınca itirazın kabulü halinde takibin "durması" yerine "iptaline" karar verilmesi isabetsiz olup kararın belirtilen nedenle bozulması gerekir ise de, yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzelterek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... İcra Hukuk Mahkemesi’nin 04.11.2015 tarih ve 2015/207 E.-2015/249 K. sayılı kararının hüküm bölümünün 1. bendinde yazılı "takibin iptaline" sözcüklerinin karar metninden çıkarılmasına, yerine "takibin durdurulmasına" sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 15/02/2017 gününde oybirliğiyle karar verildi.
