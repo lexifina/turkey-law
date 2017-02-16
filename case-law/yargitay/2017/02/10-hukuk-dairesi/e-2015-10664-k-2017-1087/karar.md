@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2015/10664 E. , 2017/1087 K.
+
+"İçtihat Metni"
+SGK Başkanlığı adına Av. ... ile ... Kargo Lojistik Nak. Gıda Tur. Teks. Pet. İnş. San. Tic. Ltd. Şti. aralarındaki dava hakkında ... Anadolu 19. İş Mahkemesinden verilen 10.03.2015 günlü ve 2013/740-2015/128 sayılı hükmün, temyizen incelenmesi davacı Kurum Avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacı SGK Başkanlığı ile davalı ... Kargo Loj. Ltd. Şti. arasındaki dava hakkında ....İş Mahkemesi’nden verilen hükmün temyiz yolu ile incelenmesinin istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gerekçeli kararın aleyhine hüküm kurulan davalı Aydın Kargo Loj. Ltd Şti’ne usulüne uygun tebliğ edilmediği anlaşılmakla, gerekçeli kararın hakkında aleyhine hüküm kurulan davalı şirketin Ticaret Sicilinde yazılı merkez adresine usulüne uygun tebliğinin sağlanmasını takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 16.02.2017 günü oybirliği ile karar verildi.
