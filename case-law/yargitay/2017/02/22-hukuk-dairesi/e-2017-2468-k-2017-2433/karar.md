@@ -1,0 +1,16 @@
+22. Hukuk Dairesi 2017/2468 E. , 2017/2433 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı, bazı işçilik alacaklarının verilmemesi ve iş koşullarının ağır olması nedeniyle iş akdini haklı olarak feshettiğini öne sürerek kıdem tazminatı ile fazla çalışma, hafta tatili, genel tatil ve yıllık izin ücreti alacaklarının tahsilini talep etmiştir.
+Davalı, davacının hiçbir gerekçe göstermeden istifa ettiğini ve hiç bir alacağının olmadığını savunarak davanın reddine karar verilmesini istemiştir.
+Mahkemece, bozma ilamına uyularak davanın, kısmen kabulüne karar verilmiştir.
+Karar, davalı vekili tarafından temyiz edilmiştir.
+Bilindiği üzere; 6100 sayılı Hukuk Muhakemeleri Kanunu'nda "usuli kazanılmış hak" kavramına ilişkin açık bir hüküm bulunmamaktadır. Bu kurum, davaların uzamasını önlemek, hukuki alanda istikrar sağlamak ve kararlara karşı genel güvenin sarsılmasını önlemek amacıyla Yargıtay uygulamaları ile geliştirilmiş, öğretide kabul görmüş ve usul hukukunun vazgeçilmez, ana ilkelerinden biri haline gelmiştir. Anlam itibariyle, bir davada, Mahkemenin ya da tarafların yapmış olduğu bir usul işlemi ile taraflardan biri lehine doğmuş ve kendisine uyulması zorunlu olan hakkı ifade etmektedir.
+Mahkemenin, Yargıtayın bozma kararına uyması ile bozma kararı lehine olan taraf yararına bir usuli kazanılmış hak doğabileceği gibi, bazı konuların bozma kararı kapsamı dışında kalması yolu ile de usuli kazanılmış hak gerçekleşebilir. Hükmün bir kısmının bozma kapsamı dışında bırakılmasının amacı bu kısımların doğru olduğunu belirlemek, bozmanın sınırlarını çizmek ve bu şekilde usuli kazanılmış hakları oluşturup, korumaktır. Yargıtay tarafından bozulan bir hükmün bozma kararının kapsamı dışında kalmış olan kısımları kesinleşir. Kesinleşmiş bu kısımlar, lehine olan taraf yararına usuli kazanılmış hak oluşturur.
+Usuli kazanılmış hakkın hukuki sonuç doğurabilmesi için; bir davada, ya taraflar ya Mahkeme ya da Yargıtay tarafından açık biçimde yapılmış olan ve istisnalar arasında sayılmayan bir usul işlemi ile taraflardan biri lehine doğmuş ve kendisine uyulması zorunlu olan bir hakkın varlığından söz edilebilmesi gerekir.
+Somut olayda, Mahkemece verilen, 1.683,24 TL fazla mesai alacağının hüküm altına alındığı 24.02.2014 tarihli karar davalının temyizi üzerine Yargıtay (Kapatılan) 7. Hukuk Dairesinin 2014-8134 esas- 2014-16149 karar sayılı ilamı ile fazla mesai hesabında tahakkuk bulunan ayların dışlanması yönünden bozma kararı verilmiştir. Mahkemece bozma ilamına uyulmuş yapılan yargılama sonucunda 1.939,30 TL net fazla mesai ücreti hüküm altına alınmıştır. İlk kararın davacı tarafından temyizi söz konusu olmamasına göre usulü kazanılmış hak ilkesi gözetilmeksizin hüküm kurulması hatalı olup bozma sebebidir.
+SONUÇ: Temyiz olunan kararın, yukarıda açıklanan nedenle BOZULMASINA, peşin alınan temyiz harcının istek halinde davalıya iadesine, 16.02.2017 tarihinde oybirliğiyle karar verildi.
