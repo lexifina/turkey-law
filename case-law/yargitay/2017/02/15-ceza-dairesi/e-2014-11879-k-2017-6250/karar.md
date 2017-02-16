@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/11879 E. , 2017/6250 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dolandırıcılık suçundan sanıkların beraatlerine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sosyal güvencesi bulunmayan ve hamile olan sanık ...'ın, kayınbabasının yeğeni olan diğer sanık ...'e ait yeşil kartı alarak..... Eğitim ve araştırma Hastanesi'ne gittiği, hastaneye sanık ...'e ait yeşil kartı kullanılarak yatışının yapıldığı, sanık ...'in normal doğum ile bir çocuk dünyaya getirdiği, sanıkların bu şekilde üzerlerine atılı suçları işledikleri iddiasıyla yapılan yargılama sonucunda;
+Sanık ...'in, sanık ...'ya ait yeşil karttaki fotoğraf ve kimlik bilgileri üzerinde herhangi bir tahrifat yapmadan hastaneye müracaat ederek belgeyi görevlilere ibraz ettiği, muayene için gelen kişilerin ibraz ettiği belgedeki kişi olup olmadığını denetleme görevi bulunan hastane görevlilerinin muayene edilen hastanın kimlik sahibi olmadığını basit bir inceleme sonunda anlayabilecek durumda oldukları, sanıkların bu durumun denetlenmesi imkanını ortadan kaldırıcı bir davranışlarının bulunmadığı ayrıca hamile olan sanık ...'in, doğmak üzere olan bebeğini muhakkak bir tehlikeden kurtarma zorunluluğunun bulunduğu, hayati önemi haiz nitelikte bir tehlikeden korunmak, bu nedenle doğumunu gerçekleştirmek amacıyla başkasına ait yeşil kartın kullanılması şeklinde gerçekleştirildiği sabit görülen eylemlerin, 5237 sayılı TCK'nın 25/2. maddesinde tanımlanan zorunluluk hali kapsamında kaldığı anlaşılmakla; sanıklar hakkında dolandırıcılık suçunun yasal unsurları itibariyle oluşmadığı gerekçesiyle verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suçun unsurlarının oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin atılı suçun unsurlarının oluştuğuna ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükümlerin ONANMASINA, 16/02/2017 tarihinde oybirliğiyle karar verildi.
