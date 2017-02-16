@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/25284 E. , 2017/2092 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Şikayetçi tarafından icra mahkemesine yapılan başvuruda ... parselde kayıtlı ... nolu bağımsız bölüme ilişkin ihalenin feshinin talep edildiği, mahkemece işin esası incelenerek istemin reddi ile birlikte şikayetçi aleyhine para cezasına hükmedildiği anlaşılmaktadır.
+İİK'nun 134/2. maddesinde; “...Talebin reddine karar verilmesi halinde icra mahkemesi davacıyı feshi istenilen ihale bedelinin yüzde onu oranında para cezasına mahküm eder.”
+Somut olayda feshi istenilen ihale bedelinin 182.550,00 TL olduğu görülmektedir.
+Mahkemece, ihalenin feshi isteminin esası incelenerek kısa kararda istemin reddi ile birlikte şikayetçi aleyhine 18.255,00 TL para cezasına hükmedildiği ve kararın gerekçesinde de ihale bedeli olan 182.550,00 TL’nin %10'u oranında para cezası verildiği belirtildiği halde, gerekçeli kararın hüküm fıkrasında söz konusu miktarın 38.111,00 TL olarak gösterilmesi isabetsiz olup, mahkeme kararının bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından hükmün düzeltilerek onanması gerekmiştir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kısmen kabulü ile ... ... 14. İcra Hukuk Mahkemesi'nin 09.06.2016 tarih ve 2016/301 E. 2016/471 K. sayılı kararının hüküm bölümünün “...” nolu bendinin ikinci paragrafında yer alan “(38.111,00 TL)” ibaresinin silinerek karar metninden çıkarılmasına; yerine “(18.255,00 TL)” cümlesinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 16/02/2017 gününde oybirliğiyle karar verildi.
