@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/9272 E. , 2017/1102 K.
+
+"İçtihat Metni"
+SGK Başkanlığı adına Av. ... ile 1-.... adına Av. ... 2-... 3-... 4-... aralarındaki dava hakkında .... İş Mahkemesinden verilen 18.12.2014 günlü ve 2014/323-2014/1492 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gerekçeli kararın aleyhine hüküm kurulan ve karar başlığında gösterilmeyen davalı ... Hazır Beton Ltd Şti’ne usulüne uygun tebliğ edilmediği anlaşılmakla, gerekçeli kararın hakkında aleyhine hüküm kurulan davalı şirketin Ticaret Sicilinde yazılı adresine usulüne uygun tebliğinin sağlanmasını takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 16.02.2017 günü oybirliği ile karar verildi.
