@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2016/1205 E. , 2017/6019 K.
+
+"İçtihat Metni"
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü: - K A R A R –
+1) Değerlendirme tarihi olan 2014 yılında, dava konusu taşınmaz ile hükme esas alınan bilirkişi raporunda emsal kabul edilen Çerkeşli Köyü 3473 parsel sayılı taşınmazın, Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından resen belirlenen emlak vergisine esas olan m2 değerleri ilgili Belediye Başkanlığı Emlak Vergi Dairesinden araştırıldıktan,
+2) Dava konusu taşınmazın değerlendirme tarihi itibariyle, hükme esas alınan bilirkişi raporunda kıyasi emsal kabul edilen taşınmazın ise bilirkişilerce değerlendirmeye esas alınan satış tarihi itibariyle, fiili imar uygulaması sonucu oluşan imar parselleri mi yoksa imar planına dahil olmakla birlikte olduğu gibi bırakılan kadastro parselleri mi oldukları ve imar parseli olduğunun bildirilmesi halinde düzenleme ortaklık payının hangi oranda kesildiği ilgili Belediye İmar Müdürlüğü ile Tapu Müdürlüğünden ayrı ayrı sorulduktan,
+3) Şehir Hali Hazır Haritası üzerinde dava konusu taşınmaz ile emsal kabul edilen taşınmazın birbirlerine olan mesafeleri ve bu taşınmazların ilçenin merkezi yerlerine () olan uzaklıkları fen bilirkişiye işaretlettirildikten,
+4)Tapu maliki ile davalılar arasındaki hukuki ilişkiyi sağlayan veraset ilamı taraflardan istendikten,
+Sonra, alınacak cevaplarla birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 16/02/2017 gününde oybirliğiyle karar verildi.
