@@ -1,0 +1,11 @@
+19. Ceza Dairesi 2016/12364 E. , 2017/1341 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Suçtan Kaynaklanan Malvarlığı Değerini Aklama
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+I-Sanıklar ..., ..., ..., haklarında verilen beraat kararlarına yönelik yapılan incelemede;
+4208 sayılı Kanun uyarınca karapara aklama suçunun oluşabilmesi için, anılan Kanun’un 2/a madde ve fıkrasında sayılıp öncül suç olarak nitelendirilen fiillerin işlenmesi suretiyle elde edilen paranın; elde edenlerce meşruiyet kazandırılması amacıyla değerlendirilmesi, bu yolla elde edildiği bilinen karaparanın başkalarınca iktisap edilmesi, bulundurulması, elde edenlerce veya başkaları tarafından kullanılması, kaynak veya niteliğinin veya zilyet ya da malikinin değiştirilmesi, gizlenmesi veya sınır ötesi harekete tabi tutulması gerekmektedir. Başka bir anlatımla öncül suçun işlenmesi ve bu suç neticesinde elde edilen değer yani para veya her türlü mamelek bu suçun unsurlarını oluşturmaktadır. Dolayısıyla karapara aklama suçunda öncelikle öncül suçun işlenip işlenmediğinin belirlenmesi gerekmektedir. Yapılan bu açıklamalar ışığında; öncül suça ilişkin dava sonuçlarının beklenerek, sonucuna göre sanıkların hukuk durumlarının değerlendirilmesi gerektiğinin,
+II-Sanık ... hakkında verilen beraat kararına yönelik yapılan incelemede ise;
+UYAP aracılığıyla elektronik ortamda MERNİS sisteminden alınan nüfus kayıt örneğine göre, sanık ...' in hükümden sonra 12/04/2014 tarihinde vefat ettiği anlaşıldığından, sanığın hukuki durumunun mahkemesince yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş olup, katılan ... vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye aykırı olarak, HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 16/03/2017 tarihinde oybirliğiyle karar verildi.
