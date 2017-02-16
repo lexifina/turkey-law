@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2016/18820 E. , 2017/1948 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacılar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, maliki bulunduğu binayı ... ... ... Dönüşüm Projesi Kanunu ve buna bağlı yönetmelik ve belediye meclis kararına dayanarak davalıya devrettiğini, 8213 analiz numaralı kıymet taktir komisyonu raporunda bina, müştemilat ve ağaç bedelinin ....006,99 TL olarak belirlenmesine rağmen davalının tüm yapı bedelini değil sadece enkaz bedelini ödediğini, oysa tüm yapı bedelinin ödenmesi gerektiğini, bakiye 13.203,00 TL alacağın tahsili amacıyla yaptığı takibe haksız itiraz edildiğini ileri sürerek itirazın iptali ile takibin devamına ve davalının % 2o'den aşağı olmamak üzere icra inkar tazminatı ödemesine karar verilmesini istemiştir. Davalı, davanın reddini dilemiştir.
+Mahkemece, sözleşme ve yönetmelik hükümleri birlikte değerlendirildiğinde mülkiyeti belirleyici belge olmadan edinilen yerde enkaz bedeli dışında yapı bedelinin istenemeyeceği gerekçesiyle davanın reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacıların yerinde olmayan ve aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-492 sayılı Harçlar Kanununun 31.maddesi uyarınca Peşin alınan Karar ve İlam Harcının işin hitamında ödenmesi gerekenden fazla olduğu anlaşılırsa fazlalık istek üzerine geri verilir. Açıklanan kanun hükmü nedeniyle harcın fazla olduğunun anlaşılması durumunda fazla harcın hazineye irad kaydedilmesi olanaksızdır. Buna göre, davacının fazla ödediği harcın iade edilmesi gerekirken hazineye irad kaydedilmesi usul ve yasaya aykırı olup bozmayı gerektirir. Ne var ki, bu yanlışlıkların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, HUMK.nun 438/7.maddesi uyarınca hükmün düzeltilerek onanmasına karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle hüküm fıkrasının üçüncü bendinin tümüyle hükümden çıkartılarak yerine “Harçlar kanunu ğeregince peşin alınan 159,50 TL harçtan alınması gereken 27,70 TL karar harcının mahsubu ile geriye kalan 131,80 TL harcın harcın karar kesinleştiğinde ve istek halinde davacıya iadesine” cümlesinin yazılmasına, hükmün düzeltilmiş bu şekliyle ONANMASINA peşin alınan 29,20 TL harcın istek halinde iadesine, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 16/02/2017 gününde oybirliğiyle karar verildi.
