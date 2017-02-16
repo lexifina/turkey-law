@@ -1,0 +1,11 @@
+21. Ceza Dairesi 2015/9188 E. , 2017/761 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Sanıklar hakkında resmi belgede sahtecilik suçundan beraat, dolandırıcılık suçundan düşme
+
+I- Sanıklar ... ve ... hakkında dolandırıcılık suçundan verilen hükümlere yönelik incelemede;
+5237 sayılı Türk Ceza Kanunu'nun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddeleri hükmü karşısında; sanıklara yüklenen “dolandırıcılık" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK'nun 102/4, 104/2. maddelerinde öngörülen dava zamanaşımının, suçların işlendiği tarihlerden hüküm tarihine kadar gerçekleştiğinden kamu davasının vaki zamanaşımı nedeniyle düşürülmesi gerektiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükümlerin ONANMASINA,
+II- Sanıklar ... ve ... hakkında resmi belgede sahtecilik suçundan kurulan hükme yönelik temyiz incelemesine gelince;
+Her ne kadar suç tarihinden karar tarihine kadar zamanaşımı gerçekleşmemiş ise de; zamanaşımının temyiz inceleme tarihine kadar gerçekleşmiş olduğu anlaşılmakla tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+5237 sayılı Türk Ceza Kanununun 7. ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; yüklenen resmi belgede sahtecilik suçunun, suç tarihinden sonra yürürlüğe giren ve lehe olan 5237 Sayılı TCK.nun 204/1. maddesindeki cezasının miktarına göre tabi olduğu, aynı Yasanın 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 2004 Haziran tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış olup, yeniden yargılama yapılmasını gerektirmeyen bu hususta CMUK.nun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının, gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK.nun 66/1-e, 67/4 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 16.02.2017 gününde oybirliği ile karar verildi.
