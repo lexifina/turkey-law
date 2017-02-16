@@ -1,0 +1,14 @@
+14. Hukuk Dairesi 2016/13788 E. , 2017/1157 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki ortaklığın giderilmesi sonucu verilen kararın yargılamasının yenilenmesi davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 17.05.2016 gün ve 2016/1648 Esas-2016/6006 Karar sayılı ilamı ile onanmasına karar verilmişti. Süresi içinde bir kısım davalı tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içerisindeki bütün evrak incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, ortaklığın satış suretiyle giderilmesine dair verilen karara karşı yargılamanın yenilenmesi isteğine ilişkindir.
+Davalı, davanın reddini savunmuş; mahkemece istemin reddine ilişkin olarak verilen karar, Yargıtay 6. Hukuk Dairesince taraf teşkili sağlanmadığından 06.10.2009 tarihinde 4653 E.-7913 sayılı Kararla bozulmuş; bozmaya uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; anılan Dairece bu kez yine taraf teşkili sağlanmadığından 23.11.2011 tarihinde, 7493 E.-12795 K. sayılı ilamla hüküm bozulmuştur.
+Mahkemece bozmaya uyulmuş, taraf teşkili sağlanarak yargılamanın yenilenmesi talebinin kabulüne, ortaklığın giderilmesine dair ilk kararın bozulmasına, 136 ada, 1 parsel sayılı taşınmazın ortaklığının satış suretiyle giderilmesine karar verilmesi üzerine hüküm; Dairemizce, taraf teşkilinde noksanlık görülerek yeniden bozulmuştur. (13/09/2013 gün, 213/10369 E.-11557 K.)
+Mahkemece bozmaya uyularak taraf teşkili sağlandıktan sonra, davanın kabulü yönünde kurulan hüküm; Dairemizce, yargılamanın yenilenmesi sebebi sabit görülürse yeniden yargılama yapılarak ortaya çıkacak duruma göre verilmiş olan kararın onanması veya kısmen ya da tamamen değiştirilmesi şeklinde bir karar verilmesi gerektiğinden söz edilerek bozulmuştur.
+Mahkemece bozmaya uyularak yapılan yargılama sonunda yargılamanın iadesi talebinin kabulüyle, ortaklığın giderilmesi davasının reddine karar verilmiş; hüküm, Dairemizce onanmıştır.
+Ne var ki; davalı ...'nin dilekçesi üzerine bu kez yapılan incelemede mahkemece taraf teşkilinin sağlandığı, yapılan yargılamaya, toplanan delillere göre ortaklığın satış yoluyla giderilmesi koşullarının oluştuğu anlaşıldığından davanın kabulüne, ortaklığın satış yoluyla giderilmesine karar verilmesi gerekirken mahkemece davanın reddi yönünde verilen kararın bozulması gerekirken, maddi hata sonucu onandığı sonucuna varıldığından, Dairemizin 17.05.2016 gün, 2016/1648 E.-6006 sayılı Kararının kaldırılmasına, hükmün açıklanan gerekçelerle bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan gerekçelerle Dairemizin 17.05.2016 gün, 2016/1648 E.-6006 sayılı Onama Kararının ortadan kaldırılmasına, ... 1. Sulh Hukuk Mahkemesinin 05.11.2015 gün, 2015/612 E.-1176 sayılı Kararının BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 16.02.2017 tarihinde oybirliği ile karar verildi.
