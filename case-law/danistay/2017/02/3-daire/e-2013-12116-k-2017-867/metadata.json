@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "3. Daire",
+  "chamber_as_listed": "Danıştay 3. Daire Başkanlığı",
+  "esas_no": "2013/12116",
+  "karar_no": "2017/867",
+  "decision_date": "2017-02-16",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=456348500",
+  "source_id": "456348500",
+  "source_sha256": "ce8aca06bae5865b5b6aab1a2059d68e5f5928c55180321184a0bf545109b36a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:456348500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
