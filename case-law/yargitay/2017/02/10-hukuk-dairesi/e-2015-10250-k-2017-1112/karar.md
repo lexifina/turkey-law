@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2015/10250 E. , 2017/1112 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, bakiye Kurum alacağının rücuan tazmini istemine ilişkindir.
+Mahkemece, hükümde belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+21.07.2004 gün ve 25529 sayılı Resmi Gazete’de yayımlanarak, öngördüğü istisnalar dışındaki hükümleri yayım tarihinde yürürlüğe giren, 14.07.2004 tarih ve 5219 sayılı “Çeşitli Kanunlarda Değişiklik Yapılmasına Dair Kanun” ve ayrıca 5236 sayılı Kanun; katsayı artışı da uygulanmak suretiyle bu kanunların yürürlük tarihinden sonra yerel mahkemelerce verilen hükümler yönünden 2015 yılı için 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 427. maddesindeki temyiz (kesinlik) sınırını 2.080,00 TL olarak değiştirmiştir.
+Alacağın bir kısmının dava edilmiş olması halinde temyiz (kesinlik) sınırının saptanmasında alacağın tamamının gözetilmesi; tümü dava konusu yapılan bir alacağın kısmen kabulünde ise temyiz (kesinlik) sınırının belirlenmesinde kabul ve reddedilen miktarların esas alınması, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi delaletiyle, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 427’nci maddesi hükmü gereğidir.
+Somut olayda, Kocaeli 2. İş Mahkemesi’nin 2014/61 Esas 2014/551 Karar sayılı dosyasında sigortalıya bağlanan gelir ve yapılan geçici iş göremezlik ve tedavi masrafları olmak üzere toplam 41.741,70 TL’lik kurum zararının giderilmesine hükmedilmiş olup, iş bu dosyada da hüküm altına alınan zarar miktarı haricinde, bakiye Kurum alacağının kalmamış olduğu anlaşılmakla, temyize konu edilen tutar yukarıda değinilen temyiz (kesinlik) sınırının altında bulunduğundan, anılan karara karşı temyiz yoluna başvurulması olanaksızdır.
+O hâlde davacı vekilinin temyiz dilekçesinin miktar itibarıyla kesinlik nedeniyle reddi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenle davacı vekilinin temyiz dilekçesinin REDDİNE, 16.02.2017 gününde oybirliği ile karar verildi.
