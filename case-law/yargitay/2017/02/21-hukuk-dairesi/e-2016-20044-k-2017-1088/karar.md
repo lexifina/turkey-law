@@ -1,0 +1,5 @@
+21. Hukuk Dairesi 2016/20044 E. , 2017/1088 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Gerekçeli kararın yokluğunda karar verilen davalı kurum vekiline tebliğ edildiğine dair tebliğ belgesinin dosyasında bulunmadığı anlaşılmakla, gerekçeli kararın elektronik ortamda PTT veri tabanından alınan belge dosyaya eklenmiş ise de; PTT veri tabanından alınan kayıt ile, davalı kurum vekilinin temyiz dilekçesine eklediği kurum evrak kayıt belgeleri birbirleriyle çelişkili olduğundan, tebligatın davalı kurum vekiline usulüne uygun yapılıp yapılmadığı anlaşılamadığından, gerekçeli kararın hangi tarihde davalı kurum vekiline tebliğ edildiğini tespit edilebilmesi için PTT'den sorularak, gerekli belgelerin PTT'den eksiksiz bir şekilde getirtildikten sonra yöntemince tebligat yapılmış ise, tebligat parçasının eklenmek üzere, usulüne uygun tebligat yapılmamış ise davalı kurum vekiline yöntemince tebligat yapılarak temyiz süresi geçtikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 16.02.2017 gününde oybirliğiyle karar verildi.
