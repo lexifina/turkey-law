@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2017/475 E. , 2017/1135 K.
+
+"İçtihat Metni"
+
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ....İş Mahkemesinden verilen 28.10.2014 gün ve 2014/79-2014/523 sayılı hükmün, Dairemizin 24.3.2016 gün ve 3954/4015 sayılı ilamı ile BOZULMASINA karar verilmiştir. Bozma sonrası, Mahkemenin verdiği 17.11.2016 gün ve 2016/314E-2016/458K sayılı karar ile önceki kararında 6100 sayılı HMK’nın 373/(5). maddesi uyarınca direndiği anlaşılmış olmakla ve Direnme üzerine yapılacak işlemlerin neler olduğu 6100 sayılı HMK’nın 373’ncü maddesinin (5). fıkrasında; “İlk derece mahkemesi veya bölge adliye mahkemesi kararında direnirse, bu kararın temyiz edilmesi durumunda inceleme, Yargıtay Hukuk Genel Kurulunca yapılır. (6) fıkrasında da; “(6) Hukuk Genel Kurulunun verdiği karara uymak zorunludur.” şeklinde ifade edilmiş olmakla birlikte 5 Temmuz 2012 gün ve 28344 Sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yayın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanunun 40. Maddesi ile 5521 sayılı Kanuna eklenen Geçici 2’nci Maddedeki;“ Bölge adliye mahkemelerinin, 5235 sayılı Kanunun geçici 2 nci maddesi uyarınca Resmî Gazete’de ilan edilecek göreve başlama tarihine kadar, Yargıtayın bozma kararlarına karşı verilen direnme kararının temyizi halinde dava dosyası, önce kararı veren daireye gönderilir. Direnme kararları daireler tarafından öncelikle incelenir. Kararı veren daire, direnmeyi yerinde görürse kararı düzeltir; yerinde görmezse talebi on gün içinde Yargıtay Hukuk Genel Kuruluna iletir.” şeklindeki düzenleme karşısında, direnme kararının süresi içinde temyizen incelenmesi davalı avukatınca talep edilmesi üzerine Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+Dairemizin 24.3.2016 günlü ilamıyla, 28.3.2003-9.3.2006 tarihleri arası döneme ilişkin istirdat isteminin reddi gerektiğinden bahisle, istemin kabulüne dair Mahkeme hükmü bozulmuş ise de; dava dosyası içerisinde davacı Kurumun borç tablosu ve davalıya ait TR-4 belgesinin incelemesinde bozma konusu dönem yönünden davacı Kurumunun istirdat talebi bulunmadığının anlaşılması karşısında, yanılgıya dayalı Dairemizin 24.3.2016 gün ve 2015/3954E ve 2016/4015K sayılı ilamının ortadan kaldırılması gerektiği anlaşılmıştır.
+
+./..
+O hâlde, Dairemizin bozma ilamı kaldırılarak Mahkemenin hükmü onanmalıdır.
+
+SONUÇ : 1- Mahkemece verilen direnme hükmünün açıklanan nedenlerle yerinde bulunduğu anlaşıldığından, Dairemizin Mahkemenin anılan kararının bozulmasına ilişkin 24.3.2016 gün ve 2015/3954E ve 2016/4015K sayılı ilamının kaldırılmasına;
+
+2-Hükmün esasına ilişkin temyiz itirazlarının incelenmesinde;
+
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, 16.2.2017 gününde oybirliğiyle karar verildi.
