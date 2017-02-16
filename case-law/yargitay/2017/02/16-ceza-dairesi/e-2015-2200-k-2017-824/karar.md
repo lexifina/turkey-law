@@ -1,0 +1,22 @@
+16. Ceza Dairesi 2015/2200 E. , 2017/824 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte terör örgütüne bilerek ve isteyerek yardım etme, Resmi belgede sahtecilik
+Hüküm : 1-Sanık ... hakkında;
+TCK'nın 314/3 ve 220/7. maddeleri delaletiyle TCK'nın 314/2, 3713 sayılı Kanunun 5, TCK'nın 35, 220/7, 62, 53, 58/9. maddeleri uyarınca mahkumiyet 2-Sanık ... hakkında;
+a-TCK'nın 314/3 ve 220/7. maddeleri delaletiyle TCK'nın 314/2, 3713 sayılı Kanunun 5, TCK'nın 35, 220/7, 62, 53, 58/9. maddeleri uyarınca mahkumiyet
+b-TCK'nın 204, 62, 53, 58/9. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1-Sanık ... hakkında kurulan hükümlere yönelik temyiz taleplerinin incelenmesinde;
+Daha önce örgüt üyesi olduğu sabit olan, ihbar içeriğine göre, örgüt kırsalından gelip mensupları için temin ettiği ilaçları kırsala götürmekte iken yakalanan sanığın örgüt üyesi olduğu anlaşıldığı halde, silahlı terör örgütüne yardım etme suçundan ceza verilmesi ve resmi belgede sahtecilik suçundan verilen cezada 3713 sayılı Kanunun 5/1. maddesi uyarınca artırım yapılmaması aleyhe temyiz olmadığından bozma nedeni yapılmamış; silahlı terör örgütüne yardım etme suçundan tayin olunan temel cezanın
+TCK'nın 220. maddesi 7. fıkrasının 2. cümlesi uyarınca indirildikten sonra devamında 3713 sayılı Kanunun 5. maddesi gereğince artırım yapılması gerekirken, yazılı şekilde uygulama yapılması sonuç ceza değişmediğinden bozma nedeni yapılmamış;
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 K. sayılı iptal kararının TCK'nın 53. maddesinin uygulanması yönünden infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2-Sanık ... hakkında kurulan hükme yönelik temyiz taleplerinin incelenmesinde ise;
+Sanık hakkında TCK'nın 314/2. maddesi uyarınca öncelikle temel ceza tayin edilip sonrasında aynı Kanunun 220. maddesi 7. fıkra 2. cümle ile indirim uygulandıktan sonra devamında 3713 sayılı Kanunun 5. maddesi gereğince artırım yapılması gerekirken, yazılı şekilde uygulama yapılması sonuç ceza değişmediğinden bozma nedeni yapılmamıştır.
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenerek, sanığın suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde aşağıdaki hususlar dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine; ancak,
+1-Eylemi gerçekleştiren sanığın örgütün hiyerarşik yapısına dahil olmaksızın fiili gerçekleştirdiği kabul edilmesine rağmen örgüt mensupları hakkında uygulama imkanı bulunan TCK'nın 58/9. maddesinin uygulanması,
+2-Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile TCK'nın 53/1. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+Bozmayı gerektirmiş olmakla, hükmün bu sebeplerle 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususların aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hükümdeki TCK'nın 53. maddesinin uygulanmasına ilişkin kısmın bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve
+29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 Esas, 2015/85 Karar sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53/1. maddesinin sanık hakkında uygulanmasına" ibaresinin eklenmesi ve TCK'nın 58/9. maddesinin uygulanmasına ilişkin kısımlarının bütünüyle çıkarılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,16.02.2017 tarihinde oybirliğiyle karar verildi.
