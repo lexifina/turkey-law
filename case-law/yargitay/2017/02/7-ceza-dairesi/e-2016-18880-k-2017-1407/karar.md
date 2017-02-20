@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2016/18880 E. , 2017/1407 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya Muhalefet
+HÜKÜM : Sanık ... hakkında beraat, sanık ... hakkında hükümlülük, müsadere, aracın iadesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dosya içerisinde yer alan 11.09.2014 tarihli arama ve yakalama tutanağına göre olay tarihinde ... plakalı araç ile kaçak eşya nakledileceğine dair edinilen bilgi üzerine, sanık ...'in şöforü olduğu, sanık ...'in muavin olarak çalıştığı ... Turizime ait yolcu otobüsünün bagaj kısmında, koltukların altlarında bulunan bölmelerde, bagaj altındaki merdiven altı olarak adlandırılan bölgede ve araç şöforlerinin dinlenmeleri için bulunan kısımdaki bölmelerde toplam 1080 karton kaçak sigaranın ele geçtiği olayda; bu miktarda kaçak eşyanın aracın zulalı bölmelerine mahkumiyetine karar verilen araç muavinin, şöfor olan ve beraatine karar verilen diğer sanıktan habersiz koymasının mümkün olmayacağı gibi, araçtaki zuladan araç sahibi olan ...Turizim Seyehat ve Ticaret Ltd. Şti yetkililerinin haberdar olmaması da hayatın olağan akışına aykırı olup, anılan şirket yetkilileri hakkında suç duyurusunda bulunulması, dava açılması halinde birleştirilmesi, açılmaması halinde evrakın celbi ile sanıkların hukuki durumları ile müsaderesi talep edilen nakil aracının müsaderesi ya da iadesi hususunun birlikte değerlendirilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm tesisi;
+Yasaya aykırı, sanık ... ile katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasa'nın 8/1.maddesi yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 20.02.2017 günü oybirliğiyle karar verildi.
