@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2016/10330 E. , 2017/908 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ..., ..., ..., ... ve ... vekili Avukat ... tarafından, davalılar ... ve ... aleyhine 27/12/2013 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 22/05/2014 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacıların diğer temyiz itirazlarına gelince;
+Dava, haksız şikayet nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Avukatlık Asgari Ücret Tarifesinin “Avukatlık ücretinin aidiyeti, sınırları ve ortak veya değişik sebeple davanın reddinde davalıların avukatlık ücreti” başlıklı 3. maddesinin 2. bendinde birden fazla davalı aleyhine açılan davanın reddi halinde ret sebebi ortak olan davalılar lehine tek, ret sebebi ayrı olan davalılar lehine ise her ret sebebi için ayrı ayrı vekalet ücretine hükmolunacağı belirtilmiştir. Davalılar hakkında ret sebebi aynı olduğundan ayrı ayrı vekalet ücretine hükmedilmesi usul ve yasaya aykırıdır. Ne var ki, bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden kararın HMUK’nun 438 maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda (2) nolu bentte gösterilen nedenlerle hüküm kısmının 3, 4, 5, 6. ve 7. fıkralarının silinerek, yerine " Karar tarihinde yürürlükte bulunan AAÜT gereğince davalılar kendisini vekille temsil ettirdiğinden 1.500,00 TL vekalet ücretinin davacılardan müşterek ve müteselsilen tahsili ile davalılara verilmesine" sözcük dizelerinin eklenmesine, diğer temyiz itirazlarının (1) nolu bentte açıklanan nedenle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 20/02/2017 gününde oybirliğiyle karar verildi.
