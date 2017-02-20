@@ -1,0 +1,16 @@
+19. Ceza Dairesi 2017/304 E. , 2017/1437 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6831 Sayılı Kanuna Aykırılık
+HÜKÜM : Beraat
+
+6831 sayılı Orman Kanunu'na aykırı davranmak suçundan sanık ... hakkında yapılan yargılama sonunda beraatine dair, İstanbul (Kapatılan) 25. Sulh Ceza Mahkemesince verilen 18/02/2014 gün ve 2013/258 Esas, 2014/162 Karar sayılı hükmün katılan vekili tarafından temyizi üzerine,
+Dairemizin 03/05/2016 gün ve 2015/36083 Esas, 2016/17159 sayılı kararıyla;
+Mahallinde yapılan keşif sonrası iki orman yüksek mühendisi ve harita mühendisi tarafından düzenlenen 19.04.2010 tarihli raporda, sanığın orman kadastrosu kesinleşmiş alanda maden ocağı işletme izin süresinin 06.10.2003 tarihinde sona ermesinden sonra izin sahasının 52.383 m² sini noter onaylı taahhüt senedinin 16. maddesi gereğince çevreyle ve uyumlu ve ağaçlandırma yapılacak hale getirerek idareye geri teslim ettiği ancak bu sahanın 89.639 m² sinde ise izinsiz toprak dökmeye devam ettiği ve yükümlülüğünü yerine getirmediğinin belirtilmesine, aynı bilirkişilere ait 07.06.2010 tarihli ek raporda ise, sanığın madencilik faaliyeti ve orman izin süresi sona erdikten sonra Eyüp 1. Sulh Hukuk Mahkemesinin 2003/1045 Esas sayılı dosyasında verilen 13.04.2004 tarihli ihtiyatı tedbir kararıyla sanık tarafından dava konusu yerin çevreyle ve ağaçlandırmaya uyumlu hale getirilmesine karar verilmesine karşılık sanığın inşaat artıkları, harfiyat toprağı ve çok çeşitli malzemelerle ocak çukurlarını doldurduğunun, fazla miktarda döküm yapılarak su akışının engellendiğinin, bölgenin topografik yapısının bozulduğunun, kuru dere ve göletlerin oluşmasına ve insan sağlığı açısından tehlike teşkil edecek kot farklarının oluştuğunun belirtilmesine göre; sanığın noter taahhüt senedinin 16. maddesinde ve ihtiyati tedbir kararında belirtilen koşul ve amaç kapsamında hareket ettiğinin kabulü mümkün bulunmadığından, sanığın üzerine atılı suçun subut bulduğu gözetilmeksizin yazılı şekilde beraat kararı verilmesi, nedeniyle bozulmuştur.
+Bozma üzerine yerel mahkemece önceki hükümde direnilmesine karar verilmiştir.
+İstanbul (Kapatılan) 78. Asliye Ceza Mahkemesince verilen 06/09/2016 tarih 2016/343 Esas 2016/414 Karar sayılı direnme kararına konu dava dosyası Yargıtay Ceza Genel Kurulunun 14/12/2016 tarih 2016/1367 Esas 2016/2065 Karar sayılı gönderme kararıyla;
+
+./..
+
+6763 sayılı Kanun’un 36. maddesiyle 5271 sayılı Ceza Muhakemesi Kanunu’nun 307. maddesinde yapılan değişiklik ve ekleme ile yine 6763 sayılı Kanun’un 38. maddesiyle 5320 sayılı Kanun’a eklenen geçici 10. madde uyarınca yeniden incelenmek üzere dairemize gönderilmekle dosya incelendi, gereği görüşülüp düşünüldü;
+Dairemizin 03.05.2016 gün ve 2015/36083 Esas, 2016/17159 Karar sayılı bozma ilamında herhangi bir isabetsizlik bulunmadığı anlaşıldığından karar düzeltilmesine yer olmadığına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 02.12.2016 gün ve 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 36. maddesiyle değişik 307. maddesinin üçüncü fıkrası gereğince direnme kararını incelemek üzere dosyanın Yargıtay Ceza Genel Kuruluna gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20/02/2017 tarihinde oybirliğiyle karar verildi.
