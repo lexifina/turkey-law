@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2016/21873 E. , 2017/2152 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Muhdesatın Tespiti
+
+K A R A R
+
+Dairemizin 25.10.2016 tarih 2015/20303 Esas, 2016/14481 Karar sayılı geri çevirme kararının 4. bendinde, dava konusu 84 ada 2 parsel sayılı taşınmazın, ilk oluşumundan itibaren tüm intikalleri gösterir şekilde tedavüllü tapu kaydının ilgili Tapu Müdürlüğü'nden getirtilerek dosya arasına alınması istenildiği halde, taşınmaza ilişkin bir kısım devir ve intikale ilişkin resmi senetlerin gönderildiği, ancak ilk tescil tarihi yazılı tapu kaydı ve ilk oluştuğu tarihten itibaren taşınmazdaki hisselerin intikaline ilişkin resmi senetler, akit tabloları ve varsa dayanağı belgelerin gönderilmediğinin görüldüğü, geri çevirme kararının gereklerinin tam olarak yerine getirilmediği anlaşılmıştır.
+Hal böyle olunca; dava konusu 84 ada 2 parsel sayılı taşınmazın ilk tescil tarihi de yazılı bulunan tapu kaydının, ilk oluştuğu tarihten itibaren taşınmazdaki hisselerin intikaline ilişkin resmi senetler, akit tabloları ve varsa dayanağı belgeler ile birlikte o yer Tapu Müdürlüğü'nden temin edilmesi, bundan ayrı taşınmazın 05.04.2013 tarihinde ... Sulh Hukuk Mahkemesi'nin 2011/ 511- 1609 Esas-Karar sayılı ilamına atfen 11.12.2012 tarihinde yapılan açık arttırma sonucu taraflar adına tescil edildiği görüldüğünden, ... Sulh Hukuk Mahkemesi'nin 2011/511-1609 Esas-Karar sayılı dosyası ile Satış Memurluğu'nun 2012/11 numaralı satış dosyasının bulunduğu yerden getirtilerek dosya arasına alınması, yeni bir yazışmaya neden olunmaması için dosyanın Yargıtay'a gönderilmesinden önce getirtilen kayıtların Mahkeme Hakiminin denetiminden geçtikten sonra temyiz incelemesi yapılmak üzere dosyanın gönderilmesi için Yerel Mahkeme'ye GERİ ÇEVRİLMESİNE, 20.02.2017 tarihinde oybirliğiyle karar verildi.
