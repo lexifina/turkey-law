@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2016/8862 E. , 2017/1554 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyetlerine dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Mahkumiyet hükmünün gerekçesinde, iddia ve savunmada ileri sürülen görüşlerin gösterilmemesi, delillerin tartışılıp değerlendirilmemesi, yargılama sonucu ulaşılan kanaatin belirtilmemesi suretiyle Türkiye Cumhuriyeti Anayasasının 141. maddesi ile 5271 sayılı CMK'nin 34/1, 230 ve 232/3. maddelerine aykırı davranılması,
+2) Sanıkların üzerlerine atılı suçun TCK'nin 86/1, 86/3-e, 87/2-b-son maddeleri kapsamında olup alt sınırı 5 yıl hapis cezasından fazla olduğundan CMK'nin 150/3. maddesinin açık hükmü karşısında sanıklara zorunlu müdafii tayini gerektiğinden müdafii atanmadan yargılama yapılmak suretiyle sanığın savunma hakkı kısıtlanarak CMK’nin 188/1. maddesine muhalefet edilmesi,
+3) Yargılamaya konu eylemin, 5237 sayılı TCK'nin 86/1, 86/3-e, 87/2-b-son maddeleri kapsamında kaldığı ve alt sınırı beş yıl hapis cezasını gerektiren suçlardan olduğu gözetilmeden, sanıkların istinabe yoluyla sorguya çekilmesi suretiyle 5271 sayılı CMK'nin 196/2. maddesine aykırı davranılması,
+4) Sanıklar hakkında TCK'nin 86/1-3-e maddeleri uyarınca belirlenen temel ceza TCK'nin 87/2-b maddesi uyarınca iki kat artırılırken 12 yıl 18 ay hapis cezası yerine 9 yıl hapis cezası olarak ve TCK'nin 62. maddesi ile 1/6 oranında artırım yapılırken 10 yıl 15 ay hapis cezası yerine 7 yıl 6 ay hapis cezası olarak belirlenmesi suretiyle sanıklar hakkında eksik ceza tayini,
+5) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas - 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanıkların hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 1412 sayılı CMUK’un 326/son. maddesi gereğince kazanılmış hakları saklı kalmak kaydı ile, diğer yönleri incelenmeyen hükümlerin bu sebeplerden dolayı 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412. Sayılı CMUK'un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, 01/03/2017 gününde oybirliğiyle karar verildi.
