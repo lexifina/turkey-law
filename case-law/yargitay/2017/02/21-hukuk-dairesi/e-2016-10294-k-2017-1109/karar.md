@@ -1,0 +1,19 @@
+21. Hukuk Dairesi 2016/10294 E. , 2017/1109 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, emekliliğin iptaline ilişkin kararın iptaline, hizmet süresinin geçerli sayılarak emekli aylıklarının kesildiği tarihten itibaren tekrar bağlanmasına, biriken aylıkların faiziyle tahsiline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, taraf vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1- Dosyadaki yazılara, toplanan delillere, hükmün dayandığı yasal gerektirici nedenlere göre davalı Kurum vekilinin tüm, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2- Dava, davacının oda kaydının geçersizliği nedeniyle müfettiş raporuna dayanılarak emekliliğinin iptaline ilişkin davalı Kurum işleminin iptali ile hizmet süresinin geçerli sayılarak yaşlılık aylığının kesildiği tarihten itibaren yasal faizi ile birlikte tahsili istemine ilişkindir.
+Mahkemece, “davacının sigorta süresinin tespitine (hizmet süresinin geçerli sayılması) ilişkin talebinin konusuz kaldığından karar verilmesine yer olmadığına; davacının diğer taleplerinin kısmen kabulü ile 01.03.2016 tarihini takip eden ay başından itibaren 5559 prim ödeme gün sayısı üzerinden davacıya yaşlılık aylığı bağlanması gerektiğinin tespitine, diğer fazlaya ilişkin taleplerin reddine...” karar verilmiştir.
+Dosyadaki kayıt ve belgelerden, davacının oda kaydına istinaden 22.03.1985 tarihinde Bağ-Kur sigortalısı olarak tescil edildiği, 01.09.2000 tarihi itibariyle yaşlılık aylığı bağlandığı, 16.03.2005 tarihli müfettiş raporu ile sigortalılığına esas oda kaydının geçersiz olduğunun belirlendiği, bu rapora göre davacının sigortalılığının iptal edildiği ve yaşlılık aylığının 01.06.2005 tarihi itibariyle kesildiği, davacının 6552 sayılı Yasa’dan yararlanmak üzere davalı Kuruma 01.03.2016 tarihinde müracaat ettiği anlaşılmaktadır.
+11/09/2014 tarihinde yürürlüğe giren 6552 sayılı Yasanın 58. maddesiyle 5510 sayılı Yasaya eklenen Geçici 54. madde ile “Mülga 4355 sayılı Ticaret ve Sanayi Odaları, Esnaf Odaları ve Ticaret Borsaları Kanunu, mülga 5373 sayılı Esnaf Dernekleri ve Esnaf Dernekleri Birlikleri Kanunu ve mülga 507 sayılı Esnaf ve Küçük Sanatkârlar Kanununa göre; esnaf ve sanatkâr siciline veya odasına ya da her ikisine birden kayıtları bulunmakla birlikte üye kayıtlarının mevzuata uygun olarak yapılmadığının tespit edilmesi üzerine, Kuruma kayıt ve tescili yapılmakla birlikte, 4 üncü maddenin birinci fıkrasının (b) bendi kapsamındaki sigortalılık süreleri geçersiz sayılarak iptal edilen sigortalılardan 22/3/1985 tarihinden sonraki sürelere ait prim, gecikme zammı ve gecikme cezalarının 31/12/2013 tarihine kadar ödenmiş olması şartıyla 4 üncü maddenin birinci fıkrasının (b) bendi kapsamındaki sigortalılıkları başlangıç tarihinden itibaren geçerli sayılır.” hükmü getirilmiştir.
+
+Somut olayda, dava tarihinden sonra yürürlüğe giren 6552 sayılı Yasanın 58. maddesi ile 5510 sayılı Yasaya eklenen Geçici 54. maddenin davacı lehine düzenlemeler getirdiği, söz konusu yasal düzenleme gereğince davacının iptal edilen sigortalılık süresinin başlangıç tarihinden itibaren geçerli sayılması ve buna göre yaşlılık aylığının da kesildiği tarihten itibaren bağlanması gerektiği anlaşıldığından davanın kabulüne karar verilmesi gerekirken yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz eden taraflardan davacıya iadesine, 20.02.2017 gününde oybirliğiyle karar verildi.
