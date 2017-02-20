@@ -1,0 +1,20 @@
+21. Hukuk Dairesi 2016/8459 E. , 2017/1164 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, davalı Kurum tarafından gönderilen ödeme emrinin iptaline borçlu olmadığının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün, davacı vekili tarafından duruşmalı olarak temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan ve temyiz konusu hükme ilişkin dava, Hukuk Muhakemeleri Kanununun 369. maddesinde sayılı ve sınırlı olarak gösterilen hallerden hiçbirine uymadığından Yargıtay incelemesinin duruşmalı olarak yapılmasına ilişkin isteğin reddine karar verildikten sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava, davalı Kurumca gönderilen ödeme emrinin iptali borçlu olmadığının tespiti istemine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Tebligat Kanununun 12. maddesine göre, hükmi şahıslara tebliğin selahiyetli mümessillerine, bunlar birden ziyade ise yalnız birine yapılır. Aynı kanunun 13. maddesine göre de; tebliğ yapılacak bu kişiler her hangi sebeple mutad iş saatlerinde işyerinde bulunmadıkları veya o sırada evrakı bizzat alamayacakları bir halde oldukları takdirde tebliği orada hazır bulunan memur veya müstahdemlerinden birine yapılır. 25.01.2012 tarihli ve 28184 sayılı Resmi Gazatede yayımlanarak yürürlüğe giren Tebligat Kanunun Uygulanmasına Dair Yönetmelik Hükümlerine göre, kendisine tebliğ yapılacak memur veya müstahdemin, tüzel kişinin o yerdeki teşkilatı veya personeli içinde görev itibariyle tebligatın muhatabı olan tüzel kişinin temsilcisinden sonra gelen bir kimse veya evrak müdürü gibi esasen bu tür işlerle görevlendirilmiş bir kişi olması gerektiği, bu kişilerin de bulunmaması halinde bu hususların tebliğ evrakına yazılarak tebligat, o yerdeki diğer bir memur veya müstahdeme yapılır.
+Hukuk Genel Kurulu'nun 14.12.2011 tarih ve 2011/21-882 Esas, 2011/767 sayılı kararında da vurgulandığı üzere, Tebligat Kanunu'nun 13 üncü maddesinde, kendisine tebligat yapılacak şahısların derecelendirildikleri görülmektedir. Bir kere, hükmi şahıslar namına kendilerine tebligat yapılabilecek salahiyetli mümessiller mutad iş saatlerinde işyerlerinde bulundukları ve o sırada evrakı bizzat alacak durumda oldukları takdirde memur ve müstahdemlere tebligat yapılamaz. Saniyen, memur veya müstahdemlere tebligat yapılabilecek hallerde de, önce kendisine tebligat yapılacak şahsın, şirketin o yerdeki teşkilatı veya personeli içinde vazife itibariyle muhatap hükmi şahsın mümessilinden sonra gelen veya evrak müdürü gibi esasen bu işlerle tavzif edilmiş bir kimse olması, Böyle bir kimsenin bulunmaması halindedir ki (bu durum tebliğ mazbatasına dercedilmek suretiyle) o yerdeki diğer bir memur veya müstahdeme tebligat yapılabilir. Daha önce kendisine tebligat yapılması gereken kimselerin bulunmadıklarını veya tebligatı bizzat alamayacak durumda olduklarının ispatı bakımından mazbatada yer alacak kayıt bilhassa önemlidir.
+Tebligat Kanunu ve bu kanunun uygulanması için çıkarılan tüzüğün hükümleri tamamen şeklidir ve titizlikle uygulanması gerekir. Dolayısı ile bir davada yapılan tebligatların usulüne uygun olarak yapılıp yapılmadığını hakim doğrudan, kendiliğinden denetlemelidir.
+Dosya kapsamına göre, davacı şirket adına dava dışı borçlu ...'in davalı Kuruma olan borcundan dolayı çıkarılan haciz ihbarnamesine ilişkin tebligatın davacı şirket merkezine tebliğ edilmesi gerekirken TC. Karayolları 12.Bölge Müd. 1.Kısım Aşkale Şube Şefliği adresine Hakan Yılmaz imzasına imzasına tebliğ edildiği, bu haliyle davacı şirkete yapılan tebligatın usulüne uygun olmadığı açıktır.
+Mahkemece, usulüne uygun tebligat yapılmadığından davanın kabulü gerekirken yazılı şekilde reddi isabetsizdir.
+O halde davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz edene iadesine
+20.02.2017 gününde oybirliğiyle karar verildi.
