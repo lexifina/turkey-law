@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/7084 E. , 2017/1214 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesine göre açıklanan; TCK'nın 179/3-2, 62/1, 53/1. maddeleri gereğince mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 179/3-2, 62/1. maddeleri gereğince 25 gün hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair Keçiborlu Sulh Ceza Mahkemesi'nin 13/11/2013 tarih, 2013/107 esas, 2013/206 karar sayılı kararının 06/02/2014 tarihinde kesinleştiği, sanığın denetim süresi içinde işlediği hakaret suçundan Senirkent Asliye Ceza Mahkemesi'nin 2015/25 esas, 2015/98 karar sayılı ve 25/06/2015 tarihli kararı ile mahkumiyetine karar verildiği ve bu kararın 25/06/2015 tarihinde kesinleşmesiyle, 5 yıllık denetim süresi içerisinde sanığın kasten suç işlediği gerekçesiyle yapılan ihbar üzerine CMK'nın 231/11. maddesi gereğince hükmün açıklanmasına ilişkin Keçiborlu Asliye Ceza Mahkemesinin 03/11/2015 tarih ve 2015/159 esas, 2015/249 sayılı kararını kapsayan dosya incelendi:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanığın, yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Daha önce hapis cezasına mahkum edilmemiş bulunan sanık hakkında tayin edilen 25 gün hapis cezasının TCK’nın 50/3. maddesi uyarınca aynı maddenin 1. fıkrasında yazılı seçenek yaptırımlardan birine çevrilmesinin zorunlu olduğu, hükmün açıklanması halinde de bu zorunluluğun devam ettiği gözetilmeyerek, yazılı şekilde hüküm tesis edilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun aykırı olarak BOZULMASINA, 20/02/2017 tarihinde oybirliğiyle karar verildi.
