@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2016/4362 E. , 2017/6330 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, özel belgede sahtecilik, hizmet nedeniyle güveni kötüye kullanma, şuç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık, özel belgede sahtecilik ve hizmet nedeniyle güveni kötüye kullanma suçlarından sanık ...’ın beraatine ilişkin hükümler ile, suç eşyasının satın alınması veya kabul edilmesi suçundan sanık ...’ın beraatine ilişkin hüküm katılanlar vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanıklardan ...’ın katılan ...’ın yönetim kurulu başkanı olduğu şirkette uzun yıllar muhasebeci olarak çalıştığı, bu süre içerisinde şirketin çalışmış olduğu bankadan yetkililerin izni ve icazeti olmaksızın yüklü miktarda paralar çektiği, durumun ortaya çıkmasından korkarak şirketten ayrıldığı, uhdesine geçirdiği paralarla eşi olan sanık ...’nın üzerine gayrimenkul aldığı, bu şekilde sanık ...’in üzerine atılı nitelikli dolandırıcılık, özel belgede sahtecilik,hizmet nedeniyle güveni kötüye kullanma suçlarını işlediği, sanık ...’nın da üzerine atılı suç eşyasının satın alınması veya kabul edilmesi suçunu işlediği iddia olunan olayda; mahkemece yapılan yargılama neticesinde toplanan deliller, alınan bilirkişi raporları karşısında sanıkların atılı suçları işlediklerine ilişkin mahkumiyetlerine yeterli ve kesin delil elde edilemediği gerekçesiyle vermiş olduğu beraat hükümlerinde isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin nedene dayanmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 20/02/2017 tarihinde oybirliğiyle karar verildi.
