@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2016/2261 E. , 2017/6339 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK’nın 155/2,62,50/1-a,52 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine dair hüküm sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın, şoför olarak çalıştığı katılan gönderici ve nakliyeci firmadan hizmet ilişkisine dayanarak Irak’a teslim etmek üzere teslim aldığı LPG yükünü aracına yüklediği ve tartım yapıldıktan sonra aracının mühürlendiği, ...'a ulaştığında, gümrük memurları tarafından yapılan tartımda 1320 kg LPG'nin eksik olduğunun tespit edildiği, sanığın bu miktar LPG'yi satarak kaçağa sarf ettiği iddia edilen olayda ; sanığın savunmalarında, suçlamayı kabul etmediği, araç mühürlerinde herhangi bir oynama olmadığını beyan etmesi karşısında, ... bozma ilamından sonra .... Müdürlüğü'ne yazılan müzekkereye gelen cevabi yazıda, sanığın aracı ile aynı tarihte aynı yerden 48 aracın yük aldığı ve bu araçların .... Kapısından çıkış yaptıklarını, yük eksikliği çıkan suça konu araçta yol boyunca ne kadar mazot kullanıldığının ve eksik çıkan 1320 kg'lık yükün araçtan nasıl boşaltıldığını ilgili kurumca belirlenmediğine dair cevabi yazı karşısında ve katılan vekilinin olaya ilişkin belgeleri temin edemedikleri şeklindeki beyanı karşısında, sanığın atılı suçu işlediğine dair sanık savunmasının aksine mahkumiyetine yeterli her türlü şüpheden uzak delilin elde edilmemesinden sanığın beraati yerine yazılı şekilde mahkumiyetine yönelik hüküm kurulması,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanun'un 8.maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 20.02.2017 tarihinde oybirliği ile karar verildi.
