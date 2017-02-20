@@ -1,0 +1,5 @@
+21. Hukuk Dairesi 2016/13096 E. , 2017/1180 K.
+
+"İçtihat Metni"MAHKEMESİ : İş Mahkemesi
+
+Dairemizin 04.02.2016 günlü 2015/16668 E. sayılı ilamı ile davacının güncel yurt dışı hizmet belgesinin dosyaya celbi için dosyanın geri çevrilmesine karar verildiği,bunun üzerine Kurumdan gönderilen TR 4 belgesinin 05.06.1975 Krumbach doğumlu ve 58 050675 K 539 Almanya sigorta sicil numaralı ...'a ait olduğu,davacıya ait olmadığı anlaşılmaktadır.Davacının (15.02.1965 ...-... Almanya Sigorta sicil numaralı ) yaşlılık aylığına hak kazandığı kabul edilen 01.06.2014 tarihini kapsar biçimde, yurt dışında çalışma ve aylık durumunu gösteren güncel hizmet belgesi ile ikamete dayalı sosyal sigorta veya sosyal yardım ödeneği alıp almadığını gösteren belgelerin Sosyal Güvenlik Kurumu aracılığıyla ilgili ülke sosyal güvenlik kurumundan istenerek veya davacı tarafından temin edilerek alınacak yanıt ve belge dosyaya eklendikten sonra gönderilmek üzere,dosyanın mahalline GERİ ÇEVRİLMESİNE, 20.02.2017 gününde oybirliğiyle karar verildi.
