@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/11475 E. , 2017/2170 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine “ ….25036 seri numaralı ve ….. 8802 seri numaralı fatura, cari hesap ve müvekkil şirket kayıtlarından kaynaklı alacak” olduğu belirtilerek genel haciz yolu ile ilamsız takip başlatıldığı, borçlunun süresi içinde icra dairesinde borca itiraz etmesi üzerine, alacaklının itirazın kaldırılması istemiyle icra mahkemesine başvurduğu, mahkemece talebin kabulü ile itirazın kaldırılmasına ve takibin devamına karar verildiği anlaşılmıştır.
+İİK'nun 68/1. maddesi gereğince; talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen "borç ikrarını" içeren bir senede yahut resmi dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenit ise, alacaklı itirazın kaldırılmasını isteyebilir.
+Somut olayda, icra takibine dayanak yapılan belge sadece “ ….25036 seri numaralı ve ….. 8802 seri numaralı fatura” olup, İİK'nun 68/1. maddesinde belirtilen belgelerden olmadığı gibi, takibin dayanağı olarak bildirilen belge ve nedenler borçlu tarafından da kabul edilmemiştir.
+O halde mahkemece, itirazın kaldırılması isteminin reddine karar verilmesi gerekirken, yazılı gerekçeyle kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 20/02/2017 gününde oybirliğiyle karar verildi.
