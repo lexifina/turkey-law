@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2017/58 E. , 2017/2218 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 24.10.2016 tarih ve 2016/4678-22111 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair karar düzeltme nedenleri yerinde değil ise de;
+Alacaklı vekili tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibine karşı borçlunun icra mahkemesine başvurusunda, takibe dayanak bononun teminat senedi olduğunu ileri sürerek takibin iptalini talep ettiği, mahkemece, davanın kabulü ile takibin iptaline karar verildiği görülmektedir.
+Senedin teminat senedi olduğu iddiası, İcra ve İflas Kanunu'nun 169. maddesi kapsamında borca itirazdır. Aynı Kanun'un 169/a-5. maddesi uyarınca itirazın kabulü halinde takibin durmasına karar verilir.
+Mahkemece, borçlunun borca itirazı kabul edildiğine göre, İİK'nun 169a/5. maddesi uyarınca, ''takibin durdurulması'' yerine ''takibin iptaline'' karar verilmesi isabetsiz olup, mahkeme kararının belirtilen nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından Dairemizce kararın düzeltilerek onanması gerekirken, doğrudan onandığı anlaşılmakla, alacaklının karar düzeltme isteminin kısmen kabulü gerekmiştir.
+SONUÇ : Alacaklının karar düzeltme isteminin kısmen kabulü ile Dairemizin 24/10/2016 tarih ve 2016/4678 Esas-2016/22111 Karar sayılı onama ilamının kaldırılmasına, ... 2. İcra Hukuk Mahkemesi’nin 25.11.2015 tarih ve 2015/467 E.-2015/1067 K. sayılı kararının hüküm bölümünün 1. bendinde yer alan "takibin iptaline" sözcüklerinin karar metninden çıkarılmasına, yerine "takibin durdurulmasına" sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), 20.02.2017 gününde oybirliğiyle karar verildi.
