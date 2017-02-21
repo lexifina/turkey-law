@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/15488 E. , 2017/1306 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : CMK'nın 223/2-c maddesi uyarınca beraat
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hüküm, katılan tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+24/03/2013 günü saat: 15:00 sıralarında katılan sürücü ...'un idaresindeki motosiklet ile yerleşim yeri içinde, 5.70 metre genişliğinde, bölünmemiş, iki yönlü, düz, asfalt kaplama yolda ... caddesinde seyir halindeyken, kontrolsüz 4 yönlü kavşağa geldiği esnada, motosikletin sağ kısmıyla, motosikletin sağ tarafından ... caddesinden kavşağa giren sanık ... idaresindeki aracın sol ön çamurluk, tampon, ön cam ve kaput kısımlarına çarpması neticesinde, katılanın kemik kırığına neden olacak şekilde yaralandığı olayda, kaza tespit tutanağında kaza mahallinde yapılan inceleme ve araçların çarpma noktasından hareketle, motosiklet sürücüsünün otomobil sürücüsünden önce kavşağa girdiği ve kavşak ortasına geldiğinde araçla çarpıştığı, bu nedenle sanığın 2918 sayılı Yasanın 52/1-a ve 57/1-a maddesi gereğince kusurlu olduğunun belirtilmesi, keşif üzerine alınan bilirkişi raporunda da, olay mahallinde fren izinin olmaması nedeniyle sanığın hızı tespit edilemediğinden kurallara uygun şekilde seyrettiği kabul edilerek kusursuz olduğunun belirtilmesi karşısında, meydana gelen olayda sanığa kusur atfedilip atfedilmeyeceğine ilişkin Adli Tıp Trafik İhtisas Dairesinden rapor alındıktan sonra sanığın hukuki durumunun tayini ve tespiti gerekirken, eksik inceleme ile yazılı şekilde hüküm tesisi,
+Kanuna aykırı olup, katılanın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 21/02/2017 tarihinde oybirliğiyle karar verildi.
