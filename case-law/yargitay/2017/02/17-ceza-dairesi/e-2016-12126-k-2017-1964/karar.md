@@ -1,0 +1,19 @@
+17. Ceza Dairesi 2016/12126 E. , 2017/1964 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanık ... hakkında kurulan hükmün temyiz incelemesinde;
+Sanığın suça arkaşlarıyla beraber katılan maden şirketine ait kabloları, kaynak makinasını yine şirkete ait el arabası ile çalması biçiminde gelişen eyleminin, adet tahsis ve kullanım gereği açıkta bırakılan eşyaya yönelik olduğu ve eylemin TCK'nın 142/1-e maddesine uyduğu gözetilmeden yazılı biçimde uygulama yapılması aleyhe temyiz olmadığından bozma nedeni yapılmamış, her ne kadar hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 141. maddesinde tanımı yapılan hırsızlık suçu da uzlaşma kapsamına alınmış ise de atıfet kuralı uyarınca Yargıtay Ceza Genel Kurulu’nun 04.03.2008 gün ve 2008/6-47 Esas, 2008/43 sayılı Kararı ışığında, sanığın yanılgılı uygulama nedeniyle ortaya çıkacak sonuçtan ikinci kez yararlandırılmasının hakkaniyete aykırı sonuçlar doğmasına, adalet ve eşitlik ilkelerinin sakatlanmasına yol açacağı değerlendirildiğinden bozma nedeni yapılmamış, Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı Kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...'ın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+1-Sanık ... hakkında kurulan hükmün temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Sanığın adli sicil kaydında yer alan ilamın hükmün açıklanmasının geri bırakılmasına ilişkin olduğu da dikkate alındığında, 5237 sayılı TCK’nın 51/1. maddesinde düzenlenen
+ertelemeye engel oluşturmadığı halde, TCK'nın 51. maddesinin tartışılması gerektiğinin düşünülmemesi,
+2-Kabul ve uygulamaya göre de;
+a-Sanığın suça arkadaşlarıyla beraber müştekiye maden şirketine ait kabloları, kaynak makinasını yine şirkete ait el arabası ile çalması biçiminde gelişen eyleminin, adet tahsis ve kullanım gereği açıkta bırakılan eşyaya yönelik olduğu ve eylemin TCK'nın 142/1-e maddesine uyduğu gözetilmeden yazılı biçimde uygulama yapılması,
+b-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 326/son. maddesinin gözetilmesine, 21.02.2017 tarihinde oybirliğiyle karar verildi.
