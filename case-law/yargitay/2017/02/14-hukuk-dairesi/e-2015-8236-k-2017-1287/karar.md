@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2015/8236 E. , 2017/1287 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 18.08.2010 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 15.07.2011 günlü hükmün temyizi üzerine temyiz talebinin reddine dair 03.12.2014 günlü ek kararın Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+_K A R A R _
+
+Dava, ortaklığın giderilmesine ilişkindir.
+Mahkemece ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Hükmü davalı ... temyiz etmiş, mahkemece temyiz istemi süre yönünden reddedilmiştir.
+Süre yönünden ret kararı da davalı ... tarafından temyiz edilmiştir.
+Tebligat Kanunu, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanunla değiştirildikten sonra, gerçek kişilere yapılacak tebligatla ilgili olarak iki aşamalı bir yol benimsenmiştir. Bu değişikliğe göre, muhatabın adres kayıt sistemindeki adresine, Kanunun 21. maddesinin ikinci fıkrası uyarınca doğrudan tebligat yapılması mümkün değildir. Muhataba çıkarılan ilk tebligat, bilinen veya gösterilen adresine yapılacaktır. Buna göre, ilk defa bildirilen adresin muhatabın (davalının) adres kayıt sistemindeki adresi veya başka bir adres olması arasında fark yoktur. Her iki adres de Tebligat Kanununun 10/1. maddesi kapsamında bilinen adrestir. Bildirilen adrese çıkarılan tebligatın bila tebliğ iade edilmesi halinde, Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 16/2. maddesi de nazara alınarak muhatabın adres kayıt sistemindeki yerleşim yeri adresine Tebligat Kanununun 21/2. maddesine göre tebligat çıkarılacaktır.
+Tebligat Kanununun 10/2 ve 21/2. maddeleri farklı şekilde yorumlanarak, başka adresi bilinmediği gerekçesiyle muhatabın adres kayıt sistemindeki yerleşim yeri adresine doğrudan doğruya 21/2. maddesine göre tebligat çıkartılması muhatabın savunma hakkını kısıtlayacağından, Anayasanın "Hak arama hürriyeti" kenar başlıklı 36. maddesine ve Tebligat Kanununun yukarıda bahsi geçen hükümlerine aykırı olacaktır.
+Mahkemece, gerekçeli kararın doğrudan Tebligat Kanunu 21/2’ye göre çıkartıldığı anlaşılmaktadır. O halde gerekçeli kararın davalı ...’e tebliği usulsüz olup, anılan kişinin temyiz talebi süresinde olduğundan, mahkemenin temyiz isteminin süre yönünden reddine ilişkin 03.12.2014 tarihli kararının kaldırılmasına karar verilerek davalı ...'in işin esasına ilişkin temyiz itirazları incelendiğinde; yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, taşınmaz malın satış bedelinden payına düşecek paranın % 011,38 oranında hesaplanacak onama harcından peşin alınan 25,20 TL'nin mahsubu ile bakiyesinin temyiz edene yükletilmesine, 21.02.2017 tarihinde oybirliği ile karar verildi.
