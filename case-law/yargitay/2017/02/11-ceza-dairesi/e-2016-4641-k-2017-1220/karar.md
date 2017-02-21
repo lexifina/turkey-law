@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/4641 E. , 2017/1220 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Beraat
+
+5271 sayılı CMK'nın 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup iddianamade açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı, 213 sayılı Yasanın 367. maddesi uyarınca dava şartı olan vergi dairesi başkanlığı mütalaası ve dayanağı olan vergi suçu (kaçakçılık) raporunun "2004 ve 2005 takvim yıllarında sahte fatura düzenleme" suçuna ilişkin olduğu, iddianameye konu edilen "2004 ve 2005 takvim yıllarında sahte fatura kullanma" suçundan usulüne uygun olarak verilmiş dava şartı olan mütalaa bulunmadığı, her takvim yılı içerisinde işlenen “sahte fatura kullanma” ve “sahte fatura düzenleme” fiillerinin birbirinden ayrı ve bağımsız suçları oluşturduğu ve sahte fatura düzenleme suçundan sanıklar hakkında açılmış bir dava da bulunmadığından, “2004 ve 2005 takvim yıllarında sahte fatura düzenleme” suçundan Cumhuriyet Başsavcılığına ihbarda bulunularak dava açılması halinde her iki dosyanın birleştirilmesi sağlanmadan, hüküm kısmında hangi takvim yılına ilişkin karar verildiği de belirtilmeksizin dava şartı olan mütalaa bulunmayan "sahte fatura kullanma" suçundan açılan kamu davasına devam edilerek yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 21.02.2017 gününde oybirliği ile karar verildi.
