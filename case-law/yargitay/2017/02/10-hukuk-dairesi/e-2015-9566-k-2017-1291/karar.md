@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/9566 E. , 2017/1291 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... 2-... 3-... 4-... adlarına Av. ... 5-... adına Av. ... aralarındaki dava hakkında Nazilli 1. Asliye (İş) Hukuk Mahkemesinde verilen 22/01/2015 günlü ve 2012/233-2015/55 sayılı hükmün, temyiz incelenmesi davacı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Yargılamada davalı ... kişiliğinin 6360 sayılı Kanun hükümleri uyarınca tüzel kişiliğinin kaldırılarak, bağlı bulunduğu ... Belediye Başkanlığına katıldığının bildirildiği, ... Belediye Başkanlığını temsilen vekaletname sunulduğu anlaşılmakla, gıyabi hükmün, ... Belediye Başkanlığı vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesindeki düzenleme gereği, gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 21.02.2017 gününde oybirliğiyle karar verildi.
