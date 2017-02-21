@@ -1,0 +1,21 @@
+13. Ceza Dairesi 2016/19801 E. , 2017/1515 K.
+
+"İçtihat Metni"MAHKEMESİ : .. Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Gerekçeli karar başlığında suç tarihinin 16.01.2005 yerine yanlış gösterilmesi yerinde düzeltilmesi mümkün yazım hatası kabul edilmiştir.
+Sanığın, gece vakti müştekiye ait aracın camını kırarak suça konu eşyaları çalması şeklinde gerçekleşen eyleminde, suç tarihinin 16.01.2005 olması ve 5237 sayılı TCK'nın 142/1-b, 143 maddelerine uyan hırsızlık suçunda, ... 11.12.2012 tarih ve 2012/1247 esas ve 2012/1842 karar sayılı kararında da belirtildiği üzere; 5237 sayılı TCK’nın 143. maddesinde düzenlenen “suçun gece vakti işlenmesinin, suçun daha ağır ceza verilmesini gerektiren nitelikli hâli olması nedeniyle aynı Kanun'un 66/3. maddesi uyarınca dava zamanaşımı sürelerinin hesabında dikkate alındığında, TCK'nın 66/1-d maddesinde öngörülen 22,5 yıllık asli ve 765 sayılı TCK'nın 102/4 ve 104/2. maddelerinde öngörülen 15 yıllık olağanüstü zamanaşımı süresinin dolmadığı anlaşıldığından, tebliğnamedeki düşünceye iştirak edilmemiştir.
+I-Sanık ... ... hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Anayasa Mahkemesi'nin 08.10.2015 günlü, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayınlanan kısmi iptal kararı uyarınca, 5237 sayılı TCK 53. madde 1.fıkra b. bendinde düzenlenen “seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına” hükmünün iptal edilmesi nedeniyle uygulanamayacağının gözetilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ... ...'un temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “TCK'nın 53. maddesinin uygulanmasına ilişkin bölümden “b” bendinin çıkartılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II-Sanık ... ... hakkında mala zarar verme suçundan kurulan hümün temyiz incelenmesinde;
+Sanık ... ...'un eylemine uyan 5237 sayılı TCK'nın 151/1. maddesinde düzenlenen mala zarar verme suçu için öngörülen cezanın türü ve üst sınırına göre, aynı Yasanın 66/1-e, 66/2, 67/4. maddelerinde belirtilen 12 yıllık genel zamanaşımı süresinin, suç tarihi olan 16.01.2005 gününden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ... ...'un temyiz itirazı yerinde görülmüş olduğundan hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma sebebi yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE,
+III-Sanık ... ... hakkında kurulan hükümlerin temyiz incelenmesinde;
+Dairemizce de benimsenen ve ...'nın 05.03.2013 günlü, 2012/1-1560 esas ve 2013/81 karar sayılı ve aynı günlü 2013/8-131 esas ve 2013/75 karar sayılı içtihatlarında da belirtildiği üzere, temyiz incelemesinden önce sanığın ölmesi hâlinde, müsadereye tâbi eşya olsun ya da olmasın, 5237 sayılı TCK'nın 64. maddesi uyarınca hükmün bozulmasıyla yetinilmesi, kararı nazara alınarak yapılan incelemede;
+UYAP'tan alınan nüfus kaydına göre, sanığın 11.07.2015 tarihinde öldüğünün belirtilmiş olması karşısında 5271 sayılı CMK'nın 223/8 ve TCK'nın 64/1. maddeleri uyarınca sanığın öldüğünün anlaşılması hâlinde kamu davasının düşürülmesine karar verilmesinde zorunlululuk bulunması,
+Bozmayı gerektirmiş, sanık ... ...'ın temyiz talebi yerinde görülmüş olduğundan hükümlerin açıklanan nedenle 1412 sayılı CMUK’un 321. maddesi uyarınca, tebliğnameye aykırı olarak BOZULMASINA, 21/02/2017 gününde oy birliğiyle karar verildi.
