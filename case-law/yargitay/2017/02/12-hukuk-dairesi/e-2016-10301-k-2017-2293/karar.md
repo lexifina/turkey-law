@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2016/10301 E. , 2017/2293 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki Yapı Ve Kredi Bankası A.Ş. tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+İcra hakimi temyiz dilekçesini ancak, İİK'nun 365/1. maddesindeki nedenlere dayalı olarak reddedebilir. Bu haller dışında temyiz dilekçesini reddedemez. Bunlar ise temyizin, yasal süreden sonra olması veya kararın temyizi kabil bulunmaması veya vazgeçme sebebiyle itiraz ve şikayetin reddine veyahut süresi geçmiş bir şikayete ilişkin bulunması halleridir. Bu hallerin dışında kalan ve somut olayda olduğu gibi temyiz edenin sıfatı bulunmadığı gerekçesiyle temyiz istemini reddetmek gibi bir yetkisi olmadığından mahkemenin temyiz isteminin reddine dair 19.02.2016 tarih ve 2014/1358 Esas, 2015/185 Karar sayılı ek kararın kaldırılmasına oy birliğiyle karar verildikten sonra temyiz itirazlarının incelenmesine geçildi:
+İcra takibinde ve davada taraf olmayan ...Bankası A.Ş. vekilinin icra mahkemesi kararını temyiz etme hakkı bulunmadığından, adı geçenin temyiz dilekçesinin (REDDİNE), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 21.02.2017 gününde oybirliğiyle karar verildi.
