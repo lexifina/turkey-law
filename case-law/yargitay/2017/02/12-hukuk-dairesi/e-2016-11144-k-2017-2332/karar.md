@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/11144 E. , 2017/2332 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Şikayetçi vekili, icra mahkemesine başvurusunda; 6361 sayılı Finansal Kiralama Faktoring ve Finansman Şirketleri Kanunu'nun 29/2. maddesi gereği borçlu ile aralarında yapılmış Finansal Kiralama Sözleşmesine konu malların haczedilemeyeceğini ileri sürerek finansal kiralamaya konu mallar üzerindeki haczin kaldırılmasını talep ettiği, mahkemece, şikayetin reddine karar verildiği görülmektedir.
+Somut olayda, alacaklı vekili tarafından muhabere yoluyla dava dosyasına gönderilen 19.01.2016 tarihli dilekçe ile icra dosyası kapsamında haczedilen bir kısım mallara ilişkin haczedilmezlik şikayeti kabul edildiği halde, mahkemece alacaklı vekilinin 19.01.2016 tarihli dilekçesinde haczedilmezliğini kabul ettiği mahcuzlara ilişkin bir değerlendirme yapılmadan şikayetin reddine karar verildiği görülmektedir.
+O halde, mahkemece, alacaklı vekili tarafından muhabere yoluyla dava dosyasına gönderilen ve bir kısım mallara ilişkin haczedilmezlik iddiasının kabulüne dair 19.01.2016 tarihli dilekçe değerlendirilerek oluşacak sonuca göre karar verilmesi gerekirken, anılan dilekçe göz ardı edilerek yazılı gerekçe ile hüküm tesisi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 21.02.2017 gününde oybirliğiyle karar verildi.
