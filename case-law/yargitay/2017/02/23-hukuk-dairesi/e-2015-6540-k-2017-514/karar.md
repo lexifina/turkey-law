@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2015/6540 E. , 2017/514 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasında görülen sıra cetveline şikayetin sonucunda verilen hükmün onanmasına ilişkin Dairemizin 27.05.2015 gün ve 2014/4374 Esas, 2015/3943 Karar sayılı ilamını şikayetçiye 08.07.2015 tarihinde usulsüz olarak tebliğ edildiği anlaşılmış, şikayetçinin 20.07.2015 tarihli karar düzeltme talebi süresinde kabul edilerek, dosya incelendi, gereği görüşüldü.
+- KARAR -
+Şikayetçi vekili, şikayet olunanlarca şikayet dışı borçlu aleyhine başlatılan takipler sonucu açılan tasarrufun iptali davası ile müvekkilinin borçludan satın aldığı taşınmaz için tasarrufun iptaline karar verildiğini, taşınmazın satışı sonrası düzenlenen sıra cetvelinde, uygulanan kamu hacizlerinin dikkate alınmaması nedeniyle sıra cetvelinin usulsüz olduğunu ileri sürerek, sıra cetvelinin iptaline karar verilmesini talep etmiştir.
+Şikayet olunan ... vekili, sıra cetveline yönelik dava ve şikayet hakkının alacaklılara ait olduğunu, borçlunun şikayet hakkı bulunmadığını, kesinleşen tasarrufun ipali davası uyarınca taşınmazın satıldığını savunarak, şikayetin reddini istemiştir.
+Diğer şikayet olunanlar vekili, şikayetçi ile borçlunun, alacaklıdan mal kaçırmak kastıyla yaptıkları muvazaalı tasarrufun mahkemece iptal edildiğini, alacaklı olmayan şikayetçinin şikayet hakkı bulunmadığını savunarak, şikayetin reddini istemiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre; İİK'nın 142. maddesi uyarınca sıra cetvelinin tebliğinden itibaren yedi gün içinde alacaklının şikayet veya itirazda bulunabilecekleri, şikayetçinin alacaklı olmadığı, sıra cetvelinde borçlu olarak göründüğü, borçluya ait taşınmazı muvazaalı şekilde temlik alındığının mahkeme ilamıyla belirlenmesi sonucu taşınmazın satılması sonucu düzenlenen sıra cetveline yönelik yapılan şikayette şikayetçinin aktif dava ehliyetinin bulunmadığı gerekçesiyle şikayetin reddine dair verilen kararın şikayetçi vekilince temyiz edilmesi üzerine Dairemizin 27.05.2015 tarihli ve 2014/4374 E., 2015/3943 K. sayılı ilamı ile mahkeme kararı onanmıştır.
+Bu kez şikayetçi vekili, karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, İcra Mahkemesi kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, İİK'nın 336. maddesi ve HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin karar düzeltme isteminin REDDİNE, 07,80 TL harç ve takdiren 275,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 21.02.2017 tarihinde oybirliğiyle karar verildi.
