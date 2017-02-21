@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2017/978 E. , 2017/1033 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 141 ada 13 parsel sayılı 387,33 metrekare yüzölçümündeki taşınmaz tapu kaydı ve satış nedeniyle ... adına tespit edilmiştir. Davacı ..., yasal süresi içinde kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli parselin tespit gibi tesciline karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Kadastro Mahkemesinde çekişmeli taşınmaz hakkında birden fazla dava açılması halinde davaların birleştirilerek görülmesi zorunludur. Mahkemede düzenlenmiş 10.02.2017 tarihli kalem tutanağından; çekişmeli taşınmaza yönelik açılıp, halen Mahkemenin 2012/128 Esas numarasında kayıtlı olan derdest dava dosyasının bulunduğu anlaşıldığı halde mahkemece dava dosyaları birleştirilmeden karar verilmiştir. Yargılamanın en az masrafla ve en kısa zamanda gerçekleştirilmesi ve verilecek hükümlerin birbirini etkileyeceği gözetildiğinde aynı taşınmazla ilgili davaların irtibat nedeniyle birleştirilmesi gerekirken, yargılamaya ayrı dosyalar üzerinden devam edilmesi isabetsiz olup, davacı ...'nın temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulü ile bozma nedenine göre sair yönler incelenmeksizin hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edene iadesine, 21.02.2017 gününde oybirliğiyle karar verildi.
