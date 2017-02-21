@@ -1,0 +1,8 @@
+13. Ceza Dairesi 2015/12372 E. , 2017/1561 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Usulüne uygun olarak duruşmadan haberdar edilen mağdur kurumun, duruşmaya katılıp katılan sıfatını kazanamaması sebebiyle kararı temyiz etme hakkı bulunmadığından temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 317. maddesi uyarınca tebliğnameye uygun olarak REDDİNE, 21.02.2017 tarihinde oybirliği ile karar verildi.
