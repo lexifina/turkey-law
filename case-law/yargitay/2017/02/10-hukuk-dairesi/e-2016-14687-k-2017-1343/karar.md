@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/14687 E. , 2017/1343 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ..., 2-... 3-... Konfeksiyon Tekstil San. Tic. Ltd. Şti. adlarına Av. ... aralarındaki dava hakkında Denizli 1.İş Mahkemesinden verilen 10.05.2016 günlü ve 2014/9-2016/123 sayılı hükmün, temyizen incelenmesi ve davacı ile davalılardan Sosyal Güvenlik Kurumu Başkanlığı ve ... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Karar verildikten sonra davalılar avukatı tarafından öncelikle davalı şirket bakımından yapılan talep ile temyiz harcı yatırıldığı, lakin daha sonra yatırılan harcın diğer davalı adına sayılmasına ilişkin bir talepte bulunduğu anlaşılmakla, Mahkemece yeni bir geri çevirmeye meydan vermeksizin davalılardan ... Konfeksiyon Tekstil San. Tic. Ltd. Şti.’nin temyizi hakkında temyizden vazgeçmeye dair Ek karar verilerek kararın tebliğinden sonra temyiz süresi geçtikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 21.02.2017 gününde oybirliğiyle karar verildi.
