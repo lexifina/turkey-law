@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "5. Hukuk Dairesi",
+  "chamber_as_listed": "5. Hukuk Dairesi",
+  "esas_no": "2016/5474",
+  "karar_no": "2017/6454",
+  "decision_date": "2017-02-22",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=303373200",
+  "source_id": "303373200",
+  "source_sha256": "fd7c12ac8dd25d1c08d120de8173391dc5b3846a77db5371b21a1b4ac81f0933",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:303373200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
