@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/11383 E. , 2017/2426 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine özgü haciz yoluyla başlatılan takibin kesinleşmesinden sonra borçlunun zamanaşımı nedeniyle icranın geri bırakılmasını talep ettiği, mahkemece istemin süreden reddedildiği görülmektedir.
+Takibin kesinleşmesinden önce zamanaşımı itirazı İİK'nun 168/3. maddesine göre beş günlük süreye tabi ise de, takibin kesinleşmesinden sonraki devrede borcun zamanaşımına uğradığına ilişkin şikayet ise İİK'nun 170/b maddesinin göndermesi ile uygulanması gereken aynı Kanun'un 71/2 ve 33/a maddesi gereğince herhangi bir süreye tabi olmayıp iddianın yerinde olduğunun belirlenmesi halinde icranın geri bırakılmasına karar verilir.
+Somut olayda; örnek 10 nolu ödeme emri borçluya 03.11.2011 tarihinde tebliğ edilmiştir. Borçlunun 16.12.2015 tarihinde icra mahkemesine yaptığı başvuruda, icra takibinin kesinleşmesinden sonraki dönemde zamanaşımının gerçekleşmesi nedeni ile icranın geri bırakılmasını talep etmiş olup, İİK'nun 71. maddesi uyarınca zamanaşımı itirazı süreye bağlı olmaksızın yapılabilir. Mahkemece işin esasının incelenmesi gerekirken, yazılı gerekçeyle istemin süre aşımı nedeniyle reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22.02.2017 gününde oybirliğiyle karar verildi.
