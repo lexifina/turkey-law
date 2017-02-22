@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/14529 E. , 2017/6511 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatına ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, katılanlara ait işyerinde pazarlama ve satış sorumlusu olarak çalıştığı dönemde, şirkete ait çeklerde tahrifat yaptığı, piyasanın çok altında satış yaparak şirketi zarara uğrattığı, fiyat farkı olarak fatura kesip iade aldığı, sahte mutabakat listeleri hazırladığı, sahte irsaliye düzenleyip kendi şirketleri için mal çıkardıkları, bu şekilde hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen olayda;
+Katılanların aşamalarda değişmeyen beyanları ve dosyadaki sanığa ait belgeler karşısında; gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından, katılanlar .... Kimyevi Maddeler Ticaret Ltd. Şirketi ve ....Yapı Endüstri Sanayi ve Ticaret Ltd. Şirketi'ne ait kayıt ve belgeler üzerinde sanığa isnad olunan hizmet nedeniyle güveni kötüye kullanma suçuna konu eylemlere ilişkin olarak bilirkişi incelemesi yaptırılması, sanığın adına düşük fatura kestiği, çeklerde tahrifat yaptığı, sahte mutabakat listeleri hazırladığı, sahte irsaliye düzenlediği iddia edilen gerçek kişi ve şirketlerin temsilcilerinin bu eylemin kapsamına ilişkin olarak tanık sıfatı ile dinlenilerek, bu faturaların içeriğine ilişkin hizmet verip vermedikleri, tahsilat yapıp yapmadıkları ve uhdesinde para bulundurup bulundurmadığının tespiti ve toplanan tüm delillerin sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik araştırma sonucu hüküm kurulmuş olması,
+Bozmayı gerektirmiş, katılanlar vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün isteme uygun olarak BOZULMASINA, 22.02.2017 tarihinde oybirliği ile karar verildi.Başkan
