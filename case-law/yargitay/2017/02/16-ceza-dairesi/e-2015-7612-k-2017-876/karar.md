@@ -1,0 +1,12 @@
+16. Ceza Dairesi 2015/7612 E. , 2017/876 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Suç işlemek için örgüt kurmak ve yardım etmek, 4733 sayılı Kanuna aykırılık
+Hüküm : Sanık ...’ın 4733 sayılı Kanunun 8/1, TCK’nın 43, 52/2-4, 53, 58 ve 63. maddeleri gereğince, sanık ...’nun 4733 sayılı Kanunun 8/1, TCK’nın 43, 52/2-4, 53 ve 63. maddeleri gereğince, sanık ...’nun 4733 sayılı Kanunun 8/1, TCK’nın, 52/2-4, 53 ve 63. .....’nun 4733 sayılı Kanunun 8/1, TCK’nın 52/2-4, 53.maddeleri gereğince, sanık ... ’ün 4733 sayılı Kanunun 8/1, TCK’nın, 52/2, 51/3-6 ve 63. maddeleri gereğince, sanıklar ... ve ...’in 4733 sayılı Kanunun 8/1,
+TCK’nın 52/2-4, 53. maddeleri gereğince, sanık ..... 43, 52/2-4, 53 ve 63. maddeleri gereğince, sanık ...’nın 4733 sayılı Kanunun 8/4, TCK’nın
+43, 52/2-4, 53 ve 63. maddeleri gereğince, sanıklar ...’nın 4733 sayılı Kanunun 8/4, TCK’nın 43, 52/2-4, 53 ve 63. maddeleri gereğince, sanık ...’nın 4733 sayılı Kanunun 8/4, TCK’nın 52/2-4, 53 ve 63. maddeleri gereğince, sanık ...’ın 4733 sayılı Kanunun 8/3, TCK’nın 43, 52/2-4, 53 ve 63. maddeleri gereğince, sanık ...’ın 4733 sayılı Kanunun 8/3, TCK’nın 52/2-4, 53 ve 63. maddeleri gereğince, sanık...... in 4733 sayılı Kanunun 8/3, TCK’nın 52/2-4, 53 ve 63. maddeleri gereğince mahkumiyetleri, sanık ...’in 4733 sayılı Kanunun 8/4, TCK’nın 52/2-4, 53. maddeleri gereğince mahkumiyetine, mahsuba, TCK’nın 54. maddesi gereğince müsadereye, tüm sanıkların TCK’nın 220/1 ve 7. maddesine aykırılık suçundan beraatleri, sanık ...’nun
+25.11.2008 tarihli 5607 sayılı Kanuna aykırılık, 02.04.2008 tarihli kaçakçılık, sanık ...’nun 25.11.2008 tarihli 5607 sayılı Kanuna aykırılık,
+sanıklar ...., ..., ... ve ...’ün kaçakçılık suçundan beraatlerine
+
+Dosya incelenerek gereği düşünüldü:
+Mahkeme kararındaki ve iddianamedeki nitelendirmeye, katılan ... Müdürlüğünün örgüt suçundan doğrudan zarar görmediği için bu suçtan açılan davaya katılma ve hükmü temyiz hakları bulunmaması nedeniyle temyizin kapsamına, mahkeme kararındaki nitelendirmeye konu kaçakçılık suçunun tebliğnamenin düzenlendiği tarihte yürürlükte bulunan ve ceza miktarı bakımından ağır olan 5607 sayılı Kanunun 3/18. maddesine uygun bulunmasına, 2797 sayılı Yargıtay Kanununa, 6572 sayılı Kanunun 27. maddesi ile eklenen geçici 14. maddesi hükmüne ve Yargıtay Birinci Başkanlık Kurulunun 20.01.2017 tarih ve 2017/1 sayılı kararındaki iş bölümüne göre, işin incelenmesi Yüksek 7. Ceza Dairesine ait olmakla, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE, 22.02.2017 tarihinde oybirliğiyle karar verildi.
