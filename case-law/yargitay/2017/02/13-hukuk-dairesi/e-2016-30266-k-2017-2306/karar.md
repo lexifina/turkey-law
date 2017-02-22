@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2016/30266 E. , 2017/2306 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi (Ticaret Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacılar, davalı ile yapılan 01/12/2009 tarihli sözleşme ile hizmet alım işini yükümlendiklerini, 5510 sayılı kanunun 81. maddesi gereğince hakedişten % 5 tutarında yapılan prim kesintisinin iadesi gerektiğinden 5.557,90 TL.nin kesinti tarihinden ticari faizi ile ödetilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Davacılar ile davalı arasında hizmet sözleşmesi düzenlendiği ihtilafsız olup davacı, hakedişten haksız kesilen tutarın iadesini eldeki dava ile talep etmiştir. Davanın taraflarından olan davacı tacir ise de, davalı tacir olmadığı gibi, dava konusu ihtilaf da TTK'da yer alan mutlak ticari davalardan değildir. Bu itibarla davanın görülmesi gereken mahkeme Asliye Hukuk Mahkemesidir.
+6102 sayılı TTK'nın 6335 sayılı kanunla değişik 5. maddesi uyarınca asliye hukuk mahkemeleri ile ticaret mahkemeleri arasındaki ilişki iş bölümü ilişkisi olmaktan çıkarılıp görev ilişkisine dönüştürülmüştür. Dava, 6335 sayılı Yasa ile değişik 6102 sayılı TTK'nın 5. maddesi hükmünün yürürlüğe girdiği 01/07/2012 tarihinden sonra 9.10.2013 tarihinde açılmıştır. Görev, 6100 sy. HMK'nın 1. maddesi hükmü gereği kamu düzenine ilişkin olduğundan mahkemece yargılamanın her safhasında kendiliğinden gözetilmelidir. Bu durumda mahkemece, davanın asliye hukuk mahkemesinin görevine girdiği gözetilerek görevsizlik kararı verilmesi gerekirken işin esasına girilerek yazılı şekilde hüküm kurulması doğru görülmemiştir.Öyle olunca mahkemece davaya asliye hukuk mahkemesi sıfatıyla bakılması gerekirken Ticaret mahkemesi sıfatıyla karar verilmiş olması usul ve yasaya aykırı olup bozmayı gerektirir.
+2-Bozma nedenine göre, davalının diğer temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda açıklanan 1. bent gereğince temyiz olunan kararın BOZULMASINA, 2. bent gereğince davalının diğer temyiz itirazlarının incelenmesine yer olmadığına, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 22/02/2017 gününde oybirliğiyle karar verildi.
