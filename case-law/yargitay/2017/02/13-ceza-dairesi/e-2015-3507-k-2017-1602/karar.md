@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2015/3507 E. , 2017/1602 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Aşamalarda alınan beyanları arasında çelişki bulunan sanığın 2010 yılına ait Çiftçi Kayıt Sistemine kayıtlı bir çiftçi olup olmadığının, yapılan keşf işlemi sırasında tapu fen bilirkişisinin de hazır edilmesi suretiyle suça konu tarımsal sulama kuyusunun bulunduğu arazinin sanığın ekim yaptığı arazi olup olmadığının, suç tarihinde hangi ürünün yetiştirildiğinin araştırılması ile sanıktan başkaca kişilerin ekim yaptığının tespiti halinde sonucuna göre suç duyurusunda bulunularak kamu davası açıldığı takdirde bu dosya ile birleştirilip yapılacak yargılama sonucunda sanığın ve varsa başka kişilerin hukuki durumlarının tespiti yerine eksik araştırma ile yazılı şekilde karar verilmesi,
+2- Suça konu tarımsal sulama kuyusunda sanığın faaliyette bulunduğunun tespit edilmesi halinde; 02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkındaki Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği hususu gözetilerek, sanığın kurum zararını giderip gidermediği sorularak, gidermediğinin tespiti halinde, öncelikle 31/01/2011 havale tarihli bilirkişi raporu içeriğine göre sanığın suç tarihinde hangi ürünü yetiştirdiği belirlenip ardından sanığa “bilirkişi tarafından tespit edilen vergiler dahil cezasız kaçak kullanım bedeline ilişkin zarar miktarını gidermesi halinde 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+3- Kabule göre de;
+Sanık hakkında verilen kısa süreli hapis cezasının ertelenmesi karşısında; 5237 sayılı TCK'nın 53/1. maddesinin uygulanmasına karar verilmesi suretiyle aynı yasanın 53/4. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 22/02/2017 tarihinde oybirliği ile karar verildi.
