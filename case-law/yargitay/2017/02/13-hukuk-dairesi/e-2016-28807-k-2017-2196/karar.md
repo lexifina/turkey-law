@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2016/28807 E. , 2017/2196 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın usulden reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı ile aralarında 2011 yılında devremülk satış vaadi sözleşmesi imzalandığını, 7.000,00 TL devre mülk bedelinin davalı tarafa ödendiğini, ancak devremülkün taahhüt edilen tarihte teslim edilmediğini ve söz verilenden farklı konumda bir devremülk tahsis edildiğini, bu nedenlerle sözleşmenin feshi ile ödenen bedelin ticari faizi ile iadesi ve şimdilik 1.400,00 TL ceza-i şartın davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın usulden reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dava, devremülk satış vaadi sözleşmesinin feshi ve ödenen bedel ile ceza-i şartın tahsili talebine ilişkindir. Mahkemece, taraflara HMK 121 ve 140/5 maddeleri gereğince delillerini bildirmek üzere süre verilmiş, davacı taraf sözleşme dışındaki dekont ve bilumum delillerini süresinde ibraz etmediğinden davanın usulden reddine karar verilmiştir. 27.04.2016 tarihinde yapılan ön inceleme duruşmasından önce davacı tarafın mahkemeye mazeret dilekçesi sunduğu, mahkemece bu mazeret kabul edilerek tarafların yokluğunda ön inceleme duruşması yapılıp tahkikat aşamasına geçildiği ve davacı tarafa delillerini bildirmek üzere süre verilerek bir sonraki duruşma gününün tebliğ edildiği dosya kapsamından anlaşılmaktadır. Ön inceleme duruşmasında davacı vekilinin mazereti kabul edilip, duruşmanın bir başka güne bırakılmasına karar verildiğine göre; ön inceleme o gün tamamlanmamış, zorunlu sebeple yeni bir duruşma günü tayin edilmiş demektir (HMK md. 140/4). Bu durumda, yasanın ön inceleme duruşmasında yapılmasını öngördüğü işlemlerin (HMK md. 137/1, 140/1-2), mahkemece yeniden belirlenen duruşma gününde tamamlanması gerekecektir. Bu nedenle, artık uyuşmazlık konularını tespit ve tarafları sulhe teşvik gibi ön incelemeye ait işlemlerin 27.04.2016 günlü duruşmada yapılması da söz konusu olamaz. Bu durumda mahkemece, yeniden ön inceleme duruşması için gün verilerek tarafların hazır olduğu oturumda tahkikat aşamasına geçilmesi gerekirken, tarafların hazır olmadığı ve davacı mazeretinin kabul edildiği gün ön inceleme duruşması yapılıp tahkikat aşamasına geçilerek davacı tarafa delillerini sunmak üzere süre verilmesi doğru görülmemiştir. Yukarıda anlatılan hususlar gözetilmeden yazılı şekilde karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA, HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 22/02/2017 gününde oybirliğiyle karar verildi.
