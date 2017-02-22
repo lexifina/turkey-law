@@ -1,0 +1,8 @@
+18. Ceza Dairesi 2015/39049 E. , 2017/1975 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Erteli cezanın aynen infazı
+
+Yerel Mahkemece verilen karar temyiz edilmekle, kararın niteliğine göre dosya görüşüldü:
+Hükümlü hakkındaki kesinleşmiş erteli cezanın infazına ilişkin karar 5275 sayılı Yasanın 98, 101. maddeleri uyarınca itiraza tabi olup temyiz olanağı bulunmadığından hükümlünün temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK'nın 317. maddesi uyarınca REDDİNE, CMK'nın 264. maddesine göre kanun yolunun belirlenemsinde yanılma, başvuranın hakkını ortadan kaldırmayacağından gereğinin mahallinde takdir ve ifası için dosyanın incelenmeksizin karar mahkemesine GERİ GÖNDERİLMESİNE, 22/02/2017 tarihinde oy birliğiyle karar verildi.
