@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2015/1681 E. , 2017/1266 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+I- Sanık ... hakkında verilen hükme ilişen temyiz itirazlarının incelenmesinde;
+5237 sayılı TCK’nun 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılama, toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonucuna uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II-Sanık ... hakkında verilen karara ilişen temyiz itirazlarının incelenemesinde ise;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+5237 sayılı TCK'nun 51/7. maddesinde "hükümlünün deneme süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin" belirtilmesi karşısında; mahkemece "...hükmedilen cezanın infaz kurumunda çektirilmesine” karar verilerek infazı kısıtlayacak şekilde hüküm tesisi,
+Yasaya aykırı; sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususların 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki "...hükmedilen cezanın infaz kurumunda çektirilmesine" ibaresi çıkartılarak yerine "...51/7 maddesi uyarınca ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine.." denilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+III- Sanık ... hakkında verilen hükme ilişen temyiz itirazlarının incelemesine gelince;
+Sanıklardan ...'in soruşturma ve yargılamanın ilk aşamalarında, suça konu hologramı sanık ...'den aldığını beyan etmesine rağmen, sonraki celsede hologramı aldığı kişinin huzurdaki sanık ... olmadığını belirtmesi ve sanık ...'in tüm aşamalarda ...e sahte hologram vermediğini, yapılan sahtecilik ile alakası olmadığını savunması karşısında, diğer sanık ...'in anlatımları arasında çelişki bulunduğu ve giderilemediği cihetle, hangi anlatıma hangi gerekçeyle üstünlük tanındığı, sanığın mahkumiyetine dair delillerin nelerden ibaret olduğu açıklanarak, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiğini gözetilmeden, eksik araştırma ve inceleme ile yazılı şekilde karar verilmesi;
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 22.02.2017 gününde oybirliği ile karar verildi.
