@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/6970 E. , 2017/1066 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "mahkemece, çekişmeli taşınmaz hakkında bilgisi bulunan üç kişilik yerel bilirkişi kurulu ve yöntemince belirlenecek taraf tanıkları ile yeniden keşif yapılarak davacı tarafın yer göstermesi ve teknik bilirkişi yardımı ile dava konusu edilen taşınmaz bölümünün net olarak belirlenmesi, 3402 sayılı Yasa'ya 5831 sayılı Yasa ile eklenen Ek-4. maddesi uyarınca yerel bilirkişi ve tanıklardan, belirlenen çekişmeli taşınmaz bölümünün fiilen hangi tarihten beri kim veya kimler tarafından kullanıldığının, kullanımın ne şekilde sürdürüldüğünün etraflıca sorulup maddi olaylara dayalı olarak açıklattırılması, kullanım konusunda beyanlar arasında doğabilecek çelişkilerin gerektiğinde yüzleştirme yapılmak suretiyle giderilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine çekişmeli 103 ada 10 parsel sayılı taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 23.02.2017 gününde oybirliği ile karar verildi.
