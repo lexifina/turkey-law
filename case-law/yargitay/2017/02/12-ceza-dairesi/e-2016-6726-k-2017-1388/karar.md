@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2016/6726 E. , 2017/1388 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Karar Tarihi : 12.11.2015
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 62, 50/1-a, 52. maddeleri ile CMK'nın 231. maddesi gereğince mahkumiyet hükmünün açıklanması
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Mahkemece 09.01.2014 tarihinde sanık hakkında TCK'nın 179/3-2, 62. maddeleri gereğince 1 ay 20 gün gün hapis cezasından ibaret mahkumiyet hükmünün açıklanmasının geri bırakılmasına karar verildiği, söz konusu kararın 17.01.2014 tarihinde kesinleştiği, denetim süresi içinde sanığın yeniden kasıtlı bir suç işlemesi nedeniyle ... 9. Asliye Ceza Mahkemesi tarafından sanık hakkında TCK'nın 179, 62. maddeleri gereğince 3 ay 10 gün hapis hükmolunduğu, bu ikinci suçtan kurulan mahkumiyet hükmünün suç tarihinin 23.01.2014 olduğunun anlaşıldığı, bunun üzerine mahkemece ilk hükme yönelik dosya yeniden ele alınarak, hükmün açıklanmasına dair kararını kapsayan dosyanın incelenmesinde;
+CMK'nın 231. maddesinin 11. fıkrası uyarınca ancak, kendisine yüklenen yükümlülükleri yerine getiremeyen sanık hakkında durumunun değerlendirilerek, kısmi infaz veya koşulların varlığı halinde TCK'nın 50 ve 51. maddelerinin uygulanması suretiyle yeni bir mahkumiyet hükmü kurulabileceği ve yeniden suç işleyen sanık hakkında, daha önce verilen hükmün aynen açıklanmasına karar verilmesi gerekirken hükmolunan hapis cezasının yasal zorunluluk bulunmadığı halde adli para cezasına çevrilmesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, delillerin eksik değerlendirildiğine ilişkin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak;
+Sanık hakkında hükmolunan adli para cezasının ödenmemesi halinde hapse çevrileceği ihtarı yapılmaması;
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükme ''TCK'nın 52/4. maddesi gereğince ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına'' ibaresinin eklenmesi suretiyle sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 23.02.2017 tarihinde oybirliğiyle karar verildi.
