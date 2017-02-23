@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/12679 E. , 2017/6565 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dolandırıcılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+6572 sayılı Kanunun 27. maddesi ile 2797 sayılı ... Kanununa eklenen Geçici 14. madde uyarınca yeniden oluşturulan ... Birinci Başkanlık Kurulu tarafından kabul edilerek 22.01.2015 gün ve 29244 sayılı Resmi Gazetede yayımlanıp 02.02.2015 tarihinde yürürlüğe giren 19.01.2015 gün ve 2015/8 sayılı işbölümü kararının "... Ceza Daireleri İşbölümü Ortak Hükümler" bölümünde de; "Daireler arasında iş bölümünün belirlenmesinde 28.06.2014 tarihinden önce düzenlenen tebliğnameler bakımından iddianame veya iddianame yerine geçen belgedeki nitelendirmeye göre görevli daire belirlenir. Bu tarihten sonra düzenlenen tebliğnameler bakımından mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda da iddianame veya iddianame yerine geçen belgelerdeki nitelendirme esas alınır" hükmü kabul edilmiştir.
+İncelenen dosya içeriğine göre; Katılana ait bulunan ..... hesabından yabancı para vadeli tutarın kapatılarak, katılan adına aynı bankanın başka bir şubesi nezdinde açılan döviz tevdiat hesabına paranın aktarıldığı, bu hesaptan dövizin satış yapılmak suretiyle bozdurulan paranın bu kez katılanın başka bir şubesinde bulunan kredili mevduat hesabına aktarıldığı, sonrasında katılanın ..... hesabında oluşan 7.390,00 TL paranın, ilgili bankanın internet bankacılığı sistemi olan ......kullanılarak internet ortamında müşteri numarası ve şifresi ele geçirilmek ve kullanılmak suretiyle, sanık ...’ün ...... Şubesi nezdindeki hesabına havale edilip,mevcut paranın sanık tarafından çekildiği iddia edilen olayda, eylemin 5237 sayılı TCK'nın 244/4 maddesine göre bilişim suçu kapsamında olduğu anlaşılmakla,
+İddianamedeki anlatım ve tebliğname tarihine göre, ... Kanunu'nun Değişik 14. maddesi gereğince temyiz incelemesi Yüksek (8.) Ceza Dairesi'nin görevi dâhilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye TEVDİİNE, 23.02.2017 tarihinde oy birliğiyle karar verildi.
