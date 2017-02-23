@@ -1,0 +1,14 @@
+16. Ceza Dairesi 2017/481 E. , 2017/1034 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahla terör örgütüne silah sağlama
+Hüküm : TCK’nın 315/1, 53/1, 58/9, 63 ve 3713 sayılı Kanunun 5/1 maddeleri gereğince mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1-TCK'nın 315. maddesinde tanımlanan suç, örgüte yardımın özel bir şekli olup devlet güvenliğine, toprak bütünlüğüne, anayasal düzene ve bu düzenin işleyişine karşı suçları işlemek için kurulan silahlı örgütlerin faaliyetlerinde kullanılmak üzere bunların amaçlarını bilerek, üretmek, satın almak ve ülkeye sokmak suretiyle silah, cephane veya nitelik ve nicelik yönünden vahim olan benzeri maddelerin temin edilmesi, nakledilmesi veya depolanması bağımsız suç olarak düzenlenmiştir. Suçun oluşması için failin, örgütün hiyerarşik yapısına dahil olmaksızın, örgüt faaliyetlerinde kullanılacağını bilerek yukarıda sayılan seçimlik hareketlerden birisini gerçekleştirmesi gerekmektedir.
+Tüm dosya kapsamı, sanık beyanı ve uyap kayıtlarının incelenmesinden Mersin 2. Çocuk Mahkemesinin 2010/562 Esas ve 2010/494 Esas sayılı dosyaları ile Mersin 1.Çocuk Mahkemesinin 2010/485 Esas sayılı dosyaları nazara alındığında sanığın terör örgütü içerisinde aktif bir şekilde faaliyet gösterdiği, örgüt adına suçlar işlediği, eylemlerinde yoğunluk, süreklilik ve çeşitlilik bulunduğu bu şekilde örgütün hiyerarşik yapısına dahil üyesi olduğu anlaşılmakla, eyleminin silahlı terör örgütü üyesi olmak ve tehlikeli maddelerin izinsiz olarak bulundurulması suçlarını oluşturacağı gözetilerek, TCK'nın 61/1. maddesinde gösterilen ölçütler nazara alınmak suretiyle aynı Kanunun 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla
+orantılı olacak şekilde, suçun işleniş biçimi, işlendiği yer ve zaman, meydana gelen tehlikenin ağırlığı göz önünde bulundurularak alt sınırdan uzaklaşılmak suretiyle TCK’nın 314/2 ve ayrıca TCK'nın 174/1, 3713 sayılı Kanunun 5 maddesi yollaması ile 174/2 maddelerince cezalandırılması gerektiği düşünülmeden suç vasfında düşülen yanılgı sonucu yazılı şekilde karar verilmesi,
+2-Kabul ve uygulamaya göre ise;
+a)Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 esas, 2015/85 karar sayılı iptal kararı ile TCK'nın 53/1. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+b)Silahlı terör örgütü mensubu olduğuna ilişkin bir kabul bulunmayan sanık hakkında 5237 sayılı TCK'nın 58/9. madde hükmünün uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı BOZULMASINA, CMUK'nın 326/son maddesi uyarınca ceza miktarı yönünden kazanılmış hakkının saklı tutulmasına, 23.02.2017 tarihinde oybirliğiyle karar verildi.
