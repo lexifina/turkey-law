@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2015/11646 E. , 2017/1472 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Davacı vekili, ... ili, ... ilçesi, ... köyü İnlerüstü mevkiinde ..., ..., ... ve ... sayılı parsellerin arasında bulunan ve kırk yılı aşkın bir süredir ...'ın zilyet ve tasarrufunda tarım arazisi olarak kullanılan yaklaşık 22.500 m2 miktarındaki tapulama harici vasfındaki taşınmazın 01/01/2011 tarihinde zilyetlik devir sözleşmesi uyarınca müvekkiline devredildiğini, satın aldığı tarihten beri davacı tarafından zirai amaçla kullanıldığını, gerek Hazinenin gerekse köy hükmi şahsiyetinin bu yerle hiçbir alakası bulunmadığını belirterek tapulama sırasında tescil harici bırakılan dava konusu yerin zilyetlik nedeniyle davacı adına tapuya kayıt ve tesciline karar verilmesini talep etmiştir. Hazine yargılama sırasında Medeni Kanunun 713/6. maddesi gereğince taşınmazın (B) harfi gösterilen bölümünün orman niteliği ile olmak üzere tamamının Hazine adına tescilini istemiştir.
+Mahkemece, TMK'nın 713. maddesinde belirtilen şartlar gerçekleşmediğinden davanın reddine, ... ili, ... ilçesi, ... köyü, ... mevkii, ..., ..., ... ve ... parseller arasındaki davaya konu tapulama harici yerin Fen Bilirkişisi ...'ın 18/02/2014 tarihli rapor ve krokisinde (A) harfi ile gösterilen 10627.43 m2'lik kısmının ham toprak vasfıyla Hazine adına, (B) harfi ile gösterilen 3105.40 m2'lik kısmının orman vasfıyla Hazine adına kayıt ve tesciline karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medenî Kanunun 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 1949 yılında 3116 sayılı Kanuna göre yapılmıştır. 1995 yılında aplikasyon ve 2/B madde uygulaması yapılmıştır. 1977 yılında genel arazi kadastrosu yapılmış, taşınmaz tapulama harici bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 23/02/2017 gününde oy birliği ile karar verildi.
