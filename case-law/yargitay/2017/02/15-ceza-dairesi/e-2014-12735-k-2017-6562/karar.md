@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/12735 E. , 2017/6562 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan sanığın beraatine ilişkin hüküm, katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın bilişim sistemini aracı kılarak aldatıcı reklamla orjinal Iphone 4S telefonu sattığından bahisle bu niteliklere sahip olmayan cep telefonunu katılana göndermek suretiyle nitelikli dolandırıcılık suçunu işlediği iddia edilen olayda;
+Sanığın internet sitesinde verdiği " Iphone'm yok diye üzülmeyin IPHONE büyük kampanya, herkes kullansın,...... TL yerine sadece 499-TL iki yıl garantili stoklarla sınırlıdır, çok para ödemeden sizde ...... sahibi olabilirsiniz" şeklinde ... telefonun görüntüsünü ve özelliklerini yayınladığı ilan sonucunda, katılanın ilana inanarak sipariş verdiği, sanığın orjinal olmayan ve ..... özelliklerini taşımayan telofonu posta ile ödemeli olarak katılana gönderdiği, katılanın 500 TL ödeyerek bu telefonu teslim aldığında ....... marka cep telefonu yerine bu telefona ait kasasının geçirildiği başka bir telefon olduğunu anladığı, sanık savunmasında, ilanda telefonun orjinal olmadığını belirttiği şeklindeki ifadesine karşın, ilanda böyle bir uyarının görülmediği ve bu ilanın nitelikli bir yalan içerdiği, alınan bilirkişi raporunda da sözkonusu telefonun orjinalinin taklidi olarak emitasyon cep telefonu olduğunun ayrıca imei numarasının klonlanmış yani kullanılmayan başka bir telefona ait imei numarası olduğun bildirildiği, sanığın bu suretle üzerine atılı nitelikli dolandırıcılık suçunun işlediği, katılanın şikayeti üzerine sanığın para iadesinin TCK.nun 168 maddesi kapsamında değerlendirilmesi gerektiği gözetilmeden, eksik inceleme ve yetersiz gerekçe ile yazılı şekilde hüküm verilmesi,
+Kanuna aykırı olup, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan bu sebeplerden dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.un 321.maddesi uyarınca hükmün BOZULMASINA, 23.02.2017 tarihinde oybirliğiyle karar verildi.
