@@ -1,0 +1,8 @@
+13. Ceza Dairesi 2016/3343 E. , 2017/1722 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Temyiz isteminin reddi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Ankara 4. Asliye Ceza Mahkemesi'nin 15/11/2007 gün ve 2007/774-1039 sayılı kararı ile sanığın hırsızlık ve mala zarar verme suçlarından TCK'nın 142/1-b,143, 151/1. maddelerinden cezalandırılmasına karar verildiği, kararın sanık müdafii tarafından temyizi üzerine Dairemizin 27/12/2012 tarih esas 2011/25381 Esas ve 2012/28602 Karar sayılı ilamı ile hırsızlık suçundan verilen hükmün düzeltilerek onanmasına, mala zarar verme suçundan kurulan hükmün bozulmasına karar verildiği ve yeniden yapılan yargılama sonucunda Ankara 4. Asliye Ceza Mahkemesi'nin 26/12/2013 gün ve 2013/194-1260 sayılı kararı ile mala zarar verme suçundan beraatine karar verildiği ve kararın 03/01/2014 tarihinde kesinleştiği, sanığın Yargıtay incelemesinden geçen hırsızlık suçundan kurulan hüküm hakkında yeniden temyiz isteğinde bulunduğunun anlaşılması karşısında; sanığın yokluğunda verilen hükmü, 1412 sayılı CMUK'nun 310/1 maddesinde öngörülen 1 haftalık yasal süre geçtikten sonra temyiz ettiğinin anlaşılması karşısında; sanığın 15.11.2007 tarihli karara yönelik temyiz isteminin süresinde olmaması nedeniyle, mahkemece verilen temyiz isteminin reddine ilişkin 16.09.2014 tarihli, 2013/194 Esas ve 2013/1260 Karar sayılı ek kararında bir isabetsizlik görülmediğinden, bu karara yönelik sanığın temyiz itirazının reddiyle, temyiz isteminin reddine dair kararın ONANMASINA, 23/02/2017 tarihinde oybirliği ile karar verildi.
