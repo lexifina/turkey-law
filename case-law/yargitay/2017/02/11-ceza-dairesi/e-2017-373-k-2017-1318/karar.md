@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/373 E. , 2017/1318 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : İİK'nun 331. maddesine muhalefet etmek
+HÜKÜM : Beraat, direnme
+
+02.12.2016 gün ve 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 38. maddesi ile 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanuna; "(1) Bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlarla ilgili Yargıtay ceza daireleri tarafından verilen bozma kararları üzerine mahkemelerce verilen direnme kararları, kararına direnilen daireye gönderilir. (2) Bu Kanunun yürürlüğe girdiği tarih itibarıyla Yargıtay Ceza Genel Kurulunda bulunan dosyalar kararına direnilen daireye gönderilir. (3) Daire, mümkün olan en kısa sürede direnme kararını inceler ve yerinde görürse kararını düzeltir; görmezse dosyayı Yargıtay Ceza Genel Kuruluna gönderir" biçiminde geçici 10. madde eklenerek direnme üzerine gelen, halen Ceza Genel Kurulunda bulunan ve henüz karara bağlanmamış olan dosyaların da kararına direnilen daireye gönderileceğinin belirtilmiş olması nedeniyle, Yargıtay Ceza Genel Kurulu'nca Dairemize gönderilen dosya yeniden okunarak gereği görüşülüp düşünüldü;
+Yerel mahkemenin 06.05.2015 tarih ve 2015/148 Esas, 2015/380 sayılı kararının direnme kararı niteliğinde olmadığı, ilk hükümde yer almayan, Daire denetiminden geçmeyen yeni ve değişik gerekçeyle hüküm kurulmuş olması nedeniyle yeni hüküm kabul edilerek yapılan incelemede;
+Yüklenen suçun yasal unsurları itibariyle oluşmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan müşteki vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 23.02.2017 gününde oybirliğiyle karar verildi.
