@@ -1,0 +1,3 @@
+5. Ceza Dairesi 2016/10876 E. , 2017/666 K.
+
+"İçtihat Metni"Erzincan Sulh Ceza Hakimliğinin 2016/2268 Değişik İş sayılı dosyasının 20/07/2016 tarihi itibariyle ... Bölge Adliye Mahkemesine gönderilmesi gerekirken sehven Yargıtay C.Başsavcılığına gönderildiğini, bu nedenle dosyanın iade edildiğini belirtir Yargıtay Cumhuriyet Başsavcılığının 06/12/2016 tarih ve 5-2016-385712 sayılı yazısının Erzincan Sulh Ceza Hakimliğine hitaben yazıldığı halde zuhulen Dairemize gönderildiği anlaşılmakla, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23/02/2017 tarihinde oybirliğiyle karar verildi.
