@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2016/14727 E. , 2017/1465 K.
+
+"İçtihat Metni"MAHKEMESİ : Kadastro Mahkemesi
+
+Taraflar arasında görülen tapu iptali ve tescil davası sonucu mahkemece verilen hükmün Dairemizce bozulması üzerine, verilen direnme kararına ilişkin dava dosyası 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Kanunun geçici 4/1. maddesi uyarınca Dairemize gönderilmiş olmakla, dosyadaki kağıtlar okundu gereği görüşülüp, düşünüldü:
+
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+1-30.03.2014 tarihinde yürürlüğe giren 6360 sayılı Kanunla ... Büyükşehir Belediyesinin sınırları il mülkî sınırları olarak genişletilmiş; bu sınırlar içinde kalan köy ve beldelerin tüzel kişilikleri sona ererek bağlı bulundukları ilçe belediyelerine mahalle olarak katılmışlardır. Bu nedenle, büyükşehir sınırları içinde yer alan ... Köyünün Tüzel Kişiliği sona ermiş olduğundan çekişmeli taşınmazların içinde bulunduğu Belediye Başkanlığı ile ... Büyükşehir Belediye Başkanlığına ve ... ada ... parselin zilyedi olan ... oğlu ...'e gerekçeli karar ile temyiz dilekçelerinin Tebligat Kanuna uygun olarak tebliğ edilmesi, temyiz için gerekli yasal süresinin beklenmesi,
+2-... ada ..., ..., ..., ..., ... ve ... parsel sayılı taşınmazların kadastro tespit tutanakları var ise dayanak belgeleri, davalı iseler davalı olduklarını belirtir tutanak suretleri, kesinleşmiş iseler tapu kayıtlarının tapu müdürlüğünden istenmesi,
+3- Dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek keşif sırasında uygulandığı belirtilen 1959 tarihli orijinal-renkli (renkli fotokopi) memleket haritasının ve 1956 tarihli hava fotoğrafının ölçeklerini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ve hava fotoğrafı ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, ... ada ... parsel sayılı taşınmazın konumunu çevre parsellerle birlikte memleket haritası ve hava fotoğrafı üzerinde gösterecekleri ayrıca hava fotoğrafı, kadastro paftası ile çakıştırılıp stereoskop aletiyle incelenerek, 102 ada 142 parselin üzerinde neler gözüktüğünü (bitki örtüsü, ağaçların cinsi, sayısı, yaşı, kapalılık oranı vb) belirtir şekilde müşterek imzalı rapor kendilerinden alınarak dosya içine konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksikliklerin giderilmesi için dosyanın Yerel MAHKEMEYE GÖNDERİLMESİNE 23.02.2017 günü oybirliğiyle karar verildi.
