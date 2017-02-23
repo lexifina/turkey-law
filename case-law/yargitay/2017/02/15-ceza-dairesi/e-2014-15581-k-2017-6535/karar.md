@@ -1,0 +1,17 @@
+15. Ceza Dairesi 2014/15581 E. , 2017/6535 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : a-TCK'nın 158/1-f-son, 62, 52/2-4, 53/1-3 maddeleri gereğince mahkumiyet
+b-TCK'nın 204/1, 62, 53/1-3 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın katılan .....'den satın aldığı malzeme karşılığı olarak suça konu tamamen sahte olarak üretilmiş çeki vermek suretiyle üzerine atılı resmi evrakta sahtecilik ve nitelikli dolandırıcılık suçlarını işlediğinin kabul edildiği olayda mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+1-Resmi evrakta sahtecilik suçundan verilen hükme yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın eksik inceleme ile karar verildiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA,
+2-Dolandırıcılık suçundan verilen hükme yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın eksik inceleme ile karar verildiğine ilişkin temyiz itirazlarının reddine, ancak;
+Nitelikli dolandırıcılık suçuna ilişkin olarak; adli para cezası belirlenirken tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı kanunun 52.maddesi uyarınca,20-100 TL arasında takdir olunacak miktarın çarpılması suretiyle tespit edilmesi gerektiği gözetilmeden 5275 sayılı Kanunun 106.maddesinde öngörülen adli para cezası yerine çektirilecek hapis cezası süresinin belirlenmesi açısından, infazda tereddüt oluşturacak şekilde doğrudan elde olunan haksız yararın iki katı esas alınmak suretiyle ceza tayini,
+
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8. maddesi uyarınca uygulanması gereken CMUK'nın 321. maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün B/1-2-3 parağraflarının tamamen hükümden çıkarılmasına, bunların yerine 'Sanık ...' in suçu işleyiş biçimi, suçun işlendiği zaman ve yer, sanıktaki kastın ağırlığı nazara alınarak nitelikli dolandırıcılık suçunu işlediği sabit görüldüğünden, eylemine uyan 5237 Sayılı TCK’nun 158/1-f-son maddesi gereğince asgari hadden ayrılmayı gerektirir haklı bir sebep bulunmadığından takdiren sanığın 3 yıl hapis ve 1170 gün adli para cezası ile cezalandırılmasına,
+Sanığın yargılama sürecindeki davranışları lehine takdiri hafifletici neden kabul edilerek, 5237 sayılı TCK’nun 62/1 maddesi gereğince cezasından takdiren 1/6 oranında indirimi yapılarak, sanığın 2 yıl 6 ay hapis ve 975 gün adli para cezası ile cezalandırılmasına, aynı kanunun 52/2 maddesi gereğince günlüğü 20.00 TL 'den hesap edilmek üzere sonuç olarak 19.500 TL adli para cezası ile cezalandırılmasına” ibarelerinin eklenmesine, sair hususların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 23/02/2017 tarihinde oybirliği ile karar verildi.
