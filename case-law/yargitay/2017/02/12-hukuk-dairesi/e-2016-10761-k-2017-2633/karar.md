@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2016/10761 E. , 2017/2633 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklının, icra mahkemesine başvurusunda; 4562 sayılı Organize Sanayi Bölgeleri Kanunu'nun 15/3. maddesi gereğince, taşınmazın icra yolu ile satışı neticesinde öncelikle Organize Sanayi Bölgesi alacaklarının ödendiğini, borcu ödeme yükümlülüğünün bulunmadığını ileri sürerek memurluk işleminin iptaline karar verilmesini talep ettiği, mahkemece şikayetin reddine karar verildiği görülmektedir.
+İİK'nun 140. maddesi gereğince; “Satış tutarı bütün alacaklıların alacağını tamamen ödemeye yetmezse icra dairesi alacaklıların bir sıra cetvelini yapar.” Sıra cetvelini düzenleme yetkisi ilk haczi koyan icra dairesine aittir.
+İİK'nun 100. maddesi gereğince, borçluya ait paranın veya satılan malın tutarı vezneye girinceye kadar birden fazla alacaklı tarafından haciz konulması halinde, anılan madde hükmü gereği icra müdürlüğünce derece kararı yapılması gerekir. Derece kararının yapılması için mutlaka satış sonucu para elde edilmesi zorunlu değildir.
+Somut olayda satışı yapılan taşınmaz üzerinde hacizler ve taşınmaza ait başkaca borçlar da bulunduğuna göre, tarafların iddialarının yapılacak sıra cetvelinde tartışılması mümkün olacağından, icra müdürlüğünce sıra cetveli yapılması ve ilgililere, sıra cetvelindeki alacak miktarı ve sıraya yönelik itirazlarını ileri sürme imkanı verilmesi gerekir.
+O halde, mahkemece, taşınmaz üzerinde, ipoteğin dışında birden fazla haciz ve başkaca borçlar da bulunması ve ihale bedelinin alacakları karşılamaması nedeniyle, İİK'nun 140. maddesi gereğince icra müdürlüğünce sıra cetveli yapılmasına karar verilmesi gerekirken, yazılı gerekçe ile şikayetin reddi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 24.02.2017 gününde oybirliğiyle karar verildi.
