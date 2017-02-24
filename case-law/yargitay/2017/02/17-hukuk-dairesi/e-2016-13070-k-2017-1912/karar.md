@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2016/13070 E. , 2017/1912 K.
+
+"İçtihat Metni"Davacılar ..., ..., ..., ... ile davalılar ..., ... Sigorta A.Ş., ....A.Ş Şube Müdürlüğü aralarındaki dava hakkında ... 1.Asliye Hukuk Mahkemesinden verilen 31.12.2013 gün ve 2008/12 2013/593 sayılı hükmün Dairenin 8.3.2016 gün ve 2014/6920 2016/2920 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davacılar vekili ve davalı....Emeklilik A.Ş vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 275,00 TL para cezasının davacılardan, 275,00 TL para cezasının da davalı ...... Emeklilik A.Ş'nden alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 4,60'er TL kalan red harçlarının karar düzeltme isteyen davacılar ve davalı... Emeklilik A.Ş'den alınmasına 24.2.2017 tarihinde oybirliğiyle karar verildi.
