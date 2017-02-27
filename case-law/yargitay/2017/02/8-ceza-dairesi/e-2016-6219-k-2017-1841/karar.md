@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2016/6219 E. , 2017/1841 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 02.03.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 15/1. madde ve fıkrası uyarınca hükümlülüğüne dair; AYDIN 2. Asliye Ceza Mahkemesinin 08.07.2014 gün ve 2014/202 esas, 2014/289 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık vasisi tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Emanetin 2008/1738 sırasında kayıtlı bıçağın müsaderesi hususunda mahallinde her zaman bir karar verilmesi mümkün görülmüş; denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında açıklanan hükümde, CMK.nun 231/11. madde ve fıkrasına aykırı olarak, hapis cezasının adli para cezasına çevrilmesine karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yerinde görülmeyen sair temyiz itirazlarının reddine;
+Adli para cezası bakımından 6545 sayılı Yasa ile değişik 5275 sayılı Yasanın 106. maddesi uyarınca ödenmeyen adli para cezasının hapse çevrileceği hususunun ihtar edilmesine karar verilmesi suretiyle infaz yetkisinin kısıtlanması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümden “ödenmeyen adli para cezasının hapse çevrilmesine” ilişkin kısımların çıkarılması suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 27.02.2017 gününde oybirliğiyle karar verildi.
