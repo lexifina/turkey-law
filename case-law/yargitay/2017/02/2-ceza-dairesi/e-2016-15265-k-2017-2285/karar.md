@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2016/15265 E. , 2017/2285 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+11.11.2008 tarihli kaçak elektrik tespit tutanağında, kuruma kaydı olmayan sayaçtan abonesiz olarak tüketim yapıldığının belirtilmesi karşısında, kuruma kaydı bulunmayan sayacın kullanıcı tarafından istenildiği zaman değiştirilmesinin mümkün olduğu da dikkate alındığında, karşılıksız yararlanma kastının bulunup bulunmadığı yönünden, sanığın suça konu adreste hangi tarihler arasında oturduğu, sayacı ne kadar süredir kullandığı araştırılarak kaçak kullanım süresi belirlendikten sonra, kayıtlı olmayan sayacın kullanıldığı süreye ve evdeki kurulu güce göre kaçak elektrik tespit tutanağında belirtilen endeks değerinin uyumlu olup olmadığı ve sayaca herhangi bir müdahalenin bulunup bulunmadığı konusunda bilirkişiden rapor alınıp, sanığın karşılıksız yararlanma kastıyla hareket edip etmediği belirlenerek sonucuna göre suçunun sübutu halinde katılan kurum tarafından dosyaya ibraz olunan 25.01.2013 tarihli yazı içeriğine göre tahakkuk olunan kaçak elektrik bedelini ödemediği anlaşılan sanığa, 02/07/2012 tarihinde kabul edilip 28344 sayılı Resmi Gazete'de yayımlanan ve 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı Kanun'un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri gereğince bilirkişi tarafından hesaplanacak olan kurumun cezasız ve vergisiz gerçek zararını gidermesi halinde, 6352 sayılı Yasa'nın geçici 2/2. maddesi gereğince ceza verilmesine yer olmadığına karar verileceğine dair bildirimde bulunularak sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, kurumun bildirdiği zarar miktarı üzerinden bildirim yapılmak suretiyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, 27/02/2017 gününde oybirliğiyle karar verildi.
