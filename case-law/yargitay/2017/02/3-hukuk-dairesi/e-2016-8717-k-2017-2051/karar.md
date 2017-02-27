@@ -1,0 +1,17 @@
+3. Hukuk Dairesi 2016/8717 E. , 2017/2051 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki vasiyetnamenin iptali davasının mahkemece yapılan yargılaması sonucunda, davanın reddine/açılmamış sayılmasına yönelik olarak verilen hükmün, süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacılar vekili; müvekkillerinin murisi ...'nin 01.10.1993 tarihli el yazılı bir vasiyetname hazırladığını, vasiyetnamenin açılmasına ilişkin davada kendilerine iptal davası açmak için süre verildiğini, bu vasiyetname ile mirasçılarından ... ve ...'ı verasetinden mahrum ettiğini belirterek tüm mallarını davalılara bıraktığını, oysa vasiyetnamenin el yazılı vasiyetname şartlarını taşımadığı, murisin imzasının olmadığını, murisin asıl arzusunun ölünceye kadar bakma sözleşmesi yapmak olduğunu, murisin başka mirasçısı olmadığını düşündüğünü, vasiyete konu taşınmazlardan birini daha sonra bir yeğenine sattığını iddia ederek vasiyetnamenin iptalini talep ve dava etmiştir.
+Davalılar vekili; vasiyetnamenin tüm şartları taşıdığını, murisin imzasını ismini yazarak attığını, murisin amacının vasiyetnamenin amacını açıklamak olduğu yoksa ölünceye kadar bakım sözleşmesi yapmak olmadığını, mirasçıların aile hukukundan doğan yükümlülüklerini yerine getirmedikleri için mirasçılıktan çıkarıldıklarını savunarak davanın reddini dilemiştir.
+Mahkemece; davacılar vasiyetnamenin şekil şartına uygun olmadığını iddia etmişlerse de, murisin imzasını adı ve soyadını yazmak şeklinde attığının anlaşıldığı, diğer iddiaların da ispatlanamadığı gerekçesi ile davanın reddine karar verilmiş hüküm davacılar vekili tarafından temyiz edilmiştir.
+Dava vasiyetnamenin iptali istemine ilişkindir.
+TMK 538.maddesinde, el yazılı vasiyetnamenin yapıldığı yıl, ay ve gün gösterilerek başından sonuna kadar mirasbırakanın el yazısıyla yazılmış ve imzalanmış olması zorunludur.
+TMK.nun 538. maddesindeki öngörülen ilkeler geçerlilik şartıdır. Bunlardan birinin eksikliği vasiyetnameyi geçersiz kılar.
+Somut olayda; davaya konu vasiyetname, mirasbırakan ...tarafından 10.01.1993 tarihinde hazırlanmış olup,söz konusu vasiyetnameye mirasbırakanın isim ve soy ismini yazdığı ancak vasiyetnamenin mirasbırakan tarafıdan imzalanmadığı anlaşılmaktadır. Her ne kadar, davalılar 10.01.1993 tarihli el yazılı vasiyetnameyi , mirasbırakanın adı ve soyadını yazmak suretiyle imzaladığını ve hüküm ifade edeceğini ileri sürmüş ise de,davacılar tarafından mahkemeye ibraz edilen ,mirasbırakan ...'ye ait vekaletnamede mirasbırakanın imzasını ad ve soyad yazmak suretiyle atmadığı anlaşılmaktadır.
+O halde, mahkemece; 10.01.1993 tarihli vasiyetnamede mirasbırakanın imzasının bulunmadığı, el yazısı ile düzenlenen vasiyetnamenin mirasbırakan tarafından imzalanmış olmasının zorunlu olduğu gözetilerek, davanın kabulü ile vasiyetnamenin iptaline karar verilmesi gerekirken; yanılgılı değerlendirme ile yazılı şekilde davanın reddine ilişkin hüküm tesisi doğru görülmemiş, bozmayı gerektirmiştir.
+SONUÇ; Yukarıda açıklanan nedenlerle hükmün davacılar yararına BOZULMASINA, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK'nun 440.maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içerisinde karar düzeltme yolu açık olmak üzere, 27.02.2017 tarihinde oybirliğiyle karar verildi.
