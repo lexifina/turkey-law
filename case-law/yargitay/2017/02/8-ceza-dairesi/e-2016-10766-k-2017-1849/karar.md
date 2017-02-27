@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2016/10766 E. , 2017/1849 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık, genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etmek, hakaret ve tehdit suçlarından sanık ... hakkında 15.03.2012 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1., 5237 sayılı TCK.nun 170/1-c, 125/3-a ve 106/1. maddeleri ve fıkraları uyarınca hükümlülüğüne ve müsadereye dair; SAMSUN 3. Asliye Ceza Mahkemesinin 27.11.2014 gün ve 2014/464 esas, 2014/490 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Sanık hakkında 6136 sayılı Yasaya aykırılık, tehdit ve genel güvenliği kasten tehlikeye düşürecek şekilde ateş etmek ve kamu görevlisine hakaret suçlarından kurulan hükümlere yönelik temyiz incelemesinde;
+Yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- Ceza Genel Kurulu'nun 09.02.2016 tarih ve 2014/71 esas, 2016/42 karar sayılı ilamı da gözetildiğinde, bozmadan önce verilen 29.03.2007 tarihli kararda hükmedilen hapis cezalarının TCK.nun 51. maddesine göre ertelenmesine karar verildiği, bu kararın da sanık müdafi tarafından temyiz edildiği gözetilmeden, bozma sonrası verilen mahkumiyet hükmünde hapis cezalarının ertelenmesine karar verilmemesi suretiyle CMUK.nun 326/son maddesinde yer alan kazanılmış hak kuralının ihlal edilmesi,
+2- Genel güvenliği kasten tehlikeye sokmak suçundan kurulan hükümde; sanık hakkında TCK.nun 170/1-c maddesi uyarınca hükmedilen 6 ay hapis cezasından, TCK.nun 62/1 maddesi uyarınca 1/6 oranında indirim yapılması sonucu 5 ay yerine, 5 ay 7 gün hapis cezasına hükmedilmesi suretiyle fazla ceza tayini,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321 maddesi gereğince BOZULMASINA, 27.02.2017 gününde oybirliğiyle karar verildi.
