@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2016/10348 E. , 2017/1828 K.
+
+"İçtihat Metni"
+6136 sayılı Yasaya aykırılık ve genel güvenliği kasten tehlikeye sokacak şekilde ateş etme suçlarından sanık ... hakkında 29.07.2010 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. İle 5237 sayılı TCK.nun 170/1-c maddeleri ve fıkraları uyarınca hükümlülüğüne dair; TRABZON 2. Asliye Ceza Mahkemesinin 10.06.2016 gün ve 2015/693 esas, 2016/402 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+I- Sanık hakkında 6136 sayılı Yasaya aykırı davranma suçundan kurulan hükme yönelik temyiz incelemesinde;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin lehe hükümlerin uygulanmadığına ilişkin ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün oybirliğiyle ONANMASINA,
+II- Genel güvenliği kasten tehlikeye sokma suçundan kurulan hükme yönelik temyiz incelemesinde;
+Oluşa ve tüm dosya kapsamına göre; sanığın olay günü yaşadığı tartışmanın devamında tabanca ile 3 el havaya ateş ettiği somut olayda, sanığın eyleminin belli bir kişiye yönelik olması nedeniyle TCK.nun 106/2-a madde ve fıkrası kapsamında silahla tehdit suçunu oluşturduğu gözetilmeden, yazılı şekilde genel güvenliğin kasten tehlikeye sokulması suçundan mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. ve 326. maddeleri gereğince ceza miktarı bakımından kazanılmış hakları saklı kalmak kaydıyla BOZULMASINA, 27.02.2017 gününde oybirliğiyle karar verildi.
