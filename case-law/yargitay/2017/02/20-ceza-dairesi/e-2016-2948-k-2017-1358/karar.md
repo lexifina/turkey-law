@@ -1,0 +1,16 @@
+20. Ceza Dairesi 2016/2948 E. , 2017/1358 K.
+
+"İçtihat Metni"
+Yüksek Adalet Bakanlığı'nın, kullanmak için uyuşturucu madde bulundurma suçundan hükümlü ... hakkında Küçükçekmece 16. Asliye Ceza Mahkemesinin 23/12/2015 tarihinde 2010/227 esas, 2011/97 karar sayılı ile verilen kamu davasının düşürülmesine ilişkin ek kararın kanun yararına bozulmasına ilişkin talebi üzerine, Yargıtay Cumhuriyet Başsavcılığı’nca 21/11/2016 tarihli ihbar yazısı ekinde dosyanın dairemize gönderildiği anlaşıldı.
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Küçükçekmece (kapatılan) 3. Sulh Ceza Mahkemesinin 26/05/2011 tarihli ve 2010/1153 esas, 2011/738 karar sayılı kararıyla hükümlü hakkında vermiş olduğu TCK'nın 191/1. maddesi gereğince 1 yıl hapis cezasına, ayrıca aynı Kanun'un 191/2. maddesi gereğince tedavi ve denetimli serbestlik tedbirine tabi tutulmasına ilişkin hükmün kesinleştiği; tedavi ve denetimli serbestlik tedbirinin gereklerini yerine getirmesi üzerine, Küçükçekmece 16. Asliye Ceza Mahkemesinin 25/12/2015 tarihli ve 2010/1153 esas ve 2011/738 karar sayılı ek karar ile hükümlünün tedavi ve denetimli serbestlik tedbirine uyduğu gerekçesiyle TCK'nın 191/5. maddesi gereğince açılan kamu davasının düşürülmesine karar verildiği anlaşılmıştır.
+Kanun yararına bozma talebi ve ihbar yazısında,
+"1- Sanık hakkında verilen 23/12/2015 tarihli düşme kararından önce, 28/06/2014 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6545 sayılı Kanun ile 5237 sayılı Kanun'un 191. maddesinde değişiklik yapıldığı cihetle sanığın hukuki durumunun yeniden belirlenmesi gerektiği gözetilmeksizin yazılı şekilde karar verilmesinde,
+2-5237 sayılı Türk Ceza Kanunu’nun 191/7. maddesi uyarınca, sanığın tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması hâlinde mahkûm olduğu cezanın infaz edilmiş sayılacağı ve Cumhuriyet savcılığınca sadece yerine getirme fişi tanzim edilmesi gerektiği gözetilmeden, sanığın tedavi ve denetimli serbestlik tedbirine uyduğundan bahisle kamu davasının düşürülmesine karar verilmesinde, isabet görülmemiştir’’ denilerek. Küçükçekmece 16. Asliye Ceza Mahkemesinin 25/12/2015 tarihli ek kararının bozulması istenmiştir.
+Yapılan incelemede,
+1-Kanun yararına bozma incelemesine konu düşme kararından önce, 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesindeki düzenlemeler karşısında sanığın hukuki durumunun yeniden belirlenmesinde zorunluluk bulunması,
+2-Denetimli serbestlik tedbirinin gereklerine uygun davranması nedeniyle 5237 sayılı TCK’nın 191/7. maddesi gereğince hükümlünün cezasının infaz edilmiş sayılacağı gözetilmeden, davanın düşmesine karar verilmesi,
+
+./..
+Kanuna aykırı olup, kanun yararına bozma talebi yerinde görüldüğünden Küçükçekmece 16. Asliye Ceza Mahkemesinin 25/12/2015 tarihli ve 2010/1153 esas, 2011/738 sayılı ek kararının 5271 sayılı CMK'nın 309. maddesinin 3. fıkrası gereğince kanun yararına BOZULMASINA, aynı Kanun'un 309. maddesinin 4. fıkrasının (a) bendi uyarınca gerekli işlemin yapılması için, dosyanın Adalet Bakanlığı'na iletilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na gönderilmesine, 27.02.2017 tarihinde oybirliğiyle karar verildi.
