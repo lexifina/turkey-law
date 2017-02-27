@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2016/11579 E. , 2017/2267 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık hakkında müşteki ...'ya yönelik işlediği hırsızlık, mala zarar verme suçlarından ve katılan ...'a yönelik işlediği hırsızlık suçundan kurulan hükümlerin temyiz incelemesinde:
+Sanığın, katılan ...'a ait park halinde bulunan kamyonun, kilitli olmayan yakıt depo kapağını açarak mazot çalması şeklinde gerçekleşen eyleminin, TCK'nın 142/1-e maddesinde yazılı bulunan suça uyduğu gözetilmeden, hakkında aynı Yasa'nın 141/1. maddesi ile uygulama yapılması aleyhe temyiz olmadığından, her ne kadar hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 141. maddesinde tanımı yapılan hırsızlık suçu da uzlaşma kapsamına alınmış ise de atıfet kuralı uyarınca Yargıtay Ceza Genel Kurulu’nun 04.03.2008 gün, 2008/6-47 Esas ve 2008/43 sayılı Kararı ışığında, sanığın yanılgılı uygulama nedeniyle ortaya çıkacak sonuçtan ikinci kez yararlandırılmasının hakkaniyete aykırı sonuçlar doğmasına, adalet ve eşitlik ilkelerinin sakatlanmasına yol açacağı değerlendirildiğinden bozma nedeni yapılmamıştır.
+Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı Kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanığın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 27.02.2017 tarihinde oybirliğiyle karar verildi.
