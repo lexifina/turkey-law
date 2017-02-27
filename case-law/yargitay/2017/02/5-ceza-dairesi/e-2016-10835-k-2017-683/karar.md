@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/10835 E. , 2017/683 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; ... 3. Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... Ağır Ceza Mahkemesinin itiraz üzerine verdiği 12/05/2016 gün ve 2016/219 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Asliye Ceza Mahkemesinin 25/03/2016 gün ve 2015/273 E. 2016/110 K. ile 22/06/2016 gün ve 2016/248 E. 2016/257 K. sayılı GÖREVSİZLİK kararlarının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/02/2017 tarihinde oybirliğiyle karar verildi.
