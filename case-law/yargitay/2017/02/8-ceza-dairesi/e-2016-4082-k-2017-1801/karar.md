@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2016/4082 E. , 2017/1801 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Genel güvenliğin taksirle tehlikeye sokulması
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+
+Hüküm tarihinden sonra 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Kanunun 12. madde ile değişik 5237 sayılı TCK.nun 75. maddesi uyarınca sanıklara yüklenen genel güvenliğin taksirle tehlikeye sokulması suçunun temas ettiği, TCK.nun 171/1-b madde ve fıkrasında düzenlenen suçun ön ödeme kapsamına alındığı anlaşıldığından, sanıkların hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+
+Bozmayı gerektirmiş, sanıklar müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 27.02.2017 gününde oybirliğiyle karar verildi.
