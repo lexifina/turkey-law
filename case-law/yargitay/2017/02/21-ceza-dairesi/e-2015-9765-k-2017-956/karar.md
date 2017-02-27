@@ -1,0 +1,9 @@
+(Kapatılan)21. Ceza Dairesi 2015/9765 E. , 2017/956 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1-)Sanığın, katılan ...’ın rızası dışında elinden çıkmış olan boş çeki bir şekilde eline geçirip doldurup kullanmak suretiyle üzerine atılı resmi belgede sahtecilik suçunu işlediğinin iddia ve kabul olunduğu somut olayda; UYAP üzerinden yapılan sorgulamadan, sanığın benzer eylemi nedeniyle hakkında "resmi belgede sahtecilik" suçundan Silivri 2. Asliye Ceza Mahkemesi'nin 2011/160 Esas ve 2014/124 Karar sayılı dosyasında görülen kamu davası olduğunun anlaşılması karşısında, ayrıntıları Yargıtay Ceza Genel Kurulu'nun 22.04.2014 gün ve 2013/11-397-2014/202 sayılı kararında açıklandığı üzere, belgelerde sahtecilik suçunun hukuki konusunun "kamu güveni" olduğu ve fiil tarihleri de dikkate alınarak; sanığın fiillerinin her biri yenilenen kasıtla işlenmiş ayrı suçları mı, yoksa bir suç işleme kararıyla kanunun aynı hükmünün kısa zaman aralıkları içerisinde birkaç kez ihlal etmek suretiyle zincirleme biçimde işlenmiş tek suçu mu oluşturduğunun değerlendirilmesi açısından, anılan dava dosyaları getirtilip incelenerek bu davayı ilgilendiren kısımlarının onaylı örnekleri dosya içerisine konulup sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde karar verilmesi,
+2-)T.C. Anayasa Mahkemesi'nin, TCK’nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca tebliğnamedeki isteme aykırı olarak BOZULMASINA, 27.02.2017 gününde oybirliği ile karar verildi.
