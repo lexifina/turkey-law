@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2017/22 E. , 2017/756 K.
+
+"İçtihat Metni"Mahkeme : 16. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Sanığın, Bakırköy 16. Ağır Ceza Mahkemesi'nin 10.02.2015 tarihli 2014/342 esas ve 2015/20 sayılı kararı ile uyuşturucu madde ticareti yapma suçundan mahkûmiyetine karar verildiği, bu kararın sanık müdafii tarafından temyiz edilmesi üzerine Dairemizin 12.06.2015 tarihli 2015/3040 esas ve 2015/31734 sayılı kararı ile sanığın ve ...'nın üzerinde ele geçirilen uyuşturucu ve uyarıcı maddelerin arama kararına dayanıp dayanmadığının araştırılması, varsa arama kararının aslı veya onaylı örneğinin getirtilmesi, sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ile hüküm kurulmasının yasaya aykırı olduğu gerekçesiyle bozulduğu, Bakırköy 16. Ağır Ceza Mahkemesi'nce 04.09.2015 tarihli 2015/251 esas ve 2015/225 sayılı karar ile Dairemizin bozma kararına direnildiği, hükmün sanık müdafii tarafından temyiz edilerek dosyanın Yargıtay Ceza Genel Kurulu'na gönderildiği, 02.12.2016 tarihli 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 36. maddesi ile değişik 5271 sayılı CMK'nın 307. maddesi uyarınca, Yargıtay Ceza Genel Kurulu tarafından 14.12.2016 tarihli 2016/1133 esas 2016/1898 sayılı karar ile dosya Dairemize gönderildiğinden, direnme kararı üzerine verilen hükmün Dairemizce incelenmesinde zorunluluk bulunması, direnme sonrası mahkemenin gerekçesini genişletmesi ve Mahkemenin genişletilen gerekçesinin yerinde olduğu anlaşılmakla, yapılan incelemede;
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 27.02.2017 tarihinde oybirliğiyle karar verildi.
