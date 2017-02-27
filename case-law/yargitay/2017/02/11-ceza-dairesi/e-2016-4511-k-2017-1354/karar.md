@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2016/4511 E. , 2017/1354 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+I- Sanık hakkında 2004 takvim yılında sahte fatura kullanmak suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2004 takvim yılında sahte fatura kullanmak” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nun 102/4, 104/2. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK’nun 223/8. maddeleri gereğince istem gibi DÜŞÜRÜLMESİNE,
+II- Sanık hakkında 2005 ve 2006 takvim yıllarında sahte fatura kullanmak suçundan kurulan hükümlere yönelik temyiz itirazlarının incelenmesine gelince;
+Sanık hakkında Fatih Cumhuriyet Başsavcılığının 2009/8592 esas sayılı iddianamesi ile 213 sayılı Yasanın 359/b-1. maddesine muhalefet suçundan kamu davası açıldığı, dava şartı olan Defterdarlık veya Gelirler Bölge Müdürlüğü mütalaası ve ekindeki vergi suçu raporunun ise dosya içerisinde bulunamaması karşısında; iddianamede nitelendirilmesi yapılan suç ile ilgili 213 sayılı Yasanın 367. maddesi uyarınca Defterdarlık veya Gelirler Bölge Müdürlüğünün mütalaası ve ekindeki vergi suçu raporunun var ise getirtilmeden, yok ise gerekli mütalaa alınmadan davaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 27.02.2017 gününde oybirliğiyle karar verildi.
