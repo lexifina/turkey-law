@@ -1,0 +1,8 @@
+18. Ceza Dairesi 2016/15679 E. , 2017/2175 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Çevrenin kasten kirletilmesi
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği suç tarihine göre, mahkemece suçtan zarar gören....Çevre ve Şehircilik İl Müdürlüğü’nün duruşmalardan haberdar edilip kamu davasına katılma olanağı sağlanmamış ise de, temyiz dilekçesinin kapsamı karşısında, CMK’nın 237/2. maddesi uyarınca suçtan zarar gören .... Çevre ve Şehircilik İl Müdürlüğü’nün katılan, vekilinin ise katılan vekili olarak kabulüne karar verilerek dosya görüşüldü:
+Sanıklara yüklenen çevrenin kasten kirletilmesi suçunun yasa maddesinde öngörülen cezasının türü ve üst sınırı itibariyle tabi olduğu 5237 sayılı TCK'nın 66/e. maddesinde belirlenen 8 yıllık dava zamanaşımının, zamanaşımını kesen son işlem olan sanıkların sorgusunun yapıldığı 30/04/2007 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan ... ile katılan ... ve Şehircilik İl Müdürlüğü vekilinin temyiz itirazları bu nedenle yerinde görülmekle sair yönler incelenmeyen hükümlerin 5320 saylıı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanıklar hakkında çevrenin kasten kirletilmesi suçundan açılan kamu davalarının gerçekleşen dava zamanaşımı nedeniyle, 5237 sayılı TCK'nın 66/e ve CMK'nın 223. maddeleri gözetilerek DÜŞÜRÜLMESİNE, 27.02.2017 tarihinde oy birliğiyle karar verildi.
