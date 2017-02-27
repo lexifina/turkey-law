@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/7112 E. , 2017/1425 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 50/1-a maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+Sanık hakkında trafik güvenliğini tehlikeye sokma suçundan dolayı temel ceza tayin edilirken ve tayin edilen sonuç cezasının adli para cezasına çevrilmesine karar verilirken uygulanan kanun maddelerinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu hususların aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün (1). paragrafına “takdiren ve teşdiden” ibaresinden önce gelmek üzere ''TCK'nın 179/3. maddesi delaletiyle TCK'nın 179/2. maddesi uyarınca '' ibaresinin eklenmesi, hüküm fıkrasından (3). paragrafın çıkarılarak yerine “Sanığa verilen 2 ay kısa süreli hapis cezasının sanığın kişiliği, sosyal ve ekonomik durumu, suçun işlenmesindeki özellikler nazara alınarak TCK'nın 50/1-a maddesi gereğince adli para cezasına çevrilmesine; TCK'nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 60 tam gün olarak belirlenmesine; TCK'nın 52/2. maddesi gereğince sanığın ekonomik ve diğer şahsi halleri göz önünde bulundurularak bir gün karşılığı adli para cezasının takdiren 20 TL olarak hesabıyla 1.200 TL adli para cezası ile cezalandırılmasına” ibaresinin yazılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 27/02/2017 tarihinde oybirliğiyle karar verildi.
