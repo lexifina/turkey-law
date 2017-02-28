@@ -1,0 +1,20 @@
+8. Hukuk Dairesi 2017/8458 E. , 2017/2734 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Muhdesatın Tespiti
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı ... tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+K A R A R
+Davacı vekili, ortaklığın giderilmesi davasına konu edilen 326 ada 28 parsel sayılı taşınmaz üzerinde bulunan 2 katlı evin, 2. katının, vekil edenine ait olduğunun tespitine karar verilmesini istemiştir.
+Davalılardan ... ve ... 13.04.2014 tarihli, davalı ... 27.06.2016 tarihli yargılama oturumunda davayı kabul ettiklerini açıklamışlar, davalı ... davanın reddine karar verilmesini savunmuş, davalı ... savunmada bulunmamıştır.
+Mahkemece, davanın kabulü ile 17.03.2016 tarihli fen bilirkişi raporunda “A” harfi ile belirlenen 2 katlı taşınmazın 2. katının davacı ...'e ait olduğunun tespitine karar verilmesi üzerine; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dava muhdesat tespiti isteğine ilişkindir.
+1-Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına göre, yazılı şekilde hüküm verilmiş olmasında bir isabetsizlik bulunmadığından davalı ...’in aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiştir.
+2-Bir şeye malik olan kimse, o şeyin bütünleyici parçalarına da malik olur(4721 s.lı TMK 684/1 m). Arazi üzerindeki mülkiyet, kullanılmasında yarar olduğu ölçüde, üstündeki hava ve altındaki arz katmanlarını kapsar. Bu mülkiyet kapsamına, yasal sınırlamalar saklı kalmak üzere yapılar, bitkiler ve kaynaklar da girer (TMK 718 m). 22.12.1995 tarih ve 1/3 sayılı Yargıtay İçtihadı Birleştirme Kararında da vurgulandığı gibi Eşya Hukukunda, muhdesattan, bir arazi üzerinde yapı ve tesisler ile bağ ve bahçe şeklinde dikilen ağaçları anlamak gerekir. Muhdesat, sahibine arazi mülkiyetinden ayrı, bağımsız bir mülkiyet veya sınırlı bir ayni hak bahşetmez. Muhdesat sahibinin hakkı, sadece şahsi bir haktır (TMK 722, 724, 729 m.ler). Taşınmaz üzerindeki bina, ağaç gibi bütünleyici parça niteliğindeki muhdesatların taşınmazın arzından ayrı bir mülkiyetinin varlığından söz edilemez. Açıklanan
+
+ilke ve esaslara göre, kural olarak muhdesatın arz malikinden başkasına aidiyetinin tespiti istenemez.
+Çoğun içinde azda vardır kuralı gereğince, muhdesatın mülkiyetinin aidiyetinin tespiti isteğinin, muhdesatı meydana getirenin tespitini de kapsadığı kabul edilmelidir. Muhdesatın aidiyeti isteğiyle açılan bu tür davalarda, güncel hukuki yararın mevcut olması ve iddianın kanıtlanması durumunda muhdesatın davacı tarafça meydana getirildiğinin tespitine karar verilmesi gerekir.
+Somut olayda; dosyanın içeriğine, toplanan delillere ve tanık beyanlarına göre, dava konusu 326 ada 28 parsel sayılı taşınmaz üzerinde bulunan ve teknik bilirkişi raporunda A harfi ile gösterilen 2 katlı taşınmazın 2. katının davacı tarafından meydana getirildiği sabit olmuştur. Mahkemece anılan muhdesatın davacı tarafından meydana getirildiğinin tespitine karar verilmesi gerekirken, muhdesatın davacıya aidiyetine karar verilmesi doğru görülmemiştir.
+Davalı ...'in temyiz itirazları bu yönden yerinde olup hükmün bu nedenle bozulması gerekmekteyse de; bu husus yeniden yargılamayı gerektirmediğinden, aşağıdaki şekilde hükmün düzeltilerek onanması yoluna gidilmiştir (HUMK. m. 438/7).
+SONUÇ: Yukarıda (2) nolu bentte açıklanan nedenlerle, hükmün 1. fıkrasındaki “…. davacı ...'e ait olduğunun tespitine…” sözlerinin çıkarılmasına, yerine “…davacı ... tarafından meydana getirildiğinin tespitine..” sözlerinin yazılmasına; hükmün düzeltilmiş bu şekliyle 1086 sayılı HUMK'nun 438/7 maddesi uyarınca ONANMASINA, davalının diğer temyiz itirazlarının yukarıda (1) numaralı bentte gösterilen sebeple reddine, taraflarca HUMK'nun 440/I maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme talebinde bulunulabileceğine ve peşin harcın temyiz edene iadesine, 28.02.2017 tarihinde oybirliğiyle karar verildi.
