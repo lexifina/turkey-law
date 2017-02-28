@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2015/1641 E. , 2017/2129 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+Taraflar arasındaki borçlu olmadığının tesbiti davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı Vergi İdaresi tarafından müvekkili bankaya gönderilen 22.06.2012 tarihli haciz ihbaramesi ile eki listedeki şahısların banka nezdindeki hesapları üzerine haciz konulmasını istediğini ancak süresinde itiraz edilmediğini, kamu borçlularının davacı nezdinde herhangi bir hak ve alacağı olmadığından borçlu olmadığının tesbitini istemiştir.
+Davalı İdare vekili, haciz ihbarnamesinde süresinde itiraz edilmediğinden haksız açılan davanın reddi gerektiğini savunmuştur.
+Mahkemece, yapılan incelemeler sonunda davacının borçlu olmadığının anlaşıldığıdan bahisle davanın kabulüne karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dava,6183 sayılı Yasa’nın 79/4.maddesine dayalı olarak açılan menfi tesbit davasına ilişkindir.
+Anılan yasa maddesinde "Herhangi bir nedenle itiraz süresinin geçirilmesi halinde üçüncü şahıs, haciz bildirisinin tebliğinden itibaren bir yıl içinde genel mahkemelerde menfi tespit davası açmak ve haciz bildirisinin tebliğ edildiği tarih itibarıyla amme borçlusuna borçlu olmadığını veya malın elinde bulunmadığını ispat etmek zorundadır" şeklinde ifade edildiği üzere, haciz ihbarnamesine 7 günlük sürede itiraz etmeyen üçüncü kişilerin 1 yıl içinde açacağı menfi tesbit davalarının genel mahkemelerde bakılacağı öngörülmüştür.
+6100 sayılı HMK’nin ve 6102 sayılı Türk Ticaret Kanunu’nun yürürlüğe girmesi ile 01/07/2012 tarihinden itibaren açılan davalarda artık asliye ticaret mahkemesi ile asliye hukuk mahkemesi arasındaki ilişki işbölümü değil görev ilişkisi olup, somut olayda da dava bu tarihten sonra 13.09.2012 tarihinde 6183 sayılı Yasa'nın 79/4.maddesine dayanılarak açılmış bulunduğundan mahkemece dava şartı olan bu hususun resen dikkate alınarak görevsizlik kararı verilmesi gerekirken yazılı şekilde karar verilmesi usul ve yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile sair yönler incelenmeksizin hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 28.01.2017 gününde oybirliğiyle karar verilmiştir.
