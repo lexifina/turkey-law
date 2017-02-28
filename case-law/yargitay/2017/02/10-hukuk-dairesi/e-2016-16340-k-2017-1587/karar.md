@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2016/16340 E. , 2017/1587 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Rücuan tazminat davasının yapılan yargılaması sonunda; ilâmda yazılı nedenlerle gerçekleşen davanın kabulüne ilişkin hükmün süresi içinde temyizen incelenmesi davalı ve ihbar olunan vekillerince istenilmesi ve davalı vekilincede duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 28.02.2017 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmiştir. Duruşma günü duruşmalı temyiz eden davalı adına gelen olmadı. Davacı adına Av....geldi. Duruşmaya başlanarak, hazır bulunan Avukatın sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1)Kendisine dava ihbar edilen ...'nın davada taraf sıfatının bulunmadığı, asli veya fer'i müdahil konumunda bulunmadığı, aleyhine bir hüküm de kurulmadığı, bu nedenle hükmü temyiz etme hakkı olmadığından, temyiz talebinin reddine,
+2)Davalı ...'nin temyiz itirazlarına gelince;
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, davacı avukatı yararına takdir edilen 1.480,00 TL duruşma avukatlık parasının davalıya yükletilmesine, 28.02.2017 gününde oybirliğiyle karar verildi.
