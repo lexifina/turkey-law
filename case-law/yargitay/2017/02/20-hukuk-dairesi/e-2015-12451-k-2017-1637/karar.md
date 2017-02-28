@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2015/12451 E. , 2017/1637 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Orman Yönetimi vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı Orman Yönetimi vekilinin kadastro mahkemesine sunduğu 31.01.2013 havale tarihli dava dilekçesinde özetle; ... ili, ... ilçesi, ... köyü ... ada ... parsel (eski ... parsel) sayılı taşınmazın 3402 sayılı Kanunun 22/a maddesi uyarınca yapılan uygulama çalışmaları sonucu davalı taraf adına tespit edilerek askı ilanına çıkarıldığını ancak taşınmazın kesinleşmiş orman tahdit sınırları içinde kalması nedeniyle tamamının orman vasfı ile Hazine adına tesciline karar verilmesini talep ve dava etmiş, mahkemece görevsizlik kararı verilmiş, dosya görevli asliye hukuk mahkemesine gönderilmiş, mahkemece yapılan yargılama neticesinde ise davanın reddine karar verilmiş, hüküm davacı Orman Yönetimi vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kesinleşen tahdit sınırları içinde kalan taşınmazın tapusunun iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce; 1952 yılında genel arazi kadastrosu, 02.06.1971 tarihinde ilan edilerek kesinleşen seri bazda yapılan orman kadastrosu ile daha sonra 17.01.2002 tarihinde ilan edilerek kesinleşen aplikasyon ve 6831 sayılı Kanunun 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın yörede 1970 yılında seri bazda yapılan orman kadastrosu ile 2002 yılında 6831 sayılı Kanuna göre yapılan orman kadastrosu ve aynı kanunun 3302 sayılı Kanun ile değişik 2/B uygulamasıyla dışarıda kalan taşınmazların orman tahdidinin yapıldığı ve çekişmeli taşınmazın tahdit sınırları dışında kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının davacı Orman Yönetimine yükletilmesine 28/02/2017 gününde oy birliğiyle karar verildi.
