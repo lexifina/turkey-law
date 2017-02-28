@@ -1,0 +1,12 @@
+13. Hukuk Dairesi 2017/2098 E. , 2017/2609 K.
+
+"İçtihat Metni"
+
+... ... Bakanlığı vekili avukat ... ... ile ...-..., 2-..., 3- ... vekili avukat ... aralarındaki dava hakkında ... .... Asliye Hukuk Mahkemesinden verilen 27/05/20...4 tarih ve 20...2/39-20...4/3...9 sayılı hükmün ...8 Hukuk Dairesinin 3.../03/20...6 tarih ve 20...6/4526-20...6/5482 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davacı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+KARAR
+
+Davacı, askeri okuldan ilişiğinin kesilmesi nedeniyle yapılan eğitim-öğretim giderinin davalıdan tahsiline karar verilmesini istemiş; mahkemece, davanın reddine karar verilmiş, hüküm, davacı tarafından temyiz edilmiş,kararın onanması üzerine davacı karar düzeltme isteminde bulunmuştur.
+...-Dava, askeri okuldan ilişik kesilmesi nedeniyle eğitim-öğretim (okutma) giderlerinin tahsiline ilişkindir. 25.07.20...6 tarihinde kabul edilerek 3....07.20...6 günlü Resmi Gazete'de yayımlanarak karar tarihinden sonra yürürlüğe giren 669 Sayılı Kanun Hükmünde Kararnamenin ...05/2 maddesinde, Kanun Hükmünde Kararnamenin yürürlüğe girdiği tarihe kadar herhangi bir sebeple Türk Silahlı Kuvvetlerine bağlı askeri okullardan ayrılan veya çıkarılan askeri öğrencilere ilgili mevzuatı uyarınca borç çıkarılmayacağı, çıkarılmış borçların tahsil edilmeyeceği ve başlatılmış işlemlerin durdurulacağı, bu amaçla yapılmış olan tahsilatların iade edilmeyeceği (Ek cümle: .../8/20...6-KHK-670/...0 md.), açılmış olan davalarda yargılama giderleri ve vekalet ücretlerine hükmolunmayacağı, hükmolunanların tahsil edilmeyeceği hükme bağlandığından; durumun somut olayda değerlendirilip oluşacak sonuç doğrultusunda yeniden bir karar verilebilmesi için kararın bu nedenle bozulması gerekirken, kararın onandığı bu kez yapılanincelemeden anlaşılmakla davacının karar düzeltme isteminin kabulü ile mahkeme kararının açıklanan bozulmasına karar verilmesi gerekmiştir.
+2-Bozma nedenine göre davacının diğer karar düzeltme itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (...) numarılı bentte açıklanan nedenlerle; karar düzeltme isteminin kabulü ile Yargıtay ....... Hukuk Dairesinin 3.../03/20...6 gün ve 20...6/4526-20...6/5482 onama/ bozma kararının kaldırılmasına ve mahkeme kararının gösterilen nedenle BOZULMASINA, (2) numaralı bent uyarınca diğer karar düzeltme itirazılarının incelenmesine yer olmadığına, 28/02/20...7 gününde oybirliğiyle karar verildi.
