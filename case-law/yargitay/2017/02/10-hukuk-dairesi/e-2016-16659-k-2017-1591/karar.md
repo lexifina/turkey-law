@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2016/16659 E. , 2017/1591 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Borçlu olunmadığının tespiti ve yerisz ödeme adı altında tahsil edilen tutarın istirdadı davasının yapılan yargılaması sonunda; ilâmda yazılı nedenlerle davanın reddine ilişkin hükmün süresi içinde temyizen incelenmesi taraflar avukatlarınca istenilmesi ve davacı avukatınca da duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 28.02.2017 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacı adına Av. ... ile karşı taraf adına Av. ...geldiler. Duruşmaya başlanarak, hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre davacı vekilinin tüm, davalı Kurum vekilinin sair temyiz itirazlarının reddi gerekir.
+Borçlu olmadığının tespiti ile yersiz ödeme adı altında itirazi kayıtla tahsil edilen 259.114,51 TL’lik tutarın istirdatı istemine ilişkin olan ve redle sonuçlanan davada; davalı Kurum yararına tarife hükümleri uyarınca vekalet ücretine hükmedilmesi gerekirken, maktu vekalet ücretine hükmedilmesi usul ve yasaya aykırı olup, bozma sebebidir.
+Ne var ki; bu aykırılığın giderilmesi, yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi delaletiyle, 1086 sayılı Hukuk Usûlü Muhakemeleri Kanunu'nun 438.maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Davalı Kurum yararına vekalet ücretini düzenleyen hükmün ikinci paragrafında yer alan “1.800,00 TL” ibaresinin silinerek yerine “21.496,87 TL” ibaresinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, davalı avukatı yararına takdir edilen 1.480,00 TL duruşma avukatlık parasının davacıya yükletilmesine, aşağıda yazılı temyiz harcının davalıdan tahsiline,
+28.07.2017 gününde oybirliğiyle karar verildi.
