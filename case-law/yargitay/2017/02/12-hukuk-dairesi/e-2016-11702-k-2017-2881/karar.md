@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/11702 E. , 2017/2881 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu hakkında kambiyo senetlerine mahsus haciz yolu ile başlatılan takibe ilişkin olarak borçlunun icra mahkemesine başvurusunda; takipten sonra toplam 35.000 EURO civarında ödeme yaptığını ileri sürerek takibin talikini talep ettiği, mahkemece, 5 günlük yasal süre içinde açılmayan davanın süre aşımı nedeniyle reddine karar verildiği görülmektedir.
+Borçlunun icra mahkemesine başvurusu; takibin kesinleşmesinden sonraki döneme ilişkin İİK'nun 71/1. maddesine dayalı itfa şikayetidir. Anılan madde uyarınca; borçlu, takibin kesinleşmesinden sonraki devrede borcun ve fer’ilerinin itfa edildiğini yahut alacaklının kendisine bir mühlet verdiğini noterden tasdikli veya imzası ikrar edilmiş bir belge ile ispat ederse, takibin iptal veya talikini “her zaman” icra mahkemesinden isteyebilir. Bu istemin kabul edilebilmesi için, itfa şikayetinin İİK'nun 71/1. maddesinde açıklanan nitelikte bir belge ile veya alacaklının kabul beyanıyla kanıtlanması zorunludur.
+Borçlunun İİK.nun 71/1. maddesine dayanan itfa şikayeti, belli bir süre koşuluna bağlı olmayıp her zaman ileri sürülebilir.
+Somut olayda borçlunun, takibin kesinleşmesinden sonraki devrede ödemeye ilişkin birtakım belgeler sunduğu görülmüştür.
+O halde mahkemece, işin esasına girilerek borçlu tarafından sunulan ödeme belgelerinin İİK'nun 71/1. maddesi kapsamında belge niteliğinde olup olmadığı da değerlendirilerek oluşacak sonuca göre karar verilmesi gerekirken, istemin 5 günlük yasal süre geçtikten sonra yapıldığından bahisle reddi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 28/02/2017 gününde oybirliğiyle karar verildi.
