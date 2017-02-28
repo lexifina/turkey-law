@@ -1,0 +1,16 @@
+13. Ceza Dairesi 2015/12457 E. , 2017/1867 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, başkalarının kimlik bilgilerini kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında hırsızlık suçundan kurulan hükmün temyiz incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Anayasa Mahkemesi'nin 08.10.2015 günlü, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan kısmi iptal kararı uyarınca, 5237 sayılı TCK 53. madde 1. fıkra b bendinde düzenlenen “seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına” hükmünün iptal edilmesi nedeniyle uygulanamayacağının gözetilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ... ...'un temyiz istemi bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasının TCK'nın 53. maddesinin uygulanmasına ilişkin bölümünden “b” bendinin çıkarılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II-Sanık hakkında başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan kurulan hükmün temyiz incelenmesine gelince;
+1-TCK'nın 268. maddesinde tanımlanan başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçunun oluşması için; failin işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla, başkasına ait kimliği veya kimlik bilgilerini kullanması, TCK'nın 267/1. maddesinde tanımlanan “iftira” suçunun oluşması için ise, yetkili makamlara ihbar veya şikayette bulunmak suretiyle işlemediğini bildiği halde hakkında soruşturma ve kovuşturma başlatılmasını ya da idari yaptırım uygulanmasını sağlamak için bir kimseye hukuka aykırı bir fiil isnat etmesi gerekir. Somut olayda; yakalama tutanağı içeriğine göre, sanığın yakalandığı anda, kendisini Yavuz Kandaz olarak tanıtıp anılan kişinin kimlik belgesini ibraz ettiği,polis merkezine getirildiğinde ise başkasının kimlik bilgilerini kullandığını söyleyerek gerçek kimlik bilgilerini vermesi üzerine tutanağın gerçek kimlik bilgilerine göre düzenlendiğinin anlaşılması karşısında; henüz herhangi bir suç isnadının bulunmaması nedeniyle, TCK'nın 267/1. maddesi kapsamında iftira suçunun yasal unsurları oluşmadığından sanığın beraatine karar verilmesi gerekirken, yazılı şekilde mahkumiyetine karar verilmesi,
+2-Kabule göre de; kimlik bilgileri kullanılan mağdur ... ... müşteki sıfatı ile dinlenmeksizin, eksik inceleme ile karar verilmesi,
+Bozmayı gerektirmiş, sanık ... ...'un temyiz istemi bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye kısmen uygun olarak BOZULMASINA, 28.02.2017 gününde oy birliğiyle karar verildi.
