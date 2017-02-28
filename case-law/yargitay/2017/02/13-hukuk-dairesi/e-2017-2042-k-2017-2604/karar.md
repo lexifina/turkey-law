@@ -1,0 +1,12 @@
+13. Hukuk Dairesi 2017/2042 E. , 2017/2604 K.
+
+"İçtihat Metni"
+
+... vekili avukat ... ile 1-..., 2-..., 3-... vekili avukat ... aralarındaki dava hakkında ... ... Asliye Hukuk Mahkemesinden verilen 27/05/2014 tarih ve 2012/129-2014/241 sayılı hükmün .... Hukuk Dairesi'nin 14/01/2016 tarih ve 2015/3368-2016/468 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde taraflar avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+KARAR
+
+Davacı, askeri okuldan ilişiğinin kesilmesi nedeniyle yapılan eğitim-öğretim giderinin davalıdan tahsiline karar verilmesini istemiş; mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacı ve davalı tarafından temyiz edilmiş, kararın bozulması üzerine davacı ve davalı karar düzeltme isteminde bulunmuştur.
+1-Dava, askeri okuldan ilişik kesilmesi nedeniyle eğitim-öğretim (okutma) giderlerinin tahsiline ilişkindir. 25.07.2016 tarihinde kabul edilerek 31.07.2016 günlü Resmi Gazete'de yayımlanarak karar tarihinden sonra yürürlüğe giren 669 Sayılı Kanun Hükmünde Kararnamenin 105/2 maddesinde, Kanun Hükmünde Kararnamenin yürürlüğe girdiği tarihe kadar herhangi bir sebeple Türk Silahlı Kuvvetlerine bağlı askeri okullardan ayrılan veya çıkarılan askeri öğrencilere ilgili mevzuatı uyarınca borç çıkarılmayacağı, çıkarılmış borçların tahsil edilmeyeceği ve başlatılmış işlemlerin durdurulacağı, bu amaçla yapılmış olan tahsilatların iade edilmeyeceği (Ek cümle: .../8/2016-KHK-670/10 md.), açılmış olan davalarda yargılama giderleri ve vekalet ücretlerine hükmolunmayacağı, hükmolunanların tahsil edilmeyeceği hükme bağlandığından; durumun somut olayda değerlendirilip oluşacak sonuç doğrultusunda yeniden bir karar verilebilmesi için kararın bu nedenle bozulması gerekirken, kararın başka bir nedenle bozulduğu, bu kez yapılan incelemeden anlaşılmakla davacının ve davalının karar düzeltme isteminin kabulü ile mahkeme kararının açıklanan nedenle bozulmasına karar verilmesi gerekmiştir.
+2-Bozma nedenine göre tarafların diğer temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle; karar düzeltme isteminin kabulü ile Yargıtay .... Hukuk Dairesi'nin 14/01/2016 gün ve 2015/3368-2015/468 sayılı bozma kararının kaldırılmasına ve mahkeme kararının gösterilen nedenle BOZULMASINA, (2) numaralı bent uyarınca diğer karar düzeltme itirazlarının incelenmesine yer olmadığına, 60,80 TL harcın davalı ...'ya iadesine, 28/02/2017 gününde oybirliğiyle karar verildi.
