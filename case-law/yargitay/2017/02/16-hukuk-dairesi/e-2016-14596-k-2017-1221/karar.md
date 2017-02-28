@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/14596 E. , 2017/1221 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 2524 parsel sayılı 516.33 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın .../B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ... oğlu ... ...'nın bahçe olarak kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacı ..., taşınmazın kendi fiili kullanımında bulunduğu, ... oğlu ... ... isimli bir şahsın bulunmadığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davalı ... aleyhine açılan davanın husumet yokluğundan reddine; 2524 parsele yönelik davanın kabulüne; çekişmeli 2524 parsel sayılı taşınmazın tespitinin iptali ile taşınmazın tarla vasfıyla ve tutanakta belirtilen yüzölçümü ile Hazine adına tapuya tesciline; beyanlar hanesine 6831 sayılı Yasa'nın .../B maddesi gereğince Hazine adına orman sınırları dışına çıkarıldığı ve davacı ...’nın bahçe vasfı ile kullanımında bulunduğu şerhinin yazılmasına karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 28.02.2017 gününde oybirliğiyle karar verildi.
