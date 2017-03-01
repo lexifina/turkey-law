@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2016/383 E. , 2017/613 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kişiyi yerine getirdiği kamu görevi nedeniyle öldürmeye teşebbüs, hakaret.
+HÜKÜM : TCK'nun 125/1, 62, 53/1, 63, 58. maddeleri uyarınca 2 ay 15 gün hapis cezası,
+TCK'nun 82/1-g, 35/2, 62, 53/1, 63, 58. maddeleri uyarınca 15 yıl hapis cezası.
+
+1- Sanığın, aynı olayda öldürmeye teşebbüs ettiği mağdura aynı nedenlerle hakaret etmesi, kamu görevinden kaynaklandığı ve sanık hakkında TCK'nun 125/3-a maddesinin uygulanması gerekirken, yazılı şekilde hüküm kurulması karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanık ...'in, mağdur ...'e yönelik kasten öldürmeye teşebbüs ve hakaret suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezaları azaltıcı sebeplerin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri ve düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç vasfına, haksız tahrike yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, 24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında, mahkemenin bu madde ile yaptığı uygulamalar yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasında yer alan 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümlerin "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, kısmen re'sen de temyize tabi hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 01/03/2017 gününde oybirliği ile karar verildi.
