@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2017/461 E. , 2017/2165 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Direnme, beraat
+
+Yerel mahkemece Dairemizin 06/10/2015 tarih, 2015/11949 Esas - 2015/27280 Karar sayılı bozma ilamına karşı direnme kararı verilerek Dairemize gönderilmekle dosya görüşüldü;
+Dairemizin 06/10/2015 tarih, 2015/11949 Esas - 2015/27280 Karar sayılı bozma ilamına karşı mahkemece direnme kararı verildiği, 02.12.2016 gün ve 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 36. maddesiyle, 5271 sayılı CMK’nin 307. maddesinin üçüncü fıkrasının değişik ikinci cümlesi gereği dosyanın incelenmek üzere 11/01/2017 tarihinde Dairemize gönderildiği,
+Dairemizce yeniden yapılan incelemede; Ankara 38. Asliye Ceza Mahkemesi'nin 10/12/2015 tarih, 2015/752 Esas - 2015/945 Karar sayılı direnme kararının Dairemizce yerinde görülmediği anlaşılmakla, direnme kararı konusunda değerlendirme yapılması için dosyanın Yargıtay Ceza Genel Kurulu’na GÖNDERİLMESİNE, 01.03.2017 gününde oybirliğiyle karar verildi.
