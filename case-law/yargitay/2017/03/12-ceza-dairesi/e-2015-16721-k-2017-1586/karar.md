@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2015/16721 E. , 2017/1586 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 53/6, 63. maddeleri gereğince
+mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin eksik incelemeye ilişkin sair temyiz itirazlarının reddine, ancak;
+1-Olay günü saat 16.30 sıralarında, sürücü ...'ın idaresindeki otomobil ile meskun mahalde, 11,20 metre genişliğinde, iki yönlü, yatay güzergahı virajlı, düşey güzergahı eğimli, asfalt kaplama yolda gündüz vakti seyri sırasında, aracının hakimiyetini kaybederek iki yönlü yolda karşı istikametten gelen araçların şeridine girdiği ve karşı şeritte seyir halinde olan sanık ...'in idaresindeki yolcu minübüsü ile çarpıştığı, kaza sonucu sürücü ...'ın vefat ettiği ve sanığın idaresindeki minibüste yolcu olarak bulunan katılan ...'ün ikince derece kırık oluşacak şekilde yaralandığı olayda, oluşa ve oluşa uygun 02/02/2014 tarihli Adli Tıp Kurumu raporuna göre sanığın alt düzeyde tali kusurlu olarak kabulü ile iki sınır arasında temel ceza belirlenirken suçun işleniş şekli, meydana gelen zararın ağırlığı, maddede öngörülen cezanın alt ve üst sınırı nazara alınmak suretiyle, adalet, hakkaniyet kurallarına uygun bir cezaya hükmedilmesi gerektiği gözetilmeden, kusur durumuna ilişkin hatalı değerlendirme yapılarak alt sınırdan çok fazla uzaklaşmak ve teşdidin derecesinde yanılgıya düşmek suretiyle sanık hakkında fazla ceza tayini,
+2- Kabule göre ise, TCK'nın 53/6. maddesinde, 3 aydan az ve 3 yıldan fazla olmamak üzere sürücü belgesinin geri alınabileceği düzenlenmiş olup, aynı Kanunun 3/1. maddesi uyarınca tayin olunacak güvenlik tedbirinin süresinin, fiilin ağırlığı ile orantılı, adalet ve hakkaniyet kurallarına uygun olacak şekilde belirlenmesi gerektiği gözetilmeden, şoförlük ile geçimini sağlayan sanık hakkında, alt sınırdan ayrılma gerekçesi açıklanmaksızın, sürücü belgesinin 2 yıl süreyle geri alınmasına karar verilmesi,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 01.03.2017 tarihinde oybirliğiyle karar verildi.
