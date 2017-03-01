@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/10912 E. , 2017/743 K.
+
+"İçtihat Metni"Oy kullanmayanlar adına sahte imza ve benzeri hileli hareketler ile oy kullanma suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Diyadin Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... Ağır Ceza Mahkemesinin itiraz üzerine verdiği 20/05/2016 gün ve 2016/225 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyadin Asliye Ceza Mahkemesinin 09/02/2016 gün ve 2015/220 E. 2016/11 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/03/2017 tarihinde oybirliğiyle karar verildi.
