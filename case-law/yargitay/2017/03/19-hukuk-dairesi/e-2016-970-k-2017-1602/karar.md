@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2016/970 E. , 2017/1602 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin takibe konu senedi dava dışı ... Uluslararası Nak.... Araçlar Pazarlama Ltd. Şti’ne ait 31 D 7851 plakalı çekici satışına teminat olarak açık bono şeklinde düzenleyip dava dışı şirketin aracın satışı için noter kanalıyla vekil olarak yetkilendirdiği davalıya verdiğini, sözleşmede ve araç malikinin verdiği faturada 64.500 TL olarak gösterilen satış bedeline karşılık müvekkilinin 66.000 TL’si banka havalesi ,13.900 TL’si ise çekle olmak üzere toplam 79.900 TL ödediğini, borç ödendiği halde takip konusu teminat senedinin iade edilmediğini, senede dayanarak icra takibi yapılamayacağını iddia ederek müvekkilinin icra takibine konusu senetten dolayı davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacıdan 88.000 TL alacaklı olan müvekkilinin, davacının ödediği 79.900 TL’yi alacağından mahsup ettikten sonra kalan 8.100 TL için icra takibinde bulunduğunu, iddianın yazılı delille ispatlanması gerektiğini, müvekkilinin satış sözleşmesi ve faturanın tarafı olmadığını, müvekkilinin davadışı... Nakliyat şirketinden çekici satın alıp davacıya sattığını, davacının yaptığı ödemelerden sonra kalan kısım için senedi icraya koyduklarını savunarak davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, yapılan yargılamaya göre, senedin teminat senedi olduğu ve borcun tamamının ödendiğinin kanıtlanamadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından süresinde temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 01/03/2017 gününde oybirliğiyle karar verildi.
