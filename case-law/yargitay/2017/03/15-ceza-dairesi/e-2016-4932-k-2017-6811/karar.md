@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2016/4932 E. , 2017/6811 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK 155/2, 62, 52/2, 53 maddeleri gereğince mahkumiyet.
+
+Hizmet nedeni ile güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5320 sayılı kanunun 8/1. maddesi gereğince uygulanması gereken CMUK'un 311. maddesi hükmüne göre eski hale getirme talebi ile birlikte temyiz isteminde bulunulmuş olması halinde bu talebi inceleme merciinin ...'ın ilgili dairesi olması karşısında, Mahkemenin sanık hakkında eski hale getirme ve temyiz talebinin reddine ilişkin verdiği 09.08.2016 tarihli, talebinin reddine ilişkin ek kararın hukuki değerden yoksun bulunduğu kabul edilip bu karar kaldırılmak suretiyle yapılan incelemede,
+Sanığın yokluğunda verilen 17.09.2014 tarihli hükme dair gerekçeli kararın, 21.03.2014 günlü sorgusunda bildirdiği, bilinen en son adresi olan ".... Mahallesi, .....Sokak No: 17/2 ....." adresine 7201 sayılı Tebligat Kanunu'na göre tebliğe çıkarıldığı, adresten taşındığı ve yeni adresinin bilinmemesi üzerine mernis adresi olan aynı adrese Tebligat Kanunu'nun 10 ve 21. maddeleri ile Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 16 ve 31. maddelerine uygun şekilde 24.10.2014 tarihinde tebliğ edildiği, sanığın usule uygun tebliğin ardından 5320 sayılı kanun 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 310/1-2 maddesindeki 1 haftalık süre geçtikten sonra 05.08.2016 tarihinde, eski hale getirme ve temyiz başvurusunda bulunduğu, hüküm fıkrasındaki yasa yolu bildirimin de 5271 sayılı CMK.nun 232/6 madde ve fıkrasına uygun olduğu anlaşılmakla, sanığın talebinin 1412 sayılı CMUK'un 317. maddesi gereğince REDDİNE, 01.03.2017 tarihinde oybirliğiyle karar verildi.
