@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2016/8076 E. , 2017/2064 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanık hakkında 5271 sayılı CMK’nin 231/5. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılması kararlarının itirazı kabil kararlardan olduğu,sanık müdafii tarafından yapılan itiraz üzerine merciince karar verilmiş olmakla inceleme dışı bırakılmıştır.
+1)Mağduru silahtan sayılan bıçakla yaşamı tehlikeye girecek şekilde yaralayan sanık hakkında 5237 sayılı TCK'nin 86/1 maddesi uyarınca temel ceza belirlenip 86/3-e, maddesi gereğince artırılması, ardından TCK'nin 87/1-d maddesi uyarınca bir kat artırıma tabi tutulması, artırım sonucu bulunacak cezanın 5 yılın altında kalması halinde TCK'nin 87/1-son maddesi uyarınca 5 yıla çıkarılması ve bu miktar üzerinden indirimlerin yapılması gerektiği gözetilmeden, yazılı şekilde uygulama yapılması,
+2)Mağdurun hayati tehlike geçirecek şekilde yaralandığı olayda uygulama maddesinin TCK'nin 87/1-d maddesi yerine TCK'nin 87/1-b maddesi olarak yanlış yazılması,
+3)Kavganın karşılıklı gerçekleşmesi, mağdur hakkında da sanığı yaralamaktan hükmün açıklanmasının geri bırakılmasına karar verilmesi ve ilk haksız hareketin hangi taraftan kaynaklandığının kesin olarak tespit edilememesi karşısında, Yargıtay Ceza Genel Kurulu'nun 22.10.2002 tarih ve 2002/4-238 Esas 367 sayılı Kararı uyarınca ve bu kararla uyumlu Ceza Dairelerinin yerleşmiş ve süreklilik gösteren kararlarında kabul edildiği üzere, ilk haksız hareketin kimden kaynaklandığı şüpheye yer bırakmayacak şekilde belirlenemediğinde şüpheli kalan bu halin sanık lehine 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik hükümlerinin uygulanmasını gerektirdiği halde bu hususun tartışılmaması,
+4)Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas- 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle 5237 sayılı TCK'nin 53. maddesinde belirilen hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 1412 sayılı CMUK'un 326/son maddesine göre sanığın kazanılmış hakkı saklı kalmak kaydı ile 6723 sayılı Kanunun 33. maddesi ile değişik 5320 sayılı Kanunun 8/1 maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, 01/03/2017 gününde oybirliğiyle karar verildi.
