@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2016/4634 E. , 2017/632 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline şikayetin yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin reddine yönelik olarak verilen hükmün süresi içinde şikayetçi vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Şikayetçi vekili, borçlu ...’nın hisseleri üzerine hacizler uyguladığını, borçlunun haczedilen şirket hisselerinin 745.000,00 TL bedelle satışı sonrasında, İstanbul 22. İcra Müdürlüğü'nün 2011/13120 esas sayılı dosyasından 21.01.2013 tarihli sıra cetveli düzenlendiğini, tüm satış bedelinin işbu dosyaya aktarıldığı, ancak haczin kesinleşmediğini, borçlunun takibe itiraz ettiğini, sıra cetvelinin düzenlendiği tarih itibariyle ihtiyati haczin kesin hacze dönüşmediğini, bu dosyadan konulan ihtiyati haciz tarihinin 08.12.2012 olduğunu, kendilerinin ilk ihtiyati haciz tarihinin 09.12.2012 olduğunu ileri sürerek, sıra cetvelinin iptalini talep ve şikayet etmiştir.
+Şikayet olunan vekili; İstanbul 22. İcra Müdürlüğü'nün 2011/13120 esas sayılı dosyasından yapılan haczin hem tarih hem de ödeme emrinin tebliğ tarihi itibariyle ilk haciz olduğunu, İİK'nın 69. maddesi gereğince borca itirazın satıştan başka hiçbir icra işlemini durdurmayacağını savunarak, şikayetin reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamı birlikte değerlendirildiğinde; şikayete konu sıra cetvelinin İstanbul 22. İcra Müdürlüğü’nün 2011/13120 esas sayılı dosyasından düzenlenmesi gerektiği, bu dosyadan 08.12.2011 tarihinde ihtiyaten haczedilen borçlunun senede bağlanmamış hisseleri üzerindeki ihtiyati haczin, 19.12.2011 tarihinde kesin hacze dönüştüğü, şikayetçinin ihtiyati haczinin ise 16.01.2012 tarihinde kesin hacze dönüştüğü, sıra cetvelinin doğru olduğu, şikayetçinin alacaklarının İİK'nın 100. maddede belirtilen koşulları taşıyan nitelikte belgelere dayalı bir alacak olmadığı gerekçesiyle, şikayetin reddine karar verilmiştir.
+Kararı, şikayetçi vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, şikayetçi vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan İcra Mahkemesi kararının İİK’nın 366. maddesi uyarınca ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere, 01.03.2017 tarihinde oybirliğiyle karar verildi.
