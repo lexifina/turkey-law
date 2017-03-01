@@ -1,0 +1,9 @@
+(Kapatılan)21. Ceza Dairesi 2015/10435 E. , 2017/1052 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Beraat
+
+Sanıklar hakkında katılan şirketten halı aldıkları, karşılığında suça konu dört adet senedi verdikleri, ancak senetler üzerinde basılı bulunan Sultan Halı-... kaşesi ve üzerindeki imzaların sahte oluşturulduğunun iddia edilmesi karşısında, maddi gerçeğin açığa çıkması amacıyla, öncelikle katılan şirket temsilcisinin ifadesine başvurularak, suça konu ticareti kiminle gerçekleştirdiğinin, senetlerin kimden ne şekilde alındığının ve senetlerin alındığı sırada üzerinde kaşe ve imzaların olup olmadığının ve senetlerin daha önceden doğmuş olan borca karşılık verilip verilmediğinin sorulması, senetlerin üzerindeki yazı, rakam ve imzaların sanıklara aidiyeti konusunda bilirkişi incelemesi yaptırılmasından ve belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri hakime ait olduğu cihetle, suça konu senetlerin duruşmaya getirtilip incelenmek suretiyle, özelliklerinin duruşma tutanağına yazılması, aldatıcı nitelikte olup olmadığının kararda tartışılması ve denetime imkan verecek şekilde dosya içine konulmasından sonra toplanan tüm delillerin birlikte değerlendirilerek sonucuna göre sanıkların hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde dolandırıcılık ve resmi belgede sahtecilik suçlarından beraatine karar verilmesi;
+Kabule göre de; Adli emanetin 2011 / 5713 sırasında kayıtlı senetlerin akıbeti hakkında karar verilmemesi;
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 6723 sayılı Yasa ile değişik 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 01.03.2017 gününde oybirliği ile karar verildi.
