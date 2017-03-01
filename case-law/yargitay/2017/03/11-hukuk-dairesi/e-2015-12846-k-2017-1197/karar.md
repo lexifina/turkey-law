@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2015/12846 E. , 2017/1197 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava, davadışı ... A.Ş.nin ortakları tarafından 6762 sayılı TTK'nın 309 ve 336. maddeleri uyarınca şirket yönetim kurulu üyelerine karşı açılan sorumluluk davasına ilişkin olup, mahkemece davanın kısmen kabulüne dair verilen karar Dairemizin 2012/10188 E. 2013/9113 K. sayılı ilamı ile bozulmuş, mahkemece Dairemiz bozma ilamına uyularak yeni bir hüküm kurulmuştur. Bu hüküm de Dairemizin 2014/1377 E. 2014/19913 K. sayılı ilamında yazılı nedenlerle bozulmuştur. Mahkemece bozma ilamında bahsi geçen hususlara ilişkin araştırma ve değerlendirme yapılmış ve ayrıca bozmaya eylemli olarak uyulmak suretiyle 20.04.2015 tarihli temyize konu edilen kararı verilmiştir.
+Mahkemece bozma ilamında değinilen hususun araştırılmasından sonra direnme kararı verilmiş olması nedeniyle, temyize konu kararın bozmadan esinlenilerek ve bozmaya eylemli olarak uyularak yeni bir gerekçeye dayalı yeni bir hüküm olup olmadığı hususunun takdir ve tespiti 6763 sayılı Kanun'un 43.maddesi ile değiştirilen HMK'nın 373. maddesi uyarınca Dairemize ait olmayıp Yargıtay Hukuk Genel Kurul'una ait olduğundan dosyanın gerekli inceleme yapılmak üzere Yargıtay Hukuk Genel Kurul'una gönderilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın Yargıtay Hukuk Genel Kurulu'na GÖNDERİLMESİNE, 01/03/2017 tarihinde oybirliğiyle karar verildi.
