@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/12231 E. , 2017/3012 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Somut olayda, alacaklı tarafından bonoya dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yoluyla takibe karşı borçlunun; takip dayanağı bononun teminat olarak verildiği, taraflar arasında akdedilmiş olan iş yapım sözleşmesine ek protokolde de alacaklı tarafından senedin teminat senedi olduğunun kabul edildiği ve anılan borcun ödendiği itirazlarıyla icra mahkemesine başvurduğu, mahkemece, davanın kabulüne, davacı hakkındaki takibin iptaline hükmedildiği anlaşılmaktadır.
+Sair temyiz itirazları yerinde değilse de;
+Borçlunun icra mahkemesine başvurusu İ.İ.K madde 168/5 ve madde 169/a-5. kapsamında borca itiraz niteliğinde olduğundan, borçlunun itirazının kabulü halinde takibin "durması" yerine "iptaline" karar verilmesi isabetsiz olup kararın bu nedenle bozulması gerekir ise de; yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzelterek onanmasına gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... 5. İcra Hukuk Mahkemesi’nin 10.08.2015 tarih ve 2015/759 E. - 2015/664 K. sayılı kararının hüküm bölümünün 1. bendinde yazılı "takibin iptaline" sözcüklerinin karar metninden çıkarılarak, yerine "takibin durdurulmasına" sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 01.03.2017 gününde oybirliğiyle karar verildi.
