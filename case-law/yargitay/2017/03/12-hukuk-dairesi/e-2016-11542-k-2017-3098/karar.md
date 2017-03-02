@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/11542 E. , 2017/3098 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İcra müdürlüğünce, ... Bölge Müdürlüğü’ne gönderilen birinci haciz ihbarnamesi üzerine, ...Genel Müdürlüğü'ne izafeten ... Bölge Müdürlüğü vekili icra mahkemesine yaptığı başvuruda, tüzel kişiliği olmayan birime gönderilen haciz ihbarnamesinin iptalini talep etmiştir.
+İİK'nun 89. maddesine göre gönderilen haciz ihbarnamesinin muhatabı olan ... Bölge Müdürlüğü’nün ayrı bir tüzel kişiliği olmadığından, adı geçenin taraf ehliyeti bulunmamaktadır. Üçüncü şahıs nezdinde mevcut olduğu iddia edilen alacak için, haciz ihbarnamesinin, sözü edilen ... Bölge Müdürlüğü’nün bağlı bulunduğu ...Genel Müdürlüğü'ne gönderilmesi gerekmektedir. Ehliyetsizliğe ilişkin bu durum, kamu düzeni ile ilgili olup re’sen dikkate alınmalıdır. Bu nedenlerle, İİK'nun 89. maddesine göre çıkartılan birinci haciz ihbarnamesi yok hükmünde olup, iptaline yönelik başvuru da süreye tâbi değildir.
+O halde, mahkemece, şikayetin kabulü ile haciz ihbarnamesinin iptaline karar verilmesi gerekirken, şikayete konu yazı haciz ihbarnamesi olduğu halde hatalı değerlendirme ile haciz müzekkeresi olarak nitelendirilerek şikayetin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 02/03/2017 gününde oybirliğiyle karar verildi.
