@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2016/13565 E. , 2017/1247 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 16/12/2010 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 12/01/2016 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince;
+Dava haksız eylem nedeniyle maddi ve manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Dosya kapsamındaki bilgi ve belgeler incelendiğinde; davacının maddi tazminat isteminin reddine karar verilmiş, maddi tazminat açısından hesaplanan vekalet ücreti ise davalıya yükletilmiştir. Mahkemece davacının maddi tazminat istemi reddedildiğine göre, davalı lehine vekalet ücretine hükmedilmesi gerekirken bu vekalet ücretinin davalıdan alınarak davacıya verilmesi şeklinde hüküm kurulması doğru değildir. Ancak bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, Hukuk Usulü Muhakemeleri Kanunu'nun 438/7 maddesi uyarınca kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenlerle hüküm fıkrasının (7) nolu bendinde yer alan “Maddi tazminat davası yönünden dava reddolduğundan karar tarihinde yürürlükte bulunan A.A.Ü.T.'ye göre 1.500,00 TL vekalet ücretinin davalı taraftan alınarak davacıya verilmesine,” sözcük dizilerinin silinerek yerine ''Maddi tazminat davası yönünden dava reddolduğundan karar tarihinde yürürlükte bulunan A.A.Ü.T.'ye göre 1.500,00 TL vekalet ücretinin davacı taraftan alınarak davalıya verilmesine," söz ve sayı dizilerinin yazılmasına, davalının diğer temyiz itirazlarının ilk bentte açıklanan nedenlerle reddi ile kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 02/03/2017 gününde oybirliğiyle karar verildi.
