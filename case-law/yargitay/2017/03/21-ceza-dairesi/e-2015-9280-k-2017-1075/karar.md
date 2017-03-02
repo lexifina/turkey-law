@@ -1,0 +1,10 @@
+21. Ceza Dairesi 2015/9280 E. , 2017/1075 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1- Sahte araç muayenesi yapmak suçundan açılan kamu davasında, sanığın benzer nitelikteki fiilleri nedeniyle mahkumiyetine karar verilmiş ve de yargılaması devam eden başka dosyalarının da bulunduğu anlaşılmakla; Yargıtay Ceza Genel Kurulu'nun 22.04.2014 gün, 2013/11-397 Esas, 2014/202 Karar sayılı kararında da belirtildiği üzere, 765 sayılı TCK ile 5237 sayılı TCK'nın “Kamu güvenine karşı suçlar” bölümünde düzenlenen ve belgenin gerçeğe aykırı olarak düzenlenmesi ile kamu güveninin sarsıldığı kabul edilerek suç sayılıp yaptırıma bağlanan “resmi belgede sahtecilik” suçlarının hukuki konusunun kamu güveni olduğu da gözetilerek açıklanan ilkeler doğrultusunda sanığın fiillerinin her biri yenilenen kastla işlenmiş ayrı suçları mı, yoksa bir suç işleme kararının yerine getirilmesi amacıyla kanunun aynı hükmünü, kısa zaman aralıkları içerisinde, birkaç kez ihlal etmek suretiyle zincirleme tek suçu mu oluşturduğunun değerlendirilmesi açısından, bu dosya ile benzer nitelikteki, Asliye Ceza Mahkemesi'nin 2014/34 Esas 2015/29 sayılı dosyası ile sanık hakkında muayenede sahtecilik suçundan açılmış başka davaların bulunup bulunmadığı da araştırılarak mümkünse mevcut dava ile birleştirilmesi, aksi halde özetlerinin duruşma tutanağına geçirilip, bu davayı ilgilendiren belgelerin onaylı örnekleri dosyaya intikal ettirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiğinin gözetilmemesi, yasaya aykırı
+2-Kabule göre de;
+T.C. Anayasa Mahkemesi'nin TCK'nın 53. maddesine ilişkin olan 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321maddesi uyarınca BOZULMASINA, 02.03.2017 gününde oybirliğiyle karar verildi.
