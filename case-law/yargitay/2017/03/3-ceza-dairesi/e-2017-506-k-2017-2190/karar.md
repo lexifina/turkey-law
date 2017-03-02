@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2017/506 E. , 2017/2190 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Dairemizin 19/11/2015 gün ve 2015/9022 Esas, 2015/33036 sayılı bozma kararına karşı yerel mahkemece direnme kararı verildiği, 02.12.2016 gün ve 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 36. maddesiyle, 5271 sayılı CMK'nin 307. maddesinin üçüncü fıkrasının değişik ikinci cümlesi gereği dosyanın incelenmek üzere 14/12/2016 tarihinde dairemize gönderildiği,
+28/06/2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasanın 72. maddesi ile değişen 5271 sayılı Yasanın 231/8. maddesinde ''Denetim süresi içinde kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanmasının geri bırakılmasına karar verilemez.'' amir hükmüne ve iş bu dosyadaki suç tarihinin 6545 sayılı Yasanın yürürlük tarihinden sonra 11/07/2014 olmasına göre;
+Gereği düşünüldü;
+1) Konya Asliye Ceza Mahkemesinin 16/02/2016 tarih, 2015/884 E. ve 2016/68 K. sayılı direnme kararı yerinde görülmekle KABULÜNE;
+2) Dairemizin 19.11.2015 gün ve 2015/9022 Esas, 2015/33036 sayılı bozma kararının KALDIRILMASINA,
+Yerinde görülmeyen sair itirazların reddine; Ancak;
+28/06/2014 tarihinde Resmi Gazetede yayınlanarak yürürlüğe giren 6545 sayılı Kanun'un 81. maddesi ile 5275 sayılı Kanun'un 106/3. maddesinde; "Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde,
+çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir." şeklindeki düzenlemeye aykırı olarak, hükümde infaz yetkisini kısıtlayacak şekilde verilen adli para cezasının ödememesi durumunda hapse çevrileceğine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK'un 322. maddesi gereğince, TCK'nin 52/4. maddesinin uygulandığı paragrafından " ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına " ibaresinin çıkartılarak hükmün DÜZELTİLEREK ONANMASINA, 02.03.2017 gününde oybirliğiyle karar verildi.
