@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/256 E. , 2017/1506 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Sanıklar ... ve ... haklarında 2002 takvim yılında, sanıklar ... ve ... haklarında 2002, 2003 ve 2004 takvim yıllarında sahte fatura düzenlemek suçundan: Düşme Sanıklar ... ve ... haklarında 2005 ve 2006 takvim yıllarında sahte fatura düzenlemek suçundan: Beraat
+
+Sanıklar ... ve ... hakkında, “2003, 2004, 2005 ve 2006 takvim yıllarında sahte fatura düzenlemek suçundan açılan kamu davaları hakkında mahallinde bir karar verilmesi mümkün görülmüştür;
+Sanıklar ... ve ... hakkında 2005 ve 2006 takvim yıllarında sahte fatura düzenlemek suçu bakımından, elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan; sanıklar ... ve ... hakkında 2002 takvim yılında, sanıklar ... ve ... hakkında 2002, 2003 ve 2004 takvim yıllarında sahte fatura düzenlemek suçları yönünden ise, 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen suçların yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihleri itibariyle yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK'nun 102/4, 104/2. maddelerinde öngörülen zamanaşımı, suç tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının düşürüldüğü, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 02.03.2017 gününde oybirliği ile karar verildi.
