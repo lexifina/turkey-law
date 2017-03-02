@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2014/32667 E. , 2017/1515 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna Muhalefet
+HÜKÜM : Hükümlülük, Erteleme, Müsadere, motosikletin müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Sanıkta 34 karton bandrolsüz ve kaçak sigara ele geçirildiği olayda; 5237 sayılı TCK.'nın 61. maddesi uyarınca alt ve üst sınırlar arasında temel ceza belirlenirken suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı ve failin kast veya taksire dayalı kusurunun ağırlığı unsurları dikkate alınması gerekmekte olup, dosya kapsamına göre sanığın benzer olaylarla karşılaştırıldığında vehamet arz etmeyen fiilinin, eylem ile ceza arasındaki dengeyi bozacak şekilde teşdidi gerektirmediği halde, hakkaniyet ölçüleri ile bağdaşmayacak biçimde temel hapis cezasının alt sınırdan belirlendiği halde, doğrudan hükmedilen adli para cezası hakkaniyete uymayacak şekilde alt sınırından uzaklaşılarak tayini,
+2- 1 yıl 8 ... hapis cezası ertelenen sanık hakkında, 5237 sayılı TCK'nun 51/3 maddesi uyarınca, mahkum olduğu ceza süresinden ... denetim süresi belirlenemeyeceği gözetilmeden, 1 yıllık denetim süresine tabi tutulması,
+3-01.03.2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK'nın 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasanın 106. maddesinin 4. ve 9., yine 18.06.2014 tarihli 6545 sayılı Yasanın 81. maddesi ile 3. ve 8. fıkralarındaki değişiklikler ve 10. fıkrasının yürürlükten kaldırılmış olması göz önüne alındığında, hükümde infaz yetkisini kısıtlayacak şekilde, adli para cezasının ödenmemesi durumunda hapse çevrileceğinin belirtilmesi,
+4-Kısa süreli olmayan hapis cezası ertelenen sanık yönünden TCK’nun 53. maddesinde düzenlenen hak yoksunluklarının uygulanmaması,
+5-76 ... 267 plakalı motorsikletin müsaderesine yer olmadığına karar verildiği halde, motorsiklet, kask, eldiven ve heybeden oluşan adli emanetin 2012/20 sırasında kayıtlı eşyaların müsaderesine karar verilerek hükümde karışıklığa neden olunması,
+6-Dava konusu kaçak sigaraların 5607 sayılı Yasa'nın 13/1 maddesi delaletiyle TCK’nın 54. maddesi gereğince müsaderesi gerekirken doğrudan TCK’nın 54/1 maddes gereğince müsaderesine karar verilmesi ve sigaraların müsaderesi ile yetinilmesi gerekirken, ... ... ... Tütün Mamülleri ... Daire Başkanlığı'na gönderilmesine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 02.03.2017 tarihinde oybirliğiyle karar verildi.
