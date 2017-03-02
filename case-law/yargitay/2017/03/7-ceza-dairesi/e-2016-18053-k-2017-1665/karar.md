@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2016/18053 E. , 2017/1665 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı Kanuna aykırılık, Mühür Bozma
+HÜKÜM : Hükümlülük, Müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanıklar ... ile ... hakkında verilen hükümlere yönelik ve sanık ... hakkında 2010/359 E. sayılı asıl dosyadaki 21/02/2010 suç tarihli eyleme yönelik hüküm dışındaki, 2010/797 E. sayılı birleşen dosyadaki TCK’nin 203. maddesi uyarınca kurulan hüküm dışındaki ve birleşen 2010/651 E. sayılı dosyadaki TCK’nın 203. maddesi uyarınca kurulan hüküm dışındaki hükümlere ilişkin yapılan incelemede;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre sanık ... müdafiinin, sanık ...’ın, sanık ...’in ve malen sorumlu ... vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+Sanıklar ... ve ... hakkında, 2010/359 E. sayılı dosyadaki 21/02/2010 suç tarihli eyleme ve birleşen 2010/319 E. sayılı dosyadaki 14/03/2010 tarihli eyleme ilişkin kurulan hükümlere yönelik yapılan incelemede;
+İncelemeye konu Aksaray 1. Asliye Ceza Mahkemesi'nin 2010/359 Esas ve 2013/636 Karar sayılı ana dosyasında suç tarihinin 21/02/2010, iddianame düzenleme tarihinin 12/04/2010 olduğu ve bu dosya ile birleşen aynı mahkemenin 2010/319 Esas sayılı dosyasında suç tarihinin 14/03/2010, iddianame tanzim tarihinin 24/03/2010 olduğu cihetle birleşen her iki dosyanın tutanak ve iddianame düzenlenme tarihleri nazara alınarak sanıkların eylemlerinin zincirleme suç kabul edilip 5237 sayılı TCK'nın 43. maddesinin uygulanması gerekirken yazılı şekilde ayrı ayrı hüküm kurulmak suretiyle sanıklar hakkında fazla ceza tayini,
+Yasaya aykırı, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün, 5320 sayılı Yasa'nın 8/1 maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nin 321.maddesiuyarıncaBOZULMASINA,
+Sanık ... hakkında, 2010/797 E. sayılı dosyadaki TCK’nın 203. maddesi uyarınca kurulan hükme ve birleşen 2010/651 E. sayılı dosyadaki TCK’nin 203. maddesi uyarınca kurulan hükme ilişkin yapılan incelemede;
+2010/797 Esas sayılı olup birleşen dosyasında suç tarihinin 08/07/2010, iddianame düzenleme tarihinin 18/08/2010 olduğu ve yine birleşen aynı mahkemenin 2010/651 Esas sayılı dosyasmda suç tarihinin 19/07/2010, iddianame tanzim tarihinin 04/08/2010 olduğu cihetle birleşen her iki dosyanın tutanak ve iddianame düzenlenme tarihleri nazara alınarak sanığın eylemlerinin zincirleme suç kabul edilip 5237 sayılı TCK'nın 43. maddesinin uygulanması gerekirken yazılı şekilde ayrı ayrı hüküm kurulmak suretiyle sanık hakkında fazla ceza tayini,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün, 5320 sayılı Yasa'nın 8/1 maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nın 321.maddesi uyarınca BOZULMASINA, 02/03/2017 tarihinde oybirliğiyle karar verildi.
