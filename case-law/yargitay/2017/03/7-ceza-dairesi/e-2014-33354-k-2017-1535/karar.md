@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2014/33354 E. , 2017/1535 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna Muhalefet
+HÜKÜM : Hükümlülük, Erteleme
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+CMK’nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine engel hali bulunmayan ve savunmasında hükmün açıklanmasının geri bırakılmasına karar verilmesini talep eden sanığa, dava konusu eşyanın bilirkişi tarafından belirlenen Cif değeri esas alınarak ... idaresince hesaplanacak ithalde öngörülen ... vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarı olan miktarın kamu zararı olduğunun bildirilmesi ve sonucuna göre, Ceza Muhakemesi Kanununun 231/9 fıkrası da gözetilerek bir karar verilmesi gerekirken gümrüklenmiş değerin kamu zararı olduğu bildirilerek bu zararı ödemediğinden bahisle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kabule göre ise;
+1)-5237 sayılı TCK'nun 61. maddesi uyarınca alt ve üst sınırlar arasında temel ceza belirlenirken suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı ve failin kast veya taksire dayalı kusurunun ağırlığı unsurlarının dikkate alınması gerekmekte olup dosya kapsamına göre sanığın benzer olaylarla karşılaştırıldığında fiili, eylem ile ceza arasındaki dengeyi bozacak şekilde alt sınırdan uzaklaşarak teşdit uygulanmasını gerektirmediği halde, yasada belirtilen artırım gerekçeleri tekrarlanarak hakkaniyet ölçüleri ile bağdaşmayacak biçimde sanık hakkında fazla ceza tayini,
+2) 01/03/2008 tarihinde yürürlüğe giren 5739 sayılı Yasa'nın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasa'nın 106. maddesinin 4. ve 9. fıkralarının yeniden düzenlenip, yine 01/06/2014 tarihli 6545 sayılı Yasa’nın 81. maddesi ile 3. ve 8. fıkralarındaki değişiklikler ve 10. fıkrasının da yürürlükten kaldırılması karşısında, hükümde infaz yetkisini kısıtlayacak şekilde doğrudan verilen adli para cezasının ödenmemesi durumunda hapse çevrileceğinin belirtilmesi,
+3)Kısa süreli olmayan hapis cezası ertelenen sanık hakkında TCK’nın 53/1.maddesinin (c) bendinde yer alan hak yoksunluğunun yalnızca kendi altsoyu bakımından uygulanmayacağı gözetilmeden, ayrım yapılmaksızın (c) bendinin uygulanmaması,
+4)Suça konu kaçak sigaraların 5607 sayılı Kanun'un 13.maddesi atıf yapılamaksızın doğrudan TCK'nın 54.maddesi uyarınca müsaderesine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/l. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 02.03.2017 tarihinde oybirliğiyle karar verildi.
