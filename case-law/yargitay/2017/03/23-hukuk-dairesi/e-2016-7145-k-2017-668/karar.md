@@ -1,0 +1,10 @@
+23. Hukuk Dairesi 2016/7145 E. , 2017/668 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İcra Hukuk Mahkemesi
+
+-KARAR-
+
+Dairemizin 08.06.2016 tarihli geri çevirme kararı ile, mahkemece yargılama sonunda şikayetin reddine şeklinde verilen kısa kararın, asıl dosyada şikayetçi ... vekilinin yüzüne karşı 23.12.2014 tarihinde tefhim edildiği ve gerekçeli kararın daha sonra yazıldığı, asıl dosyada şikayetçi ... vekiline tebliğ edilip edilmediğinin anlaşılamadığı, tefhim edilen kısa kararda hükmün yasal unsurlarının tümüyle yer almadığı gibi, gerekçenin dahi tefhim edilmediği, İİK'nın 363. maddesi uyarınca tefhimden itibaren temyiz süresinin başlamasının hükmün HMK'nın 321/2. maddesi uyarınca yazılıp, gerekçesi ile birlikte tefhimine bağlı olduğu belirtilerek, mahkemece, gerekçeli karar asıl dosyada şikayetçi ... vekiline tebliğ edilmiş ise, tebliğ parçasının dosya içerisine konulması, temin edilemezse tebliğ tarihinin saptanması için mahkeme kayıtları ve posta idaresi kayıtları üzerinde gerekli incelemenin yapılarak tebliğ tarihinin bildirilmesi, şayet henüz tebliğ yapılmamış ise, gerekçeli kararın asıl dosyada şikayetçi ... vekiline tebliği ile temyiz süresinin beklenmesi, asıl dosyada şikayetçi ... vekili tarafından temyiz dilekçesinin sunulması halinde bu dilekçenin asıl dosyada şikayet olunanlar vekillerine Tebligat Kanunu ve ilgili yönetmelik hükümlerine uygun olarak tebliği ve dosya içerisine konularak temyiz incelemesi yapılmak üzere gönderilmesi için geri çevrilmiş ise de, geri çevirme gerekleri yerine getirilmeksizin dosyanın gönderildiği anlaşılmıştır.
+Geri çevirme kararının gereklerinin yerine getirilmemesi, dosyanın sürümcemede kalmasına ve adaletin gecikmesine neden olduğundan bu kez geri çevirme gereklerinin yerine getirilmesi hususunda daha dikkatli ve itinalı davranılması, aksi halin sorumluluk doğuracağının bilinmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine İKİNCİ KEZ GERİ ÇEVRİLMESİNE, 02.03.2017 tarihinde oybirliğiyle karar verildi.
