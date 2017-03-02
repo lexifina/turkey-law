@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/11073 E. , 2017/798 K.
+
+"İçtihat Metni"Kasten yaralama ve hakaret suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Fethiye Ağır Ceza Mahkemesiyle Fethiye 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 6. maddesi hükmüne ve Fethiye 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Fethiye Ağır Ceza Mahkemesinin 14/07/2016 gün ve 2016/108 E. 2016/222 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/03/2017 tarihinde oybirliğiyle karar verildi.
