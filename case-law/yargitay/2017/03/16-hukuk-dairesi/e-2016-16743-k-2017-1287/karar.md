@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/16743 E. , 2017/1287 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- ... Köyü çalışma alanında bulunan yeni 112 ada 10 parsel (eski 116 ada 1) sayılı taşınmazın, 5831 sayılı Kanun’un 8. maddesi ile 3402 sayılı Kanun’a eklenen Ek-4. maddesi kapsamında yapılan çalışma sırasında düzenlenen kullanım kadastro tutanağının beyanlar hanesinde sadece davacı ... lehine kullanıcı şerhi mevcut iken, askı ilan tutanağında davacı ile birlikte ... Köyü Tüzel Kişiliği lehine de kullanıcı şerhi oluşturulmuş olup ... Köyü lehine daha sonradan kullanıcı şerhi oluşturulmasının nedeni Kadastro ve Tapu Müdürlüklerinden ayrı ayrı sorularak alınacak cevabi yazı ve yapılan işleme ilişkin her türlü belgenin onaylı birer örneğinin,
+2- Çekişmeli taşınmazın tapu kaydına göre 1/2 payının 26.05.2014 tarihinde Hazine adına tescil edilmesinin ve beyanlar hanesindeki Köy Tüzel Kişiliği lehine olan kullanıcı şerhinin kaldırılmasının hangi gerekçeye dayandığının Tapu Müdürlüğünden sorularak alınacak cevabi yazı ve yapılan işleme ilişkin her türlü belgenin onaylı birer örneğinin getirtilerek dosya arasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 02.03.2017 gününde oybirliğiyle karar verildi.
