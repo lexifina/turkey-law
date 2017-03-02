@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2016/5871 E. , 2017/1683 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalılardan ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili şirket ile davalılar arasında herhangi bir ticari ilişkinin bulunmamasına rağmen davalı ...'ın boş olarak bulduğu 25.05.2013 tarihli çeki doldurmak suretiyle bankaya ibraz ettiğini, çekin hesaptan ödendiğini, dava konusu 25.06.2013 tarihli çekin ise bankaya ibrazı anında karşılıksız çıkması nedeniyle ... 5. İcra Müdürlüğünün 2013/11935 esas sayılı dosyası üzerinden müvekkili hakkında takip başlatıldığını ileri sürerek, tahsil edilen 20.000,00.-TL'nin istirdadı ile müvekkilinin icra takibine konu edilen 20.000,00.-TL bedelli çek yönünden borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalılardan ... vekili, davacı şirket yetkilisi...' ın çekleri imzalayıp müvekkiline verdiğini, boş olan kısımların müvekkili tarafından doldurulduğunu, daha sonra müvekkilinin çekleri diğer davalı ...'a ciro ettiğini, çekin bir ödeme aracı olarak kullanılması nedeniyle ciro silsilesinde hukuka aykırı bir durumun bulunmadığını belirterek, davanın reddini talep etmiştir.
+Davalı ... davaya cevap vermemiştir.
+Mahkemece, davalı ...'in çeklerin davacı şirket temsilcisi tarafından tarih ve imza kısmı doldurulmuş olarak yeğenlerine yardım amaçlı kendisine verildiğini, davacı ile aralarında ticari ilişkinin bulunmadığını kabul etmesi ve çekleri tahsil için yine aralarında ticari ilişki bulunmayan arkadaşı davalı ...'a ciro ettiğini bildirmiş olmasına göre çekin mevcut bir borcun ödenmesi amacıyla düzenlenip davalıya verildiği karinesinin somut olayda uygulanamayacağı gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalılardan ... tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılardan ...'in yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 02/03/2017 gününde oybirliğiyle karar verildi.
