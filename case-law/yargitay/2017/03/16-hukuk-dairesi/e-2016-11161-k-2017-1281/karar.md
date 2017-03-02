@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/11161 E. , 2017/1281 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucu ... Mahallesi çalışma alanında bulunan 112 ada 5 ve 18 parsel sayılı 180,26 ve 208,73 metrekare yüzölçümündeki taşınmazlar, kadastro tutanaklarının beyanlar hanesine “6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı” şerhi yazılarak bahçe vasfı ile Hazine adına tespit ve tescil edilmiştir. Davacı ..., çekişmeli taşınmazların kendi fiili kullanımında olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda çekişmeli 112 ada 5 parsel sayılı taşınmaza yönelik davanın feragat nedeniyle reddine, çekişmeli 112 ada 18 parsel sayılı taşınmaza yönelik davanın kabulüne, taşınmazın tapu kaydının beyanlar hanesine "15.07.1988 tarihinden beri davacı ... Oğlu ...'in kullanımındadır" şerhinin işlenmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 02.03.2017 gününde oybirliği ile karar verildi.
