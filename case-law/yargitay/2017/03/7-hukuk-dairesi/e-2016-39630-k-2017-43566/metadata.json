@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "7. Hukuk Dairesi",
+  "chamber_as_listed": "7. Hukuk Dairesi",
+  "esas_no": "2016/39630",
+  "karar_no": "2017/43566",
+  "decision_date": "2017-03-02",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=319705000",
+  "source_id": "319705000",
+  "source_sha256": "8308e537f09c868e95c6f92287bbccc9a6f97d579fa3c3d5641dc3f0265a801e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:319705000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
