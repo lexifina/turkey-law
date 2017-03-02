@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2015/12259 E. , 2017/1768 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Tapuda davalı ... adına kayıtlı olan, ... ilçesi, ... mahallesi eski 476 parsel sayılı 810,00 m2 yüzölçümlü fındık bahçesi niteliğindeki taşınmaz, 5304 sayılı Kanunun 6. maddesi ile değişik 3402 sayılı Kanunun 22/2-a maddesine göre yapılan kadastro haritalarının yeniden düzenlenmesi ve tapu sicilinde gerekli düzeltmelerin yapılması işleminde 232 ada 28 parsel numarası ve 674,26 m2 yüzölçümü ile aynı nitelikte ve malik hanesi “Tapu kütüğünde olduğu gibidir” şeklinde tesbit edilmiştir.
+Davacı ... Yönetimi, ... mahallesinde ... kadastrosunun 1987 yılında yapılarak kesinleştiğini, 3402 sayılı Kanunun 22/2-a maddesi uyarınca yapılan çalışmaların ise 06/04/2015 tarihinde askı ilanına çıkarıldığını, 232 ada 28 parsel sayılı taşınmazın tamamı veya bir kısmının, Devlet Ormanı sınırları içinde kalmasına rağmen, davalı adına tespit edildiğini ileri sürerek tesbitin iptali ve taşınmazın ... sınırlarında kalan kısımlarının ... vasfıyla Hazine adına tescili istemiyle kadastro mahkemesine dava açmıştır.
+Kadastro mahkemesince, davacı ... Yönetiminin mülkiyete ilişkin talebi yönünden davanın tefriki ile yeni bir esasa kaydına karar verildikten sonra, taşınmazın kesinleşen ... kadastrosu içinde ... olduğu iddiası yönünden davaya bakmakla asliye hukuk mahkemesinin görevli olduğu gerekçesiyle görevsizlik kararı verilmiştir. Temyize konu eldeki dava dosyasında ise 22/2-a uygulamasına itiraza ilişkin davacı ... Yönetiminin talebinin reddine, taşınmazın uygulama tutanağındaki gibi tapu kütüğüne aynen aktarılmasına karar verilmiş, hüküm davacı ... Yönetimi tarafından esasa ilişkin olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 3402 sayılı Kanunun 22/2-a maddesi gereğince yapılan, kadastro haritalarının yeniden düzenlenmesi ve tapu sicilinde gerekli düzeltmelerin yapılması işlemine itiraz niteliğindedir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, bilirkişi raporu doğrultusunda çekişmeli taşınmaza ilişkin 3402 sayılı Kanunun 22/2-a maddesine yönelik olarak yapılan çalışmaların yasa ve yönetmelik hükümlerine uygun olarak yapıldığı anlaşıldığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının davacı ... Yönetimine yükletilmesine 02/03/2017 gününde oy birliğiyle karar verildi.
