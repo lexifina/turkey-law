@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/15783 E. , 2017/1664 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın kısmen kabulü ile 1.925,11 TL maddi, 3.000 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Davacı lehine hükmedilecek maddi tazminatın, davacının tutuklu kaldığı döneme ilişkin net asgari ücret üzerinden hesaplanan ‘’2.143,65’’ TL yerine, hatalı bilirkişi raporuna dayanılarak bu miktarın altında kalacak şekilde ‘1.925,11’’ TL olarak tayin edilmesi ve nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve tazminat davasının kesinleşeceği tarihe kadar yasal faizi ile birlikte elde edeceği parasal değer dikkate alınıp, hak ve nasafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda az manevi tazminata hükmolunması, temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Dava dilekçesinde ve yargılama aşamasında faiz talebinde bulunulmamasına rağmen, hükmedilen maddi ve manevi tazminat için haksız işlem tarihinden itibaren faize hükmedilmesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılama yapmayı gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün birinci ve ikinci paragrafında yer alan “tutuklandığı 28.01.2009 tarihinden itibaren işleyecek yasal faizi ile birlikte” ibarelerinin çıkartılması suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 06/03/2017 tarihinde oybirliğiyle karar verildi.
