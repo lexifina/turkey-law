@@ -1,0 +1,6 @@
+14. Ceza Dairesi 2017/441 E. , 2017/1189 K.
+
+"İçtihat Metni"
+
+Sanık ...'ın kişiyi hürriyetinden yoksun kılma suçundan yapılan yargılaması sonucunda atılı suçtan mahkumiyetine dair Tavşanlı 1. Asliye Ceza Mahkemesinden verilen 30.10.2012 gün ve 2012/473 Esas, 2012/630 Karar sayılı hükmün sanık tarafından temyiz edilmesi üzerine, Dairemizin 13.05.2015 gün ve 2014/7079 Esas, 2015/6381 Karar sayılı ilamı ile hükmün bozulması yönündeki kararı ile ilgili olarak ilk derece mahkemesince direnme kararı verilerek kurulan 05.11.2015 gün ve 2015/248 Esas, 2015/649 Karar sayılı ilamın sanık müdafileri ile O Yer Cumhuriyet Savcısı tarafından temyiz edilmesinin ardından Dairemizde inceleme sırası bekleyen dosya ile ilgili olarak 02.12.2016 günlü, 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 24.11.2016 günlü, 6763 sayılı Kanunun 38. maddesi ile 5320 sayılı Kanuna eklenen geçici 10. maddenin iki ve üçüncü bentlerine istinaden yapılan incelemede gereği düşünüldü:
+İlk derece mahkemesince kurulan 05.11.2015 gün ve 2015/248 Esas, 2015/649 sayılı direnme ilamında belirtilen gerekçeler yerinde görüldüğünden, sanık müdafileri ile O Yer Cumhuriyet Savcısının yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan direnme hükmünün ONANMASINA, 06.03.2017 tarihinde oybirliğiyle karar verildi.
