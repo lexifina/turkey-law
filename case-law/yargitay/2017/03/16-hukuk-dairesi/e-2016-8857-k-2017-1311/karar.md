@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2016/8857 E. , 2017/1311 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin önceki tarihli geri çevirme kararı ile ... (...) Mahallesi 867 ada 2 parsel sayılı taşınmazın tespit tutanağının beyanlar hanesinde bahsi geçen beyanlar ekinin getirtilerek dosyasına konulması istenildiği ve İstanbul Kadastro Müdürlüğü'nün dosya arasında bulunan 26.04.2016 tarihli yazısına göre bahsi geçen evrakın Beykoz Kadastro Müdürlüğü'nden istenilmesi gerektiği bildirildiği halde, geri çevirme kararımız sonrasında dosyaya getirtilen belgeler arasında istenen beyan ekinin bulunmadığı anlaşıldığından 876 ada 2 parsele ilişkin bir takım evrakın dosya arasına alındığı anlaşıldığından, ... (...) Mahallesi 867 ada 2 parsel sayılı taşınmazın tespit tutanağının beyanlar hanesinde bahsi geçen beyanlar ekinin öncelikle Beykoz Kadastro Müdürlüğü'nden sorulmak suretiyle alınacak cevaba göre bulunduğu yerden getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 06.03.2017 gününde oybirliğiyle karar verildi.
