@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2016/12484 E. , 2017/1698 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 5.287,45 TL maddi ve 5.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre davacı, tazminat talebinin dayanağı olan ceza dava dosyasında 30.10.2011 – 02.08.2012 tarihleri arasında tutuklu kalmış ise de, davacı tarafça 30.11.2011 – 02.08.2012 tarihleri arasında tutuklu kalınan süreye ilişkin olarak tazminat talebinde bulunulduğu anlaşılmakla,
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekili ve davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+1- Geliri ve tutuklu kaldığı döneme ilişkin kazanç kaybı miktarı konusunda itibar edilebilecek herhangi bir belge ibraz edemeyen davacının talep ettiği 30.11.2011 – 02.08.2012 tarihleri arasında tutuklu kaldığı 246 gün için tutuklu kalınan döneme ilişkin olarak Çalışma ve Sosyal Güvenlik Bakanlığınca 16 yaşından büyükler için belirlenen net asgari ücret miktarları üzerinden herhangi bir kesinti yapılmadan hesaplanacak 5.748,19 TL’nin maddi tazminat olarak ödenmesine karar verilmesi gerekirken, davacı tarafça talep edilmemesine rağmen bilirkişi raporunda gözaltı süresinin de hesaplamaya dahil edilmesi ancak asgari geçim indiriminin düşülmesiyle belirlenen 5.287,45 TL'nin hükme esas alınması suretiyle maddi tazminatın eksik tayini,
+2- Nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve tazminat davasının kesinleşeceği tarihe kadar faizi ile birlikte elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda az manevi tazminata hükmolunması,
+3- 30.11.2011 tarihinden itibaren faize hükmedilmesi talep edildiği dikkate alınmadan, kabul edilen maddi ve manevi tazminat miktarlarına gözaltı tarihi olan 27.10.2011 tarihinden itibaren yasal faize hükmolunması,
+Kanuna aykırı olup, davalı vekili ve davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 06.03.2017 tarihinde oybirliğiyle karar verildi.
