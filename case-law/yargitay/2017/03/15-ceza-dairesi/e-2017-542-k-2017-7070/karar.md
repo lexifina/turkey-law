@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/542 E. , 2017/7070 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK’nın 157, 62, 50, 52 ve 53. maddeleri uyarınca mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanığın, kendisini hâkim olarak tanıtarak menfaat temin etmesi şeklinde iddia ve kabul edilen eyleminin, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 14. maddesi ile 5237 sayılı TCK'nın 158/1. maddesine eklenen (L) bendi kapsamında kaldığı ve delillerin takdiri ile değerlendirme yetki ve görevinin üst dereceli ağır ceza mahkemesine ait olduğu anlaşılmış ise de; halen geçerliliğini sürdüren 10.06.1942 gün 26-16 sayılı ... İçtihadı Birleştirme Kurulu Kararı ile ... Ceza Genel Kurulu’nun 23.05.2000 gün ve 111-117; 27.12.2011 gün ve 2010/1-158-2011/296 sayılı kararlarında da vurgulandığı üzere merci tayini kararları kesin olup, tekrar değerlendirme konusu yapılamayacağı, somut olaya ilişkin yapılan yargılama sırasında da, İzmir 3. Ağır ceza Mahkemesi ile İzmir 9. Asliye Ceza Mahkemesi arasında çıkan görev uyuşmazlığı sonucunda, ... 5. CD’nin 11.02.2011 tarih ve 2010/9941-2011/617 sayılı ilamıyla İzmir 9. Asliye Ceza Mahkemesinin görevsizlik kararının kaldırılmasına karar verildiği belirlendiğinden, bu kapsamda yapılan incelemede;
+Sanığa yüklenen basit dolandırıcılık suçu nedeniyle hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nın 253 ve 254. madde fıkraları gereğince uzlaştırma işlemleri için gereği yapılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini zorunluluğu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 06.03.2017 tarihinde oybirliğiyle karar verildi.
