@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2015/13431 E. , 2017/1278 K.
+
+"İçtihat Metni"MAHKEMESİ : ... ... .... FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... ... .... Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 09/07/2015 gün ve 2012/189-2015/156 sayılı hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Mahkemece verilen karar davalı vekili tarafından temyiz edilmiş ise de, yapılan ilk incelemesinde, davalı vekilince ibraz edilen 22.03.2016 tarihli dilekçesinde, davacı şirketin Ticaret Sicil Gazetesi'nin 20.04.2015 tarih, 8804 sayı, 109-110 sayfalı nüshasında ticaret sicilinden re'sen silindiğine dair ilanın yapıldığı ve bu nedenle davacı şirketin aktif dava ehliyetinin bulunmadığının ileri sürüldüğü anlaşılmıştır.
+Bu itibarla, temyiz incelemesi yapılabilmesi için, mahkemece Ticaret Sicil Müdürlüğü'nden davacı şirketin sicilden re'sen terkin edilip edilmediği, tüzel kişiliğinin devam edip etmediğinin araştırılması, şayet davacı şirket gerekçeli karar tebliğinden önce sicilden terkin edilmiş ise, şirketin ihyası için talepte bulunmak üzere taraf vekillerine mehil verilip, şirket ihya edildiği takdirde kararın ihya edilen şirket temsilcisine tebliği ile yasal temyiz süresinin beklenmesi veya davacı şirkete gerekçeli kararın tebliğinden sonra sicilden terkin edilmişse ilgili evraklar ile terkin kaydı eklendikten sonra Dairemize gönderilmek üzere dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, anılan eksikliğin ikmali için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 06.03.2017 tarihinde oybirliğiyle karar verildi.
