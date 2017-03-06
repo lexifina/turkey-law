@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2015/12196 E. , 2017/1831 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı Hazine ile davalı Hazine temsilcisi tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Temyize konu 104 ada 2, 3, 4, 5, 6, 10, 22, 23, 24, 25, 26, 27, 34, 35, 36 ve 37, 106 ada 2 ve 3 147 ada 13-14, 154 ada 22, 23 ve 25, 159 ada 5 ve 6 parsel sayılı taşınmazların içinde bulunduğu geniş pafta örneğinin kadastro müdürlüğünden istenmesi,
+2) En yakın kadastro parselleri ile bağlantılı geniş pafta üzerinde, temyize konu taşınmazların yerinin gösterilmesi için fen bilirkişiden ek rapor alınması,
+3) Temyize konu taşınmazlara komşu taşınmazların ada ve parsel numaraları tespit edilerek bu taşınmazlara ait kadastro tespit tutanak örnekleri ile kadastro sonucu oluşan tapu kayıtlarının ve varsa dayanak tapu ve vergi kayıtları ile davalı iseler dava dosyalarının, tapu kayıtları hükmen oluşmuş ise ilgili mahkeme hükümlerinin getirtilerek dosya içine alınması,
+4) Temyize konu taşınmazların bulunduğu yeri kapsayan kadastro tespitinin yapıldığı 2008 yılından 15-20 yıl öncesine ait (1988-1993'lü yıllara ait) ve yöreye ait en eski tarihli hava fotoğrafları ve bunlardan elde edilen memleket haritalarının bulunduğu yerden getirtilmesi,
+5) Daha sonra dava dosyası hükme esas alınan raporu düzenleyen fen ve ... bilirkişilerine verilerek getirtilen hava fotoğrafları ve memleket haritalarının ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de memleket haritası ve hava fotoğrafı ölçeğine bilgisayar ortamında (... veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunun çevre parsellerle birlikte memleket haritası ve hava fotoğrafları üzerinde gösterilmesi, hava fotoğraflarının stereoskop aleti vasıtasıyla üç boyutlu incelemesi yapılarak, taşınmazın o tarihlerde hava fotoğraflarında ne şekilde gözüktüğü, niteliğinin ne olduğu, üzerinde varsa bulunan bitki örtüsü, ağaçların cinsi, yaşı, sayısı, dağılımı, kapalılık oranı ile kullanım durumu ile tasarruf sınırlarının bulunup bulunmadığı hususlarında ayrıntılı anlatımı içeren müşterek imzalı ek rapor alınması ve rapor ekine renkli haritaların tarihleri ile birlikte eklenerek, bu dava dosyası içine konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın yerel MAHKEMEYE GÖNDERİLMESİNE 06/03/2017 gününde oybirliği ile karar verildi.Başkan
