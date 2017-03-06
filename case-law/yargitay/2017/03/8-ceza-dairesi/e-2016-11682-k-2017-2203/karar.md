@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2016/11682 E. , 2017/2203 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 01.12.2011 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce Bozulması üzerine 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne ve müsadereye dair; ANKARA 13. Asliye Ceza Mahkemesinin 11.10.2016 gün ve 2016/431 esas, 2016/489 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+1- Sanığın konutunda bir adet kuru-sıkı tabanca ve 6 adet ses-gaz fişeği ele geçirildiği, suça konu tabancanın ekspertiz raporu içeriğine göre; davaya konu gaz tabancasının mevcut durumu itibariyle bilinen ateşli silah fişeklerini istimale elverişli olmadığı, ancak namlusu içerisinde gaz dağılımını temin eden gaz ayırıcı parçasının dairesel bir yapıda olduğu, bu haliyle uygun çapta, özel şekil ve nitelikte saçma, kurşun, metal küre vb. bir cisim geçebileceği, imal niteliklerini koruduğu ancak, sanık tarafından silah üzerinde değişiklik veya ekleme yaptığına dair bir delil elde edilmediği ve suça konu tabancayla birlikte özel nitelikte yapılmış yada tadil edilmiş fişek de ele geçirilememiş olması ve sanığın ifadelerinde silahın kuru sıkı olduğu yönündeki savunmasının aksine ele geçen tabancanın vasıflarını bilerek taşıdığına ilişkin cezalandırılmasına yeterli ve kesin delil bulunmadığı halde, atılı suçtan beraati yerine cezalandırılmasına karar verilmesi,
+
+2- Kabul ve uygulamaya göre de: Bozma kararından önceki 12.04.2007 tarihli hükümde sanık hakkında hükmolunan hapis cezasının adli para cezasına çevrildiği ve taksitlendirildiği anlaşılmakla; aleyhe temyiz de olmaması karşısında, CMK.nun 326/son maddesine aykırı olarak kazanılmış hak gözetilmeden yazılı şekilde hüküm kurulması,
+
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 06.03.2017 gününde oybirliğiyle karar verildi.
