@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2015/13421 E. , 2017/1275 K.
+
+"İçtihat Metni"MAHKEMESİ : ... ... .... FİKRÎ VE SINAÎ HAKLAR
+
+Taraflar arasında görülen davada ... ... .... Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce bozmaya uyularak verilen 09/07/2015 tarih ve 2015/6-2015/152 sayılı kararın Yargıtayca incelenmesi davacılar vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava, 6100 sayılı Kanun'un geçici 3/2. maddesi delaletiyle uygulanması gereken humk'nın 3156 sayılı Kanun ile değişik 438/... maddesi hükmü gereğince miktar veya değer söz konusu olmaksızın duruşmalı olarak incelenmesi gereken dava ve işlerin dışında bulunduğundan duruşma isteğinin reddiyle incelemenin dosya üzerinde yapılmasına karar verildikten sonra, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, 2005/06708 sayılı "..." ibareli markanın ... nezdinde davalı adına tescil ettirildiğini, oysa müvekkilinin dava konusu markanın gerçek hak sahibi olduğunu, davalının kötü niyetli olarak markayı kendi adına tescil ettirdiğini ileri sürerek, markanın hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Davalı vekili, aynı konuda davanın reddine dair kesin hüküm bulunduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılamaya göre; 2004 tarihli basım tarihi belli olmayan ve fotokopi halindeki katalogun ispat gücünün yetersiz olduğu, davalının OHİM nezdinde yaptığı itirazın da katalogun orijinalliği konusunda mahkeme dışı ikrar teşkil etmediği, davacıların gerçek hak sahibi olduklarını ispatlayamadığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacılar vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılar vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacılar vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 3,70 TL temyiz ilam harcının temyiz edenden alınmasına, 06/03/2017 tarihinde oybirliğiyle karar verildi.
