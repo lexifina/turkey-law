@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2015/13623 E. , 2017/1295 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 11/06/2015 tarih ve 2015/261-2015/375 sayılı kararın Yargıtayca incelenmesi taraf vekilleri tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili ile dava dışı ... Ltd. Şti. arasında yapılan sözleşme ile çeşitli branşlarda sağlık hizmetlerinin adı geçen şirketten satın alınmasının kararlaştırıldığını, bu amaçla davalı banka tarafından, firma lehine kesin teminat mektupları verildiğini, ... Ltd. Şti'nin müvekkiline olan prim borçları nedeniyle davalıdan teminat mektuplarının nakde çevrilmesinin talep edilmesine rağmen bu talebin davalı tarafından kabul edilmediğini ileri sürerek, şimdilik 64.712 TL’nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, Dairemizin bozma ilamına uyularak, 25/11/2009 tarihli bilirkişi raporunda dava dışı şirketin ...'ya 62.216,16 TL prim borcu olduğunun tespit edildiği, 19/06/2006 tarihli değişik tutarlı kesin teminat mektuplarında bu mektupların davacı ... ile dava dışı ... Ltd. Şti. arasında yapılan hizmet alımı sözleşmesine dayalı olarak verildiği, sözleşme hükümlerinin kesin teminat mektubunu veren davalıyı da bağlayacağı, davalı tarafından düzenlenen kesin teminat mektuplarının dava dışı şirketçe SGK'ya ödenmeyen prim borçlarını da kapsadığı gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Kararı, taraf vekilleri temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, taraf vekillerinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, taraf vekillerinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 3,187,49 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, davacıdan harç alınmasına yer olmadığına, 06/03/2017 tarihinde oybirliğiyle karar verildi.
