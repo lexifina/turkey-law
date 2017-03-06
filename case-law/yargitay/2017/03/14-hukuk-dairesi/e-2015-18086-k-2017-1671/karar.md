@@ -1,0 +1,18 @@
+14. Hukuk Dairesi 2015/18086 E. , 2017/1671 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 16.04.2010 gününde verilen dilekçe ile irtifak hakkı ile davalı kurumun kullanımına bırakılan taşınmazlarda çıkartılan muarazanın giderilmesi kaldırılarak irtifak hakkının yeniden tesisi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 10.12.2013 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, irtifak hakkı ile davacı kurumun kullanımına bırakılan taşınmazlarda çıkartılan muarazanın giderilmesi, birleştirilen dava ise kaldırılan irtifak hakkının yeniden tesis edilmesi istemlerine ilişkindir.
+Davacı kurum vekili, davalı Hazineye ait taşınmazlarda 49 yıl süreyle tesis edilen 14.10.1998 günlü intifa hakkı uyarınca taşınmazlarda tasarrufta bulunduklarını, davalı Hazinenin 26.11.2009 ve 19.03.2010 tarihli yazılarıyla davacının intifa hakkı sözleşmesine aykırı davrandığını belirterek hasılat payı ödenmesini ve intifa hakkının terkinini istemek suretiyle muaraza yarattığını ileri sürerek hasılat payı ile gecikme zammı nedeniyle davalıya borçlu olmadığının tespitini, irtifak hakkı sözleşmesinin aynen ifasını ve 26.11.2009 ile 19.03.2010 tarihli işlemlerle haksız, hukuka aykırı olarak yaratılan muarazanın giderilmesini ve tahliyeye kalkışılmaması için ihtiyati tedbir kararı verilmesini istemiştir.
+Davalı Hazine, Sincan Mahkemelerinin yetkili olduğunu, tarafına husumet yöneltilemeyeceğini, davacının irtifak hakkı sözleşmesine aykırı davrandığını belirterek davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü davalı vekili temyiz etmiştir.
+1-Davalı vekilinin duruşma isteğinin dava değerinin duruşmalı işler için belirlenen değerin altında olması nedeniyle reddine,
+2-Davalı vekilinin yetki itirazı yönünden temyiz isteminin incelenmesinde ise;
+Taşınmazın aynına ilişkin davalarda kesin yetki kuralı uyarınca taşınmazın bulunduğu yer mahkemeleri yetkilidir. Dava tarihi itibariyle yürürlükte bulunan 1086 sayılı HUMK'nın13/2 maddesi gereğince “İrtifak hakkına ilişkin davalar, üzerinde irtifak hakkı kurulan taşınmazın bulunduğu yer mahkemesinde açılır.” Benzer nitelikteki Harçlar Kanununun 16. maddesinde de “Müdahalenin meni, tescil ve tapu kayıt iptali gibi gayrimenkulün aynını taalluk eden davalarda gayrimenkulün değeri nazara alınır” hükmüne yer verilmiştir.
+Somut uyuşmazlıkta; davacı, davalı Hazinenin irtifak hakkı ile tasarruflarına bırakılan taşınmazlarda irtifak hakkının kaldırılması istemini de içeren talepleri ile muaraza yarattığını belirterek muarazaanın giderilmesini istemiştir. Tapu kayıtlarının incelenmesinden dava konusu taşınmazların Sincan ilçesi yargı çevresine bağlı ...'ta bulunduğu anlaşılmaktadır. 1086 sayılı HUMK'nın 13/2 maddesi gereğince irtifak hakkına ilişkin uyuşmazlıkların taşınmazın bulunduğu yer mahkemesinde çözülmesi hususunda kesin yetki söz konusu olduğundan davanın .... Mahkemesinde görülmesi gerekir.
+Bu durumda mahkemece yetkisizlik kararı verilmesi gerekirken davanın esasının incelenmesi doğru görülmemiş, bu sebeple hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle taraf vekillerinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer hususların incelenmesine yer olmadığına, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 06.03.2017 tarihinde oybirliği ile karar verildi.
