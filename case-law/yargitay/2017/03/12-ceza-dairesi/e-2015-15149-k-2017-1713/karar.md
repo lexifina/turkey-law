@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2015/15149 E. , 2017/1713 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Görüntü veya seslerin ifşa edilmesi suretiyle özel
+hayatın gizliliğini ihlal, Şantaj
+Hüküm : CMK 223/2-e maddesi gereğince beraat
+
+Özel hayatın gizliliğini ihlal ve şantaj suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak olaşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin bir nedene dayanmayan temyiz isteminin reddine, ancak;
+Sanığın bir dönem arkadaşlık yaptığı katılanla arkadaşlığını devam ettimek için katılana mesajlar çektiği ve arkadaşlığına devam etmez ise katılan ait resimleri facebookta yayınlayacağını beyan ederek katılana şantajda bulunduğu ve katılanın resmini facebok hesabından ifşa ettiği iddia edilen olayda;
+Sanık tarafından atıldığı iddia edilen mesajların katılanlar tarafından silindiği bu nedenle dosya içerisinde bulunmadığı sadece dosya içerisinde tanık Muhammet’in sanık tarafından gönderildiğini iddia ettiği ve 12/12/2012 tarihli duruşmada tespit edilen mesajın bulunduğu ancak bu mesajın sanık tarafından gönderildiğine dair teknik bir tespitin bulunmayışı göz önüne alındığında sanığın şantaj suçundan beraatine ilişkin yerel mahkemenin kabulünde bir isabetsizlik görülmemiştir
+Dosyada mevcut resim incelendiğinde; mağdurun yüzünü gösteren resminin bulunduğu, bu resmin, mağdurun özel yaşam alanına ilişkin ve özel hayatının gizliliğini ihlal edecek nitelikte olmaması, mevcut durumu itibariyle mağdurun kişisel veri niteliğindeki resmi sayılabileceği ve TCK'nın 136/1. maddesinde tanımlanan verileri hukuka aykırı olarak verme veya ele geçirme suçu kapsamında değerlendirelebileceği gözetilmeden sanık hakkında görüntü veya seslerin ifşa edilmesi suretiyle özel hayatın gizliliğini ihlali suçundan yargılamaya devam olunup suçlamaya konu katılana ait resmin sanık tarafından facebook adlı internet sitesinde yayınlandığına dair teknik bir tespitin bulunmadığı, sanık hakkından yerel mahkemece görüntü veya seslerin ifşa edilmesi suretiyle özel hayatın gizliliğini ihlali suçundan beraat kararı verilmesinde gerekçe itibari ile isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin bir nedene dayanmayan temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 06.03.2017 tarihinde oybirliğiyle karar verildi.
