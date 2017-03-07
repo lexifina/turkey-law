@@ -1,0 +1,8 @@
+(Kapatılan)21. Ceza Dairesi 2016/11201 E. , 2017/1158 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Red
+
+Sanık hakkında mühür bozma suçundan açılan kamu davasında, mükerrerliğe esas alınan ... 15. Asliye Ceza Mahkemesi’nin 2013/167 Esas, 2013/421 Karar sayılı davasının konusunun,... isimli işyerindeki... abone numaralı sayaç ve ... 14. Asliye Ceza Mahkemesi’nin 2013/405 Esas sayılı davasının konusunun Awaros isimli işyerindeki 4890330 abone numaralı sayaç olduğu, temyiz incelemesine konu işbu davanın konusunun ise aynı işyerinin farklı bir bölümünde kurulu bulunan... numaralı sayaç olduğu, her üç dosyadaki abone numaralarının da farklı olduğu anlaşıldığından, davanın mükerrir olmadığı ancak gerçeğin kuşkuya yer bırakmayacak şekilde belirlenmesi bakımından, eldeki dosyadaki ve mükerrerliğe esas alınan ... 15. Asliye Ceza Mahkemesi’nin 2013/167 Esas, 2013/421 Karar sayılı ve ... 14. Asliye Ceza Mahkemesi’nin 2013/405 Esas sayılı dosyalarındaki mühürlerin hangi tarihlerde bozulduklarının araştırılarak, farklı tarihlerde bozulduklarının tespiti halinde eylemlerin mükerrer olmayıp zincirleme olarak işlenen tek suçu oluşturacağı, aksi halde TCK’nun 61. maddesinin koşullarının tartışılması gerektiği gözetilmeden eksik inceleme ile yazılı şekilde mükerrer olduğundan bahisle davanın reddine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 6723 sayılı yasa ile değişik 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 07.03.2017 gününde oybirliğiyle karar verildi.
