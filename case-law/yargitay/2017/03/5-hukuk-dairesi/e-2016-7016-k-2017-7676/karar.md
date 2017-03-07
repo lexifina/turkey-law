@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2016/7016 E. , 2017/7676 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının Çevre ve Şehircilik Bakanlığı yönünden kabulüne, diğer davalı idareler yönünden reddine dair verilen yukarıda tarih ve numaraları yazılı hükmün duruşmalı olarak Yargıtayca incelenmesi davalı Çevre ve Şehircilik Bakanlığı vekili tarafından verilen dilekçe ile istenilmiş olmakla, duruşma için belirlenen 07/03/2017 günü temyiz eden davalı idare ile davalı Gençlik ve Spor Bakanlığı Spor Genel Müdürlüğü vekillerinin yüzlerine karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden diğer taraf vekillerinin yokluklarında duruşmaya başlanarak davalı Çevre ve Şehircilik Bakanlığı ile Gençlik ve Spor Bakanlığı Spor Genel Müdürlüğü vekillerinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davalı Çevre ve Şehircilik Bakanlığı vekilince temyiz edilmiştir.
+Arsa niteliğindeki ...-... 20 pafta ... vd. parsel sayılı taşınmazlara emsal karşılaştırması yapılarak değer biçilmesinde ve kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin davalarda taşınmaz bedeli yargılama sonucunda belirlendiğinden dava HMK'nın 107.maddesinde tanımlanan belirsiz alacak davası niteliğinde olup, davacı vekilinin toplam talebini belirleyen dilekçesine göre davanın kabul edilmesinde bir isabetsizlik görülmemiştir.
+Davalı Çevre ve Şehircilik Bakanlığı vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, davalı Gençlik ve Spor Bakanlığı Spor Genel Müdürlüğü yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 1.480,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 07/03/2017 gününde oybirliğiyle karar verildi.
