@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/1639 E. , 2017/1656 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+Sanığa yüklenen suçtan doğrudan zarar görmesi nedeniyle kamu davasına katılma hakkı bulunan ve 28.01.2014 tarihli dilekçesinde katılma talebinde bulunan şikayetçi şirket vekili Av. ...’in CMK’nın 238/2. maddesi uyarınca davaya katılma talebine rağmen katılma kararı verilmemiş ise de, yargılama aşamasında katılma isteminde bulunan ve beraat hükmünü temyiz eden şikayetçi vekilinin 5271 sayılı CMK'nın 260/1. maddesi gereğince yasa yoluna başvurma hakkı bulunduğundan aynı Yasanın 237/2. maddesi uyarınca şikayetçi şirketin davaya katılan, Av. ...’in de katılan vekili olarak kabulüne karar verilerek yapılan incelemede;
+Katılan şirket tarafından verilen şikayet dilekçesinde kaçak tüketimin 08.08.2012-27.08.2012 tarihleri arasında yapıldığının belirtildiği, dilekçe ekindeki tüketim endekslerinin de bu süreleri kapsadığı, katılan şirket tarafından dosyaya gönderilen 12.09.2013 tarihli yazı ekindeki mühürleme tutanağının ise 28.04.2008 tarihli olduğu, dosyadaki mühürleme tutanağı ile mühür bozma tutanağı arasında 4 yıllık bir sürenin bulunmasının da hayatın olağan akışına aykırı olduğu gözetilerek, katılan şirketten iddianamede sözü edilen 27.08.2012 tarihli mühür bozma tutanağına konu mühürleme zaptı olup olmadığının sorulması, gerekirse tutanak tanıkları da dinlenerek hangi mühürleme tutanağını esas alarak işlem yaptıklarının belirlenmesi ve sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik inceleme ve araştırma ile yazılı şekilde karar verilmesi,
+Yasay aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 07.03.2017 tarihinde oybirliğiyle karar verildi.
