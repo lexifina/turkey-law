@@ -1,0 +1,7 @@
+3. Ceza Dairesi 2017/464 E. , 2017/2324 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın beraatine dair
+
+Dairemizin 25.11.2014 gün ve 2014/17792 Esas, 2014/38757 sayılı kararında, sanığın üzerine atılı kasten yaralama suçunun sabit olması nedeniyle beraat kararının bozulmasına karar verildiği, bu karara karşı yerel mahkemece direnilerek sanık hakkında yeniden beraat hükmü kurulduğu, hükmün o yer Cumhuriyet savcısı tarafından sanık aleyhine temyiz edilmesi üzerine dosyanın Yargıtay Cumhuriyet Başsavcılığı'na gönderildiği ve dosyanın Yargıtay Cumhuriyet Başsavcılığı tarafından düzenlenen 01.09.2015 tarih ve 2015/242777 numaralı, beraat kararının esastan bozulması gerektiği düşüncesini içerir tebliğname ile Yargıtay Ceza Genel Kurulu'na gönderildiği, 02.12.2016 gün ve 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 36. maddesiyle, 5271 sayılı CMK’nin 307. maddesinin üçüncü fıkrasının değişik ikinci cümlesi gereği dosyanın incelenmek üzere 07/12/2016 tarihinde Yargıtay Ceza Genel Kurulu tarafından dairemize gönderilmesi üzerine yeniden yapılan incelemede;
+Altıntaş Asliye Ceza Mahkemesinin 07.04.2015 tarih, 2015/12 E. ve 2015/84 sayılı direnme kararının yerinde görülmemesi nedeniyle direnme kararı hakkında değerlendirme yapılması için dosyanın Yargıtay Ceza Genel Kurulu’na GÖNDERİLMESİNE, 07.03.2017 gününde oybirliğiyle karar verildi.
