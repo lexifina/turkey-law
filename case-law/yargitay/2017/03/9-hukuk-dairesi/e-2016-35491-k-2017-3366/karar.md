@@ -1,0 +1,12 @@
+9. Hukuk Dairesi 2016/35491 E. , 2017/3366 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+DAVA :Taraflar arasındaki, vergi kaçakçılığı sebebiyle kesinleşen ilamlara göre ödemek zorunda kaldığı tutar sebebiyle uğranılan zararın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle reddine ilişkin hükmün süresi içinde duruşmalı olarak temyizen incelenmesi davacı avukatınca istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 07.03.2017 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacı adına Avukat ... ile karşı taraf adına 1- Asil ..., 2- Asil Melih Gönenç, 3- ... adına Avukat ..., 4- ... ve Muammer Savaş Günaydın adlarına Avukat ... geldiler. Duruşmaya başlanarak hazır bulunanların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek dosya incelendi gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+
+1- Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+
+2- 5411 sayılı Bankacılık Kanunu’ nun “Bu madde kapsamında açılan veya açılacak davalar ile kanunî halef sıfatıyla takip edilen davalarda, lehine hükmedilen tarafa vekâlet ücreti maktu olarak belirlenir.” şeklindeki 133/son maddesi uyarınca vekil ile temsil olunan davalılar lehine red sebebi ortak olduğundan tek bir maktu vekalet ücretine hükmedilmesi gerekirken, her bir davalı için ayrı ayrı nisbi vekalet ücretine hükmedilmesi hatalı olup bozma sebebi ise de bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden hükmün HMK. nun geçici 3/2. maddesi yollaması ile HUMK. nun 438/7. maddesi uyarınca düzeltilerek onanmasına karar verilmiştir.
+SONUÇ:
+Temyize konu kararın hüküm fıkrasının davalılar lehine velaket ücretine ilişkin paragrafının tamamen çıkartılarak, yerine;
+"5411 sayılı Bankacılık Kanunu’ nun “Bu madde kapsamında açılan veya açılacak davalar ile kanunî halef sıfatıyla takip edilen davalarda, lehine hükmedilen tarafa vekâlet ücreti maktu olarak belirlenir.” şeklindeki 133/son maddesi uyarınca karar tarihinde yürürlükte bulunan AAÜT'ne göre belirlenen 1.800,00 TL.'nin davacıdan alınarak vekil ile temsil edilen davalılara verilmesine," paragrafının yazılmasına, hükmün bu şekilde DÜZELTİLEREK ONANMASINA davacı yararına takdir edilen 1.480,00 TL. duruşma avukatlık parasının karşı tarafa yükletilmesine, 07.03.2017 gününde oybirliğiyle karar verildi.
