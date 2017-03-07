@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2017/10383 E. , 2017/2672 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Uyuşmazlık ve hüküm; müdehalenin meni ve hal talebine ilişkindir.
+Davanın niteliğine göre inceleme görevi Yargıtay 1. Hukuk Dairesinindir.
+Dosya, Yargıtay 1. Hukuk Dairesince incelenerek görevsizlik kararı ile Dairemize gönderilmiş olup, 23.07.2016 tarihinde yürürlüğe giren 6723 sayılı Yasanın 21.maddesi ile değiştirilen 2797 sayılı Yargıtay Kanununun 60/3 maddesi uyarınca temyiz incelemesini yapacak daire belirtilmek üzere dosyanın Hukuk İşbölümü İnceleme Kuruluna gönderilmesine, 07/03/2017 gününde oybirliğiyle karar verildi.
