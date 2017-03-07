@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2016/11027 E. , 2017/1869 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... İşl. Loj. İnş. A.Ş. adına Av. ... 2-... İşl. Gemi Acentacılığı İnş. Teks. Amb. Rek. ve Liman Hiz. San. ve Tic. A.Ş. adına Av. ... 3-... Taah. A.Ş. 4-... Taah. Turzm. İth. İhr. Zah. Hurda Alım Satımı Kimy. Md. Tic. ve San. Ltd. Şti. arasındaki dava hakkında ... 1. İş Mahkemesinden verilen 15.10.2015 gün ve 2013/486 E-2015/471 K. sayılı hükmün Dairemizin 26.04.2016 tarih ve 2016/1562 - 2016/6730 sayılı ilamı ile onanmasına karar verilmiştir. Davalı .... İşl.Gemi Acentacılığı İnş. Teks. Amb. Rek. ve Liman Hiz. San. ve Tic. A.Ş. vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanununun 8. maddesinin son fıkrasında, iş mahkemelerinden verilen hükümlerin Yargıtay tarafından incelenip karara bağlanmasından sonra bu kararlara karşı karar düzeltme yoluna başvurulamayacağı öngörülmüş olup özellikle ilamda herhangi bir maddi hata da bulunmadığından, davalı vekilinin karar düzeltme istemi niteliğini taşıyan başvurusunun reddi gerekmektedir.
+S O N U Ç : Yukarıda açıklanan nedenle karar düzeltme isteminin REDDİNE, 07.03.2017 gününde oybirliğiyle karar verildi.
