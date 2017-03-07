@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2014/11035 E. , 2017/2470 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacı vekili, davalıya sağlık sigortası ile sigortalı müvekkilinin rutin yaptırdığı sağlık kontrollerinde "sağ meme kanseri" teşhis edilip operasyon sonucu sağ memesindeki tümörlerin alındığını, müvekkilinin ....239,60 TL sağlık harcaması yaptığını, davalı ... şirketinin ... sözleşmesinden önce memede kitle olduğu ve bunun bildirilmediğinden bahisle ödeme yapmadığını, ... memede kitle durumunun memenin yapısından kaynaklandığını, müvekkilinin rahatsızlığının meme yapısından kaynaklanmayan bağımsız bir durumu olduğunu beyanla, belirsiz alacak davası olarak ....239,60 TL alacağın davalıdan tahsilini, dava süreci boyunca ... şirketi tarafından karşılanması gereken ve henüz gerçekleşmemiş olan ... kuvertürü kapsamındaki sağlık harcamaları ile bunlara ilişkin başkaca gider ve masrafların tespitini ve davalıdan tahsil edilecek olan toplam tutara, davalı ... şirketine ilk bildirimin yapıldığı .../07/2012 tarihinden itibaren ticari avans faizi işletilmesini talep etmiş, bedel artırım dilekçesiyle talebini ....712,... TL’ye yükseltmiştir.
+Davalı vekili, meme kanserine ilişkin tetkiklerin poliçe düzenleme tarihinden önce yapılmaya başlandığını, şüpheli bulguların tespit edildiğini, sigortalının beyan yükümlülüğüne aykırı hareket ettiğini, sigortalı beyan yükümlülüğüne aykırı hareket etmeseydi hiç poliçe düzenlenmeyecek ya da farklı miktarda prim talep edilebilecek olduğunu, .../07/2012 tarihinde poliçenin iptal edildiğini beyanla davanın reddini savunmuştur.
+
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre, davanın ıslah olunan şekli ile kabulüne ve ....712,... TL'nin .../07/2012 tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 803,... TL kalan onama harcının temyiz eden davalıdan alınmasına 07.03.2017 gününde oybirliğiyle karar verildi.
