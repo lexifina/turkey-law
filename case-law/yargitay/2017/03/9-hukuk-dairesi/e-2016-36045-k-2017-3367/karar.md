@@ -1,0 +1,7 @@
+9. Hukuk Dairesi 2016/36045 E. , 2017/3367 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA :Taraflar arasındaki, kıdem tazminatı, ihbar tazminatı ile yıllık izin ücreti, fazla mesai ücreti, genel tatil ücreti alacaklarının ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davalı ... ile davalı ... avukatınca istenilmesi ve davalı ... avukatınca duruşma istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 07/03/2017 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılar ... ile ... adlarına Avukat ... ve Kazım Gökhan Engür ile davacı Avukat ... geldiler. Duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi tarafından düzenlenen rapor sunuldu, dosya incelendi gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, davacı yararına takdir edilen 1.480.00TL. duruşma avukatlık parasının davalı ...'ne yükletilmesi ile aşağıda yazılı temyiz giderinin temyiz edenlere yükletilmesine, 07/03/2017 gününde oybirliğiyle karar verildi.
