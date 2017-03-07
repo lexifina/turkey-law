@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/12543 E. , 2017/1749 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK.231/11 gereği açıklanan TCK’nın 179/3-2, 62, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının. 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Trafik güvenliğini tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 179/3-2. maddeleri gereğince 1 ay hapis cezası ile cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair Çorum 1.Sulh Ceza Mahkemesinin 29.05.2008 tarihli 2008/173 esas 2008/425 karar sayılı kararının 08.09.2008 tarihinde kesinleşmesini müteakip denetim süresi içerisinde 10.05.2011 tarihinde sanığın işlediği “kasten yaralama” suçu nedeniyle Çorum 2.Asliye Ceza Mahkemesi'nin 2012/284 esas, 2013/282 karar sayılı 1 yıl 4 ay hapis cezasının 17.06.2015 tarihinde kesinleşmesi üzerine hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin Çorum 4. Asliye Ceza Mahkemesi'nin 24.11.2015 tarih, 2015/709 esas – 2015/980 karar sayılı kararını kapsayan dosya incelendi.
+Olay tarihinde 2.09 promil alkollü olarak maddi hasarlı kaza yaptığı tespit edilen sanığın kastının yoğunluğu, almış olduğu alkolün derecesi ve meydana gelen tehlikenin ağırlığı gözetilerek, alt sınır aşılarak hak ve nesafete uygun bir ceza yerine alt sınırdan ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 07.03.2017 tarihinde oybirliğiyle karar verildi.
