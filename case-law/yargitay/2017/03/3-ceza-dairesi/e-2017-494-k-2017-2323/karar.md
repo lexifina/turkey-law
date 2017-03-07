@@ -1,0 +1,7 @@
+3. Ceza Dairesi 2017/494 E. , 2017/2323 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Sanığın beraatine dair
+
+Dairemizin 02.05.2013 gün ve 2012/15473 Esas, 2013/17985 sayılı kararında, sanığın üzerine atılı kasten yaralama suçunun sabit olması nedeniyle beraat kararının bozulmasına karar verildiği, bu karara karşı yerel mahkemece direnilerek sanık hakkında yeniden beraat hükmü kurulduğu, hükmün katılan vekili tarafından sanık aleyhine temyiz edilmesi üzerine dosyanın Yargıtay Cumhuriyet Başsavcılığı'na gönderildiği ve dosyanın Yargıtay Cumhuriyet Başsavcılığı tarafından düzenlenen 22.06.2015 tarih ve 2014/19528 numaralı beraat kararının esastan bozulması görüşünü içerir tebliğname ile Yargıtay Ceza Genel Kurulu'na gönderildiği, 02.12.2016 gün ve 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 36. maddesiyle, 5271 sayılı CMK’nin 307. maddesinin üçüncü fıkrasının değişik ikinci cümlesi gereği dosyanın incelenmek üzere 07/12/2016 tarihinde Yargıtay Ceza Genel Kurulu tarafından dairemize gönderilmesi üzerine yeniden yapılan incelemede;
+Karşıyaka (Kapatılan) Sulh Ceza Mahkemesinin 14.11.2013 tarih, 2013/581 E. ve 2013/822 sayılı direnme kararının yerinde görülmemesi nedeniyle direnme kararı hakkında değerlendirme yapılması için dosyanın Yargıtay Ceza Genel Kurulu’na GÖNDERİLMESİNE, 07.03.2017 gününde oybirliğiyle karar verildi.
