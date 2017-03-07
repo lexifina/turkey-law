@@ -1,0 +1,33 @@
+22. Hukuk Dairesi 2017/4690 E. , 2017/4844 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ : İŞE İADE
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı ... vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı vekili; davacının iş akdinin geçersiz ve haksız olarak feshedildiğini, davalı ... ve şirket arasındaki ilişkinin muvazaalı olduğunu, bu nedenle davalı belediyeye işe iadesine karar verilerek, işe başlatılmama halinde ödenmesi gereken tazminat ile boşta geçen süre ücret ve diğer haklarının davalılardan müştereken ve müteselsilen tahsili gerektiğinin tespitini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı ... vekili, Belediyenin temizlik şirketleri ile ihale usulü çalıştığını, husumet yönünden davanın reddinin gerektiğini, davacının muvazaa iddiasının yerinde olmadığını, davacının belirli süreli iş sözleşmesinin haklı olarak feshedildiğini belirterek davanın reddi gerektiğini savunmuştur.
+Diğer davalı, ... Sosyal Hizmet Ltd. Şti. davaya cevap vermemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, taraflar arasındaki sözleşmenin belirsiz süreli sözleşmeye dönüştüğü, davalı işveren tarafından iş akdinin haklı nedene dayalı olmaksızın sonlandırıldığı tespit edilerek feshin geçersizliğine, davalılar arasındaki asıl işveren-alt işveren ilişkisinin muvazaaya dayandığından davacı işçinin baştan itibaren davalı ... bünyesinde çalıştığı kanaatine varılarak davacının, davalı ... Belediyesi'ne işe iadesine karar verilmiştir.
+Temyiz:
+Karar, davalı ... vekili tarafından temyiz edilmiştir.
+Gerekçe:
+Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, Mahkemece feshin geçersizliğine ve davacının işe iadesine karar verilmiş olması isabetlidir.
+Taraflar arasında temel uyuşmazlık davalılar arasındaki asıl işveren alt işveren ilişkisinin muvazaaya dayanıp dayanmadığıdır.
+Alt işveren, bir işverenden, işyerinde yürüttüğü mal veya hizmet üretimine ilişkin yardımcı işlerde veya asıl işin bir bölümünde işletmenin ve işin gereği ile teknolojik sebeplerle uzmanlık gerektiren işlerde iş alan ve görevlendirdiği işçileri sadece bu işyerinde çalıştıran diğer işveren olarak tanımlanabilir. Alt işverenin iş aldığı işveren ise, asıl işveren olarak adlandırılabilir. Bu tanımdan yola çıkıldığında asıl işveren alt işveren ilişkisinin unsurları, iki ayrı işverenin olması, mal veya hizmet üretimine dair bir işin varlığı, işçilerin sadece asıl işverenden alınan iş kapsamında çalıştırılması ve tarafların muvazaalı bir ilişki içine girmemeleri gerekir. Alt işverene yardımcı iş, ya da asıl işin bir bölümü, ancak teknolojik sebeplerle uzmanlık gereken işin varlığı halinde verilebilecektir. 4857 sayılı Kanun'un 2. maddesinde asıl işveren alt işveren ilişkisini sınırlandırılması yönünde kanun koyucunun amacından da yola çıkılarak asıl işin bir bölümünün alt işverene verilmesinde “işletmenin ve işin gereği” ile “teknolojik nedenlerle uzmanlık gerektiren işler” ölçütünün bir arada olması gerektiği belirtilmelidir. 4857 sayılı Kanun'un 2. maddesinin 6. ve 7. fıkralarında tamamen aynı biçimde “işletmenin ve işin gereği ile teknolojik nedenlerle uzmanlık gerektiren işler” sözcüklerine yer verilmiş olması bu kararlılığı ortaya koymaktadır.
+5393 sayılı Belediye Kanunu'nun 67. maddesi "Belediyede belediye meclisinin, belediyeye bağlı kuruluşlarda yetkili organın kararı ile park, bahçe, sera, refüj, kaldırım ve havuz bakımı ve tamiri; araç kiralama, kontrollük, temizlik, güvenlik ve yemek hizmetleri; makine-teçhizat bakım ve onarım işleri; bilgisayar sistem ve santralleri ile elektronik bilgi erişim hizmetleri; sağlıkla ilgili destek hizmetleri; fuar, panayır ve sergi hizmetleri; baraj, arıtma ve katı atık tesislerine ilişkin hizmetler; kanal bakım ve temizleme, alt yapı ve asfalt yapım ve onarımı, trafik sinyalizasyon ve aydınlatma bakımı, sayaç okuma ve sayaç sökme-takma işleri ile ilgili hizmetler; toplu ulaşım ve taşıma hizmetleri; sosyal tesislerin işletilmesi ile ilgili işler, süresi ilk mahallî idareler genel seçimlerini izleyen altıncı ayın sonunu geçmemek üzere ihale yoluyla üçüncü şahıslara gördürülebilir." hükmüne göre belediyenin görevine giren konularda alt işverene işvermesi mümkündür.
+Somut olayda; davacı ... ile hizmet alım sözleşmesi imzalayan davalı ... Ltd. Şti.'de çalışmıştır. Davalı ... ile diğer davalı arasında imzalanan hizmet alım sözleşmesi kapsamında yapılan işin niteliği göz önüne alındığında, davalılar arasındaki asıl işveren-alt işveren ilişkisinin kanuna uygun şekilde kurulduğu, muvazaaya dayanmadığı anlaşılmaktadır.
+Bu sebeple davacı davalı şirkete ait işyerine iade edilmeli, mali sonuçlardan ise davalıların müştereken ve müteselsilen sorumluluğuna karar verilmelidir.
+Belirtilen sebeplerle, 4857 sayılı Kanun’un 20. maddesinin 3. fıkrası uyarınca, hükmün bozulmak suretiyle ortadan kaldırılması ve aşağıdaki gibi karar verilmesi gerekmiştir.
+HÜKÜM: Yukarıda açıklanan gerekçe ile;
+1-Mahkemenin yukarıda tarih ve sayısı belirtilen kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2-İşverence yapılan FESHİN GEÇERSİZLİĞİNE ve davacının, davalı ... Ltd. Şti.’ne ait işyerindeki İŞİNE İADESİNE,
+3-Davacının kanuni sürede işe başvurmasına rağmen, işverenin süresi içinde işe başlatmaması halinde davalılar tarafından müştereken ve müteselsilen ödenmesi gereken tazminat miktarının fesih nedeni ve kıdemi dikkate alınarak beş aylık ücreti olarak belirlenmesine,
+4-Davacının işe iade için işverene süresi içinde başvurması halinde hak kazanılacak olan ve kararın kesinleşmesine kadar doğmuş bulunan en çok dört aylık ücret ve diğer haklarının davalılardan müştereken ve müteselsilen alınarak davacıya ödenmesi gerektiğinin belirlenmesine,
+5-Karar tarihi itibariyle alınması gerekli 31,40 TL karar ve ilam harcından, peşin alınan 25,20 TL harcın mahsubuyla bakiye 6,20 TL karar ve ilam harcının davalılardan müştereken ve müteselsilen alınarak hazineye gelir kaydına,
+6-Davacı vekille temsil edildiğinden, karar tarihinde yürürlükte olan tarifeye göre 1.980,00 TL vekalet ücretinin davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine,
+7-Davacı tarafından yapılan 527,00 TL yargılama giderinin davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, davalıların yaptığı yargılama giderinin üzerlerinde bırakılmasına,
+8-Yatırılan gider avanslarından varsa kullanılmayan bakiyelerinin ilgili tarafa iadesine, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, kesin olarak 07.03.2017 tarihinde oybirliği ile karar verildi.
