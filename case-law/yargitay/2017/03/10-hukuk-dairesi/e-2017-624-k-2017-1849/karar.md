@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2017/624 E. , 2017/1849 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... Kurumu Başkanlığı adına Av. ... 2-TRT Genel Müdürlüğü adına Av.... aralarındaki dava hakkında ... 7. İş Mahkemesinden verilen 28.11.2016 günlü ve 2008/752-2010/40 sayılı tavzih talebinin reddine ilişkin hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacı ile davalılar arasındaki dava hakkında ... 7.İş Mahkemesinden verilen 17.02.2010 günlü ve 2008/752-2010/40 sayılı hüküm, tüm taraf temyizleri üzerine Dairemizin 20.10.2011 tarih ve 4325/14288 sayılı ilamı ile onanmış, sonrasında davacı vekilince mahkeme hükmünün, prime esas kazanç yönünden tavzihen düzeltilmesi istenilmesi üzerine 28.11.2016 tarihinde verilen ek karar ile istem red edilmiştir.
+Anılan ek kararın temyiz yoluyla incelenmesi davacı vekilince istenilmesi üzerine, tetkik hakimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunarak incelendi, gereği konuşulup düşünüldü.
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan tavzih Kararının ONANMASINA, aşağıda yazılı temyiz harcının davacıdan alınmasına, 07.03.2017 gününde oybirliğiyle karar verildi.
