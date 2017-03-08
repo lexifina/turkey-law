@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/11127 E. , 2017/826 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık, resmi belgede sahtecilik ve bilişim sistemine hukuka aykırı olarak girme suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Kütahya 1. Ağır Ceza Mahkemesiyle Kırıkkale Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kütahya 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırıkkale Ağır Ceza Mahkemesinin 18/05/2016 gün ve 2016/165 E. 2016/189 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/03/2017 tarihinde oybirliğiyle karar verildi.
