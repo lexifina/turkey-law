@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/11156 E. , 2017/841 K.
+
+"İçtihat Metni"Görevi yaptırmamak için direnme ve 2911 sayılı Yasaya aykırılık suçlarından sanık ... hakkında yapılan yargılama sırasında; Ağrı Ağır Ceza Mahkemesiyle Taşlıçay Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Taşlıçay Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ağrı Ağır Ceza Mahkemesinin 24/06/2016 gün ve 2016/194 E. 2016/163 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/03/2017 tarihinde oybirliğiyle karar verildi.
