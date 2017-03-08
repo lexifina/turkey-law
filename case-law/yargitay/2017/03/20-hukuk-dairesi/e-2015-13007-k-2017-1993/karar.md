@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2015/13007 E. , 2017/1993 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalılar tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Yargıtayca temyiz incelemesi yapılabilmesi için;
+1)Çekişmeli taşınmazlara komşu 2370,2389 ve 2390 parsel sayılı taşınmazların kadastro tutanak suret ve eklerinin, varsa dayanak tapu ve vergi kayıt örneklerinin tüm tedavülleriyle birlikte, davalı iseler dava dosyalarının, kesinleşti ise kadastroca oluşan tapu kayıt örneklerinin getirtilerek dosya arasına konulması,
+2)Davanın açıldığı 2012 tarihinden geriye doğru 20 yıl öncesine (1990 ve öncesi yıllara) ait memleket haritası ve hava fotoğrafı (1/5000 ve 1/25000 ölçekli olarak ayrı ayrı) ölçeğini çekişmeli taşınmazlar (tamamının) ve geniş çevresini gösterir kadastro paftası ölçeğine, yine bu kadastro paftası ölçeğinin de memleket haritası ve hava fotoğrafı ölçeğine bilgisayar ortamında (... veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazların konumunu çevre parsellerle birlikte en eski ve dava tarihinden 20 yıl öncesine ait memleket haritası ve hava fotoğrafları üzerinde gösterecekleri ve çekişmeli taşınmazlar (tamamının) ve çevresinin eski ve dava tarihinden 20 yıl öncesine ait hava fotoğraflarında ne olduğu ve bitki örtüsünün ne olarak göründüğü ve kullanım durumunun belirlenmesi, tasarruf sınırlarının bulunup bulunmadığının gösterilerek açıklanması suretiyle düzenlenecek müşterek imzalı açıklayıcı krokili ek rapor alınıp, bu dosya arasına konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 08/03/2017 günü oybirliğiyle karar verildi.
