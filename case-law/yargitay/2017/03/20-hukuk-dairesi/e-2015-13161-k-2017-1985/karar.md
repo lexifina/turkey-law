@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2015/13161 E. , 2017/1985 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalılar Hazine vekili ve .... vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Dava konusu yapılan kısma komşu olan 156 ada 1 ve 147 ada 1 sayılı parsellerin kadastro tespit tutanaklarının var ise dayanak belgelerinin, tutanakları itirazsız veya hükmen kesinleşmiş iseler kadastro veya hükmen oluşan tapu kayıtlarının, davalı iseler dava dosyalarının istenerek dosya içine alınması,
+2) ... Belediyesi Büyükşehir Belediyesi olup 6360 sayılı Kanun uyarınca köy ve belde belediyelerin tüzel kişilikleri kaldırılmış olduğundan, dava konusu taşınmazın bağlı bulunduğu belediye tüzel kişiliği yanında gerekçeli kararın ... Büyükşehir Belediye Başkalığı'na da tebliğ edilip temyiz süresi beklendikten sonra tebliğat evraklarının dosya içine alınması,
+3) Mahkemece dava konusu taşınmaza ait fen bilirkişisi raporu ve kroki eklenerek Manavgat Belediyesi İmar ve Şehircilik Müdürlüğünden taşınmazın imar planı içerisine alınıp alınmadığının, alınmışsa hangi tarihte alındığının sorularak alınacak yazı cevabının dosya içine alınması,
+4)Davanın açıldığı tarihten 20 yıl öncesine ait memleket haritası ve yapımına esas alınan hava fotoğrafının bulunduğu yerden getirtildikten sonra dava dosyası raporları hükme dayanak yapılan fen ve ... bilirkişilerine verilerek; hava fotoğraflarının ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de hava fotoğrafı ölçeğine bilgisayar ortamında (... veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine ablike edilmek suretiyle, çekişmeli taşınmazın konumunu çevre parsellerle birlikte hava fotoğrafı üzerinde gösterilmesi ayrıca hava fotoğrafı, kadastro paftası ile çakıştırılıp stereoskop aletiyle incelenerek, davaya konu taşınmazın varsa tasarruf sınırı, üzerinde neler gözüktüğünü (bitki örtüsü, ağaçların cinsi, sayısı, yaşı, kapalılık oranı vb) belirtir şekilde müşterek imzalı krokili ek rapor alınıp dosyaya konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın yerel mahkemeye gönderilmesine 08/03/2017 günü oybirliğiyle karar verildi.
