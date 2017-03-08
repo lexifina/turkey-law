@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/11138 E. , 2017/837 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ... hakkında yapılan yargılama sırasında; Tekirdağ 4. Asliye Ceza Mahkemesiyle Tekirdağ 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tekirdağ 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tekirdağ 1. Ağır Ceza Mahkemesinin 19/07/2016 gün ve 2016/188 E. 2016/184 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/03/2017 tarihinde oybirliğiyle karar verildi.
