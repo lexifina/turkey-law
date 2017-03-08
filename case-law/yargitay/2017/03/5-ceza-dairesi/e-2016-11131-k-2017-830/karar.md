@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/11131 E. , 2017/830 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; ... 2. Asliye Ceza Mahkemesiyle Düziçi Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Düziçi Asliye Ceza Mahkemesinin 27/05/2016 gün ve 2016/300 E. 2016/397 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/03/2017 tarihinde oybirliğiyle karar verildi.
