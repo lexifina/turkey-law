@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/11128 E. , 2017/827 K.
+
+"İçtihat Metni"4733 sayılı Kanuna muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; ... 1. Asliye Ceza Mahkemesiyle Pasinler Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Pasinler Asliye Ceza Mahkemesinin 11/03/2016 gün ve 2016/43 E. 2016/82 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/03/2017 tarihinde oybirliğiyle karar verildi.
