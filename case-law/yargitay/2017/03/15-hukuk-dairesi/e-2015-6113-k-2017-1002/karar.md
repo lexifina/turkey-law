@@ -1,0 +1,23 @@
+15. Hukuk Dairesi 2015/6113 E. , 2017/1002 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davalı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ... ile davalı vekili Avukat ... geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan iş bedeli alacağının tahsili istemine ilişkin olup, mahkemenin; davanın kabulüne dair kararı davalı vekili tarafından temyiz edilmiştir.
+2797 sayılı Yargıtay Kanunu'nun 41/4 maddesi gereğince bir işin duruşmasında bulunan başkan ve üyelerin çoğunluğunun kurul kadrolarında değişiklik, izin veya hastalık gibi nedenler dışında o işin görüşülmesinin yapıldığı kurullarda yer alması zorunlu ise de 15.03.2016 tarihli duruşmada hazır bulunan Daire Başkanı ....'in emeklilik nedeniyle görevden ayrılmaları,...'ın da üyelik görevinin sona ermesi nedeniyle işin görüşülmesinin yapıldığı bu günkü kurulda yer almaları fiilen ve hukuken mümkün olmadığından temyiz incelemesinin duruşmada hazır bulunmayan Başkan ... Başkanlığında, duruşmada hazır bulunan üye ... ve ... ile duruşmada hazır bulunmayan Daire üyeleri ... ve ...'nin katılması ile yapılmasına karar verilerek işin esası incelendi;
+Davacı taraflar arasında eser sözleşmesi bulunduğunu, sözleşme gereğince 30.12.2012 tarihli 55.000,00 TL bedelli çekin davalı tarafından verilmesi gerekirken verilmediğini, işin yapılıp bitirilmesine rağmen iş bedelinin çek verileceği kararlaştırılan 55.000,00 TL'lik bölümünün ödenmediğini belirterek bu miktar alacağın ticari temerrüt faiziyle tahsiline karar verilmesini istemiş, davalı sözü edilen 55.000,00 TL'lik alacağın 30.000,00 TL'sinin ciro edilerek verilen çek ile ödendiğini ve çekin 19.01.2013 tarihinde davacı tarafından ...Bankası Sivas Şubesi'nden tahsil edildiğini, 20.000,00 TL'lik bölümün alacaklı oldukları ... tarafından davacı şirkete elden ödendiğini, 5.000,00 TL'lik bölümün de davacı şirket yetkilisine 23.01.2013 tarihinde elden ödendiğini, cari hesap dökümünde de bu ödemelerin göründüğünü belirterek davanın reddini savunmuş, mahkemece ödeme
+./..
+s.2
+15.H.D.
+2015/6113
+2017/1002
+
+savunmasının kanıtlanmadığı belirtilerek davanın kabulüne karar verilmiş hüküm davalı tarafından temyiz edilmiştir.
+Dava, TBK 470 vd. maddelerde düzenlenen ve konusu slikon cephe ve korkuluk işi olan eser sözleşmesine dayalı olarak açılmış alacak davasıdır.
+6100 sayılı HMK hükümlerine göre; uyuşmazlık konusu vakıaları ispata elverişli yazılı veya basılı metin, senet, çizim, plan, kroki, fotoğraf, film, görüntü veya ses kaydı gibi veriler ile elektronik ortamdaki veriler ve bunlara benzer bilgi taşıyıcıları bu Kanun'a göre belgedir (HMK 199/1). Belgenin sadece örneğinin mahkemeye verildiği durumlarda, mahkeme kendiliğinden veya taraflardan birinin talebi üzerine belgenin aslının verilmesini de isteyebilir (216/1). Belgenin aslını elinde bulunduran taraf, üçüncü kişi veya resmî makamlar, istenmesi hâlinde bunu mahkemeye vermek zorundadır (216/2). Taraflar, kendilerinin veya karşı tarafın delil olarak dayandıkları ve ellerinde bulunan tüm belgeleri mahkemeye ibraz etmek zorundadırlar. Elektronik belgeler ise belgenin çıktısı alınarak ve talep edildiğinde incelemeye elverişli şekilde elektronik ortama kaydedilerek mahkemeye ibraz edilir (219/1).
+Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay değerlendirildiğinde; davalı cevap dilekçesinin ekinde "cari ayrıntılı hareket raporu" başlıklı belgeye dayanmış olup mahkemece bu belge yeterince araştırılıp değerlendirilmemiştir. 6100 sayılı HMK'nın 199. maddesi gereğince belge niteliğinde olan bu kaydın sıhhatı araştırılıp ödemenin buna göre belirlenmesi zorunludur. Aynı şekilde bu belgede yer alan 19.01.2013 tarihli çekle 30.000,00 TL ödeme yapıldığı davalı tarafından savunulmuş olup bu çekin ödenip ödenmediği hususunun da araştırılmaması yasaya uygun olmayıp kararın temyiz eden davalı yararına bozulması gerekmiştir.
+SONUÇ: Yukarıda yazılı nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün temyiz eden davalı yararına BOZULMASINA, 1.350,00 TL duruşma vekâlet ücretinin davacıdan alınarak Yargıtay'daki duruşmada vekille temsil olunan davalıya verilmesine, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 08.03.2017 gününde oybirliğiyle karar verildi.
