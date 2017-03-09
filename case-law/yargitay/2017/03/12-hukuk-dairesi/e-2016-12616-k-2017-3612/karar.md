@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/12616 E. , 2017/3612 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararı mahallinden Dairemize gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Yargıtay Hukuk ve Ceza Dairelerinin görevleri 2797 sayılı Yargıtay Kanunu'na 6572 sayılı Kanun'un 27.maddesi ile eklenen Geçici 14.maddesi gereğince 20/01/2017 tarih ve 2017/1 sayılı kararla Yargıtay Birinci Başkanlık Kurulu tarafından kabul edilen Yargıtay İş Bölümünde gösterilmiştir.
+23/07/2016 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 6723 sayılı Kanun'un 21.maddesi ile değiştirilen 2797 sayılı Yargıtay Kanunu'nun 60.maddesi gereğince, dosya kendisine gönderilen ilgili hukuk dairesi bir ay içinde yapacağı ön inceleme sonucunda işbölümü bakımından kendisini görevli görmez ise gerekçesiyle birlikte dosyayı görevli olduğu kanısına vardığı ilgili Hukuk Dairesine gönderecektir.
+Somut olayda, davacı alacaklı tarafından davalı borçlu aleyhine ilamlı icra takibi yapıldığı, icra müdürlüğünce ilam kesinleşmediği gerekçesiyle ilgili kurumlara müzekkere yazılması talebinin reddedilerek ilamsız icra takibi başlatıldığı, davacı alacaklının icra müdürlüğü kararının iptali ve takibe ilamlı icra takibi olarak devam edilmesine karar verilmesini şikayet yoluyla talep etmesi üzerine, mahkemece takibe konu haksız rekabetin menine ilişkin ilamın kesinleşmesine gerek olmadığı belirtilerek, taleple bağlılık ilkesi gereğince takibe ilamlı takip olarak devam edilmesi gerektiği gerekçesiyle şikayetin kabulüne karar verilmiştir.
+Bu nedenle yukarıda sözü edilen Yargıtay Birinci Başkanlık Kurulu İş Bölümü Kararına göre Dairemizin inceleme alanı dışında kalan ilamlı takibe ilişkin talep Yargıtay 8. Hukuk Dairesinin görevi içine girmektedir.
+SONUÇ : Yukarıda açıklanan nedenlerden ötürü 6723 sayılı Kanun'un 21.maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 60.maddesi gereğince dosyanın görevli Yargıtay 8. Hukuk Dairesine gönderilmesine, 09/03/2017 gününde oybirliğiyle karar verildi.
