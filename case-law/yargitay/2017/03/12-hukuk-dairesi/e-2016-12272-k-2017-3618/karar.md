@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/12272 E. , 2017/3618 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibine karşı borçlunun icra mahkemesine başvurarak takibe dayanak çekteki imzaya itiraz ettiği ve takibin iptalini istediği mahkemece, davanın kabulü ile takibin durdurulmasına, tazminat talebinin ise yasal koşullar oluşmadığından reddine karar verildiği görülmektedir.
+2004 sayılı İcra ve İflas Kanun’nun 170/4. maddesine göre; imzaya itirazın kabulüne karar verilmesi halinde, icra mahkemesi, senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu takdirde alacaklıyı senede dayanan takip konusu alacağın % 20’sinden aşağı olmamak üzere tazminata ve alacağın % 10’u oranında para cezasına mahkum eder.
+Somut olayda, takibe konu çekteki imzaya itiraz eden borçlunun lehtar-ciranta ... Ltd.Şti., alacaklının ise çeki, imzaya itiraz eden lehtar-ciranta ... Ltd.Şti.’den ciro yolu ile alan yetkili hamil ... Bankası A.Ş. olduğu görülmektedir. Lehtar-cirantanın imzaya itirazı üzerine yapılan inceleme sonunda imzanın borçluya ait olmadığı tespit edilmiştir.
+Takip alacaklısı, muteriz lehtar-ciranta ile doğrudan ilişki içerisinde olduğundan imzanın itiraz eden borçluya ait olup olmadığını bilebilecek durumdadır. Bu durumda ciranta olan alacaklının ağır kusurlu olduğundan bahsedilir.
+Mahkemece, yukarıda belirtilen yasa maddesi uyarınca borçlu lehine tazminata hükmedilmesi gerekirken, yasal koşullar oluşmadığından bahisle tazminata hükmedilmemesi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 09.03.2017 gününde oybirliğiyle karar verildi.
