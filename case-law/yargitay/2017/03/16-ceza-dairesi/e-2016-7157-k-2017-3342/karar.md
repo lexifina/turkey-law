@@ -1,0 +1,21 @@
+16. Ceza Dairesi 2016/7157 E. , 2017/3342 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme, Terör örgütünün propagandasını yapma
+Hüküm : Sanıklar hakkında:
+1-Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçundan; TCK'nın 314/3 ve 220/6. maddeleri delaletiyle TCK'nın 314/2, 220/6, 62/1, 53/1, 58/9, 63. maddeleri ve 3713 sayılı Kanunun 5. maddesi uyarınca mahkumiyet.
+2-Terör örgütünün propagandasını yapma suçundan; 6352 sayılı Kanunun Geçici 1-b maddesi uyarınca kovuşturmanın ertelenmesine
+
+Dosya incelenerek gereği düşünüldü:
+I-Sanıklar hakkına terör örgütünün propagandasını yapma suçundan kurulan hükümlerin incelenmesinde;
+6352 sayılı Kanunun geçici 1. maddesinin 1. fıkrasına göre verilen kovuşturmanın ertelenmesine ilişkin karar anılan maddenin 4. fıkrası ile CMK'nın 223. maddesinin 8. fıkrası 2. cümlesi hükmü karşısında durma kararı niteliğinde ve itiraza tabi olup CMK'nın 223/1. maddesinde sayılan hüküm niteliğindeki kararlardan olmadığından, temyiz incelemesine yer olmadığına, gereğinin itiraz merciince yapılmak üzere dosyanın mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+II-Sanıklar ..., ..., ..., ... ve ... hakkında silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçundan kurulan hükümlerin incelenmesinde;
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 esas, 2015/85 karar sayılı iptal kararının TCK'nın 53. maddesinin uygulanması yönünden infaz aşamasında gözetilmesi mümkün görülmüş, sanıklar hakkında hüküm kurulurken öncelikle temel ceza tayin edilip sonrasında aynı Kanunun 220. maddesi 6. fıkra 2. cümle ile indirim uygulandıktan sonra devamında 3713 sayılı Kanunun 5. maddesi gereğince artırım yapılması gerekirken, yazılı şekilde uygulama yapılması sonuç ceza değişmediğinden bozma nedeni yapılmamıştır.
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip sanıkların suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezaları azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanıklar ... ve ... müdafiileri ile sanıklar ..., ... ve ...'ın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+III-Sanık ... hakkında silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçundan kurulan hükmün incelenmesinde;
+1-Dosya kapsamına göre; iddianameye konu olaylarda, sanığın 28.08.2005 günlü yasa dışı gösteriye katıldığına dair bir anlatıma yer verilmediği, dolayısıyla bu tarihli eylemleri nedeniyle açılmış bir dava bulunmadığı dikkate alınarak; örgüt adına propaganda suçunu işleyen sanığın hükümden sonra 30.04.2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6459 sayılı Kanunun 8. maddesiyle 3713 sayılı Kanunun 7. maddesine eklenen 4. fıkra hükmü karşısında TCK'nın 220/6. maddesinde düzenlenen örgüt adına suç işleme suçundan ayrıca cezalandırılamayacağı da gözetilerek, terör örgütünün propagandası dışında örgüt adına işlenmiş bir araç suçun varlığının tespiti halinde bu suçtan hüküm kurulması, dava yok ise dava zamanaşımı gerçekleşmediği takdirde dava açılması sağlandıktan sonra her iki dosya birleştirilerek sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+2-Uygulamaya göre de;
+a)Sanık hakkında hüküm kurulurken öncelikle temel ceza tayin edilip sonrasında aynı Kanunun 220. maddesi 6. fıkra 2. cümle ile indirim uygulandıktan
+sonra devamında 3713 sayılı Kanunun 5. maddesi gereğince artırım yapılması gerektiğinin gözetilmemesi,
+b) TCK'nın 53. maddesinde düzenlenen hak yoksunluklarının uygulanması bakımından, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 K. sayılı iptal kararının gözetilmesi lüzumu,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, 09.03.2017 tarihinde oybirliğiyle karar verildi.
