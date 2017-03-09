@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/18575 E. , 2017/1951 K.
+
+"İçtihat Metni" Davacı ... Başkanlığı adına Av. ... ile davalılar 1-... Gıda San. ve Tic.Ltd.Şti. 2-... 3-... arasındaki dava hakkında, ... 1. Asliye Hukuk (İş) Mahkemesi’nden verilen 17.09.2013 gün ve 2011/292-2013/513 sayılı hükmün, Dairemizin 31.05.2016 tarihli ve 2016/988 Esas-2016/8895 Karar sayılı ilamı ile bozulmasına karar verilmiştir. Davalı ... bu kez dairemizin anılan kararının düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanunu'nun 8. maddesinin son fıkrasında, iş mahkemelerinden verilen hükümlerin Yargıtay tarafından incelenip karara bağlanmasından sonra bu kararlara karşı karar düzeltme yoluna başvurulamayacağı öngörülmüş olup, özellikle ilamda herhangi bir maddi hata da bulunmadığından, karar düzeltme istemi niteliğini taşıyan başvurunun reddi gerekmektedir.
+SONUÇ: Yukarıda yazılı sebepten ötürü karar düzeltme taleplerinin REDDİNE, 09.03.2017 gününde oybirliğiyle karar verildi.
