@@ -1,0 +1,16 @@
+16. Ceza Dairesi 2016/3322 E. , 2017/1084 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme, 2911 sayılı Kanuna muhalefet, Terör örgütünün propagandasını yapma
+Hüküm : 1-Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçundan; TCK'nın 314/3 ve 220/6. maddesi delaletiyle TCK'nın 314/2, 220/6-2.cümlesi, 62/1, 53/1, 58/9, 63/1. maddeleri uyarınca mahkumiyet
+2-2911 sayılı Kanunun 32/1. maddesine aykırılık suçundan; 6352 sayılı Kanunun geçici 1/b maddesi uyarınca kovuşturmanın ertelenmesine
+3-Terör örgütünün propagandasını yapma suçundan; CMK'nın 231. maddesi uyarınca hükmün açıklanmasının geri bırakılması.
+
+Dosya incelenerek gereği düşünüldü:
+1-Sanık hakkında 2911 sayılı Kanunun 32/1. maddesine aykırılık ve terör örgütünün propagandasını yapma suçlarından kurulan hükümlere yönelik yapılan incelemede;
+2911 sayılı Kanunun 32/1. maddesine aykırılık suçundan 6352 sayılı Kanunun geçici 1/b. maddesi uyarınca verilen kovuşturmanın ertelenmesine dair kararlar, anılan maddenin 4. fıkrası ile CMK'nın 223. maddesinin 8. fıkra 2. cümlesi hükmü karşısında durma kararı niteliğinde itiraz yasa yoluna tabi olduğundan; terör örgütünün propagandasını yapma suçundan CMK'nın 231/5. maddesi gereğince
+verilen hükmün açıklanmasının geri bırakılmasına ilişkin karara karşı aynı Kanunun 231/12. maddesine göre itiraz yasa yolu açık olup temyizleri mümkün olmadığından temyiz incelemesine yer olmadığına, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2-Sanık hakkında terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçundan kurulan hükmün incelenmesinde;
+Bozmaya uyularak yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasıfları tayin edilmiş, cezaları azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde aşağıdaki hususlar dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 K. sayılı iptal kararı ile TCK'nın 53. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA ancak yeniden yargılama yapılması gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hükmün “A” bendindeki TCK'nın 53. maddesinin uygulanmasına ilişkin kısımlarının bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 K. sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" ibaresi eklenmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09.03.2017 tarihinde oybirliğiyle karar verildi.
