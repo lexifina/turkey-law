@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2017/1492 E. , 2017/3492 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından başlatılan ipoteğin paraya çevrilmesi yoluyla ilamsız takipte örnek 9 ödeme emrinin tebliği üzerine borçluların icra mahkemesine başvurarak; icra takibine dayanak belgenin ödeme emri ekinde bulunmadığına yönelik şikayetinin yanında borca ve faize itirazlarını ileri sürerek takibin iptaline karar verilmesini talep ettikleri, mahkemece işin esası incelenerek istemin reddine karar verildiği görülmektedir.
+Ödeme emri tebliğ işlemine ilişkin sair temyiz itirazları yerinde değil ise de;
+İİK'nun 150 ve 150/a maddeleri gereğince ödeme emrine itiraz hakkında uygulanması gereken aynı Kanunun 62. maddesinde; "itiraz etmek isteyen borçlu, itirazını ödeme emrinin tebliği tarihinden itibaren yedi gün içinde dilekçe ile veya sözlü olarak İcra Dairesine bildirmeye mecburdur" hükmüne yer verilmiştir.
+Somut olayda; ödeme emri ile birlikte takibe dayanak belgelerin tebliğ edilmediğine ilişkin şikayet dışındaki tüm iddialar itiraz niteliğinde olup, itirazın icra dairesine yapılması gerekirken, mahkemeye yapılan başvuru fuzuli bir işlem olup mahkemenin bu sebeple başvuruyu reddetmesi gerekirken, yazılı şekilde işin esası incelenerek reddine karar verilmesi isabetsiz ise de; sonuçta istem reddedildiğinden sonucu itibari ile doğru olan kararın onanması yoluna gidilmiştir.
+SONUÇ: Borçluların temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 31,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 09/03/2017 gününde oybirliğiyle karar verildi.
