@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2016/2956 E. , 2017/7848 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+1)Kamulaştırma işlemlerinin taşınmazın kamulaştırma tarihindeki maliklerine tebliğine ilişkin olarak ... 3. Noterliğinden çıkartılan 5397 yevmiye sayılı tebligat mazbatasının tebliğ tarihlerini gösterecek şekilde okunaklı ve onaylı bir örneği davalı idare ve ilgili Noterlikten getirtildikten,
+2)Bankaya bloke edilen bedel var ise bu bedelin kamulaştırma tarihindeki tapu maliklerine ödenip ödenmediği davalı idare ile ilgili banka şubesinden sorulduktan,
+Sonra, birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 09/03/2017 gününde oybirliğiyle karar verildi.
