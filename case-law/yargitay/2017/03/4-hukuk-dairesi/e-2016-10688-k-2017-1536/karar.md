@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2016/10688 E. , 2017/1536 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 19/07/2002 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 17/02/2012 günlü kararın Yargıtay'ca duruşmalı olarak incelenmesi davalılardan... ve ... vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 14/06/2016 duruşma günü için yapılan tebligat üzerine duruşmalı temyiz eden davalılardan asil ... ve vekili Avukat ... ile karşı taraftan davacı köy tüzel kişiliği adına ... ... ve vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hâkimi tarafından hazırlanan rapor ile dosya içerisindeki kâğıtlar incelenerek gereği düşünüldü
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davacı yararına takdir olunan 1.350,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının temyiz eden davalılara yükletilmesine 09/03/2017 gününde oybirliğiyle karar verildi.
