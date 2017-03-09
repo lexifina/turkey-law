@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2016/19026 E. , 2017/3462 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibine karşı borçlunun, icra mahkemesine başvurarak, takibe dayanak bonodaki imzaya itiraz ettiği ve takibin durdurulmasını istediği, mahkemece, itirazın kabulü ile takibin durdurulmasına karar verildiği görülmektedir.
+İİK'nun 170/4. maddesine göre; icra mahkemesi, imzaya itirazın kabulüne karar vermesi halinde, senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu takdirde alacaklıyı senede dayanan takip konusu alacağın % 20’sinden aşağı olmamak üzere tazminata ve alacağın % 10’u oranında para cezasına mahkum eder.
+Somut olayda, alacaklı ...nin, takip dayanağı senette lehtar, borçlu ...’in avalist olduğu görülmektedir. Bu durumda alacaklı, borçlu ile doğrudan ilişki içinde olduğundan imzanın adı geçene ait olup olmadığını bilebilecek durumdadır. Bonodaki imzanın borçlunun eli ürünü olduğunu kontrol etmeden ya da imzanın huzurunda atılmasını sağlamadan bonoyu alan alacaklının, imzaya itirazı kabul edilene karşı başlattığı takipte en azından ağır kusurlu olduğunun kabulü gerekir.
+Öte yandan imzaya itirazı kabul edilen borçlu kendisini bir vekille temsil ettirdiği halde, borçlu yararına 6100 Sayılı HMK’nun 323. ve Avukatlık Asgari Ücret Tarifesinin 11/3. maddesi gereğince vekalet ücretine hükmedilmemesi de doğru görülmemiştir.
+O halde, mahkemece, yukarıda anılan yasa hükmü uyarınca, alacaklının tazminat ve para cezasına mahkûm edilmesi ve ayrıca borçlu lehine vekalet ücretine hükmedilmesi gerekirken, anılan konularda olumlu ya da olumsuz bir karar verilmemesi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 09.03.2017 gününde oybirliğiyle karar verildi.
