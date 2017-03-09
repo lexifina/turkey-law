@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/11125 E. , 2017/1958 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile 1-... 2-... aralarındaki dava hakkında ... 2. İş Mahkemesinden verilen 05.02.2013 günlü ve 2010/549-2013/98 sayılı hükmün, temyizen incelenmesi davacı Kurum Avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün, davalı ...’ya usulüne uygun tebliğ edilmediği anlaşılmakla; hükmün adı geçenin Mernis sisteminde kayıtlı görünen güncel adresine ilgili mevzuat hükümleri uyarınca usule uygun bir şekilde tebliğ edilerek, temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanununu Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra, gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 09.03.2017 gününde oybirliğiyle karar verildi.
