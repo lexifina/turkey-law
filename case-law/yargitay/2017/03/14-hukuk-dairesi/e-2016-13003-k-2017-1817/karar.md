@@ -1,0 +1,6 @@
+14. Hukuk Dairesi 2016/13003 E. , 2017/1817 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava, ... 4. Asliye Hukuk Mahkemesinin 1997/368 Esas - 1999/442 sayılı ... Köyünde bulunan tarla vasıflı 29.150 m2 olarak gösterilen yerin 1/3'er hisse oranında davacılar adına tesciline karar verilmesine rağmen 17.894 m2'nin adlarına tesciline karar verildiğinden bahisle kalan kısmın 1/3'er oranında tapu kaydının iptaliyle davacı adına tesciline, olmadığı takdirde dava konusu taşınmazın dava tarihindeki değerinin davalıdan alınması talebine ilişkin olup, aynı konuda dava dışı ... ve ...'un ... 3. Asliye Hukuk Mahkemesinin 2009/513 Esas, 2010/779 Karar sayılı dosyada dava açtıkları, tazminat talebinin kabulüne dair verilen hükmün Yargıtay 1. Hukuk Dairesinin 2012/12842 Esas - 2012/14012 Karar sayılı ilamı ile reddedildiği anlaşıldığından, 2797 sayılı Yargıtay Kanununun 6723 sayılı Kanunun 21. maddesi ile değişik 60/3. maddesi gereğince, Yargıtay Birinci Başkanlık Kurulunun Hukuk Dairelerinin işbölümünü düzenleyen 12.02.2016 tarihli ve 2016/1 sayılı Kararına ve davanın açıklanan niteliğine göre temyiz inceleme görevi Yargıtay 1. Hukuk Dairesine ait bulunmaktadır.
+SONUÇ: Yukarıda belirtilen nedenlerle dosyanın sözü edilen görevli Yüksek Daire Başkanlığına GÖNDERİLMESİNE, 09.03.2017 tarihinde oybirliğiyle karar verildi.
