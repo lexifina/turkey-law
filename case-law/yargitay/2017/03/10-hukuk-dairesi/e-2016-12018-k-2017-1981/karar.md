@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/12018 E. , 2017/1981 K.
+
+"İçtihat Metni"... (Kendi adına ... Kooparatifi Temsilen) ile ... Başkanlığı adına Av. ... arasındaki dava hakkında ... 14. İş Mahkemesinden verilen 10.5.2016 günlü ve 2016/82 E – 2016/214 karar sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Yeniden geri çevirmeye neden olunmayacak şekilde, davacının kooparatifi temsil ettiğine ilişkin yetki belgesi (genel kurul kararı, yönetim kurulu kararı ve sicil kayıtları vs.) ve davacının Kuruma yaptığı başvurunun reddine ilişkin 15.02.2016 tarihli yazının tebliğ tarihinin celp edilerek, dosyaya konulduktan sonra, gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 09.03.2017 gününde oybirliğiyle karar verildi.
