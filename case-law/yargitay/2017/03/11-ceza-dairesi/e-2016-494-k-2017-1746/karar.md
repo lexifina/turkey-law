@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/494 E. , 2017/1746 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Ret
+
+Mühür bozma suçundan açılan davaların mükerrer olduğunun kabul edilebilmesi için aynı tutanak nedeniyle iki ayrı dava açılmış olmasının gerekeceği, farklı tarihlerde düzenlenen mühür bozma tutanaklarının, iddianame tarihlerine göre, zincirleme suç ya da ayrı suçları oluşturacağı, zincirleme suç ilişkisi içindeki eylemlerden bazılarının kesinleşmiş mahkumiyet hükmüne konu olması diğer eylemlerin dava konusu yapılmasına engel teşkil etmeyeceği cihetle; dosyadaki bilgi ve belgeler birlikte değerlendirildiğinde, mükerrer kabul edilen Adana 2. Asliye Ceza Mahkemesinin 2009/461 E. - 992 K. sayılı ve Adana 15. Asliye Ceza Mahkemesinin 2012/939 E. - 2014/224 K. sayılı dosyaları ile bu dosyadaki mühür bozma tutanak tarihlerinin farklı olduğu, sanığın her üç dosyadaki eylemlerinin Adana 15. Asliye Ceza Mahkemesinin 2012/939 E. - 2014/224 K. sayılı dosyasındaki iddianame kapsamında kaldığı ve anılan mahkeme kararının da kesinleştiği gözetilerek zincirleme suç hükümlerinin uygulanıp, zincirleme şekilde mühür bozma eylemi nedeniyle tayin edilecek cezadan, kesinleşmiş önceki cezaların mahsup edilmesi suretiyle sanığın cezalandırılmasına karar verilmesi gerektiği gözetilmeden yazılı şekilde aynı suçtan kesinleşmiş hüküm bulunduğundan bahisle davanın reddine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 10.03.2017 gününde oybirliği ile karar verildi.
