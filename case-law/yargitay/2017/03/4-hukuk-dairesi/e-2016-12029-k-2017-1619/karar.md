@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2016/12029 E. , 2017/1619 K.
+
+"İçtihat Metni"
+Davacı ... vekili Avukat ... tarafından, davalı ... 11. Bölge Müdürlüğü aleyhine 14/09/2015 gününde verilen dilekçe ile alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair 28/04/2016 günlü karara yönelik davalı tarafın temyiz isteminin kararın kesin olduğu gerekçesi ile reddine ilişkin 27/06/2016 günlü ek kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Hükmü temyiz eden tarafın temyiz istemi miktar itibariyle kararın kesin olduğu gerekçesiyle reddedilmiştir. Mahkemece bu yön belirlenmek suretiyle verilen temyiz isteminin reddine ilişkin kararda bir isabetsizlik bulunmamaktadır. Bu nedenle yerinde olmayan temyiz itirazlarının reddi ile temyiz isteminin reddine ilişkin hükmün ONANMASINA 13/03/2017 gününde oybirliğiyle karar verildi.
