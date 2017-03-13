@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2017/196 E. , 2017/748 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : TCK.nun 81, 35, 39, 62, 53. maddeleri uyarınca; 9 yıl 4 ay 15 gün hapis cezası
+
+Sanık ... hakkında mağdur ...'a yönelik eylemi nedeniyle yapılan yargılama sonunda, sanığın kasten öldürmeye teşebbüs suçundan mahkumiyetine dair Bakırköy 10. Ağır Ceza Mahkemesinin 17.10.2012 tarih, 2011/339 esas ve 2012/313 karar sayılı hükmün sanık müdafii tarafından temyizi üzerine, Dairemizin 21.04.2015 tarih, 2014/3008 esas ve 2015/2492 sayılı Kararı ile "sanık hakkında mağdura yönelik kasten öldürmeye teşebbüs suçundan kurulan hükümde, teşebbüs nedeniyle 9 yıldan 15 yıla kadar hapis cezası öngören TCK'nun 35. maddesi ile yapılan uygulama sırasında meydana gelen zarar ve tehlikenin ağırlığı birlikte gözetilerek makul bir ceza tayini yerine üst sınırdan hapis cezasına hükmolunması suretiyle fazla cezaya hükmolunması" gerekçesiyle bozulduğu, bozma kararı üzerine yerel mahkemece "bozma ilamına konu olan kararın usul ve yasaya uygun olduğu" gerekçesiyle önceki hükümde direnilmesine karar verildiği görülmekle, 5271 sayılı CMK’nun 6763 sayılı Kanunun 36. maddesiyle değişik 307. maddesi ve aynı Kanunun 38. maddesi ile değişik 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanuna eklenen geçici 10. madde uyarınca yapılan incelemede,
+Dairemizce verilen bozma kararı usul ve yasaya uygun olup, yerel mahkemenin direnme gerekçesi yerinde görülmediğinden dosyanın direnme konusunda karar verilmek üzere Yargıtay Ceza Genel Kuruluna gönderilmesi amacıyla Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13/03/2017 gününde oy birliğiyle karar verildi.
