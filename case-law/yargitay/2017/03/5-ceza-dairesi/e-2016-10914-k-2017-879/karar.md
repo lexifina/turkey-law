@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/10914 E. , 2017/879 K.
+
+"İçtihat Metni"Özel belgede sahtecilik, dolandırıcılık ve hizmet nedeniyle güveni kötüye kullanma suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; ... 51. Asliye Ceza Mahkemesiyle ... 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 51. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 10. Ağır Ceza Mahkemesinin 24/11/2015 gün ve 2015/488 E. 2015/325 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/03/2017 tarihinde oybirliğiyle karar verildi.
