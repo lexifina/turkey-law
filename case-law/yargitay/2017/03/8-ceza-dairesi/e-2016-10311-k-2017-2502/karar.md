@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2016/10311 E. , 2017/2502 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 19.02.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/3. madde ve fıkrası uyarınca hükümlülüğüne ve müsadereye dair; KASTAMONU 3. Asliye Ceza Mahkemesinin 23.10.2014 gün ve 2014/490 esas, 2014/358 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında açıklanan hükümde, CMK.nun 231/11. madde ve fıkrasına aykırı olarak hapis cezasının paraya çevrilmesine karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan kanıtlara, hükmün dayandığı gerekçe ve takdire göre yerinde görülmeyen sair itirazların reddine, ancak:
+5237 sayılı TCK'da cezaların içtimaına dair bir düzenleme bulunmadığı gözetilmeden, hapisten çevrilen para cezası ile doğrudan verilen para cezasının toplanması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm fık- rasından “sanığın neticeten toplam 6400 TL adli para cezasıyla cezalandırılmasına” ibaresinin çıkarılarak “sanığın neticeten 6000 TL ve 400 TL adli para cezasıyla cezalandırılmasına, sonuç cezanın 6000 TL ve 400 TL adli para cezası olarak ayrı ayrı infazına” denilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 13.03.2017 gününde oybirliğiyle karar verildi.
