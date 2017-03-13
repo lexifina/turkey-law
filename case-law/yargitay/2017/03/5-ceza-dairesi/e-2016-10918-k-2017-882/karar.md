@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/10918 E. , 2017/882 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; ... 10. Ağır Ceza Mahkemesiyle Torbalı 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Torbalı 1. Asliye Ceza Mahkemesinin 16/06/2015 gün ve 2013/247 E. 2015/584 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/03/2017 tarihinde oybirliğiyle karar verildi.
