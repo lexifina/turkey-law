@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2016/10708 E. , 2017/2487 K.
+
+"İçtihat Metni"Genel güvenliği tehlikeye sokacak şekilde kasten yangın çıkarma suçundan sanık ... hakkında 21.07.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce Bozulması üzerine 5237 sayılı TCK.nun 170/1-a madde ve fıkrası uyarınca hükümlülüğüne dair; TRABZON 1. Ağır Ceza Mahkemesinin 21.10.2014 gün ve 2014/118 esas, 2014/149 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Oluşa ve dosya kapsamına göre; sanığın, olay tarihinde dedesinden miras kalan eve benzin dökerek yakması üzerine, yangının şikayetçiler Emin Mollaoğlu, ... ve ...'ın evine sirayet ederek evlerinin yanmasına neden olması şeklindeki eyleminin, genel güvenliği kasten tehlikeye sokmak ve mala zarar verme suçlarını oluşturduğu, TCK.nun 44. maddesinde düzenlenen fikri içtima kuralı uyarınca en ağır cezayı gerektiren fiilden hüküm kurulması, buna göre de sadece TCK.nun 151/1 ve 152/2-a madde ve fıkrasında tanımlanan yakarak malla zarar verme suçundan hüküm kurulması gerekirken, genel güvenliğin kasten tehlikeye sokulması suçundan karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. madde gereğince BOZULMASINA, CMUK.nun 326/son maddesi uyarınca sanığın kazanılmış haklarının saklı tutulmasına 13.03.2017 gününde oybirliğiyle karar verildi.
