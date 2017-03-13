@@ -1,0 +1,12 @@
+14. Hukuk Dairesi 2016/10347 E. , 2017/1882 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı mahal mahkemesinden verilen hüküm davalı ... tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+K A R A R
+1-Dava konusu, 161 parsel sayılı taşınmazın yenileme çalışmaları ile 111 ada 33 parsel, 159 parsel sayılı taşınmazın 111 ada 8 parsel, 164 parsel sayılı taşınmazın 111 ada 10 parsel olduğu dosya içerisinde yer alan fen bilirkişisinin 17.06.2015 tarihli raporundan anlaşılmaktadır. Ancak mahkemece taşınmazların son durumunu gösteren güncel tapu kayıtları getirtilmeden hüküm kurulmuştur. Dava konusu taşınmazların son durumunu gösteren güncel tapu kayıtlarının ilgili tapu müdürlüğünden getirtilmesi,
+2 -7201 sayılı Tebligat Kanunu'nun 10. maddesi gereğince; tebligat, yapılacak şahsa bilinen en son adresinde yapılır. Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır. Taraflara usulüne uygun olarak dava dilekçesi ve duruşma günü tebliğ edilmeden dolayısı ile taraf teşkili sağlanmadan yargılama yapılıp karar verilemez.
+Tebligat Kanunu'nun değişik 21/2. maddesi gereğince; "Gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır."
+Gerekçeli karar, davalı ...'ye tebliğe çıkarılmış, belirtilen adreste tanınmadığı belirtildiği halde 7201 sayılı Tebligat Kanunu'nun 21/2 maddesine göre tebliğ edilmiştir. Bu durumda mahkemece, adı geçen davalının adresi ilgili kurumlardan araştırılmalı, gerekçeli karar aynı kanunun 10 ve 21. maddeleri gözetilerek tebliğ edilmeli, temyiz süresinin dolmasının beklenilmesi;
+3-Dava konusu 159 parsel sayılı taşınmaz maliki ...'e ait mirasçılık belgesinin ilgililerden temin edilmesi,
+Yukarıda tespit edilen eksiklikler giderilerek Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 13.03.2017 tarihinde oybirliği ile karar verildi.
