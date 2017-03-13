@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2017/87 E. , 2017/1880 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Beraat
+
+Mersin 7. Asliye Ceza Mahkemesi'nin 15/12/2014 tarih, 2014/629 - 2015/672 sayılı direnme kararı, 6763 sayılı Kanunun 36. maddesiyle değişik CMK'nın 307. maddesinin 3. fıkrası uyarınca; Yargıtay Ceza Genel Kurulu tarafından, direnme hükmünün incelenmesi için Dairemize gönderilmekle; yeniden incelenerek gereği düşünüldü:
+Dairemizin 03.09.2014 tarih, 2013/23780 esas, 2014/17152 sayılı kararında yer alan ''Sanık ...'nin idaresindeki otomobil ile Adana istikametinden Mersin istikametine seyri sırasında, seyrine göre sağ tarafından yola giren yayaya sol şeritte çarptıktan sonra öleni 15 metre sürükleyip orta şeride düşürdüğü, aracın çarpma noktasının 40 metre ilerisinde bulunan yaya geçidindeki orta refüje çıkarak durabildiği olayda; olay yerinin meskun mahal, Nakliyeciler Sitesi ışıklı kavşağına 100 m. mesafede ve yol genişliğinin de 10,5 m. olduğu, ölenin yolun 7,5 metrelik kısmını geçtiği hususları dikkate alındığında, olay yerinde yapılan keşif sonrası düzenlenen keşif raporunun oluşa uygun olduğu ve hızını mahal şartlarına göre ayarlamayan sanığın tali oranda kusurlu olduğu kabul edilerek mahkumiyetine karar verilmesi gerekirken oluşa ve dosya kapsamına uygun olmayan gerekçelere dayanılarak beraatine karar verilmesi '' şeklindeki bozma gerekçesinin sonucu bakımından usul ve kanuna uygun olduğundan, kararda değişiklik yapılmasına yer olmadığına, CMK 307/3. maddesi uyarınca, dosyanın incelenmek üzere Yargıtay Ceza Genel Kurul Başkanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.03.2017 tarihinde oybirliğiyle karar verildi.
