@@ -1,0 +1,7 @@
+12. Ceza Dairesi 2017/1230 E. , 2017/1901 K.
+
+"İçtihat Metni"Mahkemesi : Kanun Yararına Bozma Bürosu
+Karar Tarihi : 15/06/2015
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü 05/01/2017 gün ve 94660652-105-38-14524-2016 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 16/01/2017 tarih ve 2017/2637 sayılı tebliğnamesi incelendi;
+Dosya kapsamına göre; taksirle yaralama suçundan şüpheliler ... ve ... hakkında yapılan soruşturma evresi sonucunda, Kayseri Cumhuriyet Başsavcılığı'nın 03/04/2015 tarih ve 2014/45691-2015/8323 sayılı kararıyla kovuşturmaya yer olmadığına dair karar verildiği ve anılan karara karşı yapılan itirazın Kayseri 2. Sulh Ceza Hâkimliğinin 15/06/2015 tarih ve 2015/1454 değişik iş sayılı kararıyla reddedildiği; Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün kanun yararına bozma talebi ile talebe atfen düzenlenen Yargıtay Cumhuriyet Başsavcılığının tebliğnamesinde asıl şüpheliler yerine dosyayla ilgisi bulunmayan üçüncü kişinin şüpheli olarak gösterildiği, Kayseri Cumhuriyet Başsavcılığınca verilen kovuşturmaya yer olmadığına dair kararın tarih ve sayısının farklı belirtildiği, itirazın reddine karar veren mercii adı ile karar numarası ve karar tarihinin de farklı olarak gösterildiği anlaşılmakla; belirtilen hususlardaki çelişkinin giderilmesi için dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13/03/2017 tarihinde oybirliğiyle karar verildi.
