@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2016/12466 E. , 2017/2459 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 05.03.2013 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce Bozulması üzerine, 6136 sayılı Yasanın 15/1. madde ve fıkrası uyarınca hükümlülüğüne dair; SÖĞÜT Asliye Ceza Mahkemesinin 12.10.2016 gün ve 2016/118 esas, 2016/295 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçların oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın bir sebebe dayanmayan temyiz itirazlarının reddine, ancak;
+Bozmadan önce verilen 04.03.2014 tarihli kararda adli para cezasının 12 eşit taksitte tahsiline karar verildiği ve aleyhe temyizde bulunmadığı halde, adli para cezasının 10 eşit taksitte tahsiline karar verilmek suretiyle kazanılmış hak ilkesinin ihlal edilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün taksitlendirmeye ilişkin bölümünden "10" ibaresi yerine "12" ibaresinin yazılması suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 13.03.2017 gününde oybirliğiyle karar verildi.
