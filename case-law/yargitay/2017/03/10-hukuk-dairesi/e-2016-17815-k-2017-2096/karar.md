@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2016/17815 E. , 2017/2096 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Rücuan tazminat davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle davanın kabulüne ilişkin hükmün süresi içinde duruşmalı olarak temyizen incelenmesi davalılar vekilince istenilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 14.03.2017 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmiştir. Duruşma günü davalılar adlarına gelen olmadı. Karşı taraf adına Av....geldi. Duruşmaya başlanarak, hazır bulunan Avukatın sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davacı avukatı yararına takdir edilen 1.480,00 TL duruşma avukatlık parasının davalılara yükletilmesine, fazla alınan temyiz harcının istek halinde davalılara iadesine, 14.03.2017 gününde oybirliğiyle karar verildi.
