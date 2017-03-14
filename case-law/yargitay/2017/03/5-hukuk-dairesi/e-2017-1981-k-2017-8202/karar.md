@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2017/1981 E. , 2017/8202 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazların davacı idare adına tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 02/12/2014 gün ve 2014/8937 Esas - 2014/17500 Karar sayılı ilama karşı davalılar vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R -
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazların davacı idare adına tescili istemine ilişkin davanın kabulüne dair hüküm taraf vekillerinin temyizi üzerine Yargıtay 18. Hukuk Dairesince bozulmuş, bu karara karşı davalılar vekilince süresinde karar düzeltme isteminde bulunulmuştur.
+Yapılan incelemede; bilirkişi raporunun usul ve yasaya uygun olduğu anlaşıldığından, davalılar vekilinin karar düzeltme isteminin kabulü ile Yargıtay 18. Hukuk Dairesinin 02.12.2014 gün ve 2014/8937 esas-2014/17500 karar sayılı ilamının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Tarım arazisi niteliğindeki ... Köyü ... ada ... parsel sayılı taşınmazın olduğu gibi kullanılması halinde getireceği net geliri üzerinden bilimsel yolla değerinin tesbit edilmesinde; üzerinde bulunan yapılara resmi birim fiyatları esas alınıp, yıpranma payı düşülerek ve ağaçlara ise yaş, cins ve verim durumlarına göre değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün ONANMASINA, davalının karar düzeltme harcının istenildiğinde iadesine, taraflardan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 14/03/2017 gününde oybirliğiyle karar verildi.
