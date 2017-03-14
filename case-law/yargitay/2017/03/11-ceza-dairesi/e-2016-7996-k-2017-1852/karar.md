@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2016/7996 E. , 2017/1852 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : 2004 takvim yılında düşme
+2005 takvim yılında beraat
+
+1-Sanık hakkında “2004 takvim yılında sahte fatura düzenleme” suçundan açılan kamu davasının zamanaşımı nedeniyle düşürülmesine ilişkin hükme yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanunu'nun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen ‘2004 takvim yılında sahte fatura düzenleme’ suçunun yasada gerektirdiği cezanın türü ve üst sının itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve lehe olan 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının vaki zamanaşımı nedeniyle düşürüldüğü, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2- Sanık hakkında “2005 takvim yılında sahte fatura düzenleme” suçundan açılan kamu davasında sanığın beraatine ilişkin hükme yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+Sanık hakkında düzenlenen 17.05.2007 tarihli ve VDENR-2007-1580/30 sayılı vergi tekniği raporunda sanığın en son 2005 Nisan döneminde beyanname verdiğinin anlaşılması karşısında suç tarihinin 2005 yılı Nisan ayı sonu olduğu kabul edilerek yapılan incelemede ;
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen suçun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği tarihten karar tarihine kadar gerçekleştiği gözetilmeden, kamu davasının zamanaşımı nedeniyle düşürülmesi yerine yargılamaya devamla yazılı şekilde beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nın 102/4 ve 104/2. maddeleri ile 5271 sayılı CMK'nın 223/8. maddesi uyarınca DÜŞÜRÜLMESİNE, 14.03.2017 tarihinde oybirliğiyle karar verildi.
