@@ -1,0 +1,12 @@
+22. Hukuk Dairesi 2016/33318 E. , 2017/5273 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, süresi içinde duruşmalı olarak temyizen incelenmesi davacı vekilince istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için ....03.2017 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacı adına asil ... ile karşı taraf adına vekili Avukat... ... geldiler. Duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacının avukatlık stajını yapmak için hangi tarihte baroya başvurduğu, hangi tarihler arasında avukatlık stajını yaptığı ve avukatlık ruhsatını ne zaman aldığına ilişkin bilgilerin ilgili baro başkanlığından sorularak, alınacak cevabi yazı ve eklerinin dosyaya eklendikten sonra gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, ....03.2017 gününde oybirliğiyle karar verildi.
