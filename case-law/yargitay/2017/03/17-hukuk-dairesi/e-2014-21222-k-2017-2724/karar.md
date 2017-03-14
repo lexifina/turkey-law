@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2014/21222 E. , 2017/2724 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkilinin .... ... 95 Parsel ... nolu bağımsız bölümü ....08.2007 tarihinde davalı ...'den satın aldığını, davalılar ... ve ... arasında görülen tasarrufun iptali davasında bu taşınmazla ilgili olarak müvekkilinin de adının geçmesine rağmen davaya dahil edilmediği ve tasarrufun iptaline karar verildiği, müvekkilinin durumu tesadüfen öğrendiğinden mahkemenin 2006/627 Esas sayılı dosyasından yapılan yargılmanın yenilenmesini talep etmiştir.
+Davalılar ...., .... ve .... vekili, davacının yenilenmesini istediği davada taraf olmadığından yargılamanın yenilenmesini talep etme hakkı olmadığını haksız açılan davanın reddini savunmuşlardır.
+Mahkemece, 2006/627 Esas 2009/368 Karar sayılı ilamının ... ....hukuk Dairesinin ....06.2011 gün 2011/6382 Esas sayılı kararı ile onandığı, karar düzeltme süresinin geçmesi nedeni ile kesinleştiği, bu davada davacı ...'ın taraf olmadığı gibi HMK'nun 376.maddesinde sayılan kişilerden de olmadığından bahisle talebin reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere mahkeme kararının gerekçesinde ve değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına ve yenilenmesi istenilen karardaki iptaline karar verilen tasarruf 05.09.2006 tarihli olup davacının tasarrufu ise ....08.2007 tarihli olduğundan davacının aldığı taşınmaz yönünden kararın infaz kabileyetinin de bulunmamasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı ...,... TL kalan onama harcının temyiz eden davacıdan alınmasına .../03/2017 gününde oybirliğiyle karar verildi.
