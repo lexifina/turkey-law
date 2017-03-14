@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/17490 E. , 2017/2067 K.
+
+"İçtihat Metni"... adına Av. ... ile .... Başkanlığı adına Av. ... aralarındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesinden verilen 30.04.2015 günlü ve 2014/298-2015/360 sayılı hükmün, temyizen incelenmesi davalı Kurum Avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1-.... ...Fabrikaları A.Ş. ... ... Fabrikaları A.Ş. 02.07.2014 tarihli yazısında davacı adına görünen 1994 ve 1999 yıllarında yapılan tevfikat tarihleri gün ay yıl olarak ilgili firma ve Kurumdan sorulup belirlendikten,
+2-Yine anılan yazıya ekli "çiftçilerden kesilen... prim tevkifatının kesildiği ve yatırıldığı tarihleri gösteren liste"de görünen tevkifatların tamamının davacıya ait olup olmadığı hususunda tereddüt hasıl olduğundan, anılan liste eklenerek ....Fabrikaları A.Ş., ilgili kuruluşlar ve Kurumdan davacı adına yapılan tüm tevkifat tarihleri gün ay yıl olarak sorulup belirlenerek, liste içeriği açıklandıktan, gerekli belgeler celbedilip eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 14.03.2017 gününde oybirliğiyle karar verildi.
