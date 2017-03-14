@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2017/1487 E. , 2017/3555 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın Kaldırılması ve Tahliye
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+K A R A R
+
+Davacı alacaklı tarafından davalı borçlu aleyhine kira alacağı ve tahliye istemli olarak başlatılan icra takibine davalı borçlunun itirazı üzerine davacı icra mahkemesinden itirazın kaldırılması ve tahliye isteminde bulunmuş mahkemece davanın kabulüne karar verilmiş karar davalı borçlu tarafından temyiz edilmiştir.
+Davacı alacaklı, 15/01/2002 başlangıç tarihli, sözlü kira sözleşmesine dayanarak 17/04/2016 tarihinde başlattığı icra takibi ile 3.288,60 TL kira alacağının tahsilini talep etmiş, davalı borçlu süresinde verdiği itiraz dilekçesi ile 15/01/2002 başlangıç tarihli sözlü kira sözleşmesi bulunmadığını belirterek borca itiraz etmiştir. İİK.nun 269/2 maddesinde '' borçlu itirazında kira akdini ve varsa buna ait sözleşmedeki imzasını açık ve kesin olarak reddetmezse akdi kabul etmiş sayılır '' , İİK.nun 269/b maddesinde de “Borçlu itirazında kira akdini ve varsa mukavelenamede kendisine izafe olunan imzayı reddettiği takdirde alacaklı ;noterlikçe re’sen tanzim veya imzası tastik edilmiş bir mukavelenameye istinat ediyorsa merciden itirazın kaldırılmasını ve ihtar müddeti içinde paranın ödenmemesi sebebiyle kiralananın tahliyesini istiyebilir.” düzenlemesi bulunmaktadır. Davalı borçlu itirazında, açıkça sözlü kira akdine karşı çıktığına ve davacı alacaklı, noterlikçe re’sen tanzim veya imzası tasdik edilmiş bir mukavele ibraz etmediğine göre taraflar arasındaki uyuşmazlık yargılamayı gerektirir. Bu nedenle dar yetkili icra mahkemesi uyuşmazlık hakkında karar veremez. Mahkemece uyuşmazlığın yargılamayı gerektirdiğinden bahisle davanın reddine karar verilmesi gerekirken yazılı şekilde yargılamaya devam edilerek işin esası hakkında karar verilmesi doğru değildir.
+SONUÇ: Yukarıda açıklanan nedenle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün İİK'nun 366. ve 6100 sayılı HMK'nun Geçici 3. maddesinin yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, taraflarca İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve istek halinde peşin harcın temyiz edene iadesine, 14.03.2017 tarihinde oybirliğiyle karar verildi.
