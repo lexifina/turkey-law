@@ -1,0 +1,15 @@
+23. Hukuk Dairesi 2015/7539 E. , 2017/796 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen alacak davası sonucunda verilen hükmün düzeltilerek onanmasına ilişkin Dairemizin 14.05.2015 gün ve 2014/4068 Esas, 2015/3721 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davacı vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü.
+- KARAR -
+
+Davacı yüklenici...Turizm İnşaat Tekstil San. ve Tic. A.Ş., taraflar arasında düzenlenen arsa payı karşılığı inşaat sözleşmesi gereğince ... Mah. 661 ada, 3 ve 8 parsellerin tevhidi ve yola terk işlemleri için yükleniciye vekaletname verileceği ya da bizzat işlemlerin arsa sahibince yapılacağının kararlaştırılmasına ve bu konuda ihtarlar gönderilmesine rağmen vekaletname verilmemesi ve işlemlerin bizzat da yapılmaması nedeniyle imar çapı alınıp proje çizilemediğini, arsa sahibinin 05.02.2009 tarihinde tevhit işlemini yaparak imar çapını 09.03.2009 tarihinde teslim etmesi üzerine sözleşme ve ekindeki krokiye uygun olarak mimari avan projeler çizdirerek onay için arsa sahibine gönderdiklerini, ancak arsa sahibinin onay vermemesi ve imara aykırı isteklerde bulunması nedeniyle mimari projelerin çizilemediğini ve ruhsatın alınamadığını, BK'nın 97. maddesine göre ifaya izin verilmesi gerektiğini belirterek, sözleşmenin davalı adına ifa edilmesi ve işlemlerin takibine ilişkin yetkilerin davacı yüklenici şirket ve temsilcisine verilmesine karar verilmesi istenmiştir.
+Davalı arsa sahibi, davacının sözleşmeye uygun ve onaylanabilecek nitelikte bir proje hazırlamadığını, bunun için sözleşme ekindeki basit krokinin imar ve sözleşme hükümlerine uygun olarak projelendirilmesi gerektiğini, ayrıca hazırlanacak projenin %50 paylaşım koşuluna aykırı olamayacağını, ortada belirli ve muaccel bir borç bulunmadığından davacının Borçlar Kanunu'nun 97. maddesine göre nama ifaya izin talebinde bulunamayacağını, imar ve sözleşme hükümlerine, %50 paylaşım koşuluna uygun projenin hazırlanması halinde davalının tüm yükümlülüklerini yerine getirmeye hazır olduğunu belirterek, davanın reddine karar verilmesini istemiştir.
+Mahkemece, davacının davalı ile yaptığı sözleşmeye ve sözleşmedeki paylaşıma uygun, uygulanabilir ve yine belediye tarafından ruhsata bağlanabilecek bir proje hazırlama yükümlülüğü bulunduğundan, bu yükümlülüğü yerine getirmeden davalının ruhsat için yetki vermesini bekleyemeyeceği, davacının hazırladığı her iki projenin de bu özellikte olmadığı gerekçesi ile davanın reddine dair verilen karar, taraf vekillerinin temyizi üzerine Dairemizin 2014/4068 Esas, 2015/3721 Karar sayılı ilamı ile vekalet ücreti yönünden düzelterek onanmıştır.
+Bu kez, davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme isteminin REDDİNE, 07,80 TL harç ve takdiren 275,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 14.03.2017 tarihinde oybirliğiyle karar verildi.
