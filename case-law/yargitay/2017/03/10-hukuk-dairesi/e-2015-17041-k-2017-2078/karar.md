@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/17041 E. , 2017/2078 K.
+
+"İçtihat Metni"... adına Av. ... ile ... Başkanlığı adına Av. ... aralarındaki dava hakkında ... 2. İş Mahkemesinden verilen 14.05.2015 günlü ve 2014/345-2015/267 sayılı hükmün, temyizen incelenmesi davalı Avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+İlgisi nedeniyle, davacının 1479, 2926 ve özellikle 506 sayılı Kanun kapsamında giriş çıkış tarihlerini gösteren hizmet birleştirmesine esas hizmetlerinin dökümü; davacının özellikle .... sicil sayılı olmak üzere, 4/a ve 4/b kapsamında tüm sigorta sicil dosyalarının tamamı Kurumdan okunaklı, sıralı ve eksiksiz celp edilip, eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 14.03.2017 gününde oybirliğiyle karar verildi.
