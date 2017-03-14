@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2015/3493 E. , 2017/1832 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında, hükmün açıklanmasının geri bırakılmasına karar verilirken, 5271 sayılı CMK'nun 231. maddesinde sayılan nesnel ve öznel koşulların değerlendirilip buna ilişkin gerekçelerin gösterilmesi gerektiği, sanığın silinme koşulları oluşan sabıka kaydının bulunduğu ve hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK'nun 231/6-a maddesinde gösterilen "kasıtlı suçtan mahkum olmama" nesnel (objektif) koşulunun gerçekleştiği, aynı Yasanın 231/6-c maddesinde gösterilen ve hükmün açıklanmasının geri bırakılmasına ilişkin nesnel (objektif) koşullardan bir diğeri olan suçun işlenmesi ile mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesinde esas alınacak zararın, kanaat verici basit bir araştırmayla belirlenecek maddi zarar olduğu, manevi zararın bu kapsama dahil edilmemesi gerektiği, somut olayda sanığa yüklenen suçtan dolayı herhangi bir somut zarar doğmadığı ve dosyaya yansıyan olumsuz kişiliğine dair her hangi bir delil de bulunmadığı gözetilerek lehe indirim hükümleri uygulanıp hapis cezası seçenek yaptırıma çevrilen sanık hakkında yeterli olmayan gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 14.03.2017 gününde oybirliği ile karar verildi.
