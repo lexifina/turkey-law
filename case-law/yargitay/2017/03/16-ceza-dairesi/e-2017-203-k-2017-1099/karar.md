@@ -1,0 +1,12 @@
+16. Ceza Dairesi 2017/203 E. , 2017/1099 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Suç işlemek amacıyla örgüt kurma
+Hüküm : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+TCK'nın 220. maddesinde tanımlanan "örgütün" varlığının kabul edilebilmesi için hiyerarşik ilişki içinde olan en az üç kişiden teşekkül etmesi, örgütün yapısının sahip bulunduğu üye sayısı ile araç ve gereç bakımından amaçlanan belirsiz sayıda suçları işlemeye elverişli bulunması, suç işlemek amacı etrafında fiili bir birleşme ile işbirliği, eylemli paylaşım anlayışı içinde hareket etmesi ve bu amaçlar doğrultusunda faaliyette bulunup, "devamlılık" göstermesi gerekir.
+Örgüt niteliği itibarıyla devamlılığı gerektirdiğinden, kişilerin belli bir suçu işlemek veya bir suç işlemek için bir araya gelmesi halinde, örgütten değil iştirak iradesinden söz edilebilecektir. Ancak, amaçlanan suçları işlemede kolaylık sağladığı için işlenmesi amaçlanan suçlar açısından hazırlık hareketi niteliğinde olan örgütün varlığı için, amaç suçları işleme zorunluluğu olmadığı da dikkate alındığında, devamlılığın belirlenmesi noktasında yalnız amaç suçların sürekli bir şekilde işlenmesi değil, öncelikli olarak, amaç suçları sürekli biçimde işleme kararlılığının mevcut olup olmadığının araştırılması zorunludur.
+Örgüt soyut bir birleşme değildir, bünyesinde hiyerarşik bir ilişki hakimdir. Bu hiyerarşik ilişki, bazı örgüt yapılanmalarında gevşek bir nitelik taşıyabilir. Bu ilişki dolayısıyla örgüt, mensupları üzerinde hakimiyet tesis eden bir güç kaynağı niteliğini kazanmaktadır.
+Somut olayda; iletişimin tespiti tutunakları, sigara kaçakçılığı suçlarına ilişkin soruşturma evrakları ve tüm dosya kapsamında, sanıkların, sanık ...'ın yöneticiliğinde sigara kaçakçılığı suçunu işlemek için bir araya geldikleri, pek çok ilde çok sayıda sigara kaçakçılığı suçunu işledikleri, sanıkların eylemli işbirliği içinde oldukları, eylem ve faaliyetlerinin iştirak iradesini aştığı ve aralarında gevşek bile olsa bir hiyerarşik yapı bulunduğu anlaşıldığından; sanık ...'ın "suç işlemek amacıyla örgüt kurma"; sanıklar ..., ..., ... ve ...'in "suç işlemek amacıyla kurulmuş olan örgüte üye olma" suçunu işlediklerinin sabit olduğu gözetilmeden, sanıkların mahkumiyetleri yerine beraatlerine karar verilmesi,
+Kanuna aykırı, Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde olduğundan, hükümlerin BOZULMASINA, 15.03.2017 tarihinde oybirliğiyle karar verildi.
