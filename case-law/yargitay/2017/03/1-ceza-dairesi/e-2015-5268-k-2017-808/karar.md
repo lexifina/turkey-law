@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2015/5268 E. , 2017/808 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : Sanık hakkında kasten öldürmeye teşebbüs ve 6136 sayılı yasaya muhalefet suçlarından beraat
+
+Mağdur ...'un soruşturma aşamasındaki olay tarihinde yaralandığına ilişkin beyanı ve bu beyanıyla uyumlu dosya içerisindeki adli raporlar ile kovuşturma aşamasındaki, sanığı tanımadığı, sanıkla belirtilen şekilde bir kavga ve yaralama olayına karışmadığı, ...'a hiç gitmediği, kimlik benzerliği nedeniyle bir karışıklık olduğunu veya bir başkasının kendisinin kimlik bilgilerini kullanarak müşteki sıfatıyla beyanda bulunduğuna yönelik beyanları arasında çelişki bulunduğu anlaşılmakla, mağdurun dava dosyası ile birlikte en yakın Adli Tıp Kurumuna gönderilerek dosya içerisinde bulunan raporlarda belirtilen şekilde yaralanmaya maruz kalıp kalmadığı hususunda rapor alınması, yine mağdurun soruşturma aşamasında beyanı alındığındaki imzaları ile imza araştırması yapılması, bu hususların ikmalinden sonra şahsın aynı kişi olmadığının anlaşılması halinde bu kez gerçek mağdurun tespiti yönünden suç duyurusunda bulunularak açılacak davanın mevcut dava dosyası ile birleştirilerek delillerin birlikte değerlendirilmesi suretiyle sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik soruşturma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen hükümlerin öncelikle bu nedenle tebliğnamedeki düşünceye uygun olarak BOZULMASINA, 15.03.2017 gününde oybirliği ile karar verildi.
