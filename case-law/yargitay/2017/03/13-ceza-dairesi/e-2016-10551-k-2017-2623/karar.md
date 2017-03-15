@@ -1,0 +1,8 @@
+13. Ceza Dairesi 2016/10551 E. , 2017/2623 K.
+
+"İçtihat Metni"
+Hırsızlık ve işyeri dokunulmazlığını ihlal suçlarından sanık ... ... hakkında yapılan duruşma sonunda; mahkumiyetine ilişkin ... Asliye Ceza Mahkemesince verilen 05.11.2014 tarih 2014/437 E. ve 2016/360 K. sayılı hükmün sanık tarafından temyizi üzerine ... 13.06.2016 tarih ve 2016/5294 E. 2016/10882 K. sayılı ilamı ile, Yerel mahkemece verilen ilk hükmü süresi içerisinde temyiz etmeyen sanığın , sirayet nedeniyle bozma sonrası verilen hükmü de temyiz etme hakkının hukuken mümkün olmadığından; temyiz isteminin 5320 sayılı kanunun 8/1. maddesi yollamasıyla halen yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca REDDİNE, yönündeki kararına karşı, ... Cumhuriyet Başsavcılığının 26.06.2016 tarih ve 2014/399283 sayılı yazısı ile suanığın temyiz talebinin reddi kararı kaldırılarak mahkeme hükmünün esastan incelenmesi suretiyle ONANMASI, yönünde itiraz talebinde bulunulması üzerine itirazla ilgili değerlendirme yapılmak üzerine dosya Dairemize gönderilmekle okunarak gereği görüşülüp düşünüldü:
+
+TÜRK MİLLETİ ADINA
+
+Dairemizin anılan kararında usul ve yasaya aykırı bir yön bulunmaması nedeniyle ... Cumhuriyet Başsavcılığı'nın 26.06.2016 tarih ve 2014/399283 sayılı itiraz isteminin, benzer şekilde ... Ceza Genel Kurulu'nun 31.01.2017 tarih 2016/982 E. 2017/29 K. sayılı ilamı ile de Reddedilmekle yerinde görülmemiş olduğundan itirazın Reddi ile 5271 sayılı CMK’nın 308/2.fıkrası uyarınca ... 13.06.2016 tarih ve 2016/5294 E. 2016/10882 K. sayılı Red kararı ile ilgili itirazı incelemek üzere dosyanın ... Kurulu'na GÖNDERİLMESİNE, 15.03.2017 gününde oybirliğiyle karar verildi.
