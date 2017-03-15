@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2017/95 E. , 2017/2011 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62/1, 51/1-3. maddeleri gereğince mahkumiyet
+
+Çine Sulh Ceza Mahkemesi'nin 13/03/2014 tarih, 2014/69 - 2014/113 sayılı direnme kararı, 6763 sayılı Kanunun 36. maddesiyle değişik CMK'nın 307. maddesinin 3. fıkrası uyarınca; Yargıtay Ceza Genel Kurulu tarafından, direnme hükmünün incelenmesi için Dairemize gönderilmekle; yeniden incelenerek gereği düşünüldü:
+Dairemizin 16.12.2013 tarih, 2013/9750 esas, 2013/29180 sayılı kararında yer alan ''Sanığın trafik güvenliğini tehlikeye sokma olarak tespit edilen eyleminden dolayı TCK'nın 179/3, 62/1, 51/1-3. maddeleri gereğince 25 gün hapis cezası ile cezalandırılıp bu cezanın ertelenmesine hükmedilmiş ise de; suçun işlendiği tarih itibariyle evvelce hapis cezasına ilişkin hükümlülüğü bulunmayan sanık hakkında, tayin olunan kısa süreli hapis cezasının. TCK'nın 50/3. maddesindeki "Daha önce hapis cezasına mahkûm edilmemiş olmak koşuluyla, mahkûm olunan otuz gün ve daha az süreli hapis cezası ile fiili işlediği tarihte onsekiz yaşını doldurmamış veya altmışbeş yaşını bitirmiş bulunanların mahkûm edildiği bir yıl veya daha az süreli hapis cezası, birinci fıkrada yazılı seçenek yaptırımlardan birine çevrilir" hükmü uyarınca aynı maddenin 1. fıkrasında yazılı seçenek yaptırımlardan birine çevrilmesi gerektiğinin gözetilmemesi '' şeklindeki bozma gerekçesinin sonucu bakımından usul ve kanuna uygun olduğundan, kararda değişiklik yapılmasına yer olmadığına, CMK 307/3. maddesi uyarınca, dosyanın incelenmek üzere Yargıtay Ceza Genel Kurul Başkanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.03.2017 tarihinde oybirliğiyle karar verildi.
