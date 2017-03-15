@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/11251 E. , 2017/955 K.
+
+"İçtihat Metni"5607 sayılı Yasaya aykırılık ve başkasına ait kimlik bilgilerinin kullanılması suçlarından sanık ... hakkında yapılan yargılama sırasında; Midyat 1. Asliye Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Midyat 1. Asliye Ceza Mahkemesinin 15/06/2016 gün ve 2016/377 E. 2016/824 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/03/2017 tarihinde oybirliğiyle karar verildi.
