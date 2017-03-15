@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2017/94 E. , 2017/2009 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 52/2-4. maddeleri gereğince mahkumiyet
+
+Ankara 38. Asliye Ceza Mahkemesi'nin 20/04/2016 tarih, 2016/157 - 2016/311 sayılı direnme kararı, 6763 sayılı Kanunun 36. maddesiyle değişik CMK'nın 307. maddesinin 3. fıkrası uyarınca; Yargıtay Ceza Genel Kurulu tarafından, direnme hükmünün incelenmesi için Dairemize gönderilmekle; yeniden incelenerek gereği düşünüldü:
+Dairemizin 14.01.2016 tarih, 2014/16204 esas, 2016/369 sayılı kararında yer alan ''5271 sayılı CMK’nın 5728 sayılı Kanun’un 562. maddesiyle değişik 231. maddesindeki “hükmün açıklanmasının geri bırakılması”na ilişkin düzenlemenin sanık hakkında uygulanıp uygulanmayacağına karar verilirken, dosyaya yansıyan bilgi ve kanıtlar birlikte ve isabetle değerlendirilip, denetime olanak verecek somut gerekçeler gösterilmek suretiyle takdir hakkının kullanılması gerektiği gözetilmeksizin, sabıkasız olup, dosyaya yansıyan herhangi bir olumsuz kişilik özelliği bulunmayan ve hükmün açıklanmasının geri bırakılmasına karar verilmesi talebi bulunan sanık hakkında, “alkol miktarı, somut tehlike ve yeniden suç işlemeyeceği konusunda olumlu bir kanaate varılamaması” gerekçesine dayanılarak, anılan düzenlemenin uygulanmasına yer olmadığına karar verilmesi '' şeklindeki bozma gerekçesinin sonucu bakımından usul ve kanuna uygun olduğundan, kararda değişiklik yapılmasına yer olmadığına, CMK 307/3. maddesi uyarınca, dosyanın incelenmek üzere Yargıtay Ceza Genel Kurul Başkanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.03.2017 tarihinde oybirliğiyle karar verildi.
