@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/11234 E. , 2017/938 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; ... 13. Asliye Ceza Mahkemesiyle ... 19. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 13. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 19. Asliye Ceza Mahkemesinin 18/10/2016 gün ve 2016/634 E. 2016/787 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/03/2017 tarihinde oybirliğiyle karar verildi.
