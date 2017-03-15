@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2015/13404 E. , 2017/1985 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Özel hayatın gizliliğini ihlal
+Hüküm : Beraat
+
+Özel hayatın gizliliğini ihlal suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında düzenlenen 26.04.2008 tarihli iddianamede; sanığın, katılana ait GSM numarasını, onun bilgisi ve rızası dışında, kendi kulanımındaki telefon numarasına yönlendirmesi biçiminde sanığa isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem, 5237 sayılı TCK'nın 136/1. maddesinde yaptırıma bağlanmış olup, anılan suç aynı Kanun'un 66/1-e maddesi gereğince 8 yıllık zamanaşımına tabidir. Kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, zamanaşımını kesen en son işlem olan sanığın sorgu ve savunmasının alındığı 04.07.2008 tarihinden itibaren 5237 sayılı TCK'nın 66/1-e maddesinde öngörülen 8 yıllık zamanaşımı inceleme tarihinden önce gerçekleşmiş olmakla, dosya içeriği itibariyle de 5271 sayılı CMK’nın 223/9. maddesindeki derhal beraat kararı verilmesini gerektirir şartlar bulunmadığından, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu hususta aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; sanık hakkındaki davanın 5237 sayılı TCK'nın 66/1-e ve 5271 sayılı CMK'nın 223/8. maddeleri gereğince isteme aykırı olarak DÜŞMESİNE, 15.03.2017 tarihinde oybirliğiyle karar verildi.
