@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/1116 E. , 2017/930 K.
+
+"İçtihat Metni"Tasarlayarak yakın akrabayı öldürmek, bir suçu gizlemek, başka bir suçun delillerini gizlemek ya da yakalanmamak için öldürme, birden fazla kişi tarafından birlikte silahla tehdit, sayı ve nitelik bakımından vahim olan silah veya mermilerin satın alınması, taşınması, bulundurulması suçlarından sanıklar ..., Arjin Dikan ve ... haklarında ... 3. Ağır Ceza Mahkemesinin 2016/239 Esasına kayden açılan kamu davasının CMK'nın 19/2. maddesi uyarınca kamu güvenliği gerekçesi ile başka bir yer ağır ceza mahkemesine nakli istemi ile dairemize gönderildiği, Dairemizce 2016/11204 E. 2016/9994 K. sayılı ilam ile talebin reddine ilişkin karar verildiği, bu karara karşı sanıklar müdafiileri tarafından itiraz edildiği anlaşılmakla;
+İtiraz konusunda bir karar verilmesi için dosyanın Yüsek Yargıtay 6. Ceza Dairesine gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 15/03/2017 tarihinde oybirliğiyle karar verildi.
