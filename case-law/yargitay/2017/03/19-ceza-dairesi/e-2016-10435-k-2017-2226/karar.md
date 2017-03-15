@@ -1,0 +1,7 @@
+19. Ceza Dairesi 2016/10435 E. , 2017/2226 K.
+
+"İçtihat Metni"
+Borçlunun ödeme şartını ihlal suçundan sanık ...'nun, 2004 sayılı İcra ve İflas Kanunu’nun 340. maddesi gereğince 3 aya kadar tazyik hapsi ile cezalandırılmasına dair Bartın İcra Ceza Mahkemesinin 16/12/2015 tarihli ve 2015/578 Esas, 2015/692 sayılı kararı aleyhine Adalet Bakanlığının 15/05/2016 gün ve 3800 sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası Yargıtay Cumhuriyet Başsavcılığının 06/06/2016 gün ve KYB.2016-219896 sayılı ihbarnamesi ile dairemize gönderilmekle okundu.
+Anılan ihbarnamede;
+Dosya kapsamına göre, sanık hakkında çıkarılan ödeme emrinin 19/06/2014 tarihinde tebliğ edildiği halde icra takibinin kesinleşmesi beklenilmeden 13/06/2014 tarihinde yapılan ödeme taahhüdünün geçerli olmayacağı gözetilmeden, sanığın yasal unsuru oluşmayan suçtan beraati yerine yazılı şekilde tazyik hapsi ile cezalandırılmasına karar verilmesinde isabet görülmediği gerekçesiyle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Bartın İcra Ceza Mahkemesinin 16/12/2015 tarihli ve 2015/578 Esas, 2015/692 Karar sayılı kararının CMK’nın 309/4-d. maddesi uyarınca BOZULMASINA, kabahatli hakkında ödeme şartını ihlal eyleminden dolayı hükmolunan tazyik hapsi cezasının kaldırılmasına, 15/03/2017 tarihinde oybirliğiyle karar verildi.
