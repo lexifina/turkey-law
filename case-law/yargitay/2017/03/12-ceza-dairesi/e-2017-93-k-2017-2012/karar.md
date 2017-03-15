@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2017/93 E. , 2017/2012 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4,62/1, 51/1-3. maddeleri gereğince mahkumiyet
+
+Antalya 16. Asliye Ceza Mahkemesi'nin17/03/2016 tarih, 2016/3 - 2016/235 sayılı direnme kararı, 6763 sayılı Kanunun 36. maddesiyle değişik CMK'nın 307. maddesinin 3. fıkrası uyarınca; Yargıtay Ceza Genel Kurulu tarafından, direnme hükmünün incelenmesi için Dairemize gönderilmekle; yeniden incelenerek gereği düşünüldü:
+Dairemizin 05.11.2015 tarih, 2015/1097 esas, 2015/16941 sayılı kararında yer alan ''Sanığın idaresindeki servis minibüsü ile alacakaranlıkta, meskun mahalde seyir halinde iken, olay yeri dört yönlü kontrolsüz kavşağa geldiğinde, sağ taraftan kavşağa giren motosiklet ile çarpıştığı, motosiklet üzerinde bir kişinin hayati tehlike ve dalak laserasyonu olacak şekilde, bir kişinin de kemik kırığı oluşacak şekilde yaralandığı olayda; asli kusurlu sanık hakkında alt sınırdan ayrılarak ceza verilmesinde bir isabetsizlik bulunmamakta ise de, iki sınır arasında temel ceza belirlenirken, suçun işleniş şekli, failin taksire dayalı kusurunun yoğunluğu, meydana gelen zararın ağırlığı, maddede öngörülen cezanın alt ve üst sınırları da nazara alınmak suretiyle, adalet ve hakkaniyet kuralları uyarınca asgari hadden daha fazla ayrılarak, uygun bir cezaya hükmedilmesi gerektiği gözetilmeden, yazılı şekilde hüküm kurulması'' şeklindeki bozma gerekçesinin sonucu bakımından usul ve kanuna uygun olduğundan, kararda değişiklik yapılmasına yer olmadığına, CMK 307/3. maddesi uyarınca, dosyanın incelenmek üzere Yargıtay Ceza Genel Kurul Başkanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.03.2017 tarihinde oybirliğiyle karar verildi.
