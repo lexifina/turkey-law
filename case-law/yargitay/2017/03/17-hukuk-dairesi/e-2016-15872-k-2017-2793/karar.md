@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2016/15872 E. , 2017/2793 K.
+
+"İçtihat Metni"Asıl ve birleştirilen davada davacı Şuayip Küçükbaşol ile asıl ve birleştirilen davada davalılar..., ... ve birleştirilen davada davalılar ... ... Sigorta AŞ., ... Büyükşehir Belediye Başkanlığı, ... Yapı Endüstri A.Ş., AGE İnş. ve Tic. A.Ş aralarındaki dava hakkında .... 8. Asliye Hukuk Mahkemesinden verilen 16.09.2014 gün ve 2014/330-2014/441 sayılı hükmün Dairenin 26.04.2016 gün ve 2014/24957-2016/5189 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde birleştirilen dava davalısı ... Yapı Endüstri A.Ş vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 275,00 TL para cezasının birleştirilen dava davalısı ... Yapı Endüstri A.Ş'nden alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 4,60 TL kalan red harcının karar düzeltme isteyen birleştirilen dava davalısı ....türk Yapı Endüstri A.Ş'nden alınmasına 15/03/2017 tarihinde oybirliğiyle karar verildi.
