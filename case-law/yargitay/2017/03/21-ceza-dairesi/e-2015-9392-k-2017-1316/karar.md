@@ -1,0 +1,10 @@
+(Kapatılan)21. Ceza Dairesi 2015/9392 E. , 2017/1316 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanıklar müdafilerinin yerinde görülmeyen sair temyiz itirazlarının reddiyle;
+1-5237 sayılı TCK'nun 43. maddesinin uygulanabilmesi için "bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi" gerektiği, suça konu 7 adet bononun farklı zamanlarda düzenlediklerine veya kullanıldıklarına dair delilin bulunmadığı ve katılanın çeklerin birikmiş borçlara karşılık verildiğini beyan etmesi cihetiyle; fiilin aynı anda işlendiğinin kabul edilmesi gerekliliği karşısında, zincirleme suç hükümlerinin uygulanamayacağı, eylemin kül halinde resmi belgede sahtecilik suçunu oluşturacağı gözetilmeden, suçun zincirleme şekilde işlendiğinin kabulü ile fazla ceza tayini,
+2-T.C. Anayasa Mahkemesi'nin, TCK’nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususların 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkralarından "sanıkların bir suç işleme kararının icrası kapsamında değişik zamanlarda bir kişiye karşı aynı suçu birden fazla işlemeleri nedeniyle cezalarının 5237 sayılı TCK’nın 43/1. maddesi gereğince takdiren ¼’er oranında artırılarak ayrı ayrı 2 Yıl 11’er ay hapis cezasıyla cezalandırılmalarına" kısmı ve TCK'nın 53. maddesinin uygulanmasına ilişkin olan kısmı çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" ibaresi eklenmek suretiyle, sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 15.03.2017 gününde oybirliği ile karar verildi.
