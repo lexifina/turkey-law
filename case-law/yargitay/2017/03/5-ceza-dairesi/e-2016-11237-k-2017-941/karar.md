@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/11237 E. , 2017/941 K.
+
+"İçtihat Metni" 5067 sayılı Yasaya muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; ... 2. Asliye Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan ... 2. Asliye Ceza Mahkemesi ile ... 1. Asliye Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yerinin CMK'nın 17. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/03/2017 tarihinde oybirliğiyle karar verildi.
