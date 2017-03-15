@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2015/3083 E. , 2017/511 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “kamulaştırmasız elatma nedeniyle tazminat“ davasından dolayı bozma üzerine direnme yoluyla İstanbul Anadolu 6. Asliye Hukuk Mahkemesinden (Kapatılan Tuzla 1. Asliye Hukuk Mahkemesi) verilen 26.12.2012 gün ve 2012/882 E., 2012/868 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 01.04.2015 gün ve 2013/5-2120 E., 2015/1132 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davalı vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma kararında yer alan açıklamalara göre, 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 270.00-TL para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine; Harçlar Kanunu uyarınca eksik kalan 7,80 TL ilam harcının karar düzeltme talep edenden alınmasına, 15.03.2017 gününde oybirliğiyle karar verildi.
