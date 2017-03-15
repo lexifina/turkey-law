@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2016/1129 E. , 2017/3017 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Sanıkların müştekiye ait inşaattan kalıp tahtalarını çalmaktan ibaret eylemlerinin 5237 sayılı TCK nın 142/1-e maddesine uyduğu halde, aynı Kanun'un 141. maddesi ile hüküm kurulması aleyhe temyiz olmadığından; her ne kadar hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 141. maddesinde tanımı yapılan hırsızlık suçu da uzlaşma kapsamına alınmış ise de atıfet kuralı uyarınca Yargıtay Ceza Genel Kurulu’nun 04.03.2008 gün ve 2008/6-47 Esas, 2008/43 sayılı kararı ışığında, sanıkların yanılgılı uygulama nedeniyle ortaya çıkacak sonuçtan ikinci kez yararlandırılmasının hakkaniyete aykırı sonuçlar doğmasına, adalet ve eşitlik ilkelerinin sakatlanmasına yol açacağı değerlendirildiğinden bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve Yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Suçu birlikte işleyen sanıklardan neden oldukları yargılama giderlerinin “ayrı ayrı” yerine, “eşit olarak” alınmasına hükmedilmesi suretiyle 5271 sayılı CMK’nın 326/2. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanıklar ..., ..., ... ve ...'nın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasanın 8/1. maddesi aracılığıyla CMUK’nın 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından yargılama giderlerine ilişkin kısım çıkartılarak
+yerine “Sebebiyet verdikleri yargılama giderinin sanıklardan payları oranında ayrı ayrı alınarak hazineye gelir kaydına” cümlesinin yazılması suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 15.03.2017 gününde oybirliği ile karar verildi.
