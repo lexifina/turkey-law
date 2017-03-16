@@ -1,0 +1,17 @@
+13. Hukuk Dairesi 2016/18676 E. , 2017/3293 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı ... Otel İşl. AŞ avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı şirket ile 21/04/2013 tarihinde devre mülk satış sözleşmesi ve senetleri imzaladığını, 200 TL peşin ödediğini, geriye kalan kısmı için senet verdiğini, peşin ödenirse tapunun devrinin yapılacağının belirtildiğini, toplam 10.975 TL ödeme yaptığını, devre mülkün tesliminin yapılmadığını belirterek sözleşmenin iptali ile ödediği 10.975 TL nin yasal faizi ile birlikte iadesini talep etmiştir.
+Daval... TUR ORGANİZASYON TUR İNŞ TİC LTD ŞTİ, davanın reddini dilemiştir.
+Davalı ... OTEL İŞLETMELERİ TURİZM İNŞAAT TİC. A.Ş., husumetten davanın reddini dilemiştir.
+Mahkemece, davanın kabulü ile; 21/04/2013 tarihli ... nolu... Hisseli Gayrimenkul Sözleşmesinin iptaline, ödenen 10.975,00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müteselsilen alınarak davacıya verilmesine karar verilmiş; hüküm, davalı ...OTEL İŞLETMELERİ TURİZM İNŞAAT TİC. A.Ş. tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının sair temyiz itirazlarının reddi gerekir.
+2-Davacı, 21.04.2013 tarihli devremülk satış sözleşmesinin iptali ve ödediği bedelin iadesi istemiyle eldeki davayı açmıştır. Mahkemece, taraflar arasında 21/04/2013 tarihinde devremülk satış vaadi sözleşmesi tanzim edildiği, 6502 sayılı Yasanın 50. maddesinde öngörülen süre içinde cayma hakkının kullanıldığı gerekçesiyle davanın kabulüne karar verilmiştir. Oysa ki taraflar arasında imzalanan devremülk satış sözleşmesinin “sözleşmenin konusu” başlıklı 2. maddesinde 'İş bu sözleşmenin konusu ...OTEL İŞLETMELERİ TURİZM İNŞAAT TİCARET ANONİM ŞİRKETİ’ne ait ...ili ...ilçesi ... Mevkii ... Pafta ... Ada ...nolu parselin 7/10920 hissesinin satışı, satış bedeli, teslimi, bakım aidatı, resim, harç ve vergilerin ödeme koşulları, gayrimenkulün teslimi sonrası işletilmesi ile ilgili alıcı ve satıcı arasındaki karşılıklı taahhütleri kapsar.' şeklinde ifade edilen hükümle taraflar arasında devremülk satış sözleşmesi yapıldığı ve söz konusu sözleşmenin resmi şekil şartına tabi olduğu ve taraflar arasında imzalanan sözleşmenin resmi şekilde yapılmadığından geçersiz sözleşmeye dayalı olarak tarafların verdiklerini iade edecekleri gerekçesiyle davanın kabulüne karar verilmesi gerekirken, az yukarıda belirtilen hatalı gerekçe ile davanın kabulüne karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirir.
+Ne var ki, yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması usulün 438/son maddesi gereğidir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı ... OTEL İŞLETMELERİ TURİZM İNŞAAT TİC. A.Ş’nin sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle yerel mahkemenin kararının gerekçesi yönünden düzeltilerek ONANMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 16/03/2017 gününde oybirliğiyle karar verildi.
