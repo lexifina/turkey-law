@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/11221 E. , 2017/983 K.
+
+"İçtihat Metni"5607 sayılı Yasaya muhalefet ve özel belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; Trabzon 1. Ağır Ceza Mahkemesiyle Vakfıkebir Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Trabzon 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Vakfıkebir Asliye Ceza Mahkemesinin 03/02/2016 gün ve 2015/138 E. 2016/106 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/03/2017 tarihinde oybirliğiyle karar verildi.
