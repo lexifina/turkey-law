@@ -1,0 +1,11 @@
+13. Hukuk Dairesi 2015/19166 E. , 2017/3269 K.
+
+"İçtihat Metni"
+
+.... vekili avukat ... ile ... aralarındaki dava hakkında.... Asliye Hukuk Mahkemesinden verilen 10/02/2015 gün ve 2013/630-2015/86 sayılı hükmün davacı avukatınca ve davalı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+
+KARAR
+
+Davacı, posta dağıtıcısı olarak görev yapmakta olup, kendisine lojman tahsis edilen davalının hizmet sözleşmesinin 08/10/2012 tarihinde feshedildiğini, bunun üzerine oturmakta olduğu konutu tahliye etmesi için çıkarılan ihtarnameye rağmen lojmanı gecikmeli olarak tahliye ettiğini ileri sürerek 3.359,78 TL işgaliye bedelinin davalıdan tahsilini istemiş, Mahkemece, 1.720,40 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK.nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL, 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2015 tarihinden itibaren 2.080,00 TL.ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Taraflarca temyiz edilen miktar, karar tarihi (10.02.2015) itibariyle 2.080,00 TL.yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427.maddesinin 2.fıkrası gereğince tarafların temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin her iki tarafın temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle her iki tarafın temyiz dilekçesinin REDDİNE, peşin alınan 27,70 TL harcın davacıya, 29,20 TL harcın davalıya iadesine HUMK’nun 440/III-2 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 16/03/2017 gününde oybirliğiyle karar verildi.
