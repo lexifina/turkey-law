@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/11226 E. , 2017/988 K.
+
+"İçtihat Metni"Bilişim sisteminin işleyişini engeleme veya bozma suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; ... 4. Asliye Ceza Mahkemesiyle ... 17. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 17. Asliye Ceza Mahkemesinin 08/02/2016 gün ve 2016/119 E. 2016/65 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/03/2017 tarihinde oybirliğiyle karar verildi.
