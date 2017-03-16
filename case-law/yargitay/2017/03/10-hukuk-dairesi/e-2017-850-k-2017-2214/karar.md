@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/850 E. , 2017/2214 K.
+
+"İçtihat Metni"
+... adına Av. ... ile Tasfiye Halinde ... Plastik San. ve Tic. Ltd. Şti. Yetkilisi ... aralarındaki dava hakkında ... 22. İş Mahkemesinden verilen 30.12.2015 günlü ve 2014/81-2015/571 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü;
+Davalı tasfiye halinde ... Ltd. Şti’nin tasfiye memuru ...’ın vefat etmiş olduğu, gıyabi hükmün davalı şirkete T.K. 35. maddesine göre tebliğ edildiği anlaşılmakla, Mahkamece, davalı şirkete yeni bir tasfiye memuru atanması sağlanarak, gıyabi hükmün yöntemince davalı şirketin tasfiye memuruna tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki düzenleme gereği, Hukuk Usulü Muhakemleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 16.03.2017 gününde oybirliğiyle karar verildi.
