@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2015/2891 E. , 2017/1922 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Mahkumiyet
+
+I-Sanığın “resmi belgede sahtecilik” suçundan kurulan mahkumiyet hükmüne yönelik temyiz talebinin incelemesinde;
+5237 sayılı TCK’nın 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı artırıcı ve azaltıcı nedenlerin bulunmadığı takdir kılınmış, incelenen dosya içeriğine göre verilen hükümde bir isabetsizlik görülmemiş olduğundan; sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II-Sanığın “resmi belgenin düzenlenmesinde yalan beyanda bulunmak” suçundan kurulan mahkumiyet hükmüne yönelik temyiz talebinin incelenmesine gelince;
+1-Yargıtay Ceza Genel Kurulu'nun 01.04.2014 tarih 2013/9-452 Esas, 2014/153 Karar sayılı kararında ayrıntılı olarak açıklandığı üzere 5237 sayılı TCK'nın 206. maddesindeki resmi belgenin düzenlenmesinde yalan beyan suçunun oluşması için sanığın beyanda bulunması yeterli olmayıp sanığın beyanı üzerine kamu görevlisi tarafından bir belgenin de düzenlenmesi gerektiği cihetle; 07.12.2012 günü saat 11.18 sıralarında meydana gelen bir kaza nedeniyle kolluk görevlilerince sürücü belgesi istendiğinde sanık ...'ın, aynı gün saat 02.11 sıralarında alkollü araç kullanması nedeniyle ehliyeti geri alınan ...'a ait sahte oluşturulmuş sürücü belgesini ibraz ettiği, sürücü belgesindeki fotoğrafın sanığa benzememesi üzerine kolluk görevlilerince durum sorgulandığında sanığın gerçek kimliğini beyan ettiği, iddianameye konu işbu olay nedeniyle ... adına herhangi bir tutanak düzenlenmediği, mahkemece düzenlendiği kabul edilen sürücü belgesi geri alma tutanağının ise aynı gün saat 02.11 sıralarında meydana gelen alkollü araç kullanma olayına ilişkin olup işbu davanın dayanağını oluşturan iddianamede bu eylem nedeniyle sanığa herhangi bir suç isnadında bulunulmadığı anlaşılmakla; sanığın üzerine atılı resmi belgenin düzenlenmesinde yalan beyanda bulunmak suçunun unsurları itibariyle oluşmadığı ve beraatine karar verilmesi gerektiği gözetilmeden, yazılı şekilde mahkumiyetine karar verilmesi,
+2-Kabule göre de;
+5237 sayılı TCK’nın 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 16.03.2017 gününde oybirliğiyle karar verildi.
