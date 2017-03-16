@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/11231 E. , 2017/993 K.
+
+"İçtihat Metni"Bakaya kalmak suçundan sanık ... hakkında yapılan yargılama sırasında; ... 40. Asliye Ceza Mahkemesiyle Genelkurmay Başkanlığı Askeri Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+2247 sayılı Uyuşmazlık Mahkemesinin Kuruluş ve İşleyişi Hakkında Kanunun 14/1. maddesi gereğince farklı yargı mercileri arasında oluşan olumsuz görev uyuşmazlığının çözüm yerinin Uyuşmazlık Mahkemesi olduğu, dosyanın ... 40. Asliye Ceza Mahkemesince Uyuşmazlık Mahkemesine gönderilmesine karar verildiği ancak sehven Dairemize gönderildiği anlaşılmakla; incelenmeyen dosyanın Uyuşmazlık Mahkemesine gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/03/2017 tarihinde oybirliğiyle karar verildi.
