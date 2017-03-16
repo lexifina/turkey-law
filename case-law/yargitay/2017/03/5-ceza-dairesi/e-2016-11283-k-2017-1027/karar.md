@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/11283 E. , 2017/1027 K.
+
+"İçtihat Metni"2863 sayılı Yasaya aykırılık suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; ... 27. Asliye Ceza Mahkemesiyle Pazarcık Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 27. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Pazarcık Asliye Ceza Mahkemesinin 01/04/2016 gün ve 2016/201 E. 2016/217 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/03/2017 tarihinde oybirliğiyle karar verildi.
