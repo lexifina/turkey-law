@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/19002 E. , 2017/2164 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ... 1. İş Mahkemesi'nden verilen 04.05.2015 günlü ve 2013/707 E.- 2015/328 K. sayılı hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin; davacının 24.06.2013 tarihli borçlanma talep dilekçesinin Kuruma 17.09.2013 tarihinde intikal ettiği anlaşılmakta olup, dilekçenin Kuruma posta yoluyla gönderilip gönderilmediği araştırılarak posta yoluyla gönderilmiş ise postaya veriliş tarihinin tespit edilip, buna ilişkin belgeler celbedilip, eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 16.03.2016 gününde oybirliğiyle karar verildi.
