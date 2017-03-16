@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/18041 E. , 2017/7662 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık, resmi belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşündü.
+İddianame anlatımına göre, suça konu sahte çekin, sanığın başka birisi ile ticari ilişkisi sırasında kullanılması sonucunda bankaya ibraz edilmediği, doğrudan bedelinin tahsili için ilgili banka şubesine ibraz edilerek hileli hareketin katılan kuruma yöneltilmesi karşısında suçtan zarar görmüş bulunan banka şubesinin 5271 sayılı CMK'nın 260/1. maddesine göre, sanık hakkında kurulan hükmü temyize hakkı bulunduğu belirlenip, resmi belgede sahtecilik suçu bakımından ret isteyen tebliğnamedeki görüşe iştirak edilmemiştir.
+Sanığın, ...... Konfeksiyon isimli işyerinde uzun süredir yetkili olarak çalıştığı, yanında çalışan ... ile suça konu ...... Şubesi'ne ait keşidecisi .... Nak.ve San.Ltd. Şti olan 30.05.2009 keşide tarihli 6.500 TL bedelindeki çeki sahte olup olmadığının tespiti için şikayetçi banka şubesine gönderdiği, yapılan incelemede çekin tamamen sahte olarak üretilmiş olduğunun tespit edildiği olayda; sanığın aşamalarda değişmeyen savunmalarında suça konu çeki daha öncede pardösü sattıkları ..... isimli şahıstan aldığını beyan etmesi ve aralarındaki ticari ilişkiye ilişkin faturaları ibraz etmesi, yine suça konu çekin sahte olmasından şüphelendiği için vade tarihinden önce yanında çalışan tanık ... ile bankaya gönderip sahte olup olmadığını sormasını istemesi, tanık tarafından da bu savunmanın doğrulanması, banka görevlisi olan tanık ...'nun da benzer ifadesi karşısında sanığın üzerine atılı suçu işlediğinin sabit olmadığı gerekçesine dayanan beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen itirazlarının reddiyle hükümlerin ONANMASINA, 16/03/2017 tarihinde oy birliğiyle karar verildi.
