@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2017/1100 E. , 2017/1983 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+5237 sayılı TCK’nun 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Suç eşyasının satın alınması veya kabul edilmesi suçunu düzenleyen 5237 sayılı TCK’nun 165/1. maddesinin suç tarihinde yürürlükte bulunan şekli ile "altı aydan üç yıla kadar hapis ve bin güne kadar adli para cezası" yaptırımlarının öngörüldüğü; somut olayda "suç konusun önem ve değeri" nazara alınarak hapis cezasının gösterilen sınırlar arasında “1 yıl 6 ay” olarak belirlendiği halde, aynı gerekçeyle adli para cezasının, suç tarihinde gösterilen üst sınırın da üzerine çıkılarak 1200 gün olarak belirlenmesi suretiyle TCK’nın 165/1. maddesine aykırı davranılması sonucu fazla adli para cezasına hükmedilmesi,
+Yasaya aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Yasanın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 1. bendinde yer alan 5237 sayılı Yasa’nın 165/1. maddesinin uygulanmasına ilişkin bölümler çıkartılarak yerine, temel cezayı belirlerken mahkemenin 1200 gün adli para cezasının hapis cezasında gözettiği teşdit oranı da dikkate alınarak “suçun işlenmesindeki özellikler, suç konusun önem ve değeri nazara alınarak sanığın takdiren ve teşdiden 1 yıl 6 ay hapis ve 500 gün adli para cezası ile cezalandırılmasına, sanığa verilen 500 gün adli para cezasının TCK'nın 52. madde gereğince günlüğü takdiren 20 TL den 10.000 TL adli para cezası olarak belirlenmesine”, ibarelerinin
+
+eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün resmi belgede sahtecilik suçu yönünden DOĞRUDAN, suç eşyasının satın alınması veya kabul edilmesi suçu yönünden ise DÜZELTİLEREK ONANMASINA, 16.03.2017 gününde oybirliğiyle karar verildi.
