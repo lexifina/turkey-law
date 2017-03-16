@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/12819 E. , 2017/1557 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Asliye Hukuk Mahkemesi’nce verilen 08/12/2015 tarih ve 2015/478-2015/452 sayılı kararın duruşmalı olarak incelenmesi davacı vekili tarafından istenmiş olup, duruşma için belirlenen 14.03.2017 günü hazır bulunan davacı vekili ... ile davalı vekili Av. ... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalının keşide etmiş olduğu 80.000 USD bedelli bono nedeniyle müvekkilinin alacaklı olduğunu, alacağın tahsili için başlatılan takibe davalının haksız olarak itiraz ettiğini ileri sürerek, davalının itirazının iptalini talep ve dava etmiş, yargılama sırasında davasını ıslah ederek, müvekkilinin davalıya vermiş olduğu 80.000 USD borcun davalı tarafından ödenmediğini ileri sürerek, anılan bedelin tahsilini talep ve dava etmiştir.
+Davalı vekili, zamanaşımı defi ile birlikte, müvekkilinin davacıdan borç para almadığını, senedin rıza dışı doldurulduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, Dairemiz bozma ilamına uyularak, dosya kapsamına göre; temel ilişkiye dayanan davacının davasını ispat edemediği gerekçesiyle; davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına, davacı vekilinin Dairemiz bozma ilamına diyeceklerini 07/12/2015 tarihli dilekçesiyle yazılı olarak bildirdiğinin anlaşılmasına, sözlü açıklamada bulunmamasının sonuca etkili olmadığının anlaşılmasına göre, davacı vekilinin yerinde görülmeyen temyiz itirazlarının reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile hükmün ONANMASINA, takdir olunan 1.480,00 TL duruşma vekalet ücretinin davacıdan alınıp davalıya verilmesine, aşağıda yazılı bakiye 2,20 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 16/03/2017 tarihinde oybirliğiyle karar verildi.
