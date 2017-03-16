@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/18857 E. , 2017/7684 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Sanığın hizmet nedeniyle güveni kötüye kullanma suçundan mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Sanığın müdürlüğünü yaptığı ..... Hizmetleri Şirketinin Finansal kiralama yöntemi ile ultrason cihazı kiraladığı, şirketin gerçek sahibi olan .....'ın ise müteselsil kefil ve müşterek borçlu sıfatı ile sözleşmeyi imzaladığı, ancak kiracı sıfatıyla sözleşmeyi imzalayan sanığın borcunu yerine getiremediği, borcunu ödemesi için sanığa ihtarname gönderildiği, ancak sanığın buna rağmen kiralananları teslim etmediğinin iddia edildiği olayda,
+Gerçeğin kuşkuya yer bırakmayacak şekilde ortaya çıkarılması bakımından, ....Şirketinin sahibi olan .....'ın duruşmaya çağrılarak dinlenilmesi, sanık müdafiinin temyiz dilekçesinde şirketin gerçek sahibi .....'ın kira konusu ultrason cihazını bizzat teslim aldığına dair sunduğu evrak aslının getirtilmesi, ayrıca .....Finansal Kiralama şirketine kira konusu malların kime teslim ettiğinin sorulması, suçun yasal unsurlarının gerçekleşip gerçekleşmediğinin tespiti amacıyla 20/02/2007 tarihinde ... Noterliğinden çekilen ihtarnamenin usulüne uygun olarak tebliğ edilip edilmediğinin, dosya içerisindeki belgelerden anlaşılamaması nedeniyle ihtarname'nin onaylı örneğinin getirtilerek dosya arasına konulduktan sonra sanığın ne şekilde isnat edilen suçu işlediğinin de açıklanarak delillerin takdiri ile sanığın hukuki durumunun değerlendirilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 16/03/2017 tarihinde oybirliğiyle karar verildi.
