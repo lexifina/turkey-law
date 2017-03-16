@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/11790 E. , 2017/3928 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından genel haciz yolu ile başlatılan ilamsız takipte, borçlunun şikayet yolu ile icra mahkemesine başvurusunda; ... Bankası A.Ş.'nde bulunan hesabına konulan haczin, İİK'nun 106-110. maddeleri gereğince kaldırılması talebinin reddine ilişkin 16.08.2013 tarihli memurluk işleminin iptalini talep ettiği, mahkemece, borçlunun başvurusu, takibin kesinleşmesinden sonra oluşan zamanaşımı nedeniyle takibin iptali talebi olarak değerlendirilip, 5411 sayılı Kanun'un 106 ve 141. maddelerine göre fon alacaklarına ilişkin dava ve takiplerde zamanaşımı süresi 20 yıl olduğundan şikayetin reddine karar verildiği anlaşılmaktadır.
+6100 sayılı HMK'nun 26. maddesinde; ''Hâkim, tarafların talep sonuçlarıyla bağlıdır; ondan fazlasına veya başka bir şeye karar veremez ......'' hükmü yer almaktadır.
+O halde, mahkemece, borçlunun ... Bankası A.Ş.'nde bulunan hesabına konulan haczin, İİK'nun 106-110. maddeleri gereğince kaldırılması talebinin esasının incelenerek oluşacak sonuca göre karar verilmesi gerekirken, borçlunun talepte bulunmadığı zamanaşımı şikayeti ile ilgili hüküm kurulması isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 16.03.2017 gününde oybirliğiyle karar verildi.
