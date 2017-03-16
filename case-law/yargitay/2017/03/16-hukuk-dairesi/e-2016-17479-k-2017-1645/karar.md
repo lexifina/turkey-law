@@ -1,0 +1,12 @@
+16. Hukuk Dairesi 2016/17479 E. , 2017/1645 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 09.02.2016 tarihli geri çevirme kararının gerekleri tam olarak yerine getirilmemiştir. Bu nedenle;
+1- Çekişmeli taşınmazlara komşu 396 ve 458 parsel sayılı taşınmazların kadastro tutanakları, kadastro sonucu oluşan tapu kayıtları ve varsa kadastro tespitlerine esas belgelerin tesislerinden itibaren tedavülleri ile birlikte onaylı örneklerinin,
+2- Davacıların dayandığı 1936 tarih ve 289 tahrir numaralı vergi kaydının onaylı örneği ile kadastro sırasında revizyon görüp görmediğinin, ilçe özel idare kayıtlarının devredildiği kurumlardan araştırılarak, görmüş ise ilgili taşınmazların tapu kaydı ve kadastro tutanağının, dava konusu iseler dava dosyalarının,
+3- Davacıların babaları olan ...’in kapalı kayıt kalmayacak şekilde verasete esas nüfus aile kayıt örneklerinin,
+4- Davacılar ... ve ... ile babaları ... adına ... Köyü çalışma alanında belgesiz olarak tespit ve/veya tescil edilen taşınmaz miktarının tapu, Kadastro ve Hukuk Mahkemeleri Yazı İşleri Müdürlüklerinden ayrı ayrı sorularak, varsa kadastro tutanakları ile kadastro sonucu oluşan tapu kayıtlarının onaylı örneklerinin,
+5- Çekişmeli taşınmaz komşu taşınmazlara revizyon gören Nisan 1289 Yoklama-27 numaralı; Ekim 1951 tarih-15 numaralı; Nisan 1289 Yoklama-230 numaralı 6 Ağustos 1957 tarih-17 numaralı tapu kayıtları ile 1936 tarih 328, 343, 396 ve 407 tahrir numaralı vergi kayıtlarının tesislerinden itibaren tüm tedavüllerinin ve varsa oluşumlarına dair tüm belgelerin onaylı birer örneklerinin,
+6- 563 ve 565 parsel sayılı taşınmazlara revizyon gören Nisan 1289 tarih 9 sıra numaralı tapu kaydının yüzölçümü hanesinde miktarının 150 kiyah olduğu belirtilmiş olup 1 kiyahın kaç metrekare olduğunun tapu, kadastro, ilçe tarım müdürlükleri, ilçe kaymakamlığı, ilçe belediye başkanlığı ve ziraat odasından sorularak alınacak cevabi yazıların dosyaya konulması, geri çevirme kararında sözü edilen eksikliklerin titizlikle takip edilmesi, geri çevirme kararının tam olarak yerine getirilmemesinde ihmali ya da kusuru bulunanlar hakkında yasal sorumluluğun doğacağı hususunun unutulmaması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 16.03.2017 gününde oybirliğiyle karar verildi.
