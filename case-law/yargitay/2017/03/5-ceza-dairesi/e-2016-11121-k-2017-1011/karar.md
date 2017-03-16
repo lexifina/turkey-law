@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/11121 E. , 2017/1011 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Akçakale 2. Asliye Ceza Mahkemesiyle Gaziosmanpaşa 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Akçakale 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziosmanpaşa 7. Asliye Ceza Mahkemesinin 18/05/2016 gün ve 2016/285 E. 2016/384 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/03/2017 tarihinde oybirliğiyle karar verildi.
