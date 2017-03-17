@@ -1,0 +1,11 @@
+10. Ceza Dairesi 2017/50 E. , 2017/1063 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Sanığın Diyarbakır 7. Ağır Ceza Mahkemesi'nin 13/10/2014 tarihli 2014/270 esas ve 2014/202 sayılı kararı ile uyuşturucu madde ticareti yapma suçundan mahkûmiyetine karar verildiği, bu kararın Dairemizin 16/10/2015 tarihli 2015/4283 esas ve 2015/32569 sayılı kararı ile, ele geçirilen suç konusu net 50,248 kilogram esrarın miktarına bağlı olarak önemi ve değeri ile oluşturduğu tehlikenin ağırlığına göre, temel cezanın alt sınır aşılarak saptanması yerinde ise de, TCK'nın 3. maddesindeki “orantılılık” ilkesi ile 61. maddesindeki “ölçütlere” aykırı olarak, sanık hakkında temel hapis cezasının 5 yıl olan alt sınır çok aşılarak 11 yıl olarak fazla belirlenmesinin yasaya aykırı olduğu gerekçesiyle bozulduğu, Diyarbakır 7. Ağır Ceza Mahkemesi'nce 24/11/2015 tarihli 2015/390 esas ve 2015/316 sayılı karar ile Dairemizin bozma kararına direnildiği, bozma üzerine yapılan yargılama sonucu verilen 24/11/2015 tarihli hükmün sanık ve müdafii tarafından temyiz edilerek dosyanın Yargıtay Ceza Genel Kurulu'na gönderildiği, 02/12/2016 tarihli 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 36. maddesi ile değişik 5271 sayılı CMK'nın 307. maddesi uyarınca, Yargıtay Ceza Genel Kurulu tarafından 07.12.2016 tarihli 2016/64 esas 2016/1119 sayılı karar ile dosya Dairemize gönderildiğinden, direnme kararı üzerine verilen hükmün Dairemizce incelenmesinde zorunluluk bulunması, direnme sonrası mahkemenin gerekçesini genişletmesi ve Mahkemenin genişletilen gerekçesi yerinde olduğu anlaşılmakla, yapılan incelemede ;
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanık ve müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+hükmolunan hapis cezasının süresi ve tutuklu kalınan süreye göre sanık hakkındaki salıverilme talebinini reddine, 17/03/2017 tarihinde oybirliğiyle karar verildi.
