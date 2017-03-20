@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2016/9634 E. , 2017/2927 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanık hakkında hakaret suçundan kurulan hükme ilişkin temyiz itirazlarının incelenmesinde;
+Tayin edilen adli para cezasının tür ve miktarına göre, hükmün 1412 sayılı CMUK’un 305/1. maddesi gereğince temyizi mümkün bulunmadığından, sanığın temyiz isteminin 6217 sayılı Kanunun 26/1. maddesi ile 5320 sayılı Kanuna eklenen geçici 2. maddesi gözetilerek CMUK’un 317. maddesi uyarınca istem gibi REDDİNE,
+2) Sanık hakkında kasten yaralama suçundan kurulan hükme ilişkin temyiz itirazlarının incelenmesinde;
+a) Müşteki ...'ın televizyonda yayınlanan maçı izleyip izlemeyecekleri konusunda tartıştığı ev arkadaşı olan sanığın kendisini bıçakla yedi yerinden yaraladığını belirtmesine, müşteki hakkında düzenlenen ... Atatürk Eğitim ve Araştırma Hastanesinin 02.03.2010 tarihli raporunda müştekinin batına ve toraksa nafiz kesici delici alet yaralanması nedeniyle hastaneye yatırıldığının, karaciğer sağ lateralinde yaklaşık 2 cm parankime derinleşmeyen lineer kesi mevcut olduğunun ve yaşamını tehlikeye sokan bir duruma neden olacak şekilde yaralandığının belirtmesine göre, müştekiye ait tüm tedavi evrakları, hasta müşahede kağıtları, geçici ve kesin raporlar, varsa film ve grafiler Adli Tıp Kurumuna gönderilerek tespit edilen yaraların her birinin ayrı ayrı tek başına yaşamını tehlikeye sokan bir duruma neden olup olmadığı hususunda ayrıntılı rapor aldırılarak sonuca göre, sanığın eyleminin "öldürmeye teşebbüs" suçunun unsurlarını oluşturması ihtimali nedeniyle, delillerin takdir ve değerlendirmesinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekip gerekmediğinin değerlendirilmesi gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde hüküm kurulması,
+b) Müşteki ...'ın açık kimlik bilgilerine gerekçeli karar başlığında yer verilmeyerek 5271 sayılı CMK'nin 232/2-b maddesine aykırı davranılması,
+c) Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas-2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca istem gibi BOZULMASINA, CMUK'un 326/son maddesi uyarınca sanığın kazanılmış hakkının saklı tutulmasına, 20.03.2017 gününde oybirliğiyle karar verildi.
