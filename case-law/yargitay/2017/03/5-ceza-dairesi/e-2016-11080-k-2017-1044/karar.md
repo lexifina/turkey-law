@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/11080 E. , 2017/1044 K.
+
+"İçtihat Metni"5809 sayılı Yasaya muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; ... Asliye Ceza Mahkemesiyle Eğirdir Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Eğirdir Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 14/07/2016 gün ve 2016/516 E. 2016/751 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/03/2017 tarihinde oybirliğiyle karar verildi.
