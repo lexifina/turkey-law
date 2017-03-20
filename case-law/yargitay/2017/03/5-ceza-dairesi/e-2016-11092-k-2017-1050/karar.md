@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/11092 E. , 2017/1050 K.
+
+"İçtihat Metni"Sahte özel belgeyi bilerek kullanma suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; ... Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 08/01/2016 gün ve 2016/25 E. 2016/1 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/03/2017 tarihinde oybirliğiyle karar verildi.
