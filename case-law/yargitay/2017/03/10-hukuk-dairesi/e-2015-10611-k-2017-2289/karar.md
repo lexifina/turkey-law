@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2015/10611 E. , 2017/2289 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, iş kazası olduğunun tespiti istemine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Hükmün, davacılar vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davacılar vekili, davacıların murisi sigortalının, davalı şirketin işyerinde 05.02.2013 tarihinde çalıştığı sırada ani kalp krizi geçirmesi sonucu, hastanede vefat etmesi nedeniyle, olayın iş kazası olduğunun tespitine karar verilmesini talep etmiş, mahkeme, olayın iş kazası olmadığı gerekçesi ile davanın reddine karar verildiği anlaşılmaktadır.
+5510 sayılı Kanunun 13 ve devamı maddelerinde iş kazası, “a) Sigortalının işyerinde bulunduğu sırada, b)(Değişik bend:17.04.2008-5754 S.K./8.mad) İşveren tarafından yürütülmekte olan iş nedeniyle sigortalı kendi adına ve hesabına bağımsız çalışıyorsa yürütmekte olduğu iş nedeniyle, c) Bir işverene bağlı olarak çalışan sigortalının, görevli olarak işyeri dışında başka bir yere gönderilmesi nedeniyle asıl işini yapmaksızın geçen zamanlarda, d)(Değişik bend:17.04.2008-5754 S.K./8.mad) Bu Kanunun 4'üncü maddesinin birinci fıkrasının (a) bendi kapsamındaki emziren kadın sigortalının, iş mevzuatı gereğince çocuğuna süt vermek için ayrılan zamanlarda, e) Sigortalıların, işverence sağlanan bir taşıtla işin yapıldığı yere gidiş gelişi sırasında meydana gelen ve sigortalıyı hemen veya sonradan bedenen ya da ruhen özüre uğratan olaydır.” şeklinde tanımlanmıştır.
+Somut olay incelendiğinde, davacılar murisinin, olay tarihinde, işyerinde bulunduğu sırada, fenalaştığı ve işyeri hekimi tarafından yapılan muayenede, murisin, kalp krizi geçirdiğinin anlaşılması üzerine ilk müdahalenin yapılarak hastaneye
+ambulansla gönderildiği ve hastanede, yapılan müdahaleye rağmen hayatını kaybettiği anlaşılmaktadır. Mahkemece, alınan bilirkişi raporu doğrultusunda, murisin işe başlamadan önce gerekli raporları almış ve davalı şirketin, işveren olarak tüm sorumluluğu yerine getirmiş olmasına göre, işverene, bir kusur atfedilemeyeceği gözetilerek yazılı şekilde hüküm tesis edilmiş ise de, işverenin kusursuz olup olmayacağı hususunun iş kazasının tespitinde bir öneminin bulunmadığı ayrıca kalp krizinin işyerinde iken çalışma esnasında meydana geldiği dikkate alındığında meydana gelen olayın bir iş kazası olduğunun kabulü gerekir.
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, mahkemece eksik inceleme ve araştırma sonucu yazılı şekilde hüküm kurulması isabetsizdir.
+O hâlde, davacılar vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacılara iadesine, 20.03.2017 gününde oybirliğiyle karar verildi.
