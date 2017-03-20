@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/11040 E. , 2017/1042 K.
+
+"İçtihat Metni"İdari para cezasına itiraz üzerine yapılan yargılama sırasında; Tekirdağ 2. Sulh Ceza Hakimliğiyle ... ... 9. Sulh Ceza Hakimliği, ... 4. Sulh Ceza Hakimliği, ... (kapatılan) 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Tekirdağ 2. Sulh Ceza Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen ... (kapatılan) 2. Sulh Ceza Mahkemesinin 10/06/2014 gün ve 2014/86 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/03/2017 tarihinde oybirliğiyle karar verildi.
