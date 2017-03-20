@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/11100 E. , 2017/1055 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Kula Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... Ağır Ceza Mahkemesinin itiraz üzerine verdiği 04/04/2011 gün ve 2011/346 Değişik İş sayılı Kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kula Asliye Ceza Mahkemesinin 26/01/2011 gün ve 2010/237 E. 2011/26 K. ile 31/05/2016 gün ve 2016/110 E. 2016/376 K. sayılı GÖREVSİZLİK kararlarının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/03/2017 tarihinde oybirliğiyle karar verildi.
