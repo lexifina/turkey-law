@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2017/843 E. , 2017/2305 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2-.... Apartmanı Yöneticiliğini temsilen.... aralarındaki dava hakkında .... 16. İş Mahkemesinden verilen 06.10.2016 günlü ve 2014/267 E, 2016/390 K sayılı hükmün, temyizen incelenmesi davalı Kurum vekili tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü:
+Davalı işyerinde, Çalışma ve Sosyal Güvenlik Bakanlığı müfettişi tarafından davacının 01.10.1998-27.05.2011 tarihleri arasındaki çalışmaları ile ilgili yapılan tespitin dayanağı tüm belgeler Kurumdan sorularak celp edilmeli ve davalı işveren tarafından yukarıda belirtilen tarihlerde ek bildirimleri yapılan hizmet sürelerinin Kurum kabulünde olup olmadığı Kurumdan sorularak, cevabı bilgi ve belgelerin eklenerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 20.03.2017 gününde oybirliğiyle karar verildi.
