@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/11311 E. , 2017/1060 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; Hendek Asliye Ceza Mahkemesiyle ... 24. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hendek Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 24. Asliye Ceza Mahkemesinin 09/02/2016 gün ve 2015/1459 E. 2016/208 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/03/2017 tarihinde oybirliğiyle karar verildi.
