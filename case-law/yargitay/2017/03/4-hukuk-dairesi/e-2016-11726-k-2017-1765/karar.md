@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2016/11726 E. , 2017/1765 K.
+
+"İçtihat Metni"
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 13/01/2011 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 28/06/2016 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1)Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davalının yerinde görülmeyen aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2)Davalının diğer temyiz itirazlarına gelince;
+Dava, haksız eylemden kaynaklanan maddi ve manevi tazminat istemine ilişkindir. Mahkemece, istemin kısmen kabulüne karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Mahkemenin maddi ve manevi tazminat isteminin kısmen kabulüne dair verilen ilk kararı, davalı tarafından temyiz edilmiş ve verilen bozma ilamında davalının öteki temyiz itirazlarının reddine karar verildikten sonra maddi tazminat istemi yönünden karar bozulmuş, mahkemece verilen manevi tazminata ilişkin ilk karar kesinleşmiştir.
+Mahkemece bozmaya uyularak verilen 28/06/2016 tarihli ikinci kararda, yeniden manevi tazminat isteminin kısmen kabulüne karar verilmiştir. Mahkemece bozma üzerine yapılan yargılama sonucunda manevi tazminat yönünden daha önce verilen karar kesinleşmiş olduğundan bu istem hakkında karar verilmesine yer olmadığına şeklinde hüküm kurulması gerekirken, bozma öncesi verilen hükmün yeniden kurulması ve vekalet ücretine hükmedilmesi usul ve yasaya uygun düşmediğinden, kararın bozulması gerekmiştir.
+SONUÇ : Temyiz olunan kararın yukarıda (2) numaralı bentte gösterilen nedenle BOZULMASINA, davalının öteki temyiz itirazlarının yukarıda (1) numaralı bentte gösterilen nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 20/03/2017 gününde oybirliğiyle karar verildi.
