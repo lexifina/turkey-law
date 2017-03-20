@@ -1,0 +1,11 @@
+(Kapatılan)21. Ceza Dairesi 2015/10960 E. , 2017/1383 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Gerekçeli karar başlığında sehven "14/08/2008" olarak yazılmış olan suç tarihinin, suça konu çeklerden 45.000 TL bedelli çekin katılan bankaya 20/06/2007 tarihinde, suça konu çeklerden 38.000 TL bedelli çekin ise katılan bankaya 05/05/2008 tarihinde teslim edilmiş olması nedeniyle "20/06/2007, 05/05/2008” olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddiyle;
+1-) Adli emanetin 2011/537 ve 2011/2168 sırasında kayıtlı olan suça konu çeklerin dosyada delil olarak saklanması gerekirken, sehven “Emanetin 2012/537 sırasında kayıtlı şeklinin dosyada delil olarak saklanmasına” karar verilmesi yasaya aykırı,
+2-) T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olmasından kaynaklanan zorunluluk,
+Bozmayı gerektirmiş ise de; yeniden duruşma yapılmasını gerektirmeyen bu hususların 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların hükümden çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına” ibaresi ve hüküm fıkrasının ilgili bölümünde yer alan "Emanetin 2012/537 sırasında kayıtlı şeklinin" ibaresinin çıkartılarak yerine "Adli emanetin 2011/537 ve 2011/2168 sırasında kayıtlı olan suça konu çeklerin" ibaresi eklenmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 20.03.2017 gününde oybirliği ile karar verildi.
