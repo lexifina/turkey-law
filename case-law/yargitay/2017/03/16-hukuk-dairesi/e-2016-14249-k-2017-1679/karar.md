@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/14249 E. , 2017/1679 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... .... Mahallesi çalışma alanında bulunan 28212 ada ... parsel sayılı ....524,46 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın .../B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ...'ın fiili kullanımında bulunduğu şerhi yazılarak arsa vasfıyla Hazine adına tespit edilmiştir. Davacı ... ve ..., taşınmazın kendi fiili kullanımında bulunduğu iddiasına dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, 28212 ada ... parselin beyanlar hanesindeki "tamamı ... kullanımdadır" şerhi düzeltilerek; "fenni bilirkişi tarafından hazırlanan krokili raporda (A) ve (B) harfi ile gösterilen 90'ar metrekarelik toplam 180 metrekare su basmanlarının davacı ... ve ...'a ait olduğu ve bu şahısların kullanımda olduğu" şerhi verilmesine, geri kalan kısımlar ile ilgili talebin reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, ....03.2017 gününde oybirliği ile karar verildi.
