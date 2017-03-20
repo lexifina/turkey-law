@@ -1,0 +1,18 @@
+15. Ceza Dairesi 2017/10290 E. , 2017/7794 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bedelsiz senedi kullanma
+HÜKÜM : a- Sanık ... hakkında; beraat
+b- Sanık ... hakkında; TCK’nın 156/1, 62, 50/1-a, 52/2. maddeleri gereğince mahkumiyet
+c- Sanık ... hakkında; hükmün açıklanmasının geri bırakılması
+
+Bedelsiz senedi Kullanma suçundan sanık ...’in beraatine ilişkin hüküm, müşteki vekili tarafından, sanık ...’in aynı suçtan mahkumiyetine ilişkin hüküm sanık tarafından; sanık ... hakkında aynı suçtan verilen hükmün açıklanmasının geri bırakılması kararı ise sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+1-Sanık ... hakkında verilen hükmün açıklanmasının geri bırakılması kararına yönelik temyiz incelemesinde;
+5271 sayılı CMK'nın 231.maddesine göre verilen ve davayı sonuçlandırıcı nitelikte olmayan "hükmün açıklanmasının geri bırakılmasına" ilişkin karara karşı aynı Kanun'un 231/12. maddesine göre itiraz yolu açık olup temyiz olanağı bulunmadığından 5271 sayılı CMK' nın 264. maddesi uyarınca kabul edilebilir bir başvuruda kanun yolunda merciin belirlenmesinde yanılma, başvuran sanığın haklarını ortadan kaldırmayacağından temyiz dilekçesinin itiraz dilekçesi olarak kabulü ile görevli ve yetkili ilk derece mahkemesince itiraz konusunda inceleme yapılması için, dosyanın incelenmeksizin mahalline iade edilmek üzere ... Cumhuriyet Başsavcılığına TEVDİİNE,
+2-Sanık ... hakkında verilen beraat hükmüne yönelik temyiz incelemesinde;
+Kamu davasına katılma istemi hakkında olumlu veya olumsuz bir karar verilmeyen ve suçtan zarar gören şikayetçinin 5271 sayılı CMK'nın 237/2 ve 238. maddeleri uyarınca davaya katılmasına karar verilerek ve hükmü temyize hak ve yetkisinin bulunduğu belirlenerek yapılan incelemede;
+Katılanın, yaptığı iş karşılığında sanık ...’e 50.000 TL bedelli senet vermesine ve daha sonra aralarındaki sözleşmenin feshedilmesine rağmen sanık ...’in söz konusu senedi katılana iade etmeyip eşi olan diğer sanık ...’ye ciro ettiği, sanık ...’nin de sanık ...’a ciro ederek verdiği, ödenmeyen senet bedeli ile ilgili olarak sanık ...’ın katılan aleyhine icra takibine geçtiği, bu şekilde sanığın, diğer sanıklarla eylem ve fikir birliği içinde hareket etmek suretiyle bedelsiz senedi kullanma suçunu işlediğinin iddia edildiği olayda, bu sanığın, diğer sanıklarla birlikte hareket ettiğine ve sanığın, suça konu senedin bedelsiz kaldığını bildiğine dair yeterli delil bulunmadığı anlaşılmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılama sonunda, yüklenen suçun sabit olmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, beraat hükmünün kanuna aykırı olduğuna ve eylemin suç teşkil ettiğine ilişkin temyiz itirazlarının reddiyle hükmün ONANMASINA,
+3-Sanık ... hakkında verilen mahkumiyet hükmüne yönelik temyiz incelemesinde;
+Sanığa yüklenen bedelsiz senedi kullanma suçu nedeniyle açılan kamu davası üzerine verilen hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile 5271 sayılı CMK'nın 253. ve 254. maddelerinde yeni düzenleme yapıldığı gözetilerek yeni düzenlemeye göre uzlaştırma işlemleri yapılarak sonucuna göre sanığın hukuki durumunun takdir ve tayininde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin hükmün BOZULMASINA, 20/03/2017 tarihinde oybirliğiyle karar verildi.
