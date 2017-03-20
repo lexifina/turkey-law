@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/7042 E. , 2017/2016 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Düşme
+
+22.03.2007 tarihli iddianame ile mütalaa konusu yapılmayan 2004 ve 2005 takvim yıllarında sahte fatura kullanmak suçlarından kamu davası açıldığı, her takvim yılında işlenen suçların birbirinden ayrı ve bağımsız suçları oluşturduğu, her bir takvim yılı için ayrı ayrı hüküm kurulması gerektiği, suç tarihinin sahte faturalar hangi vergi türünde kullanılmışsa bu vergiye göre sunulması gereken son beyanname tarihi olduğu cihetle; 2005 takvim yılına ilişkin olarak, suç tarihinin Temmuz ayında matrahlı KDV beyannamesi verilmesi sebebiyle 21.08.2005 olduğu, suç tarihi itibariyle yürürlükte olan 213 sayılı Vergi Usul Kanunu'nun 359/1-b maddesinde düzenlenen "sahte fatura kullanma" suçunun cezasının üst sınırı itibariyle tabi olduğu 5237 sayılı TCK'nın 66/1-e ve 67/4. maddelerinde öngörülen 8 yıllık asli, 12 yıllık olağanüstü zamanaşımına tabi olduğundan hüküm tarihi itibariyle dava zamanaşımının henüz dolmadığı gözetilmeden, vergi dairesinden “sahte fatura kullanmak” suçundan mütalaa verilip verilmeyeceği sorulmadan ve sanık hakkında her takvim yılı için ayrı ayrı hüküm tesisi yerine hangi takvim yılında hüküm kurulduğu da belirtilmeksizin tek suçtan yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 20.03.2017 gününde oybirliği ile karar verildi.
