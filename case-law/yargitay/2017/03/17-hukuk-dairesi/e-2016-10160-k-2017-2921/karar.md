@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2016/10160 E. , 2017/2921 K.
+
+"İçtihat Metni"Davacı ...Ş, temlik alan ...ile davalılar ... ve ... İnş. Bilişim Tek. Teks. San ve Tur. Hiz. A.Ş, dahili davalı ... ve ... aralarındaki dava hakkında ... ....Asliye Ticaret Mahkemesinden verilen ........2013 gün ve 2011/... 2013/255 sayılı hükmün Dairenin ........2016 gün ve 2016/170-2743 sayılı kararı ile düzeltilerek onanmasına karar verilmiş olup, süresi içinde davalılar ... ve ... tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, ... ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici ....maddesinin ....fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 265,00'er TL para cezasının davalılar davalılar ... ve ...'dan ayrı ayrı alınarak Hazineye gelir kaydettirilmesine ve aşağıda yazılı 56,... TL tashihi karar peşin harcının karar düzeltme isteyen davalılar ... ve ...'a geri verilmesine ........2017 tarihinde oybirliğiyle karar verildi.
