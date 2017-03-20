@@ -1,0 +1,17 @@
+19. Ceza Dairesi 2017/1365 E. , 2017/2409 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6831 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Anayasanın 141, CMK’nın 34 ve 230. maddeleri uyarınca mahkeme kararlarının sanıkları, mağdurları, Cumhuriyet Savcısı ile herkesi ikna edecek ve denetim mahkemesine imkan tanıyacak biçimde gerekçeli olması gerekir. Yargıtay’ın gerekçelerde tutarlılık denetimi yapabilmesi için, kararın dayandığı tüm olguların, bu olgular değerlendirilerek mahkemenin ulaştığı sonuçların, iddia, savunma ile mağdur ve tanık anlatımlarına ilişkin değerlendirmelerin, hangi beyanın ne gerekçeyle diğerine üstün tutulduğunun açık olarak hükmün gerekçesinde gösterilmesi ve mahkemece ulaşılan vicdani kanı sonucunda sanığın hangi fiillerinin suç olarak kabul edildiği açıklandıktan sonra kabul edilen bu fiillerin hukuki nitelendirilmesinin yapılması, cezada artırım ve indirim gerektiren nedenlerin kanuni bağlamda tartışılması gerekirken, açıklanan bu hususlara uyulmayarak, hükmün açıklanmasının geri bırakılması kararına atıf yapılarak gerekçesiz hüküm kurulması,
+2- Sanığın kestiği kabul edilen emvallerin evinde, müştemilatında ve aracında ele geçmesi üzerine sanık hakkında yalnızca ağaç kesme suçundan hüküm kurulması yeterliyken, ayrıca 6831 sayılı Kanun'un 108/1. maddesi kapsamında kaçak orman emvali bulundurma suçundan da hüküm tesisi,
+3- Hüküm tarihinden sonra 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 12. maddesi ile TCK'nın 75. maddesinde yapılan değişiklik ve ekleme sonucu 6831 sayılı Kanun'un 108/1. maddesinde öngörülen suçun önödeme kapsamına alınması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+4- Kaçak orman emvali bulundurma suçundan verilen 25 gün hapis cezasının TCK’nın 50/3. maddesi gereği seçenek yaptırımlara çevrilmesi gerektiğinin gözetilmemesi,
+Kabule göre de;
+5- Ağaç kesme suçuna ilişkin olarak sanık hakkında temel ceza belirlenirken 6831 sayılı Kanun'un 91/1. maddesi uyarınca tayin olunacak cezanın suça konu emvalin yakacak nitelikte emval veren ağaç olması nedeniyle aynı maddenin 2.cümlesi uyarınca yarı oranında indirilmesi daha sonra ağaç kesme eyleminde motorlu testere kullanılması nedeniyle aynı maddenin 4. fıkrası hükmü gereğince cezanın bir kat artırılması gerektiği gözetilmeksizin yazılı şekilde hüküm tesisi,
+6- Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nın 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye uygun olarak HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 20/03/2017 tarihinde oybirliğiyle karar verildi.
