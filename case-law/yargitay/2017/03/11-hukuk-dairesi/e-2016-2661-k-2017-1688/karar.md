@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2016/2661 E. , 2017/1688 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... 1. Asliye Hukuk Mahkemesi’nce verilen 10/02/2012 gün ve 2005/180-2012/55 sayılı hükmün Yargıtayca incelenmesi taraf vekilleri tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Mahkemece verilen karar taraf vekilleri tarafından temyiz edilmiş ise de, yapılan ilk incelemesinde, davacı vekilinin 19/11/2015 havale tarihli dilekçesi ile, temyize konu dava dosyasına ait, ...’de 2012 yılında yaşanan sel felaketi sırasında kaybolan bazı evrakların (dava dilekçesi, delil listesi, cevap dilekçesi, bilirkişi raporu ve bazı başka evraklar) sunulduğu belirtilerek ilgili evrakların dosyaya ibraz edildiği, gerekçeli karardan 15/03/2005 tarihinde açıldığı anlaşılan işbu dava dosyasının, yalnızca davacı vekili tarafından sunulan evraklar, temyiz dilekçeleri ile, gerekçeli karar ile Uyap sisteminden çıkartılabilen duruşma tutanaklarından ibaret olduğu ve dosyanın küll halinde gönderilmediği anlaşılmıştır.
+Bu itibarla, temyiz incelemesi yapılabilmesi için, dosyanın küll halinde, dizi pusulasına bağlanılarak gönderilmesi, dosya yaşandığı iddia edilen sel felaketi sırasında kaybolmuş ise, buna ilişkin tutulmuş tutanak, alınmış ihya karar ihya sonucu oluşturulacak dosya örneğinin de eklenilmesi sureti ile Dairemize gönderilmek üzere dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın anılan eksikliğin ikmali için mahal mahkemesine GERİ ÇEVRİLMESİNE, 21.03.2017 tarihinde oybirliğiyle karar verildi.
