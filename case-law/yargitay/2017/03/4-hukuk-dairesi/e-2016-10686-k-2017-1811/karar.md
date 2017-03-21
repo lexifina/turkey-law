@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2016/10686 E. , 2017/1811 K.
+
+"İçtihat Metni"
+
+Davacı ... vekili Avukat ... tarafından, davalılar ve diğerleri aleyhine 01/09/2010 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kabulüne dair verilen 19/01/2016 günlü kararın Yargıtay'ca duruşmalı olarak incelenmesi davalılar ve ... vekili tarafından istenilmekle, daha önceden belirlenen 21/03/2017 duruşma günü için yapılan tebligat üzerine duruşmalı temyiz eden davalılar adına gelen olmadı. Karşı taraftan davacı vekili geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hâkimi tarafından hazırlanan rapor ile dosya içerisindeki kâğıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davacı yararına takdir olunan 1.480,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının temyiz eden davalılara yükletilmesine 21/03/2017 gününde oybirliğiyle karar verildi.
