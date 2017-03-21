@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2016/11581 E. , 2017/2378 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Asliye Hukuk Mahkemesi’nce verilen kararın temyiz incelemesinin de Dairemizin işbölümü alanı içerisinde yer almadığı belirgin ise de dosyanın Hukuk İşbölümü İnceleme Kurulu tarafından gönderilmiş olması ve 2797 sayılı Yargıtay Kanununun 60. maddesinin 3. fıkrasındaki, Kurul tarafından yapılan ön inceleme sonucunda verilen işbölümüne ilişkin kararın kesin olduğu yönündeki düzenleme karşısında Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Görev konusu, kamu düzeni ile ilgili olup, mahkemelerce yargılamanın her aşamasında re’sen ele alınması gereken bir husustur.
+İş Mahkemeleri, 5521 sayılı Kanun ile kurulmuş istisnai nitelikte özel mahkemeler olup, 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu’nun 106. maddesi ile mülga 1479 sayılı Kanunun 70. maddesinde ve 506 sayılı Kanunun 134. maddesinde, bu Kanunların uygulamasından doğan uyuşmazlıkların yetkili iş mahkemelerinde görüleceği, 5510 sayılı Kanun’un 101. maddesinde de, aksine hüküm bulunmayan hallerde, 5510 sayılı Kanun hükümlerinin uygulanmasıyla ilgili ortaya çıkan uyuşmazlıkların iş mahkemelerinde görüleceği düzenlenmiştir.
+Eldeki davada ise, davacı, davalıya ait dolmuş hattında şöför olarak 01.10.2002-30.08.2012 tarihleri arasında geçen çalışmalarının 506 ve 5510 Sayılı Yasalar kapsamında sigortalı çalışma olarak tespitini istemiş olup, davanın yasal dayanağı, 5510 sayılı Yasanın Geçici 7. maddesi kapsamında uygulama alanı bulan 506 sayılı Yasanın 79/10 maddesidir. 506 sayılı Yasanın 6. maddesinde ifade edildiği üzere sigortalı olmak hak ve yükümünden kaçınılamaz ve feragat edilemez. Anayasal
+haklar arasında yer alan sosyal güvenliğin yaşama geçirilmesindeki etkisi karşısında, sigortalı konumunda geçen çalışma sürelerinin saptanmasına ilişkin davaların, kamu düzenine ilişkin olduğu, bu nedenle özel bir duyarlılık ve özenle yürütülmesinin zorunlu ve gerekli bulunduğunun gözetilmesi zorunludur.
+Mahkemece, bu maddi ve hukuki olgular gözardı edilerek, aslen davaya bakmakla yetkili olan İş (Sosyal Güvenlik Mahkemeleri) Mahkemelerine yönelik HKM 114 ve 115. maddeleri çerçevesinde görevsizlik kararı verilmesi gerekirken, yazılı şekilde işin esasına girerek talebin reddine dair karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 21.03.2017 gününde oybirliğiyle karar verildi.
