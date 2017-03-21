@@ -1,0 +1,8 @@
+(Kapatılan)21. Ceza Dairesi 2015/9169 E. , 2017/1416 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Red
+
+Sanığın katılan ... adına düzenlenmiş üzerinde kendi fotoğrafı bulunan sahte nüfus cüzdanıyla yargılamaya konu Antalya ilinde Fortisbank’tan bankaca tahsis edilmemesi gereken bir kredinin açılmasını sağlamak amacıyla gerçekleştirdiği iddia edilen dolandırıcılık eylemi dışında aynı belgeyi kullanarak Konya ilinde ... Giyim isimli işyeri açtığı, noterden imza beyannamesi düzenlediği, sahte bilgilerle bir işyerinde çalıştığına dair belge oluşturup bu belgelerle Fortisbank Konya şubesinde çek hesabı açtırdığı ve ... isimli kişiyi kendisine kefil yaptırdığı şeklinde gerçekleştiği iddia edilen eylemleri nedeniyle Konya 2. Ağır Ceza Mahkemesinin 2010/87 Esas sayılı dosyasında yargılandığı tüm dosya kapsamından anlaşılmakla; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi, mükerrer yargılama yapılmaması ve zincirleme suç hükümlerinin uygulanıp uygulanmayacağının belirlenmesi açısından; sanık hakkında açılan ilgili diğer dava dosyası araştırılıp celbi sağlanarak, ilgili dosyada bu davayı ilgilendiren kısımlarının onaylı örnekleri dosya içerisine konulup, suç tarihleri de nazara alınarak zincirleme suç hükümlerinin uygulanıp uygulanmayacağı ve farklı eylemler olup olmadığının karar yerinde tartışılması ve sonucuna göre sanığın hukuki durumunun taktir ve tayini gerekirken eksik inceleme sonucu yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 21/03/2017 gününde oybirliği ile karar verildi.
