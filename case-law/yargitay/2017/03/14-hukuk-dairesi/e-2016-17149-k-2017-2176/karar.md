@@ -1,0 +1,6 @@
+14. Hukuk Dairesi 2016/17149 E. , 2017/2176 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 10.10.2005 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan muhakeme sonunda; davanın reddine dair verilen 02.10.2015 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle tayin olunan 28.02.2017 günü için yapılan tebligat üzerine temyiz eden davacı vekili ile Av. ... ile karşı taraftan bir kısım davalılar vekili Av. ... ve bir kısım davalılar vekili Av. ... ile davalı asil ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+Mahkemece, Dairemizin bozma ilamı doğrultusunda araştırma ve inceleme yapılarak verilmiş olan karar usul ve yasaya uygun bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, davacı tüketici harçtan muaf olduğundan harç alınmasına yer olmadığına, 1.480.-TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalılara verilmesine, 21.03.2017 tarihinde oybirliği ile karar verildi.
