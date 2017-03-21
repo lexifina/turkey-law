@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2013/6577 E. , 2017/1130 K.
+
+"İçtihat Metni"Mahkeme : Sulh Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Tedavi ve denetimli serbestlik tedbirine uyulmaması üzerine mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+08.03.2011 tarih 2009/832 esas ve 2011/191 karar sayılı tedavi ve denetimli serbestlik tedbirine ilişkin kararın sanığın 02.06.2010 günü alınan savunmasında belirttiği ... adresine tebliğe çıkarıldığı, çıkarılan tebligatın sanığın belirtilen adresten taşındığı/ayrıldığı gerekçesiyle iade edildiği, iade üzerine kararın bu kez aynı adrese Tebligat Kanunu'nun 35. maddesine göre 26.05.2011 günü tebliğ edildiği ancak 7201 sayılı Tebligat Kanunu'nun 10. maddesinin 2. fıkrasına göre bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilerek aynı Kanun'un 21. maddesinin 2. fıkrasına göre adres kayıt sistemindeki .... adresine tebligat yapılması gerektiği, bu itibarla sanığa usulüne uygun olarak bildirilmeyen kararın kesinleşmediği, kesinleşmeyen karara ilişkin 24.12.2012 tarihli hükmün hukuken geçersiz ve yok hükmünde olduğu, sanığın 28.12.2012 tarihli kanun yoluna başvurma dilekçesinin 08.03.2011 tarihli tedavi ve denetimli serbestlik tedbiri kararına yönelik olduğu kabul edilerek yapılan incelemede:
+Kullanmak için uyuşturucu veya uyarıcı madde satın alma, kabul etme veya bulundurma suçundan dolayı, 5237 sayılı TCK'nın 191. maddesinin 2. fıkrası gereğince verilen “denetimli serbestlik tedbiri uygulanmasına” veya “tedavi ve denetimli serbestlik tedbiri uygulanmasına” ilişkin kararlar, sözü edilen fıkraya 14.04.2011 tarihinde yürürlüğe giren 6217 sayılı Kanun'un 20. maddesi ile eklenen son cümleye göre, durma kararı niteliğinde olup itiraz kanun yoluna tabi olması nedeniyle, itirazla ilgili gerekli kararın yetkili ve görevli itiraz merciince verilmesi için, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 21/03/2017 tarihinde oybirliğiyle karar verildi.
