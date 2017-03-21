@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/18859 E. , 2017/2397 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av.... ile ... Et ve Tavuk Ürünleri ve Gıda Mad.... ve Ortakları adına Av. ... arasındaki dava hakkında ... 1. Asliye Hukuk Mahkemesinden İş Mahkemesi sıfatıyla verilen 30.04.2014 günlü ve 2011/486 E.-2014/128 K. sayılı hükmün, Dairemizin 23.05.2016 tarih ve 2016/3860 Esas, 2016/8213 Karar sayılı ilamı ile düzeltilerek onanmasına karar verilmiştir. Davalı avukatı tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+Dairemizin 23.05.2016 tarihli düzeltilerek onama kararında maddi hata yoktur ve 5521 sayılı İş Mahkemeleri Kanununun 8. Maddesinin son fıkrası hükmüne göre, İş mahkemelerinden verilen kararlara karşı karar düzeltme yoluna başvurulamaz. Bu bakımdan, davalının karar düzeltme isteği niteliğini taşıyan başvurusunun reddi gerekir.
+SONUÇ : Yukarıda yazılı sebepten ötürü karar düzeltme talebinin REDDİNE, 21.03.2017 gününde oybirliği ile karar verildi.
