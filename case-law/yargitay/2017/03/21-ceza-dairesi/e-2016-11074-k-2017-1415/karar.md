@@ -1,0 +1,9 @@
+21. Ceza Dairesi 2016/11074 E. , 2017/1415 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+5271 sayılı CMK’nun 231/8-son cümlesi hükmü uyarınca suçun işlendiği tarihten hükmün açıklanmasının geri bırakılmasına dair kararın kesinleştiği 31.10.2008 tarihine kadar bazı kesintilerle, her seferinde yeniden başlayan dava zamanaşımı süresinin işlediği, bu tarihten sonra ve denetim süresi içinde işlenen kasıtlı suçtan dolayı verilen ve 26.02.2014 tarihinde kesinleşen mahkumiyet hükmü nedeniyle, 16.09.2014 günü hükmün açıklandığı; böylelikle hükmün açıklanmasının geri bırakılması kararının kesinleştiği 31.10.2008 gününden itibaren deneme süresi içinde işlenen ikinci suçun suç tarihi olan 20.01.2009 tarihine kadar dava zamanaşımının durduğu ve zamanaşımının dolmadığı gözetilerek yapılan incelemede;
+Ayrıntıları Ceza Genel Kurulunun 18.11.2014 gün ve 2013/830 Esas, 2014/502 Karar sayılı ilamında da belirtildiği üzere CMK'nın 231/11. maddesine göre hükmün açıklanmasına yönelik kararda; Türkiye Cumhuriyeti Anayasası'nın 141/3, CMK'nın 34 ve 230. maddeleri uyarınca hükmün gerekçesinde, iddia ve savunmada ileri sürülen görüşlerin yazılması, kanıtların tartışılarak değerlendirilmesi, hükme esas alınan ve reddedilen kanıtlar ile mahkemece ulaşılan kanaatin, sanığın suç oluşturduğu veya oluşturmadığı sabit görülen fiilin belirtilmesi ve bu fiilin nitelendirilmesinin yapılması suretiyle infazı kabil bir hüküm kurulması gerekirken, gerekçesiz olarak ve hükmün açıklanması geri bırakılan karara atıf yapılmak suretiyle hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 21.03.2017 gününde oybirliğiyle karar verildi.
