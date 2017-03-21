@@ -1,0 +1,14 @@
+13. Ceza Dairesi 2015/15315 E. , 2017/2830 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın, aşamalarda istikrarlı şekilde, mağdur ile olay günü tanık Zeynel Bilgin'in evinde kaldıklarını, sabahleyin mağdur uyumakta iken mağdura ait çantayı alarak kaçtığını, mağdurun uyanıp kendisini kovaladığını ancak yakalayamadığını beyan ettiği, mağdurun mahkeme aşamasında alınan beyanında sanık savunmasını doğruladığının anlaşılması karşısında; mahkemenin takdirinde usul ve yasaya aykırılık bulunmadığından, tebliğnamedeki eleştiriye iştirak edilmemiştir.
+Hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 141. maddesinde tanımı yapılan hırsızlık suçunun da uzlaşma kapsamına alındığı anlaşılmakta ise de; olayda TCK'nın 142/1-b maddesi uyarınca eylemin nitelikli hırsızlık suçuna dönüşeceği ve eylemi uzlaşma kapsamı dışına çıkaracağı gözetilip, sanık hakkında uzlaşma hükümleri uygulanamayacağı belirlenerek yapılan incelemede;
+Sanığın, mağdura ait çantayı kalmakta oldukları evden çaldığı olayda eyleminin TCK'nın 142/1-b kapsamında yer almasına rağmen yazılı şekilde uygulama yapılması aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Anayasa Mahkemesi'nin 08.10.2015 günlü, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan kısmi iptal kararı uyarınca, 5237 sayılı TCK 53. madde 1. fıkra b bendinde düzenlenen “seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına” hükmünün iptal edilmesi nedeniyle uygulanamayacağının gözetilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ...'nın temyiz istemleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasının TCK'nın 53. maddesinin uygulanmasına ilişkin bölümünden “b” bendinin çıkarılması suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 21/03/2017 gününde oy birliğiyle karar verildi.
