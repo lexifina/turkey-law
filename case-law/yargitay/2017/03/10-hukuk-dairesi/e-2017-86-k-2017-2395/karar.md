@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2017/86 E. , 2017/2395 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, ... Emeklilik sigortasına giriş tarihinin, Türkiye'de sigorta başlangıç tarihi olduğunun tespiti, istemine ilişkindir.
+Mahkemece, bozmaya uyularak ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle; 17.11.2015 tarihli borçlanmasına ilişkin olarak yaptığı 20.11.2015 tarihli ödemeden önce yurtiçinde 5510 sayılı Yasanın 4/1-a maddesinde öngörülen sigortalılık niteliğinin bulunduğu anlaşılan davacı hakkında Türkiye Cumhuriyeti ile .... Cumhuriyeti arasında imzalanan Sosyal Güvenlik Sözleşmesinin uzun vadeli sigorta kollarından olan “Yaşlılık, Malullük ve Ölüm (aylıklar)” başlıklı ikinci bölüm ikinci kısım ikinci fasılda düzenlenen konuya ilişkin 21’inci madde hükmü ile “..b) Bir kişi Türkiye’de sigortalı olmadan önce .... mevzuatına göre emeklilik sigortasına tabi olmuş ise, Türk mevzuatının uygulanmasında ...’daki sigortalılığın başlangıcı, sigortaya ilk giriş tarihi olarak kabul edilir.” hükmü uyarınca, ... Emeklilik sigortasına giriş yapılan ve 18 yaşın doldurulduğu, 01.04.1975 tarihinin, Türkiye’de 5510 sayılı Yasanın 4/1-a maddesinde öngörülen sigortalılığa giriş tarihi niteliğinde olmasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usûl ve kanuna uygun olan hükmün ONANMASINA, 21.03.2017 gününde oybirliğiyle karar verildi.
