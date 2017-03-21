@@ -1,0 +1,7 @@
+21. Ceza Dairesi 2015/10031 E. , 2017/1425 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Yokluğunda verilen hükmün, öncelikle sanığın sorgusunda bildirdiği adresine tebliğ edilmesi gerekirken, “ ................................. Eminönü/ İstanbul” adresine 7201 sayılı Tebligat Yasasının 35. maddesi uyarınca yapılan tebliğinin adli mercilerce daha önce bu adrese usulüne uygun bir tebligat yapılmamış olması nedeniyle geçersiz olduğu, öncelikle anılan Yasanın 10. maddesine göre muhatabın bilinen en son adresine tebligat çıkartılması ile tebliğ edilememesi durumunda, aynı maddenin 2. fıkrasında “muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi bilinen en son adresi kabul edilir ve tebligat buraya yapılır” hükmü uyarınca, nüfus müdürlüğünden sorulup buna ilişkin evrakların denetime imkan verecek şekilde dosya içerisinde bulundurularak anılan Kanunun 21/2. maddesindeki MERNİS adresi belirlenip bu adrese tebliğ işleminin yapılması, sanığın sisteme kayıtlı adresinin bulunamaması durumunda da, kolluk marifetiyle araştırma yaptırılıp tespit edilen adresine tebligat çıkartılması, mümkün olmaması halinde aynı Yasanın 28. maddesine istinaden ilanen tebligatın yapılarak gerekçeli kararın usulüne uygun biçimde sanığa tebliği ile verilmesi halinde temyiz dilekçesi eklenip, ek tebliğname de düzenlenerek iadesinin temini amacıyla dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.03.2017 gününde oybirliğiyle karar verildi.
