@@ -1,0 +1,6 @@
+14. Ceza Dairesi 2016/12272 E. , 2017/1462 K.
+
+"İçtihat Metni"
+
+Sanıklar ... ile ... haklarında kişiyi hürriyetinden yoksun kılma suçundan yapılan yargılama sonunda; atılı suçtan mahkûmiyetlerine dair Bingöl 2. Asliye Ceza Mahkemesinden verilen 30.01.2012 gün ve 2010/309 Esas, 2012/59 Karar sayılı hükümlerin sanık ... müdafii ile sanık ... tarafından temyiz edilmesi üzerine, Dairemizin 24.11.2015 gün ve 2013/11749 Esas, 2015/10927 Karar sayılı ilamı ile onama yönündeki kararına karşı, Yargıtay Cumhuriyet Başsavcılığının 19.11.2016 gün ve 2016/376725 sayılı itiraznamesi ile 5271 sayılı CMK'nın 308. maddesinin iki ve üçüncü fıkraları gereğince itiraz etmesi üzerine dosya Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dairemizin 24.11.2015 gün ve 2013/11749 Esas, 2015/10927 Karar sayılı ilamı ile verilen onama yönündeki kararı usul ve kanuna uygun olup belirtilen itiraz nedenleri yerinde görülmediğinden Reddiyle, 6352 sayılı Kanunun 99. maddesiyle 5271 sayılı CMK'nın 308. maddesine eklenen iki ve üçüncü fıkralar uyarınca itirazın Yargıtay Ceza Genel Kurulunca incelenmesi için dosyanın Yargıtay Birinci Başkanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.03.2017 tarihinde oybirliğiyle karar verildi.
