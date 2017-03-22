@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2016/12641 E. , 2017/2989 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık ve genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme suçlarından sanık ... hakkında 06.02.2013 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine, 6136 sayılı Yasanın 13/1 ile 5237 sayılı TCK.nun 170/1-c maddeleri ve fıkraları uyarınca hükümlülüğüne dair; AYDIN 1. Asliye Ceza Mahkemesinin 22.09.2016 gün ve 2016/43 esas, 2016/1364 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+CMK.nun 231/11. maddesine göre hükmün açıklanmasına yönelik kararda; Türkiye Cumhuriyeti Anayasasının 141/3, CMK.nun 34 ve 230. maddeleri ve Ceza Genel Kurulu'nun 18.11.2014 gün, 2013/8-830 esas ve 2014/502 sayılı kararı uyarınca hükmün gerekçesinde, iddia ve savunmada ileri sürülen görüşlerin yazılması, kanıtların tartışılarak değerlendirilmesi, hükme esas alınan ve reddedilen kanıtlar ile mahkemece ulaşılan kanaatin, sanığın suç oluşturduğu veya oluşturmadığı sabit görülen fiillerin belirtilmesi ve bu fiillerin nitelendirilmesinin yapılması suretiyle infazı kabil bir hükümler kurulması gerekirken, gerekçesiz olarak açıklanması geri bırakılan kararlara atıf yapılmak suretiyle hükümler kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 22.03.2017 gününde oybirliğiyle karar verildi.
