@@ -1,0 +1,18 @@
+12. Ceza Dairesi 2016/13079 E. , 2017/2298 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma, taksirle yaralama
+Hüküm : Trafik güvenliğini tehlikeye sokma suçu nedeniyle; Üç sanık hakkında : beraat
+Taksirle yaralama suçu nedeniyle: Sanık ... hakkında: 89/4, 62, 50, 52. maddeleri gereği mahkumiyet
+
+Taksirle yaralama suçundan sanık ...'ın mahkumiyetine ilişkin hüküm, katılan vekili tarafından ve trafik güvenliğini tehlikeye sokma suçundan sanıkların beraatlerine ilişkin hükümler ise katılan vekili ile sanık ... müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1) Sanıklar ... ile sanık ... hakkında trafik güvenliğini tehlikeye sokma suçu nedeniyle kurulan beraat hükmünün temyizen incelenmesinde;
+Yapılan yargılama sonunda, yüklenen suçun unsurları itibariyle oluşmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, bir nedene dayanmayan temyiz itirazlarının reddiyle, sanıkların beraatine ilişkin hükümlerin isteme uygun olarak ONANMASINA,
+2)Sanık ... hakkında taksirle yaralama suçu nedeniyle kurulan mahkumiyet hükmünün temyizen incelenmesinde:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+Sanık hakkında tayin edilen adli para cezasının taksitlerinden birinin zamanında ödenmemesi halinde, geri kalan kısmın tamamının tahsil edileceğinin ihtaratı ile yetinilmesi gerekirken, “Taksitlerden birinin zamanında ödenmemesi hâlinde geri kalan kısmın tamamının tahsil edilmesine” karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm B. bendinin 4.fıkrasında yer alan "tahsil edilmesine" ibaresinin "tahsil edileceğinin" şeklinde değiştirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+3) Sanık ... hakkında trafik güvenliğini tehlikeye sokma suçu nedeniyle kurulan beraat hükmünün temyizen incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre katılan vekilinin bir nedene dayanmayan temyiz itirazlarının reddedilerek, sanık müdafinin temyiz itirazlarının vekalet ücretine ilişkin olduğu belirlenerek yapılan incelemede;
+Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13/5. maddesi uyarınca beraat eden sanık lehine ve hazine aleyhine maktu vekalet ücreti tayin edilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün A. bendinin ikinci paragrafı olarak ''Beraat eden sanık ... kendisini vekil ile temsil ettirdiğinden hüküm tarihinde yürürlükte bulunan Avukatlık Asgarı Ücret Tarifesinin 13/5. maddesi uyarınca 1.500-TL maktu vekalet ücretinin hazineden tahsil edilerek sanığa verilmesine'' ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 22.03.2017 tarihinde oybirliğiyle karar verildi
