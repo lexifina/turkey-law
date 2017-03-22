@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2015/4355 E. , 2017/2954 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkındaki Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği hususu gözetilerek, sanık ...' nın 25/06/2013 tarihli celsede 434 TL değerinde ödeme yaptığını beyan ederek makbuz ibraz ettiğinin ve ödenen bu bedelin kurum tarafından hesaplanan tutarı karşıladığının anlaşılması karşısında; öncelikle sözkonusu ödemenin suça konu olaya ilişkin olup olmadığının araştırılarak, suça konu olaya ilişkin olduğunun tespit edilmesi durumunda; sanık hakkında ceza verilmesine yer olmadığına karar verilmesi, ardından suça konu olaya ilişkin olmadığının tespit edilmesi durumunda ise bilirkişiden normal tarifeye göre (vergiler dahil cezasız) kurum zararının belirlenmesine esas olmak üzere rapor aldırılıp, sanığa “bilirkişi tarafından tespit edilecek vergiler dahil cezasız kaçak kullanım bedeline ilişkin zarar miktarını gidermesi halinde 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ...'nın temyiz talebi yerinde görülmüş olduğundan hükmün açıklanan nedenle 1412 sayılı CMUK’un 321. maddesi uyarınca, tebliğnameye uygun olarak BOZULMASINA, 22/03/2017 tarihinde oybirliği ile karar verildi.
