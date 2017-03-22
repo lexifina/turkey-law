@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2015/6552 E. , 2017/2145 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+.... San. Tic. Ltd. Şti. yetkilisi olan sanık ... ile gümrük müşaviri olan diğer sanıkların birlikte iştirak halinde hareket ederek ithal edilecek eşya için gerekli olan TSE uygunluk belgelerini sahte olarak düzenlediklerinin iddia ve kabul edildiği olayda, 04.11.1999 gün ve 23866 sayılı Resmi Gazete'de yayımlanıp 04.02.2000 tarihinden geçerli olan ve suç tarihinde yürürlükte bulunan 4458 sayılı Gümrük Kanunu'nun geçici 6. madde 6. fıkra hükmüne göre "Gümrük müşavirleri ve gümrük müşavir yardımcıları, görevleri sırasında veya görevleri sebebiyle işledikleri suçlardan dolayı fiillerinin niteliğine göre Türk Ceza Kanunu'nun devlet memurlarına ait hükümleri uyarınca cezalandırılır" hükmü karşısında; yüklenen eylemin 5237 sayılı TCK'nın 204/2. maddesi kapsamındaki “kamu görevlisinin resmi belgede sahteciliği” suçunu oluşturup oluşturmayacağı hususundaki delilleri takdir ve tayin görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanıklar ..., ... müdafii, sanık ... müdafii, sanık ... ve müdafii, sanık ... ve müdafii ile sanık ...'in temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ceza miktarı yönünden kazanılmış hakların saklı tutulmasına, 22.03.2017 gününde oybirliğiyle karar verildi.
