@@ -1,0 +1,17 @@
+17. Ceza Dairesi 2016/5165 E. , 2017/3338 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+I-Sanık ... hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde:
+Kasten işlemiş olduğu suçtan dolayı hapis cezasıyla mahkumiyetin yasal sonucu olarak sanığın, 5237 sayılı TCK'nın 53/1. maddesinde belirtilen haklardan yoksun bırakılmasına karar verilmemiş ise de, bu hususun infaz aşamasında nazara alınması mümkün bulunduğundan bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...’un temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+II-Sanık ... hakkında hırsızlık suçundan kurulan mahkumiyet hükmüne yönelik temyiz istemlerinin incelenmesinde:
+Her ne kadar hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 141. maddesinde tanımı yapılan hırsızlık suçu da uzlaşma kapsamına alınmış ise de sanığın Dövmeci Hakan isimli işyerinden cep telefonu hırsızlığı eyleminin 5237 sayılı TCK'nın 142/1-b maddesine uyan suçu oluşturması atıfet kuralı uyarınca Yargıtay Ceza Genel Kurulu’nun 04.03.2008 gün, 2008/6-47 Esas ve 2008/43 Karar sayılı kararı ışığında, sanığın yanılgılı uygulama nedeniyle ortaya çıkacak sonuçtan ikinci kez yararlandırılmasının hakkaniyete aykırı sonuçlar doğmasına, adalet ve eşitlik ilkelerinin sakatlanmasına yol açacağı değerlendirildiğinden; sanığın adli sicil kaydında yer alan İstanbul 4. Ağır Ceza Mahkemesinin 2004/68 Esas ve 2004/125 Karar sayılı ilamıyla hükmolunan 4 yıl 2 ay cezası ile mahkumiyete ilişkin, 23.06.2005 tarihinde kesinleşen ilamın 5237 sayılı TCK'nın 58. maddesi uyarınca tekerrüre esas bulunduğunun gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Sanığın müştekinin cep telefonunu .... isimli işyerinden çalması şeklindeki eyleminin, TCK'nın 142/1-b maddesindeki suçu oluşturduğu halde, TCK'nın 141/1. maddesi uyarınca cezalandırılmasına karar verilmesi,
+2-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısı'nın ve sanık ...'un temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 22.03.2017 tarihinde oybirliğiyle karar verildi.
