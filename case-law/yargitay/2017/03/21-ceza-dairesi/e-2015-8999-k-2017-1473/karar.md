@@ -1,0 +1,8 @@
+(Kapatılan)21. Ceza Dairesi 2015/8999 E. , 2017/1473 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Sanığın katılana ait Sivas il merkezinde faaliyet gösteren ... Rent a Car isimli oto kiralama isimli işyerinden kendisini "Ayhan Yavuz" olarak tanıtmak suretiyle...adına düzenlenmiş ve üzerinde kendi fotoğrafının bulunduğu ancak ele geçirilemeyen sahte sürücü belgesini kullanarak katılana ait ... plaka sayılı Peugeot 206 marka aracı kiraladığı, sonrasında aracı .../İnegöl'de galericilik yapan Metin Kurtuluş'a götürdüğü, sanığın bu kez katılan adına düzenlenmiş ve yine üzerinde kendi fotoğrafı bulunan ve ele geçirilemeyen sahte sürücü belgesi ile bu aracı...'a İnegöl 2. Noterliğinin 30.12.2011 tarih ve 18102 yevmiye numaralı “Araç Satış Sözleşmesi” ile sattığı ve bu şekilde üzerine atılı suçları işlediğinin iddia edildiği olayda, sanığın üzerine atılı dolandırıcılık suçunun, kamu meslek kuruluşu niteliğinde olan İnegöl 2. Noterliğinin aracı kılınması suretiyle gerçekleştirildiği ve bu yolla haksız menfaatin temin edildiği dikkate alınarak, eylemin suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nın 158/1-d maddesinde belirtilen nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi yerine, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu nedenlerle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 22.03.2017 gününde oybirliği ile karar verildi.
