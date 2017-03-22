@@ -1,0 +1,18 @@
+2. Ceza Dairesi 2014/26494 E. , 2017/3325 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanık ...'in babasının temyiz süresi içerisinde öldüğü anlaşılmakla sanığın eski hale getirme talebinin kabulü ile yapılan incelemede;
+I- Sanık ... hakkındaki hükmün incelenmesinde;
+Katılanın evinin önüne park ettiği tır ve dorsenin çalınması şeklinde gerçekleşen eylemin 5237 sayılı TCK'nın 142/1-b maddesi kapsamında değerlendirilmesi gerekirken, aynı Yasa'nın 142/1-e maddesi ile uygulama yapılması, iki bentte öngörülen cezaların alt ve üst sınırları aynı olması nedeniyle sonuca etkili olmadığından bozma nedeni yapılmamış ve 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı iptal kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+II- Sanık ... hakkındaki hükmün incelenmesinde;
+Katılanın evinin önüne park ettiği tır ve dorsenin çalınması şeklinde gerçekleşen eylemin 5237 sayılı TCK'nın 142/1-b maddesi kapsamında değerlendirilmesi gerekirken, aynı Yasa'nın 142/1-e maddesi ile uygulama yapılması, iki bentte öngörülen cezaların alt ve üst sınırları aynı olması nedeniyle sonuca etkili olmadığından bozma nedeni yapılmamış ve 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı iptal kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanık hakkında tekerrür hükümlerinin uygulandığı Kadıköy 1. Asliye Ceza Mahkemesinin 04/04/2008 kesinleşme tarihli 2007/1110 esas 2008/36 karar sayılı kararında iki ayrı suçtan hükümlülük bulunmasına karşın, 5275 sayılı Yasa'nın 108/2. maddesi gözetilerek, en ağır cezaya ilişkin hükümlülüğün tekerrüre esas alınması gerekirken, hangisinin tekerrüre esas alındığı belirtilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı CMUK’nin 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, “sanığın adli sicil kaydında yazılı Kadıköy 1. Asliye Ceza Mahkemesinin 04/04/2008 kesinleşme tarihli 2007/1110 esas 2008/36 karar sayılı kararına konu hırsızlık suçu nedeniyle hükmolunan 3 yıl hapis cezasına ilişkin mahkumiyet kararının tekerrüre esas alınmasına” karar verilmek suretiyle hükümlerin DÜZELTİLEREK ONANMASINA,
+III- Sanıklar ... ve ... hakkındaki hükümlerin incelenmesinde;
+Hırsızlık suçunun CMK'nın 135/8. maddesi kapsamında bulunmaması nedeniyle anılan dinleme kayıtlarının aynı Kanun'un 138/2. maddesi gereğince bu suçların delili olarak kullanılamayacağı, sanıkların atılı suçları işlemedikleri yönündeki savunmalarının aksine diğer sanıklar...'nın suçuna iştirak ettiklerine ilişkin yeterli, her türlü kuşkudan uzak, hukuka uygun, kesin ve inandırıcı nitelikte delil bulunmadığı gözetilmeden, yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ... müdafii ve sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı isteme aykırı olarak BOZULMASINA, 22/03/2017 gününde oybirliğiyle karar verildi.
