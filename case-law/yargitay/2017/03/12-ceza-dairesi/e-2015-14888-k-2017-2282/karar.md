@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2015/14888 E. , 2017/2282 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Haberleşmenin gizliliğini ihlal
+Hüküm : Beraat
+
+Haberleşmenin gizliliğini ihlal suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya kapsamına göre; sanık ...'in genel yayın yönetmeni olarak görev yaptığı haber içerikli bir internet sitesinde, daha önce farklı internet sitelerinde yayımlanan katılan ...'a ait telefon görüşmelerinin, “Aydın Doğan-... ilişkisi deşifre oldu” “... hangi gazeteciyi istemedi”, “Fetullah Gülenden Şefkattepe talimatı” başlıkları ile ve metin halinde yayımlanmak suretiyle sanığın TCK'nın 132/2. maddesinde tanımlanan haberleşmenin gizliliğini ihlal suçunu işlediğinin iddia edildiği olayda,
+Haber içeriğinin görünür gerçeğe uygun ve güncel olması, kurucusu olduğu yasa dışı örgüt ve daha önce kendi rızası dahilinde paylaşılan konuşmaları nedeniyle kamuoyu tarafından bilinen katılanın, ses kayıtlarına yansıyan ve geneli ilgilendiren konulara ilişkin açıklamaları hakkında haber yapılmasında, katılanı takip eden kitlenin onu daha iyi tanıması açısından meşru bir çıkar, kamu yararı ve toplumsal ilginin bulunması, haberde kullanılan ifadelerin, habere konu olaylarla fikri bağlantısının bulunması, haberin verilişinde tahkir edici bir dil kullanılmayıp, ölçülülük ilkesinin ihlal edilmemiş olması karşısında, yayımlanan haberin, basının haber verme hakkı sınırları içerisinde kaldığı, haber verme hakkının, bilgi edinme, bilgiyi yayma, eleştirme, yorumlama ve eser yaratmanın yanı sıra, habere ulaşmayı da kapsadığı dikkate alındığında, söz konusu haberin, yasa dışı faaliyetlerle kaydedildiği sabit olan ses kayıtlarına dayalı olarak hazırlanmış olmasının, tek başına, eylemin hukuka aykırı olması sonucunu doğurmayacağı ve konunun kamuoyuna aktarılması sırasında hukuka uygun çerçevenin dışına çıkılmadığı anlaşıldığından, sanık hakkında haberleşmenin gizliliğini ihlal suçundan dolayı beraat kararı verilmesine dair yerel mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen fiilin kanunda suç olarak tanımlanmamış olduğu gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin sanık hakkında mahkumiyet kararı verilmesi gerektiğine ilişkin sair temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 22.03.2017 tarihinde oybirliğiyle karar verildi.
