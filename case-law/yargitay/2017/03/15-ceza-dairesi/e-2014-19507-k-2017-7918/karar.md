@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/19507 E. , 2017/7918 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Dolandırıcılık ve resmi belgede sahtecilik suçundan sanıklar hakkında verilen beraat hükümleri katılan vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanık ...’in 19.11.2007 günü doğum sancılarının tutması üzerine ..... Doğum Hastanesi'ne gittiği, sağlık güvencesi olmaması nedeni ile senet verip sonradan yeşil kartı getirmek üzere sanık ...’nın yeşil kartı üzerinden tedavi gördüğü ve doğum yaparak kurumu 272,20TL zarara uğratıp bir erkek çocuk dünyaya getirdiği, çocuğun sonrasında 20.02.2011 günü trafik kazası geçirmesi üzerine acil olarak ..... Devlet Hastanesi’ne kaldırıldığı, kimliği ve sosyal güvencesi bulunmayan çocuğun tedavisi için sanık ... ile birlikte ..... olarak çocuğu tanıtıp tedavisini yaptırmak istediği sırada çocuğun konuşmalarından hilenin anlaşıldığı olayda; sanık ...’in ve kimliği bulunmayan erkek çocuğunun sosyal güvencesi olmadığı, sanık ...’in doğum yapması eyleminin ve 3 yaşındaki çocuğun trafik kazasında yaralanması sonunda tedavi görme zorunluluğunun TCK 25.madde kapsamında kaldığı, kaldı ki sosyal devlet ilkesi gereği bu durumlarda tedavinin ücretsiz yapılmasının ilgili mevzuatlar gereği esas olduğu, sanıkların suç kastı ile hareket ettikleri yönünde de delil bulunmadığı, eylemlerde sahte olarak kullanılmış bir resmi belge de bulunmadığı anlaşılmakla sanıkların beraati yönünde mahkemenin kabulünde isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin temyiz itirazlarının reddi ile hükmün ONANMASINA, 22.03.2017 tarihinde oybirliğiyle karar verildi.
