@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2017/208 E. , 2017/916 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralamaya teşebbüs
+HÜKÜM : TCK.nun 86/2-3-e, 35/2, 62, 52. maddeleri uyarınca; 2.240 TL. adli para ccezası
+
+Sanık ... hakkında mağdur ...'e yönelik eylemi nedeniyle yapılan yargılama sonunda, sanık hakkında yaralamaya teşebbüs ve 6136 sayılı Yasaya aykırılık suçlarından mahkumiyetine dair Muğla 2. Ağır Ceza Mahkemesinin 03.02.2011 tarih, 2010/372 esas ve 2011/28 karar sayılı hükmün katılan ... tarafından temyizi üzerine, Dairemizin 13.11.2013 tarih, 2011/5728 esas ve 2013/6258 sayılı kararı ile 6136 sayılı Yasaya aykırılık suçundan kuralan mahkumiyet hükmüne yönelik katılan temyizinin sehven reddedilmeksizin yaralamaya teşebbüs hükmü yönünden "sanığın eyleminin öldürmeye teşebbüs olduğu" gerekçesiyle bozulduğu, bozma kararı üzerine yerel mahkemece" sanığın eyleminin yaralamaya teşebbüs olduğu" gerekçesiyle bu hüküm yönünden direnilmesine karar verdiği ve 6136 sayılı Yasaya aykırılık suçundan da yine aynı hükmü kurduğu görülmekle, 5271 sayılı CMK’nun 6763 sayılı Kanunun 36. maddesiyle değişik 307. maddesi ve aynı Kanunun 38. maddesi ile değişik 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanuna eklenen geçici 10. madde uyarınca yapılan incelemede,
+Dairemizce verilen bozma kararı usul ve yasaya uygun olup, yerel mahkemenin direnme gerekçesi yerinde görülmediğinden dosyanın direnme konusunda karar verilmek üzere Yargıtay Ceza Genel Kuruluna gönderilmesi amacıyla Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22/03/2017 gününde oybirliği ile karar verildi.
