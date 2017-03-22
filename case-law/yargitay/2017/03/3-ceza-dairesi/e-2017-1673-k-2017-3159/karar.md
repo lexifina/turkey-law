@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2017/1673 E. , 2017/3159 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan katılan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu'nun 86/2, 86/3-e, 62/1 ve 52/2. maddeleri gereğince 3.000,00 Türk lirası adli para cezası ile cezalandırılmasına dair Balıkesir 2. Asliye Ceza Mahkemesinin 30/09/2016 tarihli ve 2016/253 esas, 2016/701 sayılı kararına karşı Adalet Bakanlığı'nın 05.01.2017 tarih ve 2016/14353 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 25.01.2017 tarih ve 2017/3886 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre, sanık hakkında hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmamasına gerekçe olarak adli sicil kaydında hükmün açıklanmasının geriye bırakılması kararı olması gösterilmiş ise de, sanığın adli sicil kaydının bulunmadığının anlaşılması karşısında, sanık aleyhine sonuç doğuracak nitelikte yazılı şekilde karar verilmesinde, isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; Balıkesir 2. Asliye Ceza Mahkemesinin 30/09/2016 tarihli ve 2016/253 esas, 2016/701 sayılı kararının 5271 sayılı CMK'nin 309/4.maddesi gereğince kanun yararına BOZULMASINA; müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 22.03.2017 gününde oybirliğiyle karar verildi.
