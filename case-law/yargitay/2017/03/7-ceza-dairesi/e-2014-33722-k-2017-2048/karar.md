@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2014/33722 E. , 2017/2048 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Eşyayı ... işlemlerine tabi tutmaksızın ithal etmek
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1)CMK'nun 231.maddesinde düzenlenen hükmün açıklanmasının geriye bırakılması müessesesine engel hali bulunmayan sanığın yakalama ile alınan savunmasında, hükmün açıklanmasının geriye bırakılması müessesesinden yararlanmak istediğini beyan ettiği ve talimat yazısında ödenmesi gereken zarar miktarının gösterilmediği de nazara alınarak, kaçakçılık suçlarında yasal olmayan yollardan yurda getirilen veya yurt içinde alım satıma konu edilen eşyanın, ithalinde öngörülen ... vergileri ile diğer eş etkili vergiler ve mali yüklerin ödenmemesi nedeniyle, yoksun kalınan miktarın kamu zararı olduğu ve bu zararın ödenmesi için süre verilerek sonucuna göre gerektiğinde CMK'nun 231/9.maddesi de gözetilerek bir karar verilmesi gerekirken, "müdahil kurumun uğradığı vergi zararının sanık tarafından tazmin sureti ile giderilmemesi ve sanığa verilen hürriyeti bağlayıcı cezanın adli para cezasına çevrilmiş olması" şeklindeki hatalı ve yasal olmayan gerekçelerle 5271 sayılı CMUK'nun 231.maddesi gereğince hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2)5237 sayılı TCK'nun 52/4, 5275 sayılı Yasa'nın 109 ve bu maddeye dayanılarak çıkarılan Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Tüzüğün 51.maddelerine aykırı olarak sanığın aleyhine ve infaz yetkisini kısıtlar şekilde para cezasının hükmün kesinleşmesinden itibaren takside bağlanmasına karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarlarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 22.03.2017 günü oybirliğiyle karar verildi.
