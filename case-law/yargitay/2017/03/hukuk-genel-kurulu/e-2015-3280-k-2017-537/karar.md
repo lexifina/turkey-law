@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2015/3280 E. , 2017/537 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki “ihalenin feshi” davasından dolayı, bozma üzerine direnme yoluyla; Akhisar İcra Hukuk Mahkemesinden verilen 06.03.2013 gün ve 2013/32 E., 2013/66 K. sayılı kararın yeni hüküm nedeniyle Özel Daireye gönderilmesini kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 11.03.2015 gün ve 2013/12-1745 E., 2015/1008 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davalı banka vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulu'nca dilekçe, düzeltilmesi istenen ilam ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma ilamında yer alan açıklamalara göre, 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440.maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 270,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, Harçlar Kanunu uyarınca eksik kalan 7,80 TL harcın karar düzeltme talep edenden alınmasına, 22.03.2017 gününde oybirliğiyle ile karar verildi.
