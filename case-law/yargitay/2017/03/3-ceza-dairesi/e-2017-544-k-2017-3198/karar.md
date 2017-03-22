@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2017/544 E. , 2017/3198 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Direnme-mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Konya 14. Asliye Ceza Mahkemesi'nin 11/06/2015 tarih, 2014/1103 Esas - 2015/908 sayılı Kararı ile Dairemizin 23/09/2014 tarih, 2014/14052 Esas - 2014/30783 Karar sayılı bozma ilamına karşı direnme kararı verildiği, 02.12.2016 gün ve 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 36. maddesiyle, 5271 sayılı CMK’nin 307. maddesinin üçüncü fıkrasının değişik ikinci cümlesi gereğince, dosyanın incelenmek üzere 11/01/2017 tarihinde Dairemize gönderilmesi üzerine yapılan incelemede;
+Gereği görüşülüp düşünüldü:
+Yargıtay Ceza Genel Kurulu'nun 22.06.2010 tarih, 2010/1-119 Esas - 2010/155 Karar sayılı ilamında da belirtildiği üzere; 5271 sayılı CMK'nin 39/2. maddesinde; “Süre hafta olarak belirlenmişse, tebligatın yapıldığı günün son haftada isim itibarıyla karşılığı olan günün mesai bitiminde sona erer.”, 4. fıkrasında ise, son günün tatile rastlaması durumunda sürenin, tatilin ertesi günü sona ereceği hükme bağlanmıştır. Ulusal Bayram ve Genel Tatiller Hakkındaki 2429 sayılı Kanun'un 2/B-1. maddesi; “Ramazan Bayramı; Arefe günü saat 13.00'ten itibaren 3,5 gündür.” şeklindedir.
+Bu bilgiler ışığında somut olay değerlendirildiğinde; sanığın yokluğunda verilen kararın 09.07.2015 tarihinde usulüne uygun şekilde tebliğ edildiği, temyiz süresinin son gününün 16.07.2015 Perşembe günü yani Ramazan Bayramının arefe gününe isabet ettiği, Başbakanlığın genelgesi uyarınca 16.07.2015 perşembe günü, hizmetlerin aksamaması açısından gerekli tedbirin alınması ve asgari seviyede personelin bulundurulması kaydıyla idari izin günü olarak belirlenmiş ise de, bu günün resmi tatil olmaması nedeniyle süreler ve bu bağlamda temyiz süresi işlemeye devam ettiğinden, sanığın CMUK'un 310/1. maddesinde öngörülen bir haftalık yasal süreden sonra 20.07.2015 tarihinde hükmü temyiz ettiği anlaşılmakla sanığın temyiz isteminin 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8. maddesi gereğince yürürlükte bulunan CMUK'un 317. maddesi gereğince isteme aykırı olarak REDDİNE, 22/03/2017 gününde oybirliğiyle karar verildi.
