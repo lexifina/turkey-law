@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/12003 E. , 2017/2426 K.
+
+"İçtihat Metni"... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. .... arasındaki dava hakkında ... 19. İş Mahkemesinden verilen 31.03.2016 günlü ve 2015/332 E.-2016/240 K. sayılı hükmün, davacı ve davalı vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacı ... ödeme emrine konu olan 2014/5-2015/1 dönemlerine ilişkin dava dışı .. ... A.Ş.'yi temsil ve ilzama yetkili olup olmadığı, şirketin yönetim kurulu ve yetkililerinin kimler olduğuna dair ticaret sicil kayıtları celp edilerek, yazı cevapları dosya içine alınmak üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 23.03.2017 gününde oybirliğiyle karar verildi.
