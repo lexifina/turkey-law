@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2017/555 E. , 2017/1870 K.
+
+"İçtihat Metni"
+Davacı ... vekili arafından, davalılar ... ve diğerleri aleyhine 02/06/2014 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 30/06/2016 günlü kararın Yargıtay’ca incelenmesi davalı ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle uğranılan maddi zararın tazmini istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalılardan ... vekili tarafından temyiz edilmiştir.
+Mahkemenin 30/10/2014 tarih ve 2014/566-2014/1072 sayılı kararı, dairemizin 01/10/2015 tarih ve 2015/10356-2015/10495 sayılı ilamı ile bozulmuş olup; bozmaya uyulduktan sonra yapılan yargılama sırasında 27/05/2016 tarihli dilekçe ile tazminat istemi ıslah edilmiştir.
+Mahkemece, dava ve ıslah dilekçeleri ile talep edilen maddi tazminat isteminin ödetilmesine karar verilmiştir.
+Islah, iddia ve savunmanın genişletilmesi ve değiştirilmesi yasağının istisnası olup, HUMK'nun 83 ve devamı maddelerinde, 6100 sayılı HMK'nun 176 ve devamı maddelerinde düzenleme altına alınmıştır. Her iki kanunda da ıslahın tahkikatın bitimine kadar yapılması gerektiği öngörülmüş olup 04/02/1948 tarih ve 1944/10-1948/3 sayılı İçtihadı Birleştirme Kararı ile de bozmadan sonra ıslah yapılamayacağı kabul edilmiştir. Şu durumda eldeki davada bozma kararından sonra yapılan ıslah ile arttırılan maddi tazminat isteminin kabulü yasal düzenlemeye ve İçtihadı Birleştirme kararına aykırıdır. Karar, açıklanan nedenle yerinde görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre davalı ... vekilinin diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına 23/03/2017 gününde oybirliğiyle karar verildi.
