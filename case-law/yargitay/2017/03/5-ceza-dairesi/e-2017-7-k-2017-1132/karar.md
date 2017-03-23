@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/7 E. , 2017/1132 K.
+
+"İçtihat Metni"Nitelikli yağma suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Sarıveliler Asliye Ceza Mahkemesiyle Ermenek Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sarıveliler Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ermenek Ağır Ceza Mahkemesinin 02/04/2015 gün ve 2015/9 E. 2015/12 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/03/2017 tarihinde oybirliğiyle karar verildi.
