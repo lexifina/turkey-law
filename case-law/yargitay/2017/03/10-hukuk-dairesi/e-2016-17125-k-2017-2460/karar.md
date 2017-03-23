@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/17125 E. , 2017/2460 K.
+
+"İçtihat Metni"... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında .... 5. İş Mahkemesinden verilen 25.02.2009 günlü ve 2007/820-2009/93 sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosyaya getirtilen belgeler içinde ödeme emrinin davacıya tebliğ edildiğine dair tebligat parçasının bulunmadığı, Dairemizin 30.11.2010 tarihli geri çevirme kararında bu hususun belirtildiği, geri çevirme kararından sonra kurumdan getirtilen belgelerde ödeme emrinin tebliğ belgesinin bulunmadığı tüm dosya kapsamında anlaşıldığından, kurumdan yada davacıdan ödeme emrinin tebliğine ilişkin tebligat parçasının temininden sonra dosyanın yeniden dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 23.03.2017 gününde oy birliğiyle karar verildi.
