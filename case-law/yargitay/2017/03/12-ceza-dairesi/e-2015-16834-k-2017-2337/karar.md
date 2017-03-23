@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/16834 E. , 2017/2337 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/1-a, 52/4, 53/6, 63. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin ölenin asli kusurlu olması ve sanığın neticenin önüne geçme imkanının bulunmaması nedeniyle, kaza ve kaçınılmazlık unsuruna dayanılarak sanık hakkında beraat kararı verilmesi gerektiğine, koşullarının oluşmasına rağmen hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmamasına ilişkin temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında hükmedilen 2 yıl 1 ay hapis cezasının adli para cezasına çevrilmesine karar verilirken uygulanan kanun maddelerinin eksik gösterilmesi suretiyle CMK'nın 232/6. maddesine aykırı hareket edilmesi,
+2-Sanık hakkında hükmolunan adli para cezasının taksitlendirilmesine ilişkin hüküm fıkrasında, TCK'nın 52/4. maddesi gereğince ödenmeyen adli para cezasının hapse çevrileceğinin ihtar edilmesi yerine, infaz aşamasında nazara alınması gereken 5275 sayılı Kanun'un 106/3. maddesi gereğince ihtarına karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak; yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının üçüncü paragrafında yer alan "TCK'nın 50.maddesi uyarınca" ibaresinden sonra gelmek üzere "TCK'nın 50/4. maddesi atfıyla 50/1-a ve TCK'nın 52/2. maddesi" ibarelerinin eklenmesi; hükmün üçüncü paragrafından “5275 Sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yasanın 106/3. maddesi gereğince” ibaresinin hükümden çıkarılarak yerine, “ödenmeyen adli para cezasının hapse çevrileceğinin sanığa İhtarına” ibaresinin yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 23/03/2017 tarihinde oybirliğiyle karar verildi.
