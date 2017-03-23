@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/4 E. , 2017/1129 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Urla 1. Asliye Ceza Mahkemesiyle Beykoz 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Beykoz 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Urla 1. Asliye Ceza Mahkemesinin 21/09/2016 gün ve 2016/416 E. 2016/593 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/03/2017 tarihinde oybirliğiyle karar verildi.
