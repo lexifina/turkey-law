@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2016/4848 E. , 2017/3686 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı bankadan tüketici kredisi kullandığını, bu kredi nedeniyle erken kapama ücreti adı altında kesinti yapıldığını ileri sürerek, 11.963,81 TL'nin işleyecek avans faizi ile birlikte tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dava, davacının 30.01.2013 tarihinde kullandığı krediden haksız olarak tahsil edilen erken ödeme ücretinin iadesi istemine ilişkindir. Mahkemece bilirkişi raporu hükme esas alınarak davanın kabulüne karar verilmiş ise de; iadesi istenen kredinin genel nakdi ve gayri nakdi kredi olup 250.000 TL. limitli olduğu, bu kredi kapsamında 30.01.2013 tarihinde 100.000 TL kredi kullanıldığı, aynı tarihli dekontta kredi türü kısmında TL OTO TİC. ÖDEM. PL. AUV. yazdığı, kredi tutarının hesaba yattığı gün hesaptaki diğer bakiye ile birlikte davacı tarafından dava dışı kişiye "kamyon bedeli" açıklaması ile havale edildiği, hatta 5.3.2013 tarihli kredinin erken kapatılması istemli dilekçede davacının bankadan ticari kredisinin kapatılmasını istediği anlaşılmaktadır. Hükme esas alınan bilirkişi raporunda ise taraflar arasında akdolunan genel kredi sözleşmesinde bu krediye istinaden kullanılacak kredilerin türünün taraflarca belirleneceğinin kararlaştırıldığı, ancak taraflarca belirlenmiş bir kredi türü bulunmadığından bu kredinin bireysel kredi olarak kabul edilmesi gerektiği belirtilmiştir. Ne var ki taraflarca belirlenmiş bir kredi türü olmasa dahi genel nakdi ve gayri nakdi krediyi tüketici kredilerinden olan bireysel kredi olarak kabul etmek mümkün değildir. O halde mahkemece davacı tarafından kullanılan kredinin niteliği ve davacının tacir olup olmadığı belirlenmeli ve gerektiğinde yeni bir bilirkişi incelemesi yaptırılarak karar verilmelidir. Eğer çekilen kredi ticari kredi ve davacı da tacir ise davaya bakma görevinin Ticaret mahkemesinde olduğu, eğer çekilen kredi ticari kredi niteliğinde olmayan esnaf kredisi ve davacıda tacir değil ise davaya bakma görevinin genel görevli mahkeme olan Asliye hukuk mahkemeleri olduğu gözetilerek bir karar verilmesi gerekirken, eksik inceleme ile yazılı şehilde hüküm tesisi usul ve yasaya aykırı olup, bozma nedenidir.
+2-Bozma nedenine göre davalının sair temyiz itirazlarının incelenmesine bu aşamada gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA, ikinci bentte açıklanan nedenlerle davalının sair temyiz itirazlarının incelenmesine bu aşamada yer olmadığına, peşin alınan 170,60 TL harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 23/03/2017 gününde oybirliğiyle karar verildi.
