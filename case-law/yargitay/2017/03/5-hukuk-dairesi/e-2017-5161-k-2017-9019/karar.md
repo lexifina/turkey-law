@@ -1,0 +1,20 @@
+5. Hukuk Dairesi 2017/5161 E. , 2017/9019 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında 18. Hukuk Dairesinden çıkan kararı kapsayan 04/06/2015 gün ve 2015/8047 Esas - 2015/9512 Karar sayılı ilama karşı davacı idare vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin davanın kabulüne dair verilen hüküm; taraf vekillerinin temyizi üzerine Kapatılan 18. Hukuk Dairesince bozulmuş; bu karara karşı, davacı idare vekilince karar düzeltme isteminde bulunulmuştur.
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsili davalarında; davacının dava açıldığı tarihte taşınmaz değerini tam ve kesin olarak belirlemesi mümkün olmadığından, dava HMK'nun 107/1. madddesi uyarınca, belirsiz alacak davası niteliğindedir.
+Yargılama sırasında toplanan deliller sonunda tazminat miktarının tam ve kesin olarak belirlenmesinin mümkün olduğundan, davacı iddianın genişletilmesi yasağına tabi olmaksızın dava dilekçesinde belirttiği miktarı arttırabilir.
+Bu durumda; davanın niteliği gereği bozmadan sonra ıslah yapılamaz kuralı uygulanmaksızın bozmadan sonra alınan bilirkişi raporuna göre davacının dava dilekçesinde belirttiği miktarı arttırması mümkün olduğundan, davacı vekilinin karar düzeltme isteminin kabulü ile (Kapatılan) 18. Hukuk Dairesinin 21/10/2013 gün 2013/15399-2013/13510 sayılı bozma kararının kaldırılması karar verildikten sonra işin esasının incelenmesinde;
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Davalı idare vekilinin tüm, davacı idare vekilinin sair temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Ancak;
+1-Kapatılan 18. Hukuk Dairesince incelenerek karara bağlanan ... 1. Asliye Hukuk Mahkemesinin 2011/675 Esas-2012/482 Karar sayılı (Dairenin 2013/12986 Esas 2013/14305 Karar sayılı) dosyasında, dava konusu taşınmaza yakın adada bulunan (... ada ... parsel) taşınmazla ilgili olarak açılan kamulaştırma bedelinin tespiti ile tescili istemine ilişkin davada 04.11.2011 olan değerlendirme tarihi itibariyle 1360 TL/m² değer tespit edilmiş ve bedel Dairece uygun bulunmuşken, 09.12.2011 olan değerlendirme tarihi itibariyle açılmış olan bu dosya için 875 TL/m² bedel belirlenmesi karşısında yakın adalarda bulunan iki taşınmaz için bu kadar fahiş fark olmasının gerekçesi ve kesinleşen dosyadaki değerden ayrılmayı gerektirecek bir nedeni olup olmadığı sorulup ek rapor alınarak sonucuna göre karar verilmesi gerekirken, eksik inceleme ile eksik bedele hükmedilmesi doğru olmadığı gibi,
+2-13.03.2015 gün ve 29294 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 13.11.2014 gün ve 2013/95-2014/176 sayılı kararı ile;
+6487 sayılı Yasanın 21. maddesi ile 2942 sayılı Kamulaştırma Kanununun başlığı ile birlikte değiştirilen geçici 6. maddesinin on üçüncü fıkrası "09.10.1956 ile 04.11.1983 tarihlerini kapsayan dönemde oluşan mağduriyetlerin giderilmesi amacıyla getirilen ve malikler aleyhine bir takım hükümler içeren bu istisnai düzenlemenin 04.11.1983 tarihinden sonraki dönem içinde uygulanmasının hukuk güvenliğini zedeleyeceği" gerekçesiyle Anayasanın 2 ve 35. maddelerine aykırı bulunarak iptal edilmiştir.
+Bu durumda; 04.11.1983 tarihinden sonraki döneme ilişkin el atmada nispi vekalet ücretine hükmedilmesi gerektiğinden,
+Mahkeme kararının açıklanan nedenlerle davacı idare vekilinin temyiz itirazları doğrultusunda BOZULMASINA, davacı idareden peşin alınan karar düzeltme harcının istenildiğinde iadesine, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 23/03/2017 gününde oybirliğiyle karar verildi.
