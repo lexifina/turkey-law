@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/1343 E. , 2017/2441 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+Uyuşmazlığın, 01.07.1998-31.07.2006 tarihleri arasında 5434 sayılı Kanun kapsamında emekli sandığının yaptığı yersiz ödemelerin tahsiline ilişkin olduğu, davada 5510 sayılı Kanunun uygulama yeri bulunmadığı gibi, uyuşmazlığın 5510 sayılı Kanunun uygulanmasından kaynaklandığını ortaya koyacak yasada başka bir hüküm de mevcut değildir. Aksine, sebepsiz zenginleşmeden kaynaklanan bu davanın yasal dayanağı Borçlar Kanununun maddeleri olduğu, davanın genel görevli asliye hukuk mahkemesinde görülmesi ve Yargıtay Hukuk ve Ceza Daireleri İş Bölümü Üçüncü Hukuk Dairesi Başlılıklı 1. maddesinde “Kararı veren mahkemenin sıfatına, nitelendirmesine ve sözleşme ilişkisi bulunup bulunmadığına bakılmaksızın, geçersiz sözleşmeden kaynaklanan (sebepsiz zenginleşmeden)” kaynaklı davalarda görevli olduğu belirtildiğinden, konunun sebepsiz zenginleşme hükümlerini ilgilendirdiğinden, dosyanın 3. Hukuk Dairesinin görev dahilinde bulunduğu anlaşılmakta olup, dosyanın 3. Hukuk Dairesine GÖNDERİLMESİNE, 23.03.2017 gününde oybirliğiyle karar verildi.
