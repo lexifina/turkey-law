@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2016/13859 E. , 2017/2306 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+
+K A R A R
+
+Davalı şirketin ortağı olduğunu beyan eden ...'ın davalı şirket ile davalı şirketin devredildiğini beyan ettiği ...'nin hangi Ticaret Sicil Müdürlüğünde kayıtlı olduğuna dair beyanını alıp buna ilişkin olarak elinde bulunan belgeleri mahkemeye sunmasını sağlamak, elde edilen bilgilere göre ilgili Ticaret Sicil Müdürlüğünden davalı ....'ye devredilip devredilmediğini, şirketlerin güncel durumlarını ve Ticaret Sicilinde kayıtlı adreslerini sormak, davalı şirketin faal olduğunun anlaşılması halinde gerekçeli kararı Ticaret Sicilinde kayıtlı adrese yöntemince tebliğ etmek, bila tebliğ dönmesi halinde Tebligat Kanununun 35. maddesine göre tebliğ yapılmasını sağlamak, şirketin ...'ye devredildiğinin ve ...'nin faal olduğunun anlaşılması halinde ise gerekçeli kararı şirketin Ticaret Sicilinde kayıtlı adresine yöntemince tebliğ etmek, bila tebliğ dönmesi halinde Tebligat Kanununun 35. maddesine göre tebliğ yapılmasını sağlamak, ...'nin tasfiye halinde olduğunun belirlenmesi halinde gerekçeli kararı yöntemince tasfiye memurluğuna tebliğ etmek, söz konusu şirket terkin edilmiş ise şirketin ihyasının sağlanması için davacıya uygun süre vererek gerekçeli kararı adı geçen şirkete yöntemince tebliğ edip temyiz süresi geçtikten sonra ve gerektiğinde H.U.M.K'nın 432. maddesindeki prosedür işletildikten sonra,
+Davacının hizmet döküm cetveli Kurumdan getirtilerek dosya arasına alındıktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 23/03/2017 gününde oybirliğiyle karar verildi.
