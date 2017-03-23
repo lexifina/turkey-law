@@ -1,0 +1,21 @@
+22. Hukuk Dairesi 2016/32896 E. , 2017/5852 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Y A R G I T A Y K A R A R I
+
+5521 sayılı İş Mahkemeleri Kanunu'nun .... maddesine göre iş mahkemesinden verilen kararlar tefhim veya tebliğ tarihinden itibaren ... gün içinde temyiz olunabilir. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici .... maddesinin .... fıkrasında; “Bölge adliye mahkemelerinin, 26.09.2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici ... nci maddesi uyarınca Resmî Gazete’de ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanunun temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunur.” .... fıkrasında ise; "Bölge adliye mahkemelerinin göreve başlama tarihinden önce aleyhine temyiz yoluna başvurulmuş olan kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanun'un 26/09/2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454 üncü madde hükümlerinin uygulanmasına devam olunur." denmiştir.
+6100 sayılı Kanun'un hükmü düzenleyen 294. maddesinde de;
+(...)Mahkeme, usule veya esasa ilişkin bir nihai kararla davayı sona erdirir. Yargılama sonunda uyuşmazlığın esası hakkında verilen nihai karar, hükümdür.
+(...)Hüküm, yargılamanın sona erdiği duruşmada verilir ve tefhim olunur.
+(...)Hükmün tefhimi, her hâlde hüküm sonucunun duruşma tutanağına geçirilerek okunması suretiyle olur.
+(...)Zorunlu nedenlerle sadece hüküm sonucunun tefhim edildiği hâllerde, gerekçeli kararın tefhim tarihinden başlayarak bir ay içinde yazılması gerekir.
+(...)Hükmün tefhimini, duruşmada bulunanlar ayakta dinler.
+(...)Hükme ilişkin hususlar, niteliğine aykırı düşmedikçe, usule ilişkin nihai kararlar hakkında da uygulanır." denmiştir.
+Yukarıda yazılı kanun hükümleri kapsamında, mahkemece duruşmada tefhim edilen hüküm gerekçe taşımayıp sadece hüküm sonucunu (kısa kararı) içeriyorsa gerekçeli kararın her halükarda davanın taraflarına (taraflar kendilerini vekille temsil ettiriyorlar ise vekillerine) tebliğ edilmesi gerekmektedir. Bir başka anlatımla, sadece hüküm sonucunun (kısa kararın) tefhim edildiği durumlarda, taraflar (ya da vekilleri) duruşmada hazır olsalar dahi gerekçeli kararın taraflara veya vekillerine tebliğ edilmesi gerekir.
+Somut olay açısından yapılan tespit ve değerlendirmede, davalı ... Nak. Haf. .... Oto. Taah. Tic. San. Ltd. Şti. adına Avukat ... ... tarafından vekaletname ve cevap dilekçesi sunulduğu halde gerekçeli kararın davalı şirketin avukatına değil şirkete tebliğ edildiği ve vekil varken asıla yapılan tebligatın usulsüz olduğu anlaşılmaktadır.
+Bu sebeple;
+...-Gerekçeli kararın davalı ... Nak. Haf. .... Oto. Taah. Tic. San. Ltd. Şti. vekiline tebliği ile buna ilişkin evrakın dosya içine alınması ve temyiz süresinin beklenmesi,
+...-Davalı tarafın da hükmü temyiz etmesi halinde, temyiz dilekçesinin hukuki dinlenilme hakkının sağlanması açısından karşı tarafa tebliğ edilmesi ve bu şekilde temyiz ve tebliğe ilişkin usuli işlemler tamamlanarak tekrar Dairemize gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, ....03.2017 gününde oybirliğiyle karar verildi.
