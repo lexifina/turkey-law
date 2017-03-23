@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/31335 E. , 2017/4310 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu şirket hakkında bonoya dayalı olarak kambiyo senetlerine özgü haciz yolu ile başlatılan icra takibinde, ödeme emrinin tebliği üzerine, borçlunun yasal süre içerisinde icra mahkemesine başvurusunda, senetteki imzanın şirket temsilcisine ait olmadığını, senedi şirket yetkilisi gibi imzalayan kişinin de şirketi temsilen bono düzenleme yetkisi olmadığını ileri sürerek borca itiraz ettiği, mahkemece davanın kabulü ile İİK’nun 170/a maddesi gereğince takibin iptaline, tazminat ve para cezası talebinin reddine karar verildiği, mahkeme kararının borçlu tarafından temyiz edildiği görülmektedir.
+Borçlu şirketin icra mahkemesi'ne başvurusu, İİK'nun 169. maddesi uyarınca borca itiraz niteliğinde olup, borca itirazın kabulü halinde, İİK'nun 169/a-5. maddesi uyarınca borçlu hakkındaki takibin durdurulmasına karar verilmesi gerekirken, takibin iptali yönünde hüküm tesisi tesisi isabetsiz ise de, temyiz edenin sıfatına göre bu husus bozma nedeni yapılmamıştır.
+Ancak sair temyiz itirazları yerinde değil ise de;
+İİK'nun 169/a-6. maddesinde, borçlunun itirazının kabulü halinde, kötü niyeti veya ağır kusuru bulunduğu takdirde, alacaklının, alacağın %20'sinden aşağı olmamak üzere tazminata mahkum edileceği belirtilmiştir.
+O halde mahkemece, İİK’nun 169/a-6. maddesi uyarınca; alacaklının takip konusu asıl alacağın %20'sinden aşağı olmamak üzere tazminat ile sorumlu tutulmasına karar verilmesi gerekirken, yanılgılı değerlendirmeyle, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 23.03.2017 gününde oybirliğiyle karar verildi.
