@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/12536 E. , 2017/4456 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından, idari para cezasının sulh ceza hakimliği değişik iş kararı ile iptali üzerine, ödenen paranın iadesi nedenine dayalı olarak genel haciz yoluyla başlatılan takibe karşı borçlunun, sulh ceza hakimliği değişik iş kararının kesinleşmediğini ve takipte talep edilen alacak miktarının fazla olduğunu belirterek takibin iptali istemi ile icra mahkemesine başvurduğu, mahkemece, takibin iptaline karar verildiği anlaşılmaktadır.
+İİK'nun 62/1. maddesinde; "İtiraz etmek isteyen borçlu, itirazını, ödeme emrinin tebliği tarihinden itibaren yedi gün içinde dilekçe ile veya sözlü olarak icra dairesine bildirmeye mecburdur. İtiraz, takibi yapan icra dairesinden başka bir icra dairesine yapıldığı takdirde bu daire gereken masrafı itirazla birlikte alarak itirazı derhal yetkili icra dairesine gönderir; alınmayan masraftan memur şahsen sorumlu olur" hükmüne yer verilmiştir.
+Somut olayda; borçlunun ileri sürdüğü hususlar genel haciz yolu ile takipte itiraz niteliğinde olup, İİK'nun 62/1. maddesi uyarınca bu itirazın ödeme emrinin tebliğ tarihinden itibaren yedi gün içinde icra müdürlüğüne yapılması gerekir. İcra müdürlüğü yerine icra mahkemesine yapılan itiraz fuzuli olup, hukuki sonuç doğurmaz.
+O halde mahkemece, takip şekli itibariyle borçlunun isteminin reddine karar verilmesi gerekirken, yazılı gerekçe ile takibin iptali yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 23.03.2017 gününde oybirliğiyle karar verildi.
