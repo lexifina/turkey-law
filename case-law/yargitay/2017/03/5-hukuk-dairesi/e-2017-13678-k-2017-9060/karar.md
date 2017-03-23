@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2017/13678 E. , 2017/9060 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki zararın tazmini davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davacılar vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, zararın tazmini istemine ilişkindir.
+Mahkemece davanın reddine karar verilmiş, hüküm davacılar vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, davanın reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacılar temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün ONANMASINA, 23/03/2017 gününde oybirliğiyle karar verildi.
