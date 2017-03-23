@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2017/1261 E. , 2017/2434 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, bozmaya uyularak ilamında belirtildiği şekilde davanın açılmamış sayılmasına karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Hizmet tespiti davalarında Kurumun feri müdahilliğine ilişkin hükmün geçmişe yürütüleceği yönündeki düzenlemenin kanun koyucu tarafından benimsenmemiş olması, HMK. 66 maddesi ayrıca ve özellikle 447/2 nci maddesinde, mevzuatta, yürürlükten kaldırılan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununa yapılan yollamaların, Hukuk Muhakemeleri Kanununun bu hükümlerin karşılığını oluşturan maddelerine yapılmış sayılacağı, 448. madde kapsamında, Kurum bakımından taraf oluşumu gerçekleştiğinden tamamlanmamış işlemden söz edilemeyeceğinin de belirgin bulunması karşısında 5521 sayılı Kanunun 7. maddesine eklenen 4. fıkranın 11.09.2014 tarihinden önce açılan davalarda uygulanamayacağı açıktır. Bu bağlamda Mahkemece, davanın açılmamış sayılmasına karar verilmesi ve temyiz eden davalı Kurum kendisini vekil ile temsil ettirdiği nazara alınarak lehine vekalet ücretine hükmedilmesi gerekirken yazılı şekilde hüküm kurulması hatalı olup bozma nedenidir.
+Ne var ki; bu aykırılıkların giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının sonuna (4). fıkra olarak “Davalı Kurum vekil ile temsil olunduğundan hüküm tarihinde yürürlükte bulunan avukatlık asgari ücret tarifesi gereğince 1.200,00.-TL maktu vekalet ücretinin davacıdan alınarak davalı Kuruma verilmesine” cümlesinin yazılarak, hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 23.03.2017 gününde oybirliğiyle karar verildi.
