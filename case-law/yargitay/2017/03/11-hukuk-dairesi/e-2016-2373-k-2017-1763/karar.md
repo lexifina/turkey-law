@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2016/2373 E. , 2017/1763 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 4. Asliye Ticaret Mahkemesi'nce verilen 08/11/2012 gün ve 2011/96-2012/246 sayılı kararı onayan Daire'nin 18/04/2014 gün ve 2013/672-2014/7676 sayılı kararı aleyhinde davalı banka ve borcu üstlenen ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin ...bank AŞ’nin ... Şubesi’ne 23.11.1999 tarihinde 53.500 USD yatırdığını, parasını çekmek istediğinde paranın off-shore bankasına havale edildiğinin söylendiğini, kendisinin bu yönde talimatı bulunmadığını ileri sürerek, 53.500 USD mevduat alacağının davalı bankadan hükmen tahsiline, alacağa paranın bankaya yattığı tarihten vade sonuna kadar % 23 akdi faiz, vade sonundan fiili ödeme tarihine kadar ise 3095 sayılı Kanun’un 2/son maddesi gereğince % 23 akdi faizden az olmamak üzere temerrüt faizi yürütülmesine karar verilmesi talep ve dava etmiştir.
+Davalı vekili, müvekkili ile ... Off Shore Bank Ltd’nin ayrı tüzel kişilikler olduğunu, müvekkiline husumet düşmeyeceğini, müvekkili bankanın davacının talebi doğrultusunda sadece havale talimatını gerçekleştirdiğini, hesap cüzdanına karşı çıkmadığını, istemin zamanaşımına uğradığını, diğer iddiaların da yerinde olmadığını savunarak, davanın reddini istemiştir.
+Feri müdahil vekili, davanın reddini istemiştir.
+Mahkemece, davanın kabulüne dair verilen karar davalı banka ve borcu üstlenen ... vekili ile feri müdahil ...vekilinin temyizi üzerine Dairemizin 2013/672 Esas 2014/7676 Karar sayılı ilamı ile onanmıştır.
+Bu kez davalı banka ve borcu üstlenen ... vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı banka ve borcu üstlenen ... vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı banka ve borcu üstlenen ... vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalı bankaya iadesine, 23/03/2017 tarihinde oybirliğiyle karar verildi.
