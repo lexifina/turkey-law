@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/13457 E. , 2017/2461 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av.... ile ... adına Av.... arasındaki dava hakkında ... İş Mahkemesi'nden verilen 11.02.2016 günlü ve 2015/566 E. 2016/59 K. sayılı hükmün davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü:
+Dosya kapsamında, davacı kurum vekilinin 27.11.2015 tarihli dilekçe ile, davalı tarafından açılan kurum işleminin iptaline ilişkin dava sonucu gereği davadan feragat ettiklerini belirttiği,dilekçe ekinde kurumca verilen feragat yetkisinin bulunmadığı anlaşılmıştır. Dilekçede belirtilen kurum işleminin iptali dosyasının ve kurumca davacı vekiline verilen feragat yetkisi celp edildikten sonra yeniden dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 23.03.2017 gününde oy birliğiyle karar verildi.
