@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2017/1532 E. , 2017/3602 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı bankadan tüketici kredileri kullandığını, davalı banka tarafından komisyon ve dosya masrafı altında haksız kesintiler yapıldığını tahsili için yapılan takibe de haksız itiraz edildiğini ileri sürerek, itirazın iptali ile % 20 tazminata karar verilmesini istemiştir.
+Davalı, yapılan kesintinin sözleşmeye ve yasal mevzuata uygun olduğunu savunarak davanın reddini dilemiştir.
+Mahkemece, itirazın iptaline ,fazla isteğin reddine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Dava, davalı bankadan kullanılan kredi kapsamında tahsil edilen haksız kesintilerin iadesine ilişkindir. Mahkemece davanın kabulüne karar verilmiş ise de; davalı temyiz dilekçesinde, davacıya 6.200 TL.nin 3.1.2013 tarihinde iade edildiğini belirterek buna ilişkin makbuz ibraz etmiştir. Davalının temyizde ileri sürüp fotokopisini sunduğu belge ödeme def'i niteliğinde olup her zaman ileri sürülmesi mümkündür. Hal böyle olunca davalı tarafından ibraz edilen 6.200,00 TL’nin davacıya iade edildiğine dair belge üzerinde durularak buna ilişkin taraf delilleri sorulup alınarak ve gerekirse bu hususta bilirkişi incelemesi yapılarak hâsıl olacak sonuca uygun karar verilmesi gerekir. Mahkemece yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, ikinci bentte açıklanan nedenle temyiz olunan kararın davalı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 23/03/2017 gününde oybirliğiyle karar verildi.
