@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2017/132 E. , 2017/3401 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dairemizin 19/03/2014 gün ve 36338 - 7424 sayılı bozma kararına karşı mahkemesince direnme kararı verilmesi üzere dosyanın gönderildiği Yüksek Ceza Genel Kurulunun 14/12/2016 gün ve 253 – 2140 sayılı gönderme kararı ile dosyanın dairemize gönderilmesi üzerine 5271 sayılı CMK’nın 6763 sayılı Kanun ile değişik 307. maddenin 3. fıkrası uyarınca yapılan inceleme sonucu her ne kadar mahkemesince direnme kararı verildiği belirtilmiş ise de, direnme kararında bozmadan önce verilen kararda yer verilmeyen yeni gerekçeler gösterildiği ve bu itibarla mahkemenin verdiği kararın direnme kararı olmayıp bozmaya uyularak verilmiş bir karar olduğu belirlenerek yapılan incelemede;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+02/07/2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazete'de yayımlanan ve 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, katılan kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, katılan kurumun uğradığı gerçek zararın, vergisiz ve cezasız olarak normal tarifeye göre bilirkişi tarafından 35 TL olarak hesaplandığının anlaşılması karşısında; mahkemece ödeme için makul bir süre de belirlenerek sanığa “katılan kurumun bilirkişi tarafından belirlenen zararını verilen süre içerisinde gidermesi halinde 6352 sayılı Kanun'un geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunulduktan sonra sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden, eksik inceleme sonucu yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, 23/03/2017 tarihinde oybirliğiyle karar verildi.
