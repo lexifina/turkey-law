@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2017/1200 E. , 2017/4131 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Vesayet
+
+K A R A R
+
+Kısıtlanması istenilen ...'a vasi atanmasına ilişkin görülen davada, mahkemece davacı ... Tokaloğlu vasi olarak atanmış, hüküm davacı ... vekili tarafından defter tutma, belli aralıklarla hesap verme, maaş çekimi için yetki verilmesi konularına ilişkin olarak temyiz edilmiştir.
+Türk Medeni Kanunu'nun 396. maddesinde, vesayet organlarının vesayet daireleri ile vasi ve kayyımlar, 397. maddesinde de kamu vesayetinin vesayet makamı ve denetim makamından oluşan vesayet daireleri tarafından yürütüleceği, vesayet makamının sulh hukuk mahkemesi, denetim makamı ise asliye hukuk mahkemesi olduğu hükme bağlanmış olup; kanun koyucu kamu vesayetinde vesayet organı vasiler ile vesayet daireleri sulh ve asliye mahkemesi arasında 461. maddede bir hiyerarşi kurarak, vesayet makamı sulh hukuk mahkemesinin vasinin eylem ve işlemlerine karşı, denetim makamı asliye hukuk mahkemesinin de sulh hukuk mahkemesinin kararlarına karşı şikayet ve itiraz merci olduğu belirlenmiş; 488. maddesinde ise, ilgililerin vesayet makamının vesayetin idaresiyle ilgili olarak aldığı kararlara karşı tebliğinden itibaren on gün içinde itiraz edebileceği, denetim makamının gerektiğinde duruşma da yaparak bu itirazı kesin olarak karara bağlayacağı, bu bakımdan vesayet makamının vesayetin idaresiyle ilgili olarak verdiği kararların temyizi kabil kararlardan olmadığı, temyiz talebinin vesayetin idaresine yönelik olduğu, açıklanan bu hukuki düzenlemelere göre; temyiz dilekçesinin denetim makamı olan asliye hukuk mahkemesine gönderilmesi ve denetim makamınca TMK 488. maddesi gereğince bu konuda kesin bir karar verilmek üzere dosyanın Mahkemesi'ne İADESİNE, 23.03.2017 gününde oybirliğiyle karar verildi.
