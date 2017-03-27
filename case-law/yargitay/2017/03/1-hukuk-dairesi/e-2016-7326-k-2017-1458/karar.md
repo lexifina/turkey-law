@@ -1,0 +1,20 @@
+1. Hukuk Dairesi 2016/7326 E. , 2017/1458 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen tapu iptal ve tescil davası sonunda, yerel mahkemece davanın reddine ilişkin olarak verilen karar davacı tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi ...'in raporu okundu, açıklamaları dinlendi, davacı vekilinin duruşmalı temyiz isteği değer yönünden reddedildi. Gereği görüşülüp düşünüldü;
+
+-KARAR-
+
+Dava; muris muvazaası hukuksal nedenine dayalı tapu iptali ve tescil, olmadığı takdirde tenkis isteklerine ilişkindir.
+Davacı, mirasbırakanı ...'nın maliki olduğu 184, 186, 217 ve 2388 parsel sayılı taşınmazlarını tek oğlu olan davalıya ölünceye kadar bakıp gözetmek şartı ile devrettiği, ancak asıl amacının kız çocuklarından mal kaçırmak olduğunu ileri sürerek davalı adına olan tapu kayıtlarının iptali ile payı oranında adına tescilini, olmadığı takdirde saklı payı oranında tenkisini istemiştir.
+Davalı, ölünceye kadar bakım sözleşmesine uygun olarak mirasbırakana baktığını ileri sürerek davanın reddini savunmuştur.
+Mahkemece, iddianın ispatlanamadığı gerekçesiyle davanın reddine karar verilmiştir.
+6098 sayılı Türk Borçlar Kanununun (TBK) m. 611. maddesine göre ölünceye kadar bakıp gözetme sözleşmesi, taraflarına karşılıklı hak ve borçlar yükleyen bir akittir. (818 s. Borçlar Kanununun (BK) m. 511). Başka bir anlatımla ivazlı sözleşme türlerindendir. Bu sözleşme ile bakım alacaklısı, sözleşme konusu malın mülkiyetini bakım borçlusuna geçirme; bakım borçlusu da bakım alacaklısına yasanın öngördüğü anlamda ölünceye kadar bakıp gözetme yükümlülüğü altına girer. (TBK m. 614 (BK) m. 514)).
+Hemen belirtmek gerekir ki, bakıp gözetme koşulu ile yapılan temliki işlemin geçerliliği için sözleşmenin düzenlendiği tarihte bakım alacaklısının özel bakım gereksinimi içerisinde bulunması zorunlu değildir. Bu gereksinmenin sözleşmeden sonra doğması ya da alacaklının ölümüne kadar çok kısa bir süre sürmüş bulunması da sözleşmenin geçerliliğine etkili olamaz.
+Kural olarak, bu tür sözleşmeye dayalı bir temlikin de muvazaa ile illetli olduğunun ileri sürülmesi her zaman mümkündür. En sade anlatımla muvazaa, irade ile beyan arasında kasten yaratılan aykırılık olarak tanımlanabilir.
+Böyle bir iddia karşısında, asıl olan tarafların akitteki gerçek ve müşterek amaçlarının saptanmasıdır. (TBK m. 19 (BK m. 18)). Şayet bakım alacaklısının temliki işlemde bakıp gözetilme koşulunun değil de, bir başka amacı gerçekleştirme iradesini taşıdığı belirlenirse (örneğin mirasçılarından mal kaçırma düşüncesinde ise), bu takdirde akdin ivazlı (bedel karşılığı) olduğundan söz edilemez; akitte bağış amacının üstün tutulduğu sonucuna varılır. Bu halde de Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 1.4.1974 gün ve 1/2 sayılı İçtihadı Birleştirme Kararı olayda, uygulama yeri bulur.
+Miras bırakanın, ölünceye kadar bakıp gözetme karşılığı yaptığı temlikin muvazaa ile illetli olup olmadığının belirlenebilmesi içinde, sözleşme tarihinde murisin yaşı, fiziki ve genel sağlık durumu, aile koşulları ve ilişkileri, elinde bulunan mal varlığının miktarı, temlik edilen malın, tüm mamelekine oranı, bunun makul karşılanabilecek bir sınırda kalıp kalmadığı gibi bilgi ve olguların göz önünde tutulması gerekir.
+Dosya içeriği ve toplanan deliller ile mirasbırakanın gelir durumu, sosyal güvencesi ve temlik sırasında davacı ile aralarının açık olması hususları değerlendirildiğinde mirasbırakanın tüm malvarlığını tek oğlu olan davalıya bedelsiz ve muvazaalı olarak devrettiği anlaşılmaktadır.
+Hal böyle olunca, yukarıda açıklanan ilkeler ile saptanan olgular birlikte değerlendirildiğinde davanın kabulüne karar verilmesi gerekirken red kararı verilmesi doğru değildir.
+Davacının bu yönlere değinen temyiz itirazları yerindedir. Kabulüyle, hükmün açıklanan nedenlerle (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 27.03.2017 tarihinde oybirliğiyle karar verildi.
