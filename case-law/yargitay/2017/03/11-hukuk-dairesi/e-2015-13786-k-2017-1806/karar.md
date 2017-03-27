@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2015/13786 E. , 2017/1806 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... 5. Asliye Ticaret Mahkemesi’nce verilen 17/06/2015 gün ve 2015/446-2015/479 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin davalı şirketin ortağı olduğunu, davalı şirkete pek çok kere keşide ettiği ihtarnamelerle çeşitli konularda bilgi talep ettiğini, davalı şirketin bunların hiçbirine olumlu yanıt vermediğini ileri sürerek davalı şirketin bağlı şirketlerle olan tüm ilişkilerinin dayanaklarını belgelerini ve yazışma ödeme belgelerini incelemek ve örnek almak için 2013 ve 2014 yılı ile 2015 yılı ilk üç aylık dönem için detaylı mizanlarının mali müşavir aracılığıyla incelenmek üzere azlığa izin verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, tüm dosya kapsamına göre, şirket yönetiminin pay sahiplerinin bilgi alma ve inceleme hakkını haksız yere engelleyemeyeceği, TTK’nın 437. maddesi uyarınca davacı talebinin yerinde olduğu gerekçesiyle davanın kısmen kabulü ile son genel kurul tarihi olan 21.04.2015 tarihinde geriye doğru bir yıllık süreye ilişkin davalı şirketin ve bu şirketin diğer bağlı şirketlerle olan ticari ilişki kapsamında defter kayıt ve belgelerinin resen seçilen mali müşavir aracılığı ile şirket merkezinde incelenmesi ve davacının bilgi alma ve inceleme yapmasına izin verilmesine kesin olarak karar verilmiş, işbu karara karşı davalı vekilinin tavzih talebi ise 08.09.2015 tarihli tavzih kararı ile reddedilmiştir.
+Tavzih kararını, davalı vekili temyiz etmiştir.
+Dava, 6102 sayılı TTK'nın 437. maddesine dayanan ortağın bilgi alma ve inceleme hakkının kullanılması hususunda izin verilmesi istemine ilişkin olup, mahkemece, yazılı şekilde davanın kısmen kabulüne karar verilmiştir. TTK'nın 437. maddesi uyarınca mahkemece verilen kararlar kesin nitelikte olduğundan bu karara ilişkin tavzih talebine yönelik mahkemece verilen tavzih kararının da temyiz kabiliyeti bulunmamaktadır.
+HUMK 432/4 madde ve fıkrası ile 01.06.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca temyizi kabil olmayan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, Yargıtay tarafından da bir karar verilebileceği öngörüldüğünden, davalı vekilinin HUMK 432/4'üncü maddesi uyarınca temyiz isteminin reddine karar verilmesi gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle, davalı vekilinin tavzih kararına yönelik temyiz isteminin hüküm tarihinde yürürlükte bulunan HUMK 432/4'üncü maddesi uyarınca REDDİNE, ödediği peşin temyiz harcın isteği halinde temyiz edene iadesine, 27/03/2017 tarihinde oybirliğiyle karar verildi.
