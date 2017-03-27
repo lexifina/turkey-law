@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/41 E. , 2017/1180 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; ... 18. Asliye Ceza Mahkemesiyle Gaziosmanpaşa 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziosmanpaşa 11. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 18. Asliye Ceza Mahkemesinin 06/09/2016 gün ve 2016/714 E. 2016/525 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/03/2017 tarihinde oybirliğiyle karar verildi.
