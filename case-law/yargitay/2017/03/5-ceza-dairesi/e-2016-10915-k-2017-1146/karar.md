@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2016/10915 E. , 2017/1146 K.
+
+"İçtihat Metni"Görevi kötüye kullanma ve edimin ifasına fesat karıştırma suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Maçka Asliye Ceza Mahkemesiyle Trabzon 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Maçka Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Trabzon 1. Ağır Ceza Mahkemesinin 29/01/2016 gün ve 2016/29 E. 2016/17 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/03/2017 tarihinde oybirliğiyle karar verildi.
