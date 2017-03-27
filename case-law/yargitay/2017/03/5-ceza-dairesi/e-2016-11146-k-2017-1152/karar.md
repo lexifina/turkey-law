@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2016/11146 E. , 2017/1152 K.
+
+"İçtihat Metni"Resmi belgeyi yok etme, görevi kötüye kullanma ve 1163 sayılı Kanuna aykırılık suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Silifke Ağır Ceza Mahkemesiyle Anamur 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Silifke Ağır Ceza Mahkemesinin itiraz üzerine verdiği 15/06/2016 gün ve 2016/718 Değişik İş sayılı kararın zımmi görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, Silifke Ağır Ceza Mahkemesi kararındaki gerekçeye ve CMK'nın 225. maddesi içeriğine göre, yerinde görülmeyen Anamur 3. Asliye Ceza Mahkemesinin 30/03/2016 gün ve 2015/12 E. 2016/184 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/03/2017 tarihinde oybirliğiyle karar verildi.
