@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2015/16541 E. , 2017/2404 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın kısmen kabulü ile 1.714,00-TL TL maddi, 2.550,00-TL manevi tazminatın davalı hazineden alınarak davacıya verilmesine
+
+Tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Mahkeme hükmünün davacı vekiline 04.09.2014 tarihinde tefhim edildiği ancak davacı vekili hükmü süresinde temyiz etmemekle birlikte, davalı tarafın temyiz dilekçesinin kendisine tebliğinden itibaren süresi içinde verdiği dilekçesinde hükme ilişkin itirazlarını bildirerek, Hukuk Usulü Muhakemeleri Kanunu hükümlerine uygun olarak katılma yoluyla temyiz isteğinde bulunduğu bu suretle davacı vekilinin temyiz isteminin süresinde yapıldığı kabul edilerek yapılan incelemede,
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekili ve davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+1- Geliri ve tutuklu kaldığı döneme ilişkin kazanç kaybı miktarı konusunda itibar edilebilecek herhangi bir belge ibraz edemeyen davacının tutuklu kaldığı döneme ilişkin olarak Çalışma ve Sosyal Güvenlik Bakanlığınca belirlenen net asgari ücret miktarları üzerinden hesaplanacak 1.910,91 TL’nin maddi tazminat olarak ödenmesine karar verilmesi gerekirken, bilirkişi raporunda tutukluluk dönemlerine ilişkin net asgari ücret miktarlarının daha düşük belirlenmesi sonucu hesaplanan miktarın hükme esas alınması suretiyle maddi tazminatın eksik tayini,
+2- Nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve tazminat davasının kesinleşeceği tarihe kadar faizi ile birlikte elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda düşük manevi tazminata hükmolunması,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 27/03/2017 tarihinde oybirliğiyle karar verildi.
