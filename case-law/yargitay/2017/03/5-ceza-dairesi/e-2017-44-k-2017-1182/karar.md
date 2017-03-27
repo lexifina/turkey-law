@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/44 E. , 2017/1182 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; ... 8. Asliye Ceza Mahkemesiyle Afşin 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Afşin 1. Asliye Ceza Mahkemesinin 06/04/2016 gün ve 2016/170-281 sayılı kararı ile ... Asliye Ceza Mahkemesinin yetkili ve görevli olduğunun belirtildiği, ancak ... 8. Asliye Ceza Mahkemesi tarafından verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarlı henüz ortada çözümü gereken bir yetki ihtilafı doğmadığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/03/2017 tarihinde oybirliğiyle karar verildi.
