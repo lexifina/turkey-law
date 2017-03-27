@@ -1,0 +1,9 @@
+17. Hukuk Dairesi 2014/19144 E. , 2017/3204 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+-K A R A R-
+
+Davalı ...'e gerekçeli kararın mernis adresi olmayan ve yargılama boyunca tüm tebligatlarının aynı konutta yakına teslim şeklinde yapıldığı adres olan "... .../..." adresine .../06/2014 tarihinde tebliğ edildiği, davalının mahkeme ilamının tebliğden önce temyiz dilekçesi sunduğu ancak, davalının temyiz sırasında temyiz harcını maktu olarak yatırdığı, dosyanın temyiz karar harcı yönünden nisbi harca tabi olduğu, davalı tarafça yatırılması gereken nisbi harcın ve posta giderlerinin yatırılmadığı, bu hususta bakiye harç ve masrafların yatırılması için davalı adına muhtıra çıkarıldığı, ilgili muhtıranın temyiz dilekçesinde bildirdiği "... .... ... ... ... Cad. No:... ....Apt. Kat:... No:... .../..." olan mernis adresine değil de ailesinin yaşadığı "... .../..." adresine 09.05.2014 tarihinde annesine tebliğ edildiği, bunun üzerine gerekli harç ve masrafların yatırılmadığı gerekçesi ile temyiz edilmemiş sayılmasına dair ek karar ile temyiz talebinin reddine karar verildiği anlaşılmaktadır.
+Dosyanın incelenmesinde, davalı ...'ün tebligatların gerekçeli karar tebliğinden önce sunduğu temyiz dilekçesinde bildirdiği mernis adresi olan ... Mah. ... ... .... Cad. No:... ... Apt. Kat:... No:... .../... adresine yapılmasını talep ettiği, mahkemece gerekçeli kararın, temyiz harç ve masraflarının
+tamamlanmasına ilişkin muhtıranın ve temyiz edilmemiş sayılmasına ilişkin ek kararın davalının bildirdiği yeni adrese tebliğ yapılamaması sebebi ile davalının gerekçeli karar, muhtıra ve ek karardan haberdar olamadığı anlaşılmış olup adı geçen davalının bildirdiği adresine gerekçeli kararın, muhtıra ve ek kararın usulüne uygun şekilde tebliği ile temyiz süresinin beklenilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE .../03/2017 tarihinde oybirliğiyle karar verildi.
