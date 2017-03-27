@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/6575 E. , 2017/1888 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 960 parsel sayılı 5.970,56 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı yazılarak kayalık, çalılık vasfıyla Hazine adına, 961 parsel sayılı 105,59 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı yazılarak hali arazi vasfıyla Hazine adına tespit edilmişlerdir. Davacı ..., taşınmazların kendi fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 960 ve 961 parsellerin tespit gibi tapuya tesciline, 960 parsel sayılı taşınmaz üzerinde bulunan 2 ve 4 yaşlarındaki 11 adet zeytin, 2 adet badem ağacının muhtesat olarak tapu kütüğünün beyanlar hanesinde davacı adına gösterilmesine karar verilmiş; hüküm, davacı ... ve davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına,
+27.03.2017 gününde oybirliği ile karar verildi.
