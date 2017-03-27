@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2016/13597 E. , 2017/4578 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Şikayetçi borçlu gerek şikayet dilekçesinde gerekse icra müdürlüğüne sunduğu itiraz dilekçesinde takipten ve ödeme emri tebliğinin usulsüzlüğünden 01/11/2015 tarihinde haberdar olduğunu bildirdiğine göre, mahkemece tebliğ tarihinin 01/11/2015 olarak düzeltilmesine karar verilmesi gerekirken 05/11/2015 olarak düzeltilmesine hükmolunması isabetsiz olup kararın belirtilen nedenle bozulması gerekir ise de, bu yanlışlığın düzeltilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... 1. İcra Hukuk Mahkemesi’nin 13.11.2015 tarih ve 2015/793 E.-2015/801 K. sayılı kararının hüküm bölümünün birinci paragrafında bulunan: "... öğrenme tarihinin beyan edilen 05/11/2015 tarihi olduğuna ...” şeklindeki kısımda yer alan "05/11/2015" tarihinin karar metninden çıkartılmasına, yerine "01/11/2015" tarihinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 27/03/2017 gününde oybirliğiyle karar verildi.
