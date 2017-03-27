@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2017/1511 E. , 2017/3450 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın aşamalardaki savunmasında, bahse konu işyerinde %2'lik hissenin sahibi olduğunu, ancak bu hissesini de ...isimli kişiye devrettiğini, şirketin işleticisi ve bütün sorumluluk sahibinin ...olduğunu, suç tarihinde işyerini devrettiğini belirtmiş olması karşısında, suça konu sayacın bulunduğu işyerinin tutanak tarihinde kim tarafından işletildiğinin ve sanığın savunmalarının doğruluğunun tespiti bakımından ...isimli kişinin varlığının tespiti halinde tanık sıfatıyla beyanının alınarak, gerekirse bu kişi veya sorumluluğun başka birisine ait olduğunun tespiti halinde, o kişi ya da kişiler hakkında suç duyurusunda bulunularak, haklarında kamu davası açıldığı takdirde bu dava ile birleştirilerek, tutanak tarihinde söz konusu işyerinin kimin idari sorumluluğunda olduğu ve sanığın işyeri ile olan ilişkisi kolluk marifetiyle ve ilgili vergi ve işyeri sorumlusunu tespite yarar tüm evraklar araştırılıp, bu nedenle kaçak elektrik tutanağında belirtilen eylemden kimin sorumlu olduğu kesin olarak belirlendikten sonra sanığın işyeri sorumlusu olduğunun tespiti halinde; işyerinin ne zaman faaliyete başladığı kesin olarak belirlenerek ve bilirkişiden bu süreden itibaren kaçak elektrik tespit tutanağı tarihine kadarki endekste yazılı değerin kurulu güçle uyumlu olup olmadığına ilişkin yeniden rapor alındıktan sonra, sanığın hukuki durumunun tayin ve tespiti gerekirken yetersiz bilirkişi raporuna dayanılarak ve eksik araştırma ile yazılı şekilde beraat kararı verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, 27/03/2017 gününde oybirliğiyle karar verildi.
