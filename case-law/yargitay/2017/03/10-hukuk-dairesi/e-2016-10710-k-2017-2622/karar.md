@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/10710 E. , 2017/2622 K.
+
+"İçtihat Metni"... adına Av. ... ... ile 1-... adına Av. ... 2-.... ... Turizm Tic.Ltd.Şti. adına Av. ..., 3-... Hizmet ve Eğlence Merk.San. ve Tic.Ltd.Şti. aralarındaki dava hakkında ... 1. İş Mahkemesinden verilen 07.07.2015 gün ve 2013/376-2015/234 sayılı Hükmün temyizen incelenmesi davacı ile davalılardan Kurum ve ... .. Turizm Tic.Ltd.Şti. avukatları tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Dosya arasından tanık olarak dinlenen ve davası olduğunu beyan eden ...’nın açtığı hizmet tespiti davasında verilen kararın kesinleşip kesinleşmediğinin sorulması ile kesinleşmiş ise dava dosyasının onaylı ve okunaklı bir suretinin bu dosya arasına celbedildikten sonra dava dosyası ile birlikte gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 28.03.2017 gününde oybirliğiyle karar verildi.
