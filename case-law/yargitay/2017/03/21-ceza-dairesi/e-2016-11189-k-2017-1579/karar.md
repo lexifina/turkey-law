@@ -1,0 +1,9 @@
+(Kapatılan)21. Ceza Dairesi 2016/11189 E. , 2017/1579 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+7201 sayılı Tebligat Kanununun 10. maddesi uyarınca “tebligat, tebliğ yapılacak şahsa bilinen en son adresine yapılır” hükmü ile 6099 sayılı Kanunla yapılan değişiklik sonucunda anılan maddeye eklenen “bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır” ek fıkra hükmüne aykırı olarak, sanığın, sorgusunda bildirdiği adresine herhangi bir tebligat yapılmadan doğrudan mernis adresine anılan Yasanın 21. maddesine göre yapılan tebliğ işlemi geçersiz olduğundan, sanık müdafiinin öğrenme üzerine temyiz isteminin süresinde olduğunun kabulü ile yapılan incelemede;
+Hükmün açıklanmasının geri bırakılmasına karar verildikten sonra, denetim süresi içinde kasten yeni bir suç işlendiği veya denetimli serbestlik tedbirine ilişkin yükümlülüklere uygun davranılmadığı takdirde dosyanın yeniden ele alınması durumunda, sanığın mahkemede beyan ettiği adrese ihbar evrakı da eklenerek, dosyanın yeniden ele alındığı ve duruşmaya gelinmemesi durumunda karar verileceğine dair açıklamalı tebligat gönderilmesi gerektiği gözetilmeden, talimat mahkemesince usulüne uygun şekilde tebligat işlemi yapılmadan yargılamaya devamla yazılı şekilde hüküm kurulmak suretiyle savunma hakkının kısıtlanması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 28.03.2017 gününde oybirliği ile karar verildi.
