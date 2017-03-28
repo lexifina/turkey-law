@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2014/20189 E. , 2017/8306 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK 158/1-j-son, 62, 53 maddeleri gereğince mahkumiyet
+
+Sanığın nitelikli dolandırıcılık suçundan mahkumiyete ilişkin hüküm sanık müdafii ve o yer Cumhuriyet Savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık müdafii yerel mahkeme hükmünü duruşma talepli olarak temyiz etmiş ise de, verilen ceza miktarına göre, 5320 sayılı Kanunun 8. maddesi uyarınca uygulanması gereken 1412 sayılı Kanunun 318. maddesi gereğince duruşma isteminin reddi ile yapılan incelemede,
+....Tekstil Ltd. Şti. yetkilisi sanıkla .... arasında imzalanan genel kredi sözleşmesi uyarınca sanığın kredi karşılığı teminat olarak verdiği bonolardan 3 adetinin sahte olduğu ve böylece kredi miktarının ödenmemesi üzerine bu senetlerle katılan banka tarafından başlatılan icra takibinin sonuçsuz kalmasının sağlanarak sanığın haksız menfaat temin ettiği iddia edilen olayda;
+Sanığın savunmalarının aksini içeren tanık beyanları, bilirkişi raporu ve tüm dosya kapsamına göre nitelikli dolandırıcılık suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin ve o yer Cumhuriyet Savcısının yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f), (j) ve (k) bentlerinde sayılan hallerde adli para cezasının tayininde eğer suçtan elde edilen haksız menfaat miktarı belli ise; o takdirde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı Kanun'un 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezası belirlenecektir. Bu açıklama kapsamında sonuç adli para cezasının gün karşılığı belirlenmesi gerekirken, yazılı şekilde doğrudan haksız elde olunan menfaatin iki katı esas alınmak suretiyle karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin ve o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. Maddesi uyarınca BOZULMASINA, aynı Kanun'un 326/son maddesi uyarınca sonuç ceza miktarı bakımından sanığın kazanılmış haklarının saklı tutulmasına 28/03/2017 tarihinde oybirliğiyle karar verildi.
