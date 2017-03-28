@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2016/17285 E. , 2017/2621 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, iş kazası nedeniyle meslekte kazanma gücü kaybı oranının tespit istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın ispatlanamadığından reddine karar vermiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davacı avukatının sair temyiz itirazlarının reddi gerekir.
+2-27.06.1956 gün ve 2/14 sayılı Yargıtay İçtihadı Birleştirme Kararında da açıkça belirtildiği üzere; Bir tek davada aynı müddeabihin müteselsilen tahsili müteaddit davalılardan talep edilmesi ve davalılar için müşterek olan bir sebepten dolayı davanın reddolunması muvacehesinde müddeabihte ve davanın ret sebebinde vahdet bulunduğu aynı noktada toplanan müdafaanın mahkemece kabul olunduğu, şu suretle davanın reddini temin hususunda davalılar vekillerinin müşterek mesailerinin aynı neticeyi verdiği gözönünde tutularak davacıya karşı müteselsilen mesul bulunan müteaddit hakiki veya hükmi şahıslar aleyhine ikame olunan bir davanın davalılar için müşterek sebepten dolayı reddi halinde müddeabihin kıymet veya miktarı üzerinden bir vekalet ücreti tayin ve taktir edilir.
+Aynı yönde hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi 3/2 maddesine göre "Müteselsil sorumluluk da dâhil olmak üzere, birden fazla davalı aleyhine açılan davanın reddinde, ret sebebi ortak olan davalılar vekili lehine tek, ret sebebi ayrı olan davalılar vekili lehine ise her ret sebebi için ayrı ayrı avukatlık ücretine hükmolunur”. hükmünün gözetilmesi de gereklidir.
+Eldeki davada; yasal hasım konumunda olan ve davacıya karşı birlikte sorumlu bulunan birden çok kişi aleyhine açılan bir davanın, davalılar için müşterek bir
+sebepten dolayı reddedilmesi nedeniyle tek vekâlet ücreti takdir edilmesi gerekirken yazılı şekilde davalı Kurum ve diğer davalı işveren için ayrı ayrı vekâlet ücreti takdir edilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının, 4. ve 5. fıkralarının silinerek yerine “davalılar kendisini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan AAÜT uyarınca 1800 TL maktu vekâlet ücretinin davacıdan alınarak davalılara verilmesine” sözcük ve rakamlarının yazılarak, kararın bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davacıdan alınmasına, 28.03.2017 gününde oybirliğiyle karar verildi.
