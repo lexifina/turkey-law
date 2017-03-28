@@ -1,0 +1,6 @@
+14. Hukuk Dairesi 2016/10594 E. , 2017/2449 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 14.11.2013 gününde verilen dilekçe ve 08.02.2016 tarihinde verilen dilekçe ile önalım hakkından kaynaklanan tapu iptali ve tescil istenmesi üzerine yapılan muhakeme sonunda; davanın kabulüne, birleştirilen davanın reddine dair verilen 29.03.2016 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davalı vekili tarafından istenilmekle tayin olunan 17.01.2017 günü için yapılan tebligat üzerine davalı vekili Av. ... geldi. Karşı taraftan gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenin sözlü açıklaması dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 28.03.2017 tarihinde oybirliği ile karar verildi.
