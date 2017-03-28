@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2015/10290 E. , 2017/2474 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 05.03.2014 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 15.01.2015 günlü hükmün Yargıtayca incelenmesi bir kısım davalılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesi isteğine ilişkindir.
+Davacılar, davalılar ile paydaş oldukları 20 parsel sayılı taşınmazdaki ortaklığın satış yoluyla giderilmesini istemişlerdir.
+Mahkemece, 20 parsel sayılı taşınmazdaki ortaklığın satış yoluyla giderilmesine karar verilmiştir.
+Hükmü, bir kısım davalılar vekili temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan deliller ve dosya içeriğine göre, bir kısım davalılar vekilinin aşağıdaki bendin kapsamı dışındaki temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2- Dava, bir adet taşınmazdaki ortaklığın giderilmesi istemine ilişkindir.
+Paydaşlığın (ortaklığın) giderilmesi davaları iki taraflı, taraflar için benzer sonuçlar doğuran davalar olup, sonuçta kazanan ve kaybeden taraftan söz edilemeyeceğinden dava da kendisini vekille temsil ettiren davalı ... lehine vekalet ücretine hükmedilmemesi doğru görülmemiştir. Ayrıca harç, özel ve tüzel kişilerin özel çıkarlarına ilişkin olarak kamu kuruluşlarının hizmetlerinden yararlanmaları karşılığında yaptıkları ödemelerdir. Yargı harçları da davanın konusu veya müddeabihin değerine göre taraflardan alınır. 492 sayılı Harçlar Kanuna bağlı (1) sayılı tarifenin “Yargı Harçları” başlıklı (A) bendinin III fıkrasının 1/b maddesinde ortaklığın giderilmesine ilişkin davalarda ortaklığın satış yoluyla giderilmesine karar verilmesi halinde alınacak harç oranı düzenlenmiştir.
+Somut olayda, 20 parsel sayılı taşınmazdaki ortaklığın satış yoluyla giderilmesine ve satış bedeli üzerinden tarafların tapudaki hisseleri ve veraset ilamındaki payları oranında %1,138 harç alınmasına karar verilmiştir. Karar tarihi itibariyle, 492 sayılı Harçlar Kanuna bağlı (1) sayılı tarife gereğince binde 11,38 oranında harç alınması gerekirken %1,138 oranında harç alınmasına karar verilmesi doğru görülmemiş ise de bu husus kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK’nın 438/7 maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1.) bentte açıklanan nedenlerle davalıların diğer temyiz itirazlarının reddine; (2.) bentte açıklanan nedenlerle davalıların temyiz itirazlarının kabulü ile hüküm fıkrasının üçüncü bendinde yer alan “%1,138” kısmı çıkartılarak yerine “binde 11,38” yazılmasına, hüküm fıkrasına son paragraf olarak “Davalı ... kendisini vekil ile temsil ettirdiğinden davalı vekilinin sarf ettiği emek ve mesaisine karşılık karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince 1.100,00 TL maktu vekalet ücretinin paydaşlardan payları oranında alınarak davalıya verilmesine” ibaresinin eklenmesine, hükmün DÜZELTİLMİŞ ve değiştirilmiş bu şekli ile ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 28.03.2017 tarihinde oybirliği ile karar verildi.
