@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2017/1755 E. , 2017/4482 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup, hükmün davalı tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+Davacı alacaklı tarafından davalı borçlu aleyhine kira alacağı ve tahliye istemli olarak başlatılan icra takibine davalı borçlunun itirazı üzerine davacı icra mahkemesinden itirazın kaldırılması ve tahliye isteminde bulunmuş mahkemece davanın kabulüne karar verilmiş karar davalı borçlu tarafından temyiz edilmiştir.
+Davacı alacaklı, 01/02/2015 tarihli ve üç yıl süreli yazılı kira sözleşmesine dayanarak 30/06/2015 tarihinde, davalı ... ile dava dışı ... aleyhine başlattığı icra takibi ile 2.500,00 TL kira ve aidat alacağının tahsilini talep etmiş, davalı borçlular süresinde verdiği itiraz dilekçesi ile borca itiraz etmiştir.
+Kira sözleşmesinde birden fazla kiracı olması halinde, tahliye istemi bölünemeyeceğinden ve kiracılar arasında zorunlu dava arkadaşlığı olduğundan, tahliyeye yönelik takibin ve takip neticesinde tahliye isteminin her iki kiracıya birlikte yöneltilmesi gerekmektedir. Somut olayda taraflar arasında uyuşmazlık konusu olmayan takip dayanağı kira sözleşmesini kiracı olarak ... ve ... imzalamışlardır. Her iki kiracı hakkında da icra takibi yapılmasına ve her iki borçlu da süresinde borca itiraz etmesine rağmen icra mahkemesinde sadece kiracı ... aleyhine itirazın kaldırılması ve tahliye davası açılmıştır. Yukarıda belirtildiği üzere birden fazla kiracı olması halinde tahliye istemi bölünemeyeceğinden ve diğer kiracı ... hakkında da icra takibi yapılmış olması nedeniyle ...’nın da davaya dahil edilerek taraf teşkili sağlandıktan sonra sonucuna göre karar verilmesi gerekirken, yazılı şekilde davanın kabulüne karar verilmesi doğru değildir.
+SONUÇ: Yukarıda açıklanan nedenle, davalının temyiz itirazlarının kabulü ile hükmün İİK'nun 366. ve 6100 sayılı HMK'nun Geçici 3. maddesinin yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve peşin harcın temyiz edene iadesine, 28.03.2017 tarihinde oybirliğiyle karar verildi.
