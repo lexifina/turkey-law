@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2015/13873 E. , 2017/2525 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında Kışla mahallesi 1125 ada 56 parsel sayılı 1510 m² yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle belgesizden fındıklık niteliğiyle davalılar adına tespit edilmiştir.
+Davacı ... Yönetimi, taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın kabulü ile dava konusu taşınmazın kadastro tespitinin iptaline, orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hükmün davalılar vekilinin temyizi üzerine Yargıtay 20. Hukuk Dairesinin 29/11/2011 gün ve 2011/14820 E. - 2011/13637 K. sayılı kararıyla bozulmuştur.
+Hükmüne uyulan bozma kararında özetle; “Mahkemece, çekişmeli taşınmazın orman sayılan yerlerden olduğu belirlenerek Orman Yönetiminin davası kabul edilmiş ise de, yapılan araştırma ve inceleme hüküm kurmaya yeterli değildir, şöyle ki; dava konusu taşınmaz kadastro sırasında belgesizden tespit görmüş ise de, yargılama sırasında davalılar 18.05.1967 tarih ve 31 sıra sayılı tapu kaydının davalı taşınmaza ait olduğunu delil olarak bildirmelerine rağmen, tapu kaydı tüm geldi ve gitti kayıtları ile getirtilerek keşif sırasında mahallinde usulüne uygun şekilde uygulanmamış, çekişmeli taşınmaza uyup uymadığı tespit edilmemiştir." hususlarına değinilmiştir.
+Mahkemece bozma kararına uyularak yapılan yargılama sonucu; davanın reddine, dava konusu 1125 ada 56 parsel sayılı taşınmazın kadastro tespitindeki miktarı ve niteliği ile tespit malikleri ... ve ...'un tespitten sonra öldüğü anlaşıldığından, mirasçıları adına tespit ve tesciline karar verilmiş, hüküm Orman Yönetimi tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Yörede 1964 yılında yapılan seri bazda yapılan orman kadastro çalışması bulunmaktadır.
+Çekişmeli taşınmazın bulunduğu yerde, 5304 sayılı Kanunla değişik 3402 sayılı Kanun hükümlerine göre yapılan ve 19/11/2008 - 18/12/2008 tarihleri arasında ilân edilen orman ve arazi kadastrosu çalışmaları bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırma sonucunda çekişmeli taşınmazın orman sayılan yerlerden olmadığı belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 28/03/2017 gününde oy birliği ile karar verildi.
