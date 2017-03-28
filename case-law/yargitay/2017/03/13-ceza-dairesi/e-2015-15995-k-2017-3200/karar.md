@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2015/15995 E. , 2017/3200 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın katılan kuruma ait terk edilmiş binanın istinat duvarının üzerinde bulunan demir profilleri kesmek suretiyle çalması şeklinde gerçekleşen eyleminin TCK'nın 142/1-b maddesinde tanımlanan hırsızlık suçunu oluşturması karşısında anılan Yasanın 142/1-e maddesi uyarınca uygulama yapılması sonuca etkili görülmediğinden, 03.02.2013 tarihli tutan içeriğine göre, ... mahallesi itfaiye karşısında bulunan Belediyeye ait boş binanın demirlerinin kesilerek ... plaka sayılı araç ile götürüldüğü yönünde anons üzerine, sanıkların bir başka mahallede (...mahallesi...caddesi) seyir halinde iken suça konu eşyalarla birlikte yakalandıkları, bu haliyle hırsızlık eyleminin tamamlandığı anlaşıldığından, koşulları oluşmadığı halde TCK'nın 35. maddesinin uygulanarak eksik ceza tayini, ve adli sicil kaydına göre tekerrüre esas hükümlülüğü bulunan sanık hakkında 5237 sayılı Yasanın 58/6-7. maddesi ile uygulama yapılmaması, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Anayasa Mahkemesi'nin 08.10.2015 günlü, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan kısmi iptal kararı uyarınca, 5237 sayılı TCK 53. madde 1. fıkra b bendinde düzenlenen “seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına” hükmünün iptal edilmesi nedeniyle uygulanamayacağının gözetilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ...'in temyiz istemleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasının TCK'nın 53. maddesinin uygulanmasına ilişkin bölümün “b” bendinin çıkardması suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28/03/2017 gününde oy birliğiyle karar verildi.
