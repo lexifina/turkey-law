@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2015/2549 E. , 2017/3319 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davalı ... ve davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı alacaklılar vekili, borçlu ... hakkında takip başlatıldığını, borçlunun alacağı karşılayacak mal varlığı bulunmadığı, alacaklılardan mal kaçırma amacı ile dava konusu taşınmazlar üzerinde diğer davalı şirket lehine ipotek tesis edildiğini davalılar arasında ipotek tesisini gerektirecek işlem olmadığını belirterek bu tasarrufun iptaline karar verilmesini istemiştir.
+Davalı ... vekili, takipten önce diğer şirket ile ticari ilişkileri çerçevesinde alım-satım işlemlerinin teminatı olarak ipoteklerin tesis edildiğini, müvekkilinin mal kaçırma amacının olmadığını belirterek davanın reddini istemiştir.
+Davalı şirket, duruşmalara katılmamış ve cevap dilekçesi sunmamıştır.
+Mahkemece, dava ön koşulu olan aciz belgesinin sunulmadığından bahisle davanın ön koşul yokluğundan reddine karar verilmiş; hüküm, davalı ... vekili ve davacılar vekili tarafından temyiz edilmiştir.
+Dava, İİK'nun 277 ve devamı maddelerine dayalı olarak açılan tasarrufun iptali istemine ilişkindir.
+1-Dosyadaki yazılara toplanan delillere hükmün dayandığı gerektirici sebeplere ve davanın ön koşul yokluğunda reddinde isabetsizlik bulunmamasına göre davalı ... vekilinin tüm dosya içeriğinde mevcut borçluya ait vekaletname de belirtilen adresinin 11.07.2012 tarihinde yapılan haciz adresinden farklı olup bu adreste bir haciz yapılmamış bulunması ve dava dilekçesindeki açıklamalardan davanın İİK'nun 277 ve devamı maddelerine dayalı tasarrufun iptali davası olduğunun net olmasına göre davacılar vekilinin aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddi gerekmiştir.
+2-Dava ön koşulu yokluğundan red edildiğine göre Avukatlık Asgari Ücret Tarifesinin 7/2.maddesi gereğince davalılar vekili lehine maktu vekalet ücretine hükmedilmesi gerekirken hatalı değerlendirme ile nisbi vekalet ücreti takdir edilmesi usul ve yasaya aykırıdır.
+Ne var ki,bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirir nitelikte görülmediğinden, 6100 Sayılı HMK'nin geçiçi 3/2 maddesi delaletiyle 1086 sayılı HUMK'nin 438/7 maddesi uyarınca hükmün düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda 1 nolu bentlerde açıklanan nedenlerle, davalı ... vekilinin tüm davacılar veklinin diğer temyiz itirazlarının reddi ile 2 nolu bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile hüküm fıkrasının ...bendindeki "12.000,00TL" ibaresinin hükümden çıkartılarak yerine "1.500,00TL maktu" ibaresinin yazılmasına hükmün bu şekli ile DÜZELTİLEREK ONANMASINA ve aşağıda dökümü yazılı 1.782,00 TL kalan onama harcının temyiz eden davalı ...'den alınmasına, peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine 28.3.2017 gününde oybirliğiyle karar verildi.
