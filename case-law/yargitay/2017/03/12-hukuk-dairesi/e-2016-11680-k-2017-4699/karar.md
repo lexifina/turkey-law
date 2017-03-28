@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2016/11680 E. , 2017/4699 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1) Borçlunun temyiz itirazlarının incelenmesinde;
+Takip dayanağı çek arka yüzünde yazılı ... Bankası A.Ş emrine ödeyiniz bedeli teminattır ibaresinin altının imzalanmamış olduğunun anlaşılmasına, tarafların iddia ve savunmalarına, dosya içeriğindeki bilgi ve belgelere ve kararın gerekçesine göre borçlunun temyiz itirazlarının REDDİNE;
+2) Alacaklının temyiz itirazlarına gelince;
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatan icra takibine karşı, borçlunun icra mahkemesine başvurusunda; kırtasiye malzemeleri alımı için sözleşme yapıldığı, müvekkilinin çek keşide ederek verdiğini ancak alacaklının yükümlülüklerini yerine getirmediğini, menfi tespit davası açtıklarını çekin ödenmemesi için tedbir konulduğunu ileri sürerek takibin iptali isteğiyle icra mahkemesine başvurduğu, mahkemece, itirazın reddine karar verildiği anlaşılmaktadır.
+Borçlunun iddiası, İİK'nun 168/5. maddesine dayalı borca itiraz niteliğindedir. Bu durumda, itiraz hakkında İİK'nun 169/a maddesinin uygulanması gerekmekte olup; anılan maddenin 6. fıkrasında borçlunun itirazının icra mahkemesince esasa ilişkin nedenlerle reddi halinde takibin muvakkaten durdurulmuş olması koşuluyla alacaklının isteği üzerine borçlunun takip konusu alacağın yüzde yirmisinden aşağı olmamak üzere tazminata mahkum edileceği hükme bağlanmıştır.
+Bu durumda, borçlunun borca itirazı esasa ilişkin nedenlerden reddedilmiş olup icra takibi muvakkaten durdurulduğuna göre; alacaklının isteği bulunduğu da gözetilmek suretiyle İİK'nun 169/a-6. maddesindeki açık düzenleme gereğince borçlu aleyhine tazminata hükmedilmesi gerekirken; tazminat istemi hakkında olumlu olumsuz karar verilmemesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 28/03/2017 gününde oybirliğiyle karar verildi.
