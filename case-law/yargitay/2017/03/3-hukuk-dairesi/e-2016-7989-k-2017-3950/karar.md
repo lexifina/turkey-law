@@ -1,0 +1,32 @@
+3. Hukuk Dairesi 2016/7989 E. , 2017/3950 K.
+
+"İçtihat Metni"
+
+Davacı Taci Tosun İnş.San.Tic.Ltd.Şti. ile davalı ... aralarındaki alacak davasına dair....Asliye Ticaret Mahkemesinden verilen 29.06.2015 günlü ve 2015/440 E-2015/643 K sayılı hükmün düzeltilerek onanması hakkında dairece verilen 25.01.2016 günlü ve 2015/14024 E-2016/626 K sayılı ilama karşı davalı vekili tarafından kararın düzeltilmesi istenilmiştir.
+Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili dilekçesinde; müvekkilinin elektrik abonesi olduğunu, abonelikten dolayı düzenlenen faturalarda hizmet karşılığı olmayan kayıp kaçak bedeli adı altında tutarların haksız olarak tahsil edildiğini, 16.431,11 TL'nin ödeme tarihlerinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsilini istemiştir.
+Davalı vekili, davanın reddini talep etmiştir.
+Mahkemece, davanın reddine dair verilen hükmün davacı vekili tarafından temyizi üzerine Dairemizin 02.10.2014 günlü, 2014/5584 Esas- 2014/12916 Karar sayılı ilamı ile;
+"...Hâl böyle olunca mahkemece; yukarıda belirtilen ilke ve esaslar doğrultusunda inceleme yapılarak, davalının kayıp-kaçak bedeli tahakkuku uygulamasının yerinde olmadığı nazara alınarak davanın kabulüne karar verilmesi gerekirken, yanılgılı değerlendirme ile yazılı şekilde davanın reddi cihetine gidilmesi usul ve yasaya aykırıdır. " gerekçesiyle hükmün bozulmasına karar verilmiştir.
+Bozma ilamı üzerine yeniden yapılan yargılama sonucunda mahkemece; davanın kabulüne karar verilmiş, Dairemizin 25.01.2016 gün ve 2015/14024 Esas-2016/626 Karar sayılı ilamı ile "...Somut olayda; davaya konu alacağın ödenmesi için davacı tarafından davalının dava tarihinden önce temerrüde düşürüldüğünü gösteren bir belge sunulmamıştır. Anılan nedenlerle mahkemece alacak miktarına ödeme tarihlerinden itibaren ticari faiz işletilmesi isabetli bulunmamıştır.Ancak, bu yanılgının düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden "...16.431,11 TL'nin dava tarihinden itibaren işleyecek faiziyle davalıdan tahsiline yazılmak suretiyle hükmün düzeltilmesine ve hükmün düzeltilmiş bu şekliyle onanmasına karar verilmiştir.
+Davalı vekili, süresi içinde kararın düzeltilmesini istemiştir.
+Dava, elektrik abonelerinden tahsil edilen kayıp-kaçak bedelinin istirdatı istemine ilişkindir.
+Yargıtay Hukuk Genel Kurulunun 21.05.2014 tarih ve 2013/7-2454 Esas 2014/679 K. Sayılı kararı ve Dairemiz kararları ile Anayasanın Vergi ödevi Başlıklı 73.
+./..
+
+-2-
+
+maddesindeki “... Vergi, resim, harç ve benzeri mali yükümlülükler kanunla konulur, değiştirilir veya kaldırılır..." şeklindeki düzenlemeye göre; kayıp-kaçak, sayaç okuma, dağıtım, perakende hizmet ve iletim bedeli uygulamasının EPDK Kararları ve tebliğleri çerçevesinde uygulama arz eden kanunlar ve ikincil mevzuat hükümleri çerçevesinde ... tarafından belirlenerek uygulandığı, bu tarihteki mevcut hukuki düzenlemenin EPDK'na sınırsız bir fiyatlandırma ve tarife unsuru belirleme hak ve yetkisi vermediği, özellikle kaçak (elektrik enerjisinin hırsızlanması) bedellerinin kurallara uyan abonelerden tahsili yoluna gitmenin hukuk devleti ve adalet düşünceleri ile bağdaşmadığı, bu faturalara yansıtılan diğer kalemlere ilişkin bedel miktarlarının şeffaflık ilkesi ile denetlenebilmesi ve hangi hizmetin karşılığında ne bedel ödendiğinin bilinmesininde şeffaf hukuk devletinin vazgeçilmez unsuru olduğu, EPDK kararları ile bu bedellerin mevcut mevzuat kapsamında tüketicilerden alınmasının hukuka uygun olmadığı kabul edilmiştir.
+Ne var ki, uyuşmazlığın temyiz yolu ile Dairemize geldiği aşamada geçmişede etkili olan 17.06.2016 Tarih 29745 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6719 sayılı kanunun 21. maddesi ile 6446 Sayılı kanun "17. maddesinin birinci, üçüncü ve dördüncü fıkraları ile altıncı fıkrasının (a), (ç), (d) ve (f) bentleri değiştirilmiş ve aynı maddeye eklenen 10. bend ile; "Kurum tarafından gelir ve tarife düzenlemeleri kapsamında belirlenen bedellere ilişkin olarak yapılan başvurularda ve açılan davalarda; tüketici hakem heyetleri ile mahkemelerin yetkisi, bu bedellerin, Kurumun düzenleyici işlemlerine uygunluğunun denetimi ile sınırlıdır." hükmü getirilerek Tüketici Hakem Heyetlerinin ve Mahkemelerin bu konularda açılacak davalarda inceleme ve araştırma yetkileri geçmişe de etkili olarak sadece bu dağıtım, sayaç okuma, perakende satış hizmeti, iletim ve kayıp-kaçak bedellerinin Kurumun bu konulardaki düzenleyici işlemlerine uygunluğunun denetimi ile sınırlanmış, bu bedellerin alınmasında esas olan ilgili tarifelerin düzenlenmesinde EPDK.nun Kanundaki yetkileri genişletilerek yukarıda sözü edilen bedeller maliyet unsuru kapsamına dahil edilmiştir.
+Yine, 6719 sayılı kanunun 26. maddesi ile 6446 sayılı Elektrik Piyasası Kanunu'na eklenen;
+Geçici madde 19; "Bu maddeyi ihdas eden Kanunla öngörülen düzenlemeler yürürlüğe konuluncaya kadar, Kurul tarafından yürürlüğe konulan mevcut yönetmelik, tebliğ ve Kurul kararlarının bu Kanuna aykırı olmayan hükümlerinin uygulanmasına devam olunur." hükmünü,
+Geçici madde 20; "Kurul kararlarına uygun şekilde tahakkuk ettirilmiş dağıtım, sayaç okuma, perakende satış hizmeti, iletim ve kayıp-kaçak bedelleri ile ilgili olarak açılmış olan her türlü ilamsız icra takibi, dava ve başvurular hakkında 17 nci madde hükümleri uygulanır." hükmünü içermektedir.
+Hal böyle olunca, karar tarihinden sonra yürürlüğe girmiş bulunan bu yasa değişikliklerinin, yürürlük tarihi öncesi dönemde geçerli olan EPDK kararlarına dayanılarak alınmış olan ve dava konusu yapılan kayıp-kaçak bedelleri ile ilgili olarak açılan ve halen devam eden davalarda da geçmişe etkili olacak şekilde (bu yasa değişikliği öncesinde açılan ve halen görülmekte olan davalar da) uygulanması gereken hükümler içerdiğinden 6446 sayılı Elektrik Piyasası Kanunu'nun 17., geçici 19. ile 20. maddelerinin, somut olaya etkisinin bulunup bulunmadığının yerel mahkemece tartışılıp değerlendirildikten sonra sonucuna uygun bir karar verilmesi gerekmektedir.
+../...
+
+-3-
+
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı tarafın karar düzeltme isteminin kabulü ile Dairemizin 25.01.2016 günlü, 2015/14024 Esas ve 2016/626 Karar sayılı ilamının kaldırılmasına ve hükmün yukarıda açıklanan değişik gerekçe ile BOZULMASINA, peşin alınan karar düzeltme harcının istek halinde karar düzeltme isteyene iadesine, bozma nedenine göre davalı tarafın sair karar düzeltme nedenlerinin incelenmesine şimdilik yer olmadığına, 28/03/2017 gününde oybirliğiyle karar verildi.
