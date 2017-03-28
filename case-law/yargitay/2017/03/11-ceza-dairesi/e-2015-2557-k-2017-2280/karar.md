@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2015/2557 E. , 2017/2280 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği, nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Sanığın farklı zamanlarda aynı suç kastıyla görevi gereği düzenlemekle yetkili olduğu ormandan emval taşımada kullanılan nakliye tezkerelerinin alt ve üst nüshalarını farklı düzenleyerek resmi belgede sahtecilik ve düzenlediği bu belgelerle görev yaptığı idareyi aldatıp idare zararına sebep olarak dolandırıcılık suçunu işlediğinin iddia olunduğu olayda; sanık tarafından alt ve üst nüshaları farklı düzenlendiği iddia ve kabul edilen suç konusu nakliye tezkerelerinin getirtilip incelenerek sahtecilik eyleminin ne şekilde yapıldığı ve aldatma yeteneği taşıyıp taşımadığının saptanması, nakliye tezkereleri ile kendilerine orman emvali çıkışı yapılan ulaşılabilen tüm kişilerin çağrılarak dinlenmeleri, bu şekilde toplanacak deliller ve diğer dosya kapsamına nazaran sahtecilik ve nitelikli dolandırıcılık suçlarının oluşmadığı kabul edilse bile, sanığın görevinin gereklerine aykırı davrandığını ikrar etmesi ve kamu zararının oluştuğu da gözetilerek eylemin görevi kötüye kullanma suçunu oluşturacağının göz önünde bulundurulması, sonucuna göre sanığın hukuki durumunun tayin ve takdiri yerine eksik inceleme ve yeterli olmayan gerekçeyle beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 28.03.2017 gününde oybirliği ile karar verildi.
