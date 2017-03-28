@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2015/7116 E. , 2017/2278 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1-UYAP sistemi üzerinden yapılan araştırmada, sanıkların Osmaniye 2. Ağır Ceza Mahkemesinin 2008/48 esas sayılı dosyasında yargılanıp haklarında benzer eylemleri nedeniyle mahkûmiyetlerine karar verildiği anlaşıldığından; ayrıntıları Yargıtay Ceza Genel Kurulu'nun 22.04.2014 gün ve 2013/11-397-2014/202 sayılı kararında açıklandığı üzere, belgede sahtecilik suçunun hukuki konusunun kamu güveni olduğu ve fiil tarihleri de dikkate alınarak; sanıkların fiillerinin her biri yenilenen kararla işlenmiş ayrı suçları mı, yoksa bir suç işleme kararıyla kanunun aynı hükmünün kısa zaman aralıkları içerisinde, birkaç kez ihlal etmek suretiyle zincirleme şekilde işlenmiş tek suçu mu oluşturduğunun değerlendirilmesi açısından, bu dosyanın Osmaniye 2. Ağır Ceza Mahkemesinin 2008/48 sayılı dosyası ile birleştirilmesi, mümkün olmazsa özetlerinin duruşma tutanağına geçirilip, bu davayı ilgilendiren onaylı örneklerinin dosyaya intikal ettirilmesi, zincirleme suç hükümlerinin uygulanma olanağının bulunup bulunmadığının tartışılması, kesinleşmiş hükmün zincirleme suç kapsamında kaldığının anlaşılması halinde tayin olunacak cezadan kesinleşmiş önceki cezanın mahsup edilmesi gerektiği gözetilmeden eksik inceleme sonucu yazılı şekilde karar verilmesi,
+2-5237 sayılı TCK’nın 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar ... ve ... ile sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 28.03.2017 gününde oybirliği ile karar verildi.
