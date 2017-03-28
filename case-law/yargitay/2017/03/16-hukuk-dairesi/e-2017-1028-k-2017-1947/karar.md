@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2017/1028 E. , 2017/1947 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın bozulmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi ... ve Ankara Büyükşehir Belediye Başkanlığı tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içinde, Yargıtay ilamının davanın taraflarından Hazine’ye tebliğine ilişkin belge bulunmakta ise de, tebligat belgesinin incelenmesinde, tebligatın davalı Hazine vekili olarak Av. ... adına çıkartıldığı ve ... isimli kişi tarafından tebellüğ edildiği anlaşılmakta ise kararı tebellüğ eden ...’in tebliği almaya yetkili olup olmadığı anlaşılamamaktadır. Hal böyle olunca, evrakı tebellüğ eden ...’in evrakı tebellüğ etmeye yetkili kişi olup olmadığı yöntemince belirlenerek, belgelendirilmek suretiyle tutanağa bağlanarak açıklığa kavuşturulması, adı geçenin yetkili kişi olmadığının anlaşılması halinde ise Yargıtay kararının davalı Hazine’ye 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek karar düzeltme süresinin beklenmesi; karar düzeltme süresi geçtikten sonra, inceleme yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 28.03.2017 gününde oybirliğiyle karar verildi.
