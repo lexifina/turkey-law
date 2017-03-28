@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2015/6271 E. , 2017/957 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, kasten yaralama
+HÜKÜM : ...hakkında: TCK.nun 81/1, 35/1, 29/1, 62/1, 53/1. maddeleri uyarınca 7 yıl 6 ay hapis cezası,
+...hakkında: TCK.nun 86/2-3-e, 29/1, 62/1, 53/1. maddeleri uyarınca 3 ay 22 gün hapis cezası.
+
+Toplanan deliller karar yerinde incelenip, sanık ...'ın mağdur ...'i kasten öldürmeye teşebbüs, sanık ...'in mağdur ...'ı kasten yaralama suçlarının sübutları kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ve tahrike ilişkin cezayı azaltıcı sebeplerin niteliği ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan sanık ... müdafiinin suçun niteliğine, TCK 25 ve TCK 27/2 maddelerinin uygulanması gerektiğine yönelen, sanık ... müdafiinin sebebe dayanmayan ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 E. ve 2015/85 K. sayılı kararı ile TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulamalar kanuna aykırı ise de, bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK'nun 322. maddesinin tanıdığı yetkiye dayanılarak hüküm fıkrasının mahsus bölümlerinde yer alan TCK'nun 53. maddesinin uygulanmasına ilişkin bölümlerin "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek TCK'nun 53/1-2-3. maddesinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 28/03/2017 gününde oybirliği ile karar verildi.
