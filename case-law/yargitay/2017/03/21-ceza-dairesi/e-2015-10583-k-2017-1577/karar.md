@@ -1,0 +1,8 @@
+(Kapatılan)21. Ceza Dairesi 2015/10583 E. , 2017/1577 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi Belgede Sahtecilik
+HÜKÜM : Beraat
+
+Katılan ile sanık arasında Elazığ İcra Ceza Mahkemesi'nde görülmekte olan borçlunun ödeme şartını ihlali davasında yapılan yargılama sırasında, sanık tarafından mahkemeye ibraz edilen “ibranamedir” başlıklı ve 22.03.2011 tarihli, belgenin tamamen sahte olarak düzenlendiği, bu şekilde sanığın özel belgede sahtecilik suçunu işlediği iddia olunan kamu davasında; suça konu ''ibranamedir'' başlıklı belge üzerinde bulunan katılan adına atfen atılı imzanın katılana ait olup olmadığının tespiti hususunda; Elazığ Cumhuriyet Başsavcılığınca aldırılan Emniyet Genel Müdürlüğü Kriminal Polis Laboratuvarları Dairesi Başkanlığı Diyarbakır Kriminal Polis Laboratuvarı Müdürlüğü'nün 20.06.2012 günlü ekspertiz raporu ile mahkemece aldırılan 26.02.2013 tarihli Adli Tıp Kurumu Fizik İhtisas Dairesi Adli Belge İnceleme Dairesi raporunun, birbirinden farklı kanaat içermeleri karşısında bilirkişi raporları arasındaki çelişkinin giderilmesi ve gerçeğin kuşkuya yer vermeyecek şekilde açıklığa kavuşması için sahtecilik konusunda uzman üç kişilik bilirkişi kurulundan suça konu belge üzerinde katılan adına atfen atılı imzanın katılanın eli ürünü olup olmadığı hususunda yeni bir rapor aldırılıp sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik soruşturma ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 28.03.2017 gününde oybirliği ile karar verildi.
