@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2016/2808 E. , 2017/1965 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "husumetin tespit maliki olan Hazine'ye de yöneltilerek taraf teşkilinin sağlanması, bundan sonra taşınmaz başında keşif yapılarak davacının dava konusu yeri davalıya devredip devretmediği, davalının kullanımının davacının izni dahilinde mi yoksa devir sebebiyle bizzat kendi adına mı olduğu hususlarının tespit edilerek sonucuna göre bir karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 28.03.2017 gününde oybirliği ile karar verildi.
