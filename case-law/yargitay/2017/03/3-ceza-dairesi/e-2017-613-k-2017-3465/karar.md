@@ -1,0 +1,7 @@
+3. Ceza Dairesi 2017/613 E. , 2017/3465 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın beraatlerine dair
+
+Dairemizin 11.02.2014 gün ve 2013/6426 Esas, 2014/4443 sayılı Kararında, sanığın üzerine atılı kasten yaralama ve hakaret suçlarının sabit olması nedeniyle beraat kararlarının bozulmasına karar verildiği, bu karara karşı yerel mahkemece direnilerek sanık hakkında yeniden beraat hükümleri kurulduğu, hükümlerin o yer Cumhuriyet savcısı ve katılan vekili tarafından sanık aleyhine temyiz edilmesi üzerine dosyanın Yargıtay Cumhuriyet Başsavcılığı'na gönderildiği ve dosyanın Yargıtay Cumhuriyet Başsavcılığı tarafından düzenlenen 30.12.2014 tarih ve 2014/246281 numaralı, beraat kararlarının bozulması gerektiği düşüncesini içerir tebliğname ile Yargıtay Ceza Genel Kurulu'na gönderildiği, 02.12.2016 gün ve 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 36. maddesiyle, 5271 sayılı CMK’nin 307. maddesinin üçüncü fıkrasının değişik ikinci cümlesi gereği dosyanın incelenmek üzere 14/12/2016 tarihinde Yargıtay Ceza Genel Kurulu tarafından dairemize gönderilmesi üzerine yeniden yapılan incelemede;
+İzmir 18. Asliye Ceza Mahkemesinin 12.05.2014 tarih, 2014/194 E. ve 2014/290 sayılı direnme kararının yerinde görülmemesi nedeniyle direnme kararı hakkında değerlendirme yapılması için dosyanın Yargıtay Ceza Genel Kurulu’na GÖNDERİLMESİNE, 28.03.2017 gününde oybirliğiyle karar verildi.
