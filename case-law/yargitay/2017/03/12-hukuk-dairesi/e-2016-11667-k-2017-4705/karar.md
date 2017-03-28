@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/11667 E. , 2017/4705 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibine karşı borçluların diğer itirazları ile birlikte takibe dayanak 50.000 TL'lik bononun teminat senedi olduğunu ileri sürerek takibin iptalini talep ettikleri, mahkemece, istemin kabulü ile 50.000 TL asıl alacak ve bu senet yönünden işlemiş 2.052,05 TL faize yönelik takibin iptaline karar verildiği, kararın alacaklı vekilince süre tutum dilekçesi ile temyiz edildiği görülmektedir.
+Takip dayanağı bononun teminat senedi olduğuna yönelik iddia İcra ve İflas Kanunu'nun 169. maddesi kapsamında borca itiraz olmakla itirazın kabulü halinde aynı yasanın 169/a-5. maddesi uyarınca takibin durmasına karar verilir.
+Somut olayda; mahkemece itiraz kabul edildiğine göre ''takibin durdurulması'' yerine ''takibin iptaline'' karar verilmesi isabetsiz ise de; anılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından mahkeme kararının düzelterek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... ... 14. İcra Hukuk Mahkemesi’nin 21.01.2016 tarih ve 2015/795 E. - 2016/35 K. sayılı kararının hüküm bölümünün 1. bendinde yer alan "takibin iptaline" sözcüklerinin karar metninden çıkartılmasına, yerine "takibin durdurulmasına" sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 28.03.2017 gününde oybirliğiyle karar verildi.
