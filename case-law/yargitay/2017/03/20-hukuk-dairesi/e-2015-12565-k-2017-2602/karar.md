@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2015/12565 E. , 2017/2602 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm bir kısım davacılar ile davalı Hazine vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+Dava konusu taşınmazın bulunduğu yere ait 1961 memleket haritasının dayanağı hava fotoğrafı ve 1969 tarihli hava fotoğrafından elde edilen memleket haritaları ile bu tarihlerden daha eski memleket haritası ve hava fotoğrafları,
+Dava tarihi olan 21/05/2004 tarihinden geriye doğru 15, 20 ve 25 yıl öncesi zaman dilimi içerisinde farklı tarihlere ait en az 2 hava fotoğrafı, bu hava fotoğraflar kullanılarak üretilmiş memleket haritaları ile dava tarihinden önceki tarihli en eski ve en yeni tarihli uydu fotoğrafları bulundukları yerlerden getirtildikten sonra dava dosyasının hükme esas alınan raporu düzenleyen fen ve ... bilirkişilerine verilerek bilirkişilere bilimsel yöntemlerle, bu cümleden, hava fotoğrafı, memleket haritası ve uydu fotoğrafı ile kadastro paftası ölçeği harita çizim programları aracılığıyla eşitlenerek, çekişmeli taşınmazların konumunun çevre parsellerle birlikte hava fotoğrafı, memleket haritası ve uydu fotoğrafı üzerinde gösterilmesi, ayrıca hava fotoğraflarının stereoskop aletiyle üç boyutlu incelemesi yaptırılarak, çekişmeli taşınmazların niteliğinin ne olduğu, üzerinde neler gözüktüğünü (varsa bitki örtüsünün ne olduğu, yine varsa ağaçların cinsi, sayısı, yaşı, kapalılık oranı vb) belirtecek ve dava konusu taşınmazların tasarruf edilen (kullanılıp, kullanılmayan) alanlardan olup olmadığını açıklayacak şekilde müşterek imzalı ek rapor alınarak dosya arasına konulması,
+İade kararı ile ilgili kurumların cevabî yazısı ve varsa ekindeki belgeler ve bilirkişilerce hazırlanan ek rapor bizzat mahkeme hâkimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin bütünü ile yerine getirilerek dosya arasına konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun 302/4. maddesi ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 29/03/2017 günü oybirliğiyle karar verildi.
