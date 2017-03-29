@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2017/138 E. , 2017/2544 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 53/1. maddeleri gereğince mahkumiyet
+
+Ardahan Asliye Ceza Mahkemesi'nin 29/02 /2016 tarih, 2016/65 - 2016/253 sayılı direnme kararı, 6763 sayılı Kanunun 36. maddesiyle değişik CMK'nın 307. maddesinin 3. fıkrası uyarınca; Yargıtay Ceza Genel Kurulu tarafından, direnme hükmünün incelenmesi için Dairemize gönderilmekle; yeniden incelenerek gereği düşünüldü:
+Dairemizin 27.11.2015 tarih, 2015/4970 esas, 2015/18454 sayılı kararın yer alan'' 1.52 promil alkollü halde araç kullandığı tespit edilen sanığın güvenli sürüş yeteneğini kaybettiği ve atılı trafik güvenliğini tehlikeye sokma suçunun unsurlarının oluştuğu, ancak, sanığın adli sicil kaydı incelendiğinde, trafik güvenliğini tehlikeye sokma suçundan 2010 tarihli sabıkası bulunmakla birlikte, tespit edilen alkol promil miktarı göz önüne alındığında, maddede öngörülen cezanın alt sınırı da nazara alınmak suretiyle, adalet, hakkaniyet ve nasafet kurallarına uygun bir cezaya hükmedilmesi ve alt sınırdan bir miktar uzaklaşılması gerektiği gözetilmeden, asgari haddin çok üzerinde temel ceza tayin edilerek teşdidin derecesinde yanılgıya düşülmek suretiyle sanık hakkında fazla ceza tayini '' şeklindeki bozma gerekçesinin sonucu bakımından usul ve kanuna uygun olduğundan, kararda değişiklik yapılmasına yer olmadığına, CMK'nın 307/3.maddesi gereğince, mahkemenin direnme kararı konusunda karar verilmek üzere dosyanın Yargıtay Ceza Genel Kuruluna gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 29.03.2017 tarihinde oybirliğiyle karar verildi.
