@@ -1,0 +1,13 @@
+19. Hukuk Dairesi 2016/5383 E. , 2017/2578 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacılar vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacılar vekili, davalı tarafından müvekkilleri hakkında 15.06.2012 tanzim 09.11.2012 vade tarihli 151.000,00 TL bedelli ve yine 15.06.2012 tanzim 19.11.2012 vade tarihli 24.000,00 TL bedelli senetlere dayalı olarak ayrı ayrı kambiyo takibi yaptığını, bu senetlerdeki imza ve yazıların müvekkilinin eli ürünü olmadığını ve senet üzerindeki şirket kaşesinin de müvekkili şirkete ait olmadığını, senetlerde sahtecilik yapıldığını, ayrıca davalı tarafça senetlerin hile yoluyla ele geçirildiğini belirterek icra takibine konu edilen senetlerden dolayı müvekkillerinin borçlu olmadığının tespiti ile takibin dayanağı senetlerin iptaline, davalıların %20'den az olmamak üzere icra tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, dava konusu senetlerdeki kaşe ve imzaların davacılara ait olduğunu, davacının icra takibine konu edilmiş mevcut borçlarına karşılık senetleri verdiğini, senede bağlı her çeşit iddiaya karşı ileri sürülen ve senedin hüküm ve kuvvetini ortadan kaldıracak veya azaltacak nitelikte bulunan hukuki işlemlerin miktarı ne olursa olsun tanıkla ispat olunamayacağını savunarak, davanın reddini istemiştir.
+Mahkemece, ... Kurumundan alınan rapor ile bonolardaki keşideci/borçlu imzalarının davacı ... eli ürünü olduğunun anlaşıldığı, bu şekilde davacının imza inkarı ve sahtecilik iddiasını kanıtlayamadığı, kaldı ki bonodaki düzenleniş nedeninin "nakden" olduğu gözetildiğinde, senede bağlı olan her çeşit iddiaya karşı ileri sürülen ve senedin hüküm ve kuvvetini ortadan kaldıracak veya azaltacak nitelikte bulunan hukuki işlemlerin tanıkla ispatının mümkün olmadığı, her ne kadar davacı tarafça dava konusu bonoların hile yolu ile davalı tarafından ele geçirildiği ileri sürülmüş ise de, dosya kapsamında alınan tanık beyanlarının hile olgusunu ispatlamaya yeterli olmadığı, davacı tarafın bu iddiasını da kanıtlayamadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 29/03/2017 gününde oybirliğiyle karar verildi.
