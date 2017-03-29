@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2016/12082 E. , 2017/2362 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Asıl Karar: Mahkumiyet Ek Karar: Eski hale getirme
+
+1.Şikayetçi vekilinin temyiz itirazlarının incelenmesinde;
+5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken CMUK'nın 311. maddesi uyarınca eski hale getirme talebi ile birlikte temyiz isteminde bulunulmuş olması halinde bu talebi inceleme merciinin Yargıtay'ın ilgili dairesi olması karşısında, hukuki değerden yoksun olan eski hale getirme talebinin reddine ilişkin ek karar kaldırılarak temyiz incelemesi yapılmıştır.
+Kovuşturma evresinde usulüne uygun biçimde davetiye tebliğ olunmak suretiyle duruşmadan haberdar edilmesine karşın duruşmaya katılmayan, 5271 sayılı CMK'nın 238. maddesi uyarınca, davaya katılma isteminde bulunmayan ve katılan sıfatını almayan şikayetçi vekilinin hükmü temyiz yetkisi bulunmadığından, temyiz inceleme isteğinin 5320 sayılı Kanun'un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 317. maddesi gereğince REDDİNE,
+2.Sanığın temyiz itirazlarının incelenmesinde;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+a. Kambiyo senetlerinde yapılan sahteciliğin resmi belgede yapılmış sayılabilmesi için ilgili kambiyo senedinin Türk Ticaret Kanunu'nun 688. maddesindeki zorunlu unsurları taşıması gerekli olup suça konu senet aslı ya da onaylı örneklerinin duruşmada getirtilip incelenmek suretiyle özellikleri duruşma tutanağına yazılıp, unsurlarını taşıyıp taşımadıkları, bu haliyle resmi belge niteliğinde olup olmadıkları değerlendirilmeden, gerekçeli kararda bu hususlar tartışılıp ayrıca denetime imkan verecek şekilde belge asılları dosya içerisine konulmadan yazılı şekilde karar verilmesi,
+b. Kabule göre de; dosya kapsamında suça konu senetlerin değişik zamanlarda düzenlendiğine dair delil bulunmaması karşısında; sanık tarafından senetlerin verildiği İş Bankası'ndan suça konu senetlerin farklı tarihlerde bankaya verilip verilmediği sorularak, sonucuna göre, sanığın eyleminin zincirleme suç hükümleri kapsamında olup olmadığının değerlendirilmesi, olayda zincirleme suç hükümlerinin uygulanma olanağı bulunmadığının anlaşılması halinde, sahte belge sayısı ve çeşidi dikkate alınarak TCK'nun 61. maddesi uyarınca temel cezanın alt sınırdan uzaklaşılarak belirlenmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı,sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, aynı yasanın 326/son maddesi gereği kazanılmış hakların saklı tutulmasına 29.03.2017 gününde oybirliği ile karar verildi.
