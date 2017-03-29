@@ -1,0 +1,16 @@
+19. Hukuk Dairesi 2016/7076 E. , 2017/2562 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi ( Tic. Mah. Sıf. )
+
+Taraflar arasındaki asıl ve birleşen itirazın iptali davalarının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı asıl davanın kısmen kabulüne, birleşen davanın reddine yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Asıl ve birleşen davada davacı vekili, müvekkilinin davalı yandan toplamda 110 ton balya yonca sipariş ettiğini ve avans ödemesi yaptığını, ancak mal tesliminin tam olarak gerçekleşmediğini cari hesap nedeniyle müvekkili şirketin davalıdan alacaklı olması nedeniyle icra takibi başlatıldığını, davalının yapılan icra takibine haksız ve kötü niyetli olarak itiraz ettiğini ileri sürerek itirazın iptalini, birleşen davada ise davalıdan 110 ton balya yonca aldığını, yoncaların fazla neme sahip olması nedeniyle kullanım amacına uygun nitelikte olmadığını, delil tespiti yapıldığını ve müvekkili şirketin 9.005,70 TL zararının olduğunu, zararın tahsili amacıyla davalı aleyhine icra takibi başlatıldığını, davalının takibe itiraz ettiğini ileri sürerek itirazın iptalini talep ve dava etmiştir.
+Asıl ve birleşen davada davalı vekili, davacıya 191 ton kurutulmuş yonca satılarak tamamının teslim edildiğini, yonca bedelinin bir kısmının ödendiğini, davacı tarafın müvekkiline borçlu olduğunu, davacıya malların ekim ayı içinde teslim edildiğini, davacının iki ay sonra tespit yaptırdığını, süresinde yapılmış ayıp ihbarının bulunmadığını, tespite konu malların müvekkile ait olmayabileceğini belirterek, davanın reddini talep etmiştir.
+Mahkemece yapılan yargılama, toplanan deliller ve benimsenen bilirkişi raporuna göre davacı kayıtlarında ve davalının düzenlediği fatura bedelinin 93.609,20 TL olduğu, bu durumda davacının davalıya 115.000 TL ödeme yaptığı, davacının davalıdan 21.390,80 TL alacaklı olduğu, yonca balyaların bozulduğuna ilişkin davacı tarafından davalıya süresi içerisinde dosya kapsamında bu yönde bir ihtar ve ihbara rastlanmadığı, yaptırılan tespitin tarihi de göz önüne alınarak süresinde ayıp ihbarında bulunulmadığı gerekçesiyle asıl davanın kısmen kabulüne, birleşen davanın reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+1-Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin birleşen davaya yönelik temyiz itirazlarının reddi gerekmiştir.
+2- Taraflar arasındaki ticari alım satımda davacı taraf avans ödemesi yaptığını ve malın eksik teslim edildiğini ileri sürmüştür. TBK 207/2 maddesi gereğince alım satımda asıl olan malın ve semenin aynı anda ödenmesidir. Bu durumda davacı taraf avans olarak ödeme yaptığını kanıtlamakla yükümlüdür. Mahkemece ispat külfetinin tayininde hataya düşülerek yazılı şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle davacı vekilinin birleşen davaya yönelik temyiz isteminin reddine, (2) numaralı bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA, bozma nedenine göre davalının sair temyiz itirazlarının reddine, peşin harcın istek halinde iadesine, 29/03/2017 gününde oybirliğiyle karar verildi.
