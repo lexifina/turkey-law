@@ -1,0 +1,14 @@
+19. Hukuk Dairesi 2016/9227 E. , 2017/2528 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki ipoteğin fekki davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince her ne kadar duruşma istemli olarak temyiz edilmiş ise de duruşma isteminin miktardan reddiyle incelemenin evrak üzerinden yapılmasına karar verildikten sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, davalı ile müvekkilinin eşi ... arasındaki bayilik sözleşmesine teminat olmak üzere müvekkiline ait dava konusu taşınmaz üzerinde davalı lehine ipotek tesis edildiğini, taraflar arasında ipoteğe konu sözleşmenin geçerli olmadığını, sözleşmede müvekkilinin eşinin imzasının bulunmadığını, müvekkilinin eşi tarafından 28/11/2008 tarihinde davalı şirkete ihtarname gönderilerek dava konusu taşınmaz üzerindeki ipoteğin kaldırılmasının talep edildiğini fakat bu talebinin yerine getirilmediğini belirterek taşınmaz üzerindeki davalıya ait ipoteğin terkinine karar verilmesini talep etmiştir.
+Davalı vekili, müvekkili ile davacının eşinin ticari ilişkisi sebebi ile davaya konu taşınmaz üzerinde müvekkili lehine 20.000,00 TL bedelle ipotek verildiğini, ipoteğin karşılığı olarak müvekkili şirketten mal alındığını, davacının eşinin güncel borcunun 8.150,00 TL olduğunu, ipoteğin borçlara yönelik teminat olarak alındığını belirterek davanın reddini istemiştir.
+Mahkemece, yapılan yargılama ve toplanan delillere göre, davaya konu taşınmazın tapu kaydı ve akit tablosunun incelenmesinde 20.000,00 TL bedelle davalı şirket lehine ipotek tesis edildiği, söz konusu yerin malikinin davacı olduğu, ipoteğin davacının ileride doğacak ve halen doğmuş borçları ve satın alacağı emtialara karşılık teminat olması amacıyla yapıldığı, üçüncü kişinin davalıya olan borçlarına karşılık ipotek verilmediği, davalı ile davacı arasında ticari ilişki olmadığı, davacının 3. kişiye mal verilmesinden dolayı sorumluluğunun doğduğuna ilişkin sunulan davacının imzasının yer almadığı protokolün davacı açısından herhangi bir geçerliliğinin bulunmadığı gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dava, ipoteğin fekki istemine ilişkin olup ipotek değeri 20.000 TL değerindedir. Dava 5000 TL değer gösterilerek açılmış ve harç da bu bedel üzerinden yatırılmıştır. Eksik harç ile davaya devam edilemeyeceğinden davacıya eksik harcı tamamlaması için süre verilip sonucuna göre bir karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru olmamış, mahkeme kararının bozulması gerekmiştir.
+SONUÇ :Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, bozma nedenine göre davalı vekilinin sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin harcın istek halinde iadesine, 29/03/2017 gününde oybirliğiyle karar verildi.
