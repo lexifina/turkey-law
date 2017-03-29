@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2015/3626 E. , 2017/571 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “kamulaştırmasız el atmadan kaynaklanan tazminat” davasından dolayı bozma üzerine direnme yoluyla Gazipaşa Asliye Hukuk Mahkemesinden verilen 25.12.2012 gün ve 2012/553 E., 2012/717 K. sayılı kararın onanmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 11.03.2015 gün ve 2013/5-1311 E., 2015/999 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davacılar vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu onama kararında yer alan açıklamalara göre, 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 270,00-TL para cezasının karar düzeltme isteyenlerden alınarak hazineye gelir kaydedilmesine; Harçlar Kanunu uyarınca eksik yatırılan 7,80-TL ilam harcının karar düzeltme talep edenlerden alınmasına, 29.03.2017 gününde oyçokluğuyla karar verildi.
