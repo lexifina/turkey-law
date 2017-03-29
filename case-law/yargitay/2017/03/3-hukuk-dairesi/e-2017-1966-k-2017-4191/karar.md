@@ -1,0 +1,17 @@
+3. Hukuk Dairesi 2017/1966 E. , 2017/4191 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki alacak davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili; davalının ....görev yaptığı dönemde 9. Kolordu Komutanlığı tahsis sorumluluğunda oturduğu kamu konutuna ilişkin 1.391,53.TL yakıt bedeli farkının oluştuğunu, bu yakıt bedeli farkının davalıdan talep edildiğini ancak davalı tarafından herhangi bir ödeme yapılmadığını, bu nedenlerle fazlaya ilişkin hakları saklı kalmak üzere 1.391,53.TL hazine zararının, zararın oluştuğu tarihten itibaren işleyecek olan yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı davanın reddini istemiştir.
+Mahkemece, dava konusu taşınmazın lojman niteliğindeki kamu konutu olduğu, ilgili taşınmazın Kat Mülkiyeti Kanunu hükümlerine değil 2946 sayılı Kamu Konutları Kanununa tabi olduğu, Sulh Hukuk Mahkemesinin görevinin istisna, Asliye Hukuk Mahkemesinin görevinin asıl olduğu, dava konusu uyuşmazlığı çözmekle görevli Mahkemenin Asliye Hukuk Mahkemesi olduğu gerekçesiyle Mahkemenin görevsizliğine karar verilmiş, hüküm davacı vekilince vekalet ücretine hasren temyiz edilmiştir.
+1- ) 01.10.2011 tarihinde yürürlüğe giren 6100 Sayılı HMK’nun 4/1-a maddesine göre “Kiralanan taşınmazların, 09.06.1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalarda” Sulh Hukuk Mahkemesi görevlidir.
+Kira sözleşmesi, kiraya verenin bir şeyin kullanılması veya ondan yarar elde edilmesinin kiracıya bırakıldığı, kiracının da buna karşılık kararlaştırılan kira bedelini ödemeyi üstlendiği sözleşmedir. Davacı vekili davalıya tahsis edilen lojmana ait davalının oturduğu döneme ilişkin ödenmeyen yakıt bedelinin tahsilini talep etmektedir. Taraflar arasındaki uyuşmazlık, lojman tahsisi şeklindeki kira ilişkisinden kaynaklanan alacak istemine ilişkin olup, dava 14.02.2014 tarihinde 6100 Sayılı HMK'nın yürürlüğe girmesinden sonra açıldığına göre görevli mahkeme Sulh Hukuk Mahkemesidir.
+Görevle ilgili düzenlemeler kamu düzenine ilişkin olup, taraflar ileri sürmese dahi yargılamanın her aşamasında re'sen gözetilir. Taraflar da yargılama bitinceye kadar görev itirazında bulunabilirler. Görev itirazı yapılmamış olsa bile re'sen mahkeme, ilk önce görevli olup olmadığını inceleyip karara bağlamalıdır.
+Hal böyle olunca, mahkemece uyuşmazlığın esası incelenerek bir karar verilmesi gerekirken yazılı gerekçeyle görevsizlik kararı verilmiş olması usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+2- ) Bozma nedenine göre sair temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA, ikinci bentte açıklanan nedenle davacının diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440. maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 29.03.2017 gününde oybirliğiyle karar verildi
