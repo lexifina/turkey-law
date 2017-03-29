@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2017/4600 E. , 2017/9527 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki yargılamanın yenilenmesi, mümkün olmadığı takdirde taşınmaza kuru tarla olarak yeniden değer biçilmesi davasından dolayı yapılan yargılama sonunda: Davanın süre yönünden reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+
+Dava, yargılamanın yenilenmesi, mümkün olmadığı takdirde taşınmaza kuru tarla olarak yeniden değer biçilmesi istemine ilişkindir.
+Mahkemece, davanın süre yönünden reddine karar verilmiş; hüküm, davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, davanın süre yönünden reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 29/03/2017 gününde oybirliğiyle karar verildi.
