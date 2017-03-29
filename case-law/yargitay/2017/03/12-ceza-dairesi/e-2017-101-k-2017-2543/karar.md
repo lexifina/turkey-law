@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2017/101 E. , 2017/2543 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/4 -1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Fethiye 2. Asliye Ceza Mahkemesi'nin 09/ 12 /2014 tarih, 2014/359 - 2014/537 sayılı direnme kararı, 6763 sayılı Kanunun 36. maddesiyle değişik CMK'nın 307. maddesinin 3. fıkrası uyarınca; Yargıtay Ceza Genel Kurulu tarafından, direnme hükmünün incelenmesi için Dairemize gönderilmekle; yeniden incelenerek gereği düşünüldü:
+Dairemizin 26.06.2014 tarih, 2013/23471 esas, 2014/15921 sayılı kararın yer alan'' Geçici doktor raporuna göre koklamakla ileri derecede alkollü olduğu tespit edilen 1978 doğumlu ölen yönetimindeki motorsiklet ile gece vakti yerleşim yeri içerisinde, bulutlu ve yağmurlu havada bölünmemiş çift yönlü aydınlatması bulunan parke zeminli, zemini ıslak 9 metre genişliğindeki düz eğimsiz caddede seyir halinde iken cadde kenarında park yasağı olmasına rağmen tabelanın 13 m ilerisine sanığın park ettiği kamyonetin sağ arka kısmına çarpması sonucu motosiklet sürücüsünün öldüğü olayda , yol genişliği ve çarpma noktası nazara alınarak, sanığın park yasağı olan yere aracı park etmesinin olayın oluşumuna etkisinin olmadığı değerlendirilerek, sanık hakkında beraat kararı verilmesi gerekirken, mahkumiyetine karar verilmesi '' şeklindeki bozma gerekçesinin sonucu bakımından usul ve kanuna uygun olduğundan, kararda değişiklik yapılmasına yer olmadığına, CMK'nın 307/3.maddesi gereğince, mahkemenin direnme kararı konusunda karar verilmek üzere dosyanın Yargıtay Ceza Genel Kuruluna gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 29.03.2017 tarihinde oybirliğiyle karar verildi.
