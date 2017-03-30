@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/78 E. , 2017/1241 K.
+
+"İçtihat Metni"1086 sayılı (mülga) Yasaya aykırılık suçundan sanık ... ... hakkında yapılan yargılama sırasında; Silvan Asliye Hukuk Mahkemesiyle Silvan Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Silvan Asliye Hukuk Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silvan Asliye Ceza Mahkemesinin 20/01/2015 gün ve 2014/262 E. 2015/37 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/03/2017 tarihinde oybirliğiyle karar verildi.
