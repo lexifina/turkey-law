@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/1474 E. , 2017/2723 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Uyuşmazlığın, Yüksekova Devlet Hastanesi'nce davalının döner sermaye miktarının yanlış hesaplanması nedeniyle fazla ve yersiz ödemelerin yasal faizi ile birlikte tahsiline ilişkin olduğu, davada 5510 sayılı Kanun'un uygulama yeri bulunmadığı gibi, uyuşmazlığın 5510 sayılı Kanun'un uygulanmasından kaynaklandığını ortaya koyacak Yasada başka bir hüküm de mevcut değildir. Aksine, sebepsiz zenginleşmeden kaynaklanan bu davanın yasal dayanağı Borçlar Kanunu'nun maddeleri olduğu, davanın genel görevli asliye hukuk mahkemesinde görülmesi ve Yargıtay Hukuk ve Ceza Daireleri İş Bölümü Üçüncü Hukuk Dairesi Başlıklı 1. maddesinde “Kararı veren mahkemenin sıfatına, nitelendirmesine ve sözleşme ilişkisi bulunup bulunmadığına bakılmaksızın, geçersiz sözleşmeden kaynaklanan (sebepsiz zenginleşmeden)” kaynaklı davalarda görevli olduğu belirtildiğinden, konunun sebepsiz zenginleşme hükümlerini ilgilendirdiğinden, dosyanın 3. Hukuk Dairesi'nin görevi dahilinde bulunduğu anlaşılmakta olup, dosyanın 3. Hukuk Dairesine GÖNDERİLMESİNE, 30.03.2017 gününde oybirliğiyle karar verildi.
