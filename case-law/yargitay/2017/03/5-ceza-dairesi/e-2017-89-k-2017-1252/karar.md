@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/89 E. , 2017/1252 K.
+
+"İçtihat Metni"2911 sayılı Yasaya aykırılık suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Silvan Asliye Ceza Mahkemesiyle ... 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Silvan Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen ... 4. Ağır Ceza Mahkemesinin 05/05/2016 tarih 2016/173 Değişik İş sayılı kararı ile itirazı kabul ettiği, ... ilinde birden fazla Ağır Ceza Mahkemesi bulunduğu, bu nedenle kararın kesin nitelikte olduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının bulunmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/03/2017 tarihinde oybirliğiyle karar verildi.
