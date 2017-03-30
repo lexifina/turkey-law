@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2017/1794 E. , 2017/5014 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından genel haciz yoluyla ilamsız icra takibine başlandığı, örnek 7 numaralı ödeme emrinin borçluya tebliği üzerine borçlunun icra mahkemesine başvurusunda; yetki itirazı ile beraber borca itiraz ettiği, mahkemece, yetki itirazının kabulü ile ... ... İcra Dairesi'nin yetkili olduğuna karar verildiği anlaşılmaktadır.
+Genel haciz yolu ile başlatılan bir takipte, her türlü itirazın İİK'nun 62. maddesi uyarınca icra dairesine bildirilmesi zorunludur. Bu durumda, borçlunun itirazlarını, icra dairesi yerine icra mahkemesine bildirmiş olması fuzuli bir işlem olup, yanlış merciye yapılan başvuru hukuki sonuç doğurmaz.
+Somut olayda, alacaklı tarafından başlatılan ilamsız takipte borçlu tarafından, ödeme emrinin tebliğ edilmesi üzerine icra mahkemesine yapılan başvuruda, icra dairesinin yetkisine ve borca itirazları ileri sürülmüştür. Borçlunun icra mahkemesinde ileri sürdüğü hususlar, İİK'nun 62. maddesi kapsamında borca itiraz niteliğinde olup takibin şekline göre ödeme emrinin tebliğinden itibaren yedi gün içinde icra dairesinde bildirilmelidir.
+O halde, takibin şekline göre borçlunun icra dairesi yerine mahkemeye başvurusu sonuç doğurmayacağından, mahkemece istemin reddi yerine kabulüne karar verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 30/03/2017 gününde oybirliğiyle karar verildi.
