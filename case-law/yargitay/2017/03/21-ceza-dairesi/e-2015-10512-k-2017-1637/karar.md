@@ -1,0 +1,8 @@
+(Kapatılan)21. Ceza Dairesi 2015/10512 E. , 2017/1637 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanık ...’ in 13.01.2007 tarihinde yapılan Erzurum Ziraat Odası delege seçimlerinde sahte çiftçilik belgesi ile oy kullanmak suretiyle özel belgede sahtecilik suçunu işlediği iddiası ile açılan kamu davasında; suça konu belge asılının dosya arasına alınmamış olması, Erzurum Ziraat Odasının yazı cevabı ekinde gönderilen oy kullananlara ilişkin listede sanık ...’ in adının bulunmaması ve dosya kapsamından delege seçimleri sırasında sahte belge aslının kullanıp kullanılmadığının anlaşılamaması karşısında; gerçeğin kuşkuya ver bırakmayacak şekilde belirlenmesi bakımından, sahte belge aslının ilgili kurumlardan sorulmak suretiyle temin edilmesi, sanık Cüney’ in oy kullanıp kullanmadığının, oy kullanmış ise sandık listesine imza atıp atmadığı, suça konu belge aslını kullanıp kullanmadığının yöntemince araştırılarak tespit edilmesi, belgede sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri hakime ait olduğu cihetle, suça konu belgenin incelenmek suretiyle özelliklerinin duruşma tutanağına yazılması, iğfal kabiliyetinin bulunup bulunmadığının karar yerinde tartışılması ve belge aslının denetime olanak verecek şekilde dosya içine konulması ve sonucuna sanığın hukuki durumunun tayin ve takdiri gerekirken sanık hakkında yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 30.03.2017 gününde oybirliği ile karar verildi.
