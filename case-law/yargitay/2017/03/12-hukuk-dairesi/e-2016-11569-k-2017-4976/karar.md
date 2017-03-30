@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2016/11569 E. , 2017/4976 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlunun şikayetinin takibin kesinleşmesinden sonra oluşan zamanaşımına yönelik olduğunun ve takibe dayanak senetlerin bono vasfında olup, bonoların tanzim tarihleri itibariyle yürürlükte bulunan 6762 sayılı TTK'nun 690. maddesinin yollaması ile uygulanması gereken aynı Yasa'nın 661/1. maddesi gereğince, 17.06.2011 ilâ 23.06.2015 tarihleri arasında 3 yıllık zamanaşımının oluştuğunun anlaşılmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 31,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 30/03/2017 gününde oybirliğiyle karar verildi.
