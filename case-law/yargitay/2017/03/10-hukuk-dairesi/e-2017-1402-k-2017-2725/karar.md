@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/1402 E. , 2017/2725 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Uyuşmazlığın, davacı hastane ile davalı Kurum arasındaki sağlık hizmetinden yararlanmasına ilişkin taraflar arasındaki sözleşmeye aykırılıktan kaynaklandığı belirgin olup, bu yönde, davada 5510 sayılı Kanunun uygulama yeri bulunmadığı gibi, uyuşmazlığın 5510 sayılı Kanunun uygulanmasından kaynaklandığını ortaya koyacak Yasada başka bir hüküm de mevcut değildir. Aksine, sözleşme hükümlerine aykırılıktan doğan bu davanın yasal dayanağı Borçlar Kanunu'nun maddeleri olduğu, davanın genel görevli asliye hukuk mahkemesinde görülmesi ve Yargıtay Hukuk ve Ceza Daireleri İş Bölümü Onüçüncü Hukuk Dairesi Başlılıklı 1. maddesinde “....diğer dairelerin görevine girmeyen sözleşmeler ile özel Kanunlara göre yapılıp diğer dairelerin görevine girmeyen sözleşmelerden kaynaklanan davalar....” belirtildiğinden, konu sözleşme hukukunu ilgilendirdiğinden, dosyanın 13. Hukuk Dairesi'nin görev dahilinde bulunduğu anlaşılmakta olup, dosyanın Yargıtay 13. Hukuk Dairesine GÖNDERİLMESİNE, 30.03.2017 gününde oybirliğiyle karar verildi.
