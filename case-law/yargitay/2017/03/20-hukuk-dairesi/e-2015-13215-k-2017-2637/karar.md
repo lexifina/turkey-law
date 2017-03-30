@@ -1,0 +1,19 @@
+20. Hukuk Dairesi 2015/13215 E. , 2017/2637 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+KARAR
+
+Tapuda davalı ... kayıtlı olan Duacı köyü eski 1126 sayılı 17600 m² yüzölçümündeki parsel, 5304 sayılı Kanunun 6. maddesi ile değişik 3402 sayılı Kanunun 22. maddesinin ikinci fıkrasının (a) bendi hükmüne göre yapılan kadastro haritalarının yeniden düzenlenmesi ve tapu sicilinde gerekli düzeltmelerin yapılması işleminde, 27929 ada 1 parsel sayısı ve 17910,22 m² yüzölçümünde yeni haritası ile malik hanesi “tapu kütüğünde olduğu gibi” şeklinde tesbit edilerek 3402 sayılı Kanunun 11. maddesine göre 09.06.2010 ilâ 08.07.2010 tarihleri arasında ilân edilmiştir.
+... Yönetimi vekili kadastro mahkemesine hitaben yazığı 07.07.2010 tarihli dilekçesi ile çekişmeli parselin yörede 3116 sayılı Kanun hükümlerine göre 1946 yılında yapılıp kesinleşen ... tahdidinde kısmen ... tahdit sınırları içinde bırakıldığını belirterek, bu bölümün tesbitinin iptali ve ... niteliğiyle Hazine adına tapuya tescili istemiyle dava açmıştır.
+Mahkemece, 3402 sayılı Kanunun 22/2-a maddesi uyarınca yapılan çalışmanın kanun ve teknik ölçülere uygun olduğundan buna yönelik davanın reddine, mülkiyete yönelik açılan davada 3402 sayılı Kanunun 25, 26 ve 27. maddeleri uyarınca mahkemenin görevsizliğine, karar kesinleştiğinde ve talep halinde dosyanın görevli ... Asliye Hukuk Mahkemesine gönderilmesine karar verilmiş, hüküm davacı ... Yönetimi vekili tarafından temyiz edilmiş, Dairemizin 23.09.2014 tarih ve 2014/880-7947 sayılı kararı ile düzeltilerek onanmıştır.
+Görevsizlik kararının kesinleşmesinin ardından davacı ... Yönetiminin talebi üzerine dosya asliye hukuk mahkemesine gönderilmiştir.
+Asliye hukuk mahkemesince yapılan yargılama sonunda taşınmazın kesinleşmiş ... tahdit sınırları içerisinde kalan bir kısmının bulunmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kesinleşen ... kadastrosuna dayalı tapu iptali ve tescil istmine ilişkindir.
+Çekişmeli ...köyü 27929 ada 1 parsel (eski 1126 parsel) sayılı taşınmaz ... 4. Asliye Hukuk Mahkemesinin 08.11.1991 tarih ve 1991/6-943 sayılı ilamı ile hükmen...adına tescil edilmiş, onun ve sonraki malikin satışı sonucu davalı ... tescil edilmiştir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce 1946 yılında 8 numaralı ... Kadastro Komisyonunca yapılıp kesinleşen ... kadastrosu bulunmaktadır. Daha sonra 7 numaralı ... Kadastro Komisyonuna bağlı 3 numaralı ekip tarafından yapılıp 14.05.1980 tarihinde, komisyon çalışmaları da 11.03.1981 tarihinde ilan edilerek, itirazsız yerlerde 14.05.1981, itirazlı yerlerde ise 11.03.1981 tarihinde kesinleşen aplikasyon ve 1744
+
+sayılı Kanunun 2. maddesi, 23.12.1988 tarihinde ilânı edilen aplikasyon ve 3302 sayılı Kanunla değişik 6831 sayılı Kanunun 2/B uygulaması da vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman ... bilirkişi tarafından kesinleşmiş ... tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın ... tahdidi içinde kalan yerlerden olduğu, ancak tahdit işleminin kesinleşmesinden sonra ... Yönetimi ve davalının taraf olduğu ... 4. Asliye Hukuk Mahkemesinin 08.11.1991 tarih ve 1991/6-943 sayılı tescil ilamının taraflar açısından kesin hüküm teşkil ettiği dikkate alınarak ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 30/03/2017 gününde oybirliği ile karar verildi.
