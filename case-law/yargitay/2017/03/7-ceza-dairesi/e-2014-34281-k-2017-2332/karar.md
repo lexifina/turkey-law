@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2014/34281 E. , 2017/2332 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Sanık hakkında takdiri indirim uygulanması sırasında uygulama maddesinin 5237 sayılı TCK'nın 62/1 maddesi yerine 62/2 maddesi olarak gösterilmesi suretiyle 5271 sayılı CMK'nın 232/6.maddesine muhalefet edilmesi,
+2- 01/03/2008 tarihinde yürürlüğe giren 5739 sayılı Yasa'nın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasa'nın 106. maddesinin 4. ve 9. fıkralarının yeniden düzenlenip, yine 01/06/2014 tarihli 6545 sayılı Yasa’nın 81. maddesi ile 3. ve 8. fıkralarındaki değişiklikler ve 10. fıkrasının da yürürlükten kaldırılması karşısında, hükümde infaz yetkisini kısıtlayacak şekilde doğrudan verilen adli para cezasının ödenmemesi durumunda tamamının tahsil edileceğinin ve hapse çevrileceğinin belirtilmesi ile sanık hakkında doğrudan hükmolunan adli para cezasının taksitlendirilmesine karar verilirken "ödemelerin birbirini takip eden her ayın 1'inde yapılmasına" denilmek suretiyle 5275 sayılı Yasa'nın 106/2.maddesine muhalefet edilmesi,
+3- 24.11.2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK.nın 53.maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+Sanık hakkında TCK'nun 53/1. maddesinde düzenlenen hak yoksunluğuna hükmedilirken 53/1-e bendinin cezanın infazının tamamlanmasına kadar uygulanmasına karar verildikten sonra sanığa verilen hapis cezasının ertelendiğinden bahisle aynı bendin uygulanmamasına karar verilmek suretiyle çelişkiye düşülmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322.maddesi uyarınca,
+1- Hükmün takdiri indirim uygulanan bendinden "62/2" ibaresinin çıkartılarak yerine "62/1" ibaresinin eklenmesi,
+2- Hüküm fıkrasının taksitlendirmeye ilişkin bendinden "ödemelerin birbirini takip eden" ibaresinden başlamak üzere bent sonuna kadar olan kısmın çıkartılması,
+3- Hükümden TCK.nın 53.maddesinin uygulanmasına ilişkin bölümün çıkarılması, yerine “24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E. , 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK’nın 53/1...3 madde fıkralarının tatbikine(e bendi dışında),” ifadesinin eklenmesi ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 30.03.2017 tarihinde oybirliğiyle karar verildi.
