@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2014/12967 E. , 2017/3473 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili; müvekkillerin oğlu ... ... ... İli ... ilçesi ilçe ... Komutanlığına bağlı .... Karakol Komutanlığında askerlik görevini yerine getirirken 04/.../2010 günü ... ilçesi sınırları içinde ... köyü yakınlarında ... .... dahil diğer askerlerin bulunduğu, ... ... ... ...'ın sevk ve yönetiminde olan .... plakalı araç tek taraflı trafik kazası geçirdiğini, bu kazada ... ...'nün öldüğünü, bu olay nedeni ile müvekkillerinin uğradığı maddi ve manevi zararlar için ... Asliye Hukuk Mahkemesinde 2011/406 Esas sayılı dosyasında dava açtıklarını, açtıkları davada yapılan araştırmada davalı ... tarafından gönderilen 01/03/2013 tarihli yazıda ölen Kemal Güçlü için Mehmetçik Yaşam ... Poliçesi düzenlendiğini, davalı ... hakkında ... ... Müdürlüğünün 2013/1562 Esas sayılı ... dosyası ile icraya koyduklarını, davalı ... şirketinin ... takibine itiraz ettiğini, itiraz dilekçesinin .../.../2013 tarihinde kendisine tebliğ edildiğini, yapılan bu itirazın hukuka aykırı olduğunu, bu nedenle ile davalı ... şirketinin itirazı haksız olup iptal edilmesini talep etmiştir.
+Davalı vekili; davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre; zamanaşımı nedeniyle davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı ...,... TL kalan onama harcının temyiz eden davacılardan alınmasına .../03/2017 gününde oybirliğiyle karar verildi.
