@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/12078 E. , 2017/2032 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "hüküm tarihinden önce 26.04.2012 tarihli 28275 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6292 sayılı Kanun'un 9. maddesinin 2. bendi gereğince durma kararı verilmesi gerekirken, davanın esasına ilişkin hüküm kurulmasının isabetsizliğine" değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın durmasına "kadastro tutanağında yer alan kullanıcı şerhine yönelik olarak Hazine tarafından davalı ...'a karşı Antalya 1. Asliye Hukuk Mahkemesi'nde 2015/439 Esas numarası ile dava açıldığı ve bu davanın 6292 sayılı Yasa'nın 9. maddesi uyarınca durdurulduğunun" şerh verilmesine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 30.03.2017 gününde oybirliği ile karar verildi.
