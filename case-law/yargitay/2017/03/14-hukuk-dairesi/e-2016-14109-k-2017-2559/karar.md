@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2016/14109 E. , 2017/2559 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 05.02.2013 gününde verilen dilekçe ile tapu iptali ve tescil kabul edilmediği takdirde tazminat talebi üzerine yapılan muhakeme sonunda; davanın kabulüne dair verilen 02.10.2014 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davalı vekili tarafından istenilmekle tayin olunan 19.01.2016 günü için yapılan tebligat üzerine temyiz eden davalı vekili Av. ... ile davacı vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dairemizin 2015/12516 E.-2016/515 K. Sayılı ilamıyla mahalline iade edilen dosyanın, ... 3. Asliye Hukuk Mahkemesi 2006/508 E.-2007/376 K. sayılı dosyasına eklenerek tekrar gönderildiği anlaşıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 1.480 TL Yargıtay duruşma vekalet ücretinin davalıdan alınıp davacı vekiline verilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere,
+30.03.2017 tarihinde oybirliği ile karar verildi.
