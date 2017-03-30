@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2016/7160 E. , 2017/2578 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Karar tarihi : 20/10/2015
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 62/1, 50/1-a,52/2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanığın hükmün haksız ve yersiz olduğuna, suç işleme kastının bulunmadığına müvekkilinin olayda hiçbir kusurunun bulunmadığına ilişkin temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında hükmedilen kısa süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken uygulanan kanun maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine ve adli para cezasının belirlenmesine esas tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi,
+2- Sanık hakkında hükmolunan adli para cezasının taksitlendirilmesi akabinde ödenmeyen adli para cezasının hapse çevrileceği hususuna hükümde yer verilmemek suretiyle TCK'nın 52/4. maddesine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasının 3. bendinin hükümden çıkarılarak yerine, "Sanık hakkında hükmolunan kısa süreli hapis cezasının, suçlunun kişiliğine, sosyal ve ekonomik durumuna, yargılama sürecinde duyduğu pişmanlığa ve suçun işlenmesindeki özelliklere göre TCK' nın 50/1-a maddesine göre adli para cezasına çevrilmesine, TCK' nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 75 tam gün olarak belirlenmesine, TCK'nın 52/2 maddesi gereğince sanığın ekonomik durumu ve şahsi halleri dikkate alınarak bir gün karşılığı takdiren 20 TL.den paraya çevrilmek suretiyle, sanığın 1.500.00 TL. ADLİ PARA CEZASI İLE CEZALANDIRILMASINA” ibaresinin yazılması, hüküm fıkrasının 4. bendinin devamına "ve ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına" ibaresinin eklenmesi suretiyle sair yönleri usul ve Kanuna uygun bulunan hükmün isteme uygun olarak, DÜZELTİLEREK ONANMASINA; 30.03.2017 tarihinde oybirliğiyle karar verildi.
