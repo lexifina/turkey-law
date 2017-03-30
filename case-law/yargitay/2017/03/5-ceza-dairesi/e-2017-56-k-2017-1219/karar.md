@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/56 E. , 2017/1219 K.
+
+"İçtihat Metni"Hizmet nedeniyle güveni kötüye kullanma suçundan sanık ... hakkında yapılan yargılama sırasında; ... 8. Asliye Ceza Mahkemesiyle ... 24. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 24. Asliye Ceza Mahkemesinin 16/06/2016 gün ve 2016/430 E. 2016/1103 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/03/2017 tarihinde oybirliğiyle karar verildi.
