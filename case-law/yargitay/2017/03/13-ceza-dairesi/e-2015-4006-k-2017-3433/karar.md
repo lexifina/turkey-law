@@ -1,0 +1,10 @@
+13. Ceza Dairesi 2015/4006 E. , 2017/3433 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1- Sanık ... ...'ın aşamalarda alınan suça konu iş yerinde işçi olarak çalıştığına yönelik savunma beyanları içeriği, sanık ... ...'ın 10/10/2012 tarihli celsede alınan beyanında sanık ... ...' ın beyanını doğrulaması ile tüm dosya kapsamı gözetilerek, öncelikle söz konusu iş yerinin suç tarihinde kimin sorumluluğunda bulunduğu hususunun kesin bir biçimde belirlenip sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken, eksik araştırma ile yazılı şekilde karar verilmesi,
+2- Sanığın karşılıksız yararlanma kastıyla hareket ettiğinin tespit edilmesi durumunda; 02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkındaki Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği hususu gözetilerek, sanığın kurum zararını giderip gidermediği sorularak, gidermediğinin tespiti halinde, öncelikle bilirkişiden normal tarifeye göre (vergiler dahil cezasız) kurum zararının belirlenmesine esas olmak üzere rapor aldırılıp ardından sanığa “bilirkişi tarafından tespit edilecek vergiler dahil cezasız kaçak kullanım bedeline ilişkin zarar miktarını gidermesi halinde 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ... ...'ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, bozmanın kararı temyiz etmeyen sanık ... ...'a sirayetine, 30/03/2017 tarihinde oybirliği ile karar verildi.
