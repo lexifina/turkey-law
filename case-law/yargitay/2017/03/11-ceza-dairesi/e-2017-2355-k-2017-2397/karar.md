@@ -1,0 +1,20 @@
+11. Ceza Dairesi 2017/2355 E. , 2017/2397 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa aykırı davranmak
+HÜKÜM : Beraat, mahkumiyet
+
+A- Sanık ... hakkında 2005 takvim yılında sahte belge düzenlemek suçundan verilen karara yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararların 5560 sayılı Yasa ile değişik 5271 sayılı CMK'nun 231/12. maddesi uyarınca temyizinin mümkün olmayıp, itiraza tabi olduğu anlaşılmakla, katılan vekilinin vaki temyiz isteminin 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK' nun 317. maddesi uyarınca REDDİNE,
+B-Sanıklar ... hakkında 2005,2006,2007,2008 ve ... hakkında 2005 takvim yılında “sahte belge düzenlemek” suçundan verilen beraat kararlarına yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+Elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+C-Sanık ... hakkında 2005,2006,2007,2008 takvim yıllarında “sahte fatura düzenlemek” suçundan ve “2008 yılına ait defter ve belgeleri ibraz etmemek” suçundan kurulan mahkumiyet hükümlerine yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+1-Sahte fatura düzenleme suçunda suçun maddi konusunun fatura olması ve 213 sayılı Vergi Usul Kanunu'nun 227. maddesinin 3. fıkrasındaki ''Bu Kanuna göre kullanılan veya bu Kanun'un Maliye ve Gümrük Bakanlığına verdiği yetkiye dayanılarak kullanma mecburiyeti getirilen belgelerin, öngörülen zorunlu bilgileri taşımaması halinde bu belgeler vergi kanunları bakımından hiç düzenlenmemiş sayılır'' şeklindeki düzenlemeye göre faturaların Vergi Usul Kanunu'nun 230. maddesinde öngörülen zorunlu bilgileri içermesinin gerekmesi karşısında, 2005,2006,2007,2008 yıllarına ait fatura ayrıntılarının Vergi Dairesi'nden sorularak kanaat oluşturacak sayıda her yıla ait fatura aslı ya da onaylı suretinin istenerek dosya arasında bulundurulması gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde mahkumiyetine karar verilmesi,
+Kabule göre ise;
+2- Aynı takvim yılı içinde birden fazla sahte fatura kullanmak eyleminin zincirleme suç oluşturduğunun gözetilmemesi,
+3-Hükümden önce 08.02.2008 tarihinde resmi gazetede yayımlanarak yürürlüğe giren 5728 sayılı Yasanın 276. maddesiyle değişik 213 sayılı Vergi Usul Kanunu’nun 359/b-1 maddesi gereğince, hapis cezasının alt sınırının 3 yıla yükseltildiği gözetilmeden 2008 takvim yılında sahte belge düzenleme suçundan kurulan hükümde 18 ay olarak uygulanması suretiyle eksik ceza tayini,
+4-Sanığa 2008 yılına ait defter ve belgeleri ibraz etmesi için 09.02.2010 tarihinde usulüne uygun olarak yapılan tebligat sonucunda kanunen tanınan 15 günlük sürenin bittiği 25.02.2010 suç tarihinden ve hükümden önce, 03.07.2009 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 5409 sayılı Yasanın 23. maddesiyle değişik 213 sayılı Vergi Usul Kanunu’nun 359/a-2 maddesi gereğince hapis cezasının alt sınırının 18 aya yükseltildiği gözetilmeden 6 ay olarak uygulanması suretiyle eksik ceza tayini,
+5- 5237 sayılı TCK’nın 51. maddesinin uygulanmasına engel sabıkası bulunan sanık hakkında erteleme hükümlerinin uygulanması,
+6-Tekerrüre esas sabıkası bulunan sanık hakkında, 5237 TCK.'nın 58/7. maddesi gereğince mükerrirler hakkındaki infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi gerektiğinin gözetilmemesi,
+7- Mahkûm olduğu uzun süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK'nın 53. maddesinin 3. fıkrası uyarınca aynı maddenin 1. fıkrasındaki yazılı hak yoksunluklarına hükmedilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün bu sebeplerden dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 30.03.2017 gününde oybirliğiyle karar verildi.
