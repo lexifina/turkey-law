@@ -1,0 +1,14 @@
+5. Ceza Dairesi 2017/1274 E. , 2017/1210 K.
+
+"İçtihat Metni"Sanık ... hakkında bilinçli taksirle ölüme ve yaralanmaya neden olma suçundan Yüksekova Ağır Ceza Mahkemesinde görülmekte olan 2017/13 Esas sayılı kamu davasının CMK'nın 19/2. maddesi uyarınca kamu güvenliği gerekçesi ile başka bir yer Ağır Ceza Mahkemesine nakli istemini içeren Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 15/03/2017 tarih ve 35601974-104-0108-2017-E.461/16595 sayılı yazısı ve ekindeki evrak Yargıtay C.Başsavcılığının 17/03/2017 günlü ve ND-2017/17658 sayılı yazısı ile Dairemize gönderilmekle incelenerek gereği düşünüldü:
+... Valiliğinin 14/02/2017 tarihli ve 31301369-529-1357 sayılı yazısında; PKK/KCK silahlı terör örgütüne müzahir şahıslarca provokatif eylemlerin gerçekleştirilmesinin muhtemel olduğundan tarafların ciddi tehlikelere maruz kalabileceği, güvenlik güçlerimiz ile bu kişilerin karşı karşıya gelmeleri durumunda, kamu güvenliğini ihlal edecek müessif olaylar yaşanmasının muhtemel olduğu ve meydana gelmesi muhtemel olayların huzur ve sükunet ortamını bozacağından dava naklinin uygun olacağı yönünde görüş belirtildiği,
+Yüksekova Cumhuriyet Başsavcılığının 23/02/2017 tarihli ve 2017/121 B.M. sayılı yazısında; yargılamanın Yüksekova Ağır Ceza Mahkemesinde devam etmesi durumunda alınacak tedbirlere rağmen önlenemez olay ve facia boyutunda olayların vuku bulmasının engellenemeyeceği ve müessif bir olayın yaşanmasının ihtimal dahilinde olduğu, davanın nakli halinde taraflar yönünden hukuki bir yarar sağlanmış olacağı, bu itibarla kamu güvenliğinin sağlanması yönünden dava naklinin uygun olacağının bildirildiği gözetilerek yapılan incelemede;
+Davanın kamu güvenliği nedeniyle naklinin CMK'nın 19/2. maddesinde düzenlendiği, Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 01/01/2006 tarih ve 19 no.lu genelgesi ile de kamu güvenliği nedeniyle davanın naklinin istenmesi durumunda yapılacak işlemlerin izah edildiği,
+Davanın başka bir yere naklinin uygun olacağı yolundaki yukarıda belirtilen görüşler ve Adalet Bakanlığının bu husustaki istemi nazara alındığında devletin sorumluların belirlenip cezalandırılmasını sağlayarak etkili bir soruşturma yürütme sorumluluğunun bulunduğu, yargılamanın adil, etkili ve tarafların katılımına açık bir şekilde esas yetkili mahkemesinde yapılması gerektiği, ancak güvenlik önlemleri alınsa bile toplumsal olaylar çıkabileceği ve tarafların ciddi tehditler altında kalabileceği, buna bağlı olarak yargılamanın düzenli yapılamayacağı, kamu güvenliği yönünden açık ve yakın tehlikenin söz konusu olabileceği ve davanın nakli isteminin mahal
+
+.../...
+
+-2-
+
+mahkemesinden geldiği anlaşılmakla, CMK'nın 19/2. maddesi
+uyarınca Yüksekova Ağır Ceza Mahkemesinin 2017/13 Esasında kayıtlı kamu davasının ... Ağır Ceza Mahkemesine NAKLİNE, dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 30/03/2017 tarihinde oybirliğiyle karar verildi.
