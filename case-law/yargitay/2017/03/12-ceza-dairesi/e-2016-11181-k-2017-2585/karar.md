@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/11181 E. , 2017/2585 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : TCK'nın 85/2, 62/1, 50, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin ve katılanlar vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (b) bendinde yer alan ''suçun işlenmesinde kullanılan araçlar'', (g) bendinde yer alan “failin güttüğü amaç ve saik” gerekçelerine dayanılamayacağının gözetilmemesi,
+2-Sanık hakkında hükmedilen 4 yıl 2 ay hapis cezasının adli para cezasına çevrilmesine karar verilirken uygulanan kanun maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine ve adli para cezasının belirlenmesine esas tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün temel cezanın tayinine ilişkin ilk paragrafındaki, “suçun işlenmesinde kullanılan araçlar” ve “suç sebepleri” ibarelerinin hükümden çıkarılması, hükmün 4. paragrafındaki “TCK'nın 50.maddesi gereğince” ibaresinin “TCK'nın 50/4 maddesi delaletiyle aynı Kanunun 50/1-a maddesi gereğince” olarak değiştirilmesi, aynı paragraftaki “TCK'nın 52/2 maddesi uyarınca” ibaresinden sonra gelmek üzere, “1520 gün adli para cezasına çevrilerek, bu cezanın günlüğü” ibaresinin eklenmesi suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün, DÜZELTİLEREK ONANMASINA; 30.03.2017 tarihinde oybirliğiyle karar verildi.
