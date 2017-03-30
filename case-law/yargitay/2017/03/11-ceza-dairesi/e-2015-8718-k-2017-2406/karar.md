@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2015/8718 E. , 2017/2406 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, yalan beyan
+HÜKÜM : Mahkumiyet
+
+1-Sanık hakkında resmi belgede sahtecilik suçundan kurulan hükme yönelik sanığın temyiz talebinin incelemesinde;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2- Sanık hakkında yalan beyanda bulunma suçundan kurulan hükme yönelik sanığın temyiz talebinin incelemesinde;
+5237 sayılı TCK'nun 206/1. maddesinde yeralan resmi belgenin düzenlenmesinde yalan beyanda bulunma suçunun oluşabilmesi için, kişinin açıklamaları üzerine belge düzenlenmesi ve düzenlenen resmi belgenin bu beyanın doğruluğunu ispat edici bir güce sahip olması gerektiği, beyanı alan kamu görevlisinin, beyanın doğruluğunu inceleyip, buna kanaat getirdikten sonra resmi belgeyi düzenlemek durumunda ise yani, resmi belge sadece kişinin beyanı üzerine değil de kamu görevlisi tarafından yapılacak inceleme sonucuna göre meydana getirilmekteyse bu maddede düzenlenen suçun oluşmayacağı; kendi kimlik bilgilerini taşıyan ancak ağabeyi ...'a ait fotoğraf bulunan nüfus cüzdanının ibraz edilmesi biçimindeki somut olayda, sanığın hareketlerinden ve fotoğraf benzememesinden şüphelenen güvenlik güçleri bir belge düzenlenmeden, yapılan sorgulamada bu fotoğrafın ağabeyi ...'a ait olduğunu belirlenmesi ve buna ilişkin tutanak düzenlenmesi karşısında, sanığın bildiriminin nasıl bir kandırma gücü taşıdığı, suçun yasal öğelerinin ne biçimde oluştuğu tartışılıp değerlendirilmeden yalan beyanda bulunma suçundan hükümlülüğüne karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 30.03.2017 gününde oybirliği ile karar verildi.
