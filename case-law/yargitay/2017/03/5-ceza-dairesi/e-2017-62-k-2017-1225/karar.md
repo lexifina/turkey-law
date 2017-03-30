@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/62 E. , 2017/1225 K.
+
+"İçtihat Metni"Yaralama ve eziyet suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 23. Asliye Ceza Mahkemesiyle Gemlik 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan ... 23. Asliye Ceza Mahkemesi ile Gemlik 2. Asliye Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yerinin CMK'nın 17. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/03/2017 tarihinde oybirliğiyle karar verildi.
