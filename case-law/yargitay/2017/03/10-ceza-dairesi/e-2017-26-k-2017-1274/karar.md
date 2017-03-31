@@ -1,0 +1,15 @@
+10. Ceza Dairesi 2017/26 E. , 2017/1274 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Sanığın Antalya 1. Ağır Ceza Mahkemesi'nin 15/05/2013 tarihli 2012/214 esas ve 2013/177 sayılı kararı ile uyuşturucu madde ticareti yapma suçundan mahkûmiyetine karar verildiği, bu kararın sanık ve Cumhuriyet savcısı tarafından temyizi üzerine Dairemizin 06/11/2015 tarihli 2014/3784 esas ve 2015/32805 sayılı kararı ile, "Suç konusu esrarın kargo aracılığı ile sanık tarafından gönderildiğine ilişkin, kullanmak için uyuşturucu madde bulundurma suçundan hakkındaki soruşturma ayrılan ...'ın soyut beyanı dışında delil olmadığı dikkate alınarak;
+a) Sözü edilen esrarın bulunduğu paketin kargoya verildiği tarihte varsa kamera kayıtlarının getirilerek duruşmada izlenip tartışılmasının sağlanması,
+b) Göndericisi ..., alıcısı ... olan gönderiye ilişkin kargo şirketinde bulunan belgeler içinde göndericinin el yazısı ve/veya imzasının bulunduğu belge olup olmadığının araştırılması, varsa aslının getirtilerek sanığa gösterilmesi; sanık yazı ve imzanın kendisine ait olmadığını söylediğinde, sanığın suç tarihinden önce resmi makamlara verdiği elyazısı ve imzalarının bulunduğu belge asılları getirtilip, huzurda yazı ve imza örnekleri alındıktan sonra, kargo belgesindeki yazı/ ve/veya imzanın sanığın eli ürünü olup olmadığı konusunda Adli Tıp Kurumu Fizik İhtisas Dairesi ya da uzman kurum veya kuruluştan rapor alınması
+Sonucuna göre, tüm deliller birlikte değerlendirilerek, ikrarından dolayı sanık hakkında TCK'nın 192. maddesinin 3. fıkrasında öngörülen etkin pişmanlık hükmünün uygulanıp uygulanmayacağının tartışılması gerekirken, eksik araştırma ile hüküm kurulması" gerekçesiyle bozulduğu, Antalya 1. Ağır Ceza Mahkemesi'nce 18/02/2016 tarihli 2015/480 esas ve 2016/34 sayılı karar ile Dairemizin bozma kararına direnildiği, hükmün Cumhuriyet savcısı tarafından temyiz edilerek dosyanın Yargıtay Ceza Genel Kurulu'na gönderildiği, 02/12/2016 tarihli 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 36. maddesi ile değişik 5271 sayılı CMK'nın 307. maddesi ve 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un Geçici 10.maddesi uyarınca, Yargıtay Ceza Genel Kurulu tarafından 07/12/2016 tarihli 2016/1030 esas 2016/1132 sayılı karar ile dosya Dairemize gönderildiğinden, direnme kararı üzerine verilen hükmün Dairemizce incelenmesinde zorunluluk bulunduğu anlaşılmakla, yapılan incelemede;
+1- Dairemizin 06/11/2015 tarihli 2014/3784 esas ve 2015/32805 sayılı kararında usul ve yasaya aykırılık olmadığı anlaşıldığından; Antalya 1. Ağır Ceza Mahkemesinin 18/02/2016 tarihli 2015/480 esas ve 2016/34 sayılı direnme kararının yerinde görülmediğine,
+2- 5271 sayılı CMK'nın 307. maddesinin 3. fıkrası ile 5320 sayılı Kanun'un Geçici 10. maddesinin 3. fıkrası uyarınca, direnme kararının incelenmesi için dosyanın Yargıtay Ceza Genel Kurulu'na gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı’na İADESİNE,
+31/03/2017 tarihinde oybirliğiyle karar verildi.
