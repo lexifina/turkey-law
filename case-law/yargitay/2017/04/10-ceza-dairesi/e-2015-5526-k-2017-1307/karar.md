@@ -1,0 +1,17 @@
+10. Ceza Dairesi 2015/5526 E. , 2017/1307 K.
+
+"İçtihat Metni"
+Adalet Bakanlığı'nın, 16/10/2015 tarihli yazısı ile kullanmak için uyuşturucu madde bulundurma suçundan sanık ... hakkındaki kamu davasının düşmesine ilişkin Konya 4. Sulh Ceza Mahkemesi'nin 13/12/2012 tarihli ve 2009/305 esas, 2009/673 sayılı ek kararının kanun yararına bozulmasının istenmesi üzerine, Yargıtay Cumhuriyet Başsavcılığı’nca 04/11/2015 tarihli yazı ekinde dosyanın Dairemize gönderildiği anlaşıldı.
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A) Konuyla İlgili Bilgiler:
+1- Sanığın TCK'nın 191/1 ve 62. maddeleri uyarınca 10 ay hapis cezası ile cezalandırılmasına ve sanık hakkında tedavi ve denetimli serbestlik tedbirinin uygulanmasına dair Konya 4. Sulh Ceza Mahkemesi'nin 25/06/2009 tarihli ve 2009/305 esas, 2009/673 sayılı kararının temyiz edilmeksizin kesinleştiği,
+2- Hükümlünün, tedavi ve denetimli serbestlik tedbirinin gereklerini yerine getirdiği gerekçesiyle, Konya 4. Sulh Ceza Mahkemesi'nin 13/12/2012 tarihli ve 2009/305 esas, 2009/673 sayılı ek kararı ile TCK'nın 191. maddesinin 5. fıkrası ve CMK'nın 223. maddesinin 8. fıkrası uyarınca «kamu davasının düşmesine» karar verildiği ve kararın yasa yoluna başvurulmadan kesinleştiği,
+Anlaşılmıştır.
+B) Kanun Yararına Bozma Talebi:
+Kanun yararına bozma talebi ve ihbar yazısında, "Dosya kapsamına göre; sanığın denetimli serbestlik tedbirine uymadığının İstanbul Denetimli Serbestlik Müdürlüğünün 29/04/2014 tarihli ve 2012/7263 DS sayılı yazısından anlaşıldığı üzere, sanık hakkında davaya devam olunarak karar verilmesi gerekirken düşme kararı verilemeyeceği, kaldı ki 5237 sayılı Türk Ceza Kanunu'nun 191/7. maddesi uyarınca, sanığın tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması hâlinde mahkûm olduğu cezanın infaz edilmiş sayılacağı ve Cumhuriyet savcılığınca sadece yerine getirme fişi tanzim edilmesi gerektiği gözetilmeden, sanığın tedavi ve denetimli serbestlik tedbirine uyduğundan bahisle kamu davasının düşürülmesine karar verilmesinde isabet görülmemiştir." denilerek, Konya 4. Sulh Ceza Mahkemesi'nin 13/12/2012 tarihli ve 2009/305 esas, 2009/673 sayılı ek kararının bozulması istenmiştir.
+C) Konunun Değerlendirilmesi:
+Hükümden sonra 6545 sayılı Kanunla yeniden düzenlenen TCK'nın 191. maddesi ile aynı Kanunla 5320 sayılı Kanun'a eklenen ek 7. maddenin 2. fıkrası uyarınca uyarlama yapılması mümkün görülmüştür.
+Tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranan hükümlünün, hüküm tarihinde yürürlükte olan TCK'nın 191. maddesinin 7. fıkrası gereğince, mahkûm olduğu cezanın infaz edilmiş sayılması yerine davanın düşmesine karar verilmesi yasaya aykırı olduğundan, kanun yararına bozma talebi yerindedir.
+D) Karar :
+Tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması nedeniyle hükümlünün cezasının infaz edilmiş sayılacağı gözetilmeden, davanın düşmesine karar verilmesi yasaya aykırı olup, kanun yararına bozma talebi yerinde görüldüğünden; kamu davasının düşmesine ilişkin Konya 4. Sulh Ceza Mahkemesi'nin 13/12/2012 tarihli ve 2009/305 esas, 2009/673 sayılı ek kararının 5271 sayılı CMK'nın 309. maddesinin 3. fıkrası gereğince kanun yararına BOZULMASINA, aynı Kanun'un 309. maddesinin 4. fıkrasının (a) bendi uyarınca gerekli işlemin yapılması için, dosyanın Adalet Bakanlığı'na sunulmak üzere Yargıtay Cumhuriyet Başsavcılığı'na gönderilmesine, 03.04.2017 tarihinde oybirliğiyle karar verildi.
