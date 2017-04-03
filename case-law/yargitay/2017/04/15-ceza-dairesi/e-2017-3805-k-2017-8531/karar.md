@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/3805 E. , 2017/8531 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK 155/2, 62, 52, 51 maddeleri gereği mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, Cumhuriyet Savcısı ve sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+02/12/2016 gün ve 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 38. maddesi ile 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanuna; (1) Bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlarla ilgili ... Ceza Daireleri tarafından verilen bozma kararları üzerine mahkemelerce verilen direnme kararları, kararına direnilen daireye gönderilir. (2) Bu Kanunun yürürlüğe girdiği tarih itibarıyla ... Ceza Genel Kurulunda bulunan dosyalar kararına direnilen daireye gönderilir. (3) Daire, mümkün olan en kısa sürede direnme kararını inceler ve yerinde görürse kararını düzeltir; yerinde görmezse dosyayı ... Ceza Genel Kuruluna gönderir" biçiminde geçici 10. madde eklenerek direnme üzerine gelen, halen Ceza Genel Kurulunda bulunan ve henüz karara bağlanmamış olan dosyaların da kararına direnilen daireye gönderileceğinin belirtilmiş olması nedeniyle, ... Ceza Genel Kurulun’ca Dairemize gönderilen dosya yeniden okunarak gereği görüşülüp düşünüldü;
+Dosya içeriği ve ... 23. Ceza Dairesi'nin kararındaki gerekçeye göre Eskişehir 4. Asliye Ceza Mahkemesinin 25/11/2015 tarih ve 2015/568 Esas - 2015/937 Karar sayılı direnme hükmü yerinde görülmediğinden, 6763 sayılı Kanunun 38. maddesi ile eklenen 5320 sayılı Kanunun geçici 10. maddesi gereğince direnme konusunda karar verilmesi için dosyanın ... Ceza Genel Kuruluna gönderilmek üzere ... Cumhuriyet Başsavcılığına TEVDİİNE, 03/04/2017 gününde oybirliği ile karar verildi.
