@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/21105 E. , 2017/8518 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, Cumhuriyet Savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılanın araba kiralama işi ile uğraştığı ve sanığın temyiz dışı sanık ... ile katılanın yanına gelerek kira başlangıcı 29/08/2011, kira bitimi 05/09/2011 tarihi olacak şekilde bir adet ....marka araç kiraladığı, sanığın aracı kira bitim tarihinde getirmeyerek 13/09/2011 tarihinde hasarlı bir şekilde başkası ile katılana gönderdiği ve bu şekilde güveni kötüye kullanma suçunu işlediği iddia olunan olayda; sanık savunması, tanık anlatımları, katılanın aşamalarda değişmeyen istikrarlı beyanı ve tüm dosya kapsamından anlaşılacağı üzere, katılanın sanığı telefonla arayarak aracın teslimini istediği, ancak sanığın parasının olmadığını söylemesi üzerine katılanın sanığa bir kaç gün daha süre vermesine rağmen aracın yine teslim edilmediği, katılanın aracın normal teslim tarihinden 5 gün sonra kolluğa şikayet etmesinden sonra aracın üçüncü bir şahıs vasıtasıyla ve hasarlı olarak katılana teslim edildiği ve bununla ilgili araç görgü tespit tutanağı düzenlendiği, sanığın kira sözleşmesi ile katılandan aracı zamanında teslim etmeyerek güveni kötüye kullanma suçunu işlediği tüm dosya kapsamından anlaşılması karşısında sanığın üzerine atılı suçun yasal unsurlarının oluştuğu gözetilmeden mahkumiyeti yerine yazılı şekilde beraat hükmü verilmesi,
+Bozmayı gerektirmiş, Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 03/04/2017 tarihinde oybirliğiyle karar verildi.
