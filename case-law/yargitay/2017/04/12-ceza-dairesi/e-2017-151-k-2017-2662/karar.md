@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2017/151 E. , 2017/2662 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Sanık ... hakkında;TCK'nın 85/1,62/1, 51/1-3 maddesi gereğince mahkumiyet
+Sanık ... hakkında; Beraat
+
+İzmir 1. Asliye Ceza Mahkemesi'nin 30/06/2015tarih, 2015/370 - 2015/1013 sayılı direnme kararı, 6763 sayılı Kanunun 36. maddesiyle değişik CMK'nın 307. maddesinin 3. fıkrası uyarınca; Yargıtay Ceza Genel Kurulu tarafından, direnme hükmünün incelenmesi için Dairemize gönderilmekle; yeniden incelenerek gereği düşünüldü:
+Mahkemece, sanık ... hakkında uyma kararı, sanık ... hakkında direnme kararı verildiği anlaşılmakla;
+Dairemizin, 25/12/2014 tarih, 2013/29886 esas, 2014/26726 sayılı kararın yer alan '' Sanık sürücü ...'in yönetimindeki otomobiliyle 6.3 metre genişliğinde, çift yönlü, kuru, asfalt zeminli yolda olay mahalline geldiğinde, kaplamaya giriş yapan ve o sırada elinden düşen erikleri toplamaya çalışan yaya ...’ya aracının sağ ön kısmı ile çarptığı somut olayda, sanığın savunmalarında İzmir istikametinden Urla istikametine gittiği sırada, ... Restorant civarında sağ tarafta kaldırımda okul kıyafetli ve eşofmanlı öğrenciler gördüğünü, öğrencilerin dağınık vaziyette yürüdüklerini, hatta şakalaşıp birbirlerini ittiklerini, bunun üzerine öğrencilerden herhangi birisinin aniden yola çıkmasını önlemek amacıyla korna ile ikazda bulunduğunu belirtmesi karşısında, sanığın okul öğrencilerini dağınık şekilde görmesine rağmen zamanında etkin tedbir alabilecek şekilde kontrollü seyretmesi gerekirken buna riayet etmemiş olması nedeniyle asli kusurlu sanık hakkında, ceza tayininde alt sınırdan uzaklaşılması gerekirken, alt sınırdan ceza tayini,
+Kabule göre de; Cezaları ertelenen sanıklar hakkında 5237 sayılı TCK'nın 51/8. maddesi uyarınca denetim süresini iyi halli olarak geçirdiği taktirde cezanın infaz edilmiş sayılacağının kararda belirtilmemesi,'' şeklindeki bozma gerekçesi sonucu bakımından usul ve kanuna uygun olduğundan, kararda değişiklik yapılmasına yer olmadığına, her ne kadar sanık ... hakkındaki uyma hükmünü inceleme yetkisi Dairemize ait ise de Ceza Genel Kurulunca karar
+verildikten sonra Dairemizce inceleme yapılmasının daha yerinde olacağı gözetilerek, öncelikle direnme yönünden inceleme yapılmak üzere, dosyanın Yargıtay Birinci Başkanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE 03.04.2017 tarihinde oybirliğiyle karar verildi.
