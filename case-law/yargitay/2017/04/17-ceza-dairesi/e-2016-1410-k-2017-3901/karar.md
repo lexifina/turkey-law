@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2016/1410 E. , 2017/3901 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Ceza verilmesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanığın mesken olarak kullandığı yerde su sayacının tüketimi eksik gösterip göstermediği tespit edilebilmesi için suça konu meskene ilişkin tüketim endeksinin dosya arasına alınarak tutanak öcesi ve sonrası kullanımların uyumlu olup olmadığı ve usulsüz kullanım bedeli konusunda teknik bilirkişiden rapor alınmadan eksik inceleme ve araştırma ile uygulama yapılması,
+2-02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı “Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki” Kanun’un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanık ya da sanıkları hakkında ceza verilmesine yer olmadığı kararı verilerek işin esasına girilmesinin önlenmesi olduğu gözetilerek, anılan Kanunun Geçici 2. maddesi uyarınca; bilirkişiden rnormal tarifeye göre vergiler dahil, cezasız kaçak kullanım bedeline ilişkin ek rapor alındıktan sonra sanığın ödediği miktar bilirkişinin hesapladığı zarar miktarından az ise sanığa makul bir süre verilerek zararı tamamen tazmin etmesi halinde 6352 sayılı Yasa'nın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, katılan kurum vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebepten dolayı tebliğnameye aykırı olarak BOZULMASINA, 03.04.2017 tarihinde oybirliğiyle karar verildi.
