@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2016/4431 E. , 2017/2470 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Hükümde gösterilmemiş ise de, kasıtlı suçtan hapis cezasına mahkûmiyetin kanuni sonucu olan 5237 sayılı TCK'nın 53/1. fıkrasında yazılı hak yoksunluklarının Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı da dikkate alınarak infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 43. maddesinin uygulanabilmesi için "bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi" gerektiği, sahte belgelerden 17.11.2009 tarihli “sporcu tescil fişi” ile 05.08.2009 tarihli “ilişiksiz belgesi”nin farklı tarihlerde düzenlendiğine ilişkin delil bulunmadığının anlaşılması karşısında, 5237 sayılı TCK'nın 43. maddesi kapsamında zincirleme suç koşullarının oluşmadığı gözetilmeden, yazılı şekilde zincirleme şekilde işlenmiş resmi belgede sahtecilik suçundan hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından 5237 sayılı TCK'nın 43. maddesinin uygulanmasına ilişkin kısım çıkartılarak yerine “5237 sayılı TCK'nın 204/1. maddesi uyarınca 2 yıl hapis cezası, 62. maddesi uyarınca 1 yıl 8 ay hapis cezası” olarak belirlenmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 03.04.2017 gününde oybirliğiyle karar verildi.
