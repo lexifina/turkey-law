@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2017/14646 E. , 2017/8513 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat, direnme
+
+Nitelikli dolandırıcılık, resmi belgede sahtecilik suçlarından sanık ...’ün beraatine ilişkin İstanbul 20. Ağır Ceza Mahkemesi'nin 07/10/2013 tarih ve 2010/120 E, 2013/303 K sayılı beraat hükümlerinin aleyhine vaki temyiz istemi üzerine onama talebine dayanılarak dava dosyası ... Cumhuriyet Başsavcılığı’nın 26/05/2015 tarih 2013/404870 sayılı tebliğnamesiyle ... 23. Ceza Dairesine geldiği, ... 23. Ceza Dairesi’nin 07/10/2015 tarih, 2015/18264-2015/4825 sayılı ilamı ile yerel mahkemenin hükmünün bozulmasına karar verilmesinden sonra mahkemece bozmaya uyulmayarak daha önceki kararında direnilerek ... Ceza Genel Kurulu Başkanlığına gönderilen dosyanın ... Ceza Genel Kurulu Başkanlığınca da, Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair 6763 sayılı Kanunun 02.12.2016 tarihli Resmi Gazetede yayımlanarak yürürlüğe girmesi nedeniyle anılan kanunun 36. maddesiyle değişik 5271 Sayılı CMK.nın 307.maddesi uyarınca dairemize gönderildiği anlaşılmakla; Dosya incelenerek gereği düşünüldü.
+... 23. Ceza Dairesi’nin 07/10/2015 tarih, 2015/18264(E)-2015/4825(K) sayılı bozma ilamının yerinde olup İstanbul 20. Ağır Ceza Mahkemesi’nin 19/01/2016 tarih, 2015/230(E)-2016/7(K) sayılı direnme kararının usul ve yasaya aykırı olduğundan temyiz talebinin incelenmesi için dosyanın ... Ceza Genel Kurul Başkanlığına sunulmak üzere ... Cumhuriyet Başsavcılığına TEVDİİNE, 03/04/2017 tarihinde oy birliğiyle karar verildi.
