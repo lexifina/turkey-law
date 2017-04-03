@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "2. Daire",
+  "chamber_as_listed": "Danıştay 2. Daire Başkanlığı",
+  "esas_no": "2016/13414",
+  "karar_no": "2017/2674",
+  "decision_date": "2017-04-03",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=387173000",
+  "source_id": "387173000",
+  "source_sha256": "59b2c0b6717f00b1fd98e2df6840e2e8ecd19d2b0afc4757b10c9a9ef69df1a2",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:387173000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
