@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2017/1833 E. , 2017/4936 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+Davacı alacaklı, 03.04.2015 tarihinde haciz ve tahliye istekli olarak başlatılan icra takibi ile aylık 250,00 TL'den 2014 yılı Aralık ayı ve 2015 yılı Ocak, Şubat, Mart ayları kira bedeli 1.000,00 TL kira alacağının işlemiş faiziyle tahsilini istemiştir. Davalı borçluya ödeme emri 07.05.2015 tarihinde tebliğ edilmiş, davalı kiracının takibe itiraz etmemesi üzerine takip kesinleşmiştir.
+Mahkemece, borçlu takibe itiraz etmediği gibi 30 günlük yasal süre içerisinde takip konusu kira borcunu da ödemediği, bu nedenle temerrüt şartlarının oluştuğu gerekçesiyle davanın kabulüne ve kiralananın tahliyesine karar verilmiş, karar davalı tarafından temyiz edilmiştir.
+Dava, kesinleşen icra takibi nedeniyle tahliye istemine ilişkindir.
+İİK.nun 269/b-4 maddesi hükmü gereğince borçluya gönderilen ihtarlı ödeme emri TBK.nun 315.maddesinde yazılı ihtar yerine geçer. Türk Borçlar Kanunun 315. maddesinde konut ve çatılı işyeri kiralarında temerrüt ihtarında verilecek süre 30 gün olarak öngörülmüştür. Davaya dayanak icra takip dosyasında, davalı borçluya gönderilen örnek 13 ödeme emrinde 30/7 günlük ödeme ve itiraz sürelerinin metin kısmında yazılmadığı, matbu olarak düzenlenen ödeme emrinde A ve B harfli dipnotta yazılı olduğu görülmüştür. Davaya dayanak yapılan icra dosyasında, İİK nun 269/1. maddesi yollaması ile uygulanması gereken Türk Borçlar Kanunu'nun 315. maddesinde yer alan yasal otuz günlük ödeme süresinin verilmesi öngörüldüğü halde, ödeme emrinde itiraz ve ödeme sürelerinin belirtilmediği görülmekle, yasal koşulları içermeyen ödeme emri hukuki sonuç doğurmayacağından bu ödeme emrine bağlı olarak tahliye kararı verilemez. Bu nedenle tahliye isteminin reddine karar vermek gerekirken, yazılı şekilde tahliyeye karar verilmesi doğru değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca kararın BOZULMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin harcın istek halinde temyiz edene iadesine, 03.04.2017 tarihinde oybirliğiyle karar verildi.
