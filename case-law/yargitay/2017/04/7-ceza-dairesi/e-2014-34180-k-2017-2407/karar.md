@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2014/34180 E. , 2017/2407 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı yasaya mhalefet
+HÜKÜM : Hükümlülük, erteleme
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1)04.11.2015 günlü 29542 mükerrer sayılı Resmi Gazete'e yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK.nın 53. Maddesinin bazı bölümlerinin iptal edilmesi nedeniyle anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+2) Dava konusu eşyanın müsaderesi yerine söz konusu eşyanın tasfiyesine hükmedilmesi,
+Yasaya aykırı, sanıkların temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. Maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322. Maddesi gereğince, hükümden TCK.nın 53. Maddesinin uygulanmasına ilişkin bölümün çıkartılarak yerine " 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 E., 2015/85 K.sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK'nın 53/1...3. Madde fıkralarının tatbikine," ifadesinin eklenmesi ve hükümden davaya konu eşyanın tasfiyesine ilişkin kısmın çıkartılarak yerine "Dava konusu kaçak eşyanın 5607 sayılı yasa'nın 13. Maddesi yollamasıyla TCK.nın 54/1. Maddesi Uyarınca müsaderesine" ifadesinin yazılması ile diğer hususların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 03.04.2017 tarihinde oybirliğiyle karar verildi.
