@@ -1,0 +1,12 @@
+9. Hukuk Dairesi 2017/19714 E. , 2017/5616 K.
+
+"İçtihat Metni"İLK DERECE
+MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA : Davacı, feshin geçersizliğine, işe iadesine ve yasal sonuçlarına hükmedilmesine karar verilmesini istemiştir.
+İlk derece mahkemesi, davanın kabulüne karar vermiştir.
+İlk derece mahkemesinin kabul kararına karşı davalı ... istinaf başvurusunda bulunmuştur.
+... Bölge Adliye Mahkemesi 30. Hukuk Dairesi davalı ... istinaf başvurusunu esastan reddetmiştir.
+... Bölge Adliye Mahkemesi 30. Hukuk Dairesi'nin kararı süresi içinde davalı ... avukatı tarafından temyiz edilmiş olmakla dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, hukuki ilişkinin nitelendirilmesine, vakıa mahkemesi hakiminin objektif, mantıksal ve hayatın olağan akışına uygun, dosyadaki verilerle çelişmeyen tespitlerine ve uyuşmazlığa uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nun 370. maddeleri uyarınca ONANMASINA, dosyanın ilk derece mahkemesine, kararın bir örneğinin BAM' ne gönderilmesine, 03/04/2017 tarihinde oybirliği ile karar verildi.
