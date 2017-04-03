@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2016/10568 E. , 2017/3854 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Beraatlerine dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Oluşa ve tüm dosya kapsamına, Mağdur ... ile ... isimli şahıs arasında geçmişe dayalı bir husumet bulunduğu, ...'un mağdur ...'e ait ikametin önünden geçtiği, bu sırada evde bulunan ... ile ...'un karşılıklı olarak birbirlerine sinkaflı sözlerle hakarette bulundukları, bunun üzerine ... ve yanında bulunan arkadaşı ...'ın evden dışarı çıktıkları ve... ile kavga etmeye başladıkları, bu sırada ...'un kardeşi olan sanık ...'u arayarak kavga ettiğini söylediği, kısa bir süre sonra olay yerine sanıklar ... ve arkadaşı olan sanık ...'ın ellerinde sopa ve keser sapı ile geldikleri, bu sırada evin önünde kavga olduğunu gören mağdur ...'in dışarı çıktığı ve kavgayı ayırmaya çalıştığı, sanıklar ... ve ...'un ellerindeki sopa ve keser sapı ile kavgayı ayırmaya çalışan ...'e saldırdıkları ve kafa ve yüz bölgesine vurdukları, bunun üzerine mağdur ...'in babası olan mağdur ...'i korumak amacıyla üzerine kapandığı, bu sırada sanıklar ... ve ...'un ellerindeki sopa ve keser sapı ile mağdur ...'in kafasına vurdukları, daha sonra çevreden gelen vatandaşlar tarafından sanıklar ... ve ...'ın olay yerinden uzaklaştırıldığı tüm dosya kapsamıyla sabit olmasına karşın sanıkların mahkumiyetleri yerine beraatlerine karar verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, 03/04/2017 gününde oybirliğiyle karar verildi.
