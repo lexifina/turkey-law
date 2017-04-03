@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/10643 E. , 2017/2071 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1999 yılında kesinleşen kadastro sonucunda ... Köyü çalışma alanında bulunan 114 ada 47 parsel sayılı 32.800,00 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı şerhi yazılarak ve edinme hanesinde de 1/2 hisse ile ... ve ...'nın 20 yılı aşkın süredir kullanımlarında olduğu belirtilerek Hazine adına tespit ve tescil edilmiş, 2009 yılında 3402 sayılı Yasa'ya 5831 sayılı Yasa'nın 8. maddesi ile eklenen Ek-4. madde kapsamında yapılan kullanıcı güncelleme çalışması sonucunda kullanıcıları aynen korunmuştur. Davacı ..., çekişmeli taşınmazın 12.800,00 metrekare yüzölçümündeki kısmının 1990 yılından beridir kendi fiili kullanımında bulunduğunu ileri sürerek bu kısımda adına zilyetlik şerhi verilmesi istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 03.04.2017 gününde oybirliği ile karar verildi.
