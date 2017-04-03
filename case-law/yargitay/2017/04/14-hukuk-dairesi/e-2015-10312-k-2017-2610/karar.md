@@ -1,0 +1,21 @@
+14. Hukuk Dairesi 2015/10312 E. , 2017/2610 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 08.08.2014 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 28.04.2015 günlü hükmün Yargıtayca incelenmesi davalı ... vekili ve davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesi isteğine ilişkindir.
+Davacı vekili, 1250, 1251 ve 1252 parsel sayılı taşınmazlar üzerindeki ortaklığın satış suretiyle giderilmesini istemiştir.
+Davalılar, davanın reddini savunmuştur.
+Mahkemece, ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Hükmü, davalı ... vekili ve davalı ... temyiz etmiştir.
+1-Dava konusu 1252 parsel sayılı taşınmaz yönünden; Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2-Temyiz eden davalı ... vekilinin ve davalı ...'ın dava konusu 1250 ve1251 parsel sayılı taşınmazlar yönünden temyiz itirazlarına gelince;
+Paydaşlığın (ortaklığın) satış yoluyla giderilmesi halinde dava konusu taşınmaz üzerinde bina, ağaç v.s. gibi bütünleyici parçalar (muhdesat) varsa bunların arzla birlikte satılması gerekir. Ancak muhdesatın bir kısım paydaşlara (ortaklara) ait olduğu konusunda tapuda şerh varsa veya bu hususta bütün paydaşlar ittifak ediyorlarsa ve muhdesat arzın değerinde bir artış meydana getiriyorsa bu artışın belirlenmesi için dava tarihi itibariyle arzın ve muhdesatın değerleri ayrı ayrı tespit edilir. Belirlenen bu değerler toplanarak taşınmazın tüm değeri bulunur. Bulunan bu değerin ne kadarının arza ne kadarının muhdesata isabet ettiği yüzdelik (%...) oran kurulmak suretiyle belirlenir. Satış sonunda elde edilecek bedelin bölüştürülmesi de
+
+bu oranlar esas alınarak yapılır. Muhdesata isabet eden kısım muhdesat sahibi paydaşa, geri kalan bedel ise payları oranında paydaşlara (ortaklara) dağıtılır.
+Dava konusu taşınmazda kamulaştırma şerhi bulunduğu takdirde kamulaştırma belgeleri getirtilerek kamulaştırma işlemlerinin kesinleşip kesinleşmediği araştırılmalı, kamulaştırma kesinleşmişse kamulaştırılan kısmın ifrazı için davacıya uygun bir süre verilerek taşınmazın kalan kısmının ortaklığının giderilmesine karar verilmesi gerekir.
+Somut olaya gelince; davalı ... vekili dava konusu 1250 parsel sayılı taşınmaz üzerindeki binada müvekkilinin hak sahibi olduğunu iddia etmiş olup yukarıda belirtilen ilkeler uyarınca mahkemece tarafların bu hususta ittifak edip etmedikleri üzerinde durulmalı, ittifak etmiyorlarsa bu konuda davalıya dava açmak üzere süre verilmelidir.Bu durumda muhdesat iddiasının yukarıda açıklandığı şekilde araştırılarak gerekirse bilirkişiden ek rapor alınarak taşınmazın bulunan toplam değerinin ne kadarının arza ne kadarının binaya isabet ettiğinin yüzdelik oran kurulmak suretiyle belirlenmesi ve bu oran uyarınca satış bedelinin paydaşlara dağıtılması gerekmektedir.
+Dava konusu 1251 parsel sayılı taşınmazın tapu kaydının beyanlar hanesinde... Genel Müdürlüğü lehine kamulaştırma şerhi bulunduğu anlaşılmaktadır. Mahkemece kamulaştırma belgeleri getirtilerek kamulaştırma işlemlerinin kesinleşip kesinleşmediği araştırılmalı, kamulaştırma kesinleşmişse kamulaştırılan kısmın ifrazı için davacıya uygun bir süre verilerek taşınmazın kalan kısmının ortaklığının giderilmesine karar verilmesi gerekirken, herhangi bir araştırma yapılmadan hüküm kurulması doğru değildir.
+Yukarıda açıklanan nedenlerle hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle 1252 parsel sayılı taşınmaz yönünden temyiz itirazlarının reddiyle hükmün ONANMASINA, (2) numaralı bentte açıklanan nedenlerle 1250 ve 1251 parsel sayılı taşınmazlar yönünden temyiz itirazlarının kabulü ile hükmün BOZULMASINA, onanan kısım için taşınmaz malın satış bedelinden payına düşecek paranın binde 11,38 oranında hesaplanacak onama harcından peşin alınan 27,70 TL'nin mahsubu ile bakiyesinin temyiz edenden alınmasına, 03.04.2017 gününde oybirliği ile karar verildi.
