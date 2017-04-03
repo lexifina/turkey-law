@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/35 E. , 2017/2697 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK’nın 89/1-2-b, 62/1, 52/2-4, 53/6. maddeleri gereğince mahkûmiyet, temyiz isteminin reddi
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm ile temyiz isteminin reddine ilişkin ek karar, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında 16/12/2014 tarihli hükümle hükmedilen 2.240- TL adli para cezası yanında, TCK'nın 53/6. maddesi uyarınca sürücü belgesinin de geçici olarak geri alınmasına karar verilmesi sebebiyle hükmün temyizi kabil olduğu anlaşılmakla temyiz isteminin reddine ilişkin 21/10/2015 tarihli ek karar kaldırılarak yapılan incelemede;
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen cezanın alt ve üst sınırları arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, katılan ...'ın vücudunda (2). derece kemik kırığı oluşacak şekilde yaralandığı olayda; tam kusurlu olduğu mahkemece de kabul edilen sanık hakkında, temel cezanın, adalet ve hakkaniyet kuralları uyarınca asgari hadden uzaklaşılarak belirlenmesi gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Sanık hakkında taksirle birden fazla kişinin yaralanmasına neden olmak suçundan açılan kamu davasında, mağdurlardan birinin kovuşturma aşamasında şikayetinden vazgeçmesi neticesinde, sanığın daha lehine olan TCK'nın 89/1-2-b. maddelerinin uygulanması sureti ile hüküm kurulmuş olması karşısında, sanığa ek savunma hakkı verilmemesinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, lehine olan yasa hükümlerinin uygulanması isteğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 03/04/2017 tarihinde oybirliğiyle karar verildi.
