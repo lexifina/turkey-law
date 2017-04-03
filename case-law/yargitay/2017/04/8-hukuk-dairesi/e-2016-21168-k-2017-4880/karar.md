@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2016/21168 E. , 2017/4880 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kısmen kabulüne, kısmen reddine karar verilmiş olup hükmün davacı vekili, davalı ... ile davalılar ... ve ... tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+1-Davacının temyiz itirazlarının incelenmesinde;
+2004 sayılı İcra ve İflas Kanunu'nun 4949 sayılı Yasa'nın 101. maddesiyle değişik 363. maddesi hükmüne göre; Yasa'nın yürürlüğe girdiği 30.07.2003 tarihinden sonra icra mahkemelerince verilecek kararların temyiz edilebilmesi için, temyize konu dava değerinin 2.000,00 TL'yi geçmesi gerekir.
+İİK'na 4949 sayılı Yasa'nın 102. maddesiyle eklenen Ek 1. madde uyarınca da; bu parasal sınır, her takvim yılı başından geçerli olmak üzere, önceki yılda uygulanan parasal sınırların 213 sayılı Vergi Usul Kanunu'nun mükerrer 298. maddesi uyarınca Maliye Bakanlığı'nca her yıl tespit ve ilan edilen yeniden değerlendirme oranında artırılması suretiyle uygulanır. Bu şekilde belirlenen sınırların On milyon TL (10,00 TL)'yi aşmayan kısımları dikkate alınmaz.
+Buna göre hesaplama yapıldığında 01.01.2014 yılında icra mahkemelerince verilecek kararların temyiz edilebilmesi için temyizin konusu 5.440,00 TL'nin üzerinde bulunmalıdır.
+İİK'nun 363/1. maddesinin (7) nolu bendinde temyiz edilebilecek kararlar arasında sayılan istihkak davalarında ve istihkak davalarına ilişkin takibin taliki kararlarında temyiz incelemesi yapılabilmesi için aynı fıkranın son cümlesinde yer verilen özel düzenlemeye göre icra mahkemesi kararının taalluk ettiği malın veya hakkın değerinin belirlenen bu miktarı geçmesi şarttır.
+Somut olayda, temyiz konusu mahcuzların değeri 5.440,00 TL'nin altındadır.
+Bu durumda davacı açısından hüküm kesin nitelik taşıdığından temyiz dilekçesinin reddi gerekmiştir.
+2-Davalıların temyiz itirazlarının incelenmesinde; Yargıtay ilamında belirtilen bozma sebepleri çerçevesinde işlem yapılarak karar verilmiş, bozma ile kesinleşen hususların yeniden temyiz sebebi yapılmasına usul hükümleri elvermemiş bulunmasına ve temyiz edilen kararda yazılı gerekçelere göre yerinde olmayan temyiz itirazlarının reddiyle bozma gereğine ve usule uygun Mahkeme kararının onanması gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle davacının temyiz dilekçesinin reddine, (2) nolu bentte açıklanan nedenle davalının temyiz itirazlarının reddi ile İİK'nun 366. ve HUMK'nun 428. maddeleri uyarınca ONANMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin harcın istek halinde temyiz edene iadesine, 316,20 TL peşin harcın onama harcına mahsubu ile kalan 947,53 TL'nin temyiz eden davaıl ...'dan alınmasına, 87,20 TL peşin harcın onama harcına mahsubu ile kalan 1.176,53 TL'nin ... ve ...'dan alınmasına, 03.04.2017 tarihinde oybirliğiyle karar verildi.
