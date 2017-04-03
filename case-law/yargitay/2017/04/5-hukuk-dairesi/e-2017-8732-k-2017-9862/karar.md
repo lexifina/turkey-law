@@ -1,0 +1,19 @@
+5. Hukuk Dairesi 2017/8732 E. , 2017/9862 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tesbiti ve kamulaştırılan taşınmazın ... adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+Dava, 4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tesbiti ve kamulaştırılan taşınmazın ... adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm taraf vekillerince temyiz edilmiştir.
+Mahallinde yapılan keşif sonucu ...ilçesi, ...i Mahallesi 1068 ada 7 parsel parsel sayılı taşınmaz üzerinde bulunan ağaçlara yaş, cins ve sayısı dikkate alınarak maktuen değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1) Dava konusu taşınmaz mal arsa niteliğindedir. Kamulaştırma Kanununun kıymet takdir esaslarını belirleyen 11. maddesinin 1. fıkrasının arsalara ilişkin (g) bendi uyarınca arsaların bedelinin değerlendirme gününden önceki özel amacı olmayan emsal satışlara göre hesaplanması zorunludur.
+Bilirkişi raporunda, emsal taşınmazlar ile dava konusu taşınmazın Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından belirlenen emlak vergisine esas olan m2 değerlerine göre karşılaştırma yapılarak dava konusu taşınmazın m2 birim bedeli bulunduktan sonra, dava konusu taşınmazın değerlendirmeye esas alınanan emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle karşılaştırma yapılmadan, emsallerin daha değerli olduğu kabul edilmek suretiyle soyut ifadelerle dava konusu taşınmazın m² birim bedelinin belirlenmesi nedeniyle bu rapora göre hüküm kurulması mümkün değildir.
+Bu durumda; taraflara dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde resen emsal celbi yoluna gidilmesi, dava konusu taşınmazın, değerlendirme tarihi itibariyle, emsal alınacak taşınmazın ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Sicil Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere ve belediye, adliye, hükümet konağı, okul , hastane gibi yerlere olan mesafesini de gösterir krokisi fen bilirkişisine işaretlettirilip, dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu ile mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+2) Dava konusu taşınmaz üzerinde bulunan yapılara 2014 yılı ... yapı yaklaşık birim fiyatları uygulanmak suretiyle bedellerinin belirlenmesi gerekirken, acele el koyma dosyasında belirlenen bedelin denetime olanak vermeyecek şekilde arttırılarak yapılara değer biçen raporun hükme esas alınması suretiyle eksik inceleme ile karar verilmesi,
+3) Davacı idare ... Büyükşehir Belediyesi olduğu halde karar başlığında ... yazılması
+4-Davalı ...'ın vekaletnamesi dosya arasına alınmadan eksik inceleme ile karar verilmesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 03/04/2017 gününde oybirliğiyle karar verildi.
