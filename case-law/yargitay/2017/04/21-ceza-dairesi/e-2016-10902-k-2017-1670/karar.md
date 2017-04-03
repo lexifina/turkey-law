@@ -1,0 +1,8 @@
+(Kapatılan)21. Ceza Dairesi 2016/10902 E. , 2017/1670 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nüfus cüzdanı, plaka ve araç trafik tescil belgesinde sahtecilik
+HÜKÜM : Tüm suçlar hakkında; Mahkumiyet
+
+Sanığın yokluğunda kurulan hükmün 7201 sayılı Yasa'nın 16. maddesine göre annesi olan Zeynep Elemenci imzasına tebliğ edildiği, sanığın tebliğ tarihi olan 07/06/2010 tarihinde Metris 1 Nolu T Tipi Kapalı Ceza İnfaz Kurumu'nda hükümlü olarak bulunduğu UYAP kayıtlarından anlaşıldığından, sanığın 12/02/2013 tarihli ilk dilekçesiyle hükmü temyiz ettiği, temyiz isteğinin öğrenme üzerine ve yasal süresi içinde olduğu kabul edilerek yapılan incelemede;
+5237 sayılı Türk Ceza Kanunu'nun 7 ve 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen sahte nüfus cüzdanı ve sahte plaka kullanmak suçlarının yasada gerektirdiği cezaların türü ve üst sınırı itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nun 102/4, 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 03.04.2017 gününde oybirliği ile karar verildi.
