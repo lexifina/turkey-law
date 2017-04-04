@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/3854 E. , 2017/8658 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK'nın 158/1-i, 43/1, 52 ve 53. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü.
+02/12/2016 gün ve 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 38. maddesi ile 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanuna; (1) Bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlarla ilgili ... Ceza Daireleri tarafından verilen bozma kararları üzerine mahkemelerce verilen direnme kararları, kararına direnilen daireye gönderilir. (2) Bu Kanunun yürürlüğe girdiği tarih itibarıyla ... Ceza Genel Kurulunda bulunan dosyalar kararına direnilen daireye gönderilir. (3) Daire, mümkün olan en kısa sürede direnme kararını inceler ve yerinde görürse kararını düzeltir; görmezse dosyayı ... Ceza Genel Kuruluna gönderir" biçiminde geçici 10. madde eklenerek direnme üzerine gelen, halen Ceza Genel Kurulunda bulunan ve henüz karara bağlanmamış olan dosyaların da kararına direnilen daireye gönderileceğinin belirtilmiş olması nedeniyle, ... Ceza Genel Kurulun’ca Dairemize gönderilen dosya yeniden okunarak gereği görüşülüp düşünüldü;
+Dosya içeriği ve ... 23. Ceza Dairesi'nin kararındaki gerekçeye göre Erzurum 2. Ağır Ceza Mahkemesi'nin 16/03/2016 tarih ve 2015/302 Esas - 2016/69 Karar sayılı direnme hükmü yerinde görülmediğinden, 6763 sayılı Kanunun 38. maddesi ile eklenen 5320 sayılı Kanunun geçici 10. maddesi gereğince direnme konusunda karar verilmek üzere dosyanın ... Ceza Genel Kuruluna gönderilmek üzere ... Cumhuriyet Başsavcılığı'na TEVDİİNE, 04/04/2017 gününde oybirliği ile karar verildi.
