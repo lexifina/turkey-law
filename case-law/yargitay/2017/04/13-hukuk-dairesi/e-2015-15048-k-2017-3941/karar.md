@@ -1,0 +1,12 @@
+13. Hukuk Dairesi 2015/15048 E. , 2017/3941 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki rücuen alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı asıl dava ve birleşen davada, davalı şirkette çalışan dava dışı işçinin işçilik alacaklarının tahsili için açılan davanın kabulüne karar verilmesi nedeniyle hakkında başlatılan icra takibe dolayısıyla 17.207,56 ödediğini ileri sürerek, ödediği miktarın ödeme tarihi olan 10.08.2012 tarihinden itibaren yasal faiziyle birlikte davalıdan tahsilini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, İş bu dava dosyası ile açılan dava ile birleşen dava dosyası ile açılan davanın kabulü ile; toplam 17.207,56 TL alacağın ödeme günü olan 10/08/2012 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı tarafça temyiz edilmiştir.
+1-HMK’nun 297 ve devamı maddeleri gereğince bir davada istek sonuçlarından her biri hakkında verilen hükümle taraflara yüklenilen borç ve tanınan hakların, mümkünse sıra numarası altında birer birer, açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gerekli olup, davaların birleştirilmesi durumunda da, asıl ve birleşen davaların birbirinden bağımsız, müstakil davalar olması nedeniyle, hüküm kısmında her bir dava hakkında o davaya ilişkin vekalet ücretleri ve mahkeme masraflarıyla birlikte ayrı ayrı hüküm kurulması zorunludur. Somut olayda, davacı birleşen dava ile ayrı bir talepte bulunduğuna göre, bu hususta mahkemece ayrı bir karar verilmesi gerekir. Mahkemece, bu hususta ayrı bir karar verilmeyip tek hükümle asıl ve birleşen dosyasının kabulüne karar verilmiş olması ve hükmedilen vekalet ücreti için her bir dosya için ayrı ayrı sıra numarası altında belirlenmemiş olması, HMK’nun 297 ve devamı maddelerinde belirtildiği şekilde usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre davalının temyiz itirazların incelenmesine gerek görülmemiştir.
+SONUÇ: Birinci bentte açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, ikinci bentte açıklanan nedenle davalı temyiz itirazların incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 04/04/2017 gününde oybirliğiyle karar verildi.
