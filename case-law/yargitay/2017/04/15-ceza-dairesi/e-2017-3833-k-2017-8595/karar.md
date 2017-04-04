@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/3833 E. , 2017/8595 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler, o yer Cumhuriyet Savcısı ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın beraatine dair Ankara 8. Ağır Ceza Mahkemesi'nin 05/04/2011 tarihli ve 2010/168 E, 2011/115 K sayılı kararı aleyhine vaki temyiz istemleri üzerine bozma talebine dayanılarak dava dosyası ... Cumhuriyet Başsavcılığı'nın 2011/218598 sayılı tebliğnamesiyle ... 23. Ceza Dairesine geldiği, ... 23. Ceza Dairesi'nin 15/06/2015 tarih ve 2015/1469 E, 2015/2544 K sayılı kararıyla hükümlerin bozulmasına karar verilmesinden sonra mahkemece bozmaya uyulmayarak daha önceki kararında direnilerek ... Ceza Genel Kurulu Başkanlığına gönderilen dosyanın ... Ceza Genel Kurulu Başkanlığınca da, Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair 6763 sayılı Kanunun 02.12.2016 tarihli Resmi Gazetede yayımlanarak yürürlüğe girmesi nedeniyle anılan kanunun 36. maddesiyle değişik 5271 Sayılı CMK.nın 307.maddesi uyarınca dairemize gönderildiği anlaşılmakla; dosya incelenerek gereği düşünüldü:
+... 23. Ceza Dairesi'nin 15/06/2015 tarih ve 2015/1469 E, 2015/2544 K sayılı bozması yerinde olup Ankara 8. Ağır Ceza Mahkemesinin 15/10/2015 tarihli ve 2015/287 E, 2015/318 K sayılı direnme kararı usul ve yasaya aykırı olduğundan temyiz talebinin incelenmesi için dosyanın ... Ceza Genel Kurul Başkanlığına gönderilmek üzere ... Cumhuriyet Başsavcılığına gönderilmek üzere ... Cumhuriyet Başsavcılığına TEVDİİNE, 04/04/2017 tarihinde oybirliğiyle karar verildi.
