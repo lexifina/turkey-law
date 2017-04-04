@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2016/13431 E. , 2017/5412 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-Temyizden vazgeçen şikayetçi vekilinin vekaletnamesinde temyizden feragat yetkisine rastlanmadığından temyizden feragat yetkisini içeren vekaletnamenin temin edilerek;
+2-Ayrıca temyizden feragate ilişkin dilekçede kimlik tespiti yapıldıktan sonra birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 04/04/2017 gününde oybirliğiyle karar verildi.
