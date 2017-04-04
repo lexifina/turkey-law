@@ -1,0 +1,20 @@
+21. Hukuk Dairesi 2016/16830 E. , 2017/2804 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+
+Davacı, davalılardan işverene ait işyerinde aylık 30'ar gün çalıştığının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+Davacı, davalı ...'na bağlı ... Halk Eğitim Merkezi Müdürlüğü'nde tam gün esasıyla çalıştığını belirterek, Kuruma eksik bildirilen sigortalı çalışmalarının tespitini istemiştir.
+Mahkemenin 12.11.2013 tarih, 2011/93 E. - 2013/254 K. sayılı ilamı “ ...İnceleme konusu olayda, davacının davalı işyerinde hizmet akdine bağlı olarak çalıştığı konusunda uyuşmazlık bulunmamaktadır. Uyuşmazlık, davacının davalı işyerinde geçen çalışmalarının kısmi veya tam süreli olup olmadığı noktasında toplanmaktadır. Hal böyle olunca, davacının günlük mesaisinin tamamını bu işe ayırıp ayırmadığının ve aynı işyerinde tam gün süreli çalışan emsal çalışanlarla aynı işi yapıp yapmadığının ya da tam gün süreli çalışan emsal çalışanlara göre önemli ölçüde daha az çalışıp çalışmadığının belirlemek için davalı işyerlerinden davacı adına düzenlenen ders programları, özlük dosyası, puantaj kayıtları, tüm talep dönemini kapsar imzalı ücret ödeme belgeleri devam-devamsızlık çizelgesi ve kursa geliş ayrılış saatlerini gösterir belgelerin de getirtilerek, dosyada bulunan diğer belgeler ile birlikte değerlendirilmek suretiyle, okula geliş ve ayrılış saatleri de göz önüne alınarak, davacının günlük girilen ders saati itibariyle mesaisini tam gün olarak davalı işverenler nezdinde geçirip geçirmediği, diğer bir anlatımla, bir günlük çalışma mesaisinin tümünü davalı işyerlerine hasredip etmediği saptanmalı, davacı ile birlikte çalışan müdür, şef, hizmetli, kadrolu öğretmen ve usta öğretici gibi beyanları belgelerle denetlenebilecek tanık beyanlarına başvurulup ders saati, mesai, tam-kısmi çalışma hususları sorulmalı, tüm bilgi ve belgeler birlikte değerlendirilerek davacının çalışmaları tam süreli mi yoksa kısmi süreli mi olduğu netliğe kavuşturulmalı, daha az saat derse girilen günlerde tam gün mesaisinin davalı işverenler nezdinde geçtiği kabul edilemeyeceğine göre, 7,5 saatlik çalışmanın 1 gün kabul edilmek suretiyle hesap yapılması gerekirken, mahkemece, bu maddi ve hukuki olgular dikkate alınmaksızın, yanlış değerlendirme ve eksik inceleme ile yazılı şekilde karar verilmesi usul ve yasaya aykırı olduğu "gerekçesi ile Dairemizin 10.02.2015 tarih, 2014/5060 E. 2015/2757 K. sayılı ilamı ile bozulmuştur.
+
+Mahkemece bozma kararını uyularak davanın reddine karar verilmiştir.
+Bozma ilamında açıkça, 7,5 saatlik çalışmanın 1 gün kabul edilmek suretiyle hesap yapılması gerektiği belirtildiği halde bu kurala uygun hazırlanmayan bilirkişi raporuna itibarla hüküm kurulduğu anlaşılmaktadır.
+Buna göre, Mahkemece, bozmaya uyulduğu halde, bozma gerekleri yerine getirilmemiştir. 09.05.1960 gün ve 21/9 sayılı İçtihadı Birleştirme Kararı uyarınca bozma kararına uyan mahkeme artık bozma kararı gereğince işlem yapmak ve hüküm vermek zorundadır.
+Yapılacak iş, Dairemizin 10.06.2013 tarih, 2012/7411E. 2013/12187 K. sayılı kararında ayrıntılı şekilde belirtilen hususlarda araştırma yapmak, 7,5 saatlik çalışma 1 gün kabul edilmek suretiyle hesap yapmak, bilirkişi raporu alındığı takdirde hesap hatası olup olmadığını kontrol etmek ve gerçek çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde kanıtladıktan sonra sonucuna göre karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular gözönünde tutulmaksızın eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz edene iadesine
+04.04.2017 gününde oybirliğiyle karar verildi.
