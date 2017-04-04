@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2017/3866 E. , 2017/8606 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, sahtecilik, görevi kötüye kullanma
+HÜKÜM : Sanıklar , ..., ...,..., ... ve ... hakkında dolandırıcılık ve resmi belgede sahtecilik suçlarından beraat; Sanık ... hakkında görevi kötüye kullanma suçundan beraat; Sanıklar ..., ..., ..., ... hakkında 5237 sayılı TCK'nın 204/1, 43/1, 62, 158/1-e, 43/1, 53, 52/2 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık ve sahtecilik suçlarından sanıklar , ..., ...,..., ... ve ...’nun;sanık ...’ın görevi kötüye kullanma suçundan beraatine; sanıklar ..., ..., ..., ... hakkında dolandırıcılık ve sahtecilik suçlarından mahkumiyetine ilişkin hükümler, katılan vekili, sanık ... ve ... müdafii, sanık ..., sanık ... müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dolandırıcılık ve sahtecilik suçlarından sanıklar , ..., ...,..., ... ve ...’nun;sanık ...’ın görevi kötüye kullanma suçundan beraatine;sanıklar ...,..., ..., ... hakkında dolandırıcılık ve sahtecilik suçlarından mahkumiyetine ilişkin Elazığ 2. Ağır Ceza Mahkemesi'nin 19/09/2012 tarih, 2012/85(E)- 2012/228 (K) sayılı kararının Dairemizin 10/09/2013 tarihli ve 2013/13690 Esas, 2013/12867 Karar sayılı ilamı ile sahte olduğu iddia edilen uzman hekim raporu ve reçetelerdeki sahteliğin kim tarafından yapıldığının belirlenmesi ve iğfal kabiliyeti olup olmadığının belirlenmesi için Adli Tıp Kurumu Başkanlığı Fizik Grafoloji İhtisas Dairesince rapor alınması,katılan SGK’nın uğradığı zararın hesaplaması ve mahkemece adli para cezasının yanlış hesaplanmış olduğu gerekçesiyle bozulmasına karar verildiği,
+Bozmadan sonra, Elazığ 2. Ağır Ceza Mahkemesince yapılan yargılama sonucu adı geçen mahkemenin 08/01/2014 tarih, 2013/270 Esas, 2014/2 karar sayılı kararı ile direnme kararı verildiği anlaşılmış olmakla,
+Hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 36.maddesi ile değişik 5271 sayılı CMK'nın 307. maddesinin 3. fıkrası gereğince dairemize gelen dosya incelenerek gereği düşünüldü,
+Elazığ 2. Ağır Ceza Mahkemesi'nin direnme gerekçesi yerinde görülmediğinden REDDİNE,
+Dairemizin 10/09/2013 tarih, 2013/13690, 2013/12867 E.,K. sayılı kararının DÜZELTİLMESİNE YER OLMADIĞINA, direnme kararının incelenmesi için dosyanın ... Ceza Genel Kurulu Başkanlığı'na gönderilmek üzere ... Cumhuriyet Başsavcılığına TEVDİİNE, 04.04.2017 tarihinde oybirliğiyle karar verildi.
