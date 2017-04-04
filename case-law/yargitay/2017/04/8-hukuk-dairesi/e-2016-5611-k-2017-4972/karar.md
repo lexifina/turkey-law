@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2016/5611 E. , 2017/4972 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Yargılamanın İadesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup, hükmün duruşma yapılması suretiyle Yargıtay'ca incelenmesi davacı ... Otomotiv Tur. Gıda Akvakültür Dan. San. ve Tic. Ltd. Şti. vekili, duruşmasız olarak davalı Hazine vekili taraflarından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 04.04.2017 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü temyiz eden davacı vekili Av. ... ve karşı taraftan davalı Hazine vekili Av. ... geldiler. Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanların sözlü açıklaması dinlendikten sonra duruşmaya son verilerek; dosya incelendi, gereği düşünüldü:
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve ilâmda belirlenip dayanılan gerektirici sebeplere göre her iki tarafın temyiz itirazlarının reddi ile Usul ve Kanuna uygun bulunan hükmün ONANMASINA, taraflarca HUMK'nun 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 2588 sayılı Kanunla eklenen 492 sayılı Harçlar Kanunu'nun 13/j maddesi uyarınca Hazine'den harç alınmasına mahal olmadığına ve 29,20 TL peşin harcın onama harcına mahsubu ile kalan 2,20 TL'nin temyiz eden davacıdan alınmasına, 04.04.2017 tarihinde oybirliğiyle karar verildi.
