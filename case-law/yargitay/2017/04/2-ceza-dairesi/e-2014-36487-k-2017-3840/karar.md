@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2014/36487 E. , 2017/3840 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının hırsızlık suçundan hükmolunan hapis cezasının infazı aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydında yer alan Osmaniye 1.Sulh Ceza Mahkemesi'nin 30/09/2010 tarih 2010/559-815 sayılı 6 ay süreyle internet kafelere gitmekten yasaklanma seçenek yaptırımına ilişkin olması nedeniyle TCK'nın 58/1. maddesi uyarınca tekerrüre esas alınamayacağı, ancak sanığın adli sicil kaydında yer alan Osmaniye 2.Sulh Ceza Mahkemesi'nin 09/11/2007 tarih ve 2007/147-418 sayılı 28.11.2007 tarihinde kesinleşen kasten yaralama suçundan verilen 5 ay hapis cezasına ilişkin ilamının mükerrirliğe esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK’nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun’un 322. maddesine göre düzeltilmesi mümkün olduğundan, " Sanığın Osmaniye 1.Sulh Ceza Mahkemesi’nin 2010/559, 2010/815 K. sayılı ilamı doğrultusunda TCK'nın 58/2-b maddesi kapsamında mükerrir olduğu anlaşılmakla, TCK'nın 58/7. maddesi uyarınca bu ilam nazara alınarak sanık hakkında verilen hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine "ilişkin bölümün hüküm fıkrasından çıkarılarak yerine, Osmaniye 2.Sulh Ceza Mahkemesinin 09/11/2007 tarih ve 2007/147-418 sayılı kararına konu TCK'nın 86/2, 86/3-a maddesine ilişkin yaralama suçundan verilen 5 ay hapis cezasına ilişkin kararın mükerrirliğe esas alınmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 04.04.2017 gününde oybirliğiyle karar verildi.
