@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2014/21209 E. , 2017/3642 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkili şirkete sigortalı işyerinde ....07.2008 tarihinde şehir ana rögarının tıkanması sonucu geri tepen suların işyerine dolması sonucu, işyerinde ....471,50 TL'lik hasar meydana geldiğini ,ödenen bu hasar bedelinin tahsili amacıyla ekspertiz raporu doğrultusunda ... .... Asliye Hukuk Mahkemesinin 2010/345E. dosyasıyla açılan tazminat davasında yapılan keşif sonucu alınan bilirkişi raporunda hasarın olduğu işyerinin bulunduğu binanın parsel bacasının olmaması nedeniyle taşan suların işyerine girmesinden, binaya ait parsel bacası bulunmadığı gibi binaya ait mimari projenin ve atıksu projesinin bulunmamasından bina sahiplerinin sorumlu olduğunun tespit edildiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere müvekkili şirket tarafından ödenen ....471,50 TL tazminatın davalıdan tahsiline karar verilmesini istemiştir.
+Davalı vekili, meydana gelen hasarda müvekkilinin bir kusurunun bulunmadığını, hasarın ... ye ait ana rögardan kaynaklandığını, yan binanın alt katını da aynı şekilde geri tepen suların bastığını belirterek davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne, ....471,50 TL tazminatın ödemenin yapıldığı ....08.2008 tarihinden itibaren işleyecek yasal faiz ile birlikte davalıdan tahsiline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına ve davacının zarar sorumlusunu öğrendiği tarih itibarı ile zamanaşımı süresinin dolmamış olmasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 410,31 TL kalan onama harcının temyiz eden davalıdan alınmasına ........2017 gününde oybirliğiyle karar verildi.
