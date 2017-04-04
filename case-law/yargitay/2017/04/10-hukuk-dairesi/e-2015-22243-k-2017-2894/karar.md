@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2015/22243 E. , 2017/2894 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, Alman Rant Sigortasına giriş tarihinin Türkiye’de sigorta başlangıç tarihi olduğunun tespiti ile 01.02.2014 tarihinden itibaren yaşlılık aylığı bağlanması gerektiğinin tespiti istemlerine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne, davacının yurtdışı rant sigortasına giriş ve 18 yaş ikmal tarihi 24/04/1984 tarihinin Türkiye sigortalılık başlangıç tarihi olarak tespitine, yaşlılık aylığı istemine ilişkin talebin reddine karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle, kanuni gerektirici sebeplere ve özellikle; 27.02.2013 tarihinde yapılan borçlanma talebi kapsamında 16.07.2013 günlü ödemeyle Almanya’da geçen yurtdışı sürelerini 5510 sayılı Yasanın 4/1-b maddesinde öngörülen sigortalılık niteliğinde borçlanan davacının, Türkiye Cumhuriyeti ile Almanya Federal Cumhuriyeti arasında imzalanan Sosyal Güvenlik Sözleşmesinin konuya ilişkin 29’uncu maddesinin 4’üncü fıkrası hükmü uyarınca, Alman rant sigortasında geçen ve 18 yaşın doldurulduğu, 24.04.1984 tarihinin, Türkiye’de 5510 sayılı Yasanın 4/1-b madde kapsamında öngörülen sigortalılığa giriş niteliğinde olmasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle, usul ve kanuna uygun olan hükmün ONANMASINA, 04.04.2017 gününde oybirliğiyle karar verildi.
