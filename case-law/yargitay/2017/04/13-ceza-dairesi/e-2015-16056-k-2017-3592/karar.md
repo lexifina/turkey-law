@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2015/16056 E. , 2017/3592 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Kovuşturma aşamasında mahkemece beyanı alınmayan müştekilerden ...'in olaydan hemen sonra alınan 21.06.2012 tarihli kolluk ifadesinde, jandarma Karakolunda kendisine gösterilen resimlerden sanık ... ile ...'in, olay günü araçlarının camını kırarak çantasını çalan şahıslar olduğunu söylediği ve aynı gün yaptırılan teşhis işleminde kendisine gösterilen ... İlinde otodan hırsızlık olayına karışan şahısların resimlerinden sanık ... ile ...'i teşhis ettiğinin anlaşılması karşısında, görgüye dayalı bilgisi olduğu anlaşılan müştekinin dinlenmesi, sanıklar ile yüzleştirilerek teşhis işleminin yüz yüze yapılması, mümkün olmadığı takdirde ise sanıkların teşhise elverişli fotoğraflarının temin edilip müştekiye gösterilmek suretiyle teşhis işlemi yapıldıktan sonra delillerin bir bütün halinde değerlendirilmesi suretiyle sanıkların hukuki durumlarının tayin ve takdiri gerekirken, tek delil konumundaki müştekinin yargılama aşamasında beyanı alınmadan, 5271 sayılı CMK'nın 233., 234. ve 235. maddelerine aykırı davranılmak suretiyle eksik inceleme sonucu yazılı şekilde karar verilmesi,
+2-Olay yeri inceleme raporunda belirtildiği üzere, olay günü müştekilere ait aracın camını kırmakta kullanılan buji parçası üzerinde yaptırılan kriminal incelemenin akıbetinin araştırılarak, alınan raporun dosyaya eklenmesi gerektiğinin düşünülmemesi,
+3-Olayda kullanılan ... plakalı araca ait ön ve arka plakaların olay tarihinden önce 20.06.2012 tarihinde çalınmasına ilişkin soruşturma dosyasının akıbetinin araştırılarak bu dosyaya celbedilmek suretiyle incelenmesi, derdest ise dosyaların birleştirilerek tüm delillerin birlikte değerlendirilmesi; karara çıkmış ise ilgili dosyadaki delillerin Yargıtay denetimine olanak sağlayacak şekilde bu dosya içerisine konulmasından sonra sanıkların hukuksal durumlarının değerlendirilmesi gerekirken, eksik inceleme ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık ... müdafii ile sanık ...'nın temyiz istemleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 04.04.2017 gününde oy birliğiyle karar verildi.
