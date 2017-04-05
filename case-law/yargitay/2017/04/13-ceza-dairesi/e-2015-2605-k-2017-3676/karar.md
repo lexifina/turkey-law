@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2015/2605 E. , 2017/3676 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜMLER : Ceza verilmesine yer olmadığına
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, kararın dayandığı gerekçeye, takdire, iddiaya dayanak alınan tespit tutanağında sözleşmesiz olarak sayaçtan elektrik kullanılması dışında, sayaca, yapılan tüketimi kaydetmesine engel olacak bir müdahalede bulunulduğuna, eksik kayda, tüketimin düşürülmesine veya sayacın kullanıcılar tarafından sıklıkla değiştirilerek kullanıldığına dair hiçbir tespit yer almaması, bilirkişi raporunda kullanılan elektriğin kaçak değil usulsüz kullanıma girdiğinin belirtilmesi, soruşturma evresinde de karşılıksız yararlanmayı ortaya koyan delil toplanmadığının anlaşılması karşısında; sayaca müdahale edildiğine ve kaçak elektrik kullanıldığına dair mahkumiyetlerine yeterli delil elde edilemeyen sanıklar hakkında, üzerlerine atılı suçu işlediklerinin sabit olmaması nedeniyle 5271 sayılı CMK'nın 223/2(e) maddesi uyarınca beraat kararı verilmesi gerekliliği,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından ceza verilmesine yer olmadığına dair hükmün kaldırılarak yerine “sanıkların üzerlerine atılı suçu işlediklerinin sabit olmaması nedeniyle 5271 sayılı CMK'nın 223/2(e) maddesi gereğince BERAAT'lerine’’ cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 05/04/2017 tarihinde oybirliği ile karar verildi.
