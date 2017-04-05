@@ -1,0 +1,18 @@
+4. Ceza Dairesi 2017/5327 E. , 2017/10529 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İftira
+HÜKÜM : Mahkumiyet, direnme
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, kararın nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+02/12/2016 yürürlüğe giren Ceza Muhakemesi Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair 6763 sayılı Kanun'un 38. maddesiyle 5320 sayılı Kanun'a eklenen geçici 10. madde gereğince direnme kararı dairemize gönderilmiş ise de,
+Daha önce Dairemizce bakılmakta olan TCY'nin 267/1. maddesinde düzenlenen iftira suçu, Yüksek Yargıtay Büyük Genel Kurulu'nun 2012/1 sayı ve 09.02.2012 günlü kararıyla Yüksek Yargıtay 9. Ceza, 2017/1 sayı ve 20/01/2017 günlü işbölümü kararıyla 8. Ceza Dairesince temyiz incelemesi yapılmasına karar verilmiştir.
+2012 işbölümünün ceza daireleri ortak hükmüne göre (m.1) bu işbölüme tebliğnamesi bu tarihten sonra (09.02.2012) düzenlenen işler için geçerli olacaktır. Anılan iş bölümünün 2 nci maddesinde bozma ile daire dışına gönderilen (yani 09.02.2012'den önce bozmayla gönderilen) işlerden geri gelenlere önceki dairenin bakmaya devam etmesine yer verilmiştir.
+Dairemizce, 2012 işbölümü kararının yürürlüğe girmesinden sonra 03.12.2012 tarihli bozma kararına karşı esas mahkemesince 04.12.2013 günü direnilmiş ve karar temyiz edilmeyerek kesinleşmiş olup 05/05/2014 tarihli tebliğname ile kanun yararına bozulması istenilmiştir.
+Dolayısıyla 2012 tarihli işbölümü kararından sonraki bozma ve yine bu tarihten sonra düzenlenmiş tebliğname söz konusudur.
+Yüksek Yargıtay Daireleri arasında 19.01.2015 tarih ve 8 sayılı Yüksek Büyük Genel Kurulu kararı ile yeniden işbölümü belirlenirken; ceza daireleri ortak hükümlerinin ilk paragrafında, “Bu iş bölümü kararı, Resmi Gazete'de yayın tarihinden itibaren on gün geçtikten sonra uygulanmaya başlanır” denildikten sonra, ikinci cümlede, “Yeni uygulama başlayıncaya kadar önceki işbölümüne ilişkin hükümler aynen uygulanmaya devam olunur” denilmiştir. Ancak, bu işbölümünde yine dairelerin görevleri belirlendiği gibi, ortak hükümlerin beşinci paragrafında “bu işbölümüyle konusu bakımından başka daireye
+verilen ve bozma veya başka nedenlerle Yargıtay incelemesinden geçmiş bulunan dosyaların tekrar Yargıtay'a gelmesi halinde yeni işbölümüne göre görevli daire tarafından incelenir” düzenlemesine yer verilmiştir.
+Yüksek Yargıtay Büyük Genel Kurulunca kabul edilen 12/02/2016 gün ve 1 sayılı İşbölümünün Ceza Daireleri Ortak Hükümlerinin 4 numaralı paragrafında da, Yargıtay incelemesinden geçmiş dosyaların incelemesinin yeni işbölümüne görevli daire tarafından yapılacağına yer verilmiştir.
+Tüm bunlar dikkate alındığında, her yıl yeniden belirlenen dairelerin işbölümlerinin, işe yeniden bakacak dairenin, önceki dairelerden bozmayla geçen dosyalara da bakacağına istikrarlı şekilde işaret edilmiştir.
+Diğer yandan; 5271 sayılı Ceza Muhakemesi Kanunu'nun 307 nci maddesinin 3 ncü fıkrasında yer alan, “Direnme kararları, kararına direnilen daireye gönderilir” düzenlemesindeki “daireye ibaresinin” 2797 sayılı Yargıtay Kanununun 14. maddesi gereğince verilen yetkiyle dairelerin işbölümünü belirleyen Yüksek Yargıtay Büyük Genel Kurulunca o davaya bakmaya yetkili olan “yeni daire” olarak anlamak gerekmektedir.
+Bu nedenle, iddianame içeriğine ve dosya kapsamına göre, sanık hakkında iftira suçundan TCK'nın 267/1. maddesine göre dava açılmış ve bu suçtan kurulan mahkumiyet hükmünün temyize konu olduğu anlaşılmakla, işin incelenmesinin Yüksek 8. Ceza Dairesinin görevine girdiğinden Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE, 05/04/2017 tarihinde oybirliğiyle karar verildi.
