@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2017/899 E. , 2017/2834 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Beraat
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, katılanlar Naide ve Gamze vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+A) Katılanlar Naide ve Gamze vekili tarafından katılan ... adına yapılan temyiz isteminin incelenmesinde;
+Duruşmada katılan ... ile beraber katılan vekili olarak hazır bulunan ve hükmü onun adına temyiz eden Avukat ...'in, Dairemizin 29.06.2016 tarihli tevdi kararı uyarınca yapılan tebligata rağmen katılan ... vekili olduğunu belgeleyen herhangi bir vekaletname dosyaya sunmaması ve katılan ...'un da tevdi kararı kendisine tebliğ edildiği halde Avukat ...'in vekili olduğuna ya da hükmü temyiz etmesi için Avukat ...'e muvafakat verdiğine dair bir açıklamada bulunmaması nedeniyle katılanlar Naide ve Gamze vekili Avukat ...'in, hükmü katılan ... adına temyiz etme hakkı olmadığı anlaşıldığından, katılanlar Naide ve Gamze vekili tarafından katılan ... adına yapılan temyiz isteminin, 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 317. maddesi gereğince isteme aykırı olarak REDDİNE,
+B) Katılanlar Naide ve Gamze vekili tarafından katılanlar Naide ve Gamze adına yapılan temyiz isteminin incelenmesine gelince;
+Yargıtay Ceza Genel Kurulunun 07.05.2013 tarihli ve 2013/11-87-245 sayılı kararında da vurgulandığı üzere; vekalet ücreti kişisel hakka ilişkin olup, kişisel hakka ilişkin kanuna aykırılıkların Yargıtay tarafından bozma konusu yapılabilmesi için, hükmün karşı hak sahibi tarafından temyiz edilmiş olması gerekir. Bu nedenle, hakkında beraat kararı verilen ve kendisini vekil ile temsil ettiren sanık yararına, hazine aleyhine, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13/5. maddesi gereğince, maktu vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi, temyiz edenin sıfatına göre, bozma sebebi olarak kabul edilmemiştir.
+Yapılan yargılama sonunda, yüklenen suç açısından sanığın taksirinin bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılanlar Naide ve Gamze vekilinin kusur durumuna ilişkin temyiz itirazlarının reddiyle, eleştiri dışında, sair yönleri usul ve kanuna uygun bulunan beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 05.04.2017 tarihinde oybirliğiyle karar verildi.
