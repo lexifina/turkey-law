@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2016/6561 E. , 2017/2519 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Düşme, Beraat
+
+I- Sanık ... hakkında 2004 takvim yılında sahte fatura düzenlemek suçundan kurulan hükme ilişen temyiz itirazlarının incelenmesinde,
+5237 sayılı Türk Ceza Kanunun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü uyarınca; sanığa yüklenen suçun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve lehe olan 765 sayılı TCK'nın 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımı suç tarihinden hüküm tarihine kadar gerçekleştiği, mahkemece dosya içeriğine uygun gerekçeleri gösterilerek kabul ve takdir kılınmış ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II- Sanık ... hakkında 2005, 2006 takvim yıllarında sahte fatura düzenlemek suçlarından kurulan hükümlere ilişen temyiz itirazlarının incelenmesinde ise,
+Sanığa yüklenen 2005, 2006 takvim yıllarında sahte fatura düzenlemek suçlarının 213 sayılı VUK.'nın 359/b-1 maddesinde öngörülen cezanın miktarına göre tabi olduğu 5237 sayılı Kanunun 66/1-e maddesinde öngörülen dava zamanaşımının, kesici son işlem olan sanığın sorgusunun yapıldığı 12.03.2009 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının, gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nın 66/1-e ve CMK.nın 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE,
+III- Sanık ... hakkında verilen hükümlere ilişen temyiz itirazlarının incelenmesine gelince;
+Sanığın, UYAP kanalıyla mernis üzerinden temin edilen nüfus kayıt örneğine göre, hükümden sonra 06.06.2014 tarihinde vefat ettiği anlaşıldığından, 5237 sayılı TCK'nın 64. maddesi uyarınca kamu davasının düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 05.04.2017 gününde oybirliğiyle karar verildi.
