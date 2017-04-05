@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/20949 E. , 2017/8806 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan sanığın beraatına ilişkin hüküm, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü.
+Sanığın, 2010 yılında meydana gelen ve 5363 sayılı Tarım Sigortaları kapsamı dışında kalan don afeti nedeniyle zarar gören çiftçilere telafi edici destek ödeme yapılmasına ilişkin yayınlan Bakanlar Kurulu kararına binaen, ... İlçesi .... köyünde kayısı tarlası olduğu beyanı ile don afeti desteği almak amacıyla ... İlçe Tarım Müdürlüğü'ne başvurduğu, don afeti desteklemelerine ilişkin başvuruların usulsüzlüğü ilgili olarak yapılan genel ihbar üzerine, buna ilişkin olarak başlatılan soruşturma kapsamında yapılan tespitte, sanığın usulsüz ve gerçeğe aykırı beyanda bulunarak haksız yere 2.937,30,TL don afeti desteği ödemesinden yararlandığı, bu şekilde atılı nitelikli dolandırıcılık suçunu işlediği iddia edilen olayda;
+Çiftçi kayıt sistemine göre, sanığın 206 nolu parsele 2005 ve 2006 yıllarında arpa, 2007 yılında buğday, 2008, 2009 ve 2010 yıllarında kayısı ekili olduğunu beyan ettiği, Malatya İl Hasar Tespit Komisyonu’nca alınan karar uyarınca 5 yaş altı fidanlara Don Afeti Desteklemesi ödenmeyeceğine ilişkin karar verildiği, İlçe Tarım Görevlilerince başvuru üzerine ÇKS’de kolayca yapılacak bir kontrolde sanığın önceki yıllardaki beyanlarının 2010 yılındaki başvurusu ile çelişki arz ettiğinin tespit edilebileceği, keza kurum görevlilerince yerinde tespit yapılarak durumun kolayca anlaşılabileceği halde görevlilerce herhangi bir kontrol yapılmadan ödemede bulunulduğunun, bu kapsamda dolandırıcılık suçunun unsurlarının bulunmadığı anlaşılmakla, mahkemenin kabulünde isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre katılan vekilinin atılı suçun subut bulduğuna ilişkin temyiz itirazının reddiyle hükmün ONANMASINA, 05.04.2017 tarihinde oybirliğiyle karar verildi.
