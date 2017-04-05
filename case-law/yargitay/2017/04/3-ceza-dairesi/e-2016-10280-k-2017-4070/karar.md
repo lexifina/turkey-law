@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2016/10280 E. , 2017/4070 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) Oluşa ve tüm dosya içeriğine göre; olay günü saat 23:00 sıralarında sanık ve mağdur arasında çıkan tartışmada, sanığın bıçakla mağduru parmağından basit tıbbi müdahale ile giderilebilir şekilde yaraladığı, polislerin gelmesi üzerine ayrılmalarının ardından, aynı gün yaklaşık bir saat sonra tekrar karşılaştıklarında, ilk olayın etkisi ile sanığın bu kez demir boru ile mağdurun başına vurarak yine basit tıbbi müdahale ile giderilebilir şekilde yaraladığı, bu durumun mağdurun aşamalardaki beyanlarını doğrulayan adli rapor içeriği, tanık ... ve tanık ...'in yeminli anlatımları ile de sabit olduğu; iddianame anlatımında da sanığın her iki eylemine de yer verildiği; ancak sadece bir kez kasten yaralama suçundan cezalandırılmasının talep edildiği anlaşılmış ise de; sanığın her iki eylemi arasında geçen süre, sanığın ilk eyleminin olay yerine polislerin gelmesi üzerine tamamlanmasından sonra aynı gün yaklaşık bir saat sonra tekrar karşılaştıklarında, sanığın yenilenen kastla mağduru tekrar yaralaması şeklinde gerçekleşen olayda, kasten yaralama suçları bakımından TCK'nin 43. maddesinin uygulanma imkanının bulunmadığı da dikkate alınarak, sanık hakkında iki ayrı kasten yaralama suçundan hüküm kurulması gerektiği gözetilmeyerek yazılı şekilde hüküm kurulması,
+2) Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın ve o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 05.04.2017 gününde oybirliğiyle karar verildi.
