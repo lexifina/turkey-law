@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/11888 E. , 2017/2848 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında suç tarihinin 2013 olarak gösterilmesi, mahallinde düzeltilebilir yazım eksikliği olarak kabul edilmiştir.
+Trabzon Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunun 04/12/1998 tarih ve 3332 sayılı kararı ile tescilli 3. derece doğal sit alanında kalan taşınmazda yapılan incelemeler sonucu tanzim edilen 18/04/2013 tarihli yapı tatil zaptında sanığa ait binaya eklenti yapıldığının, 06/05/2013 tarihli olay yeri görgü tespit tutanağında, binanın 3 cephesinin 1-1,5 metre civarında beton atılarak genişletildiğinin, güneydoğu kısmında 3,5 metre temel çukuru açıldığının, kazının patika yolu ihlal ettiğinin tespit edildiği, dosya kapsamında mevcut kira sözleşmesinde davaya konu meskenin 01/01/2013 tarihinde başlamak üzere 5 yıllığına sanık tarafından ...'a kiraya verildiği, sanığın savunmasında davaya konu taşınmazı eniştesi olan ...'a kiraya verdiğini, tadilatların onun tarafından yapıldığını beyan ettiği, tanık olarak dinlenen Mehmet'in de aynı mahiyette beyanda bulunduğu, hükmün üçüncü paragrafında ... hakkında kamu davası açıldığından hakkında tekrar suç duyurusunda bulunulmasına yer olmadığına dair karar verildiği anlaşılmakla, mahkemece, tanık Mehmet hakkındaki dava dosyası karara bağlanmamış ise her iki dosyanın birleştirilerek delillerin birlikte değerlendirilmesi, dava sonuçlanmış ise dosyanın onaylı bir örneğinin incelemeye esas dosya arasına alınarak, sanık ...'ın hukuki durumunun buna göre takdir ve tayin edilmesi gerektiği gözetilmeksizin, eksik inceleme ile yazılı şekilde hüküm tesis edilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 06/04/2017 tarihinde oybirliğiyle karar verildi.
