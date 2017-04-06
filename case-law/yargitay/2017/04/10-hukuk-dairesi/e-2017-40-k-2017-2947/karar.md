@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2017/40 E. , 2017/2947 K.
+
+"İçtihat Metni"
+
+... adına Av. ... ile 1-... Özel Eğitim Hiz. Ltd. Şti. 2-... Özel Eğt. Hiz. A.Ş. adına Av. ..., Fer’i Müdahil ... Kurumu Başkanlığı adına Av. ... aralarındaki dava hakkında ... 14. İş Mahkemesinden verilen 19.11.2015 günlü ve 2014/241-2015/174 sayılı hükmün, fer’i müdahil ve davalılardan ... Özel Eğt. Hiz. A.Ş. vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Mahkemece, gerek Ticaret Sicil Müdürlüğünden gerekse kurumdan davalı şirketlerin aynı şirketler olup olmadığı, aralarında devir, intikal, birleşme ya da ünvanlarında değişiklik olup olmadığı, ne gibi bir bağ olduğu sorulmak üzere dosyanın mahalline geri çevrilmesine karar verildiği, ... Ticaret Sicil Müdürlüğünden gelen cevabi yazıda ... Özel Eğt. Hiz. A.Ş. kayıtlarına rastlanmadığı ancak ...’da benzer isimli şirketin sistemde gözüktüğünün bildirildiği, dosya kapsamında ... Kurumu Başkanlığı'nın yazı cevaplarından adı geçen şirketin ...’da bulunduğu anlaşıldığından geri çevirme gereğinin yerine getirilmek üzere ... Ticaret Müdürlüğü ile gerekli yazışmalar yapılıp cevabı geldikten sonra, gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 06.04.2017 gününde oybirliğiyle karar verildi.
