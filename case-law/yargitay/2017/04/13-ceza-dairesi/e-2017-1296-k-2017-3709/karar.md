@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2017/1296 E. , 2017/3709 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ... ...'in, 5237 sayılı Türk Ceza Kanunu'nun 142/2-h ve 62. maddeleri gereğince iki kez 4 yıl 2 ay hapis cezası ile cezalandırılmasına ilişkin ... Asliye Ceza Mahkemesinin 12/04/2016 tarihli ve 2015/764 esas, 2016/359 sayılı kararına karşı, Adalet Bakanlığı'nın 07.12.2016 gün ve 94660652-105-13-9133-2016-Kyb sayılı yazısı ile kanun yararına bozma ihbarında bulunulduğundan ...'nın 16.12.2016 gün ve 2016/397392 sayılı ihbarnamesiyle Dairemize gönderildiği,
+
+MEZKUR İHBARNAMEDE;
+
+Dosya kapsamına göre;
+1-Olay günü .. nolu Aile Sağlığı Merkezi'nde hemşire olarak görev yapan müştekilerin soyunma dolaplarının bulunduğu yere girmek suretiyle dolaplardan birer adet cüzdan çalan sanığın hırsızlık eylemini kamu kurumu niteliğindeki sağlık ocağında gerçekleştirdiğinin anlaşılması karşısında, eylemine uyan TCK'nın 142/1-a maddesi yerine, aynı Kanun'un 142/2-h maddesi gereğince uygulama yapılmak suretiyle fazla ceza tayininde,
+2-Müştekiler ... ... ve ... ...'a yönelik hırsızlık suçunu işlediğinden bahisle sanık hakkında ... Cumhuriyet Başsavcılığınca düzenenlenen iddianame anlatımında sanığın her bir müştekiye yönelik eylemi anlatılıp sanık hakkında her iki müştekiye karşı işlediği iddia olunan eylemlerinden dolayı kamu davası açılmış ise de; iddianamede sevk maddelerinin bir kez gösterilmesi karşısında, mahkemesince sanık hakkında her bir müştekiye yönelik eylemi sebebiyle 5237 sayılı Kanun'un 142/2-h maddesi ile ayrı ayrı iki kez uygulama yapılabilmesi için 5271 sayılı Ceza Muhakemesi Kanunu'nun 226/3. maddesi gereğince ek savunma için süre verilerek sanığın ek savunması alındıktan sonra karar verilmesi gerektiği gözetilmeden, savunma hakkı kısıtlanmak suretiyle yazılı şekilde karar verilmesinde, isabet görülmediğinden anılan kararın bozulması gerektiğinin ihbar olunduğu anlaşılmıştır.
+
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+
+Olay günü gündüz vakti müştekilerin çaliştığı ... nolu Aile Sağlığı Merkezi'ne gelip hemşire olarak görev yapan müştekilerin dinlenme ve soyunma odası olarak kullandıkları odaya girerek kilitli olmayan dolap içerisinde bulunan cüzdanlarını çalan sanığın eyleminin cüzdanların farklı kişilere ait olduğunu bilebilecek durumda olmaması nedeniyle kül halinde 5237 Sayılı TCK'nun 142/2-h. kapsamında tek bir hırsızlık suçunu oluşturduğu gözetilmeden hakkında her bir müştekiye yönelik eylemi sebebiyle 5237 sayılı TCK'nın 142/2-h.maddesi ile ayrı ayrı iki kez uygulama yapılmak suretiyle fazla ceza tayini hususu da belirlenmiş olup, bu yönden de kanun yararına bozma isteminde bulunulup bulunulmayacağının takdiri için dosyanın Adalet Bakanlığı'na sunulmak üzere ... GÖNDERİLMESİNE, 06/04/2017 tarihinde oybirliğiyle karar verildi.
