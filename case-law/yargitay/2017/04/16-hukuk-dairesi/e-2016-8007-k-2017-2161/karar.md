@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/8007 E. , 2017/2161 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucunda ... Mahallesi çalışma alanında bulunan 108 ada 11 parsel sayılı 239,48 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı şerhi yazılarak bahçe vasfıyla Hazine adına tespit ve tescil edildikten sonra 11.09.2013 tarihinde hükmen davalı ...’in fiili kullanımında bulunduğu şerhi tapunun beyanlar hanesine yazılmıştır. Davacı ..., taşınmazın kendi fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Mahkemece verilen önceki tarihli hüküm, lehine kullanıcı şerhi verilmesi istemiyle açılan davalarda görevli mahkeme Asliye Hukuk Mahkemeleri olduğundan, işin esası hakkında bir karar verilmesi gerektiğine değinen Dairemizin bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın tapu kaydının beyanlar hanesine, davacı ...'nın fiili kullanımında bulunduğu şerhinin yazılmasına karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 06.04.2017 gününde oybirliği ile karar verildi.
