@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/12873 E. , 2017/2953 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... Başkanlığı adına Av. ... arasındaki kurum işleminin iptali davası hakkında .... İş Mahkemesi’nden verilen 26/05/2016 günlü ve 2015/658 E. 2016/329 K. sayılı hükmün, davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dava, Kurum işleminin iptali davası olup dosya kapsamında bulunan ödenen yersiz aylıklara ilişkin borç tablosunda aylıkların 25.01.2005 tarihinden itibaren başlatıldığı, yine 24.04.2015 tarihli üst yazıda maaşın 01.08.2005 tarihinden itibaren kesildiği belirtildiği, Kurum raporunda ise inceleme döneminin 01.10.2008- 07.01.2015 olarak belirtilmesi ve 5510 sayılı Yasanın 01.10.2008 tarihinde yürürlüğe girdiği de gözetildiğinde bu çelişkinin giderilmesi için davacının maaşının hangi tarihten itibaren kesildiğini ve borç tablosunun şüpheye yer bırakmayacak şekilde kurumdan getirtilmesi, davacı vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesi için mahalline GERİ ÇEVRİLMESİNE, 06.04.2017 gününde oybirliğiyle karar verildi.
