@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/7937 E. , 2017/2157 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 117 ada 1 parsel sayılı 410,89 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 225,47 metrekarelik bölümünün spor tesisi olarak ... Belediyesi, 185,42 metrekarelik bölümünün bahçe olarak ...’nun fiili kullanımında bulunduğu şerhi yazılarak bahçe vasfıyla Hazine adına tespit edilmiştir. Davacı ... İdaresi, çekişmeli taşınmazın eylemli orman vasfında olduğu, kimsenin kullanımında bulunmadığı ve taşınmazın ağaçlık vasfında olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın beyanlar hanesindeki kullanıcı şerhinin iptaline, vasfının ağaçlık olarak düzeltilmesine, taşınmazın diğer hususlarında tutanakta yazılı olduğu gibi Hazine adına tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 06.04.2017 gününde oybirliği ile karar verildi.
