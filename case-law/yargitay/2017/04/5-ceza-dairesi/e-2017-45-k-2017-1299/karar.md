@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/45 E. , 2017/1299 K.
+
+"İçtihat Metni"5809 sayılı Yasaya muhalefet, sahtecilik ve dolandırıcılık suçlarından sanık ... hakkında yapılan yargılama sırasında; Patnos Ağır Ceza Mahkemesiyle ... 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 8. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Patnos Ağır Ceza Mahkemesinin 01/09/2016 gün ve 2016/183 E. 2016/197 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/04/2017 tarihinde oybirliğiyle karar verildi.
