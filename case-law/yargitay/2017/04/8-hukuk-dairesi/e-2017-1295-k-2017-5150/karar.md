@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2017/1295 E. , 2017/5150 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Mükerrer Nüfus Kaydının İptali
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Davacı vekili dava dilekçesinde özetle; Davacının eşi olan M.....'ın nüfus kayıt örneğinde ...isminde iki kardeşinin olduğunun görüldüğünü, gerçekte eşinin bir tane ...... isminde kardeşi bulunduğunu, yapılan araştırmada, mükerrer kayıt nedeniyle bu durumun doğduğunun öğrenildiğini, iki farklı vatandaşlık numarası verildiğini ve her iki kayıtta da nüfus olayları yazıldığını, talebin kabulü ile .....T.C.Kimlik numaralı ve..... T.C.Kimlik numaralı...isimli kayıtların birleştirilerek mükerrer kaydın düzeltilmesine karar verilmesini talep etmiştir.Mahkemece, iki Fatma Yılmaz'ın aynı kişi olduğunun tespitine,....6 T.C.Kimlik numaralı...kaydının mükerrer olması nedeni ile iptaline,bu kayıttaki nüfus işlemlerinin .... T.C.Kimlik numaralı...kaydına nakline karar verilmiştir.
+Dava, mükerrer nüfus kaydının iptali istemine ilişkindir. Nüfus kayıtlarının düzenli ve gerçeğe uygun olarak tutulması kamu düzeni ile ilgilidir.Nüfus kayıtlarındaki istemlerle ilgili davalarda, mahkemelerin hiç bir kuşku ve duraksamaya neden olmaksızın doğru sicil oluşturmak zorunluluğu bulunmaktadır... adlı kişi nüfus kaydına göre her iki kaydı ile de evlilik yaptığı ve kayıtlarda nüfus olaylarının bulunduğu anlaşılmaktadır..Bu nedenle kaydın iptali halinde mirasçılarının hukuku etkilenebileceğinden,....'ın (her ikisinin de) mirasçıları yöntemince davaya dahil edilerek gösterecekleri kanıtlar da toplanmak suretiyle oluşacak sonuç doğrultusunda bir karar verilmesi gerekirken, taraf oluşumu sağlanmadan,eksik hasımla yazılı şekilde davanın kabulü doğru görülmemiştir.
+SONUÇ: Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, taraflarca HUMK'nun 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin harcın istek halinde temyiz edene iadesine, 06.04.2017 tarihinde oybirliğiyle karar verildi.
