@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2016/8575 E. , 2017/2915 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar Hazine ile Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı dava dilekçesinde; sınırlarını bildirdiği .... mahallesinde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğunu iddia ederek Medeni Kanunun 713. maddesi hükmüne göre adına tescilini istemiştir.
+Mahkemece; davanın kabulüne ve 11.07.2010 günlü fen bilirkişi krokisinde (A) ile gösterilen 7838,013 m²'lik kısmın sulu tarla niteliğiyle davacı adına tapuya tesciline karar verilmiş, hüküm davalılar Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Kanunun 713. maddesi hükmüne göre taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 1972 yılında yapılan tapulama çalışmaları sırasında dava konusu taşınmaz tapulama harici bırakılmıştır. Bölgede, 1946 ve 1953 yıllarında yapılarak kesinleşen orman kadastrosu ile 6831 sayılı Kanuna göre yapılan orman kadastrosu ve 2/B madde uygulamaları 03.09.1993 tarihinde kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından orman kadastrosuna, eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırma sonucunda çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen dernek yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden davalı ... Yönetimine yükletilmesine, Harçlar Kanununun değişik 13/j maddesi gereğince Hazineden harç alınmasına yer olmadığına 06/04/2017 gününde oy birliği ile karar verildi.
