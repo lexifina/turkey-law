@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/11211 E. , 2017/2897 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/4, 50/1-a, 52/2-4 ve 5275 sayılı Kanunun 106/3. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin tayin edilen cezaya, zarar giderme hususunda gerekli araştırmanın yapılmadığına ilişkin temyiz itirazlarının reddine, ancak;
+1-TCK'nın 52/4. maddesi gereğince, taksitlerden birinin zamanında ödenmemesi halinde, geri kalan kısmın tamamının tahsil edileceği ve aynı madde gereğince ödenmeyen adli para cezasının hapse çevrileceğinin ihtar edilmesi gerektiği halde, infazı kısıtlar biçimde ''taksitlerden birisi süresinde ödenmediği taktirde kalan ayların taksitlerinin tamamının bir defada sanıktan tahsiline” karar verilmesi ve infaz aşamasında nazara alınması gereken 5275 sayılı Kanunun 106. maddesi gereğince ihtarına karar verilmesi,
+2-Hükmün (1) numaralı bendinin 5.paragrafında “910 karşılığı adli para cezası” ibaresinden sonra aynı paragrafta bu defa “605 gün karşılığı” ibaresine yer verilmek suretiyle hükümde karışıklığa sebep olunması,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının 1. bendinin 7. ve 8. paragraflarının hükümden çıkarılarak yerine, “TCK'nın 52/4. maddesi gereğince taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmının tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına'' ibaresinin eklenmesi, hükmün (1) numaralı bendinin 5. paragrafındaki “605 gün” ibaresinin “910 gün” olarak değiştirilmesi suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 06.04.2017 tarihinde oybirliği ile karar verildi.
