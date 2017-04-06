@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/21061 E. , 2017/8846 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dolandırıcılık suçundan sanıkların beraatlerine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+13/10/2011 günü halı sahada top oynayan sanık ...'ın düşerek kolunu kırması sonucu, diğer sanıklar tarafından .... hastanesine tedavi amaçlı getirildiği ve sanık ...'ın sosyal güvencesi olmaması nedeniyle diğer sanık ...'e ait yeşil kartı kullandığı ve daha sonra ağrılarının artması üzerine tekrar hastaneye geldiğinde görevlilerce durumun anlaşıldığı, sanıkların bu şekilde nitelikli dolandırıcılık suçunu işlediği iddia olunan olayda, mahkemece değerlendirilen dosya kapsamındaki tüm deliller ve yürürlükteki mevzuat dikkate alındığında, Anayasa, AİHS ve yasalarla güvence altına alınmış olan sağlık ve sosyal güvenlik hakkının yine Anayasada düzenlenmiş eşitlik ilkesi çerçevesinde herkesin sahip olduğu temel hak ve özgürlüklerden olup kural olarak ücretsiz olduğunun kabulü ile sanıkların içinde bulunduğu şart ve imkanlar dahilinde suç işleme kastıyla hareket etmedikleri anlaşılmakla, sanıklar tarafından olayda kullanılan ve sanık ...'e ait üzerinde herhangi bir tahrifat bulunmayan yeşil kartın diğer hasta sanık ...'a ait olmadığının görevliler tarafından basit bir inceleme ve karşılaştırma sonucunda anlaşılması, kullanılan yeşil kartta aldatıcılık unsurunun bulunmadığından sanıkların üzerlerine atılı nitelikli dolandırıcılık suçunun yasal unsurları oluşmadığı gerekçesine dayalı mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin sanıkların suç kasıtlarının olduğu nedenine dayalı temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 06.04.2017 tarihinde oybirliği ile karar verildi.
