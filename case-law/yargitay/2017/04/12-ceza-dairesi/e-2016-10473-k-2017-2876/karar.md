@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2016/10473 E. , 2017/2876 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : 5237 sayılı TCK'nın 179/3-2, 62/1, 58/6-7. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, 24/03/2016 tarihli süre tutum dilekçesinde, gerekçeli kararın tebliğini talep etmesi üzerine, mernis adresi olan “..., Kadirli, Osmaniye” adresine Tebligat Kanunu'nun 21/2. maddesi uyarınca tebliğ yapılmış ise de, 04/06/2013 tarihli duruşmada savunması alınmadan önce sanığın ikamet adresi olarak, “..., Kadirli, Osmaniye” adresini verdiği, iddianamenin de sözü edilen adreste sanığın eşinin imzasına tebliğ edildiği anlaşılmakla; Tebligat Kanunu'nun 10. maddesinde yer alan, “tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır; bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır” hükmü gereği gerekçeli kararın, sanığın bilinen en son adresi olan “Dere Mahallesi, Karatepe Caddesi, No: 66, Kadirli, Osmaniye” adresine ve bu adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde mernis adresine Tebligat Kanunu hükümleri kapsamında usulüne uygun olarak tebliğinden sonra, temyiz incelemesi yapılmak üzere iadesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06/04/2017 tarihinde oybirliğiyle karar verildi.
