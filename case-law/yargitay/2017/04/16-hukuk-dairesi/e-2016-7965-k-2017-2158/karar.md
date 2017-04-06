@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/7965 E. , 2017/2158 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucunda ... Mahallesi çalışma alanında bulunan 217 ada 9 parsel sayılı 1.628,53 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı şerhi yazılarak camii ve şadırvan vasfıyla Hazine adına tespit ve tescil edilmiştir. Davacı Dernek temsilcisi, taşınmazın derneğin fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli taşınmaz üzerinde bulunan camii, lojman, şadırvan-WC ile çevre tretuvarlarının davacı ... tarafından yapıldığının tespitine, çekişmeli taşınmazın beyanlar hanesinde davacı dernek adına kullanım şerhi verilmesine ilişkin talebin reddine karar verilmiş; hüküm, davacı dernek temsilcisi ile davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 06.04.2017 gününde oybirliği ile karar verildi.
