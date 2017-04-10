@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/198 E. , 2017/1326 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 3. Ağır Ceza Mahkemesi, ... 2. Ağır Ceza Mahkemesiyle Midyat Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Midyat Ağır Ceza Mahkemesinin 27/07/2016 gün ve 2016/234 E. 2016/185 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/04/2017 tarihinde oybirliğiyle karar verildi.
