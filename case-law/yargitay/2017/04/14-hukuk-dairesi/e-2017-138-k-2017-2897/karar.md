@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2017/138 E. , 2017/2897 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar tarafından, davalılar aleyhine 06.07.2012 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 19.09.2014 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+KARAR
+Dava, ortaklığın giderilmesi isteğine ilişkindir.
+Mahkemece, ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Hükmü, davalı ... temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve dosya kapsamına göre temyiz eden tarafların aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Paydaşlığın (ortaklığın) satış yoluyla giderilmesi halinde dava konusu taşınmaz üzerinde bina, ağaç v.s. gibi bütünleyici parçalar (muhdesat) varsa bunların arzla birlikte satılması gerekir. Ancak muhdesatın bir kısım paydaşlara (ortaklara) ait olduğu konusunda tapuda şerh varsa veya bu hususta bütün paydaşlar ittifak ediyorlarsa ve muhdesat arzın değerinde bir artış meydana getiriyorsa bu artışın belirlenmesi için dava tarihi itibariyle arzın ve muhdesatın değerleri ayrı ayrı tespit edilir. Belirlenen bu değerler toplanarak taşınmazın tüm değeri bulunur. Bulunan bu değerin ne kadarının arza ne kadarının muhdesata isabet ettiği yüzdelik (%...) oran kurulmak suretiyle belirlenir. Satış sonunda elde edilecek bedelin bölüştürülmesi de bu oranlar esas alınarak yapılır. Muhdesata isabet eden kısım muhdesat sahibi paydaşa, geri kalan bedel ise payları oranında paydaşlara (ortaklara) dağıtılır.
+Bütünleyici parçanın (muhdesat) arzın paydaşlarına (ortaklarına) değil de üçüncü şahsa ait olduğunun anlaşılması halinde bu kimseyi muhdesat sahibi olarak davaya dahil etmek ve ona satış bedelinden pay vermek mümkün değildir.
+6100 sayılı HMK'nın "Hükmün kapsamı" başlıklı 297/2. maddesi gereğince hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir. Anılan yasa maddesine göre, hükmün infaza elverişli olarak kurulması gerekir.
+Somut olaya gelince; hükmün 1. fıkrasında “Dava konusu ... ili... ilçesi ...Mahalles... parseldeki ortaklığın 18/03/2014 tarihli bilirkişi raporunda kurulan oranlar doğrultusunda satılmasına, satıştan elde edilecek paradan arza isabet eden kısmın taraflara tapudaki payları oranında paylaştırılmasına, 914 parseldeki muhtesatların değerinin ...'a ödenmesine,” ifadeleri yer almakta ise de 18.03.2014 tarihli bilirkişi raporunda sadece %31,25 oranında ... oranının gösterildiği, arz ve muhdesat oranlarının belirtilmediği, bu hali ile bilirkişi raporunun yukarıda açıklanan ilkelere uygun düzenlenmediği; ayrıca hükmün infazında şüphe ve tereddüt oluşturacak şekilde oluşturulduğu görülmüştür. Bu hali ile verilen karar, 6100 sayılı HMK'nın 297/2 maddesine aykırı olduğundan usulüne uygun şekilde hüküm sonucu oluşturulması için kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün, BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine,
+10.04.2017 tarihinde oybirliği ile karar verildi.
