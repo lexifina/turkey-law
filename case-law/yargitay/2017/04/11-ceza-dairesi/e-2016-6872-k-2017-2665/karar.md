@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/6872 E. , 2017/2665 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Beraat
+
+Sahte fatura düzenlemek suçunun oluşabilmesi için sahte faturaların 213 sayılı VUK'nın 230. maddesinde sayılan zorunlu unsurları taşıması gerektiği aksi takdirde ilgili Kanunun 227/3. maddesine göre hiç düzenlenmemiş sayılacağı cihetle; sanığın 2005 takvim yılında sahte fatura düzenlediği iddiasıyla açılan kamu davasında gerçeğin kuşkuya yer vermeyecek bir biçimde belirlenebilmesi için, 2005 takvim yılında düzenlendiği iddia olunan sahte faturaların vergi dairesinden sorulup temin edilerek yasada öngörülen zorunlu bilgileri içerip içermediğinin incelenmesi, sanığın savunmasında adı geçen ...'nun tanık olarak dinlenmesi, suça konu faturaları kullananların tespiti ile sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıkları ve sanığı tanıyıp tanımadıklarının sorulması, sanığın işletmenin faaliyetleriyle ilgili beyanname, işletmeye ait bir belge düzenleyip düzenlemediğinin araştırılması, suça konu fatura ile vergi dairesi ve ilgili kurumlara sunulan tüm belge asıllarındaki imza ve yazıların sanığa aidiyeti yönünden bilirkişi incelemesi yaptırılması ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi yerine eksik inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 10.04.2017 gününde oybirliğiyle karar verildi.
