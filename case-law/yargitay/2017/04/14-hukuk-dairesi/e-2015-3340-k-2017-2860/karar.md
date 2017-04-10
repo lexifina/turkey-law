@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2015/3340 E. , 2017/2860 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki davadan dolayı mahal mahkemesinden verilen hüküm davacı vekili, davalılar ... ve ... vekilleri tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+K A R A R
+Gerekçeli karar, davalı ... İnşaat Mimarlık Sanayi ve Ticaret Ltd. Şti'ne Tebligat Kanununun 35. maddesine göre tebliğ edilmiş ise de bu tebligat usulüne uygun değildir.
+Tebligat Kanunu’nda 6099 sayılı Yasa ile bir takım değişiklikler yapılmıştır.
+19.01.2011 tarihinde yürürlüğe giren değişiklikle Tebligat Kanununun 10. maddesi gereğince; "Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır. Şu kadar ki; kendisine tebliğ yapılacak şahsın müracaatı veya kabulü şartıyla her yerde tebligat yapılması caizdir. (Ek fıkra:11.01.2011 - 6099 S.K./3.mad.) Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır."
+Tebligat Kanununun 21/2. maddesi gereğince; (Ek fıkra:11.01.2011 - 6099 S.K./5.mad) "gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır."
+Tebligat Kanununun 35/1. maddesi gereğince; “Kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse, adresini değiştirirse, yenisini hemen tebliği yaptırmış olan kaza merciine bildirmeye mecburdur. Bu takdirde bundan sonraki tebliğler bildirilen yeni adrese yapılır.”
+
+Tebligat Kanununun 35/2. maddesi gereğince; "Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır."
+Tebligat Kanununun 35/4. maddesi gereğince ise; “Daha önce tebligat yapılmamış olsa bile, tüzel kişiler bakımından resmi kayıtlardaki adresleri esas alınır ve bu madde hükümleri uygulanır.
+Tüzel kişiler hakkında tebligatın nasıl yapılacağı 7201 sayılı Tebligat Kanunu’nun 12 ve 13. maddelerinde gösterilmiş bulunmaktadır. Ticaret sicil müdürlüğünden şirketin adresi sorularak tebligat o adrese yapılmalıdır. Bu şekilde tespit edilen adrese tebligat yapılamadığı takdirde Tebligat Kanununun 35. maddesine göre işlem yapmak suretiyle tebliğ sağlanmalıdır.
+Somut olayda; Açıklanan yasa hükümlerine göre, davalı tüzel kişinin ticaret sicil müdürlüğünden adresi araştırılmadan Tebligat Kanunu 35. maddesine göre tebligat yapılması yerinde değildir. Bu durumda; yukarıdaki açıklamalar ışığında, gerekçeli karar usulsüz olarak tebliğ edilen davalının gerekçeli kararın Tebligat Kanunundaki son değişiklikler de dikkate alınarak usulüne uygun olarak tebliği ile yasal temyiz süresinin beklenildikten sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 10.04.2017 tarihinde oybirliği ile karar verildi.
