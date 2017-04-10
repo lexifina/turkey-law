@@ -1,0 +1,6 @@
+14. Ceza Dairesi 2017/439 E. , 2017/1925 K.
+
+"İçtihat Metni"
+
+Sanık ... hakkında kişiyi hürriyetinden yoksun kılma suçundan yapılan yargılama sonucunda atılı suçtan mahkûmiyetine dair Balıkesir 1. Ağır Ceza Mahkemesinden verilen 16.12.2011 gün ve 2009/168 Esas, 2011/296 Karar sayılı hükmün sanık müdafii tarafından temyiz edilmesi üzerine, Dairemizin 19.11.2012 gün ve 2012/11669 Esas, 2012/11520 Karar sayılı ilamı ile bozulması yönündeki kararıyla ilgili olarak ilk derece mahkemesince direnme kararı verilerek kurulan 29.04.2013 gün ve 2013/82 Esas, 2013/101 Karar sayılı ilamın sanık müdafiince temyiz edilmesinin ardından gönderildiği Yargıtay Ceza Genel Kurulunda inceleme sırası bekleyen dosyanın 02.12.2016 günlü, 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 24.11.2016 günlü, 6763 sayılı Kanunun 38. maddesi ile 5320 sayılı Kanuna eklenen geçici 10. maddenin iki ve üçüncü bentlerine istinaden direnme kararıyla ilgili değerlendirme yapılmak üzere Dairemize gönderildiği anlaşılmakla yapılan incelemede gereği düşünüldü:
+İlk derece mahkemesince kurulan 29.04.2013 gün ve 2013/82 Esas, 2013/101 Karar sayılı direnme ilamında belirtilen gerekçeler yerinde görüldüğünden, sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan direnme hükmünün ONANMASINA, 10.04.2017 tarihinde oybirliğiyle karar verildi.
