@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/16911 E. , 2017/2918 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın kısmen kabulü ile 5.476,85 TL maddi, 10.000,00 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekili ve davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+1-29/05/1957 tarih ve 4-16 sayılı Yargıtay İçtihadı Birleştirme Kararında belirtildiği üzere, ait olduğu davada hüküm altına alınması gereken vekalet ücreti, yargılama giderleri kapsamında olup bu hak asıl davadan bağımsız olarak dava konusu yapılamayacağından ceza davasında ödenmeyen vekalet ücretinin, tazminat kapsamına dahil edilemeyeceği gözetilmeden, davacı lehine beraat hükmünün verildiği tarihte geçerli avukatlık asgari ücret tarifesi gereğince hükmedilmesi gereken vekalet ücretinin davacıya ödenmesine karar verilmesi,
+2- Tayin olunan tazminat miktarına göre karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca davacı lehine maktu vekalet ücretine hükmedilmesi gerekirken, nispi vekalet ücretine hükmolunması,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün 3 numaralı paragrafının hüküm fıkrasından çıkartılıp, 4 numaralı paragrafta yer alan “1857,22- TL Nispi” ibaresinin çıkartılarak, yerine, “ 3000 TL maktu” ibaresinin eklenmesi, 4. ve 5. paragraf numaralarının 3 ve 4 olarak değiştirilmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 10/04/2017 tarihinde oybirliğiyle karar verildi.
