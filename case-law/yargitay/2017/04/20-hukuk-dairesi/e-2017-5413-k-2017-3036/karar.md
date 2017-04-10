@@ -1,0 +1,16 @@
+20. Hukuk Dairesi 2017/5413 E. , 2017/3036 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+.
+Taraflar arasındaki davada ... 3. Asliye Hukuk ve ... 2. Asliye Hukuk Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belli edilmesi için gönderilen dosya içindeki tüm belgeler incelendi gereği düşünüldü:
+
+K A R A R
+
+Dava, trafik kazası sonucu oluşan Destekten Yoksun Kalma tazminatı istemine ilişkindir.
+.. 3. Asliye Hukuk Mahkemesince; dava trafik kazasından kaynaklanan tazminat talebine ilişkin olup 6100 sayılı HMK'nın 6. maddesine göre genel yetkili mahkeme davalının yerleşim yeri mahkemesidir. HMK'nın 7. maddesine göre birden fazla davalının bulunduğu taktirde davalılardan birinin yerleşim yeri mahkemesinin yetkili olduğunu, ortak yetkiyi taşıyan bir mahkeme varsa o yer mahkemesinin yetki olduğu düzenlenmiştir. Haksız fiilden kaynaklı davalarda davalının ikametgah mahkemesinin yanında haksız fiilin meydana geldiği veya gelme ihtimalinin bulunduğu yer ve haksız fiil mağdurunun yerleşim yeri de yetkilidir. Davalının faaliyet gösterdiği yer ..., davacının yerleşim yeri de ... Mahallesi ... ..., trafik kazasının meydana geldiği yer ...olduğu gerekçeleri ile yetkisizlik yönünde hüküm kurmuştur.
+...2. Asliye Hukuk mahkemesi ise haksız fiilin işlendiği yer mahkemesinin yetkisinin kamu düzenine ilişkin (kesin) yetki olmadığı, davalıların da yetki itirazında bulunmadığı gerekçesi ile yetkisizlik kararı vermiştir.
+6100 sayılı HMK'nın genel yetkiyi düzenleyen 6. maddesininin birinci fıkrasına göre; "Genel yetkili mahkeme, davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesidir." Yine aynı Kanunun 16. maddesinde ise, "Haksız fiilden doğan davalarda, haksız fiilin işlendiği veya zararın meydana geldiği yahut gelme ihtimalinin bulunduğu yer ya da zarar görenin yerleşim yeri mahkemesi de yetkilidir." hükmü yer almaktadır.
+Diğer taraftan 2918 sayılı Karayolları Trafik Kanununun 110. maddesi ile ZMSS Genel Şartlarının C.7. maddesinde ise "Motorlu araç kazalarından dolayı hukukî sorumluluğa ilişkin davalar, sigortacının merkez veya şubesinin veya sigorta sözleşmesini yapan acentanın bulunduğu yer mahkemelerinden birinde açılabileceği gibi, kazanın vuku bulduğu yer mahkemesinde de açılabilir." ifadesine yer verilmiştir.
+Bir davada, birden fazla genel ve özel yetkili mahkeme varsa, davacı bu mahkemelerden birinde dava açmak hususunda bir seçimlik hakka sahiptir. Davacı, davasını bu genel ve özel yetkili mahkemelerden hiçbirinde açmaz ve yetkisiz bir mahkemede açarsa, o zaman şeçme hakkı davalılara geçer. (.... ASHM TENSİP İLE KARAR VERDİ DAVA DİLEKÇESİNİ TEBLİĞ ETMEDİ.)
+Somut olayda, kaza ....'da meydana gelmiş, davacıların yerleşim yeri de ....'dur. Ancak, davalı ... şirketinin ... ilinde temsilciliğinin olduğu anlaşılmıştır. Dolayısı ile, davacının birden çok mahkemenin yetkili olduğu ve kesin yetki kuralının bulunmadığı bu davada, davayı davalı ... şirketinin temsilciliğinin bulunduğu ... ilinde açarak yetkili mahkemeyi seçmiş olduğu anlaşıldığına göre, davanın ... 3. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince ... 3. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 10/04/2017 tarihinde oy birliğiyle karar verildi.
