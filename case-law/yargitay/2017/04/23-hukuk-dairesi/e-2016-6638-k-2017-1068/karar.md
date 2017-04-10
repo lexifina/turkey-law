@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2016/6638 E. , 2017/1068 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki kooperatif üyeliğinden ihraç kararının iptali davasının bozma ilamına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, müvekkilinin üyesi olduğu davalı kooperatiften mali yükümlülüklerini yerine getirmediği gerekçesiyle ihraç edildiğini, müvekkilinin eşinin kooperatif müdürlüğü yaptığı dönemde kooperatif yönetim kurulunca kararlaştırılmış olmasına rağmen ücret ve eşinin özel bürosunun kooperatif işlerinde kullanılmasından kaynaklanan kira alacaklarının ödenmediğini, eşiyle birlikte kooperatife gönderdikleri ihtarnamede hem eşinin hem de kendisinin aidat borçlarının o alacaklardan mahsup edilmesini istediklerini, zira bu işlemin yapılması durumunda ihraç kararına dayanak teşkil eden her iki ihtarnamede talep edilen borçların bulunmadığı görüleceğinden ihraç kararının hatalı olduğunu ileri sürerek, 16.05.2011 tarihli ihraç kararının iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, iddiaların doğru olmadığını, davacının eşinin kooperatiften takas edilebilecek bir alacağının bulunmadığını, davacının 2001 yılından beri kooperatife yaptığı hiçbir ödemenin bulunmadığını, ihraç kararının doğru olduğunu savunarak, davanın reddine karar verilmesini istemiştir.
+Mahkemece, iddia, savunma, toplanan deliller, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacının kooperatife olan borcunun aslında talep edilenden daha fazla olduğu ve davacının takas-mahsup iddialarına ilişkin hususların başka bir davanın konusu olması gerektiği gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davacı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 10.04.2017 tarihinde oybirliğiyle karar verildi.
