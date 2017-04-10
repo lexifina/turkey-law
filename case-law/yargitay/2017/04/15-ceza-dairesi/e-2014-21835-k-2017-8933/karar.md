@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/21835 E. , 2017/8933 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanmak
+HÜKÜM :TCK 155/2, 43/1, 62,52, 53, 51 maddeleri gereği mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanmak suçundan sanığın mahkumiyetine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılana ait .....İç Giyim isimli işyerinde çalıştığı ve katılan tarafından iş yerinin idaresinin sanığa bırakıldığı, sanığın kendisine idare etmesi ve satışını yaptığı malların ücretini kasaya koyarak katılana teslim etmesi için bırakılan iş yerinden katılanın iradesine aykırı olarak ürünleri ve sattığı ürünler nedeni ile tahsil ettiği paraları katılana tevdi ve teslim etmeyerek zilyetlik devir amacı dışında mallar ve para üzerinde tasarrufta bulunduğu, bahse konu eylemlerle ilgili sanığın dosyaya ibraz edilen kendi el yazısı ile yazdığı yazılı belgelerde, iş yerinden para aldığını ve sattığı malların stoğa girmediğini, kendi ailesine gönderdiği malların da olduğu yönündeki beyanlarını içeren ifadeleri ve yine facebook sayfası üzerinde bu hususta aldığı eşyalar ile ilgili uğrattığı zararı karşılamaya yönelik para temin çabalarını gösteren yazışmaları bulunduğu hususları birlikte değerlendirildiğinde, sanığın üzerine atılı hizmet nedeniyle güveni kötüye kullanma suçunu zincirleme şekilde işlediği sabit olduğu gerekçelerine dayanan mahkemenin mahkumiyet hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık hakkında verilen cezanın azlığına ve cezanın ertelenmesinin kanuna aykırı olduğuna dair katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 10/04/2017 tarihinde oybirliği ile karar verildi.
