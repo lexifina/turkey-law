@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/10887 E. , 2017/2305 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında .../... Mahallesi çalışma alanında bulunan 108 ada 45 parsel sayılı 12.734,54 metrekare yüzölçümündeki taşınmaz kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı, 1981 yılından beri ... oğlu ...’ın kullanımında olup, üzerindeki 2 katlı kargir ev, ahır ve fındık ağaçlarının da kendisine ait olduğu şerhi yazılarak bahçe vasfıyla Hazine adına tespit ve tescil edilmiştir. Davacı ..., ... ve ..., dava konusu taşınmazın müşterek muristen intikal ettiği ve mirasçılar arasında terekenin taksim edilmediği iddiasına dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, “taşınmazın tapusunun iptali ile Hazine adına tapuya kayıt ve tesciline, 1/8'er hisse olarak davacıların ayrı ayrı zilyet olduğunun tespitine, kalan hissenin davalı ...'ın zilyetliğinde kalmasına, tapu siciline bu şekilde kayıt ve tesciline” karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 10.04.2017 gününde oybirliği ile karar verildi.
