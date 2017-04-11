@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2015/8915 E. , 2017/3960 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalılar vekilince istenmiş olmakla duruşma için tayin edilen 11.04.2017 Salı günü davalılar vekili Av. ... Kaya geldi. Davacı vekili Av. ... geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davalılar vekili ile davacı vekili dinlendikten sonra dosya incelendi, gereği düşünüldü.
+
+-K A R A R-
+Davacı vergi idaresi vekili, davalı borçlu .... Petrol Ürünleri Ltd. Şti. ve şirket müdürü ... .... hakkında 6183 sayılı Yasa uyarınca takip yapıldığını, takibi semeresiz bırakmak için ve alacaklılarından mal kaçırmak amacıyla ... ....’ın adına kayıtlı taşınmazı diğer davalı halasının eşi ... sattığını belirterek davalılar arasındaki tasarrufların iptalini talep etmiştir.
+Davalılar vekili, dava dayanağı vergi borcu nedeni ile vergi mahkemesinde dava açıldığını ve bekletici mesele yapılması gerektiğini, satışın gerçek olduğunu ve bedelin banka aracılığı ile ödendiğini belirterek davanın reddini savunmuştur.
+Mahkemece, ivazlar arasında fahiş fark olduğu, davalı ...’in diğer davalı şirketin müdürü ...'ın halasının eşi olduğu ve 6183 sayılı Yasa'nın 28. maddesinde belirtilen akrabalık bağı bulunduğundan tasarrufun bağış niteliğinde olduğundan bahisle davanın kabulüne karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dava 6183 sayılı Yasa'nın 24 ve devamı maddeleri gereğince açılmış tasarrufun iptali istemine ilişkindir.
+Anılan yasanın 25.maddesinde tasarrufun iptali davasının borçlu ve borçlu ile hukuki muamelede bulunan veya borçlu tarafından kendilerine ödeme yapılan kimseler ile bunların mirasçıları aleyhine açılacağı belirtilmiştir. Ayrıca, borçlu ile hukuki işlemde bulunan kişi, borçludan aldığı malı üçüncü bir kişiye devrederse, alacaklı kötü niyetli dördüncü kişi veya mirascıları hakkında da iptal davası açılabilir.
+Somut olayda, dava konusu olan ve iptaline karar verilen tasarruf davalı borçlu .... Petrol Ürünleri Ltd. Şti. tarafından değil, anılan şirketin müdürü ve hakkında takip yapılan ... .... tarafından gerçekleştirilmiştir. Taraf teşekkülünün sağlanması mahkemenin resen ele alması gereken konulardan olduğundan, ... ....’ın davaya dahili için davacıya süre verilmeli ve taraf teşekkülü sağlandıktan sonra, davalıların vergi borcunu ödediklerine ilişkin iddiaların da araştırılarak davanın konusunun kalıp kalmadığı da değerlendirilmek suretiyle karar verilmelidir.
+Mahkemece bu maddi ve hukuki olgular dikkate alınmadan hatalı değerlendirme ile yazılı şekilde karar verilmesi usul ve yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz itirazlarının kabulü ile sair yönler incelenmeksizin hükmün BOZULMASINA, 1.480,00 TL vekalet ücretinin davacıdan alınarak duruşmada vekille temsil olunan davalılara verilmesine, peşin alınan harcın istek halinde temyiz eden davalılara geri verilmesine 11/04/2017 tarihinde oybirliğiyle karar verildi.
