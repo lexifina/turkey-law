@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2015/14705 E. , 2017/2038 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 4. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 09/09/2015 tarih ve 2014/166-2015/168 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalının 2012/20253 no’lu, "..." ibareli marka başvurusuna müvekkilinin 2011/11182, 2012/15262, 2010/55079, 2011/92700, 2010/66314, 2011/20945 sayılı "...","...","...","...","...","...” ibareli markalarını mesnet göstererek yaptığı itirazın reddedildiğini oysa, markaların ayniyet düzeyinde benzer olduğunu ve iltibasa sebebiyet vereceğini, müvekkilinin seri markalarından biri olarak algılanacağını ve markalarının tanınmışlığından haksız yarar sağlayacağını ileri sürerek, ... ...’in 05/03/2014 tarih ve 2014-M-1102 sayılı kararının iptalini, tescili halinde davalı markasının hükümsüzlüğü ile sicilden terkinini talep ve dava etmiştir.
+Davalı ... vekili, ... kararının usul ve yasaya uygun olduğunu savunarak, davanın reddini istemiştir.
+Diğer davalı, markalar benzer olmadığından iltibasın söz konusu olmayacağını savunarak, davanın reddini istemiştir.
+Mahkemece iddia, savunma, toplanılan deliller, bilirkişi raporu ve tüm dosya kapsamına göre, davacının ..." markaları ile davalının "..." ibareli başvurusu arasında ortalama tüketicileri iltibasa düşürecek derecede bir benzerlik bulunmadığı, işin uzmanı yahut dikkatli kişilerden oluşmayan, makûl düzeyde bilgilendirilmiş, marka ve başvuru konusu işareti aynı anda görüp detaylarını karşılaştırma olanağı bulunmayan, daha önce görüp yararlandığı markanın aşağı yukarı net anısının tesirinde olan ortalama düzeydeki alıcı kitlesinin, yargılama konusu ürün ve hizmetler için ayırdığı satın alım süresi içinde, davalının "..." ibare ve biçimli işareti gördüğünde derhâl ve hiç düşünmeden bunun davacı markalardan farklı bir marka olduğunu algılayabileceği, iltibas bulunmadığından tanınmışlığın da sonuca etkili olmadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 3,70 TL temyiz ilam harcının temyiz edenden alınmasına, 11.04.2017 tarihinde oybirliğiyle karar verildi.
