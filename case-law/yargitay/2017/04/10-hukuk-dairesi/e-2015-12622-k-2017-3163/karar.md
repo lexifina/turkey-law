@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2015/12622 E. , 2017/3163 K.
+
+"İçtihat Metni"
+... Başkanlığı adına Av. ... ile 1-... adına Av. ... 2-... 3-... İnş.İml. ve Taah.Ltd.Şti. 4-... aralarındaki dava hakkında ...İş Mahkemesinden verilen 06.02.2015 günlü ve 2014/80-2015/89 sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1-Davalı şirketin Ticaret sicilinde kayıtlı adresi sorularak, gıyabi hükmün tebliğ edildiği adres olması halinde davalı şirket yönünden dosyanın aynen, aksi halde sicilde kayıtlı bulunan adresine Tebligat Kanunu hükümlerine ve usûlüne uygun olarak tebliğ yapıldıktan,
+2-Davalı ...'un ise adres kayıt sisteminde kayıtlı adresi araştırılmaksızın Tebligat Kanunun 35. maddesine göre tebliğ yapıldığı anlaşılmakla, anılan davalının mernis adresi belirlenerek gıyabi hükmün tebliği ile temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi gereğince, Hukuk Usûlü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 11.04.2017 gününde oybirliğiyle karar verildi.
