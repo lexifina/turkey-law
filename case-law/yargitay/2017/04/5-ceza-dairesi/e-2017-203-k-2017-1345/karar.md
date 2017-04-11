@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/203 E. , 2017/1345 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; ... 3. Ağır Ceza Mahkemesiyle ... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... 3. Ağır Ceza Mahkemesinin yetkisizlik kararına karşı itiraz edilmesi üzerine itiraz mercii olan ... 4. Ağır Ceza Mahkemesince usulünce incelenerek kararın kesinleşmesi sağlanması gerektiğinden, bu haliyle henüz yetki ihtilafı oluşmadığı anlaşıldığından gereği için incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 11/04/2017 tarihinde oybirliğiyle karar verildi.
