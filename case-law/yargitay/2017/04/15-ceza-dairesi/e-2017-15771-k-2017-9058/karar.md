@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2017/15771 E. , 2017/9058 K.
+
+"İçtihat Metni"
+
+Resmi belgede sahtecilik suçundan sanık ... hakkında TCK'nın 204/1, 43/1, 53. maddeleri gereğince 3 yıl 1 ay 15 gün hapis cezası ile cezalandırılmasına dair Ankara 3. Ağır Ceza Mahkemesi'nin 30/06/2016 tarihli ve 2014/383 esas, 2016/295 karar sayılı kararına yönelik sanığın vaki temyiz istemi üzerine onama talebine dayanılarak dava dosyası ... Cumhuriyet Başsavcılığının 25/11/2016 gün ve 2016/357288 sayılı tebliğnamesiyle dairemize gönderilmiş, Dairemizin 28/02/2017 tarih ve 2016/4849 Esas, 2017/6779 Karar sayılı kararıyla zamanaşımı nedeniyle düşme kararı verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 sayılı CMK.nın 308. maddesi uyarınca ... Cumhuriyet Başsavcılığından sanık hakkında resmi belgede sahtecilik suçundan verilen mahkumiyet hükmüne yönelik verilen karara yapılan itiraz üzerine bu kapsamla sınırlı olarak dosya incelenerek gereği düşünüldü:
+TCK'nın 66/5 maddesinde yer alan düzenlemenin 29/06/2005 tarihinde yürürlüğe girmiş olması, değişiklikten önceki durumun sanığın lehine olması karşısında ... Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 28/02/2017 tarih ve 2016/4849 Esas, 2017/6779 Karar sayılı resmi belgede sahtecilik suçundan kurulan hükme yönelik kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın ... Ceza Genel Kurul Başkanlığına sunulmak üzere ... Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 11/04/2017 tarihinde oybirliğiyle karar verildi.
