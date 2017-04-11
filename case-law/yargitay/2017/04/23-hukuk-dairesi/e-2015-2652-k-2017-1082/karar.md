@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2015/2652 E. , 2017/1082 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen tespit davası sonucunda verilen hükmün bozulmasına ilişkin Dairemizin 30.12.2014 gün ve 2014/3632 Esas, 2014/8617 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davalı vekilince istenilmekle, dosya incelendi, gereği görüşüldü.
+- KARAR -
+Davacı vekili, müvekkilinin kooperatifin kurulduğu 1993 yılından itibaren ortak ve yönetim kurulu üyeliği yaptığını, genel kurul hazirun cetvellerine göre müvekkilinin 2000 yılında 4, 2001 yılında 3, 2002 yılında 3, 2003 yılında 2, 2004 yılında 1, 2005 ve 2006 yılında biri 201 nolu üyelik olmak üzere 2 adet ve 2007-2008-2009-2010 yıllarında ise 201 nolu pay olmak üzere 1 payının bulunduğunu, müvekkilinin hastalığı nedeniyle 2011 yılında kısıtlandığını, paylarının görev yaptığı dönemde imzası taklit edilerek diğer yöneticilerce devir edilmiş olabileceğini ileri sürerek, kooperatifin kuruluş tarihten itibaren davacının sahip olduğu payların tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının da aralarında bulunduğu önceki yönetim kurulu üyelerinin kooperatif belgelerini yeni yönetime teslim etmemeleri nedeniyle pay sahiplerinin belirlenemediğini, önceki yöneticilerin fazladan pay ihdas ettiklerini, ileri sürülen usulsüzlüklerin davacının da bulunduğu yönetim kurulunca yapıldığını savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre; hazirun cetvellerinde davacının ortaklık paylarının bulunduğunun belirlenmesine karşılık, davacının ortaklığı ile ilgili olarak aidat ödemelerinin tespit edilemediği, aidat yükümü bulunan kooperatif ortaklığında aidat ödemeden sadece hazirun cetvelinde adının yazılı olmasının ortaklık tespiti için yeterli olmadığı, davacının isteminin açık olmadığı, daha önce devredilen paylarla ilgili belirsiz şekilde pay tespiti isteminde hukuki yarar da bulunmadığı gerekçesiyle, davanın reddine dair verilen kararın davacı vekilinin temyizi üzerine Dairemizce bozulmuştur.
+Bu kez, davalı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme isteminin REDDİNE, 07,80 TL harç ve takdiren 275,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 11.04.2017 tarihinde oybirliğiyle karar verildi.
