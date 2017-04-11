@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/7969 E. , 2017/3069 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK’nın 179/2, 62, 52/2. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin hükmün açıklanmasının geri bırakılması ya da erteleme kararı verilmesi gerektiğine ilişkin temyiz itirazlarının reddine ancak;
+Olay tarihinde sanığın idaresindeki otomobil ile gündüz vakti, meskun mahalde seyir halindeyken kontrolsüz kavşağa girdiği sırada kavşağa sağ taraftan giren ve düz seyir halinde olan müşteki idaresindeki otomobil ile çarpışarak maddi hasarlı kaza yaptığı, kazanın sanığın kontrolsüz kavşakta sağdan gelen araca ilk geçiş hakkını vermemesinden kaynaklandığı anlaşılmakla, kaza tespit tutanağına göre, sanığın meydana gelen kazada ana yoldan gelen sürücülere ilk geçiş hakkını verme kuralını ihlal ettiğinin belirtildiği, sanığın kusurlu davranışıyla meydana gelen kazanın, tali yoldan gelmekte olan sanığın ana yoldan gelen araca ilk geçiş hakkını vermemesinden kaynaklandığı, sanığın ehliyetsiz araç kullanmasının ve meydana gelen kazada taksirinin bulunmasının, trafik güvenliğini tehlikeye sokma suçunun oluşumuna yeterli olmadığı, bu nedenle kasten işlenen trafik güvenliğini tehlikeye sokma suçunun unsurlarının oluşmadığı gözetilmeden, sanığın üzerine atılı suçtan beraatine karar verilmesi gerekirken, yazılı şekilde mahkumiyetine karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, isteme uygun olarak BOZULMASINA, 11/04/2017 tarihinde oybirliğiyle karar verildi.
