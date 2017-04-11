@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/15374 E. , 2017/2335 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Dosyada, dava konusu 851 parsel sayılı taşınmaza ait kadastro tutanağı aslı bulunmamaktadır. Kadastro davalarında, tutanak aslının dosyada bulunması zorunludur. Bu nedenle, tutanak aslının bulunduğu yerden getirtilerek dosya içine konulması; aynı parsel hakkında Kadastro Mahkemesinde başka bir dava olup olmadığı araştırılarak, var ise dava dosyasının da getirtilmesi,
+2- Dosya içinde, kararın, dava konusu 850 parsel sayılı taşınmazda aleyhine hüküm kurulan kullanım şerhi sahibi ...'ye kararın tebliğine ilişkin bir belge veya bilgi bulunmamaktadır. Karar, adı geçene tebliğ edilmiş ise, tebliğ belgesinin eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemiş ise, kararın adı geçene 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi;
+3- Birleşen 2012/10-2013/7 Esas-Karar sayılı birleşen dava dosyasında taraf olan ... mirasçılarına kararın tebliğine ilişkin bir belge veya bilgi bulunmamaktadır. Karar, adı geçenlere tebliğ edilmiş ise, tebliğ belgesinin eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemiş ise, kararın adı geçene 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi; temyiz süresi geçtikten sonra, temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 11.04.2017 gününde oybirliğiyle karar verildi.
