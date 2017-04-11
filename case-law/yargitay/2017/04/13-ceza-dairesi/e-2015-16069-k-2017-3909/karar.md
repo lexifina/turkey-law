@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2015/16069 E. , 2017/3909 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında, mala zarar verme suçundan zamanaşımı süresi içerisinde işlem yapılması mümkün görülmüştür.
+Suç tarihi 14.01.2013 olduğu halde, hüküm fıkrasında 5271 sayılı CMK'nın 232/2-c maddesine aykırı olarak 13.01.2012 olarak gösterilmesi mahallinde düzeltilebilir yazım hatası olarak kabul edilmiştir.
+TCK'nın 53. maddesinin uygulanması sırasında, Anayasa Mahkemesi'nin 08.10.2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan kısmi iptal kararının da nazara alınarak infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanığın tekerrüre esas alınan... Asliye Mahkemesi'nin 14.06.2007 tarih, 2006/10 Esas ve 2007/430 Karar sayılı ilamındaki mahkumiyetinin, TCK'nın 157. maddesinde düzenlenen dolandırıcılık suçuna ilişkin olması ve hükümden sonra 02.12.2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve 5237 sayılı TCK'nın 157. maddesinde tanımı yapılan dolandırıcılık suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur'' hükmü de gözetilerek 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanunun 253. maddesinde belirtilen esas ve usule göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilerek, hakkında yukarıda anılan ilamın esas alınarak TCK'nın 58. maddesinin uygulanıp uygulanmayacağının infaz aşamasında gözetilmesi olanaklı kabul edilmiş, bu nedenle belirtilen bu husus bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ....'nin temyiz istemi yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 11.04.2017 gününde oy birliğiyle karar verildi.
