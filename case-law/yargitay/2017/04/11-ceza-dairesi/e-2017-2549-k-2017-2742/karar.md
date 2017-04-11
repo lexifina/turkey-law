@@ -1,0 +1,4 @@
+11. Ceza Dairesi 2017/2549 E. , 2017/2742 K.
+
+"İçtihat Metni" Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sonucunda; Arapgir Asliye Ceza Mahkemesince verilen 05.11.2013 tarihli hükmün sanık müdafiinin temyizi üzerine Dairemizin 10.01.2017 gün ve 2015/8073-2017/113 sayılı onama kararına karşı Yargıtay Cumhuriyet Başsavcılığı'nın 29.03.2017 gün ve 2017/12709 sayılı yazısı ile süresinde itirazda bulunulması üzerine dosya yeniden okunarak gereği görüşülüp düşünüldü:
+Dosya içeriği ve Dairemizin kararındaki gerekçeye göre Yargıtay Cumhuriyet Başsavcılığı’nın itirazları yerinde görülmediğinden KARARIN DÜZELTİLMESİNE YER OLMADIĞINA, 6352 sayılı Yasa ile değişik 5271 sayılı CMK'nın 308/3. maddesi uyarınca itiraz konusunda karar verilmek üzere dosyanın Yargıtay Ceza Genel Kurulu’na GÖNDERİLMESİNE, 11.04.2017 tarihinde oybirliği ile karar verildi.
