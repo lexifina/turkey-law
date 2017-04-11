@@ -1,0 +1,11 @@
+21. Hukuk Dairesi 2016/20046 E. , 2017/3014 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı ürün alıcısı "..." tarafından düzenlenip Kuruma verilen 1996/Nisan tarihli tevkifat belgesinde "..." adına yapılan kesintinin .... ve ....oğlu 24.12.1954 doğumlu "..."ya ait olduğunun tespitine karar verilmesini istemiştir.
+Mahkeme bozmaya uyarak ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 11/04/2017 gününde oybirliğiyle karar verildi.
