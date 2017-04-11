@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/189 E. , 2017/1336 K.
+
+"İçtihat Metni"Hizmet nedeniyle güveni kötüye kullanma suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; ... 63. Asliye Ceza Mahkemesiyle ... 13. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 63. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 13. Asliye Ceza Mahkemesinin 06/04/2016 gün ve 2016/334 E. 2016/231 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/04/2017 tarihinde oybirliğiyle karar verildi.
