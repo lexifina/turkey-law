@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2015/8833 E. , 2017/2782 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : Mahkumiyet
+
+1-Olay tarihinde Bandırma Türk Kızılayı Firdevs Şeker Tıp Merkezinde doktor olarak çalışmakta olan sanığın bazı aile bireylerini tedavi etmesi nedeniyle önceye dayalı tanışıklığı bulunan ... isimli şahsı muayene etmemesine rağmen hakkında istirahat raporu düzenleyerek kamu görevlisinin resmi belgede sahtecilik suçunu işlediği kabul edilen kamu davasında; Sanığın aşamalardaki istikrarlı savunmalarında ...isimli şahsın kendisini telefonla arayarak hastalığını izah edip, hastaneye gelemeyecek durumda olduğunu söyleyerek rapor düzenlemesini talep ettiğini, kendisinin de şahsın beyanlarına itibar ederek yardımcı olmak amaçlı suça konu raporu düzenlediğini beyan ettiği, bu anlatımların tanık olarak dinlenilen ...tarafından doğrulandığı, söz konusu şahısın bu eylemi nedeniyle Bandırma 1. Asliye Ceza Mahkemesinin 2012/37 Esas sayılı dosyasında resmi belgenin düzenlenmesinde yalan beyan suçundan yargılanıp hakkında verilen hükmün açıklanmasının geri bırakılması kararının kesinleştiği tüm dosya kapsamından anlaşılmakla, sanığın, hakkında rapor düzenlediği şahıs ile anlaşarak sahtecilik kastı ile hareket ettiği yönünde dosya kapsamında delil bulunmadığı, eyleminin kül halinde 5237 sayılı TCK'nın 257. maddesinde düzenlenen görevi kötüye kullanma suçunu oluşturduğu gözetilmeksizin suç vasfında hataya düşülerek yazılı şekilde karar verilmesi,
+2-Kabule göre de; Sanığın 5237 sayılı TCK'nın 210/2. maddesi yollamasıyla aynı yasanın 204/1 maddesi uyarınca cezalandırılması gerekirken 204/2 uyarınca hüküm kurulması
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 12.04.2017 gününde oybirliğiyle karar verildi.
