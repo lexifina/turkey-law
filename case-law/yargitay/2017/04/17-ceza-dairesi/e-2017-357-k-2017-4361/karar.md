@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2017/357 E. , 2017/4361 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; atılı suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+Karabük 2. Asliye Ceza Mahkemesi'nin 08.03.2012 tarih 2012/105 Karar sayılı ilamı ile sanığın hırsızlık suçundan eylemine uyan TCK'nın 141. maddesi uyarınca neticeten 5 ay hapis cezası cezalandırılmasına karar verildiği, sanığın temyiz talebi üzerine hükmün, Dairemizin 23.03.2016 tarih 2016/3957 Karar sayılı bozma ilamı ile bozulması üzerine devam olunan yargılama sonucunda, sanığın bu kez suç eşyasının satın alınması veya kabul edilmesi suçundan 5 ay hapis ve 120 TL adli para cezası ile cezalandırılmasına karar verildiği görülmekle, ilk hükmü sadece sanığın temyiz edip, aleyhe temyiz bulunmaması nedeniyle 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 326/son maddesi uyarınca ceza süresi yönünden sanıkların kazanılmış hakkı gözetilerek, suç eşyasının satın alınması suçu bakımından netice cezanın 5 ay hapis cezasına indirgenmesi gerektiği gözetilmeden yazılı şekilde fazla ceza tayini suretiyle kazanılmış hak kuralının ihlal edilmesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasına "ilk hükmü sadece sanığın temyiz ettiğinin anlaşılması karşısında, aleyhe temyiz bulunmaması nedeniyle 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 326/son maddesi uyarınca ceza süresi yönünden sanığın kazanılmış hakkı
+gözetilerek, netice cezanın 5 ay hapis cezasına indirilmesine" cümlelerinin yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 12.04.2017 gününde oybirliğiyle karar verildi.
