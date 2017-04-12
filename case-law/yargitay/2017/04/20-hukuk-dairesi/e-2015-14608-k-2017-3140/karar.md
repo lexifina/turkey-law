@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2015/14608 E. , 2017/3140 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ... Yönetimi vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1-En eski tarihli hava fotoğrafları ve bu fotoğraflara dayanılarak üretilmiş orijinal renkli memleket haritaları bulunduğu yerden getirtilerek dosya içine konulduktan sonra, dava dosyasının hükme esas alınan raporu düzenleyen fen ve ... bilirkişisine verilerek, keşif sırasında uygulandığı bildirilen hava fotoğrafı ile memleket haritalarının (1/5000, 1/10000 ve 1/25000 ölçekli olarak ayrı ayrı) ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ve hava fotoğrafı ölçeğine bilgisayar ortamında (... veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, temyize konu yapılan çekişmeli taşınmazların konumunu çevre parsellerle birlikte haritalar üzerinde gösterecekleri, hava fotoğrafları stereoskop aleti yardımıyla incelenerek o tarihlerde dava konusu taşınmazların üzerinde neler gözüktüğünü (bitki örtüsü, ağaçların cinsi, sayısı, yaşı, kapalılık oranı vb) ve kullanım durumunu belirtir şekilde müşterek imzalı krokili ek rapor alınıp, bu dosyaya konulması;
+2-Mahkemece dava konusu 43 nolu parselin (B) harfli bölümüne komşu olan 110 ada 42, 44, 47 ve 127 ada 7 nolu parsellerin, kadastro tutanakları ve ekleri, kesinleşmişse tapu kayıtları ilk oluşumundan itibaren tüm gittileri, davalılarsa dava dosyaları, mahkeme kararları kesinleşmişse kesinleşmiş dava dosyaları ilgili yerlerden temin edilmesi;
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun 302/4. ve Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 12/04/2017 günü oybirliğiyle karar verildi.
