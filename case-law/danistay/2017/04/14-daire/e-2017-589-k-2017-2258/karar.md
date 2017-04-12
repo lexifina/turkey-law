@@ -1,0 +1,23 @@
+Danıştay 14. Daire Başkanlığı 2017/589 E. , 2017/2258 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONDÖRDÜNCÜ DAİRE
+Esas No : 2017/589
+Karar No : 2017/2258
+
+Davacılar :
+Davalılar :
+Vekilleri :
+Davanın Özeti : 31/12/2016 günlü, 29935 sayılı Resmi Gazetede yayımlanan ….. Mahallesi sınırları içerisinde bulunan ve ekli kroki ile listede sınır ve koordinatları gösterilen alanın, 6306 sayılı Afet Riski Altındaki Alanların Dönüştürülmesi Hakkında Kanunun 2. ve ek 1. maddeleri uyarınca riskli alan ilan edilmesine ilişkin 12/12/2016 günlü, 2016/9618 sayılı Bakanlar Kurulu Kararının iptali istenilmektedir.
+Savunmanın Özeti : Davanın reddi gerektiği savunulmaktadır.
+Düşüncesi : 2577 sayılı Kanunun 2. maddesi uyarınca davacının davacıların açmakta menfaati bulunmadığından, aynı Kanunun 14. maddesinin 3. fıkrasının (c) bendi ve 15. maddesinin 1. fıkrasının (b) bendi uyarınca davanın ehliyet yönünden reddi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Hüküm veren Danıştay Ondördüncü Dairesince, 2577 sayılı Kanunun 14/6. maddesi uyarınca dosya incelenerek işin gereği görüşüldü:
+Dava, 31/12/216 günlü, 29935 sayılı Resmi Gazetede yayımlanan İli, İlçesi, Mahallesi sınırları içerisinde bulunan ve ekli kroki ile listede sınır ve koordinatları gösterilen alanın, 6306 sayılı Afet Riski Altındaki Alanların Dönüştürülmesi Hakkında Kanunun 2. ve ek 1. maddeleri uyarınca riskli alan ilan edilmesine ilişkin 12/12/2016 günlü, 2016/9618 sayılı Bakanlar Kurulu Kararının iptali istemiyle açılmıştır.
+2577 sayılı İdari Yargılama Usulü Kanununun 2. maddesinin (a) fıkrasında, idari davaların idari işlemler hakkında yetki, sebep, şekil, konu ve maksat yönlerinden biri ile hukuka aykırı olduklarından dolayı menfaatleri ihlal edilenler tarafından açılacağı belirtildikten sonra ilk inceleme konularının belirlendiği 14. maddenin 3/c bendinde dilekçenin ehliyet yönünden inceleneceği, 15. maddenin 1/b bendinde ise bu hususta kanuna aykırılık görülmesi halinde davanın reddedileceği hükme bağlanmıştır.
+İdari işlemlerin hukuka uygunluğunun yargı yoluyla denetimini amaçlayan iptal davasının görüşülebilmesinin ön koşullardan birisi olan "dava açma ehliyeti", her idari işleme karşı herkes tarafından iptal davası açılmasının idare ile işlemlerinde istikrarsızlığa neden olmaması ve idarenin işleyişinin bu yüzden olumsuz etkilenmemesi için, dava konusu edilecek işlem ile dava açacak kişi arasında belli ölçütler içinde menfaat ilişkisinin varlığını ifade etmektedir. Her olay ve davada, idari işlem ile dava açacak kişi arasında öngörülen subjektif ehliyet koşulu olarak menfaat ihlalinin kişisel, meşru ve güncel bir menfaat olması ölçütleri ekseninde yargı mercilerince değerlendirilerek takdir edilecektir.
+Dosyanın incelenmesinden; İli, İlçesi, Mahallesi sınırları içerisinde bulunan ve ekli kroki ile listede sınır ve koordinatları gösterilen alanların riskli alan ilan edilmesine ilişkin 12/12/2016 günlü, 2016/9618 sayılı Bakanlar Kurulu Kararının alındığı, bu kararın iptali istemiyle Belediyesi ve Belediyesi Meclis üyeleri olan davacıların, dava konusu alanda taşınmazlarının olmadığı, Belediye Meclis Üyesi sıfatıyla, dava konusu işlemin İlçesinin plan bütünlüğünü bozucu nitelik taşıdığını ileri sürerek bakılmakta olan davayı açtıkları anlaşılmaktadır.
+Bu durumda; dava konusu riskli alan sınırları içerisinde davacılara ait taşınmazın bulunmadığı dikkate alındığında, davacılar ile mülkiyet bağı veya hukuki ilgisi bulunmadığı açık olan taşınmazların riskli alan olarak ilan edilmesinin, davacıların meşru, kişisel ve güncel menfaatini etkilemediği, kaldı ki davacıların iddia ettiği gibi dava konusu işlemin plan bütünlüğünü bozduğu iddiasının bu aşamada incelenemeyeceği, bu durumun riskli alan ilanından sonra davacıların da katılabileceği belediye meclisi tarafından oluşturulacak imar planlarının ilanından sonra dava konusu edilmesi halinde inceleneceği, dolayısıyla belediye meclis üyelerinin riskli alan ilan edilmesine ilişkin Bakanlar Kurulu Kararının iptalini istemekte, meşru, kişisel ve güncel menfaat ilişkisinin bulunmadığı anlaşıldığından, davanın ehliyet yönünden reddi gerektiği sonucuna varılmıştır.
+Açıklanan nedenlerle, davanın ehliyet yönünden reddine, yargılama giderlerinin davacı üzerinde bırakılmasına, Avukatlık Asgari Ücret Tarifesine göre belirlenen ….TL vekalet ücretinin davacıdan alınarak davalı idarelere verilmesine, kullanılmayan yürütmenin durdurulması harcı ile artan posta giderinin isteği halinde davacılara iadesine, 2577 sayılı İdari Yargılama Usulü Kanununun 20/A-2-(g) maddesi uyarınca, kararın tebliğinden itibaren 15 gün içerisinde Danıştay İdari Dava Daireleri Kuruluna temyiz yolu açık olmak üzere, 12/04/2017 tarihinde oybirliğiyle karar verildi.
