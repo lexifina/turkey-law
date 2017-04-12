@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2017/118 E. , 2017/3149 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : Beraat
+
+Aksaray 4. Asliye Ceza Mahkemesinin 10/02/2016 tarih, 2015/863 - 2016/226 sayılı direnme kararı, 6763 sayılı Kanunun 36. maddesiyle değişik CMK'nın 307. maddesinin 3. fıkrası uyarınca; Yargıtay Ceza Genel Kurulu tarafından, direnme hükmünün incelenmesi için Dairemize gönderilmekle; yeniden incelenerek gereği düşünüldü:
+Sanığa isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem TCK’nın 89/1. maddesinde yaptırıma bağlanmış olup, anılan suç aynı Kanunun 66/1-e. maddesi uyarınca 8 yıllık zamanaşımına tabidir. Kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, sanık hakkında zamanaşımını kesen en son işlem 18.09.2008 tarihinde hakim önünde kimlik tespitli ilk ifadesi olup, bu tarihten itibaren hesaplanan 8 yıllık süre inceleme tarihinden önce gerçekleşmiş olmakla, dosya içeriği itibariyle de, 5271 sayılı CMK’nın 223/9. maddesindeki derhal beraat kararı verilmesini gerektirir şartlar bulunmadığından, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; TCK’nın 66/1-e, 67 ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince kamu davasının DÜŞMESİNE, 12.04.2017 tarihinde oybirliği ile karar verildi.
