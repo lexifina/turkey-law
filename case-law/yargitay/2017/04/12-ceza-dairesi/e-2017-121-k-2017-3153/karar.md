@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2017/121 E. , 2017/3153 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 51/1-3. maddeleri gereğince mahkumiyet
+
+Karacabey 1. Asliye Ceza Mahkemesinin 25/12/2014 tarih, 2014/602 - 2014/656 sayılı direnme kararı, 6763 sayılı Kanunun 36. maddesiyle değişik CMK'nın 307. maddesinin 3. fıkrası uyarınca; Yargıtay Ceza Genel Kurulu tarafından, direnme hükmünün incelenmesi için Dairemize gönderilmekle; yeniden incelenerek gereği düşünüldü:
+Dairemizin 17/09/2014 tarih, 2013/28510 esas, 2014/18093 sayılı kararın yer alan ''Sanığın ortağı ve işletme müdürü olduğu şirkette temizlik elemanı olarak çalışan ölenin olay günü tanık ...'in yönetimindeki çöp kamyonuna beraber çalıştıkları ile birlikte 308 sokak üzerindeki çöp konteynırlarının yanına geldikleri, ölen ile tanık ...'in konteynırları araca bağlayarak çöplerin araca boşaltılması için ölenin kumanda kolunu çalıştırdığı bu sırada başının konteynır ile araç arasına sıkışması sonucunda ölmesi şeklindeki olayda ölenin eşinin beyanına göre 13 yıldır, sanık ve tanıkların beyanlarına göre ise 10 yıldan fazla bir süredir aynı işyerinde çalışan tecrübeli bir işçi olduğu hususları dikkate alındığında sanığa kusur izafe edilemeyeceği gözetilmeden mahkumiyetine karar verilmesi, ''şeklindeki bozma gerekçesinin sonucu bakımından usul ve kanuna uygun olduğundan, kararda değişiklik yapılmasına yer olmadığına, CMK'nın 307/3.maddesi gereğince, mahkemenin direnme kararı konusunda karar verilmek üzere dosyanın Yargıtay Ceza Genel Kuruluna gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.04.2017 tarihinde oybirliğiyle karar verildi.
