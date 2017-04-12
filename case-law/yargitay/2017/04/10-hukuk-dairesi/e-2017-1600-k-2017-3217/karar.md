@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/1600 E. , 2017/3217 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Uyuşmazlığın, 27.09.2007 tarihli trafik kazasında vefat eden emekli sandığı iştirakçisinin hak sahiplerine bağlanan aylıkların rücuan tahsiline ilişkin olduğu, davada 5510 sayılı Kanunun uygulama yeri bulunmadığı gibi, uyuşmazlığın 5510 sayılı Kanunun uygulanmasından kaynaklandığını ortaya koyacak yasada başka bir hüküm de mevcut değildir. Aksine, trafik kazasından kaynaklanan bu davanın yasal dayanağı Borçlar Kanunu ve Emekli Sandığı Kanunun maddeleri olduğu, davanın genel görevli asliye hukuk mahkemesinde görülmesi ve Yargıtay Hukuk ve Ceza Daireleri İş Bölümü Onyedinci Hukuk Dairesi Başlılıklı 1. maddesinde “Trafik kazasından kaynaklanan tazminat davası sonucu verilen hüküm ve kararlardan ” kaynaklı davalarda görevli olduğu belirtildiğinden, konunun hükümlerini ilgilendirdiğinden, dosyanın 17. Hukuk Dairesinin görev dahilinde bulunduğu anlaşılmakta olup, dosyanın 17. Hukuk Dairesine GÖNDERİLMESİNE, 12.04.2017 gününde oybirliğiyle karar verildi.
