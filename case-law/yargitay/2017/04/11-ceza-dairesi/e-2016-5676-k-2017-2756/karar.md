@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/5676 E. , 2017/2756 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Beraat
+
+Sanıklar hakkında 2005 takvim yılında sahte fatura kullanmak suçundan açılan kamu davasında; ...'nın 16.09.2011 tarihli yazısında alındığı belirtilen Rapor Değerlendirme Komisyonu'nun 05.08.2011 tarih ve RDK-I/456 sayılı mütalaasına dosyada rastlanmadığından öncelikle sözkonusu mütalaanın dosya içerisine alınması,sanıkların kullandığı ve sahte olduğu iddia olunan suça konu faturaları düzenleyen Acar Ticaret yetkilileri hakkında vergi incelemesi yapılıp yapılmadığı ve dava açılıp açılmadığı araştırılıp, açıldığının belirlenmesi halinde getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile faturaları düzenleyen mükellefin yeterli üretimi, mal girişi ya da stoğu olup olmadığı da araştırılıp, karşılaştırmalı bilirkişi incelemesi yaptırılması ve toplanan tüm deliller değerlendirilip sonucuna göre sanıkların hukuki durumlarının tayin ve takdiri gerektiği gözetilmeden eksik inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 12.04.2017 gününde oybirliğiyle karar verildi.
