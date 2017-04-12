@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2016/13664 E. , 2017/4345 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalıdan satın aldığı dairenin sözleşmede kararlaştırılan tarihte teslim edilmediğini, 4 aylık gecikme bedelinin tahsili için icra takibi yaptığını ileri sürerek, haksız itirazın iptali ile % 20 tazminata karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulü ile 4.140 Tl. üzerinden itirazın iptaline karar verilmiş; hüküm, davacı ve davalı tarafından temyiz edilmiştir.
+1-Davacı, davalının satın aldığı daireyi geç teslimi nedeni ile 4 aylık kira bedelinin tahsili için 5.520 TL. asıl ve 107,19 TL. işlemiş faiz üzerinden icra takibi yapmıştır.
+Mahkeme kararlarının gerekçeli olması şart olup, bu husus Anayasanın 141/3, HMK.nun 294 ve devamı maddelerinde açıkça hükme bağlanmıştır. Mahkeme kararının hukuk’a uygun olup olmadığı ancak kararın gerekçesi ile denetlenebilir. Hakim, tarafların sunduğu maddi vakaların hukuki niteliğini, bir başka değişle hukuki sebepleri kendiliğinden araştırıp bulmak ve hükmünü dayandırdığı hukuk kurallarını ve bunun nedenlerini gerekçede açıklamak zorundadır. Mahkeme kararının “gerekçe” bölümünün incelenmesinde, mahkemece, davacı tarafça dairenin 30.9.2014 tarihinde teslim alınıp, 7.11.2014 tarihinde takibe girişilmesi kapsamında davacı talebinin kısmen kabul edildiği açıklanmıştır. Ancak mahkemece, bilirkişi raporu alındığı halde, o rapora atıfta bulunulmadığı ve ne şekilde hesap yapıldığı gerekçede açıklanmadığı gibi hükmedilen sonuca nasıl ulaşıldığı da anlaşılamamaktadır. Öyle ki, sadece dosyada yer alan bilgilerin aktarıldığı ancak mahkemeyi hüküm fıkrasında yer alan şekilde karar vermeye yönelten hukuk kurallarının ve nedenlerinin belirtilmediği anlaşılmaktadır. Oysa 6100 sayılı HMK 294 ve 297 maddelerinde hüküm fıkrasında nelerin yer alacağı açıklanmış; 6100 sayılı HMK 297/son maddesi gereğince; hükümde, tarafların iddia ve savunmalarının özeti, anlaştıkları ve anlaşamadıkları hususlar, çekişmeli vakıalar hakkında toplanan deliller delillerin tartışılması ve değerlendirilmesi, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebeplerinin yer alacağı belirtildikten sonra, hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gerekli olduğu belirtilmiştir. Açıklanan şekilde mahkemece verilen karar usul ve yasaya aykırı olup bozmayı gerektirir.
+2-Bozma nededine göre, tarafların diğer temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenle temyiz edilen kararın BOZULMASINA, 2. bent gereğince tarafların diğer temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 12/04/2017 gününde oybirliğiyle karar verildi.
