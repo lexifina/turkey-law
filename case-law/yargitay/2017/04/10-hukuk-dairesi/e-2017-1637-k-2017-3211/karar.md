@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/1637 E. , 2017/3211 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Uyuşmazlığın, emekli sandığı iştirakçisi murisin ölümünden sonra aylıklarının banka kredi kartı ile çekilmesi sonucu 1.12.2003-28.2.2006 yersiz ödenen aylıkların tahsiline ilişkin olduğu, davada 5510 sayılı Kanunun uygulama yeri bulunmadığı gibi, uyuşmazlığın 5510 sayılı Kanunun uygulanmasından kaynaklandığını ortaya koyacak yasada başka bir hüküm de mevcut değildir. Aksine, haksız fiilden kaynaklanan bu davanın yasal dayanağı Borçlar Kanunu ve Emekli Sandığı Kanunun maddeleri olduğu, davanın genel görevli asliye hukuk mahkemesinde görülmesi ve Yargıtay Hukuk ve Ceza Daireleri İş Bölümü Dördüncü Hukuk Dairesi Başlılıklı 1. maddesinde “Tarafların sıfatına bakılmaksızın haksız fiilden kaynaklanan davalar nedeniyle verilen hüküm ve kararlar...” kaynaklı davalarda görevli olduğu belirtildiğinden, konunun hükümlerini ilgilendirdiğinden, dosyanın 4. Hukuk Dairesinin görev dahilinde bulunduğu anlaşılmakta olup, dosyanın 4. Hukuk Dairesine GÖNDERİLMESİNE, 12.04.2017 gününde oybirliğiyle karar verildi.
