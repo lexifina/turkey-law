@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2017/878 E. , 2017/709 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki “mirasçılık belgesinin iptali” davasından dolayı bozma üzerine direnme yoluyla İstanbul Anadolu 14. Sulh Hukuk Mahkemesinden verilen 07.11.2013 gün ve 2013/349 E., 2013/813 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 02.03.2016 gün ve 2014/7-646 E., 2016/206 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davacılar vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma kararında yer alan açıklamalara göre, 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 270,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, Harçlar Kanunu uyarınca eksik kalan 4,60 TL harcın karar düzeltme talep edenlerden alınmasına, 12.04.2017 gününde oybirliğiyle karar verildi.
