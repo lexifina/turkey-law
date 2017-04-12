@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/1311 E. , 2017/3292 K.
+
+"İçtihat Metni"
+... adına Av. ... ile... Valiliği Gıda İl Tarım ve Hayvancılık İl Müdürlüğü adına Av. ... arasında görülen, kamu kurumlarındaki çalışmaların intibakının yapılmasına ilişkin davada... İş Mahkemesi’nden verilen 01.04.2016 tarih ve 2015/167 E. 2016/78 K. sayılı hükmün, davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya kapsamında,... İş Mahkemesi’nde görülen kamu kurumlarındaki çalışmaları nedeniyle derece ve kademe intibakının yapılması, ücret, prim ikramiye ve yasal ilave tediye farklarının ödenmesi için davacının... İl Özel idaresine karşı açmış olduğu 2013/532 esas sayılı davanın 26.09.2014 tarih ve 2014/360 karar nolu kararı ile karara bağlandığı,Yargıtay 9. H.D’nin 2016/5234 karar nolu kararı düzelterek onanmasına karar verildiği ancak anılan dosyanın, dosya arasına alınmadığı görülmekle,... İş Mahkemesi’nin Esas 2013/532-Karar 2014/360 nolu ve 26.09.2014 karar tarihli dosyanın dosya arasına alındıktan sonra temyiz incelemesi yapılmak üzere gönderilemesi için, mahalline GERİ ÇEVRİLMESİNE, 12.04.2017 gününde oy birliğiyle karar verildi.
