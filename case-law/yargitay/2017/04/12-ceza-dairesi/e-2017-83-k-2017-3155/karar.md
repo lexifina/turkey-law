@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2017/83 E. , 2017/3155 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Beraat
+
+Konya 1. Ağır Ceza Mahkemesi' nin 30/10 /2014 tarih, 2014/303 - 2014/357 sayılı direnme kararı, 6763 sayılı Kanunun 36. maddesiyle değişik CMK'nın 307. maddesinin 3. fıkrası uyarınca; Yargıtay Ceza Genel Kurulu tarafından, direnme hükmünün incelenmesi için Dairemize gönderilmekle; yeniden incelenerek gereği düşünüldü:
+Dairemizin 19.03.2014 tarih, 2013/15452 esas 2014/6840 sayılı kararın yer alan '' Sanığın idaresindeki araçla gece vakti, yerleşim yeri dışındaki 7 metre genişliğinde, iki yönlü kullanıma açık yolda seyri sırasında sağındaki tali yoldan yola giren aracı sellektör yapıp uyarmasına rağmen aracın durmayarak yola girmesi sonucu çarpışmalarıyla bir kişinin öldüğü yedi kişinin yaralandığı olayda, dosyadaki bilirkişi raporları ve deliller bir arada değerlendirildiğinde, sanığın sağından tali yoldan çıkıp, yoluna doğru yönelen ölenin kullandığı aracı gördüğünde kavşağa yaklaştığı için 2918 sayılı Karayolları Trafik Kanunu'nun 52/1-a maddesi uyarınca hızını azaltmayıp, duramayarak çarpışmaya sebep olduğu olayda alt düzeyde tali kusurlu olduğunun kabulü gerektirdiği ve mahkumiyeti yerine yazılı şekilde hüküm tesisi'' şeklindeki bozma gerekçesinin sonucu bakımından usul ve kanuna uygun olduğundan, kararda değişiklik yapılmasına yer olmadığına, CMK'nın 307/3. maddesi gereğince, mahkemenin direnme kararı konusunda karar verilmek üzere dosyanın Yargıtay Ceza Genel Kuruluna gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.04.2017 tarihinde oybirliğiyle karar verildi.
