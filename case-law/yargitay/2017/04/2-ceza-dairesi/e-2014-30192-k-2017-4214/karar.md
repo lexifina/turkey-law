@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2014/30192 E. , 2017/4214 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+I- Sanıklar ... ve ... hakkındaki hükümler ile sanık ... hakkında işyeri dokunulmazlığını bozma suçundan kurulan hükmün incelenmesinde;
+Suça konu işyerine ait güvenlik kameraları incelendiğinde üç kişinin yüzünde maske olduğu, sanık ...'in yüzünde maske bulunmadığı ancak sanık ...'in yüzünü maske ile kapatarak işyerine girdiğinin anlaşılması karşısında, sanık ...'in eyleminin 5237 sayılı TCK'nın 142/2-f maddesinde düzenlenen hırsızlık suçunu oluşturacağı değerlendirilmeden yazılı şekilde hüküm kurulması aleyhe temyiz olmadığından bozma nedeni yapılmamış, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanması, hüküm tarihine kadar yapılan yargılama gideri toplamı, 5271 sayılı CMK'nın 324/4 maddesinde atıfta bulunulan 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutar olan 20 TL'den az olduğu halde yargılama giderinin sanıklardan tahsiline karar verilmiş ise de, hüküm kesinleşinceye kadar yapılacak yargılama giderlerinin de toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıklardan tahsili gereken yargılama giderinin yukarıda açıklanan terkin edilmesi gereken miktardan az olması halinde Devlet Hazinesi üzerinde bırakılmasının infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA,
+II- Sanık ... hakkında hırsızlık ve mala zarar verme suçlarından kurulan mahkumiyet hükümlerinin temyiz incelemesinde;
+1- İşyerine ait güvenlik kameraları incelendiğinde sanığın yüzünü maske ile kapatarak işyerine girdiklerinin anlaşılması karşısında, eylemin 5237 sayılı TCK'nın 142/2-f maddesinde düzenlenen hırsızlık suçunu oluşturacağı değerlendirilmeden yazılı şekilde hüküm kurulması,
+2- Sanık hakkında iddianame düzenlenmeden önce müştekinin zararının tam olarak karşılandığının anlaşılması karşısında hırsızlık ve mala zarar verme suçlarından TCK'nın 168/1. maddesinin uygulanma koşullarının oluştuğu gözetilmeden yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, 5320 sayılı Kanun'un 8/1 maddesi yollamasıyla 1412 sayılı CMUK'nın 326/son maddesi uyarınca yeni hüküm kurulurken bozma öncesi hükmolunan yaptırımın (cezanın) ve sonuçlarının ağırlaştırılamayacağı kuralının gözetilmesine, 12/04/2017 gününde oybirliğiyle karar verildi.
