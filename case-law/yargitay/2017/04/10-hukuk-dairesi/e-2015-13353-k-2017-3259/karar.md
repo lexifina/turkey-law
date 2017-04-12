@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2015/13353 E. , 2017/3259 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Sigortalının 21.05.2012 tarihli iş kazası sonucu vefatıyla ilgili olayla alakalı, mahkemece hükme esas alınan bilirkişi raporunda, davalı işverenin %40, sigortalının ise %60 kusurlu olduğu belirlenmiştir.
+Kusur raporlarının, 5510 sayılı Yasa, 4857 sayılı Yasanın 77. ve İşçi Sağlığı ve İş Güvenliği Tüzüğünün 2. vd. maddelerine uygun olarak düzenlenmesi gerekir. 4857 sayılı Yasanın 77. maddesi; “İşverenler işyerlerinde iş sağlığı ve güvenliğinin sağlanması için gerekli her türlü önlemi almak, araç ve gereçleri noksansız bulundurmak, işçiler de iş sağlığı ve güvenliği konusunda alınan her türlü önleme uymakla yükümlüdürler. İşverenler, işyerinde alınan iş sağlığı ve güvenliği önlemlerine uyulup uyulmadığını denetlemek, işçileri karşı karşıya bulundukları mesleki riskler, alınması gerekli tedbirler, yasal hak ve sorumlulukları konusunda bilgilendirmek ve gerekli iş sağlığı ve güvenliği eğitimini vermek zorundadırlar...” düzenlemesini içermektedir. Anılan düzenleme, işçiyi gözetim ödevi ve insan yaşamının üstün değer olarak korunması gereğinden hareketle; salt mevzuatta öngörülen önlemlerle yetinilmeyip, bilimsel ve teknolojik gelişimin ulaştığı aşama uyarınca alınması gereken önlemlerin de işveren tarafından alınmasını zorunlu kılmaktadır. İş kazasının oluşumuna etken kusur oranlarının saptanmasına yönelik incelemede; ihlal edilen mevzuat hükümleri, zararlı sonuçların önlenmesi için koşulların taraflara yüklediği özen ve dikkat yükümüne aykırı davranışın doğurduğu sonuçlar, özellike kaza mahallinin yeterince aydınlatılıp aydınlatılmadığı ayrıntılı olarak irdelenip, kusur aidiyet ve oranları gerekçeleriyle ortaya konulmalıdır.
+Somut davada, hükme esas alınan kusur raporunda davalı işverene verilen kusur oranının gerekçelerinin somutlaştırılarak, olayın gerçekleştiği iş kolunda, iş güvenliği bakımından uzman kişilerden oluşan bilirkişi heyetinden yeniden oluşa uygun bir kusur raporu alınarak sonucuna göre karar vermek gerekmektedir.
+O hâlde, taraf vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 12/04/2017 gününde oybirliğiyle karar verildi.
