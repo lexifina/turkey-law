@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/5981 E. , 2017/2827 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Beraat
+
+Sanıklar hakkında 2005 takvim yılında sahte fatura düzenledikleri iddiası ile açılan kamu davasında, sanıkların suçlamaları kabul etmeyerek, işe başlamak için...isimli şahıslara resim, ikamet kağıdı nüfus kayıt örneği gibi belgeler verdiklerini, bu şirketle bir ilgilerinin bulunmadığını savunmaları karşısında; gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından; savunmalarda belirtilen...isimli şahısların açık kimlik ve adres bilgileri tespit edilerek olayla ilgili beyanının alınması, faturaların sanıklar tarafından düzenlenip düzenlenmediğinin ve sanık savunmalarının doğruluğunun tespiti bakımından, şirketin kuruluş belgeleri, beyannameler ve ele geçen faturalardaki yazı ve imzaların sanıklar ve bu kişiler eli ürünü olup olmadığı hususunda bilirkişi incelemesi yaptırılması, gerektiğinde faturaları kullanan şirket yetkilileri veya kişiler de dinlenerek sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıkları ve sanıkları tanıyıp tanımadıklarının sorulmasından sonra toplanan deliller bir bütün halinde değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden eksik soruşturma sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 13.04.2017 gününde oybirliği ile karar verildi.
