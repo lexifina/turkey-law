@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2017/724 E. , 2017/1368 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : 1) Silifke Ağır Ceza Mahkemesinin 06/10/2016 gün ve 2015/91 Esas, 2016/388 Karar sayılı zimmet suçundan mahkumiyetine 2) ... Bölge Adliye Mahkemesi 3. Ceza Dairesinin 09/12/2016 gün ve 2016/164 Esas, 2016/162 Karar sayılı istinaf başvurusunun esastan reddine
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi;
+Hükmedilen ceza miktarı nazara alındığında sanığın duruşmalı inceleme talebinin 5271 sayılı CMK'nın 299. maddesi gereğince reddiyle, incelemenin duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+5271 sayılı CMK'nın 288 ve 294. maddelerinde yer alan düzenlemeler nazara alınıp aynı Kanunun 289. maddesinde sayılan kesin hukuka aykırılık halleri ile sanığın temyiz dilekçesinde belirttiği nedenler de gözetilerek yapılan değerlendirmede;
+Sanığın temyiz dilekçesine konu ettiği ve bu doğrultuda UYAP sisteminden yapılan tespitte, aynı sanık hakkında benzer eylemleri nedeniyle “görevi kötüye kullanma, hizmet nedeniyle güveni kötüye kullanma ve nitelikli dolandırıcılık” suçlarından açılan birden çok dava olduğunun anlaşılması karşısında, bu dava dosyalarının derdest olmaları halinde, işbu dava dosyası ile birleştirilme imkanlarının araştırılması, birleştirilmesine gerek görülmemesi veya karara karşı çıkmış olmaları halinde ise onaylı örneğinin dosya içerisine alınması suretiyle, suç ve iddianame tarihlerine göre hukuki kesinti bulunup bulunmadığının tespit edilmesinden sonra hasıl olacak sonuca göre sanığın eylemlerinin ayrı ayrı ya da bir bütün halinde zincirleme zimmet suçunu oluşturabileceği hususu gözetilmeden yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı CMK'nın 302/2 ve 307/4. maddeleri gereğince BOZULMASINA, tutuklama tarihi ve bozmanın sanık lehine niteliği gözetilerek tutuklu sanık ...'ın TAHLİYESİNE, başka suçtan tutuklu veya hükümlü değilse derhal salıverilmesinin mahalline bildirilmesi için Yargıtay C.Başsavcılığına müzekkere yazılmasına, 13/04/2017 tarihinde oybirliğiyle karar verildi.
