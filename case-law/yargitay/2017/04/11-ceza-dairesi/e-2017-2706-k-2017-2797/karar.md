@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/2706 E. , 2017/2797 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Yaralama, 6136 sayılı yasaya aykırılık
+HÜKÜM : Mahkumiyet
+
+2797 sayılı Yargıtay Yasası'nın 6545 sayılı Yasa ile değişik 14. maddesinde “Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır. Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir.” hükmü ile 27.01.2017 tarih ve 29961 sayılı Resmi Gazete’de yayımlanarak 01.02.2017 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulu'nun işbölümüne ilişkin 20.01.2017 tarih ve 2017/1 sayılı kararının Yargıtay Ceza Daireleri İş Bölümü ortak hükümlerin 4. maddesindeki “ceza daireleri yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır.” şeklindeki düzenlemeye, mahkumiyet kararına, temyizin kapsamına, davaya daha önce Yüksek 3. Ceza Dairesi’nce bakılarak 07.05.2014 gün ve 2013/29756 esas, 2014/17952 karar sayılı bozma kararının verilmiş olmasına ve Yargıtay Kanunu'nun 14. maddesine göre temyiz inceleme görevinin Yüksek 3. Ceza Dairesi'ne ait olduğu anlaşıldığından dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 13.04.2017 gününde oybirliği ile karar verildi.
