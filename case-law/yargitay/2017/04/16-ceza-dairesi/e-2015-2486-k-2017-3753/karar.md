@@ -1,0 +1,11 @@
+16. Ceza Dairesi 2015/2486 E. , 2017/3753 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Devletin birliğini ve ülke bütünlüğünü bozma, Kamu
+görevlilerini öldürmeye teşebbüs etme, 6136 sayılı
+Kanuna aykırılık
+Hüküm : CMK'nın 223/2e maddesi uyarınca ayrı ayrı beraat
+
+Dosya incelenerek gereği düşünüldü:
+Mobese kayıtlarından hazırlanan CD çözüm tutanağı ve dosya kapsamından olay günü eylem yapmak üzere ilçe merkezinde en az 7 terörist olduğu, bir kısmının bahçeler kısmında saklandığı, gerek Dicle İlçe Emniyet Müdürlüğüne saldırı gerçekleştiren biri bayan ikisi erkek üç teröristten roketatarlı saldırıyı gerçekleştiren ve ölü olarak ele geçirilen erkek teröristin üzerinden sadece roketatar ile mühimmatı, el bombası ve 9mm CZ-75 marka tabanca ile 9mm fişek bulunması gerekse kriminal inceleme sonucunda olay günü el konulan toplam 59 adet kovanın 7.62x39mm çap ve tipinde fişek atan uzun namlulu kalashnikov vb 3 ayrı silahtan atıldığının tespitinden yola çıkıldığında olay günü kaleşnikof marka silahla atış yapan en az 3 terörist olmak üzere ilçe merkezine eylem için kalabalık bir grubun geldiği, kafasından ve bacağından ateşli silahla yaralanmış olan sanığın yaklaşık 30 dakika önce gerçekleşen çatışmada teröristlerce siper olarak kullanılan ford transit marka pikabın tentesinin üzerinde görüldüğünün bildirilmesi üzerine güvenlik güçlerince olay yerine gidildiğinde sanığın aracı tente kısmından ve şoför mahallinin üzerinden aşağı inerken görüldüğü, bahse konu araç çevresinde uzun namlulu silahlara ait boş kovanlar bulunduğu, sanığın hastaneye sevkinden önce alınan sağ ve sol el avuç içi ve el üstleri ile yüz svabından atış artığı tespit edildiği ve tanık beyanlarından sanığın olay saatinden önce iş yerinden ayrıldığı ve olay saatinde gören olmadığı nazara alındığında, sanık savunmalarındaki çelişki ile tüm dosya kapsamı itibariyle atılı suçlar sübut bulduğu halde, uyuşturucu kullandığına dair herhangi bir tespit olmayan sanığın bu yöndeki savunması ve oluşa aykırı şekilde olay günü toplam 3 terörist olduğunun kabulü ile delillerin takdirinde yanılgıya düşülerek mahkumiyeti yerine beraatine karar verilmesi,
+Kanuna aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, 13.04.2017 tarihinde oybirliğiyle karar verildi.
