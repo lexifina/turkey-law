@@ -1,0 +1,8 @@
+22. Hukuk Dairesi 2017/31958 E. , 2017/8644 K.
+
+"İçtihat Metni"MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 9. Hukuk Dairesi
+DAVA TÜRÜ : İŞE İADE
+
+Y A R G I T A Y K A R A R I
+
+Davacının, davalı ... bünyesinde daimi işçi olarak işe alınması esnasında herhangi bir sınav uygulaması yapılıp yapılmadığının davalı ... Başkanlığından sorulması, yapılmış ise buna ilişkin evrak örneğinin getirtilip eklendikten sonra tekrar Dairemize gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 13.04.2017 tarihinde oybirliği ile karar verildi.
