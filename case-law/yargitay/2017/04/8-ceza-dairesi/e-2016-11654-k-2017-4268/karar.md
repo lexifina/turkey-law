@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2016/11654 E. , 2017/4268 K.
+
+"İçtihat Metni"Genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme suçundan sanık ... hakkında 28.05.2012 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 170/1-c madde ve fıkrası uyarınca hükümlülüğüne dair; İZMİR 5. Asliye Ceza Mahkemesinin 29.01.2015 gün ve 2012/736 esas, 2012/898 ek karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanığın savunmalarında havalı tüfek ile ateş ettiğini belirtilmiş olması ve 03.05.2012 tarihli bilirkişi raporuna göre suça konu tüfeğin ateşsiz silahlardan olduğunun tespit edilmesi karşısında; sanıkta yakalanan tüfeğin ateşli silah niteliğinde olup olmadığının tespiti hususunda Adli Tıp Kurumu veya Kriminal Polis Laboratuvarından rapor aldırılması gerektiği gözetilmeden, eksik araştırmayla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/l. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321 maddesi uyarınca BOZULMASINA, 17.04.2017 gününde oybirliğiyle karar verildi.
