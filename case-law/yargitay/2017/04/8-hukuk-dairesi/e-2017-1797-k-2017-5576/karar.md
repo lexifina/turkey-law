@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2017/1797 E. , 2017/5576 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İcra Takibine İtirazın Kaldırılması
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kısmen kabulüne, kısmen reddine karar verilmiş olup hükmün davalı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Davacı alacaklı tarafından davalı borçlu aleyhine kira alacağı ve tahliye istemli olarak başlatılan icra takibine davalı borçlunun itirazı üzerine davacı icra mahkemesinden itirazın kaldırılması isteminde bulunmuş mahkemece davanın kısmen kabulüne karar verilmiş karar davalı borçlu tarafından temyiz edilmiştir.
+Davacı alacaklı ,01/09/2010 başlangıç tarihli ve bir yıl süreli yazılı kira sözleşmesine dayanarak 07/10/2013 tarihinde başlattığı icra takibi ile 2010 yılı Ekim ve Kasım ayları kira bedeli ,2012 yılı Ocak ayından bakiye 50,00 TL ,2012 yılı Ağustos ayı için 700,00 TL ,2012 yılı Aralık ayı için bakiye 100,00 TL ile 2013 yılı Ocak ila Ekim ayları arasına ait aylık 750.00 TL den toplam 9.150,00 TL kira ve 1.193,64 TL işlemiş faiz alacağının tahsilini talep etmiş , davalı borçlu süresinde verdiği itiraz dilekçesi ile aylık kira miktarını kabul etmediğini,taşınmazın ayıplı olması nedeniyle 29/08/2013 tarihinde tahliye edilmek zorunda kalındığını belirterek borca itiraz etmiştir. Aylık kira bedellerinin davacıya ait banka hesabına ödendiği hususunda uyuşmazlık bulunmamaktadır. Davalı borçlu tarafından banka hesabına ödemeler açıklamalı yapılmış olup yapılan bu ödemelerin önceki aylara ait kira bedelinden mahsubu mümkün değildir. Bu nedenle davacı alacaklının takip talebine konu ettiği aylara ilişkin ödemelerin bulunup bulunmadığı.ödemesi bulunan aylar için ise takip talebinde talep edilen miktarlar ile sınırlı kalmak üzere kira alacağı hesaplanması gerekirken kira ilişkisinin başından itibaren ödenmesi gereken kira alacağından ödenen kira bedellerinin mahsubu ile yazılı şekilde karar verilmesi doğru değildir.
+SONUÇ: Yukarıda açıklanan nedenle davalı vekilinin temyiz itirazlarının kabulü ile hükmün ÎİK'nun 366. ve 6100 sayılı HMK’nun Geçici 3. maddesinin yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, taraflarca ÎİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve peşin harcın istek halinde temyiz edene iadesine, 17/04/2017 tarihinde oybirliğiyle karar verildi.
