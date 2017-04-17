@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2017/945 E. , 2017/1284 K.
+
+"İçtihat Metni" (KANUN YARARINA BOZMA)
+
+Anayasal düzeni ortadan kaldırmaya teşebbüs etme suçundan Seydişehir T Tipi Kapalı Ceza İnfaz Kurumunda tutuklu bulunan ...'e, kargo yoluyla gelen kitabın verilmemesine ilişkin anılan Ceza İnfaz Kurumu Eğitim Kurulu Başkanlığının 05/10/2016 tarihli ve 2016/8 sayılı kararına yönelik şikâyetin reddine dair Seydişehir İnfaz Hakimliğinin 04/11/2016 tarihli ve 2016/383 esas, 2016/407 sayılı kararına yönelik itirazın reddine ilişkin Seydişehir Ağır Ceza Mahkemesinin 14/11/2016 tarihli ve 2016/703 değişik iş sayılı kararı ile ilgili olarak;
+5271 sayılı Ceza Muhakemesi Kanununun 23/1. maddesinde yer alan, “bir karar veya hükme katılan hâkim, yüksek görevli mahkemece bu hükme ilişkin olarak verilecek karar veya hükme katılamaz.” şeklindeki düzenleme nazara alındığında, Seydişehir İnfaz Hakimliğinin 04/11/2016 tarihli kararını veren hakim Nuh Karasu’nun bu karara yönelik itiraz üzerine mercii sıfatıyla karar veren Seydişehir Ağır Ceza Mahkemesinin 14/11/2016 tarihli kararına iştirak edemeyeceği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan Kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 14/02/2017 gün ve 94660652-105-42-15196-2016-Kyb sayılı yazılı istemlerine müsteniden Yargıtay Cumhuriyet Başsavcılığının tebliğnamesi ile Dairemize ihbar ve dava evrakı gönderilmekle, incelenerek gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+Kanun yararına bozma talebine dayanılarak Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Seydişehir Ağır Ceza Mahkemesinin 14/11/2016 tarihli ve 2016/703 değişik iş sayılı kararının 5271 sayılı CMK'nun 309. maddesi uyarınca KANUN YARARINA BOZULMASINA, diğer işlemlerin yapılabilmesi için dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17/04/2017 gününde oybirliğiyle karar verildi.
