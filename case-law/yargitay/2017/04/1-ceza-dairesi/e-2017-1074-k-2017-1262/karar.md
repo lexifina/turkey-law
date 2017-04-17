@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2017/1074 E. , 2017/1262 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından hükümlü ...’nın, 2 yıl 6 ay hapis ve 5.000.00. Türk lirası adli para cezaları ile cezalandırılmasına dair Konya 1. Ağır Ceza Mahkemesinin 29/05/2012 tarihli ve 2011/346 esas, 2012/235 sayılı kararının kesinleşmesini müteakip, hükümlünün talebi üzerine, 5275 sayılı Cezaların İnfazı Hakkında Kanunun 17. maddesi uyarınca 2.000.00. Türk lirası güvence parası karşılığı 2 yıl 6 ay hapis cezasının infazının ertelenmesine ilişkin Konya Cumhuriyet Başsavcılığının 21/07/2016 tarihli ve 2016/1-1532 ilamat, 2016/128 sayılı kararında belirtilen 6 aylık süre sonunda hükümlünün teslim olmaması nedeniyle güvence parasının Devlet Hazinesine gelir kaydedilmesi talebi hususunda karar verilmesine yer olmadığına ilişkin Konya 1. Ağır Ceza Mahkemesinin 05/01/2017 tarihli ve 2017/76 değişik iş sayılı kararına yönelik itirazın reddine dair mercii Konya 2. Ağır Ceza Mahkemesinin 20/01/2017 tarihli ve 2017/120 değişik iş sayılı kararı ile ilgili olarak;
+Yargıtay 19. Ceza Dairesinin 03/12/2015 tarihli ve 2015/9632 esas, 2015/8039 sayılı ilamında da belirtildiği üzere, erteleme süresi sonunda kendiliğinden gelmeyen hükümlünün yatırdığı güvencenin hazineye gelir kaydına karar verecek merciin, infazı yapılan kararı veren mahkeme olması karşısında, itirazın kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 08/03/2017 gün ve 94660652-105-42-1468-2017-Kyb sayılı yazılı istemlerine müsteniden Yargıtay Cumhuriyet Başsavcılığının tebliğnamesi ile Dairemize ihbar ve dava evrakı gönderilmekle, incelenerek gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+Kanun yararına bozma talebine dayanılarak, Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Konya 2. Ağır Ceza Mahkemesinin 20/01/2017 tarihli
+ve 2017/120 değişik iş sayılı kararının 5271 sayılı CMK'nun 309. maddesi uyarınca kanun yararına BOZULMASINA, diğer işlemlerin yapılabilmesi için dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17/04/2017 gününde oybirliğiyle karar verildi.
