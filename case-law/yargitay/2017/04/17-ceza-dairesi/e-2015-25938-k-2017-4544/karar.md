@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2015/25938 E. , 2017/4544 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, kamu malına zarar verme, suç işlemek amacıyla örgüt kurmak ve yönetmek
+HÜKÜM : Mahkumiyet, beraat
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+I-Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... hakkında suç işlemek amacıyla örgüt kurmak ve yönetmek suçundan kurulan hükümlerin katılan vekili tarafından yapılan temyiz itirazlarının incelenmesinde;
+Suç işlemek amacı ile örgüt kurmak suçundan katılan kurumunun doğrudan zarar görmediği ve katılan sıfatını almasının mümkün bulunmadığı, bu nedenle kurum vekilinin hükmü temyize hakkının olmadığı anlaşıldığından, tüm sanıklar için suç işlemek amacı ile örgüt kurmak suçuna ilişkin kurulan hükme yönelik katılan ... vekilinin temyiz isteminin CMUK'nun 317. maddesi uyarınca tebliğnameye aykırı olarak REDDİNE,
+II-Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... hakkında katılana yönelik hırsızlık ve kamu malına zarar verme suçlarından kurulan beraat hükümleri ve sanık ... hakkında müşteki ...'e yönelik hırsızlık ve konut dokunulmazlığını ihlal suçlarından kurulan mahkumiyet hükümlerinin temyiz incelemesine gelince;
+Sanık ... hakkında müşteki ...'e yönelik eylemi nedeniyle Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; katılan ... vekilinin temyiz nedeni yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan sanıklar hakkındaki beraat hükmünün tebliğnameye uygun olarak ONANMASINA ve dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ... müdafiinin temyiz nedenleri yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 17.04.2017 tarihinde oybirliğiyle karar verildi.
