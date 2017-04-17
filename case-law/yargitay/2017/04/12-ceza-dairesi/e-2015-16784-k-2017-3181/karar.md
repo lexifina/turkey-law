@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/16784 E. , 2017/3181 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanun uyarınca tazminat
+Hüküm : Davanın kısmen kabulü ile 2.034 TL maddi, 2.000 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Davalı vekilinin yokluğunda verilip, 17/12/2014 tarihinde tebliğ edilen hükme karşı 1412 sayılı CMUK'nın 317. maddesinde belirtilen 1 haftalık süre içerisinde temyiz isteminde bulunduğu anlaşıldığından, tebliğnamede, davalının temyiz isteminin süre yönünden reddine karar verilmesi gerektiğine ilişkin düşünceye iştirak edilmemiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davacı vekilinin tüm, davalı vekilinin ise sair temyiz itirazlarının reddine, ancak;
+29/05/1957 tarih ve 4-16 sayılı Yargıtay İçtihadı Birleştirme Kararında da belirtildiği üzere, vekalet ücreti, yargılama giderleri kapsamında olup, bu hakkın asıl davadan bağımsız olarak dava konusu yapılamayacağı ancak ait olduğu davada hüküm altına alınması gereken ve ilgili davada temyizen incelenebilecek haklardan olduğundan, ceza davasında ödenmeyen vekalet ücretinin, maddi tazminat kapsamında ayrıca dava konusu edilemeyeceği, keza tazminat davasına esas Çaldıran Asliye Ceza Mahkemesi'nin 2013/72 esas sayılı dosyası üzerinde yapılan yargılama sonucunda davacı (sanık) lehine beraat etmesi sebebiyle vekalet ücreti de takdir edildiği, bu kapsamda maddi tazminatın davacının tutuklu kaldığı döneme ilişkin net asgari ücret üzerinden hesaplanan ‘’527.31’’ TL olarak takdir edilmesi gerektiği gözetilmeksizin, yazılı şekilde hüküm tesis edilmesi
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılama yapmayı gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 1. bendinde davacı lehine hükmolunan maddi tazminat miktarının ''527.31'' TL'ye indirilmesi suretiyle, sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 17/04/2017 tarihinde oybirliğiyle karar verildi.
