@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/13993 E. , 2017/2470 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1989 yılında yapılan kadastro sırasında ... Köyü çalışma alanında bulunan eski 1735 (yeni 28140 ada 28) parsel sayılı 1.715,25 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit edilmiş, ... Kadastro Mahkemesi'nin 15.12.1993 tarih, 1991/1020 Esas, 1993/1590 Karar sayılı kesinleşmiş ilamı üzerine Hazine adına tescil edilmiş, taşınmaz üzerinde bulunan subasman, cam seranın ...'ya ait olduğuna ilişkin tapu kaydının beyanlar hanesine şerh verilmiştir. Davacı ..., tapu kaydının beyanlar hanesine 2/B şerhi verilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, 1735 parsel olup, yenileme kadastrosu ile ... İli ... İlçesi ... Mahallesi 28140 ada 28 parsel olan taşınmazın beyanlar hanesine "6831 sayılı Yasa'nın 2/B maddesi hükümlerine göre Hazine adına orman sınırları dışına çıkarılan yerdir" yazılmak suretiyle şerh konulmasına karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 17.04.2017 gününde oybirliği ile karar verildi.
