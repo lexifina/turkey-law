@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/12723 E. , 2017/5861 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından, borçlular aleyhine ipoteğin paraya çevrilmesi yolu ile başlatılan takipte, ödeme emrinin tebliği üzerine borçluların icra mahkemesine başvurusunda; ödeme emrine eklenen "borcunuzu itiraz süresi içerisinde öderseniz takip toplam: 50.214,00 TL, vekalet ücreti 4.367,65 TL, harç: 2.316,54 TL, masraf 18,20 TL, toplam borç 56.916,39 TL, günlük faiz 14,38 TL ödemeniz gerekmektedir" ibaresinin kanuna ve yasaya aykırı olduğunu belirterek, bu ibarenin ödeme emrinden çıkartılmasını ya da ödeme emrinin iptaline karar verilmesini istedikleri, mahkemece şikayetin reddine karar verildiği anlaşılmıştır.
+Ödeme emrinin, İİK'nun 60. maddesi ve İcra ve İflâs Kanunu Yönetmeliği hükümlerine uygun olarak düzenlenmesi zorunlu olup, anılan hükümlere aykırı olarak ödeme emrine herhangi bir ibarenin eklenmesi mümkün değildir.
+O halde mahkemece, matbu olarak düzenlenmesi gereken ödeme emrine eklenen kısmın ödeme emrinden çıkartılmasına karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçluların temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre borçluların sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17.04.2017 gününde oybirliğiyle karar verildi.
