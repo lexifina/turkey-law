@@ -1,0 +1,17 @@
+12. Hukuk Dairesi 2016/14198 E. , 2017/5900 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu hakkında .... İcra Müdürlüğü'nün 2013/212 E. sayılı takip dosyası ile başlatılan genel haciz yolu ile ilamsız icra takibinde, borçlunun ödeme emri tebliği üzerine yasal süresinde borca itiraz ettiği, alacaklının açtığı itirazın iptali davası ile borçlunun alacaklı aleyhine açtığı tazminat davasının birleştirilerek, ... 7. Asliye Ticaret Mahkemesi'nin 30.12.2015 tarih 2014/919 E., 2015/891 K. sayılı ilamında itirazın iptali davasının kısmen kabulüne, takip borçlusu lehine takip alacaklısı aleyhine dönme cezası ve danışmanlık ücreti alacağına hükmedildiği, borçlunun icra mahkemesinden ilamda lehine hükmedilen alacağın aleyhine başlatılan icra takip dosyası alacağı kadar miktarının takas edilerek itfa edilmiş sayılarak icranın geri bırakılmasını talep ettiği, mahkemece; talebin reddine karar verildiği görülmektedir.
+Borçlunun icra mahkemesine başvurusu İİK'nun 71/1. maddesine dayalı takibin kesinleşmesinden sonraki döneme ilişkin takas/mahsuba dayalı itfa itirazıdır.
+Takas hakkı, doğduğu tarihten itibaren kullanılabilen ve karşı tarafa ulaştığı anda geriye yönelik olarak hukuksal sonuç meydana getiren ve yenilik doğuran, alacağı ve borcu küçük alacak oranında karşılıklı olarak ortadan kaldıran bir haktır.
+HGK'nun 12.10.1994 tarih ve 1994/251-593 sayılı kararında da benimsendiği üzere dar yetkili icra mahkemesinin yargılama usulü gözönünde tutulduğunda takip hukuku bakımından takas ve mahsup iddiası kural olarak;
+1-Takasa konu alacağın İİK'nun 68. maddesindeki belgelere dayalı bulunması,
+2-Bu alacakla ilgili olarak icra takibinin yapılmış ve takibin kesinleşmiş olması,
+3-Alacağın ilama bağlanması hallerinde nazara alınabilir.
+Bir alacağın ilama bağlanmış olması halinde takas ve mahsuba konu edileceği tartışmasız olup takas ve mahsup yapılabilmesi için ilamın kesinleşmesi de zorunlu değildir. İlama dayalı takas itirazı icra mahkemesinde her zaman ileri sürülebilir
+Somut olayda, borçlunun takas hakkı, ... 7. Asliye Ticaret Mahkemesi'nin 2014/919 E., 2015/891 K. sayılı dosyasında karara bağlandığı, 30.12.2015 tarihinde doğmuş olup, takas talebinin alacaklıya ulaştığı anda geriye yönelik olarak hukuki sonuç meydana getireceğinin kabulü gerekir.
+
+Mahkemece; şikayetçi borçlunun borçlu olduğu .... İcra Müdürlüğü'nün 2013/212 E. sayılı takip dosyası borcunun, takas hakkının doğduğu tarih olan (... 7. Asliye Ticaret Mahkemesi'nin 2014/919 E., 2015/891 K. sayılı kararının ilam tarihi) 30.12.2015 tarihi esas alınarak hesaplanması ve buna göre, dosya borcunun ilama dayalı alacaktan mahsup edilip, takas ve mahsuptan sonra bakiye alacak bulunup bulunmadığı saptanarak sonuca gidilmesi gerekirken, eksik inceleme ile yazılı şekilde karar verilmesi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17/04/2017 gününde oybirliğiyle karar verildi.
