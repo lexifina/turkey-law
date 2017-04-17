@@ -1,0 +1,6 @@
+15. Ceza Dairesi 2017/3880 E. , 2017/9354 K.
+
+"İçtihat Metni"
+
+Tehdit suçundan sanık ...’nun mahkumiyetine ilişkin İzmir 18. Asliye Ceza Mahkemesi'nin 29/06/2011 tarih, 2011/202; 2011/444 E. K. sayılı kararı aleyhine katılan vekilinin vaki temyiz istemi üzerine bozma talebine dayanılarak dava dosyası ... Cumhuriyet Başsavcılığının 23/07/2013 gün ve 2011/293049 sayılı tebliğnamesiyle dairemize geldiği, Dairemizin 25/12/2013 tarih, 2013/21188; 2013/21024 E. K. sayılı ilamı ile hükmün bozulmasına karar verilmesinden sonra mahkemece bozmaya uyulmayarak daha önceki kararında direnilerek ... Ceza Genel Kurulu Başkanlığına gönderilen dosyanın ... Ceza Genel Kurulu Başkanlığınca da, Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair 6763 sayılı Kanunun 02.12.2016 tarihli Resmi Gazetede yayımlanarak yürürlüğe girmesi nedeniyle anılan kanunun 36. maddesiyle değişik 5271 Sayılı CMK.nın 307.maddesi uyarınca dairemize gönderildiği anlaşılmakla; dosya incelenerek gereği düşünüldü;
+Dairemizin 25/12/2013 tarih, 2013/21188; 2013/21024 E. K. sayılı bozması yerinde olup İzmir 18. Asliye Ceza Mahkemesi'nin 01/04/2014 tarih ve 2014/18; 2014/180 E. K. sayılı direnme kararı usul ve yasaya aykırı olduğundan temyiz talebinin incelenmesi için dosyanın ... Ceza Genel Kurul Başkanlığına GÖNDERİLMESİNE, 17.04.2017 tarihinde oybirliğiyle karar verildi.
