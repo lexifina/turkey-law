@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/322 E. , 2017/1414 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... ... 44. Asliye Ceza Mahkemesiyle ... 38. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... ... 44. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 38. Asliye Ceza Mahkemesinin 12/05/2016 gün ve 2016/116 E. 2016/205 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/04/2017 tarihinde oybirliğiyle karar verildi.
