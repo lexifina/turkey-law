@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/314 E. , 2017/1406 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ... hakkında yapılan yargılama sırasında; ... 5. Asliye Ceza Mahkemesiyle Kırıkkale 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kırıkkale 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 5. Asliye Ceza Mahkemesinin 13/06/2016 gün ve 2016/418 E. 2016/362 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/04/2017 tarihinde oybirliğiyle karar verildi.
