@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/1550 E. , 2017/3331 K.
+
+"İçtihat Metni"
+... Kurumu Başkanlığı adına Av. ... ile ... Mirasçıları 1-... 2-... 3-... 4-... 5-... adlarına Av. ..., 5-... ve 6-... Dış Cephe Kap. San. İth. İhr. Tic. Ltd. Şti adlarına Av. ... arasındaki dava hakkında ... 22. İş Mahkemesinden verilen 18/11/2014 günlü ve 2013/706 Esas, 2014/596 Karar sayılı hükmün, davalılar ..., ..., ..., ... ve ... Dış Cephe Kap. San. İth. İhr. Tic. Ltd. Şti vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dairemizce kararı temyiz eden ... mirasçıları davalılar ..., ... ve ... tarafından nisbi temyiz karar harcı yatırmaları için Mahkeme tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde ödenmesi hususunda tebligat yapıldığı, davalılarca eksik harcın tamamlanmadığı ancak bu nedenle Mahkeme tarafından söz konusu temyiz talebi ile ilgili davalılar yönünden temyiz dilekçesinin reddi yönünde ek karar verilerek tebliğ edilmediği anlaşılmakla söz konusu işlemlerin yerine getirilerek doğrudan iade edilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 17.04.2017 gününde oybirliğiyle karar verildi.
