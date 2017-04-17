@@ -1,0 +1,6 @@
+15. Ceza Dairesi 2017/3881 E. , 2017/9339 K.
+
+"İçtihat Metni"
+
+Hakaret ve tehdit suçlarından sanık ...’in mahkumiyetine ilişkin Kadınhanı Asliye Ceza Mahkemesi'nin 07/01/2010 tarih, 2012/16157; 2013/2457 E. K. sayılı kararı aleyhine sanığın vaki temyiz istemi üzerine onama talebine dayanılarak dava dosyası ... Cumhuriyet Başsavcılığının 18/10/2012 gün ve 2010/253430 sayılı tebliğnamesiyle dairemize geldiği, Dairemizin 12/02/2013 tarih, 2012/16157; 2013/2457 E. K. sayılı ilamı ile hükmün bozulmasına karar verilmesinden sonra mahkemece bozmaya uyulmayarak daha önceki kararında direnilerek ... Ceza Genel Kurulu Başkanlığına gönderilen dosyanın ... Ceza Genel Kurulu Başkanlığınca da, Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair 6763 sayılı Kanunun 02.12.2016 tarihli Resmi Gazetede yayımlanarak yürürlüğe girmesi nedeniyle anılan kanunun 36. maddesiyle değişik 5271 Sayılı CMK.nın 307. maddesi uyarınca dairemize gönderildiği anlaşılmakla; dosya incelenerek gereği düşünüldü;
+Dairemizin 12/02/2013 tarih, 2012/16157; 2013/2457 E. K. sayılı bozması yerinde olup Kadınhanı Asliye Ceza Mahkemesince 10/07/2014 tarih ve 2014/90; 2014/168 E. K. sayılı direnme kararı usul ve yasaya aykırı olduğundan temyiz talebinin incelenmesi için dosyanın ... Ceza Genel Kurul Başkanlığına GÖNDERİLMESİNE 17/04/2017 tarihinde oybirliğiyle karar verildi.
