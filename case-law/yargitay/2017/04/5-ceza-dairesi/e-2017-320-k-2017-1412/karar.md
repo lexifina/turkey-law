@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/320 E. , 2017/1412 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Fatsa 2. Asliye Ceza Mahkemesiyle ... 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 11. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Fatsa 2. Asliye Ceza Mahkemesinin 08/11/2016 gün ve 2016/630 E. 2016/678 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/04/2017 tarihinde oybirliğiyle karar verildi.
