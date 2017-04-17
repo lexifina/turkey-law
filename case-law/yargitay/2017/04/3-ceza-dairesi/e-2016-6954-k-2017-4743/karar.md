@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2016/6954 E. , 2017/4743 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+HÜKÜM : Mahkumiyet, beraat, temyiz isteminin reddine dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanıklara ve katılan sanıklara atılı yaralama, 6136 sayılı yasaya aykırılık suçlarına dair hükümler ile sanık ...'ın ...'ye karşı öldürmeye teşebbüs suçundan açılan kamu davasından beraatine dair hükmün o yer Cumhuriyet savcısı ve katılan vekili tarafından temyiz edildiği anlaşılmakla; 28.06.2014 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 31. maddesi ile değişik Yargıtay Kanununun 14. maddesindeki ceza daireleri arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirmenin, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirmenin esas alınması gerektiği ve çeşitli suçlara ait davalarda suçların en ağırını incelemeye yetkili olan dairenin görevli olduğu yönündeki düzenleme karşısında, iddianamedeki ve mahkeme kararındaki nitelendirmeye, temyiz kapsamındaki mahkumiyete ve beraate konu suçlarla ilgili cezaların üst sınırına, tebliğname tarihine ve 26.02.2016 tarih ve 29636 sayılı Resmi Gazetede yayımlanan Yargıtay Büyük Genel Kurulunun 12.02.2016 tarih ve 2016/1 sayılı kararına göre, işin incelenmesi 6545 sayılı Kanunun 31. maddesi ile değişik 2797 sayılı Yargıtay Kanununun 14. maddesi gereğince Yüksek Yargıtay 1. Ceza Dairesine ait olduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE, 17.04.2017 gününde oybirliğiyle karar verildi.
