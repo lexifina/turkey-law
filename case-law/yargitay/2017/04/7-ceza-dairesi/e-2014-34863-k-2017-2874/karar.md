@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2014/34863 E. , 2017/2874 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Muhalefet
+HÜKÜM : Hükümlülük, Müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1) 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Yasa’nın 81. maddesi ile değişik 5275 sayılı Yasa’nın 106/3. maddesi uyarınca adli para cezasının ödenmemesi halinde kamuya yararlı bir işte çalışma kararı verilebileceği de gözetilerek hükümde infaz yetkisini kısıtlayacak şekilde para cezasının ödenmemesi halinde kalan cezanın hapse çevrilmesine karar verilmesi,
+2) 5237 sayılı TCK'nun 50/6. maddesi gereğince hüküm kesinleştikten sonra Cumhuriyet savcılığınca yapılan tebligata rağmen otuz gün içinde seçenek tedbirin gereklerinin yerine getirilmesine başlanmaması veya başlanıp da devam edilmemesi hâlinde, hükmü veren mahkeme kısa süreli hapis cezasının tamamen veya kısmen infazına karar verilmesi gerekirken, yazılı şekilde uygulama maddesinin TCK'nun 52/6. maddesi olarak yanlış gösterilmesi ve hapis cezasının tamamının infaz edileceğine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasa’nm 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nın 322.maddesi uyarınca;
+Yasaya aykırı, sanıkların temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nın 322.maddesi gereğince,
+1) Hüküm fıkrasından "ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına" kısmının çıkartılması,
+2) Hükümde yer alan "5237 sayılı Yasa'nın 52/6. madde ve fıkrası uyarınca hükmün kesinleşmesinden sonra Cumhuriyet Savcılığınca yapılan tebligata rağmen 30 gün içinde seçenek yaptırımın gereklerine başlanmaması veya başlanıp da devam edilmemesi halinde, mahkememizce kısa süreli hapis cezasının tamamen infaz edileceğinin sanığa ihtarına" ifadesinin hükümden çıkarılarak yerine, "5237 sayılı TCKnın 50/6 maddesi uyarınca, hüküm kesinleştikten sonra Cumhuriyet savcılığınca yapılan tebligata rağmen otuz gün içinde seçenek tedbirin gereklerinin yerine getirilmesine başlanmaması veya başlanıp da devam edilmemesi hâlinde, hükmü veren mahkeme kısa süreli hapis cezasının tamamen veya kısmen infaz edileceğinin sanığa ihtaratına" ifadesinin eklenmesi diğer kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 17/04/2017 tarihinde oybirliğiyle karar verildi.
