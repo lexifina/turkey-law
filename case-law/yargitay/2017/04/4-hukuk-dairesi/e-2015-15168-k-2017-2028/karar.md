@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2015/15168 E. , 2017/2028 K.
+
+"İçtihat Metni"
+
+Davacı ..vekili Avukat ... tarafından, davalı ... aleyhine 26/01/2015 gününde verilen dilekçe ile Genel Kurul kararının iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 02/06/2015 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle daha önceden belirlenen 18/04/2017 duruşma günü için yapılan tebligat üzerine duruşmalı temyiz eden davacı vekili Avukat ile karşı taraftan davalı vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davalı yararına takdir olunan 1.480,00 TL. duruşma avukatlık ücreti ile aşağıda yazılı onama harcının davacıya yükletilmesine 18/04/2017 gününde oybirliğiyle karar verildi.
