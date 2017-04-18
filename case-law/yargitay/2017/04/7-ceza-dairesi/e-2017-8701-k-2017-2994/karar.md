@@ -1,0 +1,18 @@
+7. Ceza Dairesi 2017/8701 E. , 2017/2994 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Muhalefet
+HÜKÜM : Hükümlülük, Müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1 - Suçtan doğrudan zarar gören ... katılma talebi hususunda bir karar verilmemesi,
+2- 0lay tarihinde, on iki şahsın Suriye'den ülkemize yasa dışı olarak girdiklerinin tespiti üzerine şahıslara dur ikazında bulunulduğu, sanıkların bu ikaza uyarak sırtlarında taşıdıkları içi sigara dolu çuvallarla yakalandıkları, diğer şahısların ise kaçtıkları, arazide yapılan aramada on iki çuval içerisinde 19020 paket kaçak sigara ele geçirildiği , sanıkların savunmalarında ismini bilmedikleri bir şahsın yaklaşık 90 TL ... bir çuval sigarayı taşımak için teklifte bulunduğunu, diğer sanıkları tanımadıklarını beyan ettikleri olayda ;
+5607 sayılı Yasa'nın 6455 sayılı Yasa ile değişik 4/2 maddesi "Bu kanunda tanımlanan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi halinde, verilecek ceza yarı oranında arttırılır" hükmünü içermektedir. Madde metninde yer alan "birlikte" ibaresinden müşterek failliğin anlaşılması gerektiği, suçun birden fazla kişinin birlikte suç işleme iradesi ile işlenmesi halinde müşterek failliğin varlığından bahsedilebileceği,
+Bu açıklamalar karşısında somut olaya baktığımızda birbirlerini tanımayan , aralarında sanıklarında bulunduğu on iki kişinin belli bir ücret karşılığı, bir çuval sigarayı Türkiye'... sokmak için sigaraların sahibi olan şahısla anlaştıkları, bu suretle birlikte suç işleme iradelerinin olmadığı, eylemin münferit kaçakçılık suçu kapsamında kaldığı halde toplu kaçakçılık suçundan hüküm kurulması,
+3- Sanık Kevo Koşo'nun 200 karton, sanık ...'in 240 karton, sanık ...'in 200 karton sigara ile yakalandıkları dosya kapsamından anlaşılmakla;
+a- 5237 sayılı TCK'nın 61 ve 3/1. maddeleri uyarınca, alt ve üst sınırlar arasında temel ceza belirlenirken, suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı, failin kastı ve işlenen suçun ağırlığıyla orantılı, böylelikle sanıkların benzer olaylarla karşılaştırıldığında vehamet arzetmeyen fiilleri ile orantılı olarak asgari hadden ceza tayini gerekirken, hakkaniyet Ölçüleri ile bağdaşmayacak biçimde temel cezada teşdit uygulanmak suretiyle ceza tayini,
+b- Sanıkların sorumlu olduğu kaçak sigara miktarına göre ayrı ayrı belirlenecek hüküm tarihi itibariyle değeri fahiş kabul edilemeyeceği gözetilmeden sanıklar hakkında 5607 sayılı Kanun'un 3/22 maddesinin uygulanması suretiyle fazla ceza tayini,
+4- Her bir sanığın sorumlu olduğu kaçak sigara miktarına göre ayrı ayrı belirlencek ve ... idaresince tespit edilecek eşyanın ithalinde öngörülen ... vergileri ve diğer eş etkili vergiler ile mali yükler toplamının kamu zararı olduğunun bildirilmesi gerekirken toplam sigara miktarı üzerinde hesaplanan ... vergileri asas alınarak ödeme ihtaratında bulunulması,
+Kabule göre;
+5607 sayılı Yasa'nın 4/2 maddesinin aynı kanunun 3/22 maddesinden sonra uygulanması,
+Yasaya aykırı, sanıklar müdafiinin ve suçtan zarar gören ... vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, sanıkların tutuklu kaldığı süre ve bozma kararı kapsamına göre bihakkın tahliyelerine, 18.04.2017 tarihinde oybirliğiyle karar verildi.
