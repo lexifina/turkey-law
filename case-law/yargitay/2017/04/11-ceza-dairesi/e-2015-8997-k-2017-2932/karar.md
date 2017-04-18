@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2015/8997 E. , 2017/2932 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : Mahkumiyet
+
+Resmi belgede sahtecilik suçuna ilişkin olarak, dosya arasında aslı bulunan belge üzerinde heyetimizce yapılan incelemede; sürücü belgesinin üzerinde yapıştırılmış fotoğrafta soğuk damga izinin bulunduğu ve belge üzerinde devam ettiği, arka yüzünde gerekli imzaların bulunduğu, belgedeki sahteciliğin kolluk görevlilerince de anlaşılamadığından müşteki hakkında tutanak tutulup davalar açılmış olmasına göre,sürücü belgesinin bu haliyle iğfal kabiliyetini haiz olduğu ve suç tarihinin 15.1.2009 olması, Karayolları Trafik Yönetmeliği'nin ilgili 75.maddesi 17.4.2015 tarihi değişikliği öncesindeki haliyle “e-A2” olarak belirtilen sınıfın bulunması, başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçuna ilişkin olarak da, ... adına sahte sürücü belgesi ibraz eden sanığın eylemi neticesinde mağdurun “hırsızlığa teşebbüs suçundan” yargılandığı, sanığın kardeşinin beyanı ile gerçek kimliğinin tespit olunması karşısında tebliğnamedeki bozma görüşlerine iştirak edilmemiştir.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükümlerin ONANMASINA, 18.04.2017 tarihinde oybirliği ile karar verildi.
