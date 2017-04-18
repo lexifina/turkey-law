@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "8. Hukuk Dairesi",
+  "chamber_as_listed": "8. Hukuk Dairesi",
+  "esas_no": "2015/5789",
+  "karar_no": "2017/5676",
+  "decision_date": "2017-04-18",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=360993300",
+  "source_id": "360993300",
+  "source_sha256": "2113ec7eaafdc51e635bca57684dd710eb0dd1d383bdb82df634793c75a5feca",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:360993300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
