@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2015/42837 E. , 2017/4645 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı banka şubesinden 4 kez kredi kullandığını, kendisinden 04/12/2007 tarihinde "dosya masrafı" adı altında 1.000 TL, "komisyon tutarı" adı altında 650,00 TL; 10/09/2009 tarihinde "erken ödeme ücreti" adı altında 1.625,28 TL; 14/08/2012 tarihinde "masraf tutarı(dosya masrafı)" adı altında 208,95 TL; 09/10/2013 tarihinde "tahsis ücreti" adı altında 250,00 TL olmak üzere toplam 3.274,23 TL'nin kesinti yapmak suretiyle haksız yere alındığını, bu ödediklerinin zorunlu masraf olmadığını belirterek 3.274,23 TL'nin kesinti tarihlerinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı, tahsil tarihinden itibaren faiz istenemeyeceğini belirterek yapılan işlemin hukuka uygun olduğunu davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkemece, davanın kısmen kabulü İle, 2.108,95 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, Fazlaya ilişkin talebin reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-6502 Sayılı Tüketicinin Korunması Hakkında Kanunu'nun 68/1. maddesine göre; değeri iki bin Türk Lirasının altında bulunan uyuşmazlıklarda ilçe tüketici hakem heyetlerine, üç bin Türk Lirasının altında bulunan uyuşmazlıklarda il tüketici hakem heyetlerine, büyükşehir statüsünde bulunan illerde ise iki bin Türk Lirası ile üç bin Türk Lirası arasındaki uyuşmazlıklarda il tüketici hakem heyetlerine başvuru zorunludur. Bu değerlerin üzerindeki uyuşmazlıklar için tüketici hakem heyetlerine başvuru yapılamaz. Buna göre dava tarihi itibariyle, Büyükşehir statüsünde bulunan il merkezlerinde, 3.300,00 TL’ye kadar olan uyuşmazlıklarda il tüketici hakem heyetleri, 3.300,00 TL ve üzerindeki uyuşmazlıklarda ise tüketici mahkemelerine gidilmesi gerekecektir.
+Somut olayda davacı, davalı banka şubesinden kullandığı 4 adet kredi nedeniyle ödemiş olduğu toplam 3.274,23 TL masrafın tarafına iadesini talepte bulunmuş; mahkemece, davanın kısmen kabulüne karar verilmiştir. Ancak dava değerinin 6502 sayılı yasanın 68. maddesi gereğince Tüketici Hakem Heyetine başvuruda bulunmasını zorunlu kılan miktarda olduğu ve bu miktar için mahkemeye dava açılmasının yasa gereği mümkün olmadığı gerekçesiyle davanın dava şartı noksanlığı nedeniyle usulden reddine karar verilmesi gerekirken, yazılı şekilde işin esasına girilerek karar verilmiş olması usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre davacının sair temyiz itirazlarının incelenmesine bu aşamada gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan kararın BOZULMASINA, (2) numaralı bentte açıklanan nedenle davacının sair temyiz itirazlarının incelenmesine yer olmadığına, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 18/04/2017 gününde oybirliğiyle karar verildi.
