@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/21603 E. , 2017/9461 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan sanıklar ..., ... ve ...'ın, resmi belgede sahtecilik suçundan sanıklar ... ve ...'nın beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'nın ..... Malzemeleri Damlama ve Sulama Sistemleri İnş. Ltd. Şti.nin yetkilisi olduğu, diğer sanıklar ... ve ... ile birlikte hareket ederek katılanın şirketinden inşaat yapacaklarını söyleyerek inşaat malzemeleri satın alıp ödemeyi...... Malzemeleri Damlama ve Sulama Sistemleri İnş. Ltd. Şti.ne ait 23.000 ve 25.000 TL bedelli iki adet çek ile yaptıkları, sonrasında katılanın alınan malzemelerin ucuz fiyatla başkalarına satılmaya çalışıldığını öğrendiği, satın alınan malların düşük fiyatla elden çıkartılmasınında ise sanıklar ... ve ...'nın temin ettiği sahte düzenlenen ..... Haf. Nak. İnş. Hur. Met. Gıd. Mad. San.ve Tic. Ltd. Şti.ne ait faturanın kullanıldığını tespit ettikleri, bu suretle sanıklar ..., ... ve ...'ın bankanın araç olarak kullanılması suretiyle dolandırıcılık, sanıklar ... ve ...'nın ise resmi belgede sahtecilik suçlarını işlediklerinin iddia olunduğu olayda; tüm dosya kapsamından sanıkların atılı suçları işlediklerine dair cezalandırılabilmeleri için her türlü şüpheden uzak, kesin ve inandırıcı deliller elde edilemediğinden verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin atılı suçların oluştuğuna yönelik temyiz itirazlarının reddi ile hükümlerin ONANMASINA, 18/04/2017 tarihinde oybirliğiyle karar verildi.
