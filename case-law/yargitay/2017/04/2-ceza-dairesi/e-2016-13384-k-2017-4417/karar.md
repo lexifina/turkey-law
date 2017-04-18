@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2016/13384 E. , 2017/4417 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, memura yalan beyanda bulunmak
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1-Hükümlü ... hakkında Silivri 1. Asliye Ceza Mahkemesi tarafından memura yalan beyanda bulunmak suçundan mahkumiyet hükmü kurulduğu, hükümlü ... vasisinin 03.06.2011 tarihli dilekçe ile hükmü temyiz ettiği, Yargıtay Yüksek 22. Ceza Dairesi tarafından 07.07.2015 tarih, 2015/28 esas sayılı ilamı ile hükümlü ... hakkında bu suç yönünden ek tebliğname istendiği, Yargıtay Cumhuriyet Başsavcılığı tarafından 27.07.2015 tarihinde düzenlenen ek tebliğname ile hükümlü ... hakkında gerekçeli kararda olmadığı halde, uygulamada TCK’nın 142/1-b, 143. maddeleri gösterilerek hırsızlık suçundan görüş bildirildiği, memura yalan beyanda bulunmak suçundan görüş bildirilmediğinin anlaşılması karşısında, hükümlü hakkında memura yalan beyanda bulunmak suçundan kurulan hükme yönelik temyiz istemi ile ilgili ek tebliğname düzenlenerek Dairemize gönderilmesi,
+2-Hükmü temyiz etmeyen Hükümlü ...'ın yokluğunda verilen gerekçeli kararın, en son bildirdiği adresten yetersiz olduğundan bahisle iade edildiği, mahkemece bu adrese tekrar 7201 sayılı Tebligat Kanunu'nun 35. maddesine göre tebliğ edildiği, ancak yapılan tebligatın geçersiz olduğu anlaşılmakla, hükümlünün bildirdiği ve bilinen son adresinin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, hükümlünün adres kayıt sisteminde bulunan yerleşim yeri adresi (MERNİS adresi) belirlenerek gerekçeli kararın bu adrese tebliği, buna ilişkin tebliğ evrakı ile birlikte verilmesi halinde temyiz dilekçesi de eklenip, temyiz edilmesi halinde tebliğname düzenlenmesi sağlanarak, dosyanın temyiz incelemesi için Dairemize gönderilmesi amacıyla, mahalline İADE edilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 18/04/2017 gününde oybirliğiyle karar verildi.
