@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/241 E. , 2017/3237 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/1, 62/1, 50/-a-4, 52/2-4,53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre; sanığın eksik incelemeye, kusuru olmadığına ilişkin temyiz itirazlarının reddine, ancak;
+1- TCK'nın 52. maddesi 4. fıkrası, son cümlesi uyarınca “taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceğinin" ihtarı yapılmaması
+2- 1-TCK'nın 53/6. maddesinde “belirli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkumiyet halinde 3 aydan 3 yıla kadar bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebileceği ve fıkra uyarınca bir mesleğin icrasının yasaklanabilmesi için ruhsatnameye bağlı olarak yürütülmesi gerektiği gözetilmeksizin dosya içeriğine göre sanığın “Kar inşaat firmasının yetkilisi” olarak görev yapmasının ruhsatnameye bağlı olarak yürütülen bir meslek olmadığı nazara alınmadan çalışma hürriyetini kısıtlayacak şekilde genel bir ifade ile sanığın 1 yıl süre ile inşaat ve yapı işleri icrasından yasaklanmasına karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 5 numaralı bendindeki cümlenin devamına "TCK'nın 52/4.maddesi uyarınca taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına (ihtarat yapılamadı)” cümlesinin yazılması suretiyle, 6 numaralı bendini ise hükümden çıkarılmak sureti ile sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18.04.2017 tarihinde oybirliğiyle karar verildi.
