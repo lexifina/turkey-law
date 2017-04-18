@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2016/14073 E. , 2017/2016 K.
+
+"İçtihat Metni"
+Davacı ... tarafından, davalılar ve ... aleyhine 03/02/2014 gününde verilen dilekçe ile haksız fiil nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 16/02/2016 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davacının, diğer temyiz itirazına gelince;
+Dava, haksız eylem nedeni ile uğranılan maddi zararın ödetilmesi istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya kapsamından; Mahkemece verilen 06/05/2014 tarihli davanın yargı yolu nedeniyle usulden reddine dair karar, davacı tarafından davalılardan ile sınırlı olarak temyiz edilmiş ve Dairemizin 12/01/2015 gün, 2014/15706 esas, 2015/85 karar sayılı ilamı ile davalılardan yönünden bozulduğu anlaşılmaktadır. Mahkemece bozma ilamına uyulmuş ve davanın sübut bulmadığından reddine dair karar verilmiştir. Ancak 06/05/2014 tarihli karar, davalılardan yönünden temyiz edilmediği için onun yönünden kesinleşmiştir. Bozma ilamına uyulduktan sonra, adı geçen davalı yönünden yeniden hüküm kurulması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda (2) numaralı bentte gösterilen nedenlerle BOZULMASINA, davacının diğer temyiz itirazlarının (1) numaralı bentte gösterilen nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 18/04/2017 gününde oybirliğiyle karar verildi.
