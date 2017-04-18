@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2016/11263 E. , 2017/3158 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 03.04.2015 gününde verilen dilekçe ile satış vaadi sözleşmesinden kaynaklanan tapu iptali ve tescil talebi üzerine yapılan muhakeme sonunda; davanın kabulüne dair verilen 29.12.2015 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalılar vekili tarafından istenilmekle, tayin olunan 18.04.2017 günü için yapılan tebligat üzerine temyiz eden gelmedi. Karşı taraftan davacı vekili Av. ... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+KA R A R
+Dava, satış vaadi sözleşmesinden kaynaklanan tapu iptali ve tescil isteğine ilişkindir.
+Davacı, .... Noterliği'nin 31.10.2002 tarihli ve ... yevmiye numaralı satış vaadi sözleşmesi ile 252 ada 284 parsel numaralı taşınmazda bulunan 3 numaralı bağımsız bölümün davalıların murisi ... annesinden düşen hisseyi satın alıp bedelini nakit olarak ödemesine rağmen bugüne kadar tapusunun verilmediğini belirterek davalılar adına olan tapu kaydının iptali ile adına tapuya tescilini talep ve dava etmiştir.
+Mahkemece, davanın kabulüne karar verilmişitir
+Hükmü, davalılar vekili temyiz etmiştir.
+Satış vaadi sözleşmesinden kaynaklanan davaların kabulüne karar verebilmek için sözleşmenin ifa olanağı bulunmalıdır. Elbirliği mülkiyetine (TMK m.701) konu bir taşınmazda elbirliği (iştirak halinde) ortaklarından birinin, ortaklık dışı bir kişiye satım vaadinde bulunması halinde, sözleşme bir taahhüt muamelesi olarak geçerli olmakla birlikte elbirliği ortaklığı çözülünceye kadar sözleşmenin ifa olanağının varlığından söz edilemez. Bu durum, satışı vaat edilen taşınmazın tapusunda temliki tasarrufu engelleyen bir kaydın bulunması veya 5403 sayılı Toprak Koruma ve Arazi Kullanımı Kanununun 8. maddesi hükmüne aykırı şekilde taşınmaz satışı vaat edilmesi ya da vaade konu taşınmazın bir başka mahkemede mülkiyet uyuşmazlığına konu olması halinde de geçerlidir.
+Davacıların dayanağı olan satış vaadi sözleşmesi ile satış vaadinde bulunan ... tarafından tapuda miras hak ve hisselerinin satışı vaadedilmiştir. Dava konusu taşınmaz muris... adına kayıtlı iken intikalen yine mirasçıları adına tescil edilmiş ancak halen de mirasçıları adına elbirliği mülkiyeti şeklinde kayıtlı bulunmaktadır.
+Satış vaadi alacaklısı davacı ... elbirliği mülkiyetine dahil bulunmadığından taraflar arasında düzenlenen satış vaadi sözleşmesi halen geçerli olmakla birlikte satış vaadine konu taşınmaz elbirliği mülkiyetinden paylı mülkiyete dönüştürülmedikçe sözleşmenin ifa olanağı bulunmadığından davacı adına tescile karar verilmesi mümkün değildir.
+Bu itibarla mahkemece davanın reddi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 1480 TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalılara verilmesine, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 günlük yasal süre içerisinde karar düzeltme yolu açık olmak üzere, 18.04.2017 tarihinde oybirliği ile karar verildi.
