@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/296 E. , 2017/1450 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 4. Asliye Ceza Mahkemesiyle Erzincan 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erzincan 3. Asliye Ceza Mahkemesinin 01/06/2016 gün ve 2016/499 E. 2016/383 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/04/2017 tarihinde oybirliğiyle karar verildi.
