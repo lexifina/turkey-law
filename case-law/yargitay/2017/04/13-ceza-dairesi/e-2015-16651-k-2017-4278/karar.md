@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2015/16651 E. , 2017/4278 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Temyiz isteminin reddi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+02.04.2010 tarihli karar ile hükümlü hakkında, atandığından haberinin bulunduğu müdafiinin yüzüne karşı ikişer kez erteli 1 yıl 3 ay 16 gün hapis cezası verildiği, müdafiinin de kararı süresi içerisinde temyiz etmemesi nedeniyle 10.11.2010 tarihinde hükmün kesinleştiği, denetim süresi içerisinde 03.08.2011 tarihinde işlediği kasıtlı suçtan dolayı mahkemece 04.06.2015 tarihli ek karar ile 02.04.2010 tarihinde verilen erteli hapis cezalarının aynen infazına karar verildiği, hükümlünün süresi içerisinde yaptığı itiraz üzerine Sakarya 1. Ağır Ceza Mahkemesi'nin 15.07.2015 tarih ve 2015/738 değişik iş numaralı kararı ile itirazın reddine karar verilmesinden sonra, hükümlü tarafından 06.08.2015 tarihli dilekçe ile infazın durdurulmasının talep edildiği, mahkemece 07.08.2015 tarihli ek karar ile infazın durdurulması talebinin reddine karar verildiği, yine 20.08.2015 tarihli dilekçe ile tekrardan infazın durdurulmasının talep edildiği, ardından son kez verilen 16.10.2015 tarihli dilekçe ile infazın durdurulması talebinin yanında hükümlü tarafından ilk defa temyiz isteminde de bulunulması üzerine, mahkemece 19.10.2015 tarihli ek karar ile temyiz isteminin süresinde olmadığından reddine karar verilerek, anılan bu ek karara ilişkin değerlendirme yapılması amacıyla dosyanın Dairemize gönderildiği anlaşılmakla, yapılan incelemede;
+19.10.2015 tarihli ek kararın, hükümlü ...'a tebliğine ilişkin belgeye dosya içerisinde rastlanılmadığından varsa eklenmesi, yoksa kararın adı geçene tebliğ edilerek sunarsa temyiz dilekçesi eklendikten ve bu konuda ek tebliğname de düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 18.04.2017 gününde oy birliğiyle karar verildi.
