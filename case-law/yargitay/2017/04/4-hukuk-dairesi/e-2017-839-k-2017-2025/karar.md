@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2017/839 E. , 2017/2025 K.
+
+"İçtihat Metni"
+
+Davacı tarafından, davalı ... aleyhine 25/12/2014 gününde verilen davaname ile fesih talebi istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 12/02/2015 günlü kararın Yargıtay'da duruşmalı olarak incelenmesi davalı vekili tarafından istenilmekle daha önceden belirlenenen 18/04/2017 duruşma günü için yapılan tebligat üzerine duruşmalı temyiz eden davalı ... ile karşı taraftan kurum vekili geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik Hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve ihbar eden yararına takdir olunan 1.480,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının davalıya yükletilmesine 18/04/2017 gününde oybirliğiyle karar verildi.
