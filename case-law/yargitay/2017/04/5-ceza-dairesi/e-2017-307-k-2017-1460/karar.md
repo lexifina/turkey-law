@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/307 E. , 2017/1460 K.
+
+"İçtihat Metni"Pek az sayıda mermi bulundurma veya taşıma suçundan sanık ... hakkında yapılan yargılama sırasında; Kilis Ağır Ceza Mahkemesiyle Kilis 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kilis Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kilis 2. Asliye Ceza Mahkemesinin 23/01/2015 gün ve 2015/115 E. 2015/73 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/04/2017 tarihinde oybirliğiyle karar verildi.
