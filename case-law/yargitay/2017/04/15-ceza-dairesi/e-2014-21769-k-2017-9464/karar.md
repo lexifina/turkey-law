@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/21769 E. , 2017/9464 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 50/1-a, 52/2, 52/4 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan ... Elektrik Dağıtım Şirketinin Konya İli .... İlçesi ...Köyünde elektrik hatlarının bakım onarım ve yenilenmesi konusunda ihale açtığı, ihaleyi ... Elektrik Ltd. Şti.nin aldığı ve aralarında sözleşme imzaladıkları, ..... şirketinin almış olduğu ihaleye konu işi sanığa yaptırmaya başladığı, sözleşme gereği şebeke projesinin yeni yapılacak şebeke projesine göre düzenlenmesinin ve montajdan çıkacak malzemelerin .... Genel Müdürlük Ambarına teslim edilmesinin gerektiği, ancak sanığın ..... şirketi ile ücretin ödenmesi hususunda problem yaşadığı, bu nedenle ... Elektrik Dağıtım Şirketine ait olan demontaj malzemelerini kendisine alarak hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia olunduğu olayda;
+Sanığın aşamalarda değişmeyen beyanlarında sözkonusu malzemeleri ....Elektrik Enerji Ltd. Şti. yetkilisi olan tanık ...'a teslim ettiğini beyan etmesi, tanığın da bu hususu doğrulaması ancak şirketin borçlarından dolayı söz konusu malzemelerin haczedildiğini beyan etmesi karşısında; suça konu malzemelerin şirkete teslim edilip edilmediği, teslim edilmişse ne zaman ve ne kadarının teslim edildiği, söz konusu malzemelerin şirket borcundan dolayı haczedilip haczedilmediği hususlarının araştırılması ve sonucuna göre sanık hakkında TCK'nın 168 maddesi gereğince etkin pişmanlık hükümlerinin uygulanması koşullarının gerçekleşip gerçekleşmediği tartışılmaksızın eksik inceleme ile yazılı şekilde karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 18/04/2017 tarihinde oybirliğiyle karar verildi.
