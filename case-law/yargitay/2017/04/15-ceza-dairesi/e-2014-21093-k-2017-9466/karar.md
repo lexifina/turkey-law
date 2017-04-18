@@ -1,0 +1,15 @@
+15. Ceza Dairesi 2014/21093 E. , 2017/9466 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Sahtecilik suçundan; davanın reddi
+Nitelikli dolandırıcılık suçundan; TCK'nın 158/1-d, 62, 52/2, 53 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm o yer Cumhuriyet Savcısı ve sanık tarafından, resmi belgede sahtecilik suçundan davanın reddine dair hüküm o yer Cumhuriyet Savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın katılan ...'ün kimlik bilgilerini içeren ancak kendi resminin bulunduğu nüfus cüzdanı ile 07/08/2006 tarihinde .... A.Ş.'ye başvurarak iki adet sabit hat çıkartarak kullanmaya başladığı, söz konusu hatların borçtan dolayı 15/01/2007 tarihinde iptal edilerek katılan ... hakkında icra takibi başlatıldığı, bu suretle sanığın kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediğinin iddia olunduğu olayda;
+1- Sanık hakkında nitelikli dolandırıcılık suçundan kurulan hükme yönelik temyiz talebinin incelenmesinde,
+Tüm dosya kapsamından sanığın atılı suçu işlediği anlaşıldığından mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; o yer Cumhuriyet Savcısı ve sanığın temyiz itirazlarının reddi ile hükmün ONANMASINA,
+2- Sanık hakkında sahtecilik suçundan kurulan hükme yönelik temyiz talebinin incelenmesinde;
+Davanın reddine karar verilmesine sebep olan İstanbul 2. Ağır Ceza Mahkemesi'nin kararına konu olan olayın katılan ... adına düzenlenen sahte nüfus cüzdanı olduğu, somut olayda ise sanığın, katılanın kimlik bilgileri ile sahte abonelik sözleşmeleri düzenlemek suretiyle faturalı hatlar çıkardığı ve bu hatları kullandığının iddia edildiği eylemde, suç tarihinden sonra 10/11/2008 gün ve 27050 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 2. fıkrasındaki "İşletmeci veya adına iş yapan temsilcisine abonelik kaydı sırasında abonelik bilgileri konusunda gerçek dışı belge ve bilgi verilemez" ve 5. fıkrasındaki "Gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükmü karşısında; özel hüküm niteliğinde bulunan ve lehe olan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki düzenleme gözetilerek sanığın eyleminin özel belgede sahtecilik suçu mu yoksa 5809 sayılı yasanın 56/2. maddesinde belirtilen suçu mu oluşturacağının mahkemesi tarafından tartışılması gerekirken yazılı şekilde karar verilmesi,
+Kanuna aykırı olup, o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 18/04/2017 tarihinde oybirliğiyle karar verildi.
