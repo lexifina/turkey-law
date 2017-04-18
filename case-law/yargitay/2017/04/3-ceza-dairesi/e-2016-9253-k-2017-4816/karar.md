@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2016/9253 E. , 2017/4816 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyetlerine dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanıklar ...,... ve ... hakkındaki hükümlere yönelik temyiz itirazlarının incelenmesinde;
+Sanıkların eylemlerini 5237 sayılı TCK'nin 6/1-f.4 maddesine göre silahtan sayılan demir sopa ile vurarak gerçekleştirdiklerinin tüm dosya kapsamından anlaşılması karşısında sanıkların cezasında 5237 sayılı TCK'nin 86/3-e maddesine göre arttırım yapılmayarak eksik ceza tayin edilmesi,aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer itirazların reddine,ancak
+28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun’un 81. maddesi ile 5275 sayılı Kanun’un 106/3. maddesindeki “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” şeklindeki düzenlemeye aykırı olarak, hükümde infaz yetkisini kısıtlayacak şekilde hükmolunan adli para cezasının ödenmemesi durumunda hapse çevrileceğinin ihtarına karar verilmesi,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hüküm fıkralarının 5237 sayılı TCK'nin 52/4. maddesinin uygulanmasına ilişkin kısmından "ve ödenmeyen adli para cezasının hapse çevrileceğinin sanıklara bildirilmesine (ihtarat yapılamadı)" ibaresinin karar metninden çıkarılması suretiyle hükümlerin isteme uygun olarak DÜZELTİLEREK ONANMASINA,
+2) Sanık ... hakkındaki hükme yönelik temyiz itirazlarının incelenmesinde;
+UYAP sisteminden alınan güncel nüfus kayıt örneğine göre sanığın mahkemenin hüküm tarihinden sonra, temyiz inceleme tarihinden önce 31/03/2015 tarihinde öldüğünün anlaşılması karşısında, sanık hakkında açılan kamu davası ile ilgili olarak 5237 sayılı TCK'nin 64/1 maddesinin değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden 6723 sayılı kanun'un 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 18/04/2017 gününde oybirliğiyle karar verildi.
