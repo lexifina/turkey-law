@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/13916 E. , 2017/5984 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı genel haciz yolu ile başlatılan ilamsız icra takibinde; borçlunun icra mahkemesine başvurusunda, örnek 7 ödeme emrinin usulüne uygun olarak tebliğ edilmediğini belirterek usulsüz tebligat şikayetinde bulunduğu, mahkemece, davanın müracaata bırakıldığı aradan 3 aylık zaman geçtiği halde 08/10/2014 tarihinden itibaren taraflarca yenilenmediğinden davanın açılmamış sayılmasına karar verildiği anlaşılmaktadır.
+İcra ve İflas Kanunu'nun 18. maddesinin 1. fıkrasında şikayetlerde basit yargılama usulünün uygulanacağı belirtilmiş, 2. fıkrada ise duruşma yapılmasına gerek görülen hallerde taraflar gelmeseler bile gereken kararın verileceği öngörülmüştür. Bu hüküm şikayete özgü özel bir usul hükmüdür.
+Somut olayda; borçlunun ödeme emrinin usulüne uygun tebliğ edilmediği, 07/05/2014 tarihinin ıttıla tarihi olarak tespiti ile aracı üzerindeki haczin kaldırılması yönündeki istemi şikayet niteliğinde olup, mahkemece İİK'nun 18/2. maddesi uyarınca taraflar gelmese dahi borçluya çıkartılan tebligat ve icra dosyası incelenerek gerekli kararın verilmesi gerekir.
+O halde, mahkemece, İİK'nun 18. maddesi gereğince, taraflar duruşmaya gelmese bile işin esasının incelenerek karar verilmesi gerekirken, yazılı gerekçe ile davanın açılmamış sayılması yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca re'sen (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 18.04.2017 gününde oybirliğiyle karar verildi.
