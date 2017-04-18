@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2017/1346 E. , 2017/3421 K.
+
+"İçtihat Metni"
+... Başkanlığı adına Av. ... ile 1-... adına Av. ... 2-... vasisi ... 3-... 4-... aralarındaki dava hakkında .... Asliye Hukuk (İş) Mahkemesinden verilen 31.05.2016 günlü ve 2014/590-2016/525 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dairemizin 25.10.2016 tarihli geri çevirme ilamının gereğinin tam olarak yerine getirilmediği anlaşılmaktadır.
+1-İlgisi nedeniyle, .... Asliye Hukuk (İş) Mahkemesinin 2014/437 Esas ve 2012/457 Esas sayılı dosyaları ile özellikle vefat eden sigortalı Mustafa Demir'in hak sahiplerine bağlanan ölüm aylığının ilk peşin değerli geliri ve cenaze masrafının tahsili için açılan tüm davalar taraflardan ve özellikle Kurumdan sorulup belirlenerek, ilgili dosyalar celp edilip, eklendikten sonra,
+2-Davalı ...'ın vesayet halinin sona erdiği anlaşılmakla, davalı sıfatıyla ... ve ...'a ayrı ayrı mernis adreslerine gıyabi hükmün 7201 sayılı Tebligat Kanunu uygun tebliği sağlanarak, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 18.04.2017 gününde oybirliğiyle karar verildi.
