@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/287 E. , 2017/1442 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... Taştan ve suç ortakları hakkında yapılan yargılama sırasında; Vakfıkebir Asliye Ceza Mahkemesiyle ... 17. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 17. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Vakfıkebir Asliye Ceza Mahkemesinin 10/10/2016 gün ve 2016/437 E. 2016/349 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/04/2017 tarihinde oybirliğiyle karar verildi.
