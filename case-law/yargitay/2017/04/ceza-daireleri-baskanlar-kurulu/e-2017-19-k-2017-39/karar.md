@@ -1,0 +1,34 @@
+Ceza Daireleri Başkanlar Kurulu 2017/19 E. , 2017/39 K.
+
+"İçtihat Metni"
+
+Görevsizlik Kararı Veren
+Yargıtay Daireleri : 15 ve 21. Ceza
+Mahkemesi :Ağır Ceza
+Günü : 27.12.2012
+Sayısı : 323-592
+
+Resmi belgede sahtecilik, özel belgede sahtecilik ve nitelikli dolandırıcılık suçlarından açılan kamu davasında yapılan yargılama sonucunda, Antalya 1. Ağır Ceza Mahkemesince 27.12.2012 gün ve 323-592 sayı ile; sanığın aynı suçlardan mahkûmiyetine karar verilmiştir.
+Hükmün sanık tarafından temyiz edilmesi üzerine Yargıtay 15. Ceza Dairesince 22.01.2015 gün ve 23515-1093 sayı ile;
+"Yargıtay Ceza Daireleri Başkanlar Kurulunun 29.12.2011 tarih ve 2011/Bşk-42-42 Esas-Karar sayılı kararında belirlendiği gibi;
+2797 sayılı Yargıtay Kanununun 14. maddesinin 3. fıkrasının (a) bendinde; 'Daireler arasında iş bölümünün belirlenmesinde dava açılan belgedeki nitelendirme esas alınır. Açıklama ile sevk maddelerinin uyumsuz olduğu durumlarda, açıklamaya itibar edilir,' (b) bendinde de; 'Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir' hükmüne yer verilmiştir.
+Çeşitli suçlara ilişkin açılan davalardan en ağırı saptanırken, hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır kabul edilmeli, üst sınırların eşit olması halinde bu kez alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu sonucuna varılmalıdır. Hapis cezası ile birlikte öngörülen adli para cezaları ise, her iki suça ilişkin hapis cezalarının alt ve üst sınırlarının eşit olması halinde dikkate alınmalıdır.
+İncelenen dosya içeriğine göre;
+Temyiz incelemesine konu suçlardan iddianamede anlatılan ve sevk maddeleri gösterilen resmi belgede sahtecilik suçunun cezası, suç tarihi itibarıyla yürürlükte bulunan 5237 sayılı TCK'nun 204/1-3 maddesinde üç yıldan yedi yıl altı aya kadar hapis; nitelikli dolandırıcılık suçunun cezası ise aynı Kanunun 158/1-j maddesi uyarınca üç yıldan yedi yıla kadar hapis cezasından ibaret olduğu gözetildiğinde;
+İddianamedeki sevk maddeleri ve nitelendirmeye göre, Yargıtay Kanununun Değişik 14. maddesi gereğince temyiz incelemesinin Yüksek 11. Ceza Dairesi'nin görevi dahilinde olduğu"
+Yargıtay 11. Ceza Dairesince 2797 sayılı Yargıtay Kanunu'na 6572 sayılı Kanunun 27. maddesi ile eklenen geçici 14. maddesi uyarınca hazırlanan ve Yargıtay Büyük Genel Kurulunun 22.01.2015 gün ve 8 sayılı kararıyla kabul edilerek 02.02.2015 tarihinde yürürlüğe giren yeni iş bölümü nedeniyle, Daire Başkanı tarafından imzalanan 18.02.2015 gün ve 470-22087 sayılı tevdi kararıyla dosyanın devredildiği Yargıtay 21. Ceza Dairesince 17.01.2017 gün ve 9431-212 sayı ile;
+"2297 sayılı Yargıtay Kanunu'nun 6545 sayılı Yasa ile değişik 14. maddesindeki 'Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır. Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir.' hükmü uyarınca; Yargıtay Ceza Daireleri Başkanlar Kurulu'nun 22.12.2015 gün ve 2015/Bşk-280 Esas, 2015/591 sayılı kararında; 'TCK'nun 204/3. maddesinin temel ceza değil artırım içerdiği, ceza dairelerinin görevlerinin belirlenmesinde artırım maddelerinin dikkate alınamayacağı' denilmesi karşısında,
+İddianamedeki sevk ve tavsife, hükmün konusuna, temyizin kapsamına, Başkanlar Kurulu kararlarına ve Yargıtay Kanunu'nun 14. maddesine göre temyiz inceleme görevinin Yüksek 15. Ceza Dairesi'ne ait olduğu "
+Gerekçesiyle karşılıklı görevsizlik kararları verilmiştir.
+Oluşan olumsuz görev uyuşmazlığının çözülmesi için Yargıtay Birinci Başkanlığına gönderilen dosya, Ceza Daireleri Başkanlar Kurulunca değerlendirilmiş ve açıklanan gerekçe ile karara bağlanmıştır.
+TÜRK MİLLETİ ADINA
+CEZA DAİRELERİ BAŞKANLAR KURULU KARARI
+Yargıtay 15 ve 21. Ceza Daireleri arasında oluşan ve çözümlenmesi gereken uyuşmazlık; temyiz incelemesinin hangi Özel Dairece yapılması gerektiğinin belirlenmesine ilişkindir.
+2797 sayılı Yargıtay Kanununun 28.06.2014 gün ve 6545 sayılı Kanunla değişik, Ceza Dairelerinin görevlerini düzenleyen, 14. maddesinin 3. fıkrasının (a) bendinde; "Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır", (b) bendinde de; "Çeşitli suçlara ait davalarda suçların en ağırını incelemeye yetkili olan daire görevlidir" hükmüne yer verilmiştir.
+Yargıtay Ceza Daireleri Başkanlar Kurulunun istikrarlı kararlarıyla sürdürülen uygulamaya göre, temyiz incelemesine konu olan suçların yaptırım miktarlarında suç tarihinden sonra tebliğname tarihine kadar yapılan değişiklikler dikkate alınmalı ve tebliğname tarihindeki yaptırım miktarları göz önünde bulundurularak görevli ceza dairesi belirlenmeli, çeşitli suçlara ilişkin açılan davalardan en ağırı belirlenirken de suçun temel şekline göre hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır olarak kabul edilip üst sınırların eşit olması halinde alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu sonucuna varılmalıdır. Hapis cezası ile birlikte öngörülen adlî para cezaları ise, her iki suça ilişkin hapis cezalarının alt ve üst sınırlarının eşit olması halinde nazara alınmalıdır.
+İncelemeye konu dosyada tebliğname tarihinin 24.11.2014 olduğu, mahkûmiyet kararındaki nitelendirmeye ve tebliğname tarihindeki yaptırım miktarlarına göre temyiz incelemesine konu olan suçlardan nitelikli dolandırıcılık suçunun yaptırımı 5237 sayılı TCK'nun 158/1-j maddesinde üç yıldan yedi yıla kadar hapis ve 5000 güne kadar adli para cezası; resmi belgede sahtecilik suçunun yaptırımı ise aynı kanunun 204/1. maddesinde iki yıldan beş yıla kadar hapis cezası olup, TCK'nun 204/3. maddesinin temel ceza değil artırım içerdiği, ceza dairelerinin görevlerinin belirlenmesinde artırım maddelerinin dikkate alınamayacağı hususları göz önüne alındığında, nitelikli dolandırıcılık suçunun müeyyidesi, resmi belgede sahtecilik suçundan fazla olduğundan, hükmü temyizen inceleme görevi, 2797 sayılı Yargıtay Kanununun 6110 sayılı Kanunla değişik 14. maddesine dayalı olarak hazırlanan iş bölümü kararı uyarınca nitelikli dolandırıcılık suçunu temyizen incelemekle görevli Yargıtay 15. Ceza Dairesine aittir.
+Bu itibarla, Yargıtay 21. Ceza Dairesinin görevsizlik kararı isabetli olduğundan, Yargıtay 15. Ceza Dairesinin görevsizlik kararının kaldırılmasına ve dosyanın temyiz incelemesi yapılmak üzere Yargıtay 15. Ceza Dairesine gönderilmesine karar verilmelidir.
+SONUÇ:
+Açıklanan nedenlerle,
+1- Yargıtay 15. Ceza Dairesinin 22.01.2015 gün ve 23515-1093 sayılı görevsizlik kararının KALDIRILMASINA,
+2- Dosyanın, temyiz incelemesi yapılması için Yargıtay 15. Ceza Dairesine GÖNDERİLMESİNE, 19.04.2017 tarihinde oybirliğiyle karar verildi.
