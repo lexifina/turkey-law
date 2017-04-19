@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2016/9245 E. , 2017/4926 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyetlerine dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+5271 sayılı CMK'nin 39/son maddesi uyarınca kanunda belirtilen sürelerin son gününün tatile rastlaması halinde sürenin tatilin ertesi günü biteceğinin açıkça hüküm altına alındığı, buna göre 22.07.2014 tarihinde tebliğ edilen karara yönelik temyiz süresinin sona erdiği 29.07.2014 tarihinin bayram tatiline rastladığı anlaşılmakla, sanık...’nin yaptığı temyiz başvurusunun 1412 sayılı CMUK'un 310. maddesine göre süresinde olduğu kabul edilerek yapılan incelemede;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) Sanıkların da yaralandığı karşılıklı kavgada, ilk haksız hareketin hangi taraftan geldiği hususunda taraflar arasında farklı beyanlar bulunduğu, Yargıtay Ceza Genel Kurulu'nun 22.10.2002 tarih ve 2002/4 – 238 Esas, 367 sayılı Kararı uyarınca ve bu kararla uyumlu Ceza Dairelerinin yerleşmiş ve süreklilik gösteren kararlarında kabul edildiği üzere, ilk haksız hareketin kimden kaynaklandığı şüpheye yer bırakmayacak şekilde belirlenemediğinde şüpheli kalan bu halin sanık lehine 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik hükümlerinin uygulanmasını gerektirdiği halde, bu hususun karar yerinde tartışmasız bırakılması,
+2) Sanık ...’ın tekerrüre esas alınan Kars 2. Sulh Ceza Mahkemesinin 2011/83 (E), 2012/396 (K) sayılı ilamının sanığın çocukken işlediği bir suça ilişkin olmasına göre, 5237 sayılı TCK'nin 58/5. maddesi uyarınca fiili işlediği sırada 18 yaşını doldurmamış kişilerin işlediği suçların tekerrüre esas alınamayacağı ve sanık .....’in tekerrüre esas alınan Uşak 1. Sulh Ceza Mahkemesinin 2009/636 (E), 2010/142 (K) sayılı ilamının 1412 sayılı CMUK'un 305/1.1 maddesi gereğince kesin nitelikte olduğu ve aynı maddenin son fıkrası uyarınca tekerrüre esas alınamayacağı gözetilmeksizin, sanıklar mükerrir kabul edilerek haklarında 5237 sayılı TCK'nin 58. madde hükmünün uygulanması,
+3) Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, Sanık ... müdafii ile sanık ......’in temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerle 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 19/04/2017 gününde oybirliğiyle karar verildi.
