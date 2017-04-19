@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2014/32744 E. , 2017/4461 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Katılan sıfatını alabilecek surette suçtan zarar gördüğü anlaşılan şikayetçi ...'nun, 5271 sayılı CMK'nın 260/1. maddesi uyarınca yasa yollarına başvurma hakkının bulunduğu, şikayetçinin sanık hakkında açılan davadan usulüne uygun olarak haberdar edilmediği ve davaya katılabilmesi için olanak tanınmadığının anlaşılması karşısında; yokluğunda hüküm verilen şikayetçiye aynı Kanun'un 35/2. maddesi uyarınca hükmün tebliğinin gerektiği gözetilerek, gerekçeli hükmün şikayetçi ...'na usulüne uygun olarak (öncelikle suçtan zarar görenin son bilinen adresine tebliğ yapılması, bu adrese tebligat yapılamaması halinde güncel mernis adresine tebliğ yapılmak suretiyle) tebliğ edilmesi, tebligat belgesi ve sunması halinde temyiz dilekçesi de eklenerek ve dosya içerisindeki Ayvalık Cumhuriyet Başsavcılığının 2009/3956 soruşturma numaralı ve 2010/260 esas numaralı iddianamesinde sanık ... ile temyiz dışı sanık ...'in ifadelerinden bahsedildiği ancak sanıkların soruşturma aşamasındaki ifade tutanakları ile 2009/3956 sayılı soruşturma evrakının dosya arasında bulunmadığı ve UYAP'tan yapılan incelemede de herhangi bir soruşturma dosyasının UYAP sisteminde bulunmadığı anlaşıldığından, soruşturma evrakının tamamının ve tüm eksik belgelerin asıl veya onaylı sureti denetime olanak verecek şekilde dosya içerisine konulduktan sonra incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 19/04/2017 gününde oybirliğiyle karar verildi.
