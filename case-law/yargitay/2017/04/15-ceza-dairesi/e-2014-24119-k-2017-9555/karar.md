@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/24119 E. , 2017/9555 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanıklar hakkında nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından verilen beraat hükümleri katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıklardan şirket ortağı ve müdürü olan ...'nın yetki verdiği sanık ...'nın yetkisiz şahıslara imzalattığı çeki sanık ... aracılığıyla müştekiyi dolandırmak amacıyla gönderdiği, sanıkların iştirak halinde nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda; katılan ...'nın suça konu çekin sanık ... tarafından kargo ile kendisine gönderildiği yönündeki beyanlarının sanık ... tarafından doğrulanıp, çekin gerçekleştirdiği nakliye işinin ödemesi için ... tarafından kesilerek verildiği yönündeki beyanları karşısında, taraflar arasındaki ticari ilişki araştırılmadan ve beyanlar gerekçede değerlendirilmeden hüküm kurulması; aşamalarda alınan raporların beyanlar ile oluşturduğu çelişki karşısında, gerçeğin kuşkuya yer vermeyecek şekilde açıklığa kavuşturulması açısından, sanıkların ve katılanın yazı ve imza örneklerinin alınarak, suç konu çek üzerindeki yazı, rakam ve imzaların kimin eli ürünü olduğu husununda Adli Tıp Kurumu Başkanlığı Adli Belge İnceleme Şubesince inceleme yaptırılarak sonucuna göre sanıkların hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik araştırma ve inceleme sonucu yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, beraat hükümleri yönünden katılan vekilinin temyiz itirazları yerinde görülmüş olduğundan, hükümlerin bu nedenlerle, 5320 sayılı Kanun’un 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 19/04/2017 tarihinde oybirliğiyle karar verildi.
