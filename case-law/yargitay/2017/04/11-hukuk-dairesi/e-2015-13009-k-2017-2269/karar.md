@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2015/13009 E. , 2017/2269 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 18/12/2014 tarih ve 2014/404-2014/584 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı, asıl ve birleşen davadaki çeklerdeki imzanın oğlu yerine davalı tarafından atıldığını ileri sürerek yetkisiz temsilci olarak imzası nedeniyle 17.000,- ve 21.000,- TL çek bedellerinin tahsilini istemiştir.
+Davalı vekili, öncelikle zamanaşımı nedeniyle davanın reddini istemiştir.
+Mahkemenin davaların kabulüne ilişkin 05.11.2010 tarihli kararı Dairemizin 2013/12106 esas 2014/1066 karar sayılı kararıyla zamanaşımı savunması hakkında karar verilmediği nedeniyle bozulmuştur.
+Mahkemece bozmaya uyularak davalının zamanaşımı savunması reddedilmiş, TTK. 730/3 göndermesiyle TTK 590 md. gereğince davalının imzasından sorumlu olduğu kabul edilerek her iki davanın da kabulüne karar verilmiştir.
+Kararı davalı vekili temyiz etmiştir.
+Dava, çeke dayalı alacak istemine ilişkindir.
+Türk Ticaret Kanunu'nun 590. maddesi uyarınca, temsil yetkisi bulunmadığı halde, temsilciymiş gibi hareket ederek bir senedi keşideci veya ciranta olarak imzalayan kimse, o senetten dolayı bizzat sorumlu olur. Bu sorumluluk kambiyo hukukundan doğan ve onun koşullarına tabi bir sorumluluktur. Zamanaşımı def'i, sebepsiz zenginleşme davasının koşulları kambiyo hukuku kurallarına göre değerlendirilir. Ayrıca davacı alacaklının davasının dayanağı çek olmakla, hamilin keşideci dahil tüm müracaat borçlularına; bu anlamda cirantalar ile avalistlere sahip olduğu başvuru hakkı açısından, ibraz müddetinin bitiminden itibaren 6 aylık bir zamanaşımı süresi öngörülmüştür (TTK m. 726). Ayrıca TTK m. 644'de düzenlenen sebepsiz zenginleşme davası ancak keşideciye karşı açılır.
+Bu açıklamalar sonrası somut olaya gelindiğinde; davada hamilin temel ilişkiye dayanmaksızın, çeke dayalı olarak istemde bulunduğu ve davalının keşideci olmadığı göz önüne alındığında, öncelikle TTK m. 644'de düzenlenen sebepsiz zenginleşme davasına uygulanan zamanaşımının, bu davada uygulanması olanağı yoktur. Bunun yanında, TTK m. 726 uyarınca, hamilin müracaat borçlusuna başvurusu için öngörülen ve çekin ibraz müddetinin bitiminden itibaren başlayan 6 aylık zamanaşımı süresi de somut olayda asıl ve birleşen dava tarihi itibariyle dolmuştur. Bu durum karşısında davalının zamanaşımı def'inin kabulü ile asıl ve birleşen davanın reddine karar verilmesi gerekirken, davanın kabulüne karar verilmesi doğru olmamış bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 19.04.2017 tarihinde oybirliğiyle karar verildi.
