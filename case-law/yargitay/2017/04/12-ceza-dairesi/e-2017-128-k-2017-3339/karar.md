@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2017/128 E. , 2017/3339 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/4-1-a, 52/2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Sürmene Asliye Ceza Mahkemesinin 24/12 /2014 tarih, 2014/316 - 2014/361 sayılı direnme kararı, 6763 sayılı Kanunun 36. maddesiyle değişik CMK'nın 307. maddesinin 3. fıkrası uyarınca; Yargıtay Ceza Genel Kurulu tarafından, direnme hükmünün incelenmesi için Dairemize gönderilmekle; yeniden incelenerek gereği düşünüldü:
+Dairemizin 13/10/2014 tarih, 2013/28921 esas, 2014/19616 sayılı kararında yer alan'' 1-Kaza saatinden 32 dakika sonra yapılan ölçümde 86 promil alkollü olduğu tespit edilen sanığın eyleminde bilinçli taksir hükümlerinin oluştuğunun ve cezasının 5237 sayılı TCK'nın 22/3. maddesi uyarınca artırılması gerektiğinin gözetilmemesi, 2-TCK'nın 53/6. maddesinde, 3 aydan az ve 3 yıldan fazla olmamak üzere sürücü belgesinin geri alınabileceği düzenlenmiş ise de, aynı Kanunun 3/1. maddesi uyarınca tayin olunacak güvenlik tedbirinin fiilin ağırlığı ile orantılı, adalet ve hakkaniyet kurallarına uygun olacak şekilde belirlenmesi gerektiği gözetilmeksizin TCK'nın 53/6. maddesi uyarınca tali kusurlu sanık hakkında yasal ve yeterli gerekçe gösterilmeksizin ve hakkaniyete aykırı olacak şekilde sürücü belgesinin takdiren 3 yıl süreyle geri alınmasına '' karar verilmesi, '' şeklindeki bozma gerekçesi sonucu bakımından usul ve kanuna uygun olduğundan, kararda değişiklik yapılmasına yer olmadığına, CMK'nın 307/3. maddesi gereğince, mahkemenin direnme kararı konusunda karar verilmek üzere dosyanın Yargıtay Ceza Genel Kuruluna gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİNE, 19.04.2017 tarihinde oybirliğiyle karar verildi.
