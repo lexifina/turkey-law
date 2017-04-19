@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2017/1564 E. , 2017/2623 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen kararın bozulmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi Hazine tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içinde, Dairemizin 28.....2016 tarih, 2015/1036 Esas, 2016/9361 Karar sayılı ilamının, davalı ...'a tebliğine ilişkin bir belge veya bilgi bulunmamaktadır. Dairemiz ilamı, adı geçen davalıya tebliğ edilmiş ise, tebliğ belgesinin eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemiş ise, ilamın adı geçene, 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek karar düzeltme süresinin beklenmesi, bundan sonra karar düzeltme incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, ....04.2017 gününde oybirliğiyle karar verildi.
