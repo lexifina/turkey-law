@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2017/45 E. , 2017/3344 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Beraat
+
+Adana 3. Ağır Ceza Mahkemesinin 17/03 /2015 tarih, 2015/62 - 2015/136 sayılı direnme kararı, 6763 sayılı Kanunun 36. maddesiyle değişik CMK'nın 307. maddesinin 3. fıkrası uyarınca; Yargıtay Ceza Genel Kurulu tarafından, direnme hükmünün incelenmesi için Dairemize gönderilmekle; yeniden incelenerek gereği düşünüldü:
+Dairemizin 24/11/2014 tarih, 2014/367 esas, 2014/23662 sayılı kararında yer alan'' 22.12.2011 günü saat 21:00 sıralarında, sanığın sevk ve idaresindeki ... plakalı otomobil ile ... caddesi üzerinden ... Bulvarından havaalanı istikametine seyri sırasında No:... sayılı yer önüne geldiğinde, karşı şeritten gelen sürücü belgesiz ...'un sevk ve idaresindeki ... plakalı motosikletin şerit ihlali yapması sonucu, her iki aracın sanığa ait şeritte çarpışmaları şeklinde gerçekleşen olayda; sanığın aşamalarındaki savunmalarında, olay sırasında yasal hız limitinin üzerinde 55-60 km/h hızının olduğunu beyan etmesi ve düzenlenen kroki ile kaza tutanağında sanığın aracına ait fren izlerinin karşı şeritte başlayıp, sağa yönelmesi karşısında; sanığın olayda alt derecede tali kusurlu olmasına rağmen, atılı suçtan mahkumiyeti yerine beraatine karar verilmesi '' şeklindeki bozma gerekçesi sonucu bakımından usul ve kanuna uygun olduğundan, kararda değişiklik yapılmasına yer olmadığına, CMK'nın 307/3. maddesi gereğince, mahkemenin direnme kararı konusunda karar verilmek üzere dosyanın Yargıtay Ceza Genel Kuruluna gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİNE, 19.04.2017 tarihinde oybirliğiyle karar verildi.
