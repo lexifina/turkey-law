@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2017/1803 E. , 2017/6051 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının temyizine ilişkin dilekçenin reddini mutazammın 28.12.2016 tarih ve 2016/32631-26370 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki davalı ... tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Borçlu, menfi tespit talebi ile asliye hukuk mahkemesine başvurmuş, mahkemece davanın kabulüne dair verilen karar, davalı alacaklı vekili tarafından temyiz edilmiştir. Dairemizce, kararı veren merci asliye hukuk mahkemesi olduğu halde, maddi hataya dayalı olarak kararının tefhim tarihi dikkate alınmış ve temyiz süresinin geçirildiği gerekçesi ile temyiz dilekçesinin reddine karar verilmiştir.
+Şikayete konu dosyasının incelenmesinde, başvurunun kambiyo senedine dayalı takipte menfi tespit davasına ilişkin olduğu, Asliye Hukuk Mahkemesince verilen kararın tebliği üzerine, HUMK’un 432. maddesinde öngörülen 15 günlük yasal süre geçirilmeden temyiz dilekçesinin verildiği ve inceleme konusu kararın Dairemiz görev alanına girmediği anlaşılmakla, karar düzeltme isteminin kabulü ile Dairemizin 28/12/2016 tarih, 2016/32631 E. -26370 K. sayılı temyiz dilekçesinin reddine ilişkin kararının kaldırılmasına oy birliği ile karar verildi.
+Davalının temyiz itirazlarının incelenmesine geçildi:
+Yargıtay Hukuk ve Ceza Dairelerinin görevleri 2797 sayılı Yargıtay Kanunu'na 6572 sayılı Kanun'un 27. maddesi ile eklenen Geçici 14. maddesi gereğince 20/01/2017 tarih ve 2017/1 sayılı kararla Yargıtay Birinci Başkanlık Kurulu tarafından kabul edilen Yargıtay İş Bölümünde gösterilmiştir.
+İnceleme konusu karar, İİK'nun 72. maddesi kapsamında menfi tespit davasına ilişkin olup, yukarıda sözü edilen Yargıtay Birinci Başkanlık Kurulu İş Bölümü kararına göre, belirgin biçimde Dairemizin inceleme alanı dışında kalmakta ve niteliği bakımından Yargıtay 19. Hukuk Dairesinin görevi içine girmektedir.
+SONUÇ : Yukarıda açıklanan nedenlerden ötürü dosyanın, görevli Yargıtay 19. Hukuk Dairesine gönderilmesine, 19.04.2017 gününde oybirliğiyle karar verildi.
