@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2017/44 E. , 2017/3343 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 22/3, 62/1, 53/6. maddeleri gereğince mahkumiyet
+
+Ankara Batı 2. Asliye Ceza Mahkemesinin 17/04 /2015 tarih, 2015/187 - 2015/383 sayılı direnme kararı, 6763 sayılı Kanunun 36. maddesiyle değişik CMK'nın 307. maddesinin 3. fıkrası uyarınca; Yargıtay Ceza Genel Kurulu tarafından, direnme hükmünün incelenmesi için Dairemize gönderilmekle; yeniden incelenerek gereği düşünüldü:
+Dairemizin 27/01/2015 tarih, 2014/7878 esas, 2015/1361 sayılı kararın yer alan '' Olaydan 1 saat kadar sonra 54 promil alkollü oldu tespit edilen sanığın, saat 19:00 sıralarında idaresindeki araç ile iki yönlü, toplam 10.5 m genişliğindeki, meskun mahal, bölünmüş yolda seyredip, karşı yol bölümüne geçerek, karşıdan seyreden katılan ... idaresindeki araçla çarpışmaları sonucu, katılan ...'ın basit tıbbi müdahale ile giderilebilir derecede ve aracındaki katılan ...'nin ise yüzde sabit iz oluşup, (sağ göz görme kaybı nedeniyle) duyu veya organlarından birinin işlevinin zayıflaması niteliğinde yaralanmalarına neden olduğu olayda, sanığın alkol derecesi itibariyle bilinçli taksirin koşullarının oluşmadığı gözetilmeyerek sanık hakkında fazla ceza tayini'' şeklindeki bozma gerekçesinin sonucu bakımından usul ve kanuna uygun olduğundan, kararda değişiklik yapılmasına yer olmadığına, CMK'nın 307/3.maddesi gereğince, mahkemenin direnme kararı konusunda karar verilmek üzere dosyanın Yargıtay Ceza Genel Kuruluna gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİNE, 19.04.2017 tarihinde oybirliğiyle karar verildi.
