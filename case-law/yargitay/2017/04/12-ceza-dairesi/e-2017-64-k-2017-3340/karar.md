@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2017/64 E. , 2017/3340 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 51/1-3. maddeleri gereğince mahkumiyet
+
+Eskişehir 3. Asliye Ceza Mahkemesinin 25/12 /2014 tarih, 2014/662 - 2014/848 sayılı direnme kararı, 6763 sayılı Kanunun 36. maddesiyle değişik CMK'nın 307. maddesinin 3. fıkrası uyarınca; Yargıtay Ceza Genel Kurulu tarafından, direnme hükmünün incelenmesi için Dairemize gönderilmekle; yeniden incelenerek gereği düşünüldü:
+Dairemizin 23.05.2014 tarih, 2013/21584 esas, 2014/12649 sayılı kararında yer alan'' Sanığın idaresindeki minibüsle, çift yönlü sokakta seyrederken, sağdaki boş arsadan yola bisikletle giren mağdura çarpması sonucu, bisikletli mağdurun öldüğü olayda; sanığın savunmasında bisikletli çocuğun yola aniden çıktığını beyan ettiği, kaza tespit tutanağı ve ekindeki krokiye göre, çarpmanın yolun 2,6 metre içinde, kavşağa 15 metre mesafede meydana geldiği, sanığa ait fren izi bulunmadığı, sanığın çarpma noktasından 3,5 metre sonra durduğu ve sanığın hızının teknik olarak belirlenmemiş olması karşısında; Ankara Adli Tıp Kurumu Trafik İhtisas Dairesinin 02.12.2011 tarihli raporunda da belirtildiği gibi, sanığın olayı önleyebilme imkanı olmadığı, bu itibarla sanığa yüklenebilecek kusur bulunmadığı gözetilmeksizin, sanığın beraati yerine, yazılı şekilde mahkumiyet kararı verilmesi,'' şeklindeki bozma gerekçesi sonucu bakımından usul ve kanuna uygun olduğundan, kararda değişiklik yapılmasına yer olmadığına, CMK'nın 307/3.maddesi gereğince, mahkemenin direnme kararı konusunda karar verilmek üzere dosyanın Yargıtay Ceza Genel Kuruluna gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİNE, 19.04.2017 tarihinde oybirliğiyle karar verildi.
