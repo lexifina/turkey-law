@@ -1,0 +1,34 @@
+Ceza Daireleri Başkanlar Kurulu 2017/58 E. , 2017/78 K.
+
+"İçtihat Metni"Görevsizlik Kararı Veren
+Yargıtay Daireleri : 8 ve 21. Ceza Daireleri
+Mahkemesi :Asliye Ceza
+Günü : 30.10.2014
+Sayısı : 71-519
+
+Sanık hakkında sistemi engelleme, bozma, verileri yok etme veya değiştirme suçundan açılan kamu davasında yapılan yargılama sonucunda aynı suçtan mahkûmiyetine karar verilmiştir.
+Hükmün sanık müdafii ve katılan vekili tarafından temyiz edilmesi üzerine dosyayı inceleyen Yargıtay 8. Ceza Dairesince 12.12.2013 gün ve 31922-29069 sayı ile;
+"5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun 100. maddesinde yer alan 'Elektronik ortamda hazırlanacak bilgi ve belgeler adli ve idari makamlar nezdinde resmi belge olarak geçerlidir.' şeklindeki düzenleme karşısında sanığın bir başkasına ait şifreyi kullanarak çalışmayan kişilerin çalışmaya başladıkları yönünde e-bildirge hazırlaması şeklindeki eyleminin resmi evrakta sahtecilik suçunu oluşturup oluşturmayacağı tartışılmadan yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık müdafii ile katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK'nun 321. maddesi gereğince bozulmasına" karar verilmiştir.
+Bozmaya uyularak yapılan yargılama sonucunda Gaziantep 8. Asliye Ceza Mahkemesince 30.10.2014 gün ve 71-519 sayı ile; sanığın resmi belgede sahtecilik suçundan mahkûmiyetine karar verilmiştir.
+Bu hükmün de sanık müdafii ve katılan vekili tarafından temyiz edilmesi üzerine Yargıtay Cumhuriyet Başsavcılığının 11.07.2016 tarihli tebliğnamesiyle dosyanın gönderildiği Yargıtay 8. Ceza Dairesince 05.12.2016 gün ve 9154-11085 sayı ile;
+"2797 sayılı Yargıtay Kanunu'nun 6545 sayılı Kanun'la değişik 14. ve eklenen geçici 13. maddeleri uyarınca; mahkumiyet kararındaki nitelendirmeye, tebliğname tarihi ve temyizin kapsamına göre, Yargıtay Birinci Başkanlık Kurulu'nun 26.02.2016 günlü Resmi Gazete'de yayımlanan 12.02.2016 gün ve 2016/1 sayılı kararının Ceza Daireleri İşbölümüne ilişkin ortak hükümlerin 7. fıkrası uyarınca, temyiz inceleme görevi Yargıtay Yüksek 21. Ceza Dairesine ait olmakla Dairemizin görevsizliğine..."
+Dosyanın gönderildiği Yargıtay 21. Ceza Dairesince de 02.03.2017 gün ve 11091-1094 sayı ile;
+“22.01.2015 tarih 29244 sayılı Resmi Gazete'de yayımlanarak 02.02.2015 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulu'nun işbölümüne ilişkin 19.01.2015 tarih ve 8 sayılı kararının Yargıtay Ceza Daireleri İş Bölümünü düzenleyen A-Ortak hükümler kısmının 5. bendindeki 'Ceza daireleri yürürlük tarihinden önce kendisine gelip bozma veya başka nedenlerle daire dışına gönderdiği işlerden kendisine geri gelenlere bakar' şeklindeki düzenlemeye ve bu konuda istikrar kazanmış Ceza Daireleri Başkanlar Kurulu kararlarına, davaya daha önce Yüksek 8. Ceza Dairesince bakılarak 12.12.2013 gün ve 2012/31922 Esas, 2013/29069 sayılı bozma kararının verilmesine göre, temyiz inceleme görevinin Yüksek 8. Ceza Dairesine ait olduğu...”
+Gerekçesiyle karşılıklı görevsizlik kararları verilmiştir.
+Oluşan olumsuz görev uyuşmazlığının çözülmesi için Yargıtay Birinci Başkanlığına gönderilen dosya, Ceza Daireleri Başkanlar Kurulunca değerlendirilmiş ve açıklanan gerekçe ile karara bağlanmıştır.
+TÜRK MİLLETİ ADINA
+CEZA DAİRELERİ BAŞKANLAR KURULU KARARI
+Yargıtay 8 ve 21. Ceza Daireleri arasında oluşan ve çözülmesi gereken uyuşmazlık; temyiz incelemesinin hangi Özel Dairece yapılması gerektiğinin belirlenmesine ilişkindir.
+2797 sayılı Yargıtay Kanununun 6572 sayılı Kanunla değişik 14. maddesi gereğince hazırlanıp, 26.02.2016 tarih ve 29636 sayılı Resmi Gazetede yayımlanarak 01.03.2016 günü yürürlüğe giren ve tebliğname tarihi itibarıyla uygulanması gereken 12.02.2016 gün ve 2016/1 sayılı iş bölümünün; "Yargıtay Ceza Daireleri İşbölümü Ortak Hükümler" kısmının ikinci maddesinde; "Bu işbölümündeki düzenlemeler yürürlüğe girdiği tarih dahil olmak üzere tebliğnamesi bu tarihten sonra tanzim olunan işler için geçerli olup, temyiz incelemesi bu iş bölümüne göre görevli bulunan ceza dairesi tarafından yapılır"
+Dördüncü maddesinde;
+"Ceza daireleri yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır. İşin birden fazla dairece temyiz incelemesinin yapıldığı hallerde ise temyiz incelemesi işi daire dışına gönderen dairece yapılır.
+Daha önce başka dairelerde görülmekte olup da dairesi değiştirilen dava dosyaları mevcut halleriyle ilgili daireye/dairelere gönderilir. Bu işbölümünün yürürlüğe girmesinden önce Yargıtay incelemesinden geçmiş ya da geri çevirme kararına konu olmuş bulunan dosyaların tekrar Yargıtay'a gelmesi halinde ya da olağanüstü yasayollarından kaynaklanan taleplerde inceleme bu işbölümüne göre görevli daire/daireler tarafından yapılır" hükmü getirilmiştir.
+2016/1 sayılı iş bölümüne göre bir dairenin bozma ya da her ne suretle olursa olsun daire dışına gönderdiği ve kendi görev alanına girmeyen bir suça yeniden bakma zorunluluğu, bu suçun dairenin temyiz inceleme görevine giren bir suç ile birlikte geri gelmesi durumunda söz konusu olacaktır.
+İncelemeye konu dosyada, yerel mahkemece kurulan ilk hükmün, Yargıtay 8. Ceza Dairesince 12.12.2013 gün ve 31922-29069 sayı ile bozulmasına karar verilmiş ise de, temyize konu olan resmi belgede sahtecilik suçundan kurulan hükmü temyizen inceleme görevi, tebliğnamenin düzenlendiği 01.03.2016 tarihi itibarıyla yürürlükte bulunan 12.02.2016 gün ve 2016/1 sayılı işbölümü uyarınca Yargıtay 21. Ceza Dairesince yapılması gerekmektedir. Ancak 23.07.2016 gün ve 29779-2 mükerrer sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6723 sayılı Kanunla 2797 sayılı Yargıtay Kanununa eklenen geçici 15. maddenin 12. fıkrasına dayanılarak, 30.12.2016 gün ve 29934 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren Yargıtay Birinci Başkanlık Kurulunun 22.12.2016 gün ve 398 sayılı Kararı ile Yargıtay 21. Ceza Dairesinin 13.04.2017 tarihinden itibaren geçerli olmak üzere kapatılmasına ve anılan kararın 4. maddesi gereğince kapatılan Yargıtay 21. Ceza Dairesine ait tüm işlerin söz konusu tarih itibarıyla Yargıtay 11. Ceza Dairesine devrine karar verilmiştir.
+Yargıtay Ceza Daireleri Başkanlar Kurulunca 23.11.2006 gün ve 6-6 ile 03.03.2005 gün ve 1-1 sayılı kararlarında da vurgulandığı üzere dosyanın görevsizlik kararlarını veren Ceza Dairelerinden başka bir Ceza Dairesine gönderilmesi de mümkündür.
+Bu itibarla temyiz incelemesinin Yargıtay 11. Ceza Dairesi tarafından yapılması gerektiğinden, dosyanın anılan Daireye gönderilmesine karar verilmelidir.
+SONUÇ:
+Açıklanan nedenlerle;
+1-Yargıtay 21. Ceza Dairesinin 02.03.2017 gün ve 11091-1094 sayılı görevsizlik kararının KALDIRILMASINA,
+2-Dosyanın Yargıtay 11. Ceza Dairesine GÖNDERİLMESİNE, 19.04.2017 tarihinde oybirliğiyle karar verildi.
