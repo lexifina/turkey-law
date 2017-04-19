@@ -1,0 +1,20 @@
+5. Hukuk Dairesi 2017/12052 E. , 2017/11145 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ile kamulaştırılan taşınmazın idare adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş, davalı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 13/04/2017 günü temyiz eden davalı vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davacı idare vekilinin yokluğunda duruşmaya başlanarak davalı vekilinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dava, 4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ile kamulaştırılan taşınmazın idare adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemeleri yaptırılmıştır. Taşınmaz üzerindeki yapılara resmi birim fiyatları esas alınıp yıpranma payı düşülerek değer biçilmesi doğru olduğu gibi, üzerinde bulunan ağaç ve fidanlara maktuen değer biçilmesi de yöntem itibariyle doğrudur. Ancak;
+1)4650 sayılı Kanunla değişik 2942 sayılı Kanunun 10. maddesi gereğince açılan tespit ve tescil davalarında değerlendirmenin; aynı Kanunun 15/son maddesi uyarınca dava tarihi itibariyle yapılması gerekir.
+Belirtilen nedenle; dava konusu taşınmaza ve üzerinde bulunan ağaç ve fidanlara dava tarihi olan 2015 yılı verileri esas alınmak suretiyle değer biçilmesi gerekirken, bu husus gözetilmeden 2014 yılı resmi verilerine göre değer biçen bilirkişi raporu doğrultusunda hüküm kurulması,
+2)Taşınmazın bulunduğu yörede yaygın olarak uygulanan münavebe sistemi İlçe Gıda, Tarım ve Hayvancılık Müdürlüğünden sorulup, aynı bölgeden Dairemize intikal eden dava dosyalarında sulu tarım arazisi niteliğindeki taşınmazlar için pamuk, buğday ve mısır münavebesi uygulandığı da gözetilerek, tespit edilecek münavebe sistemine göre taşınmaza değer biçilmesi gerekirken, yazılı şekilde sadece domates ürünü nazara alınmak suretiyle bedel belirlenmesi,
+3)Dava konusu taşınmazın sulu tarım arazisi niteliğinde olduğu dikkate alınarak kapitalizasyon faiz oranının % 4 oranında kabulü ile buna göre hesaplama yapılması gerekirken, % 5 oranında alınmak suretiyle eksik bedel tespiti,
+4)Dava konusu taşınmazın konumu ve bilirkişi kurulu raporunda belirtilen özellikleri dikkate alınarak, tespit edilen metrekare birim fiyatına ilave edilecek objektif değer artırıcı unsurun % 200 oranında olacağı gözetilmeden, daha düşük objektif değer artış oranı kabul eden bilirkişi raporuna göre az bedele hükmedilmesi,
+5)Mahallinde yapılan keşifte ve fen bilirkişi raporunda taşınmaz üzerinde 25 tonluk su deposu vasfında yapı olduğu tespit edildiği halde, gerekçesi açıklanmadan bu yapı bedelinin hesaplamada dikkate alınmaması,
+6)Dava konusu taşınmazın tapu kaydında bulunan ipotek şerhinin hükmedilen bedele yansıtılmasına karar verilmesi ile yetinilmesi gerekirken, ipotek bedelinin tespit edilen kamulaştırma bedelinden mahsup edilmesi suretiyle kamulaştırma bedelinin eksik belirlenmesi,
+7)Tespit edilen bedele dava tarihinden itibaren dört aylık sürenin dolduğu tarihi takip eden 25.07.2015 tarihinden karar tarihine kadar yasal faiz uygulanmasına karar verilmesi gerektiği halde, faiz başlangıç tarihinin hüküm fıkrasında açıkça gösterilememesi,
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K'nun 428. maddesi uyarınca BOZULMASINA, peşin alınan temyiz harçlarının istenildiğinde iadesine, temyiz eden davalı yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 1.480,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 19/04/2017 gününde oybirliğiyle karar verildi.
