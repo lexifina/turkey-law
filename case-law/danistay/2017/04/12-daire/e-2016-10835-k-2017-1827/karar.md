@@ -1,0 +1,31 @@
+Danıştay 12. Daire Başkanlığı 2016/10835 E. , 2017/1827 K.
+
+"İçtihat Metni"
+T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2016/10835
+Karar No : 2017/1827
+
+Kararın Düzeltilmesini İsteyen (Davalı) :
+Vekili : (Aynı yerde)
+Karşı Taraf (Davacı) :
+
+İstemin Özeti : Danıştay Onaltıncı Dairesince verilen 06/04/2016 tarihli ve E:2015/18456, K:2016/2431 sayılı kararın; 2577 sayılı İdari Yargılama Usulü Kanunu'nun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
+Savunmanın Özeti : Savunma verilmemiştir.
+Danıştay Tetkik Hâkimi :
+Düşüncesi : Davalı idarenin karar düzeltme isteminin kabulü ile Danıştay Onaltıncı Dairesi kararının kaldırılarak İdare mahkemesince dava konusu işlemin iptali yolunda verilen kararın bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+
+Karar veren Danıştay Onikinci Dairesince işin gereği görüşüldü:
+Dava; ... İli, ... İlçesinde veznedar olarak görev yapan davacının, 657 sayılı Devlet Memurları Kanunu'nun 125/E-(g) maddesi ve 399 sayılı KHK'nın 3771 sayılı Kanunla değişik 44. maddesi uyarınca sözleşmenin feshi cezası ile cezalandırılmasına ilişkin 04.03.2010 tarihli ve 23 sayılı Yüksek Disiplin Kurulu Kararı ile bu kararın onaylanmasına ilişkin 05.03.2010 tarihli ve 96 sayılı Yönetim Kurulu kararının iptali istemiyle açılmıştır.
+... İdare Mahkemesinin ... tarihli ve ... sayılı kararı ile, Danıştay Onikinci Dairesinin 10.06.2013 tarihli ve E:2011/4061, K:2013/5005 sayılı bozma kararına uyularak; veznedar olan davacının, dokuz yıllık Devlet memuru olduğu ve bu görevinin beş yılını koruma ve güvenlik görevlisi olarak geçirdiği, göreve başladığı 19.01.2001 tarihinden bu yana idarenin faaliyetleri ile ilgili hiçbir kurs ve eğitim görmemesi ve hiçbir tecrübesi olmamasına rağmen, müdürün isteğiyle veznedar olarak çalıştığı, bu görevi yaptığı birkaç aylık sürede müdürün bilgisi ve nezaretinde işleri yürüttüğü, soruşturma kapsamında davacının şahsı adına menfaat sağladığına dair hiçbir tespitin de bulunmadığı hususları ile zimmete yardım etmekten davacı hakkında açılan ceza davasında unsurları oluşmayan atılı suçtan beraatine karar verildiği de göz önünde bulundurulduğunda, davacıya isnad edilen fiilin memurluk sıfatı ile bağdaşmayacak nitelik ve derecede yüz kızartıcı ve utanç verici hareket olarak değerlendirilemeyeceği sonucuna varıldığından, 657 sayılı Kanun'un 125/E-(g) maddesi uyarınca sözleşmenin feshi cezası ile cezalandırılmasına ilişkin işlemlerde hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemlerin iptaline karar verilmiştir.
+Danıştay Onaltıncı Dairesinin 06/04/2016 tarihli ve E:2015/18456, K:2016/2431 sayılı kararıyla; davacı hakkında yapılan ceza yargılamasında, eyleminin görevi kötüye kullanmak suçuna karşılık geldiği ve mahkumiyetinin ertelendiği dikkate alındığında, disiplin cezasına konu olan fiilinin 657 sayılı Kanun'un 125/D-(n) maddesinde öngörülen ve kademe ilerlemesinin durdurulmasını gerektiren "verilen görev ve emirleri kasten yapmamak" disiplin suçu kapsamına girdiği, yüz kızartıcı ve utanç verici hareket olarak değerlendirilemeyeceği sonucuna varıldığından, İdare Mahkemesi kararının gerekçe değiştirerek onanmasına karar verilmiştir.
+Davalı idare tarafından, karar düzeltme isteminin kabulü ile onama kararının kaldırılarak İdare Mahkemesi kararının bozulmasına karar verilmesi istenilmektedir.
+Danıştay Dava Daireleri ile İdari veya Vergi Dava Daireleri Kurulları tarafından verilen kararların düzeltme yolu ile yeniden incelenebilmeleri 2577 sayılı İdari Yargılama Usulü Kanunu'nun 54. maddesinde yazılı sebeplerden birinin varlığı ile mümkündür
+Davalı idarenin kararın düzeltilmesi istemini içeren dilekçede ileri sürdüğü sebepler, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 54. maddesinin 1. fıkrasının (c) bendi uyarınca, Dairemiz kararının düzeltilmesini gerektirecek nitelikte bulunduğundan, kararın düzeltilmesi istemi kabul edilerek anılan kararın kaldırılmasından sonra uyuşmazlığın esası yeniden incelendi;
+Dava dosyasının incelenmesinden, ...İli, .. Müdürlüğüne bağlı ... Şubesi personeli M.P.'nin sorumluluğundaki kasada 25.04.2008 tarihinde yapılan sayımda 8.026,11.-TL kasa noksanı tespit edilmesi nedeniyle veznedar olarak görev yapan davacı ve diğer üç çalışan hakkında soruşturma açıldığı, soruşturma sonucunda düzenlenen 30.05.2008 tarihli ve 72 sayılı raporda; davacının müdürü A.T.'nin yapmış olduğu suistimalde fiili durumun gizlenmesine yardımcı olduğu iddiası sübuta erdiğinden bahisle disiplin yönünden 657 sayılı Kanun'un 125. maddesinin C fıkrasının (d), (ı) bentleri uyarınca aylıktan kesme cezası ile cezalandırılmasının teklif edilmesi üzerine, Yönetim Kurulu'nun 05.03.2010 tarihli ve 96 sayılı kararı ile kesinleşen Yüksek Disiplin Kurulu'nun 04.03.2010 tarihli ve 23 sayılı kararı ile davacının, 399 sayılı KHK'nin 44. maddesi ve eylemlerine uyan 657 sayılı Kanun'un 125. maddesinin E-(g) bendi uyarınca "sözleşme feshi" cezası ile cezalandırılmasına karar verildiği ve bu işlemlerin iptali istemiyle bakılan davanın açıldığı anlaşılmaktadır.
+Uyuşmazlıkta, davacının disiplin cezasına konu olan fiili nedeniyle yargılandığı ceza davasında, ... 1. Ağır Ceza Mahkemesinin ... tarihli ve ... sayılı kararı ile davacı hakkında zimmete yardım suçundan verilen beraat kararı, Yargıtayca bozulmuş ve bozma kararı üzerine ... 1. Ağır Ceza Mahkemesinin ... tarihli, ... sayılı kararıyla; müdürün gerek merkez şube gerekse bağlı şubeler vasıtasıyla kredi kartı borçlarını kasalarda bulunan paralardan ödediği; davacının, müdürün gişe ve kasalardan karşılıksız olarak kredi kartı ödemelerini yaptırmak suretiyle gerçekleştirdiği eylemlerine iştirak ettiği sabit görülerek, görevi kötüye kullanmak suçundan dolayı mahkumiyetine ve cezasının ertelenmesine karar verildiği görülmektedir.
+Bu durumda; davacının, yukarıda belirtilen adli yargı kararı sonucu mahkumiyetine esas olan fiilinin, görülmekte olan dava konusu uyuşmazlığın da temelini oluşturduğu anlaşıldığından, idare mahkemesince söz konusu adli yargı kararının değerlendirilmesi suretiyle yeni bir karar verilmesi gerekmektedir.
+Açıklanan nedenlerle, davalı idarenin temyiz isteminin kabulü ile Mahkeme kararının bozulmasına, yeniden bir karar verilmek üzere dosyanın İdare Mahkemesine gönderilmesine 19/04/2017 tarihinde oybirliği ile karar verildi.
