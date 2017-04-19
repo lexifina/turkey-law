@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/61 E. , 2017/3345 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1-2-a, 62/1. maddeleri gereğince mahkumiyet
+
+Antalya ( Kapatılan)1.Sulh Ceza Mahkemesinin 28/04/2014 tarih, 2013/1090 - 2014/537 sayılı direnme kararı, 6763 sayılı Kanunun 36. maddesiyle değişik CMK'nın 307. maddesinin 3. fıkrası uyarınca; Yargıtay Ceza Genel Kurulu tarafından, direnme hükmünün incelenmesi için Dairemize gönderilmekle; dosya yeniden incelenerek gereği düşünüldü:
+Dairemizin bozma kararı üzerine mahkemece bozmadan önce verilen kararda yer verilmeyen yeni gerekçeler gösterildiği ve bu itibarla mahkemenin verdiği kararın direnme kararı olmayıp bozmaya uyularak verilen bir karar olduğu anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, mahalli Cumhuriyet savcısının ve sanık müdafinin sair temyiz itirazlarının reddine, ancak;
+Sanığın üzerine atılı taksirle yaralama suçunun TCK'nın 89/5. maddesine göre soruşturulmasının ve kovuşturulmasının şikayete bağlı olduğu, kaza neticesinde yaralanan mağdurun 11.06.2010 tarihli kollukça alınan beyanında kimseden şikayetçi olmadığını belirttiği, 19.08.2010 tarihli şikayet dilekçesinde ve kovuşturma aşamasında 23.05.2011 tarihli talimat duruşmasında sanıktan şikayetçi olduğu yönünde beyanda bulunmuşsa da şikayetten vazgeçmeden sonra tekrar şikayetçi olmanın hukuki sonuç doğurmayacağı, ayrıca olayda bilinçli taksir halinin de bulunmadığı anlaşılmakla, sanık hakkındaki kamu davasının şikayet yokluğu sebebiyle düşmesine karar verilmesi gerekirken yazılı şekilde mahkumiyetine karar verilmiş olması,
+Kanuna aykırı olup, sanık müdafinin ve mahalli Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görüldüğünden sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında açılan kamu davasının, şikayet yokluğu nedeniyle TCK'nın 73. ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca DÜŞMESİNE, 19/04/2017 tarihinde oybirliğiyle karar verildi.
