@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2015/15676 E. , 2017/3455 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ile davalılar tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1)Dava konusu yerde yapılan ... kadastrosuna ilişkin tüm işe başlama bitirme sonuçlandırma, askı ilan tutanakları ile taşınmazın tamamını gösteren ... tahdit haritası örneği ile 1959 tarihli memleket haritasının dayanağı hava fotoğrafları bulundukları yerden getirtilerek dosya arasına alınması,
+2)Dava dosyasının, raporları hükme dayanak yapılan ... ve fen bilirkişilerine verilerek; kesinleşmiş ... kadastrosu, varsa aplikasyon ve 2/B madde haritaları ile tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek değişik açı ve uzaklıklarda olan, en az 4 ya da 5 ... tahdit sınır (...) noktası görülecek biçimde dava konusu taşınmazın ve komşu taşınmazların ... kadastrosu ve aplikasyon hattına göre konumu, ... kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları kadastro paftası üzerinde ayrı renkli kalemlerle çizilmek suretiyle gösterilmesinin istenilmesi ve keşif sırasında uygulandığı belirtilen 1959 tarihli memleket haritasının dayanağı hava fotoğrafının ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de hava fotoğrafı ölçeğine bilgisayar ortamında (... veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunun çevre parsellerle birlikte hava fotoğrafları üzerinde gösterilmesi, hava fotoğraflarının stereoskop aleti vasıtasıyla üç boyutlu incelemesi yapılarak, taşınmaz üzerindeki bitki örtüsünü oluşturan unsurların tek tek sayı olarak tarif edildiği, ağaçların cinsi, ortalama yaşı, kapalılık oranı, hakim ağaç türü ve kullanım şeklinin detaylı olarak incelendiği ek rapor düzenlettirilerek,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun 302/4. maddesi ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 19/04/2017 günü oybirliğiyle karar verildi.
