@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2014/34873 E. , 2017/3084 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Muhalefet
+HÜKÜM : Hükümlülük, Müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Hükümden önce 01.03.2008 tarihinde yürürlüğe giren 5739 sayılı Yasa'nın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6 madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasa'nın 106. maddesinin 4. ve 9. fıkralarının yeniden düzenlenip, 10.fıkrasının da yürürlükten kaldırılması karşısında, hükümde infaz yetkisini kısıtlayacak şekilde 5237 sayılı yasanın 52/6. madde ve fıkrası uyarınca hükmün kesinleşmesinden sonra Cumhuriyet Savcılığınca yapılan tebligata rağmen 30 gün içinde seçenek yaptırımın gereklerine başlanmaması veya başlanıp da devam edilmemesi halinde, mahkememizce kısa süreli hapis cezasının tamamen infaz edileceğinin sanığa ihtarına karar verilmesi,
+2-Dava konusu eşyanın 5607 sayılı Yasa'nın 13. maddesi yollamasıyla 5237 sayılı TCK.'nun 54. maddesi uyarınca müsaderesine karar verilmesi gerektiği gözetilmeden doğrudan 5237 sayılı TCK.'nun 54. maddesi gereğince müsaderesine karar verilmesi,
+3- 24.11.2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK.nın 53.maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322.maddesi uyarınca;
+1- Sanık hakkındaki hükmün 4.fıkrasının 3.bendinde yer alan "5237 sayılı yasanın 52/6. madde ve fıkrası uyarınca hükmün kesinleşmesinden sonra Cumhuriyet Savcılığınca yapılan tebligata rağmen 30 gün içinde seçenek yaptırımın gereklerine başlanmaması veya başlanıp da devam edilmemesi halinde, mahkememizce kısa süreli hapis cezasının tamamen infaz edileceğinin sanığa ihtarına," cümlesinin çıkarılması,
+2- Müsadereye ilişkin fıkradaki "6604 paket kaçak sigaranın" ibaresinden sonra gelmek üzere "5607 sayılı Yasa'nın 13. maddesi yollamasıyla" ibaresinin eklenmesi,
+3-Hükümden TCK.nın 53.maddesinin uygulanmasına ilişkin bölümün çıkarılması, yerine “24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E. , 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK’nın 53/1...3 madde fıkralarının tatbikine,” ifadesinin eklenmesi ve diğer kısımlarının aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 19.04.2017 tarihinde oybirliğiyle karar verildi.
