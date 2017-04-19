@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2017/761 E. , 2017/3272 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Beraat
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılama sonunda, yüklenen suç açısından sanığın taksirinin bulunmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, kusura ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 19.04.2017 tarihinde oybirliğiyle karar verildi.
