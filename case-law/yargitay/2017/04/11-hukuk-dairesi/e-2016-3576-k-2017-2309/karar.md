@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2016/3576 E. , 2017/2309 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... 3.FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 3.Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 08/07/2014 gün ve 2012/248-2014/183 sayılı kararı bozan Daire’nin 01/12/2015 gün ve 2014/18617-2015/12807 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili ile davalı arasında 01.07.2010 tarihli menejerlik sözleşmesinin imzalandığını, davacının brüt kazancının % 15'inin menejere ödeneceğini, sözleşme devam ederken “... ... ... Ne” isimli dizi için yapımcı ile anlaşıldığını, birinci sezon için bölüm başına net ücretin 10.000 TL olarak belirlendiğini, ikinci sezonda ücretin %15 oranında artırılacağını, davalının komisyon alacağının yapımcı tarafından karşılanacağını, yapımcının ödemeleri menejere yapacağını, menejerlik sözleşmesinin karşılıklı olarak 29.05.2012 tarihinde feshedildiğini, fesih ve ibraname isimli belgenin talep edilen oyunculuk bedeli ile ilgisinin bulunmadığını, yapımcı firmanın ödemelerinin davalı uhdesinde kalmasına izin verilmediğini, davalının dizinin son 6 bölümüne ilişkin olarak ödeme yapmadığını, yapılan icra takibine haksız olarak itiraz ettiğini, ileri sürerek, itirazın iptalini, icra inkar tazminatının tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, davanın kısmen kabulüne, itirazın 75.900 TL üzerinden iptaline, icra inkar tazminatının tahsiline dair verilen kararın davalı vekilince temyizi üzerine karar Dairemizce bozulmuştur.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 4,60 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 275,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 20.04.2017 tarihinde oybirliğiyle karar verildi.
