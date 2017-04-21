@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/8025 E. , 2017/2641 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 238 ada 1506 parsel sayılı 146,25 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı şerhi yazılarak, edinme sebebinde Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek beyanlar hanesinde kullanıcısının gösterilmediği belirtilip Hazine adına tespit edilmiştir. Davacı Hazine tarafından davalı aleyhine Asliye Hukuk Mahkemesinde açılan el atmanın önlenmesi ve tescil davası, davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Mahkemece yapılan yargılama sonunda dava konusu "238 ada 1506 parsel sayılı taşınmazın kullanıcısının davalı ... olduğu şeklinde tapunun beyanlar hanesine şerh vermek suretiyle taşınmazın tespit gibi Hazine adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 21.04.2017 gününde oybirliği ile karar verildi.
