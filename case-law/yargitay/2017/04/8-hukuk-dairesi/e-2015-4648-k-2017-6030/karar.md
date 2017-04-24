@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2015/4648 E. , 2017/6030 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Borçlu vekili, haczedilen taşınmaz ile ilgili olarak İİK'nun 82/12. maddesi kapsamında meskeniyet şikayetinde bulunmuş, haczin kaldırılmasını istemiştir. Mahkemece şikayetin kabulüne karar verilmiş, hüküm alacaklı vekili tarafından temyiz edilmiştir.
+İİK'nun 82/12. maddesi gereğince, borçlunun "haline münasip" evi haczedilemez. Bir meskenin borçlunun haline uygun olup olmadığı adı geçenin haciz anındaki sosyal durumuna ve borçlu ile ailesinin ihtiyaçlarına göre belirlenir. Buradaki "aile" terimi, borçlu ile birlikte aynı çatı altında yaşayan, bakmakla yükümlü olduğu kişileri kapsar. icra mahkemesince borçlunun sözü edilenlerle birlikte barınması için zorunlu olan haline münasip meskeni temin etmesi için gerekli bedel bilirkişilere tespit ettirildikten sonra, haczedilen yerin kıymeti bundan fazla ise satılmasına karar verilmeli ve satış bedelinden yukarıda nitelikleri belirlenen mesken için gerekli olan miktar borçluya verilmeli, kalanı icra dosyasında bırakılmalıdır. Bu kıstasları aşan nitelik ve evsaftaki yerlerle, makul ölçüleri geçen oda ve salonu kapsayan ve ikamet için zorunlu öğeleri içeren bir meskenin dışındaki yerler, maddede öngörülen amaca aykırıdır. Değerlendirme yapılırken en mütevazi semtlerdeki mesken fiyatları esas alınmalıdır.
+Somut olayda, hükme esas alınan bilirkişi raporunda borçlunun daha mütevazi semtte haline münasip evin değeri belirlenmediği gibi taşınmazın tespit edilen özelliklerine göre belirlenen değer de denetime elverişli değildir.
+Bu durumda, Mahkemece, icra hukukunda asıl olanın alacaklıyı alacağına kavuşturmak olduğu da gözönünde bulundurularak, yeni bilirkişi heyetinden yerin değerinin belirlenen özelliklerine göre yeniden tespitiyle, borçlunun hacizli taşınmazın bulunduğu mahale göre daha mütevazi bir yerde, haline münasip evi alabileceği değerin usulünce tespitinden sonra, bu değerin haline münasip ev değerinden az olması halinde haczin kaldırılmasına, fazla olması halinde ise, borçlunun haline münasip ev alması için gerekli bedelin kendisine ödenmesine, kalan miktardan borcun karşılanmasına, satışın borçlunun haline münasip ev alabileceği miktardan az olmamak üzere yapılmasına karar verilmesi gerekirken, eksik inceleme ve yetersiz rapora dayalı olarak yazılı şekilde hüküm kurulması isabetsizdir.
+SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile Mahkeme hükmünün yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca BOZULMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, istek halinde peşin harcın temyiz edene iadesine,
+24/04/2017 tarihinde oybirliğiyle karar verildi.
