@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2014/22287 E. , 2017/9817 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : 1-Nitelikli dolandırıcılık suçundan; TCK 158/1-d, 52, 53 maddeleri gereği mahkumiyet
+2-Özel belgede sahtecilik suçundan; TCK 207/1 53 maddeleri gereği mahkumiyet
+
+Nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılan ...'a ait nüfus cüzdanı üzerine kendi fotoğrafını yapıştırmak suretiyle, .... Müdürlüğü'ne müracaat ederek .... sayılı sabit hat numarasını aldığı, bu hatla ilgili borcun ödenmemesi üzerine katılan ... hakkında icra takibi başlatıldığı, sanığın bu şekilde özel belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işlediği iddia olunan olayda;
+1-Nitelikli dolandırıcılık suçundan verilen mahkumiyet hükmüne karşı sanık tarafından yapılan temyiz başvurusunun incelenmesinde:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın mahkumiyet hükmünün usul ve yasaya aykırı olduğuna dair yerinde görülmeyen temyiz itirazlarının reddiyle mahkumiyet hükmünün ONANMASINA,
+2-Özel belgede sahtecilik suçundan verilen mahkumiyet hükmüne karşı sanık tarafından yapılan temyiz başvurularının incelenmesinde;
+.... A.Ş'ye karşı özel belgede sahtecilik suçundan verilen mahkumiyet hükmüne yönelik yapılan incelemede, hükümden sonra 19.02.2014 tarih ve 28918 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 6518 sayılı Kanunun 104 ve 105. maddeleri ile değişik 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 4. fıkrasındaki "Kişinin bilgisi ve rızası dışında işletmeci veya adına iş yapan temsilcisi tarafından abonelik tesisi, işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz ve yaptırılamaz, bu amaçla gerçeğe aykırı evrak düzenlenemez, evrakta değişiklik yapılamaz ve bunlar kullanılamaz" ve 5. fıkrasındaki "Gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükmü karşısında; özel hüküm niteliğinde bulunan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki düzenleme gözetilip sonucuna göre sanığın hukuki durumunun tayin ve takdirinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, aynı Kanun' nun 326/son maddesi uyarınca ceza miktarı bakımından sanığın kazanılmış haklarının saklı tutulmasına 24/04/2017 tarihinde oybirliğiyle karar verildi.
