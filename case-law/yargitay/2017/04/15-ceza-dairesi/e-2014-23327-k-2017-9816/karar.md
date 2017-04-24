@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/23327 E. , 2017/9816 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK 155/2, 62, 50/1-a, 52 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+... Ceza Daireleri Başkanlar Kurulunun 19/01/2015 tarih ve 2015/8 sayılı kararının ... Ceza Daireleri İşbölümünü düzenleyen II numaralı bölümün ortak hükümler başlığının 3. bendinde, "daireler arasındaki işbölümünün belirlenmesinde, 28/06/2014 tarihinden önce düzenlenen tebliğnameler bakımından iddianame veya iddianame yerine geçen belgedeki nitelendirmeye göre görevli daire belirlenir. Bu tarihten sonra düzenlenen tebliğnameler bakımından ise mahkumiyet kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda da iddianame veya iddianame yerine geçen belgedeki nitelendirme esas alınır.” hükmüne yer verilmiştir.
+İncelenen dosya içeriğine göre; her ne kadar sanık hakkında TCK'nın 155/2 maddesi gereği "hizmet nedeniyle güveni kötüye kullanma" suçundan cezalandırılması talebi ile kamu davası açılmış olsa da, tebliğnamenin 18/11/2012 tarihinde düzenlenmiş olması ve 28/06/2014 tarihinden önce düzenlenen tebliğnameler bakımından da iddianame veya iddianame yerine geçen belgedeki nitelendirmeye göre görevli daire belirleneceği ayrıca iddianamedeki anlatım ile sevk maddesinin uyumsuz olması durumunda anlatıma itibar edilmesi gerektiği hususları birlikte değerlendirildiğinde, iddanamedeki anlatımın sanığın şikayetçinin çekmecesinden dosyaları aldığı ve TCK 142. maddesinde yer alan "hırsızlık" suçunun unsurlarını oluşturduğu anlaşıldığından,
+İddianamedeki anlatım ve nitelendirme, temyiz kapması ve ... Kanunu'nun Değişik 14. maddesi gereğince temyiz incelemesi Yüksek (13.) Ceza Dairesi'nin görevi dahilinde olduğundan dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye TEVDİİNE, 24/04/2017 tarihinde oybirliği ile karar verildi.
