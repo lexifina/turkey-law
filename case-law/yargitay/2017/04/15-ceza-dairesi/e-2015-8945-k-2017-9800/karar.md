@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/8945 E. , 2017/9800 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 52, 63 maddeleri gereği mahkumiyet
+
+Hükümlü hakkında dolandırıcılık suçundan verilen mahkumiyet hükmünün 5237 sayılı TCK'nın yürürlüğe girmesi üzerine yapılan uyarlama sonucu verilen hüküm, hükümlü müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+1-... Ceza Genel Kurulu'nun 27/12/2005 tarih ve 162/173 sayılı kararında açıklandığı üzere, lehe olan yasanın belirlenmesi herhangi bir inceleme ve araştırma yapılmasını, takdir hakkının kullanılmasını gerektiriyorsa veya cezanın kişiselleştirilmesine ilişkin hükümlerin uygulanması olanağı sonraki yasa ile doğmuşsa, hükümde değişiklik yargılamasının duruşmalı yapılması zorunludur. Evrak üzerinde inceleme yapılabilmesi ise ancak belirtilen haller dışında söz konusu olabilecektir. Hükümlü hakkında lehe olan yasanın saptanabilmesi için takdir hakkının kullanılması gerekeceğinden duruşma açılıp, lehe olan hükmün önceki ve sonraki kanunların bütün hükümlerinin olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle belirlenmesi, her iki kanunla ilgili uygulamanın denetime olanak verecek şekilde kararda gösterilmesi ve tüm bunların gerekçeleri de açıklanmak suretiyle hüküm kurulması gerekirken evrak üzerinde yazılı şekilde hüküm kurulması,
+2-Uyarlama davalarında yeni hükmün kesinleşmesi üzerine önceki kararın infaza esas alınacak hüküm bölümü ortadan kalkıp geçerliliği sona ereceği için, önceki hükümdeki yargılama giderleri ile ilgili olarak infazda doğabilecek kuşku ve duraksamaları gidermek üzere uyarlama kararında da aynen gösterilmesi gerektiği gözetilmeden, yazılı şekilde yargılama gideriyle ilgili bir karar verilmemesi,
+Bozmayı gerektirmiş, hükümlü müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 24/04/2017 tarihinde oybirliği ile karar verildi.
