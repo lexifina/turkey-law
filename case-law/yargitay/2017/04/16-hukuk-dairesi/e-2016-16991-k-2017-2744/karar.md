@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/16991 E. , 2017/2744 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı Hazine tarafından açılan davanın kısmen kabulüne karar verilmesi sureti ile tespit maliki olan davalılar aleyhine durum oluşmuş olup aleyhlerine olan kararın kendilerine ya da mirasçılarına tebliğ edilmesi zorunludur. Bu kapsamda Dairemizin 21.11.2013, 11.06.2015 ve 24.03.2016 tarihli geri çevirme kararları ile dosyadaki tebligata ilişkin eksikler tespit edilmiş ve dosya eksiklerin yerine getirilmesi için geri çevrilmiş olmasına rağmen mahkemece geri çevirme kararının gerekleri yerine tam olarak getirilmemiştir.
+Hal böyle olunca, Hazine tarafından açılan davada davalı olan tespit maliki ...’ün mirasçısı ...'ın mirasçılarından ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ...'na; ...’ün mirasçısı ...'ın mirasçılarından ..., ..., ...'a; ...’ün mirasçısı ...'nin mirasçılarından ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ...'a; ...’ün mirasçısı ... mirasçılarından ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ...'ye tebliğine ilişkin bir belge veya bilgi bulunmaması nedeniyle karar adı geçenlere tebliğ edilmiş ise tebliğ belgesinin eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemiş ise, kararın adı geçenlere 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi; bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 24.04.2017 gününde oybirliğiyle karar verildi.
