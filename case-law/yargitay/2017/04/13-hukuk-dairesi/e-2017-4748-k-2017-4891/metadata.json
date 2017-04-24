@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "13. Hukuk Dairesi",
+  "chamber_as_listed": "13. Hukuk Dairesi",
+  "esas_no": "2017/4748",
+  "karar_no": "2017/4891",
+  "decision_date": "2017-04-24",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=326481500",
+  "source_id": "326481500",
+  "source_sha256": "0e2e06fdfcfe7c85eb73f423d5ffa439bf644d51dcfb53e3c629db1b4e1e9ce1",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:326481500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
