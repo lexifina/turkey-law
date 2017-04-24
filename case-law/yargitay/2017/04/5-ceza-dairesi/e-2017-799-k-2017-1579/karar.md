@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/799 E. , 2017/1579 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanıklar ...,... ve ... hakkında yapılan yargılama sırasında; ... 1. Ağır Ceza Mahkemesiyle Niğde Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Niğde Ağır Ceza Mahkemesinin 22/09/2016 gün ve 2016/451 E. 2016/448 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/04/2017 tarihinde oybirliğiyle karar verildi.
