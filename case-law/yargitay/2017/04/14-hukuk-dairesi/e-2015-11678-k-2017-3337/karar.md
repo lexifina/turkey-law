@@ -1,0 +1,33 @@
+14. Hukuk Dairesi 2015/11678 E. , 2017/3337 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 04.02.2014 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 29.04.2015 günlü hükmün Yargıtayca incelenmesi davalılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava ortaklığın giderilmesi isteğine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiştir.
+Bilindiği ve 7201 sayılı Tebligat Kanununda düzenlendiği üzere;
+1- "Bilinen Adreste Tebligat" kenar başlıklı 10. maddesinin birinci ve ikinci fıkralarında, "Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır.
+Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.",
+2-”Yabancı memlekette tebligat usulü” kenar başlıklı 25. maddesinde , “Yabancı memlekette tebliğ o memleketin salahiyetli makamı vasıtasiyle yapılır. Bunun için anlaşma veya o memleket kanunları müsait ise, o yerdeki Türkiye siyasi memuru veya konsolosu tebligat yapılmasını salahiyetli makamdan ister.
+Yabancı memleketlerde bulunan kimselere tebliğ olunacak evrak, tebligatı çıkaran merciin bağlı bulunduğu vekalet vasıtasiyle Dışişleri Bakanlığıne, oradan damemuriyet havzası nazarı itibara alınarak ilgili Türkiye Elçiliğine veya Konsolosluğuna gönderilir.
+Şu kadar ki, Dışişleri Bakanlığının aracılığına lüzum görülmeyen hallerde tebligat evrakı, ilgili Bakanlıkça doğrudan doğruya o yerdeki Türkiye Büyükelçiliğine veya Başkonsolosluğuna gönderilebilir.
+3-“Siyasî temsilcilik aracılığıyla yabancı ülkedeki Türk vatandaşlarına tebligat” kenar başlıklı 25/a maddesinde, “Yabancı ülkede kendisine tebliğ yapılacak kimse Türk vatandaşı olduğu takdirde tebliğ o yerdeki Türkiye Büyükelçiliği veya Konsolosluğu aracılığıyla da yapılabilir.
+Bu hâlde bildirimi Türkiye Büyükelçiliği veya Konsolosluğu veya bunların görevlendireceği bir memur yapar.
+Tebliğin konusu ile hangi merci tarafından çıkarıldığı bilgilerinin yer aldığı ve otuz gün içinde başvurulmadığı takdirde tebliğin yapılmış sayılacağı ihtarını içeren bildirim, muhataba o ülkenin mevzuatının izin verdiği yöntemle gönderilir.
+Bildirimin o ülkenin mevzuatına göre muhataba tebliğ edildiği belgelendirildiğinde, tebliğ tarihinden itibaren otuz gün içinde Türkiye Büyükelçiliği veya Konsolosluğuna başvurulmadığı takdirde tebligat otuzuncu günün bitiminde yapılmış sayılır. Muhatap Türkiye Büyükelçiliği veya Konsolosluğuna başvurduğu takdirde tebliğ evrakını almaktan kaçınırsa bu hususta düzenlenecek tutanak tarihinde tebliğ yapılmış sayılır. Evrak bekletilmeksizin merciine iade edilir.
+Bu maddeye göre kazaî merciler tarafından çıkarılacak tebligatta, tebliğ evrakı doğrudan o yerdeki Türkiye Büyükelçiliği veya Konsolosluğuna gönderilebilir.
+Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin;
+1-"Bilinen adreste tebligat" kenar başlıklı 16. maddesinde;
+"Tebligat, öncelikle tebliğ yapılacak şahsın bilinen en son adresinde yapılır. Bilinen en son adresin tespitinde, tebliğ isteyenin beyanı, muhatabın veya diğer ilgililerin bildirimleri ya da mevcut belgeler esas alınır.
+2-“Yabancı ülkelerde Türk vatandaşına yapılacak tebligat” kenar başlıklı 43. Maddesinde; “Yabancı ülkede kendisine tebligat yapılacak kişi, Türk vatandaşı olduğu takdirde tebligat, o yerdeki Türkiye siyasi memuru veya konsolosu vasıtasıyla da yapılabilir.
+Bu halde tebligatı Türkiye siyasi memuru veya konsolosu ya da bunların görevlendirecekleri bir memuru yapar. Tebliğin konusu ile hangi merci tarafından çıkarıldığı bilgilerinin yer aldığı ve otuz gün içinde başvurulmadığı takdirde tebliğin yapılmış sayılacağı ihtarını içeren bildirim, muhataba o ülkenin mevzuatının izin verdiği yöntemle gönderilir. Bildirimin o ülkenin mevzuatına göre muhataba tebliğ edildiği belgelendirildiğinde, tebliğ tarihinden itibaren otuz gün içinde Türkiye Büyükelçiliği veya Konsolosluğuna başvurulmadığı takdirde tebligat otuzuncu günün bitiminde yapılmış sayılır. Muhatap Türkiye Büyükelçiliği veya Konsolosluğuna başvurduğu takdirde tebliğ evrakını almaktan kaçınırsa, bu hususta düzenlenecek tutanak tarihinde tebliğ yapılmış sayılır. Evrak bekletilmeksizin merciine iade edilir.
+Tebligat, ek-1’de yer alan (4) numaralı örneğe göre düzenlenecek bir mazbata ile belgelendirilir. Tebellüğden kaçınma halinde bu husus mazbataya yazılarak tebliğ yapan tarafından imzalanır. Bu maddeye göre kazaî merciler tarafından çıkarılacak tebligatta, tebliğ evrakı doğrudan o yerdeki Türkiye Büyükelçiliği veya Konsolosluğuna gönderilebilir. Türkiye Büyükelçiliği veya Konsolosluğu tarafından tebliğ işleminin gerçekleştirilmesinden sonra evrak doğrudan ilgili kazaî mercie gönderilir.
+Tebligatı çıkaran kazaî merci bu madde hükmüne ya da 38 inci maddeye göre tebliğ yapma hususunda takdir hakkına sahiptir."Hükümlerine yer verilmiştir.
+Somut olaya gelince; dahili davalı ...’ın bilinen en son adres kayıt sistemindeki adresi, “.....” olmasına rağmen, dava dilekçesi "... Mah. ...Sok. ...Sitesi ..." adresine (dahili davalının babası ...’a ait olduğu bildirilen adrese) Tebligat Kanunu'nun 17. maddesine göre tebliğ edilmiş, sonrasında gerekçeli karar da yine bu adres baz alınarak Tebligat Kanunu'nun 17. maddesine göre tebliğ edilmiştir.
+Dahili davalı ...’a yukarıda belirtilen usul ve esaslara aykırı olarak ve TK'nın 10/1. ve 25 maddeleri gözardı edilmek suretiyle yukarıda belirtilen şekilde tebligat yapılmasının usulsüz olduğu açıktır.
+Taraflara usulüne uygun olarak dava dilekçesi ve duruşma günü tebliğ edilmeden dolayısı ile taraf teşkili sağlanmadan yargılama yapılıp karar verilemez.
+Hal böyle olunca; ...'a dava dilekçesinin 7201 sayılı Tebligat Kanunu ve Tebligat Kanunun Uygulanmasına Dair Yönetmelik hükümlerine göre tebliğ edilerek taraf teşkilinin sağlanması, daha sonra işin esasına yönelik bir karar verilmesi gerekirken bu hususlar gözardı edilerek davanın kabulüne karar verilmesi doğru değildir.
+Davalılar vekilinin temyiz itirazları değinilen yön itibariyle yerindedir. Kabulü ile, yukarıda açıklanan nedenler ile hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere,
+24.04.2017 tarihinde oybirliği ile karar verildi.
