@@ -1,0 +1,9 @@
+20. Hukuk Dairesi 2017/780 E. , 2017/3493 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan yargılaması sonunda kurulan 02/07/2015 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davalı ... vekili Av. ... tarafından istenilmekle, tayin olunan 18/04/2017 günü için yapılan tebligat üzerine gelen olmadı, açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra duruşmanın bittiği bildirildi. İş karara bırakıldı. Daha sonra dosya içindeki tüm belgeler incelenip, gereği düşünüldü:
+K A R A R
+
+6100 sayılı Hukuk Muhakemeleri Kanununun 297/2. (1086 sayılı HUMK 388 ve 389. maddeleri) fıkrası "hükmün sonuç kısmında gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir." hükmünü içermekte olup, mahkeme kararının hüküm kısmında, 24/03/2015 tarihli bilirkişi raporundaki gibi projeye uygun olarak eski hale getirilmesine ve davalıların buraya yapmış oldukları müdahalenin menine ve eski hale getirilmesi için davalılara 20 günlük süre verilmesine karar verilmiş ise de; bu Kanun hükmü gözardı edilerek, dava konusu edilen ve mahkemenin kararına dayanak yapılan bilirkişi raporunda saptanıp müdahalenin men'ine ve eski hale getirilmesine karar verilen hususların neler olduğu anılan Kanun kuralı uyarınca kararın hüküm sonucu kısmında birer birer şüphe ve tereddüt uyandırmayacak şekilde açıkça yazılması gerekirken, infazda duraksamaya sebep olacak biçimde yazılı şekilde karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün BOZULMASINA, temyiz harcının istek halinde iadesine, 24.04.2017 gününde oybirliğiyle karar verildi.
