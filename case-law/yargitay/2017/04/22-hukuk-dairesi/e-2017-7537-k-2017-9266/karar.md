@@ -1,0 +1,21 @@
+22. Hukuk Dairesi 2017/7537 E. , 2017/9266 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, davacının, davalıya ait işyerinde 06.12.2005-01.05.2013 tarihleri arasında apartman görevlisi olarak çalıştığını, işverence iş sözleşmesinin sözlü olarak haksız nedenle feshedildiğini ileri sürerek, kıdem ve ihbar tazminatı ile fazla çalışma ücreti ve yıllık izin ücreti alacaklarının davalıdan tahsilini istemiştir.
+Davalı vekili, davacının apartmanda kiracı olarak oturduğunu, davacının kapıcı olarak çalışmadığını belirterek, davanın reddini talep etmiştir.
+Mahkemece, davacının, davalı işyerinde apartman görevlisi olarak çalıştığı ve bu kapsamda asansör, merdiven temizliği, çöp toplanması, bahçe sulama ve temizlik işlerini yaptığı ve iş sözleşmesinin haksız nedenle işverence feshedildiği gerekçesiyle bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verilmiştir.
+Kararı kanuni süresi içinde davalı vekili temyiz etmiştir.
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Davacı işçinin fazla çalışma yapıp yapmadığı hususu taraflar arasında uyuşmazlık konusudur.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp ispatlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları, delil niteliğindedir. Ancak, fazla çalışmanın bu tür yazılı belgelerle ispatlanamaması durumunda tarafların dinletmiş oldukları tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille söz konusu olabilir. Buna karşın, bordroların imzalı ve ihtirazi kayıtsız olması durumunda dahi, işçinin geçerli bir yazılı belge ile bordroda yazılı olandan daha fazla çalışmayı yazılı delille ispatlaması gerekir.
+Fazla çalışmanın yazılı delil ya da tanıkla ispatı imkan dahilindedir. İşyerinde çalışma düzenini bilmeyen ve bilmesi mümkün olmayan tanıkların anlatımlarına değer verilemez.
+Somut olayda, mahkemece, davacının haftanın 7 günü 12 saat çalışarak, kanuni çalışma süresi olan kırk beş saatin düşülmesiyle haftalık yirmi sekiz buçuk saat fazla çalışma yaptığı kabul edilmiş ise de, tanık beyanlarına göre davacının çalıştığı apartmanın 38 dairelik tek bir apartman olduğu ve kalorifer bulunmadığı, kat maliklerine servise çıkmadığı anlaşılmaktadır. Kapıcılık çalışması kendine özgü çalışma şartları olan, serbest zaman kullanma imkanı bulunan, ara dinlenme süresi fazla olan ve çalıştığı apartmanın kapıcı dairesinde ikamet edilmesi sebebiyle özel hayat ve iş hayatının iç içe geçtiği bir çalışma biçimidir. Davacının yapmış olduğu işin niteliğine göre haftalık 45 saatlik yasal çalışma süresinin aşıldığı ispatlanamamıştır. Bu durumda, dosya kapsamındaki delillere göre, davacı fazla çalışma yaptığını yeterli ve inandırıcı delillerle ispat edemediğinden talebin reddi yerine kabulüne karar verilmesi usul ve kanuna aykırı olup bozmayı gerektirir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebeple BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 24.04.2017 gününde oybirliği ile karar verildi.
