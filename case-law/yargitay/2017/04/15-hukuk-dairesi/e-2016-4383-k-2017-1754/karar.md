@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2016/4383 E. , 2017/1754 K.
+
+"İçtihat Metni"Davacı ... girişim 1-.. .... İnş. San. ve Tic. A.Ş. dava devamında iflas eden müflis 2-... İnşaat Tur. San. ve Tic. A.Ş. iflas idare memurları Av. . ..., Av...., Av. ... ... ile davalı ... Birleşen 2011/71 Esas sayılı davada davacı ... ile davalı ortak girişim 1-....... ... İnş. San. ve Tic. A.Ş. dava devamında iflas eden müflis 2-... İnşaat Tur. San. ve Tic. A.Ş. iflas idare memurları Av. ..., Av. ..., Av. ... ... arasındaki davadan dolayı ... 3. Asliye Ticaret Mahkemesince verilen 13.02.2015 gün ve 2008/23-2015/78 sayılı hükmü bozan Dairemizin 03.05.2016 gün ve 2015/4163-2016/2515 sayılı ilâmı aleyhinde davalı-birleşen dosya davacısı Devlet Meydanları Hava Meydanları İşletmesi Genel Müdürlüğü vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 261,00 TL para cezası ile bakiye 4,60 TL red harcının karar düzeltme isteyen davalı-birleşen dosya davacısı Devlet Meydanları Hava Meydanları İşletmesi Genel Müdürlüğü'ne yükletilmesine, 24.04.2017 gününde oybirliğiyle karar verildi.
