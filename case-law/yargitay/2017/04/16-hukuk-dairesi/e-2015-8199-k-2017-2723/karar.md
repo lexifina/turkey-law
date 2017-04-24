@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/8199 E. , 2017/2723 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 193 ada 46 parsel sayılı 15.404,53 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına, aynı ada 47 parsel sayılı 26.938,18 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle ... ve ... adlarına, 194 ada 16 parsel sayılı 39.190,04 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına, aynı ada 17 parsel sayılı 12.287,44 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altında bulunan ve ekonomik yarar sağlaması mümkün yerlerden olması nedeniyle Hazine adına tespit edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazların adına tescil istemiyle dava açmıştır. Yargılama sırasında vefat eden tespit maliki ... mirasçıları davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 193 ada 46 ve 47 parsel ile 194 ada 16 ve 17 parsel sayılı taşınmazların tespit gibi tescillerine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 24.04.2017 gününde oybirliği ile karar verildi.
