@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/10910 E. , 2017/3029 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+Bozma kararına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Kısa süreli hapis cezasının, TCK'nın 50/1-d maddesinde yer alan; "belirli yerlere gitmekten veya belirli etkinlikleri yapmaktan yasaklanma" seçenek yaptırımına çevrilebilmesi için, hükmedilen seçenek yaptırımın, işlenen suçla bir şekilde bağlantılı olması, başka deyişle suç işlemeye yönelten sosyal, psikolojik veya çevresel etkenlerle sanık arasındaki bağı ortadan kaldırarak sanığın, yeniden suç işlemesini önlemeye yönelik kanuni amacın gerçekleşmiş olması gerekmektedir. Nitekim, Resmi Gazete'nin 05/03/2013 tarih ve 28578 sayısında yayımlanarak yürürlüğe giren, Denetimli Serbestlik Hizmetleri Yönetmeliğinin 64/2. maddesi uyarınca, belirli yerler ve etkinlikler; "sanık veya hükümlünün suç işlemesinde, suça yönelmesinde veya zararlı alışkanlıklar edinmesinde ya da bağımlılık yapan maddeler kullanmasında; çevresel, psikolojik, sosyal veya ekonomik etkisi bulunan ya da sanık veya hükümlünün yeniden suç işlemesine yol açan etkenleri tetikleyecek yerler veya etkinliklerdir." biçiminde tanımlanmıştır. İncelenen dosyada işlenen suçla bağlantısı bulunmadığı halde, 5237 sayılı TCK'nun 50/1-d maddesi gereğince verilen kısa süreli hapis cezasının sanığın “kahvehanelere, spor müsabakalarına gitmekten 6 ay süreyle yasaklanması ” seçenek yaptırımına çevrilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 24.04.2017 gününde oybirliğiyle karar verildi.
