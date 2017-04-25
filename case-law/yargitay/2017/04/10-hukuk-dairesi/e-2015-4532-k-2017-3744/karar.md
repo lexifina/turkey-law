@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2015/4532 E. , 2017/3744 K.
+
+"İçtihat Metni"
+... adına Av... ile ... adına Av. ... arasındaki dava hakkında ... 18. İş Mahkemesinden verilen 17.09.2014 günlü ve 2013/1291 E. 2014/355 K. sayılı hükmün temyizen incelenmesi, davacı avukatı tarafından istenilmesi üzerine dosyası incelendi, gereği konulup düşünüldü:
+1-Dosya arasından, davacının Yönetim kurulu üyesi olduğu belirtilen ... Dokuma San. ve Tic. A.Ş. ’de hangi tarihler arasında Yönetim kurulu üyeliği yaptığının belirlenmesi için ilgili ticaret sicili müdürlüğünden sorulması ile davacının ortaklık ve yönetim Kurulu üyeliğine ve ayrıca temsil yetkisine dair tüm belgelerin okunaklı birer suretlerinin bu dosya arasına celbi gereklidir.
+2- ... Dokuma San. ve Tic. A.Ş. ’nin iflas ettiğine dair bildirim bulunmakla, şirket hakkında iflas kararına esas mahkeme kararının kesinleşme şerhli bir suretinin ve ilgili (... 4. Asliye Ticaret Mahkemesi 2010/19 Esas.) dava dosyası içerisinde şirket hakkında iflasın ertelenmesi yönünde bir kararın veya tensiben verilmiş bir tedbir kararının bulunup bulunmadığı hususunun mahkemesinden sorulması ile bu yönde alınacak belgelerin dosya arasına celbinden sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 25.04.2017 gününde oybirliğiyle karar verildi.
