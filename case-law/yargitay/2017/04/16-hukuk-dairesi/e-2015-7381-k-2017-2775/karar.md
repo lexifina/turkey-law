@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/7381 E. , 2017/2775 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 125 ada 27 parsel sayılı 852.52 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altında bulunan yerlerden olması ve kimsenin mülkiyet iddiasında bulunmaması nedeni ile ham toprak vasfı ile Hazine adına tespit ve tescil edilmiştir. Davacı ... ve arkadaşları, irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptal ve ... Yağcı mirasçıları adına miras payları oranında tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacılar vekili ve davalı Hazine vekili tarafından ayrı ayrı temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacılar vekilinin sair temyiz itirazları yerinde değildir. Ancak; Mahkemece davanın reddine karar verildiği ve davalı Hazine de yargılama sırasında kendisini vekille temsil ettirdiği halde Hazine lehine vekalet ücreti takdiri gerekirken, bu hususta hüküm kurulmaması isabetsiz olup, davalı Hazine vekilinin temyiz itirazları açıklanan nedenle yerinde bulunduğundan kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz eden davacılara iadesine, ....04.2017 gününde oybirliğiyle karar verildi.
