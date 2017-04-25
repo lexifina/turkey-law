@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2015/12349 E. , 2017/4707 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+01.07.2013 tarihli bozma ilamında her ne kadar eylemin TCK'nın 141/1.maddesi kapsamında kaldığı belirtilmiş ise de, hüküm tarihinden sonra verilen ve dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 06.05.2014 tarih 2013/6-430, 2014/227 sayılı kararı dikkate alınarak, sanığın, şikayetçinin evinin önüne bıraktığı motosikleti çalması biçimindeki eyleminin, TCK’nın 142/1-e maddesinde düzenlenen hırsızlık suçunu oluşturduğu gözetilmeden aynı Kanun'un 141/1. maddesi gereğince uygulama yapılması ve adli sicil kaydına göre sanık hakkında TCK'nın 58. maddesi uyarınca tekerrür hükümlerinin uygulanması gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamış, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının ve hüküm tarihine kadar yapılan yargılama gideri toplamı, CMK'nın 324/4 maddesinde atıfta bulunulan 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutar olan 20 TL'den az olduğu halde yargılama giderinin sanıktan tahsiline karar verilmiş ise de, hüküm kesinleşinceye kadar yapılacak yargılama giderlerinin de toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıktan tahsili gereken yargılama giderinin yukarıda açıklanan terkin edilmesi gereken miktardan az olması halinde Devlet Hazinesi üzerinde bırakılmasının infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün ONANMASINA, 25.04.2017 tarihinde oybirliğiyle karar verildi.
