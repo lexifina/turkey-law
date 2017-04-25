@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2017/1642 E. , 2017/1641 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına, Resmi Gazete'de yayımlanarak yürürlüğe girip 01/02/2017 tarihi itibariyle uygulanmaya başlanan 20/01/2017 tarih ve 2017/1 sayılı iş bölümü kararına ve Yargıtay Kanununun 14. maddesine göre, temyiz incelemesi yapma görevi Yargıtay 18. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın ilgili daireye GÖNDERİLMESİNE, 25/04/2017 tarihinde oybirliğiyle karar verildi.
