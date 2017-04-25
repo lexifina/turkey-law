@@ -1,0 +1,8 @@
+22. Hukuk Dairesi 2017/4238 E. , 2017/9578 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Y A R G I T A Y K A R A R I
+1-Davacının çalışmasını sürdürmüş olduğu kapatılan ... Belediyesinin hangi Belediyeye katıldığı hususu ile davacının ... Belediyesinde hangi müdürlüğe bağlı olarak çalıştığının ve tespit edilecek davacının çalışmış olduğu bu bölümün ve işçilerin Valilik İl Koordinasyon Kurulunca Büyükşehir Belediyesine ya da hangi İlçe Belediyesine devredildiğinin Valilikten sorularak Belediyeye ait olup devredilen borç ve alacaklara ilişkin ilgili belgeler eklendikten,
+2-Ayrıca nispi harca tabi davaların kabulüne ilişkin kararların temyizi halinde, mahkemece hükmedilen miktar üzerinden hesaplanan nispi temyiz karar harcının dörtte birinin peşin olarak yatırılması gerekirken, kararı temyiz eden davalı vekilince maktu temyiz harcı ile temyiz yoluna başvurma harcı yatırılmıştır. Bakiye nisbi temyiz karar harcının yatırıldığına dair dosya içerisinde harç tahsil makbuzu da bulunmamaktadır. Bu durumda, hesaplanarak nispi temyiz karar harcının dörtte birinin kanunda öngörülen yedi günlük kesin süre içinde tamamlanması, aksi halde temyiz başvurusundan vazgeçilmiş sayılacağı konusunda 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 434. maddesi uyarınca davalı tarafa muhtıra çıkartılarak kanuni süre beklendikten ve açıklanan eksiklikler tamamlandıktan sonra tekrar Dairemize gönderilmesi ve için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 25.04.2017 tarihinde oybirliği ile karar verildi.
