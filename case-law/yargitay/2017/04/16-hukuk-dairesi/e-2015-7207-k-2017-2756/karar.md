@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2015/7207 E. , 2017/2756 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 333 ada ... parsel sayılı ....805,57 metrekare yüzölçümündeki taşınmaz satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit ve tescil edilmiştir. Davacı ..., irsen intikal, taksim, satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın bir bölümü hakkında tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 333 ada ... parsel sayılı taşınmazın fen bilirkişi raporunda (A) harfi ile gösterilen 87.77 metrekarelik kısmının davalı adına olan tapu kaydının iptali ile davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Mahkemece toplanan ve doğru olarak değerlendirilen delillere göre davalı vekilinin sair temyiz itirazları yerinde değildir. Ancak, kararın hüküm kısmında çekişmeli 333 ada ... parsel sayılı taşınmazın tamamının tapu kaydı iptal edilerek, fen bilirkişi raporunda (A) harfi ile belirtilen kısmın davacı adına tesciline karar verilirken, çekişmeli taşınmazın bakiye bölümü hakkında 333 ada ... parsel olarak tapuya kayıt ve tesciline şeklinde hüküm kurulmaması isabetsiz olup bozma nedeni ise de; bu hususun düzeltilmesi yeniden yargılama yapmayı gerektirmediğinden kararın hüküm fıkrasının .... bendinin ....satırında yer alan “... parselin” ibaresinden sonra gelmek üzere “fen bilirkişi raporunda (A) harfi ile gösterilen 87.77 metrekarelik kısmının” sözlerinin yazılmasına ve hüküm fıkrasının .... bendinin tamamı hüküm fıkrasından çıkartılmak sureti ile hükmün DÜZELTİLMİŞ bu şekli ile ONANMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz eden davalıya iadesine,
+....04.2017 gününde oybirliğiyle karar verildi.
