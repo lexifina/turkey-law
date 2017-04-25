@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/5087 E. , 2017/3085 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Mahkumiyet
+
+1-Sahte fatura kullanma suçunda suçun maddi konusunun fatura olması, 213 sayılı Vergi Usul Kanununun 227. maddesinin 3. fıkrasındaki ''Bu Kanuna göre kullanılan veya bu Kanunun Maliye ve Gümrük Bakanlığına verdiği yetkiye dayanılarak kullanma mecburiyeti getirilen belgelerin, öngörülen zorunlu bilgileri taşımaması halinde bu belgeler vergi kanunları bakımından hiç düzenlenmemiş sayılır'' şeklindeki düzenlemeye göre de faturaların Vergi Usul Kanununun 230. maddesinde öngörülen zorunlu bilgileri içermesinin gerekmesi, dosya içine faturaların konulmadığı görülmekle; suça konu faturaların onaylı suretleri getirtilip incelenerek, kanunda öngörülen şekil şartlarını taşıyıp taşımadığının tespit edilmesi, bu faturaları düzenleyen şirketler hakkında kamu davası açılıp açılmadığının sorulması, açıldığının tespiti halinde dava dosyasına intikali sağlanarak ayrıntılı özetinin tutanağa geçirilmesi ve bu davayı ilgilendiren bilgi ve belgelerin onaylı örneklerinin alınarak dosyaya konulması, gerektiğinde faturaları düzenleyen şirket yetkilileri veya kişiler de dinlenerek sözü edilen faturaları hangi hukuki ilişkiye dayanarak verdikleri ve sanığı tanıyıp tanımadıkları saptanarak, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik incelemeyle yazılı şekilde hüküm kurulması,
+2-Kabule göre de; aynı takvim yılı içinde birden fazla sahte fatura kullanmak eyleminin zincirleme suç oluşturduğunun ve kullanılan fatura sayısı ve miktarına göre de temel cezanın alt sınırdan uzaklaşılarak tayini gerektiğinin gözetilmemesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 25.04.2017 gününde oybirliğiyle karar verildi.
