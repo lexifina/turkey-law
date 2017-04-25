@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2017/34 E. , 2017/1576 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Sanığın İstanbul Anadolu 10. Ağır Ceza Mahkemesi'nin 01.06.2015 tarihli 2014/494 esas ve 2015/178 sayılı kararı ile uyuşturucu madde ticareti yapma suçundan mahkûmiyetine karar verildiği, bu kararın Dairemizin 17/11/2015 tarih ve 2015/4797 esas, 2015/32954 sayılı kararı ile adli aramayı gerektiren bu olayda önleme arama kararına dayanılarak yapılan aramanın hukuka aykırı olduğu, bu arama ile elde edilen delilin hükme esas alınamayacağı dikkate alınarak; olayla ilgili adli aramanın olup olmadığı gerekçesiyle bozulduğu, İstanbul Anadolu 10. Ağır Ceza Mahkemesi'nce 06.04.2016 tarihli 2016/10 esas ve 2016/189 sayılı karar ile Dairemizin bozma kararına direnildiği, bozma üzerine yapılan yargılama sonucu verilen 06.04.2016 tarihli hükmün sanık müdafii tarafından temyiz edilerek dosyanın Yargıtay Ceza Genel Kurulu'na gönderildiği, 02.12.2016 tarihli 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 36. maddesi ile değişik 5271 sayılı CMK'nın 307. maddesi uyarınca, Yargıtay Ceza Genel Kurulu tarafından 14.12.2016 tarihli 2016/977 esas 2016/1995 sayılı karar ile dosya Dairemize gönderildiğinden, direnme kararı üzerine verilen hükmün Dairemizce incelenmesinde zorunluluk bulunması, direnme sonrası mahkemenin gerekçesini genişletmesi ve Mahkemenin genişletilen gerekçesi yerinde olduğu anlaşılmakla, yapılan incelemede;
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 25.04.2017 tarihinde oybirliğiyle karar verildi.
