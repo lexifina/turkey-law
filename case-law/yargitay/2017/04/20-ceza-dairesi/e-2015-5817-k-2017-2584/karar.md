@@ -1,0 +1,10 @@
+20. Ceza Dairesi 2015/5817 E. , 2017/2584 K.
+
+"İçtihat Metni"Mahkeme : 21. Sulh Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanığın "...ben Manisa ilinde çalışmalara gittiğim için denetimli serbestlik müdürlüğünden yapılan tebligattan haberdar olamadım. Bekar olarak ve yalnız yaşadığım için bu adrese tebligat yapılmış ise de ben bundan haberdar olamadım. Kimse de bana denetimli serbestlik müdürlüğünden tebligat geldiğini söylemedi..." şeklindeki savunması da gözönüne alınarak, sanığın yokluğunda verilen 20/11/2013 tarih 2013/706 esas ve 2013/964 karar sayılı “tedavi ve denetimli serbestlik” uygulanmasına ilişkin kararın sanığın talimat mahkemesinde alınan savunması sırasında en son bildirdiği adres olan ... adresi yerine doğrudan mernis adresine göderildiği dolayısıyla usulüne uygun olarak tebliğ edilmediği anlaşıldığından ilk kararın kesinleşmediği, buna bağlı olarak Mahkemenin daha sonra yapmış olduğu işlemlerin hukuki geçerliliğinin bulunmadığı ve "yok" hükmünde olduğu anlaşıldığından, sanığın 19/06/2014 havale tarihli temyiz dilekçesinin 20/11/2013 tarih 2013/706 esas ve 2013/964 karar sayılı tedavi ve denetimli serbestlik tedbiri uygulanmasına ilişkin karara yönelik itiraz dilekçesi niteliğinde olduğu kabul edilerek yapılan incelemede;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 20.03.2012 tarihli ve 2011/785-2012/101 sayılı kararında açıklandığı üzere; “kullanmak için uyuşturucu veya uyarıcı madde satın alma, kabul etme veya bulundurma” suçundan dolayı, TCK'nın 191. maddesinin 2. fıkrası gereğince verilen “tedavi ve/veya denetimli serbestlik tedbiri uygulanmasına” ilişkin kararın, sözü edilen fıkraya 6217 sayılı Kanunla eklenen cümlenin yürürlüğe girdiği 14.04.2011 tarihinden önce ya da sonra verilip verilmediğine bakılmaksızın, temyiz değil itiraz kanun yoluna tabi olması nedeniyle, itirazla ilgili gerekli kararın yetkili ve görevli itiraz merciince verilmesi için, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 25/04/2017 tarihinde oybirliğiyle karar verildi.
