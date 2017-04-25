@@ -1,0 +1,16 @@
+19. Ceza Dairesi 2017/1145 E. , 2017/3724 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Sanıklar ... ve ... hakkında kurulan hükümlere yönelik incelemede;
+Sanıkların üzerine atılı "Sermaye şirketinin iflasını istememek" suçunun takibi şikayete bağlı olup, ilgili Vergi Dairesi Müdürlüğü tarafından borçlu şirket ... Teks. Mak. Tur. İnş. San. Dış. Tic. Ltd. Şti.'nin 31/12/2008 tarihi itibariyle, ilgili Vergi Dairesi Müdürlüğü tarafından borçlu şirket ... Teks. San. Dış Tic. Ltd. Şti'nin 28/05/2010 tarihi itibariyle resen terk ettirilmiş olduğunun bildirildiği anlaşılmakla, 2004 Sayılı İcra ve İflas Kanun'unun 347. maddesinde düzenlenen” şikâyet hakkı, fiilin öğrenildiği tarihten itibaren üç ay ve her halde fiilin işlendiği tarihten itibaren bir yıl geçmekle düşer” hükmü karşısında şikayetçi vekilinin suça konu olayda bir yıllık süre geçtikten sonra 21/12/2012 tarihinde şikayette bulunması nedeniyle sanıklar hakkında şikayet hakkının düşürülmesi yerine yazılı şekilde beraat kararı verilmesi,
+Kanuna aykırı ve şikayetçi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükümlerin BOZULMASINA, bozma sebebi 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 322. maddesi uyarınca yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte bulunduğundan, tebliğnameye uygun olarak İİK'nın 347. maddesi uyarınca şikayet hakkının DÜŞÜRÜLMESİNE,
+2-Sanık ... hakkında kurulan hükme yönelik incelemede;
+İİK’nın 345/a maddesindeki suçun oluşabilmesi için, aynı Kanun'un 179 ve 6762 sayılı TTK'nın 324. maddesinde öngörülen koşullarda şikayet tarihi itibarıyle şirketin aktif ve pasif durumunun belirlenerek sonucuna göre şirketin iflasının istenmesi şartlarının bulunup bulunmadığının tespit edilmesi gerektiği cihetle, öncelikle borçlu şirketin kayıtlı olduğu
+Vergi Dairesi Müdürlüğünden şirketin muhasebecisi sorulup buradan, bunun mümkün olmaması halinde sanığa ulaşılarak borçlu şirkete ait ticari defterler, kayıtlar, bilançolar ve banka hesapları üzerinde karşılaştırmalı bilirkişi incelemesi yaptırılıp, şikayet tarihi itibariyle şirketin iflasının istenmesi şartlarının oluşup oluşmadığı saptanıp sonucuna göre sanığın hukuki durumunun takdiri gerekirken, borçlu şirketin ticari defterlerinin temin edilemediğinden bilirkişi incelemesi yaptırılamadığı gerekçesiyle eksik kovuşturma ile yazılı şekilde beraat kararı verilmesi,
+Kanuna aykırı ve şikayetçi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye uygun olarak HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 25.04.2017 tarihinde oybirliğiyle karar verildi.
