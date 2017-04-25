@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2017/241 E. , 2017/2842 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 14.12.2016 tarihli geri çevirme kararı ile, "gerekçeli karar davalı ... Büyükşehir Belediyesi'ne tebliğ edilmişse buna ilişkin tebliğ belgelerinin dosyaya eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemişse, kararın, adı geçen Belediye'ye 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi" istenilmiş olduğu halde hiçbir işlem yapılmaksızın dosyanın geri gönderildiği anlaşılmaktadır. Bu nedenle önceki geri çevirme kararında istenildiği gibi; gerekçeli karar, ... Büyükşehir Belediyesi'ne tebliğ edilmişse buna ilişkin tebliğ belgelerinin dosyaya eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemişse, kararın, adı geçene 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi, geri çevirme kararı gereğinin yerine getirilip getirilmediği bizzat mahkeme hakimi tarafından titizlikle incelenerek yargılamanın uzamasına meydan verilmeksizin eksiklik tamamlanıp bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 25.04.2017 gününde oybirliğiyle karar verildi.
