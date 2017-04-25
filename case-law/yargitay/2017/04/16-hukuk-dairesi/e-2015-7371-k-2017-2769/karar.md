@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2015/7371 E. , 2017/2769 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ..., ... Köyü çalışma alanında bulunan ve kadastro sırasında tespit harici bırakılan taşınmazın bir bölümü hakkında irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Davacı, kadastro sırasında adına tespit edilen 155 ada ... parsel sayılı taşınmazın bir kısmı hakkında tutanak düzenlenmeyerek haritasında gösterilmekle yetinilen yolun adına tescili istemiyle, kadastrodan önceki nedenlere dayanarak dava açmıştır.
+Mahkemece, davanın makul süre geçtikten sonra açıldığı gerekçesiyle yazılı şekilde hüküm kurulmuştur. Türkiye Cumhuriyeti Anayasası'nın 36. maddesi uyarınca herkes, yargı mercileri önünde hak arama özgürlüğüne sahip olup, bu özgürlüğün en yaygın kullanılma şekli dava açma hakkıdır. Yine Anayasamızın .... maddesi uyarınca, “Temel hak ve hürriyetler, özlerine dokunulmaksızın yalnızca Anayasanın ilgili maddelerinde belirtilen sebeplere bağlı olarak ve ancak kanunla sınırlanabilir". 3402 sayılı Kadastro Kanunu'nun .../.... maddesinde, kadastro sırasında haklarında tutanak düzenlenen taşınmazlar yönünden, kadastrodan önceki nedenlere dayanılarak dava açma hakkı ... yıl ile sınırlanmış ise de, kadastro sırasında haklarında kadastro tutanağı düzenlenmeyen taşınmazlar yönünden kadastrodan önceki nedenlere dayanılarak dava açma hakkını sınırlayan herhangi bir yasa hükmü bulunmamaktadır. Hal böyle olunca; mahkemece işin esasına girilip, ... Büyükşehir Belediye Başkanlığı da davaya dahil edilerek taraf teşkili tamamlandıktan sonra iddia ve savunma çerçevesinde deliller toplanarak ve gerekli ilanlar yapılarak neticesine göre bir karar verilmek gerekirken, yasal olmayan gerekçeyle yazılı şekilde hüküm kurulması isabetsizdir. Davacının temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz eden davacıya iadesine,
+....04.2017 gününde oybirliğiyle karar verildi.
