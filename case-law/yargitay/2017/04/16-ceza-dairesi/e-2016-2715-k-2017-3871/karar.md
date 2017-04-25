@@ -1,0 +1,12 @@
+16. Ceza Dairesi 2016/2715 E. , 2017/3871 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Cumhurbaşkanına hakaret
+Hüküm : TCK'nın 299/1, 62, 53, 58/6 maddeleri gereğince mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında en ağır cezayı içeren Küçükçekmece 6. Asliye Ceza Mahkemesinin 2005/426 Esas- 2008/879 Karar sayılı ilamın tekerrüre esas alınması gerektiği gözetilmeden daha az süreli mahkumiyete ilişkin Küçükçekmece 6. Asliye Ceza Mahkemesinin 2012/1463 Esas- 2012/2288 Karar sayılı ilamı ile verilen mahkumiyetin tekerrüre esas alınması,
+2-Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı ile TCK'nın 53. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususların aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, tekerrüre ilişkin kısmın hüküm fıkrasından çıkartılarak yerine "sanık hakkında adli sicil kaydındaki tekerrüre
+esas Küçükçekmece 6. Asliye Ceza Mahkemesinin 2005/426 Esas- 2008/879 Karar sayılı ilamı nedeniyle, 5237 sayılı TCK'nın 58/6-7. maddesi gereğince mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına", yine hüküm fıkrasından TCK'nın 53. maddesinin uygulanmasına ilişkin kısımların bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" ibareleri eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, aleyhe temyiz bulunmadığından CMK'nın 326/son maddesi gereğince tekerrüre esas alınan süre bakımından kazanılmış hakkının saklı tutulmasına, 25.04.2017 tarihinde oybirliğiyle karar verildi.
