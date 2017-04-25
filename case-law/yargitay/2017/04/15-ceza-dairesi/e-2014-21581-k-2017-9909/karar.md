@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/21581 E. , 2017/9909 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : TCK 158/1-f-son, 62,52,53 , 204/1, 62,53. maddesi gereği mahkumiyet
+
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık hakkında verilen mahkumiyet hükümleri sanık tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanığın, bir yetkisi olmamasına karşın, karısı tanık .... adına olan çek hesabından ..... Şti. lehine 12.000TL bedelli çeki tanzim edip imzalayarak ilgili şirkete verdiği, şirket yetkililerinin de bu çeki katılana araba alışverişi nedeni ile ciro ile verdikleri, sanığın bu yolla resmi belgede sahtecilik yaparak katılanı dolandırdığı iddia olunan olayda; aşamalardaki beyanlarından çek hesabı sahibi tanık ....’nın, eşi olan sanığın çek defterini kullandığından haberdar olduğu ve dönem dönem bu çek hesabından çek keşide ettiğini bildiği, katılan tarafından başlatılan icra takibine de itiraz etmedikleri, banka ile yapılan yazışma sonunda ....’nın çek hesabından öncesinde keşide edilen çeklerin ödenmiş olduğunun bildirildiği, bu kapsamda sanığın suç işleme kastı ile hareket ettiği yönünde cezalandırılmasına yeter delil bulunmadığı, keza sanığın bu çeki hatra binaen ....şirketi yetkilisi tanık ...’a verdiğini, aynı tanığın da bu çeki kendi borçlarını ödemek için sanıktan aldığını beyan etmesi karşısında, sanığın çeki imzalayarak vermesi durumunda bir menfaatinin olduğu yönünde sanık savunması aksine delil bulunmadığı, neticede sanığın beraati yerine mahkumiyetine hükmedilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 25.04.2017 tarihinde oybirliğiyle karar verildi.
