@@ -1,0 +1,15 @@
+3. Hukuk Dairesi 2017/1924 E. , 2017/5999 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki itirazın iptali davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde davacı tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili; davalı kiraya veren ile yapılan 01.09.2011 başlangıç tarihli kira sözleşmesi ile kiralanan taşınmazın iskan ruhsatı alınamadığından davalıya yapılan 60.000 TL peşin kira ödemesi, 100.000 TL cezai şart ve 135.000 TL tutarlı tadilat masrafını ilamsız icra takibine konu ettiğini, ancak takibin davalının haksız itirazı ile durduğunu ileri sürerek davalının itirazının iptaline, itiraz haksız ve hukuka aykırı olduğundan alacağın %20'ından aşağı olmamak kaydıyla icra inkar tazminatına mahkum edilmesine karar verilmesini istemiştir.
+Davalı; davanın reddini dilemiştir.
+Mahkemece; davanın reddine karar verilmiş, hüküm, davacı vekili tarafından, temyiz edilmiştir.
+1-) Anayasanın 141'nci maddesi uyarınca, yargı kararlarının gerekçeli olarak yazılması gerekir. Bu husus 6100 sayılı Hukuk Muhakemeleri Kanununun 297'nci maddesinde de hüküm altına alınmıştır. 6100 sayılı Hukuk Muhakemeleri Kanununun 297'nci maddesinde hükmün ihtiva etmesi gereken hususlar ayrıntılı olarak düzenlenmiştir. Anılan anayasal ve yasal düzenlemeler gereğince, yargıcın, tarafların iddia ve savunmalarının özetini, anlaştıkları ve anlaşamadıkları hususları, çekişmeli vakıalar hakkında toplanan delilleri, delillerin tartışılması ve değerlendirilmesini, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebepleri kararda göstermesi zorunludur. Maddi olgularla hüküm fıkrası arasındaki hukuki bağlantı da ancak bu şekilde kurulabilecek, ayrıca yasal unsurları taşıyan bu gerekçe sayesinde, kararların doğruluğunun denetlenebilmesi mümkün olacaktır. Kararın gerekçesi ile hüküm fıkrasının birbirine aykırı olmaması gerekir.
+Mahkeme, karar gerekçesinde dava dosyası ile hiçbir ilgisi olmayan "kiraya verenin ödenmeyen 8.915 TL kira alacağı" davası olduğu belirtilmiş, sonrasında davanın "yayımlama sözleşmesinden kaynaklı itirazın iptali davası" olduğundan bahsedilmek suretiyle hüküm ile gerekçe arasında çelişki yaratılmıştır.Bu itibarla, karar gerekçesi ile hüküm kısmının çelişkili olması usul ve yasaya aykırı olup, bu husus hükmün bozulmasını gerektirmiştir.
+2-) Bozma nedenlerine göre davalı vekilinin diğer temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bendde açıklanan nedenlerle hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA, ikinci bendde açıklanan nedenle davacı vekilinin diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK'nun 440. maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içerisinde karar düzeltme yolu açık olmak üzere, 25.04.2017 gününde oybirliğiyle karar verildi.
