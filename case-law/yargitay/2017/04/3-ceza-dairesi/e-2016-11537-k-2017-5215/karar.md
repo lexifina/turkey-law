@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2016/11537 E. , 2017/5215 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyetine, temyiz isteminin reddine dair
+
+Mahalli mahkemece bozmaya uyularak verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanık ... hakkında hakaret, basit yaralama, tehdit ve silahla basit yaralamaya kalkışma suçlarından açılan kamu davası sonucunda şikayetten vazgeçme nedeniyle kamu davasının düşürülmesine karar verildiği, üst Cumhuriyet savcısı tarafından yalnızca silahla basit yaralamaya kalkışma suçunun şikayete bağlı olmadığı gerekçesiyle temyiz edildiği ve Dairemizin 05.11.2014 tarih ve 2014/15753 (E), 2014/35568 (K) sayılı ilamı ile “Sanığın eylemini bıçakla işlediğinden TCK'nin 86/2-3.e maddesinde düzenlenen suçun takibinin şikayete bağlı olmamasına rağmen, mahkeme kararında şikayetten vazgeçildiğinden bahisle TCK'nin 73. ve CMK'nin 223/8. maddesi uyarınca açılan kamu davasının düşürülmesine karar verilmesi” gerekçesiyle bozulmuş ve bozma kapsamı dışında kalan hükümlerin kesinleşmiş olduğu olduğu görülmekle, sanık ... hakkında silahla yaralama suçundan verilen mahkumiyet hükmü dışındaki hükümlerin yok hükmünde olduğu belirlenerek yapılan temyiz incelemesinde;
+1) Sanık ... müdafiinin temyiz itirazlarının incelenmesinde;
+Sanık hakkında tayin olunan cezanın, karar tarihindeki miktar ve türü itibariyle hükümlerin, 14.04.2011 tarihinde yürürlüğe giren 6217 sayılı Kanunun 26. maddesi ile 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanuna eklenen geçici 2. madde uyarınca kesin nitelikte olup temyizinin mümkün olmadığı, bu nedenle temyiz isteminin reddine ilişkin 11.02.2016 tarihli ek kararda usul ve yasaya aykırı bir yön bulunmadığından sanık müdafiinin bu karara yönelik itirazının reddi ile redde ilişkin ek kararın ONANMASINA,
+2) Sanık ... hakkında silahla yaralama suçundan verilen mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 26/04/2017 tarihinde oybirliğiyle karar verildi.
