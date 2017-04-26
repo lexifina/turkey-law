@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2015/13135 E. , 2017/3450 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suçlar : Hakaret, kişilerin huzur ve sükununu bozma, tehdit, verileri hukuka aykırı olarak verme veya ele geçirme
+Hükümler : 1- Hakaret suçundan dolayı CMK'nın 223/2-e maddesi gereğince beraat
+2- Kişilerin huzur ve sükununu bozma suçundan dolayı TCK'nın 123/1, 62/1, 53/1, 58/6. maddeleri gereğince mahkumiyet
+3- Tehdit suçundan dolayı TCK'nın 106/1-2, 62/1, 53/1, 58/6. maddeleri gereğince mahkumiyet
+4- Verileri hukuka aykırı olarak verme veya ele geçirme suçundan dolayı TCK'nın 136/1, 62/1, 53/1, 58/6. maddeleri gereğince mahkumiyet
+
+Hakaret suçundan sanığın beraatine ilişkin hüküm, katılan vekili, kişilerin huzur ve sükununu bozma, tehdit ve verileri hukuka aykırı olarak verme veya ele geçirme suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya kapsamına göre; 19 yaşındaki sanık ...'ın abonesi olduğu GSM hattından, öncesinde tanımadığı 11 yaşındaki mağdur ...'in kullanımında olan telefonu ısrarla ve birden fazla defa arayarak, onu rahatsız edip, olumlu tepki alamayınca, “Anlaşalım, yoksa o hattı sana kullandırtmam.” biçiminde mesaj göndererek mağduru tehdit ettiği ve hemen sonra da mağdurun kullanımında olan kişisel veri niteliğindeki cep telefonu numarasını onun rızasına aykırı şekilde internetten üzerinden yayımladığı, sanık tarafından mağdura gönderilen mesajlarda mağdurun onur, şeref ve saygınlığını rencide edecek bir ibare bulunmadığı gibi, mağdurun da sanığın kendisine hakaret ettiğine dair bir iddiasının olmadığı anlaşıldığından, sanığın, hakaret suçundan beraatine, kişilerin huzur ve sükununu bozma, tehdit ve verileri hukuka aykırı olarak verme veya ele geçirme suçlarından mahkumiyetine ilişkin yerel mahkemenin kabulünde bir isabetsizlik görülmemiş; Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilmiştir.
+Yapılan yargılama sonunda, sanığa yüklenen hakaret suçunun sanık tarafından işlendiğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan,
+Sanık hakkında kişilerin huzur ve sükununu bozma, tehdit ve verileri hukuka aykırı olarak verme veya ele geçirme suçlarından yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın ve katılan vekilinin sübuta ilişkin temyiz itirazlarının reddiyle, beraat ve mahkumiyet hükümlerinin isteme uygun olarak ONANMASINA, 26.04.2017 tarihinde oybirliğiyle karar verildi.
