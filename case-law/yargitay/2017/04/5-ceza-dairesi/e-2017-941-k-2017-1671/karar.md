@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/941 E. , 2017/1671 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Hopa 2. Asliye Ceza Mahkemesiyle ... 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hopa 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Asliye Ceza Mahkemesinin 12/04/2016 gün ve 2016/307 E. 2016/142 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/04/2017 tarihinde oybirliğiyle karar verildi.
