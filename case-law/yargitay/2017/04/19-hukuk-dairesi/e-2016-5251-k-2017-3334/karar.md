@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2016/5251 E. , 2017/3334 K.
+
+"İçtihat Metni"
+
+Davacı ... mirasçıları vek. Av. ... ile davalı ... vek. Av. ... arasında görülen dava hakkında Mahkemesinden verilen 28.02.2014 gün ve 2014/225 E. - 2014/221 K. sayılı hükmün bozulmasına ilişkin Dairemizin 14.10.2015 gün ve 2015/7103 E. - 2015/12787 K. sayılı ilamına karşı davacılar vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Mahkemece İİK 72. maddesi uyarınca açılmış menfi tespit davasının süresinde açılmadığından bahisle red kararı verilmiş kararın davacı tarafından temyizi üzerine; Dairemizce 14.10.2015 tarihinde davacı yararına usul yönünden mahkeme kararı bozulmuş, davacı taraf karar düzeltme isteminde bulunmuştur. Yapılan inceleme sonucunda davanın senet borçlusu olan ... tarafından açıldığı, ölümü sebebiyle mirasçılarının davaya devam ettikleri belirlenmiştir.
+Dava, İİK 72. madde uyarınca açılmış menfi tespit ve satış suretiyle paraya çevrilen taşınmazların istirdadı istemine ilişkindir. Davanın dayanağı olan 2008/1780 sayılı icra takip dosyasından satışın 25.09.2009 tarihinde yapıldığı, bakiye borç kaldığı ve icra dosyasındaki alacak bakiyesinin 13.01.2011 tarihinde ödenmek suretiyle dosyanın kapandığı, davanın da 17.01.2011 tarihinde açıldığı anlaşılmaktadır. Somut olayda dava son ödeme tarihi dikkate alındığında İİK 72/7 maddesi uyarınca 1 yıllık hakdüşürücü süre içinde açılmıştır. Mahkemece işin esasına girilerek bu kapsamda davacı tarafın bedelsizlik ve ehliyetsizlik iddiaları değerlendirilip sonucuna göre bir karar verilmesi gerekirken dosya kapsamına uygun düşmeyen yazılı şekilde red kararı verilmesi doğru olmamış, mahkeme kararının bozulması gerekirken Dairemizin ilamında belirtilen sebeple bozulduğu anlaşıldığından davacı vekilinin karar düzeltme isteminin kabulü ile yerel mahkeme kararının değişik gerekçe ile bozulması gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle davacılar vekilinin karar düzeltme talebinin kabulü ile Dairemizin 14.10.2015 gün ve 2015/7103 E. - 2015/12787 K. sayılı bozma kararının gerekçesinin kaldırılmasına, açıklanan gerekçe ile mahkeme kararının davacı yararına BOZULMASINA,peşin harcın istek halinde iadesine, 26/04/2017 gününde oybirliğiyle karar verildi.
