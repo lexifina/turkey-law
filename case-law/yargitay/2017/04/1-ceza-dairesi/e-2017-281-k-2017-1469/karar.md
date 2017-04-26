@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2017/281 E. , 2017/1469 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA)
+
+Dolandırıcılık ve benzeri suçlardan Bafra 2. Asliye Ceza Mahkemesinin 18/06/2014 tarihli ve 2014/192 değişik iş sayılı içtima Kararı ile 4 yıl 18 ay 22 gün hapis cezasına hükümlü ...'nın, kapalı ceza infaz kurumuna iadesine dair Bolvadin C Tipi Kapalı ve Açık Ceza İnfaz Kurumu Müdürlüğü (Emirdağ Açık Ceza İnfaz Kurumu) Yönetim Kurulu Başkanlığının 07/05/2015 tarihli ve 2015/412 sayılı Kararının onaylanmasına ilişkin Bolvadin İnfaz Hakimliğinin 22/05/2015 tarihli ve 2015/188 esas, 2015/202 sayılı Kararına karşı yapılan itirazın reddine dair Bolvadin Ağır Ceza Mahkemesinin 29/06/2015 tarihli ve 2015/372 değişik iş sayılı kararı ile ilgili olarak;
+Dosya kapsamına göre, Bolvadin İnfaz Hakimliğinin 22/05/2015 tarihli ve 2015/188 esas, 2015/202 sayılı Kararının hükümlüye 15/10/2015 tarihinde tebliğ edilmesine karşın, merciince hükümlünün 25/06/2015 ve 29/06/2015 tarihli Bolvadin İnfaz Hakimliğine hitaben yazılan ve ifadesinin alınarak karar verilmesi talebini içerir dilekçelerinin anılan karara itiraz dilekçesi olarak değerlendirilerek hükümlünün savunma hakkı kısıtlanmak suretiyle itirazın reddine karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 21/12/2016 gün ve 94660652-105-03-9123-2016-Kyb sayılı yazılı istemlerine müsteniden Yargıtay Cumhuriyet Başsavcılığının tebliğnamesi ile Dairemize ihbar ve dava evrakı gönderilmekle, incelenerek gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+Kanun yararına bozma talebine dayanılarak Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Bolvadin Ağır Ceza Mahkemesinin 29/06/2015 tarihli ve 2015/372 değişik iş sayılı Kararının 5271 sayılı CMK'nun 309. maddesi uyarınca KANUN YARARINA BOZULMASINA, diğer işlemlerin yapılabilmesi için dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26/04/2017 gününde oybirliğiyle karar verildi.
