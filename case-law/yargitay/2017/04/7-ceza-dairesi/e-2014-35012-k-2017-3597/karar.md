@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2014/35012 E. , 2017/3597 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Mahkeme kararında "sanığın sabıkalı olduğu, yeniden suç işlemeyeceği hususunda kanaat oluşmadığından hükmün açıklanmasının geri bırakılmasının uygulanmasına yer olmadığına" şeklinde gerekçe gösterilmiş ise de, sanığın adli sicil kaydında mahkumiyete esas teşkil eden hükümlülüğünün bulunmadığı ancak, önceki eylemi nedeniyle hükmün açıklanmasının geri bırakılmasına dair karar bulunduğu, bu karar mahkumiyet anlamında olmadığından hükmün açıklanmasının geri bırakılmasının yeniden değerlendirilmesine engel teşkil etmediği gözetilmediği gibi, sanığın savunmasında hükmün açıklanmasının geri bırakılması müessesesinden yararlanmak istediğini de beyan ettiği nazara alınarak, "eşyanın ithalinde öngörülen ... vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarı" olan miktarın kamu zararı olduğunun sanığa bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunu'nun 231/9 fıkrası da gözetilerek bir karar verilmesi gerekirken, adli sicil kaydındaki hükmün açıklanmasının geri bırakılması kararının varlığından bahisle sabıkalı olduğu kabul edilerek hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2-Dava konusu eşyanın, taşıma aracı yüküne göre miktar veya hacim bakımından tamamını veya ağırlıklı bölümünü oluşturmaması, kaçak eşyanın değeri ile müsaderesine karar verilen nakil vasıtasının değeri göz önüne alındığında, müsaderesinin 5237 sayılı TCK'nun 54/3. maddesi kapsamında hakkaniyete de aykırı olacağı gözetilerek nakil aracının iadesi yerine müsaderesine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 26.04.2017 günü oybirliği ile karar verildi.
