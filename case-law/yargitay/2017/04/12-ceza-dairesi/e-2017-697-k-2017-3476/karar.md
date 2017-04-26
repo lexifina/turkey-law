@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2017/697 E. , 2017/3476 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : İhmali davranışla kasten adam öldürme
+Hüküm : TCK'nın 83/3-2, 53. maddeleri gereğince
+mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında ölen ... Mostafa Arif Abushamat'ın isminin hatalı ve iki farklı şekilde yazılması ile müştekiler Samea Abushamat ve Mohamad F. M. Abushamat'ın isimlerinin yazılmaması hususlarının mahallinde düzeltilebileceği ve Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin vasfa ilişkin sair temyiz itirazlarının reddine, ancak;
+Bozma kararı öncesi taksirle öldürme suçundan dolayı hükmedilen 5 yıl hapis cezasına ilişkin ilk hükmün sanık tarafından temyiz edilmesi nedeniyle sonuç ceza miktarının sanık lehine kazanılmış hak teşkil edeceği gözetilip, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 saylı CMUK'un 326/son maddesi uyarınca kazanılmış hak nedeniyle infazın 5 yıl hapis cezası üzerinden yapılacağının belirtilmesi ile yetinilmesi gerekirken, sonuç cezanın 5 yıl hapis cezası olarak tayin edilmesi,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu hususlarda aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün kazanılmış hakka yönelik 3. paragrafının, “Ancak, bozma kararı öncesi taksirle öldürme suçundan dolayı hükmedilen 5 yıl hapis cezasına ilişkin ilk hükmün sanık tarafından temyiz edilmesi nedeniyle sonuç ceza miktarı sanık lehine kazanılmış hak teşkil ettiğinden, 1412 saylı CMUK'un 326/son maddesi uyarınca infazın 5 yıl hapis cezası üzerinden yapılmasına,” şeklinde değiştirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 26.04.2017 tarihinde oybirliğiyle karar verildi.
