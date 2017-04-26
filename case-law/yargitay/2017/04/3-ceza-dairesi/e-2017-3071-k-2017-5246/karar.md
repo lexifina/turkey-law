@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2017/3071 E. , 2017/5246 K.
+
+"İçtihat Metni"
+Basit yaralama suçundan sanık ...’in 5237 sayılı Türk Ceza Kanunu’nun 86/2 ve 62/1. maddeleri gereğince 2.000,00 Türk Lirası adli para cezası ile cezalandırılmasına dair İnegöl 4. Asliye Ceza Mahkemesinin 09/11/2016 tarihli ve 2016/357 esas, 2016/342 sayılı kararına karşı Adalet Bakanlığı'nın 08.03.2017 tarih ve 2017/1522 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 20.03.2017 tarih ve 2017/17638 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre, sanık ... hakkındaki nüfus kayıt tablosuna göre, sanığın kararın verildiği 09/11/2016 tarihinden önce 12/08/2016 tarihinde ölmüş olması karşısında, 5237 sayılı Türk Ceza Kanunu’nun 64 ve 5271 sayılı Ceza Muhakemesi Kanunu’nun 223/8. maddeleri gereğince kamu davasının düşürülmesine karar verilmesi gerekirken yazılı şekilde karar verilmesinde, isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; İnegöl 4. Asliye Ceza Mahkemesinin 09/11/2016 tarihli ve 2016/357 esas, 2016/342 sayılı kararının 5271 sayılı CMK'nin 309/4.maddesi gereğince kanun yararına BOZULMASINA; müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 26.04.2017 gününde oybirliğiyle karar verildi.
