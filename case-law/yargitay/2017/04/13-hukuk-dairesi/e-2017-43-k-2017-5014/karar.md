@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2017/43 E. , 2017/5014 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+1-İhbar olunan ... San..Ltd.Şti davada taraf olmadığından ve aleyhine hüküm kurulmadığından kararı temyiz hakkı bulunmamaktadır. Bu nedenle, ihbar olunan şirket tarafından verilen temyiz dilekçesinin reddine karar vermek gerekmiştir.
+2-14.7.2004 günlü ve 5219 sayılı yasa ile HUMK.nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL, 5236 sayılı yasanın 19. maddesi uyarınca 01.01.2014 tarihinden itibaren 1.890,00 TL.ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Dava konusu talep miktarı 5.285,00 TL olup mahkemece,1.870,92 TL üzerinden davanın kısmen kabulüne karar verilmiştir. Davalı tarafından temyiz edilen bölüm 1.870,92 TL olup karar tarihi itibariyle 1.890,00 TL'yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427.maddesinin 2.fıkrası gereğince davalının temyiz hakkı bulunmamaktadır. O nedenle temyiz edilen bölüm miktar itibariyle kesin olduğundan temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+3-Davacının temyiz itirazlarının incelenmesine gelince; dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının tüm temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle ihbar olunan Eryapı San..Ltd.Şti'nin temyiz dilekçesinin reddine, (2) nolu bentte açıklanan nedenlerle davalı TOKİ' nin temyiz dilekçesinin reddine, (3) nolu bentte açıklanan nedenlerle davacının temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan 31,95 TL harcın istek halinde davalı Toki Başkanlığına iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 26/04/2017 gününde oybirliğiyle karar verildi.
