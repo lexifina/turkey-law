@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2017/417 E. , 2017/1470 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA)
+
+Hırsızlık suçlarından dolayı Denizli 8. Asliye Ceza Mahkemesinin 14/01/2015 tarihli ve 2015/7 değişik iş sayılı içtima Kararı ile 66 yıl 286 ay 15 gün hapis cezasına hükümlü ...’ın bu cezasının infazı sırasında, Denizli 6. Asliye Ceza Mahkemesinin 2007/115 Esas sayılı dosyasında tutuklulukta geçirdiği sürelerin, halen infazı devam etmekte olan cezasından mahsup edilmesi talebinin kabulüne dair Denizli 8. Asliye Ceza Mahkemesinin 09/06/2015 tarihli ve 2006/117 Esas, 2007/632 sayılı ek Kararına yönelik itirazın reddine ilişkin Denizli 4. Ağır Ceza Mahkemesinin 19/06/2015 tarihli ve 2015/351 değişik iş sayılı Kararının Yargıtay 1. Ceza Dairesinin 30/05/2016 tarihli ve 2016/2201 Esas, 2016/2766 sayılı ilamıyla bozulması üzerine, Denizli 8. Asliye Ceza Mahkemesinin 09/06/2015 tarihli ve 2006/117 Esas, 2007/632 sayılı ek Kararına yönelik itirazın kabulü ile anılan Kararın kaldırılmasına dair Denizli 4. Ağır Ceza Mahkemesinin 02/09/2016 tarihli ve 2016/618 değişik iş sayılı Kararı ile ilgili olarak;
+Dosya kapsamına göre, Denizli 8. Asliye Ceza Mahkemesince verilmiş bulunan kararın kaldırılmış olması karşısında, 5271 sayılı Ceza Muhakemesi Kanununun 271/2. maddesi hükmü gereğince, itirazın konusu hakkında da bir karar verilmesi gerektiği gözetilmeksizin yazılı şekilde hüküm kurulmasında, isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan Kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 21/12/2016 gün ve 94660652-105-20-14112-2016-Kyb sayılı yazılı istemlerine müsteniden Yargıtay Cumhuriyet Başsavcılığının tebliğnamesi ile Dairemize ihbar ve dava evrakı gönderilmekle, incelenerek gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+Kanun yararına bozma talebine dayanılarak Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Denizli 4. Ağır Ceza Mahkemesinin 02/09/2016 tarihli ve
+2016/618 değişik iş sayılı Kararının 5271 sayılı CMK'nun 309. maddesi uyarınca KANUN YARARINA BOZULMASINA, diğer işlemlerin yapılabilmesi için dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26/04/2017 gününde oybirliğiyle karar verildi.
