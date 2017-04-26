@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2015/3964 E. , 2017/3149 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+I- Ayrıntıları Yargıtay Ceza Genel Kurulunun 14.10.2003 gün ve 232-250 sayılı, 09.10.2012 gün ve 2011/8-335 Esas 2012/1804 sayılı kararlarında da açıklandığı üzere, belgenin nesnel olarak aldatıcılık yeteneğinin bulunması ve aldatma keyfiyetinin belgeden objektif olarak anlaşılması gerektiği, muhatabın hatasından, dikkatsizlik veya özensizliğinden kaynaklanan fiili iğfalin, aldatma yeteneğinin varlığını göstermeyeceği, belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri hakime ait olduğu ve dosya arasında bulunan 01.11.2012 tarihli bilirkişi raporunda psikoteknik değerlendirme belgesi ve cankurtaran tanıtım kartlarının orjinalleri bulunmadığından birebir karşılaştırma yapılamadığının bildirildiği cihetle, yetkili makamlardan mukayeseye esas olmak üzere, mümkünse suça konu belgenin düzenlendiği tarihe ait, orjinal belge örneklerinin temin edilerek suça konu sahte belgelerin aslı getirtilip, duruşmada karşılaştırmalı olarak incelenmek suretiyle özelliklerinin duruşma tutanağına yazılması ve aldatıcı nitelikte olup olmadığının kararda tartışılması gerekirken eksik inceleme ve yetersiz gerekçe ile yazılı şekilde karar verilmesi,
+II- Kabule göre de; 5237 sayılı TCK’nın 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 26.04.2017 gününde oybirliğiyle karar verildi.
