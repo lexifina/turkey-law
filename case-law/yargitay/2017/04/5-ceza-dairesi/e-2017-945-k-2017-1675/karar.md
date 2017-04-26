@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/945 E. , 2017/1675 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ..., ... ve ... hakkında yapılan yargılama sırasında; Korkuteli Asliye Ceza Mahkemesiyle Beykoz 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Korkuteli Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Beykoz 4. Asliye Ceza Mahkemesinin 19/02/2016 gün ve 2016/173 E. 2016/173 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/04/2017 tarihinde oybirliğiyle karar verildi.
