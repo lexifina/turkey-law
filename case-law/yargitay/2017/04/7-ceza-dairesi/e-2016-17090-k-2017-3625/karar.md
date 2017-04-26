@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2016/17090 E. , 2017/3625 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bankacılık Zimmet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Zimmet suçunun 5237 sayılı TCK.nun 40/2 maddesinde belirtilen özgü suçlardan olduğu ve anılan maddedeki düzenlemeye göre "Özgü suçlarda, ancak özel faillik niteliğini taşıyan kişi fail olabilir, "düzenlemesi karşısında, dairemizin yerleşik kararlarında da bahsedildiği üzere genel müdür yardımcısının makam şoförü olan sanık ...'nın görev tanımının bankacılık faaliyetleri ile ilgili olmadığı, sanığın görevlendirildiği OGS işlemleri için para yatırma görevinin bankacılık faaliyetleri ile ilgili olmadığı gibi bu konuda yetkilendirildiğine dair resmi bir belge bulunmadığı, bu haliyle suçun faili olamayacağı; diğer sanık ...'un da banka çalışanı olmayıp taşeron firma elemanı olduğu, sanıkların bankacılık işlemleri ve banka parasını korumak gibi görevlerinin olmadığı cihetle; suçun sübutu halinde eylemin emniyeti suistimal suçunu oluşturacağı, suç tarihi itibariyle temyiz inceleme gününde, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nın 102/3 ve 104/2. maddelerinde Öngörülen zamanaşımı tamamlanmış bulunduğundan, hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, anılan maddeler gereğince sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle CMK 223/8. maddesi gereğince DÜŞÜRÜLMESİNE, 26.04.2017 günü oybirliğiyle karar verildi.
