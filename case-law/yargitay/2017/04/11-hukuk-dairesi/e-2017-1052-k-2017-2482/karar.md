@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2017/1052 E. , 2017/2482 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki itirazın iptali davasından dolayı mahkemece verilen davanın reddine ilişkin yukarıda tarih ve numarası yazılı hükmün Yargıtayca incelenmesi taraf vekilleri tarafından istenilmekle dava dosyası Dairemize gönderilmiş olup, aşamada taraf vekillerinin müşterek imzalı 20.03.2017 tarihli dilekçesi ile tarafların karşılıklı olarak temyiz istemlerinden, yargılama giderlerinden ve davacı yanın davadan feragat ettiklerini bildirdikleri anlaşılmakla dosya re'sen ele alındı, düzenlenen rapor okundu, gereği görüşülüp düşünüldü.
+Uyuşmazlık, tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olup davadan feragat hüküm kesinleşinceye değin yapılabilir ve karşı tarafın kabulüne bağlı olmadığı gibi yapıldığı anda kesin hükmün sonuçlarını doğurur. Davacılar vekilinin HMK'nın 74. maddesi çerçevesinde verilen özet yetkiye binaen davadan feragate (vazgeçmeye) ilişkin 20.03.2017 tarihli beyanının usulen tevsik olunduğu anlaşılmakla, HMK’nun 307 vd. maddeleri uyarınca sonuç doğurucu nitelikte olduğu kanısına varılmış, Yargıtay İBK’nun 11.04.1940 gün ve 70 sayılı ve HGK’nun 21.11.1981 gün ve 1981/2-551 sayılı kararları uyarınca, öncelikle, davadan feragate ilişkin bir hüküm verilmesini teminen yerel mahkeme kararının bozulmasına, taraf vekillerinin verilen hükmün temyizinden feragatine ilişkin olarak bu aşamada bir karar verilmesine yer olmadığına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle yerel mahkeme kararının BOZULMASINA, bozma neden ve biçimine göre taraf vekillerinin hükmün temyiz isteminden vazgeçmesiyle ilgili olarak bu aşamada bir karar verilmesine yer olmadığına, ödedikleri peşin temyiz harcının istekleri halinde temyiz edenlere iadesine, 26/04/2017 tarihinde oybirliğiyle karar verildi.
