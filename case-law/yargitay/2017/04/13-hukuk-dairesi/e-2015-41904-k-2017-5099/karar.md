@@ -1,0 +1,17 @@
+13. Hukuk Dairesi 2015/41904 E. , 2017/5099 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi(Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı bankadan kullandığı kredi nedeniyle kendisinden haksız kesilen 2.430,00 TL'nin iadesi amacıyla Tüketici Sorunları Hakem Heyeti'ne talepte bulunduğunu, talebinin kabulle sonuçlandığını, ancak davalı bankanın TSHH'nin kararını yerine getirmediğini ileri sürerek, haksız kesilen 2.430,00 TL'nin Hakem Heyeti karar tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsilini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulü ile 2.430,00 TL' nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-28/05/2014 tarihinde yürürlüğe giren 6502 Sayılı Tüketicinin Korunması Hakkında Kanunu'nun 68/1. maddesine göre; değeri iki bin Türk Lirasının altında bulunan uyuşmazlıklarda ilçe tüketici hakem heyetlerine, üç bin Türk Lirasının altında bulunan uyuşmazlıklarda il tüketici hakem heyetlerine, büyükşehir statüsünde bulunan illerde ise iki bin Türk Lirası ile üç bin Türk Lirası arasındaki uyuşmazlıklarda il tüketici hakem heyetlerine başvuru zorunludur. Bu değerlerin üzerindeki uyuşmazlıklar için tüketici hakem heyetlerine başvuru yapılamaz. Buna göre dava tarihi itibariyle, Büyükşehir statüsünde bulunan illerde il tüketici hakem heyetleri 2000 TL’nin altındaki ve 3000 TL’nin üstündeki uyuşmazlıklara bakamayacaktır. Buralarda ikamet eden tüketicilerin, 2000 TL’nin altındaki uyuşmazlıklarda ilçe THH’lere, 3000 TL’nin üzerindeki uyuşmazlıklarda ise tüketici mahkemelerine gitmesi gerekecektir. Bu husus dava şartı olup, Tüketici Mahkemelerince re'sen dikkate alınması gerekir.
+Somut olayda davacı, davalı bankadan kullandığı kredi nedeniyle kendisinden tahsil edilen 2.430,00 TL masrafa ilişkin talepte bulunmuş; mahkemece, davanın kabulüne karar verilmiştir. Hemen belirtilmelidir ki ... İlçe Tüketici Hakem Heyetinin Heyeti'nin 14.05.2012 tarihli kararı, eldeki dava bakımından delil niteliği taşımakta olup bağlayıcılığı bulunmamaktadır. Öte yandan, dava tarihi (09.10.2014) itibariyle 2.430,00 TL miktarındaki uyuşmazlığa bakma görevinin tüketici hakem heyetlerine ait olduğu anlaşılmaktadır. Hal böyle olunca mahkemece, dava değerinin 6502 sayılı yasanın 68. maddesi gereğince Tüketici Hakem Heyetine başvuruda bulunmasını zorunlu kılan miktarda olduğu ve bu miktar için mahkemeye dava açılmasının yasa gereği mümkün olmadığı gerekçesiyle davanın dava şartı noksanlığı nedeniyle usulden reddine karar verilmesi gerekirken, yazılı şekilde işin esasına girilerek karar verilmiş olması, usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre davalının sair temyiz itirazlarının incelenmesine bu aşamada gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan kararın BOZULMASINA, (2) numaralı bentte açıklanan nedenle davalının sair temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 27/04/2017 gününde oybirliğiyle karar verildi.
