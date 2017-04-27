@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2017/2618 E. , 2017/6776 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+1) Borçlu ... Tic. Ltd.Şti.'nin temyiz itirazlarının incelenmesinde:
+Tarafların iddia ve savunmalarına, dosya içeriğindeki bilgi ve belgelere ve kararın gerekçesine göre borçlu ... Tic. Ltd.Şti.'nin temyiz itirazlarının REDDİNE;
+2) Borçlu ...'nun temyiz itirazlarına gelince:
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine özgü haciz yolu ile başlatılan icra takibinde borçluların, bononun teminat bonosu olduğu ve borçlu ...'nun senet metninde adının ve imzasının olmadığını ileri sürerek borca itiraz ettikleri, mahkemece istemin reddine karar verildiği görülmüştür.
+TTK'nun 778. maddesinin göndermesi ile bonolar hakkında da uygulanması gereken aynı Kanun'un 681. maddesi gereğince kambiyo senedi niteliğinde olan bonodaki hakkın devri ancak ciro ve teslim yolu ile mümkündür. Aynı Kanun'un 686. maddesi gereğince, bonoyu elinde bulunduran kimsenin hak sahibi olabilmesi için fiili zilyetliği yeterli olmayıp, aynı zamanda hakkını müteselsil ve birbirine bağlı cirolarla tevsik etmesi gerekir. Bonoda ilk cironun lehtara ait olması zorunludur. Ciroların birbirine bağlı olması, her şeyden önce, ilk cironun lehtar tarafından yapılmasıyla mümkündür. İlk ciro lehtara ait değilse, ciro zinciri düzensiz demektir. Ancak lehtarın cirosundan sonra senedi devralan hamiller, yetkili hamil olurlar.
+Lehtarın cirosundan önce başka ciro yapılması ve daha sonra da lehtarın cirosunun bulunması halinde ise, lehtarın cirosundan önceki cirolar yok sayılır. Somut olayda, dayanak bonodaki ilk ciro, alacaklı lehtar ... Tic. Ltd. Şti.'ne ait olmayıp, ...'na aittir, daha sonra lehtarın cirosu gelmektedir. Bu durumda ...'nun cirosu yok sayılır ve takipte borçlu olarak takip edilemez.
+İİK'nun 170/a-2. maddesi gereğince icra mahkemesi alacaklının kambiyo hukuku mucibince takip hakkının bulunup bulunmadığını re’sen araştırmak zorundadır.
+O halde mahkemece, borçlu ... yönünden takibin İİK'nun 170/a maddesi gereğince iptaline karar verilmesi gerekirken, yazılı gerekçe ile hüküm tesisi isabetsizdir.
+SONUÇ : Borçlu ...'nun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 27.04.2017 gününde oybirliğiyle karar verildi.
