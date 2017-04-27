@@ -1,0 +1,8 @@
+13. Ceza Dairesi 2016/12605 E. , 2017/4791 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+İddianamedeki sevk ve nitelendirmeye, temyizin kapsamına ve Yargıtay Kanunu’nun 14. maddesi ile Yargıtay Büyük Genel Kurulunun 19.01.2015 tarihli ve 2015/8 sayılı iş bölümü kararının ceza daireleri ortak hükümler başlıklı maddesinin “Ceza Daireleri yürürlük tarihinden önce kendisine gelip bozma veya başka nedenlerle daire dışına gönderdiği işlerden geri gelenlere bakar.” düzenlemesine ve aynı dosyada ...'nin 29.04.2013 tarih ve 2013/1974-2013/9917 sayılı kararıyla inceleme yapılmasına göre, temyiz incelemesi, ... görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 27.04.2017 tarihinde oybirliği ile karar verildi.
