@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2016/10279 E. , 2017/4686 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ...vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, 19.05.2013 tarihinde meydana gelen ... plakalı aracın sebep olduğu kazada ... vefat ettiğini, kusurun tamamının ... plakalı aracın sürücüsüne ait olduğunu ...otobüste yolcu olduğundan kusuru bulunmadığını, müteveffanın ölümünden önce çalışmakta olduğunu, ölümü ile davacıların ölenin desteğinden yoksun kaldıklarını, şimdilik ... için 100,00 TL anne ... için 100,00 TL, eş ... için 100,00 TL, çocuklar... için 100,00 TL ve... için 100,00 TL olmak üzere toplam 500,00 TL maddi tazminatın kaza tarihinden itibaren ticari işlerde uygulanan en ... avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, ayrıca ... yönünden ve Zorunlu Koltuk Ferdi Kaza ... poliçesinden dolayı sorumluluk tespit edilmesi halinde 100,00 TL can sigortası tazminatının kaza tarihinden itibaren ticari işlerde uygulanan en ... avans faizi ile birlikte Güvence hesabından tahsilini talep etmiştir.
+Davalılar vekilleri, ayrı ayrı davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davacılardan ... hakkındaki davanın açılmamış sayılmasına, davalı ... hakkındaki davanın reddine, davalı ...Ş. Hakkında asıl dava ve ıslahla açılan davanın kabulüne, davacı ... için toplam 35.006,58 TL, davacı ... İçin toplam 51.000,16 TL, davacı ...için toplam 153.153,95 TL, davacı ... için toplam 10.839,31 TL‘nin işleyecek avans faizi ile birlikte davalı ...den tahsili ile bu davacılara verilmesine karar verilmiş; hüküm, davalı ... şirketi vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına göre davalı ... şirketivekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 12.807,50 TL kalan onama harcının temyiz eden davalı ...Ş.'den alınmasına 27/04/2017 gününde oybirliğiyle karar verildi.
