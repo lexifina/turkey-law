@@ -1,0 +1,18 @@
+7. Ceza Dairesi 2014/35166 E. , 2017/3434 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı Kanuna Muhalefet
+HÜKÜM : Hükümlülük, sanık Memet Kırmızıtoprak hakkında erteleme.Müsadere, aracın müsadere talebinin reddine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Sanık ...'...ilişkin kurulan hükümde, sanık hakkında 5237 Sayılı TCK'nın 53/1. maddesinin c bendinde yer alan hak yoksunluğunun altsoy dışında kalan kişiler bakımından infaz tamamlanıncaya kadar, altsoyu bakımından koşullu salıverilme tarihine kadar uygulanması gerektiğinin gözetilmemesi,
+24.11.2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK.nın 53.maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+2-Sanık ...'...ilişkin kurulan hükümde, 5237 sayılı TCK'nun 51/7. maddesi gereğince sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verilmesi gerektiği halde infazı kısıtlayacak şekilde sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi halinde ertelenen cezanın tamamen infaz kurumunda çektirilmesine karar verileceğinin ihtar edilmesi,
+3-Sanık ...'...ilişkin kurulan hükümde, sanık hakkında 5237 Sayılı TCK'nın 53/1. maddesinde yer alan hak yoksunluklarının kanunda belirtilen sürelere aykırı olarak, denetim süresinin sonuna kadar yoksun bırakılmasına karar verilmesi,
+24.11.2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK.nın 53.maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+4-Suça konu motorin ile hortum ve huninin 5015 sayılı Kanun'un ek 5/1 maddesi uyarınca müsaderesi gerekirken yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları,bu itibarla yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322.maddesi uyarınca,
+1- Sanık ...'...ilişkin kurulan hükümden TCK.nın 53.maddesinin uygulanmasına ilişkin bölümün çıkarılması, yerine “24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E. , 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK’nın 53/1...3 madde fıkralarının tatbikine,” ifadesinin eklenmesi,
+2- Sanık ...'...ilişkin hükümden TCK'nın 51/7.maddesinde yer alan düzenlemeye yönelik ihtarata ilişkin kısmın çıkartılması, yerine " sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine" ibaresinin eklenmesi,
+3- Sanık ...'...ilişkin hükümden TCK.nın 53.maddesinin uygulanmasına ilişkin bölümün çıkarılması, yerine “24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E. , 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK’nın 53/1...3 madde fıkralarının tatbikine,(e bendi dışında)” ifadesinin eklenmesi,
+4- Hükmün müsadereye ilişkin bendinin çıkartılarak yerine " Suça konu motorin ile suçta kullanılan hortum ve huninin 5015 sayılı Kanun'un ek 5/1 maddesi uyarınca müsaderesine," ibaresinin eklenmesi ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 27.04.2017 tarihinde oybirliğiyle karar verildi.
