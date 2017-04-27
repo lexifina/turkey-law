@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2017/2474 E. , 2017/6748 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 12/01/2016 tarih, 2015/23418 Esas - 2016/413 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair karar düzeltme talepleri yerinde değil ise de;
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, örnek 10 numaralı ödeme emri tebliği üzerine borçlunun yasal sürede icra mahkemesine yaptığı başvuruda imzaya itiraz ederek takibin iptalini istediği mahkemece imzaya itirazın esastan reddine karar verildiği, kararın borçlu tarafından temyizi ile Dairemizce mahkeme kararının onandığı anlaşılmıştır.
+6102 sayılı TTK'nun 808/1. maddesine göre; çekin süresinde muhatap bankaya ibraz edildiği, ibraz günü de gösterilmek suretiyle çekin üzerine yazılmış olan tarihli bir beyanla tespit edilmelidir. Aksi takdirde alacaklı müracaat hakkını kaybeder.
+İİK'nun 170/a-2. maddesi gereğince icra mahkemesi, yasal sürede yapılan itiraz veya şikayet nedeniyle icra mahkemesine intikal eden işlerde, öncelikle, takip dayanağı senedin kambiyo vasfında olup olmadığını ve alacaklının kambiyo senetlerine özgü yol ile takip hakkının bulunup bulunmadığını re’sen inceleyerek, takibin iptaline karar verebilir.
+Somut olayda, takip dayanağı çekin muhatap bankaya ibraz edilmediği gibi borçlunun da borcu kabul yönünde bir beyanının bulunmadığı görülmüştür.
+Bu durumda, takip dayanağı belge kambiyo senedi vasfını taşımadığından mahkemece, İİK'nun 170/a maddesi gereğince takibin iptaline karar verilmesi gerekirken, istemin reddi yönünde hüküm tesisi isabetsiz olup, hükmün bu nedenle bozulması gerekirken Dairemizce maddi hataya müsteniden onandığı anlaşılmakla borçlunun karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ : Borçlunun karar düzeltme isteminin kısmen kabulü ile Dairemizin 12.01.2016 tarih, 2015/23418 Esas - 2016/413 Karar sayılı onama ilamının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 27/04/2017 gününde oybirliğiyle karar verildi.
