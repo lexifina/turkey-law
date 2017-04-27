@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/8166 E. , 2017/3574 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62, 50/1-d-6. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, sair temyiz itirazlarının reddine, ancak;
+TCK'nın "Kısa süreli hapis cezasına seçenek yaptırımlar" başlıklı 50/1-d maddesinde, "Kısa süreli hapis cezası, suçlunun kişiliğine, sosyal ve ekonomik durumuna, yargılama süresinde duyduğu pişmanlığa ve suçun işlemesindeki özelliklere göre; mahkûm olunan cezanın yarısından bir katına kadar süreyle, belirli yerlere gitmekten veya belirli etkinlikleri yapmaktan yasaklanmaya, çevrilebilir." hükmüne yer verilmiş olup, sanığa tayin edilen kısa süreli hürriyeti bağlayıcı ceza seçenek yaptırıma çevrilirken, çevrilen seçenek yaptırımın alkol içilen yerlerle sınırlandırılması gerektiği gözetilmeden, sanığın kişisel tercihlerini kapsayacak ve buna bağlı hak ve özgürlüklerini de kısıtlayacak şekilde alkol satışı yapılan işyerlerine gitmekten ve alkol kullanmaktan yasaklanmasına da karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA; ancak, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 6. paragrafından "alkol satışı yapılan iş yerlerine girmekten ve bu süre boyunca alkol kullanmaktan" ibaresinin çıkartılması suretiyle, sair yönleri usul ve kanuna uygun olan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 27/04/2017 tarihinde oybirliğiyle karar verildi.
