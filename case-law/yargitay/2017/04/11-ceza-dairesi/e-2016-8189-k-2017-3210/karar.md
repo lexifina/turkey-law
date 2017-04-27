@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2016/8189 E. , 2017/3210 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Beraat
+
+1- Sanıklar hakkında 2005,2006,2007 takvim yıllarında sahte fatura düzenlemek suçundan verilen beraat hükümlerine yönelik katılan vekili ve sanık ... müdafinin temyiz itirazlarının incelenmesinde;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre katılan kurum vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık ... müdafiinin, vekalet ücretine hükmedilmesi gerektiğine ilişkin temyiz istemiyle sınırlı olarak yapılan incelemede gereği görüşüldü:
+1136 sayılı Kanun'un 168 ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca, beraat eden ve kendisini vekil ile temsil ettiren sanık lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına 2. bendinden sonra gelmek üzere “sanığın kendisini vekil ile temsil ettirdiği anlaşıldığından hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 1500- TL vekalet ücretinin hazineden alınıp sanığa verilmesine” fıkrasının eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+2- Sanıklar hakkında 2004 takvim yılında sahte fatura düzenlemek suçundan verilen beraat kararına yönelik katılan kurum vekili ve sanık ... müdafiinin temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen 2004 takvim yılı içerisinde “sahte fatura düzenlemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibarıyla tabi olduğu, sahte faturaların düzenlendiği 2004 suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, en son faturanın düzenlendiği 2004 suç tarihinden, hüküm tarihine kadar gerçekleştiği gözetilmeden, yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan kurum vekili ile sanık ... müdafinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Kanunun 322. maddesindeki yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nın 102/4 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 27.04.2017 günü oybirliği ile karar verildi.
