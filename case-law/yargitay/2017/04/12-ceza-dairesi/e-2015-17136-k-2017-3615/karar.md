@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2015/17136 E. , 2017/3615 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : TCK'nın 85/1, 62/1, 53/6. maddeleri gereğince mahkumiye
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanık müdafiinin eksik incelemeye, bilirkişi raporlarına, kusur tespitine, tayin edilen cezaya, hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmamasına ve kararın eksik, hukuka aykırı olduğuna ilişkin temyiz itirazlarının reddine; ancak;
+1-Yargıtay Ceza Genel Kurulunun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (b) bendinde yer alan ''suçun işlenmesinde kullanılan araçlar'' ve (g) bendinde yer alan "failin güttüğü amaç ve saik" gerekçelerine dayanılamayacağının gözetilmemesi,
+2-Taksirle işlenen suçlarda iştirak hükümlerinin uygulanamayacağı gözetilerek, hakkında mahkumiyet hükmü kurulan sanıkların, sarfına neden olduğu miktarda yargılama gideri yüklenilmesi gerektiği, bu kapsamda, yargılama giderlerinden sayılan katılan taraf lehine hükmedilen vekalet ücretinin, sanıklardan eşit olarak tahsiline karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak; yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; sanığa verilen temel cezanın belirlenmesinde gösterilen diğer gerekçeler yasal ve yeterli olduğundan, kararın gerekçesinin son paragrafındaki ''suçun işlenmesinde kullanılan araç” ve “failin güttüğü amaç” ibarelerinin çıkartılması, hüküm fıkrasının vekalet ücreti ile ilgili bendine “eşit şekilde” ibaresinin eklenmesi, hükmün yargılama giderleriyle ilgili bendinde yer alan “ayrı ayrı” ibaresinin çıkartılarak yerine, “sebebiyet verdikleri oranda” ibaresinin yazılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün, isteme uygun olarak DÜZELTİLEREK ONANMASINA, 27.04.2017 tarihinde oybirliğiyle karar verildi.
