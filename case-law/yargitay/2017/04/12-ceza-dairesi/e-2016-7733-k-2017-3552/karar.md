@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/7733 E. , 2017/3552 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2 ,62, 52 maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen 25 gün hapis cezasının adli para cezasına çevrilmesi esnasında adli para cezasının belirlenmesine esas tam gün sayısının ve uygulama maddesinin belirtilmemesi suretiyle CMK'nın 232/6. maddesine aykırı davranılması; yine hükmolunan adli para cezasının taksitlendirilmesi akabinde taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmının tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceği ihtarı yapılması gerektiğinin gözetilmemesi;
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün ''1-d'' ile gösterilen bölümündeki ''25 gün hürriyeti bağlayıcı cezanın'' ibaresinden sonra gelmek üzere '' TCK'nın 52/3 maddesi gereğince 25 gün adli para cezasına çevrilmesine, TCK'nın 50/1-a ve” ibaresinin, eklenmesi, hükmün ''1-e'' ile gösterilen bölümünün devamına ''TCK'nın 52/4. maddesi gereğince taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmının tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına'' ibaresinin eklenmesi suretiyle sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 27.04.2017 tarihinde oybirliğiyle karar verildi.
