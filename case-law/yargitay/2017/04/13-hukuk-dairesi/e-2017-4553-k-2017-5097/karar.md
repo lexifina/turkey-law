@@ -1,0 +1,11 @@
+13. Hukuk Dairesi 2017/4553 E. , 2017/5097 K.
+
+"İçtihat Metni"
+
+... avukat ... ile ... vekili avukat ... aralarındaki dava hakkında ... 3. Asliye Hukuk Mahkemesinden verilen 13/12/2016 gün ve 2016/432 - 2016/815 sayılı hükmün taraflar avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+
+KARAR
+
+Davacı, davalı Toplu Konut İdaresi Başkanlığı'nın ... ... Projesinden 07.05.2010 tarihinde imzaladığı sözleşme ile konut satın aldığını, konutun sözleşmede kararlaştırılan sürede teslim edilmediğini ve eksiklik ve ayıpların bulunduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 1.000.00. TL geç teslimden kaynaklı kira kaybı ile 1.000.00.TL eksik ve ayıplı imalat bedelinin davalıdan tahsilini istemiş; Mahkemece, bozma üzerine yapılan yargılama sonunda davanın kısmen kabulü ile 392,77 TL eksik yapım ve ayıp giderim bedelinin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK.nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL, 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2016 tarihinden itibaren 2.190,00 TL.ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Taraflarca temyiz edilen miktar, karar tarihi (13.12.2016) itibariyle 2.190,00 TL.yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427. maddesinin 2. fıkrası gereğince tarafların temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin her iki tarafın temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle her iki tarafın temyiz dilekçesinin REDDİNE, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere 136,62 TL harcın istek halinde iadesine 27/04/2017 gününde oybirliğiyle karar verildi.
