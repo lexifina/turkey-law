@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2015/16025 E. , 2017/3708 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar Hazine ile ... vekilleri tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı, .... ilçesi, ....Beldesinde 1979 yılından beri önce vefat eden eşinin, daha sonra kendisinin zilyetliğinde bulunan, sınırlarını dilekçesinde bildirdiği yaklaşık 3500 m2 taşınmazın kazandırıcı zamanaşımı zilyetliği yoluyla edinme koşullarının oluştuğunu belirterek adına tescili istemiyle dava açmıştır.
+Mahkemece, davanın kabulü ile .... Mahallesi, doğusu ve batısında mahalle yolu olan karara ek fen bilirkişisi raporunda koordinatları belirtilen ve (A) harfi ile gösterilen 2009 metrekarelik yerin davacı ... adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalılar Hazine ile ... vekilleri tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medenî Kanunun 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede 6831 sayılı Kanun hükümlerine göre yapılıp 20.04.1990 tarihinde ilân edilerek kesinleşen orman kadastrosu ve 2/B uygulaması, 1954 yılında yapılıp kesinleşen arazi kadastrosu vardır. Arazi kadastrosunun kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından orman kadastrosuna, eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırma sonucunda çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişi yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden .... Büyükşehir Belediye Başkanlığna yükletilmesine, Harçlar Kanununun değişik 13/j maddesi gereğince Hazineden harç alınmasına yer olmadığına 27/04/2017 gününde oy birliği ile karar verildi.
