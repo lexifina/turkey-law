@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2017/4170 E. , 2017/5296 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, 10.12.2014 tarihinde ... ... ... 1.6 Benzin/Lpg marka ve modelli sıfır km otomobilin bedeli peşin ödenmek suretiyle davalı ... firmasından satın alındığını, ... ... Plaza ... yetkili servisinde araçta devamlı seyreden teknik arızadan dolayı 4 kez iş emri açtırdığını aracın arka fren merkezlerine bağlı bir çok parçanın değiştirildiğini tespit ettiğini, araç satış bedeli ve araçtan sökülüp alınması mümkün olmayan araç için harcanan masraflar toplamı olan 66.377,00 TL'nin ihtar tarihinden itibaren yasal faiziyle birlikte davalılardan tahsiline, 17.10.2015 - 24.11.2015 tarihleri arasında eksik düzenlenen iş emirleri nedeniyle kendisinin, ailesinin ve 3. şahısların can ve mal güvenliğinin tehlikeye atılmasından dolayı 5.000,00 TL maddi tazminatın ve 5.000,00 TL manevi tazminatın davalılardan tahsilini istemiştir.
+Davalılar, davanın reddini dilemiştir.
+Mahkemece aktif husumet yokluğundan davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı eldeki dava ile davalıdan satın almış olduğu aracın ayıplı olduğunu savunarak, araç satış bedeli, araçtan sökülüp alınması mümkün olmayan araç için harcanan masraflar ile maddi ve manevi tazminata karar verilmesi istemi ile eldeki davayı açmıştır. Mahkemece, dava konusu aracın malikinin davacının babası olan... olduğu, davacının tarafı olduğu alım-satım ilişkisinin bulunmadığı, ayıplı mal veya hizmet iddiasına dayalı dava hakkının araç malikine ait olduğu, davacının bu davada husumetinin bulunmadığı gerekçesiyle aktif husumet yokluğundan davanın reddine karar verilmiştir. Dosyanın incelenmesinde dava konusu aracın ... 4. Noterliğinin 25.12.2015 tarihli araç satış sözleşmesi ile dava dışı...tarafından davacı ...’e satıldığı ve aracın malikinin dava tarihi itibariyle ... olduğu anlaşılmaktadır. Araç maliki ... olduğundan davacının eldeki davada aktif husumet ehliyeti bulunmaktadır. O halde Mahkemenin işin esasına girerek hasıl olacak sonuca uygun karar vermesi gerekirken, mahkemece değinilen bu yön göz ardı edilerek hatalı ve yanılgılı değerlendirme ile sonucu yazılı şekilde karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle; temyiz olunan kararın davacı yararına BOZULMASINA, peşin alınan 31,40 TL harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 27/04/2017 gününde oybirliğiyle karar verildi.
