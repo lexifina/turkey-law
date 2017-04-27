@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2014/35173 E. , 2017/3358 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya Muhalefet
+HÜKÜM : Sanık ... hakkında beraat, sanık ... hakkında hükümlülük, müsadere, aracın müsadere talebinin reddine,
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I.Katılan ... İdaresi vekilinin sanık ...'...ilişkin hükme yönelik temyiz talebinin incelenmesinde;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan ... İdaresi vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II.Katılan ... İdaresi vekilinin sanık ...'...ilişkin hükme yönelik temyiz talebinin incelenmesinde;
+1-Hükmün açıklanmasının geri bırakılması müessesesine objektif koşullar bakımından engel hali bulunmadığı anlaşılan sanığa savunmasında, CMK 231. madde düzenlemesinin açıklanmadığı gibi hükmün açıklanmasının geri bırakılmasını talep edip etmediğinin sorulmadığı anlaşılmakla, sanığa bu hususun sorulması, kabul etmesi halinde ise;
+5271 sayılı CMK'nun 231/6-(b) bendinde düzenlenen sübjektif şarta ilişkin karar yerinde bir değerlendirme yapılmadığı da nazara alınarak, ... tarafından düzenlenen kaçak eşyaya mahsus tespit varakasında eşyanın birim CİF değerinin bilirkişinin belirlediği miktardan yüksek olduğu anlaşılmakla, dava konusu eşyanın konusunda uzman bilirkişi tarafından belirlenen ve lehe olan CİF değeri esas alınarak ... idaresine yeniden hazırlatılacak kaçak eşyaya mahsus tespit varakasında gümrüklenmiş değere dahil olan “eşyanın ithalinde öngörülen ... vergileri ve diğer eş etkili vergiler ile mali yükler” toplam tutarı olan miktarın kamu zararı olduğunun sanığa bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunu'nun 231/9. fıkrası da gözetilerek bir karar verilmesi gerekirken, yazılı şekilde hatalı gerekçeyle hüküm tesisi,
+2-01/03/2008 tarihinde yürürlüğe giren 5739 sayılı Yasa'nın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasa'nın 106. maddesinin 4. ve 9. fıkralarının yeniden düzenlenip, yine 01/06/2014 tarihli 6545 sayılı Yasa’nın 81. maddesi ile 3. ve 8. fıkralarındaki değişiklikler ve 10. fıkrasının da yürürlükten kaldırılması karşısında, hükümde infaz yetkisini kısıtlayacak şekilde doğrudan verilen adli para cezasının ödenmemesi durumunda hapse çevrileceğinin belirtilmesi,
+Yasaya aykırı, Katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 27.04.2017 tarihinde oybirliğiyle karar verildi.
