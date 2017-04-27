@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/17139 E. , 2017/3604 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK'nın 89/4, 62/1,50/1-a,52/1-2-4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanığın kusur tespitine, eksik incelemeye, erteleme hükümlerinin, hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmamasına ve kararın usul ve hukuka aykırı olduğuna ilişkin temyiz itirazlarının reddine; ancak;
+Sanık hakkında hükmolunan adli para cezasının taksitlendirilmesine ilişkin hüküm fıkrasında, TCK'nın 52/4. maddesi gereğince taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmının tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceği ihtarı yapılması gerekirken, infaz aşamasında nazara alınması gereken, 5275 sayılı Kanunun 106/3. maddesi uyarınca ödenmeyen adli para cezasının kamuya yararlı işte çalıştırmaya çevrileceğinin ihtarına hükmedilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak; yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının 6. paragrafındaki "5275 sayılı yasanın 106/3 maddesi uyarınca kamuya yararlı bir işte çalıştırmaya çevrileceğinin sanığa ihtarına (ihtarat yapıldı) " ibaresinin hükümden çıkartılarak yerine “geri kalan kısmın tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına" ibaresinin yazılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün, isteme uygun olarak DÜZELTİLEREK ONANMASINA, 27.04.2017 tarihinde oybirliğiyle karar verildi.
