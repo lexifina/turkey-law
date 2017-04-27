@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2016/132 E. , 2017/3543 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Karar Tarihi : 15.09.2015
+Suç : Taksirle Yaralama
+Hüküm : TCK'nın 89/1, 89/3-a, 62, 51 maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafi tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine;ancak;
+Güvenlik tedbiri olması nedeniyle kazanılmış hak oluşturmayacağından, 16 ay 20 gün hapis cezasına mahkum edilen ve bu cezası ertelenen sanık hakkında 5237 sayılı TCK'nın 51/3. maddesi uyarınca tayin edilecek denetim süresinin, ceza süresinden az olamayacağının gözetilmemesi, yine TCK'nın 51/7. maddesi uyarınca, sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin ve TCK'nın 51/8. maddesi gereğince denetim süresinin iyi halli olarak geçirilmesi halinde cezanın infaz edilmiş sayılacağının ihtarı yerine, infazı kısıtlar biçimde, ''Denetim süresi içinde kasıtlı bir suç işlenmesi halinde ertelenen cezanın tamamının infaz kurumunda çektirilmesine, Aksi halde 1 yıl sürenin sonunda cezanın infaz edilmiş sayılmasına,'' karar verilmesi;
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasından denetim süresi ile ilgili paragrafında yer alan “1 yıl” ibaresinin çıkartılması ve yerine “16 ay 20 gün” ibaresi yazılarak denetim süresinin 16 ay 20 gün olarak belirlenmesi; hüküm fıkrasının 8. paragrafında yer alan ''Denetim süresi içinde kasıtlı bir suç işlenmesi halinde ertelenen cezanın tamamının infaz kurumunda çektirilmesine, Aksi halde 1 yıl sürenin sonunda cezanın infaz edilmiş sayılmasına,'' ibaresi hükümden çıkarılarak yerine ''TCK'nın 51/7. maddesi uyarınca, sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin ve TCK'nın 51/8. maddesi gereğince denetim süresinin iyi halli olarak geçirilmesi halinde cezanın infaz edilmiş sayılacağının ihtarına'' ibaresinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 27.04.2017 tarihinde oybirliğiyle karar verildi.
+Kararına uygundur F-A
+Yazı İşl.Md.
