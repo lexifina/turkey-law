@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2015/17131 E. , 2017/3616 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : TCK'nın 85/1, 22/3, 53/6, 63. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, sanık müdafiine gerekçeli karar tebliğ edilmemiş ise de, sanık müdafinin gerekçeli temyiz dilekçesini dosyaya sunması nedeniyle dosya incelenerek gereği düşünüldü:
+Olay günü saat 20:25 sıralarında, meskun mahalde gece vakti, aydınlatma bulunan, asfalt kaplama kuru, iki yönlü 4.20 metre genişliğindeki iki şeritli yolda, sanık sevk ve idaresindeki kamyonet ile seyri sırasında, kendisi ile aynı istikamette seyir halinde olan müteveffanın kullandığı bisiklete, arkadan çarpması neticesinde müteveffanın olay yerinde ölümü ile sonuçlanan olayda; sanığın olay saatinden yaklaşık 70 dakika sonra yapılan alkol ölçümünde 1,72 promil alkollü ve asli kusurlu şekilde kazaya sebebiyet verdiği, tanık beyanlarına göre mahal şartlarının çok üzerinde bir hızla müteveffaya çarptığı ve olay yerinden ayrıldığı dikkate alındığında, sanıkta tespit edilen alkol miktarı ve meydana gelen zararın ağırlığı dikkate alınarak, TCK'nın 22/3. maddesi uyarınca temel cezanın 1/2 oranında arttırılmasında bir isabetsizlik görülmediğinden, bu hususta bozma öneren tebliğnamedeki görüşe iştirak edilmemiştir.
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanık müdafinin tayin edilen cezaya, eksik incelemeye, TCK'nın 62. maddesinin uygulanmamasına, cezanın adaletli olmadığına, haksız ve çok ağır olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 27/04/2017 tarihinde oybirliğiyle karar verildi.
