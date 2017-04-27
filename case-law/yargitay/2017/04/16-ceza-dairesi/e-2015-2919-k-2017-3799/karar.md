@@ -1,0 +1,16 @@
+16. Ceza Dairesi 2015/2919 E. , 2017/3799 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne yardım etme
+Hüküm : -Sanıklar Asım ve Necmettin hakkında; CMK'nın 223/2e maddesi uyarınca beraat
+-Sanık ... hakkında; TCK'nın 220/7 ve 314/3 maddelerinin yollamasıyla 314/2, 220/7-son cümle, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53, 58/9-6,
+maddeleri uyarınca mahkumiyet
+.
+Dosya incelenerek gereği düşünüldü:
+1-Sanık ... hakkında kurulan hükmün incelenmesinde;
+a-TCK’nın 314/2 ve 220/7 maddeleri uyarınca tayin edilen hapis cezasından 3713 sayılı Kanunun 5. maddesi uyarınca 1/2 oranında artırım sonucunda ''1 yıl 18 ay" hapis cezası yerine “2 yıl 6 ay” hapis cezasının belirlenmesi nedeniyle, TCK'nın 62. maddesi uyarınca 1/6 oranında indirim sonucunda netice cezanın da “1 yıl 13 ay” yerine “2 yıl 1 ay” hapis cezası olarak belirlenmesi,
+b-Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı ile TCK'nın 53. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+c-Silahlı terör örgütüne yardım etme suçundan hüküm tesis edilirken koşulları oluşmayan TCK'nın 58/9. maddesinin uygulanamayacağının gözetilmemesi,
+Kanuna aykırı olup hükmün bu nedenle BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın CMUK’nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün 3. fıkrasındaki “2 yıl 6 ay” ifadesinin çıkarılarak yerine “1 yıl 18 ay” ifadesinin, 4. fıkrasındaki “2 yıl 1 ay” ifadesinin çıkarılarak yerine “1 yıl 13 ay” ifadesinin eklenmesi, TCK'nın 53. maddesinin uygulanmasına dair bölüm hüküm fıkrasından çıkarılarak, yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" ifadesinin eklenmesi ve TCK'nın 58. maddesinin uygulanmasına dair bölümün tümüyle hükümden çıkarılması suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+2-Sanıklar Asım ve Necmettin hakkında kurulan hükmün incelenmesinde;.... kod adlı ...l'ın aşamalardaki beyanları, dosya sanıkları ile eylem birliği içerisinde işlemiş oldukları terör örgütüne yardım etme suçundan haklarında mahkumiyet hükmü kurulan ve kesinleşen dava harici C.... ve ....'ın aşamalardaki beyanları ile tüm dosya kapsamına göre; sanıkların terör örgütü üyesi olduğunu bildikleri ...adlı İbrahim ...'ın Ağrı ilinde bulunan ablasının evine götürülmesi organizasyonunda yer aldıkları, sanık ...'ın terör örgütü üyesinin bulunduğu ...'ın sevk ve idaresindeki araçta, diğer sanık ...'in de eskortluk yapan Abdullah Marhan'ın sevk ve idaresindeki öncü araçta yer almak suretiyle örgüte bilerek ve isteyerek yardım ettikleri sabit olduğu halde delillerin takdirinde yanılgıya düşülerek mahkumiyetleri yerine yazılı gerekçeyle beraatlerine karar verilmesi,
+Kanuna aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, 27.04.2017 tarihinde oybirliğiyle karar verildi.
