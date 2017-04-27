@@ -1,0 +1,17 @@
+5. Ceza Dairesi 2016/1223 E. , 2017/1723 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+5237 sayılı TCK'nın 61. maddesi uyarınca temel cezalar belirlenirken, söz konusu maddenin 1. fıkrasında 7 bent halinde sayılan hususlar göz önünde bulundurularak ve somut gerekçeler tek tek belirtilmek suretiyle ilgili kanun maddelerindeki cezaların alt ve üst sınırları arasında takdir hakkının kullanılması, ayrıca aynı Kanunun 3/1. maddesindeki "suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur" şeklindeki düzenleme nazara alınarak ve somut gerekçeler belirtilmek suretiyle tespit edilmesi gerekirken, TCK'nın 43. maddesinin uygulanma gerekçesi olabilecek "sanığın birden fazla eylemi ile görevi kötüye kullanma suçunu işlediği" teşdit gerekçesi olarak kullanılması suretiyle, sanık ... hakkındaki temel cezanın alt sınırdan uzaklaşılarak tayini,
+Ön inceleme raporunda, hesap işleri müdürü olan sanık ...’nin, 03/06/2005 ve 20/10/2006 tarihli encümen kararlarına katılarak, kiracı ...’in kaplıcaya harcadığını iddia ettiği ancak dava konusu olmayan masraflarının, gecikme zammından mahsubuna yönelik olumlu oy kullanmak suretiyle belediyenin zararına neden olduğunun iddia edildiği, bilirkişi raporunda ise sanık ...’nin sadece 03/06/2005 tarihli encümen kararındaki olumlu oyu nedeniyle sorumlu olduğunun belirtildiğinin anlaşılması karşısında, hangi rapora hangi nedenle üstünlük tanındığı tartışılıp açıklanmadan, TCK’nın 43. maddesinin somut uygulanma koşulları bulunup bulunmadığının gerekçeleri denetime olanak verecek şekilde karar yerinde gösterilmeden, yazılı şekilde hüküm kurulması,
+Sanık ... hakkında kurulan hükümde zincirleme suça ilişkin uygulama maddesi olan TCK'nın 43. maddesi gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı davranılması,
+Gerekçe kısmında sanıklara verilen hapis cezalarının TCK'nın 51. maddesi uyarınca ertelendiği ifade edilmesine karşın hüküm kısmında hapis cezalarının adli para cezasına çevrilmesi suretiyle hükmün karıştırılması,
+TCK'nın 53/1-a maddesindeki hak ve yetkiyi kötüye kullanmak suretiyle atılı suçu işleyen sanıklar hakkında aynı Kanunun 53/5. madde ve fıkrası gereğince, cezanın infazından sonra başlamak üzere, hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi, Kabule göre de;
+Sanık ... hakkında kurulan hükümde TCK'nın 62. maddesi uyarınca yapılan indirim sırasında hesap hatası sonucu 8 ay 10 gün yerine 9 ay 10 gün olarak belirlenmesi sonucu fazla ceza tayini,
+Sanık ... hakkında kurulan hükümde zincirleme suça ilişkin uygulama maddesi olan TCK'nın 43. maddesi gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı davranılması,
+Kanuna aykırı, sanıkların ve O yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321 ve 326/son maddeleri uyarınca BOZULMASINA, 27/04/2017 tarihinde oybirliğiyle karar verildi.
