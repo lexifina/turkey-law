@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/7498 E. , 2017/2901 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu .... Köyü çalışma alanında bulunan 2429, 2430 parsel sayılı sırasıyla 9372 ve 2100 metrekare yüzölçümündeki taşınmazlar vergi kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle sırasıyla ... ..., ... ... ve ... ... adına tespit ve tescil edilmiş, 2429 parsel sayılı taşınmaz 07.05.2009 tarihindeki satış sonucu ... .... adına tescil edilmiştir. 4220 ve 4222 parsel sayılı sırasıyla ....386,43 ve ....637,56 metrekare yüzölçümündeki taşınmazlar ...'ün 1996 tarihinden beri kullanımında olduğu şerhi verilerek Hazine adına tespit ve tescil edilmiştir. Davacı ... irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 28.04.2017 gününde oybirliği ile karar verildi.
