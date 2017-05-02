@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2015/21010 E. , 2017/5194 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Sanıkların apartman içerisinde bulunan müştekiye ait konuta girmeye çalışarak hırsızlık suçuna teşebbüs ettiklerinin anlaşılması karşısında, zamanaşımı süresi içerisinde sanıklar hakkında TCK'nın 116/1, 119/1-c. maddeleri uyarınca dava açılması mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye, hakimin takdirine göre; suçların sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Sanık ...'in sabıka kaydına göre, tekerrüre esas alınan Gaziantep 3. Asliye Ceza Mahkemesi'nin 2006/619 Esas ve 2007/425 Karar sayılı ilamının ikinci suç tarihinden sonra kesinleşmesi nedeniyle tekerrüre esas alınmayacağının gözetilmemesi,
+2-Sanıklar hakkında T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıkların temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, ancak bu hususların yeniden duruşma yapılmaksızın CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, sanık ... hakkında kurulan hükümden 5237 sayılı TCK'nın 58/6. maddesinin uygulanmasına ilişkin bölüm çıkarılarak yerine “sanığın Hatay 4. Asliye Ceza Mahkemesi'nin 16/09/2009 tarih, 2008/176 Esas ve 2009/527 Karar sayılı ilamı ile nitelikli hırsızlık suçuna ilişkin 3.000,00 TL adli para cezasının tekerrüre esas olduğu anlaşıldığından, sanık hakkında hükmolunan cezanın TCK'nın 58/6. maddesi gereği mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına” yazılması ile T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin
+uygulanmasına ilişkin olan tüm kısımların" hükümden çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 02.05.2017 tarihinde oybirliğiyle karar verildi.
