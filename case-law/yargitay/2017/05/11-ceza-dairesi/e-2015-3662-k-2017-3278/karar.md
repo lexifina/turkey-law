@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2015/3662 E. , 2017/3278 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre katılan ... vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+1-Kambiyo senetlerinde yapılan sahteciliğin resmi belgede yapılmış sayılabilmesi için ilgili kambiyo senedinin Türk Ticaret Kanunu'nda öngörülen bütün unsurlarını taşıması gerekli olup, Yargıtay İBK'nın 14.12.1992 tarih ve 1/5 sayılı kararında da açıklandığı üzere; kambiyo senetlerinde bulunması zorunlu olan keşide yerinin duraksamaya meydan vermeyecek biçimde açık ve anlaşılır olması gerekmektedir. Suça konu çekin dosyada bulunan onaysız fotokopisinde, TTK'nın 688. maddesinde öngörülen ve bulunması zorunlu unsurlardan olan ''keşide yerinin'' gösterilmemiş olması, ayrıca keşide edenin ismi yanında da herhangi bir yer yazılmamış olması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi ve suç vasfının tayini amacıyla, suça konu çek aslı duruşmaya getirtilerek, keşide yerinin yazılı olup olmadığı araştırılıp, keşide yerinin yazılmamış olduğunun tespiti durumunda, sanığın eyleminin “özel belgede sahtecilik“ suçunu oluşturacağı ve denetime olanak sağlanması bakımından da çek aslının dosya içinde bulundurulması gerektiği gözetilmeden, yazılı şekilde resmi belgede sahtecilik suçundan sanığın mahkumiyetine karar verilmesi,
+2-Kabule göre de; 5237 sayılı TCK'nın 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan ... vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 02.05.2017 gününde oybirliğiyle karar verildi.
