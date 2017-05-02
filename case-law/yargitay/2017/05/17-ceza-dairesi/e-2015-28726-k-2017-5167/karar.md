@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2015/28726 E. , 2017/5167 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Kaçak elektrik tespit tutanağının düzenlenmesi karşısında; öncelikle sanıkların, ,tutanağa konu tahakkuk bedelini ödeyip ödemediğinin araştırılması eğer ödenmediyse; sanıkların suça konu yerde ne kadar süredir oturduğunun ve kaçak ya da usulsüz kullanımın ne zaman başladığının kesin olarak saptanması, suç tarihi itibarıyla katılan kurumun zararı ile ilgili teknik bilirkişiden rapor alınmadan eksik inceleme ve araştırma ile uygulama yapılması,
+2-Alınacak bilirkişi raporu sonucunda, sanıkların karşılıksız yararlanma kastıyla hareket ettiğinin tespiti halinde, 02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanun'un geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanıklara haklarında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanıkların kurumun zararını giderip gidermediği sorularak, gidermediğinin tespiti halinde, “Bilirkişi tarafından tespit edilecek normal tarifeye göre vergiler dahil, cezasız kaçak kullanım bedeline ilişkin zararı gidermesi halinde 6352 sayılı Yasa'nın geçici 2/2. maddesi gereğince haklarında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+3-23.03.2009 tarihli mühürleme tutanağının aslı veya onaylı örneği kurumdan getirtilerek ve zabıt mümzileri dinlenildikten sonra mühür bozma suçu açısından sanıkların hukuki durumunun değerlendirilmesi gerektiğinin düşünülmemesi
+Bozmayı gerektirmiş, katılan Boğaziçi Elektrik Dağıtım A.Ş. vekilinin temyiz nedeni bu itibarla yerinde görülmüş olduğundan hükümlerin açıklanan nedenle tebliğnameye kısmen uygun olarak BOZULMASINA, 02.05.2017 gününde oybirliğiyle karar verildi.
