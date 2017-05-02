@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/1055 E. , 2017/1735 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu ve uyarıcı madde kabul etmek veya bulundurmak suçundan sanık ... hakkında yapılan yargılama sırasında; ... 2. Asliye Ceza Mahkemesiyle ... 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... 2. Asliye Ceza Mahkemesince ... 9. Asliye Ceza Mahkemesine birleştirme önerisinde bulunulduğu, birleştirme önerisinin kabul edilmemesi üzerine ... 2. Asliye Ceza Mahkemesince herhangi bir birleştirme kararı verilmeden dosyanın Dairemize gönderildiği, bu itibarla henüz ortada çözümü gereken bir birleştirme ihtilafı doğmadığından incelenmeyen dosyanın mahalline iadesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/05/2017 tarihinde oybirliğiyle karar verildi.
