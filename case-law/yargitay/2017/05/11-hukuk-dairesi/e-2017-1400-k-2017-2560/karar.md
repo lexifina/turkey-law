@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2017/1400 E. , 2017/2560 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı... Asliye Ticaret Mahkemesi’nce verilen 08/07/2014 gün ve 2013/162-2014/189 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dairemizce 19.12.2016 tarih ve 2015/12035 E.-2016/9678 K. sayılı kararında, mahkemece verilen kararın davacı vekili tarafından bozulması talep edilmişse de dosyanın yapılan incelenmesinde, kararda belirtilen.... Asliye Ticaret Mahkemesi'nin 2011/145 E.-2011/78 K. sayılı dava dosyanın dosya kapsımında bulunmadığı görülmekle, anılan dosyanın mahkemece temini ile dosya kapsamına alınarak açıklanan eksiklik giderildikten sonra temyiz isteminin incelemesi yapılmak üzere Dairemize gönderilmesini teminen dosyanın mahalline geri çevrilmesine karar verilmişse de; sehven 2011/145 E.-2011/78 K. sayılı dava dosyanın istenildiği ve gönderildiği anlaşılmakla, ... Asliye Ticaret Mahkemesi'nin 2011/45 E.-2011/78 K. sayılı dava dosyasının temini ile dosya kapsamına alınarak açıklanan eksiklik giderildikten sonra temyiz isteminin incelemesi yapılmak üzere Dairemize gönderilmesini teminen dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 02/05/2017 tarihinde oybirliğiyle karar verildi.
