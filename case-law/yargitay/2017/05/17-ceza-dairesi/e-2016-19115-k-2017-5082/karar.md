@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2016/19115 E. , 2017/5082 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Temyiz talebinin reddi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Mahkemenin sanığın yokluğunda verilen 26.05.2016 tarihli kararın sanığın hem duruşmada beyan ettiği hem de aynı zamanda mernis olan adresine usulune uygun olarak Tebligat Kanunu'nun 21. maddesine göre 06.06.2016 tarihinde tebliğ edildiği, incelenen UYAP verilerine göre karar tarihi olan 26.05.2016 tarihinde ve gerekçeli kararın tebliğ tarihinde sanığın herhangi bir ceza infaz kurumunda bulunmadığı, bu nedenle yapılan tebligatın temyiz süresini başlattığı, 7 günlük yasal temyiz süresi geçtikten sonra verdiği 12.08.2016 tarihli temyiz nedenini içeren dilekçe üzerine yerel mahkemece 26.08.2016 tarihli ek karar ile temyiz talebinin reddine karar verildiği, ek kararın sanığa cezaevinde usule uygun olarak 29/08/2016 tarihinde tebliğ edildiği, sanık tarafından süresinde ek karara yönelik temyiz itirazında bulunulmadığı ve ek kararın da kesinleştiği, sanığın 23.09.2016 tarihinde mahkemeye hitaben verdiği infazın durdurulması talebini içerir dilekçesine havale ile birlikte "Ek kararı temyiz ediyor" şeklinde derkenar konularak dosyanın temyiz incelemesi için gönderildiği ve Yargıtayca yapılacak bir işlem bulunmadığı anlaşılmakla; infazın durdurulması talebi merciince değerlendirmek üzere, dosyanın incelenmeden mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 02.05.2017 tarihinde oybirliğiyle karar verildi.
