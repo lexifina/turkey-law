@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/1081 E. , 2017/1761 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; İnebolu Ağır Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İnebolu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 17/10/2016 gün ve 2016/159 E. 2016/132 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/05/2017 tarihinde oybirliğiyle karar verildi.
