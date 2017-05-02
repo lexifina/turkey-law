@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2016/16221 E. , 2017/4923 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak:
+Katılan kurumun 17/07/2013 tarihli yazısı ve ekinde bulunan belgelere göre sanığın kaçak su bedelinin 100 TL'sini iddianamenin kabul edildiği 05/08/2013 tarihinden önce ödediğinin anlaşılması karşısında;
+6352 sayılı Kanun'un geçici 2/2. maddesine göre, “Abonelik esasına göre yararlanılabilen elektrik enerjisinin, suyun ve doğal gazın sahibinin rızası olmaksızın ve tüketim miktarının belirlenmesini engelleyecek şekilde tüketilmesi dolayısıyla bu Kanunun yürürlüğe girdiği tarih itibarıyla hakkında hırsızlık suçundan dolayı kovuşturma yapılan veya kesinleşmiş olup olmadığına bakılmaksızın hakkında hüküm verilen kişinin, bu Kanun yürürlüğe girdiği tarihten itibaren altı ay içinde, zararı tamamen tazmin etmesi hâlinde, hakkında cezaya hükmolunmaz, verilen ceza tüm sonuçlarıyla ortadan kalkar” şeklinde düzenlendiği, bu yasanın, yürürlüğe girdiği 05/07/2012 tarihine kadar işlenen suçlar hakkında uygulanacağı, somut olayda suç tarihinin yasanın yürürlüğe girdiği tarihten sonra ve ödemenin de bir kısmının soruşturma aşamasında yapılmış olması gözetilerek öncelikle, katılan kurumun vergisiz ve cezasız olarak normal tarifeye göre gerçek zararı bilirkişiye tespit ettirilerek, sanığın kamu davası açılmadan önce ödediği miktarın, bilirkişi tarafından hesaplanan zarar miktarını karşılayıp karşılamadığının belirlenmesi, katılan kurumun uğradığı zararın, soruşturma tamamlanmadan önce tamamen tazmin edilmiş olması halinde 5237 sayılı TCK'nın 168/5 maddesi uyarınca kamu davasının açılamayacağı ve açılmış olan davanın düşmesine karar verileceği, zararın hüküm verilinceye kadar tamamen tazmin edilmesi halinde ise, verilecek cezanın üçte birine kadar indirileceği hususları dikkate alınmadan, TCK'nın 168/5 maddesinin uygulanma olanağı tartışılmadan, eksik kovuşturmayla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, 02/05/2017 gününde oybirliğiyle karar verildi.
