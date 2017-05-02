@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2017/6008 E. , 2017/3859 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasında görülen davada .... Asliye Hukuk ve Tomarza Sulh Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, zilyetlik hakkına dayalı elatmanın önlenmesi talebine ilişkindir.
+Tomarza Asliye Hukuk Mahkemesince, dava konusu gayrımenkulün tapu kaydının Hazineye ait olduğu gerçeği karşısında dayandığı sebep zilyetlik olup, açılan davanın da zilyetlik nedenine dayalı olarak açılan el atmanın önlenmesi yani zilyetliğin korunmasına ilişkin dava olduğu ve zilyetliğin korunması hükümlerine göre görevli olan sulh hukuk mahkemesince çözümlendirilmesi gerektiği gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
+Tomarza Sulh Hukuk Mahkemesi ise davacı ve davalı taraf harici satış senedine dayanarak talepte bulunduklarına ve tanık beyanları ve mal müdürlüğünün 17.03.2016 ve 21.03.2016 tarihli yazı ve ekleri de bu beyanları doğrular nitelikte olduğuna göre her iki tarafın ayrı ayrı şahsi hakka dayandığının kabulü gerekir. Ayrıca davacının, Hazine arsası üzerine inşa ettiğini iddia ettiği yapı ile ilgisinin sadece zilyedlikten ibaret olduğu ileri sürülemez. Davacının, bu yapı üzerinde sarf ettiği malzeme nedeniyle TMK'nın 722 ve müteakip maddelerine göre, kişisel bir hakkı vardır. Kurulan yapının hafif inşaat niteliğinde olmadığı gerekçesiyle görevsizlik kararı verilmiştir.
+Taşınmaza zilyet olanlar tapu kaydı veya bir hakka dayandığı takdirde TMK'nın 683. maddesindeki mülkiyet hakkının korunmasından yararlanarak istihkak davası veya elatmanın önlenmesini isteyebileceği gibi salt zilyetliğe dayalı olarak TMK'nın 981 ve devamı maddeleri uyarınca zilyetliğin korunması hükümleri gereğince istemde bulunma hakkına da sahiptir.
+Davacı, dava konusu taşınmazın mülkiyeti Hazineye ait olsa da davacı ve davalı taraf harici satış senedine dayanarak talepte bulunduklarına ve tanık beyanları ve mal müdürlüğünün 17.03.2016 ve 21.03.2016 tarihli yazı ve ekleri de bu beyanları doğrular nitelikte olduğuna göre her iki tarafın ayrı ayrı şahsi hakka dayandığı anlaşıldığına göre, davacının şahsi hakka dayalı olarak elatmanın önlenmesi talebinde bulunduğu anlaşılmaktadır. Buna göre, dava salt zilyetliğe dayalı bir dava olmayıp, hakka dayalı bir davadır.
+O halde, konusu TMK'nın 981 ve devamı maddeleri uyarınca zilyetliğin korunması davası olmadığına göre uyuşmazlığın çözümünde asliye hukuk mahkemesi görevlidir.
+SONUÇ: Yukarıda belirtilen nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince Tomarza Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 02/05/2017 gününde oy birliğiyle karar verildi.
