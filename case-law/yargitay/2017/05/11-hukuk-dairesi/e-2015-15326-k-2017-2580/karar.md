@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2015/15326 E. , 2017/2580 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Hasımsız olarak görülen davada ... Sulh Hukuk Mahkemesi’nce verilen 13/11/2015 tarih ve 2015/158-2015/376 sayılı kararın Yargıtayca incelenmesi davacı tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı, 5253 sayılı Dernekler Kanunu'nun 11 ve Dernekler Yönetmeliği'nin 42-47 maddelerinde belirtilen usul ve esaslar çerçevesinde dernekleri tarafından bastırılan alındı belgesi ciltlerinden 0351-0-400 sıra ve A seri nolu alındı belgesinin 0383 sıra nosuna kadar kullanıldığını, gelir gider defterine kullanılan yapraklardaki miktarların kaydedildiğini, belgenin geriye 16 boş sayfası olduğu halde kaybolduğunu, belgenin kaybolduğunun yeni kayıt yapılmak için arandığında anlaşıldığını, derneklerine ait seri (A) nolu 0351-0400 yaprak nolu 50 sahifeden oluşan dernek gelirleri alındı belgesi cildi için zayi belgesi verilmesini talep ve dava etmiştir.
+Mahkemece, talepte bulunan dernek temsilcisinin zayi olan belgelerin kaybolmaması için gerekli dikkat ve özeni göstermediğini, belgelerin tamamen talepte bulunanın hatası sonucunda kaybolduğunu, zayi belgesi verilebilmesi için 5253 sayılı Yasa'nın 32/k bendi gereği, belgelerin gerekli dikkat ve özenin gösterilmesine rağmen zayi olması şartının aranmakta olduğu gerekçesiyle davanın reddine karar verilmiştir.
+Kararı davacı temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacının tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacının bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 3,70 TL temyiz ilam harcının temyiz edenden alınmasına, 02/05/2017 tarihinde oybirliğiyle karar verildi.
