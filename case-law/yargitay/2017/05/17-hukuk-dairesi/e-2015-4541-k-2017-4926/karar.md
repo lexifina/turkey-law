@@ -1,0 +1,18 @@
+17. Hukuk Dairesi 2015/4541 E. , 2017/4926 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+-K A R A R-
+Davacı vekili, davalı borçlu ..., hakkında takip başlatıldığını, borçlunun alacağı karşılayacak mal varlığı olmadığını ve alacaklılarından mal kaçırmak amacıyla dava konusu taşınmazını 08.01.2013 tarihinde davalı ...’a onunda 15.01.2013 tarihinde davalı ...'e o da 16.09.2013 tarihinde davalı ...’a devrettiğini belirterek davalılar arasındaki tasarrufların iptalini talep etmiştir.
+Davalı ... vekili, tasarrufun borcun doğumundan önce yapıldığını bedel farkı bulunmadığını belirterek haksız açılan davanın reddini savunmuştur.
+Diğer davalılar, duruşmalara katılmamış ve cevap dilekçesi sunmamışlardır.
+Mahkemece, aciz halinde olan borçlunun borcun doğumundan sonra taşınmadaki hissesini devrettiği, davalıların borçlu ile akraba olup borçlunun mali durumunu bilen şahıslardan olup iyiniyetli olmadıklarından bahisle davanın kabulüne karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dava, İİK.277 ve devamı maddelerine dayanılarak açılmış tasarrufun iptali istemine ilişkindir.
+İcra ve İflas Kanununun 277 ve izleyen maddelerinde düzenlenen tasarrufun iptali davalarında amaç, borçlunun haciz yada iflasından önce yaptığı ve aslında geçerli olan bazı tasarrufların geçersiz ya da "iyiniyet kurallarına aykırılık" nedeniyle alacaklıya karşı sonuçsuz kalmasını ve dolayısıyla o mal üzerinden cebri icraya devamla alacağın tahsilini sağlamaktır.
+Davacı, iptal davası sabit olduğu takdirde, tasarruf konusu mal üzerinde cebri icra yolu ile hakkını almak yetkisini elde eder ve tasarruf konusu taşınmaz mal ise, davalı üçüncü şahıs üzerindeki kaydın düzeltilmesine gerek olmadan o taşınmazın haciz ve satışını isteyebilir (İİK.md.283/1). Bu yasal nedenle iptal davası, alacaklıya alacağını tahsil olanağını sağlayan, nisbi nitelikte yasadan doğan bir dava olup; tasarrufa konu malların aynı ile ilgili değildir.
+Bu tür davaların dinlenebilmesi için, davacının borçludaki alacağının gerçek olması, borçlu hakkındaki icra takibinin kesinleşmiş olması, iptali istenen tasarrufun takip konusu borçtan sonra yapılmış olması ve borçlu hakkında alınmış kesin veya geçici aciz belgesinin (İİK.nun 277 md) bulunması gerekir. Bu ön koşulların bulunması halinde ise İİK.nun 278, 279 ve 280. maddelerinde yazılı iptal şartlarının bulunup bulunmadığı araştırılmalıdır.
+Somut olayda, dava dayanağı ...İcra Müdürlüğünün 2013/6158 sayılı dosyasından takip yapıldığı, borçlunun takip adresi olan ... adresinde hiç haciz yapılmadığı, ödeme emrinin tebliğ edildiği ve aynı zamanda borçlunun mernis adresi olan ... adersine 11.07.2013 tarihinde hacze gidildiğinde, borçlunun babası oturduğunun söylenmesi üzerine adrese girilmeden dönüldüğü, bu adrese yapılan tebligatları borçlu adına babası ...’in tebliğ aldığından, 11.07.2013 tarihli haciz tutanağının İİK’nun 105.madde niteliğinde bir belge olduğundan söz edilemez. Sonradan kesin aciz belgesi de sunulmamıştır.
+Bu durumda, davanın ön koşul yokluğundan reddine karar verilmesi gerekirken hatalı değerlendirme ile yazılı şekilde karar verilmesi usul ve yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalı ...'e geri verilmesine 02/05/2017 gününde oybirliğiyle karar verildi.
