@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2014/34457 E. , 2017/3757 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-4926 sayılı Kaçakçılıkla Mücadele Kanununda atılı eylemin müeyyidesi adli para cezasını, 5607 sayılı Kaçakçılıkla Mücadele Kanununda ise hürriyeti bağlayıcı cezanın yanında adli para cezasını da içermekte olduğu, kısa süreli hürriyeti bağlayıcı cezanın 5237 sayılı TCK.nun 50. maddesi gereğince adli para cezasına veya diğer seçenek yaptırımlara çevrilmesi halinde verilen sonuç ceza itibariyle 5607 sayılı Yasa'nın sanık lehine olabileceği gözetilerek;
+Olaya suç tarihinde yürürlükte bulunan 4926 sayılı Kaçakçılıkla Mücadele Kanunu ile suç tarihinden sonra 31/03/2007 tarihinde yürürlüğe giren 5607 sayılı Kaçakçılıkla Mücadele Kanununun ilgili bütün hükümleri uygulanarak elde edilecek sonuçların birbiriyle karşılaştırılması ve karar yerinde tartışılması suretiyle lehe olan Yasa'nın belirlenmesi ve sonucuna göre hüküm kurulması gerekirken, denetime olanak verecek şekilde bu husus tartışılmadan yazılı şekilde hüküm tesisi,
+2-CMK'nun 231.maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine engel hali bulunmayan ve talimatla alınan savunmasında hükmün açıklanmasının geri bırakılması kurumunun uygulanmasını talep eden sanığın, talimat ekinde KEMT varakasının olmadığı nazara alınarak, kamu zararından haberdar olmadığı anlaşılmakla; sanığa dava konusu eşyanın ... İdaresince hesaplanan "eşyanın ithalinde öngörülen ... vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarı" olan miktarın kamu zararı olduğunun bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunun 231/9 fıkrası da gözetilerek bir karar verilmesi gerekirken, silinme şartları oluşmuş adli sicil kaydının esas alınması suretiyle hükmün açıklanmasının geriye bırakılmasına yer olmadığına karar verilmesi,
+3-Sanığın savcılıkça alınan ifadesinde "aracım" ifadesini kullanmasına rağmen yargılama sırasında aracın kime ait olduğu hususunda beyanının alınmadığı, aracın kayıt
+malikinin ise İskan ... isimli şahıs olduğu anlaşılmakla, ruhsat sahibinin dinlenilerek aracın kime ait olduğu ve iyiniyetli üçüncü kişi konumunda bulunup bulunmadığı araştırılmaksızın, eksik inceleme ile yazılı şekilde müsaderesine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün, 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 03.05.2017 günü oybirliğiyle karar verildi.
