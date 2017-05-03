@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2015/6150 E. , 2017/3361 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanık hakkında, katılan yerine sahte imza atarak düzenlediği 2008 yılı Ocak- Eylül aylarına ilişkin ücret bordroları ve 2008 yılına ilişkin izin pusulasını Tunceli Asliye Hukuk Mahkemesinin 2011/87 Esas sayılı dosyasına ibraz etmek suretiyle kullandığı ve üzerine atılı özel belgede sahtecilik suçunu işlediği iddiası ile açılan kamu davasında; sanığın ücret bordroları hazırlandıktan sonra kaşenin üzerini imzaladığını, daha sonra tamamının katılan ... tarafından işgörenlere imzalattırıldığını, imzaların kendi yanında atılmadığını savunması, katılanın ise bankaya götürülecek çek vs. belgeleri götürdüğünü, muhasebeye faturaları bıraktığını, başkaca evrakla ilgili iş yapmadığını beyan etmesi karşısında; suç tarihlerinde şirkette çalışan kişi/kişiler dinlenilmek suretiyle ücret bordroları ve izin pusulasının katılana verilerek imzalattırılıp imzalattırılmadığı ve işyerinde ücretli izin kullandırılıp kullandırılmadığı hususlarının sorulması, sanığın işyerine ait defter ve belgeleri incelenerek yasal kesintilerin ilgili kurumlara ödenip ödenmediğinin tespit edilmesi, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekili ve Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 03.05.2017 gününde oybirliği ile karar verildi.
