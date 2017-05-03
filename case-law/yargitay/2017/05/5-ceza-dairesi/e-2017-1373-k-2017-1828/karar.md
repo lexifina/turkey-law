@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/1373 E. , 2017/1828 K.
+
+"İçtihat Metni"İftira ve başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 6. Asliye Ceza Mahkemesiyle Kağızman Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kağızman Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Asliye Ceza Mahkemesinin 18/11/2016 gün ve 2016/702 E. 2016/739 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/05/2017 tarihinde oybirliğiyle karar verildi.
