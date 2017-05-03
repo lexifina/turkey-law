@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2017/236 E. , 2017/2453 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı Sosyal Güvenlik Kurumu Başkanlığı vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 09/08/2012 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 04/12/2013 günlü kararın Yargıtay’ca incelenmesi davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, itirazın iptali istemine ilişkindir. Mahkemece dava kabul edilmiş, karar davalılar tarafından temyiz edilmiştir.
+Davacı, davalıların murisi ...’in, vefat eden kızından dolayı yetim aylığı almakta iken, vefat eden kızının eşinin de aylık bağlanması için başvurduğunu, başvuru üzerine bağlanan aylıkların az olduğunun anlaşıldığını, davalıların murisine yersiz ödeme yapıldığından davalılar aleyhine ... İcra Müdürlüğü’nün 2012/225 esas sayılı dosyası ile icra takibi başlatıldığını, davalıların itirazı ile takibin durduğunu belirterek itirazın iptali ile icra inkâr tazminatına hükmedilmesini talep etmiştir.
+Davalılar, davanın reddedilmesi gerektiğini savunmuştur.
+Mahkemece, davalıların murisine yersiz ödeme yapıldığı kanaatine varılarak itirazın iptali ile icra inkâr tazminatına hükmedilmiştir.
+Uyuşmazlık, yetim aylığı alan kurum sigortalısı davalıların murisi ... ile Sosyal Güvenlik Kurumu arasında olup, 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nun 96. maddesinden kaynaklanmaktadır. Anılan Kanun’un 101. maddesinde, “Bu Kanun'da aksine hüküm bulunmayan hallerde, bu Kanun hükümlerinin uygulanmasıyla ilgili ortaya çıkan uyuşmazlıklar iş mahkemelerinde görülür” biçiminde düzenleme yapılmıştır.
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun 114/1-c maddesine göre mahkemenin görevli olması dava şartlarındandır. Aynı Yasa’nın 115/1. maddesine göre de “Mahkeme, dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştırır. Taraflar da dava şartı noksanlığını her zaman ileri sürebilirler”.
+Şu halde, davacı Sosyal Güvenlik Kurumu ile davalılar arasındaki ilişki ve anılan Kanun hükümleri gereğince iş mahkemesinin görevli olduğu anlaşılmakla dava dilekçesinin görev yönünden reddedilmesi gerekirken, yerel mahkemece işin esasının incelenmiş olması doğru görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 03/05/2017 gününde oybirliğiyle karar verildi.
