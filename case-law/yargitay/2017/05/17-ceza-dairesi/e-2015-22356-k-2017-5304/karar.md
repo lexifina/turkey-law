@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2015/22356 E. , 2017/5304 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+UYAP'tan alınan nüfus kaydına göre, sanık ...'ın 16.09.2015 tarihinde öldüğünün belirtilmiş olması karşısında, 5271 sayılı CMK'nın 223/8 ve TCK'nın 64/1. maddeleri uyarınca sanığın öldüğünün anlaşılması hâlinde kamu davasının düşürülmesine karar verilmesinde zorunlululuk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedeni bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle 1412 sayılı CMUK’nun 321. maddesi uyarınca, tebliğnameye aykırı olarak BOZULMASINA, 03/05/2017 tarihinde oybirliği ile karar verildi.
