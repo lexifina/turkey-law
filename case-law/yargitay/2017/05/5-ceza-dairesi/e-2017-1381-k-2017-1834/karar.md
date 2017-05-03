@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/1381 E. , 2017/1834 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; ... 10. Ağır Ceza Mahkemesiyle Kozan Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kozan Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 10. Ağır Ceza Mahkemesinin 07/02/2017 gün ve 2017/37 E. 2017/41 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/05/2017 tarihinde oybirliğiyle karar verildi.
