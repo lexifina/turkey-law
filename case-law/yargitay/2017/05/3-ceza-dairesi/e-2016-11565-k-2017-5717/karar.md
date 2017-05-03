@@ -1,0 +1,25 @@
+3. Ceza Dairesi 2016/11565 E. , 2017/5717 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyetlerine dair
+
+Mahalli mahkemece bozma üzerine verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanık hakkında mağdurlar ... ve ...’ye karşı mala zarar verme suçundan verilen düşme kararına yönelik sanık müdafiinin temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafiinin temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA,
+2) Sanık hakkında mağdurlar ... ve ...’ye karşı kasten yaralamaya teşebbüs suçlarından verilen mahkumiyet kararlarına yönelik sanık müdafiinin temyiz itirazlarının incelenmesinde;
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 E-2015/85 K, sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafiinin temyiz itirazlarının reddiyle hükümlerin isteme uygun olarak ONANMASINA,
+3) Sanık hakkında kamu görevlilerine karşı görevi yaptırmamak için direnme suçundan verilen mahkumiyet kararına yönelik sanık müdafiinin temyiz itirazlarının incelenmesinde;
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 E-2015/85 K, sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafiinin temyiz itirazlarının reddiyle hükümlerin isteme uygun olarak ONANMASINA,
+4) Sanık hakkında katılan ...’a karşı silahla kasten yaralama suçundan verilen mahkumiyet kararına yönelik sanık müdafiinin temyiz itirazlarının incelenmesinde;
+Yargıtay Ceza Genel Kurulu'nun 28/05/2013 tarihli E.2013/3-259, K.2013/273 sayılı kararında da belirtildiği üzere, olası kast nedeniyle 5237 sayılı TCK'nin 21/2 maddesi gereğince yapılacak indirimin TCK'nin 86/1, 86/3-e maddelerinden sonra yapılması gerekirken, temel ceza üzerinden yapılmış olması sonuca etkili olmadığından bozma nedeni yapılmamıştır.
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 E-2015/85 K, sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafiinin temyiz itirazlarının reddiyle hükümlerin isteme uygun olarak ONANMASINA,
+5) Sanık hakkında katılan ...’e karşı silahla kasten yaralama suçundan verilen mahkumiyet kararına yönelik sanık müdafiinin temyiz itirazlarının incelenmesinde;
+a) Yargıtay Ceza Genel Kurulu'nun 28/05/2013 tarihli E.2013/3-259, K.2013/273 sayılı kararında da belirtildiği üzere, olası kast nedeniyle 5237 sayılı TCK'nin 21/2 maddesi gereğince yapılacak indirimin TCK'nin 86/1, 86/3-b-e, 87/1-a-d, 87/1-son maddelerinden sonra yapılması gerekirken, temel ceza üzerinden yapılarak sanık hakkında fazla ceza tayini,
+b) Sanığın katılanı hayati tehlike geçirecek ve organlarından birinin işlevinin sürekli zayıflamasına neden olacak şekilde yaralaması karşısında, birden fazla nitelikli hal ihlal ederek eylemini gerçekleştiren sanık hakkında 5237 sayılı TCK'nin 86/1. maddesi uyarınca temel ceza belirlenirken alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi,
+c) Alt sınırı 5 yıl ve daha fazla hapis cezasını gerektiren suçlarda, sanığın savunmasının istinabe yoluyla alınamayacağı gözetilmeden, 5271 sayılı CMK’nin 196/2. maddesine aykırı şekilde yargılamaya devamla hüküm tesisi,
+d) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas- 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı, 6723 sayılı Kanunun 33. maddesi ile değişik 5320 sayılı Kanunun 8/1 maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, 03/05/2017 tarihinde oybirliğiyle karar verildi.
