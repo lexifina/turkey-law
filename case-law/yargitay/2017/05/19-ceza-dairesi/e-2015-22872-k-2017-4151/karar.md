@@ -1,0 +1,17 @@
+19. Ceza Dairesi 2015/22872 E. , 2017/4151 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, mahkeme kararlarının gerekçeli olması gerektiğine ilişkin Anayasanın 141, CMK 34. maddeleri ile hükmün gerekçesine ilişkin CMK 234. maddesi hükümlerine muhalif olarak gerekçesiz hüküm tesisi,
+Kabule göre de;
+İİK'nın 331. maddesine göre hapis cezası ile birlikte gün adli para cezasına da hükmedilmesi gerekmesine rağmen, adli para cezasına hükmolunmayarak eksik ceza tayini,
+1-02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle Ceza Muhakemesi Kanunu'nun 253. maddesinde değişiklik yapılarak madde içeriğinden "etkin pişmanlık hükümlerine yer verilen suçlar ile" ibaresinin çıkarılması nedeniyle özel bir etkin pişmanlık hükmü olan 2004 sayılı İcra ve İflas Kanunu'nun 354. maddesinin aynı Kanun'un 331 maddesinde düzenlenen suç yönünden uzlaşma kurumunun uygulanmasına engel teşkil etmemesi, suçun işlenmesinden sonra fail ile mağdur arasındaki çekişmeyi bir uzlaştırmacının girişimiyle kısa zamanda tarafların özgür iradeleriyle ve adli merciler daha fazla meşgul edilmeden sonuçlandırmayı amaçlayan uzlaşmanın soruşturma ve kovuşturmalarda mutlaka öncelikle uygulanması zorunlu bir maddi ceza ve ceza muhakemesi hukuku kurumu olması ve İcra ve İflas Kanunu'nun 354. maddesinin yerine geçip anılan maddenin uygulanmasını ortadan kaldırmaması karşısında, sanıklar hakkında 6763 sayılı Kanun'un 34. maddesiyle değişik CMK'nın 253, 254. maddelerinin uygulanması zorunluluğu,
+2-Hapis cezasının paraya çevrilmesi sonucu adli para cezasına hükmedilmesi yerine ağır para cezasına hükmedilmesi,
+3-Dava ve cezanın İİK'nın 354. maddesinde belirtilen hallerde düşeceğinin karar yerinde gösterilmemesi,
+4-Yargılama giderleri ve vekalet ücretinin hangi sanıktan ne oranda alınacağının belirtilmemesi,
+5-Suça konu tasarrufun iptaline ilişkin Kayseri 1. Asliye Hukuk Mahkemesinin 2012/478 esas sayılı dosyasının sonucunun kesinleşmesi beklenilmeden eksik araştırma ile sanıkların mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş ve sanık ile sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKÜMLERİN, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, CMUK 326/son maddesi gereğince cezada kazanılmış hakkın saklı tutulmasına, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 03.05.2017 tarihinde oybirliğiyle karar verildi.
