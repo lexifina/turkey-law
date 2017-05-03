@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/7695 E. , 2017/3012 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : 3402 SY'NIN 41.MD.Sİ UYARINCA YAPILAN DÜZELTME İŞLEMİNİN İPTALİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro Müdürlüğünce 3402 sayılı Kadastro Kanunu'nun 41. maddesi uyarınca re'sen yapılan düzeltme işlemi sırasında ... Köyü çalışma alanında bulunan; tapuda ... ve müşterekleri adına kayıtlı 22 parsel sayılı 139.325,00 metrekare yüzölçümündeki taşınmaz, 69.362,85 metrekare yüzölçümlü olarak belirlenip tapu kaydında düzeltme yapılmasına karar verilmiştir. Davacılar ... ve müşterekleri, ... tarafından yapılan düzeltme işleminin hatalı olduğu, çekişmeli taşınmazın tapu kaydına dayalı olarak tespit edildiği ve tespitin hükmen kesinleştiğini ileri sürerek düzeltme kararının iptali istemi ile dava açmış, yargılama sırasında ise Gökhan ve ... aynı iddia ile davaya katılmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacılar ve müdahil davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, tesis kadastrosu sırasında dava konusu 22 parsel sayılı taşınmazın yüzölçümü hanesi yazılırken sehven, hesaplanan yüzölçümü ile dava dışı komşu 15 sayılı parselin 69.700,00 metrekare olan yüzölçümünün toplanarak yazılmış olması nedeniyle hatalı belirlenen yüzölçümünün 3402 sayılı Kanunun 41. maddesi uyarınca düzeltildiğinin anlaşılmış olmasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına,
+03.05.2017 gününde oybirliği ile karar verildi.
