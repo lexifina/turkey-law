@@ -1,0 +1,18 @@
+20. Hukuk Dairesi 2016/10701 E. , 2017/3948 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında... köyü 106 ada 17 parsel sayılı 5218,40 m² yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliğine dayanılarak tarla niteliğiyle davalılar adına tespit edilmiştir.
+Davacı ... Yönetimi, taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır.
+Mahkemece, davacı ... Yönetiminin davasının kabulüne ve dava konusu taşınmazın tespit tutanağının (kadastro tespitinin) iptali ile taşınmazın orman vasfı ile Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalılardan ..., ... ve ...'in temyizi üzerine, Yargıtay 20. Hukuk Dairesinin 14/09/2011 tarih ve 2011/4879 E. - 2011/9902 K. sayılı kararı ile bozulmuştur.
+Hükmüne uyulan bozma kararında özetle; "...kural olarak, kesinleşmiş tahdidin varlığı halinde, bir taşınmazın orman niteliği, kesinleşen bu orman tahdit haritasının uzman orman mühendisi aracılığıyla uygulanması ile ve taşınmazın konumunun bu tahdit haritası ile irtibatlı bir şekilde belirtilmesi sonucu saptanır. Somut olayda, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli 106 ada 17 sayılı parselin krokide (B) harfi ile gösterilen 1529,73 m²’lik bölümünün yörede 19.11.1992 tarihinde ilan edilerek kesinleşen orman kadastrosu sınırları içinde, (A) harfi ile gösterilen 3688,67 m²’lik bölümünün ise dışında olduğu belirlenmiştir. Kaldı ki, taşınmazın eski tarihli belgelere göre de kısmen orman, kısmen orman sayılmayan yerlerden olduğu ve eylemli durumu itibariyle de orman niteliğinde olmadığı da ayrıca belirlenmiştir.
+Bu itibarla, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın kısmen orman sayılan, kısmen orman sayılmayan yerlerden olduğu belirlendiğine göre, davacı ... Yönetiminin açtığı davanın kısmen kabulü ile taşınmazın (A) harfli bölümü yönünden davanın reddi gerekirken dosya kapsamı ile örtüşmeyen yanlış görüş ve değerlendirme ile yazılı şekilde karar verilmesi isabetsiz olup bozmayı gerektirmiştir.
+Kabule göre de; kısa kararda dava konusu taşınmazın ada, pafta ve parsel numarası belirtilerek hak sahibi adına sicil oluşturacak biçimde karar vermek gerekirken, kısa kararda sicil oluşturulmadan karar verilmesi, tespitin iptali yerine, tutanağın iptali denilmiş olması da doğru değildir..." denilmiştir.
+Mahkemece, bozma kararına uyulduktan sonra davacı ... Yönetiminin davasının kısmen kabulü ile 106 ada 17 sayılı parselin tespitinin iptali ile (B) harfi ile gösterilen 1529,73 m²'lik kısmının orman vasfıyla Hazine adına, (A) harfi ile gösterilen 3688,67 m² kısmının tespit malikleri adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 19.11.1992 tarihinde ilan edilerek kesinleşen orman kadastrosu ve 2/B madde uygulaması vardır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının davacı ... Yönetimine yükletilmesine 03/05/2017 gününde oy birliğiyle karar verildi.
