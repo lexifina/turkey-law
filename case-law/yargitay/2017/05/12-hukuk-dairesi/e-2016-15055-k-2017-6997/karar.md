@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/15055 E. , 2017/6997 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK'nun 82/1-12 maddesinde düzenlenen meskeniyet iddiasına dayalı haczedilmezlik şikayeti İİK'nun 16/1. maddesi uyarınca 7 günlük süreye tabidir. Haciz borçluya tebliğ edilmemiş ise şikayet süresi borçlunun haczi öğrendiği tarihten itibaren başlar.
+Somut olayda borçlu taşınmaza 26.3.2015 tarihinde konulan haczin kaldırılmasını şikayet etmiş olup, mahkemece yanılgıya dayalı olarak taşınmaza bu tarihten daha önceki tarihlerde konulan hacizlere ilişkin 31.12.2010 ve 17.5.2013 tarihli tebligatları esas alarak şikayetin süreden reddine karar verilmesi doğru görülmemiştir.
+Borçlu 5.6.2015 tarihli kıymet takdiri tebliğinin usulsüz olduğunu, mesken haczinden 15.6.2015 tarihinde dosya fotokopisini aldığı zaman haberdar olup 7 günlük şikayet süresi içerisinde 22.6.2015 tarihinde şikayette bulunduğunu iddia ettiğine göre mahkemece kıymet takdiri raporu tebliğini inceleyerek önce haczi öğrenip öğrenmediğini tespit etmesi, şikayet süresinde ise işin esasını inceleyerek sonucuna göre bir karar vermesi gerekir iken eksik inceleme ve maddi hataya dayalı olarak şikayetin süre yönünden reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 03/05/2017 gününde oybirliğiyle karar verildi.
