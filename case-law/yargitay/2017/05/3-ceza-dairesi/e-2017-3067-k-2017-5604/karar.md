@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2017/3067 E. , 2017/5604 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan sanık ...'nun, 5237 sayılı Türk Ceza Kanunu’nun 86/1, 86/3-e, 87/1-d ve 62/1. maddeleri uyarınca 4 yıl 2 ay hapis cezası ile cezalandırılmasına dair Zonguldak 1. Asliye Ceza Mahkemesinin 21/06/2016 tarihli ve 2016/136 esas, 2016/424 sayılı kararına karşı Adalet Bakanlığı'nın 15.03.2017 tarih ve 2017/1466 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 20.03.2017 tarih ve 2017/17652 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+1) Sanık hakkında, kasten yaralama eyleminden dolayı 5237 sayılı Türk Ceza Kanunu'nun 86/1, 86/3-e, 87/1-d ve 62/1. maddeleri uyarınca 4 yıl 2 ay hapis cezası ile cezalandırılmasına dair hüküm kurulmuş ise de, sanığın 5271 sayılı Ceza Muhakemesi Kanunu'nun 147 ve 191. maddelerinde belirtilen usule uygun şekilde savunması alınmadan, savunma hakkı kısıtlanmak suretiyle hüküm kurulmasında,
+2) 5237 sayılı Türk Ceza Kanunu'nun 86/1. maddesine göre verilen ceza anılan maddenin 3. fıkrasının e bendine göre yarı oranında artırılmış ise de, 5271 sayılı Ceza Muhakemesi Kanunu'nun 232/6. maddesine aykırı şekilde uygulanan kanun ve madde numaralarının hükümde gösterilmemesinde, isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; Zonguldak 1. Asliye Ceza Mahkemesinin 21/06/2016 tarihli ve 2016/136 esas, 2016/424 sayılı kararının 5271 sayılı CMK'nin 309/4. maddesi gereğince kanun yararına BOZULMASINA; müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 03.05.2017 gününde oybirliğiyle karar verildi.
