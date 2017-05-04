@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2014/21715 E. , 2017/5015 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkilinin eşi ...'in ... plakalı aracı kullanırken kaza yapıp vefat ettiğini, eşinin desteğinden yoksun kaldığını, aracın davalı şirketçe zorunlu mali mesuliyet sigortası ile ... edildiğini, ... şirketinden tazminat talep ettiklerini ancak reddedildiğini belirterek 1.000,00 TL'nin dava tarihinden itibaren ticari faizi ile birlikte tahsilini istemiş, belirsiz alacak davasını bilirkişi raporu doğrultusunda 43.420.00 TL olarak bildirmiş, eksik harcı ikmal etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre, davanın kabulüne, 43.420,00 TL destekten yoksun kalma tazminatının dava tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Davacı vekili tarafından dava dilekçesinde temerrüt faizi olarak ticari faizi istenilmiş, ve mahkemece ticari faize hükmedilmiştir. Oysa, desteğin sevk ve idaresindeki araç hususi araç olup temerrüt faizi olarak yasal faize hükmedilmesi gerekirken ticari faize hükmedilmesi doğru değil bozma nedeni ise de; bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden 6100 sayılı HMK'nun geçici 3/2 maddesi delaletiyle 1086 sayılı HUMK'nun 438/7 maddesi uyarınca hükmün düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile, hüküm fıkrasının 1. bendindeki “ticari” ibaresinin hükümden çıkarılmasına, yerine “yasal” ibaresinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 04/05/2017 gününde oybirliğiyle karar verildi.
