@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2017/11237 E. , 2017/6489 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+K A R A R
+
+Yargıtay Hukuk ve Ceza Dairelerinin görevleri 2797 sayılı Yargıtay Kanun’un 27. maddesi ile eklenen Geçici 14. maddesi gereğince 20/01/2017 tarih ve 2017/1 sayılı kararla Yargıtay Birinci Başkanlık Kurulu tarafından kabul edilen Yargıtay İş Bölümünde gösterilmiştir.
+23/07/2016 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 6723 sayılı Kanun’un 21. maddesi ile değiştirilen 2797 sayılı Yargıtay Kanunu'nun 60. maddesi gereğince, dosya kendisine gönderilen ilgili hukuk dairesi bir ay içinde yapacağı ön inceleme sonucunda işbölümü bakımından kendisini görevli görmez ise gerekçesiyle birlikte dosyayı görevli olduğu kanısına vardığı ilgili Hukuk Dairesine gönderecektir.
+İnceleme konusu karar, ilamsız takipten kaynaklanan şikayete ilişkin olup, yukarıda sözü edilen Yargıtay Birinci Başkanlık Kurulu İş Bölümü kararma göre, belirgin biçimde Dairemizin İnceleme alanı dışında kalmakta ve niteliği bakımından Yargıtay 12. Hukuk Dairesinin görevi içine girmektedir.
+SONUÇ : Yukarıda açıklanan nedenlerden Ötürü 6723 sayılı Kanun’un 21.maddesİ ile değişik 2797 sayılı Yargıtay Kanunu'nun 60. maddesi gereğince dosyanın görevli Yargıtay 12. Hukuk Dairesine gönderilmesine, 04.05.2017 gününde oybirliğiyle karar verildi.
