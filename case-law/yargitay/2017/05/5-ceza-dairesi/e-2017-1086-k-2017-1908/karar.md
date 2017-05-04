@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/1086 E. , 2017/1908 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve görevi kötüye kullanma suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 2. Ağır Ceza Mahkemesiyle Yargıtay 11. Ceza Dairesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, ... 2. Ağır Ceza Mahkemesiyle Yargıtay 11. Ceza Dairesi arasında meydana gelen görev uyuşmazlığının çözüm yeri CMK'nın 4/2. maddesi uyarınca Yargıtay Ceza Genel Kurulu olduğundan dosyanın incelenmeksizin Yargıtay Ceza Genel Kuruluna gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 04/05/2017 tarihinde oybirliğiyle karar verildi.
