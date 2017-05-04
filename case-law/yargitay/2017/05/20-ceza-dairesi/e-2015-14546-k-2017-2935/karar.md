@@ -1,0 +1,9 @@
+20. Ceza Dairesi 2015/14546 E. , 2017/2935 K.
+
+"İçtihat Metni"Mahkeme : 2. Sulh Ceza Mahkemesi
+Suç : Sağlık için tehlikeli madde temin etme
+Hüküm : Beraat
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+28.03.2015 tarih ve 6455 sayılı Kanun'un 31. maddesi 4733 sayılı Kanun'un 8. maddesine eklenen ek fıkranın karar tarihinden sonra yürürlüğe girmiş olması nedeniyle; 5237 sayılı TCK'nın 186. maddesinde düzenlenen suçtan, doğrudan zarar görmeyen ve bu nedenle kamu davasına katılma hakkı bulunmayan şikayetçi ...'nun hükmü temyiz etme yetkisi de bulunmadığından, şikayetçi adına Hazine vekilinin temyiz isteminin, 5320 sayılı Kanun'un 8/1. maddesi gereğince yürürlükte bulunan CMUK'nın 317. maddesi uyarınca REDDİNE, 03/05/2017 tarihinde oybirliği ile karar verildi.
