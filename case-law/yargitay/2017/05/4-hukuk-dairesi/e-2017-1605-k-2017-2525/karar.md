@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2017/1605 E. , 2017/2525 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 20/09/2011 gününde verilen dilekçe ile haksız eylem nedeniyle maddi manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 24/11/2016 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava haksız eylem nedeniyle maddi manevi tazminat istemine ilişkindir. Mahkemece, davanın reddine dair verilen karar davacı tarafından süresinde temyiz edilmekle Dairemizin 12/11/2015 günlü ve 2014/15862 esas 2015/12900 karar sayılı ilamı ile bozulmuş, bozma sonrası yapılan yargılama sonucunda davanın kısmen kabulüne karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Davacı, davalı ile komşu olduklarını, davalının elma toplamak için kullandığı tahta kasaları ve çam odunlarını kendisine ait iki katlı evin bulunduğu arazinin arkasına yığdığını, 18/07/2011 tarihinde elma kasalarından çıkan yangın sonucu bahçesinde bulunan ağaçların ve evin çatısının zarar gördüğünü, davalı hakkında kamu davası açıldığını belirterek maddi ve manevi zararının ödetilmesini istemiştir.
+Davalı, davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkemece, bozma sonrası alınan bilirkişi raporunda belirlenen miktar üzerinden takdiren indirim yapılmak suretiyle davanın kısmen kabulüne karar verilmiştir.
+Dosya içeriğinden; yerel mahkemece gerekçeli kararın son satırında ''.... davalı sigorta şirketinin maddi tazminat ve poliçe ile sınırlı olmak üzere'' ibaresi yazılmış ise de bu maddi hatanın mahallinde her zaman düzeltilebilecek nitelikte bir hata olması nedeniyle bozma nedeni yapılmamış, dairemizce yapılan temyiz incelemesi sonucunda;
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının yerinde bulunmayan temyiz itirazlarının reddi ile usül ve yasaya uygun olan hükmün ONANMASINA 04/05/2017 gününde oybirliğiyle karar verildi.
