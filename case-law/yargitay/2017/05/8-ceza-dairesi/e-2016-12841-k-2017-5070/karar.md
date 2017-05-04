@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2016/12841 E. , 2017/5070 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sahte banka veya kredi kartını kullanmak suretiyle yarar sağlama eyleminin mağduru, sahte oluşturulan banka veya kredi kartlarıyla ilişkilendirilen banka olduğu, suç tarihi itibariyle aynı bankaya ait sahte kartın değişik yer ve zamanlarda kullanılması halinde zincirleme şekilde işlenen ve 5377 sayılı Yasanın 27. maddesi ile değiştirilen TCK.nun 245. maddesinin 2. fıkrasında düzenlenen suçun oluştuğu cihetle, UYAP sorgulaması ve dosya kapsamından suça konu sahte kartın 28.06.2005 günü Nusaybin ilçesinde kullanılmaya teşebbüs edildiği iddiası ile sanık hakkında açılan dava sonucunda Nusaybin Asliye Ceza Mahkemesinin 29.06.2009 tarih ve 2005/318 esas, 2009/537 sayılı kararı ile TCK.nun 245/3. ve 35. maddeleri uyarınca verilen mahkumiyet kararına yönelik temyiz isteminin Dairemizin 16.09.2013 gün ve 2012/22110 esas, 2013/22561 karar sayılı ilamı ile reddine karar verilerek kesinleştiğinin anlaşılması karşısında, söz konusu dava dosyasının incelenip aslı veya onaylı suretinin iş bu dosyaya getirtilip, eylemlerin bir bütün halinde zincirleme tek suç oluşturduğu sonucuna varılması halinde suç tarihi itibariyle lehe olan 5377 sayılı Yasanın 27. maddesi ile yapılan değişiklikten önceki TCK.nun 245. maddesinin 2. fıkrası ve aynı Yasanın 43/1. maddesi uyarınca sanığın mahkumiyetine karar verilip, Nusaybin Asliye Ceza Mahkemesinin 2005/318 esas sayılı dosyası üzerinden verilen cezasının, verilecek cezadan mahsup edilmesi gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 04.05.2017 gününde oybirliğiyle karar verildi.
