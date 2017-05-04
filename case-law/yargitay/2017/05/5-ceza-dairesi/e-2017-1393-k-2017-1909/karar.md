@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/1393 E. , 2017/1909 K.
+
+"İçtihat Metni"5607 sayılı Yasaya muhalefet ve resmi belgede sahtecilik suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Yüksekova Ağır Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Yüksekova Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 08/06/2016 gün ve 2016/153 E. 2016/120 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/05/2017 tarihinde oybirliğiyle karar verildi.
