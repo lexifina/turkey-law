@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2015/4420 E. , 2017/3391 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Suç tarihi itibariyle cep telefonu bayii işleten sanığın, müşteki adına sahte abonelik sözleşmesi ile hat çıkarttığı iddiası ile açılan kamu davasında, suça konu abonelik sözleşmesinin sanığa ait işyerinde düzenlenmesi ve bu işlemden doğan menfaatin sanığa ait olması karşısında, sahte abonelik sözleşmesi düzenlenmesinin de sanık tarafından sağlandığının kabulü gerekeceği cihetle, hükümden sonra yürürlüğe giren 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 4. fıkrasındaki "Kişinin bilgisi ve rızası dışında işletmeci veya adına iş yapan temsilcisi tarafından abonelik tesisi, işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz ve yaptırılamaz, bu amaçla gerçeğe aykırı evrak düzenlenemez, evrakta değişiklik yapılamaz ve bunlar kullanılamaz" ve 5. fıkrasındaki "Gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükmü karşısında özel hüküm niteliğinde bulunan ve lehe olan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki suçu oluşturacağı gözetilerek, 5237 sayılı TCK'nun 7. maddesi uyarınca ön ödeme önerisinde bulunduktan sonra sonucuna göre, sanığın hukuki durumunun belirlenmesi gerekirken yazılı şekilde beraatine karar verilmesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 04.05.2017 gününde oybirliği ile karar verildi.
