@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2016/28427 E. , 2017/7241 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Borçlu şirket vekili, diğer nedenlerin yanı sıra, taşınmaz satış ilanının borçlu şirkete tebliğ edilmediğini ileri sürerek, ihalenin feshi istemiyle icra mahkemesine başvurmuş, mahkemece, istemin reddine karar verilmiştir.
+7201 Sayılı Tebligat Kanunu'nun 11. ve Tebligat Yönetmeliği'nin 18. maddeleri gereğince, vekil ile takip edilen işlerde tebligatın vekile yapılması zorunludur.
+Yine Tebligat Kanunu'nun 23/3. maddesine göre; tebliğ mazbatasının; "Tebliğ olunacak şahsın adını, soyadını ve adresini" içermesi zorunludur. Aynı husus Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 35/1-c maddesinde de düzenlenmiştir.
+Somut olayda, takip dosyasından borçlular vekili Av. ...'na gönderilen satış ilânı tebliğ mazbatasında; dava dışı diğer takip borçlusunun adının yazılı olduğu, dosyada borçlu şirket adına düzenlenmiş bir satış ilanı tebligatının olmadığı görüldüğü gibi, anılan satış ilânının; “...daimi çalışan ve evrak kayıt memuru olduğunu beyan eden Seren Üney tebliğ edildi” açıklaması ile 20.11.2013 tarihinde tebliğ edildiği, vekil adına yapılan bu tebligatta, tebliğ memuru tarafından, muhatabın adreste bulunup bulunmadığının araştırılıp tespit edilmediği, bu durumda tebliğ işleminin, 7201 Sayılı Tebligat Kanunu'nun 17. maddesi hükmüne uygun olarak yapılmaması nedeniyle usulsüz olduğu anlaşılmaktadır (HGK'nun 30.01.2013 Tarih, 2012/6-644 E.-2013/164 K. sayılı ilamı).
+İİK'nun 127. maddesi gereğince, taşınmaz satışlarında, satış ilanının bir örneği borçluya (varsa vekiline) tebliğ edilmelidir. Borçluya (varsa vekiline) satış ilanının tebliğ edilmemiş olması veya usulsüz tebliğ edilmesi, Dairemizin süreklilik arzeden içtihatlarına göre başlı başına ihalenin feshi sebebidir.
+O halde mahkemece, şikayetin kabulü ile ihalenin feshine karar verilmesi gerekirken, şikayetin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 04.05.2017 gününde oybirliğiyle karar verildi.
