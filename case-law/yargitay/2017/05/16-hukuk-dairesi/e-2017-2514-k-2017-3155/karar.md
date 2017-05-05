@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2017/2514 E. , 2017/3155 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : SEBEPSİZ ZENGİNLEŞMEYE DAYALI TAZMİNAT İSTEMİ
+
+Dava, sebepsiz zenginleşmeye dayalı tazminat istemine ilişkindir. Her ne kadar, Yargıtay 3. Hukuk Dairesi tarafından kadastro öncesi nedene dayalı olduğu belirtilerek taşınmazın 3. kişiye devrinden kaynaklanan Hazine zararının tazminine ilişkin olduğu nitelemesiyle dosya Dairemize gönderilmiş ise de, Yargıtay Büyük Genel Kurulu'nun 20.01.2017 tarih 2017/1 sayılı kararı ile kabul edilen iş bölümü kararı incelendiğinde Dairemizin görevinin kadastrodan önceki nedene, tapu iptali ve tescil istemine ilişkin davalara bakmakla sınırlı olduğu, alacak davalarına ilişkin temyiz inceleme görevi bulunmadığı, aksine ihtisas alanı borçlar hukukunu kapsayıp temel görevler arasında sebepsiz zenginleşme davaları bulunan 3. Hukuk Dairesi'nin davada görevli olduğu anlaşılmaktadır. Ne var ki, anılan Daire tarafından dosya görevsizlik kararı ile Dairemize gönderilmiş olduğundan görevli Dairenin belirlenmesi bakımından dosyanın, 6644 sayılı Kanunla değişik 2797 sayılı Yargıtay Kanunu'nun 60/2. maddesi uyarınca Hukuk iş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 04.05.2017 gününde oybirliğiyle karar verildi.
