@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2016/660 E. , 2017/5157 K.
+
+"İçtihat Metni" Genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme suçundan sanık ... hakkında 01.03.2012 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 170/1-c madde ve fıkrası uyarınca hükümlülüğüne dair; KARS 2. Asliye Ceza Mahkemesinin 24.06.2014 gün ve 2014/247 esas, 2014/316 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Yerinde görülmeyen sair temyiz itirazların reddine, ancak;
+5271 sayılı Kanun'un 231/11. maddesinde yer alan "Denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde, mahkeme hükmü açıklar. Ancak mahkeme, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkûmiyet hükmü kurabilir." şeklindeki düzenleme gereğince sanığın denetim süresi içerisinde suç işlediğinin ihbar olunması üzerine hakkındaki önceki hükmün değiştirilmeksizin açıklanmasına karar verilmesi gerekirken ilk hükümden farklı olarak TCK'nın 62. maddesinin uygulanmasına yer olmadığına karar verilmesi ,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/l. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 05.05.2017 gününde oybirliğiyle karar verildi.
