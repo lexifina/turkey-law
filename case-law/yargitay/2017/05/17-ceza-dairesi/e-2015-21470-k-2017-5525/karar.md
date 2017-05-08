@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2015/21470 E. , 2017/5525 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanık hakkında mala zarar verme suçundan kurulan hükmün temyiz incelemesinde;
+Doğrudan tayin edilen adli para cezasının miktarı itibarıyla hüküm tarihinde yürülükte bulunan ve 14.04.2011 tarihinde yayınlanarak yürürlüğe giren Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a 6217 sayılı Yasa ile eklenen geçici 2. maddesi uyarınca kesin nitelikte olup, temyizi olanaklı bulunmadığından, sanığın temyiz isteminin 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 317. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+2-Sanık hakkında hırsızlık ve konut dokunulmazlığının ihlali suçlarından kurulan hükümlerin temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Müştekinin olay günü saat 20.00 sıralarında kapıyı kilitleyerek evden çıktıklarını aynı gün saat 24.00 sıralarında geldiklerinde evden hırsızlık yapıldığını fark ettiğini beyan etiği, sanığın savunmalarında suçunu ikrar ettiği ancak eylemi gündüz mü gece mi gerçekleştirdiği hususunda bir beyanının bulunmadığı, olay anını gören veya duyan kimsenin olmadığı, olay anını ve zamanını gösterir kamera görüntüsünün bulunmadığı UYAP kayıtlarına göre suç tarihinde güneşin batış saatinin 20.11'de olduğu, TCK'nın 6/1-e maddesi uyarınca saat 21.11'den sonraki zaman diliminin gece olarak kabul edilmesi gerektiği, eylemin saat 21.11 sonrası gerçekleştirildiğine ilişkin delillerin nelerden ibaret olduğunun gerekçeli kararda açıklanmadığı, mevcut delil durumuna göre eylemin hangi zaman diliminde gerçekleştiğinin belli olmaması nedeniyle şüpheden sanık yararlanır ilkesi gereği gündüz işlendiğinin kabulü gerektiğinin anlaşılması karşısında, 5237 sayılı TCK'nın 143/1. ve 116/4. maddelerinin uygulanması suretiyle fazla ceza tayin edilmesi, 2-T.C.Anayasa Mahkemesi'nin TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'nın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 08.05.2017 tarihinde oybirliğiyle karar verildi.
