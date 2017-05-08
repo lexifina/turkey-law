@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "14. Daire",
+  "chamber_as_listed": "Danıştay 14. Daire Başkanlığı",
+  "esas_no": "2017/398",
+  "karar_no": "2017/3052",
+  "decision_date": "2017-05-08",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=348167100",
+  "source_id": "348167100",
+  "source_sha256": "1a9d6419c4c657a92d8d6a1e8f997f020a90aab1ec6d3b078c5888a707675483",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:348167100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
