@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2016/11059 E. , 2017/5160 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+Davacı vekili, dilekçesinde özetle; davacı ... şirketinin maksimum kasko ... poliçesi ile sigortalı dava dışı sürücü ...'a ait ... plakalı hususi otomobil ile davalı ... şirketine ... poliçesi ile sigortalı davalı ...'e ait dava dışı ... ...'in sevk ve idaresindeki 59.02.06.103 plakalı iş makinasının 10/10/2011 tarihinde çarpışması sonucu ... plakalı hususi otomobilde meydana gelen 4.522,21 TL hasar bedelinin müvekkili şirket tarafından araç maliki ...'a 12/12/2011 tarihinde ödediğini, ... plakalı hususi otomobilin sigortalayan ...'ın halefi olarak ödediği bedelin davalılardan istendiğini, ancak davalıların ödenen bedeli ödemeye yanaşmaması üzerine aleyhlerine ... 4. ... Müdürlüğünün 2013/ 4622 E sayılı takip dosyası ile ilamsız ... takibi yapıldığını, davalıların haksız yere itiraz etmesi sonucu takibin durduğunu belirterek yapılan itirazın iptali ile takibin devamı istemi ile dava açmıştır.
+Davalı vekilleri davanın reddini talep etmiştir.
+Mahkemece, iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre; davalılara ... 4. ... Müdürlüğünün 2013/4622 Esas sayılı takip dosyasındaki 2.261,10 TL asıl alacak, 86,90 TL işlemiş faiz olmak üzere toplam 2.348,00 TL yönündeki itirazlarının iptaline, 2.261,10 TL asıl alacağa takip tarihinden işleyecek değişen oranlarda avans faizi uygulanmak suretiyle devamına, davanın kısmen kabulüne, fazla istemin reddine, karar verilmiş; hüküm, davalılar vekilleri tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalılar vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 119,39 TL kalan onama harcının temyiz eden davalılardan alınmasına 08/05/2017 gününde oybirliğiyle karar verildi.
