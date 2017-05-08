@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/24105 E. , 2017/10366 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Dolandırıcılık suçundan sanıkların beraatine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıkların yetkili oldukları Venice Pazarlama Şirketi ile katılan şirket arasında finansal kiralama sözleşmesi düzenlendiği, sözleşme gereği kiralama konusu malların teslim edildiği, sözleşme şartlarının yerine getirilmemesi nedeni ile kira borcunu ödemeleri yada kiralama konusu malı iade etmeleri için sanıklara ihtarname tebliğ edildiği halde sanıkların ödemede bulunmadıkları gibi kendilerine teslim edilen malı iade etmedikleri, bu şekilde sanıkların hizmet nedeniyle güveni kötüye kullanma suçunu işledikleri iddia edilen olayda;
+Sanık ...'ın 20/12/2010 tarihinde Venice Pazarlama Şirketi yöneticiliğinden ayrılması ile suça konu malların teslimi konusunda sorumluluğunun kalmadığı, sanık ...'in de bu tarihten sonra şirket yöneticisi olduğu, ancak 29/11/2011 tarihinde Bakırköy 7.Asliye Ticaret Mahkemesi’nde şirket hakkında iflas ertelemesi konulu dava açıldığı, açılan davanın reddine ve 04/10/2012 tarihinde şirketin iflasına karar verildiği, böylece söz konusu müflis şirketin iflas masasına devredilen mallarının tesliminden sanık ...’inde sorumluluğunun kalmadığı, bununla birlikte ayrıca katılan şirket tarafından Beyoğlu 48.Noterliğinin 25/11/2011 tarih ve 172846 yevmiye numaralı sanıklara ve söz konusu şirkete keşide edilen ihtarnamenin, sanıklara adresten ayrılmaları nedeniyle 29/11/2011 tarihinde iadesi nedeniyle, tebliğ edilmediğinden hizmet nedeniyle güveni kötüye kullanma suçunun yasal unsurunun oluşmadığı dosya kapsamından anlaşılmakla, sanıklar hakkında kurulan beraat hükümlerinde bir isabetsizlik görülmemiştir
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin herhangi bir nedene dayanmayan temyiz itirazının reddiyle hükümlerin ONANMASINA, 08/05/2017 tarihinde oybirliğiyle karar verildi.
