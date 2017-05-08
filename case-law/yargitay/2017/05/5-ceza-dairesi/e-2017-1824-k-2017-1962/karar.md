@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/1824 E. , 2017/1962 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartlarının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ... ve suç ortakları hakkında yapılan yargılama sırasında; ... 3. Asliye Ceza Mahkemesiyle ... 47. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 47. Asliye Ceza Mahkemesinin 07/12/2016 gün ve 2016/653 E. 2016/536 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/05/2017 tarihinde oybirliğiyle karar verildi.
