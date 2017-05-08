@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/1136 E. , 2017/1936 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; ... ... 43. Asliye Ceza Mahkemesiyle Kulu Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve ... ... 43. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kulu Asliye Ceza Mahkemesinin 20/04/2016 gün ve 2013/115 E. 2016/279 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/05/2017 tarihinde oybirliğiyle karar verildi.
