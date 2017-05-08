@@ -1,0 +1,21 @@
+22. Hukuk Dairesi 2017/11560 E. , 2017/10426 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, uluslararası tır şoförü olarak çalışan müvekkilinin ücret alacaklarının ödenmemesi nedeni ile iş sözleşmesini haklı sebeple feshettiğini belirterek kıdem tazminatı, ücret ve birkısım işçilik alacaklarının hüküm altına alınmasını talep etmiştir.
+Davalı, davanın reddi gerektiğini savunmuştur.
+Mahkemece, toplanan deliller ve bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verilmiştir.
+Karar, süresi içerisinde davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+Taraflar arasında işçiye ödenen aylık ücretin miktarı konusunda uyuşmazlık bulunmaktadır.
+Uluslararası alanda çalışan tır şoförlerinin ücretleri genelde asgari ücret ve sefere bağlı prim esasına göre belirlenmektedir. Bazı işveren uygulamalarında ise garanti ücret olarak adlandırılan asgari ücret ödenmeyip, sadece sefere bağlı prim ödemesi yapılmaktadır. Bu ihtimalde de tır şoförünün ücreti salt sefer primlerinden oluşur.
+Sefer primi, uygulamada harcırah olarak adlandırılmakta ve gidilen ülkeye göre değişkenlik gösterebilmektedir. Sözü edilen sefer primi, yol geçiş ücretleri ve diğer masraflar için verilen, ...’ye dönüşte belge karşılığı kapatılan avanstan farklı olup, tamamen işçiye ödenen ücret niteliğindedir. Yerleşik Yargıtay kararlarında da uluslararası alanda faaliyet gösteren tır şoförlerinin yasal asgari ücretle çalışmayacağı kabul edilmektedir.
+Uluslararası taşımacılık işinde çalışan tır şoförünün aylık ücretinin tartışmalı olması durumunda, tarafların ikame ettikleri delillerle kesin bir sonuca ulaşılamaması halinde ilgili işçi ve işveren meslek kuruluşları ile gerektiğinde sendikalardan ücret araştırması yapılmalıdır. İşçinin çalıştığı süre içinde taşıma işini gerçekleştirdiği ülkeler belirtilerek sefer başına ne kadar ücret alabileceği belirlenmeli ve dosya kapsamındaki diğer delillerle birlikte değerlendirmeye tabi tutularak sonuca gidilmelidir.
+Sefer primi hesabı yönünden işçinin aylık veya yıllık sefer sayılarının tartışmalı olması ve bu konunun diğer delillerle kesin olarak kanıtlanamaması durumunda işçinin yurda giriş ve çıkış kayıtları emniyet birimlerinden getirtilmeli ve buna göre değerlendirme yapılmalıdır.
+Yurtdışı sefer primi, ücretin eki olmayıp ücret niteliğinde olmakla tazminata esas ücrette doğrudan dikkate alınır. Ücretin asgari (garanti) ücret ve sefer primi toplamından oluşması durumunda, işçinin ayda kaç sefer yaptığı belirlenerek aylık sefer primi ile asgari ücretin toplamı üzerinden tazminata esas ücret tespit olunur. Yurtdışına çıkış periyodunun değişkenlik göstermesi ve gidilen ülkeye göre sefer priminin değişmesi halinde, işçinin bir yılda yapmış olduğu seferlere göre aldığı prim tutarları toplamının bir güne bölünmesi suretiyle günlük tazminata esas ücret belirlenir.
+Somut olayda, tanık beyanları doğrultusunda davacının garanti asgari ücrete ilaveten ayda bir komple ve iki dorse sefer yaptığı kabul edilerek aylık ücretin miktarı belirlenmiştir. Davacının yaptığı iş, tanık beyanları ve tüm dosya kapsamı birlikte değerlendirildiğinde davacının garanti asgari ücrete ilaveten sefer primi ile çalıştığının kabulü isabetlidir. Ancak sefer primi miktarının tespiti bakımından yapılan araştırma hüküm kurmaya elverişli değildir. Davacının yurda giriş ve çıkış kayıtları Emniyet Genel Müdürlüğünden getirtilmeli, bu kayıtlar gözetilerek davacının ayda kaç kez yurtdışı sefere çıktığı tespit edilerek ücrete esas sefer primi miktarı, temyiz eden davalı lehine oluşan usulü kazanılmış haklar gözetilerek yeniden değerlendirilmelidir. Eksik inceleme ile yazılı şekilde karar verilmesi hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Hükmün yukarıda açıklanan sebepten BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 08.05.2017 tarihinde oybirliği ile karar verildi.
