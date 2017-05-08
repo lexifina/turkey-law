@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2016/3798 E. , 2017/1516 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : TCK'nun 81/1, 35/2, 62, 58 ve 53. maddeleri uyarınca 8 yıl 4 ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Hükmedilen ceza miktarına göre sanık müdafiinin duruşmalı inceleme isteminin, 1412 sayılı CMUK'nun 318. maddesi uyarınca REDDİNE karar verilmiştir.
+Oluşa ve dosya içeriğine gore, olay tarihinde sanığın toplam uzunluğu 23.4 cm. olan kelebek bıçak ile sol meme başında "V" şeklinde kesi oluşturup, sol hemotoraksa ve kalp hasarına yol açacak şekilde katılanı yaraladığı olayda, teşebbüs nedeniyle 9 yıldan 15 yıla kadar hapis cezası öngören TCK'nun 35. maddesi ile yapılan uygulama sırasında meydana gelen zarar ve tehlikenin ağırlığı birlikte gözetilerek makul ceza tayini yerine yazılı şekilde alt sınırdan uygulama yapılması suretiyle eksik ceza tayini, aleyhe temyiz bulunmadığından; kısa kararda teşebbüs uygulaması yapılırken uygulama maddesi gösterilmemiş ve yargılama gideri dökümü yapılmamış ise de; gerekçeli kararda bu eksiklikler giderildiğinden, bozma nedeni yapılmamıştır
+Toplanan deliller karar yerinde incelenip, sanık ...’ın, mağdur ...’ı kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık ... ve müdafiinin eksik incelemeye, meşru savunmaya, sübuta, haksız tahrikin varlığına yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 Esas ve 2015/85 sayılı
+Kararı ile TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulamalar kanuna aykırı ise de, bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK'nun 322. maddesinin tanıdığı yetkiye dayanılarak hüküm fıkrasının mahsus bölümünde yer alan TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek TCK'nun 53/1-2-3. maddesinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, sanık hakkında tayin olunan ceza miktarı ile tutuklu kaldığı süre dikkate alınarak sanık müdafiinin tahliye talebinin reddine 08/05/2017 gününde oybirliği ile karar verildi.
