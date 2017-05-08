@@ -1,0 +1,20 @@
+21. Hukuk Dairesi 2016/15911 E. , 2017/3731 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün taraf vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava, sigortalının iş kazasında sürekli iş göremezliği iddiası ile maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, maddi tazminat talebinin kabulü ile 90.497,85TL maddi; manevi tazminat talebinin ise kısmen kabulü ile 5.000TL manevi tazminatın davalıdan tahsili ile davacıya ödenmesine karar verilmiştir.
+5510 sayılı Yasa’nın 13. maddesinde iş kazasının, 4 ncü maddesinin birinci fıkrasının (a) bendi ile 5 nci madde kapsamında bulunan sigortalılar bakımından bunları çalıştıran işveren tarafından, o yer yetkili kolluk kuvvetlerine derhal ve Kuruma en geç kazadan sonraki üç işgünü içinde iş kazası ve meslek hastalığı bildirgesi ile doğrudan ya da taahhütlü posta ile bildirilmesinin zorunlu olduğu, iş kazasının işverenin kontrolü dışındaki yerlerde meydana gelmesi halinde iş kazasının öğrenildiği tarihten başlayacağı, Kuruma bildirilen olayın iş kazası sayılıp sayılmayacağı hakkında bir karara varılabilmesi için gerektiğinde, Kurumun denetim ve kontrol ile yetkilendirilen memurları tarafından veya Bakanlık İş Müfettişleri vasıtasıyla soruşturma yapılabileceği bildirilmiştir.
+Davacı taraf, iş kazası nedeniyle maddi ve manevi zarara uğradığını iddia etmektedir.
+Dava dosyasına göre, davaya konu iş kazası iddiaları ile ilgili Sosyal Güvenlik Kurumuna herhangi bir bildirim ve başvuru yapılmadığı anlaşılmaktadır.
+Uyuşmazlığın çözümü için, davaya konu zararlandırıcı olayın iş kazası niteliğinde olup olmadığının tesbiti ön sorundur.
+5510 sayılı Yasanın 95. Maddesine göre "Bu Kanun gereğince, yurt dışında tedavi için yapılacak sevklere, çalışma gücü kaybı, geçici iş göremezlik ödeneklerinin verilmesine ilişkin raporlar ile iş kazası ve meslek hastalığı sonucu meslekte kazanma gücü veya çalışma gücü kaybına esas teşkil edecek sağlık kurulu raporlarının usûl ve esaslarını, bu raporları vermeye yetkili sağlık hizmeti sunucularının sahip olması gereken kriterleri belirlemeye, usûlüne uygun olmayan sağlık kurulu raporu ve dayanağı tıbbî belgeleri düzenleyen sağlık hizmet sunucusuna iade edecek belirlenen bilgileri içerecek şekilde yeniden düzenlenmesini istemeye Kurum yetkilidir. Usûlüne uygun sağlık kurulu raporu ve dayanağı tıbbî belgeler ile gerekli diğer belgelerin incelenmesiyle; yurt dışında tedavi için yapılacak sevklere, vazife malullük derecesini, iş kazası veya meslek hastalığı sonucu tespit edilen meslekte kazanma gücünün kaybına veya meslekte kazanma gücünün kaybı derecelerine ilişkin usûlüne uygun düzenlenmiş sağlık kurulu raporları ve diğer belgelere istinaden Kurumca verilen karara ilgililerin itirazı halinde, durum Sosyal Sigorta Yüksek Sağlık Kurulunca karara bağlanır.
+Yapılacak iş; iş kazası iddialarının tahkikatı için Sosyal Güvenlik Kurumuna başvuruda bulunması amacıyla davacı tarafa süre verilmesi, iş kazasının Kurum tarafından kabul edilmesi halinde maluliyet raporu alınması, davada maddi tazminat talebinin de bulunması nedeniyle, şartları oluştuğu takdirde kurum tarafından bağlanacak gelire ilişkin ilk peşin sermaye değerli gelir miktarının kurumdan sorulması neticesinde Kurumun iş kazası tahkikatı, maluliyet kararı ve ilk peşin sermaye değerli gelir kararının dosya arasına celbi gerekir.
+Mahkemece, bu maddi ve hukuki olgular gözetilmeksizin eksik araştırma sonucu yazılı şekilde karar verilmesi usule ve yasaya aykırı olup, bozma nedenidir.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle ve sair yönleri incelenmeksizin BOZULMASINA, temyiz harçlarının, istekleri halinde temyiz talebinde bulunanlara iadesine, 08.05.2017 gününde oybirliğiyle karar verildi.
