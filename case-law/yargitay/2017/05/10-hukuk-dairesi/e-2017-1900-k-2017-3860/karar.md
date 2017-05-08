@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/1900 E. , 2017/3860 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... Kurumu Başkanlığı adına Av. ..., 2- ... Gömlek Tekstil San. ve Tic. A.Ş., 3- ... Gömlek San. ve Tic. Ltd. Şti. arasındaki dava hakkında ... 22. İş Mahkemesinden verilen 10.12.2015 tarih 2014/61 E. - 2015/745 K. sayılı hükmün temyizen incelenmesi davalı Kurum vekili tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü:
+Hükmün davalı ... Gömlek San ve Tic. Ltd. Şti’ne tebliğ edilemediği anlaşılmakla, davalı şirketin kayıtlı olduğu Ticaret Sicil Müdürlüğüne müzekkere yazılarak, davalı şirketin halen sicile kayıtlı olması halinde sicile kayıtlı mevcut son adresinin sorularak bildirilen adrese Tebligat Kanunu 35. maddesine göre tebligat yapılmalı, tebligat yapılamaması halinde adres araştırılıp meçhul olması halinde hükmün ilanen tebligat yoluyla yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 08.05.2017 gününde oybirliğiyle karar verildi.
