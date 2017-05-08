@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2017/2186 E. , 2017/1915 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet, zimmete neden olmak, güveni kötüye kullanmak, özel belgede sahtecilik
+HÜKÜM : Mahkumiyet, beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Bir kısım sanıklar haklarında zimmet suçundan kamu davası açıldığı anlaşılmakla; 3628 sayılı Yasanın 17 ve 18. maddelerine göre Hazinenin bu suçun zarar göreni olduğu, bu itibarla CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için Maliye Bakanlığı Baş Hukuk Müşavirliği ve Muhakemat Genel Müdürlüğünün dava ve duruşmalardan haberdar edilmesi gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre de kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak dosyada Hazinenin duruşmadan haberdar edildiğine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; evvela davanın ve hükmün Hazineye bildirildiğini gösteren bilgi ve belgeler var ise dosya içine konulmasından, aksi halde anılan
+tebligat noksanlığının giderilmesinden ve verildiği takdirde ayrıntılı temyiz dilekçesinin eklenmesinden, Yargıtay C.Başsavcılığının 04/04/2017 gün ve 5-2014/343913 sayılı tebliğnamenin hükmü temyiz eden katılanlar ..., ... vekillerine, sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... müdafiilerine tebliğ edilip, tebliğ-tebellüğ belgelerinin eklenmesinden, hükmün Hazine vekili tarafından temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08/05/2017 tarihinde oybirliğiyle karar verildi.
