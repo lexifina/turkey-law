@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/1268 E. , 2017/3703 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddine
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davalı vekili ve davacı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Gerekçeli karar başlığında, dava türü olarak, "Koruma tedbirleri nedeniyle tazminat'' yerine, ''Şahsi Tazminat Talebi'' , "dava" yerine "dava konusu" ibarelerine yer verilmesi, mahallinde düzeltilmesi mümkün yazım yanlışlığı, hüküm duruşmasında hazır bulunan Cumhuriyet savcısının isim ve sicil bilgilerine yer verilmemiş olması mahallinde ilavesi mümkün yazım eksikliği olarak kabul edilmiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacının tüm, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Tazminat davasına dayanak teşkil eden Nurdağı Asliye Ceza Mahkemesi'nin 2012/729 Esas – 2013/407 Karar sayılı ceza dava dosyasında, davacı hakkında herhangi bir gözaltı veya yakalama işlemi yapılmadığı, herhangi bir tutuklama kararı da verilmediğinin anlaşılması karşısında, davanın reddine karar verilmesinde isabetsizlik görülmemekle birlikte, davanın tümüyle reddine karar verilmesi karşısında, davalı yararına karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinde belirlenen maktu vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasına ''Karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesinde belirlenen 3.000 TL maktu vekalet ücretinin davacıdan alınarak davalı ... Hazinesine verilmesine" şeklinde bir bent eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 08.05.2017 tarihinde oybirliğiyle karar verildi.
