@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2016/15230 E. , 2017/7370 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+6100 Sayılı HMK'nun geçici 3. maddesinin 2'inci fıkrası uyarınca 5236 Sayılı Kanunla yapılan değişiklikten önceki 1086 Sayılı HUMK'nun 434/3. maddesi gereğince temyiz edene muhtıra tebliğ edilmemiş olup, temyiz edenin de temyiz harcını ve giderlerini 14/01/2016 tarihinde yatırdığı anlaşıldığından mahkemenin 02/02/2016 tarih ve 2014/108 Esas 2015/440 Karar sayılı ek kararının oybirliğiyle kaldırılmasına karar verildi. İşin esasının incelenmesine geçildi.
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 31,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 08/05/2017 gününde oybirliğiyle karar verildi.
