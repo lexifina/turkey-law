@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/25461 E. , 2017/10336 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat (her iki sanık hakkında ayrı ayrı)
+
+Güveni kötüye kullanma suçundan sanıkların beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılanın ... Derneği Üyesi olduğu, hastalığı nedeniyle bir süre yoğun bakımda tedavi gördüğü, bu derneğin başkanı olan sanık ... ile Atatürkçü düşünce Derneği Başkanı olan sanık ...'in, katılanın hastalığından faydalanmak suretiyle katılana vekaletname imzalatıp, katılanın banka hesabından 64.000 TL çektikleri ve bu parayı katılana iade etmeyerek güveni kötüye kullanma suçunu işledikleri iddia olunan olayda; katılanın sanıkların kendisine ait parayı undelerinde tutarak kendisine verilmediğini ve sanıklarında katılana ait bu paranın katılanın tedavi, sağlık, bakım gibi ihtiyaçları doğrultusunda katılan için harcandığının beyan edilmesi karşısında gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkarılması amacıyla, katılanın hesabından çekilen paranın hangi sanık tarafından ne kadarının kullanıldığı, sanıkların bu paranın ne kadarlık kısmını uhdelerinde tutarak katılan için harcadıkları ve harcanan miktarın kim tarafından nereye ve ne kadar olduğu hususları araştırıldıktan ve bu hususta gerekirse bilirkişi incelemesi yaptırıldıktan sonra toplanan tüm delillerin sonucuna göre sanıkların hukuki durumunun tayin ve takdirinin gerektiği gözetilmeden eksik incelemeyle yazılı şekilde beraatlerine hükmedilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 08/05/2017 tarihinde oybirliğiyle karar verildi.
