@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2017/2192 E. , 2017/1972 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 18. Asliye Ceza Mahkemesiyle ... 2. Ağır Ceza Mahkemesi
+arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İnceleme konusu olayda görev ihtilafı meydana getiren; ... 18. Asliye Ceza Mahkemesince verilen kararın, 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 25 ve geçici 2. maddeleri uyarınca kurulan ve yargı çevreleri belirlenen bölge adliye mahkemelerinin tüm yurtta göreve başlama tarihi olan 20/07/2016 tarihinden sonraya ait olmasına ve anılan Yasanın 37/2. maddesi gereğince bölge adliye mahkemesi ceza dairelerinin görevleri arasında yargı çevresi içerisinde bulunan adli yargı ilk derece ceza mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmenin de bulunmasına göre;
+Aynı bölge adliye mahkemesi yargı çevresinde bulunan; ... 18. Asliye Ceza Mahkemesiyle ... 2. Ağır Ceza Mahkemesi
+arasında meydana gelen görev uyuşmazlığının çözüm yeri CMK'nın 4/2. maddesi uyarınca ortak yüksek görevli ... Bölge Adliye mahkemesi ceza dairesi olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/05/2017 tarihinde oybirliğiyle karar verildi.
