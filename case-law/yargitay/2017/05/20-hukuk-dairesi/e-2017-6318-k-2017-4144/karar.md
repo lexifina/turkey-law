@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2017/6318 E. , 2017/4144 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davada ... 2. Asliye Hukuk ve ... 2. Asliye Hukuk Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belli edilmesi için gönderilen dosya içindeki tüm belgeler incelendi gereği düşünüldü:
+K A R A R
+Dava, kamulaştırma bedelinin tespiti ve tescil istemine ilişkindir.
+... 2. Asliye Hukuk Mahkemesince, dava konusu taşınmazın ... sınırları içerisinde,...ilçesine bağlı olduğundan Hakimler Ve Savcılar Yüksek Kurulunun 05.08.2007 gün 189 sayılı kararı doğrultusunda... ilçesi adli teşkilatı kuruluncaya kadar söz konusu davalara ... Adliyesi Mahkemelerinin bakacağı gerekçesiyle yetkisizlik verilmiştir.
+... 2. Asliye Hukuk Mahkemesi ise dava konusu taşınmazların yer aldığı ......ilçesine bağlı ...beldesi 06/Eylül 2012 tarihli ve 28403 sayılı Resmi Gazetede yayınlanan 05/09/2012 tarihli İdari Bağlılığın Değiştirilmesi kararıyla, ... ilçesi... belediyesine bağlanmıştır. Bu karara göre, dava konusu taşınmazın bulunduğu ... beldesi, ... Merkez ilçe olan... ilçesinden ayrılarak, ... ilçesinin mülki hudutlarına dahil olduğu gerekçesiyle yetkisizlik yönünde hüküm kurulmuştur.
+... 2. Asliye Hukuk Mahkemesi ise Yargıtay 18.Hukuk Dairesinin 28.04.2016 tarih 2015/9780 Esas 2016/6857 Karar sayılı ilamı ile dosyanın merci tayini için Yargıtay 20.Hukuk Dairesine gönderilmesi gerekirken, yargı yeri belirlenmesine ilişkin herhangi bir karar olmaksızın dosyanın ... 2. Asliye Hukuk Mahkemesine gönderilmesi ve yeni esasa kaydedilerek esas hakkında karar verilmiş olmasının doğru olmadığının bildirerek bozulmasına karar verildiği gerekçesiyle yetkisizlik yönünde hüküm kurulmuştur.
+Taşınmazın aynından doğan davalarda yetki başlıklı 6100 sayılı HMK'nın 12. maddesinin 1. fıkrasında "Taşınmaz üzerindeki ayni hakka ilişkin veya ayni hak sahipliğinde değişikliğe yol açabilecek davalar ile taşınmazın zilyetliğine yahut alıkoyma hakkına ilişkin davalarda, taşınmazın bulunduğu yer mahkemesi kesin yetkilidir" hükmüne yer verilmiştir. Mahkemenin yargı yetkisi HMK'nın 12. maddesine göre idari sınır esas alınarak belirlenir, davaya taşınmazın idari sınırları içerisinde bulunduğu ilçe veya il adli yargı yerinde bakılması gerekir. Bu kural kamu düzeni ile ilgili olup mahkemece re'sen gözetilir.
+Somut olaya bakıldığında; dava konusu taşınmazın ... ilçesine bağlandığı saptandığından uyuşmazlığın ... 2. Asliye Hukuk Mahkemesinde görülerek sonuçlandırılması gerektiği anlaşılmıştır.
+SONUÇ: Yukarıda belirtilen nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince ... 2. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 08/05/2017 gününde oy birliğiyle karar verildi.
