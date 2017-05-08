@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2017/1201 E. , 2017/3676 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanun gereğince tazminat
+Hüküm : Davanın reddi
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Davanın tümüyle reddine karar verilmesi karşısında, yargılama giderlerinin davacıdan tahsil edilmesi gerektiğinin gözetilmemesi temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Bozma ilamına uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin davanın reddine karar verilmesinin hukuka aykırı olduğuna ve sair nedenlere ilişkin temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 08.05.2017 tarihinde oybirliğiyle karar verildi.
