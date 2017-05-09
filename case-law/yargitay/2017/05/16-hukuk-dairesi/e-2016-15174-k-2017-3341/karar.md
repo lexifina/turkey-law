@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/15174 E. , 2017/3341 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ...Mahallesi çalışma alanında bulunan 4528 parsel sayılı 29.234,78 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve taşınmaz ve üzerindeki bahçenin... fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit ve tescil edilmiştir. Yargılama sırasında 05.03.2013 tarihinde taşınmazın tapu kaydına orman sayılan yerde kaldığına dair şerh verilmiştir. Davacı ..., taşınmazın bir bölümünün kendi kullanımında olduğu iddiasına dayanarak dava açmıştır. Mahkemece tapu maliki Hazine ve Orman İdaresi davaya dahil edilerek yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili ve davalı ... Uyan vekili tarafından ayrı ayrı temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve orman olan yer hakkında Ek-4 madde uyarınca yapılan kullanım kadastrosunun hukuken geçerli olmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden ayrı ayrı alınmasına, 09.05.2017 gününde oybirliği ile karar verildi.
