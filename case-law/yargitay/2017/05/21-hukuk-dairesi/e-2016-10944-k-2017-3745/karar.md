@@ -1,0 +1,13 @@
+21. Hukuk Dairesi 2016/10944 E. , 2017/3745 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş sonucu maluliyetinden doğan maddi ve manevi tazminat ile bakıcı giderinin ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle 1.241.332,49 TL maddi ve manevi tazminat ile bakıcı giderinin yasal faiziyle birlikte davalılardan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi, davacı vekilince duruşmalı, davalılardan ... Elektrik Dağıtım A.Ş. ve ...Enerji Dağıtım Parakende Satış A.Ş. vekillerince de duruşmasız olarak istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 09/05/2017 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacı vekili Avukat ... ile davalılardan ...Elektrik Dağıtım A.Ş. ve ... Enerji Dağıtım Parakende Satış A.Ş. vekili Avukat ... geldiler. Diğer davalı adına gelen olmadı. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosya kapsamında davalı ... Enerji Dağıtım ve Perakende Satış Hizmetleri A.Ş’ne ait vekaletnamenin bulunmadığı anlaşılmakla, Davalı şirket tarafından vekili Av ... adına düzenlenmiş vekaletnamenin dosyaya eklenmesi, vekaletnamenin dosyaya ibraz edilememesi halinde ise kararın iş davalı şirkete tebliği ile tebligat parçasının dosyaya eklenmesi,
+2- Nisbi harca tabi davalarda, 10.5.1965 gün ve 1/1 sayılı İçtihadı Birleştirme Kararı gereğince hükmü temyiz eden davalının temyiz başvuru harcı ve ilam harcının 1/4'nü ( nispi temyiz karar harcı) peşin olarak yatırması gerekir
+Mahkeme kararının Davalı ... Enerji Dağıtım ve Perakende Satış Hizmetleri A.Ş vekili tarafından temyiz edilmesi nedeniyle tahsil edilen nispi temyiz harcında 21.198,85 TL nispi temyiz karar harcı ile temyiz yoluna başvurma harcı noksanı bulunduğu anlaşılmıştır.
+Mahkemece temyiz harcı eksik yatırılan iş bu davalı yönünden noksan nispi temyiz karar harcı ile temyiz yoluna başvurma harcına ilişkin varsa yatırılmış olduğuna dair makbuzun dosyaya eklenmek suretiyle, harcın yatırılmamış olması durumunda ise, 6100 sayılı HMK'nın 366.maddesi delaletiyle aynı kanunun 344. maddesi uyarınca davalı vekiline bir haftalık kesin süre verilmesi, süresi içinde harç ikmal edildiği takdirde dosyanın temyiz incelemesi yapılmak üzere geri gönderilmesi, süresi içinde harç yatırılmadığı takdirde ise; kararın temyiz edilmemiş sayılmasına karar verilerek, ek kararın ilgiliye tebliğ edilmek üzere;
+Dosyanın mahalline GERİ ÇEVRİLMESİNE, 09.05.2017 gününde oybirliğiyle karar verildi.
