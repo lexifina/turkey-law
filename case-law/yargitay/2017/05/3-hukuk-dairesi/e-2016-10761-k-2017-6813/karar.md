@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2016/10761 E. , 2017/6813 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE ... MAHKEMESİ
+
+Taraflar arasındaki itirazın iptali davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hüküm, taraf vekillerince temyiz edilmiş, temyiz incelemesinin duruşmalı olarak yapılması davacı vekili tarafından istenilmekle, daha önceden belirtilen 09/05/2017 duruşma günü için tebligat üzerine temyiz eden davacı şirket yetkilisi ... ... ile vekili Av.... .... geldi. Davalı adına gelen olmadı. Açık duruşmaya başlandı ve hazır bulunanların sözlü açıklamaları dinlenildikten sonra işin incelenerek karara bağlanması için saat ....00' e bırakılması uygun görüldüğünden, belli saatte dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın bozmaya uygun olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA, ... duruşmasında vekille temsil edilen davacı taraf için duruşma tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre takdir edilen ....480 TL vekalet ücretinin davalıdan alınıp davacı tarafa verilmesine, 574.85.TL bakiye temyiz harcının temyiz eden davalıya yükletilmesine, 131.00.TL fazla alınan temyiz harcının istek halinde davacıya iadesine, 6100 sayılı HMK'nun geçici madde ... atfıyla 1086 sayılı HUMK'nun 440.maddesi gereğince kararın tebliğinden itibaren ... günlük süre içerisinde karar düzeltme yolu açık olmak üzere, 09/05/2017 tarihinde oybirliğiyle karar verildi.
