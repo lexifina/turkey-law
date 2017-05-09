@@ -1,0 +1,18 @@
+17. Hukuk Dairesi 2016/11952 E. , 2017/5265 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacı vekili ve davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Davacı vekili; 23/08/2014 günü ... plakalı davalı ...'nun maliki olduğu, davalı ... sevk ve idaresindeki, davalı ... şirketine sigortalı aracın müvekkili sevk ve idaresindeki ...plakalı otomobile çarptığını, kusurlu ve hukuka aykırı bir fiille başkasına zarar veren kişinin, bu zararı gidermekle yükümlü olduğunu, normal şartlarda müvekkilinin aracını kolayca satabilecek iken kazadan sonra ciddi mananda değer kaybına uğradığını belirterek müvekkilinin aracında meydana gelen 4.200,00 TL değer kaybının olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalı ... vekili ve davalı ... davanın reddini savunmuştur.
+Davalı ...davaya cevap vermemiştir.
+Mahkemece, iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre; davacının davasının kısmen kabulü ile 3.000.00 TL değer kaybından oluşan zararın Davalı ... ve ...dan 23/08/2014 tarihi olan olay tarihinden itibaren, diğer davalı ... şirketinden temerrüt tarihi olarak kabul edilen dava tarihi olan 30/12/2014 tarihinden başlayacak yasal faiziyle birlikte sigorta şirketinden poliçe limiti dahilinde davalılardan müteselsilen alınarak davacıya verilmesine, karar verilmiş; hüküm, davacı vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+1-Davacı vekilinin temyiz itirazlarının incelenmesinde;
+6100 sayılı HMK geçici 3/2.maddesi delaletiyle 1086 sayılı HUMK'nun 427.maddesinde öngörülen kesinlik sınırı 1.1.2016 tarihinden itibaren 2.190,00 TL’ye çıkarılmıştır.
+Temyize konu kararda davacı aleyhine kısmen red edilen kısım 1.200,00 TL olup;karar anılan yasanın yürürlüğünden sonra verildiğinden reddedilen miktar itibariyle davacı yönünden kesin niteliktedir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1.6.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir.Bu nedenle davacının, temyiz dilekçesinin reddine karar verilmiştir.
+2-Davalı ... vekilinin temyiz itirazlarının incelenmesinde;
+Dava, trafik kazasından kaynaklanan değer kaybının tazmini istemine ilişkindir.
+Dairemizce değer kaybının belirlenmesi hususunda aracın kaza tarihindeki hasar görmemiş piyasa değeri ile onarılmış haldeki piyasa değeri arasındaki fark kriteri esas alınmaktadır. Hükme esas alınan raporda bu kritere göre hesaplama yapılmadığı anlaşılmakla, dosyadaki fotoğraflar, kaza tespit tutanağı ve tüm belgeler incelenerek, aracın modeli, yaşı, hasarın ağırlığı, boyanmış olan yerler ve hasarlı bölgelerin özelliği nazara alınıp, aracın kaza öncesi ikinci el piyasa rayiç değeri ile tamir edildikten sonraki ikinci el piyasa rayiç değeri arasındaki farkın değer kaybını göstereceği ilkesine göre değer kaybının tespiti için yeniden rapor alınarak sonucuna göre karar verilmesi gerekirken, yazılı şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz dilekçesinin REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harçların istek halinde temyiz eden davacı ile davalı ...'e geri verilmesine 09/05/2017 gününde oybirliğiyle karar verildi.
