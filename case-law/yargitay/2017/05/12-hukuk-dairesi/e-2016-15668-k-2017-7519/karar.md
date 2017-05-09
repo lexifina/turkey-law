@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/15668 E. , 2017/7519 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından, (1) adet bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibinde; borçlunun, takibin kesinleşmesinden önceki dönemde, takip konusu bononun zamanaşımına uğradığından bahisle takibin iptali istemi ile icra mahkemesine başvurduğu, mahkemece, takibe konu bononun 30/08/2012 vade tarihli olduğu, takibe ise 31/08/2015 tarihinde başlandığı, 3 yıllık zamanaşımının gerçekleştiği gerekçesi ile İİK’nun 170/a maddesi gereği itirazın kabulüne, takibin iptaline karar verildiği görülmektedir.
+İİK'nun 19. maddesinde; "Gün olarak tayin edilen müddetlerde ilk gün hesaba katılmaz. Bir müddetin sonuncu günü resmi tatil gününe rastlarsa, müddet tatili takip eden günde biter. Müddet, son günün tatil saatinde bitmiş sayılır" düzenlemesine yer verilmiştir
+Somut olayda; takibe konu 30/08/2012 vade tarihli bono için 3 yıllık zamanaşımı süresinin son günü olan 30/08/2015 tarihinin tatil gününe (pazar) rastlaması nedeniyle icra takibinin, tatilin bitiminden sonraki 31/08/2015 tarihinde başlatıldığı anlaşılmakta olup, bu durumda zamanaşımı gerçekleşmeden takibe başlandığının kabulü gerekir.
+O halde, mahkemece takibin kesinleşmesinden önceki zamanaşımı itirazının reddi gerekirken, yazılı gerekçe ile istemin kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 09/05/2017 gününde oybirliğiyle karar verildi.
