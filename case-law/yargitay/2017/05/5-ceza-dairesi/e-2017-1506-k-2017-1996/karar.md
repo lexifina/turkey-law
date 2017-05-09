@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/1506 E. , 2017/1996 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Alaca Asliye Ceza Mahkemesiyle ... 69. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, ... 69. Asliye Ceza Mahkemesi tarafından Alaca Asliye Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, Alaca Asliye Ceza Mahkemesince ise ... Ağır Ceza Mahkemesine yetkisizlik ve görevsizlik kararı verildiği ancak bu mahkemeye dosyanın gönderilmeden dairemize gönderildiği, bu aşamada ortada çözümü gereken bir uyuşmazlık bulunmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/05/2017 tarihinde oybirliğiyle karar verildi.
