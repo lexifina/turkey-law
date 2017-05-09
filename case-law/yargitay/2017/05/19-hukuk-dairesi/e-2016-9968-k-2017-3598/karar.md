@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2016/9968 E. , 2017/3598 K.
+
+"İçtihat Metni" Davacı ... Kardeşler Sebze Meyve San. Tic. Ltd. Şti. vek. Av. ... ile davalılar 1-... Varlık Yönetimi A.Ş. (Temlik Alan) vek. Av. ... 2- ... Kalıp San. Tic. Ltd. Şti. 3- ... Kalıp San. Tic. A.Ş. vek. Av. ... arasındaki menfi tespit davası hakkında ... 2.Asliye Ticaret Mahkemesinden verilen 22/05/2015 tarihli ve 2013/348 E. - 2015/511 K. sayılı hükmün davalı ... Varlık Yönetimi A.Ş. vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+
+Her ne kadar Dairemizin 04.04.2016 tarih, 2015/15368 Esas ve 2016/5620 Karar sayılı ilamı ile '' 1-Dosyada mevcut, alacağın temlikine ilişkin belgelerin ekinde bulunan listede, dava konusu alacağa ilişkin bilgilere rastlanılmadığından, dava konusu alacağın temlikine ilişkin belgelerin(listenin) dosyaya eklenmesi 2-Gerekçeli kararda katip ıslak imzasına veya elektronik imzasına rastlanılmadığından,söz konusu eksikliğin giderilmesi" için dosya geri çevrilmiş olup geri çevirme kararındaki 2 nolu bend yerine getirilmiş ise de, dava konusu alacağın temlikine ilişkin belgelerin gönderilmediği, söz konusu gönderilen belgelerde ise dava konusu çekin kaydının bulunmadığı, var ise bu çekle ilgili temlike ilişkin belge örneğinin gönderilmesi, eksikliklerin giderilmesi hususunun titizlikle üzerinde durulması gerektiğinin ve yargılamanın uzamasına sebebiyet verenlerin sorumluluklarının doğacağının hatırlatılması için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 09/05/2016 gününde oybirliğiyle karar verildi.
