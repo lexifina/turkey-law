@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2016/12275 E. , 2017/5607 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanığın soruşturma aşamasındaki 09/07/2014 tarihli ifadesinde, '' bu olayla ilgili olarak Ankara Polis Merkezi'nde ifade verdiğini ve yaklaşık 6 ay önce mahkemeye girdiğini'' beyan etmesi karşısında, sanık hakkında mükerrer kamu davasının bulunup bulunmadığı hususunun araştırılıp,
+25/01/2013 tarihli kaçak/usulsüz elektrik tüketimi tespit tutanağında, sanığa ait meskende 09/04/2012 tarih ve CE033820 sayılı tutanakla elektriğin kesildiğinin belirtilmesi karşısında, katılan kurumdan söz konusu tutanağın aslının veya onaylı örneğinin dosyaya getirtilerek bu tutanakta elektriğin kesilip kesilmediği, kesilmişse hangi nedenle kesildiği ve sayacın bu tarihte arızalı olup olmadığı belirlenerek, arızalı ise 25/01/2013 tarihli tutulan tutanağa göre, bilirkişi marifetiyle kurulu güç tespiti yaptırılarak sanığın kullandığı elektriğin sayaçtan geçip geçmediği tespit edilip,
+Alınan bilirkişi raporu sonucunda, sanığın karşılıksız yararlanma kastıyla hareket ettiğinin tespiti halinde, katılan kurumun normal tarifeye göre vergili ve cezasız gerçek zararının ne olduğunun bilirkişiye hesaplattırılarak, sanık hakkında kamu davası açılmadan önce katılan kurum tarafından talep edilen zararı soruşturma aşamasında tazmin eden sanık hakkında kamu davası açılamayacağından, CMK'nın 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle sanık hakkındaki kamu davasının düşürülmesi, zarar karşılanmıyor ise sanığa kaçak elektrik kullanım bedelini hükümden önce ödemesi halinde TCK'nın 168/5. maddesi uyarınca etkin pişmanlıktan yararlanabileceği hususu hatırlatılıp, talep etmesi halinde zararı gidermesi için kendisine makul bir süre verilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 09/05/2017 tarihinde oybirliğiyle karar verildi.
