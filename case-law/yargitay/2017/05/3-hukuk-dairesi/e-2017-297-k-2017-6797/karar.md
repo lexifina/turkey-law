@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2017/297 E. , 2017/6797 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE ... MAHKEMESİ
+Taraflar arasındaki menfi tespit davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hükmün, duruşmalı olarak incelenmesi davacı tarafından istenilmekle; daha önceden belirlenen, 09/05/2017 tarihli duruşma günü için yapılan tebligat üzerine; temyiz eden davacı asil ... ve vekili Av. ... geldi. Karşı taraf adına gelen olmadı. Açık duruşmaya başlandı ve hazır bulunanların sözlü açıklamaları dinlenildikten sonra işin incelenerek karara bağlanması için saat ....00'e bırakılması uygun görüldüğünden, belli saatte dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA, 829.70 TL fazla alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde ... atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince kararın tebliğinden itibaren ... günlük süre içerisinde karar düzeltme yolu açık olmak üzere, 09.05.2017 gününde oybirliğiyle karar verildi.
