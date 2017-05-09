@@ -1,0 +1,11 @@
+10. Ceza Dairesi 2017/375 E. , 2017/1767 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Sanığın Ankara 6. Ağır Ceza Mahkemesi'nin 20.10.2015 tarihli 2015/270 esas ve 2015/323 sayılı kararı ile uyuşturucu madde ticareti yapma suçundan mahkûmiyetine karar verildiği, bu kararın sanık müdafii tarafından temyiz edilmesi üzerine Dairemizin 07.03.2016 tarihli 2015/6034 esas ve 2016/677 sayılı kararı ile “haklarında kullanmak için uyuşturucu madde bulundurma suçundan soruşturmanın ayrılmasına karar verilen ... ile ... ile haklarında uyuşturucu madde ticareti yapma suçundan beraat kararı verilen diğer sanıklar ... ve ...'ın beyanları dikkate alınarak, 26/01/2015 tarihli Olay, Tespit, Tarassut, Üst Arama, Yakalama ve Muhafaza Altına Alma Tutanağı altında imzası olan tutanak tanıkları dinlenerek; a) Sanığın ne şekilde yakalandığı, b) Olay yerinde sanık ile haklarında uyuşturucu madde ticareti yapma suçundan beraat kararı verilen diğer sanıklar dışında başka şahısların olup olmadığı, c) ...'un metruk kısım önünde görüştüğü ve alışveriş yaptığı şahıslar arasında sanığın olup olmadığı, hususlarında ayrıntılı beyanları alınarak sanığın olaydaki rolü ve hukuki durumunun belirlenmesi gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması, yasaya aykırı” gerekçesiyle bozulduğu, Ankara 6. Ağır Ceza Mahkemesi'nce 27.04.2016 tarihli 2016/192 esas ve 2016/123 sayılı karar ile Dairemizin bozma kararına direnildiği, hükmün sanık müdafii tarafından temyiz edildiği, direnme kararı üzerine verilen hükmün Dairemizce incelenmesinde zorunluluk bulunduğu anlaşılmakla, yapılan incelemede:
+1- Dairemizin 07.03.2016 tarih ve 2015/6034 esas, 2016/677 sayılı kararında usul ve yasaya aykırılık olmadığı anlaşıldığından, Ankara 6. Ağır Ceza Mahkemesi'nin 27.04.2016 tarihli 2016/192 esas ve 2016/123 sayılı kararının yerinde görülmediğine,
+2- 5271 sayılı CMK'nın 307. maddesinin 3. fıkrası ile 5320 sayılı Kanun'un Geçici 10. maddesinin 3. fıkrası uyarınca, direnme kararının incelenmesi için dosyanın Yargıtay Ceza Genel Kurulu'na gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 09/05/2017 tarihinde oybirliğiyle karar verildi.
