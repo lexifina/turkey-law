@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/1511 E. , 2017/2001 K.
+
+"İçtihat Metni"Hükümlü veya tutuklunun kaçması suçundan sanık ... hakkında yapılan yargılama sırasında; Urla 1. Asliye Ceza Mahkemesiyle Kandıra Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kandıra Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Urla 1. Asliye Ceza Mahkemesinin 13/02/2017 gün ve 2017/73 E. 2017/61 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/05/2017 tarihinde oybirliğiyle karar verildi.
