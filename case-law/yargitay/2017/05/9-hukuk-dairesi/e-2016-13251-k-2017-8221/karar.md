@@ -1,0 +1,27 @@
+9. Hukuk Dairesi 2016/13251 E. , 2017/8221 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA : Davacı, feshin geçersizliğine, işe iadesine ve yasal sonuçlarına hükmedilmesine ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kabulüne karar verilmiştir.
+Hüküm duruşmalı olarak süresi içinde davalı avukatı tarafından temyiz edilmiş ise de; işin mahiyeti itibarıyla duruşma isteminin reddine, incelemenin evrak üzerinde yapılmasına karar verilmiş olmakla dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+A) Davacı İsteminin Özeti:
+Davacı vekili; müvekkilinin davalı iş yerinde 17/04/2010-31/07/2015 tarihleri arasında iplik boya operatörü olarak çalıştığını, davacıyla birlikte bir grup işçinin sözleşmesinin işverence haksız yere feshedildiğini, fesih nedeninin tamamen sendika üyeliği ve faaliyeti sebebiyle olduğunu, iddia ederek feshin geçersizliğine, davacının işe iadesine, boşta geçen süreye ilişkin 4 aylık ücret ve diğer hakların tahsiline, işe başlatılmaması halinde bir yıllık ücreti tutarında tazminata hükmedilmesini talep etmiştir.
+B) Davalı Cevabının Özeti:
+Davalı vekili; davacının davalı iş yerinde iplik aktarma bölümünde işçi olarak çalıştığını, davacının hatası nedeniyle 07/07/2015 tarihinde müvekkilini zarara sebebiyet verdiğini, bu hususta tutanak tutulduğunu, bu durumdan sonra davacının aynı hataları yapmaya ve davalı iş yerini zarara uğratmaya devam ettiğini, bu nedenlerle davacının 31/07/2015 tarihinde iş akdinin feshedildiğini, davacıya fesih bildirimi, ibraname, kıdem ve ihbar tazminatı ödeme bordrolarının imzalatıldığını, davacının iş yerinde sendikal faaliyet nedeniyle işten çıkarılmadığını, bu nedenlerle açılmış bulunan davanın reddine karar verilmesini talep etmiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, davacının iş akdinin sendikal nedenlerle feshedildiği gerekçeleri ile davacının işe iadesi ile sendikal tazminata hükmedilmiştir.
+D) Temyiz:
+Kararı davalı vekili temyiz etmiştir.
+E) Gerekçe:
+Mahkemenin, feshin haklı veya geçerli bir nedene dayanmadığı yönündeki kabulü dosya içeriğine uygun ise de, feshin sendikal nedene dayandığı yönündeki tespiti eksik araştırma ve incelemeye dayanmaktadır.
+İş akdinin fesih bildiriminde gösterilenin aksine sendikal nedene dayandığını ileri süren davacı işçi, 4857 sayılı İş Kanunu'nun 20/2 ve 6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanunu'nun 25. maddesi uyarınca bu iddiasını ispat ile yükümlüdür.
+Sendikal tazminat 6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanunu'nun 25. maddesinde düzenlenmiş, işçilerin işe alınmalarının, belli bir sendikaya girmeleri veya girmemeleri veya belli bir sendikadaki üyeliği korumaları veya üyelikten istifa etmeleri şartına bağlı tutulamayacağı ilk fıkrada hükme bağlanmıştır. Sözü edilen maddenin ikinci fıkrasında ise, işverenin, sendika üyesi olan işçilerle sendika üyesi olmayan işçiler veya ayrı sendikalara üye olan işçiler arasında, çalışma şartları veya çalıştırmaya son verilmesi bakımından herhangi bir ayrım yapamayacağı kuralı getirilmiştir.
+İşverenin, 6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanunu'nun 25. maddesinin beşinci fıkrası uyarınca iş sözleşmesini sendikal nedenlerle feshetmesi halinde işçi, 4857 sayılı Kanunun 18, 20 ve 21. madde hükümlerine göre dava açma hakkına sahiptir. İş sözleşmesinin sendikal nedenle feshedildiğinin tespit edilmesi hâlinde, 4857 sayılı Kanunun 21. maddesine göre işçinin başvurusu, işverenin işe başlatması veya başlatmaması şartına bağlı olmaksızın sendikal tazminata karar verilir. Ancak işçinin işe başlatılmaması hâlinde, ayrıca 4857 sayılı Kanunun 21. maddesinin birinci fıkrasında belirtilen tazminata hükmedilmez. İşçinin 4857 sayılı Kanunun yukarıdaki hükümlerine göre dava açmaması ayrıca sendikal tazminat talebini engellemez.
+Dairemizce, sendikal tazminat davalarında ispat yükünün işçide olduğu hallerde, iş yerinde çalışan ve sendikaya üye olan işçilerin sayısı, hangi tarihlerde üye oldukları, üyelikten çekilen işçilerin olup olmadığı, iş yerinde çalışmakta olan işçilerin bulunup bulunmadığı, aynı dönemde yetki prosedürünün işletilip işletilmediği, iş yerinde önceki dönemlerde toplu iş sözleşmelerinin bağıtlanıp bağıtlanmadığı, yeni işçi alınıp alınmadığı ve alınmışsa yeni işçilerin sendikalı olup olmadığı gibi hususlarla, işverence ekonomik veya teknolojik nedenlere dayalı bir fesih yoluna gidilmesi durumunda teknik yönden bu durumun araştırılması gibi ölçütler belirlenmiştir.
+Mahkemece, davalı işyerindeki sendikalaşma süreci kronolojik açıdan irdelenmeli, sendika üyesi olup işten çıkarılan işçilerin iş sözleşmelerinin fesih tarihleri, feshin yapıldığı dönemde sendikaya üye olmayıp iş sözleşmesi feshedilen işçilerin bulunup bulunmadığı, sendikaya üye olan ve davalı iş yerinde çalışan toplam işçi sayısı ve üyelik tarihleri, sendika üyeliğinden istifa etmesine karşın iş akdi sonlandırılan işçilerin olup olmadığı, sendikalı olup iş sözleşmeleri feshedilen işçilerin yerlerine yeni işçi alınıp alınmadığı, yeni işçi alımı var ise bu işçiler arasında sendika üyesi olup olmadığı hususlarının araştırılması gerekirken belirtilen hususlar araştırılmaksızın feshin sendikal nedene dayandığının kabulü hatalı olup, bozmayı gerektirmiştir.
+F) SONUÇ:
+Temyiz olunan kararın yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 09/05/2017 gününde oybirliğiyle karar verildi.
