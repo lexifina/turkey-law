@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2016/16021 E. , 2017/3914 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Yersiz olarak ödenen aylıkların yasal faiziyle birlikte tahsili davasının yapılan yargılaması sonunda; ilâmda yazılı nedenlerle bozmaya uyularak davanın kabulüne ilişkin hükmün süresi içinde duruşmalı olarak temyizen incelenmesi davalı avukatınca istenilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 09.05.2017 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı adına gelen olmadı, karşı taraf adına Av..... geldi. Duruşmaya başlanarak, hazır bulunan avukatın sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, Davacı avukatı yararına takdir edilen 1.480,00 TL duruşma avukatlık parasının davalıya yükletilmesine, aşağıda yazılı temyiz harcının davalıdan tahsiline, 09.05.2017 gününde oybirliğiyle karar verildi.
