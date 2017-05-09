@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2017/1097 E. , 2017/3969 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, uyulan bozma ilamından sonra, davanın kısmen kabulüne, karar verilmiştir.
+Hükmün, taraf avukatları tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre davacı Kurum avukatının aşağıdaki bentlerin dışında kalan, sair temyiz itirazlarının reddi gerekir.
+2-Davanın yasal dayanağını oluşturan 506 sayılı Yasanın 26. maddesindeki halefiyet ilkesi uyarınca, Kurumun rücu alacağı; hak sahiplerinin tazmin sorumlularından isteyebileceği maddi zarar (Tavan) miktarı ile sınırlı iken, Anayasa Mahkemesi’nin, 21.03.2007 gün ve 26649 sayılı Resmi Gazetede yayınlanan 23.11.2006 gün ve Esas: 2003/10, Karar: 2006/106 sayılı kararı ile 26. maddedeki “…sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” bölümünün Anayasaya aykırılık nedeniyle iptaline karar verilmiş olması nedeniyle; ilk peşin değerli gelirin, tazmin sorumlularının kusuruna isabet eden miktarıyla sınırlı şekilde hüküm kurulması gerekmektedir.
+Mahkemece, davacı kurumun talebine göre hak sahiplerine bağlanan gelirler toplamı ile cenaze masrafının tüm tutarların %75 kusur karşılıklar üzerinden karar verilmesi gerekirken, hatalı hesaba göre fazlasına hükmedilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki bu aykırılığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesinin yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç : Hüküm fıkrasında yer alan “21.056,01 TL” rakamlarının silinerek yerine 20.644,88 TL rakamının, hükmün harçlara ilişkin bendinde yer alan “1.450,72” rakamının silinerek yerine “1.422,63 TL” rakamının, davacı kurum lehine hesaplanan vekâlet ücretine ilişkin bendinde yer alan “2.548,48 TL” rakamının silinerek yerine “2.499,14 TL” rakamının yazılmasına, davalı lehine hesaplanan vekâlet ücretine ilişkin bendinde yer alan “973,88 TL” ibaresinin silinerek yerine, “1800,00 TL” ibaresinin yazılmasına ve bu şekliyle hükmün DÜZELTİLEREK ONANMASINA, temyiz harcının istek halinde davalıya iadesine, 09.05.2017 gününde oybirliğiyle karar verildi.
