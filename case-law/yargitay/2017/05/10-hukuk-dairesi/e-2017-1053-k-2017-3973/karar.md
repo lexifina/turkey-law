@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2017/1053 E. , 2017/3973 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, yersiz ödendiği belirtilen yaşlılık aylıklarının tahsili için davalı hakkında yapılan icra takibine itirazın iptali ve icra inkâr tazminatı istemine ilişkindir.
+Mahkemece, bozma ilamına uyulduktan sonra, ilâmında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraf avukatları tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Eldeki davada mahkemece verilen 25.12.2015 tarihli karar, Dairemizin bozma ilamı ile aynen “...Mahkemece davacı hakkında bozma ilamına uygun şekilde fark aylıkların davalı Kurumdan getirtilmesine rağmen aylık tutarları ve aralarındaki farklar ve işleyen faizleri esas alınarak bir hesap raporu aldırılması suretiyle bir karar verilmesi”gereğine işaret edilerek, bozulmuştur.
+Mahkemenin, Yargıtay Dairesince verilen bozma kararına uyması sonunda, kendisi için o kararda gösterilen şekilde inceleme ve araştırma yaparak, yine, o kararda belirtilen hukuki esaslar gereğince hüküm verme yükümlülüğü doğar. “Usuli kazanılmış hak” olarak tanımlayacağımız bu olgu; mahkemeye, hükmüne uyduğu Yargıtay bozma kararında belirtilen çerçevede işlem yapma ve hüküm kurma zorunluluğu getirdiği gibi, mahkemenin kararını bozmuş olan Yargıtay Hukuk Dairesince; sonradan, ilk bozma kararı ile benimsemiş olduğu esaslara usuli kazanılmış hakka aykırı bir şekilde, ikinci bir bozma kararı verilememektedir (09.05.1960 gün ve 21/9 sayılı Yargıtay İçtihadı Birleştirme Kararı, Hukuk Genel Kurulu’nun 12.07.2006 gün, 2006/9-508 E., 2006/521 sayılı kararı)
+Yargıtay tarafından bozulan bir hükmün bozma kararının kapsamı dışında kalmış olan kısımları kesinleşir. Bozma kararına uymuş olan mahkeme kesinleşen bu kısımlar hakkında yeniden inceleme yaparak karar veremez. Bir başka anlatımla, kesinleşmiş bu kısımlar, lehine olan taraf yararına usuli kazanılmış hak oluşturur. (04.02.1959 gün ve 13/5 sayılı YİBK)
+Eldeki davada ise bozma gereklerinin tam olarak yerine getirildiğinden bahsedilmesi mümkün değildir. Mahkemece, bozmaya uyulduğuna göre, aldırılan hesap
+raporunda, davacı kurum alacağı belirlenirken davacıya ödenen son aylık tarihi olan 25.08.2011 tarihi yerine takip tarihi olan 27.06.2012’nin esas alınması ile bu tarihe kadar işlemiş yasal faizler bulunup, takip tarihinden itibaren faiz uygulanmasına dair karar verilmesi gerekirken, yazılı şekilde karar tesisi, usul ve yasaya aykırı olup, bozma nedenidir.
+Mahkemece, yukarıda açıklanan maddi ve hukuki ilkeler gözetilerek, yapılacak inceleme ile hâsıl olacak sonuca göre karar verilmesi gerekirken, yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, taraf avukatlarının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 09.05.2017 gününde oybirliğiyle karar verildi.
