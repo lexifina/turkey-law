@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2015/19617 E. , 2017/5740 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+
+Davacı, davalının yetkili bayiinden 28.04.2010 tarihinde araç satın aldığını, 18.04.2011 tarihine kadar araçta 4 adet arıza meydana geldiğini, mahkeme aracılığıyla tespit yaptırdığını ve 16.05.2011 tarihinde ihtarname ile aracın misli ile değiştirilmesi olmadığı takdirde bedelinin iadesini istediğini ancak davalının talebini kabul etmediğini, araçta üretim hatası olduğunu ileri sürerek aracın ayıpsız misli ile değiştirilmesi olmadığı takdirde bedelinin iadesine karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, dosyadaki bilgi ve belgeler üzerinde yapılan bilirkişi incelemesinde arızanın giderilmiş olduğu gerekçe gösterilerek davanın reddine yönelik verilen karar Dairemizce araç üzerinde inceleme yaptırılarak karar verilmesi gerektiğinden bahisle bozulmuş, bu kez mahkemece, bozma ilamına uyularak, aracın gizli ayıplı olduğu gerekçesiyle davanın kabulüne, dava konusu aracın ayıpsız misliyle değiştirilmesine, olmadığı takdirde aracın bedeli olan 39.095,00TL'nin davalıdan tahsiline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dava konusu aracın gizli ayıplı olduğunun anlaşılması halinde, 4822 sayılı yasa ile değişik 4077 sayılı yasanın 13. maddesi ve ... Belgesi Uygulama Esaslarına Dair Yönetmeliğin 14. maddesi gereğince, davacının yine 4077 sayılı yasanın 4. maddesine göre aracın ücretsiz değiştirilmesini, bedel iadesini veya ayıp oranında bedel indirimini, ücretsiz tamirini talep hakkı doğar. 4077 sayılı yasanın 4. maddesinde tüketiciye tanınan seçimlik haklar yenilik doğurucu bir haktır. Anılan bu yasa maddesi hükmünden de açıkça anlaşılacağı gibi tüketici, kendisine tanınan seçimlik haklardan sadece birini kullanabilecek, başka bir anlatımla terditli olarak talepte bulunamayacaktır. Hal böyle olunca davacıdan talebinin davaya konu aracın ayıpsız misliyle değiştirilmesine mi yoksa bedele mi yönelik olduğu yönünde açıklanma istenmeli, yapılan tercihe göre, sonucuna uygun bir karar verilmelidir. Mahkemece, bu hususlar gözetilmeden terditli şekilde karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+2-Bozma nedenine göre, davalının sair temyiz itirazlarının incelenmesine bu aşamada gerek görülmemiştir.
+SONUÇ: Birinci bentte açıklanan nedenlerle temyiz edilen kararın davalı yararına BOZULMASINA, ikinci bentte açıklanan nedenlerle davalının sair temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 10/05/2017 gününde oybirliğiyle karar verildi.
