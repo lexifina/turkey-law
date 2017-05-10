@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/1552 E. , 2017/2043 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ... hakkında yapılan yargılama sırasında; ... 42. Asliye Ceza Mahkemesiyle ... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 42. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Ağır Ceza Mahkemesinin 20/02/2009 gün ve 2009/63 E. 2009/37 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/05/2017 tarihinde oybirliğiyle karar verildi.
