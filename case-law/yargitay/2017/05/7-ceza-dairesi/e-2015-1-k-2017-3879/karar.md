@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2015/1 E. , 2017/3879 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, Müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Şikayetçi ... vekilinin kamu davasına katılma isteğini içerir 19.02.2007 havale tarihli hakkında olumlu veya olumsuz bir karar verilmemiş ise de, 5271 sayılı CMK'nun 260. maddesi gereğince, katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için yasa yollarının açık olduğu ve sanık hakkında kurulan hükmü temyize hakkı bulunduğu belirlenerek şikayetçi ... vekilinin, sanık müdafiinin temyiz talebine yönelik yapılan incelemede,
+1) 4926 sayılı Yasanın 34. maddesinin son fıkrasında öngörülen "bu maddenin uygulanmasında para cezasına esas alınacak değer, ... idaresince belirlenen değerdir" düzenlemesindeki "... İdaresince" ibaresinin 30.12.2008 gün ve 27096 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 18.09.2008 gün ve 2006/47 Esas, 2008/144 Karar sayılı kararı ile Anayasaya aykırı görülerek iptal edildiği de dikkate alınmak suretiyle, kurulacak hüküm bakımından maddi gerçeğin belirlenmesinde zorunluluk bulunduğundan, KEMT varakasında belirtilen dava konusu eşyanın, konusunda uzman bilirkişice CİF değerinin belirlenmesi ve bu miktar üzerinden ...'ne hesaplattırılacak gümrüklenmiş değer üzerinden yeniden ön ödeme önerisi tebliğ edilerek sonucuna göre karar verilmesi gerekirken yazılı şekilde hüküm tesisi,
+2) Olaya suç tarihinde yürürlükte bulunan 4926 sayılı Kaçakçılıkla Mücadele Kanunu ile suç tarihinden sonra 31/03/2007 tarihinde yürürlüğe giren 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun ilgili bütün hükümleri uygulanarak elde edilecek sonuçların birbiriyle karşılaştırılması ve karar yerinde tartışılması suretiyle lehe olan Yasanın belirlenmesi ve sonucuna göre hüküm kurulması gerekirken, denetime olanak vermeyecek şekilde bu husus tartışılmadan yazılı şekilde hüküm tesisi,
+3)Sanığa CMK.nun 195. maddesinde yazılı meşruhatı içerir davetiye tebliğ edilmeden ... da savunması alınmadan karar verilerek usule aykırı davranılması,
+Yasaya aykırı, şikayetçi ... vekilinin ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 10.05.2017 tarihinde oybirliğiyle karar verildi.
