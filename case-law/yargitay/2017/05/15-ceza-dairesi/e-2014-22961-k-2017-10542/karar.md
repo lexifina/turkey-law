@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/22961 E. , 2017/10542 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Dolandırıcılıktan: beraat
+Resmi belgede sahtecilik; TCK 204/1, 62/1, 53 maddeleri gereğince mahkumiyet
+
+Sanık hakkında, nitelikli dolandırıcılık suçundan verilen beraat hükmü katılan vekili tarafından, resmi belgede sahtecilik suçundan verilen mahkumiyet hükmü ise sanık tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanığın meyve sebze simsarı olduğu, katılan ...’ın tarlasındaki mahsulün tamamını 70.000 TL'ye Muhittin’e satışı konusunda anlaştıkları ve bu konuda bir protokol düzenlendiği, anlaşmaya göre 05.11.2010 tarihinde 20.000TL nin peşinen, kalan miktarının ise kesim yapılmaya başlandığında verileceği, ancak sanığın bu ödemeleri yapmadığı, katılanın 07.12.2010 tarihinde tarlasında kesim başladığını gördüğü ve kesimi yapanlardan 5000TL nakit ve iki adet 12.000TL bedelli çek aldığı, katılanın parasını alamaması nedeni ile sanığı aradığı ve sanıkla 09.12.2010 ile buluştukları ve katılanın parasını istediği, sanığın da var olan borcuna karşılık keşidecisi ... olan 42.500 TL'lik tamamen sahte oluşturulmuş çeki verip resmi belgede sahtecilik yapmak sureti ile dolandırdığı iddia olunan olayda; sanığın sahte olduğunu bildiği çeki katılana verdiği bu suretle kullandığı ve resmi belgede sahtecilik suçunu işlediği sabit olduğu ancak iş bu çeki önceden doğan borcuna karşılık sonradan verdiği bu kapsamda dolandırıcılık suçunun yasal unsurlarının oluşmadığı anlaşılmakla mahkemenin, sanığın resmi belgede sahtecilik suçundan mahkumiyetine, dolandırıcılık suçundan beraat hükmüne dair kabul ve uygulamasında isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin bir nedene dayanmayan, sanığın ise sübuta dair temyiz itirazlarının reddi ile hükmün ONANMASINA, 10.05.2017 tarihinde oybirliğiyle karar verildi.
