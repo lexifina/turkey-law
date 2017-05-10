@@ -1,0 +1,14 @@
+3. Hukuk Dairesi 2017/1815 E. , 2017/6882 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasındaki tazminat davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hükmün, süresi içinde taraflarca temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili dava dilekçesinde; davacının, Dörtdivan Dülgerler Köyünde büyükbaş hayvancılık yapmak üzere 6 yıllığına davalıya ait ahırı kiraladığını, 25.02.2012 tarihinde ahırda meydana gelen elektrik çarpması sonucu 9 hayvanın telef olduğunu, bilirkişi raporuna göre kaçak akım rölesinin bulunmadığını, binanın metal aksamında bilinmeyen bir sebeple akım oluştuğunu, hayvanların bu akım sonucu öldüğünü, davalının kira sözleşmesi ile kiralananın kusursuzluğunu taahhüt ettiğini, davalının sorumlu olduğunu belirterek 9 adet hayvan, yem, tohumlama ve kaçak akım rölesinin davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili cevabında; davalının dava konusu taşınmazı davacıya 13/09/2011 tarihinde 6 yıllığına kiraladığını, davalının dava konusu taşınmazı kiralamadan önce kendisinin 15 yıl süre ile kullandığını, davalının her hangi bir kusur, ihmal ve dikkatsizliğinin olmadığını belirterek davanın reddini savunmuştur.
+Mahkemece davanın kısmen kabulüne karar verilmiş , hüküm davacı ve davalı vekilince temyiz edilmiştir.
+01.10.2011 tarihinde yürürlüğe giren 6100 Sayılı HMK'nun 4/1-a maddesinde, Sulh Hukuk Mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın; kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanun'una göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaları görürler, hükmüne yer verilmiştir.
+Somut olayımızda; dava, kira ilişkisinden kaynaklanmakta olup dava 25.04.2012 tarihinde açılmıştır. Dava tarihinde yürürlükte olan HMK. 4/1-a maddesi gereğince dava değerine bakılmaksızın davaya bakma görevi Sulh Hukuk Mahkemesine aittir. Bu nedenle mahkemece görevsizlik kararı verilmesi gerekirken bu yön gözardı edilerek davanın esası hakkında hüküm kurulması usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+2-) Bozma nedenine göre sair temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün HUMK.nun 428. maddesi gereğince davacı yararına BOZULMASINA, ikinci bentte açıklanan nedenle davacı tarafın diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 10.05.2017 tarihinde oybirliğiyle karar verildi.
