@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/1561 E. , 2017/2049 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ..., ... ve ... hakkında yapılan yargılama sırasında; ... 6. Ağır Ceza Mahkemesiyle ... 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Ağır Ceza Mahkemesinin 20/01/2017 gün ve 2017/22 E. 2017/9 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/05/2017 tarihinde oybirliğiyle karar verildi.
