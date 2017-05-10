@@ -1,0 +1,9 @@
+13. Hukuk Dairesi 2017/4744 E. , 2017/5732 K.
+
+"İçtihat Metni"
+... vekili avukat ... ile Tasfiye Halinde ... Bankası A.Ş. vekili avukat ... aralarındaki dava hakkında ... 1 Asliye Hukuk Mahkemesinden verilen 02/10/2014 tarih ve 2014/151-2014/527 sayılı hükmün Dairemizin 16/02/2017 tarih ve 2016/19207-2017/1904 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davalı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+KARAR
+
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK nun 440/III-1 maddesindeki karar düzeltme ile ilgili parasal sınır 6.000.000.000 TL’ye 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2017 tarihinden itibaren 13.900.00 TL'ye çıkarılmıştır. Anılan yasalarda derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyiz incelemesi sonucunda Yargıtay daireleri tarafından verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Bu durumda 1.1.2017 tarihinden sonra verilen ve 13.900.00 TL den az olan hükümlerin onanması veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. Karar düzeltme isteği dairemizin 16.02.2017 günlü kararına ilişkin olduğuna ve kabul edilen miktar 480,92 TL olup 13.900,00 TL' yi geçmediğine göre davalı tarafın kabul edilen alacağa yönelik karar düzeltme dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle karar düzeltme dilekçesinin REDDİNE, ve aynı kanunun 442 maddesi hükmünce 275,00 (ikiyüzyetmişbeş) Lira para cezasının karar düzeltme isteyene yükletilmesine, 10/05/2017 gününde oybirliğiyle karar verildi.
