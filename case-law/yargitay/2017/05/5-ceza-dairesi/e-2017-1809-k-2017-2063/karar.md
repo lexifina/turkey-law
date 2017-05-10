@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/1809 E. , 2017/2063 K.
+
+"İçtihat Metni"5607 sayılı Yasaya muhalefet suçundan sanıklar ..., ..., ... hakkında yapılan yargılama sırasında; Tekirdağ 1. Asliye Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tekirdağ 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 02/01/2017 gün ve 2017/22 E. 2017/1 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/05/2017 tarihinde oybirliğiyle karar verildi.
