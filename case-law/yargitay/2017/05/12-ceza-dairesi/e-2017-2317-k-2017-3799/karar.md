@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2017/2317 E. , 2017/3799 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Şantaj
+Hüküm : TCK'nın 107/2-1, 43/1, 52/2, 53/1-a-c-d-e, 51, 51/3. maddeleri gereğince mahkumiyet
+
+Şantaj suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+27.01.2017 tarihli ve 29961 sayılı Resmi Gazetede yayımlanarak, 01.02.2017 günü yürürlüğe giren ve tebliğname tarihine göre uygulanması gereken 20.01.2017 tarihli ve 2017/1 sayılı Yargıtay Büyük Genel Kurul kararının, “Yargıtay Ceza Daireleri İşbölümü Ortak Hükümler” kısmının dördüncü maddesindeki; “Ceza Daireleri, yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır. İşin birden fazla dairece temyiz incelemesinin yapıldığı hallerde ise temyiz incelemesi, işi daire dışına gönderen dairece yapılır. Daha önce başka dairelerde görülmekte olup da dairesi değiştirilen dava dosyaları mevcut hâlleriyle ilgili daireye/dairelere gönderilir. Bu iş bölümünün yürürlüğe girmesinden önce Yargıtay incelemesinden geçmiş ya da geri çevirme kararına konu olan dosyaların, tekrar Yargıtay’a gelmesi halinde yada olağanüstü yasa yollarından kaynaklanan taleplerde inceleme bu iş bölümüne göre görevli daire/daireler tarafından yapılır.” hükmüne, Yargıtay Ceza Daireleri Başkanlar Kurulunun 27.12.2016 tarihli, 2016/301 sayılı kararına, dairemizin temyizen inceleme görevine giren bir suç bulunmamasına göre, temyize konu şantaj suçundan kurulan hükmün incelenmesi görevi Yargıtay 4. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE, 10.05.2017 tarihinde oybirliğiyle karar verildi.
