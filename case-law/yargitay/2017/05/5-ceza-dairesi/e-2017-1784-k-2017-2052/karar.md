@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/1784 E. , 2017/2052 K.
+
+"İçtihat Metni"Suç eşyasının satın alınması veya kabul edilmesi suçundan sanık ... hakkında yapılan yargılama sırasında; Kahramankazan Asliye Ceza Mahkemesiyle ... 15. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 15. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kahramankazan Asliye Ceza Mahkemesinin 05/01/2017 gün ve 2017/3 E. 2017/3 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/05/2017 tarihinde oybirliğiyle karar verildi.
