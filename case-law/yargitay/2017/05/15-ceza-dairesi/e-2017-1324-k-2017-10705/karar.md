@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/1324 E. , 2017/10705 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan vekilinin duruşmalı inceleme isteminin, hükmedilen cezanın on yıl hapis cezasından aşağı olması nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'nın 318 ve 5271 sayılı CMK'nın 299. maddeleri gereğince reddine karar verilerek yapılan incelemede;
+... Grup Ticaret Limited Şirketinin yetkilisi olan sanığın, sahibinden.com isimli internet sitesine...plakalı Volkswagen marka aracın 68.000 km'de olduğunu belirten satış ilanı verdiği, katılanın ilanı görerek sanığı aradığı ve aralarındaki anlaşma sonucu katılanın aracı satın aldığı ancak aracın yetkili servise götürülmesi ile, aracın kilometre saatinin değiştirildiğinin ve 200.617 kilometrede olduğunun tespit edildiği, bu suretle sanığın nitelikli dolandırıcılık suçunu işlediğinin iddia edildiği olayda; sanığın katılana yaptığı satıştan yaklaşık üç ay önce aracı ...Turizm Otomotiv Sanayi Şirketinden noter aracılığı ile satın aldığı ve bu satışın araç 200.617 kilometrede iken yapıldığına dair ekspertiz raporunun ... Şirketi tarafından dosyaya sunduğu, kilometre değişikliğinin servis kayıtları ile de sabit olduğu, bu haliyle şirket adına hareket eden sanığın aracı satın aldıktan sonra kilometre saatini değiştirerek, sahibinden.com isimli siteye ilan verdiği ve katılanı hileli davranışlarla aldatıp menfaat temin ettiği ancak eylemden sonra ödemede bulunduğu anlaşılmakla, sanığın eyleminin 5237 sayılı TCK'nın 158/1-h maddelerinde belirtilen nitelikli dolandırıcılık suçunu oluşturduğu ve mahkumiyetine hükmedilmesi gerektiği gözetilmeksizin, yazılı gerekçeyle beraat hükümü kurulması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükmün BOZULMASINA, 10/05/2017 tarihinde oybirliğiyle karar verildi.
