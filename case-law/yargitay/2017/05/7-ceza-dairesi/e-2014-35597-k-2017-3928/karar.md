@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2014/35597 E. , 2017/3928 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı yasaya muhalefet
+HÜKÜM : Beraat, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Katılan ... İdaresi vekilinin temyizine göre yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliğine göre suçtan doğrudan zarar görmeyen, davaya katılma ve hükmü temyize yetkisi bulunmayan katılan ... idaresi vekilinin vaki temyiz inceleme isteğinin 5320 sayılı Yasa'nın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE,
+II- Katılan ... ... ... vekilinin temyizine gelince;
+Suçta ele geçen eşyanın TCK'nın 54/4. maddesi gereğince müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, katılan ... ... ... vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nın 322.maddesi uyarınca,
+Dava konusu kaçak eşyanın müsaderesine ilişkin bölümde yer alan "TCK.nın 54/1" ibaresinin çıkarılıp yerine gelmek üzere "TCK.nın 54/4." ibaresinin eklenmesi ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 10.05.2017 tarihinde oybirliğiyle karar verildi.
