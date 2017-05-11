@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2014/24879 E. , 2017/10728 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : Ceza verilmesine yer olmadığına
+
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık hakkında ceza verilmesine yer olmadığına ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında resmi belgede sahtecilik olarak yazılan suç türünün resmi belgenin düzenlenmesinde yalan beyan olarak mahallinde düzeltilmesi mümkün görülmüştür
+Sanığın gelini ... 'ın olay tarihinde hamile olduğu ve rahatsızlandığı, bunun üzerine sanık tarafından ...'ne götürüldüğü, adı geçenin sosyal güvencesinin olmaması ve maddi imkanlarının yetersiz olması nedeniyle hastaneye kayıt sırasında ...'e ait TC kimlik numarasının bildirildiğinin iddia edildiği somut olayda, Dairemizin daha önceki emsal olan 28.05.2012 tarih ve 2011/13670 esas, 2012/37931 sayılı kararında da belirlenip kabul edildiği üzere, sanığın ve gelini ... Dağıstan'ın hiçbir sosyal güvencesinin olmaması ve ödeme gücünün bulunmaması nedeniyle kendisinden acil sağlık hizmet bedellerinin alınamayacağı ve bu nedenle herhangi bir zararın söz konusu olmayacağı anlaşılmakla, sanığa atılı suçların unsurları bakımından oluşmadığı nazara alınarak beraatlerine hüküm verilmesi gerekirken yazılı şekilde ceza verilmesine yer olmadığına hükmedilmesi,
+Kanuna aykırı olup, hükümlerin bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olap 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılanmayı gerektirmeyen bu hususta, aynı kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasından, “ TCK'nın 25/2. maddesi delaletiyle CMK'nın 223/3-b fıkrası gereğince sanık hakkında her iki suçtan ceza verilmesine yer olmadığına” dair ibarenin çıkarılarak yerine "sanığın üzerine atılı her iki suçtan beraatine" ibaresinin eklenmesi suretiyle hükümlerin DÜZELTİLEREK ONANMASINA, 11/05/2017 tarihinde oybirliğiyle karar verildi.
