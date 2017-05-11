@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/431 E. , 2017/3883 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK'nın 89/4, 62/1, 50/1-a, 52/2, 52, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin eksik incelemeye, kusur tespitine, tayin edilen cezaya ve kararın usul ve esasa aykırı olduğuna ilişkin temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen kısa süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken uygulanan kanun madde ve fıkralarının gösterilmemesi suretiyle CMK'nın 232/6. maddesine ve adli para cezasının belirlenmesine esas tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 3.bendinin 2.fıkrasının hükümden çıkarılarak yerine, “Sanık hakkında hükmedilen 7 ay 15 gün hapis cezasının sanığın kişiliği, sosyal ve ekonomik durumuna göre TCK'nın 50/1-a.maddesi gereğince adli para cezasına çevrilmesine, TCK'nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 225 tam gün olarak belirlenmesine; TCK'nın 52/2. maddesi gereğince sanığın ekonomik ve diğer şahsi halleri göz önünde bulundurularak, bir gün karşılığı adli para cezasının takdiren 20 TL olarak hesabıyla 4.500.-TL adli para cezası ile cezalandırılmasına” ibaresinin yazılması, hükmün 3.bendinin 3.fıkrasındaki “TCK 52” ibaresinin, “TCK'nın 52/4” olarak değiştirilmesi suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 11.05.2017 tarihinde oybirliğiyle karar verildi.
