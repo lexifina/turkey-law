@@ -1,0 +1,24 @@
+3. Hukuk Dairesi 2016/18 E. , 2017/7001 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki itirazın iptali davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hükmün, süresi içinde davalılar tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili; davalılara tahakkuk ettirilen elektrik bedelini ödememesi üzerine başlatılan icra takibine haksız olarak itiraz edildiğini ileri sürerek, davalıların itirazının iptali ile takibin devamına ve icra inkar tazminatına hükmedilmesini talep etmiştir.
+Davalı Aron Ltd. Şti vekili; yanlış okuma ve teknik hatadan dolayı fahiş fatura düzenlendiğini, fatura bedeline esas olan elektrik tüketimini yapılmadığını, fahiş orandaki faturayı kabul etmediklerini belirterek, davanın reddine karar verilmesini talep etmiştir.
+Davalı ... Karahan; elektrik kullanımın kiracı olan diğer davalı tarafından gerçekleştirildiğini, sorumluluğu bulunmadığını belirterek, davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, hükme esas alınan bilirkişi raporu doğrultusunda davanın kısmen kabulü ile 6.061,98 TL üzerinden takibin devamına, asıl alacak olan 4.967,40 TL nin % 20 si oranında icra inkar tazminatının davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, davacının fazlaya dair talebinin reddine karar verilmiş, hüküm davalılar tarafından temyiz edilmiştir.
+1- Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, davalıların sair temyiz itirazları yerinde değildir.
+2- Dava, elektrik kullanım bedeli için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir,
+HMK 266.maddesi hükmüne göre, çözümü özel veya teknik bir bilgiyi gerektiren konularda bilirkişi oy ve görüşünün alınması zorunludur. Genel hayat tecrübesi ve kültürünün sonucu olarak herkes gibi hakimin de bildiği konularda bilirkişi dinlenmesine karar verilemeyeceği gibi, hakimlik mesleğinin gereği olarak hakimin hukuki bilgisi ile çözümleyebileceği konularda da bilirkişi dinlenemez.
+./..
+-2-
+
+HMK’nun 281. maddesinde, tarafların, bilirkişi raporunda eksik gördükleri hususların, bilirkişiye tamamlattırılmasını; belirsizlik gösteren hususlar hakkında ise bilirkişinin açıklama yapmasının sağlanmasını veya yeni bilirkişi atanmasını mahkemeden talep edebilecekleri; mahkeme, bilirkişi raporundaki eksiklik yahut belirsizliğin tamamlanması veya açıklığa kavuşturulmasını sağlamak için, bilirkişiden ek rapor alabileceği; ayrıca gerçeğin ortaya çıkması için gerekli görürse, yeni görevlendireceği bilirkişi aracılığıyla, tekrar inceleme de yaptırabileceği açıklanmıştır.
+Bilirkişiler, raporlarını hazırlarken raporun dayanağı olan somut ve özel nedenleri bilimsel verilere uygun olarak göstermek zorundadır. Bilirkişi raporu aynı zamanda Yargıtay denetimine de elverişli olacak şekilde bilgi ve belgeye dayanan gerekçe ihtiva etmelidir. Ancak, bu şekilde hazırlanmış raporun denetimi mümkün olup, hüküm kurmaya dayanak yapılabilir.
+Bilirkişi raporu kural olarak hâkimi bağlamaz. Hâkim, raporu serbestçe takdir eder. Hâkim, raporu yeterli görmezse, bilirkişiden ek rapor isteyebileceği gibi gerçeğin ortaya çıkması için önceki bilirkişi veya yeniden seçeceği bilirkişi vasıtasıyla yeniden inceleme de yaptırabilir.
+Somut olayda; hükme esas alınan bilirkişi raporunda asıl borç miktarının 4.967,40 TL olduğu, davalı ...'ın yeri kiraya vermesi nedeniyle sorumlu olmayacağı, faiz işletilmesininde doğru olmadığı tespiti yapılmış, ancak yürürlükte bulunan mevzuat hükümlerine incelenmemiş, davalı hükme esas alınan rapora gerekçeleri de göstermek suretiyle itiraz etmiş, ancak mahkemece, davalı vekilinin rapora itirazını reddetmiş, itirazlar karşılanmadan hüküm tesis edilmiştir. Çözümü özel veya teknik bir bilgiyi gerektiren konularda, bilirkişi raporuna karşı itirazları değerlendirmek de uzman bilirkişilerin görevidir.
+Hal böyle olunca, mahkemece davalı vekilinin rapora itirazlarını karşılar biçimde önceki bilirkişi dışında oluşturulacak uzman üç kişilik bilirkişi heyetinden taraf ve Yargıtay denetimine elverişli yeni bir rapor alınarak varılacak sonuca göre bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir.
+SONUÇ; Yukarıda birinci bentte belirtilen nedenlerle davacı vekilinin diğer temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle hükmün HUMK.nun 428. maddesi gereğince davalılar yararına BOZULMASINA, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK'nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 11.05.2017 tarihinde oybirliğiyle karar verildi.
