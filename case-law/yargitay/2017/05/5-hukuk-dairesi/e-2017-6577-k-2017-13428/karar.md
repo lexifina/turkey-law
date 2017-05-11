@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2017/6577 E. , 2017/13428 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında 18. Hukuk Dairesinden çıkan kararı kapsayan 29/05/2015 gün ve 2014/4258 Esas - 2014/9403 Karar sayılı ilama karşı davalı vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R -
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkin davanın kabulüne dair verilen hüküm taraf vekillerinin temyizi üzerine Kapatılan 18. Hukuk Dairesince bozulmuş, bu karara karşı davalı vekilince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelere, Yargıtay ilamında yazılı gerekçelere göre, davalı vekilinin aşağıdaki bent kapsamı dışında kalan sair karar düzeltme istekleri HUMK.nun 440. maddesinde yazılı nedenlerden hiçbirisine uymadığından yerinde değildir. Ancak;
+Sulu tarım arazisi niteliğindeki taşınmazın değeri belirlenirken Dairemizin yerleşmiş uygulamalarına göre %4 oranında kapitalizasyon faizi uygulanması gerekirken bu oranın %5 olarak kabulü ile az bedel tespit edildiği bu kez yapılan inceleme ile anlaşılmaktadır.
+Bu nedenle;
+(Kapatılan) 18. Hukuk Dairesinin 29/05/2014 gün 2014/4258 Esas 2014/9403 Karar sayılı bozma ilamına ilave bent olarak (Sulu tarım arazisi niteliğindeki dava konusu taşınmazın değeri belirlenirken Dairemizin yerleşmiş uygulamalarına göre %4 oranında kapitalizasyon faizi uygulanması gerekirken bu oranın %6 olarak kabulü ile az bedel tespit edilmesi,) cümlesinin eklenmesine, karardaki bu düzeltmenin Dairemizdeki ilam aslına da İŞLENMESİNE bozma ilamındaki sair hususların aynen MUHAFAZASINA, davacı idareden peşin alınan temyiz harcının istenildiğinde iadesine, davalıdan peşin alınan temyiz harcı ile karar düzeltme harcının istenildiğinde iadesine ve tarafların temyize başvurma harçlarının Hazineye irad kaydedilmesine, 11/05/2017 gününde oybirliğiyle karar verildi.
