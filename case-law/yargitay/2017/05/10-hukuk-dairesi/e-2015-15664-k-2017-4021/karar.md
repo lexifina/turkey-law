@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2015/15664 E. , 2017/4021 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ve davalı vekilleri tarafından temyiz edilmesi üzerine temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+09.09.2008 tarihinde iş kazası sonucu sürekli iş göremez duruma giren sigortalıya bağlanan gelir, geçici iş göremezlik ödeneği ve tedavi masrafları nedeniyle uğranılan kurum zararının davalıdan tahsili istemine ilişkin olan davanın yasal dayanağı 506 sayılı Yasanın 26. maddesidir.
+Sigortalı, 09.09.2008 tarihinde motorlu ağaç testeresi ile davalı maden ocağında ağaç kesimi yaptığı sırada sol kolunun iç kısmının kesilmesi sonrasında davalı kurumca %16,2 oranında meslekte kazanma gücü kaybı olduğu tespit edilmiş, kurum zararının tahsili istemi ile dava açılmıştır.
+Davalı şirket vekili meslekte kazanma gücü kaybı oranına itiraz etmiş mahkemece, Yüksek Sağlık Kurulundan rapor alınmış anılan raporda meslekte kazanma gücü kaybı oranı %16,2 olarak belirlenmiş davalı vekilince bu orana da itiraz edilmiştir.
+Bilindiği üzere, 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun Geçici 1. maddesi uyarınca davanın yasal dayanağı olan 506 sayılı Yasanın 19 ve 25. maddelerine göre, meydana gelen iş kazasından sonra meslekte kazanma gücü kaybın oranının %10’dan fazla olup olmadığının veya ne miktarda olduğunun tespitinde izlenecek yol, 506 sayılı Yasanın 109. (5510 sayılı Yasanın 95.) maddesinde hükme bağlanmıştır. Buna göre kurum sağlık tesislerince düzenlenen raporlara dayanılarak verilen kararlara karşı Sosyal Sigorta Yüksek Sağlık Kurulundan rapor alınmalı, söz konusu kurul raporlarının Kurumu bağlayacağı, ancak, diğer ilgilileri bağlamayacağı dikkate alınarak, itiraz halinde, Adli Tıp Kurumundan alınacak rapora göre karar verilmeli; Yüksek Sağlık Kurulu Raporu ile Adli Tıp Kurumu raporu arasında çelişki bulunması halinde ise, Adli Tıp Genel Kurulundan alınacak raporla, bu çelişki giderilip, varılacak sonuca göre karar verilmelidir. Mahkemece yukarıda açıklanan prosedür tamamlanmamış Adli Tıp Kurumundan rapor alınmamıştır.
+Buna göre meslekte kazanma gücü kaybı oranı yöntemince belirlendikten sonra işin esasına girilmesi gerekirken eksik inceleme sonucu karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı Kurum ve davalı vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hükmün sair yönleri incelenmeksizin bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmünün BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 11.05.2017 gününde oy birliğiyle karar verildi.
