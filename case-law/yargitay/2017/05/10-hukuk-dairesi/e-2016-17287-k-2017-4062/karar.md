@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/17287 E. , 2017/4062 K.
+
+"İçtihat Metni"SGK Başkanlığı adına Av. ... ile ... adına Av.... aralarındaki dava hakkında ... 9. İş Mahkemesi'nden verilen 11.07.2016 günlü ve 2016/59 E.-2016/309 K. sayılı hükmün, temyizen incelenmesi davalı vekili tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1)Davalı ...’ı temsilen davaya cevap dilekçesi veren, davalı vekili sıfatı ile karar tebliğ edilen ve mezkur kararı temyiz eden Av. ... ’ e anılan davalı tarafından verilmiş vekaletname aslı veya onaylı örneği eklendikten,
+2)Dava dilekçesinde, itirazın iptali ile takibin devamı talep edilen ... 22. İcra Müdürlüğünün 2013/13463 Esas sayılı dosyası iken, dosya ekinde ... 12. İcra Müdürlüğünün aynı Esasına kayıtlı yanlış icra dosyasının bulunduğu görülmekle, davaya ilişkin ... 22. İcra Müdürlüğünün 2013/13463 Esas sayılı icra dosyasının dosya arasına alındıktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 11.05.2017 gününde oybirliğiyle karar verildi.
