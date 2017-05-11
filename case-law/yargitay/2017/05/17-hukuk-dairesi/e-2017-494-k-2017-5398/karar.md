@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2017/494 E. , 2017/5398 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki rücuan tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerle davanın usulden reddine dair verilen kararın süresi içerisinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacı vekili, müvekkili şirkete kasko ... poliçesi ile ... edilen ... plakalı resmi aracın, 23/04/2014 tarihinde üzerine bariyer çarpması sonucunda hasarlandığını, hadise mahallinde tutulan trafik zaptına göre sigortalı araç sürücüsünün davalı kurumun gözetim ve denetiminden sorumlu olduğu Jandarma Genel Komutanlığı Nizam Karakoluna giriş yapmak isterken elektronik bariyerden sorumlu görevlinin dikkatsizliği sonucu aracın ön tarafına bariyerin çarpması nedeniyle oluşan kazada bariyer görevlisinin dolayısıyla ilgili kurumun kusurlu olduğunun tespit edildiğini, görevlinin bağlı bulunduğu kurumun dava konusu trafik kazasında asli kusurlu olduğunu, söz konusu hasar sebebiyle müvekkili şirket tarafından yaptırılan ekspertiz sonucu 3.734,70 TL hasar tespit edildiğini ve araç malikine bu bedelin ödendiğini, müvekkilinin TTK'nun 1301 maddesine göre sigortalısının hukukuna halef olduğundan hasara sebep olan kuruma karşı kusursuz sorumluluk ilkesi ve işverenin sorumluluğu gereği fazlaya ilişkin hakları saklı kalmak kaydıyla 3.734,00 TL tazminatın hasar tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, HMK.nun 114/1-b, 115/1-2 maddeleri gereği davanın usulden reddine davanın İdari Yargı'da görülmesi gerektiğine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 2,20 TL kalan onama harcının temyiz eden davacıdan alınmasına 11/05/2017 gününde oybirliğiyle karar verildi.
