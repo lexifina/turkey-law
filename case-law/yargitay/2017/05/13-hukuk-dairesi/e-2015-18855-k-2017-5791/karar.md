@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2015/18855 E. , 2017/5791 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalılar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+
+Davacı, davalılar ile aralarında hizmet alım sözleşmesi bulunduğunu, davalıların çalıştırdığı işçinin kıdem tazminatının tahsili talebi ile açmış olduğu davada asıl işveren olarak sorumlu tutulduğunu, sözleşme ve şartname uyarınca işçilik haklarından yüklenicilerin sorumlu olduğunu, mahkeme kararı uyarınca icra dosyasına 3.239,80 TL ödediğini, ayrıca temyiz giderleri ile birlikte 38,30 TL bakiye karar harcı ödediğini, bu miktarın davalılardan rücuen tahsili gerektiğini ileri sürerek 3.278,10 TL'nin ödeme tarihinden itibaren işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsilini istemiştir.
+Davalılar, davanın reddini dilemiştir.
+Mahkemece, hükme esas alınan bilirkişi raporu gereğince 3.278,10 TL'nin tekerrür olmamak kaydı ile 05.12.2012 ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte müştereken ve müteselsilen davalılardan tahsiline karar verilmiş; hüküm, davalılarca temiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalıların aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Dava asıl işveren davacı Belediyenin, davalı şirketler tarafından çalıştırılan işçinin açmış olduğu dava sonrasında ödemek zorunda kaldığı miktarın rücuen tahsili istemine ilişkindir. Davacı ile davalı şirketler arasında düzenlenen ihale sözleşmelerinin 36.1 maddesi ile yüklenicinin çalıştırdığı personelin işçilik haklarından sorumlu olduğu hükme bağlanmıştır. Tarafların serbest iradeleri ile düzenlediği sözleşme hükümleri bağlayıcıdır. Davacının dava dışı işçiye ödediği kıdem tazminatından davalılar dava dışı işçiyi çalıştırdıkları dönem ile sınırlı olarak sorumludurlar. Mahkemece, davalıların işçiye ödenen paradan çalıştırdıkları dönemle sorumlu olduğu kabul edilerek sonuca uygun bir karar verilmesi gerekirken hatalı değerlendirme sonucu yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalıların sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle hükmün temyiz eden davalılar yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 11/05/2017 gününde oybirliğiyle karar verildi.
