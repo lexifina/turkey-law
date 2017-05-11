@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2016/4651 E. , 2017/2843 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki teminat mektubunun hükümsüzlüğünün tespiti davasında mahkemece verilen yukarıda tarih ve numarası yazılı olup davanın reddine dair kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş olmakla, dava dosyası Dairemize gönderilmiş olup, aşamada davacı şirket yetkililerinin 27.03.2017 tarihli ortak imzalı dilekçeleri ile taraflar arasındaki sulh ve ibra protokolüne dayalı olarak davadan feragat ettiğini bildirdiği gözlenmiş olmakla dosya re’sen ele alındı, gereği görüşülüp düşünüldü:
+Uyuşmazlık taraflarca üzerinde serbestçe tasarruf edilebilir niteliktedir. Davadan feragat karar kesinleşinceye değin yapılabilir ve yapıldığı anda kesin hüküm etkisi yaratır. Davacı şirket yetkililerinin usulen tevsik olunan davadan feragate ilişkin beyanının, HMK’nın 307 vd. maddeleri uyarınca sonuç doğurucu nitelikte olduğu anlaşılmış, Yargıtay İBK’nın 11.04.1940 gün ve 70 sayılı ve HGK’nun 21.11.1981 gün ve 1981/2-551 sayılı kararları uyarınca, öncelikle, davacı yanın davadan feragatine ilişkin bir hüküm verilmesini teminen yerel mahkeme kararının bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı yanın davadan feragatine yönelik bir karar verilmek üzere yerel mahkeme kararının BOZULMASINA, bozma sebep ve şekline göre davacı yan vekilinin temyiz isteminin bu aşamada incelenmesine yer olmadığına, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 11/05/2017 tarihinde oybirliğiyle karar verildi.
