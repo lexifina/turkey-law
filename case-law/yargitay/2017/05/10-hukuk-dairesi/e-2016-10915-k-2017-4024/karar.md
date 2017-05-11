@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/10915 E. , 2017/4024 K.
+
+"İçtihat Metni"... adına Av.... ile 1- Sosyal Güvenlik Kurumu Başkanlığı adına Av.... 2- ... 3- ... 4- ... 5- ... 6-... 7-... 8-... 9- ... 10- ... 11- ... 12- ... 13- ... 14- ... 15- ... 16- ... 17- ... 18- ... 19- ... 20- ... 21- ... 22- ... 23- ... 24- ... 25- ... 26- ... 27- ... 28- ... 29- ... 30- ... 31- ... 32- ... 33- ... 34- ... 35- ... 36- ... adlarına Avukat ... aralarındaki dava hakkında ... 3. İş Mahkemesinden verilen 27.01.2016 günlü ve 2013/101-2016/39 sayılı hükmün, davalılar avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Dosya kapsamında, dava konusu apartmana ait tapu kayıtlarının ilk tesis tarihinden itibaren tüm tedavülleri ile birlikte getirtilmesi, davalılardan ... vekili Av. ...’in vekaletinin dosya kapsamına temini, vekaletnamenin ibraz edilmemesi halinde gerekçeli kararın ...’e tebliğ edildikten sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 11.05.2017 gününde oy birliğiyle karar verildi.
