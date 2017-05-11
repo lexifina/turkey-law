@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2016/7085 E. , 2017/5824 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki sözleşmenin iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı ile 26/10/2014 tarihinde devre mülk satış sözleşmesi imzaladığını, 12.000 TL ödeme yaptığını, devre mülkün tesliminin yapılmadığını belirterek 26.10.2014 tarihli devremülk sözleşmesinin iptalini, ödediği 12.000 TL'nin faiziyle birlikte iadesini ve sözleşme nedeniyle borçlu olmadığının tespitini talep etmiştir.
+Davalı davanın reddini dilemiştir.
+Mahkemece, Davanın KABÜLÜ ile, Taraflar arasında aktedilen 26/10/2014 tarih, GEZ 1501 nolu hisseli gayri menkul sözleşmesinin İPTALİNE, Davacı tarafından davalıya ödenen 12.000,00 TL'nin dava tarihi olan 18/11/2014 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline, karar verilmiş; hükmün davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının sair temyiz itirazlarının reddi gerekir.
+2-Davacı, 26.10.2014 tarihli devremülk satış sözleşmesinin iptali, ödediği bedelin iadesi ve sözleşme nedeniyle borçlu olmadığının tespiti istemiyle eldeki davayı açmıştır. Mahkemece, taraflar arasında 26.10.2014 tarihli devremülk satış vaadi sözleşmesi tanzim edildiği, Tüketici' nin Korunması Hakkındaki Kanun' un 50/9. maddesi uyarınca devir ve teslim tarihine kadar tüketicinin düzenlenen sözden cayma hakkı bulunduğu gerekçesiyle davanın kabulüne karar verilmiştir. Oysa ki taraflar arasında imzalanan devremülk satış sözleşmesinin “SÖZLEŞME KONUSU” başlıklı 2. maddesinde 'İş bu sözleşmenin konusu; ... OTEL İŞLETMELERİ TURİZM İNŞAAT TİCARET ANONİM ŞİRKETİ’ne ait ... ili, ... ilçesi, ... mevkii, G22D14C2D Pafta 424 Ada 23, 24, 25, 26 ve 27 parsellerinin 7/3650 hissesinin satışı, satış bedeli, teslimi, site aidatı, resim, harç ve vergilerin ödeme koşulları ile ilgili alıcı ve satıcı arasındaki karşılıklı taahhütleri kapsar.' şeklinde ifade edilen hükümle taraflar arasında devremülk satış sözleşmesi yapıldığı ve söz konusu sözleşmenin resmi şekil şartına tabi olduğu ve taraflar arasında imzalanan sözleşmenin resmi şekilde yapılmadığından geçersiz sözleşmeye dayalı olarak tarafların verdiklerini iade edecekleri gerekçesiyle davanın kabulüne karar verilmesi gerekirken az yukarıda belirtilen hatalı gerekçe ile davanın kabulüne karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+Ne var ki, yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması usulün 438/son maddesi gereğidir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle yerel mahkemenin kararının gerekçesi yönünden düzeltilerek ONANMASINA, peşin alınan 27,70 TL harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 11/05/2017 gününde oybirliğiyle karar verildi.
