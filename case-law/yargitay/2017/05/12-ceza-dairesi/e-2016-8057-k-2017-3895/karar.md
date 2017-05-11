@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2016/8057 E. , 2017/3895 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokmak
+Hüküm : TCK'nın 179/3-2, 62/1, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında hükmedilen kısa süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken uygulanan kanun maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine ve adli para cezasının belirlenmesine esas tam gün sayısının gösterilmemesi suretiyle, TCK'nın 52/3. maddesine aykırı hareket edilmesi,
+2-Sanık hakkında hükmolunan adli para cezasının taksitlendirilmesi akabinde taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmının tamamının tahsil edileceği ihtarı yapılması gerekirken, infazı kısıtlar biçimde ''tahsiline'' karar verilmesi;
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, yeniden yargılamayı gerektirmeyen bu hususlar aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün 3.paragrafının hükümden çıkarılarak yerine, “Sanığa hükmedilen 3 ay 10 gün hapis cezasının suçun işlenmesindeki özellikler, sanığın ekonomik ve sosyal durumu, sanığın eyleminden duyduğu pişmanlık göz önünde bulundurularak TCK'nun 50/1-a maddesi gereğince adli para cezasına çevrilmesine; TCK'nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 100 tam gün olarak belirlenmesine; TCK'nın 52/2. maddesi gereğince sanığın ekonomik ve diğer şahsi halleri göz önünde bulundurularak bir gün karşılığı adli para cezasının takdiren 20 TL olarak hesabıyla 2.000.-TL adli para cezası ile cezalandırılmasına” ibaresinin yazılması, hükmün 4. paragrafındaki “tahsiline” ibaresinden sonra gelmek üzere, “taksitlerden birinin ödenmemesi halinde, geri kalan kısmın tamamının tahsil edileceği ve” ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 11/05/2017 tarihinde oybirliğiyle karar verildi.
