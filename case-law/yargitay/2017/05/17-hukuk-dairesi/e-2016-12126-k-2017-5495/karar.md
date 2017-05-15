@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2016/12126 E. , 2017/5495 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı ... vekili ve davalı ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+Davacı vekili, müvekkili şirkete kasko ... poliçesi ile sigortalı olan... plaka sayılı araca davalı ...'nın maliki olduğu, davalı ... AŞ nezdinde ... sigortalı ...plaka sayılı aracın kusurlu şekilde çarptığını, söz konusu hasar nedeniyle yaptırılan ekspertiz sonucunda sigortalı araç sahibine 11.264,00 TL hasar tazminatı ödendiğini, davalı sürücünün kazanın oluşumunda kusurlu olduğunu belirterek, 10.886,10 TL'nin davalılardan tahsiline karar verilmesini talep etmiştir.
+Davalılar davanın davanın reddini talep etmiştir.
+Mahkemece, iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre ,davanın kabulü ile, 10.886,00 TL alacağın ödeme tarihinden itibaren yasal faizi ile birlikte davalılardan alınarak davacıya verilmesine, karar verilmiş ,hüküm, davalı ... vekili ve davalı ... tarafından temyiz edilmiştir.
+1-Dava, kasko ... poliçesine dayalı rücuen tazminat istemine ilişkindir.
+22/03/1944 tarihli, 37 E.-9 K. sayılı YİBK'nda da belirtildiği üzere, davanın sigortalı kimsenin sorumlu kişiye karşı açmış olduğu bir dava gibi değerlendirilerek görevli mahkemenin belirlenmesi gerekir. Başka bir anlatımla, davacı ... halefiyet hakkına dayalı olarak davayı açtığına göre, halefi olduğu sigortalı ile davalılar arasındaki ilişkinin mahiyetine bakılarak görevli mahkeme tespit edilecektir.
+Dava tarihi itibarı ile yürürlükte bulunan 6102 sayılı Türk Ticaret Kanunu'nun 4/1-a maddesi gereği her iki tarafın ticari işletmesi ile ilgili olup olmadığına bakılmaksızın Türk Ticaret Kanunu'nda düzenlenen hususlar ticari davalardır. TTK 5/1.maddesi gereği ticari davalara bakmakla görevli mahkeme Asliye Ticaret
+mahkemeleridir. 6102 sayılı Türk Ticaret Kanunu'nun yürürlüğe girdiği 01.07.2012 tarihinden itibaren yasanın 5/3 maddesi gereği asliye hukuk mahkemeleri ile asliye ticaret mahkemeleri arasındaki ilişki işbölümü olmaktan çıkmış görev ilişkisi haline gelmiştir. Hukuk Muhakemeleri Kanunu'nun 1.maddesi gereği görevi ilişkin kurallar kamu düzeni ile ilgili olup mahkemece kendiliğinden dikkate alınması gerekmektedir.
+Açılan somut davada davalılar arasında zorunlu mali sorumluluk sigortacısı da bulunmaktadır. ... hukuku 6102 sayılı Türk Ticaret Kanunu'nun 6.kitabında 1401 ve devamı maddelerinde, zorunlu sorumluluk sigortası ise 1483 ve devamı maddelerinde düzenlenmiştir. Bu durumda Türk Ticaret Kanunu'nda düzenlenen hususlardan olması nedeniyle dava ticari dava olup asliye ticaret mahkemesi görev alanı içinde bulunmakta olup mahkemece görevsizlik kararı verilmesi gerekirken işin esasına girilerek yazılı olduğu şekilde hüküm kurulması doğru görülmemiştir.
+2-Bozma ilamının kapsam ve şekline göre, davalı ... vekili ve davalı ...’nın temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle hükmün BOZULMASINA; (2) nolu bentte açıklanan nedenlerle, davalı ... vekili ve davalı ...’nın temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde temyiz eden davalılar .... ile ...'ya geri verilmesine 15/05/2017 gününde oybirliğiyle karar verildi.
