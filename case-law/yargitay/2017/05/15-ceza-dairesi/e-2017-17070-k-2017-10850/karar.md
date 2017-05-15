@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/17070 E. , 2017/10850 K.
+
+"İçtihat Metni"213 sayılı Vergi Usul Kanunu'na muhalefet suçundan sanık ...’in, aynı Kanun'un 359/a-2, 5237 sayılı Türk Ceza Kanunu’nun 62, 50/1-a ve 52. maddeleri uyarınca iki kez 6.000 Türk lirası adli para cezası ile cezalandırılmasına dair Manisa 2. Asliye Ceza Mahkemesinin 26/09/2013 tarihli ve 2012/730 esas, 2013/393 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 18.03.2017 gün ve 94660652-105-45-6709-2016 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 29/03/2017 gün ve 2017/19658 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre;
+1-Sanığın yetkilisi bulunduğu şirkete ilişkin 2010 ve 2011 yıllarına ait defter ve belgeleri ibraz etmemek şeklindeki eyleminin tek bir suç oluşturacağı gözetilmeden, sanığın her bir takvim yılı için (2010 ve 2011) ayrı ayrı cezalandırılmasına karar verilmesinde,
+2- 2010 ve 2011 takvim yıllarına ait defter ve belgeleri isteme yazısının sanığın aynı konutta oturan eşine 14/03/2012 tarihinde tebliğ edildiğinin anlaşılması karşısında, hükmolunan temel cezanın suç tarihi itibariyle 5904 sayılı Kanun ile değişik 213 sayılı Kanun’un 359/a-2. maddesince 18 ay olduğu gözetilmeyerek sanık hakkında temel cezanın 1 yıl olarak belirlenmesi suretiyle eksik ceza tayin edilmesinde, isabet görülmediğinden 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozma ihbarnamesinin Yargıtay’ın 11. Ceza Dairesi’ne hitaben yazılmış olmasına rağmen dosyanın hatalı olarak dairemize gönderildiği anlaşılmakla, inceleme yapılması amacıyla dosyanın ilgili dairesi olan (11.) Ceza Dairesine GÖNDERİLMESİNE, 15.05.2017 tarihinde oybirliğiyle karar verildi.
