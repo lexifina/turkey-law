@@ -1,0 +1,29 @@
+15. Ceza Dairesi 2014/25559 E. , 2017/10863 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanığın yetkilisi olduğu şirketin, katılan şirketten almış olduğu patlayıcı madde karşılığında suça konu 55.000 TL bedelli çeki verdiği daha sonra katılan şirket tarafından söz konusu çekin bankaya ibrazında çek hakkında ödemeden men talimatı verilmiş olması nedeniyle ödeme yapılmadığı bunun üzerine katılan şirket tarafından yapılan şikayet üzerine sanık hakkında açılan karşılıksız çek keşide etme suçundan yargılama sırasında alınan bilirkişi raporunda suça konu çekteki imzanın sanığa ait olmaması nedeniyle mahkemece suç duyurusunda bulunulduğu, bu şekilde sanığın başkasına keşide ettirdiği çeki katılan şirkete vermek suretiyle nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediği iddia olunan olayda;
+Mahkemece tüm dosya kapsamı itibariyle suça konu çekin katılan şirkete sanık tarafından ibraz edildiği hususunda kesin delil bulunmaması ayrıca suça konu çekteki keşideci imzasının sanığa ait olmaması nedeniyle sanığın üzerine atılı suçları işlediğine dair, iddia dışında cezalandırılmasına yetecek, her türlü şüpheden arınmış, yeterli ve inandırıcı delil elde edilemediği gerekçesine dayanan mahkemenin beraat hükümlerinde isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, sanığa yüklenen suçları işlediğine dair, iddia dışında cezalandırılmasına yetecek, her türlü şüpheden arınmış, yeterli ve inandırıcı delil elde edilemediği gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin atılı suçların sübut bulduğuna yönelik temyiz itirazının reddiyle, hükümlerin ONANMASINA, 15/05/2017 tarihinde oyçokluğuyla karar verildi.
+
+Karşı Oy
+
+Suça konu 09/03/2007 keşide tarihli, 55.000 lira bedeli, Finansbank İkitelli Şubesi nezdindeki Maytaş Madencilik şirketine ait hesaptan keşide edilmiş çekin şikayetçi Orica-Nitro şirketi tarafından süresinde bankaya ibrazında ödemeden men talimatı verildiğinden bedelinin tahsil edilememesi ve şikayet üzerine sanık hakkında karşılıksız çek keşide edildiği iddiasıyla kamu davası açılmıştır.
+Ankara 17 Asliye Ceza Mahkemesincece sadece keşideci imzasının sanığa aidiyeti bakımından yaptırılan bilirkişi incelemesinde imzanın sanığa ait olmadığının mütalaa edilmesi sonucu atılı suçtan beraat hükmü kurulmuştur.
+Bu defa sanık hakkında nitelikli dolandırıcılık ve resmi evrakta sahtecilik iddiasıyla yapılan şikayet üzerine başlatılan soruşturma sonucu, Büyükçekmece Asliye Ceza Mahkemesine sanığın temsil ve ilzama yetkili olduğu şirkete ait hesaptan kendisinin imzalamadığı, benzer imzasının bulunduğu çeki patlayıcı madde satın aldığı şirkete verdiği, ödemeden men talimatı nedeniyle tahsilinin gerçekleştirilemediği, eylemin basit dolandırıcılık ve resmi evrakta sahtecilik suçunu oluşturduğu değerlendirmesiyle kamu davası açılmış; Asliye Ceza Mahkemesince dolandırıcılık eyleminin TCK'nun 158/1-h maddesindeki nitelikli dolandırıcılık suçunu oluşturabileceği kanaatiyle görevsizlik kararı verilmiştir.
+Dosyanın gönderildiği Bakırköy 5. Ağır Ceza Mahkemesi temyize konu ilamında sanığın atılı suçlardan delil yetersizliğinden ayrı ayrı beraatine hükmetmiştir.
+Yerel mahkeme hükmü katılan şirket vekili tarafından temyiz edilmiştir.
+Dairemizin sayın çoğunluğu tarafından yerel mahkeme hükmünün onanmasına karar verilmiştir.
+Yerel mahkemenin eksik araştırma ile hüküm kurduğu kanaatiyle sayın çoğunluğun görüşüne katılmamaktayım.
+Şöyleki;
+Türkiye Ticaret Sicil Gazetesi'nin 29/04/2003 tarihli sayısında yayımlanan karara göre sanık ... şirketin % 50 hissesine sahip, ilk 15 yıllık süre için münferiden atacağı imza ile şirketi temsil ve ilzama yetkili kılınmış kurucu ortağıdır.
+
+Müşteki şirket temsilcisi Erdoğan Öztürk'ün 25.11.2009 tarihinde kolluk ifadesinde mal alışverişi için ... ile görüştüğü, çeklerin kargo ile kendisi tarafından gönderildiği beyanına rağmen duruşmada dinlenip bu husus açıklığa kavuşturulmamıştır.
+Ve yine suça konu çekteki keşideci imzasının sanığa ait olmadığı yönünde karşılıksız çek keşide etmek suçuna ilişkin yapılan yargılama sırasında temin edilmiş bir rapor bulunmasına rağmen çek üzerindeki yazı ve rakamların sanığın eli ürünü olup olmadığının tespiti bakımından soruşturma ya da kovuşturma aşamasında herhangi bir bilirkişi incelemesi yaptırılmamış, bu husus eksik bırakılmış, hüküm gerekçesinde dosyadaki bilgi ve belgelerle uyuşmayacak şekilde çek üzerinde sanığın yazısının yer almadığı dercedilmiştir.
+Ayrıca müşteki şirket vekili tarafından sanığın temsilcisi olduğu şirkete ait aynı hesaptan keşide edilmiş başka bir çekle (31/12/2009 tarih, 69.700 lira bedelli) ilgili de çekin rıza hilafına elden çıkmış olması nedeniyle ödemeden men yasağı verilmiş bulunmasına rağmen icra kanalıyla tahsiline itiraz edilmediği iddiası araştırılmamıştır.
+Yukarıda da değinildiği üzere davaya konu çekin keşide edildiği hesap sahibi şirketin 29/04/2003 tarihli Türkiye Ticaret Sicil Gazetesin'de yayımlanan ana sözleşmesine göre sanığın başlangıçta şirketin % 50 hisse sahibi ve ilk 15 yıl için tek imza ile temsile yetkili kurucusu olduğu anlaşılmasına rağmen sanığın duruşmada şirkete sonradan ortak olmak zorunda kaldığı, 2006-2007 yıllarında bir süre şirkete sokulmadığından bankaya çeklerle ilgili ödemeden men talimatı verdim savunmasına sadece sanık lehine olarak itibar edilmesi,
+
+bu hususun gerçekliğinin mahkemece hiç araştırılmaması, araştırılmış ise de denetime imkan verecek surette dosyaya ve karara yansıtılmaması suretiyle eksik araştırma ile hüküm kurulduğu kanaatiyle olduğundan, sayın çoğunluğun onama görüşüne katılmamaktayım.
