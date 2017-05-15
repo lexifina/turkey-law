@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2017/1695 E. , 2017/4380 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasından dolayı yerel mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Yargıtay 18. Hukuk Dairesinin 01/06/2015 gün ve 2014/19733 E.-2015/9029 K. sayılı ilâmıyla onanmasına karar verilmiş, süresi içinde davalı ... tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip gereği düşünüldü:
+
+K A R A R
+
+Dava konusu değer itibarı ile 6100 sayılı Kanunun geçici 3. maddesi atfıyla, HUMK’nın 440/III-1. maddesi uyarınca miktar ve değeri 12.690 TL.'den az olan davalarla ilgili olarak Yargıtayca verilen onama ve bozma kararlarına karşı karar düzeltme yoluna gidilemez.
+SONUÇ: Yukarıda açıklanan nedenlerle; karar düzeltme isteğini içeren dilekçenin değer yönünden REDDİNE, aynı kanunun 442. maddesi uyarınca takdiren 275.00.TL para cezasının karar düzeltme isteyenden alınmasına
+15/05/2017 gününde oy birliği ile karar verildi.
