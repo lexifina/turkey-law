@@ -1,0 +1,8 @@
+22. Hukuk Dairesi 2017/34005 E. , 2017/11149 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 366. maddesi atfıyla temyiz kanun yolunda da uygulama alanı bulan 6100 sayılı Kanun'un 344. maddesinde, temyiz dilekçesi verilirken gerekli harcın tamamının ödenmesi gerektiği belirtilmiş ve harcın tamamının ödenmemesi halinde yapılacak işlemin usul ve esasları gösterilmiştir.
+Diğer taraftan, Bölge Adliye Mahkemesi kararı davalı vekili tarafından temyiz başvurma harcı ile maktu harç yatırılarak temyiz edilmiş ise de, nispi temyiz harcının davalıdan tahsil edilmediği ve bu yönde muhtıra çıkarılmadığı anlaşılmaktadır.
+Hukuk Genel Kurulunun 10.04.2013 tarih 2012/8-1496 esas, 2013/505 karar sayılı ilamında belirtildiği üzere nispi harca tabi davaların kabulüne ilişkin kararların temyizi halinde, Mahkemece, hükmedilen miktar üzerinden hesaplanarak kararda belirtilen nispi karar ve ilam harcının dörtte biri temyiz karar harcı olarak alınır. Temyiz isteyen davalı taraf harçtan muaf olmadığı takdirde, karar ve ilam harcının 1/4 oranındaki nispi temyiz karar harcının tahsili zorunludur.
+Nispi temyiz harcının bir haftalık kesin süre içinde tamamlanması, aksi halde temyiz başvurusundan vazgeçilmiş sayılacağı konusunda 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 366. maddesi atfıyla temyiz kanun yolunda da uygulama alanı bulan 6100 sayılı Kanun'un 344. maddesi uyarınca davalı tarafa muhtıra çıkartılarak kanuni süre beklenildikten sonra tekrar Dairemize gönderilmesi için dosyanın Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE, 15.05.2017 tarihinde oybirliği ile karar verildi.
