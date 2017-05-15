@@ -1,0 +1,19 @@
+13. Ceza Dairesi 2015/17932 E. , 2017/5385 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığını ihlal
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I)Sanık ...'in katılanlar ..., ... ve ...'a karşı işlediği hırsızlık ve konut dokunulmazlığını ihlal suçlarından ve katılan ...'e karşı işlediği konut dokunulmazlığını ihlal suçundan kurulan hükümlere yönelik temyiz incelemesinde;
+Sanığın katılan ...'a yönelik olarak işlediği hırsızlık suçundan kurulan hükümde; katılana ait ikamete, ikametin dışında bulunan ayakkabılığa asılı anahtarı alarak girmek suretiyle hırsızlık suçunu işleyen sanığın eyleminin 5237 sayılı TCK'nın 142/2-d maddesine uyan suçu oluşturduğu gözetilmeden yazılı şekilde aynı yasanın 142/1-b maddesi uyarınca hüküm kurularak eksik ceza tayin edilmesi karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Anayasa Mahkemesi'nin 08.10.2015 günlü, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayınlanan kısmi iptal kararı uyarınca, 5237 sayılı TCK 53.madde 1.fıkra b. bendinde düzenlenen “seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına” hükmünün iptal edilmesi nedeniyle uygulanamayacağının gözetilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ...'in temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkralarında TCK'nın 53. maddesinin uygulanmasına ilişkin bölümlerden “b” bendinin çıkartılması suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA,
+II)Sanık ...'in katılan ...'e karşı işlediği hırsızlık suçundan kurulan hükme yönelik temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1)Kolluk tutanaklarının içeriği ve tüm dosya kapsamına göre, sanığın 18.12.2013 tarihinde Jandarmayı arayarak intihar edeceğini söylediği, Jandarma görevlilerinin köy göleti kenarında sanığa ait olduğu anlaşılan eşyalarla katılan ...'e ait suça konu cep telefonunu bulduğu ve katılana hasarsız şekilde iade ettiği olayda, sanığın suça konu cep telefonunun Jandarma görevlileri tarafından bulunarak katılana iadesini sağladığı görülerek sanık hakkında hükmolunan cezada TCK'nın 168/1. maddesinde düzenlenen etkin pişmanlık hükümleri uyarınca indirim yapılması gerektiği gözetilmeden yazılı şekilde hüküm kurulmak suretiyle fazla cezaya hükmolunması,
+2)Anayasa Mahkemesi'nin 08.10.2015 günlü, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayınlanan kısmi iptal kararı uyarınca, 5237 sayılı TCK 53.madde 1.fıkra b. bendinde düzenlenen “seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına” hükmünün iptal edilmesi nedeniyle uygulanamayacağının gözetilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ...'in temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 15.05.2017 tarihinde oybirliği ile karar verildi.
