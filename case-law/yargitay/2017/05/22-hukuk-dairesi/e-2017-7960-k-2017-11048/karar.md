@@ -1,0 +1,5 @@
+22. Hukuk Dairesi 2017/7960 E. , 2017/11048 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+
+Nispi harca tabi davaların kabulüne ilişkin kararların temyizi halinde, mahkemece hükmedilen miktar üzerinden hesaplanan nispi karar ve ilam harcının dörtte birinin nispi temyiz karar harcı olarak yatırılması gerekirken, kararı temyiz eden davacı vekilince temyiz harçlarının yatırılmadığı anlaşılmıştır. Karar ve ilam harcı ile bakiye nispi temyiz karar harcının yatırıldığına dair dosya içerisinde harç tahsil makbuzu da bulunmamaktadır. Bu durumda, hesaplanacak olan karar ve ilam harcı ile nispi temyiz karar harcının kanunda öngörülen yedi günlük kesin süre içinde davacı tarafından tamamlanması, aksi halde temyiz başvurusundan vazgeçilmiş sayılacağı konusunda 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 434. maddesi uyarınca davacı tarafa muhtıra çıkartılarak kanuni süre beklendikten sonra tekrar Dairemize gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 15.05.2017 tarihinde oybirliğiyle karar verildi.
