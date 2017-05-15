@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2014/25479 E. , 2017/10885 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılanın Ankara ilinde faaliyet gösteren ... Orta Gerilim Alçak Gerilim Sistemleri Ltd. Şti.'nin yetkilisi olduğu, ORGES şirketinin Sivas ili Şarkışla ilçesinde HES şantiyesinin bulunduğu, katılanın bu şantiyenin elektrik direği imalatı ve montajı işi için 4 Eylül Sanayi Sitesinde enerji nakil hatları yapımı üzerine faaliyet gösteren sanık ile anlaştığı, sanığın katılana yapılacak iş için demir alması gerektiğini beyan ettiği, bunun üzerine katılanın sanığa demir alması için 10.469,00 TL bedelli çeki kargo ile gönderdiği, sanığın söz konusu çeki ciro edip demir ticareti yapan Kadir ve ... isimli kardeşlere vererek demir aldığı, ancak sanığın söz konusu üstlendiği işi yapmadığı ve bu şekilde hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia olunan olayda; sanık savunması, katılan beyanı, tanık anlatımları ve tüm dosya kapsamı birlikte değerlendirildiğinde, katılan ile sanık arasında sözlü olarak bir iş anlaşması yapıldığı, bu anlaşma gereği katılanın sanığa elektrik direklerinin yapımında kullanılacak demir alması için çek verdiği, sanığın bu çeki demirleri aldığı işyerine verdiği ancak demirleri katılanın işinde kullanmadığı ve sanığın katılan ile aralarında yapılan sözleşme gereği yerine getirmesi gereken edimini yerine getirmediği, katılanın sanık aleyhine Ankara 18. Asliye Ticaret Mahkemesinde menfi tespit ve istirdat davası açtığı hususları birlikte değerlendirildiğinde, katılan ile sanık arasındaki uyuşmazlığın hukuki ihtilaf niteliğinde bulunduğu, bu nedenle atılı suçun yasal unsurlarının oluşmadığı gerekçesine dayanan mahkemenin beraat hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suç yönünden gerekçesi gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin beraat kararının usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün ONANMASINA, 15/05/2017 tarihinde oybirliğiyle karar verildi.
+
+.
