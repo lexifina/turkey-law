@@ -1,0 +1,3 @@
+3. Hukuk Dairesi 2016/12661 E. , 2017/7206 K.
+
+"İçtihat Metni"Düzeltilmesi istenilen Yargıtay ilamında benimsenen mahkeme kararındaki gerekçelere göre düzeltme dileğinde ileri sürülen sebepler HUMK’ nun 440. maddesindeki yazılı hallerden hiç birisine uymadığından ve özellikle de temyiz incelemesinde ileri sürülmeyen hususların karar düzeltme incelemesinde ileri sürülmesinin mümkün olmamasına göre vaki düzeltme isteğinin REDDİNE, 270.00 TL para cezası ile 4.60 TL. bakiye karar düzeltme harcının karar düzeltme isteyenden alınarak hazineye gelir kaydettirilmesine, 15.05.2017 gününde oybirliğiyle karar verildi.
