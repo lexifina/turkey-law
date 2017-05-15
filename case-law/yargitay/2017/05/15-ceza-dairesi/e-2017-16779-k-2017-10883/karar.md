@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/16779 E. , 2017/10883 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıkların beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan ...'nin borcu nedeniyle Şekerbank Eskişehir Taşbaşı şubesindeki çek hesabından 15.08.2005 keşide tarihli 1.180 YTL bedelli çeki keşide ederek ... ev Gereçleri Tekstil Sanayi ve Dış Ticaret Ltd şirketinin yetkili ortağı olan ...'e verdiği, kardeş olan şüphelilerin birlikte hareket ederek bu çekteki 1.180 YTL olan bedeli 11.180 YTL haline getirip bu şekilde bu çeki alışveriş yaptıkları ... Bialetti Ev ve Mutfak Eşyaları Sanayi Ticaret A.Ş.'ye ciro ederek verdikleri ve bu şekilde senette tahrifat yaparak resmi belgede sahtecilik ve nitelikli dolandırıcılık suçunu işledikleri iddia olunan olayda; mahkeme heyetince çek aslı incelenerek yapılan tespite göre, çekin meblağ bölümünde 1.180 TL olan kısımın 11.180 TL olarak değiştirildiği, yapılan tahrifatın ilk bakışta anlaşıldığı ve iğfal kabiliyetinin bulunmadığı, aldatma kabiliyeti bulunmayan sahte belgenin kullanılması nedeniyle dolandırıcılık suçunun hile unsurunun oluşmayacağı, bu nedenle sanıklar hakkında atılı resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarının yasal unsurlarının oluşmadığı gerekçesine dayanan mahkemenin beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suç yönünden gerekçesi gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin beraat kararının eksik inceleme sonucu verildiğine ve kararın bozulması gerektiğine ilişkin temyiz itirazlarının reddiyle, beraata ilişkin hükümlerin ONANMASINA, 15/05/2017 tarihinde oybirliğiyle karar verildi.
