@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/24599 E. , 2017/10881 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Davanın zamanaşımı nedeniyle düşürülmesi
+
+Nitelikli dolandırıcılık suçundan sanık hakkında açılan kamu davasının zamanaşımı nedeniyle düşürülmesine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, Gürpınar Belediyesinde çalışmadığı halde, çalışmış gibi gösterilen belgelerle SSK.dan emekli maaşı almak suretiyle nitelikli dolandırıcılık suçunu işlediği iddia edilen olayda; sanığa 01.03.2001 tarihinde emekli aylığı bağlandığı, 11.09.2007 tarihinde aylık bağlama işleminin iptal edildiği dosya kapsamından anlaşılmakla, Dairemizin 18.04.2012 tarih ve 2012/4024-35124 sayılı bozma ilamında belirtildiği üzere sahte belgelerin düzenlenmesi ile ilgili açılan kamu davası olup olmadığı araştırılıp mümkünse davaların birleştirilmesi, olanaklı değilse ilgili onaylı suretlerinin dosya içerisine alınması, ayrıca dolandırıcılık suçlarında suç tarihinin haksız yararın elde edildiği tarih olması karşısında, sanığın, aylığını almaya devam ettiği sürece dolandırıcılık suçunun temadi ettiği ancak iddianamenin düzenlendiği tarihte hukuki kesintinin meydana geldiği gözetildiğinde, sanığa ödenen emekli aylıklarının ödenme tarihlerinin tespiti için aylığın bağlanma tarihinden kesintinin gerçekleştiği tarihe kadarki belge ve dökümanların sorularak, katılan kurumdan temini sağlandıktan sonra, sonucuna göre, suç tarihi kesin olarak belirlendikten sonra hüküm kurulması gerekirken eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 15/05/2017 tarihinde oybirliğiyle karar verildi.
