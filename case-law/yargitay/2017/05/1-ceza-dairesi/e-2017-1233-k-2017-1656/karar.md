@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2017/1233 E. , 2017/1656 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA)
+
+Nitelikli dolandırıcılık suçundan ... Açık Ceza İnfaz Kurumunda hükümlü olarak bulunan ...'ın, izin süresini özürsüz olarak en fazla iki gün geçirmek eylemi nedeniyle 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 44/2-l. maddesi gereğince 15 gün hücreye koyma cezası ile cezalandırılmasına dair anılan Ceza İnfaz Kurumu Müdürlüğü Disiplin Kurulu Başkanlığının 18/10/2016 tarihli 2016/228 sayılı Kararına yönelik şikayetin kabulü ile disiplin cezasının ortadan kaldırılmasına ilişkin Gaziantep İnfaz Hâkimliğinin 29/11/2016 tarihli ve 2016/3216 esas, 2016/3537 sayılı Kararına itirazın kabulü ile anılan kararın kaldırılmasına dair mercii Gaziantep 2. Ağır Ceza Mahkemesinin 22/12/2016 tarihli ve 2016/1570 değişik iş sayılı Kararı ile ilgili olarak;
+5275 sayılı Kanunun 'Hücreye koyma' başlıklı 44/2-l. maddesinde izin süresini özürsüz olarak en fazla iki gün geçirmek eylemi bakımından, bir günden on güne kadar hücreye koyma cezası verilebileceğine dair düzenlemeye aykırı olacak şekilde, hükümlü hakkında 15 gün hücreye koyma cezası verildiği gözetilmeksizin, itirazın bu gerekçe ile reddi yerine yazılı şekilde kabulüne karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'nün 09/04/2017 gün ve 94660652-105-27-2008-2017-Kyb sayılı yazılı istemlerine müsteniden Yargıtay Cumhuriyet Başsavcılığının tebliğnamesi ile Dairemize ihbar ve dava evrakı gönderilmekle, incelenerek gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+Kanun yararına bozma talebine dayanılarak Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Gaziantep 2. Ağır Ceza Mahkemesinin 22/12/2016 tarihli ve 2016/1570 değişik iş sayılı kararının 5271 sayılı CMK'nun 309. maddesi uyarınca KANUN YARARINA BOZULMASINA, diğer işlemlerin yapılabilmesi için dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15/05/2017 gününde oybirliğiyle karar verildi.
