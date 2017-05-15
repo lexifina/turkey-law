@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2014/34727 E. , 2017/5552 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanıklara ait adli sicil kayıtlarına göre, Kayseri 2. Asliye Ceza Mahkemesinin 2008/973 E., 2008/923 K. sayılı tekerrüre esas teşkil eden mahkumiyeti bulunan sanık ... ile Şanlıurfa 1. Ağır Ceza Mahkemesinin 2006/160 E., 2006/189 K. sayılı tekerrüre esas teşkil eden mahkumiyeti bulunan sanık ... hakkında hükmolunan hapis cezalarının 5237 sayılı TCK'nın 58/6-7. maddesi uyarınca, mükerrirlere özgü infaz rejimine göre çektirilmesine ve mükerrir hakkında cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi gerektiğinin gözetilmemesi karşı temyiz olmadığından TCK'nın 62. maddesinin aynı Kanun'un 168. maddesinden sonra uygulanması gerekirken önce uygulanması sonuç cezayı etkilemediğinden bozma sebebi yapılmamış, 5271 sayılı CMK'nın 324/4. maddesinde atıfta bulunulan 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun’un 106. maddesindeki terkin edilmesi gereken tutar 20 TL’den az olduğu halde yargılama giderinin sanık ...'dan tahsiline karar verilmiş ise de, hüküm kesinleşinceye kadar yapılacak yargılama giderinin de toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıktan tahsili gereken yargılama giderinin yukarıda açıklanan terkin miktarından az olması halinde Devlet Hazinesi üzerinde bırakılmasının ve TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün ONANMASINA, 15.05.2017 tarihinde oybirliğiyle karar verildi.
