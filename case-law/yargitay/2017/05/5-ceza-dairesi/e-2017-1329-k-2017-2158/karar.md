@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/1329 E. , 2017/2158 K.
+
+"İçtihat Metni"Çocuğun kaçırılması veya alıkonulması suçundan sanık ... hakkında yapılan yargılama sırasında; ... 13. Asliye Ceza Mahkemesiyle ... 20. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 20. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 13. Asliye Ceza Mahkemesinin 09/02/2017 gün ve 2017/47 E. 2017/59 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/05/2017 tarihinde oybirliğiyle karar verildi.
