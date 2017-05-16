@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/2231 E. , 2017/2195 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 4. Asliye Ceza Mahkemesiyle Trabzon Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, ... 4. Asliye Ceza Mahkemesinin yetkisizlik kararı ile Trabzon Asliye Ceza Mahkemesinin yetkili olduğunun belirtildiği ancak, Trabzon Asliye Ceza Mahkemesi tarafından verilmiş bir karşı yetkisizlik kararı bulunmadığından ortada çözümü gereken yetki uyuşmazlığının doğmadığı anlaşılmakla, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/05/2017 tarihinde oybirliğiyle karar verildi.
