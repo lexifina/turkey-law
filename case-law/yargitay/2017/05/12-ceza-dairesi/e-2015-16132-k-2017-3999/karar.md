@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2015/16132 E. , 2017/3999 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suçlar : 1-Verileri hukuka aykırı olarak verme veya ele geçirme,
+2- Bilişim sistemine girme
+Hüküm :Beraat
+
+Verileri hukuka aykırı olarak verme veya ele geçirme ve bilişim sistemine girme suçlarından sanıkların beraatine ilişkin hükümler, katılan vekili ve mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Oluşa ve dosya kapsamına göre; eş olan sanıkların şikayeti üzerine devam eden bir soruşturmada fikir ve eylem birliği içinde katılanın tanık olarak verdiği beyanlarının doğru olmadığını ortaya çıkarmak için katılanın rızası dışında Sosyal Güvenlik Kurumunun hizmet dökümü sistemine giriş yaparak katılanın hizmet bilgilerinin alınıp devam eden soruşturma dosyasına delil olarak sundukları olayda, söz konusu içerikleri üçüncü kişi ya da kişilerle paylaştığı ve/veya çoğaltarak dağıttığına ilişkin hakkında bir iddia ileri sürülmeyen sanıkların, devam eden soruşturmada iddialarını ispatlama amacını taşıyan eylemlerinde gerektiğinde soruşturmayı yürüten makam tarafından da söz konu kayıtların getirtilebileceği göz önüne alındığında hukuka aykırı hareket etme bilinciyle davrandıkları kabul edilemeyeceğinden, atılı suçların unsurlarının oluşmadığından bahisle beraat kararı verildiğine yönelik yerel mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Katılan vekili ve mahalli Cumhuriyet savcısının sair temyiz itirazlarının reddine, ancak;
+Sanıklara yüklenen fiilin kanunda suç olarak tanımlanmamış olması nedeniyle sanıkların CMK'nın 223/2-a maddesi gereğince beraatine karar verilmesi gerekirken CMK’nın 223/2-b maddesi gereğince yazılı şekilde beraat hükmü kurulması,
+Kanuna aykırı olup, katılan vekilinin ve mahalli Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu hususta aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının ilk paragrafının, “Yapılan yargılama sonunda, sanıklara yüklenen fiilin kanunda suç olarak tanımlanmamış olduğu anlaşıldığından, CMK’nın 223/2-a maddesi gereğince sanıkların ayrı ayrı beraatlerine,” ibaresinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 16.05.2017 tarihinde oybirliğiyle karar verildi.
