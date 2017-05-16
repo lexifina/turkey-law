@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/2242 E. , 2017/2198 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; ... 26. Asliye Ceza Mahkemesiyle Menemen 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve ... 26. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Menemen 1. Asliye Ceza Mahkemesinin 12/01/2017 gün ve 2015/399 E. 2017/41 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/05/2017 tarihinde oybirliğiyle karar verildi.
