@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2016/2306 E. , 2017/1741 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : TCK.nun 81/1, 35/2, 29, 62/1, 63, 54. maddeleri uyarınca 12 yıl 6 ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... müdafiinin yasal süresindeki temyiz isteminden sonra, sanığın 11/02/2016 tarihli dilekçesi ile verilen kararın onaylanmasını istediği anlaşılmakla, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 05.02.2008 gün ve 2008/1-9-15 sayılı kararı uyarınca, cezanın onaylanması isteği, temyiz isteminden vazgeçme niteliği taşıdığından, sanık müdafiinin temyiz talebinin CMUK'nun 317. maddesi gereğince REDDİYLE, katılan ... vekili ile katılan ... vekilinin temyiz talebi ile sınırlı olarak yapılan incelemede,
+Toplanan deliller karar yerinde incelenip, sanık ...'in, mağdur ...'yı kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, katılan ... vekilinin ve katılan ... vekilinin ceza miktarına yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, katılan ... Bakanlığının kendisini vekil ile temsil ettirdiği halde lehine vekalet ücretine hükmedilmemesi yasaya aykırı ise de bu husus yeniden yargılamayı gerektirmediğinden, CMUK.nun 322. maddesindeki yetkiye istinaden hüküm fıkrasına, "Katılan ... kendisini vekille temsil ettirdiğinden, Avukatlık Asgari Ücret Tarifesi gereğince katılan lehine 3.600.TL vekalet ücreti takdiri ile sanık ...'ten alınarak katılana verilmesine" ibaresinin eklenmesine, karar verilmek suretiyle CMUK’nun 322. maddesi gereğince DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, hükmolunan ceza miktarı ve temyiz incelemesi dışında tutuklulukta geçen süre gözetilerek sanığın tahliye talebinin REDDİNE, 16/05/2017 gününde oybirliği ile karar verildi.
