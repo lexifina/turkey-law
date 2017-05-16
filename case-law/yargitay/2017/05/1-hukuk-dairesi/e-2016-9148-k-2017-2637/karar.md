@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2016/9148 E. , 2017/2637 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada;
+Davacılar, dava konusu taşınmazlardaki çekişmeli payın murisleri ... oğlu... adına kayıtlı iken bir kısım davalıların sahte vekaletnamelere istinaden anılan payı 06.06.1979 tarihinde 1676 yevmiye sayılı işlemle adlarına intikal ettirdiklerini ve aynı tarihte takip eden yevmiye sayılı işlemle de diğer davalılara satış yoluyla temlik ettiklerini ileri sürerek, tapu iptali ve tescile aksi halde tazminata karar verilmesini istemişlerdir.
+Bir kısım davalılar, davacıların iddialarının doğru olmadığını, çekişmeli payları iyiniyetle edindiklerini belirtip davanın reddini savunmuşlar; diğerleri davaya cevap vermemişlerdir.
+Mahkemece, dava konusu taşınmazlardaki çekişmeli payın, tapuda adlarına intikal yapılan bir kısım davalıların murisine ait bulunduğu, davacıların murisinin aynı isimde farklı bir kişi olduğu gerekçesiyle davanın reddine karar verilmiştir.
+Karar, davacılar ve birleştirilen dosya davacıları tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 25.04.2017 Salı günü için yapılan tebligat üzerine temyiz eden davacılar ... v.d. vekili Avukat ... ile temyiz edilen davalılar ... v.d. vekili Avukat ..., Avukat Haluk Burcuoğlu geldiler, davetiye tebliğine rağmen diğer temyiz eden davacılar ... v.d. vekili Avukat, davacı ..., davacı ..., davacı ..., davacı ..., davalı ..., temyiz edilen davalılar ... v.d. vekili Avukat, davalılar ... v.d. vekili Avukat, diğer davalı asiller, davacı ..., davacılar ... v.d. vekili Avukat gelmediler, yokluklarında duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare Tetkik Hakimi ... tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü:
+
+-KARAR-
+
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle, çekişmeli taşınmazların intikaline esas alınan veraset ilamlarının sahteliği ve geçersizliği yönünde bir delil bulunmadığına göre; davacılar ve birleştirilen dosya davacılarının temyiz itirazları yerinde değildir. Reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 02.01.2017 tarihinde yürürlüğe giren Avukatlık Ücret Tarifesi gereğince gelen temyiz edilen davalılar ... v.d. vekilleri için 1.480.00.-TL. duruşma vekâlet ücretinin temyiz edenlerden alınmasına, aşağıda yazılı 69.40.-TL. bakiye onama harcının temyiz eden davacılara iadesine, 16.05.2017 tarihinde oybirliğiyle karar verildi.
