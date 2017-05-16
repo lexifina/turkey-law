@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2016/8808 E. , 2017/3826 K.
+
+"İçtihat Metni"
+Davacı-birleşen dosya davacısı ...vek. Av. ... ile davalı -birleşen dosya davalıları 1-... 2-... 3-... vekilleri Av. ... arasında görülen dava hakkında ... Asliye Ticaret Mahkemesinden verilen 18/02/2014 gün ve 2012/145-2014/39 E.- K. sayılı hükmün bozulmasına ilişkin Dairemizin 24/12/2015 gün ve 2015/583-2015/17592 E.-K. sayılı ilamına karşı davacı-birleşen dosya davacısı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Mahkemece asıl ve birleşen davaların kabulüne dair verilen karar asıl ve birleşen davalılar vekilinin temyizi üzerine Dairemizin 24/12/2015 günlü kararıyla davalarda Asliye Hukuk Mahkemesinin görevli olduğu gerekçesiyle bozulmuş olup, bu karara karşı asıl ve birleşen dosyalar davacısı vekilinin karar düzeltme isteminde bulunması üzerine yeniden yapılan inceleme sonunda;
+Asıl ve birleşen davaların açıldığı tarih itibariyle Asliye Hukuk Mahkemesi ile Asliye Ticaret Mahkemesi arasındaki ilişkiyi görev ilişkisi olarak düzenleyen 6102 sayılı Türk Ticaret Kanunu'nun 5. maddesi henüz yürürlüğe girmediğinden Dairemizce dava tarihinde Asliye Hukuk Mahkemesinin görevli olduğu gerekçesiyle bozma yapılması doğru olmadığından, asıl ve birleşen dosyalar davalıları vekilinin temyiz itirazlarının incelenmesi sonucu, dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre usul ve kanuna uygun bulunan hükmün onanmasına karar verilmesi gerektiğinden davacı vekilinin karar düzeltme itirazının kabulü gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme isteminin kabulüne Dairemizin 24/12/2015 gün ve 2015/583-2015/17592 E.-K. sayılı bozma kararının kaldırılmasına, asıl ve birleşen dosyalar davalıları vekilinin temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan yerel mahkeme hükmünün ONANMASINA, aşağıda yazılı onama harçlarının temyiz edenlerden alınmasına, davacının yatırmış olduğu karar düzeltme harcının istek halinde iadesine, 16/05/2017 gününde oybirliğiyle karar verildi.
