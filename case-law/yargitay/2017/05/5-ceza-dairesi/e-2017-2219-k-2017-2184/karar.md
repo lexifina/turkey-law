@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/2219 E. , 2017/2184 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; ... 43. Asliye Ceza Mahkemesiyle ... 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 43. Asliye Ceza Mahkemesinin 08/03/2017 gün ve 2017/100 E. 2017/93 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/05/2017 tarihinde oybirliğiyle karar verildi.
