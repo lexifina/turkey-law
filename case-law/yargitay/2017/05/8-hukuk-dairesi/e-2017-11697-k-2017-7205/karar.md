@@ -1,0 +1,20 @@
+8. Hukuk Dairesi 2017/11697 E. , 2017/7205 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu İptali ve Tescil
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün davacı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Davacı Hazine vekili, ... İli ... İlçe'sinin, ... Denizi sahilinde bulunan arazilerinin bir kısmını kapsayan alanda, şahil şeridinin kullanım esaslarını tespit etmek amacıyla ... Valiliğince Kıyı Kenar Çizgisi Tespit Komisyonu kurulduğunu, tespit komisyonunca oluşturulan kıyı kenar çizgisinin usulünce onaylanarak kesinleştiğini açıklayarak, dava konusu ... parsel nolu taşınmazın kıyı kenar çizgisi içerisinde kalan kısmının tapu kaydının iptaliyle tescil harici bırakılmasına karar verilmesini talep etmiştir.
+Davalılar ..., ..., ... davayı kabul etmiş, ..., ..., ... ve ... vekili ise davanın reddini savunmuştur.
+Mahkemece, davanın reddine karar verilmesi üzerine; hüküm, davacı Hazine vekili tarafından süresinde temyiz edilmiştir.
+Mahkemece yazılı şekilde davanın reddine karar verilmiş ise de; yapılan inceleme ve araştırma hüküm kurmaya yeterli değildir.
+Şöyle ki;
+1- Kural olarak tapu iptali ve tescil davalarında, dava kayıt malikine, kayıt maliki ölmüş ise saptanacak mirasçılarına yöneltilerek açılır. Dava konusu taşınmazın kayıt maliki ...'ın dosya arasında mevcut mirasçılık belgesinin incelenmesinden, mirasçı olarak görünen ...'nın davada davalı olarak gösterilmediği anlaşılmıştır. Kamu düzeninden sayılan taraf teşkili sağlanmadan işin esasına girilerek hüküm kurulması usul ve yasaya aykırıdır.
+2-Dava konusu taşınmazın bulunduğu yerde İdare tarafından oluşturulan kıyı kenar çizgisi haritası ve eklerine göre, dava konusu taşınmazın 19,44 m2'lik bölümünün kıyı kenar çizgisinin içerisinde kaldığı belirtilmiş iken, dosya içerisinde mevcut ziraat yüksek mühendisi, harita yüksek mühendisi, jeoloji mühendisleri ve jeomorfolog bilirkişiler tarafından düzenlenen 20.02.2015 tarihli raporda ise taşınmazın tamamının kıyı kenar çizgisi dışında kaldığı belirtilmiştir.
+Hal böyle olunca, bilirkişi kurulu tarafından esas alınan kıyı kenar çizgisi ile idare tarafından oluşturulan kıyı kenar çizgisinin örtüşmediği, buna rağmen, bilirkişilerce esas alınan kıyı kenar çizgisinin kroki üzerinde gösterilmediği ve idare tarafından oluşturulan kıyı kenar çizgisi ile karşılaştırılarak, aralarındaki çelişkinin nedenleri üzerinde durulmadığı anlaşılmaktadır.
+Mahkemece yapılacak iş, Yargıtay Hukuk Genel Kurulu'nun 26.06.2003 gün 97/110 sayılı kararı doğrultusunda, idari saptamalardan takdiri delil olarak yararlanmak, bilirkişi kurulunca belirlenen kıyı kenar çizgisinin kroki üzerinde gösterildiği, İdarece oluşturulan kıyı kenar çizgisi ile örtüşüp örtüşmediği, örtüşmemekte ise kıyı kenar çizgisinin parselin neresinden geçtiği, idarece oluşturulan kıyı kenar çizgisi ile bilirkişiler tarafından tespit edilen kıyı kenar çizgisi arasındaki çelişkinin nedenleri hakkında bilimsel gerçeklere ve maddi bulgulara dayalı, denetime açık rapor almak, yapılacak bu araştırmalarla, dava konusu taşınmazın kıyı kenar çizgisinin hangi tarafında kaldığı hususu, duraksamaya yer vermeyecek şekilde belirlendikten sonra, oluşacak durum, dosya içeriği, iddia ve savunma doğrultusunda toplanan diğer tüm deliller birlikte tartışılıp değerlendirilerek, sonucuna göre karar vermektir.
+Anılan yönler gözetilmeden, eksik araştırma ve inceleme ile karar verilmiş olması bozmayı gerektirmiştir.
+SONUÇ: Davacı vekilinin temyiz itirazları yukarıda açıklanan nedenle yerinde olduğundan kabulüyle, usul ve yasaya uygun bulunmayan hükmün 6100 sayılı HMK'nun Geçici 3.maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA taraflarca HUMK'un 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 16.05.2017 tarihinde oybirliği ile karar verildi.
