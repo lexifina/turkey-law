@@ -1,0 +1,15 @@
+15. Ceza Dairesi 2014/22421 E. , 2017/11073 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : Sanıklar hakkında ayrı ayrı TCK'nın 158/1-k, 35, 62, 53/1, 207/1, 62, 53/1 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından sanıkların mahkumiyetine ilişkin hükümler sanık ... müdafi, sanık ... ve sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklar ... ve ...'ın 01/06/2012 tarihinde kendi sevk ve idarelerindeki araçlarla maddi hasarlı trafik kazasına neden oldukları ancak sanık ...'in ehliyeti ve zorunlu trafik sigortasının olmaması nedeniyle kaza günü trafik sigortası yaptırdığı ve ileri tarihli olarak 08/06/2012 tarihinde tanzim ettikleri kaza tespit tutanağını sanık ...'in araç sürücüsü olarak imzaladığı, sanıkların bu şekilde sahte tanzim ettikleri kaza tespit tutanağını hasarın tazmini amacıyla acenteye ibraz etmek suretiyle nitelikli dolandırıcılığa teşebbüs ve özel belgede sahtecilik suçlarını işlediklerinin iddia edildiği olayda;
+1- Sanıklar hakkında özel belgede sahtecilik suçundan kurulan mahkumiyet hükümlerinin incelenmesinde,
+5237 sayılı TCK'nın 53. maddesinin (1), (2), ve (4) numaralı fıkralarıyla ilgili olarak Anayasa Mahkemesi'nin verdiği 08.10.2015 tarihli ve E.2014/140, K.2015/85 sayılı kısmi iptal kararının, 24/11/2015 tarihli Resmi Gazete'de yayımlanarak yürürlüğe girmesi nedeniyle koşulları oluşması halinde infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık ... müdafi, sanık ... ve sanık ... 'ın eksik inceleme ile karar verildiğine ve lehe hükümlerin uygulanması gerektiğine ilişkin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA,
+2- Sanıklar hakkında nitelikli dolandırıcılık suçundan kurulan mahkumiyet hükümlerinin incelenmesinde,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanıklara fazla ceza tayini,
+Kanuna aykırı olup, hükümlerin bu nedenlerle 5320 sayılı Kanun'un 8.maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, fakat, bu aykırılığın yeniden yargılama yapılmaksızın aynı Kanun'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından, adli para cezasının uygulanmasına ilişkin olarak sırasıyla ''120 gün'', ''60 gün'', '50 gün'' ve “1.000 TL” adli para cezası terimlerinin tamamen çıkartılarak yerine, sırasıyla ''5 gün'', ''2 gün'', “1 gün” ve “20 TL'' adli para cezası ibarelerinin eklenmesi hükmün DÜZELTİLEREK ONANMASINA, 17/05/2017 tarihinde oybirliğiyle karar verildi.
