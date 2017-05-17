@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/2251 E. , 2017/2251 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; ... 2. Asliye Ceza Mahkemesiyle Bodrum 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, ... 2. Asliye Ceza Mahkemesi'nin 19/01/2017 tarih 2016/501 E. 2017/16 K. sayılı kararına sanık müdafii tarafından 20/01/2017 tarihinde itiraz edildiği halde, dosyanın itiraz mercii üst dereceli Ağır Ceza Mahkemesine gönderilmeden Yargıtay'a gönderildiği, bu aşamada ortada çözümü gereken bir uyuşmazlık bulunmadığı anlaşılmakla, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/05/2017 tarihinde oybirliğiyle karar verildi.
