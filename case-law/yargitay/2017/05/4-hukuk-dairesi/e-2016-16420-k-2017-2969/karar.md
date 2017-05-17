@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2016/16420 E. , 2017/2969 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Müdürlüğü vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 01/08/2008 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 18/11/2013 günlü kararın Yargıtay’ca incelenmesi davalılar tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Temyiz incelemesi için gönderilen dava dosyası, Dairemizin 08/06/2016 gün ve 2015/15569 Esas, 2016/7626 Karar sayılı ilamında belirtilen şekilde işlem yapılmak üzere mahkemesine geri çevrilmiştir.
+Geri çevirme kararında; davalılardan ... adına çıkarılan gerekçeli karar tebliğinin eski mernis adresi olarak kayıtlı adresine Tebligat Kanunu'nun 21. maddesine göre yapıldığı, bu nedenle adı geçen davalı ...'in kayıtlı yeni mernis adresi araştırılarak gerekçeli kararın davalının mernis adresine usulünce tebliğinin sağlanması ve işlemlerinin tamamlanmasına müteakip dava dosyasının temyiz incelemesi için Dairemize gönderilmesi istenilmiştir. Fakat geri çevirme kararı sonrasında davalı ...'in mernis adresi araştırılmadan geri çevirme kararı öncesindeki eski mernis adresine tekrar tebliğ yapılarak dosyanın gönderildiği anlaşılmaktadır.
+Dairemizin 08/06/2016 gün ve 2015/15569 Esas, 2016/7626 Karar sayılı ilamında belirtilen şekilde işlem yapılması, geri çevirme kararının dikkatlice okunarak gereklerinin eksiksiz olarak yerine getirilmesi, yargılamanın uzamasına neden olabilecek bu gibi durumlara neden olunmaması ve temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın mahal mahkemesine yeniden geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklandığı şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a gönderilmesi için, dosyanın yerel mahkemesine yeniden GERİ ÇEVRİLMESİNE 17/05/2017 gününde oybirliğiyle karar verildi.
