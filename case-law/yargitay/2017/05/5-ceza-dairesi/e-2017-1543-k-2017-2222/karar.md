@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/1543 E. , 2017/2222 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Afyonkarahisar 1. Ağır Ceza Mahkemesiyle Oltu Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Afyonkarahisar 1. Ağır Ceza Mahkemesi tarafından ... Ağır Ceza Mahkemesine yetkisizlik kararı verildiği ancak bu mahkemeye dosya gönderilmeden Yargıtay'a gönderildiği, bu aşamada ortada çözümü gereken bir uyuşmazlık bulunmadığı anlaşılmakla, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/05/2017 tarihinde oybirliğiyle karar verildi.
