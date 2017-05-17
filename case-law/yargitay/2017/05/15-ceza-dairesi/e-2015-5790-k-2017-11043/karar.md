@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2015/5790 E. , 2017/11043 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/1, 62, 52/2 ve 51/1-3-7. maddeleri gereğince mahkumiyet
+
+Sanıkların güveni kötüye kullanma suçundan mahkumiyetine ilişkin hükümler, o yer Cumhuriyet Savcısı ve sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanıkların yetkilisi oldukları ... ........ve Sağ. Hiz. Med. Tur. Tic. A.Ş ile katılan şirket arasında imzalanan finansal kiralama sözleşmesi uyarınca, tıbbi cihazların kiralandığı ve sanıklara sözleşme gereğince teslim edildiği, sanıkların sözleşme ile kararlaştırılan ödemeleri yapmamaları üzerine, sözleşmenin katılan kurumca feshedildiği ve bunun sanıklara tebliğ edildiği, ayrıca sözleşme konusu tıbbi cihazları katılan şirkete iade etmeleri için süre verildiği, sanıkların verilen süreye rağmen kiralanan cihazları katılan şirkete teslim etmeyerek mal edindikleri iddia edilen olayda;
+1-Sanık ... hakkında kurulan hükmün incelenmesinde;
+Sanık ...'ın, yetkilisi olduğu ....ve Sağ. Hiz. Med. Tur. Tic. A.Ş'deki hisselerinin tamamını şirket ortaklarından ve yönetim kurulu başkanı olan diğer sanık ...'a 13/07/2009 tarihinde devrettiğinin ve şirketteki yönetim kurulu üyeliğinin de aynı tarihte son bulduğunun dosyaya ibraz edilen “taahhütname ve protokol” başlıklı 13/07/2009 tarihli sözleşme ve Antalya 4. Asliye Ticaret Mahkemesi'nin 2012/97 E, 2013/69 K sayılı yönetim kurulu üyeliğinin sona erdiğinin tespitine ilişkin ilam ile anlaşılması karşısında, finansal kira konusu cihazların katılan şirkete teslimine ilişkin ihtarnamenin sanıklara tebliğ edildiği 09/03/2010 tarihinde sanık ...'ın şirkette ortaklığı ve yönetim kurulu üyeliği bulunmadığından, sanığın atılı suçtan beraatına hükmedilmesi gerektiği gözetilmeden yazılı şekilde mahkumiyetine hükmolunması,
+2-Sanıklar ... ve ... hakkında kurulan hükümlerin incelenmesinde;
+Sanıkların, 3226 sayılı Finansal Kiralama Kanunu'nun 15., 17., 24., ve 25. maddeleri ile 03/02/2009 tarihli Finansal Kiralama Sözleşmesi'nde öngörülen "iade zorunluluğunu" yerine getirmeyerek, hizmet ilişkisi içinde bulundukları katılan şirkete ait kira konusu malları teslim etmemeleri nedeniyle eylemlerinin TCK'nın 155/2. maddesinde öngörülen hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğu gözetilmeden, suç vasfında yanılgıya düşülerek yazılı şekilde basit güveni kötüye kullanma suçundan hüküm kurulması,
+Kanuna aykırı olup, o yer Cumhuriyet Savcısı ve sanık ...'ın temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca hükümlerin BOZULMASINA, 17/05/2017 tarihinde oybirliğiyle karar verildi.
