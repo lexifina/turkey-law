@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2016/8283 E. , 2017/3866 K.
+
+"İçtihat Metni" Asıl davada davacı/birleşen dosyada (2008/356 E. ve 2008/384 E.)davalı ... Bankası ... Kiralama A.Ş. vek. Av. ..., asıl ve birleşen 2008/384 esas sayılı dosyada davalı, birleşen 2008/427 esas sayılı dosyada davacı ... Dış Ticaret Mak. Müm. Ltd. Şti. vek. Av. ..., birleşen 2008/356 esas sayılı ve birleşen 2008/384 esas sayılı dosyada davacı, birleşen 2008/427 esas sayılı dosyada davalı ... San. ve Tic. A.Ş. vek. Av. ..., asıl davada asli müdahil, birleşen 2008/384 esas sayılı dosyada ihbar olunan, birleşen 2008/427 esas sayılı dosyada davalı .... vek. Av. ..., birleşen 2008/427 esas sayılı dosyada davalı ... Tekstil San. ve Tic. Ltd. Şti. arasında görülen davalar hakkında ... 9. Asliye Ticaret Mahkemesinden verilen 30/12/2014 gün ve 2008/124 E. - 2014/562 K. sayılı hükmün onanmasına ilişkin Dairemizin 28/01/2016 gün ve 2015/5970 E. - 2016/1021 K. sayılı ilamına karşı birleşen 2008/356 esas sayılı ve birleşen 2008/384 esas sayılı dosyada davacı, birleşen 2008/427 esas sayılı dosyada davalı ... San. ve Tic. A.Ş. vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Heyetçe incelenmesine gerek görülen asıl dava dilekçesi ile birleşen dava dosyalarının eklenerek birlikte gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 17/05/2017 gününde oybirliğiyle karar verildi.
