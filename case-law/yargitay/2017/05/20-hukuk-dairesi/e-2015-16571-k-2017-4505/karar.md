@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2015/16571 E. , 2017/4505 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+1990 yılında yapılan kadastro sırasında, çekişmeli ....mahallesi, 714 ada 6 parsel sayılı taşınmaz 251,76 m2 yüzölçümü ve arsa vasfıyla Mehmet Akkoç adına tespit ve tapuya tescil edilmiştir.
+Davacı ... Yönetimi, taşınmazın evveliyatından beri orman olduğu iddiasıyla ve tapu kaydının iptali ile orman olarak Hazine adına tescili istemiyle dava açmış, mahkemece taşınmazın orman sayılmayan yerlerden olduğu gerekçesiyle davanın reddine karar verilmiş, hüküm davacı ... Yönetimi vekili tarafından temyiz edilmiştir.
+Dava, orman savına dayalı tapu iptali ve tescil istemine ilişkindir.
+Yörede 5 sayılı Orman Kadastro Komisyonunca yapılıp, 31/01/1980 tarihinde ilan edilen orman kadastro çalışmasında, ormanlık alan bulunmadığından orman tahdit haritası oluşturulmadığı; daha sonra 79 sayılı Orman Kadastro Komisyonunca yapılıp 05/04/1996 tarihinde ilan edilen çalışmada çekişmeli taşınmaz 2/B alanında bırakılmış ise de bu çalışmanın mükerrer kadastro olması nedeniyle ....Asliye Hukuk Mahkemesinin 2010/430-2012/254 sayılı kararı ile 894,77 Hektarlık alana ilişkin olarak iptal edildiği ve kararın 25/09/2012 gününde kesinleştiği anlaşılmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman orman bilirkişi kurulu raporlarına göre, çekişmeli taşınmazın, 1948 ve 1956 tarihli hava fotoğrafında ve memleket haritalarındaki konumunun çalılık niteliğinde ve eğiminin % 12'nin altında; 6831 sayılı Kanunun 1/j maddesine göre orman sayılmayan yerlerden olduğu, 1996 yılında yapılan ve çekişmeli taşınmazı 2/B alanında bırakan orman kadastro çalışmasının Kadirli Asliye Hukuk Mahkemesinin 2010/430-2012/254 sayılı kararıyla, mükerrer kadastro olması nedeniyle iptal edildiği ve kararın kesinleştiği, daha önce 1980 yılında yapılan orman kadastro çalışmasında da orman olarak sınırlandırılan yerlerden olmadığı gözönünde bulundurularak yazılı biçimde davanın reddine karar verilmesinde isabetsizlik bulunmadığına göre, davacı vekilinin yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının davacı ... Yönetimine yükletilmesine 17/05/2017 gününde oy birliğiyle karar verildi.
