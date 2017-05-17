@@ -1,0 +1,10 @@
+18. Ceza Dairesi 2015/37395 E. , 2017/6067 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Temyiz isteminin reddi
+
+KARAR
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Hakaret suçuna ilişkin hükmün temyiz edilemez olması nedeniyle, Yerel Mahkemenin temyiz isteğinin reddine ilişkin kararına karşı yapılan itirazın, tebliğnameye uygun olarak REDDİNE, Yerel Mahkemenin redde ilişkin kararlarının ONANMASINA, 17.05.2017 tarihinde oy birliğiyle karar verildi.
