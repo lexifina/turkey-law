@@ -1,0 +1,5 @@
+2. Ceza Dairesi 2017/2738 E. , 2017/5720 K.
+
+"İçtihat Metni" Hırsızlık suçundan sanık ... hakkında hırsızlık ve konut dokunulmazlığını bozma suçlarından (İZMİR) 16. Asliye Ceza Mahkemesinden verilen 14.06.2012 tarih ve 2011/276 E., 2012/1643 K. sayılı hükmün sanık tarafından temyizi üzerine, dairemizce yapılan temyiz incelemesi sonunda, 12.02.2014 gün ve 2014/ 2588 E., 2014/ 3601 K. sayılı temyiz isteminin reddine dair ilamında hırsızlık suçundan temyiz isteğinin reddine karar verildiği, ancak konut dokunulmazlığını bozma suçuyla ilgili olarak daire ilamında nihai bir karar verilmemesi nedeniyle Yargıtay Cumhuriyet Başsavcılığının 12.04.2017 gün ve 2017/17275 sayılı yazısı ile maddi hatanın düzeltilmesi talep edilerek dosya dairemize gönderilmekle yapılan inceleme sonunda;
+GEREĞİ DÜŞÜNÜLDÜ;
+5560 sayılı Yasa’nın 29. maddesi ile değişik 5320 sayılı Yasa’nın 8/1 maddesi uyarınca 12.02.2014 gün ve 2014/ 2588 E., 2014/ 3601 K. sayılı ilamımızın başlık kısmındaki hırsızlık olarak belirtilen suç adı bölümüne, konut dokunulmazlığını bozma suçunun da eklenmesi suretiyle DÜZELTİLMESİNE, 17.05.2017 gününde oybirliğiyle karar verildi.
