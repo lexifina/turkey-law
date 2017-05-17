@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2016/8907 E. , 2017/4066 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : CMK'nın 231/11. maddesi gereğince hükmün açıklanması ile; TCK'nın 179/2, 62/1, 53/1-c maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, 5237 sayılı Türk Ceza Kanunu'nun 179/2, 62/1. maddeleri gereğince 1 ay 20 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Çeşme (Kapatılan) Sulh Ceza Mahkemesinin 22/11/2012 tarihli ve 2011/187 esas, 2012/527 karar sayılı kararının 25/12/2012 tarihinde kesinleşmesini müteakip, sanığın deneme süresi içerisinde 29.09.2013 tarihinde “ Esasen bulundurulması yasak olmamakla beraber tehlike arz edebilecek aletleri spor alanlarına sokmak” suçunu işlediği ve Çeşme 2.Asliye Ceza Mahkemesinin 07/05/2015 tarih ve 2014/107-2015/310 sayılı kararı ile bu suçtan sanığın mahkumiyetine karar verdiği ve hükmün 15.07.2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair Çeşme 2. Asliye Ceza Mahkemesinin 03/12/2015 tarihli ve 2015/495-2015/750 sayılı kararını kapsayan dosya incelendi;
+Sanığın, yokluğunda verilen ve 18/12/2015 tarihinde usulünce tebliğ edilen hükmü, CMUK’un 310/1. maddesinde öngörülen yasal bir haftalık süre geçtikten sonra 04/01/2016 tarihinde temyiz ettiğinin anlaşılması karşısında; 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 317. maddesi gereğince temyiz isteminin REDDİNE, 17.05.2017 tarihinde oybirliğiyle karar verildi.
