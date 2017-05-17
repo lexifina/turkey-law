@@ -1,0 +1,13 @@
+15. Hukuk Dairesi 2016/1739 E. , 2017/2113 K.
+
+"İçtihat Metni"Mahkemesi :Tüketici Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından duruşmalı olarak istenmiş ise de, davetiye masrafı bulunmadığından duruşma isteğinin reddiyle incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış, eksiklik nedeniyle mahalline iade edilen dosya ikmâl edilerek gelmiş
+olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan ayıplı hizmet nedeniyle uğranılan zararın tazmini istemiyle açılmış, mahkemece davanın kısmen kabulüne dair verilen hüküm, davalı vekilince temyiz olunmuştur.
+4077 sayılı Tüketicinin Korunması Hakkındaki Kanun’un 3/e maddesinde tüketici, “bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen, kullanan veya yararlanan gerçek ya da tüzel kişi” olarak tanımlanmıştır. Bu tanımlamaya göre yasa, hazır bir malı veya hizmeti satın alarak onu günlük yaşamında kullanan veya tüketen kişiyi korumaktadır. Bir başka deyişle yasa kapsamına, dar kapsamlı mal ve hizmet ilişkileri olağan tüketim işleri alınmıştır. Aksi bir yorumun kabulü, üst düzey teknoloji ile gerçekleştirilen eser sözleşmesi ilişkilerinin dahi 4077 sayılı yasa kapsamında kalmasını ve bunlardan kaynaklanan uyuşmazlıklara da tüketici mahkemelerinde bakılmasını gerektirir ki, bunun yasanın amacına aykırı olduğu açıktır. Buna göre istisna sözleşmesinden doğan ilişkileri de 4077 sayılı Tüketicinin Korunması Hakkındaki Kanun hükümlerinin uygulanması hukuken olanaklı değildir. Nitekim Yargıtay Hukuk Genel Kurulu’nun 26.02.2003 gün ve 2003/15-127 E., 2003/102 K. sayılı kararında bu husus belirtilmiştir.
+Dava 24.01.2014 tarihinde açılmış olup, 28.11.2013 tarihli Resmi Gazete'de yayımlanıp 28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Kanun'dan önce yürürlükte bulunan 4077 sayılı Tüketicinin Korunması Hakkındaki Kanun uyarınca eser sözleşmesinden kaynaklanan uyuşmazlıklarda tüketici mahkemesi görevli değildir. Somut olayda taraflar arasındaki hukuki ilişki eser sözleşmesinden kaynaklandığından, davada Asliye Hukuk Mahkemesi’nin görevli olması nedeniyle yerel mahkemece görevsizlik kararı yerine esas hakkında karar verilmesi yerinde görülmemiş, kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 17.05.2017 gününde oybirliğiyle karar verildi.
