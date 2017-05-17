@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/2337 E. , 2017/3772 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memurun resmi belgede sahteciliğine iştirak
+HÜKÜM : Düşme
+
+Sanığın eyleminin memurun resmi belgede sahteciliğine iştirak suçunu oluşturduğu, suç tarihinde yürürlükte bulunan 765 sayılı TCK'nın 102/3, 104/2, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK'nın 204/2. maddesindeki cezasının miktarı itibariyle tabi olduğu aynı Yasanın 66/1-d ve 67/4. maddelerinde öngörülen dava zamanaşımı sürelerine tabi olduğu ve zamanaşımının karar tarihi itibariyle gerçekleşmediği gözetilmeden yazılı şekilde kamu davasının düşürülmesine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak, Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “memurun resmi belgede sahteciliğine iştirak" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibarıyla tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nın 102/3 ve 104/2. maddelerinde öngörülen zamanaşımının suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği ve yeniden yargılama yapılmasını gerektirmeyen bu hususta 1412 sayılı CMUK'nun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün bulunduğundan, sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle TCK'nın 102/3, 104/2 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 17.05.2017 gününde oybirliğiyle karar verildi.
