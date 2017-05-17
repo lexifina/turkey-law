@@ -1,0 +1,11 @@
+4. Ceza Dairesi 2014/54061 E. , 2017/14850 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, sanığın, tehdit suçunu temyiz edilmeyen silahla kasten yaralamaya teşebbüs suçu ile birlikte işlediği anlaşılarak dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Denetim süresi içerisinde kasten işlenerek açıklanması geri bırakılan hükmün açıklanmasına neden olan Nazilli 2. Asliye Ceza Mahkemesinin 26/09/2013 tarih, 2013/281 Esas, 2013/269 Karar sayılı ilama konu mala zarar verme, basit yaralama ve konut dokunulmazlığını ihlal suçlarına ilişkin olarak 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen bu suçlar önceden de uzlaşma kapsamında ise de, 6763 sayılı Kanun'un 34. maddesiyle, 5271 sayılı CMK'nın 253. maddesinin 24 ve 25. fıkralarındaki uzlaştırma bürosuna ilişkin düzenleme dikkate alınıp, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması karşısında anılan Nazilli 2. Asliye Ceza Mahkemesinin 26/09/2013 tarih, 2013/281 Esas, 2013/269 Karar sayılı ilamı ile ilgili uyarlama yargılaması yapılıp yapılmadığı araştırılarak sonucuna göre denetim süresi içerisinde kasten yeni bir suç işleme koşulunun oluşup oluşmadığının yeniden değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin HÜKMÜN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 17/05/2017 tarihinde oybirliğiyle karar verildi.
