@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2017/1645 E. , 2017/3008 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... aleyhine 05/02/2013 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 16/12/2014 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava itirazın iptali istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı, dava dışı müvekkilinin verdiği vekaletname ile davalı hakkında icra takibi başlattığını, takibin kesinleştiğini, davalının maaşına haciz konulduğunu, ancak müvekkili ile davalının anlaşması sonucu davalının maaşı üzerindeki haczin kaldırdığını ve kendisinin de azledildiğini, bu nedenle avukatlık ücretinden mahrum kaldığını, alacağını tahsil amacıyla başlattığı takibe davalının haksız olarak itiraz ettiğini belirterek, itirazın iptali ile icra inkar tazminatına hükmedilmesini istemiştir.
+Davalı, davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkemece, benimsenen bilirkişi raporu uyarınca istem kabul edilmiştir.
+Avukatlık Kanunu’nun 165. maddesinde; “İş sahibinin birden çok olması halinde bunlardan her biri, sulh veya her ne suretle olursa olsun taraflar arasında anlaşmayla sonuçlanan ve takipsiz bırakılan işlerde her iki taraf avukat ücretinin ödenmesi hususunda müteselsil borçlu sayılırlar.” hükmü düzenlenmiştir. Bu hüküm uyarınca; her iki tarafın müteselsilen sorumlu olduğu avukatlık ücreti, davanın kabulü veya reddi ya da takibin sonuçlanması halinde, yargılama gideri olarak hasma tahmil edilecek olan ücrettir. Davacının kendi müvekkili ile arasındaki vekâlet ilişkisine göre hak ettiği akdi vekalet ücretinden, bu ilişkinin dışında bulunan davalı sorumlu tutulamaz. Avukatlık Kanunu’nun 165. maddesi, vekalet ilişkisine göre alınacak ücreti kapsamamaktadır.
+Yanılgılı gerekçe ile Avukatlık Asgari Ücret Tarifesi hükümlerine göre hesaplanan vekalet ücretinin yanı sıra, akdi vekalet ücretinden de davalının sorumlu tutulması usul ve yasaya aykırı olup bozmayı gerekmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 18/05/2017 gününde oybirliğiyle karar verildi.
