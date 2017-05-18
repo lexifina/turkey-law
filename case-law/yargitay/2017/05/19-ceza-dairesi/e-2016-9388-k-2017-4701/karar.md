@@ -1,0 +1,23 @@
+19. Ceza Dairesi 2016/9388 E. , 2017/4701 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet, Beraat, Davanın Ortadan Kaldırılması
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre;
+1- Sanık ... hakkında kurulan hükme yönelik incelemede;
+Eyleme ve yükletilen suça yönelik şikayetçi vekilinin temyiz nedenleri yerinde görülmediğinden tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA,
+2-Sanık ... Kılıçarslan hakkında kurulan hükme yönelik incelemede;
+5237 sayılı TCK'nın 64/1. maddesi uyarınca vefat nedeniyle sanık hakkındaki davanın düşürülmesine karar verilmesi gerekirken davanın ortadan kaldırılmasına karar verilmesi,
+Kanuna aykırı ve şikayetçi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün BOZULMASINA, bozma sebebi 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi uyarınca, yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte bulunduğundan, hüküm fıkrasından “...ortadan kaldırılmasına” ibaresi çıkarılarak “ ...düşürülmesine” ibaresi eklenmek suretiyle DÜZELTİLMESİNE ve başkaca yönleri Kanuna uygun bulunan hükmün ONANMASINA,
+3- Sanık ... hakkında kurulan hükme yönelik incelemede;
+Şikayet dilekçesinde, sanığın hangi eylemiyle alacaklısını zarara uğratmak kastiyle şirket mal varlığından neleri eksilttiği somut olarak belirtilmemiş olup, İİK'nın 351. maddesindeki, şikayetçinin dilekçe veya beyanında göstermiş olduğu delillerle bağlı olduğuna ilişkin düzenleme dikkate alındığında, hakimin re'sen araştırma zorunluluğunun bulunmadığı gerekçesiyle, sanığın beraati yerine, mahkumiyetine karar verilmesi,
+Kabule göre de;
+02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle Ceza Muhakemesi Kanunu'nun 253. maddesinde değişiklik yapılarak madde içeriğinden "etkin pişmanlık hükümlerine yer verilen suçlar ile" ibaresinin çıkarılması nedeniyle özel bir etkin pişmanlık hükmü olan 2004 sayılı İcra ve İflas Kanunu'nun 354. maddesinin aynı Kanun'un 331/1. maddesinde düzenlenen suç yönünden uzlaşma kurumunun uygulanmasına engel teşkil etmemesi, suçun işlenmesinden sonra fail ile mağdur arasındaki çekişmeyi bir uzlaştırmacının girişimiyle kısa zamanda tarafların özgür iradeleriyle ve adli merciler daha fazla meşgul edilmeden sonuçlandırmayı amaçlayan uzlaşmanın soruşturma ve kovuşturmalarda mutlaka öncelikle uygulanması zorunlu bir maddi ceza ve ceza muhakemesi hukuku kurumu olması ve İcra ve İflas Kanunu'nun 354. maddesinin yerine geçip anılan maddenin uygulanmasını ortadan kaldırmaması karşısında, sanık hakkında 6763 sayılı Kanun'un 34. maddesiyle değişik CMK'nın 253, 254. maddelerinin uygulanması zorunluluğu,
+3-Sanıklar ..., ... ve ... hakkında kurulan hükümlere yönelik incelemede;
+02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle Ceza Muhakemesi Kanunu'nun 253. maddesinde değişiklik yapılarak madde içeriğinden "etkin pişmanlık hükümlerine yer verilen suçlar ile" ibaresinin çıkarılması nedeniyle özel bir etkin pişmanlık hükmü olan 2004 sayılı İcra ve İflas Kanunu'nun 354. maddesinin aynı Kanun'un 331/1. maddesinde düzenlenen suç yönünden uzlaşma kurumunun uygulanmasına engel teşkil etmemesi, suçun işlenmesinden sonra fail ile mağdur arasındaki çekişmeyi bir uzlaştırmacının girişimiyle kısa zamanda tarafların özgür iradeleriyle ve adli merciler daha fazla meşgul edilmeden sonuçlandırmayı amaçlayan uzlaşmanın soruşturma ve kovuşturmalarda mutlaka öncelikle uygulanması zorunlu bir maddi ceza ve ceza muhakemesi hukuku kurumu olması ve İcra ve İflas Kanunu'nun 354. maddesinin yerine geçip anılan maddenin uygulanmasını ortadan kaldırmaması karşısında, sanıklar hakkında 6763 sayılı Kanun'un 34. maddesiyle değişik CMK'nın 253, 254. maddelerinin uygulanması zorunluluğu,
+Kabule göre de;
+Dava ve cezanın İİK'nın 354. maddesinde yazılı sebeplerin gerçekleşmesi durumunda düşeceğinin kararda belirtilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş ve şikayetçi vekilinin ve sanık ... müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 18.05.2017 tarihinde oybirliğiyle karar verildi.
