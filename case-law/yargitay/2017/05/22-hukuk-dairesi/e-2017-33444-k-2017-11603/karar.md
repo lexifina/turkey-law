@@ -1,0 +1,6 @@
+22. Hukuk Dairesi 2017/33444 E. , 2017/11603 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Dairemizce yapılan temyiz incelemesi sonucu verilen kararda maddi hata yapıldığı ileri sürülerek Dairemizce verilen kararın ortadan kaldırılması ve maddi hatanın düzeltilmesi davalı tarafından talep edilmiş, ancak davalının maddi hatanın düzeltilmesi talepli dilekçesi karşı tarafa tebliğ edilmemiştir.
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun 27. maddesine göre davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahiptirler. Sözü edilen hak yargılamayla ilgili bilgi sahibi olmayı da kapsadığından, maddi hatanın düzeltilmesi talebini içeren dilekçenin diğer tarafa tebliği sağlanmalıdır. Belirtilen sebeple; davalının maddi hatanın düzeltilmesi talepli dilekçesinin davacı tarafa tebliğ edilip bu yöndeki usulü işlemler tamamlanarak Dairemize gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 18.05.2017 tarihinde oybirliğiyle karar verildi.
