@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2015/5207 E. , 2017/1489 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, davalılar arasında 03.07.2001 tarihli arsa payı karşılığı inşaat sözleşmesinin akdedildiğini, bu sözleşmeye istinaden davalı arsa payı sahibi ...’in müvekkiline 15.09.2003 tarihinde daire sattığını, söz konusu dairenin eksik teslim edilmesi nedeni ile müvekkilinin bu eksiklikleri giderdiğini, bu nedenle kira kaybına maruz kaldığını, kur’ada müvekkiline isabet eden daire için kooperatifin haksız olarak kendisinden kat ve cephe parası tahsil ettiğini, dairenin tapusunun halen verilmediğini ileri sürerek, dairenin tapusunun iptali ile müvekkili adına tesciline, 9.000,00 TL kat ve cephe farkı, 10.000,00 TL eksiklikler için yapılan harcama bedeli ve 5.000,00 TL kira tazminatı olmak üzere toplam 24.000,00 TL'nin davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Mahkemece, bozma ilamı ve tüm dosya kapsamından; davacının mahrum kaldığı kira geliri ve inşaat masrafları talebiyle davalı kooperatife karşı açtığı davanın kesin hüküm nedeniyle reddine, mahrum kalınan kira geliri, kat ve cephe farkı nedeniyle davalı ...'e karşı açtığı alacak davasının esastan reddine, davalı kooperatife karşı cephe ve kat farkına ilişkin davanın reddine, inşaat masraflarına yönelik ...'e karşı açtığı davanın kısmen kabulü ile, 7.099,50 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline; dava konusu bağımsız bölümün davalı kooperatif adına olan tapu kaydının iptali ile takyidatlardan arındırılmış olarak davacı adına tapuda kayıt ve tesciline, karar verilmiştir.
+Karar, taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, taraf vekillerinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, taraf vekillerinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, davacı tarafından fazla yatırılan peşin harcın istek halinde iadesine, aşağıda yazılı onama harcının temyiz eden davalıdan alınmasına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 18.05.2017 tarihinde oybirliğiyle karar verildi.
