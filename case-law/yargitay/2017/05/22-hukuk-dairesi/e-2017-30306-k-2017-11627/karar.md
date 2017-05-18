@@ -1,0 +1,5 @@
+22. Hukuk Dairesi 2017/30306 E. , 2017/11627 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Bir kısım işçilik alacaklarının ödetilmesi istemi ile açılan davada Mahkemece davanın kabulüne ilişkin verilen karar davalı vekili tarafından temyiz edilmiş ise de, davalı vekili 02.05.2017 tarihli dilekçesi ile temyiz isteminden feragat etmiş olup, vekaletnamesinde temyizden feragat yetkisinin bulunduğu da anlaşıldığından; 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432/4. maddesi uyarınca davalı tarafın temyiz isteminin REDDİNE, nisbi temyiz harcının istek halinde ilgiliye iadesine, 18.05.2017 tarihinde oybirliği ile karar verildi.
