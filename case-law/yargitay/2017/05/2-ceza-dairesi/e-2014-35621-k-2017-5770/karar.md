@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2014/35621 E. , 2017/5770 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanıklar ...hakkında hırsızlık suçlarından kurulan hükümlere yönelik temyiz istemlerinin incelenmesinde;
+Olay günü müştekinin park halinde bulunan aracının aküsünün... ve ... tarafından çalınarak sanık ...'a satıldığı, yer gösterme sonucunda suça konu akünün müştekiye iadesinin sağlandığı anlaşılmışsa da; Yargıtay Ceza Genel Kurulunun 26.03.2013 gün ve 2012/6-1232 esas -2013/106 karar sayılı kararında da açıklandığı üzere; “4721 sayılı Türk Medeni Kanunu'nun 763. maddesi uyarınca suça konu eşyayı bir üçüncü kişiye satmak suretiyle zilyetliği devreden sanığın artık eşya üzerinde tasarruf yetkisi kalmadığından, üzerinde tasarruf yetkisi bulunmayan eşyayı sattığı yeri göstermesi ve satıştan elde ettiği menfaati iade etmeyerek etkin pişmanlık göstermediğinin anlaşılması karşısında, eşyanın satın alınan kişiden alınarak mağdura iadesinin TCK'nın 168. maddesi anlamında sanık tarafından gerçekleştirilmiş bir iade veya tazmin olarak kabulünün mümkün olmaması nedeniyle, sanıklar hakkında koşulları bulunmayan TCK'nın 168/1. maddesindeki etkin pişmanlık hükümlerinin uygulanamayacağının gözetilmemesi karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA,
+2-Sanık ... hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Yargıtay Ceza Genel Kurulu'nun 03/02/2009 tarih ve 2008/11-250, 2009/13 sayılı kararında da belirtildiği üzere hükmün açıklanmasının geri bırakılmasına karar verilmesinin objektif koşullarından birisi de suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tamamen giderilmesi olduğu, müştekinin atılı suç nedeniyle zararının olmadığı gözetilmeden, adli sicil kaydına göre sabıkası bulunmadığı anlaşılan sanık hakkında 5271 sayılı CMK’nın 231. maddesinin 6. fıkrasının (b) bendinde belirtilen sanığın “kişilik özellikleri ile duruşmadaki tutum ve davranışları gözönünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre hukuki durumunun belirlenmesi ve Yargıtay denetimine elverişli olacak şekilde takdirin gerekçelerinin kararda gösterilmesi gerekirken, hükmün açıklanmasının geri bırakılması hususunun hiç tartışılmaması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, 18.05.2017 tarihinde oybirliğiyle karar verildi.
