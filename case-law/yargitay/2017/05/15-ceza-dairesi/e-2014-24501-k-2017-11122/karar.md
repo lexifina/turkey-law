@@ -1,0 +1,19 @@
+15. Ceza Dairesi 2014/24501 E. , 2017/11122 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : TCK'nın 158/1-f-son, 62, 52/2-4, 53. ve 207/1, 62, 50/1-a, 52/4. maddeleri gereğince mahkumiyet
+
+Sanığın nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından mahkumiyetine ilişkin hükümler sanık ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Sanığın daha önceden bankaya ibraz edilerek ödenmiş olan çeki bir şekilde ele geçirerek 2007 olan keşide tarihini 2008 olarak değiştirerek almış olduğu inşaat malzemesi karşılığında verdiği olayda,
+1- Sanık hakkında nitelikli dolandırıcılık suçundan verilen hükme yönelik temyiz itirazlarının incelenmesinde,
+Sanık savunması, katılan beyanı, bilirkişi raporu ve dosya kapsamına göre sanığın üzerine atılı nitelikli dolandırıcılık suçunu işlediğine dair mahkemenin mahkumiyet yönünde kabulünde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın ve katılan vekilinin sair temyiz itirazlarının reddine, ancak;
+-1136 sayılı Kanun'un 168. ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13.maddesinin 1. fıkrası uyarınca, mahkumiyet kararı verilmesi halinde, kendisini vekille temsil ettiren katılan lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+-5237 sayılı TCK'nın 52/4 maddesine göre; ''kararda, para cezasının yirmi dört eşit taksitle ödenmesine karar verildiği halde, taksit aralığının açık bir şekilde gösterilmemiş olması,
+Bozmayı gerektirmiş, sanığın ve katılan vekilinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8. maddesi uyarınca uygulanması gereken CMUK'nın 321.maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden yargılama yapılmaksızın aynı Kanun'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hükmün ilgili kısımlarına '' para cezasının birer ay arayla yirmi dört eşit taksitle ödenmesine'' ifadesi yazılmak suretiyle ve hüküm fıkrasına "katılanın kendisini vekil ile temsil ettirdiği anlaşıldığından, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre belirlenen 2640 TL vekalet ücretinin sanıktan alınarak katılana verilmesi" fıkrasının eklenmesi suretiyle 5320 sayılı Kanun'un 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 322. maddesi uyarınca hükmün DÜZELTİLEREK ONANMASINA,
+3- Sanık hakkında özel belgede sahtecilik suçundan verilen hükme yönelik temyiz itirazlarının incelenmesinde,
+Resmi belgede sahtecilik suçuna konu teşkil eden ve iddianamede belirtilen çek aslının dosyaya getirtilerek, yapılan sahtecilikte aldatma kabiliyetlerinin bulunup bulunmadığının takdir ve tayininin hakime ait olduğu da dikkate alınarak, söz konusu çekin mahkeme heyeti tarafından incelenip özelliklerinin zapta geçirilmesi, bu şekilde sahtecilikte aldatma kabiliyeti bulunup bulunmadığı tespit edilmesi, aldatma kabiliyetinin varlığı halinde unsurları tam olan sahte çekin kullanılması eyleminin 5237 sayılı yasanın 204/1. maddesinde belirtilen resmi belgede sahtecilik suçunu oluşturacağı gözetilerek sonucuna göre sanığın hukuki durumunun tayin ve takdir edilmesi gerekirken yazılı şekilde hüküm kurulması,
+Kabule göre de;
+5237 sayılı TCK'nın 52/4 maddesine göre; ''kararda, para cezasının on iki eşit taksitle ödenmesine karar verildiği halde, taksit aralığının açık bir şekilde gösterilmemiş olması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle, 5320 sayılı Kanunu'nun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı Kanun'un 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış haklarının saklı tutulmasına, 18/05/2017 tarihinde oybirliğiyle karar verildi.
