@@ -1,0 +1,21 @@
+22. Hukuk Dairesi 2017/7831 E. , 2017/11447 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraflar vekillerince istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, müvekkilinin davalıya ait işyerinde 01.12.1997 tarihinde işçi olarak çalışmaya başladığını, işyerinde son olarak vardiya amiri, makine arızaları sorumlusu, ... arızaları sorumlusu, mekanik arızaları sorumlusu ve kalite kontrol sorumlusu görevlerini aynı anda yürüttüğünü, müvekkilinin 31.08.2013 tarihinde işveren yetkilisi tarafından haksız olarak işten çıkarıldığını, en son net aylık ücretinin 1.700,00 TL olduğunu, maaşının bir kısmının elden, bir kısmının ise banka kanalıyla ödendiğini belirterek kıdem ve ihbar tazminatı ile yıllık izin alacağının davalıdan tahsilini talep etmiştir.
+Davalı vekili, davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkemece, toplanan delillere ve bilirkişi raporuna dayanılarak davanın kısmen kabulüne karar verilmiştir.
+Karar taraflar vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının tüm, davacının aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasında işçiye ödenen aylık ücretin miktarı konusunda uyuşmazlık bulunmaktadır.
+4857 sayılı İş Kanunu'nda 32. maddenin ilk fıkrasında, genel anlamda ücret, bir kimseye bir iş karşılığında işveren veya üçüncü kişiler tarafından sağlanan ve para ile ödenen tutar olarak tanımlanmıştır.
+Ücret kural olarak dönemsel (periyodik) bir ödemedir. Kanunun kabul ettiği sınırlar içinde tarafların sözleşme ile tespit ettiği belirli ve sabit aralıklı zaman dilimlerine; dönemlere uyularak ödenmelidir. 4857 sayılı Kanun'un 32. maddesinde bu süre en çok bir ay olarak belirtilmiştir.
+İş sözleşmesinin tarafları, asgari ücretin altında kalmamak kaydıyla sözleşme özgürlüğü çerçevesinde ücretin miktarını serbestçe kararlaştırabilirler. İş sözleşmesinde ücretin miktarının açıkça belirtilmemiş olması taraflar arasında iş sözleşmesinin bulunmadığı anlamına gelmez. Böyle bir durumda dahi ücret, Borçlar Kanunu'nun 323. maddesinin 2. fıkrasına göre tespit olunmalıdır. İş sözleşmesinde ücretin kararlaştırılmadığı hallerde ücretin miktarı, işçinin kişisel özellikleri, işyerindeki ya da meslekteki kıdemi, meslek unvanı, yapılan işin niteliği, iş sözleşmesinin türü, işyerinin özellikleri, emsal işçiler o işyerinde ya da başka işyerlerinde ödenen ücretler, örf ve adetler göz önünde tutularak belirlenir.
+Çalışma yaşamında daha az vergi ya da sigorta primi ödenmesi amacıyla zaman zaman, iş sözleşmesi veya ücret bordrolarında gösterilen ücretlerin gerçeği yansıtmadığı görülmektedir. Bu durumda gerçek ücretin tespiti önem kazanır. İşçinin kıdemi, meslek unvanı, fiilen yaptığı iş, işyerinin özellikleri ve emsal işçilere ödenen ücretler gibi hususlar dikkate alındığında imzalı bordrolarda yer alan ücretin gerçeği yansıtmadığı şüphesi ortaya çıktığında, bu konuda tanık beyanları gözetilmeli ve işçinin meslekte geçirdiği süre, işyerinde çalıştığı tarihler, meslek unvanı ve fiilen yaptığı iş bildirilerek sendikalarla, ilgili işçi ve işveren kuruluşlarından emsal ücretin ne olabileceği araştırılmalı ve tüm deliller birlikte değerlendirilerek bir sonuca gidilmelidir.
+Somut olayda, davalı işyerinde vardiya amiri olarak çalışan davacı işçi, aylık net 1.700,00 TL ücret aldığını iddia etmiş; davalı işveren ise davacının ücretinin imzalı ücret bordrolarına göre belirlenmesi gerektiğini savunmuştur. Mahkemece hükme esas alınan bilirkişi raporunda davacının aylık ücreti imzalı ücret bordrolarına göre brüt 1.450,00 TL olarak kabul edilmiştir. Ancak davacının kıdemi, yapılan işin niteliği ve ortak tanık beyanı dikkate alındığında davacının aylık ücretinin net 1.700,00 TL olarak kabul edilerek alacakların hesaplanması gerekirken yazılı şekilde karar verilmesi isabetli görülmemiştir.
+SONUÇ:Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgililere iadesine, 18.05.2017 tarihinde oybirliğiyle karar verildi.
