@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2016/25923 E. , 2017/7694 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçiler tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Şikayetçinin ihalenin feshi istemi ile sulh hukuk mahkemesine başvurduğu, mahkemece şikayetin reddi ile şikayetçi aleyhine ihale bedelinin %10'u oranında para cezasına hükmedildiği anlaşılmaktadır.
+İİK'nun 134/8. maddesinde; "İhalenin feshini şikayet yolu ile talep eden ilgili, vaki yolsuzluk neticesinde kendi menfaatlerinin muhtel olduğunu ispata mecburdur" düzenlemesi yer almaktadır.
+Yerleşik Yargıtay uygulamasına göre, ihale bedelinin, en az muhammen bedel kadar olması halinde, ihalede zarar unsurunun gerçekleşmediğinin kabulü gerekir.
+Somut olayda, 622.1800,00 TL muhammen bedelli olup, tapuda ... İli, ... İlçesi, ... Mahallesi 747 ada 9 parsel olarak kayıtlı bulunan taşınmazın, 676.000,00 TL'ye ihale edildiği anlaşılmaktadır. Bu durumda zarar unsuru gerçekleşmediğinden şikayetçinin bu taşınmaz yönünden ihalenin feshini istemekte hukuki yararı yoktur.
+Ancak, İİK'nun 134. maddesinin ikinci fıkrasının son cümlesinde; işin esasına girilmeden ihalenin feshi talebinin reddi halinde, şikayetçi aleyhine para cezasına hükmedilemeyeceği öngörülmektedir. Buna rağmen mahkemece, şikayetçi aleyhine ihale bedelinin %10’u oranında para cezasına hükmolunması isabetsiz olup, mahkeme kararının bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Şikayetçilerin temyiz itirazlarının kısmen kabulü ile ... Sulh Hukuk Mahkemesi'nin 17.05.2016 tarih ve 2016/483 E.- 2016/602 K. sayılı kararının hüküm bölümünün (1) numaralı bendinin para cezasına ilişkin 2. cümlesinin karar metninden tamamen çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22.05.2017 gününde oybirliğiyle karar verildi.
