@@ -1,0 +1,22 @@
+18. Ceza Dairesi 2015/32357 E. , 2017/6250 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Görevi yaptırmamak için direnme, trafik güvenliğini tehlikeye sokma
+HÜKÜMLER : Mahkumiyet, beraat
+
+KARAR
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+A. Sanık hakkında görevi yaptırmamak için direnme suçundan kurulan hükmün temyizinde;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+Sanığa yükletilen görevi yaptırmamak için direnme eylemiyle ulaşılan çözümü haklı kılıcı zorunlu ögelerinin ve bu eylemin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu,
+Anlaşılmış ve ileri sürülen başkaca temyiz nedenleri yerinde görülmediği gibi hükmü etkileyecek oranda hukuka aykırılığa da rastlanmamıştır. Ancak,
+TCK'nın 53/1-b maddesinde yer alan hak yoksunluğunun uygulanmasına ilişkin hükmün, Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 esas, 2015/85 sayılı kararıyla iptal edilmesi nedeniyle uygulanma olanağının ortadan kalkmış olması,
+Kanuna aykırı, sanık ... ve O Yer Cumhuriyet Savcılarının temyiz iddiaları bu nedenle yerinde ise de, bu aykırılık yeniden duruşma yapılmasına gerek olmaksızın düzeltilebilir nitelikte olduğundan, temyiz edilen kararın açıklanan noktası tebliğnameye kısmen aykırı olarak, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 322. maddeleri uyarınca; hükümde TCK’nın 53. maddesinin uygulanmasına ilişkin kısımdan (b) ibaresinin çıkarılması suretiyle HÜKMÜN DÜZELTİLEREK ONANMASINA,
+
+B. Sanık hakkında trafik güvenliğini tehlikeye sokma suçundan kurulan hükmün temyizinde ise;
+Başkaca nedenler yerinde görülmemiştir, ancak;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre; TCK’nın 179/3. maddesinde düzenlenen; alkol ve uyuşturucu madde etkisiyle veya başka bir nedenle “emniyetli bir şekilde” araç kullanamayacak kişinin, bu halde araç kullanması suçu kasıtla işlenebilecek bir suçtur. Alkol ve uyuşturucu maddenin sırf kullanılmış olması bu suçun oluşması için yeterli olmamakla birlikte Adli Tıp Kurumu 5. İhtisas Kurulu raporlarında istikrarlı bir şekilde vurgulandığı üzere; alkollü bir şekilde trafikte seyreden bir sürücünün alkol konsantrasyonu hangi seviyede olursa olsun bireysel farklılıklar göstermekle birlikte trafik güvenliği açısından değişen derecelerde risk oluşturabileceği, ancak bu durumun tehlike arz edecek düzeyde olup olmadığı, dolayısıyla sürücünün tesiri altında bulunduğu alkol seviyesinde araç kullanması halinde, güvenli sürüş yeteneğini kaybedip etmediği, bireyin o andaki sürüş ehliyetini belirleyebilecek dikkat, algı, denge, refleks, psikomotor ve nöromotor koordinasyon gibi nörolojik, nistagmus, akomadasyon, görme gibi oftalmolojik ve genel durumunun tespitine yönelik detaylı dahili muayenesine yönelik tıbbi verilerin değerlendirilmesi ile mümkün olabileceği, ancak böyle bir tespit yapılmamış olsa bile bireysel farklılıkları da elimine edebilecek şekilde 1.00 promilden yüksek olarak saptanan alkol düzeyinin, güvenli sürüş yeteneğini kaybettireceğinin bilimsel olarak kabulü gerektiği anlaşılmakla;
+İncelenen dosyada 1,52 promil alkollü olarak araç kullandığı tespit edilen sanığın, güvenli sürüş yeteneğini kaybettiği, 2918 sayılı Karayolları Trafik Kanununun 48/6. maddesindeki "yapılan tespit sonucunda, 1.00 promilin üzerinde alkollü olduğu tespit edilen sürücüler hakkında ayrıca Türk Ceza Kanununun 179 uncu maddesinin üçüncü fıkrası hükümleri uygulanır" şeklindeki düzenleme de dikkate alınarak atılı suçun yasal unsurlarının oluştuğu gözetilmeksizin, sanığın mahkumiyeti yerine, yazılı şekilde beraatine karar verilmesi,
+Kanuna aykırı, sanık ... ve O Yer Cumhuriyet Savcılarının temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 22/05/2017 tarihinde oy birliğiyle karar verildi.
