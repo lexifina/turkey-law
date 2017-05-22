@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/15199 E. , 2017/4293 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... Turistik Tes. ... Otel A.Ş. adına Av. ... 2-...Doğalgaz Toptan Satış A.Ş. adına Av. ... 3-...lar Likit ...Ürünleri Nak.İnş.İth.İhr.Tic. ve San.Ltd.Şti. arasındaki dava hakkında ... Asliye (İş) Mahkmesinden verilen 12.05.2015 tarih 2012/211 E, 2015/615 K sayılı hükmün, temyizen incelenmesi davalılardan ... Turistik Tes.... Otel A.Ş. ile ...Doğalgaz Toptan Satış A.Ş. vekilleri tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü:
+Hükmün, davalı ... ... ... İletim Petrol Ürünleri Nak.İnş.İth.İhr.Tic. ve San.Ltd.Şti.'ye tebliğ edildiğine ilişkin tebliğ belgesinin dosyasında bulunmadığı anlaşılmakla, tebliğ edilmiş ise tebliğ belgesinin dosyasına konulmasından, tebliğ edilmemiş ise hükmün yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 22.05.2017 gününde oybirliğiyle karar verildi.
