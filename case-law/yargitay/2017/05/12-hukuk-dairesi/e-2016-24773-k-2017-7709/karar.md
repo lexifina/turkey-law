@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/24773 E. , 2017/7709 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 20.04.2016 tarih, 2016/6137-11812 sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlunun, 6183 sayılı Kanuna göre yapılan satışa ilişkin olarak sair fesih nedenleri yanında gayrimenkul satış ilanının gayrimenkulün bulunduğu mahaldeki gazetelerin birinde aralıklı olarak iki defa ilan edilmediğini ileri sürerek ihalenin feshini talep ettiği, mahkemenin şikayetin reddine karar verdiği görülmektedir.
+6183 sayılı Kanunun 93. maddesinde satış ilanının ihale tarihinden 15 gün önce başlamak koşuluyla ilan edileceği ayrıca ilanların yer, müddet ve şekillerine ait genel esasların Maliye Bakanlığınca tayin olunacağına işaret olunmuştur.
+Sosyal Güvenlik Kurumu Başkanlığı Sosyal Sigortalar Genel Müdürlüğünün 21.06.2011 tarih ve 2011/53 sayılı genelgesinin "ilanın şekli" başlıklı maddesinin 3. fıkrasında gayrimenkul satışının, satışı yapılacak ünite tarafından, açık artırma tarihinden en az 15 gün önce başlamak şartıyla o yerde çıkan günlük bir gazete ile aralıklarla iki defa ilan edileceği düzenlemesine yer verilmiştir.
+Somut olayda, satış ilanının ... genelinde yayın yapan bir gazetede bir defa yayınlatılması yönünde müzekkere yazıldığı ve ilanın buna göre yapıldığı anlaşılmaktadır.
+Bu durumda, mahkemece, yukarıda açıklanan nedenlerle şikayetin kabulü ile ihalenin feshine karar vermek yerine şikayetin reddine karar verilmesi isabetsiz olup, Dairemizce, mahkeme kararının belirtilen nedenlerle bozulması gerekirken, para cezası ile ilgili kısım hükümden çıkartılarak düzeltilmiş bu şekliyle onandığı anlaşılmakla karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ : Borçlunun karar düzeltme isteminin kabulü ile Dairemizin 20.04.2016 tarih ve 2016/6137 E. - 2016/11812 K. sayılı onama ilamının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 22/05/2017 gününde oybirliğiyle karar verildi.
