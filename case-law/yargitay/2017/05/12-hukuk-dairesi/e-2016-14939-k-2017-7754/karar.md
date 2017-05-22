@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/14939 E. , 2017/7754 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-İşin niteliği bakımından temyiz tetkikatının duruşmalı olarak yapılmasına, HUMK'nun 438. ve İİK'nun 366. maddeleri hükümleri müsait bulunmadığından bu yoldaki isteğin reddi oybirliğiyle kararlaştırıldıktan sonra işin esası incelendi:
+2-Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan icra takibinde borçlunun icra mahkemesine yaptığı başvuruda, senedin vade tarihlerinin birinde karalama suretiyle tahrifat yapıldığını ve çift vade nedeniyle senedin kambiyo niteliğinde olmadığını ileri sürerek takibin iptalini istediği, mahkemece talebin reddine karar verildiği görülmektedir.
+Senedin tanzim tarihinde yürürlükte bulunan 6762 sayılı TTK'nun 690. maddesinin göndermesi ile bonolar hakkında da uygulanması gereken aynı Kanunun 615. maddesine göre, çift vadeli olarak düzenlenen senetler, bono vasfında sayılamaz.
+Somut olayda, senedin metin kısmında ödeme tarihi “24 ARALIK 2012” olarak belirtilmiş, ödeme günü bölümünde ise “25.11.2012” yazılı iken üzeri karalanmıştır. Her ne kadar, senedin ödeme günü bölümündeki “25.11.2012” yazılı kısım karalanmış ise de, bu kısımda keşideciye ait paraf ya da imza bulunmadığından yapılan karalama geçersiz olup senet bu haliyle çift vade içermektedir.
+O halde, mahkemece, takibe konu senet yönünden, borçlu hakkındaki takibin, İİK'nun 170/a-2 maddesi uyarınca iptaline karar verilmesi gerekirken istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22/05/2017 gününde oybirliğiyle karar verildi.
