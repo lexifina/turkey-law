@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2017/1337 E. , 2017/5832 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 10.09.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne ve müsadereye dair; MALATYA 2. Asliye Ceza Mahkemesinin 01.11.2016 gün ve 2016/403 esas, 2016/517 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- Ele geçen silah sayısı gözetilerek sanık hakkında TCK.nun 3. ve 61/1. maddeleri uyarınca alt sınırdan uzaklaşılarak ceza tayin edilmesi gerektiği gözetilmemesi,
+2- Ceza Genel Kurulu'nun 09.02.2016 tarih ve 2014/71 esas, 2016/42 karar sayılı ilamı da gözetildiğinde bozmadan önce verilen 12.12.2006 tarihli kararda hükmedilen 10 ay hapis cezasının TCK.nun 51. maddesine göre ertelenmesine karar verildiği, bu kararın da sanık müdafinin temyizi üzerine bozulmuş olmasına göre, bozmadan sonra kurulan mahkumiyet hükmünde 10 ay hapis cezasının ertelenmesine karar verilmeyerek CMUK.nun 326/son maddesinde yer alan kazanılmış hak kuralının ihlal edilmesi,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 22.05.2017 gününde oybirliğiyle karar verildi.
