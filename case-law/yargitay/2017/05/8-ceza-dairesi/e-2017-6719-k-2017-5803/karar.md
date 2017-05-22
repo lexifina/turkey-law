@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/6719 E. , 2017/5803 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ... hakkında 09.03.2012 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine TCK.nun 245/1. madde ve fıkrası uyarınca hükümlülüğüne dair; ANTALYA 5. Asliye Ceza Mahkemesinin 21.11.2016 gün ve 2016/321 esas, 2016/1215 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanık hakkındaki cezanın teşdiden uygulanmasına karar verildiği halde, hapis cezasının alt sınırdan tayini aleyhe temyiz olmadığından bozma nedeni uygulanmamıştır.
+Bozmaya uyularak yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suçun sabit olmadığına yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 22.05.2017 gününde oybirliğiyle karar verildi.
