@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/16239 E. , 2017/3448 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı tarafından dosyaya ibraz edilen 29.....2014 tarihli Kadastro Müdürlüğü yazısında 674 parsel sayılı taşınmazın bir kısmının 692 ada ... parsele dahil edilerek bir kısmının ise 692 ada ... parsel olarak orman sınırları dışına çıkarıldığı belirtilmiştir. Diğer taraftan 674 parsele ait kütük sayfasında ise dava konusu 674 parsel sayılı taşınmazın ....332,57 metrekare kısmı .../B sahası içinde kaldığından kullanım kadastrosu yapılarak 692 ada ... ve ... parsel olarak tapu kütüğüne tescil edildiği belirtilmiştir. Bu hususlar da dikkate alınarak, 674 parsel sayılı taşınmazın tümüne ya da bir kısmına ilişkin olarak 3402 sayılı Yasa'ya 5831 sayılı Yasa'nın .... maddesi ile eklenen Ek-....madde kapsamında kullanım kadastro tutanağı düzenlenip düzenlenmediğinin Kadastro ve Tapu Müdürlüklerinden ayrı ayrı sorulması, düzenlenmiş ise tutanak ve eklerinin, güncelleme kadastrosu yapılmış ise güncelleme listesi ve askı ilan tutanak örneğinin ve kullanım kadastrosu (güncelleme) sonucu oluşan tapu kayıtlarının onaylı suretlerinin getirtilerek dosya içerisine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, ....05.2017 gününde oybirliğiyle karar verildi.
