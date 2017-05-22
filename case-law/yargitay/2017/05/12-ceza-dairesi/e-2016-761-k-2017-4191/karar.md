@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2016/761 E. , 2017/4191 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 2.091 TL maddi ve 4.000 TL manevi tazminatın
+davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Bozma ilamına uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin tazminat istemine ilişkin koşulların somut olayda gerçekleşmediğine, idarenin kusuru bulunmadığına, eksik araştırmaya ve sair nedenlere, davacı vekilinin tazminat miktarına ve sair nedenlere ilişkin temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 22.05.2017 tarihinde oybirliğiyle karar verildi.
