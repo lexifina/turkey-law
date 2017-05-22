@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/11489 E. , 2017/5782 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 08.07.2008 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 15/1. madde ve fıkrası uyarınca hükümlülüğüne dair; BURSA 20. Asliye Ceza Mahkemesinin 29.05.2014 gün ve 2014/569 esas, 2014/153 karar sayılı hükmün Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanığın, yoklukta verilen hükmü temyizle birlikte eski hale getirme hususunda karar verme yetkisinin CMK.nun 42/1. maddesine göre hükmü temyizen incelemekle görevli Yargıtay'a ait olduğu gözetilmeksizin, mahkemenin temyiz isteminin reddine dair 27.01.2017 tarihli ek kararının hukuki değerden yoksun olduğu kabul edilerek yapılan incelemede;
+Yokluğunda verilen ve 05.08.2014 tarihinde usulüne uygun olarak tebliğ edilen hükmü, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 310. maddesinde belirtilen bir haftalık yasal süreden sonra 26.01.2017 günü temyiz eden sanığın vaki eski hale getirme ve temyiz isteminin CMUK.nun 317. maddesi gereğince REDDİNE, 22.05.2017 gününde oybirliğiyle karar verildi.
