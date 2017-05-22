@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/29817 E. , 2017/7760 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi üçüncü tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Şikayetçi üçüncü kişi vekili, icra mahkemesine başvurusunda; ihalenin feshini, bu talebinin kabul edilmemesi halinde sıra cetvelinin iptalini talep etmiş, mahkemece, istemlerin reddine hükmedilmiştir.
+İİK'nun 140. maddesi; ‘'Satış tutarı, bütün alacaklıların alacağını tamamen ödemeye yetmezse icra dairesi alacaklıların bir sıra cetvelini yapar" hükmünü içermektedir. Dolayısıyla ihalenin feshi şikayeti hakkında verilecek karara göre, ortada sıra cetveli düzenlenmesine sebebiyet verecek satış tutarının olup olmayacağı belli olacaktır.
+HMK'nun 167. maddesi; “Mahkeme, yargılamanın iyi bir şekilde yürütülmesini sağlamak için, birlikte açılmış veya sonradan birleştirilmiş davaların ayrılmasına, davanın her aşamasında, talep üzerine veya kendiliğinden karar verebilir. Bu durumda mahkeme, ayrılmasına karar verilen davalara bakmaya devam eder" şeklinde düzenlenmiştir.
+Bu durumda, somut olayda, ihalenin feshi talebine ilişkin olarak verilecek kararın akıbetine göre, sıra cetveline yönelik şikayetin incelemesi yapılacağından, mahkemece, HMK'nun 167. maddesi gereğince sıra cetveline ilişkin şikayet hakkında ayırma kararı verilerek yargılamaya devam olunması gerekirken, her iki şikayetin birlikte görülerek karara bağlanması doğru görülmemiştir.
+SONUÇ : Şikayetçi üçüncü kişinin temyiz isteminin kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre şikayetçi üçüncü kişinin bu aşamada temyiz itirazlarının incelenmeisne yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22.05.2017 gününde oybirliğiyle karar verildi.
