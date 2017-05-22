@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/2160 E. , 2017/4148 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddine
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+1-Tazminat davasının hükmün kesinleşmesinden itibaren açılmasını öngören CMK'nın 142/1. maddesi, tazminat istemeye hak sahibi olan kimsenin soruşturma ve kovuşturmanın akıbetini ve kesin sonuca bağlanışını takip ederek dava hakkını gecikmeden kullanması öngörülerek düzenlenmiştir. Dava açma süresi en fazla kararın kesinleşmesinden itibaren 1 yıllık hak düşürücü süreye bağlanmıştır. Kararın kesinleşmesinden önce açılan davalar bakımından CMK'nın 142/3. maddesi gereğince davanın en önemli dayanağını teşkil eden beraat hükmünün veya kovuşturmaya yer olmadığına dair kararın kesinleşmediğinin anlaşılması durumunda mahkemece dilekçenin reddi kararı verilmektedir. İtirazı kabil bu karar sonrası davacı kararın kesinleşmesini bekleyip yeni bir dava açtığı takdirde derdest dava söz konusu olmayacağı gibi dosyamızda olduğu gibi dosyanın geçirdiği safahat sonrası kanunda öngörülen bütün süreler bakımından davacının dava hakkı da ortadan kalkmayacaktır. İncelenen dosya kapsamına göre, dava açıldığında ve hüküm kurulduğunda henüz dava açma süresi başlamamış ise de, yargılama sırasında, tazminat davasına konu dayanak kararın kesinleştiği, dolayısıyla hükmün kesinleşmesine ilişkin dava şartının yargılama aşamasında gerçekleştiği anlaşıldığından, “Davaların en az giderle ve mümkün olan süratle sonuçlandırılması”nı yargıya bir görev olarak yükleyen Anayasa'nın 141/son maddesi hükmü uyarınca yargılamaya devamla, bir karar verilmesi gerekirken, yazılı gerekçeyle davanın reddine karar verilmesi,
+2-Hükmün verildiği duruşmaya iştirak eden Cumhuriyet savcısının isim ve sicil bilgilerinin gerekçeli karar başlığında gösterilmemesi,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 22/05/2017 tarihinde oybirliğiyle karar verildi.
