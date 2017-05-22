@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2014/29488 E. , 2017/4036 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı Yasaya Muhalefet
+HÜKÜM : Sanıklar ..., ... ve ... haklarında beraat, sanık ... hakkında hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Sanık ..., ... ve ...'in beraatine yönelik katılan EPDK vekilinin temyizine ilişkin yapılan incelemede;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II-Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik sanık müdafiinin temyizine yönelik yapılan incelemede;
+1- Sanık hakkında tayin edilen cezaya ilişkin olarak, ''sanığın daha önce kasıtlı suçtan hakkında hagb kararı verildiği anlaşılmakla, ileride yeniden suç işlemekten çekineceği yönünden mahkemede olumlu kanaat oluşmadığından'' bahisle hakkında TCK.nun 51. maddesinin uygulanmamasına ve hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmiş ise de, sanığın sabıkasına esas olan elektrik hırsızlığı suçunun 05.07.2012 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6352 sayılı Kanunun 82. maddesi uyarınca yürürlükten kaldırılarak TCK.nun 163/3. maddesinde yeniden düzenlenmesi ve anılan Kanunun geçici 2. maddesinin 2. fıkrasında; elektrik enerjisi hakkında hırsızlık suçundan mahkumiyeti bulunan kişinin anılan Kanunun yürürlüğe girdiği tarihten itibaren 6 ... içinde zararı tamamen tazmin etmesi halinde verilen cezanın tüm sonuçlarıyla ortadan kaldırılacağı hükme bağlanmış olması karşısında, sabıka kaydındaki elektrik hırsızlığına ilişkin ilamla ilgili olarak uyarlama yargılaması yapılıp yapılmadığı ve sanık tarafından ödeme yapılıp yapılmadığı belirlendikten sonra sonucuna göre sanık hakkında TCK.nun 51. maddesinin uygulanıp uygulanmayacağının ve hükmün açıklanmasının geri bırakılmasının yasal koşullarının oluşup oluşmadığının mahkemesince değerlendirilmesinde zorunluluk bulunması,
+2-24.11.2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK.nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+3- Dosya kapsamından yargılama aşamasında tasfiyesine karar verildiği anlaşılan kaçak eşyanın , tasfiye edilmiş ise tasfiye bedelinin hazineye irat kaydına tasfiye edilmemiş ise müsaderesine hükmolunması gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, katılan EPDK vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 22.05.2017 gününde oybirliğiyle karar verildi.
