@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/13962 E. , 2017/3487 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında .... Mahallesi çalışma alanında bulunan 270 ada ..., ..., ... ve ... parsel sayılı sırasıyla 560.09, 482.01, 237.88 ve 299.59 metrekare yüzölçümündeki taşınmazlar, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın .../B maddesi uyarınca orman sınırları dışına çıkarıldığı ve sırasıyla ..., ..., ... ..., ..., ... ve ...'ün fiili kullanımında bulunduğu şerhi yazılarak bahçe vasfıyla Hazine adına tespit ve tescil edilmiş, daha sonra yapılan güncelleme çalışmaları sonucunda 270 ada ..., ... ve ... parsel sayılı taşınmazların zilyedi değişmemiş, 270 ada ... parsel sayılı taşınmazların ise ...'ın fiili kullanımında olduğu tespit edilmiştir. Davacılar ... ve ..., taşınmazların kendi fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın hak düşürücü süre nedeniyle reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacılardan alınmasına, ....05.2017 gününde oybirliği ile karar verildi.
