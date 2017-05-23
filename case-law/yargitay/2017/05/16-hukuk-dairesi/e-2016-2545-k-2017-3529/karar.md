@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/2545 E. , 2017/3529 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vs. vekili Avukat ... ile aleyhine temyiz istenilen ... vs. vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sırasında ... Köyü çalışma alanında bulunan 107 ada 1 parsel sayılı 2.673,99 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar ... ve ... adına tespit edilmiştir. Davacılar ... ve arkadaşları, ... ve arkadaşları ile ... ve arkadaşları miras yoluyla gelen hakka ve tapu kaydına dayanarak ayrı ayrı dava açmışlardır. Yargılama sırasında ..., aynı nedenlere dayanarak davaya katılmıştır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacılar vekilleri tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 1.350,00 TL vekalet ücretinin davacılardan alınarak duruşmada kendisini vekil ile temsil ettiren aleyhine temyiz olunan tarafa verilmesine, aşağıda yazılı bakiye temyiz karar harcının temyiz eden Sebahat ..., ... ve arkadaşlarından alınmasına, 31,40 TL temyiz karar harcının temyiz eden ... ve arkadaşlarından alınmasına, 23.05.2017 gününde oybirliği ile karar verildi.
