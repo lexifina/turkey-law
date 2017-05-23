@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/1919 E. , 2017/3994 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Gerekçeli karar başlığından yanlış yazılan suç tarihinin sanığın suça konu çeki ..... Ltd.Şti'ye ciro ederek verdiği tarih olan Şubat 2005 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Sanığa yüklenen suçtan katılan sıfatını alabilecek surette zarar görmüş olan müştekiye, bozma kararı sonrasında yapılan yargılamalarda duruşma davetiyesi tebliğ edilmeyerek davaya katılma hakkı tanınmadığı ancak müşteki vekilinin hükmü temyiz ederek katılma iradesi gösterdiği kabul edilip, CMK'nın 237/2. maddesi uyarınca müştekinin davaya katılan, vekilinin de katılan vekili olarak kabulüne karar verilerek yapılan incelemede gereği görüşüldü;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "resmi belgede sahtecilik" suçunun 01.06.2005 tarihinde yürürlüğe giren ve sanık lehine olan 5237 sayılı TCK'nın 204/1. maddesinde öngörülen cezasının üst sınırı itibariyle tabi olduğu aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının suçun işlendiği Şubat 2005 tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK’nın 66/1-e, 67/4 ve 5271 sayılı CMK’nın 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 23.05.2017 gününde oybirliğiyle karar verildi.
