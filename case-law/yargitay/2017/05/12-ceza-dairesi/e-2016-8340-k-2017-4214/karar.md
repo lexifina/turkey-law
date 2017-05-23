@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2016/8340 E. , 2017/4214 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/1, 62, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+TCK'nın 179/1. maddesinde "Kara, deniz, hava veya demiryolu ulaşımının güven içinde akışını sağlamak için konulmuş her türlü işareti değiştirerek, kullanılamaz hâle getirerek, konuldukları yerden kaldırarak, yanlış işaretler vererek, geçiş, varış, kalkış veya iniş yolları üzerine bir şey koyarak ya da teknik işletim sistemine müdahale ederek, başkalarının hayatı, sağlığı veya malvarlığı bakımından bir tehlikeye neden olan kişiye bir yıldan altı yıla kadar hapis cezası verilir. "açık hükmü gözetildiğinde, olay tarihinde ... Seyahat ismi ile bilinen Kooperatife üye olan sanığın D1 taşıma belgesinin iptali nedeniyle duyduğu tepki üzerine... plaka sayılı aracını geçici terminal yanı, marina yan kısmında bulunan alt geçit bağlantılı yol üzerine trafiği kapatacak şekilde park ettiği, aynı noktaya park eden ve trafiği kapatan diğer araçların çekilmesi maksadıyla getirilen kurtarıcının geçişine engel olduğu, yapılan uyarılara rağmen aracını kaldırmadığı, bu surette sanığın “geçiş, varış, kalkış veya iniş yolları üzerine bir şey koyarak” trafik güvenliğini kasten tehlikeye soktuğu anlaşılmakla, tebliğnamede suçun unsurlarının oluşmadığı şeklindeki bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin suçun sübutuna, lehe olan hükümlerin uygulanması gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 23/05/2017 tarihinde oybirliğiyle karar verildi.
