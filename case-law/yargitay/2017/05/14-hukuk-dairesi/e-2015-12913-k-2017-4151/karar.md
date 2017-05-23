@@ -1,0 +1,14 @@
+14. Hukuk Dairesi 2015/12913 E. , 2017/4151 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 26/12/2013 gününde verilen dilekçe ile ortaklığın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 10/04/2015 günlü hükmün Yargıtayca incelenmesi bir kısım davalılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+KARAR
+Dava, ortaklığın giderilmesi isteğine ilişkindir.
+Mahkemece, davanın kabulü ile satış suretiyle ortaklığın giderilmesine karar verilmiştir.
+Hükmü, bir kısım davalılar vekili temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Paydaşlığın (ortaklığın) giderilmesi davaları, paylı mülkiyet veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan, iki taraflı, tarafları için benzer sonuçlar doğuran davalardır.
+Mahkemece paydaşlığın satış suretiyle giderilmesine karar verilmesi halinde satışın nasıl yapılacağının ve satış bedelinin ne şekilde dağıtılacağının hüküm sonucunda gösterilmesi gerekir.
+Somut olaya gelince; satışın genel açık arttırma suretiyle yapılacağının, bilirkişi raporunun kararın eki sayılacağının ve kendisini vekille temsil ettiren bir kısım davalılar yararına hükmedilen vekalet ücretlerinin davacılardan ve diğer davalılardan tahsil edileceğinin gösterilmemiş olması doğru değil ise de bu hususlar kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK’nın 438/7 maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle bir kısım davalılar vekilinin sair temyiz itirazlarının reddine, 2. bent uyarınca hüküm fıkrasının birinci bendinde yer alan “tüm yükümlülükleri ile birlikte” sözcüklerinden sonra gelmek üzere “genel açık arttırma yolu ile” sözcüklerinin eklenmesine, hüküm fıkrasının ikinci bendinin sonundaki virgül çıkartılarak “ve bu bilirkişi ek raporunun kararın eki sayılmasına,” sözcüklerinin eklenmesine, hüküm fıkrasının altıncı bendinde yer alan “davacıların payı oranında” sözcüklerinin çıkartılarak “davacılardan” sözcüğünden sonra gelmek üzere “ve diğer davalılardan payları oranında” sözcüklerinin eklenmesine, hüküm fıkrasının yedinci bendinde yer alan “davacılardan payları oranında” sözcüklerinin çıkartılarak “davacılardan” sözcüğünden sonra gelmek üzere “ve diğer davalılardan payları oranında” sözcüklerinin eklenmesine, hükmün HUMK'nun 438/7. maddesi gereğince DEĞİŞTİRİLMİŞ ve DÜZELTİLMİŞ bu şekliyle ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 23.05.2017 tarihinde oybirliği ile karar verildi.
