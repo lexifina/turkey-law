@@ -1,0 +1,20 @@
+3. Hukuk Dairesi 2016/5723 E. , 2017/7771 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasındaki itirazın iptali davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün temyiz incelemesinin duruşmalı olarak yapılması davacı vekili tarafından istenilmekle, daha önceden belirlenen 23.05.2017 duruşma günü için tebligat üzerine davacı vekili Av.... geldi. Davalı adına gelen olmadı. Açık duruşmaya başlandı ve hazır bulunan vekilin sözlü açıklamaları dinlenildikten sonra işin incelenerek karara bağlanması için saat 14.00'e bırakılması uygun görüldüğünden, belli saatte dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+
+Davacı vekili; tarafların, davalının babasına ait olan taşınmaz üzerinde tavuk çiftliği ve müştemilatını inşa ettiklerini, işletmede eşit oranda paydaş olmalarına rağmen davalının 2009 yılı Haziran ayından itibaren müvekkilini işletmeye sokmadığını, müvekkilinin başvurusu üzerine işletmenin değerinin mahkemece tespit edildiğini, tespit sonrasında davalının yapmış olduğu 60.000 TL ödeme önerisinin müvekkili tarafından kabul edildiğini, ancak davalının bu bedeli ödemediği gibi başlatılan takibe de itiraz ettiğini ileri sürerek; takibe vaki itirazın iptali ile icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili; taraflar arasındaki adi ortaklığın davacının davranışları nedeniyle çekilmez hale geldiğini, bu nedenle müvekkili tarafından davacı aleyhine Kandıra Asliye Hukuk Mahkemesinde adi ortaklığın fesih ve tasfiyesi istemiyle 2011/258 Esas sayılı davanın açıldığını savunarak, davanın reddini istemiştir.
+Mahkemece, taraflarca açılan davalar birleştirilmiş, yargılama safahatında iş bu davanın ayrılmasına karar verilmiş ve yapılan yargılama sonucunda; taraflar arasında tavuk çiftliği işletmek üzere adi ortaklık kurulduğu, adi ortaklığın tasfiyesi istemiyle açılan davanın (2011/258 esas sayılı dosya üzerinden) devam etmesi nedeniyle davaya konu takibin devamında hukuki yarar bulunmadığı, ayrıca adi ortaklığın tasfiyesi dosyasında iş bu davanın davacısının tüm delillerini bildirmiş olduklarını ve yemin deliline başvurmayacaklarını beyan etmiş olması karşısında alacağın varlığının ispat edilemediği gerekçeleriyle, davanın reddine, Kandıra İcra Müdürlüğünün 2014/134 Esas sayılı dosyasındaki takibin iptaline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+.../...
+
+-2-
+
+1-Bilindiği üzere, bir davada usul yönünden red sebepleri var ise, davanın usulden reddine karar verilmekle yetinilmesi gerekir.
+Davanın usulden reddi, işin esasının incelenmesine engel teşkil eder. Davanın hem usulden, hem de esastan reddine karar verilmesi mümkün değildir.
+Temyize konu hükmün gerekçesinde; davanın, hukuki yarar yokluğu yanında, ispat edilemediği kanaati ile reddine karar verildiği belirtilmiştir. Diğer bir anlatımla, davanın hem usulden hem esastan reddine karar verildiği anlaşılmaktadır.
+Buna göre, mahkemece; davanın hem usulden, hem de esastan reddine karar verilmiş olması usul ve yasaya aykırıdır.
+Kabule göre de; hükümde, tarafların iddia ve savunmaları yerine, davalı tarafça açılan 2011/258 Esas sayılı davadaki iddia ve savunmalarının yazılmış olması doğru değildir.
+2-) Bozma nedenine göre, davacı tarafın diğer temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bendde açıklanan nedenlerle hükmün HUMK'nun 428. maddesi gereğince davacı yararına BOZULMASINA, ikinci bendde açıklanan nedenle davacı tarafın diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, 1.480 TL Yargıtay duruşması vekalet ücretinin davalıdan alınıp davacıya verilmesine, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun Geçici Madde 3 atfıyla 1086 sayılı HUMK'nun 440. maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içinde karar düzeltme yolu açık olmak üzere, 23.05.2017 gününde oybirliğiyle karar verildi.
