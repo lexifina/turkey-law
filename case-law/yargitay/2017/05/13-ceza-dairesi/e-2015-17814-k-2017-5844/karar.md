@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2015/17814 E. , 2017/5844 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hırsızlık suçuna konu aracın önem ve değeri, meydana gelen zararın ağırlığı dikkate alınarak 5237 sayılı TCK'nın 61. maddesi uyarınca temel ceza belirlenirken alt sınırdan uzaklaşılması gerekirken, yazılı şekilde alt sınırdan hüküm kurulması aleyhe temyiz olmadığından; sanıklardan ...'in tekerrüre esas alınan Bursa 10. Asliye Ceza Mahkemesi'nin 06.10.2010 tarih, 2009/1973 Esas ve 2010/1850 Karar sayılı ilamında hükümlülüğünün birden fazla suçtan verilen cezalardan oluşması karşısında, en ağır cezayı içeren hükümlülüğünün tekerrüre esas alınması gerektiği gözetilmemiş ise de, 5275 sayılı Kanunun 108/2. maddesinde yer alan, “tekerrür nedeniyle koşullu salıverme süresine eklenecek miktar, tekerrüre esas alınacak cezanın en ağırından fazla olamaz” hükmü uyarınca tekerrüre esas alınacak miktarın infaz aşamasında belirlenebilecek olması nedeniyle, belirtilen bu hususlar bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Anayasa Mahkemesi'nin 08.10.2015 günlü, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan kısmi iptal kararı uyarınca, 5237 sayılı TCK 53. madde 1. fıkra b bendinde düzenlenen “seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına” hükmünün iptal edilmesi nedeniyle uygulanamayacağının gözetilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanıklar ... ile ...'ın temyiz istemleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkralarının TCK'nın 53. maddesinin uygulanmasına ilişkin bölümünden “b” bendinin çıkarılması suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 23.05.2017 gününde oy birliğiyle karar verildi.
