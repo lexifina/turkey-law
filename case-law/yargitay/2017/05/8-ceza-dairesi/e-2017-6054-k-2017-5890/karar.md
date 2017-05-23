@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2017/6054 E. , 2017/5890 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık ve kasten yaralama suçlarından sanık ... hakkında 14.09.2011 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1., 5237 sayılı TCK.nun 86/2-3 maddeleri uyarınca hükümlülüğüne dair; KAĞIZMAN Asliye Ceza Mahkemesinin 28.01.2015 gün ve 2014/356 esas, 2015/23 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+1- Sanık hakkında ... ve ...'ya yönelik, yaralama suçlarından kurulan hükümlere yönelik temyiz incelemesinde;
+Sanık hakkında her iki yaralama suçundan tayin edilen adli para cezalarının nevi ve miktarına göre hüküm, 6217 sayılı Yasanın 26. maddesi ile eklenen, 5320 sayılı Yasasının geçici 2. maddesi uyarınca kesin nitelikte olup temyizi olanaklı olmadığından, sanığın bu iki suçtan kurulan hükümlere yönelik temyiz isteminin ayrı ayrı REDDİNE,
+2- Sanık hakkında, 6136 sayılı Yasaya aykırılık suçundan kurulan hükme yönelik temyiz incelemesinde;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suç kastının olmadığına yönelik ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 23.05.2017 gününde oybirliğiyle karar verildi.
