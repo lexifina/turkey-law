@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/2317 E. , 2017/4412 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... adına Av. ... 2-... adına Av. ... 3-... Konut Yapı Koop. 4-... 5-... 6-... 7-... adlarına Av. ... aralarındaki dava hakkında ... İş Mahkemesinden verilen 10.01.2017 günlü ve 2015/89-201720 sayılı hükmün, temyizen incelenmesi davalı ... avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Kararı temyiz eden davalılar ... Konut Yapı Koop., ..., ..., ... ile ... vekilleri tarafından temyiz taleplerinden vazgeçtiklerini bildirmeleri karşısında, anılan davalılar vekillerinin temyiz taleplerinden feragatları nedeniyle temyiz taleplerinin reddine ilişkin 24.03.2017 tarihli ek kararın tebliğ edilerek temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde, temyiz süreleride gözetilerek, doğrudan iade edilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 23.05.2017 gününde oybirliğiyle karar verildi.
