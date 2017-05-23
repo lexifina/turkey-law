@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/15944 E. , 2017/7914 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından genel haciz yolu ile başlatılan ilamsız icra takibinde; borçlunun icra mahkemesine başvurusunda, örnek 7 ödeme emrinin usulüne uygun olarak tebliğ edilmediğini ileri sürerek, tebliğ tarihinin öğrenme tarihi olan 15.03.2016 olarak düzeltilmesini talep ettiği, mahkemece ödeme emri tebliğ tarihinin 15.03.2016 olarak düzeltilmesine karar verildiği anlaşılmaktadır.
+Usulsüz tebliğe ilişkin şikayetin, İİK'nun 16/1. maddesi uyarınca, borçlunun, tebligatın usulsüzlüğünden haberdar olduğu tarihten itibaren 7 günlük süre içerisinde icra mahkemesine bildirilmesi gerekir (HGK. 05.06.1991 tarih ve 1991/12-258 E., 1991/344 K.).
+Somut olayda; takip dosyasının incelenmesinde, ödeme emrinin şikayetçi borçluya 10/12/2015 tarihinde tebliğ edildiği, şikayetçi borçlunun icra mahkemesine sunduğu dilekçesinde, takipten 15.03.2016 tarihinde haberdar olduğunu bildirdiği, şikayetin ise, bu tarihten itibaren İİK'nun 16/1. maddesinde öngörülen yasal (7) günlük süre geçirildikten sonra 23/03/2016 tarihinde yapıldığı görülmektedir.
+O halde, mahkemece, usulsüz tebligat şikayetinin süre aşımı nedeniyle reddine karar verilmesi gerekirken, işin esasının incelenerek yazılı gerekçe ile istemin kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz isteminin kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca re'sen (BOZULMASINA), bozma nedenine göre alacaklının temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 23.05.2017 gününde oybirliğiyle karar verildi.
