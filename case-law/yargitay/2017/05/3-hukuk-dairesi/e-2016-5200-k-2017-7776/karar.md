@@ -1,0 +1,19 @@
+3. Hukuk Dairesi 2016/5200 E. , 2017/7776 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasındaki vasiyetnamenin tenfizi davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün temyiz incelemesinin duruşmalı olarak yapılması davalılardan ... vekili tarafından istenilmekle, duruşma için tayin olunan 09.05.2017 günü gelen davalı asil ... ve vekili Av. ... ile davacı asil ... ve vekili Av....n sözlü açıklamaları dinlendikten sonra işin daha derinlemesine incelenmesi ve bu konuda bir araştırma yapılması gerektiği heyetçe zorunlu görüldüğünden, Yargıtay Kanununun 24/1 ve Yargıtay İç Yönetmeliğinin 21/3 maddeleri uyarınca, görüşmenin 23.05.2017 günü saat 14.00’e bırakılması uygun görüldü.
+Belirli gün ve saatte dosyadaki bütün kâğıtlar okunarak, Tetkik Hâkiminin açıklamaları dinlenip, gereği düşünüldü
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili.....tanzim edilen 20.10.2011 tarih ve 5502 yevmiye nolu vasiyetnamesi ile müvekkili lehine tasarrufta bulunduğunu ileri sürerek; vasiyetnamenin tenfizine karar verilmesini talep etmiştir.
+Davalı ... vekili; mirasbırakanın ölmeden önce yapmış olduğu muvazaalı işlemler sebebi ile tapu iptali ve tescil, şirket hissesi iptali, olmadığı takdirde tenkis istemiyle ...1. Asliye Hukuk Mahkemesinde açmış oldukları 2014/40 Esas sayılı davanın bekletici mesele yapılması gerektiğini, esas yönünden ise vasiyetnamenin; tanzim tarihinde mirasbırakanın ehliyetsiz olması, davacı tarafından mirasbırakanın yanıltılması, aldatılması, korkutulması ve zorlanması nedeniyle yapılmış bulunması ve müvekkilinin saklı paylarına tecavüz etmesi nedeniyle geçersiz olduğunu savunarak, davanın reddini istemiştir.
+Diğer davalılar, davaya cevap vermemiştir.
+Mahkemece; mirasbırakana ait vasiyetnamenin usulünce açıldığı ve mirasçılar tarafından süresinde vasiyetnamenin iptali veya tenkisi istemiyle dava açılmadığı gerekçesiyle, davanın kabulüne karar verilmiş; hüküm, davalılardan ... vekili tarafından temyiz edilmiştir.
+1- Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre; davalı tarafın sair temyiz itirazlarının reddi gerekir.
+2- Dava, mirasbırakan Halil İsmail ...'e ait ait belirli mal vasiyetinin yerine getirilmesi istemine ilişkindir(TMK. md. 600).
+TMK' nun 559/2. maddesi gereğince; iptal davası açma hakkı olan mirasçı, vasiyetnamenin hükümsüz olduğu iddiasını, def'i yoluyla her zaman ileri sürebilir.
+Aynı kanunun 571/3. maddesi hükmü uyarınca; saklı pay sahibi mirasçı tenkis iddiasını, def'i yoluyla her zaman ileri sürebilir.
+Somut olayda; mirasbırakanın kızı olan davalılardan ..., mirasbırakanın vasiyetnamenin tanzim edildiği tarihte fiil ehliyetinin yerinde olmadığını, ayrıca vasiyetname ile saklı payına tecavüz edildiğini bildirerek; hükümsüzlük ve tenkis iddialarını, def'i yoluyla ileri sürmüştür.
+Bu durumda, mahkemece; davalı tarafından def'i yoluyla ileri sürülen hükümsüzlük iddiasının, bu iddia kabul görmediği takdirde ise tenkis iddiasının usulünce incelenmesi ve ulaşılacak sonuca göre uyuşmazlığın esası hakkında hüküm tesis edilmesi gerekirken, yanılgılı değerlendirme ve eksik inceleme ile yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup, bozmayı gerektirmiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalı tarafın sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle hükmün HUMK'nun 428. maddesi gereğince davalı yararına BOZULMASINA, 1.480 TL Yargıtay duruşması vekalet ücretinin davacıdan alınıp davalıya verilmesine, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun Geçici Madde 3 atfıyla 1086 sayılı HUMK'nun 440. maddesi gereğince karar düzeltme yolu açık olmak üzere, 23.05.2017 gününde oybirliğiyle karar verildi.
