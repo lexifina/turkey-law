@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/1977 E. , 2017/2970 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Asliye Hukuk Mahkemesi’nce verilen 08/09/2015 tarih ve2013/366-2015/848 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalıya hizmet verdiğini ve davalının almış olduğu hizmet bedelleri nedeniyle müvekkiline borçlu olduğunu, borcun ödenmemesi üzerine aleyhine takip başlatıldığını ancak, davalının haksız itirazı ile takibi durdurduğunu ileri sürerek, itirazın iptali ile takibin devamını ve davacı aleyhine %20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin davacıya herhangi bir borcunun bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkemece iddia, savunma, toplanılan deliller, bilirkişi raporu ve tüm dosya kapsamına göre, taraflar arasında 19/01/2008 tarihli, 36.389,71 TL borcun olduğuna ilişkin mutabakat metni tanzim edildiği, bu tarihten sonrası için yapılan inceleme neticesinde de davacının değil, davalının 9.979,93 TL alacaklı gözüktüğü, davalı tarafından davacıya verilen 22/10/2008 tarihli, 30.600 ABD doları çekin karşılığının 49.985,10 TL olup, davalının 40.005,17 TL borca karşılık bu çekin de verilmiş olmasından kaynaklı 9.979,93 TL alacaklı konuma geçtiği, bu çekin başka borçlara ilişkin alındığı yönünde dinlenilen davacı tanık beyanlarına itibar edilmediği gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 3,70 TL temyiz ilam harcının temyiz edenden alınmasına, 23/05/2017 tarihinde oybirliğiyle karar verildi.
