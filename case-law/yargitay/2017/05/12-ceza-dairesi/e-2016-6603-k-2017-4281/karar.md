@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/6603 E. , 2017/4281 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : 5271 sayılı CMK'nın 231/11 maddesi uyarınca hükmün açıklanması ile TCK'nın 179/3-2, 62/1, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 179/3-2, 62/1, 50/1-a, 52/2-4 maddeleri gereğince 500-tl adli para cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair Balıkesir 2. Sulh Ceza Mahkemesinin 12.11.2013 tarih, 2013/695 esas, 2013/1060 karar sayılı ve 17.12.2013 tarihinde kesinleşen kararını müteakip denetim süresi içerisinde sanığın kasıtlı bir suç işlemesi nedeniyle hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin Balıkesir 5. Asliye Ceza Mahkemesi'nin 08/10/2015 tarih, 2015/526 – 2015/689 karar sayılı kararını kapsayan dosya incelendi.
+Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. madde ve fıkralarında yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın 234 promil alkollü olarak araç kullandığı gözetilerek, alt sınır aşılarak hak ve nasafete uygun bir ceza yerine alt sınırdan ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, atılı suçun unsurlarının oluşmadığına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 24.05.2017 tarihinde oybirliğiyle karar verildi.
