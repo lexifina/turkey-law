@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2014/14381 E. , 2017/1409 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma, 6136 sayılı Yasaya muhalefet
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+5237 sayılı TCY.nın 150. maddesinin 2. fıkrasındaki “malın değerinin azlığı” kavramının, 765 sayılı TCK.nun 522. maddesindeki “hafif” ve “pek hafif” ölçütleriyle, her iki maddenin de cezadan indirim olanağı sağlaması dışında benzerliği bulunmadığı, “değer azlığının” 5237 sayılı Yasaya özgü ayrı ve yeni bir kavram olduğu, bunun, daha çoğunu alabilme olanağı varken, yalnızca gereksinmesi kadar değer olarak da az olan şeyi alma durumunda, olayın özelliği ve sanığın özgülenen kastı da değerlendirilip, yasal ve yeterli gerekçeleri de açıklanarak uygulanabileceği gözetilmeden, sanıklar hakkında aynı Yasanın 150/2. maddesi uyarınca indirim yapılması, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre sanık ... savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün istem gibi ONANMASINA, 24.05.2017 tarihinde oybirliğiyle karar verildi.
