@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2015/9948 E. , 2017/3217 K.
+
+"İçtihat Metni"
+Davacı ... vekili aleyhine 20/12/2006 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 28/01/2014 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince; Dava, itirazın iptali istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Davacı vekili, dava dışı emekli vefat etmesine rağmen maaş ödemelerine ilişkin, davalı ile aralarında yapılan sözleşmeye aykırı olarak, kartla maaş çeken hak sahiplerine yönelik gerekli kontrolleri yapmayarak yersiz maaş çekilmesine neden olduğu, oluşan kurum zararının tahsili için icra takibi başlattıklarını, davalının haksız olarak itiraz ettiğini belirterek, itirazın iptali ile icra inkar tazminatına hükmedilmesini talep etmiştir.
+Davalı, davanın reddine karar verilmesi gerektiğini savunmuştur.
+İİK'nın 67/2. maddesi gereğince itirazın iptali davalarında borçlunun icra inkâr tazminatı ile sorumlu tutulabilmesi için itirazında haksız ve alacağın likit olması zorunludur. Somut olayda, dava konusu alacağın haksız fiil sonucu meydana geldiği ve yargılamayı gerektirmesi nedeni ile alacağın likit olduğundan söz edilemez. Şu halde, mahkemece koşulları oluşmayan icra inkâr tazminatı isteminin reddi yerine kabulü doğru değildir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) sayılı bentte gösterilen nedenle BOZULMASINA, diğer temyiz itirazlarının (1) nolu bentte açıklanan nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 24/05/2017 gününde oybirliğiyle karar verildi.
