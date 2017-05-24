@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2016/5919 E. , 2017/4265 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Verileri hukuka aykırı olarak verme veya ele geçirme
+Hükümler : Sanıklar hakkında TCK'nın 136/1, 43. maddeleri gereğince mahkumiyet
+
+Verileri hukuka aykırı olarak verme veya ele geçirme suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanıklar ... ve ... müdafiileri ile sanıklar ... ve ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Hükmü sanık ... müdafii olarak temyiz eden Avukat ...'in, sanığın hazır bulunduğu herhangi bir duruşmaya müdafii sıfatıyla sanık ile birlikte katılmadığı ve sanık adına düzenlenmiş vekaletnamesi veya yetki belgesi dosyada bulunmadığı gibi, sanığın 07.10.2011 ve 09.05.2012 tarihli sorgu ve savunmalarından önce müdafii istemediğini beyan etmesi karşısında, adı geçen avukatın sanık ... adına temyiz tarihini de kapsayan vekaletnamesinin veya yetki belgesinin olup olmadığı araştırılarak, tespiti halinde dosya içerisine konulması, tespit edilememesi halinde sanığa hükmü temyiz etmesi için Avukat ...'e sözlü muvafakat verip vermediğinin ve yapılan temyize rızasının olup olmadığının sorularak muvafakat etmesi halinde temyiz talebiyle ilgili inceleme yapılmak üzere dosyanın geri gönderilmesi, sanığın temyize muvafakat etmemesi halinde ise yokluğunda verilen 05.11.2013 tarihli kararın başvurulabilecek kanun yolu, süresi, mercii ve şekli de belirtilmek suretiyle yöntemine uygun olarak sanığa tebliği sağlanarak tebellüğ belgesi ile sanık tarafından sunulması halinde temyiz dilekçesinin dosyaya eklenmesi ve sanığın temyiz istemi ile ilgili ek tebliğname düzenlenmesinden sonra gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.05.2017 tarihinde oybirliğiyle karar verildi.
