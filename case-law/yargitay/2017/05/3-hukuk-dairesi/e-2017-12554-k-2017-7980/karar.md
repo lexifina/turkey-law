@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2017/12554 E. , 2017/7980 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Uyuşmazlık; Bağ-Kur sigortalısının vefat etmesinden sonra davalılar tarafından yersiz çekilen aylıkların tahsili için yapılan icra takibine vaki itirazın iptali talebine ilişkin olup, 10.HD'nin bozma ilamı doğrultusunda hüküm tesis edilmiştir. Ayrıca özel yasadan (Bağ-Kur Kanunu) kaynaklanmaktadır.
+Davanın bu niteliğine göre inceleme görevi Yargıtay 10. Hukuk Dairesinindir.
+Ne var ki dosya, Yargıtay 11. Hukuk Dairesince incelenerek görevsizlik kararı ile Dairemize gönderilmiş olup, 23.07.2016 tarihinde yürürlüğe giren 6723 sayılı Yasanın 21.maddesi ile değiştirilen 2797 sayılı Yargıtay Kanununun 60/3 maddesi uyarınca temyiz incelemesini yapacak daire belirtilmek üzere dosyanın Hukuk İşbölümü İnceleme Kuruluna gönderilmesine, 24.05.2017 gününde oybirliğiyle karar verildi.
