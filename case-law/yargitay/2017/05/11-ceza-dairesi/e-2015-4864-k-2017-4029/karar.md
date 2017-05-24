@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2015/4864 E. , 2017/4029 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, Nitelikli dolandırıcılık, Görevi kötüye kullanmak
+HÜKÜM : Sanık ... hakkında mahkumiyet, sanıklar Mehmet Emin hakkında mahkumiyet, beraat ve sanık ... hakkında beraat
+
+2797 sayılı Yargıtay Yasası'nın 6545 sayılı Yasa ile değişik 14. maddesindeki “Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır. Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” hükmü yer almaktadır.
+14.08.2008 günlü iddianamede;Tapu Sicil Müdürlüğü çalışanı sanık ...'nun hazırladığı sahte imzalı tapu senedi ile ,...ın arkadaşı olan diğer sanık ...'in iştiraken hareket ederek katılanın kamu idaresinin aracı kılınmak sureti ile dolandırıldığı anlatımına yer verilmiş ,mahkemece de sanık ... 'ın TCK 158/1-d kapsamında kalan nitelikli dolandırıcılık ve TCK 204/1 kapsamında kalan sahtecilik suçu sabit görülerek mahkumiyetine hükmedilmiştir. Nitelikli dolandırıcılık suçunun cezasının “iki yıldan yedi yıla kadar hapis cezası ve beşbin güne kadar adli para cezası ” iken, sahtecilik suçunun cezası “2 yıldan 5 yıla kadar hapis cezası” ndan ibaret olduğu gözetildiğinde, mahkeme kararındaki nitelendirme , temyizin kapsamına ve Yargıtay Kanunu'nun 14. maddesine göre temyiz inceleme görevinin Yargıtay 15. Ceza Dairesi'ne ait olduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmesine, 24.05.2017 tarihinde oybirliği ile karar verildi.
