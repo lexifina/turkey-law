@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2014/37014 E. , 2017/6050 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanık hakkında işyeri dokunulmazlığını bozma suçundan kurulan hükme yönelik temyiz incelemesinde;
+5237 sayılı TCK’nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi’nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan Malatya 4. Asliye Ceza Mahkemesinin 2012/471 Esas ve 2012/368 Karar sayılı ilamında birden fazla suçtan verilmiş cezalar olduğu gözetilerek, bu cezalardan en ağırının tekerrüre esas alınması gerektiği gözetilmeden, ilamın tamamının tekerrüre esas alınması suretiyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları, bu itibarla yerinde görüldüğünden hükmün 1412 sayılı CMUK'nın 321. maddesi gereğince istem gibi BOZULMASINA; ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan; sanık hakkında Malatya 4. Asliye Ceza Mahkemesinin 2012/471 Esas ve 2012/368 Karar sayılı ilamındaki hırsızlık suçundan verilen cezanın tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejiminin ve infazdan sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA,
+2- Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz incelemesinde;
+5237 sayılı TCK’nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi’nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Mağdurun ifadesinde, işyerinden çalınan bir kısım eşyalarının polis tarafından iade edildiğini, geri kalan zararının da olaydan sonra aileler tarafından giderildiğini söylemesine karşın zararın ne zaman giderildiğinin kesin olarak anlaşılamaması karşısında, öncelikle zararın ne zaman giderildiği tespit edilerek kovuşturma başlamadan önce zarar giderilmiş ise 5237 sayılı TCK'nın 168/1. maddesinin uygulanması, aksi halde aynı Kanun'un 168/2. maddesinin uygulanması gerektiği gözetilmeden, zararın kovuşturma aşamasında giderildiğine ilişkin delillerin nelerden ibaret olduğu karar yerinde gösterilip tartışılmadan yazılı şekilde hüküm kurulması,
+2-Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan Malatya 4. Asliye Ceza Mahkemesinin 2012/471 Esas ve 2012/368 Karar sayılı ilamında birden fazla suçtan verilmiş cezalar olduğu gözetilerek, bu cezalardan en ağırının tekerrüre esas alınması gerektiği gözetilmeden, ilamın tamamının tekerrüre esas alınması suretiyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, 24/05/2017 gününde oybirliğiyle karar verildi.
