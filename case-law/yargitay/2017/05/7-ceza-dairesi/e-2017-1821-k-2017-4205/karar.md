@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2017/1821 E. , 2017/4205 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 ve 5607 sayılı Kanuna Muhalefet
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Katılan Tütün ve Alkol Piyasası Düzenleme Kurumu vekilinin temyizine göre yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliğine göre, suçtan doğrudan zarar görmeyen Tütün ve Alkol Piyasası Düzenleme Kurumu'nun davaya katılan olarak kabulü hükmü temyize hak kazandırmayacağından, katılan Tütün ve Alkol Piyasası Düzenleme Kurumu vekilinin temyiz isteğinin 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE,
+II-Sanık ... müdafiinin temyiz istemine ilişkin incelemede;
+Sanık müdafiinin, kendisine 26/12/2014 tarihinde usulüne uygun olarak tebliğ edilen hükmü CMUK'nun 310/1. maddesinde öngörülen 1 haftalık yasal süresinden sonra 05/01/2014 tarihinde temyiz ettiği anlaşılmakla, sanık müdafiinin talebinin 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 317. maddesi uyarınca REDDİNE,
+III- Katılan ... İdaresinin sanık ... ve sanık ... hakkında verilen beraat hükmüne yönelik temyiz istemine ilişkin incelemede
+Olay tutanağına göre sanık ...'nun sahibi olduğu...Kargo Nakliyat isimli firma adına çalışan... plakalı araçta gümrük kaçağı malzeme taşınacağı bilgisi üzerine mahkemeden alınan arama ve el koyma kararına istinaden sanık ...'un sürücülüğünü yaptığı araçta yapılan usulüne uygun aramada faturası ve sevk irsaliyesi bulunmayan üzerinde "Plastic Toys" yazan koliler içinde gümrük kaçağı 400.000 adet makaron ele geçirilmesi şeklinde gerçekleşen olayda; sanık ...'nun aşamalardaki savunmasında dava konusu malların ... isimli şahsa ait olduğunu beyan etmesi, ...'ın da tanık olarak alınan beyanında makaronları kendisine... isimli şahsın gönderdiğini ifade etmesi üzerine hükümle birlikte ... ve ... isimli şahıs hakkında suç duyurusunda bulunulmasına karar verildiği anlaşılmakla; kararın kesinleşmesi beklenmeksizin adı geçenler hakkında suç duyurusunda bulunularak kamu davası açılır ise dosyaların birleştirilmesi, dava açılmamasına karar verilir ise soruşturma evrakının getirtilip incelenmesi, ilgili belge örneklerinin onaylı suretlerinin dosya içerisine alınarak tüm deliller birlikte değerlendirilmek suretiyle sanıkların hukuki durumunun tayin ve takdiri yerine yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 24.05.2017 tarihinde oybirliğiyle karar verildi.
