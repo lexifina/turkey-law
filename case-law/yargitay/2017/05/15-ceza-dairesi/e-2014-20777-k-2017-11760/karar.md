@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2014/20777 E. , 2017/11760 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : TCK' nın 158/1-f-son, 62/1, 52/2-4, 53/1 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık müdafiii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ile katılanın ortak iş yeri açmak üzere anlaşmaya vardıkları, sanık tarafından 30/03/2007 keşide tarihli ve 11.500 TL bedelli çekin katılana verildiği, ancak bankaya ibrazında sahteliğinin ortaya çıktığının iddia edildiği olayda; katılanın aşamalarda alınan beyanında sanığın çeki ortaklık karşılığı verdiğini belirttiği, ancak sanığın ortak olamadığı, ayrıca katılanın 29/02/2012 tarihli talimatla alınan ifadesinde; sanığa çekin karşılığını yavaş yavaş ödeyeceğini beyan etmesine rağmen aynı ifadesinde sanığa çekin karşılığı olarak 9.500 TL para verdiğini belirtmesi karşısında; sanığın çek karşılığında bir menfaat elde edip etmediği hususunun aydınlatılması bakımından katılanın dinlenmesi ile beyanları arasındaki çelişkinin giderilmesi ayrıca sanığın imza ve yazı örnekleri aldırılarak bilirkişi marifetiyle çek üzerinde yer alan yazı ile çek arkasındaki ciro ve imzaların sanığa ait olup olmadığının belirlenmesi, yine başka kişilere ait olduğu tespit edildiğinde kişilerin dinlenerek tespitinin yapılması neticesinde delillerin birlikte değerlendirilerek sanığın hukuki durumunun tayin ve tespiti gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu nedenle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 24/05/2017 tarihinde oy birliğiyle karar verildi.
