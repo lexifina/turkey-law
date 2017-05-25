@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2015/12978 E. , 2017/11801 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : 765 sayılı TCK'nın 342/1, 80, 5237 sayılı TCK'nın 157/1, 43, 62, 52, 53 maddeleri gereğince mahkumiyet
+
+Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Ceza Daireleri Başkanlar Kurulunun 29.12.2011 gün ve 2011/Bşk-42-42 Esas-Karar sayılı kararında belirlendiği gibi; 2797 Sayılı Yargıtay Yasasının görevlerini düzenleyen 14. maddesinin 3.fıkrasının (a) bendinde; “Daireler arasında işbölümünün belirlenmesinde dava açılan belgedeki nitelendirme esas alınır. Açıklama ile sevk maddelerinin uyumsuz olduğu durumlarda, açıklamaya itibar edilir,” (b) bendinde de; “Çeşitli suçlara ait davalarda , suçların en ağırını incelemeye yetkili olan daire görevlidir” hükmü yer almaktadır.
+Çeşitli suçlara ilişkin açılan davalardan en ağırı saptanırken, hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır kabul edilmeli, üst sınırların eşit olması halinde bu kez alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu sonucuna varılmalıdır. Hapis cezası ile birlikte öngörülen adli para cezaları ise, her iki suça ilişkin hapis cezalarının alt ve üst sınırlarının eşit olması halinde dikkate alınmalıdır,
+İncelenen dosya içeriğine göre; resmi belgede sahtecilik suçu bakımından suç tarihinin 01.06.2005 tarihinden önce olduğu anlaşıldığından;
+Temyiz incelemesine konu suçlardan iddianamede anlatılan ve sevk maddeleri gösterilen resmi belgede sahtecilik suçunun cezası, suç tarihi olan Mayıs 2005 tarihi itibarıyla yürürlükte bulunan 765 sayılı TCK'nın 342/1. maddesinde iki yıldan sekiz yıla kadar hapis; dolandırıcılık suçunun cezası ise 5237 sayılı TCK'nın 158/1-d maddesi uyarınca iki yıldan yedi yıla kadar hapis cezasından ibaret olduğu gözetildiğinde;
+İddianamedeki sevk maddeleri ve nitelendirme ile suç tarihine göre, Yargıtay Kanununun Değişik 14. maddesi gereğince temyiz incelemesi Yüksek (11.) Ceza Dairesinin görevi dahilinde olduğundan fakat dosyanın Yüksek 11. Ceza Dairesi tarafından 02.07.2015 tarih 2013/8655 Esas ve 2015/27820 Karar sayılı ilamı ile dairemize gönderildiğinden Dairemizin GÖREVSİZLİĞİNE, görev konusundaki uyuşmazlığın çözümü için dosyanın Yargıtay Ceza Daireleri Başkanlar Kuruluna GÖNDERİLMESİNE, 25/05/2017 tarihinde oybirliğiyle karar verildi.
