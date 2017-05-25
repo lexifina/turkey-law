@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/557 E. , 2017/4361 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK’nın 89/1-2-b-d-e, 62/1, 52/2-4. maddeleri gereğince mahkûmiyet
+
+Taksirle yaralama suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanık müdafii ve katılan vekilinin sair temyiz itirazlarının reddine, ancak;
+CMK’nın 231. maddesindeki “hükmün açıklanmasının geri bırakılması” düzenlemesi için öngörülen koşulların, dosyaya yansıyan bilgi ve kanıtlarla birlikte, denetime olanak verecek şekilde, somut gerekçeler gösterilmek suretiyle değerlendirildikten sonra, sanık hakkında “hükmün açıklanmasının geri bırakılması”na ilişkin düzenlemenin uygulanıp uygulanmayacağına karar verilmesi gerektiği halde; sanık müdafinin 09/06/2015 tarihli duruşmada katılanın uğramış olduğu zararları karşılamak istediklerini beyan etmesi karşısında; mahkemece katılan tarafın zararı olup olmadığı yönünde bir araştırma yapılmadığı ve somut zarar miktarı da belirlenmediği anlaşılmakla; olay nedeniyle mağdurda meydana gelen zararın mahkemece basit bir araştırma yapılarak tespit edilip, sanığa zararları giderme imkanı da tanındıktan sonra, sonuca göre sanık hakkında CMK'nın 231. maddesinde düzenlenen "hükmün açıklanmasının geri bırakılması" hükmünün uygulanıp uygulanmayacağı yönünde bir karar verilmesi gerektiği gözetilmeden “Sanık tarafından müştekinin maddi zararları giderilmediğinden,” şeklindeki dosya kapsamına uygun düşmeyen gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince tebliğnamedeki isteme aykırı olarak BOZULMASINA, 25/05/2017 tarihinde oybirliğiyle karar verildi.
