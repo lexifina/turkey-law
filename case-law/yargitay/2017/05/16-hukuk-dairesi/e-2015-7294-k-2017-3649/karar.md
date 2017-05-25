@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/7294 E. , 2017/3649 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 87 parsel sayılı 23100 metrekare yüzölçümündeki taşınmaz Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tesbit edilmiştir. Davacı Hazine tarafından davalı ... aleyhine Asliye Hukuk Mahkemesinde açılan elatmanın önlenmesi davası davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanağı ile dava dosyası birleştirilerek yapılan yargılama sonunda verilen önceki hüküm Yargıtay .... Hukuk Dairesinin 09.09.1999 tarih 1999/2931 Esas, 1999/3750 Karar sayılı ilamıyla taraf teşkiline yönelik usule ilişkin nedenlerle bozulmuş; mahkemece bozma ilamına uyularak yapılan yargılama sonucunda davanın reddine, çekişmeli 87 parsel sayılı taşınmazın tamamı ... pay kabul edilmek suretiyle payları oranında davalı ... mirasçıları ... ve arkadaşları adlarına tapuya tesciline, karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, ....05.2017 gününde oybirliği ile karar verildi.
