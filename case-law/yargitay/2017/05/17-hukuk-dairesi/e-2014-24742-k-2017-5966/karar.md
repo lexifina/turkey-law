@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2014/24742 E. , 2017/5966 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davacılar vekili ve davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+Davacılar vekili, müvekkili ...'in 05/08/2008 tarihinde motosikletiyle ... istikametine giderken yeşil ışıkta geçtiği esnada davalı ...'nin sevk ve idaresindeki... plakalı aracın kırmızı ışıkta geçerek davacıya çarptığını ve yaralanmasına sebep olduğunu, davalının birinci derecede kusurlu olduğunu, kaza nedeniyle günlük kişisel ihtiyaçlarını karşılamak için dahi başkalarına bağımlı hale geldiğini, davacı ve ailesinin kaza nedeniyle yaşadıkları maddi çöküntünün yanında manen de büyük üzüntü yaşadıklarını belirterek fazlaya ilişkin hakları kalı kalmak kaydıyla 5.000,00-TL maddi tazminat ile ... için 10.000,00-TL ve ... için 5.000,00-TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan tahsilini talep etmiştir.
+Davalı vekili; davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre; maddi tazminat taleplerinin feragat nedeniyle reddine, manevi tazminat taleplerinin kısmen kabulü ile ... için 5.000,00-TL, ... için 2.000,00-TL manevi tazminatın 5/8/2008 tarihinden geçerli olmak üzere yasal faizi ile birlikte davalı ... ...iden alınarak davacılara verilmesine karar verilmiş; hüküm, davacılar vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına ve manevi tazminatın takdirinde ... 56.maddesindeki özel haller dikkate alınarak hak ve nesafet kuralları çerçevesinde hüküm kurulmuş olmasına göre, davacılar vekili ve davalı ... vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 6,20 TL kalan onama harcının temyiz eden davacılardan alınmasına, aşağıda dökümü yazılı 406,00 TL kalan onama harcının temyiz eden davalı ...'den alınmasına 25/05/2017 gününde oybirliğiyle karar verildi.
