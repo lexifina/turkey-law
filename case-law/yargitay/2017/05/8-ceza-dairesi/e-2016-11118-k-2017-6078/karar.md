@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2016/11118 E. , 2017/6078 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık ve genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme
+HÜKÜM : Hükümlülük, müsadere
+
+Gereği görüşülüp düşünüldü:
+Yargıtay Cumhuriyet Başsavcılığı'nın 28.10.2016 tarihli itiraz isteği yerinde görüldüğünden, Dairemizin 14.12.2015 tarih ve 2015/9885 esas, 2015/25734 karar sayılı kararı kaldırılarak;
+Dosyada mevcut ekspertiz raporu içeriğine göre; mahkumiyet hükmüne esas 13.11.2013 tarihli ekspertiz raporunda ise, soruşturma kapsamında kalan başkaca silahlar ile birlikte suça konu silaha ilişkin olarak " ... Namlularının iç kısımlarında namlu emniyet sacı, emniyet pimi veya emniyet çeliğinin olmadığı, bu nedenle saçma tanesi ve benzeri ihtiva eden fişekleri de istimal edebilecekleri, nitekim laboratuvarımızda 9 ve 8 mm çapındaki ses fişeklerinin ucuna, namlu çaplarına uygun saçma tanesi yerleştirilmek suretiyle imal edilen özel nitelikteki fişekler kullanılarak yapılan deneme atışlarında, bu fişekleri patlattıkları... " tespitine yer verilmiş ise de sanığın aşamalardaki savunmalarında silahın kuru sıkı silah olduğunu beyan etmesi, aynı silah ile ilgili olarak öncesinde hakkında Takipsizlik kararı verildiğini ileri sürmesi ve sanığın evinde yapılan aramada veya olay mahalinde özel yapım mermilerin ele geçtiğine dair dosya içerisinde bir bilgi ve belge de mevcut olmaması karşısında; silahın namlusunun mevcut şekli ile imal edilip edilmediği, izne uygun imalattan sonra gaz ayırıcı parça üzerinde mermi çekirdeği geçişine imkan verecek şekilde tadilat yapılıp yapılmadığı hususunda Jandarma Kriminal Labaratuvarı'ndan yeniden rapor alınıp sonucuna göre 6136 sayılı Yasaya aykırılık suçundan sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik araştırma ile yazılı biçimde mahkumiyet kararı verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 25.05.2017 gününde oybirliğiyle karar verildi.
