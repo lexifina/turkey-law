@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2014/36476 E. , 2017/6124 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının ve hüküm tarihine kadar yapılan yargılama gideri toplamı, 5271 sayılı CMK’nın 324/4 maddesinde atıfta bulunan 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun’un 106. maddesindeki terkin edilmesi gereken tutar olan 20 TL’den az olduğu halde(16,00TL),yargılama giderinin sanıktan tahsiline karar verilmiş ise de, toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıktan tahsili gereken yargılama giderinin yukarıda açıklanan terkin edilmesi gereken miktardan az olması halinde Devlet Hazinesi üzerinde bırakılmasının infaz aşamasında değerlendirilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-Sanığın soruşturma aşamasında kısmi iadeyi sağladığı, mağdurun da kısmi iade nedeniyle etkin pişmanlık hükümlerinin uygulanmasına rızasının bulunduğunu belirtmesi karşısında, zararın soruşturma aşamasında giderildiği nazara alınarak TCK'nın 168 maddenin 1. fıkrası uyarınca 1/2 oranından daha fazla indirim yapılması gerekirken, zararın kovuşturma aşamasında giderildiği kabul edilip aynı maddenin 2. fıkrası uyarınca 1/2 oranında indirim yapılarak fazla ceza tayini,
+2-Sanığın tekerrüre esas alınan Gemlik Sulh Ceza Mahkemesinin 20/10/2009 gün ve 2009/434 - 2009/659 sayılı ilamındaki mahkûmiyetin uyuşturucu madde bulundurma suçuna ilişkin olması ve hükümden sonra 18/06/2014 tarihli Resmi Gazete'de yayımlanarak 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesi uyarınca ve 191. madde hükümleri çerçevesinde "hükmün açıklanmasının geri bırakılmasına" karar verileceğinin öngörülmesi nedeniyle tekerrüre esas alınamayacağının kabulünde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, 25.05.2017 gününde oybirliği ile karar verildi.
