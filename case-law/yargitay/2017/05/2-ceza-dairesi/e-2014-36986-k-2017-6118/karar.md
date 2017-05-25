@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2014/36986 E. , 2017/6118 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanık hakkında hırsızlık suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Temyiz dışı sanık ...'in güvercinleri, 3. kişi konumundaki ve suç eşyasının satın alınması veya kabul edilmesi suçundan beraat eden temyiz dışı sanık ...'ya 150 TL'ye sattıklarını beyan etmesi üzerine, suça konu güvercinler ...'dan temin edilerek müştekiye teslim edilmişse de; Yargıtay Ceza Genel Kurulu'nun 26.03.2013 gün ve 2012/6-1232 Esas - 2013/106 Karar sayılı kararında da açıklandığı üzere; “4721 sayılı Türk Medeni Kanunu'nun 763. maddesi uyarınca suça konu eşyayı bir üçüncü kişiye satmak suretiyle zilyetliği devreden sanıkların, satıştan elde ettiği menfaati iade etmeden, üzerinde tasarruf yetkisi bulunmayan eşyayı sattığı yeri göstermesi, etkin pişmanlık olarak değerlendirilemeyeceği gibi, eşyanın satın alınan kişiden alınarak müştekiye iade edilmiş olması da TCK'nın 168. maddesi kapsamında sanık tarafından gerçekleştirilmiş bir iade veya tazmin olarak kabul edilemeyeceğinden” tebliğnamedeki (1) nolu bozma görüşüne iştirak edilmemiş, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün ONANMASINA,
+2-Sanık hakkında mala zarar verme suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Müştekinin soruşturma aşamasındaki beyanları ile olay yeri inceleme formuna göre sanıkların güvercinleri çaldıkları yerin girişinin tahta kapıdan oluştuğu ve tahta kapı kilidinin kırılmış olduğunun anlaşılması karşısında tebliğnamedeki (2) nolu bozma görüşüne iştirak edilmemiş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında tayin olunan kısa süreli hapis cezasının TCK'nın 51. maddesi gereğince ertelenmesine karar verildiği halde 5237 sayılı TCK'nın 53/4. maddesine aykırı olarak aynı maddenin 1. fıkrasında düzenlenen hak yoksunluklarının uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan sanık hakkında TCK'nın 53. maddesinin uygulanmasına ilişkin paragrafın hükümden çıkartılmasına karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 25/05/2017 gününde oybirliğiyle karar verildi.
