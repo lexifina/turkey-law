@@ -1,0 +1,18 @@
+3. Hukuk Dairesi 2016/1190 E. , 2017/8030 K.
+
+"İçtihat Metni"Taraflar arasındaki vasiyetnamenin tenfizi davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, .... 2. Sulh Hukuk Mahkemesinin 2013/1271 E. 2014/67 K. sayılı kararı ile açılmasına karar verilen muris ....'ya ait .... 1. Noterliğinde düzenlenen 20.09.2009 tarih ve 19460 yevmiye numaralı vasiyetnamesinin tenfizine karar verilmesini talep etmiştir.
+Davalılar, husumet ve derdestlik itirazında bulunmuşlar ve esasa yönelik olarak da haksız olan davanın reddini istemişlerdir.
+Mahkemece, vasiyetnamenin açılıp okunduğuna dair .... 2. Sulh Hukuk Mahkemesi kararının kesinleşmediği ve vasiyetnamenin iptali davası açılması için öngörülen bir yıllık hak düşürücü süre geçmeden açıldığı gerekçesiyle davanın usulden reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Hukuk Genel Kurulu'nun 13.2.1991 gün 648-65 sayılı kararında vurgulandığı üzere, vasiyetnamenin tenfizi diye adlandırılan davalar bir aynı hakkın tesisi için değil, yalnızca Sulh Hukuk Mahkemesince açılan vasiyetnamenin Türk Medeni Kanunun 596 ve izleyen maddelerinde düzenlenen tebliğ işlemlerinin tamamlanmasından ve gerekli yasal sürelerin geçmesinden sonra, herhangi bir itiraza uğramadığı ve iptalinin istenmediği veya itirazların sonuçsuz kaldığının, bu nedenle de kesinleşmiş olduğunun tesbiti içindir.
+Bu tesbit başlı başına aynı bir hakkın geçirimini sağlamaz.
+Kendisine belirli bir mal vasiyet edilen kimsenin bu vasiyeti yerine getirmekle yükümlü olan varsa ona, yoksa yasal ve seçilmiş mirasçılara karşı açacağı istihkak davası ile malın kendisine teslimini istemesi gerekir (TMK.md.600).
+
+Vasiyetnamenin yerine getirilebilmesi için herşeyden önce vasiyetnamenin açıldığının ve iptali için yasada öngörülen sürenin geçtiğinin belirlenmesi gerekir.
+Davaya konu vasiyetname .... 2. Sulh Hukuk Mahkemesinin 22.01.2014 günlü ve 2013/1271 E. 2014/67 K. sayılı kararı ile açılarak okunmuş, karar 10.02.2014 tarihinde kesinleşmiştir. .... 2. Sulh Hukuk Mahkemesince kesinleşme şerhi 10.09.2015 tarihinde dosyaya işlenmiş, eldeki dava ise 15.12.2014 tarihinde açılmıştır. Buna göre, vasiyetnamenin açılıp okunmasına ilişkin kararın eldeki dava öncesinde kesinleştiği anlaşılmaktadır.
+Somut olayda; davalılardan ...n ve ...n vasiyetnamenin açılması davasında vasiyetnameyi kabul etmediklerini ve süresi içinde yargı yoluna başvuracaklarını bildirmişler, temyize konu eldeki davada da, davalılar tenfizi talep olunan vasiyetnameyi kabul etmediklerini bildirmişlerdir.
+Hal böyle olunca, mahkemece; vasiyetnamenin iptali davası açılması halinde sonucunda verilecek hüküm, vasiyetnamenin yerine getirilmesine ilişkin bu davanın sonucunu etkileyecek nitelikte olduğundan bir yıllık iptal davası açma süresi (TMK.559 md.) beklenmeli, açılmış dava olup, olmadığı araştırılıp saptanmalı, açılmış dava varsa sonucu beklenmeli, bundan sonra, oluşacak sonuç dairesinde bir karar verilmelidir. Eksik inceleme ve yanılgılı değerlendirme ile yazılı şekilde hüküm kurulmuş olması usul ve yasaya aykırı olup, bozmayı gerektirmiştir.
+SONUÇ:Yukarıda açıklanan nedenlere hükmün HUMK.nun 428. maddesi gereğince davacı yararına BOZULMASINA, ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içerisinde karar düzeltme yolu açık olmak üzere, 25.05.2017 gününde oybirliğiyle karar verildi.
