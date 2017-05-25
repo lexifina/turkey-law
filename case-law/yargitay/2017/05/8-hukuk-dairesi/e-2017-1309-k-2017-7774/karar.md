@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2017/1309 E. , 2017/7774 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Nüfus (Anne-Baba Adının Düzeltilmesi)
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı ... temsilcisi tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+K A R A R
+
+...'nın, ... Anadolu Bölgesinde 1990 lı yıllarda meydana gelen faili meçhul cinayetler, bu konudaki TBMM Araştırma Komisyonu raporları, ilgili kişiler hakkındaki ceza yargılamaları ve AİHM nin hak ihlali kararlarını dayanak gösterip ... Cumhuriyet Başsavcılığına dilekçe ile müracaatı üzerine, 14.05.2014 ve 2014/5 sayılı davaname ile ...'nın dilekçesindeki gerçek anne babası yerine nüfusa amca ve yengesinin çocuğu olarak kaydedildiği yönündeki iddialar üzerine nüfus kaydındaki anne- baba adının gerçeği yansıtmadığını, “...” olan anne adının “...”, "..." olan baba adının "..." olarak düzeltilmesi ve tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+5490 Sayılı Nüfus Hizmetleri Kanununun 36.maddesinin 1/a bendinde, nüfus kayıtlarına ilişkin düzeltme davalarının, düzeltmeyi isteyen şahıslar ile ilgili resmi dairenin göstereceği lüzum üzerine Cumhuriyet savcıları tarafından yerleşim yeri adresindeki görevli asliye hukuk mahkemesinde açılacağı hükme bağlanmıştır. Buna göre nüfus kayıtlarına ilişkin düzeltme davalarının Cumhuriyet Savcısı tarafından açılabilmesi için kanunda öngörülen şartların bulunması gerekir.
+Cumhuriyet savcılığına ...'nın dilekçe ile müracaatı üzerine nüfusta gerçek anne ve babası yerine amcası ve yengesi üzerine kaydedildiğinin öğrenilmesi sonucu bu davanın açıldığı, ancak Cumhuriyet savcısının bu davayı açmasını gerektirir bir durumun bulunmadığı, ilgili resmi dairenin dava açılmasına ilişkin bir lüzum yazısının olmadığı, dava hakkının yanlış yazılım nedeni ile hukukları etkilenecek olan kişilere ait olduğu, bunların da harç ve diğer yükümlülüklerini yerine getirerek böyle bir davayı gerek gördükleri takdirde her zaman açabilecekleri anlaşılmaktadır.
+Mahkemece açıklanan hususlar gözönünde bulundurularak nüfus kaydının düzeltilmesi istemine yönelik davanın aktif husumet ehliyetinin yokluğu nedeniyle reddine karar verilmesi gerekirken, yazılı şekilde işin esası incelenerek kabul kararı verilmesi doğru görülmemiştir.
+SONUÇ: Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, taraflarca HUMK'nun 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 25.05.2017 tarihinde oybirliğiyle karar verildi.
