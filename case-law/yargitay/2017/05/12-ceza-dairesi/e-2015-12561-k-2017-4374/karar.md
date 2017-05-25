@@ -1,0 +1,6 @@
+12. Ceza Dairesi 2015/12561 E. , 2017/4374 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Dairemizce verilen 12/05/2015 gün ve 2014/11869 Esas, 2015/7941 sayılı karara Yargıtay Cumhuriyet Başsavcılığınca, “Yüksek Yargıtay 12. Ceza Dairesinin 12/05/2015 gün ve 2014/11869 Esas, 2015/7941 Karar sayılı kararıyla katılan idarenin temyiz isteminin reddine ilişkin kararının hukuka aykırı nitelikte olduğu ve Kültür ve Turizm Bakanlığının ilçedeki temsilcisi olan Müze Müdürlüğünün açılan davaya katılma hakkının bulunduğu kabul edilerek, kamu davasının esastan incelenmesi gerekmektedir” gerekçesiyle itiraz edilmekle, 5271 sayılı CMK'nın 308. maddesine 02/07/2012 gün ve 6352 sayılı Kanunun 99. maddesi ile eklenen 3. fıkra uyarınca itiraz konusu değerlendirildi;
+02/07/2012 gün ve 6352 sayılı Kanunun 99. maddesi ile 5271 sayılı CMK'nın 308. maddesine eklenen (2) ve (3). fıkra hükümleri uyarınca itiraz konusu değerlendirilip, önceki kararda değişiklik yapılmasını gerektiren herhangi bir nedenin bulunmadığı, konunun Yargıtay Ceza Genel Kurulunca sonuca bağlanmasının daha uygun olacağı anlaşıldığından, dosyanın Yargıtay Ceza Genel Kuruluna gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25/05/2017 tarihinde oybirliğiyle karar verildi.
