@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2017/874 E. , 2017/3326 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 03/05/2010 gününde verilen dilekçe ile haksız eylem nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 03/11/2016 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince;
+Dava haksız eylem nedeniyle uğranılan maddi manevi zararın ödetilmesi istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm davalı vekilince temyiz edilmiştir.
+Mahkemenin 10/05/2011 tarih ve 2010/280 esas, 2011/686 karar sayılı kararı, Dairemizin 01/11/2012 tarih ve 2011/12132 esas, 2012/15931 karar sayılı ilamı ile bozulmuş olup; bozmaya uyulduktan sonra yapılan yargılama sırasında 08/04/2016 tarihli dilekçe ile tazminat istemi ıslah edilmiştir.
+Mahkemece, bozma sonrası alınan bilirkişi raporu esas alınarak ıslah dilekçesinde talep edilen maddi tazminat miktarını da kapsar biçimde tazminatın ödetilmesine karar verilmiştir.
+Islah, iddia ve savunmanın genişletilmesi ve değiştirilmesi yasağının istisnası olup, 1086 sayılı HUMK'un 83 ve devamı maddelerinde, 6100 sayılı HMK'nın 176 ve devamı maddelerinde düzenlenmiştir. Her iki kanunda da ıslahın tahkikatın bitimine kadar yapılması gerektiği öngörülmüş, 04/02/1948 tarih ve 1944/10 esas 1948/3 karar sayılı İçtihadı Birleştirme Kararı ile de bozmadan sonra ıslah yapılamayacağı kabul edilmiştir. Şu durumda, bozma ilamından sonra yapılan ıslah ile artırılan maddi tazminat miktarını da kapsar biçimde davanın kabulüne karar verilmesi yasal düzenlemeye ve İçtihadı Birleştirme Kararına aykırı olup, kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) nolu bentte açıklanan nedenle BOZULMASINA; davalının diğer temyiz itirazlarının (1) nolu bentte gösterilen nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 25/05/2017 gününde oybirliğiyle karar verildi.
