@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2015/19550 E. , 2017/6503 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın karar verilmesine yer olmadığına yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı bankadan kullandığı konut kredisi borcunu ödeyerek kapattığını, buna rağmen taşınmaz üzerindeki ipoteğin fek masrafı verilmediği gerekçesi ile kaldırılmadığını, ipotek fek masrafı alınacağına ilişkin olarak davalı banka tarafından sözleşmeye konulan hükmün haksız şart niteliğinde olduğunu ileri sürerek tüketici kredisi nedeniyle borçlu olmadığının tespitini ve taşınmaz üzerindeki ipoteğin kaldırılmasını istemiştir.
+Davalı, davanın reddini istemiş; bilahare vermiş olduğu 19.06.2014 tarihli dilekçe ile ipoteğin 06.06.2014 tarihinde kaldırıldığını, davanın açılmasına kendilerinin neden olmadığını savunarak, aleyhe yargılama giderleri ve vekalet ücretine hükmedilmemesini dilemiştir.
+Mahkemece, konusuz kalan dava hakkında karar verilmesine yer olmadığına, 8.400,00 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının ikinci bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Dava konut kredisinin kapatılması sonrasında kredinin teminatı ipoteğin terkini istemine ilişkindir. Mahkemece ön inceleme duruşmasından önce ipoteğin kaldırılması nedeniyle davanın konusuz kaldığı tespit edilerek yazılı şekilde hüküm kurulmuş ise de Avukatlık asgari Ücret Tarifesinin 6/1.maddesinin “Anlaşmazlık, davanın konusuz kalması, feragat, kabul, sulh veya herhangi bir nedenle; ön inceleme tutanağı imzalanıncaya kadar giderilirse, Tarife hükümleriyle belirlenen ücretlerin yarısına, ön inceleme tutanağı imzalandıktan sonra giderilirse tamamına hükmolunur” açık hükmü gereğince ipotek bedeli üzerinden hesaplanacak nispi vekalet ücretinin yarısına hükmedilerek davalıya yüklenmesi gerekirken fazla vekalet ücreti takdiri usul ve yasaya aykırı olup hükmün bozulmasını gerektirir. Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, usulün 438/7.maddesi uyarınca hükmün bu yönden davalı lehine düzeltilerek onanmasına karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının ikinci bent kapsamı dışında kalan sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle temyiz olunan hükmün 5. bendinin kaldırılarak yerine “... nin 6. maddesi uyarınca 4.200,00 TL vekalet ücretinin davalıdan tahsili ile davacıya verilmesine” söz ve rakamlarının yazılarak düzeltilmesine ve düzeltilmiş bu haliyle ONANMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 25/05/2017 gününde oybirliğiyle karar verildi.
