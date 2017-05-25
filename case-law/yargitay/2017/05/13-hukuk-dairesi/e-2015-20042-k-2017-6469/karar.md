@@ -1,0 +1,17 @@
+13. Hukuk Dairesi 2015/20042 E. , 2017/6469 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi(Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı şirket ile 26/01/2013 tarihinde ... no'lu devre mülk satış sözleşmesi imzaladığını, 600 TL ödediğini, geri kalan kısmı için senet imzaladığını, devre mülkün tesliminin yapılmadığını belirterek devremülk satış sözleşmesinin iptalini, sözleşme sebebiyle imzalanan senetlerin iptalini, 600-TL'nin iadesini talep etmiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, Davanın KABULÜ ile, 26/01/2013 tarihinde düzenlenen ... hisseli gayrimenkul satış sözleşmesinin FESHİNE, 600,00 TL'nin davalıdan tahsiline, toplam 12.500,00 TL bedelli 54 adet senedin davacı tarafa iade edilmesine, karar verilmiş; hüküm davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının sair temyiz itirazlarının reddi gerekir.
+2-Davacı, 26.01.2013 tarihli EPT1380 no lu devremülk satış sözleşmesinin iptali, ödediği bedelin iadesi ve imzaladığı senetlerden dolayı borçlu olmadığının tespiti istemiyle eldeki davayı açmıştır. Mahkemece, taraflar arasında 26.01.2013 tarihinde devremülk satış vaadi sözleşmesi tanzim edildiği, sözleşme içeriğinden söz konusu sözleşmenin devre tatil satış sözleşmesi olduğu, cayma hakkına ilişkin sürenin tatil hakkı kullanıldıktan sonra işlemeye başlayacak ve bu süre içerisinde sözleşmenin askıda olduğu, davacının sözleşme tanzim edildikten sonra hizmetin ifasından önce her zaman cayma hakkını kullanabileceği, cayma hakkının kullanımına ilişkin sözleşmede düzenlemenin yer almadığı ve süresinde cayma hakkının kullanıldığı gerekçesiyle davanın kabulüne karar verilmiştir. Oysa ki taraflar arasında imzalanan devremülk satış sözleşmesinin “sözleşmenin konusu” başlıklı 2. maddesinde 'İş bu sözleşmenin konusu ... OTEL İŞLETMELERİ TURİZM İNŞAAT TİCARET ANONİM ŞİRKETİ’ne ait ... ili TERMAL ilçesi ... Orman Mevkii G22D14C2D Pafta 3015 Ada 4 ve 5 nolu parselin 7/10920 hissesinin satışı, satış bedeli, teslimi, bakım aidatı, resim, harç ve vergilerin ödeme koşulları, gayrimenkulün teslimi sonrası işletilmesi ile ilgili alıcı ve satıcı arasındaki karşılıklı taahhütleri kapsar.' şeklinde ifade edilen hükümle taraflar arasında devremülk satış sözleşmesi yapıldığı ve söz konusu sözleşmenin resmi şekil şartına tabi olduğu ve taraflar arasında imzalanan sözleşmenin resmi şekilde yapılmadığından geçersiz sözleşmeye dayalı olarak tarafların verdiklerini iade edecekleri gerekçesiyle davanın kabulüne karar verilmesi gerekirken az yukarıda belirtilen hatalı gerekçe ile davanın kabulüne karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+Ne var ki, yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması usulün 438/son maddesi gereğidir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle yerel mahkemenin kararının gerekçesi yönünden düzeltilerek ONANMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 25/05/2017 gününde oybirliğiyle karar verildi.
