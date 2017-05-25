@@ -1,0 +1,9 @@
+14. Hukuk Dairesi 2015/18378 E. , 2017/4305 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki elatmanın önlenmesi ve eski hale getirme bedeli davasından dolayı mahal mahkemesinden verilen hüküm davacı ... ve davalı ... vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+K A R A R
+Temyize konu karar davalı ... vekili tarafından da temyiz edilmiş ise de; dosya içerisinde ve uyap kayıtlarında temyiz harcının alındığına dair evrak bulunmadığı anlaşılmakla;
+Davalı vekili tarafından, süresinde harcın yatırılıp yatırılmadığı belirlenerek; harç yatırılmış ise harç alındı makbuzu eklenmeli, harç yatırılmamış ise, temyiz tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla “Hukuk Usûlü Muhakemeleri Kanunu'nun 434. maddesi ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadi Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, karar veren Hâkim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.” maddesinde öngörülen prosedür işletildikten sonra,
+Temyiz dilekçesinin reddi yönüne gidilirse davalı avukatına tebliğ edilerek temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan temyiz incelemesi için Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 25.05.2017 gününde oybirliğiyle karar verildi.
