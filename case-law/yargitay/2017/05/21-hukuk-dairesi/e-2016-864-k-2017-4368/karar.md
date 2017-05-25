@@ -1,0 +1,11 @@
+21. Hukuk Dairesi 2016/864 E. , 2017/4368 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+K A R A R
+
+Temyiz incelemesine gönderilen dosyanın bir kısım eksiklikleri içerdiği anlaşılmaktadır.
+Bilindiği üzere nispi harca tabi davalarda, kararı temyiz eden davalının temyiz başvuru harcı ile birlikte ilam harcının 1/4'nü (nispi temyiz karar ve ilam harcı) peşin olarak yatırması (10.5.1965 gün ve 1/1 sayılı İçtihadı Birleştirme Kararı) gerekir. Buna göre inceleme konusu dosyada davalının ödemesi gereken nispi temyiz harcı tutarı 360,98 TL olmasına rağmen 202,70 TL alınarak 158,28 TL'nin davalı tarafından eksik ödendiği anlaşılmaktadır.
+Bunun yanında davalı ...Ev Aletleri San. Ve Tic. A.Ş. adına vekili olarak Av. ...'in cevap dilekçesi ibrazından itibaren yargılamaya katıldığı ve ilgili kararı temyiz ettiği görülmekle, dosya içerisinde ve/veya UYAP sisteminde davalı adına sunulmuş vekaletname ve/veya yetki belgesine rastlanılmamıştır.
+Ayrıca Sosyal Güvenlik Kurumu Başkanlığı ... Sosyal Güvenlik İl Müdürlüğü ... Sağlık Sosyal Güvenlik Merkezi'nin 25.06.2013 tarih ve 012769 sayılı davacı ...'ın sürekli iş göremezlik derecesinin tespitine dair kararında 01.04.2014 tarihinde davacının kontrolünün uygun olduğunun belirtildiği, ancak kontrol muayenesinin akıbetine dair dosyada belge bulunmadığı anlaşılmaktadır.
+Halin böyle olmasına göre; öncelikle vekaletname ve/veya yetki belgesi eksikliğinin giderilmesi, bunun mümkün bulunmaması halinde ise gerekçeli kararın bizzat davalı şirkete tebliği ile 6100 sayılı HMK'nın 366.maddesi delaletiyle aynı kanunun 344. maddesi uyarınca davalı tarafa bir haftalık kesin süre verilmesi, süresi içinde eksik harç ikmal edildiği takdirde dosyanın temyiz incelemesi yapılmak üzere geri gönderilmesi, süresi içinde harç yatırılmadığı takdirde ise kararın temyiz harcını yatırmayan davalı yönünden temyiz edilmemiş sayılmasına karar verilerek, ek kararın ilgiliye tebliğ edilmek üzere ve yine Sosyal Güvenlik Kurumu Başkanlığı ... Sosyal Güvenlik İl Müdürlüğü ... Sağlık Sosyal Güvenlik Merkezi'nden davacı ...'ın kontrol muayenesi sonucunun temin edilerek eklenmesinden sonra temyiz incelemesi yapılmak üzere geri gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 25.05.2017 gününde oy birliğiyle karar verildi.
