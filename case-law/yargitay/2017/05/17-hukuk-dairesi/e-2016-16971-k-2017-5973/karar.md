@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2016/16971 E. , 2017/5973 K.
+
+"İçtihat Metni"Davacı ... Tarımsal Üretim Nakliye San. Tic. Ltd. Şti. ile davalılar 1-..., 2-..., 3-... Mirasçıları; a-..., b-..., c-..., d-...,..., f-..., g-..., h-..., ı-..., i-..., j-..., k-... aralarındaki dava hakkında ... 1. Asliye Hukuk Mahkemesinden verilen 17.09.2013 gün ve 2011/24-2013/586 sayılı hükmün Dairenin 12.04.3016 gün ve 2014/9778-2016/4613 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalılar ... ve ... vekilleri tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, ... ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 275,00'er TL para cezasının davalılar ... ve ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 56,20 TL fazla alınan tashihi karar peşin harcının davalılar ... ve ...'e geri verilmesine 25/05/2017 tarihinde oybirliğiyle karar verildi.
