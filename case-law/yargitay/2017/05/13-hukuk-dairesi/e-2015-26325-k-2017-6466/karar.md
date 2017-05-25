@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2015/26325 E. , 2017/6466 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki ayıplı mal davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı firmadan 02/04/2014 tarihinde 2.989,00 TL bedelle ... marka notebook aldığını, kargo ile teslimi sırasında hasar gördüğünü, hasar tespit raporunun tutulduğunu, aynı gün müşteri hizmetlerini arayarak durumu ilettiğini ve bedel iadesini istediğini, çözüm bulunamadığını, 16.05.2014 tarihinde bedel iadesi için mail attığını, davalıdan cevap alamadığını, 30.05.2014 tarihinde davalıya bedel iadesi için ihtarname gönderdiğini, yine cevap alamadığını belirterekürün için ödediği fatura bedelinin iadesini ve yaşadığı üzüntü ve stres nedeniyle 5.000,00 TL manevi tazminata hükmedilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, Davanın kabulü ile, 2.989,00 TL bedelin davalıdan tahsiline, dava konusu bilgisayarın davalıya iadesine, Takdiren 3.000,00 TL manevi tazminatın davalıdan tahsiline karar verilmiş, hüküm davalı tarafça temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Davacının dava konusu olay nedeniyle manen üzüntü duyduğu belirtilerek 5.000 TL manevi tazminat isteğinde bulunduğu ve mahkemece takdiren 3.000,00 TL manevi tazminata hükmedildiği anlaşılmaktadır. Manevi tazminatın dayanağı 4721 sayılı TMK.nun 24 ve (eski) 818 sayılı Borçlar Kanunu'nun 49.maddeleridir. TMK.nun 24.maddesi "Hukuka aykırı olarak kişilik haklarına saldırılan kimse hakimden saldırıda bulunanlara karşı korunmasını isteyebilir. Kişilik hakkı zedelenen kimsenin rızası daha üstün nitelikte özel veya kamusal yarar ya da kanunun verdiği yetkinin kullanılması sebeplerinden biriyle haklı kılınmadıkça kişilik haklarına her türlü saldırı hukuka aykırıdır." Manevi tazminata hükmedilirken şahsiyet haklarına hukuka aykırı şekilde bir saldırının varlığı aranmalıdır. Burada kişinin bedensel ve ruhsal ve sosyal bireyliğinin korunması söz konusudur. Somut olayımızda davacının kişisel haklarına ilişkin bir saldırı söz konusu değildir. Bu durumda karşı taraf yönünden manevi tazminatın şartları oluşmamıştır. O halde mahkemece manevi tazminat talebi yönünden de davanın reddi gerekirken yazılı şekilde davanın kısmen kabulüne karar verilmiş olması usul ve yasaya aykırı olup bozma sebebidir.
+SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2.bentte açıklanan nedenle davalının temyiz itirazının kabulü ile hükmün davalı yararına BOZULMASINA, peşin alınan 436,80 TL harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 25/05/2017 gününde oybirliğiyle karar verildi.
