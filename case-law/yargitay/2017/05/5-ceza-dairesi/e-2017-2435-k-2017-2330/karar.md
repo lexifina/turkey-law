@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/2435 E. , 2017/2330 K.
+
+"İçtihat Metni"İnfaz kurumuna veya tutukevine yasak eşya sokmak suçundan sanık ... hakkında yapılan yargılama sırasında; Silopi 2. Asliye Ceza Mahkemesiyle ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Silopi 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 06/02/2014 gün ve 2013/155 E. 2014/97 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/05/2017 tarihinde oybirliğiyle karar verildi.
