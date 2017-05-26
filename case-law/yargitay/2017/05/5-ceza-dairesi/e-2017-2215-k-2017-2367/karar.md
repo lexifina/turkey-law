@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/2215 E. , 2017/2367 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Selçuk Asliye Ceza Mahkemesiyle ... 37. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Selçuk Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 37. Asliye Ceza Mahkemesinin 23/11/2016 gün ve 2016/744 E. 2016/637 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/05/2017 tarihinde oybirliğiyle karar verildi.
