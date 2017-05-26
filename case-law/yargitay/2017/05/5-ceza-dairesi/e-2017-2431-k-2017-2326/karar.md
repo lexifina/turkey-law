@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/2431 E. , 2017/2326 K.
+
+"İçtihat Metni"Anayasal düzeni ortadan kaldırmaya teşebbüs etme, TBMM'yi ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs ve silahlı terör örgütüne üye olma suçlarından sanık ... hakkında yapılan yargılama sırasında; Kütahya 2. Ağır Ceza Mahkemesiyle ... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kütahya 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Ağır Ceza Mahkemesinin 25/01/2017 gün ve 2017/16 E. 2017/14 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/05/2017 tarihinde oybirliğiyle karar verildi.
