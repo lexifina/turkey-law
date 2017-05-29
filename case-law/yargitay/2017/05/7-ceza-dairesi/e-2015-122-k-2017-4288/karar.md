@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2015/122 E. , 2017/4288 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya Muhalefet
+HÜKÜM : Sanık ... hakkında beraat, diğer sanıklar hakkında hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Sanık ...'in temyiz istemine göre yapılan incelemede;
+Gerekçeli kararın sanığa 08/11/2012 tarihinde bizzat tebliğ edildiği, sanığın hükmü CMUK.nun 310/1. maddesinde öngörülen bir haftalık temyiz süresi geçtikten sonra 16/11/2012 tarihinde temyiz ettiği gözetilerek, temyiz inceleme talebinin 5320 sayılı Kanunun 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 317. maddesi uyarınca REDDİNE,
+II) Katılan vekilinin ... hakkındaki beraat ile sanık ...'in temyizine göre yapılan incelenmede;
+1) 26.05.2009 günü görevli olan asayiş büro ekibinin seyir halindeki... plaka sayılı aracın durumunu şüpheli görmesi üzerine, Küçükçekmece 2. Sulh Ceza Mahkemesinin 2009/809 sayılı önleme araması kararına istinaden yaptığı aramada, aracın arka koltuğu üzerinde faturasız ve yabancı menşeili 4 kaset çalar, 1 cd çalar, 2 gece lambası, 1 sinema sistemi, 1 fotoğraf makinası ele geçirdiği olayda; sanıklar ... ve...'ın savunmalarında ele geçirilen eşyaların Çin malı ve faturasız olduklarını Tahtakaleden satmak amacıyla aldıklarını ancak olay tarihinde yanlarında bulunan üçüncü kişinin sanık ... olmadığı, ...'ın ağabeyi ... olduğu, emniyette kardeşinin ismini verdiği için sanık ... hakkında yargılama yapıldığını beyan etmeleri, sanık ...'ın da bu yönde savunma yapması ve tanık olarak beyanı alınan ...'ın da sanıkların ifadesini doğrulaması karşısında, suç duyurusunda bulunulan ... hakkında dava açılması halinde davaların birleştirilerek görülmesi ve sonucuna göre sanıkların hukuki durumunun tayini gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi,
+2) Üç kişi tarafından birlikte kaçakçılık suçunu işledikleri anlaşılan sanıkların cezalarında 5607 sayılı Yasanın 4/2. maddesi uyarınca artırım yapılması gerekirken yazılı şekilde hüküm kurulması,
+3) Sanık ... hakkında hem adli para cezası hem de hapis cezası verildiği ve adli para cezaları için TCK.nun 58. maddeye göre tekerrür hükümleri uygulanamayacağı halde tekerrür hükümleri uygulanmasına karar verilirken hiç bir ayrım yapmaksızın sanığın cezasının TCK.nun 58/6. maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+4) 24.11.2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK.nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 29.05.2017 günü oybirliğiyle karar verildi.
