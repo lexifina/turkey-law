@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2015/19265 E. , 2017/6612 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Düşme
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+05/07/2012 gün ve 28344 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren "Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yayın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun"un Geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde, yapılan değişiklikle amaçlananın bu Kanun'un yürürlüğe girdiği tarih itibarıyla hakkında hırsızlık suçundan dolayı kovuşturma yapılan veya kesinleşmiş olup olmadığına bakılmaksızın hakkında hüküm verilen kişinin, bu Kanun yürürlüğe girdiği tarihten itibaren altı ay içinde, zararı tamamen tazmin etmesi hâlinde, hakkında cezaya hükmolunmaması ve işin esasına girilmeksizin, verilen cezanın tüm sonuçlarıyla ortadan kalkması olduğundan, kurum zararını giderdiği anlaşılan sanık hakkında "6352 sayılı Yasa'nın Geçici 2/2. maddesi ve 5271 sayılı CMK'nın 223/4-a maddelerine göre ceza verilmesine yer olmadığı" kararı yerine yazılı şekilde "CMK'nın 223/8. maddesi uyarınca kamu davasının düşürülmesine" kararı verilmesi,
+Bozmayı gerektirmiş, katılan ... vekilinin temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, kamu davasının düşürülmesine ibaresinin çıkartılarak, karşılıksız yararlanma suçundan 6352 sayılı Kanun'un geçici 2/2. maddesi ve CMK'nın 223/4-a maddesi uyarınca "ceza verilmesine yer olmadığına" karar verilmesi suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 29.05.2017 tarihinde oybirliğiyle karar verildi.
