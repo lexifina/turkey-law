@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2016/10432 E. , 2017/6632 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanığın sayaçsız bağlantı yapılan binanın 2 içkapı nolu dairesinde yaşadığını belirttiği halde, bu hususta kolluk araştırması yapılarak suça konu yerde, suç tarihinde kimin oturduğu tespit edilmeden ve ayrıca eğer burada sanık oturuyorsa mahallinde keşif yapılmak suretiyle kurulu güç tespit edilip, sayaçsız kullanıma göre tüketebileceği ortalama su miktarı bilirkişiye hesaplattırılarak, kayıtlı sayaçtan geçirilen tüketim miktarıyla uyumlu olup olmadığına dair bilirkişiden rapor alındıktan sonra, sanığın karşılıksız yararlanma kastıyla hareket edip etmediği değerlendirilerek sonucuna göre, sanığın hukuki durumunun tayini gerekirken ve suçun sübutu halinde katılan kurumun normal tarifeye göre vergili ve cezasız gerçek zararının ne olduğunun bilirkişiye hesaplattırılarak, sanık hakkında kamu davası açılmadan önce katılan kurum tarafından talep edilen zararı soruşturma aşamasında tazmin eden sanık hakkında kamu davası açılamayacağından, CMK'nın 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle sanık hakkındaki kamu davasının düşürülmesi, zarar karşılanmıyor ise sanığa kaçak elektrik kullanım bedelini hükümden önce ödemesi halinde TCK'nın 168/5. maddesi uyarınca etkin pişmanlıktan yararlanabileceği hususu hatırlatılıp, talep etmesi halinde zararı gidermesi için kendisine makul bir süre verilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan ... vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı tebliğnameye aykırı olarak BOZULMASINA, 29.05.2017 tarihinde oybirliğiyle karar verildi.
