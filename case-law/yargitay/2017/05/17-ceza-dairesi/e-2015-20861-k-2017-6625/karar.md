@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2015/20861 E. , 2017/6625 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun, sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+5237 sayılı TCK'nın 168/5. maddesinde; ''Karşılıksız yararlanma suçunda, fail, azmettiren veya yardım edenin pişmanlık göstererek mağdurun, kamunun veya özel hukuk tüzel kişisinin uğradığı zararı, soruşturma tamamlanmadan önce tamamen tazmin etmesi halinde kamu davası açılmaz.'' düzenlemesinin getirildiği; sanığın kurumun belirlediği zararın tamamını 24.09.2013 tarihinde ödediği; sanığa soruşturma aşamasında bilirkişi marifetiyle belirlenecek zararın miktarı, ödeme yeri ve süresi bildirildiği takdirde suça konu bedeli soruşturma aşamasında da ödeyebileceği anlaşılmakla; ihtarın soruşturma aşamasında sanığa yapılmadığı gözetildiğinde kurum zararını gideren sanık hakkında 5271 sayılı CMK'nın 223/8. maddesi uyarınca kovuşturma koşulu gerçekleşmediğinden düşme kararı verilmesi gerekirken, yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan ...Ş. vekilinin temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının 5237 sayılı TCK'nın 168/5. ve 5271 sayılı CMK'nın 223/8. maddesi gereğince DÜŞMESİNE, ''karar kesinleştiğinde bir suretinin Adli Sicil Kanunu'nun 6/2. maddesi uyarınca mahsus siciline kaydı için Adalet Bakanlığı Adli Sicil ve İstatistik Genel Müdürlüğü'ne gönderilmesi'' cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 29.05.2017 tarihinde oybirliğiyle karar verildi.
