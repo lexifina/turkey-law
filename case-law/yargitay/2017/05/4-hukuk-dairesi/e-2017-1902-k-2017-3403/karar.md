@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2017/1902 E. , 2017/3403 K.
+
+"İçtihat Metni"
+Davacı ...Ş. vekili Avukat ... tarafından, davalı ... aleyhine 17/04/2015 gününde verilen dilekçe ile basın ilan kurumu kararına itiraz edilmesi ve kararın düzeltilmesinin istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilin 31/03/2016 günlü karara yönelik davalı vekilinin temyiz talebinin kararın kesin olduğu gerekçesi ile reddine ilişkin 31/01/2017 günlü ek kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Hükmü temyiz eden tarafın temyiz istemi temyizi kabil olmayan ve kesin bir karara ilişkin olduğu gerekçesiyle reddedilmiştir. Mahkemece bu yön belirlenmek suretiyle verilen temyiz isteminin reddine ilişkin ek kararda bir isabetsizlik bulunmamaktadır. Bu nedenle yerinde olmayan temyiz itirazlarının reddi ile temyiz isteminin reddine ilişkin ek kararın ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 29/05/2017 gününde oybirliğiyle karar verildi.
