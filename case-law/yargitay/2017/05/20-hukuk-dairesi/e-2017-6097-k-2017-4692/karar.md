@@ -1,0 +1,15 @@
+20. Hukuk Dairesi 2017/6097 E. , 2017/4692 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davada ... Asliye Hukuk ve ... Sulh Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, ... köyü 316 parsel sayılı taşınmazın maliki... ile ... Sulh Hukuk Mahkemesinin 2001/156-2003/50 Esas Karar sayılı veraset dosyasındaki... isimli kişilerin aynı kişi olduğunun tespiti istemine ilişkindir.
+... Asliye Hukuk Mahkemesince, uyuşmazlığın HMK'nın 382. maddesinde yazılı çekişmesiz yargı işlerinden bulunduğu ve HMK'nın 383. maddesi uyarınca sulh hukuk mahkemesi görevli olduğundan bahisle görevsizlik kararı verilmiştir.
+... Sulh Hukuk Mahkemesince, davacının davacı yanca davalılar aleyhine açılan...Sulh Hukuk Mahkemesinin 2001/156 Esas 2003/50 Karar sayılı veraset ilamında adı geçen...köyü 316 parsel sayılı taşınmaz maliki olan...'nin aynı kişi olduğunun tespitine ilişkin gerçek kişi davalılar aleyhine açılan tespit davası olduğu, ortada taşınmaz ile ilgili tapu müdürlüğü aleyhine açılmış bir tapu kayıt kimlik tashihi davası olmadığı, davanın bu mahiyeti itibariyle değerlendirilmekle görevli mahkemenin asliye hukuk mahkemesi olduğu gerekçesiyle görevsizlik kararı verilmiştir.
+6100 sayılı Hukuk Muhakemeleri Kanununun 383. maddesine göre, çekişmesiz yargı işlerinde görevli mahkeme, aksine bir düzenleme bulunmadığı sürece sulh hukuk mahkemeleridir.
+Taşınmazların, kadastro tespiti ya da tapuya tescili sırasında mülkiyet hakkı sahibinin adı, soyadı, baba adı gibi kimlik bilgilerinin kayda eksik ya da hatalı işlenmesi, kayıt düzeltme taleplerinin kaynağını oluşturur. Bu tür işlerde kimlik bilgileri düzeltilirken, taşınmaz malikinin değişmemesi, diğer bir anlatımla, mülkiyet aktarımına neden olunmaması gerekir. Bu tür işler, 6100 sayılı HMK'nın 382/9-ç maddesi gereğince çekişmesiz yargı usûlüne göre sulh hukuk mahkemesinde görülür. (17.H.D. 03.03.2014 tarih ve 2013/17412 E. - 2014/4694 K. sayılı ilâmı)
+Tapuda kayıt düzeltilmesi davasını kural olarak tapu maliki ile mirasçıları açabilir. TMK'nın 702. maddesinin son fıkrası uyarınca elbirliği mülkiyetinde ortaklardan herhangi biri de tek başına murisin kimlik bilgilerinin düzeltilmesini isteyebilir.
+Somut olayda, ... köyü 316 parsel sayılı taşınmazın maliki... ile ... Sulh Hukuk Mahkemesinin 2001/156-2003/50 Esas Karar sayılı veraset dosyasındaki... isimli kişilerin aynı kişi olduğunun tespiti talebi ile dava açmıştır.
+Bu durumda, dava tapu kaydının düzeltim tespiti talebine ilişkin olup, HGK'nın 2013/14 - 2403 E. - 2014/750 K. ve 2013/14 - 1909E. - 2014/618 sayılı ilâmları dikkate alınmak suretiyle davanın HMK'nın 382. maddesi uyarınca çekişmesiz yargı niteliğinde değerlendirilerek aynı Kanunun 383. maddesi uyarınca davanın sulh hukuk mahkemesinde görülmesi gerekir.
+SONUÇ: Yukarıda belirtilen nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince Manisa 3. Sulh Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 29/05/2017 gününde oy birliğiyle karar verildi.
