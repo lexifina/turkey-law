@@ -1,0 +1,3 @@
+17. Hukuk Dairesi 2016/19715 E. , 2017/6025 K.
+
+"İçtihat Metni"Davacı ... AŞ ile davalılar ... ve ... arasındaki dava hakkında ... Sulh Hukuk Mahkemesi'nce verilen 28.10.2014 gün ve 2010/1127 Esas ve 2014/ 587 Karar sayılı hükmün, Dairemizin 10/11/2015 gün ve 2015/2575 Esas ve 2015/11914 Karar sayılı ilamı ile onanmasına karar verilmiş olup, süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, Dairemizin 18/05/2016 gün ve 2016/2978 Esas ve 2016/6060 Karar sayılı ilamı ile karar düzeltme talebinin reddine karar verilmiş olduğu halde sehven geri gönderilen dosyanın yanlışlıkla yeniden esasa kaydı nedeniyle bir KARAR VERİLMESİNE YER OLMADIĞINA ve esasın bu şekilde kapatılmasına 29.05.2017 tarihinde oybirliğiyle karar verildi.
