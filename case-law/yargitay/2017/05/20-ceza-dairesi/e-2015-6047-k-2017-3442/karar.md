@@ -1,0 +1,9 @@
+20. Ceza Dairesi 2015/6047 E. , 2017/3442 K.
+
+"İçtihat Metni"Mahkeme : 20. Sulh Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanığın hakkında kullanmak için uyuşturucu madde bulundurma suçundan Üsküdar 4. Sulh Ceza Mahkemesi tarafından 07/05/2012 tarih, 2012/120 esas ve 2012/809 karar sayılı tedavi ve denetimli serbestlik tedbirine karşı yaptığı itiraz üzerine, Üsküdar 5. Asliye Ceza Mahkemesi'nin 16/08/2012 tarih ve 2012/186 D.iş sayılı kararıyla ''Üsküdar 4. Sulh Ceza Mahkemesi'nin 07/02/2012 tarih ve 2012/120/809 E_K tarih sayılı kararının sanık ... açısından kaldırılmasına ve CMK 271/2 maddesinin verdiği yetki gereğince sanık ...'ın üzerine atılı suçu işlediğine dair mahkumiyetine yeterli kesin ve inandırıcı delil elde edilemediğinden CMK 223/2-e maddesi uyarınca beraatine'' karar verilmesine rağmen, Üsküdar 4. Sulh Ceza Mahkemesi'nce 21/11/2012 tarihinde 07/05/2012 tarihli tedavi ve denetimli serbestlik tedbiri kararına itiraz edilmemiş gibi değerlendirerek kesinleştirmesinin yapılıp sanık hakkında tedavi ve denetimli serbestlik işlemlerinin başlatıldığı; yükümlülüklere uymama sebebiyle İstanbul Anadolu 20. Sulh Ceza Mahkemesi'nce 19/03/2014 tarihinde sanık hakkında bu sebeple yeniden hüküm kurulduğu anlaşılması karşısında; sanığın itirazı üzerine itiraz mercii olarak inceleme yapan Üsküdar 5. Asliye Ceza Mahkemesi'nin 16/08/2012 tarihli kararının 5271 sayılı CMK'nın 267 ve devamı maddeleri uyarınca kesin olduğu ve bu aşamadan sonra Üsküdar 4. Sulh Ceza Mahkemesi ve İstanbul Anadolu 20. Sulh Ceza Mahkemesi'nce yapılan bütün yargılama işlemleri hukuki değerden yoksun bulunduğundan, dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı’na İADESİNE, 29.05.2017 tarihinde oybirliğiyle karar verildi.
