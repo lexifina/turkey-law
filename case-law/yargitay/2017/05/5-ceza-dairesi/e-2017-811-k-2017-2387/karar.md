@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2017/811 E. , 2017/2387 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tefecilik
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Müşteki Selahattin'in kollukta, 2002 yılında maddi sıkıntı yaşamaya başlaması üzerine faiz karşılığı sanıklardan ödünç para aldığını ve şikayet tarihine kadar, kendisine ait ticari faaliyetleri sonucunda müşterilerinden aldığı çek ve senetleri sanıklara verdiğini, sanıkların da söz konusu çek ve senetleri kırdırıp borcunun faizine karşılık yüzde on ve on iki arasında değişen oranlarla kesinti yapmalarından sonra geri kalan parayı kendisine verdiklerini, ayrıca sanıkların kendisinden teminat istemeleri karşısında bir tarlasının satışını sanıklardan ...'a yaptığını beyan ettiği, dosya içerisinde de buna ilişkin vergi kayıtlarının bulunduğu, bozmadan önce ve sonra alınan kolluk araştırma tutanağına göre sanıkların işletmiş oldukları işyerinin çevresinde yapılan harici araştırma sonucu tefecilik yapıldığının bildirildiği ve ... İcra Tevzi bürosundan yapılan sanıklar adına kayıtlı, kapalı veya devam etmekte olan icra dosyası araştırması sonucunda ... 7. İcra Dairesi 2006/3101 nolu dosya borçlusu Emin Karabacak'ın 08/04/2014 tarihli bilgi alma ifade tutanağı beyanına göre; yapılan icra takibinin faizle sanıklardan borç para almasından kaynaklı olduğu, birlikte değerlendirildiğinde, sanıkların kazanç elde etmek amacıyla farklı zamanlarda değişik kişilere ödünç para vermek suretiyle tefecilik suçunu işlediklerinin sübuta erdiği nazara alınarak mahkumiyetleri yerine, hayatın olağan akışına uygun olmayan ve oluşa uygun düşmeyen savunmaya itibar edilerek, yanılgılı değerlendirme ve yetersiz gerekçelerle yazılı şekilde beraatlerine karar verilmesi,
+-2-
+Kanuna aykırı, katılan Hazine vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 29/05/2017 tarihinde oybirliğiyle karar verildi.
