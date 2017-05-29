@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2017/2861 E. , 2017/4306 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı Yasaya Muhalefet
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Sanık ...’a yapılan tebligata yönelik incelemede;
+Hükmü temyiz etmeyen sanık ... hakkındaki gıyabi kararın sanığın yargılama aşamasında bildirdiği ve aynı zamanda mernis adresi olan adresinde birlikte sakin kardeşi ...’a tebliğ edildiği anlaşılmış ise de, bu kişinin tebligatı almaya ehil olup olmadığı evrakta açıklanmadığından, evrakı tebliğ alanın, tebliğ tarihi itibariyle ehil olup olmadığı hususu araştırılarak, ehil olmadığının tespit edilmesi durumunda sanığa gerekçeli kararın tebliği ile kararı temyiz etmesi halinde, temyiz dilekçesi eklendikten ve bu temyize ilişkin ek tebliğname de düzenlendikten sonra Dairemize iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE,
+II-Sanık ...’e yapılan tebligata yönelik incelemede;
+Hükmü temyiz etmeyen sanık ... hakkındaki gıyabi kararın sanığın yargılama aşamasında bildirdiği adresinde annesi ...’e tebliğ edildiği anlaşılmış ise de, bu kişinin sanıkla aynı konutta beraber ve sürekli oturup oturmadığı evrakta açıklanmadığından, evrakı tebliğ alanın, tebliğ tarihi itibariyle sanıkla aynı konutta beraber ve sürekli oturup oturmadığı hususu araştırılarak, aynı konutta beraber ve sürekli oturmadığının tespit edilmesi durumunda sanığa gerekçeli kararın tebliği ile kararı temyiz etmesi halinde, temyiz dilekçesi eklendikten ve bu temyize ilişkin ek tebliğname de düzenlendikten sonra Dairemize iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE,
+III-Sanık ...’a yapılan tebligata yönelik incelemede;
+Hükmü temyiz etmeyen sanık ... hakkındaki gıyabi kararın sanığın yargılama aşamasında bildirdiği ve aynı zamanda mernis adresi olan adresinde halası ...’a tebliğ edildiği anlaşılmış ise de, bu kişinin sanıkla aynı konutta beraber ve sürekli oturup oturmadığı ve tebligatı almaya ehil olup olmadığı evrakta açıklanmadığından, evrakı tebliğ alanın, tebliğ tarihi itibariyle sanıkla aynı konutta beraber ve sürekli oturup oturmadığı ile ehil olup olmadığı hususu araştırılarak, aynı konutta beraber ve sürekli oturmadığının ve/veya ehil olmadığının tespit edilmesi durumunda sanığa gerekçeli kararın tebliği ile kararı temyiz etmesi halinde, temyiz dilekçesi eklendikten ve bu temyize ilişkin ek tebliğname de düzenlendikten sonra Dairemize iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 29.05.2017 tarihinde oybirliğiyle karar verildi.
