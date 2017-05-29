@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2015/7127 E. , 2017/7893 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün davacı tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+K A R A R
+
+Borçlu, İcra Mahkemesi'ne başvurusunda; alacaklı tarafça 6000 TL alacağın tahsili için daha önce ilamsız takip başlatıldığını, takibe konu borcu ödediğini, buna rağmen itirazın iptali ilamına dayalı olarak şikayete konu takibin başlatıldığını, takipteki tüm alacak kalemlerine itiraz ettiğini ileri sürerek icra emrinin iptalini talep etmiştir.
+Mahkemece, ilamlı takipte borçlunun ancak borcun itfa, imhal veya zamanaşımına uğradığından bahisle icranın geri bırakılmasını talep edebileceği, bunun da kanunda sayılan bir takım belgelerle mümkün olacağı, borçlunun icra emrinin iptali yönündeki talebinin kanunda yeri olmadığı, kaldı ki borcun ödendiğine ilişkin herhangi bir delil de sunmadığı gerekçesiyle ret kararı verilmesi üzerine; hüküm, borçlu tarafından temyiz edilmiştir.
+1-)Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre borçlunun aşağıdaki bendin kapsamı dışındaki sair temyiz itirazları yerinde görülmemiştir.
+2-)Borçlunun diğer temyiz itirazlarına gelince; takip dayanağı ... Asliye Hukuk Mahkemesi'nin 2012/128 Esas 2013/88 Karar sayılı ilamının itirazın iptaline ilişkin olduğu, şikayete konu takipte anılan ilama dayanılarak, yargılama gideri ve vekalet ücreti alacakları yanında, itirazın iptali ilamına konu icra takibinde tahsili istenen asıl alacağın da tahsilinin talep edildiği görülmektedir. Takip dayanağı itirazın iptali ilamı, asıl alacağa ilişkin eda hükmü içermediğinden itiraza konu icra dosyasına sunularak takibin devamının sağlanması gerekir. Bu halde icra emrinin asıl alacak ve faizi yönünden iptali gerektiği gibi, ilamda 141,55 TL yargılama giderine hükmedildiği halde icra emrinde ilama aykırı olarak 551,00 TL yargılama gideri talep edildiğinden fazla talep edilen kısım yönünden de icra emrinin iptaline karar verilmesi gerekirken yazılı şekilde talebin tümden reddine karar verilmesi doğru değildir.
+SONUÇ: Yukarıda (2) nolu bentte açıklanan nedenlerle borçlunun temyiz itirazları kısmen yerinde görüldüğünden kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, borçlunun sair temyiz itirazlarının yukarıda (1) numaralı bentte açıklanan nedenlerle REDDİNE, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin harcın istek halinde temyiz edene iadesine, 29.05.2017 tarihinde oybirliğiyle karar verildi.
