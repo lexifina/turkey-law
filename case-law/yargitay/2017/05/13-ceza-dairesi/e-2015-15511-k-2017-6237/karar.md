@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2015/15511 E. , 2017/6237 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında Gaziantep 10. Asliye Ceza Mahkemesi' nce verilen 2009/752 Esas ve 2010/617 Karar sayılı kararın 10/01/2009 suç tarihli olaya ilişkin ve elektrik enerjisi hakkında hırsızlık (karşılıksız yararlanma) suçuna yönelik olduğu hususu gözetildiğinde, yargılamaya konu tutanak dışında aynı yerle ilgili olarak sanık hakkında başka tespit tutanağının da düzenlendiğinin anlaşıldığı, gerçeğin şüpheye yer vermeyecek şekilde açığa çıkartılması, zincirleme suç hükümlerinin uygulama yerinin tespiti ile varsa mükerrer cezalandırılmanın önüne geçilmesi, 6352 sayılı Kanun'un geçici 2. maddesi ile getirilen düzenleme yönünden haksız yere hak kaybına uğranmasının önlenmesi bakımından, öncelikle söz konusu Gaziantep 10. Asliye Ceza Mahkemesi' nin 2009/752 Esas sayılı dosyasının uyarlama yargılamasına konu yapılıp yapılmadığı hususunun araştırılarak ardından sanık hakkında açılan başkaca davalar da varsa tespit edilip, her bir dava dosyasının suç ve iddianame tarihleri, kesinleşip kesinleşmedikleri tereddüte mahal bırakmayacak şekilde belirlenip, tutanaklar arasındaki süre dikkate alındığında sanık hakkında 5237 sayılı 5237 sayılı TCK'nın 43. maddesinin uygulanması gerekebileceği nazara alınarak öncelikle birleştirme olanağı varsa dosyalar birleştirilerek, birleştirme olanağı mümkün olmadığı taktirde dava dosyalarının bu davayı ilgilendiren delillerinin onaylı örneklerinin dosya içine konulması sağlanarak TCK'nın 43. maddesinin uygulanması koşullarının tartışılıp değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 29/05/2017 tarihinde oybirliği ile karar verildi.
