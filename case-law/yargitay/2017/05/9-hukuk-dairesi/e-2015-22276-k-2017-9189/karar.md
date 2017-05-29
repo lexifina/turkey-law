@@ -1,0 +1,31 @@
+9. Hukuk Dairesi 2015/22276 E. , 2017/9189 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA : Davacı, kıdem tazminat, ihbar tazminatı ile ulusal bayram ve genel tatil ücreti, yıllık izin ücreti hafta tatili ücreti ve fazla mesai ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hüküm süresi içinde davacı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+A) Davacı İsteminin Özeti:
+Davacı vekili; davacının 01.08.1983-07.06.2009 tarihleri arasında davalı şirketin yurt içi ve yurt dışı şantiyelerinde duvarcı formeni olarak aylık net 1850 USD sabit maaşla, 07.00-23.00 saatleri arasında dini ve milli bayram tatilleri dahil haftanın 7 günü çalıştığını, iş bitimi nedeniyle işten çıkarıldığını, işçilik alacaklarının ödenmediğini ileri sürerek, kıdem ve ihbar tazminatları ile yıllık izin ücreti, ulusal bayram, genel tatil, hafta tatili ve fazla mesai alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
+B) Davalı Cevabının Özeti:
+Davalı vekili; davacının dava konusu taleplerinin zamanaşımına uğradığını, çalışmalarının proje temelli dönemsel olduğunu, her projenin bitimi ve davacının isteği ile iş akdinin kendiliğinden sona erdiğini, kıdem ve ihbar tazminatı koşullarının oluşmadığını, davacının davalı şirketin projesinde 4,32 dolar saat ücreti esas alınarak hesap edilen aylık ücret karşılığında çalıştığını, davacının yurtdışında çalıştığı sürece ilgili ülkenin yasal mevzuatına tabi olduğunu, maaş bordolarında tahakkuk eden ücretlerin cari hesap kartına yansıtıldığını, banka hesabına yatırıldığını, hiçbir alacağı bulunmadığını savunarak, davanın reddini talep etmiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece davanın kısmen kabulü ile kıdem ve ihbar tazminatları ile ulusal bayram, genel tatil, hafta tatili ve fazla mesai alacaklarının davalıdan tahsiline hükmedilmiştir.
+D) Temyiz:
+Kararı davacı vekili temyiz etmiştir.
+E) Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davacının aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Davalıya ait yurt dışı işyerinde çalışan davacının tazminat ve alacaklarının belirlenmesine esas ücret taraflar arasında uyuşmazlık konusudur.
+Davacı işçi son aylık ücretin net 1850 USD olduğunu ileri sürmüş, davalı işveren 4,32 USD saat ücretini savunmuştur. Davacı tanığı davacının iddiasını doğrulamış ve ücret araştırmasına gelen cevapta sendika ülkemiz koşullarına göre net 2.800,00 TL ücret alabileceğini açıklamıştır. Mahkemece davalının sunduğu kayıtlardaki ücret üzerinden hesaplanan tazminat ve alacaklar hüküm altına alınmıştır.
+Davacının imzasını içermeyen aylık ücret bordrolarında saat ücreti ile temel ücret hesabı dışında fazla çalışma, hafta tatili ile bayram genel tatil ücreti gibi tahakkuklara yer verilerek davacının banka hesabına yatan tutar ile uyumlu bir tahakkuka gidilmiştir. Davalı işveren işçinin imzasını içermeyen ve her zaman düzenlenmesi mümkün olan bordrolarla temel ücreti bölmek suretiyle diğer işçilik alacaklarının da ödendiği şeklinde bir uygulama geliştirmiştir. Örneğin 2008 yılı 6-7-9-10-11-12. aylar ile 2009 yılı 1-2 ve 4. aylara ait bordrolarda değişen tahakkuklara rağmen bordro net miktarının 1850 USD olduğu görülmektedir.
+Davacının yaptığı iş, kıdemi, bordro içerikleri ve tanık beyanları ile emsal ücret araştırması gözetilerek davacı işçinin aylık temel ücretinin 1850 USD olduğu kabul edilmeli ve bordroların fazla çalışma ile tatil tahakkuklarını içermediği sonucuna varılmalı, bordrolarda aylık 1850 USD üzerinde ödeme bulunan aylar yönünden işverence yapılan ödeme miktarları o dönem muaccel olan fazla mesai ve tatil alacaklarından mahsup edilmelidir. Davacının ücretinin eksik belirlenerek sonuca gidilmesi isabetsizdir.
+3-Hükme esas alınan bilirkişi raporunda hesaba esas ücretin dolar üzerinden belirlenen brüt tutarı fesih tarihindeki kur üzerinden hesaplama yapılarak hesaba esas ücreti tespit edilmiş ise de, davacının dava dilekçesindeki talebi TL cinsinden olup, aylık giydirilmiş ücretin önce fesih tarihindeki kurdan (davacının kur miktarı yönünden kazanılmış usuli hakkı gözetilerek) TL karşılığının bulunması ve TL karşılığı üzerinden belirlenecek brüt ücrete göre hesap yapılması gerekir. İhbar tazminatının yazılı şekilde belirlenen ücret üzerinden hesaplanarak hüküm altına alınması hatalıdır.
+4-Taraflar arasındaki uyuşmazlık, işçinin kullandırılmayan izin sürelerine ait ücretlere hak kazanıp kazanmadığı noktasında toplanmaktadır.
+4857 sayılı İş Kanununun 59 uncu maddesinde, iş sözleşmesinin herhangi bir nedenle sona ermesi halinde, işçiye kullandırılmayan yıllık izin sürelerine ait ücretlerin son ücret üzerinden ödeneceği hükme bağlanmıştır. Yıllık izin hakkının ücrete dönüşmesi için iş sözleşmesinin feshi şarttır.
+Somut uyuşmazlıkta, davacı işçi davalı işverenin yurtdışı şantiyelerinde kesintili olarak çalışmıştır. Davacının yıllık izin ücreti alacağı istemi bordroda yer alan tahakkuklar nedeniyle reddedilmiş ise de, izin ödemesi adı altında bordroda yer alan tahakkukların işçinin farklı şantiyelerdeki çalışmalarının iş bitimi sebebiyle sona erdiği dönemlere rastlayıp rastlamadığı araştırılmamıştır. Bordroda yer alan ödemelerin işçinin banka hesabına yapıldığı savunulmuş olmakla bu yönde gerekirse ilgili banka kayıtları getirtilmeli ve iş bitimi sebebiyle çıkışların verildiği dönemde yapılan ödemelerin karşılığı olan izin günleri ile çalışma dönemi içine rastlamakla birlikte izinlerin kullandırıldığını gösteren imzalı izin defteri veya eşdeğer bir belge ile desteklenen izin tahakkukları hesaplamadan düşülmelidir. Bu konuda eksik incelemeyle karar verilmesi hatalıdır.
+5-Hüküm altına alınan fazla mesai, hafta tatili ve ulusal bayram genel tatil alacaklarının net mi, yoksa brüt mü olduğunun hükümde belirtilmemesi HMK. nun 297/2. maddesine aykırı olup, bu durumun infazda tereddüde yol açacağının düşünülmemesi de hatalı olup, bozmayı gerektirmiştir.
+F) SONUÇ:
+Temyiz olunan kararın yukarıda yazılı sebeplerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgilisine iadesine, 29/05/2017 gününde oybirliğiyle karar verildi.
