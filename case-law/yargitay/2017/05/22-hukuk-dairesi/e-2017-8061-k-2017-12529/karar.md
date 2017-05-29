@@ -1,0 +1,7 @@
+22. Hukuk Dairesi 2017/8061 E. , 2017/12529 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+29.10.2016 tarih, 675 sayılı KHK'nın 16/1. maddesinin 20.07.2016 tarih ve 2016/9064 sayılı Bakanlar Kurulu Kararı ile ülke genelinde ilan edilen olağanüstü hal kapsamında yürürlüğe konulan KHK'lar gereğince kapatılan kurum, kuruluş, özel radyo ve televizyonlar, gazete, dergi, yayınevi ve dağıtım kanalları ile bunların sahibi gerçek veya tüzel kişiler aleyhine 17.08.2016 tarihinden önce açılan davalar ile bu kapsamda Hazine ile Vakıflar Genel Müdürlüğü'ne husumet yöneltilen davalarda, mahkemelerce 15.08.2016 tarih ve 670 sayılı olağanüstü hal kapsamında alınması gereken tedbirler hakkındaki KHK'nın 5. maddesi uyarınca dava şartı yokluğu nedeniyle red kararı verileceği belirtildiği, eldeki davanın davalısı ... (...Özel Sağlık Hizm. ve Tes. Tur. San. ve Tic. A.Ş.)'nin ünvanıyla internette yazılan bir kısım olumsuz yazılar nedeniyle tereddüt hasıl olduğundan;
+Mahkemece davalı şirketin en son durumunu gösterir Ticaret Sicil dosyasının tasdikli sureti celp edilip, Diyarbakır ... ünvanıyla ilgili kurumlardan (Başbakanlık, ... Bakanlığı gibi) olağanüstü hal kapsamında çıkartılan KHK'lar gereğince kapatılan kurum, kuruluş, özel radyo ve televizyon, gazete, dergi, yayınevi ve dağıtım şirketlerinden olup olmadığı araştırıldıktan sonra dosyanın tekrar Dairemize gönderilmesi için mahkemesine GERİ ÇEVRİLMESİNE, 29.05.2017 gününde oybirliğiyle karar verildi.
