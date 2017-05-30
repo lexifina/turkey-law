@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2016/5569 E. , 2017/1991 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Eşini öldürmeye teşebbüs
+HÜKÜM : TCK'nun 82/1-d, 35, 62, 53. maddelerine göre 12 yıl 6 ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... müdafiinin yasal süresindeki temyiz isteminden sonra, sanığın 11/07/2016 tarihli dilekçesi ile verilen kararın onaylanmasını istediği anlaşılmakla, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 05.02.2008 gün ve 2008/1-9-15 sayılı kararı uyarınca, cezanın onaylanması isteği, temyiz isteminden vazgeçme niteliği taşıdığından, sanık müdafiinin temyiz talebinin feragat nedeni ile CMUK'nun 317. maddesi gereğince REDDİYLE, katılan Aile ve Sosyal Politikalar Bakanlığı vekilinin temyiz talebi ile sınırlı olarak yapılan incelemede,
+Toplanan deliller karar yerinde incelenip, sanık ...'nin, eşi olan mağdur ...'yi kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, katılan Aile ve Sosyal Politikalar Bakanlığı vekilinin ceza miktarına yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında, mahkemenin bu madde ile yaptığı uygulama kanuna aykırı ise de, bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK'nun 322. maddesinin tanıdığı yetkiye dayanılarak hüküm fıkrasının mahsus bölümünde yer alan TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek TCK'nun 53/1-2-3. maddesinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, 30/05/2017 gününde oybirliği ile karar verildi.
