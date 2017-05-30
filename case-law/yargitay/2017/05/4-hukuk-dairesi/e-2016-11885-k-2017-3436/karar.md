@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2016/11885 E. , 2017/3436 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kurum zararına dayalı alacak davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 22/06/2016 gün ve 2015/6107 - 2016/8237 sayılı ilamıyla onanmasına karar verilmiştir. Süresi içinde davacı vekili ile davalılardan ..., ..., ... tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’un 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Temyiz ilamında bildirilen gerektirici nedenler karşısında tarafların Hukuk Usulü Muhakemeleri Kanunu’nun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan karar düzeltme isteklerinin reddine ve aynı kanunun 442/3. ve 4421 sayılı Kanunun 2. ve 4/b-1. maddeleri gereğince takdiren 271,00'er TL para cezasının karar düzeltme isteyenlerden alınarak hazineye gelir kaydedilmesine ve aşağıda yazılı red karar harcının 65,40 TL'sinin davacı ... Genel Müdürlüğüne, 65,40 TL'sinin davalı ...'e, 65,40 TL'sinin davalı ...'e, 65,40 TL'sinin de davalı ...'a yükletilmesine, peşin alınan harçların bundan mahsubuna 30/05/2017 gününde oybirliğiyle karar verildi.
