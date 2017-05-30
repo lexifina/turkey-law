@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2014/37528 E. , 2017/6267 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanması ve hüküm tarihine kadar yapılan yargılama gideri toplamı, CMK'nın 324/4 maddesinde atıfta bulunulan 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutar olan 20 TL'den az olduğu halde yargılama giderinin sanıklardan tahsiline karar verilmiş ise de, hüküm kesinleşinceye kadar yapılacak yargılama giderlerinin de toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıklardan tahsili gereken yargılama giderinin yukarda açıklanan terkin edilmesi gereken miktardan az olması halinde Devlet Hazinesi üzerinde bırakılmasının infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+1- Sanık ... hakkında hırsızlık ve konut dokunulmazlığını bozma suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin ONANMASINA,
+2- Sanık ... hakkında hırsızlık ve konut dokunulmazlığını bozma suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+Diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Adli sicil kaydında birden fazla suçtan verilen mahkumiyet hükmü bulunan sanık hakkında tayin olunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 108. maddesinin 2. bendine göre, “tekerrür nedeniyle koşullu salıverilme süresine eklenecek miktar tekerrüre esas alınan cezanın en ağırından fazla olamaz” düzenlemesi de gözetilerek, sanığa önceki suçları için hükmedilmiş en ağır ceza olan Kırklareli 1. Asliye Ceza Mahkemesinin 28/12/2012 tarih ve 2012/176 Esas – 2012/579 Karar sayılı ilamı uyarınca hırsızlık suçundan verilen 1 yıl 8 ay hapis cezasının tekerrüre esas alınması gerektiği gözetilmeden, tekerrüre esas iki ilamın birlikte karar yerinde gösterilmesi suretiyle infazda duraksamaya neden olunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hükmün tekerrür uygulamasına ilişkin kısmından "Kırklareli 2. Asliye Ceza Mahkemesi' nin 2012/36-2012/202 sayılı" bölümün hükümden çıkartılmasına karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 30.05.2017 gününde oybirliğiyle karar verildi.
