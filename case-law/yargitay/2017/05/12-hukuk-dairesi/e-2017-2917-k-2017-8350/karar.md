@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2017/2917 E. , 2017/8350 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Şikayetçi borçluların icra mahkemesine başvurularında, borçlu ...'a satış ilanının tebliğ edilmediğini ileri sürerek, 20.06.2016 tarihinde gerçekleştirilen menkul ihalesinin feshini talep ettikleri, mahkemece istemin reddine ve para cezasına hükmedildiği görülmektedir.
+İİK'nun 114. maddesi uyarınca, menkul ihalelerinde satış ilanının taraflara tebliği zorunlu değil ise de, icra müdürlüğünce tebliğine karar verilmesi halinde, tebliğ edilmemesi Dairemizin süregelen içtihatlarına göre ihalenin feshi sebebidir.
+Somut olayda, ... ... 19. İcra Müdürlüğü’nün 2016/4372 Esas sayılı dosyasından gönderilen 13.05.2016 tarihli satış talimatında, menkul mal yönünden satış ilanının borçlu tarafa tebliğine ilişkin talimat yazıldığı görülmektedir. ... 1.İcra Müdürlüğü’nün 2016/806 Talimat sayılı dosyasında alınan 13.05.2016 tarihli satış kararında ise; “Yeteri kadar satış ilanının hazırlanarak ilgililere tebliğine, borçluya çıkartılan tebligatın bila tebliğ dönmesi halinde satışa devamına, tebliğ zorunluluğu aranmasına yer olmadığına” karar verilmiştir. Bu durumda şikayetçi borçlu ...'a satış ilanının tebliğe çıkartılması zorunludur.
+O halde mahkemece icra müdürlüğünce hazırlanan satış kararı doğrultusunda şikayetçi borçlu ...'a satış ilanın tebliğe çıkartılması zorunlu olduğundan ve dosyada borçlu adına çıkartılmış bir tebligat bulunmadığından, ... yönünden şikayetin kabulü ile ihalenin feshine karar vermek gerekirken yazılı şekilde şikayetin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlu ... yönünden temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 30/05/2017 gününde oybirliğiyle karar verildi.
