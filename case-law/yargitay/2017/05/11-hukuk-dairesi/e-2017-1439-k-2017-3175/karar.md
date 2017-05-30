@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2017/1439 E. , 2017/3175 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen davada verilen 26/02/2016 gün ve 2016/304 - 2016/312 sayılı kararı onayan Daire'nin 21/11/2016 gün ve sayılı kararı aleyhinde hacze itiraz eden (borçlu) vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Alacaklı vekili tarafından borçlu aleyhine ihtiyati haciz isteminde bulunulmuş, mahkemece bu istemin kabul edilmesi üzerine borçlu vekilince ihtiyati haciz kararına itiraz edilmiş ve mahkemece itirazın reddine karar verilmiştir. Bu karar, ihtiyati hacze itiraz eden (borçlu) vekilinin temyiz istemi üzerine Dairemizin 21.11.2016 günlü ilamı ile değişik gerekçeyle onanmıştır.
+İhtiyati haciz kararına itiraz ve temyiz hususunu düzenleyen İİK’nın 265. maddesinin son fıkrasında, ihtiyati haciz kararına itiraz üzerine verilen kararlara karşı temyiz yolunun açık olduğu, ancak temyiz incelemesi sonucu verilen kararın kesin olduğu düzenlenmiştir. Bu durumda, temyiz üzerine verilen karara karşı karar düzeltme yolunun kapalı olması nedeniyle ihtiyati hacze itiraz eden (borçlu) vekilinin karar düzeltme isteminin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle ihtiyati hacze itiraz eden (borçlu) vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyene iadesine, 30/05/2017 tarihinde oybirliğiyle karar verildi.
