@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/10329 E. , 2017/3835 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ...Mahallesi çalışma alanında bulunan 153 ada 3 ve 6 parsel sayılı 6.986.04 ve 10.855,78 metrekare yüzölçümündeki taşınmazlar devletin hüküm ve tasarrufu altında bulunan yerlerden olması ve kimsenin mülkiyet iddiasında bulunmaması nedeniyle ham toprak vasfıyla Hazine adına tespit ve tescil edilmiştir. Davacılar ... ve arkadaşları, satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu kaydının iptali ve taşınmazın adlarına tescil istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 153 ada 6 parsel sayılı taşınmazın davalı Hazine adına olan tapusunun iptali ile davacılar ..., . ve ... adına tapuya kayıt ve tesciline, 153 ada 3 parsel nolu taşınmaz yününden davanın reddine karar verilmiş; hüküm, davacılar ... ve arkadaşları vekili ile davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacılardan alınmasına, 30.05.2017 gününde oybirliği ile karar verildi.
