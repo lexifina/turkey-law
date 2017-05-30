@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2016/14006 E. , 2017/4516 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı tarafından, davalı aleyhine 17.05.2013 gününde verilen dilekçe ile heyelana sebep olan yeraltı sularının önlenmesi, meydana gelen çökme ve kaymaların eski hale getirilmesi, eski hale getirilmediği takdirde saklı tutulan bedelin tahsili talebi üzerine yapılan muhakeme sonunda; davanın kesin hüküm sebebi ile reddine, maddi tazminata ilişkin husumet yokluğundan reddine dair verilen 16.02.2016 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı ... Ltd. Şti vekili tarafından istenilmekle, tayin olunan 30.05.2017 günü için yapılan tebligat üzerine temyiz eden davacı vekili gelmedi. Karşı taraftan davalı vekili Av. ... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+KA R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 1.480 TL Yargıtay duruşma vekalet ücretinin davacıdan alınıp davalıya verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 30.05.2017 tarihinde oybirliği ile karar verildi.
