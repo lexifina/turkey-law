@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2016/553 E. , 2017/6279 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, işyeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hırsızlık suçuna konu sigaralar ile paranın önem ve değeri, meydana gelen zararın ağırlığı dikkate alınarak 5237 sayılı TCK'nın 61. maddesi uyarınca temel ceza belirlenirken alt sınırdan uzaklaşılması gerekirken, yazılı şekilde alt sınırdan hüküm kurulması ve tekerrüre esas hükümlülüğü bulunan sanık hakkında TCK'nın 58. maddesinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Anayasa Mahkemesi'nin 08.10.2015 günlü, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan kısmi iptal kararı uyarınca, 5237 sayılı TCK 53. madde 1. fıkra b bendinde düzenlenen “seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına” hükmünün iptal edilmesi nedeniyle uygulanamayacağının gözetilmesi zorunluluğu,
+2-Dairemizin 30.04.2014 tarihli bozma ilamına konu 15.05.2013 tarihli hükmün sanık tarafından temyizi üzerine, sanık lehine bozulması nedeni ile bozmadan sonra yapılan yargılama giderlerinin sanığa yükletilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...'nın temyiz istemi bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasının TCK'nın 53. maddesinin uygulanmasına ilişkin bölümlerinden “b” bendinin çıkarılmasına; yine yargılama giderlerine ilişkin kısmın da çıkartılarak, yerine “bozmadan önce yapılan 14,30 TL yargılama giderinin 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan (20 TL'den) daha az olması nedeniyle ve bozmadan sonra yapılan toplam 29,50 TL yargılama giderinin de önceki hükmün sanık lehine bozulması nedeni ile 5271 sayılı CMK'nın 324/4. maddesi gereğince Devlet hazinesi üzerinde bırakılmasına'' cümlesinin eklenmesi suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 30.05.2017 gününde oy birliğiyle karar verildi.
