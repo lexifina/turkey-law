@@ -1,0 +1,9 @@
+20. Hukuk Dairesi 2017/799 E. , 2017/4742 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan yargılaması sonunda kurulan 02/02/2016 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davacı ... vekili Av. ... tarafından istenilmekle, tayin olunan 30/05/2017 günü için yapılan tebligat üzerine, temyiz eden davacı ... vekili Av. ... ile diğer taraftan davalı ... ve arkadaşları vekili Av. .... geldiler, başka gelen olmadı, açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra, gelenlerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. İş karara bırakıldı. Daha sonra dosya içindeki tüm belgeler incelenip, gereği düşünüldü:
+K A R A R
+Davacı vekili dava dilekçesinde; ortak alanlara müdahalenin önlenmesi, eski hale iadesi ve zemin 1 nolu daire içerisinde bulunan terapi havuzunun ruhsatlandırılması istenilmiş, mahkemece kat maliki olmayan ...'nın taraf sıfatı olmadığından husumet nedeniyle reddine, ayrıca davacının diğer talepleri yönünden de projesine uygun olarak dikilen ağaç ve bitkilerin ortak alana müdahale niteliğinde olmadığı, demir sürgülü kapının onaylı projede olmadığı, ortak kullanım alanında bulunmayan havuzun ruhsatlandırılmasının kat maliklerinin borç ve yükümlülüğü kapsamında olmadığı, bu nedenle hakimin müdahalesinin söz konusu olamayacağı gerekçeleri ile davanın reddine karar verilmiş, hüküm davacı ve davalı vekilleri tarafından temyiz edilmiştir.
+Dava, müdahalenin meni ve eski hale getirme istemine ilişkindir.
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, 30.05.2017 gününde oybirliğiyle karar verildi.
