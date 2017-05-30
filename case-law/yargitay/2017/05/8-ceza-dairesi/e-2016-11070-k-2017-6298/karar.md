@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2016/11070 E. , 2017/6298 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık ve kasten yaralama suçundan sanık ... hakkında 20.12.2012 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1., 5237 sayılı TCK.nun 86/2. maddeleri ve fıkraları uyarınca hükümlülüğüne dair; İSTANBUL ANADOLU 35. Asliye Ceza Mahkemesinin 14.11.2014 gün ve 2014/216 esas, 2014/420 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+I- Sanık hakkında basit yaralama suçundan verilen mahkumiyet hükmü yönünden yapılan incelemede;
+Hükmolunan cezaların nevi ve miktarı ile karar tarihinde yürürlükte olan 6217 sayılı Kanunun 26. maddesiyle eklenen 5320 sayılı Yasanın geçici 2. maddesine göre hükmün kesin nitelikte olup temyizi olanaklı olmadığından sanığın temyiz isteğinin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 317. maddesi uyarınca oybirliğiyle REDDİNE,
+II- Sanık hakkında 6136 sayılı Yasaya aykırılık suçundan verilen mahkumiyet hükmü yönünden yapılan incelemede;
+Denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında açıklanan hükümde, CMK.nun 231/11. madde ve fıkrasına aykırı olarak, hapis cezasının adli para cezasına çevrilmesine karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suç kastının olmadığına yönelik ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 30.05.2017 gününde oybirliğiyle karar verildi.
