@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2015/20020 E. , 2017/6686 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanıkların savunmalarında belirttikleri ... isminde kişinin ve kaçak tespit tutağında ismi bulunan ... isimli kişi tanık sıfatı ile dinlendikten sonra sanıkların hukuki durumlarının değerlendirilmesi gerekirken eksik araştırma ve inceleme ile yazılı şekilde beraat kararı verilmesi,
+2-02/07/2012 tarihinde kabul edilip 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı “Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki” Kanun’un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanık ya da sanıkları hakkında ceza verilmesine yer olmadığı kararı verilerek işin esasına girilmesinin önlenmesi olduğu gözetilerek, sanıklar tarafından katılan kurumun zararının giderilip giderilmediği de araştırılarak, zararın giderilmediğinin tespiti halinde, sanıklara karşılıksız yararlanma suçundan, bilirkişi tarafından hesaplanan, "normal tarifeye göre vergisiz ve cezasız kaçak kullanım bedelini ödeyerek şikayetçi kurumun zararını gidermesi halinde 6352 sayılı Yasa'nın geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunulduktan sonra yasal sürenin geçmesi nedeni ile sanıklara makul bir süre de tanınıp bu süre beklenilerek sonucuna göre sanıkların hukuki durumunun belirlenmesi gerektiği gözetilmeden, yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan ...Ş. vekilinin temyiz nedeni bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 30.05.2017 tarihinde oybirliğiyle karar verildi.
