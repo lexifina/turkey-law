@@ -1,0 +1,19 @@
+21. Hukuk Dairesi 2016/770 E. , 2017/4587 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacılar, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davalı vekilince duruşmalı olarak temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu ve temyiz konusu hükme ilişkin dava, Hukuk Muhakemeleri Kanununun 369. maddesinde sayılı ve sınırlı olarak gösterilen hallerden hiçbirine uymadığından Yargıtay incelemesinin duruşmalı olarak yapılmasına ilişkin isteğin reddine karar verildikten sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava, sigortalının iş kazası sonucu vefatı nedeniyle eş ve çocuklarının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, davacı eş ve çocukların maddi tazminat istemlerenin ayrı ayrı kabulüne, davacı eş, çocuklar ... lehine ayrı ayrı 20.000 TL manevi, çocuk M.Fatih lehine 30.000 TL manevi tazminatın olay tarihinden faiziyle davalıdan alınarak davacıya verilmesine karar verilmiştir.
+İş kazası nedeniyle işçinin ölümü halinde eş ve çocuklar yararına maddi tazminata karar verilebilmesi için eş ve çocuklar yararına ... Kurumu tarafından kısa vadeli sigorta kolundan ölüm geliri bağlanması gerekmektedir. Kendilerine gelir bağlanan eş ve çocukların destekten yararlandığı varsayılmaktadır. Bu nedenle mükerrer ödemeyi önlemek için tespit edilen tazminat miktarından bağlanan gelirlerin peşin sermaye değeri düşülmelidir.
+Sigortalının iş kazası veya meslek hastalığı sonucu ölümü durumunda eş ve çocuklara ölüm geliri bağlanması koşullarının belirlenmesi ile ilgili yasal düzenlemelere baktığımızda; 01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Kanunun hak sahiplerine gelir bağlanılması ile ilgili 20/1. maddesinde, İş kazası veya meslek hastalığına bağlı nedenlerden dolayı ölen sigortalının hak sahiplerine, 17 nci madde gereğince tespit edilecek aylık kazancının % 70'i, 55 inci maddenin ikinci fıkrasına göre güncellenerek 34 üncü madde hükümlerine göre gelir olarak bağlanacağı, kabul edilmiştir.
+
+Somut olayda, sigortalının Irak ülkesinde, inşaat işyerinde davalı şirkette ekskavatör operatörü olarak çalışırken 26.05.2009 tarihinde geçirdiği kalp krizi neticesinde vefat ettiği, Mahkemenin 2009/761 Esas, 2012/392 Karar sayılı ilamıyla olayın iş kazası olarak kabul edildiği ve temyiz incelemesinden geçerek onanmak suretiyle kararın kesinleştiği, .... Emeklilik Hizmetleri Genel Müdürlüğünün 29.08.2012 tarihli cevabi yazısından davacılara iş kazası ölüm gelirinin bağlanmadığının belirtildiği, Mahkemece davacılara gelir bağlanmama nedeninin araştırılmadığı anlaşılmaktadır.
+Mahkemece yapılacak iş, maddi tazminat isteminde bulunan davacı eş ve çocuklara iş kazası sigorta kolundan gelir bağlanmama nedenini Kurumdan sorarak, gelen yanıta göre gerekirse davacılara ... Başkanlığını hasım göstererek iş kazası sigorta kolundan kendilerine ölüm geliri bağlanması gerektiğinin tespiti davası açmaları için önel vermek, süresi içerisinde davanın açılmaması halinde ise davacı eş ve çocukların sigortalının vefatı nedeniyle destekten yoksun kaldıklarının sabit olması karşısında, Kurumdan davacılara bağlanabilecek olan iş kazası ölüm gelirinin ilk peşin sermaye değerini tespit ettirerek, bu gelirin rücuya kabil kısmını tazminat alacağından tenzil etmek, oluşan usuli kazanılmış hakları gözeterek bir karar vermekten ibarettir.
+O halde, davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve temyiz itirazlarının sair yönleri incelenmeksizin hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının sair yönleri incelenmekizin BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 30.05.2017 gününde oybirliğiyle karar verildi.
