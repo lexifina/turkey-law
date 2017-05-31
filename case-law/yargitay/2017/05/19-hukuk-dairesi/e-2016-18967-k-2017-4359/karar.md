@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2016/18967 E. , 2017/4359 K.
+
+"İçtihat Metni" Davacı-birleşen davalı ... Yat İnşa Çekek Bakım Onarım San. Tic. Ltd. Şti. vek.Av. ... ile davalı-birleşen davacı ... .... vek.Av. ... arasındaki alacak davaları hakkında ... 17. Asliye Ticaret Mahkemesi'nden verilen 15.06.2016 gün ve 2014/489 E. - 2016/260 K. sayılı hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekilleri Av. ... ve Av....ile davalı vekili Av. ...'ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+
+Hükmü temyiz eden davalı vekili tarafından dosyasına ibraz edilen vekaletnamenin süreli vekaletname olduğu ve süresinin 01.01.2012 tarihinde dolduğu, bu tarihten sonrası için vekaletin devam ettiğine dair dosyada bilgi bulunmadığı anlaşılmaktadır. Davalıyı temsil eden avukata yeni vekaletname verilmiş ise temin edilerek gönderilmesi, verilmemiş ise gereği yapıldıktan sonra temyiz incelemesi için Dairemize gönderilmek üzere dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 31/05/2017 gününde oybirliğiyle karar verildi.
