@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/2641 E. , 2017/2439 K.
+
+"İçtihat Metni"İdari para cezasına itiraz üzerine yapılan yargılama sırasında; ... Sulh Ceza Hakimliğiyle ... 1. Sulh Ceza Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, ... 1. Sulh Ceza Hakimliğince yetkisizlik kararı verilerek dosyanın ... Sulh Ceza Hakimliğine gönderildiği; ... Sulh Ceza Hakimliği tarafından ise ... Sulh Ceza Hakimliğinin yetkili olduğundan bahisle yetkisizlik kararı verildiği ancak dosyanın bu mahkemeye gönderilmesi yerine Dairemize gönderildiği, bu itibarla ortada çözümü gereken bir yetki ihtilafı doğmadığından incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 31/05/2017 tarihinde oybirliğiyle karar verildi.
