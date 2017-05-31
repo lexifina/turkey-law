@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2016/994 E. , 2017/4571 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suçlar :1-Bilişim sistemine girme, 2- Özel hayatın gizliliğini ihlal
+Hüküm :TCK'nın 134/2, 53/1. ; TCK’nın 243/1, 52. maddeleri
+gereğince mahkumiyet.
+
+Bilişim sistemine girme ve özel hayatın gizliliğini ihlal suçundan sanığın mahkumiyetine ilişkin hükümler, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1- Bilişim sistemine girme suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+Anayasa Mahkemesinin 07.10.2009 gün ve 27369 sayılı Resmi Gazete'de yayımlanıp, yayımından itibaren bir yıl sonra 07.10.2010 tarihinde yürürlüğe giren, 23.07.2009 gün ve 2006/65 Esas, 2009/114 karar sayılı iptal hükmünün yürürlüğe girdiği tarihe kadar 5237 sayılı TCK'nın 50 ve 52. maddeleri ve 765 sayılı TCK hükümleri uyarınca doğrudan hükmedilip, başkaca hak mahrumiyeti içermeyen 2000 TL'ye kadar (2000 TL dahil) adli para cezalarına ilişkin mahkumiyet hükümleri 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı Kanun'un 305. maddesi gereğince kesin nitelikte olup, 07.10.2010 ila 6217 sayılı Kanun'un yürürlüğe girdiği 14.04.2011 tarihine kadar ise mahkumiyet hükümlerinin hiçbir istisna öngörülmeksizin temyizinin mümkün olduğu, 14.04.2011 ve sonrasında ise, doğrudan hükmedilen 3000 TL’ye kadar (3000 TL dahil) adli para cezalarının 5320 sayılı Kanun'un Geçici 2. maddesi uyarınca kesin nitelikte olduğu anlaşılmakla; 11.11.2014 tarihinde doğrudan hükmedilen 600 TL'den ibaret mahkumiyet hükmüne yönelik sanık müdafiinin temyiz isteminin 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 317. maddesi uyarınca isteme uygun olarak REDDİNE,
+2- Özel hayatın gizliliğini ihlal suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesine gelince;
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Dosya kapsamına göre; sanığın, kız arkadaşının ilişkilerini sona erdirmesine tepki olarak beraberlikleri döneminde onun rızası kapsamında beraber çekinmiş oldukları, aralarındaki ilişkinin varlığını ve boyutunu kendisinde saklı tutan katılanın özel hayatına ilişkin görüntülerini katılanın rızası dışında facebookta yayımladığı iddia edilen olayda, yerel mahkemenin eylemin özel hayatın gizliliğini ihlal suçunu oluşturduğuna ilişkin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin eksik inceleme ile hukuka aykırı karar verildiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 31.05.2017 tarihinde oybirliğiyle karar verildi.
