@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2014/36265 E. , 2017/6334 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Hüküm tarihine kadar yapılan yargılama gideri toplamı, 5271 sayılı CMK’nın 324/4. maddesinde atıfta bulunulan 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun’un 106. maddesindeki terkin edilmesi gereken tutar olan 20 TL’den az olduğu halde yargılama giderinin sanıktan tahsiline karar verilmiş ise de, hüküm kesinleşinceye kadar yapılacak yargılama giderlerinin de toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıktan tahsili gereken yargılama giderinin yukarıda açıklanan terkin edilmesi gereken miktardan az olması halinde Devlet Hazinesi üzerine bırakılmasının ve 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın, suça konu aküleri ismini tam olarak bilmediği ... veya... olan kişiden satın aldığını, hazırlık soruşturmasında bu kişinin 0 539 332 57 12 numaralı cep telefonunu kullandığını beyan ettiği, beyanın doğruluğunun belirlenmesi için bu telefonun aranması ile ilgili olarak tutanak tutulduğu, 11.09.2013 tarihli tutanakla bu telefonun arandığında ... isimli bir kişinin telefonu açtığı ve karakola gelmesi istendiğinde geleceğini söylemesine rağmen gelmediğinin, sonradan da telefonun sürekli kapalı tuttuğunun belirlendiğinin anlaşılması karşısında; 0 539 332 57 12 numaralı telefonun sahibi belirlenerek ifadesine başvurulduktan sonra sonucuna göre, hukuki durumunun tayin ve tespiti gerekirken eksik araştırma ve inceleme sonucu, yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, 31.05.2017 gününde oybirliğiyle karar verildi.
