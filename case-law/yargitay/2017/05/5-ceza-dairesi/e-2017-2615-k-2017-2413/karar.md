@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/2615 E. , 2017/2413 K.
+
+"İçtihat Metni"Hükümlü veya tutuklunun kaçması suçundan sanık ... hakkında yapılan yargılama sırasında; ... 2. Sulh Ceza Mahkemesiyle Aliağa Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Aliağa Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Sulh Ceza Mahkemesinin 26/06/2014 gün ve 2014/903 E. 2014/1187 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31/05/2017 tarihinde oybirliğiyle karar verildi.
