@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/2617 E. , 2017/2415 K.
+
+"İçtihat Metni"Göçmen kaçakçılığı yapma suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Ezine Asliye Ceza Mahkemesiyle İpsala Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ezine Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İpsala Asliye Ceza Mahkemesinin 15/11/2013 gün ve 2013/264 E. 2013/293 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31/05/2017 tarihinde oybirliğiyle karar verildi.
