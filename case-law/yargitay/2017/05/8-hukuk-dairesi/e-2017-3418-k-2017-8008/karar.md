@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2017/3418 E. , 2017/8008 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın kaldırılması ve tahliye
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup, hükmün davacı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Davacı alacaklı tarafından davalı borçlu aleyhine kira alacağı ve tahliye istemli olarak başlatılan icra takibine davalı borçlunun itirazı üzerine davacı İcra Mahkemesinden itirazın 3.125,00 TL kira ve 119,03 TL işlemiş faiz alacağı üzerinden kaldırılması ve tahliye isteminde bulunmuş Mahkemece davanın reddine karar verilmiş karar davacı alacaklı tarafından temyiz edilmiştir.
+Davacı alacaklı, 01/07/2012 başlangıç tarihli ve bir yıl süreli yazılı kira sözleşmesine dayanarak 03/06/2015 tarihinde başlattığı icra takibi ile 01/07/2014 ve 01/01/2015 tarihlerine ait toplam 6.250,00 TL kira ve 377,56 TL işlemiş faiz alacağının tahsilini talep etmiş, davalı borçlu süresinde verdiği itiraz dilekçesi ile, ödemeleri bankaya yaptığını belirterek borca itiraz etmiştir.
+Taraflar arasında uyuşmazlık konusu olmayan 01/07/2012 başlangıç tarihli kira sözleşmesi ile yıllık kira bedelinin 5.350,00 TL olduğu, ödemelerin 2 taksit halinde yapılacağı, 1. taksitin 01/07/2012, 2. taksitin 01/01/2013 tarihinde ödeneceği kararlaştırılmıştır. Buna göre her uzayan dönem kira bedellerinin ait olduğu dönemin Temmuz ve Ocak aylarında 2 taksit halinde ödeneceği düşünülerek 01/07/2014- 01/07/2015 dönemine ait kira alacağı için icra takibi başlatılmasında bir isabetsizlik bulunmamaktadır.
+İtiraz dilekçesine ekli ödeme belgelerinden 14/01/2014 tarihinde .... Yıllık kira bedelinin 1. kira taksiti” açıklaması ile 2.000,00 TL, 05/08/2014 tarihinde .....Konut Kirası-Yıllık kira bedelinin 2. kira taksiti” açıklaması ile 4.000,00 TL ödeme yapıldığı anlaşılmaktadır. Kira sözleşmesi ile taraflarca kararlaştırılan ödeme günleri dikkate alındığında 14/01/2014 tarihinde yapılan ödemenin takip konusu alacağa ilişkin olduğu kabul edilemez.Buna göre Mahkemece, 05/08/2014 tarihli 4.000,00 TL ödeme takip konusu asıl alacaktan mahsup edilerek 2.250 TL asıl alacak ve asıl alacağın işlemiş faizi üzerinden itirazın kaldırılmasına ve tahliyeye karar verilmesi gerekirken yazılı gerekçe ile davanın reddine karar verilmesi doğru değildir.
+SONUÇ: Yukarıda açıklanan nedenle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün İİK'nun 366. ve 6100 sayılı HMK'nun Geçici 3. maddesinin yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, taraflarca İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve peşin harcın istek halinde temyiz edene iadesine, 31.05.2017 tarihinde oybirliğiyle karar verildi.
