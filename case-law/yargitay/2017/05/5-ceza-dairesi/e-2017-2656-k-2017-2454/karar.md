@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/2656 E. , 2017/2454 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; ... ... 12. Ağır Ceza Mahkemesiyle Turgutlu Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Turgutlu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... ... 12. Ağır Ceza Mahkemesinin 17/03/2017 gün ve 2017/90 E. 2017/88 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31/05/2017 tarihinde oybirliğiyle karar verildi.
