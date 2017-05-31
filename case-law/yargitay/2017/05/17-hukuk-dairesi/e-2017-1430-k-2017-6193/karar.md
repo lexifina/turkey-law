@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2017/1430 E. , 2017/6193 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tesbit istirdat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın görev yönünden reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı ... idaresinin dava dış... aleyhine vergi borcu nedeni ile 6183 sayılı Yasa uyarınca yaptığı takip sırasında davacıya haciz ihbarnamesi gönderdiğini, ancak süresinde itiraz edilmediğini, ancak borçlunun davacı nezdinde herhangi bir hak ve alacağı olmadığını müvekkili hakkında ödeme emri çıkarılması üzerine 37.431,13 TL ödenmek zorunda kaldığını, müvekkilinin borçlu olmadığının tesbiti ile ödenen paranın faizi ile tahsilini istemiştir.
+Mahkemece, ... Vergi İdaresinin kamu tüzel kişisi olarak eylem ve işlemlerinin kamusal nitelik taşıdığı, idarenini hizmet kusurundan doğan zararlardan dolayı 2477 sayılı İdari Yargı Usul Kanunun 2/1-b maddesine göre tam yargı davalarının idare mahkemesinde görülmesi gerektiğinden bahisle davanın görev yönünden reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava,6183 sayılı Yasa’nın 79/4 maddesine dayalı olarak açılan menfi tesbit davasına ilişkindir.
+Anılan yasa maddesinde "Herhangi bir nedenle itiraz süresinin geçirilmesi halinde üçüncü şahıs, haciz bildirisinin tebliğinden itibaren bir yıl içinde genel mahkemelerde menfi tespit davası açmak ve haciz bildirisinin tebliğ edildiği tarih itibarıyla amme borçlusuna borçlu olmadığını veya malın elinde bulunmadığını ispat etmek zorundadır." şeklinde ifade edildiği üzere, haciz ihbarnamesine 7 günlük sürede itiraz etmeyen üçüncü kişilerin 1 yıl içinde genel mahkemelerdde menfi tesbit davası açma hakkı bulunmaktadır.
+Somut olayda, davacıya haciz ihbarnamesi gönderilmiş olup 1 yıl içinde eldeki dava açıldığından, işin esasına girilerek davacının haciz ihbarnamesinin tebliğinden sonra dava dışı kamu borçlusunun maaşından ödemesi gereken bir kesinti bulunup bulunmadığı araştırılarak oluşacak sonuca göre karar verilmesi gerekirken yazılı şekilde karar verilmesi usul ve yasaya aykırıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 31/05/2017 gününde oybirliğiyle karar verildi.
