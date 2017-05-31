@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2015/39870 E. , 2017/6701 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, emekli maaşının davalı bankaya yatırıldığını, bankadan tüketici kredisi kullandığını, kredi borcu nedeni ile maaşının neredeyse tamamına bloke konduğunu, bu durumun yasaya aykırı olduğunu ileri sürerek blokenin kaldırılmasına ve 13/9/2012 tarihinden 13/05/2012 tarihine kadar aylık 445,28 TL olarak kesilen toplam 9350,88 TL nin avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davacının kredi kullanırken maaşına bloke konmasına muvafakat etmesine yönelik evrakların haksız şart niteliği taşımakla geçersiz olduğu kanaati ile blokenin kaldırılmasına ve 9350,88 T’nin davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı banka tarafından temyiz edilmiştir.
+Taraflar arasında imzalanan kredi sözleşmesi ve taahhütname ile davacının davalı bankadan kullandığı kredinin teminatı olarak banka nezdinde bulunan tüm alacakları, mevduat ve bloke hesapları üzerinde hapis, mahsup ve takas etme yetkisini davalı bankaya verdiği açıktır. Banka bu yetkiyi davacının borcunu sözleşme şartlarına uygun olarak ödemediği takdirde kullanacaktır. Davacının bankadan aldığı kredi borcunu sözleşme şartlarına uygun olarak ödemesi gerekir. Ödememesi halinde kredi borcunun teminatı olarak bankaya sözleşmenin ilgili maddeleri gereğince yetki vermesinin haksız şart olarak nitelendirilmesi mümkün değildir. Zira davacı sözleşmenin her sayfasını ayrı ayrı imzalamış olup, serbest iradesi ile sözleşme şartlarına uygun olarak kredi borcu taksitlerinin bankadan aldığı maaşdan ödenmesi için muvafakatname verdiğine göre artık sözleşmenin söz konusu hükmünün müzakere edilerek kararlaştırılmadığı söylenemez. Aksinin kabulü halinde; kredi isteyen kişinin mali durumu ve maaş gelirine göre borcunun ödenebileceği güvencesiyle kredi veren bankanın alacağının imkansızlaşması, kötü niyetli bir kredi borçlusunun borcunu hiç ödememesi gibi bir sonuç doğacaktır ki bu da MK‘2 ye aykırıdır. Bu nedenlerle davanın reddine karar verilmesi gerekirken davalı bankadan kredi alabilmek için davacının serbest iradesi ile kabul edip onayladığı söz konusu sözleşme hükümleri ve muvafakatnamelerin haksız şart olarak nitelendirilip, yanlış değerlendirme ile davanın kabulüne karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davalı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 31/05/2017 gününde oybirliğiyle karar verildi.
