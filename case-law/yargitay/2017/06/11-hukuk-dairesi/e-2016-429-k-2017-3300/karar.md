@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/429 E. , 2017/3300 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Hasımsız olarak görülen davada ... 1. Asliye Hukuk Mahkemesi’nce verilen 24/11/2015 tarih ve 2015/43-2015/633 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin ...bank ... Şubesi'nce verilen Z0027236, Z0027237, Z0027238, Z0027239, Z0027245, Z0027250, Z0027513, Z0027518, Z0027519, Z0027520 numaralı çekleri bankaya iade ettiğini ancak buna ilişkin tutanak tutulmadığını söz konusu bankanın, çeklerin müvekkilinin elinde bulunduğu ve riskli görülmesi sebebiyle müvekkiline ait 5.250,00 TL’yi bloke ettiğini, müvekkilin blokede bulunan parasını çözdürebilmek ve banka nezdinde riskli durumdan çıkarabilmek amacıyla yukarıda belirtilen çeklerin iptalini ve gerekli görüldüğü taktirde Türkiye genelinde yayımlanan Ticaret Sicil Gazetesi'nde ilanını talep etmiştir.
+Dava, çek iptali talebine ilişkindir.
+Mahkemece tüm dosya kapsamına göre, TTK'nın 651. maddesinde genel hüküm ve özel hüküm niteliğindeki TTK'nın 818/s maddesi yollamasıyla 757. maddesi uyarınca ancak hamilin zayi nedeniyle çek iptal davası açabileceği ve keşideci olan davacının dava açma (aktif husumet) ehliyeti olmadığı ve dava konusu 10 adet çekin çek vasfında olmayıp, tüm hanelerinin boş ve keşidecinin imzasını içermediği anlaşılmakla, davacının davasının reddine karar verilmiştir.
+Kararı davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 3,70 TL temyiz ilam harcının temyiz edenden alınmasına, 01/06/2017 tarihinde oybirliğiyle karar verildi.
