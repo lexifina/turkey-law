@@ -1,0 +1,20 @@
+22. Hukuk Dairesi 2017/33868 E. , 2017/13013 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı isteminin özeti:
+Davacı vekili, davacının davalıya ait işyerinde Tez Koop-İş Sendikası üyesi iken işyerinde işkolunun değişmesine bağlı olarak 2010 yılında Türkiye Yol- İş Sendikasına üye olduğunu, işyerinde uygulanan toplu iş sözleşmelerinden yararlandırıldığını, ancak sanki o tarihte yeni işe girmiş gibi ücret ve parasal haklarının belirlendiğini, intibakının da yanlış yapıldığını belirterek, Türkiye Yol-İş Sendikasına üye olduğu tarihte yapılan intibakın yanlış olduğunun tespiti ve kurumdan ayrıldığı tarih itibariyle bulunması gereken derece ve kademesinin belirlenmesi ile alması gereken yevmiyesinin tespitini; ayrıca ücret fark alacaklarının davalıdan tahsilini istemiştir.
+Davalı cevabının özeti:
+Davalı vekili, davacının intibaka ilişkin iddialarının hukuki dayanaktan yoksun olduğunu, davacının iddia ettiği değişiklik nedeniyle Yol-İş Sendikası ile bağıtlanan toplu iş sözleşmesindeki ücreti aldığını, bu ücretin önceki ücretinin iki katı civarında olduğunu, tüm haklardan yararlandığını savunarak davanın reddini istemiştir.
+Mahkeme kararının özeti:
+Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak, davalı idare tarafından davacının sendika üyesi olduğu tarih itibariyle derece ve kademesinin yanlış belirlenmesi sebebiyle davacının çalıştığı hizmet süresine göre davacıya yapılan ödemelerde davacı aleyhine durum yaratıldığı ve eksik ödeme yapıldığı gerekçesi ile davanın kabulüne karar verilmiştir.
+Temyiz:
+Kararın davalı tarafından temyizi üzerine Dairemizce sair temyiz itirazlarının reddine karar verilerek, davalı işyerinde uygulanmakta olan Toplu İş Sözleşmesinin 98. ve 99. maddeleri nazara alındığında davacının geçici işçi olarak çalıştığı dönemler dikkate alınarak toplam kıdemine göre kademe ve derece ilerlemesi yaptırılamayacağı, bu durumda davacının yevmiyesi ile derece ve kademesinin, geçici işçi olarak çalıştığı toplam süre dikkate alınarak Ek 1/A. çizelgesinden kendisine uyan kısmının en alt derecesine göre tespit edildikten sonra varsa fark ücret, ikramiye, ilave tediye ve yıpranma tazminatı alacaklarının hesaplanarak hüküm altına alınması gerektiği gerekçesiyle bozulmasına karar verilmiştir.
+Mahkemece, bozma öncesi gerekçeler genişletmek suretiyle verilen kararda direnilmiş olup, direnme kararını davalı vekili temyiz etmiştir.
+Dairemizce direnme kararı üzerine yapılan incelemede, dosyanın Hukuk Genel Kurulu'na gönderilmesine karar verilmiştir.
+Hukuk Genel Kurulu tarafından, davalı işverence, davacının işçi olarak geçen hizmet süreleri kıdemine dahil edilmeyerek, sendika üyesi olduğu tarih itibariyle işe yeni başlamış bir işçi gibi düşük derece ve kademe üzerinden ücret ödenmesinin, eşit davranma borcuna aykırılık teşkil ettiği ve davacının emsal işçilere göre eksik ücret almasına sebebiyet verdiği, hemen hemen tüm yılı kapsar şekilde sigorta primleri yatırılan davacının, davalı idare tarafından bir yıldan az çalışmalarının hukuken yok sayılmasının adaletsiz sonuçlar doğuracağı, davacıya yeni işe girmiş gibi işlem yapılmasının yasal bir dayanağı da bulunmadığı gerekçesi ile mahkemenin direnme kararı uygun bulunmuş ve davalı vekilinin diğer temyiz itirazlarının incelenmesi için dosyanın Dairemizce gönderilmesine karar verilmiştir.
+Gerekçe:
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 01.06.2017 tarihinde oy birliği ile karar verildi.
