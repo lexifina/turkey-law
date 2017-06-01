@@ -1,0 +1,19 @@
+1. Hukuk Dairesi 2015/23 E. , 2017/3114 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen tapu iptali ve tescil davası sonunda, yerel mahkemece davanın kabulüne ilişkin olarak verilen karar davalı ... tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi ...'ın raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+-KARAR-
+
+Dava, muris muvazaası hukuksal nedenine dayalı tapu iptali ve tescil isteğine ilişkindir.
+Davacı, mirasbırakan ...’in mirasçılardan mal kaçırmak amaçlı ve muvazaalı olarak maliki olduğu 1813, 1814, 1815, 1816, 1817, 1818, 1819, 1820, 1821, 1823, 1824, 1825, 1826, 1827, 1828, 1829, 1831, 1832, 1833, 1834, 1837, 1838, 1839, 1840, 1841, 1842, 1843, 1844, 1845, 1854, 1903, 1904 ve 1905 parsel sayılı taşınmazlarını davalılara temlik ettiğini, mirasbırakanın taşınmaz satışına ihtiyacı olmadığını ileri sürerek tapu kayıtlarının iptaliyle miras payı oranında adına tesciline karar verilmesini istemiştir.
+Davalılar..., ..., ... ve ..., davacının iyiniyetli olmadığını, mirasbırakanın diğer davalılara olduğu gibi davacı tarafa da aynı şartlarda ve aynı niteliklerde taşınmaz vermek istediğini, ancak davacı tarafın bu devre yanaşmadığını, mirasbırakanın dava konusu taşınmazlardan başka taşınmazları da bulunduğunu belirterek davanın reddini savunmuşlardır.
+Davalı ... , davanın reddini savunmuştur.
+Mahkemece, temliklerin muvazaalı olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Dosya içeriğine, toplanan delillere, hükmün dayanağı yasal ve hukuksal gerekçeye, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle mirasbırakan ...’nün çekişme konusu olan 1813, 1814, 1815, 1816, 1817, 1818, 1819, 1820, 1821, 1823, 1824, 1825, 1826, 1827, 1828, 1829, 1831, 1832, 1833, 1834, 1837, 1838, 1839, 1840, 1841, 1842, 1843, 1844, 1845, 1854, 1903, 1904 ve 1905 parsel sayılı taşınmazlarını diğer mirasçılardan mal kaçırma amaçlı ve muvazaalı olarak davalılara devrettiği saptanarak anılan taşınmazlar bakımından davanın kabulüne karar verilmiş olmasında bir isabetsizlik yoktur. Davalı ...'in bu yöne değinen temyiz itirazları yerinde değildir.Reddine.
+Davalı ... ’in diğer temyiz itirazlarına gelince;
+Dosya içeriğinden ve nüfus kayıtlarından dava açıldığı sırada mirasbırakanın eşi olan ...’in sağ olduğu ve onun tarafından açılmış bir dava bulunmadığı, ...’in yargılamanın devamı sırasında 07.01.2011 tarihinde öldüğü anlaşıldığından, mirasbırakandan ...’e intikal edecek miras payı nazara alınmadan, dava tarihine göre davacının mirasbırakan ...’den intikal eden payı esas alınarak hüküm kurulması gerekirken ...’in payının da hesaba katılması sureti ile hüküm kurulması doğru olmamıştır.
+Ayrıca belirtilmelidir ki; HMK 297/2. maddesinde “hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir” düzenlemesi yer almaktadır. Kamu düzeninden olan doğru sicil oluşturma ilkesi gereğince hakimin infazı kabil karar verme yükümlülüğü vardır.
+Somut olayda, mahkemece davacının payı oranında iptal ve tescile karar verilmişse de, dava konusu edilen her bir taşınmaz için ayrı ayrı tapu kayıt malikleri ve paylar gösterilerek ve davacının dava tarihindeki payı oranında(annesi ...’in payı katılmadan) tapu iptal ve tescil hükmü kurulması gerekirken infaz kabiliyeti olmayacak şekilde hüküm kurulması doğru değildir.
+Davalının temyiz itirazları değinilen yönler itibariyle yerindedir. Kabulü ile hükmün açıklanan nedenle (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 01.06.2017 tarihinde oybirliğiyle karar verildi.
