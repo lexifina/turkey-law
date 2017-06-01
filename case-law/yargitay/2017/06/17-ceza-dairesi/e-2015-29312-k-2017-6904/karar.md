@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2015/29312 E. , 2017/6904 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanığın, ikametgahında sayaçsız direkt bağlantı yaparak doğrudan elektrik kullandığına dair kaçak elektrik tespit tutanağı düzenlenmiş olması karşısında; kurum tarafından belirlenen zararın sanık lehine değişmesi ihtimali gözetilerek keşif yapılması, sanığın suça konu yerde ne kadar süredir oturduğu ve kaçak ya da usulsüz kullanımın ne zaman başladığının kesin olarak saptanması ve kurulu güce göre usulsüz kullanım bedeli konusunda teknik bilirkişiden sayılan bilgileri de içeren rapor alınmadan eksik inceleme ve araştırma ile uygulama yapılması,
+Alınacak bilirkişi raporu sonucunda, 02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığın kurumun zararını giderip gidermediği sorularak, gidermediğinin tespiti halinde, “bilirkişi tarafından tespit edilecek normal tarifeye göre vergiler dahil, cezasız kaçak kullanım bedeline ilişkin zararı gidermesi halinde 6352 sayılı Yasa'nın geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 01.06.2017 tarihinde oybirliği ile karar verildi.
