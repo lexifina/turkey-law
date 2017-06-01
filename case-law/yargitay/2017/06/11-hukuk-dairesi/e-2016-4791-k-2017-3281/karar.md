@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2016/4791 E. , 2017/3281 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... 17. Asliye Ticaret Mahkemesi’nce verilen 15/12/2015 gün ve 2014/298-2015/487 sayılı hükmün Yargıtayca duruşmalı olarak incelenmesi davalılar vekilleri tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Davacı vekili tarafından açılan nakliyat sigorta poliçesine dayalı rücuen tazminat davasından dolayı Mahkemece verilen yukarıda tarih ve numarası yazılı davanın kısmen kabulüne dair hükmün Yargıtayca incelenmesi davalılar vekilleri tarafından istenilmiş olup yerel mahkemenin tarihsiz yazısı ekinde gönderilen 09/05/2016 tarihli dilekçe ile davacı vekilinin davalılardan ...A.Ş. aleyhine açtığı davadan feragat ettiğini bildirdiği gözlenmiş ise de, dosyanın incelenmesinde davacı vekilinin vekaletnamesinde 6100 sayılı Yasa’nın 74. maddesine uygun şekilde davadan feragat etmeye özel olarak yetkili kılınmadığı anlaşılmıştır. Şu halde, anılan davacı vekilinin davadan feragate ilişkin özel yetkiyi içeren vekaletnamesinin varlığı halinde temini ile dosyaya eklenmesi, her halükarda davalı ... Ltd’ye izafeten ... Ltd. Şti. vekilinin temyiz isteminin incelenmek üzere Dairemize iadesi için dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dava dosyasının yerel mahkemeye GERİ ÇEVRİLMESİNE, 01/06/2017 tarihinde oybirliğiyle karar verildi.
