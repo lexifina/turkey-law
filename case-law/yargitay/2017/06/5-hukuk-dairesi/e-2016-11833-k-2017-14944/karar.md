@@ -1,0 +1,21 @@
+5. Hukuk Dairesi 2016/11833 E. , 2017/14944 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki imar uygulaması sırasında bedele çevrilen davacı payına takdir edilen karşılığın artırılması davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 29/02/2016 gün ve 2015/12668 Esas - 2016/3716 Karar sayılı ilama karşı davacı idare vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+
+- K A R A R –
+
+İmar uygulaması sırasında bedele çevrilen davacı payına takdir edilen karşılığın artırılması istemli davada davanın kabulüne dair mahkeme kararı taraf vekillerinin temyizi üzerine bozulmuş bu karara karşı davacı vekilince karar düzeltme isteminde bulunulmuştur.
+... Belediye Encümeninin 17/06/2008 gün 2008/713 sayılı kararının 3.idare mahkemesinin aldığı kararla iptal edildiği ve kesinleştiği daha sonra dava konusu taşınmazıda kapsayan bölgede yeniden imar uygulaması yönünden karar alındığı ve tescil istemlerinin yapıldığı, beyan edildiğinden bu konuda yapılacak araştırma ve inceleme sonucunda yeni bir imar uygulaması nedeniyle yer tahsisi edilmiş ve yer bedele çevrilmiş ise 20/08/2016 tarihinde kabul edilerek 07/09/2016 gün 29824 sayılı Resmi Gazetede yayınlanan 6745 sayılı Kanununun 35.maddesi ile 2942 sayılı Yasaya eklenen geçici 12.maddesi uyarınca değer biçilmesi gerektiği hususunda bozmaya ilave gerektiği bu kez yapılan incelemede anlaşıldığından,
+Davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 29/02/2016 gün 2015/12668-2016/3716 sayılı bozma kararının kaldırılmasına karar verildikten sonra yapılan değerlendirmede,
+Dava, imar uygulaması sırasında bedele çevrilen davacı payına takdir edilen karşılığın artırılması istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+1-Dosyada bulunan delil ve belgelerden davaya konu edilen alacağa esas ... Belediye Encümenin 17.06.2008 gün ve 2008/713 sayılı kararının iptali için davacı tarafından ... 3. İdare Mahkemesinde açılan dava sonucunda mahkemenin 30.06.2010 gün ve 2009/438-2010/1112 sayılı ilamı ile işlemin iptaline karar verildiği, davalı idare tarafından dava konusu taşınmazıda kapsayan bölgede 27.03.2014 gün ve 2014/770 sayılı kararla yeniden uygulama yapılması yönünde karar alındığı ve bu karara istinaden yapılan uygulama sonucunda tescil işlemlerinin yapıldığının beyan edildiği anlaşılmıştır.
+Bu durumda davalı ... tarafından iptal kararı üzerine yeniden yapılan uygulamaya ilişkin tüm belgeler getirtilip davacıya uygulama sonrası yer tahsis edilip edilmediği tahsis edilmişse tapu kayıtları getirtildikten sonra yapılacak inceleme sonucuna göre hüküm kurulması gerektiği gözetilmeden yazılı şekilde davanın kabulüne karar verilmesi,
+2-Kabule göre de;
+Yukarıda açıklanan hususlardan sonra davacıya yer tahsis edilmiş ve bedele çevrilmiş ise;
+20.08.2016 tarihinde kabul edilerek 07.09.2016 gün ve 29824 sayılı Resmi Gazete'de yayımlanan 6745 sayılı Kanunun 35. maddesi ile 2942 sayılı Yasaya eklenen geçici 12. maddesinde;
+"24/02/1984 tarihli ve 2981 sayılı İmar ve Gecekondu Mevzuatına Aykırı Yapılara Uygulanacak Bazı İşlemler ve 6785 sayılı İmar Kanununun Bir Maddesinin Değiştirilmesi Hakkında Kanun hükümlerine göre yapılan imar uygulamalarından doğan idarelerin taraf olduğu her türlü alacak ve bedel artırım davalarında taşınmazın değeri; uygulamanın tapuda tescil edildiği tarih değerlendirme tarihi olarak esas alınmak ve o tarihteki nitelikleri gözetilmek suretiyle tespit edilir. Tespit edilen bu bedel, Türkiye İstatistik Kurumu tarafından açıklanan Yurt İçi Üretici Fiyat Endeksi tablosu esas alınmak suretiyle dava tarihi itibariyle güncellenir ve ortaya çıkan gerçek bedel hak sahibine ödenir" hükmü getirilmiştir.
+Bu durumda yukarıda açıklanan hususta rapor alınarak sonucuna göre karar verilmesi gerektiğinden,
+Hükmün yukarıda açıklanan nedenle BOZULMASINA, bozma nedenine göre sair hususların şimdilik incelenmesine yer olmadığına, davalı idareden peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 01/06/2017 gününde oybirliğiyle karar verildi.
