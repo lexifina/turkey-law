@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/8557 E. , 2017/4659 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesine göre açıklanan; TCK'nın 179/3-2, 62/1, 53/1. maddeleri gereğince mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle,
+Trafik güvenliğini tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 179/3-2, 62/1. maddeleri gereğince 4 ay 5 gün hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair Milas 2. Sulh Ceza Mahkemesi'nin 04/04/2014 tarih, 2014/89 esas, 2014/306 karar sayılı kararının 05/05/2014 tarihinde kesinleştiği, sanığın denetim süresi içinde işlediği aynı suçtan Milas 5. Asliye Ceza Mahkemesi'nin 2014/241 esas, 2014/215 karar sayılı kararı ile mahkumiyetine karar verildiği ve bu kararın 30/01/2015 tarihinde kesinleşmesiyle, 5 yıllık denetim süresi içerisinde sanığın kasten suç işlediği gerekçesiyle yapılan ihbar üzerine CMK'nın 231/11. maddesi gereğince hükmün açıklanmasına ilişkin Milas 5. Asliye Ceza Mahkemesinin 16/04/2015 tarih ve 2015/76 esas - 2015/229 karar sayılı kararını kapsayan dosya incelendi:
+Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görüldüğünden, bu hususta düzeltilerek onama öneren tebliğname görüşüne iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 01/06/2017 tarihinde oybirliğiyle karar verildi.
