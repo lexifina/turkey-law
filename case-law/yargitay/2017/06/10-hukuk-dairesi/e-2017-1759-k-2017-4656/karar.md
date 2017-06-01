@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2017/1759 E. , 2017/4656 K.
+
+"İçtihat Metni"Bölge Adliye Mahkemesi : Mahkemesi 34. Hukuk Dairesi
+
+Dava, ödeme emri iptali istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalı Kurum vekili tarafından istinaf yoluna başvurulması üzerine, ...Bölge Adliye Mahkemesi 34. Hukuk Dairesince, istinaf dilekçesinin miktar yönünden reddine karar verilmiştir.
+...Bölge Adliye Mahkemesi 34. Hukuk Dairesince verilen kararın, davalı Kurum avukatı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Hukuk Muhakemeleri Kanunu’nun yürürlüğe girdiği 01.10.2011 tarihinden itibaren istinaf sonrası temyiz sınırı, 25.000 TL’den 6763 sayılı Kanun’un 42. maddesi ile 02.12.2016 tarihinden itibaren 40.000 TL’ye artırılmıştır. 02.12.2016 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 6763 sayılı Kanun’un 5. maddesiyle değişik 5521 sayılı İş Mahkemeleri Kanunu’nun 8. maddesi ve 6763 sayılı Kanun’un 44. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen Ek Madde 1 uyarınca, 213 sayılı Vergi Usul Kanunu’nun mükerrer 298. maddesine göre temyiz parasal sınır, 2017 yılı için 41.530 TL olarak belirlenmiştir.
+Alacağın bir kısmının dava edilmiş olması halinde temyiz (kesinlik) sınırının alacağın tamamı gözetilmesi; tamamı dava edilen bir alacağın kısmen kabulünde ise temyiz(kesinlik) sınırının belirlenmesinde kabul ve reddedilen miktarların esas alınması, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun gereğidir.
+Somut olayda, davalı Kurum yönünden aleyhine iptal kararı verilen ödeme emrine konu toplam 867,03TL alacak tutarı yukarıda değinilen temyiz (kesinlik) sınırının altında bulunduğundan, anılan karara karşı temyiz yoluna başvurulması ödeme emrine konu miktar itibariyle mümkün bulunmadığından davalı Kurum vekilinin temyiz dilekçesinin miktar itibarıyla kesinlik nedeniyle REDDİNE, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine 01.06.2017 gününde oybirliğiyle karar verildi.
