@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2016/19297 E. , 2017/4466 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki... tespit davasının bozma ilamına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili Av. ...ile davalı vekili Av. ... gelmiş olduğundan duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+
+(1)Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+(2)Mahkemece her ne kadar zamanaşımı nedeniyle davanın reddine karar verilmiş ise de, Dairemizin 17.06.2015 gün, 2014/19042 E.-2015/8993 K. sayılı bozma ilamına uyulmuştur. Uyulan Dairemiz bozma ilamında işaret edildiği üzere dava, dava tarihinde yürürlükte bulunan TBK’nun 39. maddesinde düzenlenen hak düşürücü süre içinde açılmamıştır. Mahkemece bu gerekçe ile davanın reddine karar verilmesi gerekirken, zamanaşımı nedeniyle davanın reddine karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirmektedir. Ne var ki yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK. 438/son maddesi hükmü uyarınca sonucu itibarı ile doğru olan hükmün gerekçesinin yukarıda açıklandığı şekliyle değiştirilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıdaki (1) nolu bend uyarınca davacı vekilinin sair temyiz itirazlarının reddine, (2) nolu bendde açıklanan nedenlerle hükmün gerekçesinin düzeltilerek ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdiren 1.480,00 TL duruşma vekalet ücretinin davalıdan alınarak davacıya ödenmesine, peşin harcın istek halinde iadesine, 01/06/2017 gününde oybirliğiyle karar verildi.
