@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2016/3989 E. , 2017/3298 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Asliye Ticaret Mahkemesi’nce verilen 15/05/2014 gün ve 2013/101-2014/222 sayılı kararı onayan Daire’nin 10.11.2015 gün ve 2015/5871-2015/11822 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Mahkemece, davanın reddine ilişkin olarak verilen kararın davacı vekilince temyiz edilmesi üzerine Dairemizin 11.10.2015 günlü ilamı ile düzeltilerek onanması üzerine bu karara karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuş ise de düzelterek onama ilamının ve bu ilama karşı davacı vekilinin verdiği karar düzeltme dilekçesinin davalı ...'a tebliğ edilmediği anlaşılmakla düzelterek onama ilamının ve davacı vekilinin karar düzeltme dilekçesinin anılan davalıya usulüne uygun şekilde tebliğ edilerek yasal karar düzeltme süresinin geçmesi de beklendikten sonra her halukarda davacı vekilinin karar düzeltme isteminin incelenmesi için dosyanın gönderilmesi gerekirken tebligat konusunda yapılan bu eksiklik giderilmeden gönderilmesi yerinde görülmediğinden açıklanan bu eksikliğin giderilmesi için dosyanın mahal mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle eksik hususun ikmali için dosyanın mahalline GERİ ÇEVRİLMESİNE, 01/06/2017 tarihinde oybirliğiyle karar verildi.
