@@ -1,0 +1,18 @@
+17. Hukuk Dairesi 2017/2396 E. , 2017/6306 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın yetkisizliğine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+-K A R A R-
+Davacı vekili, davalı tarafa ait araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada müvekkilinin yaralandığını ve malul kaldığını açıklayıp tazminat talebinde bulunmuştur.
+Davalı.... Sey. Tic. Ltd. Şti vekili yetki itirazında bulunarak kazanın olduğu yer mahkemesinin yetkili olduğunu belirtmiştir.
+Mahkemece, davalının yetki itirazının kabulü ile mahkemenin yetkisizliğine, karar kesinleşip talep edildiğinde dosyanın ... Nöbetçi Asliye Hukuk Mahkemesine gönderilmesine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan tazminat istemine ilişkindir.
+6100 sayılı HMK'nin genel yetkiyi düzenleyen 6. maddesinin 1. fıkrasına göre; "Genel yetkili mahkeme, davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesidir. "7. maddesinde de," davalı birden fazla ise dava, bunlardan birinin yerleşim yeri mahkemesinde açılabilir. Ancak, dava sebebine göre kanunda, davalıların tamamı hakkında ortak yetkiyi taşıyan bir mahkeme belirtilmişse, davaya o yer mahkemesinde bakılır. Birden fazla davalının bulunduğu hâllerde, davanın, davalılardan birini sırf kendi yerleşim yeri mahkemesinden başka bir mahkemeye getirmek amacıyla açıldığı, deliller veya belirtilerle anlaşılırsa, mahkeme, ilgili davalının itirazı üzerine, onun hakkındaki davayı ayırarak yetkisizlik kararı verir." denilmektedir.
+Yine aynı Yasa'nın 16. maddesinde ise, "Haksız fiilden doğan davalarda, haksız fiilin işlendiği veya zararın meydana geldiği yahut gelme ihtimalinin bulunduğu yer ya da zarar görenin yerleşim yeri mahkemesi de yetkilidir." hükmü yer almaktadır.
+HMK.'da kesin yetki halleri açıkça sayılmış olup haksız fiile ilişkin davalardaki yetki, kesin yetki olmayıp bir seçimlik yetkidir.
+Bir davada, birden fazla genel ve özel yetkili mahkeme varsa, davacı bu mahkemelerden birinde dava açmak hususunda bir seçimlik hakka sahiptir. Davacı, davasını bu genel ve özel yetkili mahkemelerden hiçbirinde açmaz ve yetkisiz bir mahkemede açarsa, o zaman seçme hakkı davalılara geçer.
+Somut olayda, zarar gören sıfatı bulunan davacının yerleşim yerinin ... olduğu anlaşılmakla davalının yaptığı yetki itirazının reddine karar verilmesi gerekirken HMK'nın 7. maddesinin yanlış yorumlanarak kesin yetkiden bahisle yetkisizlik kararı verilmesi isabetli değildir. Ayrıca tek bir davalı tarafından yapılan yetki itirazının, diğer davalıları da etkileyecek şekilde karar verilmesi de doğru görülmemiştir.
+Anılan nedenlerle işin esasına girilerek sonucuna göre karar verilmek üzere kararın bozulmasına karar veirlmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 01/06/2017 gününde oybirliğiyle karar verildi.
