@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2015/8006 E. , 2017/1655 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, ... 2. İş Mahkemesi'nin 2012/369 esas sayılı davasında kıdem tazminatı ve diğer işçilik alacaklarını talep eden dava dışı işçinin, davalı şirketin çalışanı olduğunu, mahkemece hüküm altına alınan alacaktan davalının sorumlu olduğunu, çalışana ait özlük dosyalarının dahi davalının nezdinde olduğunu, çalışan kişilerin müvekkili kurum ile ilgisinin bulunmadığını, müvekkilinin ...1. İcra Müdürlüğü'nün 2012/25545 esas sayılı dosyasına işçilik alacağı olarak 4.976,87 TL'yi icra baskısı altında ödediğini belirterek, icra dosyasına yapılan ödemenin, ödeme tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacı ile müvekkili arasında 2007-2008 yılları arasında 1 yıllık sözleşme imzalandığını ve müvekkilinin sözleşmeye konu işleri üstlendiğini, dava dışı işçinin müvekkili şirketten 20.11.2008 tarihinde ayrıldığını, bir yıl dışında kalan süre zarfında ise işçinin davacının işinde fakat başka bir taşeronla çalıştığını, bu sürelerden müvekkilinin sorumlu tutulmasının mümkün bulunmadığını belirterek, haksız davanın reddini savunmuştur.
+Mahkemece iddia, savunma ve dosya kapsamına göre; Davacı ile davalı arasında imzalanan 29.03.2007 tarihli Hizmet Alım Sözleşmesi uyarınca taraflar arasındaki iç ilişki gereğince davalının çalıştırdığı kişilere yapılacak ödemelerden nihai olarak davalının sorumlu olduğu, icra takibi nedeniyle davacının yaptığı ödemeyi davalıdan rücuen talep etmesinin mümkün bulunduğu gerekçesiyle, davanın kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, karar düzeltme yolu kapalı olmak üzere, 01.06.2017 tarihinde oybirliğiyle karar verildi.
