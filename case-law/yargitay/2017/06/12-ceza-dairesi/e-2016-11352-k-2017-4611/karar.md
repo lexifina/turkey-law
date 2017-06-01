@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/11352 E. , 2017/4611 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 74/1-1. cümle, 74/1-2. cümle, 5271 sayılı CMK'nın 307/4, 5237 sayılı TCK'nın 63, 53/1, 58/6. maddeleri uyarınca mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesinin, 5237 sayılı TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24/11/2015 günlü Resmi Gazete'de yayımlanan 08/10/2015 tarihli, 2014/140 Esas, 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, isnat edilen suçu işlemediğine, yeterli araştırma yapılmadığına ilişkin temyiz itirazlarının reddine, ancak;
+Dairemizin 11/10/2013 tarih, 2013/8810 - 2013/23493 sayılı ilamı ile, sanığın kazanılmış hakkı saklı kalmak kaydıyla bozma kararı verildiğinden, ilk hükümde sanık hakkında tayin edilen ceza miktarının infaz aşamasında gözetilmesi gerektiği dikkate alınmaksızın, sanığın neticeten 3 ay hapis cezası ile cezalandırılmasına hükmedilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının (1) numaralı bendinde yer alan dördüncü paragrafı hükümden çıkartılıp, onuncu paragrafından sonra gelmek üzere hükme, “27/10/2010 tarih, 2009/638 Esas, 2010/770 Karar sayılı ilk hükmün sadece sanık tarafından temyiz edilmiş olması nedeniyle, 5271 sayılı CMUK'un 326/son maddesi dikkate alınarak, sanık hakkındaki 3 ay hapis cezasına ilişkin mahkumiyet hükmünün infaz aşamasında gözetilmesine” cümlesinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 01/06/2017 tarihinde oybirliğiyle karar verildi.
