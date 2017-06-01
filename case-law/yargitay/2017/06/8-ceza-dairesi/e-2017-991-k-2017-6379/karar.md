@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2017/991 E. , 2017/6379 K.
+
+"İçtihat Metni"Parada sahtecilik suçundan sanık ... hakkında 14.10.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulmazı üzerine 5237 sayılı Yasanın 197/1. madde ve fıkrası uyarınca hükümlülüğüne dair; OSMANİYE 2. Ağır Ceza Mahkemesinin 12.02.2015 gün ve 2014/221 esas, 2015/53 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafiinin tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine göre sair temyiz itirazlarının reddine, ancak:
+1- Sanık hakkında temel ceza belirlenirken, hapis cezası alt sınırdan tayin olduğu halde, aynı gerekçeyle adli para cezasına esas alınan birim gün sayısının alt sınırdan uzaklaşarak belirlenmesi suretiyle çelişkiye neden olunması,
+2- Bozmadan önce verilen 13.04.2007 tarihli kararla hürriyeti bağlayıcı cezanın ertelendiği ve aleyhe temyizde bulunmadığı halde, bozmadan sonra verilen kararda hürriyeti bağlayıcı ceza ertelenmeyerek kazanılmış hak ilkesinin ihlal edilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 01.06.2017 gününde oybirliğiyle karar verildi.
