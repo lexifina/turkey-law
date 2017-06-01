@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2016/10715 E. , 2017/4134 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi beglede sahtecilik, resmi belgenin düzenlenmesinde yalan beyan, iftira
+HÜKÜM : Mahkumiyet
+
+1- Sanık hakkında resmi belgede sahtecilik ve iftira suçlarından kurulan mahkumiyet hükümlerine yönelik sanığın temyiz taleplerinin incelenmesinde;
+Suça konu nüfus cüzdanı üzerinde heyet tarafından yapılan incelemede resim üzerine gelecek şekilde soğuk mühür izinin bulunduğu görülmekle belgenin aldatıcı niteliğin haiz olduğu anlaşıldığından tebliğnamede bu yönde bozma isteyen görüşe iştirak edilmemiştir.
+5237 sayılı TCK’nın 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 18.06.2013 gün 2013/8-151/304 sayılı ilamında açıklandığı üzere, birden fazla tekerrüre esas alınabilecek hükümlülüğün bulunması halinde bunlardan en ağırının esas alınması gerektiği cihetle; Mersin 7. Ağır Ceza Mahkemesinin 2010/43 E. sayılı ilamının, tekerrüre esas alınması gerektiği gözetilmeden sanık hakkında TCK 58/6 gereğince tekerrür hükümlerinin uygulanmasına karar verilmesiyle yetinilmesi
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA; ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı Yasa'nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında TCK'nın 58. maddesinin uygulanmasıyla ilgili bölüme ''Sanığın,Mersin 1. Ağır Ceza Mahkemesinin 2010/43 E. - 2010/164 K. sayılı 21 ay hapis cezasına ilişkin geçmiş hükümlülüğünün tekerrüre esas alınmasına" ibaresinin eklenmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+2- Sanık hakkında yalan beyanda bulunma suçundan kurulan mahkumiyet hükmüne yönelik sanığın temyiz taleplerinin incelenmesinde;
+Çalıştığı işyerinde yapılan arama sırasında; kimliği sorulan sanığın, ... adına düzenlenmiş sahte nüfus cüzdanını görevlilere ibraz etmesinden ibaret eyleminde, işyerine gelen kişilerin sanığa gerçek ismiyle hitap etmeleri sebebiyle polislerin kimliğinden şüphelendikleri ve sanığın gerçek kimliğini söylediği , tutanağın görevlilerce yapılan kontrol sonrasında ve gerçek kimlik bilgileri ile düzenlenmiş olması nedeniyle TCK'nın 206. maddesindeki suçun yasal unsurları itibariyle oluşmadığının gözetilmemesi, yasaya aykırı,
+Kabule göre de, 5237 sayılı TCK’nın 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 01.06.2017 tarihinde oybirliğiyle karar verildi.
