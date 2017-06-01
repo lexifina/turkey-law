@@ -1,0 +1,20 @@
+1. Hukuk Dairesi 2014/22275 E. , 2017/3074 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen elatmanın önlenmesi ve ecrimisil davası sonunda, yerel mahkemece davanın kısmen kabulüne ilişkin olarak verilen karar taraflarca yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi ...'nin raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+-KARAR-
+
+Dava, çaplı taşınmaza elatmanın önlenmesi ve ecrimisil isteklerine ilişkindir.
+Davacı, kayden maliki olduğu 1162 parsel sayılı taşınmazın 10 dönümlük kısmına, komşu 1164 parsel malikleri olan davalılar tarafından ekip biçmek suretiyle haksız yere elatıldığını ileri sürerek elatmanın önlenmesi ile 5 yıllık dönem için toplam 20.000,00 TL ecrimisilin faizi ile birlikte davalılardan tahsilini istemiştir.
+Davalılar, iddiaların doğru olmadığını belirtip davanın reddini savunmuşlardır.
+Mahkemece, elatma olgusunun keşfen sabit olduğu gerekçesi ile elatmanın önlenmesine, elatmanın zeminde meydana gelen kaymadan kaynaklandığı, davalıların kötüniyetli olmadıkları gerekçesiyle ecrimisil isteminin reddine karar verilmiştir.
+Hemen belirtilmelidir ki; iddianın içeriği ve ileri sürülüş biçiminden, davanın taşınmaz malın aynına ilişkin olduğu ve konusunu oluşturan hakkın para ile değerlendirilmesinin mümkün bulunduğu; böyle bir davada, 6100 sayılı HMK'nın 120. (1086 sayılı HUMK'un 413.) ve 492 sayılı Harçlar Kanunu'nun 16. maddeleri uyarınca dava değerinin ve buna göre alınacak harcın, el atılan yerin ve yıkımı istenen şeyin değeri ile talep edilen ecrimisil toplamından ibaret olacağı kuşkusuzdur (4.3.1953 tarihli ve 10/2 sayılı İBK).
+Bilindiği üzere, 492 sayılı Harçlar Kanunu, harcın alınmasını veya tamamlanmasını tarafların isteklerine bırakmayıp, anılan hususun mahkemece kendiliğinden gözetileceğini düzenlemiş ve buyurucu nitelikteki 32. maddesinde yargı işlemlerinden alınacak harçlar ödenmedikçe müteakip işlemlerin yapılamayacağını öngörmüştür.
+Ne var ki, dava dilekçesinde sadece ecrimisil değerinin (20.000,00TL) gösterildiği, elatmanın önlenmesi isteği bakımından bir değer gösterilmediği, yargılama sırasında da çekişme konusu taşınmazın dava tarihindeki değerinin belirlenmediği ve elatma isteği yönünden harç ikmali yapılmadan sonuca gidildiği görülmektedir.
+Hâl böyle olunca, öncelikle davada ileri sürülen isteklerden el atmanın önlenmesi isteği ile ilgili olarak keşfen saptanan ya da saptanacak dava değeri üzerinden peşin harcın alınması, ondan sonra işin esası bakımından bir hüküm kurulması gerekirken, anılan husus göz ardı edilerek yazılı olduğu üzere karar verilmiş olması isabetsizdir.
+Öte yandan, TMK'nın 719.maddesinde düzenlendiği üzere; taşınmaz sınırları tapu planları ve arz üzerindeki sınır işaretleri ile belirlenir. Tapu planları ile arz üzerindeki işaretler birbirini tutmazsa aslolan plandaki sınırdır.
+Somut olayda, mahkemece aynı bilirkişi ile iki uygulama yapılarak toplam üç bilirkişi raporu alınmış, bilirkişi tarafından, bu raporlarda saptanan farklılıkların yer göstermeye bağlı olduğu belirtilmiştir.
+Hal böyle olunca, yerinde 3 kişilik harita mühendisi bilirkişi heyeti vasıtasıyla yeniden inceleme yapılarak, taraflarca kullanıldığı iddia edilen yerler gösterildikten sonra T.M.K'nın 719. maddesi gereğince mülkiyetin belirlenmesinde planın esas olduğu gözetilerek, elektronik aletle ölçüm yapılıp elatmanın olup olmadığının tespiti, var ise tecavüz edilen alanın miktarının saptanması ve haksız kullanım tazminatına karar verilmesi, elatma yok ise davanın reddine karar verilmesi gerekirken çelişkili raporlardan birisine itibar edilerek, yanılgılı değerlendirme ve eksik inceleme ile yazılı şekilde hüküm kurulmuş olması doğru değildir.
+Taraf vekillerinin bu yönlere değinen temyiz itirazları yerindedir. Kabulü ile hükmün açıklanan nedenlere hasren (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 01.06.2017 tarihinde oybirliğiyle karar verildi.
