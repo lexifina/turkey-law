@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/13120 E. , 2017/4709 K.
+
+"İçtihat Metni"
+... adına Av.... ile 1-... adına Av.... 2-... aralarındaki dava hakkında ... 2. İş Mahkemesi'nden verilen 14.10.2014 günlü ve2013/387-2014/390 sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı ... yokluğunda tefhim olunan hükmün, usulüne uygun olarak tebliği sağlanmadan dosyanın gönderildiği anlaşılmakla, anılan davalının tebligata elverişli adresleri araştırılarak, tespit edilmesi halinde bu adreslere, adreslerin tespit edilememesi halinde, adres kayıt sisteminde bulunan yerleşim yeri adreslerine; bununda mümkün olmaması halinde 7201 sayılı Kanunun 28 ve devamı maddeleri gereğince gazete ilanı yoluyla gıyabi hükmün yöntemince tebliğ edilerek, yasal temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra geri gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 01/06/2017 gününde oybirliğiyle karar verildi.
