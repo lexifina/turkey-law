@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2016/12686 E. , 2017/7689 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyetlerine-beraatlerine
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1)Sanık ... hakkında...'i yaralama suçundan verilen hükme yönelik yapılan incelemede;
+Tayin olunan cezanın karar tarihindeki miktarına göre 14.04.2011 tarih ve 27905 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6217 sayılı Yasanın 26. maddesi ile 23.03.2005 tarihli ve 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanuna eklenen Geçici 2. madde uyarınca hüküm kesin nitelikte olup temyiz kabiliyeti bulunmadığından, sanık müdafinin temyiz isteminin 6723 sayılı kanun'un 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK'un 317. maddesi uyarınca REDDİNE,
+2)Sanık ... hakkında ...'yi yaralama suçundan kurulan hükme yönelik yapılan incelemede;
+...'nın 26/07/2011 tarihli duruşmada davaya katılmak istemediğini, beyan etmesi nedeniyle katılan sıfatı bulunmadığından 5271 sayılı CMK'nin 242/1. ve 260/1. maddeleri gereğince hükmü temyiz yetkisi bulunmadığından temyiz isteminin 6723 sayılı kanun'un 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK 317. maddesi uyarınca REDDİNE,
+3)Sanık ... hakkında katılan ...'ı yaralama suçundan kurulan hükmeyönelik yapılan incelemede;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre katılan vekilinin temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA,
+4) Sanıklar ... ve ... hakkında ...'yi yaralama suçundan kurulan hükümlere yönelik yapılan incelemede;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+28/06/2014 tarihinde Resmi Gazetede yayınlanarak yürürlüğe giren 6545 sayılı Kanun’un 81. maddesi ile 5275 sayılı Kanun’un 106/3. maddesinde; “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” şeklindeki düzenlemeye aykırı olarak, hükümde infaz yetkisini kısıtlayacak şekilde verilen adli para cezasının ödememesi durumunda hapse çevrileceğine karar verilmesi,
+Bozmayı gerektirmiş, sanık ve sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden 6723 sayılı kanun'un 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK'un 322. maddesi gereğince, hükümlerin TCK'nin 52/4. maddesinin uygulandığı paragrafından" ödenmeyen adli para cezasının hapse çevrilmesine'' ibaresinin çıkartılması ile hükümlerin DÜZELTİLEREK ONANMASINA, 01/06/2017 gününde oybirliğiyle karar verildi.
