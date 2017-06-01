@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2016/2717 E. , 2017/4455 K.
+
+"İçtihat Metni" Davacı ... vek. Av. ... ile davalılar 1-... 2- ... arasında görülen dava hakkında ...3. Asliye Ticaret Mahkemesi’nden verilen 30.10.2012 gün, 2012/24 E. - 2012/81 K. sayılı hükmün onanmasına ilişkin Dairemizin 06.03.2013 gün, 2013/443 E. - 2013/4206 K. sayılı ilamına karşı davacı vekilince süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Dava tazminat davası olup mahkemece davanın reddine dair verilen kararın davacı vekilince temyizi üzerine; Dairemizin 06.03.2013 gün, 2013/443 E.-2013/4206 K. sayılı ilamı ile ...3. Asliye Ticaret Mahkemesi’nin 30.10.2012 gün, 2012/24 E.-2012/81 K. sayılı hükmünün onanmasına karar verilmiştir. Davalı ... karar düzeltme kanun yolu aşamasında dosyaya sunulan 25.12.2008 tarihli belgenin ve adı geçen davalının uluslararası istinabe yolu alınan beyanlarının değerlendirilmesi ve sonucuna göre bir karar verilmesi gerektiğinden davacı vekilinin karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle davacı vekilinin karar düzeltme taleplerinin kabulüyle Dairemizin 06.03.2013 gün, 2013/443 E.-2013/4206 K. sayılı onama ilamının kaldırılmasına, hükmün BOZULMASINA, bozma nedenine göre sair yönlerin şimdilik incelenmesine yer olmadığına, evvelce alınan onama harcı ile peşin harcın istek halinde iadesine, 01/06/2017 gününde oybirliğiyle karar verildi.
