@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2015/37758 E. , 2017/6821 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı firmadan 14/09/2011 tarihinde ... ... model otomobil satın aldığını, aracın kullanımına başlanmasından itibaren çok çeşitli arızalar verdiğini, arızaların tamiri için defalarca yetkili servislere başvurduğunu, buna rağmen arızanın giderilemediğini ileri sürerek aracın ayıpsız misliye değişimine karar verilmesini istemiştir.
+Davalı davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekir.
+2-Davacı, satın aldığı aracın aldıktan kısa bir süre sonra sürekli arıza verdiğini, tamir hakkını kullanmasına rağmen arızanın giderilemediği iddiası ile eldeki davayı açmış, davalı tamirat hakkı kullanıldıktan sonra diğer hakların kullanılamayacağını, arızaların giderildiğini, kaldı ki davacının araba ile iki kere kaza yaptığını ve aracı kullanmaya devam ettiği için misli ile değişimin hakkaniyete aykırı olacağını, mahkemece bedel indirimi yapılması gerektiğini savunmuştur. Mahkemece, aracın 24 kez servise gittiği, bunun 2 tanesinin kaza nedeniyle, 5 tanesinin rutin bakım, geriye kalan 18 adetinin ise arıya ilişkin olduğu, araçta gizli va açık ayıplar bulunduğu, garanti yönetmeliğinin aynı arızanın 2 den fazla farklı arızanın dörtten fazla meydana gelmesi halinde tüketicinin malı ayıpsız misli ile değişim hakkı bulunduğuna yönelik rapora itibar edilerek davanın kabulüne karar verilmiş ise de; bu arızaların 2 tanesi davacının yaptığı kazaya aittir. Bu husus taraflarında mahkemenin de kabulünde olup, ihtilafsızdır. Kaza nedeniyle araçta değer kaybı meydana geldiği kuşkusuzdur. Hal böyle olunca, mahkemece davacının yaptığı kazalar nedeniyle araçta oluşan değer kaybı araç konusunda uzman bir bilirkişi yada bilirkişi kurulundan alınacak raporla belirlenerek belirlenen bu bedelin ödenmesi şartı ile misli ile değişim kararı verilmesi gerekirken, bu husus göz ardı edilerek yazılı şekilde davanın kabulüne karar verilmiş olması usul ve yasaya aykırı olup bozmayı gerektirir.
+SONUÇ: Yukarıda 1.bentte açıklanan nedenle davalının sair temyiz itirazlarının reddine, 2.bentte açıklanan nedenle kararın davalı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, gününde oybirliğiyle karar verildi.
