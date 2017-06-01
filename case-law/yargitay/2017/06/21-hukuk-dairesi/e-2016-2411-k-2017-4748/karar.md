@@ -1,0 +1,17 @@
+21. Hukuk Dairesi 2016/2411 E. , 2017/4748 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, davalılardan işverene ait işyerinde geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün, Feri Müdahil Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davalı Kurum vekilinin aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+Dava, davacının 01.07.1981-30.07.1981 tarihleri arasında davalı yanında geçen çalışmalarının tespiti istemine ilişkindir.
+Mahkemece, istek gibi davanın kabulüne karar verilmişse de, eksik inceleme ve araştırma ile sonuca gidilmesi hatalı olmuştur.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa’nın 79/10. maddesinde bu tür hizmet tespiti davalarının kanıtlanması yönünden özel bir yöntem öngörülmemiştir. Kimi ayrık durumlar dışında resmi belge ve yazılı delillerin bulunması sigortalı sayılması gereken sürelerin saptanmasında güçlü delil olmaları itibariyle sonuca etkili olurlar. Ne var ki bu tür kanıtların bulunmaması halinde somut bilgilere dayanması inandırıcı olmaları koşuluyla bordro tanıkları veya iş ilişkisini bilen komşu işyeri çalışanları gibi kişilerin bilgileri ve bunları destekleyen diğer tanıklarla dahi sonuca gitmek mümkündür.
+Dosyadaki kayıt ve belgelerden; davacının davalıya ait işyerinde çalışmaya başladığına dair 01.07.1981 tarihli sigortalı işe giriş bildirgesinin verildiği, Kuruma bildirilen hizmetinin bulunmadığı, işyeri dosyasının imha edildiği, tanık dinlenildiği ancak beyanlarından işyeri çalışanı olduğu anlaşılan bu kişilerinin hizmet cetvelleri alınmadığından nizalı dönemde çalışmalarının olup olmadığının tespit edilemediği anlaşılmaktadır.
+Yapılacak iş; ilgili Askerlik Şubesinden davacının askerlik yaptığı süreler sorulmalı ve daha önce dinlenen tanıkların hizmet cetvelleri celbedilerek nizalı dönemde çalışmalarının olup olmadığı tespit edilmeli, bu tanıkların tanıklığı ile yetinilmediği takdirde, SGK ilgili il müdürlüğünden, gerekirse zabıta, vergi dairesi ve meslek odası aracılığı ve muhtarlık marifetiyle, davacının çalıştığı iddia edilen ... ve ... şubelerinden ayrı ayrı işyerine o tarihte komşu olan diğer işyerlerinde uyuşmazlık konusu dönemde çalıştığı tespit edilen kayıtlı komşu iş yeri çalışanlarının; yoksa işyeri sahipleri araştırılıp tespit edilerek, gerekirse dinlenen tanıkların hizmet cetvelleri alınarak nizalı dönemde komşu işyerlerinde çalışmalarının olup olmadığı tespit edilip, çalışmanın niteliği ile gerçek bir çalışma olup olmadığı yönünde yöntemince beyanlarını almak, tanık beyanları arasındaki çelişkiyi gidermek ve davacının işe giriş ve çıkış sürelerini net belirlemek ve gerçek çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde 506 sayılı Yasanın 2,6,9 ve 79/10 maddeleri gereğince kanıtladıktan sonra sonucuna göre karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular gözönünde tutulmaksızın eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 01.06.2017 gününde oybirliğiyle karar verildi.
