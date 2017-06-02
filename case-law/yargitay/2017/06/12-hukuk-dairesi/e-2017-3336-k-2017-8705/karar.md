@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2017/3336 E. , 2017/8705 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 23. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalı vekili tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+26.9.2004 tarih ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanuna paralel olarak, 2004 sayılı İcra ve İflas Kanunu'nun temyiz ve karar düzeltmeye ilişkin hükümlerinde değişiklik yaparak istinaf ve temyiz ile ilgili hükümleri yeniden düzenleyen 18.3.2005 tarih ve 5311 sayılı Kanun ile İcra İflas Kanunu'na eklenen geçici 7.maddeye göre, 5311 sayılı Kanun hükümleri Bölge Adliye Mahkemelerinin göreve başladığı 20.07.2016 tarihinden sonra verilen kararlar hakkında uygulanır.
+.... İcra Hukuk Mahkemesi'nin 18/08/2016 tarih ve 2016/843 E. - 2016/649 K. sayılı kararına karşı davalı vekili tarafından istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 23. Hukuk Dairesi'nin 22/12/2016 tarih ve 2016/209 E. - 2016/175 K. sayılı istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1. maddesi uyarınca esastan reddi kararına karşı davalı vekili tarafından temyiz yoluna başvurulduktan sonra, davalı vekilinin 26/05/2017 tarihli dilekçesi ile vekaletnamedeki yetkisine dayanarak temyizden feragat ettiği anlaşılmakla, temyiz istemin reddine karar vermek gerekmiştir.
+SONUÇ : Davalı vekilinin temyiz isteminin feragat nedeniyle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 366 ve 349/2. maddeleri uyarınca (REDDİNE), 02/06/2017 gününde oybirliğiyle karar verildi.
