@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2014/23505 E. , 2017/13116 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 1-Sanık ... hakkında dolandırıcılık suçundan TCK’nın 158/1-f-son, 62, 52/2-4 ve 53. maddeleri uyarınca mahkumiyet
+2-Sanık ... hakkında beraat
+
+Dolandırıcılık suçundan sanık ...’nın mahkumiyetine ilişkin hüküm, katılan vekili ile sanık müdafii tarafından; dolandırıcılık suçundan sanık ...’un beraatına ilişkin hüküm ise, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü.
+Sanıklardan ...’nın şikâyetçiye ait şirketteki pazarlama müdürünü arayarak 7 çiftçinin toplanıp 100 ton kükürt almak istediklerini, karşılığında çek vereceklerini belirtmesi üzerine yetkilinin çeki fakslamasını söylediği, faks üzerine müdürün malın 25 tonunu gönderdiği, sanık ...’a ait cep telefonu hattı üzerinden yapılan arama sonucundaki görüşmede ise, çekin kargoya verildiğini öğrenmesi üzerine 50 tonunu daha yolladığı, kargodan çekin çıkmaması üzerine de sanık ...’in, bu kez çeki Ramazan’ın yolladığını, çeki koymayı unuttuğunu belirttiği, yapılan araştırmada çekin daha önce bankaya ibraz edilen çekin ikizi olduğunun tespit edildiği, bu şekilde sanıkların fikir ve eylem birliği içerisinde hareket ederek dolandırıcılık suçunu işlediklerinin iddia edildiği olayda;
+Sanık ...’ın kullandığı hatla yapılan görüşmenin kimin tarafından yapıldığının tespit edilememesi yanı sıra suça iştirak ettiğine dair, cezalandırılmasına yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığından verilen beraat hükmünde hukuka aykırılık tespit edilmemiştir. Öte yandan, sanık ...’in sahte çeki fakslayarak 75 ton kükürtün kendisine gönderilmesini sağlaması ve çeki aldığı kişinin açık adres ve kimlik bilgilerini verememesi hususları birlikte değerlendirildiğinde, eyleminin dolandırıcılık suçunu oluşturduğuna dair mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin kararların hukuka aykırı olduğuna; sanık müdafinin ise, suçun sübut bulmadığına ve lehe hükümlerin uygulanmadığına ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 05.06.2017 tarihinde oybirliğiyle karar verildi.
