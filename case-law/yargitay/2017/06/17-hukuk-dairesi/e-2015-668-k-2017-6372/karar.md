@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2015/668 E. , 2017/6372 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki, ölümlü trafik kazası nedeniyle manevi tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle, davanın kısmen kabulüne ilişkin verilen hüküm, davacılar vekili ve davalı vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, davalının işleten/sürücüsü olduğu araçla karıştığı kazada, araç içinde yolcu olarak bulunan davacıların kızı/kardeşi ...'in öldüğünü, ölüm olayı nedeniyle davacıların manevi zarara uğradıklarını belirterek, davacı anne baba için 10.000,00'er TL. ile kardeşler için 5.000,00'er TL. olmak üzere toplam 40.000,00 TL. manevi tazminatın kaza tarihinden işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiştir.
+Davalı vekili, kazada davalının kusuru olmadığını, davacılar murisinin hatır için taşındığını, kazada kendisi de ağır bedensel zarara uğrayan davalının ekonomik durumu gözetildiğinde istenen tazminatların fahiş olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, yapılan yargılama ve toplanan delillere göre; davanın kısmen kabulü ile davacı ... ve .... için 5.000,00'er TL. ile diğer davacılar için 2.500,00'er TL. olmak üzere toplam 20.000,00 TL. manevi tazminatın kaza tarihinden işleyecek yasal faiziyle birlikte davalıdan tahsiline, fazla isteğin reddine karar verilmiş; hüküm, davacılar vekili ve davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmama-
+sına, manevi tazminatın takdirinde TBK'nın 56 (eski BK 47) maddesindeki özel haller dikkate alınarak hak ve nesafet kuralları çerçevesinde hüküm kurulmuş olmasına göre; davacılar vekili ve davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA; aşağıda dökümü yazılı 6,20 TL kalan onama harcının temyiz eden davacılardan alınmasına, aşağıda dökümü yazılı 1.231,20 TL kalan onama harcının temyiz eden davalıdan alınmasına 5.6.2017 gününde oybirliğiyle karar verildi.
