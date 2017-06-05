@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2016/10851 E. , 2017/6473 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 22.01.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; MAÇKA Asliye Ceza Mahkemesinin 27.11.2014 gün ve 2014/215 esas, 2014/336 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Sanık hakkında 22.01.2009 tarihinde hükmün açıklanmasının geri bırakılmasına karar verilmesinin ardından denetim süresi içinde 29.08.2013 tarihinde kasıtlı bir suç işlediğinden bahisle mahkemece hükmün açıklanmasına karar verilmiş ise de; sanığın 29.08.2013 tarihinde işlediği iddia olunan suç ile ilgili olarak yapılan yargılama sonucunda Trabzon 4. Asliye Ceza Mahkemesi'nin 25.11.2013 gün ve 2013/170 esas, 2013/62 karar sayılı kararıyla sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verildiğinin anlaşılması karşısında, CMK.nun 231/11. maddesine aykırı şekilde, kesinleşmiş bir mahkumiyet niteliğinde olmayan bu karara dayanılarak hükmün açıklanmasına karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 05.06.2017 gününde oybirliğiyle karar verildi.
