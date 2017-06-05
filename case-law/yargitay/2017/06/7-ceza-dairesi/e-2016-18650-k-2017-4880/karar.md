@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2016/18650 E. , 2017/4880 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın dava konusu eşyayı gümrük işlemlerine tabi tutmadan yurda getirdiği gerekçesiyle kamu davası açılmış olup, tüm dosya içeriğine göre sanığın belirlenen gümrük kapısından yolcu olarak yurda giriş yaptığı, 5271 sayılı CMK.nun 148/4. maddesi uyarınca müdafii hazır bulunmaksızın kolluk tarafından alınan ifade hakim veya mahkeme huzurunda doğrulanmadıkça hükme esas alınamayacağı gözetildiğinde, sanığın kollukta müdafii hazır olmadan verdiği ifadesini mahkeme huzurunda doğrulamadığı ve ele geçen eşyayı kişisel kullanımı için aldığını savunması karşısında; sanıktan ele geçen ve yolcu beraberi statüsünde getirilen eşyanın ticari mahiyette bulunmadığı, ithalinin yasak olmadığı ve hüküm tarihinde yürürlükte bulunan Gümrük Kanunu'nun 235. maddesi gereğince Gümrük İdarelerince gümrük vergisinin alınmasını gerektirir yaptırıma tabi bulunduğu gözetilerek sanığın beraati yerine mahkumiyetine; dava konusu eşya yönünden ise, 11.04.2013 tarih ve 28615 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6455 sayılı Yasanın 12. maddesi ile değişik 4458 sayılı Yasanın 235. maddesi uyarınca işlem yapılmak üzere Gümrük İdaresi'ne gönderilmesine karar verilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın ve katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 05.06.2017 gününde oybirliğiyle karar verildi.
