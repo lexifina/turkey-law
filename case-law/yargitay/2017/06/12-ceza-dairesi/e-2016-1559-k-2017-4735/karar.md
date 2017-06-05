@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2016/1559 E. , 2017/4735 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın kısmen kabulü ile 13.320,57 -TL maddi,15.500,00 -TL manevi tazminatın davalı hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Gerekçeli karar başlığında, hüküm duruşmasında hazır bulunan Cumhuriyet savcısının isim ve sicil bilgilerine yer verilmemiş olması mahallinde ilavesi mümkün yazım eksikliği olarak kabul edilmiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekili ve davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+1- Nesnel bir ölçüt olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar davacının elde edeceği parasal değer dikkate alınıp, hak ve nasafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, davacı lehine belirlenen ölçütlere uymayacak miktarda az manevi tazminata hükmolunması,
+2- Geliri, tutuklu kaldığı döneme ilişkin kazanç kaybı miktarı konusunda itibar edilebilecek herhangi bir belge ibraz edemeyen davacının gözaltında ve tutuklu kaldığı döneme ilişkin olarak Çalışma ve Sosyal Güvenlik Bakanlığınca belirlenen net asgari ücret miktarları üzerinden hesaplanacak 11.426,13- TL’nin maddi tazminat olarak ödenmesine karar verilmesi gerekirken, bilirkişi raporunda hesaplanan 13.320,57- TL'nin hükme esas alınması suretiyle maddi tazminatın fazla tayini,
+3- Her ne kadar CMK'nın 144/1-a maddesinin yürürlükten kaldırılması nedeniyle mahsup tazminata engel oluşturmayacak ise de, mahsup edilen sürenin hükmolunacak tazminat miktarının tayininde dikkate alınması gerektiği nazara alındığında, davacının gözaltı ve tutukluluk süresinin diğer bir hükümlülüğünden mahsup edilip edilmediğinin araştırılması gerektiğinin gözetilmemesi,
+4- Kendisini vekil ile temsil ettiren davacı lehine, hükmedilen maddi ve manevi tazminat miktarlarının toplamı üzerinden yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin üçüncü kısmı gereğince avukatlık ücretine hükmedileceği ve hükmedilecek bu ücretin de ikinci kısmın ikinci bölümünün onuncu sıra numarasındaki ücretten az olamayacağının gözetilmemesi,
+Kanuna aykırı olup, davalı vekili ve davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, 05.06.2017 tarihinde oybirliğiyle karar verildi.
