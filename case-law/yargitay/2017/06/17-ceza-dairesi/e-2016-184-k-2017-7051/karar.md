@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2016/184 E. , 2017/7051 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1)Derhal beraat kararı verilmesi gereken bir durum bulunmadığı halde, 5271 sayılı CMK'nın 193/2. maddesine yanlış anlam verilerek aynı Kanun'un 191 ve 147. maddeleri gereğince sanığın savunması alınmadan, delil takdiri yapılarak, eksik kovuşturma ile yazılı şekilde hüküm kurulması,
+2)Sanığın, katılan kurumca tespit edilmiş olan zararın bir kısmını dava açılmadan bir kısmını ise dava açıldıktan sonra ödediğinin ve sanık hakkında kuruma kayıtlı olmayan sayaçtan geçirerek kaçak elektrik kullanıldığına dair tutanak tutulması karşısında; sanığın tutanağa konu evi ne zamandır kullandığı konusunda zabıta araştırması yaptırılarak kaçak kullanım süresi tespit edilerek, mahallinde uzman bilirkişi marifetiyle keşif yapılarak kurulu güç belirlenip, kayıtsız sayaçtan kullanım süresi içerisinde normal kullanıma göre tüketebileceği ortalama elektrik miktarı bilirkişiye hesaplattırılıp, kayıtsız sayaçtan geçirilen tüketim miktarıyla karşılaştırılarak, arasında aşırı bir oransızlık bulunup bulunmadığına dair bilirkişiden rapor alınıp, sanığın karşılıksız yararlanma kastıyla hareket edip etmediği değerlendirilip, ayrıca bilirkişiye olay nedeniyle katılan kurumun vergili ve cezasız gerçek zarar miktarı tespit ettirilip, alınan rapor sonucunda sanığa makul bir süre verilerek ve ''bilirkişi tarafından belirlenen zararı tamamen tazmin etmesi halinde kamu davasının düşürüleceğine'' dair bildirimde bulunarak sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan Boğaziçi Elektrik Dağıtım A.Ş. vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenlerle 1412 sayılı CMUK’nun 321. maddesi uyarınca tebliğnameye uygun olarak BOZULMASINA, 05.06.2017 tarihinde oybirliğiyle karar verildi.
