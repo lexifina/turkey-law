@@ -1,0 +1,17 @@
+20. Hukuk Dairesi 2015/17084 E. , 2017/4954 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalı ..., ... ve davacı ... ile birleştirilen dosya davacıları ..., ..., ..., ... vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Temyiz incelemsi yapılabilmesi için;
+1) Hükümden sonra 30.03.2014 tarihinde yürürlüğe giren 6360 sayılı Kanunla ... Belediyesinin sınırları il mülkî sınırları olarak genişletilmiş; bu sınırlar içinde kalan köy ve beldelerin tüzel kişilikleri sona ererek bağlı bulundukları ilçe belediyelerine mahalle olarak katılmışlardır. Bu nedenle, büyükşehir sınırları içinde yer alan ... köyünün tüzel kişiliği sona ermiş olduğundan çekişmeli taşınmazların içinde bulunduğu ... Belediye Başkanlığı ile ... Belediye Başkanlığına gerekçeli karar ile temyiz dilekçelerinin Tebligat Kanuna uygun olarak tebliğ edilmesi, temyiz için gerekli yasal süresinin beklenmesi,
+2) Dosya içerisinde bulunan 1956 tarih ve 58 sıra numaralı tapu kayıtlarının tüm geldi ve gitti kayıtları ile birlikte getirtilmeli, kadastro sırasında revizyon görüp görmediği araştırılmalı, revizyon görmüş ise revizyon gördüğü kadastro parsellerine ait kadastro tespit tutanakları getirtilmeli ve bu tapu kaydına dayanılan ve çekişmeli taşınmaza komşu olan taşınmazlara ilişkin açılmış bulunan başkaca dava bulunup bulunmadığı araştırılarak varsa bu dava dosyaları tespit edilerek dosya arasına alınması,
+3) Çekişmeli taşınmaza komuış 699 ve 700 parsel sayılı taşınmazın teciline esas dava dosyaları bulundukları yerden getirtilerek dosya arasına alınması,
+4) Çekişmeli taşınmazın bulunduğu alanı kapsayan 1958 yılına ait memleket haritasına dayanak oluşturan hava fotoğrafları ile 1980 -1985 yıllarına ait hava fotoğrafları bulunduğu yerlerden getirtildikten sonra; dava dosyasının hükme esas alınan raporları düzenleyen fen ve orman bilirkişilerine tevdi ile hava fotoğrafları ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de hava fotoğrafları ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazların çevre parsellerle birlikte hava fotoğrafları üzerinde gösterilmeli, hava fotoğraflarının stereoskop vasıtasıyla üç boyutlu incelemesi yapılarak, temyize konu taşınmazın niteliği ve kullanım durumu belirlenmeli, taşınmazın üzerindeki bitki örtüsünün cinsi, yaşı, dağılımı, kapalılık oranının açıklandığı müşterek imzalı, açıklamalı ve krokili ek rapor alınması,
+
+5) Dava konusu taşınmazın bulunduğu yerde imar planı yapılıp yapılmadığı, imar planı yapılmış olması halinde ne zaman yapıldığı ve kesinleşip kesinleşmediği, dava konusu taşınmazın imar planında ne şekilde tespit gördüğü araştırılmalı, alınacak cevabî yazılar ile araştırılan hususlara ait belge ve tutanaklar ile haritaların temin edilerek dosya içerisine alınması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun 302/4. maddesi ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 05/06/2017 günü oy birliğiyle karar verildi.
