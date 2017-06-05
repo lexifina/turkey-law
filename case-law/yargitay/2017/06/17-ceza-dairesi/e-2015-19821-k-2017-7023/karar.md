@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2015/19821 E. , 2017/7023 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sayaçsız uçları direk bağlamak suretiyle elektrik kullandığına dair kaçak elektrik tespit tutanağının düzenlenmesi karşısında; kaçak kullanım süresi içerisinde normal kullanıma göre tüketebileceği ortalama elektrik miktarı bilirkişiye hesaplattırılmak suretiyle rapor alınıp, 02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı “Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki” Kanun'un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde, "yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanık ya da sanıkları hakkında ceza verilmesine yer olmadığı karar verilerek işin esasına girilmesinin önlenmesi" olduğu değerlendirilip, anılan Kanun'un geçici 2. maddesi gereğince; öncelikle, kaçak kullanım bedeli cezasız ve vergiler dahil olarak tarafsız bilirkişiye hesaplattırılıp, sanığa, “şikâyetçi kurumun bilirkişi tarafından tespit edilecek zararını gidermesi halinde hakkında ceza verilmesine yer olmadığı kararı verileceği” hususunda bildirimde bulunulduktan sonra yasal sürenin geçmesi nedeni ile sanığa makul bir süre de tanınıp bu süre beklenilerek, sonucuna göre sanığın hukuki durumunun takdir ve tayininin gerekli olduğu gözetilmeden yazılı şekilde karar verilmesi,
+Kabule göre de;
+2-TCK'nın 163/3. maddesinde düzenlenen karşılıksız yararlanma suçunun yaptırımının "bir yıldan üç yıla kadar hapis cezası "olduğunun gözetilmeden cezanın alt sınırın 6 ay olarak belirlenmesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan CMUK'un 326/son maddesi gereği ceza yönünden kazanılmış hakları saklı kalmak üzere 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, 05.06.2017 tarihinde oybirliğiyle karar verildi.
