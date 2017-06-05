@@ -1,0 +1,12 @@
+19. Hukuk Dairesi 2016/12372 E. , 2017/4512 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen kararın süresi içinde, davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, müvekkili aleyhine ... 4. İcra Müdürlüğünün 2014/700 sayılı dosyadan kambiyo senetlerine mahsus yolla icra takibi yapıldığını, takibe konu senette müvekkilinin ciranta olduğunu, takibe konu senedin protesto edilmediğini, bu yüzden hamilin keşideci dışındaki kimselere müracaat edemeyeceğini ileri sürerek müvekkilinin borçlu olmadığının tespitine ve lehlerine %20 tazminat ödenmesine karar verilmesini talep ve dava etmişlerdir.
+Davalı vekili, senedin protesto edilmemesi halinde sadece alacaklının kambiyo hukukundan kaynaklanan haklarını kullanamayacağını, senedin protesto edilmesinin şekli bir unsur olduğunu, sırf senedin protesto edilmemesinin alacaklının alacağını talep edemeyeceği anlamına gelmediğini, bu husustaki itirazların şikayet yolu ile ileri sürülebileceğini ve icra mahkemesinin yetkili olduğu savunarak davanın reddini istemiştir.
+Mahkemece, takibe konu senedin keşidecisinin..., lehdarının ... olduğu, senedin ciro yoluyla ...'e devredildiği, TTK 778. maddesi yollaması ile 749,751 ile 730 ve devamı maddeleri doğrultusunda hamilin müracaat hakkını, kendisinden önce gelen cirantalara karşı kullanabilmesi için ödeme için senedi ibraz etmesi ve protesto ettirmesi gerektiği ancak hamilin kanunda belirtilen süre içerisinde bu işlemleri yapmayarak ciranta olan davacıya karşı müracaat hakkını yitirdiği, dolayısıyla davacının davaya konu senetten dolayı davalıya borçlu bulunmadığı anlaşılmakla davanın kabulüne, davalının davaya konu senedin cirantası aleyhine takip yapmakta dosyaya yansıyan bir kötüniyeti bulunmadığından davacının tazminat talebinin reddine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle davacının icra takip dosyasında bulunan haciz zaptında imzalı beyanı olmadığı anlaşılmış olmasına göre davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 05/06/2017 gününde oybirliğiyle karar verildi.
