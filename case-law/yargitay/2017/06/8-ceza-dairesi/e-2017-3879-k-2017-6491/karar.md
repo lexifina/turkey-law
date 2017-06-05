@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2017/3879 E. , 2017/6491 K.
+
+"İçtihat Metni"Mala zarar verme suçundan sanık ... hakkında 28.09.2010 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine TCK.nun 151/1. madde ve fıkrası uyarınca hükümlülüğüne dair; DÜZCE 1. Ağır Ceza Mahkemesinin 25.02.2014 gün ve 2014/21 esas, 2014/61 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi Sanik ve sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Yerinde görülmeyen sair itirazların reddine; ancak;
+1- Mağdur, 28.09.2010 tarihli duruşmada, olay nedeniyle bir zararının olmadığını ve zararının karşılandığını belirtmesi karşısında, zararın soruşturma ya da kovuşturma aşamasında giderilip giderilmediği hususu araştırılarak sanık hakkında TCK.nun 168. maddesi uyarınca etkin pişmanlık hükümlerinin uygulanması olanağının bulunup bulunmadığı tartışılmadan eksik araştırmayla yazılı şekilde hüküm kurulması,
+2- 28.06.2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 65. maddesiyle 5237 sayılı TCK.nun 152/2-son maddesinde yapılan değişikliğe göre, mala zarar verme suçunun yakarak, yakıcı veya patlayıcı madde kullanılarak işlenmiş olması halinde arttırım miktarının öngörüldüğü bölümde yer alan, “verilecek ceza iki katına kadar artırılır” cümlesindeki “iki katına” ibaresinin çıkartılarak yerine “bir katına” ibaresinin eklenmiş olması karşısında ve mahkumiyet kararındaki arttırım oranı da dikkate alınarak, söz konusu yasa değişikliğine göre sanığın hukuki durumun değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ve sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 05.06.2017 gününde oybirliğiyle karar verildi.
