@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/897 E. , 2017/4157 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+Sanığın borcundan dolayı kesilerek mühürlenen sayacın mührünü bozduğundan bahisle açılan kamu davasında, sanığın, borcunu ödeyemediğinden dolayı görevlilerin gelip tutanak tuttuklarını ancak sayacı mühürlemediklerini, mühür fekki yapmadığını savunması karşısında; gerçeğin kuşkuya yer bırakmaksızın tespiti açısından, mühürleme belgesindeki tutanak mümzilerinin dinlenerek sanığın savunmasının araştırılması, usulüne uygun mühürleme işleminin bulunup bulunmadığının tespitinden sonra sanığın hukuki durumunun tayin ve takdiri gerekirken, Özelleştirme İdaresi Başkanlığınca Dairemize gönderilen 12.11.2013 tarih ve 2525 sayılı cevabi yazıda belirtildiği üzere, Toroslar Elektrik Dağıtım A.Ş.'nin 30.09.2013 tarihinde hisselerinin özel şirkete devredildiği, dosyadaki mühürleme tarihinin ise 09.10.2012 olduğu dikkate alındığında, elektrik dağıtım şirketinin mühürleme tarihinde özelleştirilmemiş olması nedeniyle, mühürleme işlemini hizmet alımı yoluyla gerçekleştiren görevlilerin özel şirket elemanları olmasının suçun yasal unsurlarına etkisinin bulunmadığı hususu gözetilmeksizin, katılan kurumun 1998 yılından itibaren mühürleme işlemlerini taşeron şirket aracılığı ile yaptırdığı ve suçun unsurlarının bu nedenle oluşmadığı gerekçesi ile eksik soruşturma sonucu yazılı şekilde beraat hükmü kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 05.06.2017 gününde oybirliği ile karar verildi.
