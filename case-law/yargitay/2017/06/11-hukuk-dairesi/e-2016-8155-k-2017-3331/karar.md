@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2016/8155 E. , 2017/3331 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... 3. Asliye Ticaret Mahkemesi’nce verilen 01/10/2015 gün ve 2015/15-2015/765 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Karar tarihinde yürürlükte bulunan HUMK 21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Kanun ile değişik 427/2. maddesi hükmüne göre, miktar veya değeri 1.000,00 TL'yi geçmeyen taşınır mal ve alacak davalarına ilişkin nihai kararlar kesindir. Bu miktar, karar tarihi olan 01.10.2015 tarihi itibariyle 2.080,00 TL'dir. Davacı vekili, 34.781,38 TL rücuen alacağın davalıdan tahsilini talep etmiş olup, mahkemece, yapılan yargılama sonunda davanın kısmen kabulü ile 468,73 TL’nin davalıdan tahsiline karar verilmiştir. Bu durumda, mahkemece kabul edilen miktar, yukarıda anılan madde hükmüne göre davalı yönünden temyiz sınırının altında kalmaktadır. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün, 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da temyiz isteminin reddine karar verilebileceğinden, davalı vekilinin temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz isteminin REDDİNE, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 05/06/2017 tarihinde oybirliğiyle karar verildi.
