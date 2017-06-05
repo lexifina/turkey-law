@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/1133 E. , 2017/13067 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK’nın 157/1, 168/1, 62, 52/2, 51. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle ve bu hükümle sınırlı olarak dosya incelenerek gereği düşünüldü;
+Sanığın, www.facebook.com isimli internet sitesinde oluşturduğu " Selim şen" isimli profili kullanarak şikayetçi ile irtibat kurup kendisini Amerika Birleşik Devletleri’nde ikamet eden şikayetçinin dayısı Selim Şen olduğunu belirtip şikayetçi ile bir süre internet ortamında sohbet ettiği, şikayetçi ve ailesi hakkında öğrendiği bir kısım bilgilerden söz ederek kendisini dayısı olduğuna ikna ettiği, şikayetçi ...'a "Amerika'da yaşayan Türkler, Türkiye ile görüşmek için kontör istiyorlar, sen kontör kartları al şifreleri bana gönder, bende size ertesi gün parayı İBAN numarana havale edeceğim" şeklinde teklifte bulunduğu, teklifi yapanın dayısı olduğunu düşünen şikayetçi satın almış olduğu yirmi dört adet toplam 1.100 TL tutarındaki kontör kartlarının numaralarını sanığa verdiği, şikayetçi bir gün sonra hesabını kontrol ettiğinde paranın havale edilmediğini görünce dolandırıldığını fark ettiği, böylece sanığın dolandırıcılık suçunu işlediğinin iddia edildiği olayda,
+Sanığa yüklenen eylemin, 5237 sayılı TCK'nın 158/1-f maddesinde öngörülen bilişim sistemlerinin araç olarak kullanmak suretiyle dolandırıcılık suçunu oluşturup oluşturmadığına ilişkin delilleri taktir ve değerlendirmenin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün, bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, aynı Kanun'un 326/son maddesi uyarınca ceza miktarı bakımından sanıkların kazanılmış haklarının saklı tutulmasına, 05/06/2017 tarihinde oybirliğiyle karar verildi.
