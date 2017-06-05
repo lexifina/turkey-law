@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2017/1173 E. , 2017/2074 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+Yağma, kişiyi hürriyetinden yoksun kılma ve kasten öldürme suçlarından İstanbul 10. Ağır Ceza Mahkemesinin 23/09/2013 tarihli ve 2013/435 değişik iş sayılı içtima kararı ile 33 yıl 9 ay hapis cezasına hükümlü ...’in, 647 sayılı Cezaların İnfazı Hakkında Kanun hükümlerine göre 22/10/2016 tarihinden geçerli olmak üzere şartla salıverilmesine dair Silivri Ağır Ceza Mahkemesinin 21/10/2016 tarihli ve 2016/1583 değişik iş sayılı kararı ile ilgili olarak;
+Dosya kapsamına göre, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 107/4. maddesinde yer alan "Suç işlemek için örgüt kurmak veya yönetmek ya da örgütün faaliyeti çerçevesinde işlenen suçtan dolayı mahkumiyet halinde, ağırlaştırılmış müebbet hapis cezasına mahkum edilmiş olanlar otuzaltı yılını, müebbet hapis cezasına mahkum edilmiş olanlar otuz yılını, süreli hapis cezasına mahkûm edilmiş olanlar cezalarının dörtte üçünü infaz kurumunda çektikleri takdirde, koşullu salıverilmeden yararlanabilirler." şeklindeki düzenleme karşısında, hükümlünün İstanbul 10. Ağır Ceza Mahkemesinin 23/09/2013 tarihli ve 2013/435 sayılı içtima kararına konu yağma, kişiyi hürriyetinden yoksun kılma ve kasten öldürme suçlarını örgüt kapsamında işlediği anlaşılmakla, hükümlü hakkındaki mahkumiyet hükümlerinin infazının 5275 sayılı Kanun'un 107/4. maddesi gereğince yapılması gerektiğinin gözetilmemesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 18/03/2017 gün ve 94660652-105-34-1562-2017-Kyb sayılı yazılı istemlerine müsteniden Yargıtay Cumhuriyet Başsavcılığının tebliğnamesi ile Dairemize ihbar ve dava evrakı gönderilmekle, incelenerek gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+Kanun yararına bozma talebine dayanılarak Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Silivri Ağır Ceza Mahkemesinin 21/10/2016 tarihli ve
+2016/1583 değişik iş sayılı kararının 5271 sayılı CMK'nun 309. maddesi uyarınca KANUN YARARINA BOZULMASINA, diğer işlemlerin yapılabilmesi için dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05/06/2017 gününde oybirliğiyle karar verildi.
