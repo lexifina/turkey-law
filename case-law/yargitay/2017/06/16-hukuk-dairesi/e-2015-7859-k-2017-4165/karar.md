@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/7859 E. , 2017/4165 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 155 ada 33 parsel sayılı ....863,37 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle çayır vasfıyla davalı ... adına tespit ve tescil edilmiştir. Davacı Hazine, taşınmazın mera olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 155 ada 33 parsel sayılı taşınmazın tapu kaydının iptali ile davacı Hazine adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, davalının, dayandığı tapu kaydının maliki olmadığının anlaşılmasına ve taşınmazın kendisine intikal ettiğine dair iddia ve ispatı bulunmadığına göre sair temyiz itirazları yerinde değildir. Ancak, 3402 sayılı Yasa'nın .../B maddesi gereğince mera vasfındaki taşınmazın sınırlandırılarak özel siciline kaydına dair hüküm kurulması gerekirken tapuya tesciline karar verilmesi isabetsiz ise de, bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, hüküm fıkrasının ... numaralı bendinin .... satırlarındaki " bahse konu taşınmaz hissesinin davacı Hazine adına tapuya kayıt ve tesciline” ibaresinin hüküm yerinden çıkartılarak yerine, “taşınmazın mera vasfıyla sınırlandırılarak özel siciline kaydedilmesine” sözlerinin yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz eden davalıya iadesine, 05.06.2017 gününde oybirliğiyle karar verildi.
