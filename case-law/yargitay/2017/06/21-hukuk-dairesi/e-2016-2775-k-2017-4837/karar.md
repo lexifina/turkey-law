@@ -1,0 +1,19 @@
+21. Hukuk Dairesi 2016/2775 E. , 2017/4837 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, davalılardan işverene ait işyerinde geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davalılardan Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+K A R A R
+
+Dava, davacının 13.01.2003 ile 12.03.2009 tarihleri arasında aylık net 700 TL ücretle davalı işverene ait iş yerinde geçen çalışmalarının tespiti istemine ilişkindir.
+Mahkemece, davanın kısmen kabulü ile davacının hizmet akdi ile davalı işverenin yanında 13.01.2003-11.03.2009 tarihleri arasında asgari ücretle çalıştığının tespitine karar verilmiştir.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/9. maddeleri bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de, davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir.
+Bu tür davalarda öncelikle davacının çalışmasına ilişkin belgelerin işveren tarafından verilip verilmediği yöntemince araştırılmalıdır. Bu koşul oluşmuşsa işyerinin gerçekten var olup olmadığı kanun kapsamında veya kapsama alınacak nitelikte bulunup bulunmadığı eksiksiz bir şekilde belirlenmeli daha sonra çalışma olgusunun varlığı özel bir duyarlılıkla araştırılmalıdır. Çalışma olgusu her türlü delille ispat edilebilirse de çalışmanın konusu niteliği başlangıç ve bitiş tarihleri hususlarında tanık sözleri değerlendirilmeli, dinlenen tanıkların davacı ile aynı dönemlerde işyerinde çalışmış ve işverenin resmi kayıtlara geçmiş bordro tanıkları yada komşu işverenlerin aynı nitelikte işi yapan ve bordrolarına resmi kayıtlarına geçmiş çalışanlardan seçilmesine özen gösterilmelidir. Bu tanıkların ifadeleri ile çalışma olgusu hiçbir kuşku ve duraksamaya yer vermeyecek şekilde belirlenmelidir. Yargıtay Hukuk Genel Kurulunun ... gün 1999/21-...-..., .... gün 1999/21-...-555- ... gün 2004/21- ...-579 sayılı kararları da bu doğrultudadır.
+Dosyadaki kayıt ve belgelerden; davacının 12.04.2007-13.04.2007 ve 12.03.2009- 01.10.2009 tarihleri arasında çalışmalarının davalı işyerinden bildirildiği, Kurumda ... sicil numarası ile tescilli işverenin 04.03.2002 tarihinde kanun kapsamına alındığı,uyuşmazlık konusu dönem bordrolarının dosyada bulunduğu,bir kısım bordro tanıklarının dinlendiği ancak bunların beyanının mahkemece hüküm altına alınan şekilde çalışmanın varlığını kanıtlamak bakımından yeterli bulunmadığı anlaşılmaktadır.
+Yapılacak iş, dönem bordrolarında kayıtlı ve tarafsız tanıklar saptanarak uyuşmazlık konusu dönemin tamamını aydınlatacak şekilde bunların bilgilerine başvurmak,davacının huzurevinde hasta bakıcı olarak çalıştığı belirtildiğinden ,huzurevinde ihtilaflı dönemde çalışan personelin ve hastaların listesini isteyerek , bu tarihlerde huzurevinde kalan yaşlılar arasından ve personelden davacının çalışmasını bilebilecek kişileri tespit edip ,davacının çalışmasının niteliği, çalışmasının hangi tarihte başladığı ,süresi konularında beyanlarını almak ve gerçek çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde ortaya koyduktan sonra sonucuna göre karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı Kurumun bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 05.06.2017 gününde oybirliğiyle karar verildi.
