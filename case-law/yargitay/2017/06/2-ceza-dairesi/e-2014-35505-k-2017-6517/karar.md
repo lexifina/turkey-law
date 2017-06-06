@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2014/35505 E. , 2017/6517 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, 5271 sayılı CMK'nın 324/4 maddesinde atıfta bulunulan 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutar olan 20 TL'den az olduğu halde yargılama giderinin sanıklardan tahsiline karar verilmiş ise de, hüküm kesinleşinceye kadar yapılacak yargılama giderlerinin de toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıklardan tahsili gereken yargılama giderinin yukarıda açıklanan terkin edilmesi gereken miktardan az olması halinde Devlet Hazinesi üzerinde bırakılmasının infaz aşamasında değerlendirilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Sanık ...'ın hüküm tarihinde aynı yargı çevresi içerisinde bulunan Sincan 1 No’lu L Tipi Kapalı Ceza İnfaz Kurumunda başka bir suçtan hükümlü olduğunun UYAP kayıtlarından anlaşılması karşısında; duruşmadan bağışık tutulmak istediğine dair bir talebi olmadan ve bu hususta bir karar alınmadan, hükmün açıklandığı 09.07.2013 tarihli duruşmada hazır edilmeyerek hükümlülüğüne karar verilmesi suretiyle, CMK’nın 196. maddesine aykırı olarak savunma hakkının kısıtlanması,
+2-Sanık ...'ın müştekinin iş yerinde duran cep telefonunu çalmak biçimindeki eyleminin, TCK’nın 142/1-b maddesinde düzenlenen hırsızlık suçunu oluşturduğu gözetilmeden aynı Kanun'un 142/1-e maddesi gereğince uygulama yapılması
+3-Hırsızlık suçu nedeniyle mağdurun uğradığı zararı sanığın duruşmada gidermeye hazır olduğunu ancak müştekiye ulaşamadığını belirtmesi karşısında, sanık ...'a öncelikle ödemesi gereken miktar belirlendikten sonra ödeme yeri gösterilip makul bir süre de tanındıktan sonra sonucuna göre hakkında TCK'nın 168. maddesinin uygulanıp uygulanmayacağının değerlendirilmesi gerektiğinin gözetilmemesi,
+4-Tekerrüre esas sabıkası bulunan sanık ... hakkında 5237 sayılı TCK'nın 58. maddesinin uygulanmaması,
+Bozmayı gerektirmiş, sanılar ve o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sanık ... yönünden diğer yönleri incelenmeyen hükmün, bu sebepten dolayı istem gibi BOZULMASINA, 06.06.2017 gününde oy birliğiyle karar verildi.
