@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2016/13873 E. , 2017/4835 K.
+
+"İçtihat Metni"
+... mirasçıları 1- ... 2- ... 3- ... 4- ... 5- ...adlarına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av.... aralarındaki dava hakkında ... 1. İş mahkemesinden verilen 12.05.2016 günlü ve 2008/156 E. 2016/337 K. Sayılı hükmün temyizen incelenmesi, davalı Kurum avukatı tarafından istenilmesi üzerine dosyası incelendi, gereği konulup düşünüldü:
+Dava dosyasından, davacılar murisi ...’in yargılama sırasında vefatı üzerine mirasçılardan bir kısmının avukatı olduğu anlaşılan Av. ...’nin mirasçılardan ...’ya ulaşamaması nedeniyle tereke temsilcisi olarak ... isimli kişinin atandığına dair mahkeme kararı sunduğu, ne varki mirasçılardan ...’e gerekçeli kararın tebliğ edilmediği gibi tereke temsilcisi olduğu anlaşılan ...’a da herhangi bir tebligat yapılmadığının, yine tereke temsiclisinden alınmış bir vekâletin de bulunmadığının anlaşılması karşısında;
+Mirasçı olduğu anlaşılan ... yönünden gerekçeli gıyabi hükmün tereke temsilcisine tebliği ile tüm mirasçılar bakımından tereke temsilcisinden alınmış usulüne uygun bir vekâletnamenin dosya arasına eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 06.06.2017 gününde oybirliğiyle karar verildi.
