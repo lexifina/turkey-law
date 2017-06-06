@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2017/2046 E. , 2017/3414 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 4. Asliye Ticaret Mahkemesi'nce verilen 27/04/2016 gün ve 2016/54 - 2016/234 sayılı kararı onayan Daire’nin 05/12/2016 gün ve 2016/13715 - 2016/9332 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili kurum sigortalısı olan ...'un yaralanması ve sürekli iş göremezliği ile sonuçlanan iş kazası dolayısıyla sigortalıya yapılan masraf ve ödemeler ile bağlanan peşin sermaye değerli gelirin rücuen tazminine yönelik olarak ... 1. Asliye Hukuk Mahkemesi'nde ... Ltd. Şti. aleyhine 2013/409 E. sayılı tazminat davasını açtıklarını, bu dosyayla birleştirilen 2012/170 E. sayılı dava dosyasında da anılan şirketin taraf olduğunu, yargılama sırasında şirketin ticaret sicilinden terkin edildiğini öğrendiklerini, mahkemece şirketin ihyası konusunda kendilerine yetki verildiğini belirterek tüzel kişiliği sona eren ... Ltd Şti'nin ihyasına karar verilmesini istemiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın kabulüne dair verilen karar davalı vekilinin temyizi üzerine Dairemizce onanmıştır.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, alınması gereken 65,40 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca, takdiren 275,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 06/06/2017 tarihinde oybirliğiyle karar verildi.
