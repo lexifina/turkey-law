@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2015/12387 E. , 2017/2520 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Kamu görevini usulsüz üstlenme
+HÜKÜM : Temyiz talebinin reddi
+
+Mahalli mahkemece verilen ek karar temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Fatsa Sulh Ceza Mahkemesinin 28/09/2009 tarih ve 2009/325-840 Esas ve Karar sayılı ilamı ile kamu görevini usulsüz üstlenme suçundan sanığın mahkumiyetine ve cezanın ertelenmesine karar verildiği, bu kararın temyiz edilmeksizin kesinleştiği, sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi nedeniyle yapılan ihbar üzerine Fatsa Sulh Ceza Mahkemesinin 16/04/2015 tarihli ek kararıyla erteli cezanın aynen infazına karar verildiği, sanığın itirazı üzerine Ünye Ağır Ceza Mahkemesinin 11/05/2015 tarih ve 2015/366 Değişik İş sayılı kararı ile itirazın reddedildiği, sanığın bu kez 24/08/2015 tarihli dilekçe ile Fatsa Sulh Ceza Mahkemesinin 28/09/2009 tarih ve 2009/325-840 E. K. sayılı ilamının temyizen incelenerek bozulmasını talep ettiği, Fatsa Sulh Ceza Mahkemesinin 20/10/2015 tarihli ek kararı ile Ünye Ağır Ceza Mahkemesinin 11/05/2015 tarih ve 2015/366 Değişik İş sayılı kararının CMK'nın 271/4. maddesi uyarınca kesin nitelikte bulunduğundan temyiz isteminin reddine karar verildiği, keza sanığın temyiz talebinde bulunduğu 28/09/2009 tarih ve 2009/325-840 Esas ve Karar sayılı ilamın 1412 sayılı CMUK'nın 310/1. maddesinde öngörülen bir haftalık yasal süreden sonra temyiz edildiği anlaşıldığından, temyiz isteminin reddine dair 20/10/2015 gün ve 2009/325-840 E. K. sayılı Ek Kararı usul ve kanuna uygun olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle kararın ONANMASINA, 06/06/2017 tarihinde oybirliğiyle karar verildi.
