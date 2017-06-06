@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2017/327 E. , 2017/3727 K.
+
+"İçtihat Metni"
+Taraflar arasındaki rücuen tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 17/06/2015 gün ve 2015/6130 - 2015/8068 sayılı ilamıyla bozulmasına karar verilmiştir. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, rücuen tazminat istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş; hükmün davalı ...’ın temyizi üzerine Dairemizce verilen 17/06/2015 gün ve 2015/6130 - 2015/8068 sayılı bozma kararının düzeltilmesi davacı vekilince talep edilmiştir.
+Dosyanın incelenmesinde, davalılardan ...’ın 2007/631 esas, 2008/539 karar sayılı ilamıyla bir yıldan fazla hürriyeti bağlayıcı ceza ile cezalandırıldığı, kararın Yargıtay incelemesinden geçerek kesinleştiği, adı geçen davalıya sayılı ilamıyla amcasının oğlu ...’ın vasi olarak atandığı, Yargıtay bozma ilamı adı geçen davalının vasisine usulüne uygun tebliğ edilmiş olmasına rağmen, davacının karar düzeltme dilekçesinin vasiye tebliğ edilmediği anlaşılmakla, eksik tebligatın tamamlanarak, katılma yoluyla karar düzeltme süresi beklendikten sonra gönderilmesi için dosyanın mahal mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Dosyanın yukarıda açıklanan şekilde işlem yapılmak üzere GERİ ÇEVRİLMESİNE 06/06/2017 gününde oybirliğiyle karar verildi.
