@@ -1,0 +1,15 @@
+20. Hukuk Dairesi 2017/2044 E. , 2017/5064 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelend, gereği düşünüldü:
+
+K A R A R
+
+Derdestlik, 6100 sayılı HMK'nın 114/1-ı maddesinde dava şartı olarak “aynı davanın, daha önceden açılmış ve halen görülmekte olmaması" şeklinde düzenlenmiş olup, tarafları, dava sebebi (vakıaları) ve dava konusu (talep sonucu) aynı olan bir davanın ikinci kez açılamayacağını ifade eder. Aynı dava ikinci kez açılırsa, ikinci davada bu husus ileri sürülmese bile re'sen gözetilerek ikinci dava dava şartı yokluğundan reddedilir. Derdestliğin olması için aynı davanın iki kez açılması gerekir.
+Aynı Kanunun 115/2. maddesi uyarınca giderilmesi mümkün olan dava şartı noksanlığı tamamlanabileceği belirtildikten sonra 115/3. maddesinde de "Dava şartı noksanlığı mahkemece davanın esasına girilmesinden önce farkedilmemiş, taraflarca ileri sürülmemiş ve fakat hüküm anında bu noksanlık giderilmiş ise başlangıçtaki dava şartı noksanlığından ötürü dava usûlden reddedilemez" şeklinde düzenleme yapılmıştır.
+Dosya içerisine alınan ... Sulh Hukuk Mahkemesinin 2014/... E. - 2014/... K. sayılı dosyasında aynı davacılar tarafından aynı davalılar aleyhine defter ve belgelerin teslimi istemli Kat Mülkiyeti Kanunundan kaynaklanan dava açıldığı, Mahkemenin 27/10/2014 tarihinde görevsizlik kararı verdiği ve tarafların süresinde dava dosyasının görevli mahkemeye gönderilmesi talebinde bulunmadıklarından 05/01/2015 tarihinde davanın açılmamış sayılmasına karar verildiği ve kararın henüz kesinleşmediği anlaşılmaktadır.
+Birinci davanın açılmamış sayılması kararı kesinleşmediğinden, sonradan açılan defter ve belgelerin teslimi davasına bakan mahkemenin hüküm verme aşamasına geldiğinde aynı neden ile ilgili açılan defter ve belge teslimi istemli davada açılmamış sayılma kararı verildiğinden bu karar kesinleşinceye kadar derdestlik (dava şartı) hakkında bir karar vermemesi gerekir. Birinci davanın açılmamış sayılmasına dair verilen karar kesinleşince ilk dava derdest olmaktan çıkacağı ve hüküm tarihi itibariyle dava şartı noksanlığı giderilmiş olacağından ikinci davaya bakan mahkeme işin esasını inceleyecektir.
+Bu durumda, mahkemece ... Sulh Hukuk Mahkemesinin 2014/... E. - 2014/... K. sayılı dosyasında verilen kararı tebliğe çıkarttırıp kesinleştirmek üzere davacıya süre verilip
+kesinleşmesi halinde dava derdest olmaktan çıkacağı ve HMK'nın 115/3. maddesi gereğince hüküm anında dava şartı noksanlığı giderilmiş olup dava şartı noksanlığından ötürü dava usulden reddedilemeyeceğinden derdestlik itirazı reddedilip işin esası incelenerek davanın sonuçlandırılması gerekirken davanın tümden reddine karar verilmesi doğru olmamış, bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, temyiz harcının istek halinde iadesine 06/06/2017 günü oy birliği ile karar verildi.
