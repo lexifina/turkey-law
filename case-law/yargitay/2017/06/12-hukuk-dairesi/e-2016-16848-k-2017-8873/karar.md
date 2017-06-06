@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/16848 E. , 2017/8873 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu ... aleyhine başlatılan örnek 10 kambiyo senetlerine özgü icra takibinde, ...’nın takipten önce vefat ettiğinin tespit edilmesi nedeniyle, alacaklının icra müdürlüğünden takibin mirasçılarına yöneltilmesinin talep edildiği, icra müdürlüğünün, ölü kişiye karşı takip yapılamayacağını belirterek vefat eden borçlunun mirasçılarına takibin yöneltilemeyeceğine karar verdiği, alacaklının iş bu icra müdürlüğünün işleminin düzeltilmesi için icra mahkemesine başvurduğu, mahkemece şikayetin reddine karar verildiği görülmüştür.
+Somut olayda; borçlunun 23.12.2013 tarihinde vefat ettiği, takibin ise 21.02.2015 tarihinde başlatıldığı anlaşılmıştır.
+HMK'nun 124/3. maddesi uyarınca maddi bir hatadan kaynaklanan veya dürüstlük kuralına aykırı olmayan taraf değişikliği talebinin kabulü için, karşı tarafın rızası aranmaz. Aynı maddenin 4. fıkrasında da “dava dilekçesinde tarafın yanlış veya eksik gösterilmesi kabul edilebilir bir yanılgıya dayanıyorsa, hâkim karşı tarafın rızasını aramaksızın taraf değişikliği talebini kabul edebilir” düzenlemesi yer almaktadır. Anılan hükmün icra takiplerinde de uygulanması gerekir.
+Buna göre alacaklı tarafından ölü kişinin mirasçısı yerine ölü kişi hakkında takip yapılması, maddi hataya ve kabul edilebilir bir yanılgıya dayalı olup, dürüstlük kuralına da aykırı olmadığından alacaklının HMK'nun 124/3-4. maddesi uyarınca taraf değişikliği yapmak suretiyle bu yanlışlığı düzeltmesi mümkündür.
+O halde mahkemece; yukarıda yapılan açıklama doğrultusunda istemin kabulü yerine aksi yönde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 06.06.2017 gününde oybirliğiyle karar verildi.
