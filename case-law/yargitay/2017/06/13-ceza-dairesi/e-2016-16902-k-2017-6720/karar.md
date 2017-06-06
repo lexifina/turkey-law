@@ -1,0 +1,18 @@
+13. Ceza Dairesi 2016/16902 E. , 2017/6720 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık ... hakkında müştekiler ... ve ...'a yönelik hırsızlık suçundan kurulan hükümlerin temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Anayasa Mahkemesi'nin 08.10.2015 günlü, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayınlanan kısmi iptal kararı uyarınca, 5237 sayılı TCK 53. madde 1. fıkra b. bendinde düzenlenen “seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına” hükmünün iptal edilmesi nedeniyle uygulanamayacağının gözetilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz talepleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkralarından “TCK'nın 53. maddesinin uygulanmasına ilişkin bölümlerden “b” bendinin çıkartılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA,
+II-Sanıklar ...ve ... hakkında müşteki ...'e yönelik hırsızlık suçundan kurulan hükümlerin temyiz incelemesine gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak,
+1-Hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 141. maddesinde tanımı yapılan hırsızlık suçunun uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanıkların hukuki durumlarının yeniden değerlendirilmesinde zorunluluk bulunması,
+2-Anayasa Mahkemesi'nin 08.10.2015 günlü, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayınlanan kısmi iptal kararı uyarınca, 5237 sayılı TCK 53. madde 1. fıkra b. bendinde düzenlenen “seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına” hükmünün iptal edilmesi nedeniyle uygulanamayacağının gözetilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanıklar ..., ... ve ... müdafiileri ve sanık ...'nın temyiz istemi bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle isteme aykırı olarak BOZULMASINA 1412 sayılı CMUK'un 325. maddesi uyarınca bozmadan hakkında verilen mahkumiyet hükmü temyiz edilmeksizin kesinleşen ...'ın da yararlandırılmasına, 06.06.2017 tarihinde oybirliğiyle karar verildi.
