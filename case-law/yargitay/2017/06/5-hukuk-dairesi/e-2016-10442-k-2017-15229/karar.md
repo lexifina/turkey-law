@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2016/10442 E. , 2017/15229 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın arttırılması davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 18/01/2016 gün ve 2015/21927 Esas - 2016/63 Karar sayılı ilama karşı davalı idare vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+
+-K A R A R-
+
+İmar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın arttırılması istemine ilişkin davanın kısmen kabulüne dair mahkemece verilen karar, davalı idare vekilinin temyizi üzerine Dairemizce bozulmuş; bu karara karşı davacılar vekilince karar düzeltme isteminde bulunulması üzerine yapılan incelemede değişik gerekçe ile bozma kararı verilmiş, bozmaya uyularak mahkemece verilen karar dairemizce onanmış onama kararına karşı davalı idare vekilince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelere, Yargıtay ilamında yazılı gerekçelere göre davalı idare vekilinin aşağıdaki bentler kapsamı dışındaki sair karar düzeltme istekleri HUMK'nun 440. maddesinde yazılı nedenlerden hiçbirisine uymadığından yerinde değildir. Ancak;
+Mahkemece davanın kabulüne dair verilen karar onamış ise de; 20.08.2016 tarihinde kabul edilerek 07.09.2016 gün ve 29824 sayılı Resmi Gazete'de yayımlanan 6745 sayılı Kanunun 35. maddesi ile 2942 sayılı Yasaya eklenen geçiçi 12. Maddesi ile imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın arttırılması davalarında bedelin hesaplama yönteminde değişiklik yapıldığı ve bu değişikliğin eldeki davalara da uygulanması açıklandığından;
+Davalı idare vekilinin karar düzeltme isteminin bu yönden kabulü ile Dairemizin 18.01.2016 gün ve 2015/21927-2016/63 sayılı onama ilamının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın arttırılması istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.
+20.08.2016 tarihinde kabul edilerek 07.09.2016 gün ve 29824 sayılı Resmi Gazete'de yayımlanan 6745 sayılı Kanunun 35. maddesi ile 2942 sayılı Yasaya eklenen geçiçi 12. maddesinde;
+"24/02/1984 tarihli ve 2981 sayılı İmar ve Gecekondu Mevzuatına Aykırı Yapılara Uygulanacak Bazı İşlemler ve 6785 sayılı İmar Kanununun Bir Maddesinin Değiştirilmesi Hakkında Kanun hükümlerine göre yapılan imar uygulamalarından doğan idarelerin taraf olduğu her türlü alacak ve bedel artırım davalarında taşınmazın değeri; uygulamanın tapuda tescil edildiği tarih değerlendirme tarihi olarak esas alınmak ve o tarihteki nitelikleri gözetilmek suretiyle tespit edilir. Tespit edilen bu bedel, Türkiye İstatistik Kurumu tarafından açıklanan Yurt İçi Üretici Fiyat Endeksi tablosu esas alınmak suretiyle dava tarihi itibariyle güncellenir ve ortaya çıkan gerçek bedel hak sahibine ödenir" hükmü getirilmiştir.
+Bu durumda yukarıda açıklanan hususta rapor alınarak sonucuna göre karar verilmesi gerektiğinden, hükmün BOZULMASINA, davalı idareden peşin alınan temyiz ve karar düzeltme harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 06/06/2017gününde oybirliğiyle karar verildi.
