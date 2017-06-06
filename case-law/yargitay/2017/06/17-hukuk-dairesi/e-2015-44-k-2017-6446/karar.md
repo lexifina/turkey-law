@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2015/44 E. , 2017/6446 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili; ... İcra Müdürlüğünün 2009/2274 esas sayılı takip dosyasıyla davalılardan ..., ..., ....'dan 200.799,00 TL ve ferileri kadar alacağı bulunduğunu, borçlular aleyhine 02/09/2009 tarihinde yapılan icra takibinde borçluların borcu karşılar menkul ve gayrimenkul mallarına rastlanamadığını, ... ili, ... ilçesi, 2780 parselde tarla olarak görülmekte ise de üzerinde faal akaryakıt istasyonu bulunan taşınmazın samimi arkadaşı ve yandaşı olan diğer davalı ...'ya, ... Tapu Sicil Müdürlüğünde 24/03/2009 tarih ve 441 yevmiye sayılı işlemle 5.000,00 TL bedelle satıp kaçırdığını, davalıların kötü niyetli olduğunu, bu nedenlerle yapılan tasarrufların iptaline, davaya konu taşınmaz üzerinde haciz ve satış isteme yetkisi tanınmasına karar verilmesini talep etmiştir.
+Davalı ... vekili ve davalı ... vekili davanın reddini savunmuştur.
+Mahkemece iddia, savunma, toplanan delillere göre, dava konusu taşınmazın tapudaki satış bedeli ile bilirkişi tarafından belirlenen rayiç değer arasında misli fark bulunduğu, davalıların tasarruf tarihinden önce birbirlerini tanımaları nedeniyle davalı ...'ın borçlunun durumunu ve amacını bilebilecek kişilerden olması nedeniyle dava konusu tasarrufun iptale tabi olduğu gerekçesiyle davanın kabulüne davacı alacaklıya haciz yetkisi verilmesine karar verilmiş; hüküm, davalı ... vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 10.221,30 TL kalan onama harcının temyiz eden davalılardan alınmasına 06/06/2017 gününde oybirliğiyle karar verildi.
