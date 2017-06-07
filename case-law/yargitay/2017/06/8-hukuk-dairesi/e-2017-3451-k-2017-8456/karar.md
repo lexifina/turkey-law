@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2017/3451 E. , 2017/8456 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın Tahliyesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş, olup hükmün davalı vekili tarafından temyiz edilmesi üzerine. Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Dava; kesinleşen takip nedeniyle kiralananın tahliyesi istemine ilişkindir. Mahkemece kiralananın tahliyesine karar verilmiş, karar davalı borçlu tarafından temyiz edilmiştir.
+6100 sayılı HMK'nın 27. maddesi uyarınca davanın tarafları kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahiptirler. Bu hak; yargılama ile ilgili olarak bilgi sahibi olunmasını, açıklama ve ispat hakkını da içermektedir. Taraf teşkili kamu düzenine ilişkin olup, yargılamanın her aşamasında re'sen dikkate alınmalıdır.
+Tebligat Kanunun'da 6099 Sayılı Yasa ile değişikliğe gidilmiştir. 19.01.2011 tarihinde yürürlüğe giren değişiklikle Tebligat Kanun'unun 10. maddesi "Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır. Şu kadar ki; kendisine tebliğ yapılacak şahsın müracaatı veya kabulü şartıyla her yerde tebligat yapılması caizdir. (Ek fıkra: 11.01.2011 - 6099 S.K./3.mad.) Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır." T.K.'nun 21/2. maddesi (Ek fıkra: 11.01.2011 - 6099 S.K./5.mad) gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır." hükmünü içermektedir.
+Somut olayda, dava dilekçesi ve duruşma gününü bildiren davetiyenin tebliği işleminde, tebligatın bila tebliğ iade geldiği anlaşılmış olmasına rağmen kira sözleşmesinde kiracının ikametgahı adresi olarak yer alan yani bilinen son adrese tebliğ çıkarılmadan davalının adres kayıt sistemindeki yerleşim yeri adresine tebliğ çıkarılmasının usulsüz olduğunun kabulü gerekir. Bu durumda usulüne uygun taraf teşkili sağlanmadan verilen hükmün bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin alman harcın istek halinde iadesine 07/06/2017 tarihinde oybirliğiyle karar
