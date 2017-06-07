@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2016/2609 E. , 2017/7176 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya kapsamına göre diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+Şüphelinin işyeri, konut veya arazideki elektrik, su, doğalgaz kullanımını gerektiren tüketim ihtiyacının ve kurulu gücün varsa tüketim föyleri de getirtilmek suretiyle tesbiti ile teknik açıdan bu tüketim ihtiyacı ve kurulu gücün gereği kullanım miktarının bilirkişi marifetiyle belirlenmesi, bu miktarın sayaçtan geçirilerek kullanım halinde sayaç üzerindeki endeks ile de kıyaslanarak karşılıksız yararlanma suçunun kabulünü gerektirecek önemli bir farkın olup olmadığının, uğranılan vergili ve cezasız zarar miktarının tesbiti amacıyla keşif yapılması için Cumhuriyet Başsavcılığınca CMK'nın 83, 162. maddelerine istinaden Sulh Ceza Hakimliği'nden talepte bulunulması, dosya içeriğindeki delillere göre karşılıksız yararlanma suçunun oluştuğu kanaatine varıldığı takdirde şüphelinin TCK'nın 168/5. fıkrasında düzenlenen yasal imkandan faydalanabilmesi, bu hususun bir dava şartı olduğu ve CMK'nın 174, 223/8. maddeleri gereğince işlem ifasına da yol açabileceği değerlendirilerek şüpheliye belirlenen vergili ve cezasız zarar miktarını kamu davası açılmadan önce tamamen tazmin etmesi halinde hakkında dava açılmayacağı da hatırlatılarak usulünce bildirilip, makul bir süre tanınması, soruşturma aşamasında zararın tamamen tazmini halinde kovuşturmaya yer olmadığına karar verilmesi, tamamen tazmin edilmemesi halinde dava açılması gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık ...'ün temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından sanığın 5237 sayılı TCK'nın 163/3, 168/1, 58, 53 maddeleri uyarınca hapis cezası ile cezalandırılmasına ilişkin bölümler çıkarılarak
+"Sanık hakkında açılan davanın 5237 sayılı TCK'nın 168/5. ve 5271 sayılı CMK'nın 223/8. maddesi uyarınca DÜŞÜRÜLMESİNE", "karar kesinleştiğinde bir suretinin Adli Sicil Kanunu'nun 6/2. maddesi uyarınca mahsus siciline kaydı için Adalet Bakanlığı Adli Sicil ve İstatistik Genel Müdürlüğü'ne gönderilmesine" cümlelerinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 07.06.2017 tarihinde oybirliğiyle karar verildi.
