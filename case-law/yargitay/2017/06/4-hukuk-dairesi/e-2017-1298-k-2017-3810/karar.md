@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2017/1298 E. , 2017/3810 K.
+
+"İçtihat Metni"
+Davacılar ..., ... ve ... tarafından, davalılar ..., ..., ... aleyhine 22/07/2013 gününde verilen dilekçe ile haksız fiil nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 07/01/2016 günlü karara yönelik davalı ...'ün kararın yok sayılması talebinin reddine ilişkin 02/02/2017 tarihli ek kararın Yargıtay’ca incelenmesi davalı ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalıya yükletilmesine, peşin alınan harcın bundan mahsubuna 07/06/2017 gününde oybirliğiyle karar verildi.
