@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2017/3565 E. , 2017/8155 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan şüpheli ... hakkında yapılan soruşturma evresi sonunda İstanbul Cumhuriyet Başsavcılığınca verilen 26/10/2015 tarihli ve 2015/105740 soruşturma sayılı ek kovuşturmaya yer olmadığına dair karara karşı yapılan itirazın reddine ilişkin İstanbul 10. Sulh Ceza Hakimliğinin 10/12/2015 tarihli ve 2015/3799 değişik iş sayılı kararına karşı Adalet Bakanlığı'nın 09.04.2017 tarih ve 2016/6143 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 25.04.2017 tarih ve 2017/25515 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre, müşteki...’in şüphelinin kendisini darp ettiğini belirtmesi ve alınan 30/07/2015 tarihli adli raporda da müştekinin muhtelif yerlerinde ekimozlar bulunduğunun belirtilmesi karşısında şüpheli hakkında kamu davası açmaya yeterli delil bulunduğu, delillerin takdir ve değerlendirme yetkisinin mahkemede olduğu cihetle, itirazın kabulü yerine, yazılı şekilde reddine karar verilmesinde, isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; İstanbul 10. Sulh Ceza Hâkimliğinin 10/12/2015 tarihli ve 2015/3799 değişik iş sayılı kararının 5271 sayılı CMK'nin 309/4.maddesi gereğince kanun yararına BOZULMASINA; müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 07.06.2017 gününde oybirliğiyle karar verildi.
