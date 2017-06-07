@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2016/15956 E. , 2017/8165 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyetine dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) Sanığın adli sicil kaydındaki yer alan tek ilamın taksirli suça ilişkin hükmün açıklanmasının geri bırakılmasına ilişkin olmasına karşın mahkemece 5271 sayılı CMK'nin 231 deki diğer koşullar tartışılmadan, "Sanığın daha önce kasıtlı bir suçtan hakkında verilmiş bir hükmün açıklanmasının geri bırakılmasına dair kararı olduğu görülmekle ve CMK'nın 231/8. Maddesi gereğince denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanmasının geri bırakılmasına karar verilemeyeceğinden" denilerek yetersiz gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2) Sanık hakkında 5237 sayılı TCK’nin 86/1, 87/3 ve 62. maddeleri uyarınca belirlenen 11 ay 20 gün hapis cezası, TCK’nin 50/1-a ve 52/2 maddeleri uygulanarak bir gün karşılığı 20 TL den para cezasına çevrilirken hesap hatası nedeniyle sanık hakkında fazla ceza tayini,
+3) 28/06/2014 tarihinde Resmi Gazete'de yayınlanarak yürürlüğe giren 6545 sayılı Kanun’un 81. maddesi ile 5275 sayılı Kanun’un 106/3. maddesinde; “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” şeklindeki düzenlemeye aykırı olarak, hükümde infaz yetkisini kısıtlayacak şekilde verilen adli para cezasının ödenmemesi durumunda hapse çevrileceğine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 07/06/2017 gününde oybirliğiyle karar verildi.
