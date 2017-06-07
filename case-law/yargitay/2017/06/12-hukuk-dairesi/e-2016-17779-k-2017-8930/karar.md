@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/17779 E. , 2017/8930 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibinde; borçlunun, iflas erteleme davasında verilen tedbir kararı gereğince takibin iptali istemi ile icra mahkemesine başvurduğu, mahkemece; tedbir kararında açılmış ve açılacak tüm icra takiplerinin ihtiyati tedbir yoluyla durdurulmasına karar verildiği gerekçesiyle istemin reddine hükmedildiği anlaşılmıştır.
+Somut olayda; ... ... 9. Asliye Ticaret Ticaret Mahkemesi'nin 2015/1369 Esas sayılı dosyasında görülen iflasın ertelenmesi davasında verilen 16.11.2015 tarihli ihtiyati tedbir kararı ile; “...6183 Sayılı Kanuna göre yapılan takiplerde dahil olmak üzere açılmış ve açılacak tüm icra takiplerinin ihtiyati tedbir yoluyla durdurulmasına, davacı hakkında yeni icra takibi başlatılmasının ihtiyati tedbir yoluyla önlenmesine...” karar verildiği, şikayete konu takibin ise, tedbirden sonra 01.04.2016 tarihinde açıldığı görülmektedir.
+O halde, mahkemece, ihtiyati tedbir kararından sonra başlatılan takibin iptaline karar verilmesi gerekirken, yazılı gerekçe ile istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 07/06/2017 gününde oybirliğiyle karar verildi.
