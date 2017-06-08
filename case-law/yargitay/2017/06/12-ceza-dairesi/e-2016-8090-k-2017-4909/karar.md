@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2016/8090 E. , 2017/4909 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesine göre açıklanan; TCK'nın 179/3-2, 62/1, 53/1. maddeleri gereğince mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 179/3-2, 62/1. maddeleri gereğince 2 ay 15 gün hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair Eskişehir 4. Sulh Ceza Mahkemesi'nin 03/02/2014 tarih, 2013/1490 esas, 2014/147 karar sayılı kararının 10/03/2014 tarihinde kesinleştiği, sanığın denetim süresi içinde işlediği aynı suçtan Eskişehir 6. Asliye Ceza Mahkemesi'nin 11/12/2014 tarih, 2014/502 esas, 2014/568 karar sayılı kararı ile mahkumiyetine karar verildiği, kararın hapisten çevrilme para cezasına ilişkin olduğu ve temyiz kabiliyeti bulunduğu halde, kesin nitelikte olduğundan bahisle hüküm tarihi itibariyle 11/12/2014 tarihinde kesinleştirme işlemi yapılarak ihbarda bulunulduğu anlaşılmakla, temyizi kabil olan Eskişehir 6. Asliye Ceza Mahkemesinin 2014/502 esas, 2014/568 karar sayılı kararın temyiz edilip edilmediği dolayısıyla kararın kesinleşip kesinleşmediği tespit edilmeden eksik inceleme sonucu hükmün açıklanması suretiyle yazılı şekilde hüküm tesisi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak sair hususlar incelenmeksizin BOZULMASINA, 08/6/2017 tarihinde oybirliğiyle karar verildi.
