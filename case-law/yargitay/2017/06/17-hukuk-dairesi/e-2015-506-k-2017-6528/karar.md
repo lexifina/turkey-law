@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2015/506 E. , 2017/6528 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, müvekkillerin murisi...'ın sürücüsü olduğu, davalıya trafik sigortalı aracın, tek taraflı kaza yapması sonucu desteğin vefat ettiğini belirterek fazlaya ilişkin hakları saklı kalmak üzere müvekkilleri için ayrı ayrı 250,00 TL olmak üzere toplam 1.000,00 TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davacılar murisinin kazanın meydana gelmesinde tamamen kusurlu olduğunu, sigortalı aracın sahibi ve sigorta ettireni olduğunu, bu nedenle davacıların tazminat talep edemeyeceklerini ileri sürerek davanın reddini savunmuştur.
+Yapılan yargılama sonucu, davanın reddine dair verilen hüküm, Dairemizin 2012/9570 Esas 2013/6926 Karar Sayılı 13.5.2013 tarihli ilamı ile bozulmuştur. Mahkemece, uyulmasına karar verilen bozma ilamı, toplanan delillere göre; davacı....'ın davasının reddine, diğer davacıların davasının kabulü ile ...'ın destek zararı: 67.954,89 TL'nın,....'ın destek zararı: 8.276,26 TL'nın ve....'ın destek zararı: 3.768,85 TL'nın 27.11.2007 tarihinden itibaren avans faizi ile birlikte davalıdan alınarak davacılara ödenmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde olmayan tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 4.097,80 TL kalan onama harcının temyiz eden davalıdan alınmasına 08/06/2017 gününde oybirliğiyle karar verildi.
