@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/8552 E. , 2017/4919 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesine göre açıklanan; TCK'nın 179/3-2, 62/1, 53/1. maddeleri gereğince mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle,
+Trafik güvenliğini tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 179/3-2, 62/1. maddeleri gereğince 2 ay 15 gün hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair Aksaray 1. Sulh Ceza Mahkemesi'nin 30/10/2013 tarih, 2013/436 esas, 2013/492 karar sayılı kararının 29/11/2013 tarihinde kesinleştiği, sanığın denetim süresi içinde işlediği tehdit suçundan Aksaray 1. Asliye Ceza Mahkemesi'nin 2015/381 esas, 2015/649 karar sayılı kararı ile mahkumiyetine karar verildiği ve bu kararın 08/07/2015 tarihinde kesinleşmesiyle, 5 yıllık denetim süresi içerisinde sanığın kasten suç işlediği gerekçesiyle yapılan ihbar üzerine CMK'nın 231/11. maddesi gereğince hükmün açıklanmasına ilişkin Aksaray 4. Asliye Ceza Mahkemesinin 09/02/2016 tarih ve 2015/1505 esas, 2016/209 karar sayılı kararını kapsayan dosya incelendi:
+Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görüldüğünden, bu hususta düzeltilerek onama öneren tebliğname görüşüne iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, hakkında erteleme ve paraya çevirme hükümlerinin uygulanması isteğine ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 08/06/2017 tarihinde oybirliğiyle karar verildi.
