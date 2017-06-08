@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2015/28937 E. , 2017/7361 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Gerekçeli karar başlığına, 01/09/2012 olan suç tarihinin 01/10/2012 olarak yazılması mahallinde düzeltilebilir maddi hata olarak kabul edilmiştir.
+Sanık hakkında düzenlenen kaçak elektrik tespit tutanağında sanığın işyerinde sayaçsız olarak doğrudan bağlantı yaparak elektrik kullandığının tespit edilmesi karşısında; sanığın suça konu işyerini ne kadar süredir işlettiğinin ve kaçak kullanımın ne zaman başladığının kesin olarak saptanması, sanık halen bu adreste ise keşif yapılıp kaçak kullanım ve kurulu güç belirlenmek suretiyle, değilse tespit tutanağında belirtilen devreden geçen akım miktarına göre kaçak kullanım bedeli konusunda teknik bilirkişiden rapor alınması neticesinde katılan kurumun normal tarifeye göre vergili ve cezasız gerçek zararının ne olduğunun bilirkişiye hesaplattırılarak, sanığın ödediği taksit miktarı, bilirkişi tarafından hesaplanacak olan vergili ve cezasız gerçek zararı karşılıyor ise sanık hakkında kamu davası açılmadan önce katılan kurum tarafından talep edilen zararı soruşturma aşamasında tazmin eden sanık hakkında kamu davası açılamayacağından, CMK'nın 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle sanık hakkındaki kamu davasının düşürülmesi, zarar karşılanmıyor ise sanığa kaçak elektrik kullanım bedelini hükümden önce ödemesi halinde TCK'nın 168/5. maddesi uyarınca etkin pişmanlıktan yararlanabileceği hususu hatırlatılıp, talep etmesi halinde zararı gidermesi için kendisine makul bir süre verilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 08/06/2017 tarihinde oybirliği ile karar verildi.
