@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/3427 E. , 2017/4378 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Beraat
+
+Sanık hakkında 2005 takvim yılında sahte fatura kullandığı iddiası ile açılan kamu davasında, sanığın, suçlamaları kabul etmeyerek, kendisinin şirketin yöneticisi olduğunu, tüm alımların gerçek olduğunu savunması karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde belirlenmesi amacıyla; sahte olduğu iddia olunan faturaları düzenleyen şirketler hakkında karşıt inceleme raporları düzenlendiği görülmekle, bu raporlar ve şirket yetkilileri hakkında açılan dava dosyaları getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile faturaları düzenleyen mükellefin yeterli üretimi, mal girişi ya da stoğu olup olmadığı da araştırılarak, toplanan tüm deliller değerlendirilip sonucuna göre sanıkların hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik araştırma ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca istem gibi BOZULMASINA, 08.06.2017 gününde oybirliğiyle karar verildi.
