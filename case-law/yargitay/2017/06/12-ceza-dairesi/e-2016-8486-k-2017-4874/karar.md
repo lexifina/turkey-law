@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2016/8486 E. , 2017/4874 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : 5271 sayılı CMK'nın 223/2-a maddesi uyarınca Beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hükme yönelik temyiz isteminin reddine dair ek karar, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın temyiz isteminin reddine dair 29/03/2016 tarihli ve 2014/696 Esas, 2015/19 Karar sayılı ek karar, 08/04/2016 tarihinde tebliğ edildiği halde, sanık tarafından 1412 sayılı CMUK'un 310/1. maddesinde öngörülen yasal bir haftalık süre geçtikten sonra, 18/04/2016 tarihinde temyiz isteminde bulunulmuş ise de; sanığın savunması alınırken verdiği ve gerekçeli kararın bizzat sanığa tebliğ edildiği adrese çıkarılan tebligat, 7201 sayılı Tebligat Kanununun 21/1. maddesine göre tebliğ edilirken, evrak gösterilen adresteki mahalle muhtarına teslim edilip, tesellüm edenin adresini ihtiva eden ihbarname binanın kapısına yapıştırılmakla beraber, sanığa keyfiyetin haber verilmesinin, mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirilmesi zorunluluğu yerine getirilmeden, “beyan alınamadı” notu düşülerek gerçekleştirilen tebliğde anılan kanun hükmüne aykırılık bulunması nedeniyle, ek karara yönelik temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+Sanığın, yokluğunda verilip, 11/03/2015 tarihinde usulüne uygun olarak tebliğ edilen hükmü, 1412 sayılı CMUK'un 310/1. maddesinde öngörülen yasal bir haftalık süre geçtikten sonra, 23/03/2016 tarihinde temyiz etmesi nedeniyle mahkemece verilen temyiz isteminin reddine dair 29/03/2016 tarihli ve 2014/696 Esas, 2015/19 Karar sayılı ek kararın kanuna uygun olduğu anlaşıldığından; sanığın temyiz itirazlarının reddiyle, usul ve kanuna uygun bulunan ek kararın isteme uygun olarak ONANMASINA, 08/06/2017 tarihinde oybirliğiyle karar verildi.
