@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2015/9943 E. , 2017/3858 K.
+
+"İçtihat Metni"
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 09/03/2012 gününde verilen dilekçe ile alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 25/03/2014 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 08/06/2017 gününde oyçokluğuyla karar verildi.
+
+Davacı, davalıya özürlü oğluna evde bakmasından dolayı 2828 sayılı Kanun uyarınca gelir bağlandığını, daha sonra yapılan incelemede Kanun'da geçen fert başına gelir sınırının ihlal edildiğini ve aylık bağlanması şartının kaybedildiğini, bu sebeple yersiz ödeme yapıldığını belirterek yersiz ödenen tutarın iadesini talep etmiştir.
+Davalı, davanın reddi gerektiğini savunmuştur.
+Davalıya bağlanan gelir sosyal devlet ilkesi gereği bağlanmıştır. vatandaşın insanca yaşayabilmesi için gerekli olan tedbirleri alan, sosyal barış ve sosyal adaleti sağlamak amacıyla sosyal ve ekonomik hayata müdahaleyi gerekli gören devlettir olmanın unsurlarından başlıcası, herkese insana yakışır asgari bir hayat düzeyi sağlamaya yönelik tedbir almalıdır. Bu kapsamda dar gelirli olan davalıya özürlü olan oğluna bakması nedeniyle gelir bağlanmıştır.
+Anlatılanlar doğrultusunda, davalının özürlüye bakmaya devam ettiği ortadadır. Davacının değişen durumları kontrol ederek gerekli önlemleri alması gerekir. Mahkemece, yapılan ödemelerin sosyal devlet ilkesi uyarınca yapıldığı gözetilerek davanın tümden reddine karar verilmesi gerekirken, kabulüne karar verilmesi doğru değildir. Kararın bozulması gerekirken onanmasına ilişkin çoğunluğun görüşüne katılmıyorum. 08/06/2017
