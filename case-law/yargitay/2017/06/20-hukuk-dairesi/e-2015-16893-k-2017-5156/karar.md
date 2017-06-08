@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2015/16893 E. , 2017/5156 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalı ... Yönetimi tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+Mahkemece, dava konusu taşınmazlar ve etrafını gösterir keşif sırasında uygulandığı belirtilen 1966 ve 1993 tarihli memleket haritalarının dayanağı hava fotoğrafları ile 1969 tarihli hava fotoğrafından üretilmiş memleket haritaları bulunduğu yerlerden istenerek dosya içine konulduktan sonra, dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek, keşif sırasında uygulandığı bildirilen 1966 - 1993 tarihli memleket haritaları ve dayanağını oluşturan hava fotoğraflarının ve 1969 hava fotoğrafı ve bundan üretilen memleket haritasının ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de hava fotoğrafları ve meleket haritaları ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazların tamamının konumunu çevre parsellerle birlikte haritalar üzerinde gösterildiği, hava fotoğraflarının streoskop aleti vasıtasıyla üç boyutlu incelemesi yapılarak,hava fotoğrafında görülen kapalılığın nedeninin, taşınmazlar üzerindeki bitki örtüsünü oluşturan unsurların açıklandığı, taşınmaz üzerindeki ağaçların cinsi, sayısı, yaşı ve kapalılık durumlarını belirtildiği, müşterek imzalı açıklamalı ek raporun kendilerinden alınarak bu dosya arasına konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun 302/4. maddesi ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın yerel mahkemeye gönderilmesine 08/06/2017 günü oy birliğiyle karar verildi.
