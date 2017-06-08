@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2017/4125 E. , 2017/8952 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Dairemize gönderilen ... 1. İcra Hukuk Mahkemesi'nin 2015/498 E.-2015/468 K. sayılı dosyası incelendiğinde; dosyanın 15.12.2015 tarihinde karara bağlandığı, borçlunun temyizi üzerine Dairemizin 09.05.2016 tarih ve 2016/3621 E.-13595 K. sayılı ilâmı ile hükmün onanmasına karar verildiği, onama ilâmının taraflara tebliğ edildiği, ilamın borçlu tarafından tashihen tetkikinin istenmesi üzerine Dairemizin 27.10.2016 tarih ve 2016/27478 E.-2016/22434 K. sayılı ilâmı ile karar düzeltme isteminin süre aşımı bakımından reddine karar verildiği, böylece kanun yollarının tükendiği, ancak borçlu tarafından verilen ve kararın düzeltilmesini içeren 21.11.2016 tarihli dilekçe ile ... 1. İcra Hukuk Mahkemesi'ne başvurulması üzerine anılan mahkemece 03.03.2017 tarihli ek kararla borçlunun talebinin reddedildiği, verilen bu ek karar üzerine, borçlunun, ... 1. İcra Hukuk Mahkemesi'ne hitaben yazdığı 24.03.2017 tarihli dilekçe ile yeniden araştırma talebinde bulunduğu anlaşılmaktadır.
+Dosyanın incelenmesinde; borçlu tarafından Dairemize hitaben yapılan bir başvurunun olmadığı ve dolayısıyla Dairemizce yapılacak bir işlemin de bulunmadığı anlaşılmaktadır.
+Sehven Dairemize gönderildiği anlaşılan dosyanın 16.05.2017 tarihli gönderme işleminin dikkate alınmamasına, Dairemizin esasının bu şekilde kapatılmasına, dosyanın (MAHKEMESİNE İADESİNE) 08.06.2017 gününde oybirliğiyle karar verildi.
