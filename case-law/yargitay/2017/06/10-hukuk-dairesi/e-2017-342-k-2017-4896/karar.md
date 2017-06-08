@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2017/342 E. , 2017/4896 K.
+
+"İçtihat Metni"
+Y A R G I T A Y İ L Â M I
+
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-... adına Av. ... 2-... adına Av.... 3-... Sigorta A.Ş. adına Av. ... 4-... Sigorta A.Ş. adına Av.... 5-.....A.Ş. Genel Müdürlüğü adına Av. .... aralarındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesinden verilen 22.03.2012 günlü ve 2008/66 E, 2012/95 K, sayılı hükmün, davacı Kurum, davalılardan ... ve....vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Geri çevirme kararımız ile, kararı temyiz eden davalı ... vekilinin nisbi temyiz harcı yatırması için muhtıranın tebliğ edildiği, verilen süre içerisinde nisbi temyiz harcı yatırmayan davalı yönünden temyiz dilekçesinin reddi yönüne gidilerek ilgili ek kararın tebliğ edilerek temyiz süresi geçtikten sonra doğrudan iade edilmek üzere gönderilmesinin talep edildiği, geri çevirme kararı sonrası Mahkemece, geri çevirmenin geri yerine getirilmeyip, tekrar davalı ... vekilinin nisbi temyiz harcı yatırması için muhtıranın tebliğ edilerek nisbi temyiz harcı ikmal edilerek dosyanın gönderildiği anlaşılmakta olup,
+Mahkemece, tekrar davalı ... vekilinin nisbi temyiz harcı yatırması için muhtıranın tebliğ edilmesi hatalı olup, geri çevirme kararı gereğince, davalı ... yönünden temyizin reddine karar verilerek, ek kararın davalı ... vekiline tebliğ edilerek temyiz süresi geçtikten sonra doğrudan iade edilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 08.06.2017 gününde oybirliğiyle karar verildi.
