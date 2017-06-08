@@ -1,0 +1,14 @@
+19. Hukuk Dairesi 2016/10736 E. , 2017/4684 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının usule ilişkin bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, davalının müvekkili aleyhine icra takibi başlattığını, takibin süreden sonra yapılan itiraz nedeniyle kesinleştiğini, takip dayanağı sözleşmelerde müvekkilini temsilen imza atan...'nun temsile yetkisi olmadığını, müvekkilinin sözleşmeler nedeniyle sorumlu olmadığını ileri sürerek, davalıya borçlu olmadığının tespitini ve kötüniyet tazminatının davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, imza atan...'nun davacının oğlu olup davacının sözleşmelerden haberdar olduğunu, sözleşme konusu kayısıların sözleşmede belirlenen özelliklere sahip olmaması nedeniyle satış yapılan 3. şirketler tarafından müvekkiline iade edildiğini ve müvekkilinin zararının oluştuğunu, zararın tahsili için takip yapıldığını savunarak, davanın reddini ve icra inkar tazminatının davacıdan tahsilini istemiştir.
+Mahkemece, davacının sözleşmelere uygun miktarda ürünü davalıya teslim ederek sözleşmelere icazet vermiş sayıldığı, takip dayanağı sözleşmeler nedeniyle sorumlu olduğu, ancak davalının kayısıların ayıplı olduğu ve 3. kişilerden iade alındığı ve davalının alacağını ispatlayamadığı, alacağını bilebilecek durumda olan davalının kötüniyetli takip yaptığı gerekçesiyle davanın kabulüne, davacının davalıya borçlu olmadığının tespitine ve kötüniyet tazminatının davalıdan tahsiline karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+1- Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2- Dava, menfi tespit talebine ilişkindir. İİK.nun 72/5 maddesi uyarınca, davacı borçluyu menfi tespit davası açmaya zorlayan icra takibinin haksız ve kötüniyetle yapılmış olduğu anlaşılırsa, davacı borçlunun talebi üzerine, borçlunun uğradığı zararın da alacaklıdan tahsiline karar verilir. Somut olayda davalının icra takip tarihinde haksız olduğu kabul edilse de kötüniyetli olduğu kabul edilemeyeceğinden, davalı aleyhine hükmedilen kötüniyet tazminatı yönünden hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 08/06/2017 gününde oybirliğiyle karar verildi.
