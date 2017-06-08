@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2015/16429 E. , 2017/4918 K.
+
+"İçtihat Metni"
+
+... adına Av. ... ile 1-... adına Av. ..., 2-... adına Av. ..., 3-... İnş. Taah. İth. İhr. San. Tic. Ltd. Şti. ve 4-... aralarındaki dava hakkında ... 1. İş Mahkemesinden verilen 15/04/2015 günlü ve 2013/555 Esas - 2015/222 Karar sayılı hükmün, davacı Kurum ile davalılardan ... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+7201 sayılı Tebligat Kanunu'nun 12. maddesine göre, tüzel kişilere tebligat yetkili temsilcilerine yapılır. Gıyabi hükmün davalılardan “... İnşaat Ltd. Şti.” Ticaret sicilinden faaliyet durumu sorularak kayıtlı adresine mevzuat hükümlerine uygun bir biçimde, tasfiye halindeyse ilgili tasfiye memuruna, şayet yetkili bir tasfiye memurunun da bulunmaması halinde, tasfiye memuru atanmasının sağlanarak atanacak tasfiye memuruna usûlüne uygun olarak tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi gereğince, Hukuk Usûlü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 08.06.2017 gününde oybirliğiyle karar verildi
