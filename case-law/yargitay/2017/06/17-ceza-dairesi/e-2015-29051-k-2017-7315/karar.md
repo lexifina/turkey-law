@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2015/29051 E. , 2017/7315 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanık hakkında sayaç girişinden sayacı devre dışı bırakarak kaçak elektrik kullandığına dair kaçak tespit tutanağının düzenlenmesi karşısında; sanığın suça konu yerde ne kadar süredir bulunduğunun ve kaçak ya da usulsüz kullanımın ne zaman başladığının kesin olarak saptanması, sanık suça konu yerde halen bulunmakta ise keşif yapılıp kullanılabilecek elektrik miktarı belirlenmek suretiyle; bulunmuyor ise varsa geçmiş dönem endeksleri ile uyumlu olup olmadığı ve usulsüz kullanım bedeli konusunda teknik bilirkişiden rapor alınması, alınan bilirkişi raporu sonucunda, katılan kurumun normal tarifeye göre vergili ve cezasız gerçek zararının ne olduğunun bilirkişiye hesaplattırılarak, zararı soruşturma aşamasında tazmin eden sanık hakkında kamu davası açılamayacağından, CMK'nın 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle sanık hakkındaki kamu davasının düşürülmesi, zarar karşılanmamış ise; sanığa, bilirkişi raporunun tebliği ile kaçak elektrik kullanım bedelini hükümden önce ödemesi halinde TCK'nın 168/5. maddesi uyarınca etkin pişmanlıktan yararlanabileceği hususu hatırlatılıp, talep etmesi halinde zararı gidermesi için kendisine makul bir süre verilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik kovuşturma ile yazılı şekilde hüküm kurulması,
+2-28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Yasa'nın 81. maddesi ile değişik 106/3. maddesi uyarınca adli para cezalarının ödenmemesi halinde kamuya yararlı bir işte çalışma tedbirine de karar verilebileceği gözetilerek, sanığa hükümde infaz yetkisini de kısıtlar şekilde hapisten çevrilen adli para cezasının ödenmemesi halinde hapse çevrileceğinin ihtar edilmesi,
+Bozmayı gerektirmiş, sanık ...’ın temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 08.06.2017 gününde oybirliğiyle karar verildi.
