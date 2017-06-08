@@ -1,0 +1,10 @@
+14. Ceza Dairesi 2014/8276 E. , 2017/3198 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma (sanıklar), konut dokunulmazlığının ihlali (sanıklar ...
+HÜKÜM : Sanık ... hakkında konut dokunulmazlığının ihlali suçundan kurulan hükmün açıklanmasının geri bırakılmasına, sanıklar ..., ..., ..., ..., ... ile ... atılı suçlardan beraatlerine
+
+İlk derece mahkemesince verilen hükümler temyiz edilmekle dosya incelendi.
+Konut dokunulmazlığının ihlali suçundan sanıklar... ile ... haklarında verilen beraat ve ... hakkında kurulan hükmün açıklanmasının geri bırakılmasına yönelik hükümler bu suçtan zarar gören katılan ...'e usulüne uygun şekilde tebliğ edildiği halde katılanın hükümleri temyiz etmemesi karşısında, anılan hükümleri temyize hakkı bulunmayan mağdure ... vekilinin temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK'nın 317. maddesi uyarınca Reddiyle, incelemenin sanıklar haklarında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükümlerle sınırlı olarak yapılmasına karar verilmekle evrak tetkik edildi.
+5271 sayılı CMK'nın 260/1. maddesine göre katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için kanun yolunun açık olduğu, suçtan zarar gören mağdure ... kovuşturma evresinde sanıklardan şikayetçi olduğu ve yaş küçüklüğü nedeniyle tayin edilen vekilin mahkemece verilen hükümleri temyiz ederek açıkça katılma iradesini ortaya koyduğu, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 19.10.2010 gün ve 2010/9-149 Esas, 2010/205 sayılı Kararında da belirtildiği üzere mağdurenin katılan sıfatını alabilecek surette suçtan zarar gördüğü konusunda araştırma yapmayı gerektirecek bir tereddüt bulunmadığı anlaşıldığından, CMK'nın 237/2. maddesi uyarınca mağdure ...'in davaya katılmasına ve Av. ...'ın katılan mağdure vekili olarak kabul edilmesine karar verildikten sonra gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri usul ve kanuna uygun olduğundan, katılan mağdure vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 08.06.2017 tarihinde oybirliğiyle karar verildi.
