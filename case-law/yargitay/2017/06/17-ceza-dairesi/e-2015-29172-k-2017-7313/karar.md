@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2015/29172 E. , 2017/7313 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Mühür bozma suçundan verilen hükmün Yargıtay 21. Ceza Dairesi’nin 04.04.2016 tarih 2016/1531-3043 sayılı hükmü ile onanmasına karar verildiği anlaşılmakla sadece karşılıksız yararlanma suçu yönünden ve 5271 sayılı CMK’nın 35/3. maddesi uyarınca tebliğ tarihinde cezaevinde bulunan sanığa kararın okunup anlatılması gerektiği halde, sadece kararın tebliği ile yetinildiği bu haliyle 19.06.2013 tarihinde yapılan tebligatın geçersiz olduğu anlaşıldığından, sanığın temyiz talebinin süresinde olduğu kabul edilerek yapılan inceleme neticesinde;
+02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı “Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki” Kanun’un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanık ya da sanıkları hakkında ceza verilmesine yer olmadığı kararı verilerek işin esasına girilmesinin önlenmesi olduğu gözetilerek, anılan Kanunun Geçici 2. maddesi uyarınca; bilirkişiden normal tarifeye göre vergiler dahil, cezasız kaçak kullanım bedeline ilişkin ek rapor alındıktan sonra sanığa makul bir süre verilerek zararı tamamen tazmin etmesi halinde 6352 sayılı Yasa'nın geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ...’in temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 08.06.2017 tarihinde oybirliğiyle karar verildi.
