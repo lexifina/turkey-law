@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/16545 E. , 2017/4935 K.
+
+"İçtihat Metni"
+... mirasçıları; 1- ..., 2- ..., 3- ..., 4- ..., 5- ... adlarına Av. ... ile davalı ... Başkanlığı adına Av. ... arasındaki dava hakkında, ... 18. İş Mahkemesi’nden verilen 29.04.2015 tarih ve 2013/985 E. 2015/150 K. sayılı hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya kapsamında, ...’in 5510 Sayılı Kanunun 4/1-A ve 4/4-B kapsamında sicil dosyasının davalı kurumdan ve ... İnş. Yap.Makina Tic.Ltd.Şti den,adı geçen şirketin 29.12.2007 tarihi itibariyle ortak ve yetkililerini gösterir Ticaret Sicil Kayılarının ilgili Ticaret Sicil Müdürlüğünden ve yine ... İnş. Yap. Makina Tic. Ltd. Şti. ile ... Gayrımenkul Geliştirme İnş. San. ve Dış Tic. A.Ş arasında imzalanan 29.12.2007 tarihli kazanın gerçekleştiği inşaat yapımına ilişkin taşeronluk sözleşmesinin adı geçen şirketlerden getirtilmesi ve dosya arasına alındıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için, dosyanın mahalline GERİ ÇEVRİLMESİNE, 08.06.2017 gününde oy birliğiyle karar verildi.
