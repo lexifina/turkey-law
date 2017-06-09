@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2017/1493 E. , 2017/6632 K.
+
+"İçtihat Metni"Davacı ....... Bankası ile davalılar ... ve ... arasındaki dava hakkında ... 1. Asliye Hukuk Mahkemesinden verilen 11/03/2014 gün ve 2012/495 E. ve 2014/175 K. sayılı hükmün Dairenin 29/11/2016 gün ve 2014/19066 Esas ve 2016/11014 Karar sayılı ilamı ile bozulmasına karar verilmişti. Süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davalı ... vekili 07.06.2017 havale tarihli dilekçe ile karar düzeltme isteğinden feragat ettiğini bildirmişse de anılan vekilin vekaletnamesinde karar düzeltmeden feragate yetkili bulunduğuna dair bilgiye rastlanılmamıştır. Bu durum davalı ... vekili Avukat ...’ndan sorularak varsa karar düzeltmeden feragat yetkisini de içeren vekaletname aslı veya onaylı örneğinin dosya içine konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 09.06.2017 tarihinde oybirliğiyle karar verildi.
