@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2016/3202 E. , 2017/4973 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Maddi tazminat talebinin reddi, manevi tazminat talebine ilişkin davanın kısmen kabulü ile 200,00 -TL manevi tazminatın davalı hazineden alınarak davacıya verilmesine,
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Gerekçeli karar başlığında, dava türü olarak, "Koruma tedbirleri nedeniyle tazminat'' yerine, ''haksız gözaltı nedeni ile maddi ve manevi tazminat davası'' ibaresine yer verilmesi, mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre;
+1-Davalı vekilinin temyiz isteminin incelenmesinde;
+Davalı vekilinin temyizinin Hukuk Usulü Muhakemeleri Kanunu'nun 433/2 maddesinde düzenlenen katılma yolu ile temyiz vasfında olmadığı dikkate alınarak, 6100 sayılı HMK’nın geçici 3. maddesi uyarınca halen uygulanmakta olan ve 21.07.2004 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 5219 sayılı Kanunun 2. maddesi ile değişik HUMK’un 427. ve ek 4. maddelerindeki temyiz sınırı ve hükmolunan tazminat miktarına göre hükmün davalı taraf açısından kesin olması nedeniyle davalı vekilinin temyiz isteminin 1086 sayılı HUMK’un 432. maddesi gereğince REDDİNE,
+2-Davacı vekilinin temyiz itirazlarının incelenmesine gelince;
+Davacının, hakkında yapılan soruşturma sırasında üzerine atılı dağıtma sırasında cebir, şiddet veya tehditle mukavemette bulunma suçu nedeniyle 1 gün süreyle gözaltında kaldıktan sonra serbest bırakıldığı, tazminat istemine konu olan Eskişehir 3. Asliye Ceza Mahkemesi'nin 01.07.2014 tarihli 2013/245-2014/478 sayılı ceza dava dosyasında davacının gözaltına alınmasına konu olan suçla ile ilgili olarak beraatine hükmedilmesi nedeniyle CMK’nın 141. ve devamı maddelerinde aranan tazminat davası şartlarının gerçekleştiği, davacının beraatine hükmedilen suç nedeniyle haksız yere gözaltında kaldığı ve bu nedenle uğradığını iddia ettiği maddi zararla ilgili olarak bir karar verilmesi gerekirken, yazılı gerekçeyle maddi tazminat talebinin reddine karar verilmesi,Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, 09.06.2017 tarihinde oybirliğiyle karar verildi.
