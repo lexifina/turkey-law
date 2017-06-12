@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2015/1240 E. , 2017/4995 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5271 sayılı CMK.nun 231/11. madde ve fıkrasında "Denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde, mahkeme hükmü açıklar. Ancak mahkeme, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkumiyet hükmü kurabilir." şeklinde düzenlenmiş olup, buna göre sanıkların deneme süresi içinde yeniden suç işlemesi durumunda açıklanması geri bırakılan hükmün açıklanmasına karar verilmekle yetinilmesi gerektiği halde sanık hakkındaki hapis cezasının adli para cezasına çevrilmesine karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+1) Sanık hakkında tayin edilen adli para cezasının taksitle tahsiline karar verilirken, 5237 sayılı TCK.nun 52/4. maddesi hükmüne aykırı olarak ve infazda tereddüt oluşturacak şekilde taksit aralığının karar yerinde gösterilmemesi,
+2) 01.03.2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasanın 106. maddesinin 4. ve 9., yine 18.06.2014 tarihli 6545 sayılı Yasanın 81. maddesi ile 3. ve 8. fıkralarındaki değişiklikler ve 10. fıkrasının yürürlükten kaldırılmış olması göz önüne alındığında, hükümde infaz yetkisini kısıtlayacak şekilde, verilen ödenmeyen adli para cezasının hapse çevrileceğinin belirtilmesi,
+3) 6352 sayılı Kanun'un 100. maddesi ile 5271 sayılı CMK.nun 4. fıkrasına eklenen ek cümle uyarınca devlete ait yargılama giderlerinin 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan az olması halinde bu giderin Devlet Hazinesine yüklenmesine karar verilmesi gerektiği gözetilmeden 16,00 TL yargılama giderinin sanığa yükletilmesine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi uyarınca;
+-2-
+1) Hükmün taksitlendirmeye ilişkin fıkrasında “6 eşit ”ibaresinden önce gelmek üzere "birer ay arayla" ibaresinin eklenmesi,
+2) Hüküm fıkrasından "ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına" kısmının çıkartılması,
+3) Hüküm fıkrasından yargılama giderleri ile ilgili kısmın çıkartılarak, yerine "toplam 12 TL olan yargılama giderinin 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan (20 TL'den) daha az olması nedeniyle 5271 sayılı CMK.nun 324/4. maddesi gereğince Devlet Hazinesi'ne yüklenmesine'' ifadesinin eklenmesi ve diğer hususların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 12.06.2017 günü oybirliğiyle karar verildi.
