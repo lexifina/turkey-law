@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2017/11561 E. , 2017/6864 K.
+
+"İçtihat Metni"Nası ızrar suçundan sanık ... hakkında 20.11.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 765 sayılı TCK.nun 516/3. madde ve fıkrası uyarınca hükümlülüğüne dair; KİLİS 2. Asliye Ceza Mahkemesinin 26.02.2014 gün ve 2014/3 esas, 2014/114 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Temyiz incelemesine konu “Kamu malına zarar verme” suçunun cezasının temyiz inceleme tarihi itibariyle aynı Kanun’un 152/1-a maddesi uyarınca 1 yıldan 4 yıla kadar hapis cezasından ibaret olduğu gözetildiğinde;
+
+5237 sayılı Türk Ceza Kanunu’nun 7, 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddeleri karşısında; sanığa yüklenen suçun yasa maddesinde öngörülen cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinden sonra yürürlüğe giren ve lehe olan 5237 sayılı TCK.nun 66/e ve 67/4. maddelerinde belirlenen 12 yıllık dava zamanaşımının hükmün açıklanmasının geri bırakılmasına karar verilen dönemdeki durma süresi de belirtilen olağanüstü zamanaşımı süresine eklendikten sonra suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla; sanığın temyiz itirazları bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK.nun 66/e, 67/4 ve CMK.nun 223. maddeleri gözetilerek DÜŞÜRÜLMESİNE, 12.06.2017 gününde oybirliğiyle karar verildi.
