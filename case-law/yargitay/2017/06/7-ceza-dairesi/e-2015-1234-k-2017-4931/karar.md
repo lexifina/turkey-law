@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2015/1234 E. , 2017/4931 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1) CMK.nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine engel hali bulunmayan ve savunmasında hükmün açıklanmasının geri bırakılmasına karar verilmesini talep eden sanığa, 09/07/2013 havale tarihli Bilgi Teknolojileri Kurumu'nun müzekkeresi ekinde kayıtlı olmadığı belirtilen 19 adet eşyanın, ithalinde öngörülen gümrük vergileri ile diğer eş etkili vergiler ve mali yüklerin ödenmemesi nedeniyle, yoksun kalınan miktarın kamu zararı olduğu bildirilmesi gerekirken, soruşturma aşamasında el konulan 30 adet eşyanın gümrüklenmiş değerinin kamu zararı olarak benimsendiği ve bu miktarın sanığa bildirildiğinin anlaşılması karşısında; mahkemece Bilgi Teknolojileri Kurumu'nun müzekkeresi ekinde kayıtlı olmadığı belirtilen 19 adet eşyanın vergiler toplamının tespiti ile kamu zararı olarak sanığa bildirilmesi ve bu zararın ödenmesi için süre verilerek sonucuna göre CMK.nun 231/9. maddesi de gözetilerek bir karar verilmesi gerekirken, bu husus ikmal edilmeden, sanığın zarar miktarında yanıltılarak hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2) 6352 sayılı Kanunun 100. maddesi ile 5271 sayılı CMK.nun 4. fıkrasına eklenen ek cümle uyarınca devlete ait yargılama giderlerinin 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan az olması halinde bu giderin Devlet Hazinesine yüklenmesine karar verilmesi gerektiği gözetilmeden 12 TL yargılama giderinin sanığa yükletilmesine karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 12.06.2017 günü oybirliğiyle karar verildi.
