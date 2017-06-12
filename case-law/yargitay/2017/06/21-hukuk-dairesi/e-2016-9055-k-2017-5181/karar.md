@@ -1,0 +1,19 @@
+21. Hukuk Dairesi 2016/9055 E. , 2017/5181 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, sigortalılık başlangıç tarihinin 01/02/1987 olduğunun tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+K A R A R
+
+Dava, davacının sigortalılık başlangıç tarihinin 01.02.1987 olduğunun tespiti istemine ilişkindir.
+Mahkemece,davanın kabulüne karar verilmiştir.
+Davanın yasal dayanaklarından 506 sayılı Yasa'nın 108.maddesinin 1.fıkrasında; " Malullük, yaşlılık ve ölüm sigortalarının uygulanmasında nazara alınacak sigortalılık süresinin başlangıcı, sigortalının, yürürlükten kaldırılmış 5417 ve 6900 sayılı kanunlara veya bu kanuna tabi olarak ilk defa çalışmaya başladığı tarihtir." hükmü düzenlenmiştir.
+Bir kimsenin sigortalı sayılabilmesi için sigortalı işe giriş bildirgesinin varlığı yeterli değildir. Aynı zamanda o kimsenin Yasa'nın belirlediği biçimde (506 sayılı Yasa'nın 2. maddesi ve 5510 sayılı Yasa'nın 4/a maddesi) eylemli olarak çalışması da koşuldur. Bu yön 506 sayılı Yasa'nın 6. maddesi ile 5510 sayılı Yasa'nın 7/a maddesinde ve Yargıtay Hukuk Genel Kurulu'nun 1999/21-549-555, 2005/21-437-448 ve 2007/21-306-320 sayılı kararlarında da vurgulanmıştır. Bu bakımdan bu tür davalar yalnızca bir günlük çalışmanın tespitinden ibaret olarak görülmemeli, bir günlük çalışmanın kabulü ile saptanacak sigortalılık başlangıcının sigortalıya sağlayacağı sigortalılık süresi ile birlikte kazandıracağı haklar dikkate alınarak; davanın kamu düzenine ilişkin olduğu da gözetilerek davacının işyerinde eylemli olarak çalışıp çalışmadığı yeterli ve gerekli bir araştırmayla hiç bir kuşku ve duraksamaya yer bırakmayacak sağlıklı bir biçimde belirlenmelidir.
+Dosyadaki kayıt ve belgelerden ,davacı adına 01.02.1987 tarihli işe giriş bildirgesinin ... sicil numaralı ... unvanlı işyerinden 18.03.1987 tarihinde Kuruma intikal ettiği,işyerinin 01.02.1990 tarihinde kanun kapsamına alındığı, dönem bordrolarına rastlanmadığının davalı Kurumca bildirildiği,mahkemece ayrıntılı şekilde komşu işyeri araştırması yapılmadığı anlaşılmaktadır.
+Yapılacak iş, ... ilgili il müdürlüğünden, zabıta, emniyet ,vergi dairesi , muhtarlık marifetiyle işyerine o tarihte komşu olan diğer işyerlerinde uyuşmazlık konusu dönemde çalıştığı tespit edilen kayıtlı komşu iş yeri çalışanlarının; yoksa işyeri sahipleri araştırılıp tespit edilerek çalışmanın niteliği ile gerçek bir çalışma olup olmadığı yönünde yöntemince beyanlarını almak,davacı tarafından gösterilecek tanıkların komşu işverenlerin kayıtlı çalışanı veya komşu işyeri sahibi niteliğinde olup olmadığını araştırmak üzere bunların da hizmet cetvellerini,vergi kayıtlarını dosyaya eklemek,davacının askerlik yapıp yapmadığını,askere sevk ve terhis tarihlerini ilgili askerlik şubesinden sormak, davacının sigorta sicil numarasının kurumun hangi ünitesince verildiği ve hangi yılın serilerinden olduğunu sormak, gerektiğinde sigortalı işe giriş bildirgesindeki imzanın davacıya ait olup olmadığını belirlemek amacıyla bilirkişi incelemesi yaptırmak ,gerçek çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde 506 sayılı Yasanın 2, 6, 9 ve 79/10 maddeleri gereğince ortaya koyduktan sonra sonucuna göre karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın eksik inceleme ve araştırma sonucunda yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 12.06.2017 gününde oy birliğiyle karar verildi.
