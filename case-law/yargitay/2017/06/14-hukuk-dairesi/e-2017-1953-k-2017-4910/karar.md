@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2017/1953 E. , 2017/4910 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 27.02.2013 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 06.11.2014 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesi istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalı ... temyiz etmiştir.
+1) Yapılan yargılamaya, toplanan delillere ve dosya kapsamına göre davalı ...'ın sair temyiz itirazlarının reddine,
+2) Paydaşlığın (ortaklığın) satış yoluyla giderilmesi halinde dava konusu taşınmaz üzerinde bina, ağaç v.s. gibi bütünleyici parçalar (muhdesat) varsa bunların arzla birlikte satılması gerekir. Ancak muhdesatın bir kısım paydaşlara (ortaklara) ait olduğu konusunda tapuda şerh varsa veya bu hususta bütün paydaşlar ittifak ediyorlarsa ve muhdesat arzın değerinde bir artış meydana getiriyorsa bu artışın belirlenmesi için dava tarihi itibariyle arzın ve muhdesatın değerleri ayrı ayrı tespit edilir. Belirlenen bu değerler toplanarak taşınmazın tüm değeri bulunur. Bulunan bu değerin ne kadarının arza ne kadarının muhdesata isabet ettiği yüzdelik (%...) oran kurulmak suretiyle belirlenir. Satış sonunda elde edilecek bedelin bölüştürülmesi de bu oranlar esas alınarak yapılır. Muhdesata isabet eden kısım muhdesat sahibi paydaşa, geri kalan bedel ise payları oranında paydaşlara (ortaklara) dağıtılır.
+Bütünleyici parçanın (muhdesat) arzın paydaşlarına (ortaklarına) değil de üçüncü şahsa ait olduğunun anlaşılması halinde bu kimseyi muhdesat sahibi olarak davaya dahil etmek ve ona satış bedelinden pay vermek mümkün değildir.
+Somut olaya gelince; ortaklığın satış yoluyla giderilmesi yönünde ve muhdesatın davacı ...'ya ait olduğu kabul edilerek karar verilmesinde bir isabetsizlik bulunmamakta ise de, hükme esas alınan bilirkişi raporunda davacı ...'in muhdesat oranı hesaplanırken sadece muhdesat değerinin, arzın ve muhdesatın toplamı olan tüm değere oranlanması gerekirken; davacı ...’in hissesi hesaplanıp muhdesat ile toplanarak tüm değere oranlanması suretiyle muhdesata isabet eden oranın olması gerekenden daha fazla hesaplanması doğru görülmemiş bu sebeple kararın bozulması gerekmiştir.
+Kabule göre de; satış bedelinin hem bilirkişi raporundaki oranlarda hem de tapu kaydındaki oranlarda dağıtılacağına karar verilmesi suretiyle infaza elverişli olmayan çelişkili hüküm kuruması ve harcın kimden ne oranda alınacağının hüküm fıkrasında gösterilmemiş olması da doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle 1. bent gereğince davalı ...'ın sair temyiz itirazlarının Reddine, 2. bent uyarınca davalı ...'in temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 12.06.2017 gününde oybirliği ile karar verildi.
