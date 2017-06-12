@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/897 E. , 2017/5032 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5728 sayılı Kanun ile yapılan değişiklik öncesi 2863 sayılı Kanunun 74/2; 5237 sayılı TCK'nın 53/1, 58/6-7, 63. maddeleri gereğince mahkumiyet ( 3 kez)
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hükümler sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+Sanığa ait adli sicil kaydında yer alan Eskişehir 3. Sulh Ceza Mahkemesince verilen 26/04/2007 gün, 2005/648 - 2007/217 sayılı ilam tekerrüre esas olduğu halde, daha önce verilen 19.01.2012 tarihli hükümde, sanık hakkında tayin edilen cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmediği, bu hükmün sadece sanık tarafından temyiz edilmiş olması karşısında, sanık yararına bu hususta kazanılmış hak oluşacağı hususu gözetilmeksizin, bu hususa riayet edilmeyerek, sanık hakkında tayin edilen cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Kanuna aykırı olup, sanık hakkındaki hükümlerin bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, CMUK'un 326/son maddesi gözetilerek sanık hakkında tayin edilen cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ilişkin hüküm paragraflarının çıkarılması suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 12/06/2017 tarihinde oybirliğiyle karar verildi.
