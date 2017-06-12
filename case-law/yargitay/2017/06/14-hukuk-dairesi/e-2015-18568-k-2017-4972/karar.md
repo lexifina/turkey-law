@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2015/18568 E. , 2017/4972 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 20.03.2014 gününde verilen dilekçe ile tapu iptali ve tescil talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 16.06.2015 günlü hükmün Yargıtayca incelenmesi davalı tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, önalım hakkı nedeniyle tapu iptali ve tescil isteğine ilişkindir.
+Davacı vekili, müvekkilinin paydaşı olduğu 36 ada 19 parsel sayılı taşınmazda diğer pay sahiplerinden... 1/3 payını 19.09.2013 tarihinde davalıya sattığını, müvekkilinin satışı haricen öğrendiğini ileri sürerek önalım hakkı nedeniyle davalı adına olan tapu kaydının iptali ile davacı adına tapuya kayıt ve tesciline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, taşınmazın satış bedelinin gerçekte daha yüksek olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece, davanın kabulü ile dava konusu taşınmazda davalı adına olan payın iptali ile davacı adına tapuya kayıt ve tesciline karar verilmiştir.
+Hükmü, davalı vekili temyiz etmiştir.
+Önalım davasına konu payın ilişkin bulunduğu taşınmaz paydaşlarca özel olarak kendi aralarında taksim edilip her bir paydaş belirli bir kısmı kullanırken bunlardan biri kendisinin kullandığı yeri ve bu yere tekabül eden payı bir üçüncü şahsa satarsa, satıcı zamanında bu yerde hak iddia etmeyen davacının tapuda yapılan satış nedeniyle önalım hakkını kullanması TMK’nın 2. maddesinde yer alan dürüst davranma kuralı ile bağdaşmaz. Kötüniyet iddiası 14.2.1951 tarihli ve 17/1 sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca davanın her aşamasında ileri sürülebileceği gibi mahkemece de kendiliğinden nazara alınması gerekir. Bu gibi halde savunmanın genişletilmesi söz konusu değildir. Eylemli paylaşmanın varlığı halinde davanın reddi gerekir.
+Somut olayda, 24.03.2015 tarihli bilirkişi raporuna göre dava konusu taşınmaz üzerinde zemin katı işyeri olmak üzere 3 normal katlı ve 4 adet bağımsız bölümden oluşan betonarme bina bulunduğu, davalının kullandığı yerin 3. normal kattaki konut niteliğindeki bağımsız bölüm olduğu dikkate alındığında davalının taşınmazdan aldığı payın daire nedeniyle olduğu mahkemece yapılan keşif sonucu alınan bilirkişi raporundan anlaşılmış olup davalı da hükmü bu yönden temyiz etmiştir. Fiili taksim iddiası davanın her aşamasında ileri sürülebileceği gibi mahkemece de re'sen nazara alınması gereken bir husus olduğundan bu konuda davalıya delillerini sunması için mehil verilmesi, delil bildirildiği takdirde delillerinin toplanması, varsa davacı tarafın delilleri de toplanarak sonucuna göre bir karar verilmesi gerekir.
+Mahkemece, yukarıda belirtilen hususlar gözetilmeksizin yazılı şekilde karar verilmesi doğru görülmemiş, bu sebeple hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 12.06.2017 tarihinde oybirliği ile karar verildi.
