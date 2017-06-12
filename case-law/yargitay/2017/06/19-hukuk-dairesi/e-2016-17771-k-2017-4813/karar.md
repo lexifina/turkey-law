@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2016/17771 E. , 2017/4813 K.
+
+"İçtihat Metni"Davacı ... ile temlik alan – davalı ...Ş. vek. ... arasındaki menfi tespit davası hakkında ...1. Tüketici Mahkemesinden verilen 08/04/2014 tarihli ve 2013/148 E. - 2014/376 K. sayılı hükmün temlik alan- davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+
+Dairemizin geri çevirme kararında dava konusu alacağın temlikine ilişkin belgelerin onaylı suretlerinin ve icra takip dosyasının onaylı suretlerinin dosyaya eklenmesi istenilmiş olup mahkemece icra takip dosyasının örneği gönderilmiş ise de dava konusu alacağın temlikine ilişkin belgelerin onaylı suretlerinin gönderilmediği anlaşılmıştır. Mahkemece geri çevirme kararlarının tam olarak yerine getirilmemesi nedeniyle yargılamanın uzamasına sebebiyet verilmesinden dolayı geri çevirme kararlarının titizlikle yerine getirilmesi hususunda dikkatli davranması gerektiği, dairemizce incelenmesine gerek görülen dava konusu alacağın temlikine ilişkin belgelerin onaylı suretlerinin temyiz eden temlik alan ... A.Ş. vekilinden temin edilerek dosyaya eklendikten sonra dosyanın temyiz incelemesi için dairemize geri gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 12/06/2017 gününde oybirliğiyle karar verildi.
