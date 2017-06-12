@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/11189 E. , 2017/4457 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 671 parsel sayılı taşınmaz, kadastro tutanağının beyanlar hanesine 6831 sayılı Yasa'nın .../B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 1970 tarihinden itibaren ... kızı ...'in fiili kullanımında bulunduğu ve ...'in 1987 yılında öldüğü şerhi yazılarak tarla vasfıyla Hazine adına tespit ve tescil edilmiştir. Davacı ... kızı ... beyanlar hanesinde kimlik bilgilerinin yanlış yazıldığı ve taşınmazın yüzölçümünün eksik belirlendiği iddiasıyla dava açmıştır. Mahkemece usule ilişkin Yargıtay bozma ilamına uyularak yapılan yargılama sonunda yüzölçümüne ilişkin davanın reddine, kimlik bilgilerine ilişkin davanın ise kabulüne, çekişmeli taşınmazın Hazine adına tapuya tesciline, tapu kaydının beyanlar hanesine, taşınmazın 6831 sayılı Yasa'nın .../B maddesi uyarınca orman sınırları dışına çıkarıldığı ve davacı ... kızı ...'in fiili kullanımında bulunduğu şerhinin yazılmasına karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, ....06.2017 gününde oybirliği ile karar verildi.
