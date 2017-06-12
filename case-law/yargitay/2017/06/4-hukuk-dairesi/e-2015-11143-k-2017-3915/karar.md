@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2015/11143 E. , 2017/3915 K.
+
+"İçtihat Metni"
+
+Davacılar ... ve ekilleri Avukat ... tarafından, davalı ... aleyhine 20/09/2013 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 09/04/2015 günlü kararın Yargıtay’ca incelenmesi taraflar vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 31,40 TL'sinin davacıya, 410,00 TL'sinin de davalıya yükletilmesine, peşin alınan harçların bundan mahsubuna 12/06/2017 gününde oybirliğiyle karar verildi.
