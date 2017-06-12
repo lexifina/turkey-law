@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/992 E. , 2017/6812 K.
+
+"İçtihat Metni" Genel güvenliği tehlikeye sokacak şekilde taksirle yangına neden olma suçundan sanık ... hakkında 22.04.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve TCK.nun 171/1-a. madde ve fıkrası uyarınca hükümlülüğüne dair; ANTALYA 20. Asliye Ceza Mahkemesinin 04.12.2014 gün ve 2014/314 esas, 2014/585 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Hüküm tarihinden sonra 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Kanunun 12. maddesiyle değişik 5237 sayılı Türk Ceza Kanununun 75. maddesi uyarınca sanık hakkındaki 5237 sayılı TCK.nun 171/1-a. maddesinde düzenlenen suçun ön ödemeye bağlı hale getirilmesi karşısında, sanığın hukuki durumunun yeniden değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 12.06.2017 gününde oybirliğiyle karar verildi.
