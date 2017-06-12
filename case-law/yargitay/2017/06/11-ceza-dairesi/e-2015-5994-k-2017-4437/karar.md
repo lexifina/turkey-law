@@ -1,0 +1,18 @@
+11. Ceza Dairesi 2015/5994 E. , 2017/4437 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+5237 sayılı TCK’nın 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi; gerekçeli karar başlığında yanlış gösterilen suç tarihinin 23.01.2008 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+5271 sayılı CMK'nın 231/11. maddesinin; “Denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde, mahkeme hükmü açıklar. Ancak mahkeme, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkumiyet hükmü kurabilir.” şeklinde düzenlendiği, buna göre sözü edilen fıkranın ikinci cümlesi uyarınca, cezanın kısmen infazı, ertelenmesi veya seçenek yaptırımlara çevrilmesine karar verilebilmesinin ancak yükümlülüklerini yerine getiremeyen sanıklar yönünden mümkün bulunduğu cihetle, "resmi belgede sahtecilik" suçundan yargılandığı davada hükmün açıklanmasının geri bırakılmasına karar verilen sanığın, denetim süresi içinde yeniden suç işlemesi nedeniyle CMK'nın 231/11. maddesi uyarınca hakkındaki hükmün açıklanması sırasında hükmolunan cezanın ertelenemeyeceği gözetilmeden yazılı şekilde karar verilmesi aleyhe temyiz olmadığı için bozma konusu yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, sanığın savunmaları inandırıcı gerekçelerle reddedilmiş ve incelenen dosya içeriğine göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan; sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 12.06.2017 gününde oyçokluğu ile karar verildi.
+
+MUHALEFET ŞERHİDİR
+
+Dairemizin 12/06/2017 tarih, 2015/5994 Esas, 2017/4437 Karar sayılı çoğunluk görüşüne aşağıdaki sebepten muhalifim.
+Sanığın 5237 sayılı TCK’nın 204/1, 62/1, 51/1. maddeleriyle 1 Yıl 8 Ay hapis cezası ile cezalandırılmasına dair hükmün açıklanması suretiyle kurulan Çankırı 1. Asliye Ceza Mahkemesinin 26.11.2013 tarih 2013/291 Esas 2013/431 Karar sayılı kararı usul ve yasaya aykırıdır.
+Sanık hakkında aynı mahkemece 28.07.2010 tarih 2008/293 Esas 2010/255 Karar sayıyla verilen hükmün CMK’nun 231/6 ve devam maddeleri uyarınca açıklanmasına geri bırakıldığı anlaşılmaktadır.
+Deneme devresi içinde sanık hakkında Kastamonu 2. Asliye Ceza Mahkemesinin 18.04.2013 tarih 2012/373 Esas 2013/186 Karar sayı ile 5237 sayılı TCK’nın 86/2, 29/1, 62/1, 52/2. maddeleri uyarınca doğrudan 1500 TL APC ile cezalandırılmasına ilişkin kesin olarak verilen hükme istinaden ilgili mahkemesine ihbarda bulunulduğu görülmüştür.
+Kesin olarak verilen kararların olağan yargı yolu içinde temyiz incelenmesine konu edilmesi mümkün değildir. Ancak şartların varlığı halinde kanun yararına bozma suretiyle hukuka aykırılığın giderilmesi mümkündür. Dolayısıyla etkin bir yargısal denetime tabi olmayan kesin hükümlerin hükmün açıklanmasına dayanak alınması mümkün değildir. Bu durum iç hukukumuzun bir parçası olan İnsan Hakları ve Ana Hürriyetleri Korumaya Dair Avrupa Sözleşmesinin 6/2. maddesine güvence altına alınan Masumiyet Karinesinin ihlali niteliğindedir.
+Bu sebeplerle anılan mahkeme kararının bozulması gerektiği düşüncesiyle sayın çoğunluğun görüşüne muhalifim. 12/06/2017
