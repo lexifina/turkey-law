@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2015/3940 E. , 2017/4494 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, sahtecilik, başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : Mahkumiyet
+
+Adli emanetin 2012/842 sırasına kayıtlı suça konu sahte sürücü belgesi aslının, denetime olanak verecek şekilde dosya içerisinde bulunmadığı anlaşılmakla incelenmek üzere, dosya içerisine getirtilmesi ve 18.02.2013 tarih ve 2013/400 esas nolu iddianname ile, sanık hakkında üzerinde kendi fotoğrafının bulunduğu ... adına düzenlenmiş sürücü belgesini sahte olarak yaptırmak suretiyle resmi belgede sahtecilik suçunu işlediği iddiası ile açılan kamu davasında; atılı suçtan doğrudan doğruya zarar gören, müşteki ...’ın bilinen en son adreslerine çıkarılan ve adreslerinde tanınmadıkları nedeniyle iade edilen tebligatların, müştekinin mernis adresine Tebligat Kanununun 21. maddesine göre tebliği gerektiği halde 35. maddesine göre yapılmış tebligatın usulsüz olması nedeniyle müştekiye gerekçeli karar usulünce tebliğ edilerek buna dair belge ile verilmesi halinde temyiz dilekçesinin eklenmesi ve bu dilekçe ile ilgili olarak ayrıca sanık hakkında başkasına ait kimlik bilgilerinin kullanılması suçundan kurulan mahkumiyet hükmünü de temyiz eden sanık ... müdafiinin temyiz talebi ile ilgili olarak tebliğnamede görüş bulunmadığından, bu hususlarda ek tebliğname düzenlenmesi, eksikliklerin ikmalinden sonra iadesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.06.2017 gününde oybirliğiyle karar verildi.
