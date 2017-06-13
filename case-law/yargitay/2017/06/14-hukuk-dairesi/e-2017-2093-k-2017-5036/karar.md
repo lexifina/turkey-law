@@ -1,0 +1,6 @@
+14. Hukuk Dairesi 2017/2093 E. , 2017/5036 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 11.11.2008 gününde verilen dilekçe ile terekeye iade tenkis ve tazminat talebi üzerine yapılan muhakeme sonunda; davanın husumet yokluğundan reddine dair verilen 27.12.2013 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili ve feri müdahil tarafından istenilmekle, tayin olunan 10.01.2017 günü için yapılan tebligat üzerine temyiz eden davacı vekili ile feri müdahil gelmedi. Karşı taraftan davalı ... vekili Av. ... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü: KA R A R
+Dosyanın incelenmesinde dava konusu hesaplara tedbir konulduğu iddia edilen ... Asliye Hukuk Mahkemesinin 2007/7 tereke dosyasının, .... Asliye Hukuk Mahkemesinin 2007/371 Esas sayılı dosyasının ve.... Asliye Hukuk Mahkemesinin 2007/298 Esas sayılı dosyasının Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 13.06.2017 tarihinde oybirliği ile karar verildi.
