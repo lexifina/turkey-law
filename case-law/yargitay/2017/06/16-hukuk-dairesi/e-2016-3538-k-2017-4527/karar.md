@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/3538 E. , 2017/4527 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ... ile aleyhine temyiz istenilen Hazine vekili Avukat ... ... ve ... vekili Avukat ... ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucunda ... Köyü çalışma alanında bulunan 993 ada 1184 parsel sayılı ....700,43 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın .../B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı, 1995 yılından beri davalılar ..., ..., .... ve ... ile ...'in kullanımında olduğu şerhi verilerek bahçe niteliği ile davalı Hazine adına tespit ve tescil edilmiştir. Davacı ..., taşınmazın kendi kullanımında olduğunu öne sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen ....350,00 TL vekalet ücretinin davacıdan alınarak duruşmada kendisini vekil ile temsil ettiren davalılara verilmesine, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, ....06.2017 gününde oybirliği ile karar verildi.
