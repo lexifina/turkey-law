@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "13. Daire",
+  "chamber_as_listed": "Danıştay 13. Daire Başkanlığı",
+  "esas_no": "2013/2533",
+  "karar_no": "2017/1934",
+  "decision_date": "2017-06-13",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=343849500",
+  "source_id": "343849500",
+  "source_sha256": "5b1b8c02139aa20229fb55b20fdd4e2f24e89c1f7883141a5d2fd50fbca5b2f6",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:343849500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
