@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2015/5450 E. , 2017/4522 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgeyi yok etmek veya gizlemek
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5327 sayılı TCK’nın 205. maddesindeki "resmi belgeyi bozmak, yok etmek ya da gizlemek” suçunun oluşabilmesi için resmi bir belgenin içeriğindeki bilgilerin anlaşılmaz, kullanılamaz hale getirilmekle birlikte maddi varlığına dokunulmaksızın ondan faydalanma olanağının imkansız hale getirilmesi suretiyle bozulması veya belgenin maddi varlığına son verilerek yok edilmesi ya da belgenin bütünlüğüne dokunmaksızın hak sahibinin ondan yararlanmasını engelleyecek şekilde gizlenmesi gerekmektedir. Failin bir belgeyi ortadan kaldırmak, bozmak veya gizlemekle elde etmek istediği sonuç, hak sahibinin o belgeden yararlanmasını engellemekten ibarettir. Nitekim, belge ortadan kalkınca veya bozulunca bu yararlanma olanağı kalmayacağından failin elde etmek istediği sonuç da gerçekleşecektir. Gerçek belgenin aslı ortadan kaldırılarak veya bozularak sonuç elde edildiğinde suç da tamamlanmış olur.
+Somut olayda sanığın trafikte meydana gelen bir tartışma nedeniyle götürüldüğü karakolda hakkında düzenlenen doktor raporu, olay tutanağı ve ifade tutanağını alıp götürdüğü, bu belgelerden doktor raporunun aynı gece içinde yeniden alındığının dosya içinden anlaşıldığı, ifade tutanağı ve olay tutanağının ise sistem üzerinde kayıtlı ise yeniden düzenlenmesinin mümkün olduğu bu takdirde, suçun teşebbüs aşamasında kaldığının kabulü gerekeceği cihetle bu huusun araştırılarak sonucuna göre hüküm kurulması gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması ,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 13.06.2017 tarihinde oybirliğiyle karar verildi.
