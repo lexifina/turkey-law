@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/13456 E. , 2017/4492 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+Gerekçeli karar başlığına "2005-2006" şeklinde yanlış yazılan suç tarihlerinin, 2005 yılında kullanılan son faturanın 16.12.2005, 2006 yılında kullanılan son faturanın ise 19.12.2006 tarihli olup, bu faturaların KDV indiriminde kullanılmış olmaları nedeniyle, suçun verginin tarh dönemi olan ertesi ayın 21. günü işlendiği ve 2005 takvim yılı bakımından 21.01.2006, 2006 takvim yılı bakımından ise 21.01.2007 olarak mahallinde düzeltilmesi, 5237 sayılı TCK’nun 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanık müdafiinin diğer temyiz itirazları yerinde görülmediğinden reddine ancak;
+Sanık hakkındaki temel hapis cezası alt sınırdan belirlenerek sonuç olarak 18 ay 22 gün hapis cezasına hükmolunduğu halde, yasal ve yeterli gerekçe gösterilmeksizin, TCK'nın 51/3. maddesindeki denetim süresinin üst sınırdan tayin edilmesi;
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA; ancak yeniden duruşma yapılmasını gerektirmeyen bu hususların 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından "3 yıl denetim süresi belirlenmesi" ibaresi çıkarılarak yerine “18 ay 22 gün denetim süresi belirlenmesine” ibaresinin yazılması suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13.06.2017 gününde oybirliğiyle karar verildi.
