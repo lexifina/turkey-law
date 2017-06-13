@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2016/3528 E. , 2017/4526 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ... ... ile aleyhine temyiz istenilen Hazine vekili Avukat ... ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ..., 3402 sayılı Yasa'nın .../a maddesi uyarınca yapılan uygulama kadastrosu sırasında adına .../... paylı olarak kayıtlı eski 345 parsel sayılı ....120,00 metrekare yüzölçümündeki taşınmazın 368 ada ... parsel numarasıyla ....680,29 metrekare olarak ve eski 349 parsel sayılı ....540,00 metrekare yüzölçümündeki taşınmazın 353 ada 77 parsel numarasıyla ....481,77 metrekare olarak azaltıldığını öne sürerek Kadastro Müdürlüğünü hasım göstermek suretiyle dava açmıştır. Yargılama sırasında taşınmazlar başında yapılan keşif sonucunda davalıların miras bırakanı ... ... adına kayıtlı eski 805 parsel sayılı ....152,00 metrekare yüzölçümündeki taşınmaz 368 ada ... parsel numarasıyla ....014,07 metrekare ve davalı ... adına kayıtlı eski 806 parsel sayılı ....223,00 metrekare yüzölçümündeki taşınmaz 368 ada ... parsel numarasıyla ....662,82 metrekare olarak tespit gören taşınmazlar davalı hale getirilerek tutanak asılları dosya arasına alınmış ve malikleri re'sen mahkemece davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların uygulama tutanağındaki tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen ....350,00 TL vekalet ücretinin davacıdan alınarak duruşmada kendisini vekil ile temsil ettiren aleyhine temyiz olunan tarafa verilmesine,
+
+aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına,
+....06.2017 gününde oybirliği ile karar verildi.
