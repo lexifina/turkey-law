@@ -1,0 +1,12 @@
+21. Hukuk Dairesi 2016/13283 E. , 2017/5303 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Asıl ve birleşen davalar bakımından; davacılar murisinin, iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle, maddi tazminat talebinin reddine, 200.000,00TL manevi tazminatın yasal faiziyle birlikte davalılardan müştereken ve müteselsilen alınarak davacılara verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davacı ile davalılardan ... vekillerince duruşmasız, ...Şirketi vekilince de duruşmalı olarak istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 13/06/2017 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılardan ... vekili Avukat ... ile karşı taraf vekili Avukat ... geldiler. Diğer davalı ile ihbar olunan adına kimse gelmedi. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1- Nisbi harca tabi davalarda, 10.5.1965 gün ve 1/1 sayılı İçtihadı Birleştirme Kararı gereğince hükmü temyiz eden davalının temyiz başvuru harcı ve ilam harcının 1/4'nü ( nispi temyiz karar harcı) peşin olarak yatırması gerekir.
+Mahkemenin kararının Davalı... Firması-... tarafından temyizi nedeniyle davalıdan tahsil edilen nispi temyiz ve karar harcında 444,20 TL noksan bulunduğu anlaşılmaktadır.
+Mahkemece temyiz harcı eksik yatırılan davalı yönünden noksan nispi temyiz karar harcına ilişkin varsa yatırılmış olduğuna dair makbuzun dosyaya eklenmek suretiyle, harcın yatırılmamış olması durumunda ise, H.U.M.K'un 434. maddesi uyarınca davalılara bir haftalık kesin süre verilmesi, süresi içinde harç ikmal edildiği takdirde dosyanın temyiz incelemesi yapılmak üzere geri gönderilmesi, süresi içinde harç yatırılmadığı takdirde ise; kararın temyiz edilmemiş sayılmasına karar verilerek, ek kararın ilgiliye tebliğ edilmek üzere,
+2-Davacılara dava harici ... A.Ş. tarafından 11/04/2012 tarihinde 250.000,00 TL ödeme yapıldığı iddiasında bulunulmuş olmakla, söz konusu ödemenin hangi sigorta poliçesi nedeniyle yapıldığı, davacıların her birine maddi ve manevi tazminat olarak ne kadar miktarda ödeme yapılmış olduğunun sigorta şirketinden araştırılarak cevabın dosyaya eklenmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 13/06/2017 gününde oybirliğiyle karar verildi.
