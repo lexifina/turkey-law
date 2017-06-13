@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2016/171 E. , 2017/5310 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Belediye Başkanlığı vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+... ili, ... ilçesi, ... mahallesinde 28.03.1978 tarihinde kesinleşen tapulama çalışmaları neticesinde 396 ada 86 sayılı parsel 2.890,00 m2 yüzölçümü ile bağ vasfıyla davada taraf olmayan gerçek kişiler adına, 396 ada 89 sayılı parsel 4.480,00 m2 yüzölçümü ile tarla vasfıyla davada taraf olmayan ... Vakfı adına, tapuda kayıtlı olup taşınmazların beyanlar hanesinde ''2942 sayılı Kanunun 7. maddesine göre'' ... Müdürlüğü lehine 03.09.1991 tarihli şerhler bulunmaktadır; 396 ada 160 sayılı parsel 315,00 m2 yüzölçümü ile arsa vasfıyla davada taraf olmayan gerçek kişi adına tapuda kayıtlıdır.
+Davacı ... Belediye Başkanlığı vekili dilekçesinde; ... Belediyesinin İmar Kanununun 18. maddesi gereğince almış olduğu meclis kararları ile imar kapsamında olan taşınmazların ilk kez yapılan ... kadastro çalışmaları neticesinde ... sınırları içerisine alınan ve imar planında yola isabet eden kısımlarının iptaline karar verilmesini talep etmiş, tefrik kararları neticesinde işbu dosya yönünden çekişmeli 396 ada 86, 89 ve 160 sayılı parseller kalmıştır.
+Mahkemece, davanın aktif dava ehliyeti yokluğundan reddine karar verilmiş hüküm, davacı ... Belediye Başkanlığı vekili tarafından temyiz edilmiştir.
+Dava, ... tahdidine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede, 28.03.1978 tarihinde kesinleşen tapulama çalışmaları ile 3302 sayılı Kanun ile değişik 6831 sayılı Kanun hükümlerine göre yapılıp, 28.02.2013 tarihinde kesinleşen ... kadastrosu ve 2/B uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, davanın aktif dava ehliyeti yokluğundan reddine karar verilmesinde isabetsizlik yoktur ancak dava konusu taşınmazlar yönünden yapılacak başka bir işlem kalmadığı halde usulünce işlemler yapılması amacıyla dosyanın ilgili tapu müdürlüğüne gönderilmesi yönünde hüküm kurulması doğru değilse de bu husus yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hükümde yeralan 2 numaralı bendin çıkarılması suretiyle düzeltilmesine ve hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK'nın 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA, temyiz harcının istek halinde iadesine 13/06/2017 tarihinde oy birliği ile karar verildi.
