@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2014/8769 E. , 2017/2583 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : İcrai davranışla görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Her ne kadar suç tarihinde ... Üniversitesi Mühendislik Fakültesi Dekanı olarak görev yapmakta olan sanığın, aynı Üniversitenin Maden Mühendisliği Bölüm Başkanlığına bu bölümde tek Profesör olarak görev yapmakta olan katılan ... yerine Doç. Dr....’ın atanmasına ilişkin 22/10/2009 gün ve 1709 sayılı Dekanlık işleminin iptaline yönelik Diyarbakır 2. İdare Mahkemesinin 06/01/2011 gün, 2010/161 E. 2011/3 K. sayılı kararının gereğini 2577 sayılı İdari Yargılama Usulü Kanununun 28. maddesi uyarınca 30 gün içinde yerine getirmemesi nedeniyle sanık hakkında 5237 sayılı TCK’nın 257/1 ve 53. maddeleri uyarınca adli görevi kötüye kullanma suçundan kamu davası açılmış ise de;
+2547 sayılı Yükseköğretim Kanununun, Yükseköğretim üst kuruluşları başkan ve üyeleri ile yükseköğretim kurumları yöneticilerinin, kadrolu ve sözleşmeli öğretim elemanlarının ve bu kuruluş ve kurumların 657 sayılı Devlet Memurları Kanununa tabi memurlarının, görevleri dolayısıyla ya da görevlerini yaptıkları sırada işledikleri ileri sürülen suçlar hakkında uygulanacak ceza soruşturması usulünü gösteren 53. maddesinin (c) bendinde, Yükseköğretim Kurulu Başkanı dışındakiler için ilk soruşturmanın, Yükseköğretim Kurulu Başkanınca veya diğer disiplin amirlerince doğrudan veya görevlendirecekleri soruşturmacı tarafından yapılacağı, son soruşturmanın açılıp açılmamasına ise, fakülte dekanları yönünden rektörün başkanlığında rektörce görevlendirilen rektör yardımcılarından oluşacak üç kişilik kurulun karar vereceğinin anlaşılması karşısında,
+Fakülte dekanı olarak görev yapan sanığa isnat edilen ve 3628 sayılı Kanunun 17. maddesinde sayılmayan görevi kötüye kullanma suçuna ilişkin olarak 2547 sayılı Yükseköğretim Kanununun 53. maddesinde belirtilen şekilde ceza soruşturması açılıp yetkili kuruldan son soruşturma kararı alınmadan, durma kararı verilmesi yerine yargılamaya devamla yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 13/06/2017 tarihinde oybirliğiyle karar verildi.
