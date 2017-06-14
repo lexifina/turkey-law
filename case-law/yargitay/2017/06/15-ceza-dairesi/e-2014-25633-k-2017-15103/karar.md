@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2014/25633 E. , 2017/15103 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 50/1-a ve 52/2-4. maddeleri
+gereğince mahkumiyet
+
+Sanığın hizmet nedeniyle güveni kötüye kullanma suçundan mahkumiyetine ilişkin hüküm, katılan vekili ve sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, katılan şirketten finansal kiralama sözleşmesi ile kiraladığı New Holland marka biçerdöverin aylık taksitlerini ödememesi üzerine, katılan şirket tarafından sanığa 60 gün içerisinde borçlarını ödemesi, aksi takdirde finansal kiralama sözleşmesinin feshedileceği, sürenin sona ermesinden itibaren 3 gün içerisinde finansal kiralamaya konu makinenin şirket adresine teslim edilmesi hususlarında gönderilen ihtarnamenin usulüne uygun bir şekilde tebliğ edilmesine rağmen, sanığın biçerdöveri katılan şirkete teslim etmediği iddia edilen olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sair temyiz itirazlarının reddine, ancak;
+Suç tarihinde yürürlükte bulunan mülga 3226 sayılı Finansal Kiralama Kanunundaki sözleşmeden doğan davaların ticari dava niteliğinde bulunduğu yönündeki 31. madde hükmüne benzer bir düzenlemenin inceleme tarihinde yürürlükte bulunan 6361 sayılı Finansal Kiralama, Faktoring ve Finansman Şirketleri Kanunu’nda yer almaması ve finansal kiralama sözleşmesinin tarafı konumunda bulunan sanığın kira konusu aracı ticari bir işletmenin faaliyetleri çerçevesinde kiralamamış olduğunun anlaşılması karşısında; eylemin 5237 sayılı TCK’nın 155/1. maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturduğu bu nedenle 02/12/2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı Kanun'un 253. maddesinin 3. fıkrasında yer alan “etkin pişmanlık hükümlerine yer verilen suçlar ile” ibaresinin metinden çıkarılmış olması ve sanığın üzerine atılı güveni kötüye kullanma suçunun uzlaşmaya tabi olması karşısında, söz konusu kanun değişikliğine göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekili ve sanık müdafiisinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 14/06/2017 tarihinde oy birliğiyle karar verildi.
