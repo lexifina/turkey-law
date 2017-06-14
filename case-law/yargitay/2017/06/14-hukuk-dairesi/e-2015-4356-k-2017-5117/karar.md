@@ -1,0 +1,14 @@
+14. Hukuk Dairesi 2015/4356 E. , 2017/5117 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 24.03.2014 gününde verilen dilekçe ile terekeye temsilci atanması talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 25.09.2014 günlü hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, TMK’nın 640/3 maddesi uyarınca muris ...'un vefatı üzerine .... Asliye Hukuk Mahkemesinde görülmekte olan tapu iptali ve tescil davasının takibi için terekeye temsilci atanması istemine ilişkindir.
+Davalı ..., terekeye temsilci atanmasına gerek olmadığını, temsilci olarak ...'ın atanması talebini de kabul etmediğini belirterek davanın reddini savunmuştur.
+Mahkemece, davanın kabulü ile ... Asliye Hukuk Mahkemesinin 2012/329 Esas sayılı dosyasında muris ...'un terekesini temsil etmek üzere yeğeni Ali oğlu ...'un temsilci olarak atanmasına karar verilmiştir.
+Hükmü, davalı ... vekili tereke temsilcisi atanması ve temsilcinin şahsına yönelik olarak temyiz etmiştir.
+1- Dosyadaki yazılara, kararın dayandığı delillerle kanuna uygun sebeplere ve özellikle delillerin takdirinde bir yanlışlık görülmemesine göre davalı vekilinin tereke temsilcisi atanmasına yönelik temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2- Davalı ... vekilinin tereke temsilcisinin şahsına yönelik yaptığı temyiz itirazlarının incelenmesine gelince;
+Miras ortaklığı temsilcisi özel kayyım niteliğindedir (TMK m. 640). Türk Medeni Kanununun 431. maddesi uyarınca vasi tayininde usul kayyım (mümessil) için de uygulanır. Türk Medeni Kanununun 422. maddesi gereğince vasinin sıfatına karşı yapılan itirazları veya vasinin ileri sürdüğü kaçınma sebeplerini (özürleri) inceleme görevi ile ilgili yasal hükümlerin mümessile yapılan itirazın ya da kaçınma sebeplerinin incelenmesinde de gözetilmesi zorunludur. Vesayet makamının itirazı reddetmesi halinde itirazı denetim makamının incelemesi gerekir. Türk Medeni Kanununun 397. maddesinde belirtilen denetim makamı görevi; asliye hukuk mahkemesine aittir (5133 s. K. m. 2-3, TMK m. 397/2). Öyle ise miras ortaklığı temsilcisinin (TMK m. 640/3) şahsına yönelik itiraza ilişkin dilekçenin görev yönünden reddiyle yukarıda açıklanan kurallar çerçevesinde değerlendirilip gereği yapılmak üzere dosyanın mahalline iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... vekilinin tereke temsilcisi atanmasına yönelik temyiz itirazlarının reddiyle hükmün ONANMASINA; (2) numaralı bentte açıklanan nedenlerle dilekçenin görev yönünden reddi ile dosyanın gereği yapılmak üzere MAHALLİNE İADESİNE, 14.06.2017 gününde oybirliği ile karar verildi.
