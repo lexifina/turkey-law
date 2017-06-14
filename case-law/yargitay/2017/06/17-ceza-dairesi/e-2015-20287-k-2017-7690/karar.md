@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2015/20287 E. , 2017/7690 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+I-Sanık hakkında 07.08.2012 tarihinde sökülen sayacın şebeke uçlarını direk bağlamak suretiyle ve 12.12.2012 tarihinde sayaçsız bir şekilde kaçak elektrik kullanılmaya devam ettiğini belirten kaçak elektrik tespit tutanaklarının düzenlenmesi karşısında; sanığın suça konu yerde ne kadar süre oturduğunun kesin bir biçimde belirlenmesinin ardından, söz konusu yerde keşif yapılarak suça konu dönemde normal kullanıma göre tüketilebilecek ortalama elektrik miktarı bilirkişiye hesaplattırıldıktan sonra bulunacak değerin, suça konu mahalde daha önce aboneli sayaçtan geçirilerek kullanılan tüketim miktarıyla uyumlu olup olmadığının tespiti konusunda değerlendirmeyi içeren bilirkişi raporu tanziminin sağlanması ile vergili cezasız olarak kaçak kullanım bedeli konusunda teknik bilirkişiden rapor alınarak sanığın hukuki durumunun belirlenmesi gerektiğinin gözetilmemesi,
+II-Sanık hakkında kamu davası açılmadan önce katılan kurum tarafından talep edilen zararı soruşturma aşamasında tazmin eden sanık hakkında kamu davası açılamayacağından, CMK'nun 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle sanık hakkındaki kamu davasının düşürülmesi, zarar karşılanmıyor ise sanığa kaçak elektrik kullanım bedelini hükümden önce ödemesi halinde TCK'nın 168/5. maddesi uyarınca etkin pişmanlıktan yararlanabileceği hususu hatırlatılıp, talep etmesi halinde , katılan kurumun normal tarifeye göre vergili ve cezasız gerçek zararını gidermesi için kendisine makul bir süre verilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 14.06.2017 tarihinde oybirliğiyle karar verildi.
