@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2017/3686 E. , 2017/8705 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan sanık ...’ün, 5237 sayılı Türk Ceza Kanunu’nun 86/2 ve 62. maddeleri uyarınca 3 ay 10 gün hapis cezası ile cezalandırılmasına dair Artvin Asliye Ceza Mahkemesinin 02/09/2016 tarihli ve 2015/487 esas, 2016/235 sayılı kararına karşı Adalet Bakanlığı'nın 02.05.2017 tarih ve 2017/2071 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 15.05.2017 tarih ve 2017/29858 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre, müşteki ...'nin 01/04/2016 tarihli celse itibari ile sanık hakkındaki şikayetinden vazgeçmiş olması karşısında, kamu davasının düşürülmesine karar verilmesi gerektiği gözetilmeden, yazılı şekilde hüküm kurulmasında, isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; Artvin Asliye Ceza Mahkemesinin 02/09/2016 tarihli ve 2015/487 esas, 2016/235 sayılı kararının 5271 sayılı 309/4. maddesinin (d) bendi gereğince kanun yararına BOZULMASINA, sanıklar hakkında açılan kamu davasının 5237 sayılı Türk Ceza Kanununun 73/4. maddesi delaletiyle 5271 sayılı CMK'nin 223/8. maddesi gereğince mağdur ...'nin şikayeti söz konusu olmadığından DÜŞÜRÜLMESİNE, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 14.06.2017 gününde oybirliğiyle karar verildi.
