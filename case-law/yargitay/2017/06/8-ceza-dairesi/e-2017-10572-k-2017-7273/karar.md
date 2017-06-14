@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2017/10572 E. , 2017/7273 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Hükümlü veya tutuklunun kaçması
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında TCK.nun 292/1. maddesi uyarınca uygulama yapılırken bu hükme yollama yapan 5275 sayılı Kanunun 97/1. maddesinin gösterilmemesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün 1. fıkrasında yer alan "uzaklaşmak suretiyle" ibaresinden sonra gelmek üzere "5275 sayılı Kanunun 97/1. maddesi yollamasıyla" ibaresinin karara eklenmesi suretiyle diğer yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 14.06.2017 tarihinde oybirliğiyle karar verildi.
