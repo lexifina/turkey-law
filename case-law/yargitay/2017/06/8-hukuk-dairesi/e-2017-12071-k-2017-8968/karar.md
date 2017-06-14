@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2017/12071 E. , 2017/8968 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın Kaldırılması ve Tahliye
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, itirazın kısmen kaldırılmasına, tahliye talebinin reddine karar verilmiş olup, hükmün davacı ve davalı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+KARAR
+Davacı alacaklı tarafından davalı borçlu aleyhine kira alacağı ve tahliye istemli olarak başlatılan icra takibine davalı borçlunun itirazı üzerine davacı icra mahkemesinden itirazın kaldırılması ve tahliye isteminde bulunmuş mahkemece itirazın kısmen kaldırılmasına, tahliye talebinin reddine karar verilmiş karar davacı alacaklı ve davalı borçlu tarafından temyiz edilmiştir.
+1-Davalı borçlu vekilinin temyiz itirazlarının incelenmesinde; İİK'nun 4949 sayılı Kanun'la Değiştirilen 363/1. maddesinin son cümlesindeki kesinlik sınırının aynı Kanunun Ek 1. maddesinin 1. fıkrası uyarınca 01.01.2015 tarihinden itibaren artırılan miktarı dikkate alındığında temyize konu değerin 5.890,00 TL'yi geçmediği anlaşıldığından mahkeme kararının temyiz kabiliyeti yoktur. Bu nedenlerle borçlu vekilinin temyiz dilekçesinin reddine,
+2- Davacı alacaklı vekilinin temyiz itirazlarına gelince; yasal ödeme süresi içerisinde takip konusu asıl kira bedelinin ödenmiş olması nedeniyle temerrütün gerçekleşmediğinin anlaşılmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Mahkeme kararının İİK'nun 366. ve HUMK'nun 428. maddeleri uyarınca ONANMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 31,40 TL peşin harcın onama harcına mahsubuna, davalıdan peşin alınan harcın istek halinde iadesine 14.06.2017 tarihinde oybirliğiyle karar verildi.
