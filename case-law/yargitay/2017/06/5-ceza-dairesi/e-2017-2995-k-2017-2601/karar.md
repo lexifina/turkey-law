@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/2995 E. , 2017/2601 K.
+
+"İçtihat Metni"Nitelikli dolanıdırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; ... 3. Ağır Ceza Mahkemesiyle ... 12. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 12. Ağır Ceza Mahkemesinin 02/01/2017 gün ve 2017/2 E. 2017/2 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/06/2017 tarihinde oybirliğiyle karar verildi.
