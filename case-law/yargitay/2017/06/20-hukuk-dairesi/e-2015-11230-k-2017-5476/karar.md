@@ -1,0 +1,17 @@
+20. Hukuk Dairesi 2015/11230 E. , 2017/5476 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Temyiz incelemesine gerek görülen;
+1) Çekişmeli taşınmazlara komşu olan 111 ada 1, 2, 3, 4, 5, 27, 28, 29, 30, 31, 33, 35, 36, 37 ve 38, 119 ada 1, 114, 115, 116, 117, 118 ve 119, 114 ada 1 parsel sayılı taşınmazların kadastro tespit tutanakları ile var ise dayanak belgelerinin, ayrıca kadastro veya hükmen oluşan tapu kayıtlarının tapu müdürlüğünden getirtilmesi,
+2) Çekişmeli taşınmazların bulunduğu yörede ... kadastrosunun yapılıp yapılmadığının, yapılmış ise ... kadastrosuna ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile çekişmeli taşınmazların bulunduğu yeri ... tahdit sınır noktalarıyla birlikte gösterir onaylı ... tahdit haritası örneğinin ... Yönetiminden istenmesi,
+3) Çekişmeli taşınmazların bulunduğu yere ait ilk defa o yerde grafik ya da fotogrametri yöntemiyle düzenlenen 1/5000 ölçekli arazi kadastro paftasının orijinal fotokopi örneği, yöreye ait en eski tarihli ve kadastro tespit tutanağının düzenlendiği tarihten 15 - 20 yıl önce iki ayrı tarihte çekilmiş stereoskopik hava fotoğrafları ve bu fotoğraflara dayanılarak üretilmiş orijinal renkli memleket haritaları bulundukları yerlerden getirtildikten sonra getirtilen memleket haritaları ve hava fotoğrafları ile dava dosyasının, hükme esas alınan raporu düzenleyen fen ve ... bilirkişilerine verilerek;
+a) Orijinal-renkli (renkli fotokopi) memleket haritalarının ve hava fotoğraflarının ölçeklerini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritaları ve hava fotoğrafları ölçeğine bilgisayar ortamında (... veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazların konumunu çevre parsellerle birlikte memleket haritaları ve hava fotoğrafları üzerinde gösterecekleri ayrıca hava fotoğrafları ve dayanağı haritalar stereoskop aletiyle ve üç boyutlu olarak incelettirilip taşınmazların niteliğinin bu belgelerde ne şekilde görüldüğü ve ilk defa o yerde grafik ya da fotogrametri yöntemiyle düzenlenen 1/5000 ölçekli arazi kadastro paftasında çekişmeli taşınmazların bulunduğu alanda kullanım sınırlarının bulunup bulunmadığını, imar-ihya ve zilyetliğin hangi tarihte başlanıldığını belirtir şekilde,
+b) Yine yörede ... kadastrosu yapılmış ise ... tahdit haritası ile tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek değişik açı ve uzaklıklarda olan, en az 6 yada 7 ... tahdit sınır (...) noktası görülecek biçimde dava konusu taşınmazların ve komşu
+taşınmazların ... kadastrosu hattına göre konumları, ... kadastro haritasındaki sınır noktaları ile kadastro paftası üzerinde ayrı renkli kalemlerle çizilmek suretiyle kendilerinden müşterek imzalı krokili ek rapor alınıp dosyaya konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun 302/4. maddesi ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın yerel mahkemeye gönderilmesine 15/06/2017 günü oy birliğiyle karar verildi.
