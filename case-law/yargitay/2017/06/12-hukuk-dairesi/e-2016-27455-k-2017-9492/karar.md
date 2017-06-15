@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2016/27455 E. , 2017/9492 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin şikayetçiler tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1- Şikayetçiler ... ve ...'ın temyiz itirazlarının incelenmesinde;
+Tarafların iddia ve savunmalarına, dosya içeriğindeki bilgi ve belgelere ve kararın gerekçesine göre şikayetçiler ... ve ...'ın temyiz itirazlarının REDDİNE,
+2- Şikayetçi ... vasisinin temyiz itirazlarının incelenmesinde;
+6100 sayılı HMK'nun 166. maddesine göre ayrı ayrı açılmış davaların aralarında bağlantı bulunmaları halinde birleştirilerek bakılabilmeleri mümkündür. Ancak, birleştirme kararı, taraflar arasındaki uyuşmazlığı esastan çözümleyen bir karar değildir. Bu karar, sadece birleştirilen davaların yargılama safhalarının müşterek cereyan etmesi sonucunu doğurup, her dava, ayrı ayrı hükme bağlanmalıdır. Davaların birbirlerinin içerisinde erimesi, tek bir davaya dönüşmesi gibi bir durum söz konusu değildir. Başka bir anlatımla, birleştirmeye konu davalar bağımsız kimliklerini korurlar.
+Dosya içeriğinden asıl davanın davacısı ... tarafından ihalenin feshi istemiyle dava açıldığı, davacılar ... ve ... vasisi tarafından ayrı ayrı açılan ihalenin feshi davalarının da mahkemece asıl dava ile birleştirildiği, bu haliyle somut uyuşmazlıkta, asıl ve birleşen davalar mevcut olmasına rağmen ... vasisi tarafından açılan birleşen 2016/284 Esas sayılı dava dosyası hakkında ayrı hüküm kurulmaksızın istemin reddine karar verildiği görülmektedir.
+O halde mahkemece, yukarıda açıklanan ilkeler göz önünde bulundurularak her bir dava için ayrı ayrı hüküm tesis edilmesi gerekirken anılan ilkelere aykırı olarak birleşen 2016/284 Esas sayılı dava dosyası hakkında ayrı hüküm kurulmadan karar verilmesi isabetsizdir.
+SONUÇ : Şikayetçi ... vasisinin temyiz itirazının yukarıda (2) nolu bentte yazılı nedenle kabulü ile mahkeme kararının İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre şikayetçi ... vasisinin diğer temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 15/06/2017 gününde oybirliğiyle karar verildi.
