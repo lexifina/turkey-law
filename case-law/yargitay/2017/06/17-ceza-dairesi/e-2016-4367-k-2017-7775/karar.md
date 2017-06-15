@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2016/4367 E. , 2017/7775 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1)Sanığın kurum zararını karşıladığına dair bir takım makbuzlar sunduğu fakat makbuzlardan kurum zararının tam olarak karşılanıp karşılanmadığının tespitinin mümkün olmadığının anlaşılması karşısında; öncelikle katılan kuruma müzzekkere yazılmak suretiyle, sanığın dava konusu kaçak tespit tutanağına ilişkin kurum zararını karşılayıp karşılamadığı, karşılamış ise hangi tarihte karşıladığının sorulması gerektiğinin gözetilmemesi,
+2)Sanık hakkında kamu davası açılmadan önce katılan kurum tarafından talep edilen zararı soruşturma aşamasında tazmin eden sanık hakkında kamu davası açılamayacağından CMK'nın 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle sanık hakkındaki kamu davasının düşürülmesi, zarar soruşturma aşamasında karşılanmamış ise sanığa bilirkişi tarafından belirlenen vergisiz ve cezasız tüketim bedeline %18 KDV bedeli eklenerek hesaplanan 1.173,00 TL katılan kurum zararını gidermesi halinde TCK'nın 168/5-1. cümlesi uyarınca etkin pişmanlıktan yararlanabileceği hususu hatırlatılıp, talep etmesi halinde zararı gidermesi için kendisine makul bir süre verilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+3)5237 sayılı TCK'nın 61. maddesinde yer alan ölçütler ile aynı Yasa'nın 3. maddesinde yer alan “eylemin ağırlığı ile orantılı ceza verilmesi” ilkesi çerçevesinde, sanığın eyleminin ağırlığına göre orantılı bir cezanın saptanması gerektiği gözetilmeden soyut değerlendirmeler ve maddedeki ibarelerin tekrarlanması ile yetinilerek hakkaniyete aykırı biçimde alt sınırdan önemli ölçüde uzaklaşılarak sanığa fazla ceza verilmesi,
+4)Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 15.06.2017 tarihinde oybirliğiyle karar verildi.
