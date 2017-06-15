@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2017/2282 E. , 2017/9110 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Adın ve Doğum Tarihinin Düzeltilmesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kısmen kabulüne ve kısmen reddine karar verilmiş olup hükmün davacı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Davacı vekili, dava dilekçesinde, davacı ...'nın nüfusa tescil edilmediğini, 10.01.1980 tarihinde doğup daha sonra ölen kardeşinin adı ve doğum tarihi ile yaşadığını, bu nedenle 10.01.1980 olan doğum tarihinin ay ve gün baki kalmak üzere yılının 1985 olarak,.... olan adının da... olarak düzeltilmesini istemiş; Mahkemece, adın değiştirilmesine yönelik davanın kabulüne, doğum tarihinin düzeltilmesine ilişkin davanın ise nüfusa kayıtlı olmayan kişinin tescilinin idari işlem olması nedeni ile reddine karar verilmiştir.
+Dava, nüfus kaydının düzeltilmesi istemine ilişkindir.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre aşağıdaki bendin dışındaki temyiz itirazları yerinde değildir.
+2- Ancak; nüfus kaydındaki düzeltme davaları kamu düzeni ile yakından ilgili olup, mahkemeler hiçbir kuşku ve duraksamaya neden olmaksızın doğru sicil oluşturmak zorundadır. Davanın bu niteliği göz önüne alınarak, kuşku ve duraksamaya neden olmaksızın kaydın doğru olarak tespiti zorunludur. Davacı vekili, dava dilekçesinde, davacı ...'nın 10.01.1985 tarihinde doğduğu halde nüfus kütüğüne tescil edilmediğini, 10.01.1980 tarihinde doğup daha sonra ölen kardeşinin adı ve doğum tarihi ile yaşadığını kendisinin nüfusa kayıt edilmediğini bu nedenle 10.01.1980 olan doğum tarihinin ay ve gün baki kalmak üzere yılının 1985 olarak adının da... olarak düzeltilmesini istemiştir. Bu istek dikkate alındığında, doğum ve ölüm vukuatının nüfus kütüğüne geçirilmesinin nüfus idaresine verilmiş idari bir görev olduğu ve nüfusta kaydı bulunmayan davacının nüfusa tescili sırasında kendi adı ile tescil edileceği de dikkate alınmadan, davacının ablası olup, nüfusta ......adı ile kayıtlı ve ölü olduğu iddia edilen kişinin adının değiştirilmesine karar verilmesi doğru görülmemiştir. Mahkemece, adın değiştirilmesine yönelik istemin de, idari işlem olması nedeni ile reddine karar verilmesi gerekirken, kabulü doğru görülmemiştir.
+SONUÇ: Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK'nun 428. maddesi gereğince BOZULMASINA, taraflarca HUMK'nun 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, istek halinde peşin harcın temyiz edene iadesine, 15.06.2017 tarihinde oybirliğiyle karar verildi.
