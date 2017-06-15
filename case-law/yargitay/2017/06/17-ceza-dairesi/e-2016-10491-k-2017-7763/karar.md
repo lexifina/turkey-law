@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2016/10491 E. , 2017/7763 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Sanık hakkında 20.06.2014 tarihinde düzenlenen tutanakta, körtıpa atılan 5596/8 nolu aparatı kırarak vanadan su kullanıldığının tespit edildiği, sanığın savunmasında ise suç tarihinde suça konu yerde ikamet etmediği, suçu kabul etmemekle katılan kurum tarafından tahakkuk ettirilen kaçak kullanım bedelinin eşi ... tarafından ödendiğini beyan etmesi karşısında, suça konu yerde suç tarihinde kimin oturduğu hususu da yeniden kolluk araştırması yaptırılarak suç tarihinde belirtilen adreste kimin oturduğunun tespit ettirilmesi, katılan kuruma suç tarihi ve tutanak bilgilerini de içeren ayrıntılı yazı yazılarak katılan kurum zararının giderilip giderilmediğinin açıklığa kavuşturulduktan sonra sanığın hukuki durumunun taktiri gerekirken eksik kovuşturma ile hüküm tesisi,
+Kabule göre de;
+2-5237 sayılı TCK'nın 168/5. maddesinde; ''Karşılıksız yararlanma suçunda, fail, azmettiren veya yardım edenin pişmanlık göstererek mağdurun, kamunun veya özel hukuk tüzel kişisinin uğradığı zararı, soruşturma tamamlanmadan önce tamamen tazmin etmesi halinde kamu davası açılmaz.'' düzenlemesinin getirildiği; bahsedilen zararın ise keşif yapılarak kurulu gücün tespiti ve buna göre kullanılması muhtemel suya göre bilirkişi tarafından hesaplanacak vergili ve cezasız miktar olduğu, kanun koyucunun amacı doğrultusunda, sanığa soruşturma aşamasında bu yöntemle belirlenecek zararın miktarı, ödeme yeri ve süresi bildirildiği takdirde suça konu bedeli soruşturma aşamasında da ödeyebileceği anlaşılmakla; ihtarın soruşturma aşamasında sanığa yapılmadığı, yine kovuşturma aşamasında bilirkişi tarafından hesaplanacak vergili ve cezasız miktarı içerir bilirkişi raporunun sanığa tebliği, sanığa belirtilen miktarı ödemesi için makul süre tanınması, ödeme yapması halinde düşme kararı verileceği ihtarı yapılmadan ve oluşacak sonuca göre sanığın hukuki durumunun taktir ve tayini gerekirken yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ...'in temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 15.06.2017 tarihinde oybirliği ile karar verildi.
