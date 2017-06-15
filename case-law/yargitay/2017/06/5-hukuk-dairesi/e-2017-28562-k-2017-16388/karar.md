@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2017/28562 E. , 2017/16388 K.
+
+"İçtihat Metni"MAHKEMESİ : Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı ... vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 5 Hukuk Dairesince ilk derece mahkemesince istinaf isteminin esastan reddine karar verilmiş bu karara karşı davalı ... vekilince temyiz yoluna başvurulması üzerine Bölge Adliye Mahkemesinin ek kararla temyiz isteminin reddine dair verilen yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, kamulaştırmasız elatılan taşınmazların bedelinin tahsili istemine ilişkindir.
+İlk derece mahkesince verilen karara karşı davalı ... vekilince istinaf yoluna başvurulmuş, Bölge Adliye Mahkemesince yapılan inceleme sonucunda istinaf talebinin reddine karar verilmiş, davalı idare vekilince bu karara karşı temyiz yoluna başvurulması üzerine mahkemece hükmün miktar veya değeri itibariyle kesin olduğu gerekçesiyle temyiz talebinin reddine karar verilmiş olup, işbu temyiz talebinin reddine dair verilen ek karar da davalı idare vekilince süresinde temyiz edilmiştir.
+Karar tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanununun 362/1-a maddesi gereğince, miktar veya değeri her paydaş için 41.430,00 TL'yi geçmeyen davalara ilişkin olarak Bölge Adliye Mahkemesi kararları kesin olup bu kararlar aleyhine temyiz yoluna başvurulamaz. Bu nedenle, kararın miktar veya değeri itibariyle kesin olduğu gerekçesine dayalı olarak temyiz talebinin reddine karar verilmesinde bir isabetsizlik görülmediğinden, temyiz talebinin reddine ilişkin ek kararın ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 15/06/2017 gününde oybirliğiyle karar verildi.
