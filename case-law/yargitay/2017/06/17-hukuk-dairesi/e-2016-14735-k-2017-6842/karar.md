@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2016/14735 E. , 2017/6842 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili; 06/08/2012 tarihinde müvekkili....'ın eşi, diğer müvekkilerinin babaları...'ın idaresindeki ....palakalı araca, davalı ...'in kullandığı .... plakalı aracın çarpması neticesinde,... ile davalının kullandığı araçtaki yolcu ....'ın hayatlarını kaybettiklerini, davalı ...'in ehliyetsiz olarak müvekillerinin murisi...'ın seyir istikametine girdiğini ve kafa kafaya çarpışmak süretiyle...'ın vefatına neden olduğunu belirterek, şimdilik müvekkilleri ... yönünden 50.000 TL manevi tazminat, ... yönünden 50.000 TL manevi tazminat, ... yönünden 50.000 TL manevi tazminat, ... yönünden 50.000 TL, ... yönünden 50.000 TL, ... yönünen 50.000 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
+Davalı vekili; davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan delillere göre; yetkisizlik nedeniyle davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+HMK'nin haksız fiillerde yetkiyi düzenleyen 16. maddesinde haksız fiilden doğan davalarda uygulamada ve doktrinde oluşan görüşler dikkate alınarak haksız fiilin işlendiği yer dışında zararın meydana geldiği yer, gelme ihtimalinin bulunduğu yer ve karşılaştırmalı hukuktaki örnekler de dikkate alınarak zarar görenin yerleşim yeri mahkemesi de yetkili olarak kabul edilmiştir.
+Bir dava için birden fazla ( genel ve özel ) yetkili mahkeme varsa, davacı, bu mahkemelerden birinde dava açmak hususunda bir seçimlik hakka sahiptir. Davacı, davasının bu genel ve özel yetkili mahkemelerden hiç birisinde açmaz ve yetkisiz bir mahkeme de açar ise, o zaman seçme hakkı davalılara geçer.
+Somut olayda, dava HMK 16. maddesi gereğince davacıların yerleşim yeri mahkemesinde açılmış olması bakımından yetki itirazının reddiyle işin esasına girilerek tarafların iddia, savunma ve delilleri toplanarak varılacak sonucu göre karar verilmesi gerekirken yazılı olduğu şekilde yetkisizlik kararı verilmesi doğru olmamış, bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA ve peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine 15.6.2017 gününde oybirliğiyle karar verildi.
