@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/17654 E. , 2017/9464 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine özgü haciz yolu ile başlatılan takipte; borçlunun, borcu takipten önce iki taksit halinde ödediği gerekçesi ile borca ve tüm ferilerine itirazlarını ileri sürerek icra mahkemesine başvurduğu, mahkemece; itiraz esası incelenerek istemin reddine karar verildiği anlaşılmaktadır.
+İİK'nun 168/5. maddesine göre borca itirazın beş günlük süresi içerisinde icra mahkemesine yapması zorunludur. Bu süre en geç ödeme emrinin, itiraz edene tebliğinden itibaren başlar ve hak düşürücü süre niteliğinde olup mahkemece re'sen gözetilir.
+Somut olayda, borçlu ...'e ödeme emrinin 22.09.2015 tarihinde tebliğ edildiği, yasal 5 günlük itiraz süresinin 28.09.2015 pazartesi günü sona erdiği halde, borçlunun süresinden sonra 01.10.2015 tarihinde icra mahkemesine müracaatla itirazda bulunduğu, başvurusunda tebligatın usulsüzlüğüne yönelik bir şikayetinin de bulunmadığı anlaşılmıştır.
+O halde, mahkemece, İİK'nun 168/5. maddesi uyarınca talebin süre aşımından reddi gerekirken, yazılı gerekçe ile esastan reddi doğru değil ise de, sonuçta istem reddedildiğinden sonucu doğru mahkeme kararının onanması yoluna gidilmiştir.
+SONUÇ: Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 31,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 15/06/2017 gününde oybirliğiyle karar verildi.
