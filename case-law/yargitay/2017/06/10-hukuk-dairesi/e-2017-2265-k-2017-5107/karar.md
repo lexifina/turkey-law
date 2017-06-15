@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2017/2265 E. , 2017/5107 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, hizmet istemine ilişkindir.
+Mahkemece, bozma sonrası hükümde belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre davalılar vekillerinin tüm, davacı vekilinin ise sair temyiz itirazlarının reddi gerekir.
+2-Hukuk Muhakemeleri Kanunu’nun 297. maddesinin (2). fıkrasında “hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, mümkünse sıra numarası altında açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir”, hükmü öngörülmüş olup, bozma ilamında açıkça belirtilmesine karşın mahkemece bir kez daha kısmen kabule konu kararda davacının talebine konu tarihlerde herhangi bir tespitte bulunulmayıp, davacının hizmet döküm cetvelinde bildirilen sürelerde çalıştığı şeklinde infazda tereddüt oluşturacak şekilde hüküm kurulması, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının 1. maddesinin 2. bendi silinerek yerine, “davacı ...'nın, davalı ... Kaymakamlığı Sos. Yard ve Day. Vakfı’na ait işyerinde 01.11.2002 - 01.10.2007 ve 01.10.2008 - 15.07.2011 tarihleri arasında günün yasal asgari ücreti ile ayda 30 gün üzerinden kesintisiz hizmet akdi ile çalıştığının tespitine, bu tarihler arasında kuruma bildirimi yapılan sürelerin dışlanmasına” sözcüklerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, temyiz harcının istek halinde davacı ve davalılardan ...'na iadesine, 15/06/2017 gününde oybirliğiyle karar verildi.
