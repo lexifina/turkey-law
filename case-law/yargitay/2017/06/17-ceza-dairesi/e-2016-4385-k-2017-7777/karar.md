@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2016/4385 E. , 2017/7777 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanık hakkında kayıtsız sayaç ile su kullandığına dair kaçak tespit tutanağının düzenlenmesi karşısında; sanığın ikametinde kullanılan su sayacının tüketimi eksik gösterip göstermediği veya sayaca tüketim miktarının belirlenmesini engelleyecek şekilde müdahale edilip edilmediğinin tespit edilebilmesi için; sanığın suça konu yerde ne kadar süredir otuduğunun ve kaçak ya da usulsüz kullanımın ne zaman başladığının kesin olarak saptanması ve sanık suça konu yerde halen oturmakta ise keşif yapılıp kullanılabilecek su miktarı belirlenmek suretiyle; oturmuyor ise tespit tutanağında belirtilen tüketim değerlerine göre yine tespit tutanağında belirtilen sayaç endeksinin uyumlu olup olmadığı ve usulsüz kullanım bedeli konusunda teknik bilirkişiden rapor alınmadan eksik inceleme ve araştırma ile uygulama yapılması,
+2-Sanığın karşılıksız yararlanma kastıyla hareket ettiğinin tespiti halinde, bilirkişinin sanığın oturduğu süreye uygun olarak tespit edeceği cezasız ve vergili kurum zararından ilgili kurumun belgesine göre sanığın ödediği 150,00 TL bedel mahsup edildikten sonra bâkiye zararın, duruşmada bizzat sanığa açıklanmak, duruşmaya gelmemesi halinde ise gönderilecek “ihtarname” ye yazılmak suretiyle geriye kalan kurum zararını tazmin etmesi durumunda TCK'nın 168/5. maddesi uyarınca etkin pişmanlıktan yararlanabileceği hususu hatırlatılıp, talep etmesi halinde zararı gidermesi için kendisine makul bir süre verilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması, karar verilmesi gerekirken eksik araştırma ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan ... Genel Müdürlüğü vekilinin temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 15.06.2017 tarihinde oybirliğiyle karar verildi.
