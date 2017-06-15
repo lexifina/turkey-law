@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2015/16611 E. , 2017/5138 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücûan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+5510 sayılı Kanunun 23. maddesi " Sigortalı çalıştırmaya başlandığının süresi içinde sigortalı işe giriş bildirgesi ile Kuruma bildirilmemesi halinde, bildirgenin sonradan verildiği veya sigortalı çalıştırıldığının Kurumca tespit edildiği tarihten önce meydana gelen iş kazası, meslek hastalığı, hastalık ve analık halleri sonucu ilgililerin gelir ve ödenekleri Kurumca ödenir.
+Yukarıdaki fıkrada belirtilen hallerde, Kurumca yapılan ve ileride yapılması gerekli bulunan her türlü masrafların tutarı ile gelir bağlanırsa bu gelirin başladığı tarihteki ilk peşin sermaye değeri tutarı, 21 inci maddenin birinci fıkrasında yazılı sorumluluk halleri aranmaksızın, işverene ayrıca ödettirilir.
+4 üncü maddenin birinci fıkrasının (b) bendi kapsamında sigortalı olduğu halde, 8 inci maddenin dördüncü fıkrasında * belirtilen süre içerisinde bildirimde bulunmayanlara, bildirimde bulunulmayan sürede meydana gelen iş kazası, meslek hastalığı, analık * halleri sonucu ilgililerin gelir ve ödenekleri Kurumca ödenmez" düzenlemesini içermektedir. Buna göre 23. maddesinin uygulanması halinde gerçek zarar hesabına yapılmaksızın ilk peşin değerin sermaye tutarının tespit edilen kusura göre hüküm altına alınması gerekir.
+Yukarıdaki açıklamalar karşısında; dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle 5510 sayılı Yasanın 23. maddesine göre hüküm kurulmasına göre hükme dayanak yapılan bilirkişi raporundaki gerçek zarar tavan hesabına gerek bulunmamakta ise de gerçek zarar hesabının sonuca etkili bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davalıdan alınmasına, 15/06/2017 gününde oybirliğiyle karar verildi.
