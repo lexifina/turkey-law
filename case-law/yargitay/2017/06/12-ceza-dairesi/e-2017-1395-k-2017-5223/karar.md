@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/1395 E. , 2017/5223 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK'nın 89/4, 22/3, 53/6 ve CMK'nın 307/4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın hakkında hükmün açıklanmasının geri bırakılması hükümlerinin, erteleme ve lehe hükümlerin uygulanmamasına, olayda haksız tahrikin dikkate alınması gerektiğine ve kararın usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddine, ancak;
+Bozma kararı öncesi hükmedilen 8 ay hapis cezasına ilişkin ilk hükmün sanık tarafından temyiz edilmesi nedeniyle sonuç ceza miktarının sanık lehine kazanılmış hak teşkil edeceği gözetilip, 1412 saylı CMUK'un 326/son maddesi uyarınca kazanılmış hak nedeniyle infazın 8 ay hapis cezası üzerinden yapılacağının belirtilmesi ile yetinilmesi gerekirken, sonuç cezanın 5271 sayılı CMK'nın 307/4. maddesi gereğince 8 ay hapis cezası olarak tayin edilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının dördüncü bendinin hükümden çıkartılıp yerine, “07/05/2013 tarihli, 2012/560 Esas 2013/265 Karar sayılı hükmün sadece sanık tarafından temyiz edilmiş olması nedeniyle, 5271 sayılı CMUK'un 326/son maddesi dikkate alınarak, sanık hakkındaki 8 ay hapis cezasına ilişkin mahkumiyet hükmünün infaz aşamasında gözetilmesine” cümlesinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 15/06/2017 tarihinde oybirliğiyle karar verildi.
