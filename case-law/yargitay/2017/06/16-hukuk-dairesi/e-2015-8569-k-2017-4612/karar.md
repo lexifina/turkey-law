@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/8569 E. , 2017/4612 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "davacı tarafın dayanağı olan Nisan 1933 tarih ve ... sayılı tapu kayıt maliki ile davacı arasındaki akdi ya da ırsi ilişkinin belirlenmesi, mahallinde yöntemince tespit edilecek yerel bilirkişiler ve taraf tanıkları ile uzman bilirkişiler huzuruyla yeniden keşif yapılması, keşif sırasında dayanılan tapu kaydının sınırlarının mahalli bilirkişilerce tek tek zeminde göstertilmesi, bilirkişilerin gösteremediği sınırların tespiti için taraflara tanık dinletme imkanının sağlanması, gösterilen sınırların uzman bilirkişi tarafından harita üzerinde işaretlenmesi, yerel bilirkişi ve tanık sözlerinin komşu parsel tutanak ve dayanaklarıyla denetlenmesi, böylece tapu kaydının kapsamının kesin olarak belirlenmesi" gereğine değinilmiştir. Mahkemece bozmaya uyularak yapılan yargılama sonunda davanın reddine ve çekişmeli 309 ada ... parsel sayılı taşınmazın mera olarak sınırlandırılmasına karar verilmiş; hüküm, davacı tarafından yasal süresi içerisinde temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, ....06.2017 gününde oybirliği ile karar verildi.
