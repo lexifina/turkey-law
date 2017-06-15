@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2016/4355 E. , 2017/7808 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+1-Yapılan keşif sonucu bilirkişi tarafından düzenlenen raporda, katılan kurumun bildirmiş olduğu kaçak kullanım bedelinin doğru olduğunun bildirildiği, bu nedenle bilirkişiden vergiler dahil, cezalar hariç kurumun gerçek zararının miktarına ilişkin ek rapor alınarak, sanıklar hakkında kamu davası açılmadan önce katılan kurum zararını soruşturma aşamasında tazmin eden sanıklar hakkında kamu davası açılamayacağından CMK'nın 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle sanıklar hakkındaki kamu davasının düşürülmesi, zarar soruşturma aşamasında karşılanmamış ise sanıklara kaçak elektrik kullanım bedelini hükümden önce ödemesi halinde TCK'nın 168/5. maddesi uyarınca etkin pişmanlıktan yararlanabileceği hususu hatırlatılıp, talep etmeleri halinde zararı gidermeleri için kendilerine makul bir süre verilerek sonucuna göre sanıkların hukuki durumunun değerlendirilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kabule göre de;
+2-28/06/2014 tarihinde Resmi Gazete'de yayınlanarak yürürlüğe giren 6545 sayılı Kanun’un 81. maddesi ile 5275 sayılı Kanun’un 106/3. maddesinde; “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet Savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” şeklindeki düzenlemenin dikkate alınmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar ... ve ...'ın temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 15.06.2017 tarihinde oybirliğiyle karar verildi.
