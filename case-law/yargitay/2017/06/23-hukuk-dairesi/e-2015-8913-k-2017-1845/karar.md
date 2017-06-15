@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2015/8913 E. , 2017/1845 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki kooperatif üyeliğinin tespiti davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin davalı kooperatif üyesi ...’na ait hisseyi hisse devri sözleşmesi ile satın alarak davalı kooperatife 05.01.2011 tarihinde müracaat ettiğini, müvekkilinin müracaatı üzerine kooperatif yönetim kurulunun üyelikle ilgili karar alarak müvekkilini kooperatif üye pay defterine kaydettiğini ancak müvekkilinin kooperatif genel kurul toplantısına çağırılmadığını, hazirun cetveline dahil edilmediğini, genel kurul toplantısına ilişkin tebligat gönderilmediğini ileri sürerek, müvekkilinin davalı kooperatife üye olduğunu tespitini talep etmiştir.
+Davalı vekili, davacının hisse devrini aldığını iddia ettiği, ...’nun kooperatif üyesi olmadığını, bu kişi ile kooperatif arasında kat karşılığı inşaat sözleşmesi yapılmadığını, davacı tarafından sunulan ve kooperatif tarafından verildiği iddia olunan belgelerin sahte olduğunu, bu belgeleri davacıya veren yöneticiler hakkında hukuki ve cezai takibat yapıldığını belirterek davanın reddini istemiştir.
+Mahkemece iddia, savunma, benimsenen bilirkişi raporları ve tüm dosya kapsamına göre; 1163 sayılı Kooperatifler Kanunu'nun 14 ve kooperatif ana sözleşmesinin 17. maddesi gereği kooperatif üyeliği için yönetim kurulu tarafından kişinin ortaklığa kabul edilmesi gerektiği, somut olayda ise davacının hissesini devraldığı ...’nun Kooperatifler Kanunu'na ve anasözleşmeye göre geçerli bir üyeliği olmadığı ve üyeliğini davacıya devretmesi nedeni ile davacının kooperatif üyeliğinin kazanmasının söz konusu olmadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 15.06.2017 tarihinde oybirliğiyle karar verildi.
