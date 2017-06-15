@@ -1,0 +1,26 @@
+22. Hukuk Dairesi 2015/15298 E. , 2017/14158 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin 03.05.1999 tarihinde ... Belediyesinde çalışmaya başladığını 5747 sayılı Yasa kapsamında anılan belediyenin tüzel kişiliğinin kaldırılması sonrası davalı Belediyeye nakil olduğunu, her iki işyerinde çalıştığı sürede ödenmeyen ikramiye, fazla çalışma, sorumluluk ücreti, genel tatil, yakacak yardımı, aile yardımı, eğitim yardımı ve giyim yardımı alacaklarının davalıdan tahsilini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, davacının dava konusu tüm işçilik alacaklarının ödendiğini beyanla davanın reddini savunmuştur.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Karar süresi içinde davalı vekili tarafından temyiz edilmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Zamanaşımı, alacak hakkının belli bir süre kullanılmaması yüzünden dava edilebilme niteliğinden yoksun kalabilmesini ifade eder. Bu tanımdan da anlaşılacağı üzere zamanaşımı, alacak hakkını sona erdirmeyip sadece onu "eksik bir borç" haline dönüştürür ve "alacağın dava edilebilme özelliği"ni ortadan kaldırır.
+Bu itibarla zamanaşımı savunması ileri sürüldüğünde, eğer savunma gerçekleşirse hakkın dava edilebilme niteliği ortadan kalkacağından, artık mahkemenin işin esasına girip onu da incelemesi mümkün değildir.
+Borçlar Kanunu'nun 133. maddesinde zamanaşımını kesen nedenler sınırlama getirmeksizin gösterilmiştir. Bunlardan borçlunun borcunu ikrar etmesi (alacağı tanıması), bu nedenlerden biridir. Borcun tanınması, tek yanlı bir irade bildirimi olup; borçlunun, kendi borcunun devam etmekte olduğunu kabul anlamındadır. Borç ikrarının sonuç doğurabilmesi için, eylem yeteneğine ve malları üzerinde tasarruf yetkisine sahip olan borçlunun veya yetkili kıldığı vekilinin, bu iradeyi alacaklıya yöneltmiş bulunması ve ayrıca zamanaşımı süresinin dolmamış olması gerekir. Gerçekte de borç ikrarı, ancak, işlemekte olan zamanaşımını keser; farklı anlatımla zamanaşımı süresinin tamamlanmasından sonraki borç ikrarının kesme yönünden bir sonuç doğurmayacağından kuşku ve duraksamaya yer olmamalıdır. Bu bağlamda Borçlar Kanunu 139. maddesinden de söz edilmesi zorunludur.
+Zamanaşımı süresinin dolmasından sonra alacaklıya yöneltilen borç ikrarının, zamanaşımı definden zımni (örtülü) feragat anlamına geldiği, öğretideki baskın görüşlerle ve yargı inançlarıyla da doğrulanmaktadır.(Yargıtay Hukuk Genel Kurulu'nun 19/11/1963 T. 5924-6419 sayılı kararı) Dahası, zamanaşımı süresinin dolmasından sonra alacaklıya karşı bir borç ikrarında bulunan borçlunun da bu borç ikrarına dayanılarak açılan davada zamanaşımı defini ileri sürmesi çelişkili davranış yasağını oluşturur ve MK. md. 2. ye aykırıdır. Hukuken korunamaz.( HGK. 23.02.2000 gün ve 2000/15-71 E, 2000/116 K)
+Borçlar Kanunu'nun 133/2.maddesi hükmü uyarınca, dava açılması veya icra takibi yapılması zamanaşımını kesen nedenlerdendir. Borçlar Kanunu'nun 135. maddesi ise, zamanaşımının kesilmesi halinde yeni bir sürenin işlemesi gerektiğini açıkça belirtmiştir.
+Zamanaşımı, dava devam ederken iki tarafın yargılamaya ilişkin her işleminden ve hakimin her emir ve hükmünden itibaren yeniden işlemeye başlar ve kesilmeden itibaren yeni bir süre işler (BK. m. 135-136).
+Borçlar Kanunu'nun 133/2. maddesi gereğince takas def'i zamanaşımını keser ve 136. maddesi gereğince de dava devam ettiği sürece hakimin her emir ve hükmünden itibaren yeniden işlemeye başlar.
+Somut olayda davacı işçi dava dilekçesinde 100,00 TL ikramiye alacağı talep etmiştir. Davalı işveren zamanaşımı savunmasında bulunmuştur. Bilirkişi zamanaşımı savunmasını dikkate alarak hesaplama yapmıştır. Davacı işçi davasını ıslah ederek ikramiye alacağını 4.489,81 TL’ye yükseltmiştir. Davalı işverence ıslah üzerine usulüne uygun biçimde zamanaşımı itirazında bulunulmuştur. Mahkemece davalı işverenin 31.01.2011 tarihinde temerrüde düşürüldüğü belirtilerek zamanaşımı savunmasına değer verilmemiştir. Davacı işçi tarafından noter kanalıyla gönderilen ihtarname ile davalı işveren temerrüde düşürülmüştür. Temerrüt, alacağa talep edilecek faizin başlangıcı bakımından önemlidir. Ancak davalı işverene gönderilen ihtarname zamanaşımını kesmez. Zamanaşımını kesen sebepler Borçlar Kanunu’nun 132 ve devamı maddelerinde açıkça belirtilmiştir. Mahkemece ıslaha karşı ileri sürülen zamanaşımı defi değerlendirilerek karar verilmesi gerekirken yazılı şekilde hüküm kurulması hatalı olup bozmayı gerektirmiştir.
+SONUÇ :Temyiz olunan hükmün yukarıda açıklanan sebeplerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 15.06.2017 gününde oybirliğiyle karar verildi.
