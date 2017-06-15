@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2016/8591 E. , 2017/5232 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 62/1, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. maddesinde yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken; somut olayda, jandarma ekipleri tarafından yapılan alkol kontrolünde 1.33 promil alkollü olduğu tespit edilen sanık hakkında, kastının yoğunluğu ve meydana gelen tehlikenin ağırlığı gözetilerek, hak ve nesafete uygun bir ceza yerine, alt sınırdan çok fazla uzaklaşılarak, teşdidin derecesinde yanılgıya düşülmek suretiyle fazla ceza tayini,
+2- Sanığın adli sicil kaydında “Trafik Güvenliğini Tehlikeye Sokmak” suçundan sabıkasının bulunmamasına rağmen, hükmün gerekçe ve hüküm fıkrasında “sanığın aynı suçtan daha önce yargılanıp ceza alması ve buna rağmen yeniden alkollü araç kullanması nedeniyle” diyerek hükümde karışıklığa sebep olunması,
+3-Sanık hakkında hükmolunan adli para cezasının taksitlendirilmesi akabinde taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmının tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceği ihtarı yapılması gerekirken, infazı kısıtlar biçimde ''hüküm kesinleştikten sonra Cumhuriyet Savcılığınca yapılan tebligata rağmen otuz gün içinde seçenek tedbirin yerine getirilmemesi halinde, kısa süreli hapis cezasının tamamen veya kısmen infazına ve bu kararın derhal infazına'' karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 15.06.2017 tarihinde oybirliğiyle karar verildi.
