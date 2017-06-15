@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2016/13560 E. , 2017/7742 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Katılan kurumca yapılan mührün konuluş amacına aykırı olarak kesilen suyun tekrar bağlanması suretiyle su kullanılmaya devam edilmesi halinde, mühür bozma suçunun unsurları oluşacağı gözetilerek ve mühürleme tutanağının aslı veye aslı gibidir sureti getirtilip ve mühürlemeyi yapan kurum personelinin kamu görevlisi mi, yoksa özel hukuk tüzel kişisi çalışanı mı olduğunun tespiti ile sonucuna göre hüküm kurulması gerekirken, mühür bozma suçundan yazılı şekilde mahkumiyet kararı verilmesi,
+2-a)Sanık hakkında sayaç olmadan kullanım yapıldığına dair, kaçak su tespit tutanağının düzenlenmesi karşısında; sanığın suça konu yerde ne kadar süre oturduğunun ve kaçak kullanımın ne zaman başladığının kesin bir biçimde belirlenmesinin ardından, sanık suça konu yerde halen oturmakta ise kaçak kullanım ve kurulu güç belirlenmek suretiyle, oturmuyorsa ulaşılması halinde geçmiş dönem tüketim değerleri ile tüketim ihtiyacının tespiti ve kaçak kullanım bedeli konusunda teknik bilirkişiden rapor alınmadan eksik kovuşturma ile uygulama yapılması,
+b)Alınan bilirkişi raporu sonucunda, katılan kurumun normal tarifeye göre vergili ve cezasız gerçek zararının ne olduğunun bilirkişiye hesaplattırılarak, sanık hakkında kamu davası açılmadan önce katılan kurum tarafından talep edilen zararı soruşturma aşamasında tazmin eden sanık hakkında kamu davası açılamayacağından, CMK'nın 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle sanık hakkındaki kamu davasının düşürülmesi, zarar karşılanmıyor ise sanığa kaçak su kullanım bedelini hükümden önce ödemesi halinde TCK'nın 168/5. maddesi uyarınca etkin pişmanlıktan yararlanabileceği hususu hatırlatılıp, talep etmesi halinde zararı gidermesi için kendisine makul bir süre verilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik kovuşturma ile yazılı şekilde hüküm kurulması,
+Kabule göre de;
+3-T.C. Anayasa Mahkemesi'nin, TCK' nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda sanık hakkında hükmedilen TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 15.06.2017 tarihinde oybirliğiyle karar verildi.
