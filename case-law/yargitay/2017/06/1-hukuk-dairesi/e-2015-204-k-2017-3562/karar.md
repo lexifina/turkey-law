@@ -1,0 +1,8 @@
+1. Hukuk Dairesi 2015/204 E. , 2017/3562 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı banka, davalı ile aralarında yapmış oldukları 23.03.2010 tarihli taşınmaz satış vaadi sözleşmesi neticesinde kayden maliki olduğu dava konusu 222 ada 19 parsel sayılı taşınmazın zilyetliğini davalıya devrettiğini, sözleşme şartları davalı tarafça yerine getirilmediği için 11.04.2012 tarihli noterlik ihtarnamesi ile sözleşmeyi tek taraflı feshettiğini, ancak davalının haklı ve geçerli bir neden olmaksızın dava konusu taşınmazı kullanmaya devam ettiğini ileri sürererk, sözleşme gereğince elatmanın önlenmesi, sözleşmenin feshi ile ihtarname tarihleri arasındaki dönem için 816.841,67 TL kullanım bedeli ile ihtarname tarihinden taşınmazın boş olarak teslim edileceği tarihe kadar olan dönem için aylık 33.250,00 TL ecrimisilin %39 oranında uygulanacak temerrüt faizi ile tahsili istemlerinde bulunmuştur.
+Mahkeme kararındaki nitelendirmeye göre, dava taşınmaz satış vaadi sözleşmesinin feshinden kaynaklanan kira bedeli ve ecrimisil istemine ilişkindir.
+Yargıtay Birinci Başkanlık Kurulunun 16.01.2016 tarih ve 1 sayılı kararı ile aynen kabul edilen ve 26.02.2016 günü Resmi Gazetede yayımlanarak 01.03.2016 tarihinde yürürlüğe giren hukuk dairelerine ilişkin iş bölümü uyarınca bu davanın temyiz incelemesi Yargıtay 13. Hukuk Dairesine ait bulunmaktadır.
+Hâl böyle olunca, 2797 sayılı Yargıtay Kanunu'nun 23.07.2016 tarihinde yürürlüğe giren 6723 sayılı Kanun'un 21. maddesi ile değişik 60/3. maddesi gereğince dosyanın Hukuk İşbölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 15.06.2017 tarihinde oybirliğiyle karar verildi.
