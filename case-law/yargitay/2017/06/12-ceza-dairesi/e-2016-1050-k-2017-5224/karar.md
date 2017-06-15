@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2016/1050 E. , 2017/5224 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK'nın 89/1, 89/2-b, 62/1, 52/2, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında, “16.06.2013” olan suç tarihinin, “17.06.2013” olarak yazılmış olması, yine CMK'nın 237-238. maddelerindeki katılma hakkının hatırlatılmaması sebebiyle, haklarında usulüne uygun şekilde katılma kararı verilmemiş olan mağdur ... ve müşteki ...'nun “müşteki” yerine “katılan” olarak gösterilmesi, mahallinde düzeltilmesi mümkün bir yazım yanlışlığı olarak görülmüştür.
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanığın kusur tespitine, tayin edilen cezanın miktarına, hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmamasına ilişkin temyiz itirazlarının reddine; ancak;
+1-Sanık hakkında hükmolunan adli para cezasının taksitlendirilmesi akabinde taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmının tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceği ihtarı yapılması gerekirken, infazı kısıtlar biçimde ''taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edilmesine ve ödenmeyen adli para cezasının hapse çevrilmesine,'' karar verilmesi,
+2- Sanık hakkında hükmedilen adli para cezasının taksitlendirilmesine karar verilirken uygulanan kanun maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı davranılması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün dördüncü bendinin ikinci paragrafındaki “tahsil edilmesine” ibaresinin, “tahsil edileceğinin”, yine “hapse çevrilmesine” ibaresinin “hapse çevrileceğinin sanığa ihtarına” olarak değiştirilmesi, aynı paragrafın başına da, “TCK'nın 52/4. maddesi gereğince” ibaresinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 15/06/2017 tarihinde oybirliğiyle karar verildi.
