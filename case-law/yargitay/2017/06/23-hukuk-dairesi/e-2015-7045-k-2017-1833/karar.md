@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2015/7045 E. , 2017/1833 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik olarak verilen hükmün süresi içinde davacı ve davalı vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, ... 3. İş Mahkemesi'nin 2012/338 esas sayılı davasında kıdem tazminatı ve diğer işçilik alacaklarını talep eden dava dışı işçinin, davalı şirketin çalışanı olduğunu, mahkemece hüküm altına alınan alacaktan davalının sorumlu olduğunu, çalışana ait özlük dosyalarının dahi davalının nezdinde olduğunu, çalışan kişilerin müvekkili kurum ile ilgisinin bulunmadığını, müvekkilinin ... 2. İcra Müdürlüğü'nün 2012/18991 esas sayılı dosyasına işçilik alacağı olarak 10.940,46 TL'yi icra baskısı altında ödediğini belirterek, icra dosyasında yapılan ödemenin, ödeme tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiştir.
+Davalı vekili, dava dışı işçinin müvekkili şirketten 20.11.2008 tarihinde ayrıldığını, bir yıl dışında kalan süre zarfında ise işçinin davacının işinde fakat başka bir taşeronla çalıştığını, bu sürelerden müvekkilinin sorumlu tutulmasının mümkün bulunmadığını belirterek, haksız davanın reddini savunmuştur.
+Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre; taraflar arasında akdedilen hizmet alım sözleşmesine istinaden davacının davalı şirket çalışanı, dava dışı işçinin, davalı şirket bünyesinde çalıştığı süreyle sınırlı olmak üzere ödediği işçilik ücretlerini rucüen talep edebileceği, dava dışı işçinin davalı şirket bünyesinde çalıştığı 1 yıl, 3 ay, 8 gün için davacının ödeme tarihi itibariyle davalıdan 6.612,28 TL alacaklı olduğu gerekçesiyle, 6.612,28 TL'nin ödeme tarihi olan 27.12.2012 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+Kararı, davacı ve davalı vekilleri temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı ve davalı vekillerinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı ve davalı vekillerinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harçlarının temyiz edenlerden alınmasına, karar düzeltme yolu kapalı olmak üzere, 15.06.2017 tarihinde oybirliğiyle karar verildi.
