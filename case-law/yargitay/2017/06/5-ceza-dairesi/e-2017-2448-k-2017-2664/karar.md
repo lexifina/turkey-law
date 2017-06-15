@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/2448 E. , 2017/2664 K.
+
+"İçtihat Metni"Karşılıksız çek düzenleme suçundan sanık ... hakkında yapılan yargılama sırasında; Balıkesir 2. Ağır Ceza Mahkemesiyle ... Bölge Adliye Mahkemesi 11. Ceza Dairesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, Balıkesir 1. İcra Ceza Mahkemesi kararının mahiyetine ve ... Bölge Adliye Mahkemesi 11. Ceza Dairesi kararındaki gerekçeye göre, yerinde görülmeyen Balıkesir 2. Ağır Ceza Mahkemesinin 07/03/2017 gün ve 2017/383 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/06/2017 tarihinde oybirliğiyle karar verildi.
