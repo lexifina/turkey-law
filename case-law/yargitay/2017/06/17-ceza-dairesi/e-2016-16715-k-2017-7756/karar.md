@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2016/16715 E. , 2017/7756 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+A-Sanık hakkında mühür bozma suçundan kurulan hükmün temyiz incelemesi neticesinde;
+14/04/2011 tarihinde yayınlanarak yürürlüğe giren 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Kanun'a eklenen ek 2. madde uyarınca doğrudan verilen 3.000,00 TL'ye kadar olan adli para cezalarından ibaret mahkumiyet hükümleri kesin olup, mühür bozma suçundan dolayı tayin edilen 3.000,00 TL adli para cezasına ilişkin hükmün, cezanın türü ve miktarı itibariyle temyizi mümkün bulunmadığından, 5320 sayılı Yasa'nın 8/1. maddesi aracılığı ile 1412 sayılı CMUK'nun 317. maddesi gereğince sanık ...'un temyiz talebinin tebliğnameye uygun olarak REDDİNE,
+B-Sanık hakkında karşılıksız yararlanma suçundan kurulan hükmün temyiz incelemesinde
+a-Sanığın, kurum zararını bilirkişi incelemesi yapılmadan tamamen giderdiğinin anlaşılması karşısında, 6352 sayılı Yasa'nın 84. maddesi ile değişik TCK'nın 168/3. maddesinin ilk cümlesi uyarınca sanık hakkında dava açılmaması gerektiği halde bu hükme aykırı olarak açılan davada, dava şartı gerçekleşmediğinden CMK'nın 223/8. maddesi gereğince düşme kararı verilmesi gerektiği halde ceza verilmesine yer olmadığına karar verilmesi,
+b-5237 sayılı TCK'nın 168/5. maddesi ve 6352 sayılı Yasa'nın 103. maddesi ile 5352 sayılı Adli Sicil Kanunu'nun 6. maddesine eklenen 2. fıkrası uyarınca adli sicilde bunlara mahsus sisteme kaydı işlemlerinin mahkemesince yerine getirilmesinde zorunluluk bulunmasına rağmen bu konuda karar verilmemesi,
+Bozmayı gerektirmiş, sanık ...'un temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından mahkumiyet hükmüne ilişkin kısımların çıkartılarak yerine “sanığın kovuşturma aşamasında belirtilen kurum zararını ödemesi nedeniyle hakkında açılan davanın DÜŞÜRÜLMESİNE, 5237 sayılı TCK'nın 168/5. madde fıkrasında düzenlenen etkin pişmanlıktan birinci kez yararlanan sanık hakkında verilen kararın kesinleşmesinden sonra bir suretinin Adli Sicil Kanunu'nun 6/2. maddesi uyarınca mahsus siciline kaydı için Adalet Bakanlığı Adli Sicil ve İstatistik Genel Müdürlüğüne mahkemesince gönderilmesine”, ibaresi yazılmak suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 15.06.2017 tarihinde oybirliğiyle karar verildi.
