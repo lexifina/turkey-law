@@ -1,0 +1,18 @@
+13. Hukuk Dairesi 2016/531 E. , 2017/7520 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı bankadan kullanmış olduğu konut kredisi nedeniyle kendisinden komisyon, masrafı ve yapılandırma bedeli adı altında haksız olarak toplam 6.870,00 TL kesinti yapıldığını ileri sürerek bu bedelin kesinti tarihlerinden işleyecek avans faizi ile davalıdan tahsilini istemiştir.
+Davalı; davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulü ile 2.199,67 TLnin davalıdan tahsiline, kabul edilen kısma dava tarihinden itibaren avans faizi uygulanmasına ve fazlaya dair talebin reddine karar verilmiş; hüküm davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bentlerin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Davacı eldeki dava ile davalı bankadan kullanmış olduğu konut kredisi nedeniyle kendisinden haksız olarak tahsil edilen miktarların davalıdan tahsilini istemiş, Mahkemece davanın kısmen kabulüne karar verilmiştir. Karar tarihinde yürürlükte olan ...'nin 13. maddesine göre Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için Tarifenin İkinci Kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla,) Tarifenin üçüncü kısmına göre belirlenir. Buna göre Mahkemece, dava Tüketici Mahkemesi sıfatı ile karara bağlandığından davacı lehine Tarife uyarınca 750 TL vekalet ücretine hükmedilmesi gerekir. Mahkemece bu yön gözetilmeksizin yazılı şekilde davacı lehine 1.500 TL vekalet ücretine hükmedilmiş olması usul ve yasaya aykırı olup, bozmayı gerektirir.
+Ne var ki; bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden hükmün 6100 Sayılı HMK’nun geçici 3.maddesi yollaması ile HUMK’nun 438/7 maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+3-Mahkemece davanın kısmen kabulüne karar verildiğine göre reddedilen miktar üzerinden karar tarihinde yürürlükte olan ... uyarınca kendisini vekil ile temsil ettiren davalı yararına vekalet ücretine hükmedilmesi gerekirken, bu konuda olumlu ya da olumsuz bir karar verilmemiş olması usul ve yasaya aykırı olup, bozmayı gerektirir.
+Ne var ki; bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden hükmün 6100 Sayılı HMK’nun geçici 3.maddesi yollaması ile HUMK’nun 438/7 maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz taleplerinin reddine, ikinci bent uyarınca hüküm fıkrasının 4. bendinde yer alan “....1.500,00....” rakamlarının hükümden çıkartılarak yerine “....750,00....” rakamlarının yazılmasına, Üçüncü bent uyarınca hüküm fıkrasına 7. bent eklenerek "Davalı kendisini vekil ile temsil ettirdiğinden Avukatlık Asgari Ücret Tarifesine göre 750,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine," cümlesinin yazılmasına, hükmün bu şekilde düzeltilerek ONANMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 15/06/2017 gününde oybirliğiyle karar verildi.
