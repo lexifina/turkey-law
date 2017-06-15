@@ -1,0 +1,6 @@
+14. Ceza Dairesi 2017/2180 E. , 2017/3357 K.
+
+"İçtihat Metni"
+
+Sanıklar ... ile ... haklarında kişiyi hürriyetinden yoksun kılma suçundan yapılan yargılama sonunda, atılı suçtan mahkûmiyetlerine dair Dörtyol 1. Asliye Ceza Mahkemesinden verilen 07.04.2015 gün ve 2014/185 Esas, 2015/539 Karar sayılı hükümlerin sanıklar müdafileri tarafından temyiz edilmesi üzerine, Dairemizin 09.02.2017 gün ve 2016/11429 Esas, 2017/569 Karar sayılı ilamı ile hükümlerin düzeltilerek onanması yönündeki kararına Yargıtay Cumhuriyet Başsavcılığının 05.04.2017 gün ve 14-2016/297717 sayılı itiraznamesi ile 5271 sayılı CMK'nın 308. maddesinin iki ve üçüncü fıkraları uyarınca itiraz etmesi üzerine dosya Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dairemizin 09.02.2017 gün ve 2016/11429 Esas, 2017/569 Karar sayılı düzeltilerek onama ilamı usul ve kanuna uygun olup, Yargıtay Cumhuriyet Başsavcılığı tarafından ileri sürülen itiraz nedenleri yerinde görülmediğinden Reddiyle, CMK'nın 308/2 ve 3. maddeleri uyarınca itirazın Yargıtay Ceza Genel Kurulunca incelenmesi için dosyanın Yargıtay Birinci Başkanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.06.2017 tarihinde oybirliğiyle karar verildi.
