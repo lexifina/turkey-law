@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2016/4346 E. , 2017/4993 K.
+
+"İçtihat Metni"Davacı birleşen dava davalısı ... Çelikçilik Tic ve San. Ltd. Şti. vek. Av. ... ile davalı .... Tic. A.Ş. vek. Av. Kalkan Kızılhan arasında görülen dava hakkında ...(Kapatılan) 16. Asliye Ticaret Mahkemesi'nden verilen 27/03/2014 gün ve 2013/115-2014/101 E.-K. sayılı hükmün onanmasına ilişkin Dairemizin 01/10/2015 gün ve 2014/14189-2015/11779 E.-K. sayılı ilamına karşı taraf vekilleri tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere ve özellikle dava konusu malzemelerin gizli ayıplı olduğunun saptanmasına ve ayıbın niteliği gözetilerek dosyadaki deliller uyarınca süresinde ayıp ihbarında bulunulduğunun kabul edilmesinde isabetsizlik bulunmamasına göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan taraf vekillerinin karar düzeltme istemlerinin REDDİNE, 4,60'ar -TL harç ve takdiren 275,00'er TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 15/06/2017 gününde oybirliğiyle karar verildi.
