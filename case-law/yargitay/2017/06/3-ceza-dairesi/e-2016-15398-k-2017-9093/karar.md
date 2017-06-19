@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2016/15398 E. , 2017/9093 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanığın duruşmada savunması alınırken bildirdiği adres ile mernis adresi aynı olduğundan; sanığa gerekçeli kararın Tebligat Kanunu'nun 21/1. maddesine göre tebliği yapılarak, sanığın adreste bulunmaması halinde tebliğ memurunun tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza mukabilinde teslim ederek ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirmesi gerekirken, bu işlemler yapılmadan Tebligat Kanunu'nun 21/2. maddesine göre işlem yapılarak sanığın en yakın komşularından birine, yönetici veya kapıcıya bildirilmeden doğrudan muhtara teslim edilmesi nedeniyle tebligatın usulsüz olduğu, sanık müdafiinin temyiz isteminin süresinde olduğu anlaşıldığından 02/09/2014 tarihli ek karar kaldırılarak yapılan incelemede;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak,
+1) Hükme esas alınan Adli Tıp Şube Müdürlüğü tarafından düzenlenen mağdurun 05/05/2010 tarihli adli raporunda mevcut yaralanmanın duyularından veya organlarından birinin işlevinin sürekli zayıflaması veya yitirilmesi niteliğinde olup olmadığı hususunda muayene edildikten sonra rapor verilebileceği bildirildiği halde, bu yönde ek rapor alınarak suç vasfının belirlenmesi gerektiğinin gözetilmemesi,
+2) Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakları saklı kalmak kaydıyla, hükmün bu nedenlerle 6723 sayılı Kanunun 33. maddesi ile değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 19.06.2017 gününde oybirliğiyle karar verildi.
