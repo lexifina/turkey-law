@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2016/13887 E. , 2017/5528 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili mahkemeye sunduğu dava dilekçesinde özetle; müvekkilinin ... Köyü 3055 parsel sayılı taşınmazın tamamı ile 126 ada 31 parsel sayılı taşınmazın 2/164 hisseli 64 nolu bağımsız bölümün maliki olduğunu, yörede 2005 tarihinde ilk kez yapılan ve 12.7.2005 tarihinde ilan edilen ... kadastrosu ve 2/B uygulaması sırasında ... İlçesi, ... Köyünde bulunan çekişmeli taşınmazların ... sınırı içine alınması işleminin yanlış olduğunu, bu yerlere ait sınırlamanın iptali ile taşınmazların ... sınırları dışına çıkarılmasını istemiş, yargılama aşamasında 126 ada 31 parsel sayılı taşınmaza ilişkin dava tefrik edilmiştir.
+Mahkemece; davanın kabulü ile, dava konusu 3055 parsel sayılı taşınmazın ... tahdit sınırları içerisine alınmasına ilişkin 94 nolu ... Kadastro Komisyonu Başkanlığı işleminin iptali ile dava konusu taşınmazın ... tahdit sınırları dışına çıkarılmasına karar verilmiş , hüküm davalı ... Yönetimi tarafından temyiz edilmiştir.
+Dava, 10 yıllık süre içinde açılan ... kadastrosuna itiraz niteliğindedir.
+Dava konusu taşınmazın bulunduğu yerde 05.05.2005 - 05.11.2005 tarihleri arasında ilân edilerek kesinleşen ... kadastrosu ve 12.05.2005 tarihinde ilan edilerek 12.01.2006 tarihinde kesinleşen 6831 sayılı ... Kanununun 3302 sayılı Kanun ile değişik 2/B uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman ... bilirkişi kurulu tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırma sonucunda çekişmeli taşınmazın ... sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 19/06/2017 günü oy birilği ile karar verildi.
