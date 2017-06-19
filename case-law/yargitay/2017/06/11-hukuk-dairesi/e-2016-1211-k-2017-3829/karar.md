@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/1211 E. , 2017/3829 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 3. Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 09/04/2015 tarih ve 2015/245-2015/329 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı ile yapmış olduğu finansal kiralama sözleşmesi gereği kira bedellerini düzenli ödediği halde davalı tarafından Merkez Bankası’na müvekkilinin kira borcunun olduğuna ilişkin bildirimde bulunulduğunu, bu durumun müvekkilinin ticari itibarını zedelediğini ve haksız rekabete neden olduğunu ileri sürerek, 100.000 TL manevi tazminatın olay tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline ve hükmün ilanına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, bilgisayar sisteminde oluşan hata nedeniyle davacının finansal kira borcu olmadığı halde Merkez Bankası’na borçlu olduğuna ilişkin bildirimde bulunulduğunu savunarak, davanın reddini istemiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama, iddia, savunma ve tüm dosya kapsamına göre, davalının davacıya haksız fiilde bulunması nedeniyle davacının manevi tazminat isteyebileceği gerekçesiyle, davanın kısmen kabulü ile, yapılan eylem, tarafların sosyal ve ekonomik durumları göz önünde bulundurularak takdiren 30.000,00 TL manevi tazminatın dava tarihi olan 02.06.2009 tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 1.536,30 TL temyiz ilam harcının temyiz edenden alınmasına, 19.06.2017 tarihinde oybirliğiyle karar verildi.
