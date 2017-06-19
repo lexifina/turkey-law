@@ -1,0 +1,17 @@
+13. Hukuk Dairesi 2015/14003 E. , 2017/7571 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki ayıplı mal davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, 09.05.2013 tarihinde davalıdan Kama ....Dizel ... makinesi satın aldığını, aldıktan 2 hafta sonra arka ve ön lastiklerin hasar gördüğünü, servise gittiğini ve vites kutusunun dağıldığının belgelendiğini, çapa makinesinin tamir gördükten bir gün sonra aynı arızaların tekrarladığını belirterek fatura bedelinin tamamının iadesine karar verilmesini istemiştir.
+Davalı, davaya cevap vermemiştir.
+Mahkemece, davanın kabulü ile özellikleri 09.05.2013 tarihli Seri E 527746 sıra no'lu faturada yazılı bulunan... makinesinin davalıya iadesi ile 3.300,38 liranın davalıdan tahsili ile davacıya verilmesine karar verilmiş; hüküm, davalı tarafça temyiz edilmiştir.
+1-4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde "Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar" hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları, hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir.
+Somut olayda; davacının çapa makinesini mesleki amaçla kullanmak istediği anlaşıldığından taraflar arasındaki davada davacının bu hukuki işlem içerisinde tüketici konumunda olmadığı, taraflar arasındaki hukuki ilişkinin tüketici işlemi olmadığının kabulü gerekir. Bu itibarla uyuşmazlığın Tüketicinin Korunması Hakkındaki Kanun kapsamında kalmadığına göre davaya bakmaya genel mahkemeler görevlidir. Görev konusu kamu düzenine ilişkin olup, taraflarca ileri sürülmese bile re'sen gözetilmesi gerekir. Buna göre mahkemece, asliye hukuk mahkemesi görevli olduğundan görevsizlik kararı verilmesi gerekirken, değinilen bu yön gözardı edilerek yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre davalının diğer temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, {2) nolu bentte yazılı nedenlerle davalının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 19/06/2017 gününde oybirliğiyle karar verildi.
