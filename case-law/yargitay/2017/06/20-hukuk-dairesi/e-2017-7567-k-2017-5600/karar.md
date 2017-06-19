@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2017/7567 E. , 2017/5600 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davada ... Asliye Hukuk, ... Sulh Hukuk ve ... 1. Sulh Hukuk Mahkemesi Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, Gaiplik kararı verilmesi istemine ilişkindir.
+... Asliye Hukuk Mahkemesince dava gaiplik davası niteliğindedir. 01/10/2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun 382/2-a-4. maddesinde, gaiplik kararı verilmesi işinin çekişmesiz yargı işlerinden sayılacağı ve aynı kanunun 383. maddesinde de, çekişmesiz yargı işlerinde görevli mahkemenin aksine bir düzenleme bulunmadığı sürece sulh hukuk mahkemesi olduğu gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
+... Sulh Hukuk Mahkemesi, dosya kapsamında İlçe Seçim Kurulunun 27/12/2011 tarihli gerekse de İlçe Jandarma Komutanlığının 09/01/2012 tarihli yazıları gözönüne alınarak gaipliğe karar verilmesi istenilenin son yerleşim yerinin ... olduğu gerekçesiyle yetkisizlik yönünde hüküm kurmuştur.
+... 1. Sulh Hukuk Mahkemesi ise, Görevli mahkemenin ... Asliye Hukuk Mahkemesi olması ve daha önceden ... Asliye Hukuk Mahkemesi tarafından görevsizlik kararı verildiği gerekçesiyle görevsizlik kararı vermiştir.
+HMK’nın 22/2. maddesinde “İki mahkemenin aynı dava hakkında göreve veya yetkiye ilişkin olarak verdikleri kararlar kanun yoluna başvurulmaksızın kesinleştiği takdirde, görevli veya yetkili mahkeme, ilgisine göre bölge adliye mahkemesince veya Yargıtayca belirlenir.” hükmüne yer verilmiştir.
+Somut olayda, ... Asliye Hukuk Mahkemesince davaya bakılarak ... Sulh Hukuk Mahkemesinin görevli olduğu gerekçesiyle görevsizlik kararı verilmiş; ... Sulh Hukuk Mahkemesince, davaya bakılarak ... Sulh Hukuk Mahkemesinin yetkili olduğu gerekçesiyle yetkisizlik kararı verilmiş, ... 1. Sulh Hukuk Mahkemesince davaya bakılarak Görevli mahkemenin ... Asliye Hukuk Mahkemesi olması ve daha önceden ... Asliye Hukuk Mahkemesi tarafından görevsizlik kararı verildiği gerekçesiyle görevsizlik kararı vermiştir. Buna göre mahkemeler arasında karşılıklı olarak verilmiş görevsizlik kararı bulunmamakta olup, olumsuz görev uyuşmazlığından bahsedilebilmesi için dosyanın gönderilmesine karar verildiği ... Asliye Hukuk Mahkemesince de karşı görevsizlik kararı verilmesi ve bu kararın kesinleşmesi halinde merci tayini gerekeceğinden dosyanın mahalline iadesine karar vermek gerekmiştir.
+SONUÇ: Bu aşamada yargı yeri belirleme koşulları bulunmayan dosyanın MAHALLİNE İADESİNE 19/06/2017 gününde oy birliğiyle karar verildi.
