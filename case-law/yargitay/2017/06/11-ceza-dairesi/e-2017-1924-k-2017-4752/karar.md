@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/1924 E. , 2017/4752 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yargıtay Ceza Genel Kurulu ve Dairemiz içtihatlarında belirtildiği gibi ilk hükmü temyiz etmeyen sanığın, bozma kararında hükmün sirayet ettirilmesi nedeniyle yapılan yargılamada önceki hükümden daha lehe verilen mahkumiyet hükmünü temyiz yetkisi bulunmadığı anlaşılmakla; somut olay incelendiğinde Sanık ... ile temyiz dışı sanık ... hakkında resmi belgede sahtecilik suçundan açılan kamu davasında, Bursa 6. Asliye Ceza Mahkemesi’nin 17.03.2011 tarih ve 2010/621 E. ve 2011/237 K. sayılı kararı ile sanıklar hakkında 5237 sayılı TCK’nın 204/1, 43/1. maddeleri uyarınca 4 yıl hapis cezası ile cezalandırılmalarına karar verildiği, Dairemizin 21.01.2013 tarih ve 2012/15521 E. sayılı kararı ile sanık ... hakkında süre yönünden temyiz isteminin reddine, sanık ... hakkında ise TCK’nın 43. madde uygulaması nedeniyle bozma kararı verildiği ve bozma kararının sanık ...’a sirayet ettirilmesine dair karar sonrasında sanık ... hakkında yeniden yapılan yargılama sonucunda, TCK'nın 204/1, 62. maddeleri uyarınca lehe olarak 2 yıl 6 ay hapis cezasına mahkum edildiği ve bu kararın sanık tarafından temyiz edildiği anlaşılmakla, sanığın yukarıdaki ilkeler doğrultusunda temyiz hakkı bulunmadığı cihetle, temyiz isteminin CMUK’un 317. maddesi uyarınca REDDİNE, 19.06.2017 gününde oybirliği ile karar verildi.
