@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/1408 E. , 2017/5351 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın kısmen kabulü ile 2.658.09 TL maddi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Bozma ilamına uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin ve davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+Dairemizin 01/06/2015 tarihli bozma ilamında da belirtildiği üzere, Van Şoförler Ve Otomobilciler Esnaf Odası Başkanlığı'nın bilirkişi ...’ın 28.11.2013 tarihli yazısına istinaden göndermiş olduğu 04.12.2013 tarihli yazısı ile aynı kurumun mahkemeye hitaben göndermiş olduğu 01.10.2013 tarihli aynı konudaki yazıları arasında bulunan çelişkinin nedenleri ilgili kuruma sorulup, yazı içeriklerindeki çelişkinin giderilmesi gerektiğinin belirtildiği halde, ilgili kurumdan bu hususun sorulması üzerine gelen cevabi yazıda, 28.11.2013 tarihli yazıları ile 04.12.2013 tarihli yazıları arasında çelişki bulunmadığının, fiyatlarda rakamsal değişikliğin amortisman bedenlerinin farklılık göstermesinden kaynaklandığının bildirildiği ancak çelişkiyi giderir net bir bedelinde gösterilmediği dikkate alınmadan, davacının vergi kaydının bulunmadığı gerekçesi ile kazanç kaybının asgari ücret üzerinden hesabına ilişkin bilirkişi raporunun eksik araştırma ve incelemeye dayalı yetersiz gerekçe ile yazılı şekilde hükme esas alınması,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 19/06/2017 tarihinde oybirliğiyle karar verildi.
