@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2016/13390 E. , 2017/4147 K.
+
+"İçtihat Metni"
+
+Taraflar arasındaki alacak davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 18/02/2016 gün ve 2015/16353 - 2016/2023 sayılı ilamıyla bozulmasına karar verilmiştir. Süresi içinde taraflar vekillerince kararın düzeltilmesi istenilmiş olmakla HUMK’un 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Yargıtay onama kararında, dosyadaki yazılara, delillere ve gerektirici nedenlere göre yerel mahkeme kararının doğru olduğu, bu açıdan temyiz itirazlarının yerinde bulunmadığı vurgulanmıştır. Mahkeme gerekçesinin benimsendiği açıklandığına göre onun yinelenerek yazılmasına gerek görülmemiştir. Belirtilen nedenler karşısında HUMK’nun değişik 440. maddesinde sayılanlardan hiçbirine uygun olmayan karar düzeltme isteklerinin reddine ve aynı kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 271,00'er TL para cezalarının karar düzeltme isteyenlerden alınarak gelir kaydedilmesine ve aşağıda yazılı ret karar harcının 65,40 TL'sinin davacıya, 65,40 TL'sinin de davalıya yükletilmesine, peşin alınan harçların bundan mahsubuna 19/06/2017 gününde oybirliğiyle karar verildi.
