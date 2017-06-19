@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/10145 E. , 2017/4771 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 180 ada ... parsel sayılı ....221,45 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu belirtilerek çalılık vasfıyla Hazine adına tespit ve tescil edilmiştir. Davacı ..., irsen intikal ve kazandırıcı zamanaşımı zilyetliği iddiasına dayanarak tapu iptali ve tescil istemiyle dava açmıştır. Yargılama sırasında davacının ölümü üzerine mirasçıları tarafından davaya devam edilmiş, muris terekesine ... ... temsilci olarak atanmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 180 ada ... parsel sayılı taşınmazın teknik bilirkişinin ....08.2013 tarihli krokili raporunda (A) harfi ile gösterilen ....904,53 metrekare yüzölçümündeki kısmının ifrazı ile bu kısmın ... Sulh Hukuk Mahkemesi'nin ....05.2011 tarih ve 2011/192 Esas, 2011/ 223 Karar sayılı veraset ilamı uyarınca ... mirasçıları adına miras hisseleri oranında tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, ....06.2017 gününde oybirliği ile karar verildi.
