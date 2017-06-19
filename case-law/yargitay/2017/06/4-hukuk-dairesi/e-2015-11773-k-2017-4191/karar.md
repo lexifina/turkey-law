@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2015/11773 E. , 2017/4191 K.
+
+"İçtihat Metni"
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalılar ... ile ... aleyhine 11/10/2011 gününde verilen dilekçe ile nitelikli kasten adam öldürmeye teşebbüs eylemi nedeniyle haksız eyleme dayalı maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulü ile fazlaya ilişkin talebin reddine dair verilen 18/03/2015 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Haklarındaki dava feragat nedeni ile reddedilen davalılarve ...'in adlarına karar başlığında yer verilmemiş olması mahallinde düzeltilebilecek maddi hata olarak değerlendirilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 19/06/2017 gününde oybirliğiyle karar verildi.
