@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/4549 E. , 2017/7687 K.
+
+"İçtihat Metni"Mala zarar verme suçundan sanıklar ... ve ... hakkında 19.01.2011 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 151/1. madde ve fıkrası uyarınca hükümlülüğüne dair; AKSEKİ Asliye Ceza Mahkemesinin 30.01.2014 gün ve 2010/47 esas, 2011/6 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK.nun 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK.nun 151/1. maddesi kapsamındaki mala zarar verme suçunun uzlaştırma kapsamına alındığı nazara alınarak, uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükümlerin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 19.06.2017 gününde oybirliğiyle karar verildi.
