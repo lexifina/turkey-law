@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2016/5275 E. , 2017/8199 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanık hakkında aboneli sayaca gelen kolon hattından ek alınarak mesken içerisinde tespit edilen alıcılarda sayaç harici direk bağlantı yapılıp enerji kullanımı yapıldığına dair kaçak elektrik tespit tutanağının düzenlenmesi karşısında; sanığın suça konu yerde ne kadar süre oturduğunun kesin bir biçimde belirlenmesinin ardından, söz konusu yerde keşif yapılarak suça konu dönemde normal kullanıma göre tüketilebilecek ortalama elektrik miktarı bilirkişiye hesaplattırıldıktan sonra bulunacak değerin, suça konu mahalde daha önce aboneli sayaçtan geçirilerek kullanılan tüketim miktarıyla uyumlu olup olmadığının tespiti konusunda değerlendirmeyi içeren bilirkişi raporu tanziminin sağlanması ile usulsüz kullanım bedeli konusunda teknik bilirkişiden rapor alındıktan sonra hukuki durumunun belirlenmesi gerektiğinin gözetilmemesi,
+2-Alınan bilirkişi raporu sonucunda katılan kurumun normal tarifeye göre vergili ve cezasız gerçek zararının ne olduğunun bilirkişiye hesaplattırılarak, sanık hakkında kamu davası açılmadan önce katılan kurum tarafından talep edilen zararı soruşturma aşamasında tazmin eden sanık hakkında kamu davası açılamayacağından, CMK'nın 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle sanık hakkındaki kamu davasının düşürülmesi, zarar karşılanmıyor ise sanığa kaçak elektrik kullanım bedelini hükümden önce ödemesi halinde TCK'nın 168/5. maddesi uyarınca etkin pişmanlıktan yararlanabileceği hususu hatırlatılıp, talep etmesi halinde zararı gidermesi için kendisine makul bir süre verilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ...'un temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 19/06/2017 tarihinde oybirliğiyle karar verildi.
