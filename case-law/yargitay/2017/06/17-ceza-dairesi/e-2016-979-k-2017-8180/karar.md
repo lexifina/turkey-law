@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2016/979 E. , 2017/8180 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanığın kovuşturma aşamasında ''suça konu tutanağın düzenlendiği yerde hiç bulunmadığına'' ilişkin savunması karşısında; tutanak düzenleyicilerin, tutanakta mahalde bulunan olarak adına yer verilen ...'ın, tutanakta kişisel bilgilerine yer verilen ve kaçak elektrik tüketim tahakkukunun adına düzenlenerek suça konu bedel nedeniyle icra takibine başvurulan ... tanık sıfatıyla beyanı alındıktan ve bu hususta kolluk araştırması yapıldıktan sonra; işyerinin suç tarihinde kim tarafından kullanıldığı kesin olarak belirlendikten sonra, işyerinde kayıtsız sayaç ile elektrik kullandığına dair 05.05.2012 tarihli kaçak elektrik tespit tutanağı düzenlenmiş olması karşısında; kuruma kaydı bulunmayan sayacın kullanıcısı tarafından istenildiği zaman değiştirilmesinin mümkün olduğu da dikkate alınarak, kurumda kaydı bulunmayan sayacın hangi tarihten beri işyerinde kullanıldığının kesin olarak saptanması, kayıtlı olmayan sayacın kullanıldığı süreye ve iş yerindeki kurulu güce göre kaçak elektrik tespit tutanağında belirtilen endeks değerinin uyumlu olup olmadığı konusunda keşif yapılarak bilirkişiden rapor alınması, sonucuna göre sanığın karşılıksız yararlanma kastı ile hareket edip etmediğinin değerlendirilmesi gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan kurum vekilinin temyiz nedeni bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle 1412 sayılı CMUK’nun 321. maddesi uyarınca tebliğnameye uygun olarak BOZULMASINA, 19.06.2017 tarihinde oybirliğiyle karar verildi.
