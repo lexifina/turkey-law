@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2017/3301 E. , 2017/4778 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 2398 ada ... parsel sayılı 135,00 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın .../B maddesi uyarınca orman sınırları dışına çıkarıldığı ve üzerindeki su basmanının ...'a ait olduğu şerhi yazılarak üzerinde su basmanı bulunan arsa vasfıyla Hazine adına tespit edilmiş, itiraz üzerine Menderes Kadastro Mahkemesi'nin 29.....1997 tarih ve 1997/166 Esas, 1997/186 Karar sayılı kararıyla hükmen ....07.1998 tarihinde tescil edilmiştir. Davacı ..., taşınmazla ilgili güncelleme çalışmaları yapılırken belediyenin haberdar edilmediği, taşınmazın imar planı kapsamında kaldığı iddiasıyla beyanlar hanesine belediye adına kullanıcı şerhi verilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve delillerin takdirinde bir isabetsizlik bulunmamasına göre sair temyiz itirazları yerinde değildir. Ancak hükmün gerekçesinde davanın esastan reddedildiğinin açıklanmasına karşın hüküm kısmında “davacının davasının husumet nedeniyle reddine” denilmiş olması isabetsiz olup bozmayı gerektirmekte ise de; bu hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden kararın hüküm fıkrasının .... bendindeki “husumet nedeniyle” sözlerinin hükümden çıkarılarak hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz eden davacıya iadesine,
+....06.2017 gününde oybirliği ile karar verildi.
