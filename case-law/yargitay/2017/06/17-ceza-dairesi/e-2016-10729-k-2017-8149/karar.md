@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2016/10729 E. , 2017/8149 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Mahkumiyet, Beraat
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanığın 24/01/2013 ve 28/02/2013 tarihli tutanaklara ilişkin olarak açılıp birleşen 2013/269 Esas ve 2013/485 Karar sayılı dosyaya konu davalardan 5271 sayılı 191 ve 147. maddeleri gereğince sanığın savunması alınmadan, delil takdiri yapılarak, eksik kovuşturma ile yazılı şekilde hüküm kurulması,,
+2-a)Sanık hakkında düzenlenen kaçak su tespit tutanağında sanığın meskeninde sayaçsız olarak doğrudan bağlantı yaparak su kullandığının tespit edilmesi karşısında; sanığın suça konu meskende ne kadar süredir oturduğunun ve kaçak kullanımın ne zaman başladığının kesin olarak saptanması, sanık halen bu adreste oturuyorsa keşif yapılıp kullanılabilecek su miktarının belirlenmek suretiyle, kaçak kullanım bedeli konusunda teknik bilirkişiden yetersiz rapor alınarak eksik inceleme ve araştırma ile hüküm kurulması,
+b)Alınan bilirkişi raporu sonucunda, sanığın karşılıksız yararlanma kastıyla hareket ettiğinin tespiti halinde, katılan kurumun normal tarifeye göre vergili ve cezasız gerçek zararının ne olduğunun bilirkişiye hesaplattırılarak, sanık hakkında kamu davası açılmadan önce katılan kurum tarafından talep edilen zararı soruşturma aşamasında tazmin eden sanık hakkında kamu davası açılamayacağından, CMK'nın 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle sanık hakkındaki kamu davasının düşürülmesi, zarar karşılanmıyor ise sanığa kaçak su kullanım bedelini hükümden önce ödemesi halinde TCK'nın 168/5. maddesi uyarınca etkin pişmanlıktan yararlanabileceği hususu hatırlatılıp, talep etmesi halinde zararı gidermesi için kendisine makul bir süre verilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan ... ... vekilinin temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 19.06.2017 tarihinde oybirliğiyle karar verildi.
