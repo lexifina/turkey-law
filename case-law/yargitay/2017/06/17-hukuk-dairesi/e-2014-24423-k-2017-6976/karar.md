@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2014/24423 E. , 2017/6976 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, 11/03/2010 tarihinde ...'ın maliki olduğu ve ehliyetsiz sürücü... yönetimindeki ... plakalı aracın kontrolden çıkarak devrilmesi sonucu araçta yolcu olarak bulunan...'un hayatını kaybettiğini, kaza tespit tutanağına göre araç sürücüsü...'nın kusurlu bulunduğunu, aracın .... tarafından trafik poliçesiyle sigortalı olduğunu, kaza sonucunda müvekkili şirket tarafından 3. şahıslara 28/05/2010 tarihinde 44.447,00 TL tazminat ödendiğini, ödenen bedelin rücuen tahsili amacıyla davalıya ihtarname gönderilmesine rağmen herhangi bir ödeme yapılmadığını, davalı borçlu ve dava dışı... aleyhine takip başlatıldığını belirterek davalının itirazının iptali ile takibin devamına karar verilmesini talep etmiştir.
+Davalı, kendisi adına kayıtlı bulunan ... plakalı aracı, kaza sebebiyle hayatını kaybeden müteveffa...’un kardeşi olan ...’a 15/02/2010 tarihli oto satış sözleşmesiyle sattığını, aracı fiilen ...’a satmış olmasına rağmen ...’un sözleşme özel şartlarında da belirtildiği üzere maddi imkansızlık sebebiyle aracın satışını daha sonra üzerine alacağını beyan etmesi üzerine araç kaydının kendi üzerinde gözüktüğünü, kazanın meydana geldiği sırada aracı kullanan... isimli şahsı tanımadığını belirterek davanın reddini savunmuştur.
+Mahkemece, davanın kabulü ile; ... İcra Müdürlüğü'nün 2011/970 Esas sayılı icra dosyasında borçlunun itirazının iptaline, karar verilmiş; hüküm, süresinde davalı tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere ve özellikle davalının yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 2.250,97 TL kalan onama harcının temyiz eden davalıdan alınmasına 20/06/2017 gününde oybirliğiyle karar verildi.
