@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/7501 E. , 2017/4817 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+...- Çekişmeli taşınmazın tespitine esas Nisan 1965 tarih ve 807 sıra numaralı tapu kaydının tesisinden itibaren tüm tedavüllerini gösterir şekilde ayrıntılı kayıtlarının (köy, mahalle, mevki, cins, sınırlar, yüzölçümü, malik, hisse, geldi, gitti ve revizyona ilişkin tüm bilgileri içerir ve okunaklı şekilde) ile varsa tesis ve ifraz haritalarının Mahalli Tapu Müdürlüğünden (eski yazı tapu kayıtları varsa Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından) ayrı ayrı sorulup getirtilmesi,
+...- Çekişmeli taşınmazın bulunduğu yerde Toprak Tevzi Komisyonunca yapılan çalışmalar sonucu oluşturulan tevzi parsellerine ait tevzi haritası, tevzi parsellerinin dayanağı olan belirtmelik tutanaklarının okunaklı ve onaylı örneği ile belirtmelik tutanaklarında taşınmazlara uygulanan tapu ve vergi kayıtları var ise bu kayıtların tesisinden itibaren tüm tedavüllerinin, ayrıca bu kayıtların kadastro çalışmaları sırasında revizyon görüp görmediklerinin Kadastro Müdürlüğü ile Tapu Sicil Müdürlüğünden ayrı ayrı sorularak alınacak cevabi yazıların, varsa revizyon gördükleri parsellere ait kadastro tutanaklarının onaylı örneklerinin,
+...- Çekişmeli 164 ada 395 parsel sayılı taşınmaza komşu 164 ada 49, 51, 52, 393, 394, 397, 403 parsel sayılı taşınmazların kadastro tutanakları, kadastro sonucu oluşan tapu kayıtları ve varsa tespite dayanak belgelerin onaylı örneklerinin getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, ....06.2017 gününde oybirliğiyle karar verildi.
