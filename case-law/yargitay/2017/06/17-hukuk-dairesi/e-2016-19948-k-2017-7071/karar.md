@@ -1,0 +1,21 @@
+17. Hukuk Dairesi 2016/19948 E. , 2017/7071 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davalı ... ve... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, davacılar desteği yolcunun meydana gelen trafik kazasında hayatını kaybettiğini belirterek davacılar için destekten yoksun kalma ve manevi tazminat istemiştir.
+Davalı taraflar, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan delillere göre,...'nun 23.07.2015 gün ve 1157 sayılı kararı ile ....'de Asliye Ticaret Mahkemesi kurulup, 07.09.2015 tarihinde faaliyete geçmiş olmakla, davada Mahkememizin görevine ilişkin dava şartı yokluğu nedeniyle HMK'nın 114/1-c ve 115/2 maddeleri gereğince davanın usulden reddine karar verilmiş; hüküm, davalı ... ve... vekili tarafından temyiz edilmiştir.
+1-)Dava, trafik kazasından kaynaklanan vefat nedeniyle destekten yoksun kalma ve manevi tazminat istemine ilişkindir.
+Mahkemece, “...davanın ticari dava niteliğinde olduğu,...'nın 23.07.2015 tarih 1157 sayılı kararıyla...'de müstakil asliye ticaret mahkemesinin kurulup 07.09.2015 tarihinde faaliyete geçmesi nedeniyle davaya bakma görevinin asliye ticaret mahkemesine ait olduğu..." gerekçesiyle görevsizlik kararı verilmiştir.
+Dava tarihinde yürürlükte bulunan 6762 sayılı Kanunun 5. Maddesinde, "...Aksine hüküm olmadıkça, dava olunan şeyin değerine göre asliye hukuk veya sulh hukuk mahkemesi ticari davalara dahi bakmakla vazifelidir.
+Şu kadar ki; bir yerde ticaret mahkemesi varsa, asliye hukuk mahkemesinin vazifesi içinde bulunan ve bu Kanunun 4. maddesi hükmünce ticari sayılan davalarla hususi hükümler uyarınca ticaret mahkemesinde görülecek diğer işlere ticaret mahkemesinde bakılır.
+İkinci fıkrada yazılı hallerde, münhasıran iki tarafın arzularına tabi olmayan işler hariç olmak üzere, bir davanın ticari veya hukuki mahiyeti itibariyle mahkemenin iş sahasına girip girmediği yalnız iptidai itiraz şeklinde taraflarca dermeyan olunabilir. İtiraz varit görüldüğü takdirde dosya ilgili mahkemeye gönderilir; bu mahkeme davaya bakmaya mecburdur; ancak, davanın mahiyetine göre tatbiki gerekli usul ve kanun hükümlerini tatbik eder. Ticari bir davanın hukuk mahkemesi, ticari olmayan bir davanın ticaret mahkemesi tarafından görülmesi hükmün bozulması için yalnız başına kafi bir sebep teşkil etmez.
+Vazifesizlik sebebiyle dava dilekçesinin reddi halinde yapılacak muamelelere ve bunların tabi oldukları müddetlere dair usul hükümleri, iş sahasına ait iptidai itirazın kabulü halinde de tatbik olunur.” hükümlerine yer verilmiştir.
+Dava tarihi itibariyle yürürlükteki 6762 sayılı TTK uyarınca ayrı ticaret mahkemesi bulunan yerlerdeki ticaret mahkemesi ile asliye hukuk mahkemesi arasındaki ilişki (görev değil) işbölümüne ilişkindir. Dava tarihinde ...'de ayrı ticaret mahkemesi bulunmayıp, ...'nın 23.07.2015 tarih 1157 sayılı kararıyla...'de müstakil asliye ticaret mahkemesi kurulup 07.09.2015 tarihinde faaliyete geçmiştir. Dava tarihinde müstakil asliye ticaret mahkemesi bulunmadığından iş bölümü itirazından sözedilemez.
+Ancak 6102 sayılı TTK'nın geçici 9. maddesinde "Bu Kanunun göreve ilişkin hükümleri, bu Kanunun yürürlüğe girdiği tarihten önce açılmış olan davalarda uygulanmayacağı, bu davaların, açıldıkları tarihte yürürlükte bulunan Kanun hükümlerine tabi olacağı “ hükmüne yer verilmiştir.
+Somut olayda, davanın açıldığı tarihte asliye hukuk ile asliye ticaret mahkemeleri arasındaki ilişkinin görev değil, işbölümü ilişkisi olduğu, davalılar tarafından süresinde iş bölümüne yönelik itirazda bulunulmamasına göre uyuşmazlığın
+Asliye Hukuk Mahkemesince görülüp sonuçlandırılması gerekmektedir.
+2-)Bozma neden ve şekline göre ise, davalı ... ve... vekilinin vekalet ücreti ve yargılama giderine ilişkin temyiz itirazının incelenmesine yer bulunmamaktadır.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle hükmün BOZULMASINA, (2) nolu bentte açıklanan nedenlerle davalı ... ve... vekilinin vekalet ücreti ve yargılama giderine ilişkin temyiz itirazının incelenmesine yer olmadığına, peşin alınan harcın istek halinde temyiz eden davalılar ... ve...'a geri verilmesine 20.06.2017 gününde oybirliğiyle karar verildi.
