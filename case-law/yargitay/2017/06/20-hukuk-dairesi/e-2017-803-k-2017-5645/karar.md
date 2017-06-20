@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2017/803 E. , 2017/5645 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan yargılaması sonunda kurulan 24/03/2016 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davacı ...vekili Av. ... tarafından istenilmekle, tayin olunan 20/06/2017 günü için yapılan tebligat üzerine, temyiz eden ...vekili Av. ... ile karşı taraftan davalılar ... ve ... vekili Av. ... geldiler, başka gelen olmadı, açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra, gelenlerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. İş karara bırakıldı. Daha sonra dosya içindeki tüm belgeler incelenip, gereği düşünüldü:
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+Dava konusu anataşınmazın birden fazla parsel üzerinde kurulu olup olmadığı, kurulu ise diğer parsellerin ada ve parsel numarası tarafların açıklamalarına başvurulmak suretiyle düzenlenecek tutanakla tespit edilip sözü edilen sitenin üzerinde kurulduğu parsel ya da parsellerde kat mülkiyeti veya kat irtifakı kurulup kurulmadığı, kurulmuş ise kat irtifakının kuruluş tarihi, birden fazla parselde kurulu ise 5711 sayılı Kanunla değişik 634 sayılı Kat Mülkiyeti Kanunu hükümlerine göre toplu yapı yönetimine geçilip geçilmediği, geçilmiş ise tarihi, 5711 sayılı Kanunla değişik Kat Mülkiyeti Kanununun 66 ve 67. maddeleri gereğince toplu yapıyı oluşturan imar parselleri ve ortak yerlerin tapuda birbirleriyle bağlantıları sağlanmak suretiyle irtibatlandırılıp irtibatlandırılmadığı sorularak buna ilişkin tüm bağımsız bölümleri ve maliklerini gösteren tapu kayıtlarının ve toplu yapı yönetim planı örneğinin, toplu yapı kurulmamış ise ilgili ada ve parsellere ait tapu kayıtları ile yönetim planı örneklerinin ilgili tapu müdürlüğünden getirtilerek bu dosya arasına konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun 302/4. maddesi ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın yerel mahkemeye gönderilmesine 20/06/2017 günü oy birliğiyle karar verildi.
