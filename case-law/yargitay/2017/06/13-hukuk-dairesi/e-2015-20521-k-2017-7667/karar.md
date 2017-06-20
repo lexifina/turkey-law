@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2015/20521 E. , 2017/7667 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı ile imzalanan kredisi sözleşmesi ile kredi kullandırıldığını, ancak davalının ödediği masraflara ilişkin Tüketici Hakem Heyeti'ne başvurduğunu, tüketici hakem heyetince 1.860,00 TL nin davalı tüketiciye iadesine karar verildiğini, yapılan masrafların zorunlu masraflar olduğunu, hakem heyetinin yetkisinin 1.191,52 TL ile sınırlı olduğunu ileri sürerek Bafra Tüketici Sorunları Hakem Heyeti Başkanlığının kararının iptaline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, itirazın kabulü ile hakem heyeti kararının düzeltilerek onanmasına karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-4077 sayılı Yasanın 22.maddesi gereğince; değeri beş yüz liranın altında bulunan uyuşmazlıklarda Tüketici Sorunları Hakem Heyetine başvuru zorunlu olup, bu uyuşmazlıklarda heyetin vereceği kararların tarafları bağlayacağı, bu kararların ise İcra ve İflas Kanununun ilamların yerine getirilmesi hakkındaki hükümlerine göre yerine getirileceği, Tüketici sorunları hakem heyeti kararlarına karşı yapılan itiraz üzerine tüketici mahkemesinin vereceği kararın kesin olduğu, değeri beş yüz milyon lira ve üstündeki uyuşmazlıklarda ise tüketici sorunları hakem heyetlerinin verecekleri kararların ancak tüketici mahkemelerinde delil olarak ileri sürülebileceği, kararların bağlayıcı veya delil olacağına ilişkin parasal sınırların ise her yılın Ekim ayı sonunda Devlet İstatistik Enstitüsünün Toptan Eşya Fiyatları Endeksinde meydana gelen yıllık ortalama fiyat artışı oranında artacağı belirtilmiştir. Madde metninde atıf yapılan parasal sınır 01.01.2013 tarihi itibariyle 1.191,52 TL olarak belirlenmiştir. Eldeki davada, davacı, hakem heyeti kararının iptaline karar verilmesini talep etmiş, herhangi bir eda talebinde bulunmamıştır. Hakem Heyetinin kararına konu olan miktarın 1.860,00 TL olduğu dikkate alındığında, kararın infaz edilmesi mümkün olmayıp, ancak tüketici mahkemelerinde delil olarak ileri sürülebileceği anlaşılmakla, davacının eldeki davayı açmasında hukuki yararı bulunmamaktadır. HMK 114 maddesi gereğince hukuki yarar dava şartı olup, davanın hukuki yarar yokluğu nedeni ile reddi gerekirken, yazılı şekilde itirazın kabulü ile, Tüketici Hakem Heyeti kararının düzeltilerek onanmasına karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+2-Bozma nedenine göre davacının sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün BOZULMASINA, ikinci bentde açıklanan nedenle davacının sair temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 20/06/2017 gününde oybirliğiyle karar verildi.
