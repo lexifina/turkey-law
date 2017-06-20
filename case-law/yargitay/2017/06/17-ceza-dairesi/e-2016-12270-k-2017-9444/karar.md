@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2016/12270 E. , 2017/9444 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Ceza verilmesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Derhal beraat kararı verilmesi gereken bir durum bulunmadığı halde, 5271 sayılı CMK'nın 193/2. maddesine yanlış anlam verilerek aynı Kanun'un 191 ve 147. maddeleri gereğince sanığın savunması alınmadan, delil takdiri yapılarak, eksik kovuşturma ile yazılı şekilde hüküm kurulması,
+2-Sadece hırsızlık suçları bakımından uygulanma imkanı olan TCK'nın 145. maddesindeki değer azlığı nedeniyle sanığın cezasında indirim yapılması ya da ceza verilmekten vazgeçilmesine olanak sağlayan düzenlemenin TCK'nın 163/3. maddesi uyarınca karşılıksız yararlanma suçundan yargılanan sanık bakımından hatalı olarak uygulanması ve hükme esas alınması,
+3-Sanık hakkında borcundan dolayı kapatılan şebeke borusuna direk bağlantı yapmak suretiyle kaçak su kullandığına dair kaçak tespit tutanağının düzenlenmesi karşısında; sanığın suça konu yerde ne kadar süredir oturduğu ve kaçak ya da usulsüz kullanımın ne zaman başladığının kesin olarak saptanması ve sanık suça konu yeri halen oturmakta ise keşif yapılıp kullanılabilecek su miktarı belirlenmek suretiyle tespit tutanağında belirtilen tüketim değerlerine göre kullanım bedeli konusunda teknik bilirkişiden rapor alınmadan eksik inceleme ve araştırma ile uygulama yapılması,
+4-Alınan bilirkişi raporu sonucunda, katılan kurumun normal tarifeye göre vergili ve cezasız gerçek zararının ne olduğunun bilirkişiye hesaplattırılarak, sanık hakkında kamu davası açılmadan önce katılan kurum tarafından talep edilen zararı soruşturma aşamasında tazmin eden sanık hakkında kamu davası açılamayacağından CMK'nın 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle sanık hakkındaki kamu davasının düşürülmesi, zarar karşılanmıyor ise sanığa kaçak su kullanım bedelini hükümden önce ödemesi halinde TCK'nın 168/5. maddesi uyarınca etkin pişmanlıktan yararlanabileceği hususu hatırlatılıp, talep etmesi halinde zararı gidermesi için kendisine makul bir süre verilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 20/06/2017 tarihinde oy birliğiyle karar verildi.
