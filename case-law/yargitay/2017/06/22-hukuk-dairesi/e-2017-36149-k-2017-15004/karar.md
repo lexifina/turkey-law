@@ -1,0 +1,16 @@
+22. Hukuk Dairesi 2017/36149 E. , 2017/15004 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 9. Hukuk Dairesi
+DAVA TÜRÜ : İŞE İADE
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraf vekilleri tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki bilgi ve belgelere, delillerin takdirinde bir isabetsizlik görülmemesine ve özellikle 20.07.2016 tarihli ve 2016/9064 sayılı Bakanlar Kurulu Kararıyla ülke genelinde ilan edilen olağanüstü hal kapsamında, darbe teşebbüsü ve terörle mücadele çerçevesinde alınması zaruri olan tedbirler ile bunlara ilişkin usul ve esasları belirlemeye "yönelik 667 sayılı KHK." Olağanüstü hal kapsamında Olağanüstü Hal İşlemleri İnceleme Komisyonu kurulmasına" ilişkin 685 sayılı KHK. ve "Olağanüstü hal kapsamında bazı düzenlemeler yapılmasına" ilişkin 690 sayılı KHK'ler birlikte değerlendirildiğinde;
+Davacının iş akdinin fesihinin 667 sayılı KHK'den kaynaklanan yetki ile yapıldığı, 01.09.2016 tarih ve 29818 (mükerrer) sayılı Resmi Gazete'de yayınlanarak yürürlüğe giren 672 sayılı KHK'nın EK-1 sayılı listede adının geçtiği,
+Bakanlar Kurulu tarafından 02.01.2017 tarihinde çıkarılan ve 23.01.2017 tarih ve 29957 sayılı Resmi Gazete' de yayınlanan 685 sayılı KHK ile "Olağanüstü hal kapsamında Olağanüstü Hal İşlemleri İnceleme Komisyonu kurulmasına" karar verildiği,
+İş bu KHK'nin 2. maddesi ile Komisyonun görevlerinin belirlendiği,
+690 sayılı KHK'nin 56. maddesi ile 685 sayılı KHK. nin Geçici Madde 1. maddesinin 3. fıkrasının değiştirildiği,
+685 sayılı KHK'nin 690 sayılı KHK'nin 56. maddesi ile değiştirilen geçiş hükümleri başlıklı Geçici Madde 1. maddesinin 3. fıkrasının son halinin;
+"(3) Komisyonun görev alanına giren konularda daha önce herhangi bir yargı merciine başvurmuş veya dava açmış olanlar için de 7 nci maddedeki usul ve süreler uygulanır.
+Bu dosyalar hakkında yargı mercilerince karar verilmesine yer olmadığına ve tarafların yaptıkları masrafların üzerlerinde bırakılmasına dosya üzerinden kesin olarak karar verilir, vekâlet ücretine hükmedilmez. Bu dosyalar, yeni bir başvuru şartı aranmaksızın incelenmek üzere Komisyona gönderilir.” şeklini aldığı,
+Davacının iş akdinin fesih şekil sebebi değerlendirildiğinde, feshin "20/7/2016 tarihli ve 2016/9064 sayılı Bakanlar Kurulu Kararıyla ülke genelinde ilan edilen olağanüstü hal kapsamında, darbe teşebbüsü ve terörle mücadele çerçevesinde alınması zaruri olan tedbirler ile bunlara ilişkin usul ve esasları belirlemeye " yönelik 667 sayılı KHK'den alınan yetki ile yapıldığı ve davacının 672 sayılı KHK'nın EK-1 sayılı listede adının geçtiği bu düzenleme karşısında davanın esası hakkında karar verilemeyeceği anlaşılmaktadır. Açıklanan nedenlerle, mahkemenin dava şartı yokluğu nedeniyle davanın reddine dair verilen kararı doğru olup Bölge adliye Mahkemesince istinaf talebinin reddine karar verilmesi ile yetinilmesi gerekirken işin esasına girilerek karar verilmesi hatalı ise de sonucu itibariyle doğru olan kararın, bu değişik gerekçe ile ONANMASINA, 20.06.2017 tarihinde oybirliğiyle kesin olarak karar verildi.
