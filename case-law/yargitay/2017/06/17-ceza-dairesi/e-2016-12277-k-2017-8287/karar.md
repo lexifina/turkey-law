@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2016/12277 E. , 2017/8287 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+a)Sanık hakkında mühür bozma suçundan kurulan hükme yönelik yapılan temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, katılan vekilinin temyiz nedeni yerinde görülmemiş olduğundan reddiyle diğer yönleri usul ve kanuna uygun ve de takdire dayalı bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+b)Sanık hakkında karşılıksız yararlanma suçundan kurulan hükme yönelik yapılan temyiz incelemesinde;
+1-Sanığın borcundan dolayı kesilen elektrik sayacını açarak sayaçtan geçirmek suretiyle elektrik kullandığına dair kaçak elektrik tespit tutanağı düzenlenmiş olması karşısında; sanığın bu yerde kullanılan elektrik sayacının tüketimi eksik gösterip göstermediği veya sayaca tüketim miktarının belirlenmesini engelleyecek şekilde müdahale edilip edilmediğinin tespit edilebilmesi için; sanığın suça konu yeri ne kadar süredir işlettiğinin ve kaçak ya da usulsüz kullanımın ne zaman başladığının kesin olarak saptanması ve kaçak tespit tutanağında belirtilen tüketim değerlerine göre yine tespit tutanağında belirtilen sayaç endeksinin uyumlu olup olmadığının kesin olarak tespit edilerek usulsüz kullanım bedeli konusunda teknik bilirkişiden sayılan bilgileri de içeren rapor alınmadan eksik inceleme ve araştırma ile uygulama yapılması,
+2-Alınan bilirkişi raporu sonucunda, sanığın karşılıksız yararlanma kastıyla hareket ettiğinin tespiti halinde, katılan kurumun normal tarifeye göre vergili ve cezasız gerçek zararının ne olduğunun bilirkişiye hesaplattırılarak, sanık hakkında kamu davası açılmadan önce katılan kurum tarafından talep edilen zararı soruşturma aşamasında tazmin eden sanık hakkında kamu davası açılamayacağından CMK'nın 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle sanık hakkındaki kamu davasının düşürülmesi, zarar karşılanmıyor ise sanığa kaçak elektrik kullanım bedelini hükümden önce ödemesi halinde TCK'nın 168/5. maddesi uyarınca etkin pişmanlıktan yararlanabileceği hususu hatırlatılıp, talep etmesi halinde zararı gidermesi için kendilerine süre verilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 20/06/2017 tarihinde oybirliğiyle karar verildi.
