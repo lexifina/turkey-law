@@ -1,0 +1,16 @@
+1. Hukuk Dairesi 2014/21111 E. , 2017/3656 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen tapu iptali ve tescil davası sonunda, yerel mahkemece davanın kabulüne ilişkin olarak verilen karar davalı vekili tarafından yasal süre içerisinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 20.06.2017 Salı günü saat 09.40'ta daireye gelmeleri için taraf vekillerine tebligat yapıldığı halde gelmedikleri anlaşıldı, incelemenin dosya üzerinde yapılmasına, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra Tetkik Hakimi ...'ın raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü:
+
+-KARAR-
+
+Dava, muris muvazaası hukuksal nedenine dayalı tapu iptal ve tescil isteğine ilişkindir.
+Davacı, mirasbırakan babası ...’in maliki olduğu 2463 ve 2473 parsel sayılı taşınmazlarını mirasçılarından mal kaçırmak amacıyla davalının kardeşi ara malik ... üzerinden davalı gelini ...’e satış yoluyla devrettiğini, yapılan devrin muvazaalı olduğunu ileri sürerek, çekişmeli taşınmazların tapu kayıtlarının iptali ile miras payı oranında adına tescilini istemiştir.
+Davalı, ölümüne kadar mirasbırakana baktığını, bakım karşılığı dava konusu taşınmazların kendisine verildiğini, öte yandan davacının da imzasının bulunduğu 17/12/2012 tarihli sözleşme ile mirasçıların doğmuş haklarından feragat ettiklerini belirterek davanın reddini savunmuştur.
+Mahkemece, yapılan temlikin mirasçılardan mal kaçırma amaçlı ve muvazaalı olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Dosya içeriği ve toplanan delillerden; mirasbırakanın maliki olduğu 2463 ve 2473 parsel sayılı taşınmazları 10/08/1999 tarih ve 2563 yevmiye no’lu işlemle ara malik ...’ye devrettiği, davalı ...’nün 2473 sayılı parseli 28/08/2008 tarih ve 8503 yevmiye no’lu işlemle mirasbırakana geri devrettiği, mirasbırakanın temlik aldığı 2473 sayılı parseli 09/09/2008 tarih ve 8967 yevmiye no’lu işlemle davalı gelini ...’ya temlik ettiği, ara malik Rüştü’nün ise 2463 sayılı parseli 11/09/2008 tarih ve 9044 yevmiye no’lu işlemle davalı ...’ya satış yoluyla devrettiği kayden sabittir.
+Hemen belirtilmelidir ki, davalının 17/12/2012 tarihli belgeye dayanarak davacının doğmuş hakkından feragat ettiğini ve davanın dinlenme olanağının kalmadığını iddia ettiği, davacının ise okuma yazma bilmediğini ve anılan belge altındaki imzanın kendisine ait olmadığını savunduğu, ne var ki mahkemece 17/12/2012 tarihli belge altındaki imzanın davacının eli ürünü olup olmadığı hususu araştırılmadan sonuca gidildiği anlaşılmaktadır.
+Hal böyle olunca, 17/12/2012 tarihli belgenin mirasbırakanın ölümünden sonra düzenlendiği gözetilerek anılan belge altındaki ... imzasının davacının eli ürünü olup olmadığının araştırılması, gerekli delillerin toplanarak incelemenin yaptırılması ve sonucuna göre bir karar verilmesi gerekirken eksik araştırma ve inceleme ile yetinilerek yazılı şekilde karar verilmesi hatalıdır.
+Davalı vekilinin temyiz itirazı açıklanan nedenden ötürü yerindedir. Kabulü ile, hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 20.06.2017 tarihinde oybirliğiyle karar verildi.
