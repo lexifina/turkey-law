@@ -1,0 +1,13 @@
+18. Ceza Dairesi 2015/34699 E. , 2017/8160 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişilerin huzur ve sükununu bozma
+HÜKÜM : Mahkumiyet
+
+KARAR
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Sanık hakkında tekerrüre esas alınan hapis cezasının dayanağı olan tehdit suçunun (TCK'nın 106/1-1. maddesi), 02/12/2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren ve 5271 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair 6763 sayılı Kanunun 34. maddesi ile değişik CMK’nın 253/1-b maddesi uyarınca, uzlaştırma kapsamına alınmış olması karşısında, anılan suça ilişkin mahkumiyet hükmü açısından uyarlama yapılıp yapılmadığı araştırılıp, bunun sonucuna göre, mükerrirlere özgü infaz rejiminin uygulanıp uygulanmayacağına karar verilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ...'ın ileri sürdüğü nedenler yerinde görülmüş olmakla, tebliğnameye aykırı olarak, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 20/06/2017 tarihinde oy birliğiyle karar verildi.
