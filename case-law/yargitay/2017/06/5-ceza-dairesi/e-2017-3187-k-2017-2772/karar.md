@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/3187 E. , 2017/2772 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanıklar ..., ..., ..., ..., ..., ..., ... hakkında yapılan yargılama sırasında; Tarsus 2. Ağır Ceza Mahkemesiyle Tarsus 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tarsus 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tarsus 3. Asliye Ceza Mahkemesinin 11/09/2015 gün ve 2015/878 E. 2015/805 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2017 tarihinde oybirliğiyle karar verildi.
