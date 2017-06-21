@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/3184 E. , 2017/2769 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanıklar ..., ..., ..., ..., ... hakkında yapılan yargılama sırasında; ... 7. Asliye Ceza Mahkemesiyle ... 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Asliye Ceza Mahkemesinin 02/12/2016 gün ve 2016/771 E. 2016/795 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2017 tarihinde oybirliğiyle karar verildi.
