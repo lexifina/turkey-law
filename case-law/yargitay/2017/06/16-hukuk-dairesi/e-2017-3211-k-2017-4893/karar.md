@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2017/3211 E. , 2017/4893 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 3135 ada ... parsel sayılı ....901,39 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın .../B maddesi uyarınca orman sınırları dışına çıkarıldığı ve davalı ...’nin fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla ... adına tespit edilmiştir. Davacı ..., taşınmazın kendi fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Tespit maliki ... davaya dahil edilip taraf teşkili sağlanmadan işin esası hakkında karar verilmesinin isabetsiz bulunduğuna değinen Dairemizin bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın tapu kaydının beyanlar hanesindeki davalı adına olan zilyetlik şerhinin iptali ile davacının kullanımında bulunduğu şerhinin yazılmasına karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı fazla yatırılan bakiye temyiz karar harcının temyiz edene iadesine, ....06.2017 gününde oybirliği ile karar verildi.
