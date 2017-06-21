@@ -1,0 +1,25 @@
+20. Ceza Dairesi 2017/409 E. , 2017/4021 K.
+
+"İçtihat Metni"Mahkeme : 9. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu veya uyarıcı madde ticareti yapma
+Hüküm : Beraat
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+06.03.2015 tarihinde kolluk görevlilerinin mavi motosikletli bir şahsın eroin pazarladığı yönünde aldıkları duyum üzerine yapılan araştırma sırasında gördükleri mavi motosikleti süren sanığın kaçmaya çalışırken yakalandığı, yapılan kaba üst aramasında eşofmanının sağ cebinden beyaz poşet içerisinde suç konusu uyuşturucu maddelerin ele geçirildiğinin anlaşılması karşısında yakalanma anına kadar sanığın açık kimlik bilgilerinin belli olmadığı, Yargıtay Ceza Genel Kurulu'nun 18.10.2016 tarih, 2016/57 Esas ve 2016/374 Karar sayılı Kararında belirtildiği üzere kolluk görevlilerince yapılan aramanın hukuka uygun olduğu, bu nedenle somut olayda dosya kapsamında önleme araması ya da adli arama kararı bulunmadığı ve ele geçirilen uyuşturucu maddenin hukuka aykırı delil olduğundan bahisle hükme esas alınamayacağı gerekçesiyle sanığın mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi,
+Kanuna aykırı, Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde olduğundan üyeler ... ve ...’ün karşı oyu ve oy çokluğu ile hükmün BOZULMASINA, 21.06.2017 tarihinde karar verildi.
+
+KARŞI OY GEREKÇESİ:
+
+06.03.2015 günü Yüreğir Suç Önleme ve Soruşturma Büro Amirliği araştırma ekiplerinin, uyuşturucu madde ile ilgili yaptığı araştırmalarda, Ulubatlı Hasan mahallesinde bir şahsın mavi motosiklet ile sürekli eroin maddesi getirip pazarladığı duyumları alınması üzerine, Ulubatlı Hasan Mahallesi ara sokaklarında mavi motosikletli şahıslar üzerinde ./..
+
+araştırmaya başlanmış, 11.30 sıralarında 01 CGV 52 plakalı motosikletin 3019 sokak içinde seyir halindeyken görülmesi ile şüpheli hareketleri nedeniyle görevlilerce önüne geçilerek durdurulmaya çalışılınca kaçmak isterken motosikletli şahıs düşmüş, yerden kalkarak kaçmaya çalıştığında yakalanmış, şahsın yapılan üst aramasında eşofmanın sağ cebinde net 7,4 gram gelen eroin ele geçirilmiş, yapılan kimlik kontrolünde ... olduğu anlaşılmıştır.
+Somut olayda CMK'nın 2/e, 161. maddesinin 2. fıkrası ve PVSK'nın Ek 6. maddeleri uyarınca edinilen bilgi veya alınan ihbar veya şikâyet üzerine veya kendiliğinden bir suçla karşılaşan kolluğun, olay yerinde kişilerin ve toplumun sağlığına, vücut bütünlüğüne veya malvarlığına zarar gelmemesi ve suçun delillerinin kaybolmaması ya da bozulmaması için gerekli acele tedbirleri aldıktan sonra durumu derhal Cumhuriyet savcısına bildirmesi ve Cumhuriyet savcısının talimatı doğrultusunda gerekli soruşturma işlemlerini yapması gereklidir.
+Görevlilerce mavi motosikletli bir şahsın sürekli eroin maddesi getirip pazarladığı duyumları alınması üzerine, Ulubatlı Hasan mahallesi 3019 sokak içinde seyir halinde görülen mavi motosikletli şahıstan şüphelenip önüne geçerek durdurulmaya çalışınca kaçmak isterken şahsın düşmesi üzerine yakalandığında, yapılan üst aramasında uyuşturucu madde ele geçirildiği ve Cumhuriyet savcısına haber verilmeden soruşturmaya başlanıp bir koruma tedbiri olan ARAMA işlemi yapıldığı sabittir.
+Arama, amacına göre "adli arama" ve "önleme araması" olarak ikiye ayrılmaktadır. Arama şüpheli veya sanığı ya da bir delili elde etme amacıyla yapılabileceği gibi, bir suçun işlenmesini veya bir tehlikeyi önlemek amacıyla da yapılabilir. Bir delili elde etme amacıyla arama yapılacak ise "adli arama" kararı, bir suçun işlenmesini veya bir tehlikeyi önlemek amacıyla yapılacaksa "önleme araması" kararı gereklidir.
+2559 sayılı PVSK'nın 9. maddesine göre "önleme araması", suç işlenmesinin veya bir tehlikenin önlenmesi için yapılan aramadır. Önleme aramasının muhatapları somut suç şüphesi altında olmayan kişilerdir.
+CMK'nın 116 ve 119. maddelerine göre "adli arama" ise, şüphelinin veya sanığın yakalanması ya da suç delillerinin elde edilmesi için yapılan aramadır. Somut bir suçun işlendiği şüphesi varsa önleme araması değil ancak adli arama yapılabilir.
+Dosya içerisinde 2559 sayılı PVSK'nın 9. maddesine göre suç işlenmesinin veya bir tehlikenin önlenmesi için yapılacak aramaya ilişkin olay yeri ve tarihini kapsayacak mahiyette "önleme araması" kararı ya da CMK'nın 116 ve 119. maddelerine göre verilmiş ''adli arama kararı'' veya yazılı adli arama emri bulunmamaktadır.
+Olayda CMK'nın 2-j maddesinde belirtildiği üzere bir suç üstü hali de yoktur.
+Bu nedenle hiçbir arama kararı olmadan yapılan arama hukuka aykırıdır. Böyle bir arama sonucu bulunan deliller ya da suçun maddi konusu "hukuka aykırı yöntemlerle elde edilmiş" olacağından, Anayasa'nın 38. maddesinin 6. fıkrası ile CMK'nın 206. maddesinin 2. fıkrasının (a) bendi, 217. maddesinin 2. fıkrası, 230. maddesinin 1. fıkrasının (b) bendi ve 289. maddesinin 1. fıkrasının (i) bendi uyarınca hükme esas alınamaz.
+Açıkladığımız bu nedenlerle, mahkemece verilen beraat kararı yerinde olduğundan onanması yerine, sayın çoğunluğun sanığın mahkûmiyetine karar verilmesi gerektiği yönündeki bozma görüşüne katılmıyoruz.
