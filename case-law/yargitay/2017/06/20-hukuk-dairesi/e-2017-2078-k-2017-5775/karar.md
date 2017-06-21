@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2017/2078 E. , 2017/5775 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili dava dilekçesinde, tarafların anataşınmazda kat maliki olduğunu, davalının ortak alanlarını kendi kullanımına kattığını belirterek davalının ortak alanlara elatmasının önlenmesine ve eski hale getirilmesine karar verilmesini talep ve dava etmiştir.
+Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Kat Mülkiyeti Kanununun 19. maddesine göre, kat malikleri anagayrimenkulün bakımını, mimari durumu ile sağlamlığını ve güzelliğini titizlikle korumakla mecburdur. Buna göre davalının, anayapının projesine aykırı biçimde açıklanan ilkelere aykırı olarak yaptığı imalat ve tadilatları projeye uygun hale getirmesi gerekir. Hukuk Muhakemeleri Kanununun 297/2 maddesinde, “Hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir.” düzenlemesi mevcuttur. Buna göre, mahkemece, projeye aykırı olduğu tespit edilen imalat ve tadilatların krokiye bağlanarak eski hale getirilmesi gereken alan ve işlemlerin açıkça tespit edilip bu hususlar açıkça gösterilmek suretiyle hüküm kurulması gerekirken, hükmün birinci fıkrasında "16/10/2014 tarihli bilirkişi raporu doğrultusunda davalı müdahalesinin menine, bilirkişi raporunun sonuç ve kanaat bölümünün 1'den 5'e kadar olan kısımlarının ilamın icrası sırasında uygulanmasına" denerek hüküm kurulması doğru bulunmamış ve hükmün bozulması gerekmiştir.
+SONUÇ. Yukarıda açıklanan nedenlerle; davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, temyiz harcının istek halinde iadesine 21/06/2017 günü oy birliği ile karar verildi.
