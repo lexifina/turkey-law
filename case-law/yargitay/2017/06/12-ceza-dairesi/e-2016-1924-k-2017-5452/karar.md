@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2016/1924 E. , 2017/5452 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Özel hayatın gizliliğini ihlal
+Hüküm : Düşme
+
+Özel hayatın gizliliğini ihlal suçundan sanık hakkındaki davanın şikayet yokluğu nedeniyle düşmesine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Ayrıntıları Yargıtay Ceza Daireleri Başkanlar Kurulunun 02.07.2015 tarihli, 2015/Bşk-198 esas, 2015/509 sayılı kararında da vurgulandığı üzere; 2797 sayılı Yargıtay Kanunu'nun 6572 sayılı Kanun'la değişik 14. maddesi uyarınca hazırlanıp, 22.01.2015 tarihli ve 29244 sayılı Resmi Gazetede yayımlanarak, 02.02.2015 günü yürürlüğe giren ve tebliğname tarihine göre uygulanması gereken 19.01.2015 tarihli ve 2015/8 sayılı iş bölümünün; “Yargıtay Ceza Daireleri İşbölümü Ortak Hükümler” kısmının beşinci maddesinde; “Ceza daireleri, yürürlük tarihinden önce kendisine gelip bozma veya başka nedenlerle daire dışına gönderdiği işlerden kendisine geri gelenlere bakar. Ancak; bu iş bölümüyle konusu bakımından başka daireye verilen ve bozma veya başka nedenlerle Yargıtay incelemesinden geçmiş bulunan dosyaların tekrar Yargıtaya gelmesi hâlinde yeni işbölümüne göre görevli daire tarafından incelenir.” hükmü getirilmiştir.
+İncelemeye konu dosyada, mahalli mahkemece özel hayatın gizliliğini ihlal suçundan kurulan 27.12.2011 tarihli hükmün, Yargıtay 16. Ceza Dairesince incelenip, 13.04.2015 tarihli, 2015/1345 esas, 2015/735 karar sayılı ilamla bozulmasına karar verildiği, tebliğname tarihinin 29.01.2016 olduğu ve söz konusu tarihte yürürlükte bulunan 19.01.2015 tarihli ve 2015/8 sayılı işbölümüyle inceleme konusu suç bakımından herhangi bir değişiklik yapılmadığı anlaşılmakla, hükmü temyizen inceleme görevi Yargıtay 16. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE, 21.06.2017 tarihinde oybirliğiyle karar verildi.
