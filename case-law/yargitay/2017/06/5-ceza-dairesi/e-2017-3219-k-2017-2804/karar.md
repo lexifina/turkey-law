@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/3219 E. , 2017/2804 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Korkuteli Asliye Ceza Mahkemesiyle ... ... 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev ve yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... ... 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, görevli mahkemenin ağır ceza mahkemesi olduğu, bu nedenle Korkuteli Asliye Ceza Mahkemesinin 26/01/2017 gün ve 2016/589 E. 2017/37 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın Korkuteli Asliye Ceza Mahkemesine gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2017 tarihinde oybirliğiyle karar verildi.
