@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/3165 E. , 2017/2828 K.
+
+"İçtihat Metni"Hükümlünün kesinleşen ilamlardaki tekerrür hükümlerinin kaldırılmasına ilişkin talebi üzerine yapılan yargılama sırasında; Silivri 5. Asliye Ceza Mahkemesiyle Ünye 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine ve Silivri 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ünye 2. Asliye Ceza Mahkemesinin 05/04/2017 gün ve 2013/127 E. 2013/215 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2017 tarihinde oybirliğiyle karar verildi.
