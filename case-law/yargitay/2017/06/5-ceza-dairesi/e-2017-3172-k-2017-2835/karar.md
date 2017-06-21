@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/3172 E. , 2017/2835 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Beykoz 4. Asliye Ceza Mahkemesiyle ... 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Beykoz 4. Asliye Ceza Mahkemesinin 26/12/2016 gün ve 2016/421 E. 2016/844 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2017 tarihinde oybirliğiyle karar verildi.
