@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/3147 E. , 2017/2812 K.
+
+"İçtihat Metni"Özel belgede sahtecilik ve hizmet nedeniyle güveni kötüye kullanma suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Aliağa 1. Asliye Ceza Mahkemesiyle ... 16. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Aliağa 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 16. Asliye Ceza Mahkemesinin 13/12/2016 gün ve 2016/889 E. 2016/831 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2017 tarihinde oybirliğiyle karar verildi.
