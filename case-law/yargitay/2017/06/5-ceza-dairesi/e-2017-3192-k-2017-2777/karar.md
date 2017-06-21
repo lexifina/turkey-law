@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/3192 E. , 2017/2777 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; ... 18. Asliye Ceza Mahkemesiyle Kilis 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kilis 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 18. Asliye Ceza Mahkemesinin 03/03/2017 gün ve 2017/139 E. 2017/179 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2017 tarihinde oybirliğiyle karar verildi.
