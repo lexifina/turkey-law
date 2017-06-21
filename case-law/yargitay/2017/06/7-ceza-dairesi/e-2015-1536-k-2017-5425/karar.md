@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2015/1536 E. , 2017/5425 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Sanıklar hakkında 5607 sayılı Yasaya muhalefet iddiası ile açılan kamu davasının yapılan yargılaması neticesinde, 28/07/2011 tarihinde hükmün açıklanmasının geri bırakılmasına karar verildiği, suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, sanıkların eyleminin 4733 sayılı Yasaya muhalefet suçunu oluşturduğu, bu suçtan doğrudan zarar görenin ise Tütün ve Alkol Piyasası Düzenleme Kurumu olduğu, bu nedenle hükmün açıklanmasının geri bırakılmasına ilişkin 28/07/2011 tarihli karara yönelik Tütün ve Alkol Piyasası Düzenleme Kurumunun itiraz hakkının bulunduğu, O yer Cumhuriyet Savcısının itirazının sanık ... hakkında verilen hükmün açıklanmasının geri bırakılması kararına ilişkin olduğu, ayrıca sanık ... yönünden söz konusu kararın Tütün ve Alkol Piyasası Düzenleme Kurumuna tebliğ edilmediği için denetim süresinin de başlamadığı, diğer sanık ... hakkında O Yer Cumhuriyet Savcısının itirazının bulunmadığı bu sanık yönünden de söz konusu kararın Tütün ve Alkol Piyasası Düzenleme Kurumuna tebliğ edilmediği için henüz kesinleşmediği ve denetim süresinin başlamadığı gözetilmeden her iki sanık hakkında yazılı şekilde hüküm tesisi,
+Kabule göre de;
+2- Ele geçen eşyanın niteliğine ve suç tarihine göre, sanıkların 5752 sayılı Yasa ile değişik 4733 sayılı Yasanın 8/4. maddesi uyarınca cezalandırılması gerektiği gözetilmeksizin yazılı şekilde hüküm tesisi,
+3- 01/03/2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan “yaptırım” ibaresinin “tedbir” olarak değiştirilip, 5275 sayılı yasanın 106. maddesinin 4. ve 9. yine 18/06/2014 tarihli 6545 sayılı Yasanın 81. maddesi ile 3. ve 8. fıkralarındaki değişiklikler gözönüne alındığında, ayrıca 10. fıkrasının da yürürlükten kaldırılması karşısında, infaz yetkisini kısıtlayacak şekilde adli para cezasının ödenmemesi halinde, ödenmeyen adli para cezasının hapse çevrilmesine karar verilmesi,
+4- Suçtan doğrudan zarar görmeyen ve katılma hakkı bulunmayan Gümrük İdaresinin davaya katılan olarak kabul edilip lehine vekâlet ücretine hükmolunması,
+Yasaya aykırı, sanıklar ve o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 21/06/2017 günü oybirliğiyle karar verildi.
