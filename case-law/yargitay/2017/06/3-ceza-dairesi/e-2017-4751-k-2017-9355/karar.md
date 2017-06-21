@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2017/4751 E. , 2017/9355 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu'nun 86/2, 62/1 ve 52/2. maddeleri gereğince 2.000,00 Türk lirası adli para cezası ile cezalandırılmasına dair Alanya 8. Asliye Ceza Mahkemesinin 02/01/2017 tarihli ve 2016/202 esas, 2017/11 sayılı kararına karşı Adalet Bakanlığı'nın 22.05.2017 tarih ve 2017/2828 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 30.05.2017 tarih ve 2017/33442 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre;mahkemece sanığın kovuşturma aşamasında savunmasının tespit edilmediğinin anlaşılması karşısında, 5271 sayılı Ceza Muhakemesi Kanunu'nun 195. maddesindeki istisnai durumlar dışında sanığın savunması alınmadan mahkumiyet hükmü kurulmasının mümkün olmadığı gözetilmeden, savunma hakkı kısıtlanmak suretiyle yazılı şekilde karar verilmesinde, isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309.maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; Alanya 8. Asliye Ceza Mahkemesinin 02/01/2017 tarihli ve 2016/202 esas, 2017/11 sayılı kararının 5271 sayılı CMK'nin 309/4.maddesi gereğince kanun yararına BOZULMASINA; müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 21.06.2017 gününde oybirliğiyle karar verildi.
