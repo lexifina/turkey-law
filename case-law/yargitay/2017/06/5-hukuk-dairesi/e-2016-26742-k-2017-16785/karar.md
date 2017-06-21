@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2016/26742 E. , 2017/16785 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, bozma ilamına uyulmuş ise de; bozma gerekleri tam olarak yerine getirilmemiştir. Şöyle ki;
+18/12/2014 tarihli son bozma ilamı doğrultusunda aynı yerde bulunan taşınmazlarla ilgili olarak Dairemizin denetiminden geçen dosyalardaki bedellerden ayrılma nedenleri konusunda bilirkişi kurulundan ek rapor alınmış ise de sözü edilen taşınmazlarla dava konusu yerin üstün ve eksik yönleri ile değere etki eden unsurlar ayrıntılı olarak açıklanıp yeterli bir karşılaştırma yapılmadığından ve aynı bilirkişi kurulunun bozmadan önceki raporunda da kıyasi olarak değerlendirmeye esas alınan emsallerle dava konusu taşınmazın denetime elverişli şekilde bir karşılaştırması yapılmadan değer tespit edildiğinden raporlar hükme esas alınacak nitelikte değildir.
+Bu durumda taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re'sen emsal celbi yoluna gidilmesi, taşınmazın, değerlendirme tarihi itibariyle, emsal alınacak taşınmazın ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere ve değerini etkileyen merkezi yerlere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların
+satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu son bazma ilamında belirtilen dosyalar da gözetilerek değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 21/06/2017 gününde oybirliğiyle karar verildi.
