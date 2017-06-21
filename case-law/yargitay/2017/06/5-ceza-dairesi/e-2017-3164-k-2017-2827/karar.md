@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/3164 E. , 2017/2827 K.
+
+"İçtihat Metni"Hükümlünün disiplin cezasının infazının başlatılmasına kadar geçen sürenin iyi halli geçirilen süre olarak mahsubuna ilişkin talebi üzerine yapılan yargılama sırasında; ... İnfaz Hakimliğiyle Fethiye İnfaz Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine ve ... İnfaz Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen Fethiye İnfaz Hakimliğinin 28/03/2017 gün ve 2017/707 E. 2017/691 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2017 tarihinde oybirliğiyle karar verildi.
