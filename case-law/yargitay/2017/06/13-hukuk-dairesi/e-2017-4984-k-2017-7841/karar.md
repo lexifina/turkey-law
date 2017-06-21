@@ -1,0 +1,10 @@
+13. Hukuk Dairesi 2017/4984 E. , 2017/7841 K.
+
+"İçtihat Metni"
+... AŞ vekili avukat ... ile ... ... aralarındaki dava hakkında ... 1. Tüketici Mahkemesinden verilen 10.12.2014 tarih ve 2014/3070-2014/3223 sayılı hükmün davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+KARAR
+Davacı, davalının hesabından tahsil edilen kredi kartı aidatı ücretinin iadesi için ... Tüketici Hakem Heyetine başvuruda bulunduğunu, hakem heyetince verilen kabul kararının haksız ve hukuka aykırı olduğunu belirterek, Balçova Tüketici Hakem Heyeti’nin 26.05.2014 tarih 806 karar sayılı kararının iptaline karar verilmesini istemiştir.
+Davalı, davaya herhangi bir cevap vermemiştir.
+Mahkemece, süresinde yapılmayan itirazın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK’un 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL, 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2014 tarihinden itibaren 1.890,00 TL'ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay Daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Davacı tarafından temyiz edilen bölüm karar tarihi itibariyle 1.890,00 TL'yi geçmediğinden HUMK’un 5219 sayılı yasa ile değiştirilen 427.maddesinin 2.fıkrası gereğince davacının temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle davacının temyiz dilekçesinin REDDİNE, peşin alınan harcın istek halinde iadesine, 21/06/2017 gününde oybirliğiyle karar verildi.
