@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2016/7271 E. , 2017/3954 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Hasımsız olarak görülen davada ... Asliye Hukuk Mahkemesi’nce verilen 08/12/2015 tarih ve 2015/370-2015/525 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin gümrük işlerini yapan şirkete gönderilmek üzere ihracat işleminde kullanılması için beş adet faturanın kargoya teslim edildiğini, kargo alıcısı firmanın kendilerine ulaşan paketin içinde faturaların bulunmadığını ve paketin hasarlı olduğunu bu yüzden kargoyu teslim almadıklarını bildirdiğini, kargo paketinin ve içindeki faturaların kargoda zarar gördüğünü, buna ilişkin tutanak tutulduğunu, kargoda zayi olan faturaların boş olduğunu ileri sürerek beş adet faturanın zayi olduğunun tespiti ile zayi belgesi verilmesini talep etmiştir.
+Mahkemece, tüm dosya kapsamına göre, TTK’nın 68. maddesine göre, tacirlerin saklamakla mükellef oldukları defter ve kağıtların kullanılmış belgeler olduğu, boş faturalar için TTK'nın 68/son maddesi hükmü uygulanarak zayi belgesi verilemeyeceği gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına ve mahkemece, mülga 6762 sayılı TTK 68. maddesine göre hüküm tesis edilmekle birlikte dava tarihi itibariyle 6102 sayılı TTK 82/7 maddesinin yürürlükte olmasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2,20 TL temyiz ilam harcının temyiz edenden alınmasına, 21.06.2017 tarihinde oybirliğiyle karar verildi.
