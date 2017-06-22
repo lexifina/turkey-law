@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2015/14347 E. , 2017/3992 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 5. Asliye Ticaret Mahkemesi'nce verilen 20/10/2014 gün ve 2010/278 - 2014/561 sayılı kararı onayan Daire'nin 17/06/2015 gün ve 2015/3526 - 2015/8442 sayılı kararı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davalılar vekili tarafından karar düzeltme isteminde bulunulmuş ise de; Dairemiz onama ilamının davalılar vekiline 21.08.2015 tarihinde usulüne uygun tebliğ edildiği 6100 sayılı HMK Geçici 3/2 maddesi delaletiyle uygulanan mülga 1086 sayılı HUMK 440. maddesinde öngörülen 15 günlük yasal süre geçirildikten sonra 08.09.2015 tarihinde karar düzeltme isteminde bulunulduğu, HUMK'nın 177. maddesinin uygulanabilmesi için kanunda tayin edilen süre bitiminin tatil zamanına tesadüf etmesi gerektiği, somut davada karar düzeltme için istemde bulunma süresinin bitiminin, adli tatilin sona erdiği 1 Eylül 2015 tarihinden sonraya tesadüf etmesi nedeniyle süre uzatımının söz konusu olmadığının anlaşılmakla davalılar vekilinin karar düzeltme isteminin süre yönünden reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle davalılar vekilinin karar düzeltme dilekçesinin reddine, ödediği karar düzeltme peşin harcının istek halinde davalıya iadesine, 22/06/2017 tarihinde oybirliğiyle karar verildi.
