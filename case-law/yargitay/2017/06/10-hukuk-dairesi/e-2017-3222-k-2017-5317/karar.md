@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2017/3222 E. , 2017/5317 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk (İş) Mahkemesi
+
+Yargıtay 10. Hukuk Dairesinin temel görevi 29.03.2017 tarih, 30022 sayılı Resmi Gazete'de yayınlanarak 1 Nisan 2017 tarihinden itibaren uygulamaya başlanılmasına karar verilen Yargıtay Birinci Başkanlık Kurulunun 20.01.2017 tarih ve 2017/1 sayılı Kararında belirtildiği üzere "Sosyal Güvenlik Hukuku'ndan kaynaklanan davalarla sınırlıdır.
+Dosya üzerinde yapılan ön inceleme sonucu:
+Davaya konu uyuşmazlık, davalı hazine tarafından diğer davalı ... hakkında vergi borçları nedeniyle Vergi dairesince yapılan takip ve konulan hacizler nedeniyle, hacze konu taşınır mallar üzerinde istihkak iddiasından kaynaklanmakta olup, uyuşmazlığın aslen vergi borçları nedeniyle yapılan takipten kaynaklandığı, davada 5510 sayılı Kanun'un uygulama yeri bulunmadığı gibi, Sosyal Güvenlik Kurumunun süresi içinde ödenmeyen prim ve diğer alacaklarının tahsili nedeniyle de açılmadığı, diğer taraftan iş mahkemelerince verilen bir karar olmayıp, incelemeye konu kararın Sulh Hukuk Mahkemesi sıfatıyla verilmiş bulunması karşısında, 23 Temmuz 2016 tarih ve 29779 sayılı Resmî Gazete'de yayımlanan 6723 sayılı Kanunun 21. maddesi ile değişik 2797 sayılı Yargıtay Kanununun 60. maddesi uyarınca temyiz incelenmesi işinin, Yargıtay Kanununun 14. maddesi ve en son iş bölümü kararı gereğince niteliği bakımından Yargıtay 8. Hukuk Dairesinin işbölümü alanı içine girdiği düşünülmektedir.
+Ne var ki aynı daire tarafından 22.05.2017 tarihli karar ile Dairemizin görev alanına girdiği gerekçesi ile gönderme kararı verildiğinden, dava dosyasının Hukuk İşbölümü İnceleme Kurulu'na Gönderilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarada açıklanan nedenlerle dava dosyasının dosyanın Hukuk İşbölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 22.06.2017 gününde oybirliğiyle kar ar verildi.
