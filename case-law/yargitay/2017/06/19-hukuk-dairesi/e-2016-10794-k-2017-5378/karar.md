@@ -1,0 +1,12 @@
+19. Hukuk Dairesi 2016/10794 E. , 2017/5378 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+
+Davacı vekili, davalılardan alacağın temliki nedeniyle alacaklı olduğunu, temlik eden bankanın alacağın tahsili için başlatmış olduğu takibe davalıların itiraz etmiş olduklarını, davalıların itirazlarının haksız olduğunu ileri sürerek, itirazın iptalini ve icra inkar tazminatının davalılardan tahsilini talep ve dava etmiştir.
+Davalılar vekili, temlik edilen alacak yönünden geçerli bir kefalet ilişkisi bulunmadığını, müvekkililerinin kefil oldukları sözleşme limitinin bilgileri dışında artırıldığını savunarak, davanın reddini ve kötüniyet tazminatının davacıdan tahsilini ....
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre, davalıların genel kredi sözleşmesi nedeniyle dava dışı bankaya temlik tarihi itibariyle borçlu oldukları gerekçesiyle davanın kısmen kabulüne kısmen reddine, itirazın kabul edilen kısım yönünden iptaline, icra inkar tazminatının davalılardan tahsiline karar verilmiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
+Davacı ... ile asıl borçlu...arasında düzenlenen genel kredi sözleşmesinden kaynaklanan alacağı, icra takip aşamasında 27.02.2014 tarihinde borcu ödemek suretiyle 85.000 TL olarak temlik almıştır. Bu sözleşmede davalılar ... ile ... kefil olup, dava dışı ...da ipotek veren ve aynı zamanda kefil konumundadır. Banka tarafından ipoteğin paraya çevrilmesi suretiyle takip başlatılmışsa da davacı temlikten sonra vekili ... vasıtasıyla 26.08.2014 tarihinde icra müdürlüğüne dilekçe vererek ipoteğin kaldırılmasını .... İcra müdürlüğünce de ipoteğin kaldırılmasına karar verilmiştir. Temlik alan bu işlemi ile kefillerin durumunu ağırlaştırmıştır. TBK md. 592 uyarınca, “kefillerin zararına olarak güvencenin kaldırılması durumunda zararın daha az olduğu alacaklı tarafından ispat edilmedikçe kefilin sorumluluğu da buna uygun düşen bir miktarda azalır.” Mahkemece TBK.'nın 592. madde hükmü değerlendirilerek sonucuna göre bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde karar verilmesi doğru olmamış, mahkeme kararının bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 22/06/2017 gününde oybirliğiyle karar verildi.
