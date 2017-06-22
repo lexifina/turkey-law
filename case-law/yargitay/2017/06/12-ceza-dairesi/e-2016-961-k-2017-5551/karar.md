@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/961 E. , 2017/5551 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suçlar : Taksirle yaralama, hayvanın tehlike yaratabilecek şekilde serbest bırakılması
+Hüküm : Taksirle yaralama suçu bakımından; TCK’nın 89/1. maddesi gereğince mahkûmiyet
+Hayvanın tehlike yaratabilecek şekilde serbest bırakılması suçu bakımından; TCK’nın 177/1, 58/6-7. maddeleri gereğince mahkûmiyet
+
+Taksirle yaralama ve hayvanın tehlike yaratabilecek şekilde serbest bırakılması suçlarndan sanığın mahkûmiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, sair temyiz itirazlarının reddine, ancak;
+Dosya kapsamına göre; Türk Ceza Kanunu'nun 177. maddesinde tanımlanan suçun tehlike suçu olduğu, bu suçun oluşması için hayvanın başıboş bırakılmasının yeterli olduğu, bir zarar meydana gelmesi durumunda ise, eylemin vasıf değiştireceği ve sanığın en ağır cezayı gerektiren suçtan sorumlu olacağı, somut olayda; sanığın sahibi olduğu ve başıboş bıraktığı köpeğin mağduru yaralamış olması nedeniyle zararın gerçekleştiği ve eylemin taksirle yaralama suçunu oluşturduğu, zarar suçu olan taksirle yaralama suçundan sanığın cezalandırılmasına karar verildiği hallerde, ayrıca tehlike suçu olan hayvanın tehlike yaratabilecek şekilde serbest bırakılması suçundan cezalandırılma imkanı bulunmadığı gözetilmeyerek, sanık hakkında her iki suçtan da mahkumiyet hükmü kurulması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, yeniden yargılamayı gerektirmeyen bu hususun aynı Kanunun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükümdeki TCK'nın 177/1. maddesi gereğince sanığın mahkumiyetine ilişkin (2). bendin "1, 2, 3, 4, 5, 6, 7, 8." paragraflarının çıkartılıp yerine "Sanık hakkında hayvanın tehlike yaratabilecek şekilde serbest bırakılması suçundan hüküm kurulmasına yer olmadığına" bendinin eklenmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 22/06/2017 tarihinde oybirliğiyle karar verildi.
