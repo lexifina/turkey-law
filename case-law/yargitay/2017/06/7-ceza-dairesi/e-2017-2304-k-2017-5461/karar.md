@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2017/2304 E. , 2017/5461 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kaçakçılık
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Bozma üzerine yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan kurum vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 22.06.2017 tarihinde oybirliğiyle karar verildi.
