@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/17768 E. , 2017/16618 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, hakaret, özel işaret ve kıyafetleri usulsüz kullanmak
+HÜKÜM : TCK'nın 157/1, 52/2-4, 53. ve 264/1, 52/2-4, ve 125/1, 52/2-4. maddeleri gereğince mahkumiyet
+
+Sanığın dolandırıcılık, hakaret, özel işaret ve kıyafetleri usulsüz kullanmak suçlarından mahkumiyetine ilişkin hükümler, sanık ve o yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+09/09/2015 tarihli iddianamede, sanık facebook üzerinden tanıştığı katılana kendisini terörle mücadelede komiser olarak tanıttığı, ayrıca facebook hesabında polis olduğuna dair kıyafetler giyerek ve silahını paylaşarak katılanın güvenini kazandığı, sanığın evli olmasına rağmen katılanla evlenmek amacıyla görüşerek toplamda 12000 TL menfaat temin ettiği, katılanın şüphelenmesi üzerine sanığın katılana küfür ettiğinin böylelikle sanığın dolandırıcılık, hakaret, özel işaret ve kıyafetleri usulsüz kullanmak suçlarını işlediğinin iddia edilmesi karşısında; sanığın eyleminin, 5237 sayılı TCK'nın 158/1-d maddesinde öngörülen “kamu kurumunun vasıta olarak kullanılması suretiyle dolandırıcılık” suçunu oluşturup oluşturmayacağına ilişkin delillerin takdir ve değerlendirmesinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu nedenle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 5237 sayılı TCK'nın 264. maddesinde düzenlenen suç dışındaki diğer suçlar yönünden, CMUK'nın 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış haklarının saklı tutulmasına, 22/06/2017 tarihinde oybirliğiyle karar verildi.
