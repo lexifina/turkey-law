@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2016/2196 E. , 2017/5582 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Özel hayatın gizliliğini ihlal
+Hüküm : TCK'nın 134/2, 62, 51/1-3, 53/1-3. maddeleri gereğince mahkumiyet
+
+Özel hayatın gizliliğini ihlal suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin eksik incelemeye dayalı olarak karar verildiğine ilişkin sair temyiz itirazlarının reddine, ancak;
+1- Sanık ...'ın, amcası olan mağdur ...'e ait tek kare resmi, “Hak nedir bilir misin, bilmezsin, 7 kardeşin, 7 evin, 40 insanın hakkını yersin, sonra 5 vakit namaz kılarsın, sonra müşterilerine helal malmış gibi satarsın, o gariplerimde bilmeden alırlar. Eeee şimdi siz söyleyin, nerde hak nerde hukuk, kimse haktan hukuktan bahsetmesin...” ibareleri ile ve onun bilgisi dışında facebook adlı sosyal paylaşım sitesinde yayımladığı iddia ve kabulüne konu olayda;
+Mağdurun günlük kıyafetleriyle kamuya açık alanda çekilmiş tek kare resmi, mağdurun başkalarının görmesini ve bilmesini istemeyeceği özel yaşam alanına ilişkin bir görüntü olarak kabul edilemeyeceğinden, mağdurun kişisel veri niteliğindeki resmini, hukuka uygunluk nedenlerinin bulunmaması nedeniyle hukuka aykırı olduğunda tereddüt bulunmayan bir yöntemle facebook adlı sosyal paylaşım sitesinde yayımlayan sanığın eyleminin, TCK'nın 136/1. madde ve fıkrasında tanımlanan verileri hukuka aykırı olarak verme veya ele geçirme suçunu oluşturacağı gözetilmeden, suç vasfında yanılgıya düşülerek, yasal ve yeterli olmayan gerekçelerle sanık hakkında TCK'nın 134/2. madde ve fıkrasında düzenlenen özel hayatın gizliliğini ihlal suçundan mahkumiyet kararı verilmesi, kanuna aykırı,
+2- Sanık hakkında TCK'nın 53. maddesi tatbik edilirken, Anayasa Mahkemesinin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının gözetilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 28.06.2017 tarihinde oybirliğiyle karar verildi.
