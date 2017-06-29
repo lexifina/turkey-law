@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/8636 E. , 2017/5685 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : CMK'nın 231/11. maddesi gereğince hükmün açıklanması ile; TCK'nın 179/3-2, 62/1, 50/3, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, 5237 sayılı Türk Ceza Kanunu'nun 179/3-2, 62/1. maddeleri gereğince 25 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Bodrum (Kapatılan) 3. Sulh Ceza Mahkemesi'nin 05.11.2013 tarihli ve 2013/570 esas, 2013/743 karar sayılı kararının 09.12.2013 tarihinde kesinleşmesini müteakip, sanığın deneme süresi içerisinde 31.12.2014 tarihinde “Kasten Yaralama” suçunu işlediği ve Bozdoğan Asliye Ceza Mahkemesi’nin 15.06.2015 tarih ve 2015/26-2015/307 sayılı kararı ile bu suçtan sanığın mahkumiyetine karar verdiği ve hükmün 15.06.2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair Bodrum 6. Asliye Ceza Mahkemesinin 08/01/2016 tarihli ve 2015/748-2016/31 sayılı kararını kapsayan dosya incelendi;
+Gerekçeli karar başlığında, “26.07.2013” olan suç tarihinin “22.08.2013” olarak yazılmış olması, mahallinde düzeltilmesi mümkün bir yanlışlık olarak görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın maddi durumunun yerinde olmadığına ilişkin temyiz itirazlarının reddiyle, hükmün tebliğnamedeki isteme uygun olarak ONANMASINA, 29/06/2017 tarihinde oybirliğiyle karar verildi.
