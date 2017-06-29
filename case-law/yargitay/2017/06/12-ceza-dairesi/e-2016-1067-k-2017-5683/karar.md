@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2016/1067 E. , 2017/5683 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : TCK'nın 85/2, 62/1, 50/4-1.a, 52/2-4, 63, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii, katılanlar ..., ..., ..., ... ve ... vekili, katılanlar ..., ..., ... ve ... vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Katılanlar vekillerinin duruşmalı inceleme isteminin, hükmedilen cezanın on yıl hapis cezasından aşağı olması nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 318 ve 5271 sayılı CMK'nın 299. maddeleri gereğince reddine karar verilerek yapılan incelemede;
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanık müdafiinin, katılanlar ..., ..., ..., ... ve ... vekilinin ve katılanlar ..., ..., ... ve ... vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Olay tarihinde saat 12:30 sıralarında sanığın, gündüz vakti meskun mahal dışında, 7 mt genişliğindeki iki şeritli bölünmüş asfalt kaplama yolda sevk ve idaresinde bulunan aracı ile seyir halinde iken, Koçtepe köyü yol ayrımına geldiğinde, kullandığı aracın kontrolünü kaybederek yolun sağ tarafında ağaçlandırma çalışması yapmakta olan müteveffalara çarparak, müteveffalardan ...'yi banket üzerine savurduğu, diğer müteveffa ...'yi ise, çarpma noktasından 52 m ileri sürükleyerek yolun karşısına oto refüj kenarına düşürdüğü, akabinde aracın tekrar sağ bankete geçip durduğu ve iki kişinin ölümü ile sonuçlanan somut olayda; asli ve tam kusurlu olduğu anlaşılan sanık hakkında, taksirinin yoğunluğu ve kaza sebebiyle iki kişinin öldüğü gözetilerek, alt sınırdan daha fazla uzaklaşılarak adalet, hakkaniyet ve nesafet kurallarına uygun bir ceza tayini yerine, yazılı şekilde ceza tayini,
+Kabul ve uygulamaya göre de;
+2-Hükmün esasını teşkil eden kısa kararda sanık hakkında belirlenen temel cezadan TCK'nın 62. maddesi gereğince 1/6 oranında indirim yapılması sonucu bulunan 3 yıl 4 ay hapis cezasının gün adli para cezasına çevrilmesi ve günlüğü 20 TL den hesaplanması sırasında hesap hatası yapılarak, sonuç cezanın 24.300.-TL yerine 31.600.-TL olarak fazla belirlenmesi;
+3-Sanık hakkında hükmedilen uzun süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken uygulanan kanun maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine ve adli para cezasının belirlenmesine esas tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, katılanlar vekillerinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 29.06.2017 tarihinde oybirliğiyle karar verildi.
