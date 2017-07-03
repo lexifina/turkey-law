@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/9844 E. , 2017/5017 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+1- TCK'nın 203. maddesinde, esasta bir şeyin saklanmasını veya varlığının olduğu gibi muhafazasını sağlamak üzere, kanunun veya yetkili makamların emrine uyularak konulmuş mührün kaldırılması veya mührün konuluş amacına aykırı davranış cezalandırılmaktadır. Mühürleme işleminin amacı, Devlet yönetiminin bir şeyi koruma altına alma ve başkalarının tasarrufunu önleme iradesinin konulan mühürle açıklanmakta olup, bu iradeyi etkisiz duruma getirerek onu ihlal eden eylemler de mühür bozma suçunu oluşturacaktır. Yasaya uygun biçimde konulan bir mührün varlığı, mühür bozma suçunun ön koşuludur. Somut olayda ... İşletme Şefliği tarafından kaçak elektrik kullanımının engellenmesine yönelik bir mühürleme ve bunun sonucunda gerçekleşen mühür bozulması iddiasında bulunulmaması, sayaç değiştirme tutanağından elektrik sayacındaki mührün "sayaçlar imal edilirken üretilen sayacın standartlara uygun şekilde elektrik tüketimini kaydettiğini belirtir mahiyette olan ve bakanlık mührü olarak adlandırılan" mühür olduğunun anlaşılması, bakanlık mührüne müdahale edildiği tespit edilse dahi mühür bozma suçunun oluşmayacağının anlaşılması karşısında; ... İşletme Şefliği tarafından kaçak elektrik kullanımının engellenmesine yönelik mühürleme işlemi bulunmadığından sanığa yüklenen mühür bozma suçunun yasal unsurları itibarıyla oluşmadığı ve beraat kararı verilmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+2- Kabule göre de; kasıtlı suçtan mahkumiyetin kanuni sonucu olan ve 5237 sayılı Yasanın 53. maddesinde düzenlenen hak yoksunluklarının uygulanmaması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 03.07.2017 gününde oybirliği ile karar verildi.
