@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2017/26948 E. , 2017/16796 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Asliye Ceza Mahkemesi
+SUÇ :Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM :TCK’nın 155/2, 43, 62, 51. maddeler gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm katılan vekili ve sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanığın, yöneticiliğini yaptığı apartmanda değişik zamanlarda apartman sakinlerinden aidat toplamasına rağmen, toplam 3.442. 85 TL parayı uhdesinde tuttuğu, ayrıca apartmanda çalışan kişiyi ilgili sosyal güvenlik kurumuna bildirmeyerek 1.062 TL idari para cezası ödemek durumunda kaldığı, böylece sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda, sanık, katılan ve tanık beyanları ile dosya kapsamına göre, suçun sanık tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre katılan vekili ve sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında; 5237 sayılı TCK'nın 155/2. maddesi gereğince hüküm kurulurken, hapis cezası ile birlikte adli para cezasına da karar verilmesi gerektiği gözetilmeden, sadece hapis cezasına hükmedilerek eksik ceza tayin edilmesi,
+2-Sanık hakkında, suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işlemeyeceği hususunda mahkemeye yeterli kanaat geldiği gerekçesiyle, 5237 sayılı TCK'nın 51. maddesine göre cezasının ertelenmesine karar verildiği halde, bu kez, sabıkalı olmayan sanığın, sabıkalı olduğu belirtilerek ve kişilik özellikleri de dikkate alınarak 5271 sayılı CMK'nın 231. maddesinin uygulanmasına yer olmadığına karar verilmek suretiyle aynı gerekçelerin, hem lehe hem aleyhe değerlendirmede esas alınarak çelişki yaratılması, buna göre sabıkası bulunmayan sanık hakkında yasal olmayan gerekçelerle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+3-Kasıtlı suçtan hapis cezasına mahkûmiyetin kanuni sonucu olan 5237 sayılı TCK’nın 53/1. fıkrasında yazılı hak yoksunluğuna karar verilmesi gerektiğinin gözetilmemesi,
+4-1136 sayılı Kanun'un 168. ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13.maddesinin 1. fıkrası uyarınca, mahkumiyet kararı verilmesi halinde, kendisini vekille temsil ettiren katılan lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, katılan vekili ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükmün BOZULMASINA, 03/07/2017 tarihinde oybirliğiyle karar verildi.
