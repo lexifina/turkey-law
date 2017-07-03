@@ -1,0 +1,16 @@
+6. Ceza Dairesi 2015/1335 E. , 2017/2985 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Mağdur ... kolluk beyanında özetle; garson olarak çalıştığı eğlence mekanına gelip gitmesinden tanıdığı sanık ...'in arkadaşı ... masasına davet etmesi üzerine hep birlikte gece saat 03:00 kadar eğlendiklerini, sanığın hesabı ödeyip ayrılmasını takiben işten çıkıp bir taksi ile evine gelip apartman dış kapısını açacağı sırada sanığın aniden gelip kendisine vurarak ... nolu hattının takılı bulunduğu cep telefonu ile 800,00.-TL parasını aldığını ileri sürdüğü, kovuşturma evresinde ise cep telefonunu aldığına yönelik açıklama ile yetinildiği,
+Sanık savunmasında özetle; mağdur ile 3 aydır dost hayatı yaşadığını, sık sık evine gidip geldiğini, olay günü mağdurla birlikte gece kulübünde eğlendiklerini, onun daveti üzerine evine gittiğini, bina kapısı önünde mağdurun kendisine bağırması üzerine aralarında tartışma çıktığını, tartışma sırasında mağdurun telefonu arkasından fırlattığını, bunun üzerine telefonu alıp ertesi gün mağdurun kızına teslim ettiğini, mağdurun parasını almadığını, mağdurun daha önceden kendisinden para istediğini, vermediği için bu şekilde iftira atmış olabileceğini belirtir biçimde savunmada bulunduğu;
+Mağdurun kızı olan...n; aşamalarda alınan beyanlarında, gece annesini beklediği sırada, annesinin sesini duyup balkona çıktığında, sanık ile annesinin tartıştığını, annesinin sanığa "beni dövemezsin" dediğini, yanlarına gelincede sanığın kaçtığını, annesinin cep telefonunu sanığın aldığını söylediğini, ayrıca telefonu çevrede araştırıp bulamadıklarını, annesinin elinde kalan ikinci cep telefonunu olayı takip eden zaman dilimi içerisinde sanığın arayıp "annenle işim bitmedi ver onu konuşacağım" dediğini, ilerleyen günlerde ise sanığın kendisini arayıp "gel cep telefonunu al" dediğini, tahminen bir hafta içerisinde yanına gidip cep telefonunu sanıktan aldığını,
+
+Ayrıca, olaydan sonra, sanığın mağdurun kullanımında bulunan diğer cep telefonuna "Bak aşkım sana son kez yalvarıyorum ne sorunun varsa halledeceğim kartındaki tüm telleri yazdım ne demek istediğimi anla ben ne aldıysam senden aldım kendin al..."; "ben sana beni eve almadığın diye kavga etmedim..." şeklinde bir kısım sözlerin yazılı bulunduğu mesajlar gönderdiği dikkate alındığında; öncelikle olay tarihi itibariyle zorla alındığı iddia olunan eşya konusunda, mağdurun beyanları arasındaki açık aykırılıklar giderilmeden;
+
+Sanık tarafından zorla alındığını belirttiği ... numaralı hattın takılı bulunduğu cep telefonunun, olay saati ile iadenin gerçekleştiği zaman aralığı içerisinde sanık tarafından başka bir hat ve/veya mağdura ait hat ile kullanıp kullanmadığına ilişkin HTS telefon kayıtları getirtilerek, sonucuna göre hukuki vasfın tayini gerektiği düşünülmeden eksik soruşturma ile yetinilip yerinde ve yeterli olmayan gerekçe ile yazılı şekilde karar verilmesi,
+
+Bozmayı gerektirmiş sanık ... savunmanının temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle isteme aykırı olarak BOZULMASINA, 03.07.2017 tarihinde oybirliğiyle karar verildi.
