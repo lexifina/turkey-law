@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2015/1696 E. , 2017/5741 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere, iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Adli para cezasının 24 eşit taksitle tahsiline karar verilmesi ile yetinilmesi gerekirken, ödemelerin her ayın birinde yapılmasına karar verilerek, infazın kısıtlanması ve taksit miktarları belirtilmeyerek infazda tereddüte neden olunması,
+Ayrıca, 01.03.2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5327 TCK.nun 50/6. maddesinde yer alan “yaptırım” ibaresinin “tedbir” olarak değiştirilip, 5275 sayılı Yasa'nın 106. maddesinin 4. ve 9. ve yine 18.06.2014 tarihli 6545 sayılı Yasanın 81. maddesi ile 3. ve 8. fıkralarındaki değişiklikler ve 10. fıkrasının yürürlükten kaldırılmış olması göz önüne alındığında, hükümde infaz yetkisini kısıtlayacak şekilde, verilen adli para cezasının ödenmemesi durumunda hapse çevrileceğinin belirtilmesi,
+2- Davaya konu sigaralar hakkında 18.10.2012 günü tasfiye kararı verildiğinin anlaşılması karşısında, eşya tasfiye edilmiş ise tasfiye bedelinin hazine adına irad kaydına, tasfiye edilmemiş ise 5237 sayılı TCK.nun 54. maddesi uyarınca müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+3- Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 Tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile 5237 sayılı TCK.nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, sanık ...'nun temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi gereğince;
+1- Hükmün adli para cezasının taksitlendirilmesine ilişkin bendinde yer alan “ödemelerin birbirini takip eden her ayın =1'inde yapılmasına” kısmı ile “ve ödenmeyen adli para cezasının hapse çevrileceğinin" kısmının çıkartılması, aylıktan sonra gelmek üzere "eşit" ibaresinin hükme eklenmesine,
+2- Dava konusu kaçak eşyanın müsaderesine ilişkin bendin hüküm fıkrasından çıkartılarak yerine "Suça konu kaçak sigaralar tasfiye edilmiş ise tasfiye bedelinin hazineye irad kaydına, tasfiye edilmemiş ise 5607 sayılı Yasanın 13. maddesi yollaması ile TCK.nun 54. maddesi gereğince müsaderesine" cümlesinin eklenmesi,
+3- Hükümden TCK.nun 53. maddesinin uygulanmasına ilişkin bölümün çıkarılması, yerine "24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK.nun 53/1...3. madde ve fıkralarının tatbikine," ifadesinin eklenmesi ile diğer hususların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 03.07.2017 günü oybirliği ile karar verildi.
