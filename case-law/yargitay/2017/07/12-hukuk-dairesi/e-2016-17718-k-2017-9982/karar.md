@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/17718 E. , 2017/9982 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu ve mirasçıları hakkında genel haciz yoluyla ilamsız icra takibine başlandığı, örnek 7 numaralı ödeme emrinin tebliği üzerine borçlular vekilinin icra mahkemesine yaptığı başvuruda sair itirazlarının yanı sıra, borçluların yasal süresinde mirası reddettiklerini ileri sürerek ödeme emrinin ve takibin iptalini talep ettiği, mahkemece, davanın kabulü ile takibin tüm davacılar yönünden iptaline karar verildiği anlaşılmaktadır.
+Genel haciz yolu ile başlatılan bir takipte, her türlü itirazın İİK'nun 62. maddesi uyarınca icra dairesine bildirilmesi zorunludur. Bu durumda, borçlunun itirazlarını, icra dairesi yerine icra mahkemesine bildirmiş olması fuzuli bir işlem olup, yanlış merciye yapılan başvuru hukuki sonuç doğurmaz.
+Somut olayda, alacaklı tarafından başlatılan ilamsız takipte borçlular tarafından, ödeme emrinin tebliğ edilmesi üzerine icra mahkemesine yapılan başvuruda, ileri sürdüğü hususlar İİK'nun 62. maddesi kapsamında borca itiraz niteliğinde olup takibin şekline göre ödeme emrinin tebliğinden itibaren yedi gün içinde icra dairesinde bildirilmelidir.
+O halde, takibin şekline göre borçlular vekilinin icra dairesi yerine mahkemeye başvurusu sonuç doğurmayacağından, mahkemece istemin reddi yerine kabulüne karar verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 03.07.2017 gününde oybirliğiyle karar verildi.
