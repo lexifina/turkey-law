@@ -1,0 +1,17 @@
+22. Hukuk Dairesi 2017/14905 E. , 2017/15666 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı-karşı davacı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı, davalı işyerinde tanker şoförü olarak çalıştığını, iş sözleşmesinin davalı tarafından haklı sebep olmadan feshedildiğini belirterek kıdem ve ihbar tazminatı ile bir kısım işçilik alacaklarının hüküm altına alınmasını talep etmiştir.
+Davalı, davacının iş sözleşmesinin, devamsızlık nedeni ile haklı sebeple feshedildiğini, hiçbir hak ve alacağının bulunmadığını savunarak, davanın reddini istemiştir. Açtığı karşı dava ile davacının üzerine zimmetli aracı şirketin bilgisi dışında park alanına bıraktığını, araçta yapılan incelemede, sağ ön tamponunun darbeli ve kırık, kaportada ezilme olduğunun, farları ve aynasının kırık, elektrik tesisatının hasarlı olduğunun tespit edildiğini belirterek fazlaya dair hakları saklı kalmak üzere 1.000,00TL'nin davacı-karşı davalıdan tahsilini talep etmiştir.
+Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak, asıl davanın kısmen kabulüne, davalı-karşı davacı, iddiasını ispata yarar delil sunmadığından karşı davanın reddine karar verilmiştir.
+Karar süresi içerisinde davalı-karşı davacı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalı-karşı davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasındaki ilk uyuşmazlık işçiye ödenen aylık ücretin miktarı konusundadır.
+Tır şoförleri yurt içinde veya yurt dışına sefer yapmak olmak üzere iki şekilde çalışabilirler. Ülke içinde taşımacılık işinde çalışan tır şoförlerinin ücretleri taraflar arasında temel ücret olarak kararlaştırılabileceği gibi, sabit ücrete ilave olarak sefer sayısına ya da katedilen kilometre başına ödenen prim şeklinde gerçekleşebilmektedir.
+Uluslararası alanda çalışan tır şoförlerinin ücretleri genelde asgari ücret ve sefere bağlı prim esasına göre belirlenmektedir. Bazı işveren uygulamalarında ise garanti ücret olarak adlandırılan asgari ücret ödenmeyip, sadece sefere bağlı prim ödemesi yapılmaktadır. Bu ihtimalde de tır şoförünün ücreti salt sefer primlerinden oluşur.
+Somut olayda, tanıklar aylık sefer sayısı konusunda çelişkili beyanlarda bulunmuşlardır. Hükme esas alınana bilirkişi raporunda davacının yalnız yurt içi sefere çıktığı belirtildikten sonra, yıl içerisinde seferde geçecek iş günü sayısı 292 olarak esas alınmış ve davacının asgari ücrete ilave günlük 16,00 TL sefer primi karşılığı ücret aldığı kabul edilmiştir. Yıllık sefer sayısının hangi delillere göre belirlendiğinin denetlenememesi nedeni ile dosya içerisinde yer alan bir kısım taşıma irsaliyeleri ve tanık beyanları birlikte değerlendirilerek davacının yıl içerisindeki yurt içi sefer sayısı denetime açık şekilde ortaya koyulmalı ve asgari ücrete ilave belirlenecek harcırah ile çalıştığı kabul edilerek bir karar verilmelidir. Davacının, yılda 292 gün seferde olduğu kabul edilerek ücrete esas harcırah miktarının belirlenmesi hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Hükmün yukarıda açıklanan sebepten BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 03.07.2017 tarihinde oybirliği ile karar verildi.
