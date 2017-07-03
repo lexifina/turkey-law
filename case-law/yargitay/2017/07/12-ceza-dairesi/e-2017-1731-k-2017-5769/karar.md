@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/1731 E. , 2017/5769 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın kısmen kabulü ile ..... plakalı araca el konulması sebebiyle oluşan zarara ilişkin 3.150,20 TL maddi tazminatın, 1.700,63 TL nakdi kefalet faizinin davalı hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Bozma ilamına uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin tüm, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Ceza Muhakemesi Kanunu'nun 141/1-j maddesinde "Suç soruşturma veya kovuşturması sırasında, eşyasına veya diğer malvarlığı değerlerine, koşulları oluşmadığı halde elkonulan veya korunması için gerekli tedbirleri alınmayan ya da eşyası veya diğer malvarlığı değerleri amaç dışı kullanılan veya zamanında geri verilmeyen kişiler, maddi ve manevi her türlü zararlarını Devletten isteyebilirler" hükmü düzenlenmiştir. Bu kapsamda dava konusu somut olay değerlendirildiğinde; davacı ...'un 15.05.2008 tarihinde Cumhuriyet savcısı huzurunda alınan ifadesinde ve soruşturma safhasındaki savunmasında açıkça atılı suçu işlediğini kabul ederek hakkında koruma tedbiri uygulanmasına neden olduğu ancak yapılan yargılama sonunda atılı suçu işlediğinin sabit olmaması gerekçesiyle davacının beraatine hükmedildiği anlaşıldığından, tazminat talebinin CMK'nın 144/1-j maddesindeki şartları taşımadığından reddine karar verilmesi gerekirken, yazılı şekilde kısmen kabulüne karar verilmesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, 03.07.2017 tarihinde oybirliğiyle karar verildi.
