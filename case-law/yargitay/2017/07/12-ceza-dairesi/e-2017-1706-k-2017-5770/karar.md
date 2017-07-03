@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/1706 E. , 2017/5770 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın kısmen kabulü ile 500,00 -TL maddi, 979,14 -TL manevi tazminatın davalı hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Davacının tutuklu kaldığı sürenin başka bir dosyada verilen hapis cezasından mahsup edildiğinin anlaşılması karşısında, mahsup durumu gözetilerek hak ve nesafet ilkelerine uygun sembolik bir maddi ve manevi tazminata karar verilmesi gerektiği gözetilmeden davacı lehine fazla tazminata hükmedilmesi temyiz edenin sıfatına göre bozma sebebi yapılmamıştır.
+Bozma kararına uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+Dairemizin bozma kararı üzerine mahkemece "979,14 TL maddi, 500,00 TL manevi tazminatın gözaltı tarihinden geçerli olacak yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazlaya ilişkin taleplerinin reddine," şeklinde karar verilmesi gerekirken "500,00 TL maddi, 979,14 TL manevi tazminatın gözaltı tarihinden geçerli olacak yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazlaya ilişkin taleplerinin reddine," şeklinde karar verilmesi,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak; yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün (A) bendi içeriğinin hüküm fıkrasından çıkarılarak yerine "979,14 TL maddi, 500,00 TL manevi tazminatın gözaltı tarihinden geçerli olacak yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazlaya ilişkin taleplerinin reddine," cümlesinin yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 03.07.2017 tarihinde oybirliğiyle karar verildi.
