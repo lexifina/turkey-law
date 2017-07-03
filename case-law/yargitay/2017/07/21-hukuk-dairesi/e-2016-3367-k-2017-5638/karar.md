@@ -1,0 +1,27 @@
+21. Hukuk Dairesi 2016/3367 E. , 2017/5638 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... 9. İş Mahkemesi
+
+Davacı, ...'dan mekli olduğundan Türkiye'de eğitim gören ve Türk uyruğundan ... uyruğuna geçen kız çocuklarının babalarına bağlı olarak Kurum sağlık hizmetlerinden yararlanabileceğinin tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün davacılar vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+K A R A R
+
+Dava, Türk vatandaşlığından izinle çıkan davacıların Kurumun sağlık hizmetlerinden yararlanabileceğinin tespiti istemine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Dosyadaki kayıt ve belgelerden, davacılar ... ve ...'un doğumla Türk vatandaşı olup, 5901 sayılı Türk Vatandaşlığı Kanunun 25.maddesi uyarınca İçişleri Bakanlığı'nın 28.10.2013 ve 15.08.2014 tarihli kararları ile Türk vatandaşlığından çıkmalarına izin verildiği ve ... vatandaşlığına geçtikleri, 24.11.2014 tarihinde ... uyruklu çocuklara babalarından sağlık yardımı yapılması için Kuruma başvuruda bulundukları,Mahkemece 5510 sayılı yasanın 60.maddesine göre davacıların genel sağlık sigortasından faydalanma hakkı olmadığı belirtilerek davanın reddine karar verildiği anlaşılmaktadır.
+Taraflar arasındaki uyuşmazlık, Türk vatandaşlığından izinle çıkan davacıların,5510 sayılı yasanın 60/g-d maddelerine göre genel sağlık sigortasından yararlanma hakkı bulunup bulunmadığına ilişkindir.
+11.02.1964 tarih ve 403 sayılı Türk Vatandaşlığı Kanunu'nun 06.07.2004 tarihli Resmi Gazetede yayınlanarak yürürlüğe giren 29.06.2004 gün ve 5203 sayılı Kanun’un 1. maddesi ile değişik 29. maddesi, Türk vatandaşlığını kaybeden kişilerin, kayıp tarihinden başlayarak yabancı muamelesine tabi tutulacağı, ancak Kanunun 33. ve 35.maddelerindeki hükümler saklı kalmak kaydıyla doğumla Türk vatandaşlığını kazanmış olup da sonradan Bakanlar Kurulundan çıkma izni almak suretiyle yabancı bir devlet vatandaşlığını kazanan kişilerin ve bunların kanuni mirasçılarının, Türkiye Cumhuriyetinin milli güvenliği ve kamu düzenine ilişkin hükümler saklı kalmak kaydıyla ülkede ikamet, seyahat, çalışma, miras, taşınır ve taşınmaz mal iktisabı ile ferağı gibi konularda ve sosyal güvenliğe ilişkin kazanılmış hakları saklı kalmak ve bu hakların kullanımında ilgili kanunlardaki hükümlere tâbi olmak şartıyla Türk vatandaşlarına tanınan haklardan aynen yararlanmaya devam edecekleri hükümlerini amirdir.
+Bu madde istisnalar sayıldıktan sonra “sosyal güvenliğe ilişkin kazanılmış haklar saklı kalmak ve bu hakların kullanımında ilgili kanunlardaki hükümlere tabi olmak şartıyla Türk vatandaşlarına tanınan haklardan aynen yararlanmaya devam ederler” şeklinde değiştirilerek, söz konusu haklar genişletilmiştir.
+Maddede Türk vatandaşlığını kaybeden kişilerin, kayıp tarihinden itibaren yabancı muamelesine tabi tutulacağına ilişkin genel hüküm aynen korunmaktadır. Bu hükme göre, Türk vatandaşlığını çıkma izni dışındaki yollardan biriyle kaybeden kişiler yabancı muamelesine tabi tutulacaktır.
+Türk Vatandaşlığı Kanununda yer alan ve vatandaşlığa alınma kararının iptalini düzenleyen 33.madde ile Türk vatandaşlığından çıkarılan kişilerin durumunu düzenleyen 35.madde hükümleri saklı tutulmuştur.
+Aynı yasal düzenlemeye 5901 sayılı Türk Vatandaşlık Kanununun, “Çıkma İzni Almak Suretiyle Türk Vatandaşlığını Kaybeden Kişilere Tanınan Haklar” başlıklı 28.maddesinde de yer verilmiştir.
+403 sayılı Kanunun 29.maddesinde geçen “Ancak, doğumla Türk vatandaşlığını kazanmış olup da sonradan Bakanlar Kurulundan çıkma izni almak suretiyle yabancı bir devlet vatandaşlığını kazanan kişiler ve bunların kanuni mirasçıları,” hükmü nedeniyle maddede sayılan haklardan sadece çıkma izni almak suretiyle yabancı bir devlet vatandaşlığını kazanan kişiler yararlanabilmekte, çıkma izni almadan başka bir devletin vatandaşlığını kazananlar ise daha sonra çıkma izni alsalar da sayılan haklardan yararlanamamaktadırlar" denilmektedir.
+Gerek, 12.06.2009 tarihinde yürürlüğe giren 5901 sayılı Türk Vatandaşlığı Kanununun 28.maddesinde; gerekse önceki 403 sayılı Türk Vatandaşlığı Kanununun 29.maddesindeki yasal düzenlemede, doğumla Türk vatandaşı olup da, İçişleri Bakanlığından vatandaşlıktan çıkma izni alanların, sosyal güvenliğe ilişkin kazanılmış hakları saklı tutulmuş olup; anılan kişilerin bu hakların kullanımında ilgili kanunlardaki hükümlere tâbi olmak şartıyla Türk vatandaşlarına tanınan haklardan aynen yararlanmaya devam edecekleri belirtilmiştir. Açıklanan kanun maddeleri, açıkça, çıkma izni almak suretiyle Türk vatandaşlığını kaybeden kişilerin kazanılmış haklarının korunacağını belirtmektedir.
+Yargıtay Hukuk Genel Kurulu'nun 2010/10-210 E - 240 K sayılı 28.04.2010 tarihli kararı da bu yöndedir.
+Somut olayda; yukarıda belirtilen yasal düzenlemeler gözetildiğinde, Türk vatandaşlığından izinle çıkan davacıların, sosyal güvenliğe ilişkin haklarının Türk Vatandaşlık Kanunu ile kazanılmış hak sayılarak korunduğu gözetilmeyerek, davanın reddine karar yerilmiş olması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA,temyiz harcının istek halinde davacılara iadesine
+03/07/2017 gününde oybirliğiyle karar verildi.
