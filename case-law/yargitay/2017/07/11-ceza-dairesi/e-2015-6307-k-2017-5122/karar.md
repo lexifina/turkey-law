@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2015/6307 E. , 2017/5122 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Beraat
+
+Yargıtay Ceza Genel Kurulunun 20/10/2009 tarih ve 2009/11-89 Esas ve 2009/243 sayılı kararında açıklandığı üzere; 5353 sayılı Kanunla eklenen 5271 sayılı CMK’nın 193. maddesinin 2. fıkrasının konuluş amacı gerekçesinde belirtildiği gibi, sanık hakkında sorgusu yapılmamış olsa dahi toplanan kanıtlara göre mahkumiyet dışında bir hüküm kurulması gerektiğinin anlaşılması durumunda, davanın gereksiz yere uzamaması için sanığın sorgusu yapılmadan da yargılamanın sonlandırılmasının mümkün bulunduğu cihetle; başkası adına düzenlenmiş orijinal pasaportu ibraz ederek yurt dışına çıkmak isterken görevlilerce yakalanan sanıkların pasaportta yer alan kimlik bilgilerini kullanarak, gerçek kimliklerini gizlemeye kalkışması biçiminde gerçekleşen eylemlerinin 5326 sayılı Kabahatler Kanunu'nun 40/1. maddesinde düzenlenen kabahat eylemini oluşturduğu ve bundan dolayı soruşturma aşamasında idari yaptırım uygulandığı, sanıklara yüklenen resmi belgenin düzenlenmesinde yalan beyan suçunun yasal unsurları itibarıyla oluşmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, sanıkların savunmaları alınmadan da beraat hükmü kurulabilmesi mümkün olmakla Cumhuriyet savcısının temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 04.07.2017 gününde oybirliğiyle karar verildi.
