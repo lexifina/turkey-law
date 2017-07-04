@@ -1,0 +1,12 @@
+16. Hukuk Dairesi 2016/3872 E. , 2017/5097 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ..., ... vs. vekili Avukat ... .... ile aleyhine temyiz istenilen ... vs. vekili Avukat ..., ... ... vs. vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+
+...- Dosyada kararın .... Köyü Tüzel Kişiliği'ne tebliğ edildiğine ilişkin bir belge veya bilgi bulunmamaktadır. Karar, adı geçene tebliğ edilmişse buna ilişkin tebliğ belgesinin dosyaya eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemişse kararın, davalı köy tüzel kişiliğine 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi,
+...- Dosyada bulunan nüfus kayıtları, gerekçeli karar başlığında ismi yazılı kişiler ile tespit malikleri, davacılar ve müdahiller arasındaki ırsi bağın kurulmasında denetime elverişli ve yeterli bulunmadığından tespit malikleri ... oğlu ..., ... oğlu ..., ... kızı ..., ... kızı ..., ... oğlu ..., ... kızı ..., ... kızı ..., ... oğlu ..., ... oğlu ..., davacılar ... ..., ... ..., ... ..., ... ..., ... ..., ... ..., ... ..., ... ..., ..., ... ..., .... ..., müdahiller ... ..., ..., ... ...., ... ..., ... ...., ..., ..., ..., ..., ... ..., ..., ... ve ... ... ... ait nüfus kayıtları getirtilerek ölü olduğu tespit edilenlerin taraf teşkili denetiminin yapılabilmesi adına veraset ilamlarının çıkartılarak mirasçılarının tespit edilmesi, bundan sonra adı geçenler veya mirasçılarından gerekçeli karar tebliği yapılmayanlara 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde gerekçeli karar tebliğ edilerek temyiz süresinin beklenmesi,
+...- Dosyada tutanak asılları bulunan, ancak dosyada mevcut dava dilekçelerine göre dava konusu olduğu anlaşılamayan 51, 52 ve 64 parsel sayılı taşınmazların davaya konu olup olmadığının araştırılması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 04.07.2017 gününde oybirliğiyle karar verildi.
+
+-
