@@ -1,0 +1,25 @@
+22. Hukuk Dairesi 2017/35492 E. , 2017/16050 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : İŞE İADE
+
+Taraflar arasında görülen dava sonucunda verilen karar, süresi içinde taraf vekilleri tarafından temyiz edilmiş ve davalı vekili tarafından duruşma talep edilmiş ise de; işin mahiyeti itibariyle duruşma isteminin reddine, incelemenin dosya üzerinden yapılmasına karar verilmiş olmakla; dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı vekili; müvekkilinin iş akdinin sendikal nedenle feshedildiğini öne sürerek feshin geçersizliğinin tespiti ile davacının işe iadesine karar verilmesini ve sendikal fesih nedeniyle tazminata hükmedilmesini istemiştir.
+Davalı vekili, feshin haklı nedene dayalı olduğunu ve sendikal tazminat talebinin yerinde bulunmadığını savunarak davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, feshin sendikal nedene dayanmadığı ancak geçersiz olduğuna dair verilen karar tarafların temyizi üzerine Yargıtay (Kapatılan) 7. Hukuk Dairesinin 12.10.2015 tarihli ilamı ile onanmıştır. Davacı vekilinin onama kararının maddi hataya dayandığını ileri sürerek, maddi hatanın giderilmesi isteği üzerine yapılan incelemede Yargıtay (Kapatılan) 7. Hukuk Dairesince feshin sendikal nedene dayanıp dayanmadığı konusunda eksik incelemeyle hüküm kurulduğu, feshin sendikal nedene dayanıp dayanmadığı hususunun kuşkuya yer vermeyecek şekilde açıklığa kavuşturulması gerektiği gerekçesiyle kararın bozulmasına karar verilmiştir. Mahkemece bozma ilamına uyulmasına karar verilerek yapılan yargılamada feshin sendikal nedene dayandığı kabul edilmiştir.
+Kararı taraf vekilleri süresinde temyiz etmiştir.
+Mahkemece bozmaya uyularak yapılan araştırma ve inceleme sonucunda feshin sendikal nedene dayandığının kabulü isabetlidir.
+Ancak, davacı dilekçesinde işe iade, boşta geçen süre ücreti ve sendikal tazminat talep ettiği halde mahkemece yanlızca sendikal tazminata hükmedilmiş, işe iade kararı verilmediği gibi boşta geçen süre ücretine de hükmedilmemiştir.
+4857 sayılı Kanun’un 21. maddesi uyarınca, mahkemece feshin geçersizliğine karar verildiğinde, kararın kesinleşmesine kadar çalıştırılmadığı süre için işçiye en çok dört aya kadar doğmuş bulunan ücret ve diğer hakların ödenmesini de hüküm altına alınması gerekir. Bu süre üst sınır olup, aynı maddenin son fıkrası uyarınca sözleşme ile değiştirilemez, aksi hükümler geçersizdir. Kanun koyucu yargılama süresini dikkate alarak bu düzenlemeyi yapmıştır. Yargılama süreci dört aylık sürenin altında kaldığında, kısaca fesih ile işe iade kararı sonrası başvuru arasında boşta geçen süre dört aydan az olduğu takdirde, başvuru tarihine kadar ki ücret ve diğer haklar hüküm altına alınacaktır. Ancak yargılama süreci dört aydan fazla sürdüğünde, kanunun amir hükmü gereği boşta geçen süre için 4 aya kadar ücret ve diğer hakların ödenmesi gerekecektir. Boşta geçen süre için ücret ve diğer hakların ödenmesi, feshin geçersizliğine bağlı ikincil bir sonuçtur. Talep olmasa da mahkemece dikkate alınması gerekir. Ayrıca feshin geçersizliği istemi tespit niteliğinde olduğundan, boşta geçen süre için ücret ve diğer hakların miktar belirtilmeksizin, hüküm altına alınması ve ödenmesi gerektiğinin tespiti ile yetinilmesi gerekir.
+Dosya içeriğine göre davacının çalışma süresine göre işe başlatmama tazminatının davacının 4 aylık ücreti tutarı olarak belirlenmesi dosya içeriğine uygun düşecektir.
+Belirtilen sebeplerle, 4857 sayılı Kanun'un 20. maddesinin 3. fıkrası uyarınca, hükmün bozulmak suretiyle ortadan kaldırılması ve aşağıdaki gibi karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda belirtilen sebeplerle;
+1-Mahkemenin yukarıda tarih ve sayısı belirtilen kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2-İşverence yapılan FESHİN GEÇERSİZLİĞİNE, ve davacının İŞE İADESİNE,
+3-Davacının başvurusu, işverenin işe başlatması veya başlatmaması şartına bağlı olmaksızın tazminat miktarının sendikal fesih sebebi dikkate alınarak takdiren davacının bir yıllık ücreti tutarında belirlenmesine,
+4-Davacının işe iade için işverene süresi içinde başvurması halinde hak kazanılacak olan ve kararın kesinleşmesine kadar doğmuş bulunan en çok dört aylık ücret ve diğer haklarının davacıya ödenmesi gerektiğinin belirlenmesine,
+5-Karar tarihi itibariyle alınması gerekli olan 31,40 TL karar ve ilam harcından, peşin alınan 25,20 TL harcın mahsubu ile bakiye 6,20 TL karar ve ilam harcının davalıdan tahsili ile hazineye irad kaydına,
+6-Davacı vekille temsil edildiğinden, karar tarihinde yürürlükte olan tarifeye göre 1,980,00 TL vekâlet ücretinin davalıdan alınıp davacıya verilmesine,
+7-Davacı tarafından yapılan 426,65 TL yargılama giderinin davalıdan alınıp davacıya verilmesine, davalının yaptığı yargılama giderinin üzerinde bırakılmasına,
+8-Yatırılan gider avanslarından varsa kullanılmayan bakiyelerinin ilgili tarafa iadesine, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 04.07.2017 tarihinde oybirliği ile kesin olarak karar verildi.
