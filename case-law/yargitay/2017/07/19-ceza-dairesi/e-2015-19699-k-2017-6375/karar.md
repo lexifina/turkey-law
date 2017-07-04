@@ -1,0 +1,17 @@
+19. Ceza Dairesi 2015/19699 E. , 2017/6375 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6362 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Hükümden önce, 30.12.2012 tarih ve 28513 sayılı Resmi Gazete'de yayımlanan ve aynı gün yürürlüğe giren 30.12.2012 gün ve 6362 sayılı Sermaye Piyasası Kanunu'nun 139. maddesi ile 30.07.1981 tarihli 2499 sayılı Sermaye Piyasası Kanunu'nun tümüyle yürürlükten kaldırılıp, 6362 sayılı Kanunla suç teşkil eden eylemlerin unsurlarının ve yaptırımlarının yeniden düzenlendiğinin anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca 2499 sayılı ve 6362 sayılı Kanunların bütün hükümleri ayrı ayrı olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle denetime olanak sağlayacak biçimde lehe olan yasa hükmünün belirlenmesinden sonra sanıkların hukuki durumunun değerlendirilmesi gerekirken, yazılı şekilde hüküm kurulması,
+2-Sanıklar hakkında 2499 sayılı Kanun'un 47/A-2 maddesinden cezalandırılmaları talebi ile kamu davası açılmış olması sebebiyle, CMK'nın 226. maddesi uyarınca ek savunma hakkı tanınırken, 6362 sayılı Kanun'un 107/1. maddesi yerine aynı Kanun'un 10. maddesinden ek savunma hakkı verilip, 6362 sayılı Kanun'un 107/1. maddesi uyarınca hüküm kurulması,
+3-Sanıklara verilen adli para cezasının miktarı nazara alınarak TCK'nın 52/4. maddesinin karar yerinde tartışılmaması,
+4-Suç tarihinin 29/06/2009 olmasına rağmen karar başlığında 26/06/2009 olarak gösterilmesi,
+5-5237 sayılı TCK'nın 51/7. maddesi uyarınca, sanıkların denetim süresi içinde kasıtlı bir suç işlemeleri veya kendilerine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmeleri halinde ertelenen cezaların kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğine ilişkin ihtarın yapılmaması,
+6-5237 sayılı TCK'nın 51/8. maddesi uyarınca sanıkların denetim süresini iyi halli olarak geçirdiği takdirde ertelenmiş bulunan hapis cezasının infaz edilmiş sayılacağına karar verilmesi gerektiğinin gözetilmemesi,
+7-Aynı suçla ilgili farklı dosyada yargılanan ... isimli sanıkla ilgili aynı mahkemenin 2009/868 - 2012/1190 E-K sayılı dosyasının incelenmesi, mümkünse davaların birileştirilerek görülmesi gerektiğinin nazara alınmaması,
+8-Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanıklar hakkında 5237 sayılı TCK'nın 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu, Kanuna aykırı ve katılan vekili ile sanıklar müdafiilerinin temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye uygun olarak HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 04.07.2017 tarihinde oybirliğiyle karar verildi.
