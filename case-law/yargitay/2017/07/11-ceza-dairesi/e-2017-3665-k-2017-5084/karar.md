@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/3665 E. , 2017/5084 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+1-... ..... Ltd. Şti'nin yetkilisi olan sanığın 2005- 2006- 2007 ve 2008 takvim yıllarında herhangi bir mal ve hizmet alımı olmadığı halde ..... Ltd. Şti'nden komisyon karşılığı almış olduğu sahte faturaları şirketin hesaplarına işleyerek vergi kaçakçılığı suçunu işlediği iddia ve kabul edildiği olayda;suça konu sahte faturaları düzenleyen .... Şti yetkilileri hakkında açılan Ankara 15. Asliye Ceza Mahkemesi'nin 2009/1518 Esas sayılı dosyası ile Ankara 1. Asliye Ceza Mahkemesi'nin 2010/170 Esas sayılı dosyasının akıbetinin araştırılıp celbedilerek incelenmesi, mümkünse bu dosya içine konulması, bu mümkün olmadığı takdirde suça konu sahte faturaları düzenleyen ..... Şti yetkilileri hakkında açılan ve mahkemece incelemesi yapılan dosyalardaki bu davayı ilgilendiren delillerin ve kararların onaylı örneklerinin dava dosyasına eklenmesi ve celbedilen belgeler ve varsa onaylı karar örneklerinin bu dosyadaki delillerle birlikte değerlendirilmesi ile denetime imkan verecek şekilde dosya içinde bulundurulması gerektiği gözetilmeden eksik inceleme ile yazılı şekilde hükümler kurulması,
+2-Sanık müdafiinin son oturumdaki "lehe olan hükümlerin uygulanması talebi" nedeniyle sanık hakkında tüm suçlar nedeniyle TCK'nın 62. Maddesinin ve 2005, 2006 ve 2007 takvim yılında işlediği suçlar nedeniyle de TCK'nın 51 ve 231. maddelerinin uygulanıp uygulanmayacağı hususunda bir karar verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK ‘nın 321. maddesi uyarınca BOZULMASINA, 04.07.2017 tarihinde oybirliğiyle karar verildi.
