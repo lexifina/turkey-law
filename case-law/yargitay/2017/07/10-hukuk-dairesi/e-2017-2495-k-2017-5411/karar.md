@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2017/2495 E. , 2017/5411 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, ödeme emrinin iptali ile haczin kaldırılması istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın hak düşürücü süre nedeniyle reddine, karar vermiştir.
+Hükmün, davacılar avukatı tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Eldeki davada, davacılar avukatının davacı şirketler hakkında iflas erteleme tedbirleri nedeniyle hem ödeme emirlerinin iptalini, hem de davacılar hakkındaki hacizlerin kaldırılmasını talep ettiği anlaşılmakta ise de, hangi davacı hakkında, hangi ödeme emrinin iptali veyahut hangi davacı hakkında yapılan takip/takipler nedeniyle hangi tarihte yapılan haciz işlem/işlemlerinin kaldırılması hususu tam olarak netleştirilmediği gibi dosya arasında davacılardan ikisi hakkında bir takım ödeme emri ve takiplere rastlanılmış ise de, hacizler bakımında davalı kurum yazısı dışında hangi hacizlerin kaldırılmasının talep edildiği ve hangi davacı adına talepte bulunulduğu anlaşılamadığı için, gerek davacılar avukatının taleplerinin netleştirilmesi ve gerekse de ödeme emirlerinin iptaline ilişkin davaların yargılama usulü ve hak düşürücü süreye tabi olması ile haczin kaldırılmasına ilişkin davaların herhangi bir süreye tabi olmaması nedenleri ile birlikte açılan davaların ayrılması ile sonuca gidilmek gerekirken yazılı şekilde hangi davacının hangi talebi hakkında karar verildiği hususu netleştirilmeksizin karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, hükmü temyiz eden davacı tarafların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün sair hususlar incelenmeksizin yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacılara adesine, 04.07.2017 gününde oybirliğiyle karar verildi.
