@@ -1,0 +1,19 @@
+22. Hukuk Dairesi 2015/16460 E. , 2017/16069 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalılar ... İnşaat Taahhüt Petrol Nakliye Turim İşletmecilik San. Ve Tic. Ltd. Şti. İle ... İnş. Taah. Nak. Pet. Turz. Mad. San. Ve Tic. Ltd. Şti. vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı vekili, müvekkilinin iş sözleşmesinin haklı bir neden olmaksızın fesih edildiğini belirterek ihbar tazminatı ile bir kısım işçilik alacaklarının davalıdan tahsilini talep etmiştir.
+Davalı ... İnş. Taah. Petrol Nakliye Turizm İşletmecilik San. ve Tic. Şti vekili; diğer davalı ile aralarında asıl–alt işveren ilişkisi bulunmadığını, ihale makamı olduklarını, davacının kendi işçileri olmadığını sorumlulukları bulunmadığını savunmuştur.
+Davalı ... Şirketi davaya cevap vermemiştir.
+Mahkemece, toplanan deliller ve bilirkişi raporu doğrultusunda davanın kabulüne karar verilmiştir.
+Karar, süresi içerisinde davalılar ... İnşaat Ltd. Şti ve ... İnşaat Ltd. Şti. vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalılar ... İnşaat Ltd. Şti. ve ... İnşaat Ltd. Şti. vekili nin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasında işçiye ödenen aylık ücretin miktarı konusunda uyuşmazlık bulunmaktadır.
+4857 sayılı İş Kanunu'nun 32. maddenin ilk fıkrasında, genel anlamda ücret, bir kimseye bir iş karşılığında işveren veya üçüncü kişiler tarafından sağlanan ve para ile ödenen tutar olarak tanımlanmıştır.
+Çalışma yaşamında daha az vergi ya da sigorta primi ödenmesi amacıyla zaman zaman, iş sözleşmesi veya ücret bordrolarında gösterilen ücretlerin gerçeği yansıtmadığı görülmektedir. Bu durumda gerçek ücretin tespiti önem kazanır. İşçinin kıdemi, meslek unvanı, fiilen yaptığı iş, işyerinin özellikleri ve emsal işçilere ödenen ücretler gibi hususlar dikkate alındığında imzalı bordrolarda yer alan ücretin gerçeği yansıtmadığı şüphesi ortaya çıktığında, bu konuda tanık beyanları gözetilmeli ve işçinin meslekte geçirdiği süre, işyerinde çalıştığı tarihler, meslek unvanı ve fiilen yaptığı iş bildirilerek sendikalarla, ilgili işçi ve işveren kuruluşlarından emsal ücretin ne olabileceği araştırılmalı ve tüm deliller birlikte değerlendirilerek bir sonuca gidilmelidir.
+Somut olayda, davacı tekniker olarak aylık en son net 1.350,00 TL ücretle çalıştığını iddia ederken davalı taraf asgari ücretle çalıştığını savunmuştur. Davacı tanıkları davacıyı doğrulamıştır. Mahkemece, davacının iddia ettiği ücretle çalıştığı kabul edilerek tazminat ve alacaklar bu kabule göre yapılan hesaplama doğrultusunda hüküm altına alınmıştır.
+Davacının ücreti tartışmalıdır. Banka ödemeleri düzensiz olup ,davacı tanıkları davacı ile birlikte dava açan, menfaat birlikteliği olan kişilerdir. Bu nedenle, işçinin meslekte geçirdiği süre, işyerinde çalıştığı tarihler, meslek ünvanı ve fiilen yaptığı iş ve fesih tarihi de belirtilerek ilgili işçi ve işveren kuruluşlarından ve meslek odası başkanlığından emsal işçi ücretinin ne olabileceği araştırılmalı ve tüm deliller birlikte değerlendirilerek ücret belirlenip bilirkişiden ek rapor alınarak davacının hakettiği işçilik alacakları belirlenen ücrete göre hesaplatılarak sonuca gidilmelidir. Mahkemece emsal ücret araştırması yapılmadan davacı iddiasına itibar edilerek hüküm kurulması hatalı olup bozma nedenidir.
+SONUÇ: Hükmün yukarıda açıklanan sebeplerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 04.07.2017 tarihinde oybirliği ile karar verildi.
