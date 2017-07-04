@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2016/1289 E. , 2017/8875 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+I-Sanık hakkında eski hat iptal edildiğinden dolayı yeni hattın sayaç harici kullanılmakta olduğuna dair kaçak su kullanım tutanağının düzenlenmesi karşısında;öncelikle sanığın savunmasında belirttiği üzere su aboneliğinin olmasına rağmen susuz bırakılarak mağduriyetine yol açıldığı yönündeki iddialarının doğru olup olmadığının araştırılmasının yapılması ardından , sanığın suça konu yerde ne kadar süredir oturduğunun ve kaçak ya da usulsüz kullanımın ne zaman başladığının kesin olarak saptanması ve sanık suça konu yerde halen oturmakta ise keşif yapılıp kullanılabilecek su miktarı belirlenmek suretiyle; oturmuyor ise sayaçtan geçirilerek kullanılan kayıtlı su tüketim endekslerine göre kaçak kullanım olup olmadığı ve kullanım vergili cezasız bedeli konusunda teknik bilirkişiden rapor alınmadan eksik inceleme ve araştırma ile uygulama yapılması,
+II-Alınacak bilirkişi raporu sonucunda, sanığın karşılıksız yararlanma kastıyla hareket ettiğinin tespiti halinde, sanık hakkında kamu davası açılmadan önce katılan kurum tarafından talep edilen zararı soruşturma aşamasında tazmin eden sanık hakkında kamu davası açılamayacağından, CMK'nın 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle sanık hakkındaki kamu davasının düşürülmesi, zarar karşılanmıyor ise sanığa kaçak su kullanım bedelini hükümden önce ödemesi halinde TCK'nın 168/5. maddesi uyarınca etkin pişmanlıktan yararlanabileceği hususu hatırlatılıp, talep etmesi halinde zararı gidermesi için kendisine makul bir süre verilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan ... vekilinin temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 04.07.2017 gününde oybirliğiyle karar verildi.
