@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/8826 E. , 2017/5864 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 53/1, 58/6, 63. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Sanığın idaresindeki araç ile seyir halinde iken, tehlikeli ve hızlı araç kullandığı iddiası ile kolluğa yapılan ihbar üzerine sanığın aracının takibe alındığı, kolluğun dur ihtarına uymadığı ve kovalamaca sonucu yakalandığı olayda; 15 dakika sonra alınan raporda, sanığın 83 promil alkollü olduğu, sözkonusu alkol miktarının 1,00 promilin altında olduğu, 2918 sayılı Karayolları Trafik Kanununun 48/7. maddesindeki "hususi otomobil sürücüleri bakımından 0,50 promilin, diğer araç sürücüleri bakımından 0,20 promilin üzerinde alkollü olan sürücülerin trafik kazasına sebebiyet vermesi halinde” TCK'nın 179/3. maddesi yollamasıyla TCK'nın 179/2. maddesi gereğince hüküm kurulacağı, sanığın hızlı ve tehlikeli araç kullanması nedeni ile TCK'nın 179/2. maddesi uyarınca cezalandırılması gerekirken TCK'nın 179/3. maddesi yollamasıyla TCK'nın 179/2. maddesi uyarınca hüküm kurulması,
+Kanuna aykırı olup hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu hususta aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 1. paragrafındaki "eylemine uyan 5237 sayılı TCK'nın 179/3. fıkrası delaleti ile" ibaresinin hükümden çıkarılması ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 04.07.2017 tarihinde oybirliği ile karar verildi.
