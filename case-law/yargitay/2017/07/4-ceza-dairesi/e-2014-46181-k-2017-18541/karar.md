@@ -1,0 +1,16 @@
+4. Ceza Dairesi 2014/46181 E. , 2017/18541 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret, kişilerin huzur ve sükununu bozma
+HÜKÜMLER : Mahkumiyet, hükmün açıklanmasının geri bırakılması
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanık ... hakkında hükmün açıklanmasının geri bırakılması kararı ve bu karar ile birlikte verilen verilen müsadere kararına karşı yapılan temyiz isteminin incelenmesinde;
+Mahkemece verilen müsadere kararı da asıl hükümle birlikte aynı yasa yoluna tabi olup, CMK'nın 231/12. maddesi uyarınca da hükmün açıklanmasının geri bırakılması kararına karşı yalnızca itiraz yasa yolunun açık ve dolayısıyla yapılan başvurunun bu doğrultuda değerlendirilmesinin gerekli bulunduğu,
+Anlaşıldığından, sanık ... müdafiinin tebliğnameye uygun olarak, temyiz davası isteği hakkında bir KARAR VERMEYE YER OLMADIĞINA,
+2- Sanıklar ... ve ... haklarında hakaret suçuna ilişkin karar öngörülen cezaların nitelik ve niceliğine göre, karar tarihi itibariyle hükümlerin temyiz edilemez olduğu anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca sanıklar ... ve ... müdafiinin tebliğnameye uygun olarak, TEMYİZ İSTEĞİNİN REDDİNE,
+3- Sanıklar ... ve ... haklarında ayrı ayrı tehdit ve kişilerin huzur ve sükununu bozma suçlarından verilen hükümlere yönelik temyiz isteminin incelenmesinde;
+a-Tarafların komşu oldukları, aralarında geçimsizlik bulunduğu katılan sanık ...'in kendisini rahatsız ettiklerinden bahisle sanık ...'e ait evinin kapısına gidip silahla tehdit etmesi üzerine sanıkların da "erkeksen aşağı in seninle aşağıda görüşeceğiz" demekten ibaret eylemlerinde ne suretle birlikte tehdit iradesinin bulunduğu yöntemince açıklanıp tartışılmadan TCK 'nın 106/2-c maddesi uyarınca hüküm kurulması,
+b-Kanıtlar değerlendirilerek eylemin TCK 106/1. madde kapsamında kabulü halinde ise;
+02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanıklara isnat edilen TCK'nın 106/1-1. cümle kapsamındaki tehdit suçunun uzlaşma kapsamına alınması ve TCK'nın 123/1. maddesi kapsamındaki kişilerin huzur ve sükununu bozma suçu önceden de uzlaşma kapsamında ise de, 6763 sayılı Kanun'un 34. maddesiyle, 5271 sayılı CMK'nın 253. maddesinin 24 ve 25. fıkralarındaki uzlaştırma bürosuna ilişkin düzenleme dikkate alınıp, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanıkların hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar ... ve ... müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin HÜKÜMLERİN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 04/07/2017 tarihinde oybirliğiyle karar verildi.
