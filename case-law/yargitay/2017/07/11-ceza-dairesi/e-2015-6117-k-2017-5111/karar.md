@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2015/6117 E. , 2017/5111 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Suça konu vekaletnamelerdeki imzaların sahte olduğunun iddia edildiği olayda; tarafların ... Madencilik AŞ'nin ortakları olduğu, katılan tarafın, sanıkların genel kurulda alınacak kararların lehlerine olması durumunda imza itirazında bulunmayacakları, aleyhlerine karar çıkması durumunda ise vekaletnamelerdeki imzaların kendilerine ait olmadığını belirterek toplantıda alınacak kararların iptalini sağlamak suretiyle genel kurulun çalışmasını engellemek maksadıyla hareket ettiklerini iddia etmesi, sanıklar müdafii ile katılan vekilinin sundukları bilimsel mütalaarın birbirleriyle çelişmesi, mahkemece alınan bilirkişi raporunun ise imza karşılaştırmasının fotokopi belgeler üzerinden yapılması sebebiyle yetersiz olması karşısında, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından; sanıklar ve kendilerine vekaletname verilen kişilerin suç tarihi öncesine ait tatbike medar imza ve yazı örneklerini içerir belge asıllarının bulundukları yerlerden getirtilerek, huzurda alınacak el yazısı ve imza örnekleri ile birlikte suça konu belgeler üzerindeki tüm yazı, rakam ve imzaların aidiyeti yönünden bilirkişi incelemesi yaptırılması ve kendilerine vekaletname verilen kişilerin dinlenmesinden sonra sanıkların hukuki durumunun belirlenmesi gerektiği gözetilmeden eksik araştırma ile yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 04.07.2017 gününde oybirliğiyle karar verildi.
