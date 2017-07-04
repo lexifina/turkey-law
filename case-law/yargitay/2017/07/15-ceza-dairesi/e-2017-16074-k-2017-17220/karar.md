@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/16074 E. , 2017/17220 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 168/1, 52/2, 52/4, 53, 58. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+23/12/2013 tarihli iddianamede, sanığın katılan ...'un ... İletişim isimli iş yerine giderek adının ... olduğunu, kendisinin Başbakan Başdanışman yardımcısı olduğunu söylediği ve 20 adet cep telefonu kılıfı siparişi verdiği, daha sonra katılanın iş yerini telefonla arayarak toplam değeri 7.000 TL olan üç ayrı telefon siparişi verdiği ve makbuza Başbakanlık Özel Kalem Müdürlüğünün yazılmasını isteyerek telefonların söyleyeceği adrese gönderilmesini istediği, katılanın da cep telefonlarını belirtilen adrese gönderdiği, telefonları alan sanığın parayı vermeden olay yerinden kaçtığı, bu suretle dolandırıcılık suçunu işlediğinin iddia edilmesi karşısında; eylemin, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 14. maddesi ile 5237 sayılı TCK'nın 158/1. maddesine eklenen (L) bendi kapsamında öngörülen nitelikli dolandırıcılık fiiline ilişkin delillerin takdiri ve değerlendirme yetki ve görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerektiği zorunluluğu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu nedenle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı kanunun 326/son maddesi uyarınca ceza miktarı yönünden kazanılmış hakkın saklı tutulmasına, 04/07/2017 tarihinde oybirliği ile karar verildi.
