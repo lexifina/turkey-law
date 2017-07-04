@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2015/8404 E. , 2017/2921 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İrtikap
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dairemizin 07/01/2013 gün ve 2011/12785 Esas, 2013/10 Karar sayılı bozma ilamında irtikap suçunun yasal unsurlarının oluşmadığı, sanığın eyleminin 765 sayılı TCK'nın 212/1. maddesine uyan, yapması gereken işi yapmak için rüşvet alma suçunu oluşturduğu, ancak 765 sayılı TCK'nın 212. maddesinin 1 ve 2. fıkralarında basit ve nitelikli rüşvet alma suçları ayrı ayrı düzenlenip yaptırım altına alındığı halde, sonradan yürürlüğe giren 5237 sayılı TCK'da 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı Kanun ile değişiklik yapılıncaya kadar sadece nitelikli rüşvete yer verildiği, kamu görevlisinin yapması gereken bir işi yapması ya da yapmaması gereken bir işi yapmaması için yarar sağlamasının rüşvet suçu kapsamından çıkarıldığı, sanığın eyleminin 5237 sayılı TCK'nın 257/3. maddesinde düzenlenen görevinin gereklerine uygun davranmak için çıkar sağlama suçu niteliğinde olduğu, 6352 sayılı Kanunun 105/5-b maddesi ile TCK'nın 257/3. maddesinin yürürlükten kaldırılmasıyla sanığın eyleminin 6352 sayılı Kanunun 87. maddesi ile değiştirilen TCK'nın 252/2. maddesinde düzenlenen suça dönüştüğü, lehe kanun değerlendirmesinin bu suçlar arasında yapılması gerektiğinin belirtildiği ve bozmaya uyulmasına karar verildiği halde, sanığın irtikap suçundan 765 sayılı TCK'nın 209/1. maddesi uyarınca cezalandırılmasına karar verilmesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 04/07/2017 tarihinde oybirliğiyle karar verildi.
