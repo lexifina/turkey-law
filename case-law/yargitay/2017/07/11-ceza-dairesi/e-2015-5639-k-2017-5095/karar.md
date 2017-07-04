@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2015/5639 E. , 2017/5095 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+
+I.Sanık ... hakkında verilen hükme yönelik sanık müdafiinin temyiz talebinin incelenmesinde;
+Sanık müdafiinin, sanık hakkındaki beraat hükmünün gerekçesine yönelik bir temyiz talebinin bulunmadığı anlaşılmakla; temyizde hukuki yararı bulunmadığından vaki temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMK'nın 317. maddesi uyarınca REDDİNE,
+II.Sanık ... hakkında verilen hükme yönelik Cumhuriyet Savcısının temyiz talebinin incelenmesinde;
+Elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan Cumhuriyet savcısının temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+III.Sanık ... hakkında verilen hükme yönelik Cumhuriyet Savcısının temyiz talebinin incelenmesinde;
+Sanığın yetkilisi olduğu ... İletişim isimli işyerinde müştekinin kimlik bilgileri kullanılarak telefon hattı alındığı iddiası ile açılan kamu davasında; abonelik sözleşmesinin sanığın işyerinde düzenlendiği, imzanın katılana ait olmadığının tespit edildiği ve menfaatin sanığa ait olduğu bu nedenle suçun sübut bulduğu gözetilerek, hükümden sonra 19.02.2014 tarih ve 28918 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 6518 sayılı Kanunun 104 ve 105. maddeleri ile değişik 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 4. fıkrasındaki "Kişinin bilgisi ve rızası dışında işletmeci veya adına iş yapan temsilcisi tarafından abonelik tesisi, işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz ve yaptırılamaz, bu amaçla gerçeğe aykırı evrak düzenlenemez, evrakta değişiklik yapılamaz ve bunlar kullanılamaz" ve 5. fıkrasındaki "Gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükmü karşısında; özel hüküm niteliğinde bulunan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki düzenleme de gözetilip TCK'nın 7. maddesi uyarınca sanığa ön ödeme önerisinde bulunulmasından sonra sonucuna göre sanığın hukuki durumunun takdirinde zorunluluk bulunması,
+Bozmayı gerektirmiş, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 04.07.2017 gününde oybirliği ile karar verildi.
