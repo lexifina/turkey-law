@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2017/802 E. , 2017/6165 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan yargılaması sonunda kurulan 03/03/2016 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davalı ... ve ... vekili Av. ... tarafından istenilmekle, tayin olunan 04/07/2017 günü için yapılan tebligat üzerine, gelen olmadı, açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra, duruşmanın bittiği bildirildi. İş karara bırakıldı. Daha sonra dosya içindeki tüm belgeler incelenip, gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili 12/11/2014 havale tarihli dava dilekçesinde; müvekkilinin ... ili, ... ilçesi, ... mahallesi, 1067 parsel üzerinde Kat Mülkiyeti Kanunu uyarınca kurulmuş ... villaları 1067 ada adlı sitede 8 numaralı bağımsız bölümün maliki olduğu, davalı tarafın aynı site içerisinde yer alan 9 numaralı bağımsız bölümün maliki olduğu, davalı adına kayıtlı taşınmaz üzerinde yönetim planına aykırı şekilde ortak alana müdahale ve tecavüz niteliğinde imalat ve inşaatlar yaptığı, bu nedenlerden dolayı, davalının yasaya aykırı kullanımlarının engellenmesi, onaylı mimari projeye aykırı imalatlarının yıkım suretiyle giderilerek projeye uygun şekilde eski hale getirilmesi istenilmiş, mahkemece; davalıların onaylı mimari projesine aykırı olarak, binanın güneybatı cephesinde depo-kömürlük, teras katında ilave alan, pergole ve ... katın arka cephesinde sığınağa ilave 2,80 m'lik alan imal etmekle, ortak alana müdahalede bulunduğu, bu imalatlardan 2,80 m' lik sığınağa ilave alan imalatının kal'inin binanın statiğine zarar vermeceğinden kal'ine karar verilemeyeceği, diğer imalatların kal'inin gerektiği, sair taleplere ilişkin bir imalat bulunmadığı tespit edildiğinden açılan davanın kısmen kabulüne karar verilmiş, hüküm davalılar vekili tarafından temyiz edilmiştir.
+Dava ortak alana müdahalenin meni ve eski hale getirme istemine ilişkindir.
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının davalılara yükletilmesine 04/07/2017 günü oy birliğiyle karar verildi.
