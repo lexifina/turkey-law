@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2016/32749 E. , 2017/10045 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından başlatılan takipte, şikayetçi vekilinin,diğer iddiaları yanında müvekkiline tebligat yapılmadığını, tebligatın usulsüz olduğunu ileri sürerek ihalenin feshi istemi ile icra mahkemesine başvurduğu, mahkemece, ihalenin feshi isteminin reddine karar verildiği anlaşılmaktadır.
+7201 Sayılı Tebligat Kanunu'nun 11. ve Tebligat Yönetmeliği'nin 18. maddeleri gereğince, vekil ile takip edilen işlerde tebligatın vekile yapılması zorunludur.
+Tebligat Kanunu'nun 17. ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 26. maddelerine göre; bir yerde devamlı olarak meslek veya sanatını icra edenler o yerde bulunmadıkları takdirde, tebliğ o yerdeki daimi memur veya müstahdemlerden birine yapılır. Bu durumda, muhatabın o yerde geçici olarak bulunmadığı hususu tespit edilerek, tebligat mazbatasına şerh verilmelidir. Şerh gereğinin yerine getirilmemesi ise, tebligatı usulsüz kılar.
+Şikayetçi vekili Av. ...'a gönderilen satış ilânının; "Gösterilen adreste daimi çalıştığını beyan eden personel ...'a tebliğ edildi” açıklaması ile 22.05.2015 tarihinde tebliğ edildiği, vekil adına yapılan bu tebligatta, tebliğ memuru tarafından, muhatabın adreste bulunup bulunmadığı araştırılarak tespit edilmemiş olup, bu durumda tebliğ işlemi, 7201 Sayılı Tebligat Kanunu'nun 17. maddesi hükümlerine uygun yapılmadığından usulsüzdür (HGK'nun 30.01.2013 tarih ve 2012/6-644 E. - 2013/164 K. sayılı ilamı).
+İİK'nun 127. maddesi gereğince taşınmaz satışlarında, satış ilanının bir örneği borçluya (varsa vekiline) tebliğ edilmelidir. Borçluya (varsa vekiline) satış ilanının tebliğ edilmemiş olması veya usulsüz tebliğ edilmesi, Dairemizin süreklilik arzeden içtihatlarına göre başlı başına ihalenin feshi sebebidir.
+O halde, mahkemece şikayetin kısmen kabulü ile ihalenin feshine karar verilmesi gerekirken, istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 04.07.2017 gününde oybirliğiyle karar verildi.
