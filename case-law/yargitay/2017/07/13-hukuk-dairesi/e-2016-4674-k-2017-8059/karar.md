@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2016/4674 E. , 2017/8059 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davacı avukatınca duruşmasız davalı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vekili avukat ... ... ile davacı asil ...'nin gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunanların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalının vekili olarak davalı aleyhine açılan tazminat davasında hukuki hizmet verdiğini, uzun süren yargılama sonucunda davanın reddedilerek kesinleştiğini ancak vekalet ücretinin ödenmediğini, taraflar arasında yazılı bir ücret sözleşmesinin de bulunmadığını, ücretin ödenmemesi nedeniyle haklı olarak istifa ettiğini ileri sürerek, şimdilik 20.000 TL.ücretin yasal faizi ile tahsilini istemiş, 06.10.2011 tarihli ıslah ile dilekçesi ile talebini 250.000 TL yükseltmiştir.
+Davalı, davacıya vekalet ücretinin elden ve banka havalesi ile ödendiğini savunarak davanın reddini talep etmiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama neticesinde, davanın ıslah edilmiş hali ile kabulüne, 250.000.00-TL nin 20.000.00.-TL sına dava tarihinden, bakiyesine, ıslah tarihi 06.10.2011 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline, karar verilmiş; hüküm, taraflarça temyiz edilmiştir.
+1-HMK’nun 297 ve devamı maddeleri gereğince bir davada istek sonuçlarından her biri hakkında verilen hükümle taraflara yüklenilen borç ve tanınan hakların, mümkünse sıra numarası altında birer birer, açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gerekli olup, davaların birleştirilmesi durumunda da, asıl ve birleşen davaların birbirinden bağımsız, müstakil davalar olması nedeniyle, hüküm kısmında her bir dava hakkında o davaya ilişkin vekalet ücretleri ve mahkeme masraflarıyla birlikte ayrı ayrı hüküm kurulması zorunludur. Somut olayda, 11.12.2014 tarihinde ... 19. Asliye Hukuk Mahkemesince 2012/459 Esas sayılı dava dosyasının temyize konu dava dosyası ile birleştirilmesine karar verilmiş ve bu karar aynı tarihte mahkeye yazı ile bildirilmiş olmasına rağmen mahkemece birleştirilen dava dosyası yönünden hüküm kurulmamış olması, usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma şekil ve sebebine göre davacı ve davalının diğer temyiz itirazlarının incelenmesine bu aşamada gerek görülmemiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, 2.bent gereğince davacı ve davalının diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, 1480,00 TL duruşma avukatlık parasının davacıdan alınarak davalıya ödenmesine, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 04/07/2017 gününde oybirliğiyle karar verildi.
