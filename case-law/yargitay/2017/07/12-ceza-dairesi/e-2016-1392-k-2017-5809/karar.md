@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/1392 E. , 2017/5809 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : Her iki sanık hakkında- TCK'nın 89/1, 89/2-b-e, 62, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hükümler, sanıklar müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafiinin sair temyiz itirazlarının reddine, ancak;
+1- Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 20.10.2009 tarihli ve 2009/1-85/242, 08.06.2010 tarihli ve 2010/1-35/140 sayılı kararlarında açıklandığı üzere; sanıklardan birisinin savunulmasının diğer sanık yönünden savunmada zaafiyet yarattığı durumlarda, sanıklar arasında menfaat çatışması oluştuğunun kabulü gerektiğinden, aralarında menfaat çatışması bulunan sanıkların ayrı müdafiiler tarafından savunulması gerektiği gözetilmeden, aynı avukatın her iki sanık müdafii olarak oturumlara katılıp, esas hakkında savunma yapması suretiyle 1136 sayılı Avukatlık Kanunu'nun 38 ve 5271 sayılı CMK'nın 152. maddelerine aykırı davranılması,
+2- Dosya kapsamına göre de; olay tarihinde taş kırıntılarını taşıyan bant sistemini temizlemeye çalışan katılanın, elinde bulunan küreğin banda sıkışması ile kendisine çarpması neticesinde hayati tehlikeye ve 3. derece kemik kırığına neden olacak şekilde yaralandığı olayda, çalışır vaziyette bulunan makinenin temizlenmesi talimatını verdiği katılan ve tanık ...’ın beyanları ile sabit olan ustabaşı ...’ın meydana gelen olayda asli kusurlu olduğu gözetilerek, sanık hakkında adalet ve hakkaniyet kuralları uyarınca alt sınırdan daha fazla uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, sanıklar müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak ceza miktarı yönünden sanık ...’ın kazanılmış hakkı saklı kalmak kaydıyla BOZULMASINA, 04/07/2017 tarihinde oybirliği ile karar verildi.
