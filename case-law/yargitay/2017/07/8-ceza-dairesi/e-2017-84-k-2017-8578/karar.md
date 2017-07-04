@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/84 E. , 2017/8578 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 25.12.2013 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/3. madde ve fıkrası uyarınca hükümlülüğüne dair; BURSA 6. Asliye Ceza Mahkemesinin 02.11.2016 gün ve 2016/540 esas, 2016/643 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+26.12.2012 tarihli bozma ilamından sonra görevsizlik kararı veren Sulh Ceza Mahkemesi'nde görev yapan hakimin aynı davanın görüldüğü yüksek görevli Asliye Ceza Mahkemesi'nde hükme katılamayacağının gözetilmemesi suretiyle CMK.nun 23/1. maddesine aykırı davranılması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 04.07.2017 gününde oybirliğiyle karar verildi.
