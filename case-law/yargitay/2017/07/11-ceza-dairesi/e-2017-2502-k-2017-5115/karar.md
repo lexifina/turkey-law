@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2017/2502 E. , 2017/5115 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+I-Sanık ... ve sanık ... hakkında verilen hükümlere karşı yapılan temyiz başvurularının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanık ...' e yüklenen "sahte kimlik tanzim etmek", sanık ...'a yüklenen "dolandırıcılık" suçunun yasada gerektirdiği cezaların türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nın 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, yüklenen suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık ... müdafiinin ve sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanunun 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK'nın 102/4, 104/2 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE,
+II-Sanık ... hakkında resmi belgede sahtecilik suçundan dolayı verilen hükme karşı yapılan temyiz başvurularının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. ve TCK'nın 7. maddeleri hükümleri karşısında; sanığa yüklenen "resmi belgede sahtecilik" suçunun suç tarihinden sonra yürürlüğe giren 5237 sayılı TCK'nın 204/1. maddesindeki cezasının türü ve üst sınırı itibariyle tabi olduğu ve sanık lehine olan aynı Kanunun 66/1-e ve 67. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafii ile sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanunun 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK'nın 66/1-e, 67. maddeleri uyarınca DÜŞÜRÜLMESİNE, 04.07.2017 gününde oybirliğiyle karar verildi.
+
+A.T
