@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2015/1771 E. , 2017/5708 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Doğrudan tayin olunan adli para cezasının 1 gününün 20,00 TL'den hesabı sırasında uygulama maddesi olan TCK.nun 52/2. maddesinin gösterilmemesi suretiyle CMK.nun 232/6. madde ve fıkrasına aykırı davranılması,
+2- Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile 5237 sayılı TCK.nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+3- Birden fazla tekerrüre esas sabıkası bulunan sanığın, en son kesinleşen Antalya 1. Asliye Ceza Mahkemesinin 2011/305-766 esas - karar sayılı ilamına konu sabıkasının tekerrüre esas alınması gerekirken, daha önce kesinleşen ilamın tekerrüre esas alınması, sanık hakkında hem hapis hem de adli para cezasına hükmedilmesi karşısında, TCK.nun 58. maddesinin uygulanmasında adli para cezalarında mükerrirlere özgü infaz rejimi uygulanmasına yasal olanak bulunmadığı halde hiçbir ayrım yapılmaksızın sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi ve uygulama maddesi olan 5237 sayılı TCK.nun 58/6. maddesinin gösterilmemesi suretiyle 5271 sayılı CMK.nun 231. maddesine aykırı davranılması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi uyarınca,
+1- Hükmün 3. paragrafındaki ''TCK.nun 52. maddesi" ibaresinin çıkarılıp yerine gelmek üzere "TCK.nun 52/2. maddesi" ibaresinin eklenmesi,
+2- Hükümden TCK.nun 53. maddesinin uygulanmasına ilişkin bölümün çıkarılması, yerine "24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. Sayılı kararındaki iptal edilen hususlar gözetilerek 5237 sayılı TCK.nun 53/1...3. madde ve fıkralarının tatbikine," ifadesinin eklenmesi,
+3- Sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin bendin çıkarılarak yerine "Sanığın sabıkasında görünen Antalya 1. Asliye Ceza Mahkemesi'nin 24.06.2011 tarih ve 2011/305-766 esas - karar sayılı ilamının tekerrüre esas olduğu anlaşıldığından TCK.nun 58/6-7. maddeleri uyarınca sanığın hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine" ibaresinin eklenmesi ve sair kısımların aynen bırakılması suretiyle DÜZELTİLEREK ONANMASINA, 04/07/2017 tarihinde oybirliğiyle karar verildi.
