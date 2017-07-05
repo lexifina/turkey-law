@@ -1,0 +1,4 @@
+19. Hukuk Dairesi 2017/3260 E. , 2017/5578 K.
+
+"İçtihat Metni"Davacı ... A.Ş. vek. Av. ... ile davalı İkra ...Temizlik İnşaat San. ve Tic. Ltd. Şti. vek. Av. ... aralarındaki alacak davası hakkında ... 2. Asliye Ticaret Mahkemesi'nden verilen 12/04/2017 gün ve 2017/50 E. - 2017/188 K. sayılı hükmün taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+Dava alacak davası olup nispi karar ve ilam harcına tabidir. Davalı taraf her ne kadar hükmü temyiz etmişse de nispi karar ve ilam harcının eksik yatırıldığı anlaşılmaktadır. Mahkemece hüküm altına alınan dava değeri dikkate alınarak, daha önce alınan harçlar mahsup edildikten sonra bakiye nispi ve ilam harcının tamamlattırılması için HUMK'nın 434/3. maddesince işlem yapılmak üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 05/07/2017 gününde oybirliğiyle karar verildi.
