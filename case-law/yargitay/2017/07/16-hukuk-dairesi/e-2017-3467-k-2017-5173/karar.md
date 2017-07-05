@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2017/3467 E. , 2017/5173 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın onanmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi Hazine tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin önceki günlü geri çevirme ilamında, çekişme konusu olan eski 193; yeni 143 ada ... parsel sayılı taşınmazın uygulama kadastrosu tutanak aslının sağ üst köşesinde iş bu 2013/28 Esas sayılı dava dosyasından başka, 2013/... Esas sayılı dava dosyasında da davalı bulunduğuna dair şerh verildiğine işaret edilerek anılan dava dosyasının iş bu dosya arasına konulması için dosya mahkemesine geri çevrilmiş ve Mahkemece 2013/... (... Kadastro Mahkemesi'nin kapatılması sonucu ... Kadastro Mahkemesi'nin 2013/31 Esas sayılı dava dosyası) geri çevirme ilamı uyarınca dosya arasına konulmak suretiyle yeniden Dairemiz'e gönderilmiş ise de dava konusu eski 193 (yeni 143 ada ... parsel) parsel sayılı taşınmaz; geri çevirme ile dosya arasına gönderilen ... Kadastro Mahkemesi'nin 2013/31 Esas sayılı dosyasından da 06.06.2014 tarihli karar celsesinde temyiz incelemesine konu iş bu 2013/28 Esas, 2014/194 Karar sayılı dosyada davalı olduğu belirtilmek suretiyle tefrik edilerek bir başka esasa kaydedildiği anlaşılmış olmakla; eski 193 yeni 143 ada ... parsel sayılı taşınmazın tefrik edilmek suretiyle kaydedildiği dava dosyasının esas numarasının tespit edilmek suretiyle, o dosyanın iş bu dosya arasına konulduktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 05.07.2017 gününde oybirliğiyle karar verildi.
