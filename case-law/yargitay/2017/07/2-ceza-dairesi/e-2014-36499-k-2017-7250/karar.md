@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2014/36499 E. , 2017/7250 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre sanık ...'in temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Mağdurun aracını kilitleyerek park ettiğine dair anlatımı ile kolluk görevlilerince düzenlenen olay yeri inceleme raporu ve oto görgü ve tespit tutanağında, mağdura ait aracın çalındıktan sonra terk edilmiş halde bulunduğunda, araçta düz kontak yapılmadığına dair tespit ile aracın arka bagaj kapı kilidi dışındaki kapılarında ve kontağında herhangi bir zorlama izi bulunduğuna dair bir tespit de bulunmadığı anlaşıldığından, sanıkların eyleminin 5237 sayılı TCK'nın 142/2-d maddesinde tanımlanan hırsızlık suçunu oluşturduğu gözetilmeden suç vasfında hataya düşülerek aynı Kanun'un 142/1-b maddesi gereğince uygulama yapılması,
+2- Mağdura ait aracın çalındıktan ve sonrasında terk edilmiş halde bulunduktan sonra kolluk görevlileri tarafından yapılan araştırma neticesinde tespit edilen sanıkların ikametlerinde ve aracında yapılan aramada, çok sayıda suç eşyasının yanında mağdura ait araçtan sökülerek çalınan suç eşyalarının da ele geçirildiği ve ele geçirilen malzemeleri mağdurun teşhis etmesi üzerine mağdura tesliminin sağlandığının anlaşıldığı olayda, ele geçirilen suça konu eşyaların mağdura tesliminde sanıkların rızai iadesi bulunmadığından, sanıklar hakkında 5237 sayılı TCK'nın 168. maddesinin uygulanma şartlarının oluşmadığının gözetilmemesi,
+3- Sanık ...'ın adli sicil kaydından ve UYAP'tan yapılan incelemeden, infaz tarihleri kesin olarak tespit edilemeyen tekerrüre esas olabilecek mahiyette sabıka kayıtları bulunduğu anlaşıldığından, sanığın sabıka kaydındaki tekerrüre esas olabilecek mahiyetteki ilamların kesinleşme şerhli suretleri ile infaz tarihlerini gösterir bilgi ve belgelerin dosya arasına alınarak yapılacak inceleme neticesinde, sanık ... hakkında 5237 sayılı TCK'nın 58. maddesinin uygulanıp uygulanmayacağının tartışılması gerektiğinin gözetilmemesi,
+4- Gerekçeli karar başlığında, suç tarihinin 12/10/2012 yerine 06/10/2012 şeklinde yazılması,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, 05/07/2017 gününde oybirliğiyle karar verildi.
