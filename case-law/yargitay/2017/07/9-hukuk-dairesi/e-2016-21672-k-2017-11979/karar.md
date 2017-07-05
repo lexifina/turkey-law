@@ -1,0 +1,37 @@
+9. Hukuk Dairesi 2016/21672 E. , 2017/11979 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA : Davacı, feshin geçersizliğine, işe iadesine ve yasal sonuçlarına hükmedilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kabulüne karar verilmiştir.
+Hüküm süresi içinde davalılardan ... avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+A) Davacı İsteminin Özeti:
+Davacı, iş akdinin haklı veya geçerli bir neden olmaksızın feshedildiğini ileri sürerek feshin geçersizliğine ve işe iadesine karar verilmesini talep etmiştir.
+B) Davalılar Cevabının Özeti:
+Davalılar davanın reddini talep etmiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, davalının feshin son çare olma ilkesine uymadığı gerekçesiyle davanın kabulüne feshin geçersizliğine ve davacının işe iadesine karar verilmiş, ancak gerekçe kısmında işe başlatmama tazminatı 4 ay olduğu belirlenirken, hüküm fıkrasında bu tazminat miktarının 6 ay olduğu belirtilmiştir
+D) Temyiz:
+Kararı davalılardan ... Valiliği temyiz etmiştir.
+E) Gerekçe:
+4857 sayılı İş Kanunu'nun 2/6 maddesi uyarınca, “Bir işverenden, işyerinde yürüttüğü mal veya hizmet üretimine ilişkin yardımcı işlerinde veya asıl işin bir bölümünde işletmenin ve işin gereği ile teknolojik nedenlerle uzmanlık gerektiren işlerde iş alan ve bu iş için görevlendirdiği işçilerini sadece bu işyerinde aldığı işte çalıştıran diğer işveren ile iş aldığı işveren arasında kurulan ilişkiye asıl işveren-alt işveren ilişkisi denir. Bu ilişkide asıl işveren, alt işverenin işçilerine karşı o işyeri ile ilgili olarak bu Kanundan, iş sözleşmesinden veya alt işverenin taraf olduğu toplu iş sözleşmesinden doğan yükümlülüklerinden alt işveren ile birlikte sorumludur.”
+Feshin geçersizliği ve işe iade davasının alt ve asıl işveren ilişkisinde, her iki işverene birlikte açılması ve muvazaa bulunmaması halinde ise, davacı işçi alt işveren işçisi olup, iş sözleşmesi alt işveren tarafından feshedildiğinden, feshin geçersizliği ve işe iade yükümlülüğü alt işverenindir. Asıl işverenin iş ilişkisinde sözleşmenin taraf sıfat bulunmadığından, asıl işverenin işe iade yönünde bir yükümlülüğünden sözedilemez. Asıl işverenin işe iade kararı sonrası işçinin işe başlamak için başvurması ve alt işverenin işe almamasından kaynaklanan işe başlatmama tazminatı ile dört aya kadar boşta geçen süre ücretinden yukarda belirtilen hüküm nedeni ile alt işverenle birlikte sorumluluğu vardır(Ek. 2. Dairemizin 09.06.2008 gün ve 2007/40942 Esas, 2008/14420 Karar sayılı ilamı).
+Diğer taraftan, HMK.’un 297. maddesinde de, verilecek hükümde tarafların iddia ve savunmalarının özetinin, anlaştıkları ve anlaşamadıkları hususların, çekişmeli vakıalar hakkında toplanan delillerin, delillerin tartışılması ve değerlendirilmesinin, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebeplerin yer alması gerektiği açıkça vurgulanmıştır. Hüküm fıkrasında taraflara tanınan hakların ve yükümlülüklerin gerekçeye uygun olarak açıkça belirtilmesi, birden fazla davalı var ise sorumluluklarının belirlenmesi gerekir. Aksi durum infazda tereddüte yol açacaktır.
+Ayrıca HMK.’un 298/2 maddesi gereğince sonradan yazılacak gerekçeli kararın kısa karara uygun olması, tefhim edilen kısa karara aykırı olmaması gerekir. Aksi halde, yargılamanın aleniyeti ilkesi zedelenmiş ve mahkeme kararına güven sarsılmış olacaktır. Asıl olan tefhim edilen kısa karardır. Gerekçeli kararın kısa karara uygun olmaması, çelişki yaratır ve gerekçeli kararın yok hükmünde olduğu anlamına gelir. Belirtmek gerekir ki, kısa karar ile gerekçeli karar çelişkisi, Yargıtay İçtihadı Büyük Genel Kurulu’nun 10.4.1992 gün ve 1991/7 Esas, 1992/4 Kararı gereğince bozma nedenidir.
+4857 sayılı İş Kanunu’nun 21. maddesi uyarınca, mahkemece feshin geçersizliğine karar verildiğinde, işçinin başvurusu üzerine işveren tarafından bir ay içinde işe başlatılmaz ise, işçiye ödenmek üzere en az 4, an çok 8 aylık ücreti tutarında tazminatın belirlenmesi gerekir. Dairemizin yerleşik uygulaması gereği, iş güvencesi niteliğindeki bu tazminat işçinin kıdemi, fesih sebebi gibi olgular dikkate alınarak belirlenmelidir. Maddenin alt ve üst sınırları aşılamaz. Üst sınırın aşılmasının tek istisnası başlatma şartın bağlı olmayan ve sendikal tazminat niteliğinde olan 6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanunu’nun 25. maddesindeki sendikal nedenle yapılan fesihlerdir. Bu maddede sendikal neden halinde işe bu tazminatın işçinin en az bir yıllık ücreti tutarında belirleneceği açıklanmıştır. Dairemizin uygulaması bu yöndedir. (08.04.2008 gün ve 2007/27773 Esas, 2008/7819 Karar sayılı ilamımız). Dairemiz yıllık ücretli izinle ilgili 53. maddedeki kıdem sürelerini dikkate alarak 6 ay ile 5 yıl arasında kıdemi olan işçi için 4, 5 yıl ile 15 yıl arasında kıdemi olan işçi için 5, 15 yıldan fazla kıdemi olan işçi için 6 aylık ücreti tutarında işe başlatmama tazminatın belirlenmesini öngörmekte, fesih sebebine göre bu miktarlarda azami sınır 8 aya kadar da çıkmaktadır.
+Dosya içeriğine göre davalı işveren geçerli feshi kanıtlayamadığından feshin geçersizliğine ve davacının işe iadesine karar verilmesi isabetlidir.
+Ancak davalılar arasında asıl alt işveren ilişkisi olup, hüküm fıkrasına iade edilecek işverenin adının ve davalıların işe iadenin mali sonuçlarından müştereken ve müteselsilen sorumlu olduğunun belirtilmemesi yerinde olmadığı gibi karar gerekçesinde işe başlatmama tazminatının 4 aylık belirlendiğinin açıklanması karşısında hüküm fıkrasında bu miktarın 6 ay olarak belirlenmesi hüküm ve gerekçe arasında çelişkili oluşturduğu gibi, davacı işçinin kıdemine ve fesih nedenine göre mahkemece işe başlatmama tazminatının hüküm fıkrasında davacının 6 aylık ücreti tutarında belirlenmesi doğru bulunmamıştır. Bu tazminatın 5 aylık ücreti oranında belirlenmesinin dosya içeriğine uygun düşecektir.
+4857 sayılı İş Yasasının 20/3 maddesi uyarınca Dairemizce aşağıdaki şekilde karar verilmiştir.
+F) Hüküm: Yukarda açıklanan gerekçe ile;
+1. Mahkemenin kararının BOZULARAK ORTADAN KALDIRILMASINA,
+2. Davalı alt işveren .... tarafından gerçekleştirilen feshin GEÇERSİZLİĞİNE ve davacının adı geçen işverenin işyerine İŞE İADESİNE,
+3. Davacının yasal süre içinde başvurusuna rağmen davalı alt işverence süresi içinde işe başlatılmaması halinde ödenmesi gereken tazminattın her iki davalının birlikte sorumlu olmak kaydı ile miktarının davacının kıdemi, fesih nedeni dikkate alınarak takdiren davacının 5 aylık brüt ücreti tutarında BELİRLENMESİNE,
+4. Davacı işçinin işe iadesi için davalı alt işverene süresi içinde müracaatı halinde hak kazanılacak olan ve kararın kesinleşmesine kadar en çok 4 aya kadar ücret ve diğer haklarının davalılardan müştereken ve müteselsilin tahsilinin GEREKTİĞİNE,
+5. Harç peşin alındığından yeniden alınmasına yer olmadığına,
+6. Davacının yapmış olduğu 264,50 TL yargılama giderinin davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, davalıların yaptığı yargılama giderinin üzerinde bırakılmasına,
+7. Karar tarihinde yürürlükte bulunan tarifeye göre kararı sadece davalılardan ... Valiliği temyiz ettiği dikkate alınarak belirlenen 1.800.00 TL vekalet ücretinin davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine,
+8. Peşin alınan temyiz harcının isteği halinde davacı vekiline iadesine,
+Kesin olarak 05/07/2017 gününde oybirliği ile karar verildi.
