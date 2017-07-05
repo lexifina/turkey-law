@@ -1,0 +1,4 @@
+19. Hukuk Dairesi 2016/10453 E. , 2017/5586 K.
+
+"İçtihat Metni"Davacı Aves E.. San ve Tic. A.Ş. vek. Av. ... ile davalı ... Endüstriyel Müh. Pet. Ür. İnş. Gıda Tem. Nak. San ve Tic. Ltd. Şti. vek. Av. ... arasında görülen dava hakkında ... 1. Asliye Ticaret Mahkemesi'nden verilen 08/05/2015 gün ve 2014/453-2015/252 E.-K. sayılı hükmün onanmasına ilişkin Dairemizin 03/03/2016 gün ve 2015/12375-2016/3714 E.-K. sayılı ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalı vekilinin karar düzeltme isteminin REDDİNE, 4,60 -TL harç ve takdiren 275,00-TL. para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 05/07/2017 gününde oybirliğiyle karar verildi.
