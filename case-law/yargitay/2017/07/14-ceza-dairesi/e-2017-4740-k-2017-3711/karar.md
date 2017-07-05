@@ -1,0 +1,8 @@
+14. Ceza Dairesi 2017/4740 E. , 2017/3711 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret, tehdit (katılan sanık), kasten yaralama (sanıklar ... ile ...), kişiyi hürriyetinden yoksun kılma (sanıklar ..., ..., ..., ..)
+HÜKÜM : Katılan sanığın atılı suçlardan mahkumiyeti ile sanıkların müsnet suçlardan beraatlerine
+
+İlk derece mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıklar haklarında kişiyi hürriyetinden yoksun kılma ve sanıklar ... ile ... haklarında ayrıca kasten yaralama suçlarından ve katılan sanık hakkında atılı suçlardan yapılan yargılama sonucunda kurulan mahkumiyet ve beraat hükümleriyle ilgili olarak katılan sanık müdafii tarafından sunulan 02.05.2014 havale tarihli gerekçeli temyiz dilekçesiyle katılan sanık hakkında tehdit, hakaret suçlarından kurulan mahkumiyet hükümlerinin yanı sıra sanıklar ... ile ... haklarında kişiyi hürriyetinden yoksun kılma ve kasten yaralama; sanıklar ... ile .. haklarında ise kişiyi hürriyetinden yoksun kılma suçlarından kurulan beraat hükümlerinin de aleyhe temyiz edilmesinin ardından Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 16.12.2016 günlü, 2014/237029 sayılı tebliğnamede katılan sanık hakkında kurulan mahkumiyet hükümleriyle ilgili görüş bildirilmesine karşılık, sanıklar haklarında katılan sanığa yönelik işledikleri kişiyi hürriyetinden yoksun kılma ve kasten yaralama suçlarından verilen beraat hükümlerinin onanması veya bozulması yönünde herhangi bir görüş bildirilmediği anlaşıldığından, anılan hususta ek tebliğname tanzim edilmek suretiyle söz konusu eksikliğin giderilmesinden sonra Dairemize iade edilmesi için esası incelenmeyen dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.07.2017 tarihinde oybirliğiyle karar verildi.
