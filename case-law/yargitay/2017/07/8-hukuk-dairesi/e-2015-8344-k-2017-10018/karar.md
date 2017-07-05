@@ -1,0 +1,16 @@
+8. Hukuk Dairesi 2015/8344 E. , 2017/10018 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet (Meskeniyet İddiası)
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Borçlu, aleyhine başlatılan takip nedeniyle, haline münasip evinin haczedildiğini belirterek haczin kaldırılmasına karar verilmesini talep etmiştir.
+Alacaklı vekili şikayetin reddine karar verilmesini talep etmiştir.
+Borçlunun, meskeniyet iddiasına dayalı haczedilmezlik şikayetinde bulunarak haczin kaldırılması istemiyle İcra Mahkemesi'ne başvurduğu, şikayet konusu taşınmazın borçlunun haline münasip olduğu gerekçesiyle şikayetin kabulü ile taşınmaz üzerindeki haczin kaldırılmasına karar verilmiş olup hüküm alacaklı vekilince temyiz edilmiştir.
+İİK'nun 82/1-12. maddesi gereğince, borçlunun “haline münasip” evi haczedilemez. Bir meskenin, borçlunun haline uygun olup olmadığı, adı geçenin haciz anındaki sosyal durumuna ve borçlu ile ailesinin ihtiyaçlarına göre belirlenir. Buradaki “aile” terimi, borçlu ile birlikte aynı çatı altında yaşayan, bakmakla yükümlü olduğu kişileri kapsar. İcra Mahkemesi'nce, borçlunun, sözü edilenlerle birlikte barınması için, zorunlu olan haline münasip meskeni temin etmesi için gerekli bedel bilirkişilere tespit ettirildikten sonra, haczedilen yerin kıymeti bundan fazla ise, satılmasına karar verilmeli ve satış bedelinden yukarıda nitelikleri belirlenen mesken için gerekli olan miktar borçluya bırakılmalı, kalanı alacaklıya ödenmelidir.
+Bu kıstasları aşan nitelik ve evsaftaki yerlerle, makul ölçüleri geçen oda ve salonu kapsayan ve ikamet itin zorunlu öğeleri içeren bir meskenin dışındaki yerler, maddede öngörülen amaca aykırıdır. Takip hukukunda asıl olanın alacağın tahsilinin sağlanması olup borçlunun yukarıda belirlenenden daha görkemli bir meskende ikamet etmesi beklenemez.
+Somut olayda; meskeniyet iddiasına konu taşınmaz 3 oda 1 salon, antre, banyo ve tuvaletten oluştuğu, amerikan panel kapılı, laminant parkeli, seramik döşemeli duvarlar saten alçı üzeri saten kartonpiyerli bir mesken olup, hükme esas alınan bilirkişi raporunda bu meskene 130.000 TL değer belirlenmiştir. Buna göre borçlunun asgari ihtiyacını sağlayacak bir dairenin değerinin bu miktardan düşük olacağının kabulü gerekir. Mahkemece, daha mütevazi bir semtte tek katlı normal bir dairenin fiyatları değerlendirilerek şikayetin bu doğrultuda sonuca bağlanması gerekirken eksik inceleme ile yazılı şekilde karar verilmesi doğru değildir.
+SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3.maddesi yollamasıyla 1086 sayılı HUMK'nun 428.maddeleri uyarınca BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve peşin harcın istek halinde temyiz edene iadesine 05.07.2017 tarihinde oybirliğiyle karar verildi.
