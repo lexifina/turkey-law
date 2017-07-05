@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/4410 E. , 2017/5928 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suçlar : Haberleşmenin gizliliğini ihlal, Ses veya görüntülerin kayda alınması,Adil yargılamayı etkilemeye teşebbüs
+Hüküm : Beraat
+
+Haberleşmenin gizliliğini ihlal, ses veya görüntülerin kayda alınması, adil yargılamayı etkilemeye teşebbüs suçlarından sanıkların beraatlerine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya kapsamına göre; Sanık ...’nın sahibi olduğu.... ilinde yerel yayın yapan .... Gazetesinin 28.01.2013 tarihli nüshasında, “....’ın .... Oyunu” başlığı altında, Sanık ...’in yazı işleri müdürü olduğu....gazetesinin 28.01.2013 tarihli nüshasında, “.......” başlığı altında, sanık ...’in ise sorumlu müdürü olduğu ..... isimli internet haber sitesinde 25.01.2013 tarihinde “...........” başlığı altında 2010 yılında Ankara Özel Yetkili Cumhuriyet Başsavcılığı tarafından yürütülen soruşturma sırasında alınan mahkeme kararı doğrultusunda dinlenen ..... isimli kişi ile dönemin milletvekili olan katılan ...’nın haberleşme içeriklerinin kayda alındığı ve bu konuşmaların yayımlanması suretiyle haberleşmenin gizliliğini ihlal, ses veya görüntülerin kayda alınması, adil yargılamayı etkilemeye teşebbüs ettikleri iddia edilen olayda;
+Sanıklar .... ve ....’in üzerlerine atılı suçun günlük süreli yayın yapan gazete aracılığıya işlenmiş olması nedeniyle 5187 sayılı Basın Kanuna tabi olduğu, Basın Kanununun 27/2. maddesinde düzenlenen “Bir yerde ağır ceza veya asliye ceza mahkemesinin birden fazla dairesi bulunması halinde bu davalar iki numaralı mahkemede görülür.” hükmü gereğince yargılama görevinin Ankara 2. Asliye Ceza Mahkemesine ait olduğunun gözetilmemesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeksizin hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 05.07.2017 tarihinde oybirliğiyle karar verildi.
