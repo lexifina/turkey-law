@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2016/12702 E. , 2017/10171 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanık hakkında hüküm kurulurken, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki iptal edilen bazı ibarelerin dikkate alındığı anlaşılmakla, tebliğnamedeki bozma görüşüne bu yönüyle iştirak edilmemiştir.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) Çanakkale Adli Tıp Şube Müdürlüğü tarafından düzenlenen rapora göre; sanığın eylemi nedeniyle katılanın, duyularından veya organlarından birinin işlevinin sürekli zayıflamasına ve hayat fonksiyonlarını ağır (4.) derecede etkileyen kemik kırığına neden olacak şekilde yaralandığı olayda, birden fazla nitelikli halin ihlali ile atılı suçu işleyen sanık hakkında, meydana gelen zararın ağırlığı dikkate alınarak, 5237 sayılı TCK'nin 86/1. maddesi gereğince temel cezaya hükmedilirken, sonuca etkili olacak şekilde alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi,
+2) Çanakkale Adli Tıp Şube Müdürlüğü tarafından düzenlenen rapora göre; sanığın eylemi nedeniyle katılanın, duyularından veya organlarından birinin işlevinin sürekli zayıflamasına ve hayat fonksiyonlarını ağır (4.) derecede etkileyen kemik kırığına neden olacak şekilde yaralandığı olayda, fikri içtima kuralları gereğince sanık hakkında hüküm kurulurken, yalnızca en ağır cezayı gerektiren 5237 sayılı TCK'nin 87/1-a-son maddesi gereğince artırım yapılması gerektiği gözetilmeden, TCK'nin 87/3. maddesi gereğince de ayrıca artırım yapılması,
+3) Dairemizin 15.12.2014 tarih, 2014/225579 Esas - 2014/41600 Karar sayılı bozma ilamında, kararın sadece sanık tarafından temyiz edilmiş olması ve aleyhe temyiz bulunmaması nedeniyle, CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınması gerektiği belirtildiği halde; bozma ilamından önce neticeten adli para cezasına hükmolunduğu gözetilmeden, bozma sonrasında, sanık hakkında hapis cezası tayin edilmesi suretiyle 1412 sayılı CMUK'un 326/son maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, ceza miktarı yönünden CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 05.07.2017 gününde oybirliğiyle karar verildi.
