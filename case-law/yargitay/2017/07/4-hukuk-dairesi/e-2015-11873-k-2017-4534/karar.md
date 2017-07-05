@@ -1,0 +1,15 @@
+4. Hukuk Dairesi 2015/11873 E. , 2017/4534 K.
+
+"İçtihat Metni"
+Davacı ... vekili ve ... aleyhine 25/11/2013 gününde verilen dilekçe ile haksız el koymadan kaynaklanan maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 25/12/2014 günlü kararın Yargıtay’ca incelenmesi davalı ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız el koyma nedeniyle maddi tazminat istemine ilişkindir. Mahkemece, davalı ... yönünden davanın kabulüne karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Davacı, adına kayıtlı olan araca dolandırcılık, suç işlemek amacıyla örgüt kurmak ve üye olmak suçlarından yürütülen soruşturma nedeniyle el konularak yediemine teslim edildiğini, yürütülen soruşturma neticesinde hakkında kovuşturmaya yer olmadığına dair karar verildiğini, 10/07/2013 tarihinde el konulan aracın kendisine iadesine karar verildiği, ancak aracını almaya gittiğinde yediemin deposunda 22/07/2013 tarihinde meydana gelen yangında aracının tamamen yandığını öğrendiğini bu nedenle uğradığı zararın tazmini isteminde bulunmuştur.
+Davalılardan ..., davada idare mahkemeleri görevli olduğundan öncelikle davanın görev yönünden reddine ayrıca esastan da reddine karar verilmesini talep etmiştir.
+Yerel mahkeme, davalı ...'nın CMK 141 vd. maddeleri gereğince meydana gelen zarardan sorumlu olduğu gerekçesi ile bu davalı yönünden davanın kabulüne karar vermiştir.
+1 Haziran 2005 tarihinde yürürlüğe giren 5271 sayılıbölümünde "koruma tedbirleri nedeni ile tazminat" konusu düzenlenmiştir. Anılan yasanın ilgili bölümünde yer alan 141/j. maddesinde; ''Eşyasına veya diğer malvarlığı değerlerine koşulları oluşmadığı halde el konulan veya korunması için gerekli tedbirler alınmayan ya da eşyası veya diğer malvarlığı değerleri amaç dışı kullanılan veya zamanında geri verilmeyen'' kişilerin maddi ve manevi her türlü zararlarını devletten isteyebileceği öngörülmüştür. Aynı yasanın 142/2. maddesinde; "istem zarara uğrayanın oturduğu yer Mahkemesinde ve eğer o yer tazminat konusu işlemle ilişkili ise ve aynı yerde başk Mahkemesinde karara bağlanır." şeklinde düzenleme yapılmıştır.
+./..
+-2-
+
+5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 6. maddesinde ise; Ceza Muhakemesi Kanunu'nun 141 ila 144. maddeleri hükümlerinin 1 Haziran 2005 tarihinden itibaren yapılan işlemler hakkında uygulanacağı belirtilmiştir.
+Somut olayda; davacı hakkında yukarıda anılan dönemden sonra soruşturma işlemleri yürütülmüştür. itibari ile devlete karşı açılacak olan tazminat davalarında Ceza Muhakemesi Kanunu 141 ve 142 maddeleri uyarınca görevlidir. Bu nedenle davalı ... hakkında görevsizlik kararı verilmesi gerekirken bu davalı yönünden işin esasına girilmesi usul ve yasaya uygun düşmediğinden kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenle BOZULMASINA 05/07/2017 gününde oybirliğiyle karar verildi.
