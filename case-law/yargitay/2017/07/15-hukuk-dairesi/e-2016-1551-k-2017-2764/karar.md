@@ -1,0 +1,13 @@
+15. Hukuk Dairesi 2016/1551 E. , 2017/2764 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacılar vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Taraflar arasındaki uyuşmazlık, eser sözleşmesi ilişkisi nedeniyle dava dışı yüklenicinin edimini davacılara karşı garanti eden davalılardan, garanti sözleşmesinden kaynaklanan iş bedelinin tahsili istemine ilişkin olup, mahkemece davanın reddine dair verilen karar, süresi içinde davacılar vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle; satıma konu davacıların maliki bulundukları dairedeki eksikler tamamlanarak teslimi gereken tarihin 24.12.2011 tarihli sözleşmede kararlaştırılmamış ve teslimle ilgili davalıların temerrüde düşürülmemiş olmaları sebebiyle; davacıların gecikme tazminatı isteminin reddinde bir isabetsizlik bulunmamasına göre, davacılar vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Taraflarca imzalanan 24.12.2011 tarihli sözleşme ile, davalı arsa sahipleri tarafından tapuda davacılara satılan dairedeki eksik imalâtların, davalıların yüklenicisi dava dışı şirket tarafından tamamlanması, davacılar lehine garanti edilmiştir. 6098 sayılı TBK'nın 128. maddesi hükmünce; “üçüncü bir kişinin fiilini başkasına karşı üstlenen, bu fiilin gerçekleşmemesinden doğan zararı gidermekle yükümlüdür”. Yargılama sırasında tanık beyanları ve bilirkişi raporuna göre garanti konusu edimin ifa edilmediği saptanmış olup, davacıların dayanağı bu sözleşme geçerli olduğundan, davacıların satın aldığı taşınmazdaki eksik işlerin, sözleşmede işin teslimi gereken tarih yazılı olmadığından, alacağın muaccel hale geleceği sözleşme tarihinden itibaren makul tamamlama süresi geçtikten sonraki tarihteki yerel serbest piyasa rayiçleriyle, garanti edilen eksik imalatların giderim bedeli konusunda inşaat bilirkişisinden HMK'nın 281. maddesi uyarınca ek rapor alınarak, sonucuna göre bir hüküm verilmesi gerekirken yazılı şekilde davanın reddi doğru olmamış, hükmün davacılar yararına bozulması gerekmiştir.
+
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacılar vekilinin diğer temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle kararın davacılar yararına BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davacılara geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 05.07.2017 gününde oybirliğiyle karar verildi.
