@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/15359 E. , 2017/17370 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dolandırıcılık suçundan sanığın beraatına ilişkin hüküm, katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, katılandan satın aldığı otomobil karşılığında verdiği senetleri ödeyememesi üzerine kapattığı işyerine ait birtakım eşyaları katılana vermeyi teklif ettiği, eşyaların bir kısmının katılanın sahibi olduğu depoya indirildiği, diğer kısmının da araca yüklenirken sanığın başka bir alacaklısının icra memurları ile birlikte gelerek araç üzerindeki eşyaları haczettirdiği, ardından katılanın deposuna giderek buradaki eşyaları da haczettirmek istediği, katılanın istihkak talebi üzerine eşyaların yed-i emin olarak katılana bırakıldığı, sanığın katılanın başka bir suç nedeni ile cezaevine girmesini fırsat bilerek katılanın tanık olarak dinlenen annesi ...'ye, oğlu ile görüştüğünü, eşyaları alıp yeni açtığı işyerine götüreceğini, her ay uğrayıp 2.000,00TL veya 3.000,00 TL para vereceğini söyleyerek deponun anahtarını alıp hacizli eşyaları götürdüğünün iddia edildiği olayda; Sanığın savunması, katılan beyanı, tanık anlatımları ve dosya kapsamına göre sanığın atılı suçu işlediğine dair her türlü şüpheden uzak kesin ve inandırıcı delil elde edilemediği anlaşıldığından sanığın beraatına yönelik mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılama sonunda, sanığın atılı suçu işlediğine dair her türlü şüpheden uzak kesin ve inandırıcı delil bulunmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılanın, beraat hükmünün kanuna aykırı olduğuna ve eylemin suç teşkil ettiğine ilişkin temyiz itirazlarının reddiyle hükmün ONANMASINA, 05.07.2017 tarihinde oybirliğiyle karar verildi.
