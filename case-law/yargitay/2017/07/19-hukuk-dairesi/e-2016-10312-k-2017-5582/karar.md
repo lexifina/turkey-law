@@ -1,0 +1,4 @@
+19. Hukuk Dairesi 2016/10312 E. , 2017/5582 K.
+
+"İçtihat Metni"Davacı ... 1- ... 2- ... 3- ... vek. Av. ...vek. Av. ... arasında görülen dava hakkında ... 2. Asliye Hukuk Mahkemesi'nden verilen 16/12/2014 gün ve 2012/419 E. - 2014/507 K. sayılı hükmün onanmasına ilişkin Dairemizin 01/02/2016 gün ve 2015/8989 E. - 2016/1296 K. sayılı ilamına karşı davacılar ... ve ... vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davacılar ..., ... ve ... vekilinin karar düzeltme isteminin REDDİNE, 4,60 TL harç ve takdiren 275,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 05/07/2017 gününde oybirliğiyle karar verildi.
