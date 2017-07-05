@@ -1,0 +1,4 @@
+19. Hukuk Dairesi 2016/10442 E. , 2017/5585 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalılar 1-... 2-... arasında görülen dava hakkında ... 11. Asliye Ticaret Mahkemesinden verilen 26/02/2015 gün ve 2014/948 E. - 2015/126 K. sayılı hükmün onanmasına ilişkin Dairemizin 10/03/2016 gün ve 2015/11826 E. - 2016/4334 K. sayılı ilamına karşı davalılar tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalıların karar düzeltme isteminin REDDİNE, 4,60-TL harç ve takdiren 275,00-TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 05/07/2017 gününde oybirliğiyle karar verildi.
