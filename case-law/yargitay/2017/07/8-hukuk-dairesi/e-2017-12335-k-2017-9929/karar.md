@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2017/12335 E. , 2017/9929 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın Tahliyesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonucunda Mahkemece verilen davanın kabulüne dair kararın davalı vekili tarafından temyiz edilmesi üzerine Dairemiz'in 30.01.2017 gün ve 2017/392 Esas, 2017/818 Karar sayılı ilamı ile bozulmasına karar verilmişti. Davacı vekili tarafından süresinde kararın düzeltilmesi istenilmiş olmakla dosya incelendi gereği düşünüldü:
+K A R A R
+
+Davacının, 08/06/2013 tarihli tahliye taahhüdüne dayalı icra takibi başlattığı, davalının; kira sözleşmesi ile tahliye taahhüdünün aynı tarihte yapıldığını, tahliye taahhütnamesini geçerli kılmak için baskı ile kira sözleşmesinin tarihinin daha önceki bir tarih olarak gösterildiğini belirterek tahliye emrine itiraz etmiştir. Takip dayanağı tahliye taahhütnamesi incelendiğinde "Halen kiracı olarak kullanmakta olduğum…" ibaresi ile başlayan bir ifade ile davalının kiracı olduğu belirtilmiş, kiralananın 01/05/2015 tarihinde tahliye edileceği taahhüt edilmiştir. Davalı gerek itiraz dilekçesinde gerekse yargılama aşamasında kiracılık ilişkisine ve dayanak taahhütnamedeki imza ve tarihlere açıkça itiraz etmemiştir. Bu durumda taşınmazda kiracı olduğu anlaşılan davalının sözleşme süresi içerisinde ve herhangi bir tarihte tahliye taahhüdü vermesinde bir usulsüzlük bulunmadığı bu seferki incelemeden anlaşılmakla davacı vekilinin karar düzeltme isteminin kabulüne karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacının karar düzeltme talebinin kabulü ile Dairemizin 30/01/2017 gün ve 2017/392-818 sayılı kararının kaldırılmasına, Bodrum İcra Hukuk Mahkemesi’nin 21/10/2015 tarih 2015/433 Esas ve 2015/955 Karar sayılı kararının İİK.nun 366 ve HUMK'nun 438. maddeleri uyarınca ONANMASINA, 31,40 TL onama harcının peşin harçtan mahsubu ile artan 34,00 TL'nin karar düzeltme isteyen davacıya iadesine, 05/07/2017 tarihinde oybirliğiyle karar verildi.
