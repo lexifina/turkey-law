@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2015/733 E. , 2017/7278 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Oluşa ve dosya içeriğine göre; sanığın, mağdurun seyyar tezgahının yanına direksiyon kilidi ile kilitleyerek bıraktığı motosikletini çalması şeklinde gerçekleşen eyleminin, TCK’nın 142/1-e maddesinde düzenlenen hırsızlık suçunu oluşturduğu gözetilmeden suç vasfının değerlendirilmesinde yanılgıya düşülerek aynı Kanun'un 142/1-b maddesi gereğince yazılı şekilde hüküm kurulması, kanun maddelerinde öngörülen ceza miktarlarının aynı olması nedeniyle sonuç ceza miktarı değişmediğinden bozma nedeni yapılmamış; hırsızlık eyleminin saat 21:40 sıralarında gerçekleştiği, UYAP'tan alman güneşin doğuş ve batış çizelgesine göre, suç tarihinde gece vaktinin saat 17:31’de başladığı, bu suretle hırsızlık suçunun gece vakti işlendiğinin anlaşılması karşısında; sanık hakkında TCK'nın 143. maddesinin uygulanması gerektiğinin gözetilmemesi ve kolluk görevlileri tarafından kesintisiz takip olmaksızın devriye görevi sırasında yapılan dur ihtarına uymayan sanığın motosikleti bırakıp kaçması neticesinde suça konu motosikletin ele geçmesi sebebi ile hırsızlık eylemi tamamlandığı halde, sanık hakkında hükmolunan cezadan TCK’nın 35 maddesi uyarınca indirim yapılması; aleyhe temyiz olmadığından bozma nedeni yapılmamış; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Hakkında hükmedilen kısa süreli hapis cezası ertelenen sanık hakkında, TCK'nın 53/4. maddesi uyarınca aynı Kanun'un 53/1. maddesinde yazılı hak yoksunluklarına hükmolunamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı BOZULMASINA, ancak bu aykırılığın 1412 sayılı CMUK'nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; sanık hakkında kurulan hükümden 5237 sayılı TCK'nın 53/1. maddesinde öngörülen hak yoksunluklarının uygulanmasına ilişkin bölümün çıkarılmasına karar verilerek diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 05/07/2017 gününde oybirliğiyle karar verildi.
