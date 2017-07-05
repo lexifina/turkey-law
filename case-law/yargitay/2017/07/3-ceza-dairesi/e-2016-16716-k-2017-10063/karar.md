@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2016/16716 E. , 2017/10063 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyetlerine dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanığın temyiz istemi ile birlikte aynı zamanda eski hale getirme isteminde de bulunduğu, temyiz süresinin geçirilmiş olması nedeniyle ileri sürülen eski hale getirme istemleri hakkında inceleme ve karar verme yetkisinin 5271 sayılı CMK'nin 42/1. maddesi gereğince Yargıtay’a ait olması nedeni ile, sanığın eski hale getirme istemini de içeren 10.03.2014 tarihli dilekçesi üzerine yerel mahkemece verilen 17.03.2014 tarihli eski hale getirme ve temyiz talebinin reddine dair ek kararının yok hükmünde olduğu belirlenerek yapılan temyiz incelemesinde;
+UYAP ortamında yapılan incelemeye göre yokluğunda verilen hükmün sanığın MERNİS adresine tebliğ edildiği 05.02.2015 tarihinde ... Tipi Kapalı Ceza İnfaz Kurumunda hükümlü olarak bulunduğu anlaşılmakla sanığın öğrenme üzerine 10.03.2014 tarihinde yaptığı temyizin süresinde olduğu kabul edilerek yapılan incelemede;
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 108. maddesinin 4, 5 ve 6. fıkralarına göre, denetim süresini belirleme ve gerektiğinde uzatma görevinin, hükmü veren mahkemeye değil, hükümlünün infaz aşamasındaki davranışlarını da değerlendirerek koşullu salıverme ile ilgili kararı verecek olan mahkemeye ait olduğu gözetilmeden, mahkumiyet hükmünde, mükerrir olan sanık hakkında 5237 sayılı TCK'nin 58/7. maddesi gereğince mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağının belirtilmesiyle yetinilmesi gerekirken denetimli serbestlik süresinin de belirlenmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK'un 322. maddesi gereğince hükümlerin tekerrür uygulanmasına ilişkin paragraflarından '' takdiren 1 yıl süre ile'' ibarelerinin çıkarılması ve diğer kısımların aynen bırakılması suretiyle hükümlerin DÜZELTİLEREK ONANMASINA, 05/07/2017 gününde oybirliğiyle karar verildi.
