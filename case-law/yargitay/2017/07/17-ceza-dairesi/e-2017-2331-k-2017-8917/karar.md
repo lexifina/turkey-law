@@ -1,0 +1,18 @@
+17. Ceza Dairesi 2017/2331 E. , 2017/8917 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet, beraat
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+I-Sanık ... hakkında 26/02/2015 tarihli karar ile verilen hükmün açıklanmasının geri bırakılması kararının incelenmesinde;
+5271 sayılı CMK'nın 231/5. maddesine göre verilen ve davayı esastan sonuçlandırır nitelikte olmayan “hükmün açıklanmasının geri bırakılmasına” ilişkin karara karşı aynı kanunun 231/12. maddesince itiraz yolu açık olup, temyiz olanağı bulunmadığından; aynı yasanın 264. maddesine göre de kanun yolunun ve merciin belirlenmesinde yanılma başvuranın hakkını ortadan kaldırmayacağından, sanığın 04/03/2015 tarihli dilekçesi ve katılanın 05/03/2015 tarihli dilekçesi itiraz niteliğinde kabul edilerek İstanbul 8. Ağır Ceza Mahkemesi'nce 12.05.2015 tarih ve 2015/228 Değişik İş sayılı kararla da vaki itiraz değerlendirilmiş olduğundan, dosyanın bu yönden incelenmeksizin mahalline İADESİNE,
+II-Sanıklar ... ve ... hakkında kurulan beraat hükmüne yönelik katılanın temyiz talebinin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, kararın dayandığı gerekçeye ve takdire göre,katılan ...’ın temyiz nedeni yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun ve de takdire dayalı bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+III-Sanık ... hakkında 07/07/2015 tarihli ek karar ile kurulan hükme yönelik sanığın ve O Yer Cumhuriyet Savcısının temyiz talebinin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-Katılan beyanı ve görgü tespit tutanağına göre, suça konu eşyaların etrafı çitle çevrili evin bahçesinden çalındığının belirtilmiş olması karşısında, olay mahallinde keşif icrası sonucu eşyanın çalındığı yerin 6545 sayılı Yasa ile yapılan değişiklik öncesi TCK'nın 142/1-b maddesi kapsamında bina müştemilatı olup olmadığının tespiti sonucu sanığın hukuki durumunun tayini gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+2-Kabul ve uygulamaya göre de;
+Keşif sonucunda eylemin TCK'nın 141/1. maddesinde düzenlenen hırsızlık suçuna uyduğu tespit edilirse; hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 141. maddesinde tanımı yapılan hırsızlık suçu da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca, "Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur" hükmü de gözetilerek 6763 sayılı Kanun'un 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanun'un 253. maddesinde belirtilen esas ve usullere göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre, sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...’un ve O yer Cumhuriyet Savcısı'nın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, aleyhe temyiz bulunmadığından CMUK'nun 326/son maddesi gereğince ceza miktarı yönünden kazanılmış hakkın saklı tutulmasına, 05.07.2017 tarihinde oybirliğiyle karar verildi.
