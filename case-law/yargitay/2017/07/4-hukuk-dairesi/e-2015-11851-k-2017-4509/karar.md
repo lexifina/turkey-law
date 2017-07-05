@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2015/11851 E. , 2017/4509 K.
+
+"İçtihat Metni"
+
+Davacı ... vekili aleyhine 13/01/2015 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 29/06/2015 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, basın yoluyla kişilik haklarının ihlaline dayalı manevi tazminat istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+03/10/2016 tarih ve 675 sayılı Olağanüstü Hal Kanun Hükmünde Kararnamesinin “dava ve takip usulü” başlıklı 16/1 maddesinde 20/07/2016 tarihli ve 2016/9064 sayılı Bakanlar Kurulu Kararıyla ülke genelinde ilan edilen olağanüstü hal kapsamında yürürlüğe konulan kanun hükmünde kararnameler gereğince kapatılan kurum, kuruluş, özel radyo ve televizyonlar, gazete, dergi, yayınevi ve dağıtım kararları ile bunların sahibi gerçek veya tüzel kişiler aleyhine 17/08/2016 tarihinden önce açılan davalar ile bu kapsamda husumet yöneltilen davalarda mahkemelerce 15/08/2016 tarih ve 670 sayılı Olağanüstü Hal kapsamında Alınması Gerekli Tedbirler Hakkında Kanun Hükmünde Kararnamenin 5. maddesi uyarınca dava şartı yokluğu nedeniyle ret kararı verileceği düzenlenmiştir.
+Yapılan incelemede; davalı bu kapsamda anılan Kanun Hükmünde Kararnamelere ekli listede belirtilen şirketler arasında olduğu anlaşıldığından mahkemece belirtilen madde gereği karar verilmek üzere hükmün bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 05/07/2017 gününde oybirliğiyle karar verildi.
