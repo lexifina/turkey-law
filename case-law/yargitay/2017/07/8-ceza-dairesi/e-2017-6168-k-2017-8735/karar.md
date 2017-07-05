@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2017/6168 E. , 2017/8735 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; toplanan delillere göre suça konu kuru-sıkı tabancanın Kriminal Polis Laboratuvarının raporunda namlusu içerisinde delikli bir gaz ayırıcı parçasının mevcut olduğu, tadilat bulgusunun saptanamadığı ancak bu haliyle özel nitelikteki ateşli silah fişeği durumuna dönüştürülmüş fişekleri atabildiğinin belirtildiği ve Adli Tıp Kurumu Başkanlığı'nın raporunda da gaz ayırıcı parçasında tadilat yapılıp yapılmadığı belirlenemediği, ancak özel nitelikli fişekleri atabildiğinin belirtildiği ve Bilim Sanayi ve Teknoloji Bakanlığının söz konusu tabancayla ilgili ellerinde kayıt bulunmadığına dair yazısı ve sanıkta tadil edilmiş bilyeli mermi ele geçirilememiş olması ve sanığın suçlamayı kabul etmemesi karşısında ele geçen tabancanın vasıflarını bilerek bulundurduğuna dair her türlü şüpheden uzak kesin ve inandırıcı delil bulunmadığından, sanığın beraati yerine mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 05.07.2017 gününde oybirliğiyle karar verildi.
