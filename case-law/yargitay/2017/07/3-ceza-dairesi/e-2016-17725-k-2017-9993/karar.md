@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2016/17725 E. , 2017/9993 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Açıklanması geri bırakılan hükmün açıklanmasına dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+30/05/2008 tarih ve 2008/43-156 Esas ve Karar sayılı hükümde açıklanması geri bırakılan tehdit suçuna ilişkin hükmün mahallinde zamanaşımı süresi içinde açıklanması mümkün görümüştür.
+1)02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nin 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanık hakkında hükmün açıklanmasının geri bırakılması yönünden ihbara konu olan TCK’nin 141/1. maddesinde düzenlenen hırsızlık suçunun uzlaşma kapsamına alınmış olması gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre, sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması karşısında, hırsızlık suçu yönünden, uzlaştırma yapılıp yapılmadığı araştırılarak, anılan hüküm yönünden uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı tespit edilip sonucuna göre, açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesinde zorunluluk bulunması,
+Kabule göre de;
+2) 5271 sayılı CMK'nin 231/5. maddesi uyarınca açıklanması geri bırakılan hükmün, kasten yeni bir suç işlenmesi halinde 5271 sayılı CMK'nin 231/11. maddesi uyarınca açıklanmasına dair kararın, 5271 sayılı CMK'nin 223. maddesi kapsamında mahkumiyet hükmü niteliğinde olup hükmün gerekçesinde, iddia ve savunmada ileri sürülen görüşlerin gösterilmesi, delillerin tartışılıp değerlendirilmesi, hükme esas alınan ve reddedilen delillerin gösterilmesi ,ulaşılan kanaat,sanığın suç oluşturduğu sabit görülen fiilinin gösterilerek nitelendirilmesinin yapılması gerektiğinin gözetilmemesi suretiyle suretiyle Anayasanın 141,CMK'nin 34,232,230.maddelerine aykırı davranılması,
+3) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas- 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle 5237 sayılı TCK'nin 53. maddesinde belirtilen hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+4)6352 sayılı Kanunun 100. maddesi ile değişik 5271 sayılı CMK'nin 324/4. maddesi gereğince terkin tutarı altında kalan yargılama giderinin hazine üzerinde bırakılması gerektiği gözetilmemesi,
+Bozmayı gerektirmiş,sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 6723 sayılı Kanunun 33. maddesi ile değişik 5320 sayılı Kanunun 8/1 maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, 05/07/2017 gününde oybirliğiyle karar verildi.
