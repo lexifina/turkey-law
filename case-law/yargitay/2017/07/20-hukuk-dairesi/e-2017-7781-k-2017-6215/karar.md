@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2017/7781 E. , 2017/6215 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+K A R A R
+Tüketici Hakem Heyeti kararının iptali istemine ilişkin olarak açılan davada ... 6. Tüketici Mahkemesi ile ... 1. Asliye Hukuk (Tüketici mahkemesi sıfatıyla) Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar Bölge Adliye Mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı Bölge Adliye Mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanunun 36/3. maddesi gereğince Bölge Adliye Mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-K A R A R-
+Dava, Tüketici Hakem Heyeti kararının iptali istemine ilişkindir.
+... 6. Tüketici Mahkemesi taraflar arasındaki dava edilen karar ... ili hakem heyeti kararı olduğundan dosyada ... Tüketici Mahkemesi yetkili olduğu gerekçesiyle yetkisizlik kararı vermiştir.
+... 1. Asliye Hukuk (Tüketici mahkemesi sıfatıyla) Mahkemesince, ... Tüketici Hakem Heyetinin 01/02/2016 tarih ve 0114 sayılı kararının kaldırılması talep edilmiş ise de söz konusu hakem heyetinde böyle bir dosyanın bulunmadığı, davacı vekilinin 15/06/2016 tarihli dilekçesinde de belirtildiği üzere dava dilekçesine sehven yazıldığı, dava konusu edilen hakem heyeti kararının ... 1. Tüketici Sorunları Hakem Heyeti Başkanlığının 14/12/2015 tarih ve 2015-25/308 sayılı kararı olduğu, davalının yerleşim yeri adresinin de bu yanlışlığı doğruladığı, bu haliyle yetkili mahkemenin ... Nöbetçi Tüketici Mahkemesi olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+6502 sayılı Tüketicinin Korunması Hakkında Kanunun 70. maddesinin üçüncü fıkrasında "Taraflar, tüketici hakem heyeti kararlarına karşı tebliğ tarihinden itibaren on beş gün içinde tüketici hakem heyetinin bulunduğu yerdeki tüketici mahkemesine itiraz edebilir." şeklinde tüketici hakem heyeti kararlarına karşı itiraz yolunda özel bir düzenleme öngörülmüştür.
+Somut olayda, davanın 02.03.2016 tarihinde açıldığı, davacının ... 1. Tüketici Sorunları Hakem Heyeti Başkanlığının 14/12/2015 tarih ve 2015-25/308 sayılı kararına itiraz ettiği anlaşılmıştır. Bu durumda uyuşmazlığın, ... 6. Tüketici çözümlenmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri ile 5235 sayılı Kanunun 36/3.maddesi gereğince ... 6. Tüketici Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 05/07/2017gününde oy birliğiyle karar verildi.
