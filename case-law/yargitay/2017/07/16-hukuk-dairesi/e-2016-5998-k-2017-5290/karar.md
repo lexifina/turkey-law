@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/5998 E. , 2017/5290 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 28186 ada ... ve ... parsel sayılı 174,... ve 181,... metrekare yüzölçümündeki taşınmazlar, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın .../B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ... sayılı parselin ... ...'ın, ... sayılı parselin ise ...’nun fiili kullanımında bulunduğu şerhi yazılarak arsa vasfıyla Hazine adına tespit edilmiştir. Davacı ..., taşınmazın kendi fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Yargılama sırasında Hazine, taşınmazın kullanımsız olduğu iddiasına dayanarak mevcut şerhlerin iptal edilmesi istemi ile davaya katılmıştır. Mahkemece yapılan yargılama sonunda davacının davasının reddine, müdahil Hazine davasının durdurulmasına, taşınmazların tespit gibi tescillerine ve taşınmazların kadastro tutanaklarının beyanlar hanesinde yer alan kullanıcı şerhine yönelik olarak Hazine tarafından açılmış bir dava bulunduğu ve bu davanın 6292 sayılı Yasa'nın ....maddesi uyarınca durdurulduğu şerhinin yazılmasına, karar verilmiş; hüküm, müdahil Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 06.07.2017 gününde oybirliği ile karar verildi.
