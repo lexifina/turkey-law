@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2016/27250 E. , 2017/17717 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 22/10/2015 gün ve 2015/2581 Esas - 2015/18185 Karar sayılı ilama karşı taraf vekillerince verilen dilekçeler ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+
+-K A R A R-
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece davalı vekilinin karar düzeltme dilekçesinin değerlendirilmediği gerekçesiyle karar verilmesine yer olmadığına dair karar vermiş hüküm davacı idare vekilince temiz edilmiştir
+Dairemizin 22.10.2015 tarih ve 2015/2581 Esas 2015/18185 Karar sayılı bozma ilamına karşı davalı vekilinin de karar düzeltme talebi olduğu sehven gözden kaçırılarak sadece davacı idare vekilinin karar düzeltme dilekçesi yönünden değerlendirilme yapıldığı anlaşılmıştır
+Mahkemece durdurma kararı verilerek davalı vekilinin karar düzeltme dilekçesinin değerlendirilmesi yönünden dosyanın dairemize göndermesi gerekirken karar verilmesine yer olmadığına dair karar verilmesi doğru değildir.
+Bu nedenle ... Asliye Hukuk Mahkemesinin 07/06/2016 tarih ve 2016 /859 Esas 2016/760 Karar sayılı karar verilmesine yer olmadığına dair kararının kaldırılmasına.
+Dairemizin 2015/2581 Esas 2015/18185 Karar sayılı bozma ilamına karşı davalı vekilinin de karar düzeltme talebi olduğu ve bu talep hakkında bir karar verilmediği anlaşıldığından dairemizin 22/03/2016 tarih ve 2016/3525 Esas 2015/5856 Karar sayılı ilamının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne dair verilen karar dairemizce bozulmuş ve bu karara karşı taraf vekillerince karar düzeltme isteminde bulunulmuş ise de;
+Davacı idare vekili verdiği dilekçe ile karar düzeltme taleplerinden vaz geçtiklerini bildirmiştir. Bu nedenle, vaki feragat nedeniyle karar düzeltme dilekçesinin Reddine karar verildikten sonra;
+Davalı vekilinin karar düzeltme talepleri yönünden yapılan incelemede;
+Dosyada bulunan kanıt ve belgelere, Yargıtay kararında yazılı gerekçelere göre karar düzeltme istegi HUMK’nun 440. maddesinde yazılı nedenlerden hiçbirisine uymadığından REDDİNE, davacı idareden peşin alınan temyiz harcı ile karar düzeltme harcının istenildiğinde iadesine, temyize başvurma harcının Hazineye irad kaydedilmesine, davalıdan peşin alındığından harç alınmasına yer olmadığına, H.U.M.K’nun 442. maddesi göz önünde bulundurularak takdiren 270,00-TL. para cezasının karar düzeltme isteyen alınarak Maliye Hazinesine gelir kaydedilmesine, 06/07/2017 gününde oybirliğiyle karar verildi.
