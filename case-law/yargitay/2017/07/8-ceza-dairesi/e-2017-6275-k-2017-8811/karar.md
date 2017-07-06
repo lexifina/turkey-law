@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/6275 E. , 2017/8811 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 19.04.2011 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; UŞAK 1. Ağır Ceza Mahkemesinin 18.02.2016 gün ve 2015/226 esas, 2016/79 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık ve sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın bir sebebe dayanmayan, sanık müdafiinin ise suçun unsurlarının oluşmadığı ve lehe hükümlerin uygulanmadığına ilişkin temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 06.07.2017 gününde oybirliğiyle karar verildi.
