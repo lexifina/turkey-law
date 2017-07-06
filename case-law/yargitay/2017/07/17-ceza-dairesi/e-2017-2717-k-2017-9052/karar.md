@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2017/2717 E. , 2017/9052 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanığın müştekinin inşaatında kullandığı ve inşaatın karşısında duran 27 adet kalıp tahtasını çalması şeklinde gerçekleşen eyleminin, TCK'nın 142/1-e maddesinde yazılı bulunan suça uyduğu gözetilmeden yazılı şekilde uygulama yapılması, aleyhe temyiz olmadığından ve her ne kadar hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 141. maddesinde tanımı yapılan hırsızlık suçu da uzlaşma kapsamına alınmış ise de atıfet kuralı uyarınca Yargıtay Ceza Genel Kurulu’nun 04.03.2008 gün, 2008/6-47 Esas ve 2008/43 Karar sayılı kararı ışığında, sanığın yanılgılı uygulama nedeniyle ortaya çıkacak sonuçtan ikinci kez yararlandırılmasının hakkaniyete aykırı sonuçlar doğmasına, adalet ve eşitlik ilkelerinin sakatlanmasına yol açacağı değerlendirildiğinden bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye, hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+5237 sayılı TCK'nın 53/4. maddesine göre, kısa süreli hapis cezası ertelenmiş olan sanık hakkında aynı Yasa'nın 53/1. maddesindeki haklardan yoksun bırakılmasına karar verilemeyeceği gözetilmeden yazılı biçimde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından 5237 sayılı TCK'nın 53/1 maddesinin uygulanmasına ilişkin bölümün çıkartılması suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 06.07.2017 tarihinde oybirliğiyle karar verildi.
