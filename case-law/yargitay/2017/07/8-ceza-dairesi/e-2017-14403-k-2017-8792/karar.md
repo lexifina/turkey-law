@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/14403 E. , 2017/8792 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 22.12.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/3. madde ve fıkrası uyarınca hükümlülüğüne dair; KASTAMONU 3. Asliye Ceza Mahkemesinin 04.11.2014 gün ve 2014/491 esas, 2014/411 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanığın ... ikametgahında 1 adet 9mm çaplı ... seri nolu tabanca bulunduğu, sanığa 19.02.2008 tarihinde silah satın alma belgesi düzenlendiği, sanığın silahı satın aldığı tarihten itibaren 60 gün içerisinde geçerli olmak üzere yeterlilik belgesi verildiği ancak ancak sanığın beyanında belirttiği gibi tabancayı 22.02.2008 tarihinde satın almış olmasına rağmen evinde yapılan aramaya kadar ruhsat işlemlerini tamamlattırmaması bir idari işlem eksikliği olarak kabul edilmesi gerektiğinden, 6136 sayılı Yasaya aykırı davranma suçunun oluşmadığı gözetilmeden yazılı biçimde mahkumiyete karar verilmesi,
+Yasaya aykırı sanığın temyiz itirazları bu itibarla yerinde görülmüş oldu- ğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 06.07.2017 gününde oybirliğiyle karar verildi.
