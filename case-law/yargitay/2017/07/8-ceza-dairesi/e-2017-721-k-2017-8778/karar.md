@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/721 E. , 2017/8778 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 29.03.2012 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne ve müsadereye dair; İSTANBUL ANADOLU 32. Asliye Ceza Mahkemesinin 25.11.2014 gün ve 2014/355 esas, 2014/395 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Hapis cezası yanında hükmedilen adli para cezasının kesin olduğu belirtilmiş ise de; hüküm bir bütün olup bölünemeyeceği cihetle, hükmün tamamına yönelik yapılan temyiz incelemesinde;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçların oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın verilen cezanın hukuka aykırı olduğuna yönelik yerinde görülmeyen temyiz itirazının reddiyle hükmün ONANMASINA, 06.07.2017 gününde oybirliğiyle karar verildi.
