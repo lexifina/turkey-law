@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/1856 E. , 2017/5467 K.
+
+"İçtihat Metni" Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile davalılar 1-... Genel Müdürlüğü adına Av. ... 2-... İnşaat San. ve Tic. A.Ş. adına Av. ... arasındaki dava hakkında, ... 2. İş Mahkemesi’nden verilen 23/02/2016 günlü ve 2012/684 Esas - 2016/204 Karar sayılı hükmün, Dairemizin 09/02/2017 günlü ve 2016/17509 Esas - 2017/833 Karar sayılı ilamı ile onanmasına karar verilmiştir. Davacı Kurum vekilince bu kez dairemizin anılan kararının düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanunu'nun 8. maddesinin son fıkrasında, iş mahkemelerinden verilen hükümlerin Yargıtay tarafından incelenip karara bağlanmasından sonra bu kararlara karşı karar düzeltme yoluna başvurulamayacağı öngörülmüş olup, özellikle ilamda herhangi bir maddi hata da bulunmadığından, Kurum vekilinin karar düzeltme istemi niteliğini taşıyan başvurunun reddi gerekmektedir.
+SONUÇ: Yukarıda yazılı sebepten ötürü karar düzeltme taleplerinin REDDİNE, 06.07.2017 gününde oybirliğiyle karar verildi.
