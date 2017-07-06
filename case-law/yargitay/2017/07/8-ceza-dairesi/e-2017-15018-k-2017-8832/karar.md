@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/15018 E. , 2017/8832 K.
+
+"İçtihat Metni"Dilencilik suçundan sanık ... hakkında 23.03.2012 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve TCK.nun 229/1-2. madde ve fıkrası uyarınca hükümlülüğüne dair; ORDU 3. Asliye Ceza Mahkemesinin 26.03.2014 gün ve 2013/80 esas, 2014/170 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, atılı suçu işlemediğine yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 06.07.2017 gününde oybirliğiyle karar verildi.
