@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2015/10302 E. , 2017/4597 K.
+
+"İçtihat Metni"
+
+Davacı .... vekili tarafından, davalılar ... ve aleyhine 11/04/2012 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 06/11/2014 günlü kararın Yargıtay’ca incelenmesi taraflar vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacı ve davalılardan ...nin tüm temyiz itirazları reddedilmelidir.
+2-Davalılardantemyiz itirazlarına gelince;
+Dava, haksız eylem nedeniyle maddi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, taraflarca temyiz olunmuştur.
+Davalı ... Belediyesi bir kamu tüzel kişiliği olup; kural olarak, işlem ve eylemleri kamusal nitelik taşır. Somut olayda, davalılar tarafından yapılan sinyalizasyon çalışmaları esnasında davacıya ait kablolara zarar verildiği ileri sürülmüştür. Görevin hiç veya gereği gibi yerine getirilmemesi hizmet kusuru niteliğindedir. İdarenin hizmet kusurundan doğan zararlardan dolayı; İdari Yargılama Usulü Yasası’nın 2/1-b maddesi gereğince İdare’ye karşı idari yargı yerinde tam yargı davası açılması gerekir. Görev sorunu, açıkça veya hiç ileri sürülmese de kendiliğinden (re’sen) dikkate alınır. Mahkemece, yargı yolu bakımından görevsizlik kararı verilmesi yerine işin esasının çözümlenmesi usul ve yasaya mutlak aykırılık oluşturmaktır. Karar açıklanan nedenle yerinde görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenle davalı ... yararına BOZULMASINA; davacı ve davalılardan ...nin tüm temyiz itirazlarının ilk bentteki nedenlerle reddine ve davalı ... Başkanlığından peşin alınan harcın istek halinde geri verilmesine 06/07/2017 gününde oybirliğiyle karar verildi.
