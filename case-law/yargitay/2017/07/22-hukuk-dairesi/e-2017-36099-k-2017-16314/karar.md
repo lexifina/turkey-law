@@ -1,0 +1,7 @@
+22. Hukuk Dairesi 2017/36099 E. , 2017/16314 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Y A R G I T A Y K A R A R I
+Yukarıda mahkemesi, tarihi, esas ve karar numarası yazılı kararın temyiz incelemesi sırasında tetkikine ihtiyaç duyulduğundan, davalı tarafça dosya içerisine sunulan davacı adına kayıtlı olduğu anlaşılan, müşteri numarası -...- hesap numarası ... ıban numarası ... olan hesaba ait hesap ekstresi sunulmuş ise de söz konusu belgede hesabın hangi bankaya ait olduğuna dair bir bilgiye rastlanılmadığı, taraflardan bu husus sorulduktan ilgili bankaya yazı yazılarak adı geçen hesaba ilişkin uyuşmazlık konusu döneme ilişkin ilgili hesaba ait bilgilerin getirilip dosyaya eklenmesi istenmiş geri çevirme sonrası yapılan incelemede bankadan hesap dökümü istenen tarih aralığının fesih tarihine kadar olduğu ancak davalı tarafça sunulan belgeye göre ödemenin fesih tarihinden sonra yapıldığının yer aldı görülmekle fesih tarihinden sonraki döneminde hesap dökümü celp edilmeli, yazılacak müzekkereye davalı tarafça sunulan maaş-kıdem-yıllık izin adı altında 2.140,22 TL ödemenin yer aldığı hesap ekstresi eklenmeli, yine davalı tarafça sunulan bayram ve fazla mesai ödemesine ilişkin dekont da eklenmek suretiyle ilgili bankasından söz konusu ödemelerin yapılıp yapılmadığı sorularak yazı cevapları eklenerek dosyanın tekrar Dairemize gönderilmesi için mahkemesine GERİ ÇEVRİLMESİNE, 06.07.2017 gününde oybirliği ile karar verildi.
