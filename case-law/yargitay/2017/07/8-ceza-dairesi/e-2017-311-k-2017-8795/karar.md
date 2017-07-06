@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2017/311 E. , 2017/8795 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 26.11.2010 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; İSKENDERUN 3. Asliye Ceza Mahkemesinin 13.01.2015 gün ve 2014/430 esas, 2015/13 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Yerinde görülmeyen sair temyiz itirazların reddine, ancak;
+
+Dosyada mevcut ekspertiz raporu içeriğine göre; silahın namlusunun iç kısmında bulunması gereken gaz ayırıcı parçasının bulunmadığı, namlunun boru tipi namlu özelliğinde olduğu ve bu nedenle mevcut haliyle 9 mm çapında ses fişeklerinin yanı sıra bu tür silahlarda kullanılmak üzere özel olarak imal edilmiş yasak niteliği haiz fişekleri de atabildiği, sanığın ise silahın kuru sıkı olduğunu iddia etmesi karşısında; dava konusu tabancanın marka, model ve üretim yılı tespit edilerek Bilim, Sanayi ve Teknoloji Bakanlığından marka, model ve üretim yılı itibariyle bu silahın mevcut haliyle üretilmesine izin verilip verilmediği sorulup, bu silahın üretim şeması getirtilip, suça konu silahın namlusunun fotoğrafları, varsa faturası ve dosyadaki polis kriminal raporu eklenip üretici firmadan silahın namlusunun mevcut şekli ile imal edilip edilmediği, izne uygun imalattan sonra gaz ayırıcı parça üzerinde ve silahın namlusunda tadilat yapılıp yapılmadığı sorulup dosya kül halinde Adli Tıp Kurumu'na gönderilerek silahın üretim izni verilen orjinal haline uygun şekilde bilye geçişine imkan verecek nitelikte namlusunun tadil edilip edilmediğine dair alınacak bir rapor ile 6136 sayılı Yasa kapsamında kalıp kalmadığı hususu kesin olarak saptanarak sonucuna göre 6136 sayılı Yasaya aykırılık suçundan sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik araştırma ile yazılı biçimde mahkumiyet kararı verilmesi,
+
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi uyarınca BOZULMASINA, 06.07.2017 gününde oybirliğiyle karar verildi.
