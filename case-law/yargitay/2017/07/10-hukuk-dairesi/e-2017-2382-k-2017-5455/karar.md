@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2017/2382 E. , 2017/5455 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava 5510 sayılı Kanun’un geçici 7/1’inci maddesi uyarınca uygulama alanı bulan, mülga 506 sayılı Kanun’un 79/10 hükmü uyarınca açılmış hizmet tespiti davasıdır. Bu tür sigortalı hizmetlerin tespitine ilişkin davalar, kamu düzenine ilişkindir. Bu nedenle özel bir duyarlılıkla ve özenle yürütülmesi zorunludur. Bu çerçevede hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyerek, gerekli araştırmaların re'sen yapılması ve kanıtların toplanması gerektiği göz önünde bulundurulmalıdır.
+Somut olayda davacı, 08/01/1990 - 01/03/1994 tarihleri arasında asgari ücret ile davalı işverene ait işyerinde kesintisiz olarak çalıştığının tespitini talep etmiştir. Mahkemece, istem gibi davanın kabulüne karar verilmiş ise de, yapılan araştırma ve inceleme hüküm kurmaya yeterli ve elverişli değildir. Mahkemece, davacı tarafından bildirilen iki tanığın beyanı esas alınarak yazılı şekilde karar verilmesi isabetsizdir. Şu halde, re'sen araştırma ilkesi doğrultusunda; uyuşmazlığa konu dönemin tamamını kapsar şekilde çalışması bulunan, dinlenen tanıklar dışında diğer çalışanların isimleri davacıdan sorularak, bu kişilerin beyanlarına başvurulmalı; ayrıca davacının çalışmasını bilebilecek durumda olan komşu işyeri tanıkları resen araştırılarak bilgi ve görgülerine başvurulmalı, dava konusu dönemde davalı işyerinin vergi kaydı ve ticari faaliyetleri araştırılmalı, işyerinin kapasitesi belirlenmeli ne kadar işçi çalıştırması gerektiği tespit edilmeli ve toplanan tüm kanıtlar birlikte değerlendirildikten sonra elde edilecek sonuca göre bir karar verilmelidir.
+Mahkemece, bu maddi ve hukuki olgular göz ardı edilerek, eksik araştırma ve inceleme sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı Kurum avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 06.07.2017 gününde oybirliğiyle karar verildi.
