@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2016/17830 E. , 2017/10211 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen diğer itirazların reddine ancak;
+1)Sanık hakkında daha önceden verilen hükmün açıklanmasının geri bırakılmasına dair kararın 5271 sayılı Ceza Muhakemesi Kanunu'nun 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun öncesinde işlenen yargılama konusu suçlarla ilgili kurulacak hükümlerin açıklanmasının geri bırakılmasına engel teşkil etmeyeceği gözetilmeden ve 5271 sayılı CMK'nin 231. maddesinde belirtilen diğer koşullar yönünden denetime imkan verecek şekilde değerlendirme yapılmadan hükümlerin gerekçe kısmında ''ancak sanığın söz konusu kararın beş yıllık denetim süresi içinde yargılamaya konu eylemi gerçekleştirdiği anlaşılmakla 5271 sayılı CMK'nın 231/8. maddesine 6545 sayılı Yasa'nın 72. maddesi ile eklenen cümle uyarınca sanık hakkında hükmün açıklanmasının geri bırakılması kurumunun uygulanmasına yer olmadığına,''şeklinde gerekçe ile uygulanmasına yer olmadığına karar verilmesi,
+2)28/06/2014 tarihinde Resmi Gazetede yayınlanarak yürürlüğe giren 6545 sayılı Kanun’un 81. maddesi ile 5275 sayılı Kanun’un 106/3. maddesinde; “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” şeklindeki düzenlemeye aykırı olarak, hükümlerde infaz yetkisini kısıtlayacak şekilde verilen adli para cezasının ödememesi durumunda hapse çevrileceğine karar verilmesi,
+
+3)Yaralanmaların derecesi, sanığın sosyal ve içtimai durumu, çalışma hal ve şartları nazara alındığında temel cezaların asgari hadler fazlaca aşılarak cezalar tayin edilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 06/07/2017 gününde oybirliğiyle karar verildi.
