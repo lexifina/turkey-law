@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2015/10426 E. , 2017/4616 K.
+
+"İçtihat Metni"
+Davacı ... vekili tarafından, davalı ... aleyhine 28/07/2010 gününde verilen dilekçe ile alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 10/07/2014 günlü kararın Yargıtay’ca incelenmesi taraflar vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, davacı belediye tarafından davalı kuruma fazladan ödenen tutarın tahsili istemine ilişkindir. Mahkemece istemin kısmen kabulüne karar verilmiş; hüküm taraf vekillerince temyiz edilmiştir.
+3533 sayılı Kanun'un 1. maddesine göre genel, katma ve özel bütçelerle yönetilen daireler ve belediyelerle sermayesinin tamamı devlete veya belediyelere yahut özel dairelere ait olan daire ve müesseseler arasında çıkan uyuşmazlıklardan adli yargının görevi içinde bulunanlar o kanunda yazılı tahkim usulüne göre çözümlenir.
+Dava hakem sıfatıylaukuk Mahkemesinde açılmış, mahkemece görevsizlik kararı verilmiş, dosyatevzi edilmiştir. Mahkemece, asliye hukuk mahkemesi sıfatıyla yargılama yapılarak hüküm kurulmuştur. Tarafların sıfatı gereği aralarındaki uyuşmazlığın tahkim usulüne göre çözümlenmesi gerektiği gözetilerek sözü edilen yasa hükmü uyarınca karar verilmesi gerekirken yazılı şekilde yargılama yapılması ve hüküm kurulması usul ve yasaya aykırı olduğundan kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA ve davacıdan peşin alınan harcın istek halinde geri verilmesine 06/07/2017 gününde oybirliğiyle karar verildi.
