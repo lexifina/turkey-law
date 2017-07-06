@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2016/10726 E. , 2017/17646 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün duruşmalı olarak Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş olmakla, duruşma için belirlenen 22/06/2017 günü temyiz eden taraf vekillerinin yüzlerine karşı duruşmaya başlanarak, sözlü açıklamaları da dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Arsa niteliğindeki ... Merkez Mahallesi 115 ada 4 parsel sayılı taşınmazın zeminine emsal karşılaştırması yapılarak, üzerinde bulunan yapılara resmi birim fiyatları esas alınıp yıpranma payı düşülerek, tel çite ise niteliğine göre değer biçilmesi doğru olduğu gibi, taşınmazda bulunan fındık ağaçlarına, kapama fındık net gelirine göre belirlenen bedelden mutat münavebe ürünlerine göre belirlenen bedel indirilmek suretiyle değer tespiti de yöntem itibariyle yasa hükümlerine uygundur. Ancak;
+4650 sayılı Kanunla değişik 2942 sayılı Kanununun 10. maddesi gereğince açılan tespit ve tescil davalarında değerlendirmenin; aynı Kanunun 15/son maddesi uyarınca dava tarihi itibariyle yapılması gerekir.
+Bu nedenle, dava konusu taşınmazın üzerinde bulunan fındık ağaçları ile zemine ekilebilecek münavebe ürünlerinin dekar başına verim miktarlarının Gıda Tarım ve
+Hayvancılık Bakanlığı İlçe Tarım Müdürlüğünden, değerlendirme tarihi olan 2015 yılı dekar başına üretim masrafları ile hasat dönemindeki ortalama toptan kg. satış fiyatlarının da ilgili resmi kuruluşlardan sorularak bildirilecek bu resmi veriler esas alınmak suretiyle fındık ağaçlarının bedelinin belirlenmesi gerekirken, bu husus gözetilmeden, 2014 yılı resmi verilerine göre değer biçen bilirkişi raporu doğrultusunda hüküm kurulması,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle HUMK’nun 428.maddesi gereğince BOZULMASINA, peşin alınan temyiz harçlarının istenildiğinde iadesine, taraflara karşılıklı olarak Avukatlık Asgari Ücret Tarifesi gereğince 1.480,00-TL vekalet ücreti verilmesine, 06/07/2017 gününde oybirliğiyle karar verildi.
