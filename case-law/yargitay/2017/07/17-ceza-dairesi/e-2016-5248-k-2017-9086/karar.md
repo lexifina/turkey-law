@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2016/5248 E. , 2017/9086 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+I-)Sanık hakkında mühür bozma suçundan kurulan hükmün temyiz incelemesinde,
+Mühür bozma suçundan doğrudan hükmolunan adli para cezasının miktar ve türüne göre: 14/04/2011 tarihinde yürürlüğe giren 6217 sayılı Yasa'nın 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'a eklenen geçici 2. maddesi gereğince doğrudan hükmolunan 3.000,00 TL dahil adli para cezasına mahkumiyet hükümlerinin temyizi mümkün olmadığından sanık ...'in temyiz isteminin 1412 sayılı CMUK'nun 313 maddesi uyarınca REDDİNE,
+II-)Sanık hakkında karşılıksız yararlanma suçundan kurulan hükmün temyiz incelemesine gelince,
+5237 sayılı TCK'nın 168/5. maddesinde; ''Karşılıksız yararlanma suçunda, fail, azmettiren veya yardım edenin pişmanlık göstererek mağdurun, kamunun veya özel hukuk tüzel kişisinin uğradığı zararı, soruşturma tamamlanmadan önce tamamen tazmin etmesi halinde kamu davası açılmaz.'' düzenlemesinin getirildiği; sanığın kurumun belirlediği zararın tamamını 06.04.2015 tarihinde ödediği; sanığa soruşturma aşamasında bilirkişi marifetiyle belirlenecek zararın miktarı, ödeme yeri ve süresi bildirildiği takdirde suça konu bedeli soruşturma aşamasında da ödeyebileceği anlaşılmakla; ihtarın soruşturma aşamasında sanığa yapılmadığı gözetildiğinde kurum zararını gideren sanık hakkında 5271 sayılı CMK'nın 223/8. maddesi uyarınca kovuşturma koşulu gerçekleşmediğinden düşme kararı verilmesi gerekirken yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ...’in temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, “Sanık hakkında açılan kamu davasının 5237 sayılı TCK'nın 168/5. ve 5271 sayılı CMK'nın 223/8. maddesi gereğince DÜŞMESİNE, karar kesinleştiğinde bir suretinin Adli Sicil Kanunu'nun 6/2. maddesi uyarınca mahsus siciline kaydı için Adalet Bakanlığı Adli Sicil ve İstatistik Genel Müdürlüğü'ne mahkemesince gönderilmesine'' 06.07.2017 tarihinde oybirliğiyle karar verildi.
