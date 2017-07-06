@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2015/16915 E. , 2017/5482 K.
+
+"İçtihat Metni"
+... Başkanlığı adına Av. ... ile 1-... Tekstil İnş.A.Ş. 2-... adlarına Av. ... aralarındaki dava hakkında ... 1. İş Mahkemesinden verilen 04.06.2015 günlü ve 2013/568-2015/205 sayılı hükmün, tarafların avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1-Hükmü davalılardan ... adına da temyiz ettikleri görülen davalı ... vekilleri Av. ..., Av. ... ve Av. ...'ün davalı ... adına da varsa usulünce düzenlenmiş vekaletnamelerinin iş bu dosyaya eklendikten ve şayet usulünce düzenlenmiş geçerli bir vekaletnamenin bulunması halinde davalılar arasında zorunlu dava arkadaşlığı bulunmadığından, davalı ... adına da ayrı başvurma ve nispi temyiz harcının yatırılması, şayet yatırılmaması halinde adına temyiz harcı yatırılmayan davalı yönünden temyiz dilekçesinin reddi yönüne gidilirse ilgili ek kararın davalılar vekiline tebliğ edilerek temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan iade edilmek üzere,
+2-Eldeki davaya konu ilk rücu davasına ait ... İş Mahkemesinin 2010/20 Esas, 2013/699 Karar sayılı dosyasının da, mevcut dosyaya eklendikten gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 06.07.2017 gününde oybirliğiyle karar verildi.
