@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2014/38433 E. , 2017/7354 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanması ve hüküm tarihine kadar yapılan yargılama gideri toplamı, CMK'nın 324/4 maddesinde atıfta bulunulan 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutar olan 20 TL'den az olduğu halde yargılama giderinin sanıktan tahsiline karar verilmiş ise de, hüküm kesinleşinceye kadar yapılacak yargılama giderlerinin de toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıktan tahsili gereken yargılama giderinin yukarda açıklanan terkin edilmesi gereken miktardan az olması halinde Devlet Hazinesi üzerinde bırakılmasının infaz aşamasında değerlendirilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir.Ancak;
+1-Sanık hakkında hırsızlık suçundan kurulan hükümde temel ceza alt sınırdan belirlendiği halde, eylemin gece vakti gerçekleştirilmesi nedeniyle TCK'nın 143. maddesi ile yasal ve yeterli gerekçe gösterilmeden üst sınır olan 1/3 oranında artırım yapılması,
+2-Sanığın 22/11/2013 tarihli karar duruşmasında, mağdurun zararını gidermek istediğini söylediği, 25/11/2013 tarihli temyiz dilekçesinde de bu talebini tekrar ettiği, mağdurun da 27/09/2013 tarihli celsede alınan beyanında tüm zararının sigorta şirketi tarafından karşılandığını beyan etmesi karşısında; sanığın, sigorta şirketinin, mağdura yaptığı ödemeyi, şirkete ödemesi için, gerektiğinde ödeme yeri de belirlenmek suretiyle sanığa makul bir süre içerisinde şirketin zararını tazmin etme imkanı sağlanıp sonucuna göre sanık hakkında 5237 sayılı TCK'nın 168/2. maddesinde tanımlanan etkin pişmanlık hükümlerinin uygulama olanağının tartışılması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanğın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı istem gibi BOZULMASINA, 06/07/2017 gününde oybirliğiyle karar verildi.
