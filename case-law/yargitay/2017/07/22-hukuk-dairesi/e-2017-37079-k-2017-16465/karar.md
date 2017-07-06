@@ -1,0 +1,8 @@
+22. Hukuk Dairesi 2017/37079 E. , 2017/16465 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Y A R G I T A Y K A R A R I
+Miktar ve değeri temyiz kesinlik sınırını aşmayan taşınır mal ve alacak davalarına ilişkin nihai kararlar 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 427. maddesi uyarınca temyiz edilemez. Kesinlik sınırı kamu düzeni ile ilgilidir. Temyiz kesinlik sınırı belirlenirken yalnız dava konusu edilen taşınır malın veya alacağın değeri dikkate alınır. Faiz, icra (inkar) tazminatı, vekalet ücreti ve yargılama giderleri hesaba katılmaz.
+05.12.2013 tarihli mahkeme kararının, davalı ...'nın temyizi üzerine Yargıtay (Kapatılan) 7. Hukuk Dairesi tarafından sair temyiz itirazlarının reddi ile fazla çalışma ücret alacağı bakımından araştırmaya yönelik bozulmasına karar verilmiştir. Bozma sonrası tesis edilen mahkeme kararına ilişkin temyiz kesinlik sınırının belirlenmesinde, bozma kararı kapsamı dışında kalan ancak hüküm kısmında belirtilen alacak miktarlarının dikkate alınmaması gerekir. Dosya içeriğine göre; 24.02.2016 tarihli bozma kararı kapsamında bulunan fazla çalışma ücret alacağı bakımından hükme esas alınan bilirkişi raporunda hesaplanan ve hüküm altına alınan miktar karar tarihi itibari ile 2.270,00 TL kesinlik sınırı kapsamında kaldığından davalı ... vekilinin temyiz isteminin 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 427, 432. maddeleri uyarınca REDDİNE, 06.07.2017 tarihinde oybirliğiyle karar verildi.
