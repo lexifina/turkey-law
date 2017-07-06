@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/14404 E. , 2017/8791 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 15.11.2012 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; KASTAMONU 1. Asliye Ceza Mahkemesinin 03.06.2014 gün ve 2014/118 esas, 2014/142 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Oluşa ve tüm dosya kapsamına göre sanığa ait silahı oğlu tarafından kısa süreliğine alıp havaya ateş etmekten ibaret eyleminde, silah taşıma kastı bulunmadığı, sanığın kendi adına taşıma ruhsatı bulunduğundan 6136 sayılı Yasaya aykırı davranma suçunun unsurları oluşmadığı gözetilmeden, beraati yerine yazılı şekilde mahkumiyetine karar verilmesi;
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 06.07.2017 gününde oybirliğiyle karar verildi.
