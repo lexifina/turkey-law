@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2014/8880 E. , 2017/3000 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Bingöl İl Sağlık Müdürlüğüne bağlı 1 Nolu Sağlık Ocağı Laboratuvarında kullanılmak üzere 2008 yılında yapılan ihale ile alınan malzemelerin usulüne uygun olarak kabulünün yapılarak fiilen sağlık ocağının laboratuvarına konulduğu ancak giriş kaydının taşınır kontrol yetkilisi sanık ... tarafından taşınır işlem fişi ile sağlık müdürlüğü deposuna yapıldığı, giriş-çıkış kayıtları ile kullanılan malzemelerin ilgililere teslim kayıtlarının düzgün tutulmadığı, bu dönemde sağlık ocağında görev yapan sanıklar .......'ın malzemelerin kullanımı ve muhafazasından sorumlu bir personel görevlendirmedikleri, gözetim ve denetim görevlerinin gereklerini yerine getirmedikleri, bu nedenlerle depoda bulunan 69.440 test malzemenin miadının geçtiği, ayrıca bu dönemde tutulan kayıtlara göre kullanılan malzemeler çıkınca depoda kalması gereken toplam 296.681 birim malzemenin eksik olduğu, bu şekilde kamunun toplam 162.618,16 TL zarara uğradığı iddia edilmesine rağmen dosyadaki bilgi ve belgelerin hüküm kurmaya yeterli olmadığı keza teftiş raporu, tanık beyanları ve eksik malzeme miktarı da gözönünde bulundurulmak suretiyle sanıkların sorumluluklarının tespiti bakımından konunun uzmanı bilirkişilerden rapor alındıktan sonra hasıl olacak sonuca göre hukuki durumlarının tayin ve takdiri gerekirken eksik inceleme ve yetersiz gerekçe ile yazılı şekilde beraatlerine karar verilmesi,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 06/07/2017 tarihinde oybirliğiyle karar verildi.
