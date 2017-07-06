@@ -1,0 +1,16 @@
+15. Hukuk Dairesi 2016/582 E. , 2017/2786 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, davacı iş sahibi ile davalı yüklenici arasında imzalanan eser sözleşmesinin ifası sırasında yüklenicinin çalıştırdığı dava dışı işçiye işçilik alacaklarını ödememesi üzerine dava dışı işçinin müteselsil sorumlu olan davacı iş sahibi aleyhine açtığı davada hükmedilip iş sahibince ödenen alacağın rücuen tahsili istemine ilişkindir. Mahkemece davanın kabulüne dair verilen karar, davalı yüklenici vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, 10.000,00 TL üzerinden ve peşin harç ödenerek açılmış, 28.08.2015 havale tarihli ıslah dilekçesi ile talep 316.727,29 TL arttırılarak 326.727,29 TL’ye çıkartılmış ıslah harcı yatırılmamıştır.
+492 sayılı Harçlar Kanunu’nun 15. maddesine göre yargı harçları (1) sayılı tarifede yazılı işlerden değer ölçüsüne göre nispi esas üzerinden, işlemin nev’i ve mahiyetine göre de maktu esas üzerinden alınır. Aynı Yasa’nın 28/1. maddesinin (a) bendinde karar ve ilâm harçlarının dörtte birinin peşin geri kalanın kararın tebliğinden itibaren 1 ay içinde ödeneceği hükmü yer almakta olup, yine aynı Kanun'un 32. maddesinde yargı işlemlerinden alınacak harçlar ödenmedikçe müteakip işlemlerin yapılmayacağı emredici hükmü konulmuştur.
+Davacı iş sahibi idare, Gaziantep Büyük Şehir Belediyesi'ne bağlı, müstakil bütçeli, Kamu Tüzel kişiliğine haiz bir kuruluş olup Harçlar Yasası’na göre harçtan muaf olan kişi ve kurumlardan değildir. Nispi karar ve ilâm harcına tabi davalarda dava değeri üzerinden peşin nispi ilâm harcının alınması zorunludur. Uyarıya rağmen yatırılmaması halinde Harçlar Kanunu’nun 32. maddesi gereğince müteakip işlemler yapılamayacağından dava dosyasının işlemden kaldırılması gerekir. Yargıtay Hukuk Genel Kurulu’nun en son verdiği 04.12.2013 gün, 2013/21-445 Esas, 2013/1625 Karar sayılı ilâm ile Dairemizin yerleşik uygulamaları bu
+
+yöndedir. Harç hususu kamu düzeninden olup görevi gereği mahkemeler ve Yargıtay'ca re’sen göz önünde tutulması gerekmektedir.
+Bu durumda mahkemece davacıya ıslahla artırılan bölümün değeri üzerinden yatırılması gereken peşin nispi ilâm harcını yatırmak üzere süre verilip, yatırılması halinde yargılamaya devamla davanın sonuçlandırılması aksi halde 6100 sayılı HMK'nın 178. maddesi gereğince ıslah yapılmamış sayılarak davanın sonuçlandırılması gerekirken kamu düzeninden olan harç hususu gözden kaçırılarak davanın esastan sonuçlandırılması doğru olmamıştır.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle hükmün BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 06.07.2017 gününde oybirliğiyle karar verildi.
