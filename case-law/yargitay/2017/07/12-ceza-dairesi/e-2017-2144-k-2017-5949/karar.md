@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2017/2144 E. , 2017/5949 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Hüküm kurulmasına yer olmadığı
+
+2863 sayılı Kanuna aykırılık suçundan sanık hakkında verilen hüküm kurulmasına yer olamadığına dair karar, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizin 05/05/2016 tarihli, 2015/1657 Esas, 2016/8042 Karar sayılı ilamında, mahkemenin 18/10/2011 tarihli kararı ile sanığın 2863 sayılı Kanunun 74/1-2. cümle, 5237 sayılı TCK'nın 62, 63, 5271 sayılı CMK'nın 231/5-6. maddeleri uyarınca 1 yıl 4 ay 20 gün hapis cezası ile cezalandırılmasına, sanık hakkındaki hükmün açıklanmasının geri bırakılmasına karar verilmiş ise de; anılan kararın verilmesinden önceki aşamada davanın suçtan zarar gören Kültür ve Turizm Bakanlığına ihbar olunmaması ve gerekçeli kararın adı geçen kuruma tebliğ edilmemesi karşısında, 18/10/2011 tarihli hükmün açıklanmasının geri bırakılması kararının usulüne uygun kesinleşmediğinden hükmün bozulduğu, mahkemece uyulmasına karar verilen bozma ilamı doğrultusunda 29/11/2016 tarihli duruşmada Kültür ve Turizm İl Müdürlüğünün davaya katılmasına, 18/10/2011 tarihli, 2010/133 Esas, 2011/159 sayılı hükmün açıklanmasının geri bırakılması kararının katılan vekiline tebliğine ve hüküm kurulmasına yer olmadığına dair karar verildiği, anılan kararın CMK'nın 223/1. maddesinde belirtilen hüküm türleri arasında yer almaması sebebiyle temyiz kabiliyetinin bulunmadığının anlaşılması karşısında; dosyanın incelenmeksizin mahkemesine iadesinin temini için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06/07/2017 tarihinde oybirliği ile karar verildi.
