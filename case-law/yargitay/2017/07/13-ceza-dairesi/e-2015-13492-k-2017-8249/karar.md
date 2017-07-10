@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2015/13492 E. , 2017/8249 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Karşılıksız yararlanma, mühür bozma
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1- Sanık hakkında mühür bozma suçundan kurulan hüküm yönünden yapılan incelemede;
+Mühür bozma suçunun fiil öğesi bağlamında hukuka aykırılık unsurunun oluşması için mühürleme yetkisinin kanuni dayanağının bulunmasının zorunlu olduğu, elektrik idaresinin ise özelleştirildiği bu sebeple kayıt dışı elektrik kullanımının engellenmesini sağlayan mühürlemenin kamu güvencesine haiz olmadığı, ilgili kanunlarda özel şirketlere mühürleme yetkisi verildiğine ve buna aykırı davrananlar hakkında 5237 sayılı TCK’ nın 203. maddesi hükümlerinin uygulanacağına ilişkin bir hükme yer verilmediği, buna göre özel hukuk tüzel kişisinin kamusal yetki kullanma hakkı olmadığından, Anayasa ve Kanuna dayalı kamusal yetkiyi kullanan bir makam tarafından konulmuş mühürleme güvencesinin özelleştirme nedeniyle sona erdiği bu nedenle sanığa yüklenen "mühür bozma" suçunun unsurları oluşmadığı gözetilmeden, sanığın atılı suçtan beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+2- Sanık hakkında karşılıksız yararlanma suçundan kurulan hüküm yönünden yapılan incelemeye gelince;
+02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkındaki Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği hususu gözetilerek, sanığın kurum zararını giderip gidermediği sorularak, gidermediğinin tespiti halinde, sanığa “bilirkişi tarafından hesaplanan 11.956,18 TL değerindeki tüketim bedeline ilişkin zarar miktarını gidermesi halinde 6352 sayılı Yasının Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 10/07/2017 tarihinde oybirliği ile karar verildi.
