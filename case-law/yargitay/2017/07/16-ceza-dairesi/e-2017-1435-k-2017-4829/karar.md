@@ -1,0 +1,9 @@
+16. Ceza Dairesi 2017/1435 E. , 2017/4829 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne yardım
+Hüküm : TCK'nın 220/7 maddesi yollamasıyla 314/2, 220/7-son cümlesi, 62/1, 221/5, 58/7-9, 53/1, 63, 3713 sayılı Kanunun 5. maddeleri gereğince mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Mesaj ve ses çözüm tutanakları, sanığın eşi ...’in soruşturma aşamasında verdiği ifade, HTS raporu ve Hatay İl Emniyet müdürlüğü tarafından düzenlenen bilgi notunun içeriğine ve tüm dosya kapsamına göre, casusluk yapmak amacı ile ülkemize gelen sanığın, THKP/C ACİLCİLER silahlı terör örgütünün Suriye ülkesinde bulunan mensupları ile sürekli irtibat halinde olduğu, aldığı talimatlar doğrultusunda hareket edip parasal ve lojistik destek alarak eylem hazırlığı içerisinde bulunduğunun anlaşılması karşısında; sanığın silahlı terör örgütünün hiyerarşik yapısına dahil örgüt üyesi olduğunun kabul edilmesi ve TCK'nın 314/2 maddesi gereğince cezalandırılması gerektiği gözetilmeden, hakkında yazılı gerekçe ile hüküm kurulması TCK'nın 314/3 ve 220/7. maddelerindeki atfın niteliği ve aleyhe temyiz bulunmadığından; hükümde, öncelikle temel ceza tayin edilip sonrasında TCK'nın 220/7. maddesi gereğince indirim uygulandıktan sonra 3713 sayılı Kanunun 5. maddesi gereğince artırım yapılması gerektiği düşünülmeden, yazılı şekilde uygulama yapılması sonuç ceza değişmediğinden bozma nedeni yapılmamıştır.
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde yukarıda belirtilen eleştiri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 10.07.2017 tarihinde oybirliğiyle karar verildi.
