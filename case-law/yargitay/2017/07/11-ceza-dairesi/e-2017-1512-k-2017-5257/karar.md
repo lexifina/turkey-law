@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2017/1512 E. , 2017/5257 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Sanık ... hakkında; beraat
+Sanık ... hakkında; mahkumiyet
+
+Beyoğlu (Kapatılan) Cumhuriyet Başsavcılığı'nın 05.05.2008 gün ve 2008/42250 esas sayılı iddianamesi ile sanık ... hakkında vergi suçu raporu ve ekleri ile Vergi Dairesi Başkanlığının mütalaasına uygun olarak “2003, 2005 ve 2006 takvim yıllarında sahte fatura düzenlemek” suçlarından da dava açıldığı, ancak bu suçlardan hüküm kurulmadığı anlaşılmakla, bu suçlardan mahallinde hüküm kurulması mümkün görülmüştür.
+I- Sanık ... hakkında “2005 ve 2006 takvim yıllarında sahte fatura düzenlemek” suçlarından kurulan beraat hükmüne yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+Elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II- Sanık ... hakkında “2003 ve 2004 takvim yıllarında sahte fatura düzenlemek” suçlarından kurulan beraat hükmüne yönelik katılan vekilinin; sanık ... hakkında ise “2004 takvim yılında sahte fatura düzenlemek” suçundan kurulan mahkumiyet hükmüne yönelik sanık ... ve katılan vekilinin temyiz itirazlarının incelenmesine gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanık ...’a yüklenen “2003 ve 2004 takvim yıllarında sahte fatura düzenlemek” suçlarının, sanık ...’a yüklenen “2004 takvim yılında sahte fatura düzenlemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK'nın 102/4, 104/2. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihlerinden hüküm tarihine kadar gerçekleştiği gözetilmeden yargılamaya devamla yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık ... ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık ... hakkındaki “2003 ve 2004 takvim yıllarında sahte fatura düzenlemek” suçlarından, sanık ... hakkında “2004 takvim yılında sahte fatura düzenlemek” suçundan açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nın 102/4, 104/2 ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 10.07.2017 gününde oybirliğiyle karar verildi.
