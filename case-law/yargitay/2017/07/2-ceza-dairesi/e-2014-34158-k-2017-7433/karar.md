@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2014/34158 E. , 2017/7433 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Suç tarihinde, hakkında dolandırıcılık ve resmi belgede sahtecilik suçlarından Karşıyaka 1. Ağır Ceza Mahkemesinin 2012/202 E.-2013/267 K. sayılı dosyası üzerinden yapılan yargılamada mahkumiyet kararı verilen ve mahkumiyet hükümleri kesinleşen ...'in katılan kurumda şoför olarak çalışmaya başlaması üzerine, ...'in Aliağa ilçesinden Saruhanlı ilçesine teslim edilmek üzere kamyona yüklenen 25.620 kg ayçiçeği küspesini belirtilen yere teslim etmeyerek, sanık ... aracılığıyla sanıklar ...'e satması şeklinde gerçekleşen olayda, katılan vekilince suça konu küspenin ithal küspe olup değerinin yerli küspeden daha fazla (tonu 455 TL) olduğunun belirtilmesi, mahkemece nitelik belirtilmeden küspenin ton değerinin alış (330 TL) ve satış fiyatlarının (396 TL) tespit ettirildiğinin anlaşılması karşısında, bilirkişi aracılığı ile söz konusu ithal küspetin suç tarihi itibariyle değerinin tespiti ile, sanıkların piyasa fiyatının altındaki bir ücret karşılığında alıp almadığı değerlendirilerek ve yine sanık ...'ın iddiaları doğrultusunda sanık ...'ye sanık ... tarafından PTT veya başka havale yollarıyla aracılık yapması karşılığında 500 TL gönderilip gönderilmediği belirlenerek sonucuna göre sanıklar hakkında karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı istem gibi BOZULMASINA, 10/07/2017 gününde oyçokluğuyla karar verildi.
+KARŞI OY
+Sanıkların aşamalardaki savunmaları ile dosya kapsamı birlikte değerlendirildiğinde, suça konu küspenin bir suçun işlenmesinden elde edildiğini bilerek aldıklarına ilişkin, sanıkların savunmalarının aksine şüpheden uzak inandırıcı ve kesin delil bulunamaması, suçun kesten işlenen bir suç olması, ceza hukukunun süpheden sanık yararlanır genel ilkesi birlikte değerlendirildiğinde, yerel mahkemenin beraate ilişkin kararının onanması yerine, eksik inceleme nedeniyle bozulmasına ilişkin sayın çoğunluğun kararına katılmıyorum. 10.07.2017
