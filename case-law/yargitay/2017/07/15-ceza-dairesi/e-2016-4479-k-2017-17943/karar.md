@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2016/4479 E. , 2017/17943 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik ve nitelikli dolandırıcılık (Kabule göre: Açığa atılan imzanın kötüye kullanılması)
+HÜKÜM : Beraat
+
+Açığa atılan imzanın kötüye kullanılması suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Katılana ait ... Limited Şirketi’nde 2003-2004 yıllarında inşaat mühendisi olarak çalışan sanığın, İskenderun'daki şantiyede şef olarak görevlendirildiği, katılanın her zaman işyerinde bulunmaması nedeniyle banka ve resmi kurumlara verilecek dilekçeler ile yazışmalarda kullanılması amacıyla imzalı boş kağıtlar bıraktığı, sanığın 2004 yılında işinden ayrıldığı ve sonrasında katılandan aldığı imzalı boş kağıdı 2008 yılında üzerine bilgisayar vasıtasıyla yazılar ekleyip kendisinin alacaklı, katılanın borçlu olduğu 50.000 TL'lik bono haline getirdiği ve avukatı marifetiyle icra takibinde bulunduğu; bu şekilde sanığın nitelikli dolandırıcılık ve resmi belgede sahtecilik suçunu işlediği iddia edilen olayda; Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 24.03.1989 gün ve 1/2 sayılı kararında öngörüldüğü üzere, yüklenen açığa atılan imzanın kötüye kullanılması suçunun yazılı delille ispatı zorunlu olup, HMK'nun 203 maddesinin cevaz verdiği ayrık durumlar dışında tanıkla ispatının olanaklı olmadığı ve katılanın da iddiasını yazılı delille ispat edemediği gözetildiğinde, sanığın beraatına ilişkin hükümlde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılama sonunda, yüklenen suçların işlendiğinin sabit olmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin atılı suçların sanık tarafından işlendiğinin sabit olduğu ve eksik inceleme ile hüküm verildiği nedenlerine dayanan temyiz itirazlarının reddiyle, beraate ilişkin hükmün ONANMASINA, 10/07/2017 tarihinde oy birliğiyle karar verildi.
