@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2016/1337 E. , 2017/5333 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Düşme
+
+1- Sanıklar ..., ...,..., ..., ..., ..., ..., ..., ..., ..., ...,..., ..., ..., ...,..., ..., ..., ..., ..., ..., ..., ... ve ... hakkındaki düşme hükümlerine yönelik yapılan temyiz incelemesinde;
+Bozmaya uyularak yapılan ve tefrik kararı verilip ayrı esasa kaydı yapılarak devam olunan yargılamada, sanıklar ..., ... hakkında resmi belgede sahtecilik, sanıklar ..., ..., ... hakkında resmi belgede sahtecilik ve kamu kurumu zararına dolandırıcılık suçlarına ilişkin , sanıkların hüküm tarihinden önce vefat ettiklerinin MERNİS' ten alınan nüfus kayıtlarından anlaşıldığı, dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan ; sanıklar ..., ..., ..., ..., ..., ...,..., ..., ..., ...,..., ..., ..., ..., ..., ..., ..., ... ve ...'a yüklenen kamu kurumu zararına dolandırıcılık suçunun gerektirdiği cezanın miktar ve nev’i itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nın 102/4 ve 104/2 maddelerinde öngörülen yedi yıl altı aylık kesintili dava zamanaşımının, suç tarihi olan 31.12.2001 'den, hüküm tarihine kadar gerçekleştiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan , katılan Sosyal Güvenlik Kurumu vekili ve katılan Hazine vekilinin temyiz istemlerinin reddine, hükümlerin istem gibi ONANMASINA,
+2 - Sanık ... 'e yüklenen kamu kurumu zararına dolandırıcılık suçundan kurulan düşme hükmüne yönelik yapılan incelemede ise;
+Sanığın UYAP aracılığı ile MERNİS üzerinden temin edilen nüfus kaydında hükümden sonra 22.4.2017 tarihinde öldüğü belirtildiğinden, bu durumun kesin olarak tespiti halinde 5237 sayılı TCK'nın 64/1 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca hakkındaki kamu davasının düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan Sosyal Güvenlik Kurumu vekili ve katılan Hazine vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 11.07.2017 gününde oybirliği ile karar verildi.
