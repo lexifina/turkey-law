@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2014/33285 E. , 2017/5908 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Beraat, iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanıklar ... ve ...'in temsilcisi oldukları ... İhr. Güm. San. ve Dış Tic. Ltd. şirketi adına tescilli 1270 sayılı ve 23/06/2011 tarihli serbest dolaşıma giriş beyannamesi muhteviyatı eşyanın İran menşeili olması halinde ek mali yükümlülüğe tabi olacağı, çıkış ülkesi İran olan eşya 15/06/2011 tarihinde Doğubayazıt'...gelmiş olduğu halde beyanname ekindeki menşei şehadetnamesi 15/06/2011 tarihinde Çin'de düzenlenmiş asıl nüsha gibi göründüğü ve üzerinde ''sonradan düzenlenmiştir'' ibaresinin de bulunmadığı bu suretle sanıklar tarafından menşei şehadetnamesinin sahte olarak düzenlendiği belirtilerek sanıkların kaçakçılık ve resmi belgede sahtecilik suçlarını işledikleri iddia edilmiş olup beyanname muhteviyatı eşyanın menşei ve menşei şehadetnamesi hakkında yurt dışı araştırmasına gidildiği ve Çin ... İdaresince verilen yazı cevabında hiçbir bilgiye ulaşılamadığının bildirildiği anlaşılmış ise de, ... antreposunda bulunduğu anlaşılan beyanname muhteviyatı eşyalar üzerinde konusunda uzman bilirkişiler vasıtasıyla inceleme yaptırılarak, eşyaların menşeinin belirlenip, menşei şehadetnamesinin ithalat işlemine konu eşyaları temsil edip etmediğinin tespitinden sonra bir karar verilmesi gerekirken, eksik araştırma ile yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 11/07/2017 günü oybirliğiyle karar verildi.
