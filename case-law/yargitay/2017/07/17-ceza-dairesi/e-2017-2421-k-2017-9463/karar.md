@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2017/2421 E. , 2017/9463 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Her ne kadar hükümden sonra 02/12/2016 tarihinde 29906 Resmi Gazete'de yayımlanarak yürürlüğe 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Daire Kanun'un 34. Maddesi ile dğeişik 5271 sayılı CMK'nın 253. Maddesinin 1. Fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 141. Maddesinde tanımı yapılan hırsızlık suçu da uzlaşma kapsamına alınmış ise de sanığın eylemi gece vakti gerçekleştirdiği ve sanık hakkında TCK'nın 143. maddesinin uygulanmadığının anlaşılması karşısında; atıfet kuralı uyarınca Yargıtay Ceza Genel Kurulu'nun 04.03.2008 gün, 2008/6-47 Esas ve 2008/43 sayılı kararı ışığında, sanığın yanılgılı uygulama nedeniyle ortaya çıkacak sonuçtan ikinci kez yararlandırılmasının hakkaniyete aykırı sonuçlar doğmasına, adalet ve eşitlik ilkelerinin sakatlanmasına yol açacağı değerlendirildiğinden ve suça konu motosikleti kullanırken durumundan şüphelenilerek durdurulmak istenen sanığın, dur ihtarına uymayarak motosikletle kaçmaya başladığı ve devamında motosikleti bırakarak kaçtığı olayda; TCK'nın 168/1. maddesinin uygulanma imkanı olmadığı halde, uygulanarak eksik ceza tayini karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre, sanık ...'nin temyiz nedeni yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usûl ve kanuna uygun bulunan hükmün tebliğnameye aykırı olarak ONANMASINA, 11.07.2017 tarihinde oybirliği ile karar verildi.
