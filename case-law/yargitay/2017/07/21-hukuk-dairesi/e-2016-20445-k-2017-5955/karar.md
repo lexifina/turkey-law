@@ -1,0 +1,19 @@
+21. Hukuk Dairesi 2016/20445 E. , 2017/5955 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, murisinin iş kazası sonucu ölümünden doğan manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davacılar vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava; 16.07.2010 tarihindeki iş kazası nedeniyle sigortalının vefatı nedeniyle eş ve çocuğunun manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, davalı şirket yönünden davanın reddine, davalı ... yönünden davanın kısmen kabulü ile davacı eş lehine 25.000 TL, davacı çocuk lehine 10.000 TL manevi tazminatın oaly tarihinden itibaren işleyecek yasal faiziyle davalıdan tahsiline karar verilmiştir.
+5510 sayılı Yasa’nın 13. maddesinde İş kazasının 4 ncü maddesinin birinci fıkrasının (a) bendi ile 5 nci madde kapsamında bulunan sigortalılar bakımından bunları çalıştıran işveren tarafından, o yer yetkili kolluk kuvvetlerine derhal ve Kuruma en geç kazadan sonraki üç işgünü içinde iş kazasıve meslek hastalığı bildirgesi ile doğrudan ya da taahhütlü posta ile bildirilmesinin zorunlu olduğu, iş kazasının işverenin kontrolü dışındaki yerlerde meydana gelmesi halinde iş kazasının öğrenildiği tarihten başlayacağı, Kuruma bildirilen olayın iş kazası sayılıp sayılmayacağı hakkında bir karara varılabilmesi için gerektiğinde, Kurumun denetim ve kontrol ile yetkilendirilen memurları tarafından veya Bakanlık İş Müfettişleri vasıtasıyla soruşturma yapılabileceği bildirilmiştir.
+Kurumun iş kazası tahkikatının ve giderek zararlandırıcı olayın işkazası olarak tespitinin açılan tazminat davalarına doğrudan etkisi bulunmaktadır. Şöyle ki iş kazasından kaynaklanan tazminat davaları nitelikçe Kurumca karşılanmayan zararların tahsiline ilişkin davalar olduğundan mükerrer tahsile neden olunmasının önüne geçebilmek için işkazası sigorta kolundan Kurumun haksahiplerine bağladığı gelirlerin tespiti ile bunun hesaplanan tazminattan tenzili gerektiği gibi, tek başına manevi tazminat davası açılması durumunda dahi mahkemenin görevine ilişkin neticeleri bulunmasından dolayı(olay işkazası değilse yargılama iş mahkemelerinde yapılamayacağından) Kurumun işkazası tahkikatı ve giderek olayın işkazası olarak tespit olunması önem arzetmektedir.
+Dosya kapsamından, müteveffa sigortalının, davalı ... tarafından kaçak olarak işletildiği iddia olunan, diğer Davalı ... A.Ş‘nin rödevans sözleşmesi ile işlettiği maden sahasından kömür çıkartırken boğularak vefat ettiği, davaya konu iş bu olay ile ilgili ... tarafından tahkikat yapılmadığı ve hak sahiplerine gelir bağlanmamış olduğu anlaşılmaktadır.
+Mahkemece yapılacak iş, davacı tarafa 15.07.2010 tarihinde gerçekleşen kazanın iş kazası olduğuna ilişkin ...‘ya başvuruda bulunmak ve gelir bağlatmak üzere süre vermek, ... tarafından başvurunun reddi halinde iş kazası tespiti ve iş kazası sigorta kolundan gelir bağlatılması istemli dava açmak üzere davacıya önel vermek, açılan davanın sonucu beklenilerek, çıkacak sonuca göre davacıların tazminat istemleri hakkında tüm delilleri bir arada değerlendirerek bir karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın, yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve sair temyiz itirazları incelenmeksizin hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının sair yönleri incelenmeksizin BOZULMASINA, temyiz harcının istek halinde davacılara iadesine, 11/07/2017 gününde oybirliğiyle karar verildi.
