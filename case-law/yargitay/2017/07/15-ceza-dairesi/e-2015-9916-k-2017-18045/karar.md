@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2015/9916 E. , 2017/18045 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK’nın 157/1,52/2,53/1 maddeleri gereğince mahkumiyet
+
+Sanık hakkında 5237 sayılı TCK' nın yürürlüğe girmesi üzerine yapılan uyarlama sonucu dolandırıcılıktan verilen hüküm,o yer Cumhuriyet savcısı tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık hakkında dolandırıcılık suçundan Ankara 5. Asliye Ceza Mahkemesinin 03/01/2002 gün ve 2001/1182 Esas 2002/1 karar sayılı mahkumiyet hükmü kurulduğu,temyiz edilmeksizin 11/01/2002 tarihinde kesinleşen karar infaz olunurken 5237 sayılı TCK 'nın yürürlüğe girmesi ile Ankara Cumhuriyet Başsavcılığı İlamat İnfaz Bürosunun uyarlama talebi üzerine Ankara 5. Asliye Ceza Mahkemesinin 22/06/2005 gün ve 2001/1182 Esas 2002/1 karar sayılı uyarlama kararı ile sanığın dolandırıcılık suçu nedeni ile TCK 'nın 157/1 maddesi uyarınca cezalandırılmasına karar verilerek kararın hükümlüye tebliğ olunduğu ve temyiz edilmeksizin kesinleştiği, daha sonra Ankara Cumhuriyet Başsavcılığının yeniden uyarlama talebinde bulunması üzerine Ankara 5. Asliye Ceza Mahkemesinin 02.04.2015 gün, 2011/1182 Esas ve 2012/1 Karar sayılı ek kararı ile sanık hakkında dosya yeniden ele alınarak temyiz incelemesine konu uyarlama kararının verildiği, sanık hakkında ilk uyarlama hükmünün verilmesinden ve kesinleşmesinden sonra yeniden verilen uyarlama kararının yok hükmünde olduğu ve bu nedenle temyiz davasına konu edilemeyeceğinin anlaşılması karşısında , o yer Cumhuriyet savcısının temyiz isteminin 5320 sayılı Kanun'un 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 317. maddesi gereğince REDDİNE, 12.07.2017 tarihinde oybirliğiyle karar verildi.
