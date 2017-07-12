@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2014/36679 E. , 2017/7608 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+I-Hırsızlık ve işyeri dokunulmazlığını bozma suçlarından kurulan hükümlere yönelik yapılan incelemede;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı iptal kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA,
+II-Mala zarar verme suçundan kurulan hükme yönelik yapılan incelemede;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı iptal kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-Sanığın suça konu yerdeki eşyaları yakarak zarar verdiğine dair bir delil bulunmadığı nazara alınarak ancak katılanın aşamalardaki ifadesinde, eylemin gerçekleştiği ve kuruluş aşamasında olan partinin teşkilat binası içinde yanması sonucu zarar gören masa, sandalye ve diğer araç gereçlerin partiye ait olduğunu söylemesi ancak bu yönde bir araştırma yapılmamış olması nedeniyle zarar gören eşya ve malzemelerin partiye ait veya parti kullanımında olup olmadığı açıklığa kavuşturularak sonucuna göre eylemin siyasi partiye ait veya partinin kullanımındaki eşya hakkında işlendiğinin anlaşılması halinde TCK'nın 152/1-f maddesinin uygulanması gerekeceğinin değerlendirilmemesi,
+2-Katılanın soruşturma aşamasında alınan ifadesinde maddi zararının yaklaşık 10.000 Tl olduğunu söylemesi ve kovuşturma aşamasındaki ifadesinde ise sanığın babası tarafından zararının giderildiğini söylemesine karşın ne zaman giderildiğinin anlaşılamaması karşısında, öncelikle zararın ne zaman giderildiği tespit edilerek kovuşturma başlamadan önce giderildiğinin anlaşılması halinde 5237 sayılı TCK'nın 168/1. maddesinin uygulanması, aksi halde aynı Yasa'nın 168/2. maddesinin uygulanması gerektiği gözetilmeyerek zararın sanık tarafından bizzat giderilmediğine ilişkin yerinde olmayan gerekçe ile sanık hakkında mala zarar verme suçundan TCK'nın 168. maddesi hükümlerinin uygulanmaması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, 1412 sayılı CMUK'un 326/son maddesi uyarınca yeni hüküm kurulurken bozma öncesi hükmolunan yaptırımın (cezanın) ve sonuçlarının ağırlaştırılamayacağı kuralının gözetilmesine, 12/07/2017 gününde oybirliğiyle karar verildi.
