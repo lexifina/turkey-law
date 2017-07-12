@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2016/11460 E. , 2017/9454 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-İddianameye 21.05.2014 ve 08.04.2014 tarihli iki ayrı tutanağın konu yapılmış olması, her iki tutanakta belirtilen eylem ve tarihler yönünden ayrı ayrı suçun sübutu ve suç sabitse ödenmesi gereken vergili ve cezasız zarar miktarının tespitine yönelik keşif ve bilirkişi incelemesi yapılması, her iki tutanak bakımından eylem sabit görüldüğü takdirde TCK'nın 43. maddesinin de uygulanması gerektiği hususları gözetilmeden tek bir tutanak yönünden keşif yapılarak eksik inceleme ile karar verilmesi,
+2-Suçun sübutu bilirkişi raporu ile de sabitse; 5237 sayılı TCK'nın 168/5: ''Karşılıksız yararlanma suçunda, fail, azmettiren veya yardım edenin pişmanlık göstererek mağdurun, kamunun veya özel hukuk tüzel kişisinin uğradığı zararı, soruşturma tamamlanmadan önce tamamen tazmin etmesi halinde kamu davası açılmaz; zararın hüküm verilinceye kadar tamamen tazmin edilmesi halinde ise, verilecek ceza üçte birine kadar indirilir. Ancak kişi, bu fıkra hükmünden iki defadan fazla yararlanamaz.'' hükmü gereğince kendisine soruşturma aşamasında usulüne uygun bildirim yapılmayan sanığa "5271 sayılı CMK'nın 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle hakkında açılmış olan kamu davasının düşürüleceği" ihtarı yapılarak makul bir süre verilmesi, bu süre içerisinde ödeme yapılması halinde davanın düşürülmesi makul süreden sonra hüküm verilinceye kadar ödenmesi halinde ise TCK'nın 168/5. maddesinin uygulanması gerekirken yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ...'un temyiz nedeni bu itibarla yerinde görülümüş olduğundan hükmün açıklanan nedenlerle 1412 sayılı CMUK’nun 321. maddesi uyarınca tebliğnameye aykırı olarak BOZULMASINA, 5320 sayılı Yasa'nın 8/1. Maddesi yollamasıyla 1412 sayılı CMUK'nun 326/son maddesi uyarınca hükmolunan cezanın süresi-tür ve miktarı bakımından kısıtlanmış hakkın korunmasına, 12.07.2017 tarihinde oybirliğiyle karar verildi.
