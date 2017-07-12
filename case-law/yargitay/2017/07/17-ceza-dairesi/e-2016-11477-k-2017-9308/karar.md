@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2016/11477 E. , 2017/9308 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Karşılıksız yararlanma suçu bakımından özel bir etkin pişmanlık düzenlemesi olan 5237 sayılı TCK'nın 168/5. maddesi gereğince ve kanun koyucunun amacı doğrultusunda katılan kurumun uğradığı zararı, suç tutanağı ile belirlenmiş veya belirlenecek olan vergili ve cezasız tutarı ödemesi halinde hakkında kamu davası açılamayacağı hususu, ödeme süresi ve yeri soruşturma merciince sanığa bildirilmeden, bildirime ilişkin belge denetime esas şekilde dosyaya konmadan, sanığa dava açılmasını engelleme imkanı tanınmadan kamu davası açılması karşısında; bunun iddianamenin iadesi sebebi olduğu gözetilmeden kabul edilip yapılan yargılamada, bilirkişi raporunda belirtilen vergisiz ve cezasız miktara %18 KDV eklenerek belirlenen kullanım miktarını sanığın ödemesi halinde 5271 sayılı CMK'nın 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle sanık hakkındaki kamu davasının düşürülmesi, zarar karşılanmıyor ise sanığa kaçak elektrik kullanım bedelini hükümden önce ödemesi halinde TCK'nın 168/5. maddesi uyarınca etkin pişmanlıktan yararlanabileceği hususu hatırlatılıp, talep etmesi halinde zararı gidermesi için kendisine süre verilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi ve düşme kararı verilmesi, makul süreden sonra hüküm verilinceye kadar ödenmesi halinde ise TCK'nın 168/5. maddesinin uygulanması gerekirken yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ...’ın temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 12.07.2017 tarihinde oybirliğiyle karar verildi.
