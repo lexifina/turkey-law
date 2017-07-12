@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2014/11562 E. , 2017/6027 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Sanığın Dairemizce aynı gün incelemesi yapılan suç tarihleri 08.06.2010 itibarı ile aynı olan ve aynı kargo aracında kargo kutuları içinde yakalanan ... kaçağı muhtelif eşyalardan dolayı ayrı ayrı yargılama yaparak cezalandırılmalarına karar verilmiş ise de, Dairemizce aynı gün incelenen 2014/21222 E, 2014/26427 E. , 2014/21474 E. , 2016/8538 sayılı dosyalardaki eylemlerin aynı gün gerçekleşmiş olması nedeni ile tek suç olduğunun kabulü ile hüküm kurulması gerekirken yazılı şekilde hüküm tesisi,
+2-Yine Dairemizde aynı gün incelemesi yapılan 2017/1150 Esasına kayıtlı Doğubeyazıt 1. Asliye Ceza Mahkemesi'nin 2010/417 E. sayılı dosyasında suç tarihinin 15.05.2010, iddianame tarihinin ise 25.06.2010 olduğu anlaşılmakla;
+Sanığın anılan dosyadaki eylemleri ile temyiz incelemesine konu dava dosyasındaki eyleminin benzer suç vasfına yönelik olduğu gözetilerek Yargıtay Ceza Genel Kurulunun 08.04.2014 gün ve 2013/7-591 E. 2014/171 K. sayılı kararında ayrıntıları belirtildiği şekilde, suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işledikleri yer ve işlenme zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünayaya yansıyan diğer tüm özelliklerin birlikte değerlendirilmesiyle eylemin TCK.nun 43. maddesi kapsamında kalıp kalmadığının belirlenmesi için söz konusu dosyalar birleştirilmek suretiyle yargılama yapılarak sonucuna göre sanığın hukuki durumunun takdiri gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün sair yönleri incelenmeksizin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, bozma kararının niteliği dikkate alınarak diğer sanık ...'e (1) nolu bozma nedeninin sirayet ettirilmesine, 12.07.2017 tarihinde oybirliğiyle karar verildi.
