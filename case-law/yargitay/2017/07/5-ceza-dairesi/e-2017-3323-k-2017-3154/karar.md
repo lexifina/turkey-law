@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2017/3323 E. , 2017/3154 K.
+
+"İçtihat Metni"
+
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Mersin 4. Ağır Ceza Mahkemesiyle Van 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Van 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 4. Ağır Ceza Mahkemesinin 21/04/2017 gün ve 2017/142 E. 2017/166 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, 5271 sayılı CMK'nın 102. maddesinde öngörülen tutuklama sürelerindeki sınırların aşılmadığı, sürdürülen tutuklama tedbirinin orantılı olduğu, tutuklama koşullarında bir değişiklik bulunmadığı, esasa ilişkin inceleme sırasında tutuklama koşullarının mahkemesince değerlendirilme imkanı mevcut olduğunun anlaşılmasına göre bu aşamada sanığın tahliye isteminin REDDİNE, karardan bir suretin istemde bulunana tebliğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE,13/07/2017 tarihinde oybirliğiyle karar verildi.
