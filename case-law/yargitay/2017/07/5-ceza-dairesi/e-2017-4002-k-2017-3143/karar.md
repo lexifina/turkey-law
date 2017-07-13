@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2017/4002 E. , 2017/3143 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 15. Ağır Ceza Mahkemesiyle İstanbul 13. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve İzmir 15. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 13. Ağır Ceza Mahkemesinin 19/04/2017 gün ve 2017/99 E. 2017/59 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, 5271 sayılı CMK'nın 102. maddesinde öngörülen tutuklama sürelerindeki sınırların aşılmadığı, sürdürülen tutuklama tedbirinin orantılı olduğu, tutuklama koşullarında bir değişiklik bulunmadığı, esasa ilişkin inceleme sırasında tutuklama koşullarının mahkemesince değerlendirilme imkanı mevcut olduğunun anlaşılmasına göre bu aşamada sanık ...'ın tahliye isteminin REDDİNE, karardan bir suretin istemde bulunana tebliğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE,13/07/2017 tarihinde oybirliğiyle karar verildi.
