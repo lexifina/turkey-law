@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2017/2028 E. , 2017/7346 K.
+
+"İçtihat Metni"Davacılar... ..., ..., ..., ... ile davalılar ..., ... aralarındaki birleştirilen dava .... 2.Asliye Hukuk Mahkemesi, 2011/107, 108 E-K. davacılar ...., ..., ..., davalı ... dava hakkında .... 3.Asliye Hukuk Mahkemesi'nden verilen 11.02.2014 gün ve 2013/125 E. 2014/71 K. sayılı hükmün Dairenin 22.12.2016 gün ve 2014/13300 E. - 2016/11795 K. sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davacılar vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+6100 sayılı HMK'nun geçici 3/2.maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2016 tarihinden itibaren 13.416,00.-TL olarak belirlenmiştir. Mahkeme hükmü anılan tarihten sonra incelenmekle, davacılar vekilinin karar düzeltme dilekçesinin REDDİNE, tashihi karar peşin harcın karar düzeltme isteyen davacılara geri verilmesine 13/07/2017 tarihinde oybirliğiyle karar verildi.
