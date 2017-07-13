@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/24573 E. , 2017/18163 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : 765 sayılı TCK'nın 508/1, 522 ve 647 sayılı TCK'nın 4. maddesi gereğince mahkumiyet
+
+Güveni kötüye kullanma suçundan hükümlü hakkında talep edilen uyarlama yargılaması sonucunda verilen mahkumiyet hükmü, hükümlü tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Uyarlama yargılamasında aleyhte bozma yasağı ve kazanılmış hak ilkesinin geçerli olmaması ve 5252 sayılı Kanun'un 9. maddesinin 4. fıkrasındaki, “Kesin hükümle sonuçlanmış olan davalarda, sonradan yürürlüğe giren bir kanunla ilgili olarak lehe hükmün belirlenmesi ve uygulanması amacıyla yapılan yargılama bakımından dava zamanaşımına ilişkin hükümler uygulanmaz” şeklindeki düzenleme nedeniyle lehe yasa uygulaması amacıyla yapılacak uyarlama yargılamasında dava zamanaşımına ilişkin kuralların uygulanma olanağı bulunmadığından, tebliğnamedeki düşünceye iştirak edilmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, hükümlünün yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+09/04/2004 tarihli hüküm ile emniyeti suistimal suçundan hükümlünün 765 sayılı TCK'nın 508/1 ve 522. maddeleri gereğince netice olarak 218,081,000 TL (eski para) adli para cezası ile cezalandırılmasına karar verildikten sonra, 5237 sayılı Kanun gereği uyarlama yapılırken 765 sayılı Kanun ile kurulan hükmün lehe olduğu kabul edilmesine karşın, 09/04/2004 tarihli hükmün aynen infazına karar verilmesi gerekirken, yeniden hüküm kurulup, sonuç olarak hükümlünün 218,08 TL adli para cezası ile cezalandırılmasına karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanun'un 8. maddesine istinaden halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapmayı gerektirmediğinden aynı kanunun 322. maddesi gereğince, hüküm fıkrasının “09/04/2004 tarihli hükmün aynen infazına” şeklinde değiştirilmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 13/07/2017 tarihinde oy birliğiyle karar verildi.
