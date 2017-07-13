@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2015/306 E. , 2017/6012 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı kanuna muhalefet
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+10.05.2010 tarihli olay tutanağına göre çamura saplanmış ... plakalı aracın içindeki şahsın araçtan sigaraları hızlı bir şekilde boşaltmaya çalıştığı ihbarı üzerine olay yerinde araç şoförünün bulunmadığı araçta ve hemen 3 metre mesafede sigaraların görülmesi üzerine toplam: 700 karton sigaranın ele geçtiği olayda; söz konusu aracın ruhsat sahibi olan malen sorumlu ... aracı ...'...noter sözleşmesi ile kiraya verdiğini, soruşturma aşamasında dinlenilen ...'un da; aracı kayıt malikinden satın aldığını ve aracı yine ... '... sattığını beyan ettiği; tanık olarak dinlenen ... 'nin ise aracı ve sanığı bilmediğini kiralama işi yaptığını ifade ettiği ancak; Tanık tarafından soruşturma aşamasında aracı olay tarihinde sanığın kiraladığı konusunda rent ...car firmasına ait araç teslim formu fotokopisini ibraz ettiği, sözleşmesinin dosyada bulunduğu ve sözleşmede özellikle tarih ve araç plakası alanında açıkça oynama ve düzeltme yapıldığının anlaşılması karşısında; söz konusu form aslı temin edilerek, form üzerindeki imza ile sanığa ait dosyada bulunan imza örnekleri üzerinde inceleme yaptırılması ve sonucuna göre tüm deliller birlikte değerlendirilerek sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeksizin eksik araştırma ve inceleme ile yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan ... ... ... vekilinin ve o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 13.07.2017 tarihinde oybirliğiyle karar verildi.
