@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "Ceza Daireleri Başkanlar Kurulu",
+  "chamber_as_listed": "Ceza Daireleri Başkanlar Kurulu",
+  "esas_no": "2017/238",
+  "karar_no": "2017/258",
+  "decision_date": "2017-07-13",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=358003300",
+  "source_id": "358003300",
+  "source_sha256": "a37dccfb7a2900054a7598810182832e94d9cd7857c72ac153b850f791d6cc89",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:358003300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
