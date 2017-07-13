@@ -1,0 +1,21 @@
+7. Ceza Dairesi 2014/35244 E. , 2017/6021 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı kanuna muhalefet, Görevi yaptırmamak için direnme
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Sanık ... müdafii ve sanık ... müdafiinin temyizinin 4733 sayılı Kanuna muhalefet suçu yönünden incelenmesinde;
+2.900 karton bandrolsüz ve kaçak sigara ele geçirilen olayda; 5237 sayılı TCK.nun 61. maddesi uyarınca alt ve üst sınırlar arasında temel ceza belirlenirken suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı ve failin kast veya taksire dayalı kusurunun ağırlığı unsurlarının dikkate alınması gerekmekte olup dosya kapsamına göre sanıkların benzer olaylarla karşılaştırıldığında vehamet arz eden fiili, eylem ile ceza arasındaki denge gözetildiğinde teşdidi gerektirdiği halde, sanıklar hakkında alt sınırdan uzaklaşılmadan ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+1- 24.11.2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK.nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+2- Dava konusu kaçak sigaraların müsaderesi ile yetinilmesi gerekirken söz konusu sigaraların tasfiyesine de hükmedilmesi,
+3- Sanıkların tutuklulukta geçirdiği sürenin TCK.nun 63. maddesi uyarınca mahsubuna karar verilmemesi,
+Yasaya aykırı, sanık ... müdafii ve sanık ... müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi uyarınca,
+1- Hükümden TCK.nun 53. maddesine ilişkin (d) ve (e) bentlerinin çıkarılması, yerine “24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK.nun 53/1...3 madde ve fıkralarının tatbikine,” ifadesinin eklenmesi,
+2- Hükmün kaçak sigaraların müsaderesine ilişkin 3 numaralı bendinden “5607 sayılı Kanunun 16. maddesi uyarınca ele geçirilen ... kaçağı sigaraların tasfiyesine, bu hususta ... ... Müdürlüğüne müzekkere yazılmasına” ifadesinin çıkarılması,
+3- "Sanıkların tutuklulukta geçirdiği süresinin 5237 sayılı TCK.nun 63. maddesi uyarınca cezasından mahsubuna" dair ifadenin hüküm fıkrasına eklenmesi ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+II- Sanık ... müdafii ve sanık ... müdafiinin temyizinin görevi yaptırmamak için direnme suçu yönünden incelenmesinde;
+Görevi yaptırmamak için direnme suçunu birden fazla kişi ile birlikte işleyen sanıkların cezasında 5237 sayılı TCK.nun 265/3-2. cümle uyarınca artırım yapılmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+01.03.2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.n n 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasanın 106. maddesinin 4. ve 9., yine 18.06.2014 tarihli 6545 sayılı Yasanın 81. maddesi ile 3. ve 8. fıkralarındaki değişiklikler ve 10. fıkrasının yürürlükten kaldırılmış olması göz önüne alındığında, hükümde infaz yetkisini kısıtlayacak şekilde, ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına karar verilmesi,
+Yasaya aykırı, sanık ... müdafii ve sanık ... müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi uyarınca,
+Hükmün adli para cezasının taksitlendirilmesine ilişkin e bendinden "ve ödenmeyen adli para cezasının HAPSE ÇEVRİLECEĞİNİN İHTARATINA" ifadesinin çıkarılması ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 13.07.2017 tarihinde oybirliğiyle karar verildi.
