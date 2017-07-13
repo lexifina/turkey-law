@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2016/20841 E. , 2017/18248 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş, karar davalı idare vekilince temyiz edilmiştir.
+Mahkemece, bozma ilamına uyularak yapılan inceleme sonucunda; arsa niteliğindeki ... Mahallesi ... ada 13 parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde ve tespit edilen bedelin davalı idareden tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından, usul ve yasaya uygun olan hükmün ONANMASINA, davalı idare harçtan muaf olduğundan harç alınmamasına, 13/07/2017 gününde oybirliğiyle karar verildi.
