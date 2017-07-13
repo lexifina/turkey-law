@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2017/3412 E. , 2017/3159 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Bodrum Ağır Ceza Mahkemesiyle Bakırköy 14. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Bodrum Ağır Ceza Mahkemesinin 11/05/2017 gün 2017/114 E. 2017/108 K. sayılı yetkisizlik kararının mahiyeti itibariyle birleştirme uyuşmazlığı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamelerde olayların anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında suçları yönünden şahsi, hukuki ve fiili irtibat bulunmakla birlikte, dosyanın onaylı örneği getirtilip ayrı ayrı yargılama yaparak hüküm verme olanağının bulunması karşısında davaların birlikte yürütülmesinde zorunluluk görülmediğinden, Bodrum Ağır Ceza Mahkemesinin 2017/114 Esas sayılı dava dosyası ile Bakırköy 14. Ağır Ceza Mahkemesinin 2016/87 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, davanın Bodrum Ağır Ceza Mahkemesinin 11/05/2017 gün ve 2017/114 E. 2017/108 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/07/2017 tarihinde oybirliğiyle karar verildi.
