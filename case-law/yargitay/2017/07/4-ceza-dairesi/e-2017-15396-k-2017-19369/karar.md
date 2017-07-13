@@ -1,0 +1,8 @@
+4. Ceza Dairesi 2017/15396 E. , 2017/19369 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret, mala zarar verme, yaralama
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+İddianamede açıklanan eylem ve sevk maddeleri ile temyizin kapsamı ve Yargıtay Kanununun 14. maddesi, Yargıtay Büyük Genel Kurulunun Ceza Dairelerinin iş bölümünü düzenleyen hükümlerine, mahkeme kararındaki hüküm maddeleri ile temyizin kapsamına göre, sanık hakkında TCK'nın 151/1, 106/1, 86/2, 125/1. maddesine göre mala zarar verme, tehdit, yaralama ve hakaret suçlarından kamu davası açılmış ve hüküm kurulmuş olup, mala zarar verme suçunun 4 aydan 3 yıla kadar hapis, tehdit suçunun 6 aydan 2 yıla kadar hapis, yaralama suçunun 4 aydan 1 yıla kadar hapis ve hakaret suçunun ise 3 aydan 1 yıla kadar hapis cezasını gerektirmesine, kurulan hükümlere, görevin belirlenmesinde sonuç cezaya değil nitelemeye göre hüküm kurulan maddede öngörülen cezaya bakılmasının gerekmesine, bu durumda mala zarar verme suçunun en ağır yaptırımı içermesine göre, 19/03/2017 günlü tebliğname tarihi itibariyle işin incelenmesinin Yüksek 8. Ceza Dairesinin görevine girdiğinden Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE, 13/07/2017 tarihinde oybirliğiyle karar verildi.
