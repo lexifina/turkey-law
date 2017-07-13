@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2017/2289 E. , 2017/7404 K.
+
+"İçtihat Metni"Davacılar ..., ... , ... ve ... ile davalılar ... ve ... aralarındaki dava hakkında ... 1. Asliye Hukuk Mahkemesinden verilen 15.04.2014 gün ve 2011/488 Esas ve 2014/154 karar sayılı hükmün Dairenin 23.01.2017 gün ve 2014/15573 ve 2017/354 Karar sayılı ilamı ile onanmasına karar verilmiş olup, süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+İhtiyari dava arkadaşı olan davacılar yararına hükmedilen manevi tazminat miktarları yönünden;6100 sayılı HMK'nun geçici 3/2.maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2017 tarihinden itibaren 13.924,00.-TL olarak belirlenmiştir. Mahkeme hükmü anılan tarihten sonra incelenmekle, davalı ... vekilinin karar düzeltme dilekçesinin REDDİNE, tashihi karar peşin harcın karar düzeltme isteyen ...'ne geri verilmesine, 13/07/2017 tarihinde oybirliğiyle karar verildi.
