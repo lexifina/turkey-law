@@ -1,0 +1,20 @@
+21. Hukuk Dairesi 2016/15872 E. , 2017/6012 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, Kurum tarafından gönderilen ödeme emirlerinin iptaline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, konusuz kalan dava hakkında karar verilmesine yer olmadığına karar vermiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+K A R A R
+
+Dava, ödeme emrinin iptali istemine ilişkindir.
+Mahkemece, davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına karar verilmiştir.
+Davanın yasal dayanağı olan 506 sayılı Yasa'nın 80/12. maddesinde, sigorta primlerini haklı bir neden olmaksızın yasal süresi içinde ödemeyen özel hukuk tüzel kişilerin üst düzey yönetici ve yetkililerin Kurum'a karşı işverenleri ile birlikte müştereken ve müteselsilen sorumlu olacakları öngörülmüştür. Yerleşmiş Yargıtay uygulamaları ile öğretide kabul edildiği üzere "üst düzey yönetici" kavramından anlaşılan şirketin mali ve idari konularında tek başına emir ve tasarruf yetkesine sahip özel şekilde kendisine yetki verilen kişidir. Türk Ticaret Kanunu'nun 317. maddesine göre Anonim şirketlerde şirketi yönetmek ve temsil etmek yönetim kuruluna aittir. Anonim şirkette primlerin ödenmesinde müteselsilen sorumlu üst yönetici ve yetkiliden söz edebilmek için primlerin tahakkuk ve ödenmesinde yetkili üst düzey yönetici olması, yönetim kurulu başkanı, başkan yardımcısı gibi ünvan taşıması veya temsil ve ilzam yetkisine sahip yönetim kurulu üyesi olması gerekir.
+Öte yandan süresinde ödenmeyen prim ve diğer kurum alacaklarının bizzat Kurumca cebren takip ve tahsil edilebileceği 506 sayılı Yasa'nın açık hükmü gereğidir. Cebren tahsil ve takip esasları 6183 sayılı Yasa'da gösterilmiştir. 6183 sayılı Yasa'nın mükerrer 35. maddesinde tüzel kişilerle küçüklerin ve kısıtlıların, vakıflar ve cemaatler gibi tüzel kişiliği olmayan teşekküllerin malvarlığından tamamen veya kısmen tahsil edilemeyen ve tahsil
+edilemeyeceği anlaşılan amme alacaklarının, kanuni temsilcilerinin ve tüzel kişiliği olmayan teşekkülü idare edenlerin şahsi mal varlıklarından bu Kanun hükümlerince tahsil edileceği bildirilmişse de 506 sayılı Yasa 6183 sayılı Yasa'ya nazaran özel bir yasa olup uygulanma önceliğine sahiptir.
+01.07.2008 tarihinde yürürlüğe giren 5510 sayılı Kanun'un 88.maddesinin 20.fıkrasına göre "Kurumun sigorta primleri ve diğer alacakları haklı bir sebep olmaksızın bu Kanunda belirtilen sürelerde ödenmez ise kamu idarelerinin tahakkuk ve tediye ile görevli kamu görevlileri, tüzel kişiliği haiz diğer işverenlerin şirket yönetim kurulu üyeleri de dahil olmak üzere üst düzeydeki yönetici veya yetkilileri ile kanuni temsilcileri Kuruma karşı işverenleri ile birlikte müştereken ve müteselsilen sorumludur." Kanun'un bu düzenlemesine göre 01.07.2008 tarihinden itibaren Kurum alacaklarından sorumluluk için şirket yönetim kurulu üyesi olmak yeterlidir.
+Somut olayda, davacı ...'in 28.10.2011 tarihli yönetim kurulu kararıyla dava dışı borçlu ... A.Ş. nin yönetim kurulu üyesi olduğu, davacıya ödeme emirlerinin 08.02.2016 tarihinde tebliğ edildiği davanın 15.02.2016 tarihinde açıldığı Kurum alacağının davacı tarafından 25.02.2016 tarihinde ödenmesi üzerine mahkemece davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına karar verilmiştir. Dava olumsuz tespit istemine ilişkin olup, dava konusu Kurum alacağının davadan sonra 25.02.2016 tarihinde cebri icra tehdidi nedeniyle ödenmiş olması davanın konusuz kalmasına sebebiyet vermez, davayı istirdata dönüştürür.
+Mahkemece, eksik dava harcı tamamlatılarak davaya devam edilmesi ve işin esasına girilerek bir hüküm kurulması gerekirken, davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde, tarafların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 13.07.2017 gününde oybirliğiyle karar verildi.
