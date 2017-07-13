@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2017/2306 E. , 2017/7374 K.
+
+"İçtihat Metni"Davacı ..., ... ile davalılar ..., ... Sigorta AŞ birleşen dava ... 14.Asliye Hukuk Mahkemesi 2012/99 E-2013/452 K davacı ... davalılar ..., ... aralarındaki dava hakkında ... 16.Asliye Hukuk Mahkemesinden verilen 05/03/2014 gün ve 2011/424-2014/98 sayılı hükmün Dairenin 16.01.2017 gün ve 2014/14057-2017/76 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde asıl davada davalı birleşen davada davacı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+6100 sayılı HMK'nun geçici 3/2.maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2017 tarihinden itibaren 13.924,00.-TL olarak belirlenmiştir. Mahkeme hükmü anılan tarihten sonra incelenmekle, asıl davada davalı birleşen davada davacı ... vekilinin karar düzeltme dilekçesinin REDDİNE, tashihi karar peşin harcın karar düzeltme isteyen asıl davada davalı birleşen davada davacı ...'a geri verilmesine 13/07/2017 tarihinde oybirliğiyle karar verildi.
