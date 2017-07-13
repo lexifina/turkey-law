@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2017/1664 E. , 2017/7390 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ..., ... Oyak Sigorta AŞ, ... ile birleştirilen davada davacılar ... ve ... ile birleştirilen davada davalılar ... ve ... arasındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 18/07/2013 gün ve 2009/219-2013/244 sayılı hükmün Dairenin 31.03.2016 gün ve 2014/4271 Esas ve 2016/4093 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davacılar vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 275,00 TL para cezasının davacılardan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 4,60 TL kalan red harcının karar düzeltme isteyen davacılardan alınmasına 13/07/2017 tarihinde oybirliğiyle karar verildi.
