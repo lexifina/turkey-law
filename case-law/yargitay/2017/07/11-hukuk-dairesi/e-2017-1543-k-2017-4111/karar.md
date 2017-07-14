@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2017/1543 E. , 2017/4111 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki rekabet etmeme sözleşmesinin ihlali iddiasına dayalı cezai şartın tahsili davasından dolayı mahkemece davanın reddine ilişkin yukarıda tarih ve numarası yazılı hükmün davacılar vekilleri tarafından temyizi üzerine Dairemizin 23.02.2017 tarih ve 2016/1891 – 2017/1053 sayılı onama kararı aleyhine davacılar vekilince karar düzeltme isteminde bulunulmuş olmakla dava dosyası Dairemize gönderilmiş olup, aşamada yerel mahkemenin 29.05.2017 tarihli yazısı ekinde gönderilen 05.04.2017 tarihli dilekçe ve ekindeki vekaletnameler uyarınca karar düzeltme isteminde bulunan davacılar vekili Av. ...'ın karar düzeltme isteminden vazgeçtiklerini bildirdiği anlaşılmış olduğundan dava dosyası re'sen ele alındı, gereği görüşülüp düşünüldü.
+Feragat, HMK’nın 307 vd. maddeleri uyarınca taraflardan birinin talep sonucundan vazgeçmesidir. Karar düzeltme (kanunyolu) isteminde bulunan davacılar vekilinin 05.04.2017 tarihli dilekçesi ile kanunyolu talebinden vazgeçme mahiyetinde ve HMK'nın 74. maddesi gözetildiğinde sonuç doğurucu niteliktedir. Bu itibarla, davacılar vekilinin karar düzeltme isteminin feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin karar düzeltme isteminin (feragat) vazgeçme nedeniyle REDDİNE, ödedikleri karar düzeltme harcının istekleri halinde karar düzeltme isteyenlere iadesine, 14/07/2017 tarihinde oybirliğiyle karar verildi.
