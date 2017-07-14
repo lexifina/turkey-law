@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2016/9832 E. , 2017/4108 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki ortaklar kurulu kararının iptali, alacağın tahsili ve şirket ortaklığından çıkarma istemli asıl ve birleşen davalarda mahkemece verilen asıl davanın kısmen kabulüne, birleşen 2004/478 E. sayılı davanın kabulüne, birleşen 2011/341 E. sayılı davanın konusu kalmadığından esas hakkında karar verilmesine yer olmadığına dair yukarıda tarih ve numarası yazılı hükmün Yargıtayca incelenmesi asıl davada davalı, birleşen davada davacı vekili tarafından istenilmekle dava dosyası Dairemize gönderilmiş olup, aşamada mümeyyiz taraf vekilinin temyiz isteminden feragat ettiğini bildirdiği anlaşılmakla dosya re'sen ele alındı, düzenlenen rapor okundu, gereği görüşülüp düşünüldü.
+Feragat, HMK’nın 307. maddesi uyarınca istemde bulunanın talep sonucundan vazgeçmesidir. Mümeyyiz davalı-davacı vekilinin taraflar arasındaki sulhten bahisle 25.04.2017 havale tarihli dilekçesi, taraf vekillerince konuya ilişkin sunulan bir dizi dilekçe ve ibraz edilen sulh sözleşmesindeki hüküm de gözetildiğinde temyiz talebinden vazgeçme mahiyetinde ve HMK'nın 74. maddesi gözetildiğinde sonuç doğurucu niteliktedir. Bu itibarla, temyiz isteminin feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, asıl davada davalı, birleşen davada davacı vekilinin temyiz isteminin feragat nedeniyle REDDİNE, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 14/07/2017 tarihinde oybirliğiyle karar verildi.
