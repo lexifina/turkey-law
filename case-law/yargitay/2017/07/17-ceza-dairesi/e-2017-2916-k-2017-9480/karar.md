@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2017/2916 E. , 2017/9480 K.
+
+"İçtihat Metni" Hırsızlık suçundan sanık ...'nın, 5237 sayılı Türk Ceza Kanunu’nun 141/1 ve 62/1. maddeleri uyarınca 10 ay hapis cezası ile cezalandırılmasına dair Zonguldak 1. Asliye Ceza Mahkemesinin 16/06/2016 tarihli ve 2016/317 Esas, 2016/405 sayılı kararı aleyhine Yüksek Adalet Bakanlığı'nca verilen 09/04/2017 tarih ve 94660652-105-67-2020-2017-Kyb sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 18/04/2017 tarih ve 2017/23935 sayılı ihbarnamesiyle dairemize gönderilmekle okundu.
+MEZKUR İHBARNAMEDE:
+Dosya kapsamına göre,
+1-Sanığın, En-Ez İnşaata ait Üzülmez Bağlık şantiyesinde bulunan kabloları çalmak biçiminde gerçekleşen hırsızlık eyleminin, 5237 sayılı Türk Ceza Kanunu’nun 142/1-e maddesinde düzenlenen hırsızlık suçunu oluşturduğu gözetilmeden, suç vasfının nitelendirilmesinde yanılgıya düşülerek, aynı Kanun'un 141. maddesi gereğince uygulama yapılmasında,
+2-Sanığın olay tarihinde, şantiyeden aldığı kabloları aracına yüklediği sırada ihbar üzerine gelen kolluk görevlileri tarafından yakalanması karşısında, eyleminin teşebbüs aşamasında kaldığı gözetilmeden, tayin olunan cezadan, 5237 sayılı Kanun'un 35. maddesi gereğince indirim yapılmaması suretiyle fazla ceza tayin edilmesinde,
+İsabet görülmediğinden 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+DOSYA İNCELENEREK GEREĞİ DÜŞÜNÜLDÜ;
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görüldüğünden, Zonguldak 1. Asliye Ceza Mahkemesinden verilip kesinleşen 16/06/2016 gün ve 2016/317 Esas, 2016/405 sayılı Kararın;
+a)Sanık ...'nın.... İnşaat'a ait..... Şantiyesinde bulunan kabloları çalmak biçiminde gerçekleşen hırsızlık eyleminin 5237 sayılı TCK'nın 142/1-e maddesinde düzenlenen suçu oluşturduğu, Zonguldak 1. Asliye Ceza Mahkemesinin 16/06/2016 tarih ve 2016/317-405 E-K sayılı hükmünde suç vasfında yanılgıya düşülerek aynı Yasa'nın 141. maddesi uyarınca uygulama yapılması,
+b)Sanığın olay tarihinde, şantiyeden aldığı kabloları aracına yüklediği sırada ihbar üzerine gelen kolluk görevlileri tarafından yakalanması karşısında, eyleminin teşebbüs aşamasında kaldığı, iddianamede sanık hakkında TCK'nun 35. maddesinin uygulanmasının istenildiği, sanığa CMK'nın 226/1-2. maddeleri uyarınca ek savunma hakkı tanınmadan sanık hakkında teşebbüs hükümleri uygulanmayarak savunma hakkının kısıtlanması, sanığa fazla ceza tayini,
+Usul ve Kanuna aykırı bulunduğundan, hükmün 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesinin 3. fıkrasının (b) bendi uyarınca aleyhe sonuç doğurmamak üzere BOZULMASINA,
+Sonraki işlemlerin mahkemesince yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine, 17/07/2017 tarihinde oybirliğiyle karar verildi.
