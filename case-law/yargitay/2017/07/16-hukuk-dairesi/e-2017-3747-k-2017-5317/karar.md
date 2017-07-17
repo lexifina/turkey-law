@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2017/3747 E. , 2017/5317 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Dava, kullanım kadastrosu sonucu Hazine adına oluşan ve satışla davalı tarafa intikal eden tapu kaydının iptali ve davacı adına tescili istemine yöneliktir. İddianın ileri sürüş biçimi itibarı ile 6292 sayılı Yasa gereği davalıya yapılan satış işleminin ve bunun sonucu oluşan tapu kaydının yolsuz şekilde oluştuğu iddiasına dayanmaktadır. Yargıtay .... Başkanlık Kurulu'nun ........2017 tarih ve 2017/... Esas sayılı kararına göre, dairemiz 3402 sayılı Kadastro Kanunu'nun (5831 sayılı Kanun’un .... maddesi ile eklenen) Ek-.... maddesi uyarınca .../B alanlarında yapılan kullanım kadastrosundan veya kesinleşmiş .../B alanları hakkında zilyetlik ve muhdesat şerhi verilmesi isteminden kaynaklanan davalar nedeniyle verilen hüküm ve kararlar ile kadastro öncesi nedenlere dayanılarak genel mahkemelerde açılan tapu iptal ve tescil davaları sonucu verilen hüküm ve kararları incelemekle görevlendirilmiş olup, temyize konu dava yönünden yukarıda değinilen 2017/... Esas sayılı kararı ile kabul edilen Hukuk Dairelerine ilişkin iş bölümü uyarınca temyiz incelemesi Yargıtay .... Hukuk Dairesi'ne ait bulunmaktadır. Bu nedenle dosyanın, anılan Daire Başkanlığına GÖNDERİLMESİNE, ....07.2017 gününde oybirliğiyle karar verildi.
