@@ -1,0 +1,6 @@
+20. Hukuk Dairesi 2017/8319 E. , 2017/6436 K.
+
+"İçtihat Metni"
+
+Dosya kapsamına, sav ve savunmaya, mahkemece saptanan hukuki niteliğe göre uyuşmazlık, kira sözleşmesine dayalı itirazın iptali isteminden kaynaklanmaktadır. Dosyada Yargıtay 6. Hukuk Dairesinin 13/11/2014 gün 2014/1168-12422 sayılı onama kararı bulunmakta olup, bu karar üzerine mahkemece davanın kabulüne karar verilmiş, davalı vekilince istinaf yoluna başvurulmuş, Hukuk Dairesi tarafından da dosya Yargıtaya gönderilmiş olmakla, 2797 sayılı Yargıtay Kanununun 14. maddesi ve Yargıtay Büyük Genel Kurulunun 20.01.2017 gün ve 2017/1 sayılı kararı uyarınca temyiz incelemesinin Dairemizin görevi dışında olu Dairesine ait olduğu düşünüldüğünden, 2797 sayılı Yargıtay Kanununun 01/07/2016 kabul tarihli 6723 sayılı Kanunun 21. maddesiyle değişik 60/3. maddesi gereğince dosyanın Yargıtay 3. Hukuk Dairesine gönderilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, 2797 sayılı Yargıtay Kanununun 01/07/2016 kabul tarihli ve 6723 sayılı Kanunun 21. maddesiyle değişik 60/3. maddesi gereğince dosyanın görevli Yargıtay Yüksek 3. Hukuk Dairesi Başkanlığına gönderilmesine 05/09/2017 gününde oybirliği ile karar verildi.
