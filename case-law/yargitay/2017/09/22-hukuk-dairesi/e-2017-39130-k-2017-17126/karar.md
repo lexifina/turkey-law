@@ -1,0 +1,11 @@
+22. Hukuk Dairesi 2017/39130 E. , 2017/17126 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Yargıtay tarafından temyiz incelemesi yapılabilmesi için, temyiz harç ve giderlerinin temyiz eden tarafından mutlaka tam olarak yatırılması gerekir.
+Temyiz giderleri, dava dosyasının Yargıtaya gönderilmesi ve temyiz incelemesinden sonra Yargıtay tarafından dosyanın mahkemeye iadesi için gereken giderler ile temyiz incelemesi sırasında Yargıtayda ve temyiz incelemesi sonrası yerel mahkemede yapılması gereken tebligatlar için gerekli giderleri kapsar.
+Temyiz harçları ise (Mahkemece alınması gereken temyiz harçları) başvurma harcı ile karar ve ilam harcından oluşmaktadır.
+Dosya içeriğine göre; kararı temyiz eden davalı vekilince, 31,40 TL temyiz karar harcı, 154,30 TL temyiz kanun yoluna başvurma harcı, 524,19 TL istinaf karar harcı ve 85,70 TL istinaf kanun yoluna başvurma harcı yatırılmıştır. Mahkemece verilen karar, istinaf kanun yoluna değil, temyiz kanun yoluna tabi olduğundan, istinaf karar harcı ve istinaf kanun yoluna başvurma harcı adı altındaki harçların hataen ödendiği, bakiye ödenmesi gereken 492,78 TL tutarındaki temyiz (nispi) karar harcının ise ödendiğine ilişkin makbuz bulunmadığı anlaşılmaktadır. Mahkemece, davalı vekiline tebliğ edilen muhtıra ise, muhtırada istinaf harçlarının ödenmesinin ihtar edilmiş olması sebebiyle usulsüzdür.
+Anılan sebeplerle, istinaf karar harcı ve istinaf kanun yoluna başvurma harcı adı altında yatırılan harçlar talebi halinde davalı vekiline iade edilmeli; ödenmesi gereken bakiye 492,78 TL tutarındaki temyiz (nispi) karar harcını (sayman mutemedi alındısında harç adının doğru yazılmasına da dikkat edilmek suretiyle) kanunda öngörülen yedi günlük kesin süre içinde tamamlaması, aksi halde temyiz başvurusundan vazgeçilmiş sayılacağı konusunda, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 434. maddesi uyarınca davalı vekiline ihtaratlı muhtıra tebliğ edilerek kanuni süre beklenilmelidir.
+SONUÇ:Yukarıda belirtilen eksikliğin giderildikten sonra dosyanın tekrar Dairemize gönderilmesi için mahkemesine GERİ ÇEVRİLMESİNE, 07/09/2017 tarihinde oybirliğiyle karar verildi.
