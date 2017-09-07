@@ -1,0 +1,10 @@
+22. Hukuk Dairesi 2017/39473 E. , 2017/17065 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Bir kısım işçilik alacaklarının tahsiline karar verilmesi istemiyle açılan davada, Mahkemece davanın kısmen kabulüne dair verilen karar davalılar vekillerince temyiz edilmiştir.
+Davacı asıl, 11.08.2017 tarihli dilekçe ile davadan feragat ettiğini bildirmiştir.
+06.08.2015 tarih ve 29434 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 215. maddesinde, “Hükmün kesinleşmesinden önce davadan feragat, davayı kabul veya sulh hâlinde, hâkim dosya üzerinden bu konuda ek karar verir. Taraflarca kanun yoluna başvurulmuş olsa dahi sırf bu nedenlerle dosya istinaf veya temyiz incelemesine gönderilmez.” düzenlemesi yer almaktadır.
+Anılan sebeple, hükümden sonra ortaya çıkan ve temyiz incelemesine usulen engel oluşturan davadan feragat beyanının mahkemece değerlendirilip karara bağlanması için dosyanın mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan sebeple dava dosyasının MAHKEMESİNE İADESİNE, 07/09/2017 tarihinde oybirliği ile karar verildi.
