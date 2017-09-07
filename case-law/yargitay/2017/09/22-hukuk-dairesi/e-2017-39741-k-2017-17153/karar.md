@@ -1,0 +1,7 @@
+22. Hukuk Dairesi 2017/39741 E. , 2017/17153 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : TESPİT
+
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun 66. ila 69. maddelerindeki düzenlemeye göre; üçüncü kişi, davayı kazanmasında hukuki yararı bulunan taraf yanında ve ona yardımcı olmak amacıyla, tahkikat sona erinceye kadar, fer’î müdahil olarak davada yer alabilir. Müdahale talebinin kabulü hâlinde müdahil, davayı ancak bulunduğu noktadan itibaren takip edebilir. Müdahil, yanında katıldığı tarafın yararına olan iddia veya savunma vasıtalarını ileri sürebilir; onun işlem ve açıklamalarına aykırı olmayan her türlü usul işlemlerini yapabilir. Müdahilin de yer aldığı asıl davada hüküm, taraflar hakkında verilir.
+Davaya konu olayda; yargılama sonucunda, fer'i müdahiller hakkında herhangi bir hüküm kurulmamış ise de; fer'i müdahillerin, lehine katıldığı tarafla birlikte hareket etme yetkisine sahip olduğundan, lehine katıldığı tarafla birlikte hükmü kanun yoluna götürme hakkı bulunmaktadır. Mahkemece, feri müdahiller ... ve ...’a, gerekçeli kararın tebliğ edilmediği anlaşılmakla; feri müdahiller ... ve ...’a, gerekçeli karar tebliğ edilerek buna ilişkin belgenin dosyaya eklenmesi; feri müdahillerin de hükmü temyiz etmesi halinde ise, temyiz dilekçesinin hukuki dinlenilme hakkının sağlanması açısından karşı tarafa tebliğ edilmesi ile belirtilen şekilde eksiklikler giderildikten sonra dosyanın tekrar Dairemize gönderilmesi için Mahkemesine GERİ ÇEVRİLMESİNE, 07/09/2017 tarihinde oybirliğiyle karar verildi.
