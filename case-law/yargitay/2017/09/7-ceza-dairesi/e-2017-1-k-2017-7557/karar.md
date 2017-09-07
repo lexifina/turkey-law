@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2017/1 E. , 2017/7557 K.
+
+"İçtihat Metni"MAHKEMESİ : Fikrî ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 sayılı Yasaya muhalefet
+HÜKÜM : 2014/98 Esas sayılı dava bakımından sanığın beraatine; birleşen 2007/905 Esas, 2007/984 Esas ve 2007/735 Esas sayılı davalar bakımından hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+... 1. Fikri Sınai Haklar Ceza Mahkemesi'nin 27.04.2009 tarihli 2006-1228 Esas, 2009-491 Karar sayılı hükmünün Dairemizin 26.02.2014 tarihli kararı ile sanığın sabit görülen eylemi nedeniyle dosya kapsamında hak sahiplerinin şikayetlerinin olduğu dikkate alınarak lehe Yasanın belirlenmesi için sanık hakkında 5101 sayılı Yasayla değişik 81/9, 1/b alt bendi ile 5278 sayılı Yasayla değişik 81/13. maddesi ve aynı Yasanın 71/1. madde hükümleri karşılaşıtırılarak hüküm tesis edilmesi gerektiğinden bahisle bozulduğu, bozma kararı üzerine yerel mahkemece verilen 25.12.2013 tarihli hükümle Dairemiz kararına direnilerek bir önceki hüküm aynen tesis edilmiş ise de; gerekçe kısmında bozma gerekçemiz doğrultusunda lehe yasa tartışması yapıldığı ve anılan hükmün yeni hüküm niteliğinde olduğu cihetle, 2797 sayılı Yargıtay Kanunu'nun 6110 sayılı Yasayla değişik 14. maddesi ile Yargıtay Büyük Genel Kurulu'nun iş bölümüne ilişkin 19.01.2015 tarih ve 2015/8. sayılı kararlarına göre, inceleme görevi Yargıtay Yüksek 19. Ceza Dairesi'ne ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın anılan daireye sunulmak üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 07.09.2017 tarihinde oybirliğiyle karar verildi.
