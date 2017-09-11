@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/230 E. , 2017/2927 K.
+
+"İçtihat Metni"Davacı ... Köyü Sulama Kooperatifi ile davalı ... Genel Müdürlüğü'ne İzafeten DSİ ... Bölge Müdürlüğü, birleşen 2015/230 Esas sayılı davada davacı ... Köyü Sulama Kooperatifi ile davalı ... Genel Müdürlüğü arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 29.12.2015 gün ve 2014/117-2015/872 sayılı hükmü onayan Dairemizin 10.10.2016 gün ve 2016/2024-4185 sayılı ilâmı aleyhinde asıl ve birleşen dosya davacısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 261,00 TL para cezası ile bakiye 4,60 TL red harcının karar düzeltme isteyen asıl ve birleşen dosya davacısına yükletilmesine, 11.09.2017 gününde oybirliğiyle karar verildi.
