@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/3569 E. , 2017/3335 K.
+
+"İçtihat Metni"İdari para cezasına itiraz üzerine yapılan yargılama sırasında; ... 3. Sulh Ceza Hakimliği ile ... ... 9. Sulh Ceza Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... ... 9. Sulh Ceza Hakimliğinin yetkisizlik kararı üzerine dosyayı ele alan ... 3. Sulh Ceza Hakimliğince verilen yetkisizlik kararı üzerine dosyanın Ulukışla Sulh Ceza Hakimliğine gönderilmesi yerine Dairemize gönderildiği, Ulukışla Sulh Ceza Hakimliğince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 11/09/2017 tarihinde oybirliğiyle karar verildi.
