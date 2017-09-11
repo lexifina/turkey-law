@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/7945 E. , 2017/6082 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın kısmen kabulü ile 23.646,00 TL maddi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Hakkari Ağır Ceza Mahkemesi'nin 20/04/2010 gün, 2010/8 -2010/113 sayılı ilamı ile davacı lehine 20.302,45 TL maddi tazminata hükmedilip, bu hükmün yalnızca davalı vekili tarafından temyiz edilmiş olduğunun anlaşılması karşısında, bu hükümle verilen tazminat miktarının davalı lehine kazanılmış hak teşkil edeceği gözetilmeden, bu oranın üzerinde maddi tazminata hükmedilmesi,
+Bozmayı gerektirmiş olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün birinci fıkrasının, “ Mahkememizin 20/04/2010 gün, 2010/8 -2010/113 sayılı ilamı ile davacı lehine 20.302,45 TL maddi tazminata hükmedilmiş olması ve bu hükmün yalnızca davalı vekili tarafından temyiz edilmiş olduğundan bu hükümle verilen miktarın davalı lehine kazanılmış hak teşkil edeceği gözetilerek, davacının davasının kısmen kabulü ile 20.302,45 TL maddi tazminatın 04/07/2008 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazlaya ilişkin maddi tazminat talebinin REDDİNE,” ibaresinin eklenmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 11/09/2017 tarihinde oybirliğiyle karar verildi.
