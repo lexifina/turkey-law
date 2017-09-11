@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2016/1767 E. , 2017/4211 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen davadaMahkemesi’nce bozmaya uyularak verilen 10/12/2015 tarih ve 2015/205-2015/229 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili; müvekkili ile davalılar arasında iki adet editörlük sözleşmesi akdedildiğini, sözleşmeler gereği editörlüğünü yaptığı dergi ve kitaplar nedeniyle telif hakkı alacağı bulunduğunu, ayrıca müvekkilinin kendi yazdığı kitaplar nedeniyle de telif hakkı alacağı olduğunu ileri sürerek 57.594,00 TL maddi ve 10.000,00 TL manevi tazminatın ihtarnamenin tebliğ tarihi olan 28/04/2009 tarihinden itibaren toplam talebe en yüksek oranda faiz yürütülerek davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
+Davalı vekili; davacının çıkardığı dergisinin 9-23 sayıları yayınlandığını, talep olmadığından bir kısım dergilerin çok ucuza satıldığını, davacının kendi yazdığı kitapların sadece bir tanesinin iki baskı, diğerlerinin tek baskı yaptığını, telif hakkının %10 üzerinden hesabının gerektiğini, felsefe dizisi kitaplarında davacının editörlüğünün söz konusu olmadığını ki kitaplarda da editör olarak isminin yer almadığını, davacıya kısmi ödemeler yapıldığını, davacının hesapladığı telif bedellerinin fahiş ve haksız olduğunu savunarak davanın reddini istemiştir.
+Mahkemece, Dairemizin bozma ilamına uyularak, davanın kısmen kabulü ile 15.103,00 TL maddi, 5.000,00 TL manevi tazminatın 28/04/2009 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline, davalı ... bakımından davanın reddine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 1.029,24 TL temyiz ilam harcının temyiz eden davalı ve Tic. Ltd. Şti'den alınmasına, 11.09.2017 tarihinde oybirliğiyle karar verildi.
