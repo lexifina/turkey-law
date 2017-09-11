@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/4883 E. , 2017/3453 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma ve 6415 sayılı Kanuna muhalefet suçlarından sanık ... hakkında yapılan yargılama sırasında; ... Ağır Ceza Mahkemesiyle ... 15. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 15. Ağır Ceza Mahkemesinin 12/05/2017 gün ve 2017/74 E. 2017/10 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/09/2017 tarihinde oybirliğiyle karar verildi.
