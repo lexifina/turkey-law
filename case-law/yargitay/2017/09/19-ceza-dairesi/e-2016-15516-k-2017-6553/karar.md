@@ -1,0 +1,9 @@
+19. Ceza Dairesi 2016/15516 E. , 2017/6553 K.
+
+"İçtihat Metni"
+
+2918 sayılı Karayolları Trafik Kanunu’nun 51/2-a maddesine aykırılık eyleminden dolayı ... hakkında 199,00 Türk Lirası idarî para cezası uygulanmasına dair Bozüyük Trafik Denetleme Büro Amirliğinin 04/03/2016 tarihli ve MA 13756826 sayılı idarî yaptırım karar tutanağına yönelik başvurunun reddine ilişkin Bozhüyük Sulh Ceza Hakimliğinin 02/05/2016 tarihli ve 2016/266 değişik iş sayılı kararı aleyhine Adalet Bakanlığının 02/11/2016 gün ve 11622 sayılı kanun yararına bozma istemini içeren yazısı ekinde bulunan dava dosyası Yargıtay Cumhuriyet Başsavcılığının 25/11/2016 gün ve KYB-2016-391278 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Anılan ihbarnamede;
+Dosya kapsamına göre, Bozüyük Trafik Denetleme Büro Amirliğince düzenlenen 04/03/2016 tarihli ve MA 13756826 sayılı idarî yaptırım karar tutanağında yer alan muterize ait 26 FN 097 plaka sayılı aracın 1998 model Hyundai marka kamyonete ait olmasına rağmen radar görüntülerinde belirtilen plakaya ait aracın kamyon olduğu hususları birlikte değerlendirildiğinde ihlalin kabahatli tarafından işlenmediğinin anlaşılması karşısında itirazın kabulü yerine reddine karar verilmesinde isabet görülmediği gerekçesiyle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
+Kanun yararına bozma talebi içerisinde muterize ait aracın plakasının 26 FN 087 yerine sehven 26 FN 097 olarak yazıldığı ve bunun mahallinde düzeltilebilir maddi hata olduğu kabul edilerek yapılan incelemede;
+Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Bozhüyük Sulh Ceza Hakimliğinin 02/05/2016 tarihli ve 2016/266 değişik iş sayılı kararının CMK'nın 309/4-d maddesi uyarınca BOZULMASINA, muteriz ... hakkında verilen idari para cezasının kaldırılmasına, 11/09/2017 tarihinde oybirliğiyle karar verildi.
