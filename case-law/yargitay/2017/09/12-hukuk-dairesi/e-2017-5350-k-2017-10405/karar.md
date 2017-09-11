@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2017/5350 E. , 2017/10405 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Dairemizin 27.03.2017 tarihli 2016/13026 Esas 2017/4598 Karar sayılı kararı ile, takibe konu alacağın, ..... Noterliği’nin ... yevmiye numaralı evrakı ile ...ye temlik edildiği anlaşıldığından, mahkemenin gerekçeli kararının temlik alan ...vekiline tebliğ edilip yasal temyiz süresi geçtikten sonra verilmesi halinde temyiz dilekçesi ve tebliğ mazbatası ile birlikte gönderilmesine karar verildiği halde temlik alan ...vekiline değil asile tebligat yapıldığı anlaşılmıştır. Tekide mahal verilmeden, mahkemenin gerekçeli kararının temlik alan ...Varlık Yönetim AŞ.nin İstanbul 7. İcra Müdürlüğü’nün 2011/14684 Esas sayılı dosyasındaki vekiline tebliğ edilip yasal temyiz süresi geçtikten sonra verilmesi halinde temyiz dilekçesi ve tebliğ mazbatası ile birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 11/09/2017 gününde oybirliğiyle karar verildi.
