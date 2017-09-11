@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/3575 E. , 2017/3341 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ... hakkında yapılan yargılama sırasında; ... 22. Asliye Ceza Mahkemesi ile ... 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 22. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Asliye Ceza Mahkemesinin 01/02/2017 gün ve 2016/441 E. 2017/96 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11/09/2017 tarihinde oybirliğiyle karar verildi.
