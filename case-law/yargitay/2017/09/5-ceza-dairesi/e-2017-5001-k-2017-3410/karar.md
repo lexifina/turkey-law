@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5001 E. , 2017/3410 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartlarının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ..., ..., ..., ..., ... hakkında yapılan yargılama sırasında; ... 24. Asliye Ceza Mahkemesi ile ... 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 24. Asliye Ceza Mahkemesinin 14/04/2017 gün ve 2017/289 E. 2017/267 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11/09/2017 tarihinde oybirliğiyle karar verildi.
