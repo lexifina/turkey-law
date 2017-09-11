@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/3576 E. , 2017/3342 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; ... 8. Asliye Ceza Mahkemesi ile ... 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 5. Asliye Ceza Mahkemesinin 13/04/2016 gün ve 2016/228 E. 2016/215 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11/09/2017 tarihinde oybirliğiyle karar verildi.
