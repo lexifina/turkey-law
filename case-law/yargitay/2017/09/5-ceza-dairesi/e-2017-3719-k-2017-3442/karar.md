@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/3719 E. , 2017/3442 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; İnebolu Ağır Ceza Mahkemesiyle ... ... 12. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İnebolu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... ... 12. Ağır Ceza Mahkemesinin 13/03/2017 gün ve 2017/97 E. 2017/77 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/09/2017 tarihinde oybirliğiyle karar verildi.
