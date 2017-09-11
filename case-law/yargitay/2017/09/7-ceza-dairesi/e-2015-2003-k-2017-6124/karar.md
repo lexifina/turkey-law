@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2015/2003 E. , 2017/6124 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Muhalefet
+HÜKÜM : Hükümlülük, Müsadere, Tasfiye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- 5237 sayılı TCK.nun 51. maddesi uyarınca hapis cezasının ertelenebilmesi koşulları olarak; "daha önce kasıtlı bir suçtan dolayı üç aydan fazla hapis cezasına mahkum edilmemiş olması, suçu işledikten sonra yargılama süresinde gösterdiği pişmanlık dolayısıyla tekrar suç işlemeyeceği konusunda mahkemede bir kanaatin oluşması, gerekir." hükmü düzenlenmiştir.
+Gerekçelerin cezaların şahsiliği ilkesine uygun bulunması, keyiflikten uzak olması, sanığın geçmişteki hali ile yargılama sırasında izlenen kişiliği ile ilgili bilgi ve belgelerin yerinde takdir edildiğini göstermesi gerekir.
+Bu itibarla; dosyada mevcut adli sicil kaydına göre hakkında kesin mahkumiyet niteliğinde olmayan hükmün açıklanmasının geri bırakılması kararı ile silinme koşulları oluşan adli sicil kaydı bulunan, duruşma tutanaklarına yansıyan olumsuz bir davranış bulunmayan, kovuşturma aşamasında lehine olan yasa maddelerinin uygulanmasını isteyen ve hakkında TCK.nun 62. maddesi gereğince takdiri indirim uygulanan sanığın bir daha suç işlemeyeceğine dair olumsuz kanaatin nasıl oluştuğu Yargıtay denetimine olanak verecek şekilde açıklanmadan, dosya kapsamına uygun olmayan "Sanığın birden çok suçtan sabıkasının olması nedeniyle sanık hakkında TCK.nun 51. maddesi gereğince cezanın ertelenmesi halinde ileride bir daha suç işlemekten çekineceğine dair mahkememize olumlu kanaat hasıl olmadığından..." şeklindeki, yasal ve yeterli olmayan gerekçe ile yazılı şekilde TCK.nun 51. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+2- Sanık hakkında verilen gün adli para cezasının bir gün karşılığı 20,00 TL üzerinden hesaplaması sırasında uygulama maddesinin TCK.nun 52/2. maddesi yerine, aynı Yasa'nın 50/1. maddesi olarak gösterilmesi suretiyle CMK.nun 232/6. maddesine aykırı davranılması,
+3-Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile 5237 sayılı TCK.nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle yeniden bir karar verilmesinin gerekmesi,
+4- Dava konusu kaçak sigaraların müsaderesi ile yetinilmesi gerekirken tasfiyesine de hükmedilmesi,
+Yasaya aykırı, sanık ...in temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 11/09/2017 tarihinde oybirliğiyle karar verildi.
