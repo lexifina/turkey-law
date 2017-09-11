@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/18258 E. , 2017/10402 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından, çeke dayanılarak borçlu ... Matbaacılık ...Ltd. Şti. ve diğer borçlular aleyhine kambiyo senetlerine özgü haciz yoluyla takip başlatıldığı, adı geçen borçlunun icra mahkemesine başvurarak, kambiyo şikayeti ile birlikte borca itirazda bulunduğu, mahkemece istemin süreden reddine karar verildiği görülmektedir.
+2004 sayılı İcra ve İflas Kanunu'nun 168/3-5. maddesi gereğince, kambiyo senetlerine mahsus haciz yolu ile icra takibinde, kambiyo hukuku şikayeti ile borca itirazın, yasal 5 günlük süre içerisinde icra mahkemesine yapılması zorunludur. Bu süre, hak düşürücü nitelikte olup mahkemece re'sen gözetilmelidir.
+Öte yandan, İİK'nun 19. maddesi; "Gün olarak tayin olunan müddetlerde ilk gün hesaba katılmaz .... Bir müddetin sonuncu günü resmi bir tatil gününe rastlarsa, müddet tatili takip eden günde biter. Müddet, son günün tatil saatinde bitmiş sayılır" hükmünü içermektedir.
+Somut olayda, takip dosyasından, borçlu... Matbaacılık ...Ltd. Şti.’ne, gönderilen ödeme emrinin 08/12/2015 tarihinde tebliğ edildiği, bu tarihten sonraki beş günlük sürenin son günü (13/12/2015 günü) hafta sonu tatiline denk geldiğinden, tatili takip eden 14/12/2015 tarihinde yapılan şikayet ve itirazın süresinde olduğu anlaşılmaktadır.
+O halde mahkemece, ...Matbaacılık ...Ltd. Şti.’nin şikayet ve itirazlarının esasının incelenerek oluşacak sonuca göre karar verilmesi gerekirken, istemin süre aşımı nedeniyle reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 11/09/2017 gününde oybirliğiyle karar verildi.
