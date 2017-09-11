@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2015/6286 E. , 2017/5375 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+5237 sayılı TCK’nın 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+5237 sayılı TCK‘nın 58/7. maddesinde yer alan "Mahkûmiyet kararında, hükümlü hakkında mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağı belirtilir." şeklindeki emredici hükme rağmen, hüküm fıkrasında "Sanığın İstanbul 22. Asliye Ceza Mahkemesinin 2011/572-2012/896 E-K, sayılı ilamı ile 5 ay hapis cezası ile mükerrir olduğu anlaşıldığından, TCK‘nın 58. maddesinin sanık hakkında uygulanmasına"denilmesi suretiyle anılan 5237 sayılı TCK‘nın 58/7. maddesine aykırı davranılması,
+Yasaya aykırı; sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA; ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin hüküm fıkrasında yer alan; "Sanığın İstanbul 22. Asliye Ceza Mahkemesinin 2011/572-2012/896 E-K, sayılı ilamı ile 5 ay hapis cezası ile mükerrir olduğu anlaşıldığından, TCK‘nın 58. maddesinin sanık hakkında uygulanmasına" ilişkin bölümden sonra gelmek üzere, "Sanık hakkında mükerrirlere özgü infaz rejiminin ve cezasının infazından sonra denetimli serbestlik tedbirinin uygulanmasına," ibaresinin de hükme eklenmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün istem gibi DÜZELTİLEREK ONANMASINA, 11.09.2017 gününde oybirliği ile karar verildi.
