@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2016/3968 E. , 2017/10392 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün davalı ... tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+K A R A R
+
+Dava; muhdesat tespitine ilişkin olup dava esnasında davacı ...’nın davaya konu taşınmazdaki hissesini davalılardan ...’ya devretmesi üzerine davalı ve davacı sıfatının birleşerek davalı ..., davacı halefine dönüşmüştür. Mahkemece davanın reddine karar verilmiş olup hüküm süresi içerisinde davacı halefi ... tarafından temyiz edilmiştir. Davacı halefi ... ve davalı ... 12.06.2017 tarihinde vermiş oldukları ortak dilekçede “dava dosyamızdan feragat ediyoruz, kararın kesinleştirilmesine karar verilmesini talep ediyoruz.” diyerek davadan feragat etmişlerdir.
+HMK'nun 310. maddesine göre davadan feragat, hüküm kesinleşinceye kadar her zaman yapılabilir. HMK'nun 311. maddesinde ise feragat kesin hüküm gibi hukuki sonuç doğurur. Karar kesinleşinceye kadar davadan feragatin mümkün olduğuna, Mahkemece, bir karar verilip, davadan el çekildikten sonra temyiz aşamasında davacı asil tarafından davadan feragat edildiğine ve bu aşamada feragat hakkında karar verme yetkisi yerel mahkemeye ait bulunduğuna göre, davacının davadan feragat beyanı hakkında bir karar verilmek üzere hükmün bozulması gerekmektedir.
+SONUÇ: Açıklanan nedenle, davacı vekilinin davadan feragati dikkate alınmak suretiyle davadan feragat ile ilgili hüküm kurulmak üzere yerel mahkeme kararının 6100 sayılı HMK'nun Geçici 3. maddesinin yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, bozma nedenine göre davalının temyiz istemi hakkında şimdilik karar verilmesine yer olmadığına ve taraflarca HUMK'nun 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve peşin harcın temyiz edene iadesine, 11.09.2017 tarihinde oybirliği ile karar verilmiştir.Başkan
