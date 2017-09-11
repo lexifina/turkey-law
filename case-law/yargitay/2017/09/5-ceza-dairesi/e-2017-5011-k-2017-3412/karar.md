@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5011 E. , 2017/3412 K.
+
+"İçtihat Metni" Terör örgütü propogandası yapmak suçundan sanık ... hakkında yapılan yargılama sırasında; Kars 2. Ağır Ceza Mahkemesi ile ... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kars 2 Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Ağır Ceza Mahkemesinin 16/05/2017 gün ve 2017/39 E. 2017/3 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11/09/2017 tarihinde oybirliğiyle karar verildi.
