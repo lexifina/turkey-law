@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/205 E. , 2017/2921 K.
+
+"İçtihat Metni"Davacı-karşı davalı ... ile davalı-karşı davacı ... Dokuma Teks. Taş. ve Plast. San. ve Tic. A.Ş. arasındaki davadan dolayı ... 4. Asliye Hukuk Hakimliğince (Tic. Mah. Sıf.) verilen 04.06.2015 gün ve 2014/482-2015/331 sayılı hükmü bozan Dairemizin 14.11.2016 gün ve 2015/5629-2016/4689 sayılı ilâmı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 261,00 TL para cezası ile bakiye 4,60 TL red harcının karar düzeltme isteyen davacı-karşı davalıya, 261,00 TL para cezası ile bakiye 4,60 TL red harcının karar düzeltme isteyen davalı-karşı davacıya yükletilmesine, 11.09.2017 gününde oybirliğiyle karar verildi.
