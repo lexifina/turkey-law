@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/14992 E. , 2017/9075 K.
+
+"İçtihat Metni" Nitelikli mala zarar verme suçundan sanık ... hakkında 15.03.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 152/1-a madde ve fıkrası uyarınca hükümlülüğüne dair; ÇORLU 3. Asliye Ceza Mahkemesinin 22.05.2014 gün ve 2014/145 esas, 2014/303 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında açıklanan hükümde, CMK.nun 231/11. madde ve fıkrasına aykırı olarak hapis cezasının paraya çevrilmesine karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin, kararın usul ve yasaya aykırı olduğuna ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 11.09.2017 gününde oybirliğiyle karar verildi.
