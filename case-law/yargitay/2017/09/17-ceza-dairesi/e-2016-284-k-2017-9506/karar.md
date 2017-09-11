@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2016/284 E. , 2017/9506 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet, beraat
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Üst Cumhuriyet Savcısı'nın temyizinin her iki sanık hakkında verilen hükme yönelik olduğu kabul edilerek yapılan incelemede;
+1)Sanık ...'nın açıkça atılı suçu ikrar etmesi ve evin idaresinden sorumlu olması hususları bir arada değerlendirildiğinde bu sanığın mahkumiyetine, diğer sanık ...'in ise beraatine karar verilmesi gerekirken yazılı şekilde hükümler kurulması,
+2)Kabul ve uygulamaya göre de;
+Sanıklar hakkında 28.11.2006 tarihli sayaçsız direk bağlı elektrik kullandığına dair tutanak düzenlenmesi karşısında; sanığın suça konu yerde ne kadar süre oturduğunun kesin bir biçimde belirlenmesinin ardından, söz konusu yerde mümkünse keşif yapılarak suça konu dönemde normal kullanıma göre tüketilebilecek ortalama elektrik miktarı bilirkişiye hesaplattırıldıktan sonra bulunacak değerin, suça konu mahalde daha önce aboneli sayaçtan geçirilerek kullanılan tüketim miktarıyla uyumlu olup olmadığının tespiti konusunda değerlendirmeyi içeren bilirkişi raporu tanziminin sağlanması ile vergili cezasız olarak kaçak kullanım bedeli konusunda teknik bilirkişiden rapor alınmadan eksik inceleme ve araştırma ile uygulama yapılması,
+3)Alınacak bilirkişi raporu sonucunda, 02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanıklar hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanıkların kurumun zararını giderip gidermediği sorularak, gidermediğinin tespiti halinde, “bilirkişi tarafından tespit edilecek normal tarifeye göre vergiler dahil, cezasız kaçak kullanım bedeline ilişkin zararı gidermesi halinde 6352 sayılı Yasa'nın geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, katılan ... vekilinin ve Üst Cumhuriyet Savcısı'nın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükümlerin açıklanan nedenlerle 1412 sayılı CMUK’nun 321. maddesi uyarınca tebliğnameye uygun olarak BOZULMASINA, 11.09.2017 tarihinde oybirliğiyle karar verildi.
