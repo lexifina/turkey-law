@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5113 E. , 2017/3472 K.
+
+"İçtihat Metni"Tefecilik ve Vergi Usul Kanununa aykırı davranma suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 11. Asliye Ceza Mahkemesiyle Milas 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 11. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Milas 5. Asliye Ceza Mahkemesinin 16/05/2017 gün ve 2017/144 E. 2017/188 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/09/2017 tarihinde oybirliğiyle karar verildi.
