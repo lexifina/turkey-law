@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/4841 E. , 2017/3349 K.
+
+"İçtihat Metni"Silahlı terör örgütü kurma veya yönetme suçundan sanık ... hakkında yapılan yargılama sırasında; ... 28. Ağır Ceza Mahkemesi ile Sinop Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sinop Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 28. Ağır Ceza Mahkemesinin 12/06/2017 gün ve 2017/10 E. 2017/4 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11/09/2017 tarihinde oybirliğiyle karar verildi.
