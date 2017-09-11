@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2016/240 E. , 2017/9507 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanığın suça konu yeri ne kadar süredir oturduğu ve kaçak ya da usulsüz kullanımın ne zaman başladığının kesin olarak saptanması, yapılan keşif neticesinde söz konusu evde normal kullanıma göre tüketilebilecek ortalama su miktarı bilirkişiye hesaplattırıldıktan sonra bulunacak değerin tutanaklar öncesi tüketimlerle tutanaklar sonrası tüketimler arasında fark oluşup oluşmadığı konusunda teknik bilirkişiden ek rapor alınarak sonucuna göre, sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden, eksik kovuşturmayla yazılı şekilde hüküm kurulması,
+2-Alınan ek bilirkişi raporu sonucunda, sanığın karşılıksız yararlanma kastıyla hareket ettiğinin tespiti halinde, katılan kurumun normal tarifeye göre vergili ve cezasız gerçek zararının ne olduğunun bilirkişiye hesaplattırılarak, sanık hakkında kamu davası açılmadan önce katılan kurum tarafından talep edilen zararı soruşturma aşamasında tazmin eden sanık hakkında kamu davası açılamayacağından CMK'nın 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle sanık hakkındaki kamu davasının düşürülmesi, zarar soruşturma aşamasında karşılanmamış ise sanığa kaçak elektrik kullanım bedelini hükümden önce ödemesi halinde TCK'nın 168/5. maddesi uyarınca etkin pişmanlıktan yararlanabileceği hususu hatırlatılıp, talep etmesi halinde zararı gidermesi için kendisine makul bir süre verilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenlerle 1412 sayılı CMUK’nun 321. maddesi uyarınca tebliğnameye uygun olarak BOZULMASINA, 11.09.2017 tarihinde oybirliğiyle karar verildi.
