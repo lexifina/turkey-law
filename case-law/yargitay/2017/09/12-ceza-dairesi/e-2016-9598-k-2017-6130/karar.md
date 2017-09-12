@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/9598 E. , 2017/6130 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62/1, 50/1-a, 52/1-2-4 maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusurunun bulunmadığına yönelik ve sair temyiz itirazlarının reddine, ancak;
+1-Sanığa verilen hapis cezasının adli para cezasına çevrilmesi sırasında adli para cezasının belirlenmesine esas alınan tam gün sayısının belirtilmemesi suretiyle TCK'nın 52/3 maddesine aykırı hareket edilmesi,
+2-Sanık hakkında tayin edilen adli para cezasının taksitlendirilmesi sırasında, taksitlerden birinin zamanında ödenmemesi hâlinde geri kalan kısmın tamamının tahsil edileceğinin ve ödenmeyen para cezasının hapse çevrileceğinin belirtilmemesi,
+Kanuna aykırı olup, sanık müdafii ve katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün 4. fıkrasının hükümden çıkarılarak yerine “sanığın kişilik ve sosyal özellikleri nazara alınarak,sanığa verilen hapis cezasının TCK'nın 50/1-a maddesi gereğince adli para cezasına çevrilmesine, sanığa verilen adli para cezasının TCK'nın 52/3 maddesi gereğince 300 tam gün karşılığı adli para cezası olarak belirlenmesine, TCK'nın 52/2 maddesi gereğince sanığın ekonomik ve şahsi halleri gözönünde bulundurularak bir gün karşılığı adli para cezasının takdiren 20 TL olarak hesabıyla 6000 TL adli para cezası ile cezalandırılmasına” ibaresinin ve yine hüküm fıkrasının 5. bendinin sonuna “TCK'nın 52/4. maddesi uyarınca taksitlerden birinin zamanında ödenmemesi hâlinde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen para cezasının hapse çevrileceğinin sanığa ihtaratına” ibaresinin eklenmesine suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 12/09/2017 tarihinde oybirliğiyle karar verildi.
