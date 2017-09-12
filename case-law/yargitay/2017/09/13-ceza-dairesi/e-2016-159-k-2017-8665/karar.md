@@ -1,0 +1,10 @@
+13. Ceza Dairesi 2016/159 E. , 2017/8665 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, suç eşyasının satın almak
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 141. maddesinde tanımı yapılan hırsızlık suçunun da uzlaşma kapsamına alındığı anlaşılmakta ise de; sanıklar ... ve...'un eylemlerinin, araçlardan akü hırsızlığı şeklinde gerçekleşen olaylarda TCK 142/1-e maddesi uyarınca nitelikli hırsızlık suçlarını oluşacağı ve eylemi uzlaşma kapsamı dışına çıkaracağı gözetilip, sanıklar... ve ... hakkında uzlaşma hükümleri uygulanamayacağı belirlenerek yapılan incelemede;
+Sanıklar ... ve...'un müştekilere ait araçlardan akü çaldıklarının anlaşılması karşısında, haklarında TCK'nın 142/1-e maddesi uyarınca hükümler kurulması gerektiğinin gözetilmemesi karşı temyiz bulunmadığından bozma nedeni yapılmamış ayrıca 6352 sayılı Yasanın 100. maddesi ile CMK'nın 324. maddesinin dördüncü fıkrasına eklenen cümle gereğince, sanıklara yüklenen yargılama giderinin 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutardan az olması nedeniyle Devlet Hazinesi üzerinde bırakılması hususu infaz aşamasında re'sen dikkate alınabileceğinden tebliğnamedeki bu sebeple bozma isteyen düşünceye iştirak edilmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanıklar ..., ... ve ...'in temyiz itirazı yerinde görülmemiş olduğundan reddiyle eleştiri dışında diğer yönleri usul ve kanuna uygun bulunan hükümlerin tebliğnameye kısmen uygun olarak ONANMASINA, 12.09.2017 tarihinde oybirliği ile karar verildi.
