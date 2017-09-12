@@ -1,0 +1,14 @@
+14. Hukuk Dairesi 2015/15609 E. , 2017/6116 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 21.10.2013 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 18.06.2015 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+KA R A R
+Dava, ortaklığın giderilmesine istemine ilişkindir.
+Davacı 249 ada 9 parsel 197 ada 61 parsel, 198 ada 20 parsel sayılı taşınmazlarda ortaklığın giderilmesini talep etmiştir.
+Mahkemece, 249 ada 9 parsel yönünden davanın reddine, 197 ada 61 parsel ve 198 ada 20 parsel sayılı taşınmazlar yönünden davanın kabulüne ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Hükmü davalı ... temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve dosya kapsamına göre davalı ...'ın aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2- Mahkemece paydaşlığın (ortaklığın) satış suretiyle giderilmesine karar verilmesi halinde, satışın nasıl yapılacağı ve satış bedelinin ne şekilde dağıtılacağı karar yerinde gösterilmelidir. Satış bedelinin, satışına karar verilen taşınmaz paylı mülkiyet hükümlerine konu ise paydaşların tapudaki payları oranında, elbirliği halinde mülkiyet hükümlerine tabi olması halinde mirasçılık belgesindeki payları oranında hem paylı, hem de elbirliği mülkiyet halinin bir arada bulunması halinde ise tapudaki ve mirasçılık belgesindeki paylar nazara alınarak dağıtılmasına karar verilmesi gerekir.
+Somut olayda, 198 ada 20 parsel sayılı taşınmazda muhdesat oranlaması yapılarak satış bedelinin bu oranlarda paydaşlara ödenmesine karar verilmiş aynı zamanda infazında tereddüte neden olacak şekilde hükmün 2. bendinde satış bedelinin tapu kaydındaki paylar oranında paydaşlara ödenmesine karar verilmesi doğru görülmemiş ise de bu husus kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK'nın 438/7. maddesi uyarınca hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ...'ın diğer temyiz itirazlarının reddine, (2) numaralı bent uyarınca davalılar vekilinin temyiz itirazlarının kabulü ile hüküm sonucunun 2. bendinde yer alan "satış bedelinin tapu kaydındaki paylar oranında paydaşlara ödenmesine" cümlesinin hüküm sonucundan çıkarılmasına yerine "197 ada 61 parsel sayılı taşınmaza ilişkin olarak taşınmazın satışından elde edilecek satış bedelinin tapu kaydındaki payları oranında paydaşlara ödenmesine" cümlesinin eklenmesine hükmün HUMK'nın 438/7. maddesi gereğince DEĞİŞTİRİLMİŞ ve DÜZELTİLMİŞ bu şekliyle ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 12.09.2017 tarihinde oybirliğiyle karar verildi.
