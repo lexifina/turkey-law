@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/6832 E. , 2017/9277 K.
+
+"İçtihat Metni" Nitelikli mala zarar verme suçundan sanık ... hakkında 29.05.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 152/1-a madde ve fıkrası uyarınca hükümlülüğüne dair; YOZGAT 1. Asliye Ceza Mahkemesinin 18.02.2014 gün ve 2013/830 esas, 2014/88 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+CMK.nun 231/11. madde ve fıkrası hükmüne aykırı olarak deneme süresinde kasıtlı bir suç işleyen sanık hakkında tayin edilen hapis cezasının, adli para cezasına çevrilemeyeceğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın,lehe hükümlerin uygulanması gerektiğine yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 12.09.2017 gününde oybirliğiyle karar verildi.
