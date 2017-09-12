@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2016/1189 E. , 2017/8657 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığını ihlal, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Konut dokunulmazlığını ihlal ve mala zarar verme suçlarına ilişkin kararda TCK'nın 53. maddesine yer verilmemiş ise de; Anayasa Mahkemesi'nin 08.10.2015 günlü, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayınlanan kısmi iptal kararı gözetilmek suretiyle TCK'nın 53. maddesinin, infaz aşamasında uygulanması mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Sanığın TCK’nın 58. maddesinin uygulanmasına dayanak yapılan adli sicil kaydında bulunan mahkumiyet hükümlerinden, Konya 6. Asliye Ceza Mahkemesinin 20014/268 esas 2014/1572 karar sayılı ilam dosyasındaki 2 yıl hapis cezasına ilişkin hükümlülüğün tekerrüre esas alınması gerektiği halde, diğer sanık ...'a ait Konya 4. Asliye Ceza Mahkemesinin 2013/174 esas 2013/578 kararıyla hükmolunan mahkumiyetin tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanık ...'un temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından TCK'nın 58. maddenin uygulanmasına ilişkin bölümün çıkarılarak yerine “Sanık hakkında TCK'nın 58/6-7. maddesi uyarınca Konya 6. Asliye Ceza Mahkemesinin 20014/268 esas 2014/572 karar sayılı ilam dosyasındaki 2 yıl hapis cezasına ilişkin hükümlülüğünün mükerrirliğe esas alınmasına; cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına; 1412 sayılı CMUK'nun 326/son maddesi uyarınca aleyhe değiştirmeme ilkesi gözetilerek 5275 sayılı Kanunun 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverilme süresine eklenecek miktarın Konya 4. Asliye Ceza Mahkemesinin 2013/174 esas 2013/578 kararıyla
+hükmolunan 1 yıl 2 ay hapis cezasının esas alınarak belirlenmesine” ibaresinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 12.09.2017 tarihinde oybirliği ile karar verildi.
