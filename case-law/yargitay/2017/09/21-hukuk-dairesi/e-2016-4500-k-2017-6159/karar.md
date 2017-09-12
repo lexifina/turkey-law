@@ -1,0 +1,21 @@
+21. Hukuk Dairesi 2016/4500 E. , 2017/6159 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+
+Davacı, davalılardan işverenlere ait işyerinde geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün, Feri Müdahil Kurum ve davalılardan ... vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+
+Dava, davacının davalı Belediyede şantiye işçisi ve su faturaları kesme işçisi olarak çalıştığı halde eksik bildirilen 1.6.2008 tarihinden itibaren 6 ay, 2009 yılı 7 ila 12. aylar ile 2013/1. aydaki 15 günlük çalışmalarının tespiti istemine ilişkindir.
+Mahkemece, davanın kabulü ile hükümde yazılı şekilde karar verilmiş ise de varılan bu sonuca eksik araştırma ve inceleme ile gidilmiştir.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/9. maddeleri bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir.
+Davacının çalışmalarının geçtiğini ileri sürdüğü işyeri bir kamu kuruluşuna aittir. Kamu kuruluşlarında, çalışanların kayıtlara geçirilmesi ve ücret ödemelerinin belgelere dayandırılması asıldır. Nitekim davacıya ait kimi çalışmaların resmi kayıtlara intikal ettirildiği de tartışmasızdır. Bunun dışında davacının, kayıtlarda gözükmeyen çalışmalarının hangi nedenle bildirim dışı kaldığı gereğince ve yeterince araştırma konusu yapılmamıştır.
+Dosyadaki kayıt ve belgelerden, davacı adına 28.1.2009- 31.3.2014 tarihleri arasında davacının talep ettiği süreler haricinde kesintisiz bildirim yapıldığı, bildirimlerin bir kısmının davalı belediyeden bir kısmınında farklı işyerleri numarası ile birçok işyerinden yapıldığı, bu işverenler ile davalı belediye arasındaki sözleşmelerin gönderildiği, davacının bildirimi yapılan dönemlere ait dönem bordrolarının gönderildiği, ancak davacının bildirimi yapılmayan dönemlerde iddia ettiği şantiye işi ve su faturası kesme işlerinin ihale eli ile yaptırıp yaptırılmadığının sorulmadığı, bu işlerin ihaleye verilmesi halinde ihale alan işyerlerinin unvanlarının belirlenmediği, ihale evraklarının getirtilmediği, davalı belediye çalışanları ile bordro tanıklarının dinlenmediği anlaşılmaktadır.
+Somut olayda; mahkemece yeterli araştırma yapılmadan sonuca gidilmesi isabetsiz olmuştur.
+Yapılacak iş; öncelikle ihtilaflı 2008-2009 ve 2013 yıllarına ait ihale dosyalarını, hizmet alım sözleşmelerini getirtmek, hangi tarih aralığında hangi şirketle sözleşme yapıldığını tespit etmek, davacının kuruma bildirilmeyen hizmetlerinin ihale arası dönemler mi olduğu yoksa bu işveren/ işverenler tarafından kuruma eksik bildirim mi yapıldığı hususunu araştırmak, eğer ihale yapılan dönemde eksik bildirim varsa ihaleyi alan şirketleri davaya dahil etmek, bu şirketlerin dönem bordrolarını davalı kurumdan istemek, ihale kapsamında ne tür bir işin üstlenildiği açıkça sorularak, davacının ücret ödeme konusunun aydınlığa kavuşturulması için gerek belediyeden gerek ihaleyi alan şirketlerden ücret bordroları ile ilgili belgeler istenerek ve Belediyenin resmi kurum olması sebebiyle belgelere dayalı ücret ödemesi dışında çalışma olamayacağı değerlendirilip, davacıya ücret ödemesi olmayan dönemlerde resmi Kurum olan Belediyenin sorumlu tutulması mümkün olmadığından, talep edilen dönemde ücret ödemelerinin kim tarafından yapıldığı açıklığa kavuşturularak, davalı Belediye'de talep edilen dönemde çalışmış şef, amir, müdür, muhasebe çalışanı gibi yetkili kişiler ile ihale dönemleri için bordro tanıklarını dinlemek, tüm deliller birlikte değerlendirilmek suretiyle çıkacak sonuca göre bir karar vermekten ibarettir.
+Mahkemece bu maddi ve hukuki olgular nazara alınmaksızın yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde davalı kurum ve davalı belediye vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz edenlerden davalı ...'ne iadesine,
+12.09.2017 gününde oy birliğiyle karar verildi.
