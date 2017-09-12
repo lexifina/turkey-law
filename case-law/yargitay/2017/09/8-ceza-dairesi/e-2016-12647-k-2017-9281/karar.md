@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2016/12647 E. , 2017/9281 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 27.09.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/3. madde ve fıkrası uyarınca hükümlülüğüne dair; BAFRA 3. Asliye Ceza Mahkemesinin 22.09.2016 gün ve 2016/363 esas, 2016/505 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanıktan 43 adet merminin ele geçmiş olması karşısında, eyleminin 6136 sayılı Yasanın 13/4. maddesinde belirtilen suçu oluşturacağı, hüküm tarihinden sonra, 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı sayılı Kanun'un 12. maddesiyle değişik 5237 sayılı Türk Ceza Kanunu'nun 75. maddesi uyarınca anılan suçun ön ödemeye bağlı hale getirilmesi karşısında, sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 12.09.2017 gününde oybirliğiyle karar verildi.
