@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/14551 E. , 2017/18298 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Özel belgede sahtecilik suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın şikayetçi ...'in nüfus cüzdanına kendi resmini yapıştırmak suretiyle suç tarihinde katılan şirkete başvurarak suça konu olan ... ve... 18 nolu hatlarla ilgili olarak abonelik sözleşmelerine imza atarak hat aldığı ve bu telefonlardan toplamda 1.376.23 TL tutarında görüşme yaptığı ve borçları ödemediği, bu suretle sanığın sahte abonelik sözleşmeleri düzenleyerek özel belgede sahtecilik suçunu işlediğinin iddia olunduğu olayda;
+Her ne kadar sanığın resmi belgede sahtecilik suçundan cezalandırılması talep edilmiş ise de; mahkemenin iddianamedeki sevk maddeleri ile değil anlatımla bağlı olması karşısında; iddianamede ise sanığın sahte nüfus cüzdanını kullanarak abonelik sözleşmesi imzalamasından bahsedilmesi ve abonelik sözleşmelerindeki imzaların sanığa ait olduğunun anlaşılması nedeniyle, sanığın eyleminin 10/11/2008 gün ve 27050 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 2. fıkrasındaki "İşletmeci veya adına iş yapan temsilcisine abonelik kaydı sırasında abonelik bilgileri konusunda gerçek dışı belge ve bilgi verilemez" ve 5. fıkrasındaki "Gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükmü karşısında; özel hüküm niteliğinde bulunan ve lehe olan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki düzenleme gözetilerek sanığın hukuki durumunun takdir ve tayini gerekirken yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, katılan vekilinin atılı suçun oluştuğuna ilişkin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 12/09/2017 tarihinde oybirliğiyle karar verildi.
