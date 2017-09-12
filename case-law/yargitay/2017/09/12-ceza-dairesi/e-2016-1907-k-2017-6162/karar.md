@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/1907 E. , 2017/6162 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Her iki sanık hakkında; TCK’nın 85/1, 62/1, 50/1-a-4,52/2- 4, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanıkların mahkumiyetine ilişkin hükümler, sanıklar müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafiinin sanıkların kusuru olmadığına, bilirkişi raporlarının eksik inceleme dayandığına , tüm iş güvenliği önlemlerinin alındığına ilişkin temyiz itirazlarının reddine, ancak;
+1-Sanıklar hakkında hükmolunan adli para cezasının ödenmemesi halinde cezanın hapse çevrileceğinin ihtarının hükümde belirtilmemesi,
+2- TCK'nın 53/6. maddesinde “belirli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkumiyet halinde 3 aydan 3 yıla kadar bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınabileceğine karar verilebileceğinin düzenlendiği, bir mesleğin icrasının yasaklanabilmesi için ruhsatnameye bağlı olarak yürütülmesi gerekmekte olup, inşaat mühendisi olduğu anlaşılan sanıkların , inşaat şirketinde şantiye şefliği ve iş güvenliği sorumlusu olarak çalışmasının ruhsatnameye bağlı olarak yürütülen bir meslek olmadığı nazara alınmadan çalışma hürriyetini kısıtlayacak şekilde genel bir ifade ile meslek ve sanattan yasaklanmalarına karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususlarda aynı Kanunun 322. maddesi uyarınca karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasından TCK'nın 53/6. maddesinin uygulanmasına ilişkin paragrafın çıkarılması ve hüküm fıkrasının 5.paragrafındaki cümlenin sonuna "ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına" ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme aykırı olarak DÜZELTİLEREK ONANMASINA, 12.09.2017 tarihinde oybirliğiyle karar verildi.
