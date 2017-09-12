@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/2227 E. , 2017/4230 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Asliye Hukuk Mahkemesi’nce verilen 30/09/2014 gün ve 2008/299-2014/523 sayılı kararı onayan Daire’nin 28.10.2015 gün ve 2015/12247 - 2015/11199 sayılı kararı aleyhinde davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili; görme engelli müvekkilinin 20/07/2007 günü ... Metrosu'nun Hastane Durağı'na geldiğini, metroya binmek isterken bastonuyla kapı girişini aradığını vagonun yüzeyini takip ederek bulduğu ilk boşluğu kapı sanarak adım attığını ve iki vagon arasındaki boşluktan aşağı rayların üzerine düşerek ağır bir biçimde yaralandığını, davalı idarelerin gerekli önlemleri alamaması nedeniyle bu kazanın yaşandığını, müvekkilinin müzisyen olduğunu ancak tedavi gördüğü iki ay içerisinde çalışamadığını, taksiyle hastaneye gidip gelmek zorunda kaldığını ve bakıma muhtaç hale geldiğini ileri sürerek şimdilik 500 TL maddi 20.000,00 TL manevi tazminatın davalılardan tahsilini talep ve dava etmiş; 14.07.2014 tarihli ıslah dilekçesi ile maddi tazminat talebini 53.567,82 TL'ye yükseltmiştir.
+Davalılar vekilleri, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne dair verilen karar davalılar vekillerinin temyizi üzerine Dairemizin 28.10.2015 tarihli ilamıyla onanmıştır.
+Davalı ... vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı ... vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 4,60 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 275,00 TL para cezasının karar düzeltilmesini isteyen davalı ...'nden alınarak Hazine'ye gelir kaydedilmesine, 12/09/2017 tarihinde oybirliğiyle karar verildi.
