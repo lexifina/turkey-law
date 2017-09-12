@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2017/2867 E. , 2017/4261 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen davada verilen 20/06/2016 tarih ve 2016/545-2016/345 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili; müvekkilinin 14/05/2016 tarihinde uçuş sayılı saat 19:05 seferi ile Havaalanından İstanbul Havaalanına hareket ettiğini, daha sonrasında ise yine aynı hava yolu firmasının TK 0146 uçuş sayılı saat 21:15 seferi ile de hareket ettiğini, indiğini, müvekkilinin uçuş öncesinde kişisel eşyalarının, kıyafetlerinin, işi ile ilgili evraklarının vb. bulunduğu bavulu, gerçekleştirdiği uçuştan önce olması gerektiği gibi yetkililere teslim ettiğini, kendisine verilen bilgiye göre bavulun direk olarak transfer olacağını, müvekkilinin Riyad King Khalid Havaalanına indiğinde bagajını teslim alamadığını bavulunun kaybolduğunu belirterek kaybolan bavuldan doğan zararlarının tazminini talep ve dava etmiştir.
+Mahkemece tüm dosya kapsamına göre; 6502 Sayılı Tüketicinin Korunması Hakkında Kanunun 83/2. maddesinde taraflardan birini tüketicinin oluşturduğu işlemler ile ilgili diğer kanunlarda düzenleme yapılması bu işlemin tüketici işlemi sayılmasını ve bu kanunun görev ve yetkiye ilişkin hükümlerinin uygulanmasını engellemeyeceği hükmünün düzenlendiği, bu hüküm uyarınca diğer yasalarda yer alan hükümlerin uygulama bulamayacağı, 6502 Sayılı Tüketicinin Korunması Hakkında Kanuna göre tüketici mahkemelerinin görevli olduğu gerekçesiyle davanın reddine karar verilmiştir.
+Kararı davalı vekili temyiz etmiştir.
+Dosyadaki yazılara kararın dayandığı deliller ile gerektirici sebeplere göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2,20 TL temyiz ilam harcının temyiz edenden alınmasına, 12/09/2017 tarihinde oybirliğiyle karar verildi.
