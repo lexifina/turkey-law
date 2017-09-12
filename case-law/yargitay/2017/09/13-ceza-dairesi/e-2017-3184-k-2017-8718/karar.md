@@ -1,0 +1,10 @@
+13. Ceza Dairesi 2017/3184 E. , 2017/8718 K.
+
+"İçtihat Metni"
+
+Hırsızlık, konut dokunulmazlığını ihlal ve mala zarar verme suçlarından sanık hakkında yapılan duruşma sonunda; mahkumiyetine ilişkin Adana 5. Asliye Ceza Mahkemesince verilen 28.02.2013 tarih 2013/103 esas 2013/282 karar sayılı hükmün, sanık tarafından temyizi üzerine Dairemizin 22.01.205 tarih ve 2014/17178-2015/1513 sayılı ilamı ile hırsızlık, konut dokunulmazlığını ihlal ve mala zarar verme suçlarının oy birliği ile onanmasına dair kararına karşı, Yargıtay Cumhuriyet Başsavcılığı’nın 12.07.2017 tarih ve 2017/33878 sayılı itirazı ile dosya Daireye gönderilmekle okunarak gereği görüşülüp düşünüldü:
+
+TÜRK MİLLETİ ADINA
+Yargıtay Cumhuriyet Başsavcılığı'nın 12.07.2017 tarih ve 2017/33878 sayılı itiraz istemi yerinde görülerek yapılan incelemede;
+Mahkemece tekerrüre esas alınan Ceyhan 3. Asliye Ceza Mahkemesinin 2011/529 Esas-2012/150 Karar sayılı hükümlülüğünün sanık tarafından temyizi üzerine Yargıtay 8. Ceza Dairesince bozulması sonucu yeniden yapılan incelemede Ceyhan 3. Asliye Ceza Mahkemesi'nin 2014/507 Eass sayılı ilamı ile sanığın beraatine karar verildiği ve kararın kesinleştiği anlaşılmakla tekerrüre esas alınamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, Yargıtay Cumhuriyet Başsavcılığı’nın 12.07.2017 tarih ve 2017/33878 sayılı itiraz istemi yerinde görülmüş olduğundan İTİRAZIN KABULÜNE, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasındaki TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün “Sanığın Adana 15. ASCM'nin 2012/390 Esas- 2012/434 Karar sayılı kararıyla hükmedilen 2 yıl 2 ay 20 gün hapis cezasına ilişkin hükmü ile mükerrir olduğu anlaşıldığından TCK'nın 58. maddesi uyarınca cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına,” şeklinde değiştirilmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 12.09.2017 tarihinde oybirliği ile karar verildi.
