@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2016/12249 E. , 2017/10608 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyetlere dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Mağdurlar ... ve ... haklarında verilen adli raporların denetime ve hüküm kurmaya elverişli bulunmaması karşısında, tüm doktor raporları ve tedavi evraklarının varsa grafilerinin temin edilerek mağdurların ilgili Adli Tıp Kurumuna gönderilip, yaralanmalarının niteliği konusunda duraksamaya yer vermeyecek şekilde kati raporları alındıktan sonra, sanığın hukuki durumun tespit ve tayini gerektiği gözetilmeksizin eksik inceleme ile yazılı şekilde hüküm tesisi,
+Kabule göre, Sanığın mağdur ...'ı kasten yaralama suçundan verilen mahkumiyet hükmünde,
+a) Sanığa ek savunma hakkı verilmeden, iddianamede yazılı bulunmayan 5237 sayılı TCK'nin 86/1. maddesinin uygulanması suretiyle 5271 sayılı CMK'nin 226. maddesine aykırı davranılması,
+b) Sanık hakkında 5237 sayılı TCK'nin 86/1 ve 86/3-e maddeleri uygulanarak verilen 1 yıl 6 ay hapis cezasının TCK'nin 87/1-d maddesi gereğince bir kat artırılması ile 2 yıl 12 ay hapis cezasını çıkartılması, ardından TCK'nin 87/1-son fıkrası uygulanarak 5 yıl hapis cezasına hükmedilmesi gerekirken, doğrudan 5 yıl hapis cezasına hükmedilmesi,
+c) Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+3) Sanığın mağdur ...'i kasten yaralama suçundan verilen mahkumiyet hükmünde,
+28/06/2014 tarihinde Resmi Gazete'de yayınlanarak yürürlüğe giren 6545 sayılı Kanun’un 81. maddesi ile 5275 sayılı Kanun’un 106/3. maddesinde; “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” şeklindeki düzenlemeye aykırı olarak, hükümde infaz yetkisini kısıtlayacak şekilde verilen adli para cezasının ödenmemesi durumunda hapse çevrileceğine karar verilmesi,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerle, 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, CMUK'un 326/son maddesi uyarınca sanığın kazanılmış haklarının saklı tutulmasına, 12.09.2017 gününde oybirliğiyle karar verildi.
