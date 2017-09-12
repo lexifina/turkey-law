@@ -1,0 +1,13 @@
+9. Hukuk Dairesi 2017/24392 E. , 2017/13141 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : ...İŞ MAHKEMESİ
+
+Y A R G I T A Y K A R A R I
+
+Yukarıda tarih ve numarası yazılı mahkeme kararı Mahkemece temyiz incelemesi için Dairemize gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Yargıtay... ... Dairelerinin görevleri 18.06.2014 tarihli 6545 Sayılı Kanun'un 31. maddesiyle değiştirilen 2797 Sayılı Yargıtay Kanunu'nun 14. maddesi gereğince Yargıtay Birinci Başkanlık Kurulu'nun 20.01.2017 tarih ve 1 sayılı kararı ile belirlenmiştir.
+İnceleme konusu karar, hizmet tespiti talebine ilişkin olup, yukarıda sözü edilen Yargıtay Birinci Başkanlık Kurulu'nun iş bölümü kararına göre, belirgin biçimde Dairemizin inceleme alanı dışında kalmakta ve hizmet tespiti taleplerinin temyiz incelemesi ... ... Hukuk Dairesi'nin görevine girmektedir.
+SONUÇ:
+Yukarıda açıklanan nedenlerle temyiz incelemesi Dairemizin görevine girmeyip ... ... Hukuk Dairesi'nin görevine girdiğinden, dava dosyasının 2797 sayılı Yargıtay Kanunu'nun 6723 sayılı Kanun ile değişik 60/3. maddesi gereğince ... ... Hukuk Dairesi'ne GÖNDERİLMESİNE, 12.09.2017 tarihinde oybirliğiyle karar verildi.
