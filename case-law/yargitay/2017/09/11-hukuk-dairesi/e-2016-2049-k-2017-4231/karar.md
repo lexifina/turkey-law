@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/2049 E. , 2017/4231 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 14. Asliye Hukuk Mahkemesi’nce verilen 18/12/2014 gün ve 2013/536-2014/631 sayılı kararı onayan Daire’nin 07/10/2015 gün ve 2015/9733-2015/10116 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, İller Bankası yönetim kurulu üyesi ve hukuk müşaviri olan davalıların İller Bankası personeline aylık ve ek gösterge üzerinden hesaplanması gereken ikramiyeye taban ve kıdem aylığı göstergeleri de dahil edilerek ödeneceğine dair yönetim kurulu kararı alarak 1994,1999 yıllarında bankayı 459.258,38 TL zarara uğrattıkları iddiasıyla Bayındırlık ve İskan Bakanlığı adına açılan davada, davacı bakanlığın aktif husumet ehliyetinin bulunmadığı gerekçesiyle davanın reddine karar verildiğini ve kararın temyiz incelemesinden geçerek kesinleştiğini, banka yöneticilerinin tedbirli, basiretli ve öngörülü bir tacir gibi hareket etme zorunluluğu bulunduğunu ileri sürerek, belirtilen banka zararının faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
+Davalılar ve vekilleri, zamanaşımı def'inde bulunmuş, davanın usul ve esastan reddini istemiştir.
+Mahkemece, davanın zamanaşımı nedeniyle reddine dair verilen karar davacı vekilinin temyizi üzerine Dairemizin 07/10/2015 tarihli ilamıyla onanmıştır.
+Davacı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 7,80 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 275,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 12/09/2017 tarihinde oybirliğiyle karar verildi.
