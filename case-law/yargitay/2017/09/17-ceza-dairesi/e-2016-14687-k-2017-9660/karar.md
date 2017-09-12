@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2016/14687 E. , 2017/9660 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+5237 sayılı TCK'nın 168/5. maddesinde; ''Karşılıksız yararlanma suçunda, fail, azmettiren veya yardım edenin pişmanlık göstererek mağdurun, kamunun veya özel hukuk tüzel kişisinin uğradığı zararı, soruşturma tamamlanmadan önce tamamen tazmin etmesi halinde kamu davası açılmaz.'' düzenlemesinin getirildiği; sanığın kurumun belirlediği zararı kovuşturma aşamasında ödediği; sanığa soruşturma aşamasında bilirkişi marifetiyle belirlenecek zararın miktarı, ödeme yeri ve süresi bildirildiği takdirde suça konu bedeli soruşturma aşamasında da ödeyebileceği anlaşılmakla; ihtarın soruşturma aşamasında sanığa yapılmadığı gözetildiğinde kurum zararını gideren sanık hakkında, 5271 sayılı CMK'nın 223/8. maddesi uyarınca kovuşturma koşulu gerçekleşmediğinden düşme kararı verilmesi gerekirken, yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ... müdafiin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle 1412 sayılı CMUK'nun 321. maddesi gereğince BOZULMASINA, ancak bu aykırılık yeniden yargılama yapılmasını gerektirmediğinden aynı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak; hüküm fıkrasından mahkumiyete ilişkin kısımlar çıkarılarak yerine, Sanık hakkında açılan kamu davasının TCK'nın 168/5. maddesi ve CMK'nın 223/8. maddesi gereğince DÜŞÜRÜLMESİNE, karar kesinleştiğinde bir suretinin Adli Sicil Kanunu'nun 6/2. maddesi uyarınca mahsus siciline kaydı için Adalet Bakanlığı Adlî Sicil ve İstatistik Genel Müdürlüğüne yerel mahkemesince gönderilmesine, 12/09/2017 gününde oybirliğiyle karar verildi.
