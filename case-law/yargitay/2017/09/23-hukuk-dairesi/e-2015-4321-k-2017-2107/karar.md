@@ -1,0 +1,15 @@
+23. Hukuk Dairesi 2015/4321 E. , 2017/2107 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi(Ticaret Mahkemesi Sıfatıyla)
+
+Taraflar arasında görülen kooperatif üyeliğinden ihraç kararının iptali davası sonucunda verilen hükmün bozma-onanmasına ilişkin Dairemizin 06.03.2015 gün ve 2014/7590 Esas, 2015/1388 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davacılar vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü.
+- KARAR -
+Davacılar vekili, müvekkillerinin davalı kooperatifin üyesi iken 2003 yılında istifa ettiklerini, istifaları kabul edilirken tekrar kooperatife üye olmak istenildiğinde 20 iş günü içinde ortak olarak alınılacağına dair kooperatifin karar aldığını, müvekkillerinin üye olmak için kooperatife başvuruda bulunup sermaye payını banka hesabına yatırdıklarını, üye olmak için tüm şartları haiz oldukları halde gerekçe gösterilmeden taleplerinin reddedildiğini, müvekkillerinin anasözleşmenin 9. maddesindeki şartlara sahip olduğunu ileri sürerek, yönetim kurulunun üye olma taleplerinin reddine dair kararın iptali ile müvekkillerinin kooperatife üyesi olduklarının tespitine karar vermesini talep ve dava etmiştir.
+Davalı vekili, davacıların anasözleşmedeki şartları taşımadığını savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; davacıların davalı kooperatif anasözleşmesinin 9/c maddesindeki şartları taşımadığından üyeliklerinin reddine dair yönetim kurulu kararında hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiş, kararın davacı vekilince temyizi üzerine, hüküm Dairemizin 23.01.2013 tarihli, 2013/154 E., 2013/323 K. sayılı ilamıyla bozulmuş, mahkemece bozma ilamı doğrultusunda araştırma yapılarak, anasözleşmede davalı kooperatifin çalışma alanının
+... olduğu ancak bu fiili durumun gerçeği yansıtmadığı, her iki kooperatifin çalışma bölgesinin
+... ili mülki sınırları içinde olduğu yönünde oluşan kanaate göre anasözleşmenin 9/c maddesi uyarınca alınan yönetim kurulu kararının usul ve yasaya uygun olduğu gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacılar vekili temyiz etmiş, mahkemece verilen karar Dairemizin 06.03.2015 günlü, 2014/7590 E., 2015/1388 K. numaralı ilamı ile davacı asil ...'ın, dosya temyiz aşamasında iken, davadan feragat etmesi nedeni ile bu davacı yönünden hükmün bozulmasına, diğer davacılar yönünden tüm temyiz itirazlarının reddi ile hükmün onanmasına karar verilmiştir.
+Bu kez, davacılar vekili karar düzeltme talebinde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin karar düzeltme isteminin REDDİNE, 7,80 TL harç ve takdiren 275,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 12.09.2017 tarihinde oybirliğiyle karar verildi.
