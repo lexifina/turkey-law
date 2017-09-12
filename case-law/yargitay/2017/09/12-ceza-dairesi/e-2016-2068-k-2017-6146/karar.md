@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/2068 E. , 2017/6146 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : CMK'nın 231/11. maddesi gereğince hükmün açıklanması ile TCK'nın 85/1, 62. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonucunda 15/01/2013 tarihli karar ile sanığın TCK'nın 85/1, 62. ve 5271 sayılı CMK'nın 231/5. maddesi gereğince 1 yıl 8 ay hapis cezası ile cezalandırılmasına, sanık hakkındaki hükmün açıklanmasının geri bırakılmasına karar verildiği, anılan kararın 20/02/2013 tarihinde kesinleştiği, daha sonra sanığın 2013 yılı Mart ayında tehdit suçunu işlediği sabit kabul edilerek Antalya 11. Sulh Ceza Mahkemesi'nin 18/06/2014 tarihli ilamı ile mahkumiyetine hükmedildiği, ihbar üzerine yeniden ele alınan dosyada. 5271 sayılı CMK'nın 231/11. maddesi uyarınca hükmün açıklanmasına karar verildiği anlaşılmakla;
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın asli kusurlu olduğunun mahkemece de kabul edildiği somut olayda, sanığın taksirinin yoğunluğu gözetilerek, alt sınır aşılarak hak ve nesafete uygun bir ceza tayini yerine, asgari hadden ceza tayin edilmesi, temyiz edenin sıfatına göre bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 12/09/2017 tarihinde oybirliğiyle karar verildi.
