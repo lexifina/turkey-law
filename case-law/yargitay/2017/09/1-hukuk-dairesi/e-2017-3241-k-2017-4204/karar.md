@@ -1,0 +1,10 @@
+1. Hukuk Dairesi 2017/3241 E. , 2017/4204 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+Taraflar arasında görülen davada;
+Davacı Hazine, 2014 ada 1 ve 2 parsel sayılı taşınmazların 5366 sayılı yasa hükümleri uyarınca ... Belediyesi adına tescil edildiğini, taşınmazın ... ... Bakanlığı’na tahsisli olup, aynı yasanın 5793 sayılı yasa ile değişik 4. maddesi hükmü uyarınca devrin yasal olmadığını, taşınmazların kamu hizmetinde kullanıldığını ileri sürerek, tapu kaydının iptali ile Hazine adına tesciline karar verilmesini istemiştir.
+Davalı ..., dava konusu taşınmazın devrinin yasaya uygun olduğunu, kanunlar geriye yürümeyeceğinden 5793 sayılı yasa değişikliğinin uygulama yeri olmadığını, taşınmazın tahsisli bulunmadığını belirtip davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne ilişkin karar, Dairece; ‘’ ...Oysa, davaya konu taşınmazların anılan yasal düzenlemeden önce 29.07.2008 tarihinde 5366 sayılı yasa kapsamında davalı ...'na devredildiği, 5793 sayılı yasa ile yapılan değişikliğin ise 06.08.2008 tarihinde yürürlüğe girdiği, bu durumda yasa ile yapılan değişikliğin geriye yürümesi mümkün olmadığından davanın kabulüne şeklinde karar verilmesi doğru değildir. Hâl böyle olunca; davanın reddine karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı olduğu üzere hüküm tesisi isabetsizdir. ‘’ gerekçesiyle bozulmuş, Mahkemece bozma ilamına uyularak yapılan yargılama neticesinde davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından süresinde temyiz edilmiş olmakla;Tetkik Hakimi ...'ın raporu okundu,düşüncesi alındı.Dosya incelendi,gereği görüşülüp düşünüldü:
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacının temyiz itirazı yerinde değildir. Reddi ile usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13. maddesinin j. Bendi gereğince davacı Hazineden harç alınmasına yer olmadığına, 12.09.2017 tarihinde oybirliğiyle karar verildi.
