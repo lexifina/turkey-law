@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2016/2364 E. , 2017/6215 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm :TCK'nın 89/1, 22/3, 89/2-b-e, 52/2-4, 53/6. maddeleri gereğince mahkumiyet.
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan sair temyiz itirazlarının reddine; ancak;
+1-Sanık hakkında tayin edilen adli para cezasının taksitlerinden birinin zamanında ödenmemesi halinde, geri kalan kısmın tamamının tahsil edileceği ihtaratı ile yetinilmesi gerekirken, “Taksitlerden birinin süresinde ödenmemesi hâlinde kalan miktarın tamamının sanıktan tahsiline” karar verilmesi,
+2- Ödenmeyen adli para cezasının hapse çevrileceği hususuna hükümde yer verilmemek suretiyle TCK'nın 52/4. maddesine aykırı davranılması,
+3- 5237 sayılı TCK'nın 53/6. maddesinde, belli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkumiyet hâlinde, üç aydan az ve üç yıldan fazla olmamak üzere, bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebileceği düzenlendiği; sanık hakkında bu madde hükümlerinin uygulanmasına karar verilirken, yargılamaya konu kazayı idaresindeki motosiklet ile yaptığı ve motosiklet sınıfına ait sürücü belgesi bulunmadığı gözetilmeden, ilgili madde hükmünün amacına aykırı şekilde sanığa ait "B" sınıfı sürücü belgesinin geri alınmasına karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının altıncı paragrafının ikinci cümlesinin çıkarılarak yerine "tayin edilen adli para cezasının taksitlerinden birinin zamanında ödenmemesi halinde, geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına" ibaresinin yazılması ile dokuzuncu paragrafının hükümden çıkarılması suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13/09/2017 tarihinde oybirliğiyle karar verildi.
