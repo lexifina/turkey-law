@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2017/968 E. , 2017/10770 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanık ... hakkında kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Sanık hakkında 3 yıl 1 ay 15 gün yerine 2 yıl 13 ay 15 gün hapis cezası belirlenerek eksik ceza tayini aleyhe temyiz olmadığı için ve yine, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedenleri yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık ve sanık müdafiinin temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2) Sanık ... hakkında kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Diğer temyiz itirazları yerinde görülmediğinden reddine, ancak;
+a) Sanığın cezasında TCK’nin 29. maddesi gereğince ¼ indirim yapıldığında 4 ay 15 gün hapis yerine, 3 ay 15 gün hapis, TCK’nin 62. maddesi gereğince 1/6 indirim yapıldığında 3 ay 22 gün yerine, 2 ay 27 gün hapis cezası belirlenerek eksik ceza tayini,
+b) Sanık hakkında daha önceden verilen hükmün açıklanmasının geri bırakılması kararının denetim süresi içerisinde suç işlediğinden bahisle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmiş ise de; 28/06/2014 tarihli ve 29044 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 6545 sayılı Türk Ceza Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun ile 5271 sayılı Kanun’un 231/8. maddesine eklenen “Denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanmasının geri bırakılmasına karar verilemez.” biçimindeki düzenleme karşısında, hükmün açıklanmasının geri bırakılması kurumunun maddi ceza hukukuna ilişkin sonuçlar doğuran karma bir yapıya sahip olması gözetildiğinde, kanun değişikliği
+öncesi dikkate alınarak, 5237 sayılı Türk Ceza Kanunu'nun 7/2. maddesi uyarınca lehe değerlendirme yapılması gerektiği, sanık hakkındaki yargılama konusu suç tarihinin 29/09/2011 olduğu, sanığın adli sicil kaydında görülen ilk suça ilişkin hükmün açıklanmasının geri bırakılması kararının ise 31/05/2011 tarihinde kesinleştiği, 6545 sayılı Kanun'un yürürlüğe girmesinden önce işlenmiş bir suç olduğu cihetle, suç tarihi itibari ile hükmün açıklanmasının geri bırakılmasına engel bir hal olmadığı, sonradan yapılan yasal değişikliğin sanık aleyhine yorumlanamayacağı gözetilmeksizin yazılı gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca CMUK 326/son maddesi uyarınca ceza süresi yönünden kazanılmış hakkı saklı tutulmak suretiyle BOZULMASINA; 13.09.2017 gününde oybirliğiyle karar verildi.
