@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/796 E. , 2017/9401 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 13.10.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 15/1. madde ve fıkrası uyarınca hükümlülüğüne dair; AMASRA Asliye Ceza Mahkemesinin 12.07.2016 gün ve 2015/286 esas, 2016/221 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, eksik inceleme ile karar verildiğine yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 13.09.2017 gününde oybirliğiyle karar verildi.
