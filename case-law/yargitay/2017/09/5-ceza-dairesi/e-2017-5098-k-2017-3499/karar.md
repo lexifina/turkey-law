@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5098 E. , 2017/3499 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ... hakkında yapılan yargılama sırasında; Söke 1. Asliye Ceza Mahkemesi ile Denizli 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Söke 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Denizli 9. Asliye Ceza Mahkemesinin 23/02/2017 gün ve 2017/114 E. 2017/195 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13/09/2017 tarihinde oybirliğiyle karar verildi.
