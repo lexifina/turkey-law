@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/253 E. , 2017/2956 K.
+
+"İçtihat Metni"Davacı ... Yapı İnş. Taah. Turizm San. Tic. Ltd. Şti. ile davalı ... Otomotiv San. ve Tic. A.Ş., birleşen 2013/542 Esas sayılı davada davacı ... Otomotiv San. ve Tic. A.Ş. ile davalı ... Yapı İnş. Taah. Turizm San. Tic. Ltd. Şti. arasındaki davadan dolayı ... 3. Asliye Ticaret Mahkemesince verilen 05.10.2015 gün ve 2014/673-2015/629 sayılı hükmü bozan Dairemizin 27.10.2016 gün ve 2016/1785-4403 sayılı ilâmı aleyhinde davacı-birleşen dosya davalısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 261,00 TL para cezası ile bakiye 4,60 TL red harcının karar düzeltme isteyen davacı-birleşen dosya davalısına yükletilmesine, 13.09.2017 gününde oybirliğiyle karar verildi.
