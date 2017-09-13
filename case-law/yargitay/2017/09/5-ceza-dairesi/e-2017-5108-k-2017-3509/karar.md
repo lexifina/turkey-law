@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5108 E. , 2017/3509 K.
+
+"İçtihat Metni"Özel hayata ilişkin görüntü ve sesleri ifşa etmek ve hakaret suçlarından sanık ... hakkında yapılan yargılama sırasında; Dörtyol 2. Asliye Ceza Mahkemesi ile Çorum 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Çorum 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Dörtyol 2. Asliye Ceza Mahkemesinin 10/01/2017 gün ve 2016/292 E. 2017/8 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13/09/2017 tarihinde oybirliğiyle karar verildi.
