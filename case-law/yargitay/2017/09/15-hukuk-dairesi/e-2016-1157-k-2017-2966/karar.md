@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2016/1157 E. , 2017/2966 K.
+
+"İçtihat Metni"Davacı ... Müh. Elek. Elekt. Bil. Mim. İnş. Mak. Taah. San. ve Tic. Ltd. Şti. ile davalı ... Danışmanlık Org. Temiz. Gıda İnş. Kırt. San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 11. Asliye Ticaret Mahkemesince verilen 07.09.2015 gün ve 2013/295-2015/490 sayılı hükmün Yargıtayca incelenmesi taraf vekillerince istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davalı vekilinin 06.07.2015 tarihli dilekçesine ek olarak ödeme belgeleri aslı ve fotokopilerini tomar halinde ve zarf içerisinde mahkemeye sunduğunu bildirdiği 15.07.2015 tarihli duruşma tutanağında da mahkeme hakimi tarafından belgelerin kontrol edildikten sonra mahkeme kasasına kaldırıldığı yazılı olmasına rağmen sunulan belgelerin gönderilmediği anlaşıldığından, davalı vekili tarafından 06.07.2015 tarihli dilekçe ekinde sunulup mahkeme kasasına alınan ödeme belgelerinin tamanının mahkeme hakimi tarafından tasdikli fotokopilerinin temin edilerek birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 13.09.2017 gününde oybirliğiyle karar verildi.
