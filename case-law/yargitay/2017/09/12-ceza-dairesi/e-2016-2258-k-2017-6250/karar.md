@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/2258 E. , 2017/6250 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5271 sayılı CMK'nın 231/11. maddesi uyarınca hükmün açıklanması ile TCK'nın 89/1, 62/1, maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirle yaralama suçundan yapılan yargılama sonucunda, sanığın TCK’nın 89/1, 62/1 maddeleri gereğince 2 ay 15 gün hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair Kartal 1. Sulh Ceza Mahkemesinin 28.09.2011 tarih, 2009/377 esas, 2011/977 karar sayılı, 28/02/2012 tarihinde kesinleşen kararını müteakip denetim süresi içerisinde sanığın kasıtlı bir suç işlemesi nedeniyle hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin İstanbul Anadolu 41. Asliye Ceza Mahkemesi'nin 27/11 /2014 tarih, 2014/791 esas - 2014/311 karar sayılı kararını kapsayan dosya incelendi.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, mahkumiyet kararının kanuna aykırı olduğuna ilişkin temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (g) bendinde yer alan "failin güttüğü amaç ve saik" gerekçesine dayanılamayacağının gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, sanığa verilen temel cezanın belirlenmesinde gösterilen diğer gerekçeler yasal ve yeterli olmakla, hüküm fıkrasının (2.) bendindeki “amacı ” ibaresinin hükümden çıkarılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 13.09.2017 tarihinde oybirliğiyle karar verildi.
