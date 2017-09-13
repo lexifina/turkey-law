@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/14111 E. , 2017/5485 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait kimlik veya kimlik bilgilerinin kullanılması, kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Mahkumiyet
+
+İstanbul 31. Asliye Ceza Mahkemesinin 11.12.2012 gün ve 2011/1654-1703 E, K sayılı dosyasının yapılan temyiz incelemesi sonucunda, Yüksek 14. Ceza Dairesinin 22.05.2017 gün ve 2014/8007 Esas, 2017/2752 Karar sayılı ilamı ile sanığın, müştekiye ait kimlik bilgilerini kullandığı hususunda iddianame de belirtilen ilgili dosyaların tamamının aslı veya onaylı örneği temin edildikten sonra iade edilmek üzere dosyanın mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına tevdiine karar verilen dosyanın ilamda belirtildiği şekilde Yüksek 14. Ceza Dairesine iadesi yerine sehven Dairemize gönderildiği; Yargıtay Büyük Genel Kurulu'nun işbölümüne ilişkin 20.01.2017 tarih ve 2017/1 sayılı kararının, ortak hükümler kısmının 4. maddesindeki "Ceza Daireleri, yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır. İşin birden fazla dairece temyiz incelemesinin yapıldığı hallerde ise temyiz incelemesi, işi daire dışına gönderen dairece yapılır. " şeklindeki düzenlemeye göre, temyiz inceleme görevinin Yüksek 14. Ceza Dairesine ait olduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 13.09.2017 gününde oybirliğiyle karar verildi.
