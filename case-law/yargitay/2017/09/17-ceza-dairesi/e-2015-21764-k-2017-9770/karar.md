@@ -1,0 +1,16 @@
+17. Ceza Dairesi 2015/21764 E. , 2017/9770 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya kapsamına göre, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1-5237 sayılı TCK'nın 61/1. maddesine göre malın değerinin az ya da çok olması, cezanın temel cezanın belirlenmesinde alt sınırdan uzaklaşmak için bir kriter olup, hırsızlık suçuna konu malın değerinin az olmasının TCK'nın 145. maddesinde ayrı olarak düzenlenmesi, kanun koyucunun hırsızlık suçunda malın değerinin az olmasına verdiği önemi göstermektedir. Yargıtay Ceza Genel Kurulu'nun 15.12.2009 gün ve 6/242-291 sayılı içtihadında belirtildiği üzere, "...daha çoğunu alabilme olanağı varken yalnızca gereksinimi kadar ve değer olarak az olan şeyi alma" görüşünün, TCK'nın 145. madde uygulamasında bütünüyle reddedilmesi mümkün değil ise de, maddenin yalnızca bu tanımlamayla sınırlandırılması da olanaklı değildir. 145. maddenin gerek ilk şekli, gerekse değiştirilmiş biçimi; ortak tanımlama ile, hırsızlık suçunun konusunu oluşturan değerin az olmasını temel almaktadır. TCK'nın 145. maddesine göre, faile verilen cezada indirim yapılabilmesi için malın değerinin az olması yeterli olup, hâkim indirim oranını TCK'nın 3. maddesinde öngörüldüğü üzere “işlenilen fiilin ağırlığıyla orantılı” olacak şekilde saptamalıdır. Değer azlığı nedeniyle ceza vermekten vazgeçme kararı verilecek ise; malın değerinin azlığı yanında “suçun işleniş şekli ve özellikleri” de dikkate alınmalıdır. TCK'nın 145. maddesinin uygulanmasında hâkime takdir hakkı tanınmış olup, hâkim takdir hakkını kullanırken keyfiliğe kaçmadan, her somut olaya uygun, yasal ve yeterli gerekçe göstermek suretiyle uygulama yapmalıdır.
+Somut olayda ise;
+Sanık, olay tarihinde mağdurun çalıştığı AVM'den 4 adet şampuanı hırsızlamaya çalıştığı sırada eyleminin teşebbüs aşamasında kaldığı, müştekinin beyanından şampuanların toplam değerinin 58,00 TL olduğu anlaşılmakla, sanık hakkında suçun işleniş şekli ve özellikleri itibariyle ceza vermekten vazgeçilemeyecek ise de, hırsızlık konusunu oluşturan malın değerinin az olması nedeniyle TCK'nın 145. maddesi gereğince verilen cezadan belirlenecek oranda indirim yapılması gerektiğinin gözetilmemesi,
+2-Sanık hakkında hüküm kurulduğu sırada, TCK'nın 142/1-b maddesi gereğince 2 yıl olarak tayin edilen temel cezasından, TCK'nın 35/2. maddesi gereğince 3/4 oranında indirim yapılarak 6 ay hapis cezası ve sonrasında TCK'nın 62/1. maddesi gereği 1/6 oranında indirim yapıldığı sırada 5 ay yerine, 5 ay 25 gün olarak fazla ceza tayini,
+3-Yargılama gideri olarak hesaplanan 16,00 TL'nin, CMK’nın 324/4. maddesine 6352 sayılı Kanun'un 100. maddesiyle eklenen değişiklik doğrultusunda terkin edilecek miktar olan 20,00 TL'nin altında kaldığından hâzineye yükletilmesi gerektiğinin gözetilmemesi,
+4-Sanığın kasten işlemiş olduğu suçtan dolayı hapis cezasına mahkumiyetin kanuni sonucu olarak TCK'nın 53. maddesindeki belli haklardan yoksun bırakılması gerekirken, karar yerinde gösterilmemesi,
+Bozmayı gerektirmiş, sanık ...'in temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 13.09.2017 gününde oybirliğiyle karar verildi.
