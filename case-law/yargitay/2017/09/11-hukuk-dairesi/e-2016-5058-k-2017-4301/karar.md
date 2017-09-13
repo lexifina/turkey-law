@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/5058 E. , 2017/4301 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen davada verilen 17/11/2015 tarih ve 2013/331-2015/372 sayılı kararın Yargıtayca incelenmesi davalı şirket yetkisili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili; müvekkilinin davalı firmaya verdiği taşıma hizmeti karşılığında 30/09/2011 tarihli 3.800 Euro bedelli, 21/02/2011 tarihli 3.500 Euro bedelli, 21/02/2011 tarihli 1.800 euro bedelli 3 adet fatura düzenleyip tebliğ ettiğini,davalının söz konusu faturaları aradan geçen süre zarfında ödemediğini, başlatılan icra takibine davalının borcun 5.300 Euroluk kısmı yönünden itiraz ettiğini ve takibin durduğunu, davalının borca itirazlarının dayanaksız ve kötüniyetli olduğunu ileri sürerek itirazın iptali ile %20'den az olmamak kaydıyla icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalı taraf usulüne uygun yapılan tebligatlara rağmen cevap dilekçesi sunmamıştır.
+Mahkemece iddia, savunma ve tüm dosya kapsamına göre; davacı şirket tarafından davalıya yemin teklif edildiği, yemin metninin meşruhatlı olarak davalı şirket temsilcisi ...'e usulüne uygun olarak tebliğ edildiği, ...'in 08/09/2015 tarihli celsede mazeretsiz olarak hazır bulunmadığı, bu haliyle yemin konusu vakıaların ikrar edilmiş sayılacağı gerekçesiyle davanın kabulü ile davalı takip borçlusunun sayılı dosyasında yürütülen takibe 5300 Euro yönünden vaki itirazının iptaline karar verilmiştir.
+Kararı davalı şirket yetkilisi temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı şirket yetkilisinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı şirket yetkilisinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 722,64 TL temyiz ilam harcının temyiz eden davalı şirket yetkilisinden alınmasına, 13/09/2017 tarihinde oybirliğiyle karar verildi.
