@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/11555 E. , 2017/18341 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi Belgede Sahtecilik, Hizmet Nedeniyle Güveni Kötüye Kullanma
+HÜKÜM : Beraat
+
+Resmi belgede sahtecilik ve hizmet nedeniyle güveni kötüye kullanma suçlarından sanığın beraatına ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın ... Adliyesinde taşeron firma aracılığıyla çalışmaya başladığı, daha sonra İdari İşler Müdürlüğünce bir kısım değerli kağıt ve paraların ilgili kamu kurumlarına tesliminde hizmet nedeniyle görevlendirildiği, bu bağlamda infaz bürosu görevlileri tarafından mesai dışında yakalamalı olarak getirtilen hükümlülerden tahsil edilen adli para cezalarının maliye veznesine yatırılmak üzere sanık tarafından teslim alındığı, sanığın bu paraları maliye veznesine hükümlüler adına yatırması gerekirken, temin ettiği maliyeye ait vezne alındı makbuzlarını bilgisayar ortamında sahte bir şekilde doldurarak yatırılmış gibi göstermek suretiyle resmi belgede sahtecilik ve hizmet nedeniyle güveni kötüye kullanma suçlarını işlediği iddia edilen olayda;
+Sanığın, sahte vezne alındı makbuzu kullanarak hükümlüler adına yatırılması gereken adli para cezalarını yatırılmış gibi göstermek şeklinde gerçekleştirdiği iddia olunan eylemde, Vergi dairesinin maddi varlığı olan vezne alındı makbuzunun kullanılması karşısında; bu eylemin, 5237 sayılı TCK'nın 158/1-d maddesinde düzenlenen kamu kurumunun araç olarak kullanılması suretiyle dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdir ve değerlendirmesinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde sanığın mahkûmiyetine hükmolunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, sair yönleri incelenmeyen hükmün bu nedenle 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 13.09.2017 tarihinde oy birliğiyle karar verildi.
