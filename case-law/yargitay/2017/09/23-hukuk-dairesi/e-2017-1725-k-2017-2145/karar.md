@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2017/1725 E. , 2017/2145 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin davalı kooperatif ortağı olduğunu, ilerde kullanılması muhtemel gübreler için davalı tarafından kredi verildiğini, buna ilişkin sözleşme imzalandığını, ancak söz konusu gübreleri davalıdan almadığını dolayısıyla borcunun bulunmadığını, buna rağmen davalı tarafından söz konusu kredi borcundan dolayı hakkında icra takibi başlatıldığını, takibi durduramayıp kesinleştiğini, bunun üzerine menfi tespit davası açıldığını, bu arada icra dosyası borcunun tamamının ödendiğini, söz konusu davanın müvekkili hakkında olumlu sonuçlanıp, borçsuzluğunun kesinleştiğini ileri sürerek, takip dosyası borcunun, menfi tespit davası kesinleşinceye kadarki işlemiş faizinin davalıdan tahsilini talep ve dava etmiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece iddia, savunma ve dosya kapsamına göre, İİK'nın 72/2. maddesinde düzenlenen istirdat davasının, son ödeme tarihinden itibaren 1 (bir) yıl içerisinde açılması gerektiği, bu sürenin hak düşürücü süre olduğu, somut olayda son ödeme tarihinin 14.11.2012 olduğu, dava tarihi itibariyle 1 (bir) yıllık hak düşürücü sürenin dolduğu belirtilerek, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+İİK'nın 72/7. maddesi hükmü uyarınca, haksız olarak bir parayı ödeyen, ödediği tarihten itibaren 1 yıl içinde istirdat davası açabilir. Ancak davacı tarafça talep edilen, haksız olarak ödenen değil, haksız olarak icra dosyasına bloke edilen ve menfi tespit davası kesinleşinceye kadar icra dosyasında bekleyen meblağ için faiz istemine ilişkindir. Bu talep, menfi tespit davası kararının kesinleşmesinden itibaren umumi hükümler dairesinde açılan alacak davası olarak talep edilebilir. Bu nedenle somut olaydaki davanın süresinde açıldığı kabul edilerek, işin esasına girilmesi gerekirken, yazılı şekilde hüküm tesis edilmesi doğru görülmemiş ve hükmün bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, BOZULMASINA, peşin alınan harcın istek halinde iadesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 13.09.2017 tarihinde oybirliğiyle karar verildi.
