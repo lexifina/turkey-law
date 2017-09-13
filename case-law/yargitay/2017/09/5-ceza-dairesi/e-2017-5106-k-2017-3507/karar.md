@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5106 E. , 2017/3507 K.
+
+"İçtihat Metni"Hükümlünün hakkında belirlenen denetim yükümlülüklerini ihlal etmesi nedeniyle denetimli serbestlik dosyasının kapatılmasına dair verilen karara hükümlü tarafından itiraz edilmesi üzerine yapılan yargılama sırasında; Çal Asliye Ceza Mahkemesiyle ... İnfaz Hakimliği arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve ... İnfaz Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen Çal Asliye Ceza Mahkemesinin 07/09/2016 gün ve 2016/85 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/09/2017 tarihinde oybirliğiyle karar verildi.
