@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5107 E. , 2017/3508 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 3. Ağır Ceza Mahkemesi ile Aydın 1. Ağır Ceza Mahkemesi arasında oluşan yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Aydın 1. Ağır Ceza Mahkemesinin 27/03/2017 gün ve 2017/187 E. 2017/159 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13/09/2017 tarihinde oybirliğiyle karar verildi.
