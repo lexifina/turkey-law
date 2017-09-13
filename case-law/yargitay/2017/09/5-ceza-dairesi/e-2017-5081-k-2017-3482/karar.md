@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5081 E. , 2017/3482 K.
+
+"İçtihat Metni"Banka veya kredi kartının kötüye kullanılması suçundan sanık ... hakkında yapılan yargılama sırasında; Erciş 1. Asliye Ceza Mahkemesiyle Şarköy Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18. maddesine ve Erciş 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şarköy Asliye Ceza Mahkemesinin 16/02/2017 gün ve 2016/388 E. 2017/55 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/09/2017 tarihinde oybirliğiyle karar verildi.
