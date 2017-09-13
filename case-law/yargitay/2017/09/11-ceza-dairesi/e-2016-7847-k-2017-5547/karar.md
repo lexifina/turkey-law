@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/7847 E. , 2017/5547 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+Gerekçeli karar başlığında 02.05.2008 şeklinde yanlış yazılan suç tarihinin son mühür bozma tutanağının düzenlendiği 23.05.2008 tarihi olarak mahalinde düzeltilmesi mümkün görülmüştür.
+5271 sayılı CMK'nın 231/11. maddesinin; “Denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde, mahkeme hükmü açıklar. Ancak mahkeme, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkumiyet hükmü kurabilir.” şeklinde düzenlendiği, buna göre sözü edilen fıkranın ikinci cümlesi uyarınca, cezanın kısmen infazı, ertelenmesi veya seçenek yaptırımlara çevrilmesine karar verilebilmesinin ancak yükümlülüklerini yerine getiremeyen sanıklar yönünden mümkün bulunduğu cihetle, "mühür bozma" suçundan yargılandığı davada hükmün açıklanmasının geri bırakılmasına karar verilen sanığın, denetim süresi içinde yeniden suç işlemesi nedeniyle CMK'nın 231/11. maddesi uyarınca hakkındaki hükmün açıklanması sırasında hükmolunan cezanın paraya çevrilemeyeceğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş incelenen dosyaya göre verilen hükümde eleştiriler dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 13.09.2017 gününde oybirliğiyle karar verildi.
