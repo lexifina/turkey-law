@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2017/8978 E. , 2017/18631 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne dair verilen karar taraf vekillerince temyiz edilmiştir.
+Kuru tarım arazisi niteliğindeki ... İlçesi, ... Mahallesi ... parsel sayılı taşınmaza net gelir metodu esas alınarak değer biçilmesi ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir.
+Bu nedenle davacı idare vekilinin temyiz itirazları yerinde değildir.
+Davalı vekilinin temyizi yönünden yapılan incelemede ise;
+1-Kuru tarım arazisi niteliğindeki taşınmazın değeri belirlenirken Dairemizin yerleşmiş uygulamalarına göre %5 oranında kapitalizasyon faizi uygulanması gerekirken, bu oranın %6 olarak kabulü ile eksik bedel tespiti,
+2-Üretim masraflarına sermaye faizi de eklenmek suretiyle, üretim masrafı yüksek kabul edilerek az bedele hükmedilmesi,
+3-Türkiye ortalamasına göre üretim masraflarının brüt gelirin 1/3'ünden fazla olmayacağını gözetmeden hesap yapan bilirkişi kurulu raporu esas alınarak hüküm kurulması,
+Doğru görülmemiştir.
+Davalı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, davacı idare harçtan muaf olduğundan harç alınmamasına, aşağıda yazılı kalan harcın davalılardan ...dan alınmasına 13/09/2017 gününde oybirliğiyle karar verildi.
