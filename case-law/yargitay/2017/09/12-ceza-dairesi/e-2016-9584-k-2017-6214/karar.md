@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/9584 E. , 2017/6214 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi uyarınca açıklanan TCK'nın 179/3-2,62. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan Gönen Asliye Ceza Mahkemesi’nin 14/11/2014 tarih ve 2014/473 E. 2014/423 K. sayılı, 15/12/2014 tarihinde kesinleşmiş bulunan ilamı ile hakkında hükmün açıklanmasının geri bırakılması kararı verilip, 5 yıl denetim süresi belirlenen sanığın denetim süresi içinde 25/02/2015 tarihinde işlediği trafik güvenliğini tehlikeye sokma suçu nedeniyle Bursa 12. Asliye Ceza Mahkemesi’nin 10/06/2015 tarih ve 2015/212 E. 2015/591 K. sayılı ilamı ile mahkumiyetine karar verildiği ve bu hükmün 18/06/2015 tarihinde kesinleştiği, ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair Gönen Asliye Ceza Mahkemesi'nin 13/11/2015 tarihli ve 2015/617 Esas, 2015/939 Karar sayılı kararını kapsayan dosya incelendi.
+Hapis cezasına mahkum edilen sanık hakkında TCK'nın 53/1. maddesindeki hak yoksunluklarına hükmedilmemiş ise de, Anayasa Mahkemesi'nin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24/11/2015 günlü Resmi Gazete'de yayımlanan 08/10/2015 tarihli ve 2010/140 - 2015/85 sayılı iptal kararı da göz önüne alınarak bu hususun infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, olay sırasında alkollü olmadığına, beraatine karar verilmesi gerektiğine, aksi halde ise paraya çevirme ve hükmün açıklanmasının geri bırakılması hükümlerinin uygulanması gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 13/09/2017 tarihinde oybirliğiyle karar verildi.
