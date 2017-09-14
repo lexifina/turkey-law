@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2015/8290 E. , 2017/10829 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün davacı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Dava, üçüncü kişinin İİK'nun 96. vd. maddelerine dayalı istihkak iddiasına ilişkindir. Mahkemece istihkak iddiası ve kıymet takdirine yönelik itiraz bakımından davanın reddine karar verilmiş; hüküm, davacı üçüncü kişi vekili tarafından temyiz edilmiştir.
+1-Davacı üçüncü kişi vekilinin kıymet takdirine itiraz yönünden verilen karara ilişkin temyiz talebinin incelenmesinde; icra mahkemesi kararlarından hangilerinin temyiz olunabileceği özel hükümlerle ve genel olarak da İİK’nun 363. maddesinde birer birer açıklanıp gösterilmiştir. Bunların dışında kalan Mahkeme kararları kesindir. Yargıtay’ca incelenmesi istenen kararda davanın konusu istihkak istemlerine yönelik olmayıp, istemler kıymet takdirine itiraz ve muhafaza altına alma işlemine yönelik şikâyet başvurusu niteliğinde olup, bu talepleri çözüme bağlayan kararlar anılan maddelerde gösterilen kararlar arasına girmemekte ve bu doğrultuda kesin nitelikte bulunmaktadır. Bu sebeple davacı üçüncü kişi vekilinin temyiz dilekçesinin reddine karar vermek gerekmiştir.
+2-Davacı üçüncü kişi vekilinin istihkak davası yönünden verilen karara ilişkin temyizine gelince; tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz sebeplerinin reddiyle usul ve kanuna uygun Mahkeme kararının İİK'nun 366. ve HUMK'nun 428. maddeleri uyarınca ONANMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 27,70 TL peşin harcın onama harcına mahsubu ile kalan 3,70 TL'nin temyiz edenden alınmasına, 14.09.2017 tarihinde oybirliğiyle karar verildi.
