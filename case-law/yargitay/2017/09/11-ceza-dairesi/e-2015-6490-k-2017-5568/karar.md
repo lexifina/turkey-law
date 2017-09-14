@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2015/6490 E. , 2017/5568 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın müşteki kurumun yapmış olduğu motorlu taşıt sürücü adayları sınavında suça konu sahtecilik eylemini gerçekleştirdiğinin anlaşılması karşısında, sahtecilik eylemi müşteki kuruma yönelik olduğundan, suçtan doğrudan zarar gören müşteki kurumun 5271 sayılı CMK'nın 260. maddesi uyarınca hükmü temyiz etme hakkı bulunduğu kabul edilerek aynı Yasanın 237/2. maddesi uyarınca şikayetçi kurumun davaya katılan, vekilinin de katılan vekili olarak kabulüne karar verilerek yapılan incelemede;
+Adli emanetin 2013/10264 sırasına kayıtlı eşyalar hakkında mahallinde her zaman bir karar verilmesi ve uzun süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK’nın 53. maddesinin 3. fıkrası nazara alınarak 1. fıkrasında yazılı hak yoksunluklarının Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı da dikkate alınarak infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1136 sayılı Kanun'un 168 ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca, kendisini vekil ile temsil ettiren katılan lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazı bu nedenle yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA; ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasına “katılan kurumun kendisini vekil ile temsil ettirdiği anlaşıldığından hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 1.320 TL vekalet ücretinin sanıktan alınıp katılana verilmesine” ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 14.09.2017 tarihinde oybirliğiyle karar verildi.
