@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/173 E. , 2017/2990 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... Kon. İth. İhr. İmlt. Taah. ve Tic. Ltd. Şti arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 07.07.2015 gün ve 2014/5-2015/509 sayılı hükmü bozan Dairemizin 26.10.2016 gün ve 2016/704-2016/4388 sayılı ilâmı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında ve özellikle mahkeme karar başlığında davalı adının "... Moda Tekstil Konfeksiyon İthalat İhracat İmalat Taahhüt ve Tic. Ltd. Şti." yazılmasının ve dava tarihi 25.12.2013 olması gerekirken 06.01.2014 yazılmasının maddi hataya dayalı olup mahkemesince düzeltilebileceğinin tabi olmasına göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 261,00 TL para cezası ile bakiye 4,60 TL red harcının karar düzeltme isteyen davacıya yükletilmesine, 14.09.2017 gününde oybirliğiyle karar verildi.
