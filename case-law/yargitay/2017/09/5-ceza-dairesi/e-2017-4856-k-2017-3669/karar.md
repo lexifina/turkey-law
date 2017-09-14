@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/4856 E. , 2017/3669 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olmak suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Mardin 3. Ağır Ceza Mahkemesiyle ... 22. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığı'ndan tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 22. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mardin 3. Ağır Ceza Mahkemesinin 10/03/2017 gün ve 2017/211 E. 2017/183 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/09/2017 tarihinde oybirliğiyle karar verildi.
