@@ -1,0 +1,9 @@
+22. Hukuk Dairesi 2017/40361 E. , 2017/17664 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ : SÖZLEŞMENİN İPTALİ
+
+Yargıtay Büyük Genel Kurulunun dairelerin iş bölümüne ilişkin 20.01.2017 tarihli ve 2017/1 sayılı kararı, 27.01.2017 tarihli ve 29961 sayılı Resmi Gazete'de yayımlanarak 01.02.2017 tarihinde yürürlüğe girmiştir. Danıştay Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair 6723 sayılı Kanun 23.07.2016 tarih ve 29779 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe girmiştir.
+Yargıtay Birinci Başkanlık Kurulunun 22/12/2016 tarihli ve 398 sayılı kararı ile 18. Hukuk Dairesi kapatılmış ve kapanan 18. Hukuk Dairesi' nin görev alanına giren taraflarının sıfatına bakılmaksızın, okutma, eğitim- öğretim ve yetiştirme giderleri ile ilgili olarak yasadan (657, 1416, 5535, 3466, 926, 5401, 4652, 2330, 2547, 3580 ve 3269 sayılı kanunlar ve benzerleri) veya sözleşmeden doğan her türlü davalar sonucu verilen hüküm ve kararların temyiz incelemesi Yargıtay 13. Hukuk Dairesi'ne aktarılmıştır.
+Taraflar arasındaki uyuşmazlığın niteliğine ve Yargıtay Büyük Genel Kurulunun anılan kararına göre, inceleme konusu karar, Yargıtay 18. Hukuk Dairesinin bozma ilamı sonrasında yerel mahkeme tarafından verilen hükme ilişkin olup dava 2547 Sayılı Kanun' dan kaynaklandığından, Yargıtay Birinci Başkanlık Kurulunun anılan kararları uyarınca belirgin şekilde Dairemizin işbölümü alanı içine girmemekte, Yargıtay 13. Hukuk Dairesinin görev alanı içerisine girmektedir.
+SONUÇ: Taraflar arasındaki uyuşmazlığın niteliğine, Yargıtay Büyük Genel Kurulunun anılan kararı ve Danıştay Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair 6723 sayılı Kanun'un 10. maddesine göre dosyanın YARGITAY 13. HUKUK DAİRESİNE GÖNDERİLMESİNE, 14.09.2017 tarihinde oybirliği ile karar verildi.
