@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/3546 E. , 2017/3582 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; ... 65. Asliye Ceza Mahkemesiyle Bucak Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve Bucak Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 65. Asliye Ceza Mahkemesinin 14/03/2017 gün ve 2016/610 E. 2017/267 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/09/2017 tarihinde oybirliğiyle karar verildi.
