@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2015/6760 E. , 2017/2162 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen kayıt kabul davası sonucunda verilen hükmün bozulmasına ilişkin Dairemizin 21.04.2015 gün ve 2014/4733 Esas, 2015/2793 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davalı vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü.
+- KARAR -
+Davacı vekili, müvekkilinin müflis bankanın ... Şubesine 71.000,00 Euro hesap açmak istediğini, ancak banka çalışanı ve yetkililerinin müvekkilinin iradesini fesada uğratarak ve paranın devlet garantisinde olduğu güvencesi verilerek yurt dışında kurulu olan... ... Limited adıyla hesap cüzdanı verildiğini, yönlendirmenin banka yöneticilerinin talimatıyla yapıldığını, banka yönetici ve çalışanlarının suç teşkil eden bu eylemleri nedeniyle birçok soruşturma yapıldığını, para yatırdığı bankaya ait hesap cüzdanı aldığını düşünen davacıya farklı bir kuruluşun hesap cüzdanının verildiğini, davalının iflası üzerine yapılan başvuruya rağmen paranın iade edilmediğini ileri sürerek, 71.000,00 Euro'nun 03.09.2002 tarihinden itibaren faiziyle birlikte iflas masasına kayıt ve kabulüne karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın hesap açılan ve ayrı tüzel kişiliği bulunan ... bankasına yöneltmesi gerektiğini, banka çalışanlarınca yönlendirme yapılmadığını, bankaların tüzel kişiliğinin farklı olduğunu, yüksek faiz getirisi nedeniyle davacının isteği ile parasını ... bankasına yatırdığını savunarak, davanın reddini istemiştir.
+Mahkemece, davacının müflis bankanın ... şubesine mevduatını yatırdığı, geçerli bir talimatı olmadığı halde parasının Kıbrıs'taki ... banka hesabına aktarılmış gibi gösterildiği, oysaki paranın gerçek anlamda ilgili ... hesabına aktarılmadığı, davalı müflis banka bünyesinde kaldığı gerekçesiyle davanın kabulüne dair verilen karar, davalı vekilinin temyiz istemi üzerine, Dairemizin 21.04.2015 tarih ve 2014/4733 E., 2015/2793 K. sayılı ilamıyla bozulmuştur.
+Davalı vekili, karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme isteminin REDDİNE, takdiren 275,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 14.09.2017 tarihinde oybirliğiyle karar verildi.
