@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/3730 E. , 2017/3526 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ... hakkında yapılan yargılama sırasında; Bitlis 1. Ağır Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi ve ... 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 6. Ağır Ceza Mahkemesi ile ... 1. Ağır Ceza Mahkemesi kararlarındaki gerekçeye göre, yerinde görülmeyen Bitlis 1. Ağır Ceza Mahkemesinin 17/04/2017 gün ve 2017/76 E. 2017/57 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/09/2017 tarihinde oybirliğiyle karar verildi.
