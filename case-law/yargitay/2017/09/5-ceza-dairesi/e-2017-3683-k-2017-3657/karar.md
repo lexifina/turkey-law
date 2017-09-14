@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/3683 E. , 2017/3657 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 46. Asliye Ceza Mahkemesiyle Alanya 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Alanya 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 46. Asliye Ceza Mahkemesinin 13/12/2016 gün ve 2016/480 E. 2016/359 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/09/2017 tarihinde oybirliğiyle karar verildi.
