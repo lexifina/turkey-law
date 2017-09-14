@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/3732 E. , 2017/3528 K.
+
+"İçtihat Metni" Nitelikli dolandırıcılık ve suç eşyasının satın alınması veya kabul edilmesi suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; ... ... 11. Ağır Ceza Mahkemesi ile ... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... ... 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Ağır Ceza Mahkemesinin 03/01/2017 gün ve 2017/224 E. 2017/65 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14/09/2017 tarihinde oybirliğiyle karar verildi.
