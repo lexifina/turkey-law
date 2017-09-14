@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2017/3604 E. , 2017/6287 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Karar Tarihi : 17.01.2017
+
+Taksirle yaralama suçundan sanık ...'nın 5237 sayılı Türk Ceza Kanunu'nun 89/1, 62, 52. maddeleri uyarınca 1.500 TL adli para cezası ile cezalandırılmasına dair Gaziantep 6. Asliye Ceza Mahkemesinin 17.01.2017 tarihli ve 2016/411 esas, 2017/43 karar sayılı kararını kapsayan dosya incelendi.
+Dosya kapsamına göre; 5271 sayılı Ceza Muhakemesi Kanunu'nun 193. maddesinde yer alan; “(1) Kanunun ayrık tuttuğu hâller saklı kalmak üzere, hazır bulunmayan sanık hakkında duruşma yapılmaz. Gelmemesinin geçerli nedeni olmayan sanığın zorla getirilmesine karar verilir. (2) (5353 sk. ek.) Sanık hakkında, toplanan delillere göre mahkûmiyet dışında bir karar verilmesi gerektiği kanısına varılırsa, sorgusu yapılmamış olsa da dava yokluğunda bitirilebilir.” şeklindeki düzenleme karşısında, sanığın duruşmada hazır bulunması gerektiği kuralına muhalefet edilmek suretiyle, sanığın savunması alınmadan yokluğunda karar verilemeyeceği gözetilmeksizin, yazılı şekilde mahkumiyetine karar verilmesinde. isabet görülmediğinden bahisle, 5271 Sayılı Ceza Muhakemesi Kanunu'nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'nün 13.06.2017 gün ve 94660652-105-27-1909-2017-Kyb sayılı yazılı istemlerine müsteniden ihbar ve mevcut evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine atfen düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Gaziantep 6. Asliye Ceza Mahkemesinin 17.01.2017 tarihli ve 2016/411 esas, 2017/43 karar sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 14.09.2017 gününde oybirliğiyle karar verildi.
