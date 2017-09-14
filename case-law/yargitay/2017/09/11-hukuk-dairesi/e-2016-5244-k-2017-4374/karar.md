@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2016/5244 E. , 2017/4374 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen davada verilen 22/01/2015 gün ve 2014/390 - 2015/48 sayılı kararı onayan Daire'nin 09/02/2016 gün ve 2015/10014 - 2016/1195 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalının müvekkili aleyhine 20.04.2008 ve 20.04.2009 tarihli sözleşmeleri dayanak göstererek icra takibi başlattığını, taraflar arasında anılan tarihli sözleşmeler düzenlenmediğini, 02.04.2008 tarihli sözleşme uyarınca davalının, dava dışı olan paylarını müvekkiline devretme karşılığında da müvekkilinin 130.000 Euro ödemeyi taahhüt ettiğini, davalının devre yanaşmadığını, sanki hisse devri yapmış gibi icra takibi başlattığını ileri sürerek, icra takibinde borçlu bulunmadığının tespitine, haksız ve kötüniyetli takip nedeniyle %40 inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama ve dosya kapsamına göre, davanın reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizce onanmıştır.
+Davacı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 4,60 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 275,00 TL para cezasının karar düzeltilmesini isteyenden alınarak gelir kaydedilmesine, 14/09/2017 tarihinde oybirliğiyle karar verildi.
