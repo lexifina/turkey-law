@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2015/1899 E. , 2017/6323 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna Muhalefet
+HÜKÜM : Hükümlülük, Erteleme, Müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5271 sayılı CMK.nun 116-119. maddelerinde arama kararının hangi hallerde ve ne şekilde alınacağı kanun koyucu tarafından açıkça düzenlenmiş olup, sanık ve dava konusu kaçak eşya hakkında mahkemece verilmiş bir arama kararı olmadığı gibi, gecikmesinde sakınca olduğu gerekçesiyle Cumhuriyet Savcısı tarafından da verilmiş bir yazılı arama izni ... da Cumhuriyet Savcısına ulaşılamaması nedeniyle kolluk amirince verilmiş yazılı arama emri de bulunmaması karşısında, hukuka aykırı arama sonucu ele geçen eşyanın yasak delil niteliğinde olduğu, eşyanın kaçak olmasının durumu değiştirmeyeceği nazara alındığında, Anayasa'nın 38/2, 5271 sayılı CMK.nun 206/2-a, 217/2, 230/1. madde ve fıkralarına göre, hukuka aykırı surette elde edilen delillere dayanılarak mahkumiyet hükmü kurulamayacağı gözetilerek sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Kabule göre de;
+1-Sanık hakkında takdiri indirim uygulanması sırasında uygulama maddesinin 62/1 yerine 62/2 olarak gösterilmesi suretiyle CMK.nun 232/6. maddesine aykırı davranılması,
+2- 01/03/2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasanın 106. maddesinin 4. ve 9. fıkralarının yeniden düzenlenip, yine 01/06/2014 tarihli 6545 sayılı Yasanın 81. maddesi ile 3. ve 8. fıkralarındaki değişiklikler ve 10. fıkrasının da yürürlükten kaldırılması karşısında, hükümde infaz yetkisini kısıtlayacak şekilde taksitlerin Cumhuriyet Başsavcılığınca yapılacak ödeme emrinin tebliğinden itibaren ödenmesine karar verilmesi ve doğrudan verilen adli para cezasının ödenmemesi durumunda hapse çevrileceğinin ihtar edilmesi,
+3-Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 E.2015/85 K. sayılı kararı ile 5237 sayılı TCK.nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle bir karar verilmesinin gerekmesi,
+Sanık hakkında TCK.nun 53/1- e bendinde yer alan haktan yoksun bırakılmasına karar verildikten sonra, hüküm fıkrasının sonunda hapis cezası ertelenen hükümlü hakkında 53/1- e bendinin uygulanmamasına demek suretiyle hükümde çelişki oluşturulması,
+4-Suça konu kaçak sigaraların müsaderesine karar verilirken uygulama yeri olmayan 4733 sayılı Yasanın 8/4. maddesine atıf yapılması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA,14.09.2017 tarihinde oybirliğiyle karar verildi.
