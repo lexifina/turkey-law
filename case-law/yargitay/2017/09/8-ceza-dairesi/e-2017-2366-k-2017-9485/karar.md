@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2017/2366 E. , 2017/9485 K.
+
+"İçtihat Metni"Nitelikli mala zarar verme suçundan sanık ... hakkında 28.05.2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 152/1-c madde ve fıkrası uyarınca hükümlülüğüne dair; ŞARKİKARAAĞAÇ Asliye Ceza Mahkemesinin 03.12.2013 gün ve 2013/171 esas, 2013/190 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamnıa göre; sanığın kararın usul ve yasaya aykırı olduğuna ilişkin sair temyiz itirazlarının reddine, ancak;
+28.06.2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 65. maddesiyle, 5237 sayılı TCK.nun 152/1-son maddesinde yapılan değişikliğe göre, mala zarar verme suçu hakkında verilecek cezanın üst sınırında yer alan "altı" ibaresinin yerine "dört" ibaresinin eklenmiş olması ve sanık hakkında hüküm kurulurken alt sınırdan uzaklaşılarak ceza tertip edilmesi karşısında söz konusu kanun değişikliğine göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafinin itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 14.09.2017 gününde oybirliğiyle karar verildi.
