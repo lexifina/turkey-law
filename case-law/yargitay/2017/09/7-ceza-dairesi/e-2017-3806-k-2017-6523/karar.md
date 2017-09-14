@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2017/3806 E. , 2017/6523 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, Müsadere, Aracın İadesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Dava konusu akaryakıtın kaçak olarak yurda sokulduğunun anlaşılması nedeniyle suç tarihinde yürürlükte bulunan 6545 sayılı Yasanın 89. maddesiyle değişik 5607 sayılı Kanunun 3/11-son madde fıkrasında belirtilen "... Ancak, marker içermeyen veya seviyesi geçersiz olan akaryakıtın kaçak olarak yurda sokulduğunun anlaşılması halinde, onuncu fıkra hükmüne istinaden cezaya hükmolunur." amir hükmü dikkate alınarak sanık hakkında 5607 sayılı Yasanın 3/11-son cümlesi delaletiyle anılan Kanunun 3/5 ve 3/10 maddeleri gereğince uygulama yapılması gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+2-Sanık hakkında hem adli para cezası hem de hapis cezası verildiği ve adli para cezaları için TCK.nun 58. maddesine göre tekerrür hükümleri uygulanamayacağı halde tekerrür hükümlerinin uygulanmasına karar verilirken ayrım yapmaksızın sanığın cezasının TCK.nun 58/6 maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+3-01/03/2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6 madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip 5275 sayılı Yasanın 106. maddesinin 4. ve 9. fıkralarının yeniden düzenlenip yine 01/06/2014 tarihli 6545 sayılı Yasanın 81. maddesi ile 3. ve 8. fıkralarındaki değişiklikler ve 10. fıkrasının da yürürlükten kaldırılması karşısında, hükümde infaz yetkisini kısıtlayacak şekilde adli para cezasının ödenmemesi durumunda, ödenmeyen adli para cezasının hapse çevrileceği ve gönüllü olmayan sanığın kamuya yararlı işte çalıştırılmasına karar verilmesi,
+4-Anayasa Mahkemesi'nin, TCK.nun 53. maddesindeki hak yoksunluklarına ilişkin 24/11/2015 günlü Resmi Gazete'de yayımlanan 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı gözönünde bulundurularak hüküm oluşturulmasının gerekmesi,
+Yasaya aykırı, sanığın ve katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün, 5320 sayılı Yasanın 8/1 maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 14/09/2017 günü oybirliğiyle karar verildi.
