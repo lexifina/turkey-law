@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2017/5871 E. , 2017/10797 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabülune karar verilmiş olup hükmün davalı vekilleri tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+KARAR
+
+Dava dilekçesinde davacı ...'nın ....tevliyetine ehil vakıf evladı olduğunun tespiti istenilmiş; Mahkemece, davanın kabulüne karar verilmesi üzerine hüküm, davalı ... Mütevellisi ile ... vekilleri tarafından temyiz edilmiştir.
+1-Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve mevcut deliller mahkemece takdir edilerek karar verildiğine, takdirde bir isabetsizlik bulunmadığına göre, davalı ... ... vekilinin tüm temyiz itirazları ile davalı ... vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiştir.
+2-5737 Vakıflar Kanununun 76. maddesi (2762 sayılı Vakıflar Kanununun 40. maddesi) gereğince, tevliyete ehil vakıf evladı olduğunun tespitine ilişkin davalarda, ... kanuni hasım olduğundan davanın kabulü halinde yargılama giderleri ve vekalet ücreti ile sorumlu tutulmaması gerektiğinin düşünülmemesi doğru değil ise de; bu husus yeniden yargılama yapmayı gerektirmediğinden bozma nedeni yapılmamış, kararın yargılama gideri ve vekalet ücretine dair hüküm fıkralarının HUMK'nun 438/7. maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte gösterilen nedenle davalı .....ı vekilinin tüm, davalı ... vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan sebeplerle hükmün üçüncü ve dördüncü fıkralarındaki "davalılardan müteselsilen ve müştereken" ibarelerinin hükümden çıkartılarak yerlerine "davalı ..... ibaresinin yazılmak suretiyle Yerel Mahkeme hükmünün 6100 sayılı HMK'nın geçici 3. maddesi yollaması ile HMK'nın 304. maddesi (1086 sayılı HUMK'un 438/7. fıkrası) gereğince DÜZELTİLMİŞ BU ŞEKLİ İLE ONANMASINA, taraflarca HUMK'nun 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, istek halinde peşin harcın temyiz edene iadesine,
+14.09.2017 tarihinde oybirliğiyle karar verildi.
