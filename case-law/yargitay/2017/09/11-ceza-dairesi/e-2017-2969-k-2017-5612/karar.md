@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/2969 E. , 2017/5612 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; suç tarihinde Özel Edremit Hastanesinde doktor olarak çalışan sanığa yüklenen eylemin suç tarihinde yürürlükte bulunan 765 sayılı TCK'nın 354. maddesine uyan sahtecilik suçunu oluşturduğu ve değişen suç vasfına göre sanığa yüklenen "özel sağlık kuruluşunda çalışan doktorun gerçeğe aykırı rapor düzenlemesi" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nın 102/4. maddesinde öngörülen asli dava zamanaşımının, 22.03.2003 olan suç tarihinden iddianame tarihine kadar gerçekleştiği gözetilmeden yargılamaya devamla yazılı şekilde hüküm kurulması yasaya aykırı ve Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılamayı gerektirmeyen bu hususta aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK’nın 102/4 ve 5271 sayılı CMK’nın 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 14.09.2017 gününde oybirliği ile karar verildi.
