@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/3543 E. , 2017/3579 K.
+
+"İçtihat Metni"Halkı kin ve düşmanlığa alenen tahrik etme suçundan sanık ... hakkında yapılan yargılama sırasında; ... ... 26. Asliye Ceza Mahkemesi ile ... 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... ... 26. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 7. Asliye Ceza Mahkemesinin 03/03/2017 gün ve 2017/202 E. 2017/143 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14/09/2017 tarihinde oybirliğiyle karar verildi.
