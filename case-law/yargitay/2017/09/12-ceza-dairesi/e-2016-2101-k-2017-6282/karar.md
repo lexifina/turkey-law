@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/2101 E. , 2017/6282 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK'nın 89/1,89/3-b,62,52. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Olay sonucu sanığın kemik kırığı meydana gelecek ve duyularından veya organlarından birinin işlevinin sürekli zayıflaması niteliğinde olacak şekilde yaralanması sebebiyle sanık hakkında TCK'nın 89/1. maddesi gereğince belirlenen temel cezadan TCK'nın 89/2-a,b maddesi gereğince ½ oranında arttırım yapılması sırasında uygulama maddesinin ''TCK'nın 89/3-b'' maddesi olarak yanlış gösterilmesi; yine TCK'nın 52/4. maddesi gereğince, taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmının tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceği ihtarı ile yetinilmesi gerekirken, ayrıca infazı kısıtlar biçimde ''5275 S.K.'nın 106/3.maddesi gereğince sanık Cumhuriyet Başsavcılığı tarafından tebliğ olunan ödeme emri üzerini belirtilen süre içinde adli para cezasını ödemezse, Cumhuriyet Savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarınca hapse çevrileceğinin sanığa ihtarına'' karar verilmesi;
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 2. paragrafındaki ''89/3-b'' ibaresinin ''89/2-a,b'' olarak değiştirilmesi ve hükmün 6. paragrafının hükümden tümüyle çıkarılmas suretiyle sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 14.09.2017 tarihinde oybirliğiyle karar verildi.
