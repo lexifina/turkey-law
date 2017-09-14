@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/3522 E. , 2017/3568 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 10. Asliye Ceza Mahkemesi ile ... 59. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 59. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 10. Asliye Ceza Mahkemesinin 30/01/2017 gün ve 2016/628 E. 2017/109 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14/09/2017 tarihinde oybirliğiyle karar verildi.
