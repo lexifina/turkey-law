@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5023 E. , 2017/3646 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Karapınar Asliye Ceza Mahkemesiyle Antalya 13. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Karapınar Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 13. Asliye Ceza Mahkemesinin 21/04/2017 gün ve 2016/825 E. 2017/363 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/09/2017 tarihinde oybirliğiyle karar verildi.
