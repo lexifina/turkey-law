@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/3666 E. , 2017/3654 K.
+
+"İçtihat Metni"Taksirle ölüme neden olma suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; ... 2. Asliye Ceza Mahkemesiyle ... ... 40. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... ... 40. Asliye Ceza Mahkemesinin 24/04/2017 gün ve 2017/184 E. 2017/143 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/09/2017 tarihinde oybirliğiyle karar verildi.
