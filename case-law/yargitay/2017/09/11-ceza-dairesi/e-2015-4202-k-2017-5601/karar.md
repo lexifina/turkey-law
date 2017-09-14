@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2015/4202 E. , 2017/5601 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1- Yargıtay Ceza Genel Kurulu'nun 30.03.1992 gün ve 80/98, 19.04.2005 gün ve 221-38 sayılı kararlarında ayrıntılı biçimde açıklandığı üzere, belgede sahtecilik suçlarında önceden verilen rıza üzerine borçlu yerine onun imzasının atılmasında suç kastından söz edilemeyeceği cihetle; sanığın duruşmada, ...’ın gayri resmi ortağı olduğunu, kendisinin, adına imza atması hususunda şifahen rızasının bulunduğunu, nitekim bu şekilde imzaladığı başka çekler de olduğunu savunması, tanık ...’nın, kendisinin ayakkabı işiyle uğraştığını, sanık ve ...’ın da ortak olduklarını ve ayakkabı işiyle uğraştıklarını bu nedenle tanıdığını, suça konu çekin ...’ın rızası dahilinde sanık tarafından ciro edildiğini bildiğini beyan etmesi karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından, sanığın benzer şekilde suç tarihinden önce ... adına düzenlediği ve ödenmiş çekler olup olmadığının sorulup araştırılması, ...’ın beyanına başvurulup, suça konu çekten haberdar olup olmadığı, sanık savunmasında belirttiği üzere şifahen rızasının bulunup bulunmadığının sorulmasından sonra toplanan tüm deliller birlikte değerlendirilerek sonucuna göre sanığın suç kastı saptanıp, hukuki durumunun takdir ve tayini yerine eksik araştırma ve inceleme ile karar verilmesi,
+2- Kabule göre;
+a- Ayrıntıları Yargıtay Ceza Genel Kurulu'nun 03.02.2009 gün ve 2008/250-13 sayılı kararında açıklandığı üzere, hükmün açıklanmasının geri bırakılmasına ilişkin 5271 sayılı CMK'nın 231/6-c madde ve bendinde işaret olunan, zarar kavramının kanaat verici basit bir araştırma ile belirlenebilir, ölçülebilir maddi zararlara ilişkin olduğu cihetle; işlenen suç nedeniyle katılanın ne gibi bir zararının olduğu araştırılıp açıkça karar yerinde gösterilmeden zararının giderilmediği gerekçesiyle CMK'nın 231. maddesinin uygulanmaması,
+b- TCK’nın 53. maddesine ilişkin uygulamanın Anayasa Mahkemesi'nin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 14.09.2017 gününde oybirliğiyle karar verildi.
