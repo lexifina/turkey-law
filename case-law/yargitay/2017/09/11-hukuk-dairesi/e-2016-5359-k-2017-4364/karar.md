@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2016/5359 E. , 2017/4364 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Asliye Hukuk Mahkemesi’nce verilen 31/03/2014 gün ve 2013/80-2014/132 sayılı kararı bozan Daire’nin 17/12/2015 gün ve 2015/7521-2015/13627 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, tarafların kardeş olduğunu ve yıllarca ... Organize Sanayi Bölgesi'nde birlikte adi ortak olarak mobilyacılık işi yaptıklarını, 2005 yılında AREL Ahşap Mobilya ve Plastik Doğrama San. Ltd. Şti.'yi kurduklarını, bu şirket adına ... Organize Sanayi Bölgesi'nde 12.000 m2 arsa içinde 1000 m2 kapalı binası olan bir taşınmaz satın aldıklarını, 2007 yılında tarafların aralarındaki ortaklık ilişkisinin sona erdirilmesine karar verdiklerini ve davacının şirketteki paylarını anlaşmada yazılı kazanımların kendisine bırakılması karşılığında, davalıya ve gösterdiği kişi olan kızı Duygu Güdürü'ye devrettiğini, davalının defalarca talep edilmiş olmasına rağmen anlaşma içeriğinde belirtilen bazı gayrimenkullerin devrini gerçekleştirmediğini ileri sürerek, dava dilekçesinde bildirilen ve tapuda davalı adına tescilli payların iptali ile davacı adına tescilini talep ve dava etmiş, 20.03.2014 tarihli ıslah dilekçesi ile, bu talep kabul edilmezse toplam 175.525 TL alacağın dava tarihinden itibaren yasal faiziyle birlikte tahsilini istemiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, dosyaya sunulan delillere ve bilirkişi raporuna dayanılarak, davanın reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizce bozulmuştur.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 4,60 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 275,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 14/09/2017 tarihinde oybirliğiyle karar verildi.
