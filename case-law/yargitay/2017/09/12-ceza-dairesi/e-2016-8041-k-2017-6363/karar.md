@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2016/8041 E. , 2017/6363 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 53/1-3, 58. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği kabul edilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın lehine olan hükümlerin uygulanmasına, kararın usule, yasaya ve maddi delillere uygun olmadığına ilişkin temyiz itirazlarının reddine, ancak;
+Sanık hakkında tekerrüre esas alınan Nevşehir 2.Sulh Ceza Mahkemesinin 2011/397 Esas, 2011/314 Karar sayılı ilamındaki mahkumiyetin, TCK'nın 106/1-1.cümlesi maddesinde düzenlenen tehdit suçuna ilişkin olması ve hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve 5237 sayılı TCK'nın 106/1-1. cümle maddesinde tanımı yapılan tehdit suçunun da uzlaşma kapsamına alındığının anlaşıldığı; ancak adli sicil kaydında bulunan Nevşehir 1.Sulh Ceza Mahkemesinin 2009/547-2010/499 sayılı ilamının da tekerrüre esas olduğu ve “Trafik Güvenliğini Tehlikeye Sokma” suçundan verilen 5 ay hapis cezasına ilişkin ilamın tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden tekerrür uygulamasına ilişkin hüküm fıkrasının 6.bendindeki "Nevşehir 2. Sulh Ceza mahkemesinin 2011/397 Esas, 2011/314 Karar sayılı ilamı" ibaresinin, "Nevşehir 1.Sulh Ceza Mahkemesinin 2009/547-2010/499
+sayılı ilamı” olarak değiştirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 14/09/2017 tarihinde oybirliğiyle karar verildi.
