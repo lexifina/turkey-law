@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/4900 E. , 2017/3557 K.
+
+"İçtihat Metni"Silahlı terör örgütü kurma veya yönetme ve 6415 sayılı Yasaya muhalafet suçlarından sanık ... hakkında yapılan yargılama sırasında; Kütahya 3. Ağır Ceza Mahkemesiyle Bursa 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 9. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kütahya 3. Ağır Ceza Mahkemesinin 14/07/2017 gün ve 2017/78 E. 2017/2 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/09/2017 tarihinde oybirliğiyle karar verildi.
