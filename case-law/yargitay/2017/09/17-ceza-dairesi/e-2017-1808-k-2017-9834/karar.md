@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2017/1808 E. , 2017/9834 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık hakkında geriye bırakılan hükmün açıklanmasına esas alınan Büyükçekmece Asliye Ceza Mahkemesi'nin 2011/812 Esas ve 2013/455 Karar sayılı ilamın TCK 141/1, 35/2, 62/1, 53/1-2-3. maddeleri uyarınca mahkumiyet kararı olduğu anlaşılmakla; TCK 141/1 maddesinde düzenlenen suçun, hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile uzlaşma kapsamına alınmış olması ve sanık hakkında dosyaya ihbar edilen başkaca bir mahkumiyet hükmünün bulunmaması karşısında; uzlaşmanın sağlanıp sağlanmadığı, açıklamaya dayanak başka bir ilamın olup olmadığı araştırılarak, sonucuna göre hukuki durumun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedeni bu itibrla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 14.09.2017 tarihinde oybirliğiyle karar verildi.
