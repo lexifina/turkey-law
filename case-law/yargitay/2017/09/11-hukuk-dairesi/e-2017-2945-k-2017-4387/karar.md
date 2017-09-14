@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2017/2945 E. , 2017/4387 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 13. Asliye Ticaret Mahkemesi’nce verilen 16/06/2016 tarih ve 2015/1716-2016/307 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı şirket ile müvekkili arasında ... 11. İş Mahkemesinin 2014/3 esasında devam eden alacak davası olduğunu, davanın sonuçlanması beklenmeden şirketin ticaret sicilden terkin edildiğini, bunun üzerine anılan mahkemece ihya davası açmak üzere süre verildiğini belirterek şirketin ihyasına karar verilmesini talep etmiştir.
+Mahkemece tüm dosya kapsamına göre, tasfiye suretiyle sicilden terkin edilen şirketi tasfiye memuru temsil ettiğinden husumet yasal hasım olan Ticaret Sicil Müdürlüğüyle birlikte tasfiye memuruna da yöneltilmek zorunda olduğu ve tasfiye memurunun davada hasım olarak gösterilmediği gerekçesiyle husumet eksikliği nedeniyle davanın usulden reddine karar verilmiştir. Kararı davacı vekili temyiz etmiştir.
+Dava, 6102 s. TTK'nın geçici 7. maddesi uyarınca ticaret sicilinden re'sen terkin edilen şirketin ihyasına ilişkin olup, davada husumet, ihyası istenilen şirketin son olarak görev yapan tasfiye memuru ya da tasfiye kurulu ile ticaret sicil memurluğuna yöneltilmelidir. Somut olayda tasfiye memuruna husumet yöneltilmemiştir.
+Bu durumda mahkemece, davacıya, tasfiye memuru hakkında dava açması için süre verilmesi, verilen sürede dava açılması halinde iş bu dava ile birleştirilmesi ve sonucuna göre karar verilmesi gerekirken, husumet eksikliği nedeniyle davanın usulden reddine karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir.
+SONUÇ: Davacının temyiz itirazlarının kabulü ile hükmün BOZULMASINA, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 14/09/2017 tarihinde oybirliğiyle karar verildi.
