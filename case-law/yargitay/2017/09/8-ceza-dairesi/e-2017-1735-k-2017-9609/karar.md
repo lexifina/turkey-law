@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/1735 E. , 2017/9609 K.
+
+"İçtihat Metni"Nitelikli mala zarar verme suçundan sanık ... hakkında 20.09.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 152/1-a maddesi uyarınca hükümlülüğüne dair; EREĞLİ (Konya) 1. Asliye Ceza Mahkemesinin 28.11.2013 gün ve 2010/175 esas, 2011/338 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın bir sebebe dayanmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 14.09.2017 gününde oybirliğiyle karar verildi.
