@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2017/4325 E. , 2017/3800 K.
+
+"İçtihat Metni"Atatürk'ün hatırasına alanen hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Ankara 16. Asliye Ceza Mahkemesiyle Konya 15. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İnceleme konusu olayda yetki ihtilafı meydana getiren Ankara 16. Asliye Ceza Mahkemesi
+nce verilen kararın, 5235 sayılı Adli Yargı İlk Derece Mahkemeleriyle Bölge Adliye Mahkemelerinin Kuruluş Görev ve Yetkileri Hakkında Kanunun 25 ve geçici 2. maddeleri uyarınca kurulan ve yargı çevreleri belirlenen bölge adliye mahkemelerinin tüm yurtta göreve başlama tarihi olan 20/07/2016 tarihinden sonraya ait olmasına ve anılan Yasanın 37/2. maddesi gereğince Bölge Adliye Mahkemesi ceza dairelerinin görevleri arasında yargı çevresi içerisinde bulunan adli yargı ilk derece ceza mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmenin de bulunmasına göre;
+Aynı Bölge Adliye Mahkemesi yargı çevresinde bulunan Ankara 16. Asliye Ceza Mahkemesi
+ile Konya 15. Asliye Ceza Mahkemesi arasında meydana gelen yetki uyuşmazlığının çözüm yeri CMK'nın 17. maddesi uyarınca ortak yüksek görevli Ankara Bölge Adliye Mahkemesi ceza dairesi olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/09/2017 tarihinde oybirliğiyle karar verildi.
