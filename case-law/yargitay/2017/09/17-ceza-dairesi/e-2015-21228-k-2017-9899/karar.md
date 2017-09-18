@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2015/21228 E. , 2017/9899 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Mahkemenin 13.01.2015 tarihli ek kararının cezaevinde olan sanığa 5271 sayılı CMK'nın 35/son maddesi uyarınca kendisine okunup anlatılmadan tebliğ edilmesi nedeniyle usulüne uygun olmadığı ve bu nedenle sanığın bu kararı süresinde temyiz ettiği ve 5271 sayılı CMK’nın 42. maddesinin 1. fıkrasında, “Süresi içinde usul işlemi yapılsaydı, esasa hangi mahkeme hükmedecek idiyse, eski hale getirme dilekçesi hakkında da o mahkeme karar verir” şeklindeki düzenleme karşısında, hükmün temyizi aşamasında ileri sürülen eski hale getirme istemi hakkında Dairemizce karar verilmesi gerektiğinden, mahkemenin eski hale getirme isteminin reddine dair 13/01/2015 günlü ek kararının hukuken geçersiz olduğu, gerekçeli kararın sanığa tebliğe çıkartıldığı ve yapılan zabıta araştırması ile aynı çatı altında devamlı surette oturmayan yakını.... tarafından tebliğ alındığından tebligatın usulsuz olduğu anlaşılmakla, sanığın öğrenme üzerine 05/01/2015 tarihinde yaptığı temyiz isteminin süresinde olduğu belirlenerek yapılan incelemede;
+Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...'ın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 18.09.2017 tarihinde oybirliğiyle karar verildi.
