@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2017/2892 E. , 2017/4697 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve ...adına ... aleyhine 13/07/2009 gününde verilen dilekçe ile basın yoluyla kişilik haklarına saldırıdan kaynaklanan tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 29/11/2016 günlü direnme kararının Yargıtay’ca incelenmesi davalılar vekili tarafından süresi içinde istenilmekle, 6763 sayılı Kanun'un 45. maddesi ile 6100 sayılı HMK'na eklenen geçici 4/1. maddesi gereği temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dairemizin 09/03/2016 gün, 2015/4223 esas ve 2016/3066 karar sayılı bozma ilamında düzeltilecek bir husus bulunmadığı ve ilk derece mahkemesi direnme kararının yerinde olmadığı anlaşıldığından, 6763 sayılı Kanunun 43. maddesi ile değişik 6100 sayılı HMK'nun 373. maddesinin 5. fıkrası gereğince dosyanın temyiz incelemesi yapılmak üzere Yargıtay Hukuk Genel Kuruluna gönderilmesine 18/09/2017 gününde oyçokluğuyla karar verildi.
+Dava konusu haberin veriliş şekli ve kullanılan ifadeler gözetildiğinde davacının kişilik haklarına saldırıda bulunulduğunu düşündüğümüzden miktar hususundaki düşüncemiz saklı kalmak kaydıyla, sayın çoğunluğun görüşüne katılmıyoruz.18/09/2017
