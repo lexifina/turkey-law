@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2015/4132 E. , 2017/2209 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen kooperatif genel kurul kararının iptali davası sonucunda verilen hükmün onanmasına ilişkin Dairemizin 02.03.2015 gün ve 2014/10427 Esas, 2015/1297 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davacılar vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü.
+- KARAR -
+Davacılar vekili, müvekkillerinin davalı kooperatifin üyesi olduğunu, 29.01.2011 tarihli genel kurulun davet usulünün yasa ve anasözleşmeye uygun olmadığını, toplantıda alınan tüm kararların yoklukla malûl olduğunu, TTK'nın 374/2. maddesi gereğince yönetim kurulu üyelerinin kendi ibrasına katılmaması gerekirken oylamaya katılarak kendi kendilerini ibra ettiğini, bunların oylamaya katılmaması durumunda 3 kabul ve 3 red oyu çıkacağından ibranın ve yeniden yönetime seçilmenin mümkün olmadığını,...Asliye Hukuk Mahkemesi'nin 2010/236 esas sayılı dosyasında verilen tedbir kararı ile aidatların 2.500,00 TL olarak ödenmesine karar verilmiş olmasına rağmen bu karara aykırı olarak aidatların 4.000,00 TL olarak ödenmesine karar verilmesinin yasaya aykırı olduğunu ileri sürerek, aidatların 4.000,00 TL olarak belirlenmesine ilişkin kararın önceki ihtiyati tedbir kararına istinaden 2.500,00 TL olarak ödenmesinin sağlanmasını, kooperatife tedbiren 3 kişiden oluşan yönetici kayyımı atanmasını, 29.01.2011 tarihli genel kurul toplantısının ve bu toplantıda alınan tüm kararların iptalini talep ve dava etmiştir.
+Davalı vekili, davanın bir aylık süre içerisinde açılmadığını, ibra edilmeyen yönetim kurulunun tekrar yönetim kurulu üyeliğine seçilebileceğini, fakat denetçi olarak seçilemeyeceğini savunarak, ihtiyati tedbir talepleri ve davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen karar, davacılar vekilinin temyizi üzerine, Dairemizin 02.03.2015 tarih ve 2014/10427 E., 2015/1297 K. sayılı ilamıyla onanmıştır.
+Davacılar vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin karar düzeltme isteminin REDDİNE, 7,80 TL harç ve takdiren 275,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 18.09.2017 tarihinde oybirliğiyle karar verildi.
