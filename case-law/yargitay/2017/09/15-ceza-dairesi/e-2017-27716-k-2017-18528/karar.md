@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/27716 E. , 2017/18528 K.
+
+"İçtihat Metni"
+
+Mala zarar verme suçundan sanık ...’in, 5237 sayılı Türk Ceza Kanunu’nun 151/1, 29, 62 ve 52/2. maddeleri gereğince 1.500,00 Türk Lirası adlî para cezası ile cezalandırılmasına dair Akdağmadeni Asliye Ceza Mahkemesinin 23/03/2016 tarihli ve 2015/322 esas, 2016/160 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 27/04/2017 gün ve 94660652-105-66-3592-2017 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 15/05/2017 gün ve 2017/29856 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre; sanık ... ile müşteki ...’in suç tarihi olan 02/07/2015 tarihinde resmen evli oldukları, 5237 sayılı Türk Ceza Kanunu’nun 167/1-a maddesi uyarınca mala zarar verme suçunun eşler zararına olarak işlenmesi hâlinde, ilgili akraba hakkında cezaya hükmolunmayacağının belirtilmesi karşısında sanık hakkında ceza verilmesine yer olmadığına dair karar verilmesi gerekirken, yazılı şekilde mahkumiyet kararı verilmesinde isabet görülmediğinden 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozma talebinin mala zarar verme suçuna ilişkin olması ve 2797 sayılı Yargıtay Kanunu’nun 6545 sayılı Kanun ile değişik 14. maddesi uyarınca, 27.01.2017 gün ve 29961 sayılı Resmi Gazetede yayımlanarak 01.02.2017 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulu’nun işbölümüne ilişkin 20.01.2017 tarih ve 2017/1 sayılı kararı ile Yargıtay Ceza Daireleri iş bölümü ortak hükümlerinin 4. maddesi gereğince, kanun yararına bozma istemini inceleme görevinin Yargıtay’ın 8. Ceza Dairesi’ne ait olduğu anlaşıldığından, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye TEVDİİNE, 18.09.2017 tarihinde oybirliğiyle karar verildi.
