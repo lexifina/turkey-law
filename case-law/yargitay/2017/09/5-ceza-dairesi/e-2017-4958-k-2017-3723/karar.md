@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/4958 E. , 2017/3723 K.
+
+"İçtihat Metni"Haksız koruma tedbiri nedeniyle tazminat istemi üzerine yapılan yargılama sırasında; Hınıs Ağır Ceza Mahkemesiyle Erzurum 1. Ağır Ceza Mahkemesi ve Bakırköy 12. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Hınıs Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 12. Ağır Ceza Mahkemesinin 20/12/2016 gün ve 2016/478 E. 2016/442 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/09/2017 tarihinde oybirliğiyle karar verildi.
