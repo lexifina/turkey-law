@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2016/16186 E. , 2017/4752 K.
+
+"İçtihat Metni"
+Taraflar arasındaki rücuen tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 14/10/2015 gün ve 2015/12023-2015/11390 sayılı ilamıyla bozulmasına karar verilmiştir. Süresi içinde davacı vekili ve davalılardan ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’un 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Temyiz ilamında bildirilen gerektirici nedenler karşısında tarafların Hukuk Usulü Muhakemeleri Kanunu’nun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan karar düzeltme isteklerinin reddine ve aynı kanunun 442/3. ve 4421 sayılı Kanunun 2. ve 4/b-1. maddeleri gereğince takdiren 271,00'er TL para cezalarının karar düzeltme isteyenlerden alınara gelir kaydedilmesine ve aşağıda yazılı ret karar harcının karar düzeltme talep eden davalıya yükletilmesine 18/09/2017 gününde oybirliğiyle karar verildi.
