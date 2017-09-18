@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/5092 E. , 2017/5369 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ..., ... Köyü çalışma alanında bulunan ve kadastro sırasında tespit harici bırakılan taşınmaz bölümünün adına tescili istemiyle irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedenine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, 12.05.2015 havale tarihli kadastro bilirkişisi ... 'nin raporuna ekli krokide (A) harfi ile gösterilen 1.021,57 metrekarelik taşınmaz bölümünün davacı adına tesciline karar verilmiş; hüküm, davalı ... temsilcisi tarafından temyiz edilmiştir.
+Dava, TMK’nın 713/1, 3402 sayılı Kadastro Kanunu’nun 14 ve 17. maddelerine dayalı tescil isteğine ilişkindir. Bu nitelikteki davalarda TMK'nın 713/4 ve 5. fıkraları gereğince keşif sonucu elde edilen bilirkişinin rapor ve krokisine göre gerekli yerel ve gazete ilanlarının yöntemine uygun bir biçimde yapılması, ilanın yapıldığı gazete ile ilan tutanaklarının dosya arasına konulması, yasal 3 aylık sürenin dolmasının beklenilmesi gerekir. Mahkemece sözü edilen yasal ilanlar yapılmamıştır. TMK'nın 713/5'inci maddesinde belirtilen gerekli ilanların mutlak surette yapılarak yararı olan kişilere itiraz hakkı tanınması gerektiğinin düşünülmemiş olması isabetsiz olup, davalı ... temsilcisinin temyiz itirazları anılan sebeplerle yerinde görüldüğünden hükmün BOZULMASINA, bozma sebebine göre sair hususların incelenmesine yer olmadığına, 18.09.2017 gününde oybirliğiyle karar verildi.
