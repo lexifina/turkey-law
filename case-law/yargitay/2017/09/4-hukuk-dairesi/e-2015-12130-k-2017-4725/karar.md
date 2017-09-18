@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2015/12130 E. , 2017/4725 K.
+
+"İçtihat Metni"
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve ... aleyhine 17/12/2008 gününde verilen dilekçe ile taksirle yaralama eylemi nedeniyle haksız eylem nedenine dayalı maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; maddi tazminat davasının kabulü ile manevi tazminat davasının kısmen kabulüne dair verilen 06/05/2015 günlü kararın Yargıtay’ca incelenmesi davalı ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 18/09/2017 gününde oybirliğiyle karar verildi.
