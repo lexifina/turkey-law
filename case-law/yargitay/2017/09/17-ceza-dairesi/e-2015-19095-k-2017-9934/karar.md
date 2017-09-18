@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2015/19095 E. , 2017/9934 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+1)Suç tutanağı öncesinde düzenlenen 21.09.2010 tarihli cereyan kesme emirnamesi uyarınca sanığın evinde yapılan elektrik kesme işlemi sırasında usulüne uygun şekilde mühürleme işleminin yapılıp yapılmadığı araştırılıp; yapılmış ise mühürleme tutanağının onaylı sureti getirtilip denetime imkan verecek şekilde dosya içerisine konularak mühürleme mevcut olup olmadığı konusu böylece açıklığa kavuşturulduktan sonra sanığın hukuki durumunun tayin ve tespiti yerine eksik kovuşturma sonucu yazılı şekilde karar verilmesi,
+2)Sanık hakkında kuruma kayıtlı olmayan sayaçtan geçirerek elektrik kullandığına dair tutanak tutulması karşısında; sanığın tutanağa konu işyerini ne zamandan beri kullandığı konusunda zabıta araştırması yaptırılarak kaçak kullanım süresi tespit edilerek, mahallinde uzman bilirkişi marifetiyle keşif yapılarak kurulu güç belirlenip, kayıtsız sayaçtan kullanım süresi içerisinde normal kullanıma göre tüketebileceği ortalama miktarın bilirkişiye hesaplattırılıp, sayaçtan geçirilen tüketim miktarıyla karşılaştırılarak, arasında aşırı bir oransızlık bulunup bulunmadığına dair bilirkişiden rapor alınıp, sanığın karşılıksız yararlanma kastıyla hareket edip etmediği değerlendirilerek sonucuna göre sanığın hukuki durumunun tayin ve tespiti gerekirken, eksik araştırma ve inceleme yapılarak beraat kararı verilmesi,
+3)Alınan bilirkişi raporu sonucunda, sanığın karşılıksız yararlanma kastıyla hareket ettiğinin tespiti halinde, katılan kurumun normal tarifeye göre bilirkişi tarafından hesaplanan vergili ve cezasız gerçek zararının tamamını sanığın ödemesi hususunda sanığa makul süre verilip ödemesi halinde 6352 sayılı Kanun'un geçici 2/2. maddesi uyarınca hakkında cezaya hükmolunmayacağı hususunun ihtar edilmesi ve sanığın hukuki durumunun sonuca göre değerlendirilmesi gerekirken yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan .... Elektrik Dağıtım A.Ş vekilinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 18.09.2017 tarihinde oybirliğiyle karar verildi.
