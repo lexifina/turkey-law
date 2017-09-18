@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2016/18770 E. , 2017/7829 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki maddi tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacı vekili; davacıya ait araç ile davalıların işleteni, sürücüsü olduğu aracın trafik kazası yaptığını, kazanın oluşumunda davalı sürücünün kusurlu olduğunu, fazlaya dair hakları saklı kalmak kaydıyla şimdilik 1.000,00 TL değer kaybı zararının olay tarihinden itibaren işleyecek yasal faizi ile birlikte olmak üzere davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davacı vekili, dava değerini 5.000,00 TL olarak ıslah etmiştir.
+Davalılar; davacı tarafın değer kaybı tazminatını ... şirketinden talep etmesi gerektiğini belirterek davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, davanın kabulü ile değer kaybına ilişkin 5.000,00 TL tazminatın kaza tarihi olan 12.07.2014 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmiş; hüküm davalılar vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre; davalılar vekilinin yerinde görülmeyen aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazası nedeniyle araçta oluşan değer kaybının tazmini istemine ilişkindir.
+Hükme esas alınan bilirkişi raporunda araçtaki değer kaybının tespiti, Dairemizce değer kaybının belirlenmesi hususunda esas alınan, aracın kaza tarihindeki hasar görmemiş 2.el piyasa değeri ile kazadan sonra onarılmış haldeki 2.el piyasa değeri arasındaki fark kriterine uyulmaksızın sağlanmıştır. Değer kaybı konusunda bahsedilen yönteme uygun düzenlenmeyen bilirkişi raporuna dayalı olarak hüküm kurulamaz.
+Bu durumda mahkemece aracın daha önceden kazası olup olmadığı, var ise hasar dosyaları getirtilerek aracın modeli, markası, özellikleri, hasarı, yapılan onarım işlemleri, kilometresi, olay tarihindeki yaşı, davacı tarafın iddiaları, davalının savunmaları ve tüm dosya kapsamı birlikte değerlendirilerek aracın kaza öncesi hasarsız ikinci el piyasa rayiç değeri ile kaza meydana geldikten ve tamir edildikten sonraki ikinci el piyasa rayiç değeri arasındaki farka göre değer kaybının yeniden hesaplanması konusunda aynı bilirkişiden ayrıntılı, gerekçeli, denetime elverişli ek rapor alınarak sonucuna göre karar verilmesi gerekirken yazılı olduğu biçimde eksik inceleme ile hükme elverişli olmayan bilirkişi raporuna göre hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalılar vekilinin sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle davalılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA ve peşin alınan harcın istek halinde temyiz eden davalılara geri verilmesine, 18.09.2017 gününde oybirliğiyle karar verildi.
