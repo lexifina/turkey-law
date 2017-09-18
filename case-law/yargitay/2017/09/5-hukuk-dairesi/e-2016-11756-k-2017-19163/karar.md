@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2016/11756 E. , 2017/19163 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kısmen kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davacı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 12/09/2017 günü temyiz eden taraf vekillerinin yüzlerine karşı duruşmaya başlanarak, sözlü açıklamaları da dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Mahkemece bozma ilamına uyularak karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Değerlendirme yılı 2004 yılı Aralık ve 2005 yılı Mart ayları olan paydaş dosyalarında taşınmazların metrekaresine 800 TL değer biçilmiş ise de, Dairemizin bozma ilamı sonrası dosyaya sunulan ... 1. Asliye Hukuk Mahkemesinin 2007/390 E - 2008/272 K sayılı dosyasında, dava konusu taşınmazların metrekaresine, değerlendirme tarihi olan 2002 yılının Temmuz ayında 800 TL değer biçildiği, kararın, Dairemizin 2012/9878 sayılı ilamıyla onandığı gözetildiğinde, aynı değerlendirme tarihinde 400 TL/m² değer belirleyen bilirkişi kurulu raporu inandırıcı bulunmadığından, bu rapora göre hüküm kurulması mümkün değildir.
+Bu durumda; taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re'sen emsal celbi yoluna gidilmesi, taşınmazın, değerlendirme tarihi itibariyle, emsal alınacak taşınmazın ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere ve değerini etkileyen merkezi yerlere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu
+getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle HUMK’nun 428.maddesi gereğince BOZULMASINA, peşin alınan temyiz harçlarının istenildiğinde iadesine, peşin alınan temyiz harçlarının istenildiğinde iadesine, Avukatlık Asgari Ücret Tarifesi gereğince 1.480,00-TL vekalet ücretinin davalıdan alınarak davacıya, 1.480,00-TL vekalet ücretinin de davacıdan alınarak davalıya verilmesine, 18/09/2017 gününde oybirliğiyle karar verildi.
