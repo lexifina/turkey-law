@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/1788 E. , 2017/4459 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 4. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 30/09/2015 tarih ve 2014/1912-2015/993 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı, davalı sigorta şirketine sigortalı olan kayısı ağaçlarının meydana gelen don olayı nedeniyle zarar gördüğünü, zarardan dolayı davalıya ihbarda bulunmasına rağmen poliçe kapsamında herhangi bir zarar bulunmadığı gerekçesiyle ödeme yapılmadığını, Yazıhan Sulh Hukuk Mahkemesi'nce yapılan tespit sonucunda, zararının poliçe kapsamında kaldığının ve davalı sigorta şirketi tarafından 14.592 TL ödenmesi gerektiğinin belirlendiğini ileri sürerek, 14.592 TL’nın zararın meydana geldiği tarihten itibaren yasal faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, hasar anındaki meyvelerin yetişme evresinin çiçeklenme dönemi olarak tespit edildiğini ve bu nedenle zararın teminat kapsamında olmadığından davacıya ödeme yapılmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, bozmaya uyularak yapılan yargılama sonucunda, tüm dosya kapsamına göre, riziko sonrası poliçelerin zeyil edildiği ve sigortalıya 2.763,90 TL prim iadesi gerçekleştiği, zeyilnamede belirtilen rakam tazminat miktarından mahsup edildiğinde, davacının talep edebileceği tazminat miktarının 11.828,01 TL olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 605,98 TL temyiz ilam harcının temyiz edenden alınmasına, 18/09/2017 tarihinde oybirliğiyle karar verildi.
