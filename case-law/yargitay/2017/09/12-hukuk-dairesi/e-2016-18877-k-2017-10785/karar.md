@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2016/18877 E. , 2017/10785 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İcra Müdürlüğü 11.04.2016 tarihinde, borçlu tarafından açılan kıymet takdirine ilişkin şikayet hakkında mahkemece verilen karar kesinleşmediğinden bahisle (alacaklının) satış talebinin reddine karar vermiştir.
+Alacaklı, icra mahkemesine başvurarak, icra müdürlüğünün 11.04.2016 tarihli kararının iptalini talep etmiş ancak şikayeti mahkemece reddedilmiştir.
+Kıymet takdirine ilişkin şikayeti inceleyen ... İcra Hukuk Mahkemesi 06.07.2015 tarih 2015/99 E. 2015/104 K. sayılı kararı ile yetkisizlik kararı vermiş, akabinde 28.08.2015 tarihli ek kararı ile de HMK'nun 20. maddesi uyarınca davanın açılmamış sayılmasına hükmetmiş, bu karara karşı temyiz kanun yoluna gidildiği anlaşılmıştır.
+Kıymet takdirine ilişkin şikayete dair icra mahkemesince verilen kararlar, İİK'nun 128/a-son. maddesi uyarınca temyizi kabil kararlardan olmayıp, kararın temyiz edilmiş olması İİK'nun 365/2. maddesi uyarınca satışın durdurulması sonucunu doğurmaz. Bir başka deyişle, kıymet takdirine ilişkin şikayet hakkında mahkemece verilen davanın açılmamış sayılmasına dair kararla kıymet takdiri artık kesinleşmiş olup, bu aşamadan sonra, kıymet takdirine yönelik itirazlar ancak ileri sürülmesi halinde ihalenin feshi davasında irdelenebilir.
+Bu durumda, Kars İcra Hukuk Mahkemesi 28.08.2015 tarih 2015/99 E. 2015/104 K. sayılı kararı ile davanın açılmamış sayılmasına dair kararı kesin olup temyizi kabil olmayan kararın temyiz yolu açık olarak verilmiş olmasının sonucu değiştirmeyeceği ve temyiz edilmiş olmasının satışı durdurmayacağı gözetilerek şikayetin kabulü ile şikayete konu icra müdürlüğü kararının kaldırılmasına karar verilmesi gerekirken, yazılı gerekçeyle reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 18/09/2017 gününde oybirliğiyle karar verildi.
