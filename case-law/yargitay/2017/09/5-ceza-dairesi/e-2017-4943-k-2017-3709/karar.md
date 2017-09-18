@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/4943 E. , 2017/3709 K.
+
+"İçtihat Metni"Resmi belgenin düzenlenmesinde yalan beyan suçundan sanık ... hakkında yapılan yargılama sırasında; Gaziosmanpaşa 9. Asliye Ceza Mahkemesi ile Şanlıurfa 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 225/1. maddesi hükmüne ve Gaziosmanpaşa 9. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şanlıurfa 9. Asliye Ceza Mahkemesinin 20/02/2017 gün ve 2017/193 E. 2017/296 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/09/2017 tarihinde oybirliğiyle karar verildi.
