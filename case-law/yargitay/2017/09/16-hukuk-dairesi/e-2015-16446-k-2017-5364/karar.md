@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/16446 E. , 2017/5364 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 112 ada 59 parsel sayılı 969,19 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği uyarınca davalı ... adına tespit edilmiştir. Davacı ..., dava konusu taşınmazda davalı lehine zilyetlikle iktisap şartlarının oluşmadığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonucunda davanın reddine, dava konusu 112 ada 59 parsel sayılı taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davalı ... temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 18.09.2017 gününde oybirliği ile karar verildi.
