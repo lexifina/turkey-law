@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/4952 E. , 2017/3718 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Tekirdağ 1. Ağır Ceza Mahkemesi ile İzmir 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tekirdağ 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 7. Ağır Ceza Mahkemesinin 13/03/2017 gün ve 2017/74 E. 2017/31 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/09/2017 tarihinde oybirliğiyle karar verildi.
