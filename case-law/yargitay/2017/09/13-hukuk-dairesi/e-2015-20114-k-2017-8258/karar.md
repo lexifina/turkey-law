@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2015/20114 E. , 2017/8258 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, davalı avukata, alacaklısı olduğu 18.000,00 TL tutarındaki bonoyu icra yolu ile tahsil etmesi amacıyla gerekli masraflar ile birlikte vekaletname verdiğini, davalı tarafından ... İcra Müdürlüğü'nün 2007/1907 E. sayılı dosyası ile 24/09/2007 tarihinde kambiyo senetlerine mahsus haciz yoluyla takip başlatıldığını, takibin kesinleştiğini ve dosyada işlemler yapıldığını, ancak takip dosyasında 25/10/2007 tarihinden sonra 4 yıla yakın bir süre hiçbir işlem yapılmadığını, dosyanın düşmesi nedeniyle 4 yıla yakın süre geçtikten sona yenileme talep edildiğini, bu sefer dosya borçluları tarafından ... İcra Hukuk Mahkemesi'nin 2011/126 E. sayılı dosyası ile icranın geri bırakılması için davası açıldığını ve mahkemece bono için geçerli olan 3 yıllık zamanaşımı dolduğundan bahisle icranın geri bırakılması kararı verildiğini, verilen bu kararında davalı tarafından temyiz edilmeden kesinleştiğini ve bu nedenle zarara uğradığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 18.000,00 TL maddi tazminatın işlemiş yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddine karar verilmesini dilemiştir.
+Mahkemece, davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Davacı ile davalı arasındaki ilişki vekalet sözleşmesinden kaynaklanmaktadır. Vekil, özen yükümlülüğüne riayet ederek elindeki işi takip etmek zorundadır. Davalı avukatın, davacı tarafından masrafın yatırılmadığını yasal delillerle ispat etmesi gerekir. Bu hususta dosyada yazılı bir delil bulunmamaktadır. Davalı avukat, haczin düşmesine, takibin iptaline ve kambiyo senedinin zamanaşımına uğramasına sebebiyet vererek özen yükümlülüğünü ihlal etmiştir. Hal böyle olunca, mahkemece davacının bu alacağının tahsil imkanının kalıp kalmadığı, bunun sonucunda da zararının oluşup oluşmadığı hususunda gerektiğinde uzman bir bilirkişiden rapor alınması gerekirken eksik inceleme nedeniyle yazılı şekilde hüküm kurulması bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın davacı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 18/09/2017 gününde oybirliğiyle karar verildi.
