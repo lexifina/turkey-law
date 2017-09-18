@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2016/5047 E. , 2017/7813 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+-K A R A R-
+Dosyanın incelenmesinden; davalıya ait ... plakalı aracın çalındığı iddiası ile yapılan şikayet üzerine başlatılan soruşturma sonrası açılan ceza dava dosyasına ilişkin örneğin dosya kapsamında bulunmadığı; Dairemiz'in bozma ilamı gereği yürütülen yargılamada, bu aracı sahte plaka ile kullandığı iddia olunan 3. kişi hakkında açılan sahtecilik suçuna ilişkin ceza dosyası ile göçmen kaçakçılığına ilişkin ceza dosyası örneğinin temin edilip dosya arasına alındığı görülmektedir. Ayrıca, davalıya ait aracın kasko sigorta poliçesini düzenleyen ...A.Ş. nezdinde davalı aracı için açılan hasar dosyası örneğinin de dosya kapsamında bulunmadığı görülmektedir. Dairemizce, temyiz talebinin değerlendirilebilmesi bakımından, anılan bu dosyaların incelenmesi gerekli görülmüştür.
+Bu nedenle, davalıya ait aracın çalınması olayına ilişkin olarak açılmış ceza davası bulunup bulunmadığı araştırılmak ve gerektiğinde davalı vekilinden bilgi alınmak suretiyle, hırsızlık suçuna ilişkin ilgili ceza dosyası örneğinin mahallinde temini; ayrıca davalı aracının kasko poliçesini düzenleyen... A.Ş. nezdinde açılan hasar dosyasının tüm belgeleri içerir örneğinin ilgili şirketten temin edilip dosya arasına konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 18.9.2017 tarihinde oybirliğiyle karar verildi.
