@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2017/13162 E. , 2017/10909 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalılar vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Dava davalı kefillerin itirazlarının kaldırılması ve kiracı Melissa Tarım ve Tarım Ürünleri Hayvancılık...Ticaret Limited Şirketinin tahliyesi istemlerine ilişkindir. Mahkemece; davanın kabulüne karar verilmiş, karar davalılar tarafından temyiz edilmiştir.
+1- Tüm davalıların, 02.03.2015 günlü kararı temyiz ettiklerine ilişkin dilekçe ibraz etmelerinden sonra, davalı kefiller ..., ... ve ... tarafından ibraz olunan 13.04.2015 günlü feragat dilekçesi ile işbu temyiz taleplerinden feragat ettiklerini bildirmişler ve aynı gün başka bir dilekçe ile de bu defa; temyizden feragat taleplerinden feragat ettiklerini beyan etmişlerdir. Davalıların temyizden feragat etmeleri tek taraflı bir irade beyanı olup, bu feragatten vazgeçmeleri mümkün olmadığından vaki feragat sebebiyle davalı kefiller ..., ... ve .... temyiz dilekçelerinin reddine,
+2- Davalı kiracı Şirket temsilcinin temyizine gelince;
+Davacı alacaklı vekili, ödenmediği iddia olunan kira bedellerinin tahsili amacıyla 23.06.2014 tarihinde başlatmış olduğu icra takibi nedeniyle düzenlenen ödeme emrine, davalı kiracının itiraz etmemesi sebebiyle, kesinleşen takibe dayalı olarak İcra Mahkemesinden, davalı kiracının tahliyesine karar verilmesini istemiştir.
+Takip talebinin geçerli olması ve buna dayanarak icra dairesinin borçluya ödeme emri gönderebilmesi için, takip talebinde bulunması gereken kayıtlara, takip talebinin şartları denir. Kiralayan alacaklı, ilamsız tahliye takip talebinde kiranın ödenmesinden başka, kiracının tahliyesini İ.İ.K.nun 269/1. maddesi gereğince istemek zorundadır. Böylece kiralayan kira bedeli için genel haciz yolu ile takiple tahliye takibini birleştirir. Takip talebi örneğinin 7 nolu bölümünün karşısındaki boşyere tahliye talebinin yazılması gerekir. Ayrıca 9 nolu bölümde de bu talebin yeniden haciz ve tahliye şeklinde tekrarlanması gerekir.
+Dosyada mevcut, örnek icra takip dosyasındaki takip talepnamesinin incelenmesinden talepte tahliye isteğinin yer almadığı görülmektedir. Tahliye talebi olmayan takibe dayalı olarak, icra müdürlüğünce borçluya 13 örnek ödeme emri gönderilemez. ..olsa bile alacaklı, böyle bir ödeme emrine dayanarak İcra Mahkemesinden taşınmazın tahliyesini isteyemez. Bu durumda mahkemece, tahliye talebi bulunmayan takip talepnamesine dayalı olarak açılan tahliye davasının reddine karar verilmesi gerekirken yazılı gerekçe ile tahliye kararı verilmesi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda (2) nolu bentte yazılı nedenlerle davalı kiracı temsilcisinin temyiz taleplerinin kabulü ile kararın BOZULMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin harcın istek halinde temyiz edene iadesine, 18.09.2017 tarihinde oybirliğiyle karar verildi.
