@@ -1,0 +1,16 @@
+12. Ceza Dairesi 2016/9241 E. , 2017/6467 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : CMK’nın 231/11.maddesi gereği hükmün açıklanması
+ile TCK'nın 179/3-2, 62, 53. maddeleri gereğince
+mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 179/3-2, 62/1. maddeleri gereğince 25 gün hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair Osmancık Sulh Ceza Mahkemesi'nin 17.07.2012 tarih, 2011/348 esas, 2012/228 karar sayılı kararının 16.08.2012 tarihinde kesinleştiği, sanığın denetim süresi içinde 22.12.2012 tarihinde işlediği kasıtlı suçtan Çorum 2. Sulh Ceza Mahkemesi'nin 2013/181 esas, 2013/499 karar sayılı ve 30.09.2013 tarihli kararı ile mahkumiyetine karar verildiği ve bu kararın 30.09.2013 tarihinde kesinleşmesiyle, 5 yıllık denetim süresi içerisinde sanığın kasten suç işlediği gerekçesiyle yapılan ihbar üzerine CMK'nın 231/11. maddesi gereğince hükmün açıklanmasına ilişkin Osmancık Asliye Ceza Mahkemesinin 20.01.2015 tarih ve 2014/570 esas, 2015/42 sayılı kararını kapsayan dosya incelendi:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere,incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine; ancak;
+1-Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. madde ve fıkralarında yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın 230 promil alkollü olarak, ters yolda araç kullandığı gözetilerek, alt sınır aşılarak hak ve nasafete uygun bir ceza yerine alt sınırdan ceza tayini,aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+
+2-TCK'nın 50/3. maddesi uyarınca, daha önce hapis cezasına mahkum edilmemiş bulunan onsekiz yaşını doldurmamış veya altmışbeş yaşını bitirmiş sanıkların kısa süreli, diğer sanıkların ise otuz gün ve daha az süreli hapis cezalarının aynı maddenin birinci fıkrasında yazılı yaptırımlara çevrilmesi zorunlu olup, daha önce hapis cezasına mahkum edilmemiş olan sanık hakkında hükmedilen 25 gün hapis cezasının TCK'nın 50/3. maddesi gereğince seçenek yaptırımlara çevrilmesi zorunluluğunun gözetilmemesi;
+3-Sanık hakkında 5237 sayılı TCK'nın 53. maddesi tatbik edilirken, Anayasa Mahkemesinin 24/11/2015 günlü Resmi Gazete'de yayımlanan 08/10/2015 tarihli, 2014/140 Esas, 2015/85 Karar sayılı iptal kararının gözetilmesinde zorunluluk bulunması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 19.09.2017 tarihinde oybirliğiyle karar verildi.
