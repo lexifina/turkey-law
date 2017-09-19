@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5060 E. , 2017/3848 K.
+
+"İçtihat Metni"Dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 4. Ağır Ceza Mahkemesi ile ... 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, ... 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 9. Ağır Ceza Mahkemesinin 27/04/2017 gün ve 2017/148 E. 2017/96 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/09/2017 tarihinde oybirliğiyle karar verildi.
