@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2016/13594 E. , 2017/7931 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacı vekili, müvekkiline ait park halindeki araca mülkiyeti dava dışı ...A.Ş'ye ait olan ve uzun süreli kiralama sonucu aracı kiralayan ve işleten davalı şirketin yarı römorkunun tam kusurlu çarpması sonucu maddi hasarlı trafik kazası meydana geldiğini, römorkun çekicisi olan aracın malikinin de davalı şirket olduğunu, müvekkilinin aracında meydana gelen değer kaybının tespiti ile şimdilik 500,00 TL'nin kaza tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsilini talep etmiş, ıslah dilekçesiyle talebini toplam 14.000,00 TL'ye yükseltmiştir.
+Davalı vekili, davanın zamanaşımına uğradığını, kusurun kimde olduğunun belirlenmesi gerektiğini, aracın daha önce kaza yapıp yapmadığının bilinmediğini, kullanıma bağlı olarak eskime payı yani değer kaybı oluşacağını beyanla davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre, davacının davasının kabulüne, davacı adına kayıtlı ... plakalı araçta meydana gelen değer kaybı sebebi ile belirlenen 14.000,00 TL'nin 500,00 TL'lik kısmı için dava tarihinden itibaren, kalan 13.500,00 TL'nin ıslah tarihi olan 12.09.2014 tarihinden itibaren işleyecek ticari faizi ile birlikte davalı taraftan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2- Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
+Değer kaybı, aracın trafik kazası sonucu hasarlanıp, onarılmasından sonraki değeri ile hiç hasarlanmamış haldeki değeri arasındaki farka ilişkin olup, araçtaki değer kaybı belirlenirken, aracın markası, yaşı, modeli ve hasar gördüğü kısımları dikkate alınarak aracın kaza tarihinden önceki ikinci el satış değerinin tespiti ile aracın tamir edildikten sonraki ikinci el satış değerinin tespiti ve arasındaki fark göz önüne alınmaktadır.
+Hükme esas alınan bilirkişi raporunda ise değer kaybı bu ilkeye uygun olarak belirlenmemiştir. Eksik inceleme ile karar verilemez. Bu durumda mahkemece yukarıda belirtilen ilke doğrultusunda aynı bilirkişiden değer kaybı hususunda ek rapor aldırılıp sonucuna göre karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 19.9.2017 gününde oybirliğiyle karar verildi.
