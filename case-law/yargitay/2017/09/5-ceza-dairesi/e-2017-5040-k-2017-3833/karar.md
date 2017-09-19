@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5040 E. , 2017/3833 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ..., ..., ... ve ... hakkında yapılan yargılama sırasında; Adana 8. Ağır Ceza Mahkemesiyle İstanbul 17. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 8. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 17. Ağır Ceza Mahkemesinin 19/04/2017 gün ve 2017/106 E. 2017/100 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/09/2017 tarihinde oybirliğiyle karar verildi.
