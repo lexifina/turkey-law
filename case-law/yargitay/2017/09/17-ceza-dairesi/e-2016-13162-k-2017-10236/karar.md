@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2016/13162 E. , 2017/10236 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Suç tarihleri 29.06.2007- 30.06.2007 tarihleri arası ve 05.08.2007 olmasına rağmen, gerekçeli karar başlığında 29.06.2007 olarak gösterilmesi; kamu hizmetine tahsis edilmiş eşya hakkında hırsızlık ve kamu malına zarar verme suçlarından hüküm kurulmasına karşın, gerekçeli karar başlığında, suç olarak kamu kamu kurum ve kuruluşlarındaki eşya hakkında hırsızlık, adet gereği açıkta bırakılmış eşya hakkında hırsızlık suçlarının gösterilmesi; ayrıca mahkeme kararının gerekçesinde suçun vasfı kamu hizmetine tahsis edilen eşya hakkında hırsızlık şeklinde belirtildiği ve eyleminde TCK'nın 142/1-a kapsamında olduğu gözetildiğinde, hüküm kısmında TCK'nın 142/1-e maddesinden hüküm kurulması sonuç ceza değişmediğinden mahallinde düzeltilebilir hata olarak kabul edilmiştir.
+29.06.2007 günü güneşin saat 19.06'da battığı, olay tutanaklarına göre, hırsızlık eyleminin 29.06.2007 günü saat 21:30 ila 30.06.2007 günü saat 00:30 saatleri arasında gerçekleştiği anlaşılmakla, hırsızlığın gece vakti işlendiğinin kabulü gerekirken, 5237 sayılı TCK'nın 143. maddesi gereğince artırım yapılmaması; ayrıca mala zarar verme suçu yönünden sanığın kazanılmış hakkının sonuç ceza yönünden olacağı gözetilmeden, sanığın önce TCK'nın 152/1-a maddesinden 1 yıl 6 ay hapis cezası ile cezalandırılmasına karar verilip, sonra CMUK'un 326/son maddesi göz önüne alınarak, TCK'nın 151/1.maddesi uyarınca 6 ay hapis cezalandırılmasına karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, kararların dayandığı gerekçeye ve takdire göre, sanık ...'ın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükümlerin, eleştiri dışında, tebliğnameye uygun olarak ONANMASINA, 19/09/2017 gününde oybirliğiyle karar verildi.
