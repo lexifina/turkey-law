@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5078 E. , 2017/3864 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Karaman Ağır Ceza Mahkemesiyle İstanbul Anadolu 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Karaman Ağır Ceza Mahkemesinin 23/06/2017 gün ve 2017/69 E. 2017/64 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/09/2017 tarihinde oybirliğiyle karar verildi.
