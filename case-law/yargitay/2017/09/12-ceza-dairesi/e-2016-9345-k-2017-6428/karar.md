@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2016/9345 E. , 2017/6428 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma, silahla tehdit, 6136 Sayılı Yasaya muhalefet
+Hüküm : Sanık ... hakkında-TCK'nın 179/3 delaletiyle 179/2, 62, 53, 58. maddeleri gereğince mahkumiyet
+Sanık ... hakkında- TCK'nın 106/2-a, 62, 51/1-3, 53. maddeleri ile 6136 Sayılı Kanunun 15/1, TCK'nın 62, 52/2, 51/1-3, 54. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanık ...'ın, silahla tehdit ve 6136 Sayılı Yasaya muhalefet suçlarından sanık ...'nın mahkumiyetine ilişkin hükümler, sanıklar tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıklar tarafından temyiz incelemesine konu edilen eylemlere ilişkin iddianamedeki sevk ve anlatıma, atılı eylemler için TCK'da öngörülen ceza miktarlarına, tebliğname tarihinde yürürlükte bulunan 26.02.2016 tarihli ve 29636 sayılı Resmi Gazetede yayımlanarak, 01.03.2016 günü yürürlüğe giren 12.02.2016 tarihli ve 2016/1 sayılı iş bölümünün; “Yargıtay Ceza Daireleri İşbölümü Ortak Hükümler” kısmının birinci maddesinde; “Bu işbölümü, Resmi Gazetede yayımlanmasını izleyen ay başından itibaren yürürlüğe girer.”, ikinci maddesinde; “Bu İşbölümündeki düzenlemeler, yürürlüğe girdiği tarih dahil olmak üzere tebliğnamesi bu tarihten sonra tanzim olunan işler için geçerli olup, temyiz incelemesi bu işbölümüne göre görevli bulunan ceza dairesi tarafından yapılır.”, üçüncü maddesinde; “İşbölümünün yürürlüğe girdiği tarihten sonra düzenlenen tebliğnameler, işbölümündeki düzenlemeler esas alınarak görevli ceza dairesine gönderilir” hükmüne göre, temyize konu hükümlerin incelenmesi Yargıtay 4. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE, 19/09/2017 tarihinde oybirliğiyle karar verildi.
