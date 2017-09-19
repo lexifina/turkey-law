@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2016/14486 E. , 2017/6627 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 25.07.2014 gününde verilen dilekçe ile önalım hakkına dayalı tapu iptali ve tescil talebi üzerine yapılan muhakeme sonunda; davanın kabulüne dair verilen 06.04.2016 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı ... vekili tarafından istenilmekle, tayin olunan 19.09.2017 günü için yapılan tebligat üzerine temyiz eden davalı vekili Av. ... geldi. Karşı taraftan gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenin sözlü açıklaması dinlendi duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+KA R A R
+Dava konusu... İli,... İlçesi, ...Mahallesi ada no: 7587 parsel no: 4 de kayıtlı taşınmazın davalı şirket adına olan 2911/15981 hissenin dava dışı TOKİ idaresi tarafından 10.03.2011 tarihli ihale neticesinde satışına dair TOKİ idaresinin 2011 tarihli açık arttırma satış işlem dosyası ve açık arttırma ile satış dosyasında yapılan tüm ilan ve tebligatların ayrıca davacı ... Başkanlığına paydaş olması sebebiyle yapılmış bildirim ve tebligatlar var ise tümüyle birlikte TOKİ idaresinden getirtilerek Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 19.09.2017 tarihinde oybirliği ile karar verildi.
