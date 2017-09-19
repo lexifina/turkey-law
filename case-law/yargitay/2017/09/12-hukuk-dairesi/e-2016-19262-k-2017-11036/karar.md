@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/19262 E. , 2017/11036 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından kambiyo senetlerine özgü haciz yoluyla başlatılan takipte, borçlunun, ödeme emrinin tebliğinden itibaren yasal süresi içinde icra mahkemesine başvurarak imzaya itiraz ettiği, mahkemece imzaya itirazın kabulü ile takibin iptaline karar verildiği görülmektedir.
+İİK'nun 170/3. maddesine göre, imzaya itirazın kabulü kararı ile takip durur. Somut olayda, imza itirazı kabul edildiğine göre, mahkemece, "takibin durdurulması" yerine "takibin iptaline" hükmedilmesi isabetsiz olup, kararın belirtilen nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ....İcra Hukuk Mahkemesi’nin 29/03/2016 tarih ve 2015/1191 E.-2016/256 K. sayılı kararının hüküm bölümünün (2) no'lu bendinde yer alan "takibin davacı yönünden iptaline" sözcüklerinin karar metninden çıkarılmasına, yerine "takibin muteriz borçlu şirket yönünden durdurulmasına" sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19/09/2017 gününde oybirliğiyle karar verildi.
