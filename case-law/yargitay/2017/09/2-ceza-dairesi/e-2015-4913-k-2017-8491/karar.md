@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2015/4913 E. , 2017/8491 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir.Ancak;
+1-Müştekiye ait evin alt katında, direksiyon kilidi ile kilitlenmek suretiyle muhafaza altına alınmış elektrikli bisikleti çalan sanığın eylemi TCK'nın 142/1-b maddesinde tanımlanan suçu oluşturduğu halde aynı Yasanın 142/1-e maddesiyle uygulama yapılması,
+2-Tekerrüre esas alınan Salihli 1.Sulh Ceza Mahkemesinin 10/01/2013 tarih ve 2012/1015 Esas -2013/27 Karar sayılı ilamına konu TCK’nın 191/1. maddesine giren ‘‘kullanmak için uyuşturucu ya da uyarıcı madde bulundurma’’ suçundan dolayı başka dava olup olmadığı, varsa sanığın bu suçu diğer davaya konu olan suç nedeniyle verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işleyip işlemediği belirlendikten sonra;
+a) Sanık hakkında aynı suçtan açılmış başka dava yoksa veya sanık bu suçu daha önce işlediği suçtan verilen tedavi ve/veya denetimli serbestlik tedbiri uygulanmamış olan sanık hakkında, hükümden sonra 28.06.2014 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 6545 sayılı Kanun’un 85. maddesi ile değiştirilen TCK’nın 191. maddesi ve aynı Kanun’un 85. maddesi ile 5320 sayılı Kanun’a eklenen geçici 7. maddenin 2. fıkrası uyarınca, 191.
+
+madde hükümleri çerçevesinde ‘‘hükmün açıklanmasının geri bırakılmasına’’ karar verilmesinde;
+b) Sanık bu suçu, daha önce işlediği suçtan dolayı yapılan kovuşturma aşamasında hükmolunan tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş ise, 6545 sayılı Kanun’un 68. maddesi ile değiştirilen TCK’nın 191. maddesinin 5. fıkrasında öngörülen ‘‘Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlal nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz’’ hükmü uyarınca, ikinci suçtan açılan bu davanın kovuşturma şartının ortadan kalkması nedeniyle, CMK’nın 223. maddesinin 8. fıkrası uyarınca ‘‘davanın düşmesine’’ karar verilmesinde zorunluluk bulunması karşısında; anılan kararlar ile ilgili mahkemelerinden uyarlama talebinde bulunulup, sonucuna göre ve adli sicil kaydındaki diğer mahkumiyetlerin tekerrüre esas olmadığı da dikkate alınarak, sanık hakkında 5237 sayılı TCK’nın 58. maddesinin uygulanıp uygulanmayacağına ilişkin sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı BOZULMASINA, 19/09/2017 gününde oybirliğiyle karar verildi.
