@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2017/5050 E. , 2017/3839 K.
+
+"İçtihat Metni"İdari para cezasına itiraz üzerine yapılan yargılama sırasında; ... 2. Sulh Ceza Hakimliği ile Pozantı Sulh Ceza Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İnceleme konusu olayda yetki ihtilafı meydana getiren, ... 2. Sulh Ceza Hakimliğince verilen 31/05/2017 tarihli kararın ... Bölge Adliye Mahkemesinin faaliyete geçtiği 05/09/2017 tarihinden önceye ait olmasına göre dairemizin görevli olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, talebin niteliğine ve Pozantı Sulh Ceza Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Sulh Ceza Hakimliğinin 31/05/2017 gün ve 2016/2873 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE 19/09/2017 tarihinde oybirliğiyle karar verildi.
