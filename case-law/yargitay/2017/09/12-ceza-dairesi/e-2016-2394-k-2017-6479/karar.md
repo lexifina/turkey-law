@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2016/2394 E. , 2017/6479 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62, 51/1, 53/3 maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma üzerine yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin sair temyiz itirazlarının reddine, ancak;
+1-Sanığa verilen hapis cezası ertelendiği halde sanık hakkında denetim süresi belirlenmemesi suretiyle TCK'nın 51/3. maddesine aykırı hareket edilmesi,
+2-Sanık hakkında tayin edilen hapis cezasının ertelenmesine karar verilirken, 5237 sayılı TCK’nın 51/7. maddesi uyarınca denetim süresi içinde sanığın kasıtlı bir suç işlemesi ve kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine ve TCK'nın 51/8. maddesi uyarınca denetim süresini iyi halli olarak geçirdiği takdirde, cezanın infaz edilmiş sayılacağının kararda belirtilmemesi,
+3-5237 sayılı TCK'nın 53/1. maddesindeki hak yoksunluklarının taksirli suçlarda uygulama olanağı bulunmadığı gözetilmeden anılan madde ile sanık hakkında hak yoksunluğuna hükmedilmesi,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün 5. bendinden sonra gelmek üzere “sanık hakkında TCK'nın 51/3 maddesi uyarınca 1 yıl 3 ay süreyle denetim süresi belirlenmesine ,aynı kanunun 51/7. maddesi uyarınca denetim süresi içinde sanığın kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin ve yine TCK'nın 51/8. maddesi uyarınca denetim süresini iyi halli olarak geçirdiği takdirde, cezanın infaz edilmiş sayılacağının sanığa bildirilmesine” ibaresinin eklenmesi ve hükmün 6. bendinin hüküm fıkrasından çıkarılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19/09/2017 tarihinde oybirliğiyle karar verildi.
