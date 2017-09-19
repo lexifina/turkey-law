@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5031 E. , 2017/3828 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Kocaeli 3. Ağır Ceza Mahkemesi ile Samsun 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, Kocaeli 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Samsun 1. Ağır Ceza Mahkemesinin 09/05/2017 gün 2017/323 E. 2017/195 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/09/2017 tarihinde oybirliğiyle karar verildi.
