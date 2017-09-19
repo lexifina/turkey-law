@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/1706 E. , 2017/4509 K.
+
+"İçtihat Metni"
+
+Taraflar arasında görülen davada e verilen 12/03/2015 tarih ve 2013/308-2015/125 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili; müvekkilinin davalı şirket ortağı olduğunu, şirket ortakları arasında ciddi problemler yaşandığını, davacıya şirketle ilgili bilgi vermediklerini, kâr payı dağıtmadıklarını, ileri sürerek müvekkilinin şirketten çıkmasına izin verilmesine, kâr payı, tasfiye payı ve diğer alacaklarının faiziyle birlikte müvekkiline ödenmesine, bu talebin kabul edilmemesi halinde şirketin haklı nedenle fesih ve tasfiyesine karar verilmesini talep ve dava etmiştir.
+Davalı şirket ve ... vekili; davacının şirkete karşı borçlarını ödemediğini, şirketin karının olmadığını, davacı ile aralarında aynı konu ile görülen başka bir davada davacının şirketten çıkma talebinin reddedildiğini ve kararın Yargıtay incelemesinden geçerek kesinleştiğini beyanla davanın reddini savunmuştur.
+Mahkemece tüm dosya kapsamına göre; davacının iddialarını ispatlayamaması, haklı nedenle çıkma şartlarının somut olayda oluşmaması, şirketin kuruluşundan bu yana kara geçmediği için kar payı dağıtamadığı gerekçesiyle davacının şirketten çıkma talebinin; fesih ve tasfiye davasını kusurlu bulunmayan veya daha az kusurlu ortakların açabileceği gerekçesiyle şirketin feshi talebinin reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 3,70 TL temyiz ilam harcının temyiz edenden alınmasına, 19/09/2017 tarihinde oybirliğiyle karar verildi.
