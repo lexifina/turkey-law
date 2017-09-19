@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/2097 E. , 2017/6471 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 50/1-a-4, 52/2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii, katılan ve vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin eksik inceleme yapıldığına, kusura, hükmün açıklanmasının geri bırakılması kararı verilmesi gerektiğine, katılan ve vekilinin ise bilinçli taksir koşullarının oluştuğuna ilişkin temyiz itirazlarının reddine, ancak;
+1- Olay günü olan 28.04.2014 günü saat 21.30 sıralarında sanık sürücü ...’ın idaresindeki araç ile yerleşim yeri içinde, 7 metre genişliğinde, tek yönlü iki şeritli, aydınlatması olmayan, virajlı, ıslak zeminli, asfalt kaplama yolda, yağmurlu havada ...Bulvarından... istikametine seyir halinde iken, havanın yağışlı ve zeminin de ıslak olması nedeniyle aracının direksiyon hakimiyetini kaybederek, yolun gidiş istikametine göre sağda yeşil alan içinde bulunan ağaçlara çarparak aynı araçta yolcu olarak bulunan arkadaşı ...’in vefatına tam kusuru ile sebep olduğu olayda, sanık hakkında adalet ve hakkaniyet kuralları uyarınca alt sınırdan daha fazla uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurulması;
+2- Sanığın geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın geleceği üzerindeki olası etkileri gibi hususlar gözetilmek suretiyle TCK.nun 62. maddesinin uygulanması gerekip gerekmediği konusunda bir karar verilmesi gerekirken, "sanığın asli kusurlu olduğu" şeklindeki yasal ve yeterli olmayan gerekçe ile, aynı zamanda takdire de dayanılmadan sanık hakkında anılan maddenin uygulanmasına yer olmadığına dair karar verilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince kısmen isteme uygun olarak BOZULMASINA, 19/09/2017 tarihinde oybirliğiyle karar verildi.
