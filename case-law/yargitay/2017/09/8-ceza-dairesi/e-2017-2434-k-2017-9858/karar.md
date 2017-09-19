@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/2434 E. , 2017/9858 K.
+
+"İçtihat Metni"Nitelikli mala zarar verme suçundan sanık ... hakkında 12.11.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 152/1-a madde ve fıkrası uyarınca hükümlülüğüne dair; NİZİP 2. Asliye Ceza Mahkemesinin 28.11.2013 gün ve 2013/430 esas, 2013/617 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin, bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 19.09.2017 gününde oybirliğiyle karar verildi.
