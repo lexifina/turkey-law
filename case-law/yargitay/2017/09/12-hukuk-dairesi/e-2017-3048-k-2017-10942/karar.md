@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2017/3048 E. , 2017/10942 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden Daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+6100 sayılı HMK’nun 297/2. maddesine göre hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir.
+Hukuk Genel Kurulu’nun 08/10/1997 tarih ve 1997/12-517 E.-1997/776 K. sayılı kararında da vurgulandığı üzere ilamların infaz edilecek kısmı hüküm bölümüdür. İlamın infaz edilecek kısmı yorum yoluyla belirlenemez. Bu nedenle hüküm fıkrasının hiçbir tereddüte yer vermeyecek şekilde açıkça yazılması zorunludur.
+Kararın gerekçe kısmında; tüm şikayet sebepleri değerlendirilip yerinde görülmediği belirtildikten ve; “davacının davasının reddine karar vermek gerekmiştir” şeklindeki kanaate de yer verildikten sonra, hüküm bölümünün (2) nolu bendinde; “3 nolu bağımsız bölüm için yapılan ihalenin feshine yönelik şikayetin kabulüne” karar verilerek, kararın gerekçe kısmı ile hüküm fıkrası arasında çelişki yaratılmıştır.
+Bu durumda mahkemece, yukarıda anılan Yasa hükmü ve Hukuk Genel Kurulu kararında da belirtildiği üzere aradaki çelişkiyi giderecek ve infazda tereddüt oluşturmayacak şekilde yeniden karar verilebilmesi için hükmün bozulması gerekmiştir.
+SONUÇ : Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre tarafların temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19/09/2017 gününde oybirliğiyle karar verildi.
