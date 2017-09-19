@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5030 E. , 2017/3827 K.
+
+"İçtihat Metni"Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Sakarya 3. Ağır Ceza Mahkemesiyle Manavgat 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sakarya 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Manavgat 1. Ağır Ceza Mahkemesinin 14/02/2017 gün ve 2017/36 E. 2017/45 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/09/2017 tarihinde oybirliğiyle karar verildi.
