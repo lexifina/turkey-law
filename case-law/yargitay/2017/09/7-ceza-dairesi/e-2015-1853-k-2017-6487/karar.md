@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2015/1853 E. , 2017/6487 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Sanık ... beraat, sanık ... hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Sanık ... hakkında kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan ... vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+II-Sanık ... hakkında kurulan hükme yönelik temyiz isteminin incelenmesine gelince,
+Sanığın adli sicil kaydında sabıkasının bulunmaması karşısında, 5271 sayılı CMK.nun 231/6-b. madde ve fıkra bendi uyarınca, sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları gözönünde bulundurularak yeniden suç işlemeyeceği hususunda oluşan kanaate göre hakkındaki hükmün açıklanmasının geri bırakılmasına karar verilip verilmeyeceğinin değerlendirilmesi gerekirken, “sanığa verilen cezanın paraya çevrilmesi, geçmişteki sabıkalı hali gözönünde bulundurularak koşulları oluşmadığından” şeklindeki yasal olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmiş ise de; sanık tarafından kamu zararının giderilmemiş olması, 5271 sayılı CMK.nun 231. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına objektif koşullar yönünden engel teşkil ettiğinden, bu husus bozma nedeni yapılmamıştır.
+01/03/2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan “yaptırım” ibaresinin “tedbir” olarak değiştirilip, 5275 sayılı Yasanın 106. maddesinin 4. ve 9. yine 18/06/2014 tarihli 6545 sayılı Yasanın 81. maddesi ile 3. ve 8. fıkralarındaki değişiklikler gözönüne alındığında, ayrıca 10. fıkrasının da yürürlükten kaldırılması karşısında, infaz yetkisini kısıtlayacak şekilde adli para cezasının ödenmemesi halinde, ödenmeyen adli para cezasının hapse çevrilmesine karar verilmesi,
+Yasaya aykırı, katılan ... vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi uyarınca, hükmün 2. fıkrasının 6. bendindeki “ödenmeyen adli para cezasının hapse çevrileceğine” ibaresinin hükümden çıkarılması ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 19/09/2017 günü oybirliğiyle karar verildi.
