@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2016/8336 E. , 2017/6425 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3 delaletiyle 179/2, 62, 50/1-a, 52/2-4.maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kararın usul ve yasaya aykırı olduğuna, cezanın ertelenmesi gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+159 promil alkollü sanığın yönetimindeki araç ile seyir halindeyken direksiyon hakimiyetini kaybederek aracında bulunan...'ün hayati tehlike geçirecek ve kemik kırığına neden olacak şekilde yaralanmasına neden olduğu olayda, mağdur kolluk beyanında sanıktan şikayetçi olmadığını beyan etmiş ise de, TCK'nın 89/5. maddesine göre, bilinçli taksirle yaralama suçunun soruşturulmasının ve kovuşturulmasının aynı Kanun'un 89/1. maddesindeki yaralanma hali hariç olmak üzere, şikayete tabi olmadığı gözetilerek, sanık hakkında taksirle yaralama suçundan açılmış bir dava bulunup bulunmadığı tespit edilip, dava açılmamış ise açılması sağlandıktan, açılmış bir dava bulunması durumunda davalar birleştirildikten sonra sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeksizin eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kabul ve uygulamaya göre de;
+Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. madde ve fıkralarında yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın 159 promil alkollü olarak araç kullandığı gözetilerek, alt sınır aşılarak hak ve nesafete uygun bir ceza yerine alt sınırdan ceza tayini,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak ceza miktarı yönünden sanığın kazanılmış hakkı saklı kalmak kaydıyla BOZULMASINA, 19/09/2017 tarihinde oybirliğiyle karar verildi.
