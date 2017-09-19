@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5071 E. , 2017/3857 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Zonguldak 1. Ağır Ceza Mahkemesiyle Afyonkarahisar 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Zonguldak 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Afyonkarahisar 1. Ağır Ceza Mahkemesinin 14/02/2017 gün ve 2017/23 E. 2017/27 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/09/2017 tarihinde oybirliğiyle karar verildi.
