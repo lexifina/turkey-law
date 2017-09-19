@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5047 E. , 2017/3836 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Bakırköy 7. Ağır Ceza Mahkemesiyle İstanbul 18. Ağır Ceza Mahkemesi ve İzmir 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 7. Ağır Ceza Mahkemesi ile İstanbul 18. Ağır Ceza Mahkemesi kararlarındaki gerekçeye göre, yerinde görülmeyen Bakırköy 7. Ağır Ceza Mahkemesinin 21/06/2017 gün ve 2017/250 E. 2017/199 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/09/2017 tarihinde oybirliğiyle karar verildi.
