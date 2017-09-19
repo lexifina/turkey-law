@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/1204 E. , 2017/9910 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 08.03.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; GEREDE Asliye Ceza Mahkemesinin 09.12.2014 gün ve 2014/658 esas, 2014/755 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanık hakkında verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararın keşinleşmesinden sonra, denetim süresi içinde kasıtlı suç işlediğinden bahisle CMK.nun 231/11. maddesi uyarınca açılan duruşma üzerine sanık müdafiine duruşma gününü bildirir davetiye çıkarılmadan yargılamaya devam olunarak hükmün açıklanması suretiyle savunma hakkının kısıtlanması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 19.09.2017 gününde oybirliğiyle karar verildi
