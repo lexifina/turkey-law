@@ -1,0 +1,18 @@
+21. Hukuk Dairesi 2016/13308 E. , 2017/6549 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle, 245.377,27 TL maddi ve manevi tazminatın yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davacı vekilince duruşmasız, davalı vekilince de duruşmalı olarak istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 19/09/2017 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı vekili Avukat ... ile karşı taraf vekili Avukat...geldiler. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü ve aşağıdaki karar tesbit edildi.
+
+KARAR
+
+01.10.2011 tarihinde yürürlüğe giren 6100 sayılı HMK’nın 321.maddesinin 2.fıkrasına göre; kararın tefhimi için hükme ilişkin tüm hususların gerekçesi ile birlikte açıklanamadığı ve bu nedenle zorunlu olarak hüküm özetinin tefhim edildiği hallerde, gerekçeli kararın en geç bir ay içinde yazılarak tebliğe çıkartılması gerekir. Bu hüküm doğrultusunda, hükme ilişkin tüm hususların gerekçesi ile birlikte tefhim edilmediği hallerde gerekçeli kararın taraflara tebliği zorunludur (Anayasa Mahkemesi Başkanlığı’nın (İkinci Bölüm) 20.03.2014 gün ve 2012/1034 Başvuru sayılı kararı da aynı yöndedir).
+Mahkemece, taraflara tefhim edilen kısa kararda (hüküm özeti) hükmün tüm unsurları yer almakla birlikte kararın gerekçesinin tefhim edilememesi halinde temyiz süresi gerekçeli kararın tebliğinden itibaren başlar. Ancak, hüküm tüm unsurları ve gerekçesi ile birlikte tefhim edilmiş ise artık hükmün HMK’nın 321/2 maddesine göre usulüne uygun ve eksiksiz bir biçimde tefhim edildiği kabul edilir ve temyiz süresi tefhim tarihinden itibaren başlar. 5521 sayılı Kanun‘un 8.maddesinde yer alan ve temyiz süresinin başlangıcına esas alınan tefhim kavramının “hükme ilişkin tüm hususların gerekçesi ile birlikte açıklandığı hal“ olarak anlaşılması zorunludur.
+Tarafların, gerekçeli karar tebliğ edilmeden önce, temyiz süre tutum dilekçesi veye gerekçeli temyiz dilekçesi sunmak suretiyle kararı temyiz ettikleri hallerde dahi, kararın gerekçesini dikkate alarak yeni temyiz gerekçelerine dayanmaları mümkün olduğundan, bu gibi hallerde bile gerekçeli kararın taraflara tebliği gerekir.
+Davanın tümden kabulü yada reddi söz konusu olsa bile tarafların kararın gerekçesini temyiz etmekte hukuki yararları bulunabileceğinden, bu gibi durumlarda bile gerekçeli kararın yöntemince taraflara tebliği zorunludur.
+Bunun yanında temyiz incelemesine konu eldeki dosya ile birleştiği anlaşılan, ... 2. İş mahkemesinin 2014/447 Esas Sayılı dosyasının dosya arasında bulunmadığı, aşamalarda davacı adına dava açıp ve duruşmaları takip eden Av. ... ile davacı adına hükmü temyiz eden Av....'un dosya kapsamında vekaletname veya yetki belgelerinin olmadığı, davalı adına katılma yoluyla temyiz dilekçesi veren Av....'ın vekaletamesi ya da yetki belgesi dosyada bulunmadığı anlaşılmaktadır.
+Yukarıda yer alan açıklamalar doğrultusunda;
+1- ... 2. İş mahkemesinin 2014/447 Esas Sayılı dosyasının eklenmesi,
+2-Hem davacı taraf hem de davalı tarafça vekaletname/yetki belgesi eksikliklerinin giderilmesi,
+3-Davalı adına kararı temyiz eden Av....'ın tarafından vekaletname/yetki belgesi eksikliğinin giderilmesi halinde, adı geçen avukat tarafından sunulan temyiz dilekçesinin davacı tarafa tebliğinden sonra gönderilmesi için,
+Dosyanın mahalline GERİ ÇEVRİLMESİNE, 19/09/2017 gününde oybirliğiyle karar verildi.
