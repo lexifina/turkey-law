@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5066 E. , 2017/3852 K.
+
+"İçtihat Metni"Dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Şanlıurfa 4. Ağır Ceza Mahkemesiyle Mersin 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şanlıurfa 4. Ağır Ceza Mahkemesinin 12/07/2017 gün ve 2017/386 E. 2017/277 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/09/2017 tarihinde oybirliğiyle karar verildi.
