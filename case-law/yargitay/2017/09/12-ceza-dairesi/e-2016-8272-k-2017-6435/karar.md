@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/8272 E. , 2017/6435 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi gereğince hükmün açıklanması ile TCK'nın 179/3 delaletiyle 179/2, 62, 53. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, 5237 sayılı Türk Ceza Kanunu'nun 179/3-2, 62. maddeleri gereğince 3 ay 10 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Bafra Sulh Ceza Mahkemesi'nin 24.01.2013 tarihli ve 2012/1240 esas, 2013/86 sayılı kararını müteakip sanığın deneme süresi içerisinde 01.09.2014 tarihinde hakaret suçunu işlediği ve Bafra 2. Asliye Ceza Mahkemesi’nin bu suçtan sanığın mahkumiyetine karar verdiği ve hükmün 27.11.2014 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair Bafra 3. Asliye Ceza Mahkemesinin 27.02.2015 tarihli ve 2015/21 esas, 2015/164 sayılı kararını kapsayan dosya incelendi;
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın lehe olan hükümlerin uygulanması gerektiğine ve sair temyiz itirazlarının reddiyle, hükmün ONANMASINA, 19/09/2017 tarihinde oybirliğiyle karar verildi.
