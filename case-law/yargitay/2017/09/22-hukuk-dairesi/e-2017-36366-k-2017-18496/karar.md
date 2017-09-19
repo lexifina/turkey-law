@@ -1,0 +1,30 @@
+22. Hukuk Dairesi 2017/36366 E. , 2017/18496 K.
+
+"İçtihat Metni"MAHKEMESİ : 15. Hukuk Dairesi
+DAVA TÜRÜ : İŞE İADE
+İLK DERECE
+MAHKEMESİ : 4. İş Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraflar vekillerince istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, davacının iş sözleşmesinin performans düşüklüğü gerekçe gösterilerek feshedildiğini, gerçekte performansının düşük olmadığını, iş sözleşmesinin davacının sendika üyeliğinden istifa etmesi yönündeki baskılara rağmen üyelikten ayrılmaması üzerine sendikal nedenle feshedildiğini ileri sürerek, feshin geçersizliğinin tespiti ile davacınını işe iadesine karar verilmesini, ayrıca davacı lehine sendikal tazminata hükmedilmesini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, davacının iş sözleşmesinin performans düşüklüğü sebebiyle feshedildiğini, işyerindeki performans değerlendirmesinin hukuka ve maddi duruma uygun olduğunu, sendikal sebeplerle feshin söz konusu olmadığını, aksine durumu davacının ispatlaması gerektiğini ileri sürerek davanın reddini savunmuştur.
+İlk Derece Mahkemesi Kararının Özeti:
+İlk Derece Mahkemesince, davacının iş sözleşmesinin geçerli nedenle feshedildiği davalı tarafından ispatlanamadığından davacının iş sözleşmesinin feshinin geçersizliğine ve işe iadesine karar verilmiş, ancak davacı tanıklarının feshin sendikal nedenle yapıldığı yönünde açık ve kesin ifadelerde bulunmaması ve fesih tarihinde sendikalı olup davalı bankada çalışmaya devam eden işçiler bulunması sebebiyle, davacının sendikal tazminat talebinin yerinde olmadığı kanaatine varılarak, sendikal tazminat talebinin reddine karar verilmiştir.
+İstinaf Başvurusu :
+İlk Derece Mahkemesinin kararına karşı, taraflar vekilleri istinaf başvurusunda bulunmuştur.
+Bölge Adliye Mahkemesi Kararının Özeti :
+Bölge Adliye Mahkemesince, İlk Derece Mahkemesi kararının usul ve esas yönünden hukuka uygun olduğu gerekçesiyle, istinaf başvurusunun esastan reddine karar verilmiştir.
+Temyiz Başvurusu :
+Kararı, taraflar vekilleri temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, tarafların aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine,
+2-Taraflar arasında iş sözleşmesinin feshinin sendikal nedene dayalı olup olmadığı hususunda uyuşmazlık bulunmaktadır.
+Sendikal tazminat 6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanunu'nun 25. maddesinde düzenlenmiş, işçilerin işe alınmalarının, belli bir sendikaya girmeleri veya girmemeleri veya belli bir sendikadaki üyeliği korumaları veya üyelikten istifa etmeleri şartına bağlı tutulamayacağı ilk fıkrada hükme bağlanmıştır. Sözü edilen maddenin ikinci fıkrasında ise, işverenin, sendika üyesi olan işçilerle sendika üyesi olmayan işçiler veya ayrı sendikalara üye olan işçiler arasında, çalışma şartları veya çalıştırmaya son verilmesi bakımından herhangi bir ayrım yapamayacağı kuralı getirilmiştir.
+İşverenin, 6356 sayılı Kanun'un 25. maddesinin beşinci fıkrası uyarınca iş sözleşmesini sendikal nedenlerle feshetmesi halinde işçi, 4857 sayılı Kanun'un 20 ve 21. madde hükümlerine göre dava açma hakkına sahiptir. İş sözleşmesinin sendikal nedenle feshedildiğinin tespit edilmesi hâlinde, 4857 sayılı Kanun'un 21. maddesine göre işçinin başvurusu, işverenin işe başlatması veya başlatmaması şartına bağlı olmaksızın sendikal tazminata karar verilir. Ancak işçinin işe başlatılmaması hâlinde, ayrıca 4857 sayılı Kanun'un 21. maddesinin birinci fıkrasında belirtilen tazminata hükmedilmez. İşçinin 4857 sayılı Kanun'un yukarıdaki hükümlerine göre dava açmaması ayrıca sendikal tazminat talebini engellemez.
+Dosya içeriğine göre fesih için geçerli bir nedenin varlığı davalı işverence kanıtlanmadığından, Mahkemece feshin geçersizliğine karar verilmiş olması isabetlidir. Ancak; feshin sendikal nedene dayanıp dayanmadığı hususunda yapılan araştırma ve inceleme yetersizdir. Dosya içeriğine göre işyerinde fesih tarihi itibari ile çalışan, sendikaya üye olan, üyelikten çekilen, üyelikten çekilenlerden çalıştırılan, iş sözleşmesi feshedilen, işten çıkarılanlardan sendikalı olan ve sendikalı olup da işyerinde çalışması devam eden işçiler olup olmadığı, özellikle kapsam dışı olduğu halde sendikal kesinti yapılan işçilerden kaç tanesinin sendikadan istifa ettiği, kaç tanesinin sendikaya üyeliğinin devam ettiği, sendikaya üyeliği devam edip çalışmaya devam eden kaç işçinin bulunduğu dosya içeriğinden anlaşılamamaktadır. Feshin sendikal nedene dayanıp dayanmadığı hususunun kuşkuya yer vermeyecek şekilde açıklığa kavuşturulması için belirtilen yönlerden gerekli araştırmaya gidilmeli ve özellikle davalıya ait işyerinde çalışan kapsam içi ve kapsam dışı çalışanlardan iş sözleşmesi “performans düşüklüğü nedeni ile” feshedilenlerin sayısı ayrı ayrı belirlendikten ve kapsam dışı çalışanlardan iş sözleşmeleri performans düşüklüğü sebebi ile feshedilenlerin sayısı da dikkate alınmak suretiyle toplanan deliller dosya içeriği ile yeniden bir değerlendirmeye tabi tutularak sonucuna göre bir karar verilmelidir. Eksik incelemeyle yazılı şekilde hüküm kurulması hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan Karşıyaka 4. İş Mahkemesinin 14.02.2017 tarih, 2015/275 esas, 2017/25 karar sayılı kararı ile İzmir Bölge Adliye Mahkemesi 15. Hukuk Dairesinin 05.04.2017 tarih, 2017/631 esas, 2017/434 karar sayılı kararının, yukarıda yazılı sebepten dolayı BOZULARAK ORTADAN KALDIRILMASINA, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine, bozma kararının bir örneğinin kararı veren Bölge Adliye Mahkemesine gönderilmesine, peşin alınan temyiz karar harcının istek halinde ilgililere iadesine, 19/09/2017 tarihinde oybirliğiyle kesin olarak karar verildi.
