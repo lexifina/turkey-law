@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/3904 E. , 2017/9870 K.
+
+"İçtihat Metni"Mala zarar verme suçundan sanık ... hakkında 20.03.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 151/1. madde ve fıkrası uyarınca hükümlülüğüne dair; ANKARA 15. Asliye Ceza Mahkemesinin 05.05.2015 gün ve 2011/558 esas, 2012/261 ek karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Şikayetçinin hükümden sonra 28.06.2016 tarihli dilekçe ile şikayetten vazgeçtiğini bildirmiş olması karşısında, mala zarar verme suçunun soruşturulması ve kovuşturulmasının şikayete bağlı olduğu gözetilerek, 5237 sayılı TCK.nun 73/6. maddesi gereğince sanığın şikayetten vazgeçmeyi kabul edip etmediği de sorulduktan sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 19.09.2017 gününde oybirliğiyle karar verildi.
