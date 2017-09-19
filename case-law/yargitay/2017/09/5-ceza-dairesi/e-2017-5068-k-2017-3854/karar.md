@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5068 E. , 2017/3854 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Gebze 3. Ağır Ceza Mahkemesiyle Ankara Batı 2. Ağır Ceza Mahkemesi ve İstanbul Anadolu 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara Batı 2. Ağır Ceza Mahkemesinin 13/06/2017 gün ve 2017/145 E. 2017/205 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/09/2017 tarihinde oybirliğiyle karar verildi.
