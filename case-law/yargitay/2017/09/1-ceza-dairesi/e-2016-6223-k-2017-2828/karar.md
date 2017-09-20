@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2016/6223 E. , 2017/2828 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bir suçu gizlemek veya başka bir suçun delillerini gizlemek ya da yakalanmamak amacıyla öldürme, yağma
+HÜKÜM : Hükümlü hakkında Kapatılan Üsküdar Ağır Ceza Mahkemesinin 1994/154 esas, 1995/100 karar sayılı ilamı ile nitelikli adam öldürme suçundan müebbet ağır hapis cezası ile cezalandırılmasına, yağma suçundan 18 yıl 4 ay hapis cezası ile cezalandırılmasına karar verildiği mahkememizce uyarlama yapılarak hükümlü hakkında nitelikli adam öldürme suçundan müebbet hapis cezası, yağma suçundan sonuç olarak 11 yıl 8 ay hapis cezası verildiği, uyarlama kararının kesinleştiği anlaşıldığından sanık hakkında 765 sayılı TCK'nun 73/2 maddesine göre müebbet ağır hapis cezası ile birlikte muvakkat hürriyeti bağlayıcı ceza verilmiş olduğundan muvakkat cezanın nevi ve miktarı dikkate alınarak takdiren 3 ay süre ile geceli ve gündüzlü bir hücrede tecrit edilmek suretiyle müebbet ağır hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Hükümlü hakkında İstanbul Anadolu 5.Ağır Ceza Mahkemesinin 19.11.2015 tarihli ve 2015/334-478 sayılı kararı ile nitelikli kasten öldürme ve yağma suçlarından kurulup kesinleşen hükümlerden sonra infazı aşamasında, cezaların toplanması yönünde istemde bulunulması üzerine, mahkemece duruşma açılarak suçların işlendiği tarihler dikkate alınarak 765 sayılı TCK'nun 73. maddesi uyarınca cezaların toplanmasına ilişkin olarak verilen hükümde düzeltme nedeni dışında isabetsizlik görülmediğinden, hükümlü müdafiinin hükümlünün beraat etmesi gerektiğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle;
+Ceza türünün müebbet hapis yerine, müebbet ağır hapis cezası olarak belirlenmesi yasaya aykırı ise de bu husus yeniden yargılamayı gerektirmediğinden, CMUK'nun 322. maddesinde düzenlenen yetkiye dayanılarak cezanın türünden "müebbet ağır hapis kelimesi çıkarılarak müebbet hapis cezası olarak düzeltilerek değiştirilmesine karar vermek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünceye uygun olarak ONANMASINA, 20.09.2017 gününde oybirliği ile karar verildi.
