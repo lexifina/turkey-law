@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2015/1434 E. , 2017/7999 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, davacıların desteğinin sevk ve idaresindeki ticari taksiye, davalıların sürücüsü,işleteni ve zorunlu trafik sigortacısı olan aracın çarpması sonucu desteğin yaşamını yitirdiğini, kazanın davalı tarafın kusurundan kaynaklandığını belirterek fazlaya ilişkin hakları saklı kalmak üzere davacı ... için 1000 TL destekten yoksun kalma tazminatı ile davacılardan ... için 25.000,00 TL diğer iki davacı için 10.000,00' er TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsiline karar verilmesini talep etmiş iken; yargılama aşamasında davaya sadece manevi tazminat yönünden devam ettiğini belirtmiştir.
+Davalı ... şirketi vekili, davanın reddini savunmuştur.
+Usulune uygun davetiye tebliğine rağmen diğer davalılar davaya cevap vermemişlerdir.
+Mahkemece, toplanan delillere ve bilirkişi raporuna dayanılarak;konusu kalmayan maddi tazminat talebi hakkında karar verilmesine yer olmadığına, davacı ... için 5.000,00 TL diğer davacılar için ayrı ayrı 2.500,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılar Beyhan ve Kadir'den tahsiline karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasında murisin ölümü nedeniyle maddi ve manevi tazminat talebine ilişkindir.
+Manevi tazminat zenginleşme aracı olmamakla beraber, bu yöndeki talep hakkındaki hüküm kurulurken olay sebebiyle duyulan acı ve elemin kısmen de olsa giderilmesi amaçlanmalı ve bu sebeple tarafların sosyal ve ekonomik durumları ile birlikte olayın meydana geliş şekli de göz önünde tutularak, hak ve nesafet kuralları çerçevesinde bir sonuca varılmalıdır. Zira, TMK.'nun 4. maddesinde, kanunun takdir hakkı verdiği hallerde hakimin hak ve nesafete göre hükmedeceği öngörülmüştür. Yukarıda belirtilen hususlar dikkate alındığında, davacıların murisinin kazada kusurunun bulunmaması ve diğer hususlar gözetildiğinde takdir olunan manevi tazminatın düşük olduğu görülmüş ve davacılar için hakkaniyete uygun bir manevi tazminata hükmedilmek üzere kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün davacılar yararına BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine 20.09.2017 gününde oybirliğiyle karar verildi.
