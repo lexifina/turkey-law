@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2017/2547 E. , 2017/6000 K.
+
+"İçtihat Metni"... mirasçıları a).... b)Gazi Şirin c)... adlarına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2-... Konut Yapı ... 3-... ve Konut ... Koop. ve davalı taraf olmaktan çıkarılan ... arasında görülen hizmet tespiti davası hakkında ... 2. İş Mahkemesi’nden verilen 14.02.2017 tarih ve 2016/231 E. 2017/41 K. sayılı hükmün, davacılar vekili ve davalı .... Başkanlığı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gerekçeli kararın Kooperatiflerin tasfiye memurlarına tebliğ edilmediği anlaşılmakla, gerekçeli kararın ve temyiz dilekçelerinin davalı kooperatiflerin tasfiye memurlarına tebligat işlemi yapıldıktan sonra dosyanın gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 20.09.2017 gününde oy birliğiyle karar verildi.
