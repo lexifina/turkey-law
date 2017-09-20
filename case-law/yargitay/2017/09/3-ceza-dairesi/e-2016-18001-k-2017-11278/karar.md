@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2016/18001 E. , 2017/11278 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) Sanığın denetim süresi içerisinde kasıtlı bir suç işlediğinden bahisle ihbarda bulunulması üzerine, 5271 sayılı CMK'nin 231/11. maddesi gereğince hükmün açıklanmasına karar verilmiş ise de; ihbara konu Dinar Sulh Ceza Mahkemesi'nin 17.12.2012 tarih, 2012/281 Esas - 2012/363 Karar sayılı ilamının 5237 sayılı TCK'nin 106/1-1. cümlesinde düzenlenen "tehdit" suçuna ilişkin olduğu; denetim süresi içerisinde işlendiği anlaşılan "tehdit" suçunun, 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. maddesine göre uzlaşma kapsamına alındığı anlaşılmakla; TCK'nin 2. ve 7. maddeleri de gözetilerek, söz konusu ilama ilişkin uzlaştırma işlemi yapılıp yapılmadığı mahkemesinden sorularak sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Kabule göre de;
+2) İlk haksız hareketin kimden kaynaklandığının şüpheye yer bırakmayacak şekilde belirlenemediği anlaşılmakla, Yargıtay Ceza Genel Kurulu'nun 22.10.2002 tarih ve 2002/4-238 Esas - 367 sayılı Kararı uyarınca, 5237 sayılı TCK'nin 29. maddesi gereğince asgari seviyede haksız tahrik indirimi uygulanması gerekirken, yazılı şekilde (2/4) oranında indirim yapılması suretiyle eksik ceza tayini,
+3) Dairemizin 30.03.2016 tarih, 2016/3450 Esas - 2016/7961 Karar sayılı bozma ilamında, söz konusu hükmün sadece sanık müdafii tarafından temyiz edilmesi ve aleyhe temyiz bulunmaması nedeniyle, CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınması gerektiği belirtildiği halde; bozma ilamından önce ihbar üzerine açıklanan hükümde, sanık hakkındaki kısa süreli hapis cezasının 5237 sayılı TCK'nin 50/1-a maddesi gereğince adli para cezasına çevrilmesine karar verildiği gözetilmeden, bozma sonrası sanık hakkında hapis cezasına hükmolunması suretiyle sanığın kazanılmış hakkının ihlal edilmesi,
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, cezanın türü ve miktarı açısından CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 20.09.2017 gününde oybirliğiyle karar verildi.
