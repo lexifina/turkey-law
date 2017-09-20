@@ -1,0 +1,25 @@
+17. Ceza Dairesi 2015/21390 E. , 2017/10132 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+I- Sanık hakkında konut dokunulmazlığının ihlali suçuna yönelik kurulan hükme ilişkin temyiz isteminin incelenmesinde;
+Sanık hakkında, 5237 sayılı TCK'nın 53. maddesinin uygulanmasına karar verilmemiş ise de; kasıtlı suçtan hapis cezası ile mahkûmiyetin kanuni sonucu olarak bu hususun infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanığın beraberinde temyiz incelemesi dışı sanık ... ile beraber katılanın ikamet ettiği apartmana birlikte girerek suça konu ayakkabıyı çaldığının anlaşılmasına göre, 5237 sayılı TCK'nın 119/1-c maddesinin uygulanmaması, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-Sanık hakkında tekerrür uygulamasına esas alınan Konya 6. Asliye Ceza Mahkemesi'nin 2012/291 Esas ve 2012/477 Karar sayılı kararında birden fazla hükümlülüğü bulunduğu ve en ağır hükümlülüğün tekerrüre esas alınması gerektiğinin gözetilmemesi,
+2-İştirak halinde suç işleyen sanıktan neden olduğu yargılama giderinin “payı oranında ” yerine, “eşit olarak” alınmasına hükmedilmesi suretiyle 5271 sayılı CMK’nın 326/2. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenlerle BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından tekerrüre ilişkin bölümün çıkarılması ile yerine sanık hakkında 5237 sayılı TCK'nın 58. maddesinin uygulanmasına, Konya 6. Asliye Ceza Mahkemesi'nin 2012/291 Esas ve 2012/477 Karar sayılı kararına konu hırsızlık suçundan hükmedilen 2 yıl 4 ay hapis cezasının tekerrür uygulamasına esas alınmasına yazılması ile; yargılama giderlerine ilişkin kısım çıkartılarak yerine “Sebebiyet verdiği yargılama giderinin sanıktan payı oranında alınarak hazineye gelir kaydına” cümlesinin yazılması suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II- Sanık hakkında hırsızlık suçuna yönelik kurulan hükme ilişkin temyiz isteminin incelenmesinde;
+Dosya kapsamına göre, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1-5237 sayılı TCK'nın 61/1. maddesine göre malın değerinin az ya da çok olması, cezanın temel cezanın belirlenmesinde alt sınırdan uzaklaşmak için bir kriter olup, hırsızlık suçuna konu malın değerinin az olmasının TCK'nın 145. maddesinde ayrı olarak düzenlenmesi, kanun koyucunun hırsızlık suçunda malın değerinin az olmasına verdiği önemi göstermektedir.
+Yargıtay Ceza Genel Kurulu'nun 15.12.2009 gün ve 6/242-291 sayılı içtihadında belirtildiği üzere, "...daha çoğunu alabilme olanağı varken yalnızca gereksinimi kadar ve değer olarak az olan şeyi alma" görüşünün, TCK'nın 145. madde uygulamasında bütünüyle reddedilmesi mümkün değil ise de, maddenin yalnızca bu tanımlamayla sınırlandırılması da olanaklı değildir. 145. maddenin gerek ilk şekli, gerekse değiştirilmiş biçimi; ortak tanımlama ile, hırsızlık suçunun konusunu oluşturan değerin az olmasını temel almaktadır. TCK'nın 145. maddesine göre, faile verilen cezada indirim yapılabilmesi için malın değerinin az olması yeterli olup, hâkim indirim oranını TCK'nın 3. maddesinde öngörüldüğü üzere “işlenilen fiilin ağırlığıyla orantılı” olacak şekilde saptamalıdır.
+Değer azlığı nedeniyle ceza vermekten vazgeçme kararı verilecek ise; malın değerinin azlığı yanında “suçun işleniş şekli ve özellikleri” de dikkate alınmalıdır.
+TCK'nın 145. maddesinin uygulanmasında hâkime takdir hakkı tanınmış olup, hâkim takdir hakkını kullanırken keyfiliğe kaçmadan, her somut olaya uygun, yasal ve yeterli gerekçe göstermek suretiyle uygulama yapmalıdır.
+Somut olayda ise; sanığın beraberinde temyiz dışı sanık ... .... ile birlikte katılana ait ikametin önünden bir çift ayakkabı çalmaktan ibaret eylemi nedeni ile suça konu ayakkabının değerinin tespit ettirilerek sonucuna göre, sanık hakkında TCK’nın 145. maddesinin uygulanıp uygulanmayacağının tartışılması gerektiğinin gözetilmemesi,
+2-Sanık hakkında tekerrür uygulamasına esas alınan Konya 6. Asliye Ceza Mahkemesi'nin 2012/291 Esas ve 2012/477 Karar sayılı kararında birden fazla hükümlülüğü bulunduğu ve en ağır hükümlülüğün tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 20.09.2017 tarihinde oybirliği ile karar verildi.
