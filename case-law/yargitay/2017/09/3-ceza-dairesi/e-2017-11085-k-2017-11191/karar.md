@@ -1,0 +1,7 @@
+3. Ceza Dairesi 2017/11085 E. , 2017/11191 K.
+
+"İçtihat Metni"Basit yaralama suçundan sanık ...'ün 5237 sayılı Türk Ceza Kanunu'nun 86/2, 29 ve 52. maddeleri uyarınca 1.800,00 Türk lirası adli para cezası ile cezalandırılmalarına dair İzmir 15. Asliye Ceza Mahkemesinin 28/11/2016 tarihli ve 2016/511 esas, 2016/723 sayılı kararına karşı Adalet Bakanlığı'nın 16.06.2017 tarih ve 2017/3215 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 29.06.2017 tarih ve 2017/39243 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre, sanık ...'ün üzerine atılı suçun 5271 sayılı Ceza Muhakemesi Kanunu'nun 253. maddesinde belirtilen uzlaşma hükümlerine tabi olduğu, ancak sanık hakkında uzlaşma hükümleri uygulanmadan yargılamaya devamla yazılı şekilde karar verilmesinde, isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; İzmir 15. Asliye Ceza Mahkemesinin 28/11/2016 tarihli ve 2016/511 esas, 2016/723 sayılı kararının 5271 sayılı CMK'nin 309/4.maddesi gereğince kanun yararına BOZULMASINA; müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 20.09.2017 gününde oybirliğiyle karar verildi.
