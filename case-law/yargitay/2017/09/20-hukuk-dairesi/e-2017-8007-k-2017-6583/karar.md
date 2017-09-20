@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2017/8007 E. , 2017/6583 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+Taraflar arasındaki davada ukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, tapu kaydında düzeltim istemine ilişkindir.
+çekişmesiz yargı işlerinde görevli mahkeme, aksine bir düzenleme bulunmadığı sürece sulh hukuk mahkemeleridir. Bu itibarla çekişmesiz yargı işi olan tapu kayıtlarında kimlik bilgilerinin düzeltilmesi davalarına sulh hukuk mahkemelerince bakılması gerektiği gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
+, davaya konu taşınmazın tapu kaydında soyadının kayıtlı olmadığından davacı tarafından aynı kişi olduğunun iddia edildiği, ihtarın çözülebilmesi için tapu kaydında malik olarak kayıtlı ile aynı kişi olup olmadığının yeni mülkiyet tespitini gerektirdiği, davanın mülkiyet aktarımına neden olmayan tapuda düzeltim davalarından bulunmadığı, davalı ... müdürlüğününde bu davada yasal hasım olmadığı mülkiyet tespiti yapılacağı gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
+6100 sayılı HMK'nın 383. maddesine göre, çekişmesiz yargı işlerinde görevli mahkeme, aksine bir düzenleme bulunmadığı sürece sulh hukuk mahkemeleridir.
+Taşınmazların, kadastro tespiti ya da tapuya tescili sırasında mülkiyet hakkı sahibinin adı, soyadı, baba adı gibi kimlik bilgilerinin kayda eksik ya da hatalı işlenmesi, kayıt düzeltme taleplerinin kaynağını oluşturur. Bu tür işlerde kimlik bilgileri düzeltilirken, taşınmaz malikinin değişmemesi, diğer bir anlatımla mülkiyet aktarımına neden olunmaması gerekir. Bu tür işler, 6100 sayılı HMK'nın 382/9-ç maddesi gereğince çekişmesiz yargı usûlüne göre sulh hukuk mahkemesinde görülür. (17.H.D. 03.03.2014 tarih ve 2013/17412 Esas - 2014/4694 Karar sayılı ilâmı)
+Tapuda kayıt düzeltilmesi davasını kural olarak tapu maliki ile mirasçıları açabilir. TMK'nın 702. maddesinin son fıkrası uyarınca elbirliği mülkiyetinde ortaklardan herhangi biri de tek başına murisin kimlik bilgilerinin düzeltilmesini isteyebilir.
+Somut olayda, davacı, parsel sayılı taşınmaz maliki tapudaki kaydında soyadının yazılmadığını, sayılı dosyasında dava açması için kendisine yetki ve süre verildiğini beyanla, tapu kaydındaki olarak eklenerek düzeltilmesi talebi ile dava açmıştır.
+Bu durumda, dava tapu kaydının düzeltim tespiti talebine ilişkin olup, HGK'nın 2013/14- 2403 Esas - 2014/750 Karar ve 2013/14 -1909 Esas - 2014/618 sayılı ilâmları dikkate alınmak suretiyle davanın HMK'nın 382. maddesi uyarınca çekişmesiz yargı niteliğinde değerlendirilerek aynı Kanunun 383. maddesi uyarınca davanın sulh hukuk mahkemesinde görülmesi gerekir.
+SONUÇ: Yukarıda belirtilen nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince YARGI YERİ OLARAK BELİRLENMESİNE 20/09/2017 gününde oy birliğiyle karar verildi.
