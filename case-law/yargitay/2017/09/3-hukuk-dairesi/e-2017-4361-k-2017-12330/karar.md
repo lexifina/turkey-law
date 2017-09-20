@@ -1,0 +1,17 @@
+3. Hukuk Dairesi 2017/4361 E. , 2017/12330 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki tahliye davasının mahkemece yapılan yargılaması sonucunda, davanın konusuz kaldığından karar verilmesine yer olmadığına yönelik olarak verilen hükmün, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, davalının 01/05/2007 tarihli sözleşme ile kiracı olduğunu, 10 yıllık uzama süresinin dolduğunu belirterek TBK'nun 347. maddesi gereğince kiralananın tahliyesine karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, taraf beyanları doğrultusunda dava sırasında taşınmazın tahliye edildiği gerekçesiyle davanın konusuz kalması nedeni ile esas hakkında karar verilmesine yer olmadığına karar verilmiş, hüküm davalı vekili tarafından yargılama giderlerine yönelik olarak temyiz edilmiştir.
+6098 Sayılı Türk Borçlar Kanunu'nun 347/1.maddesi hükmüne göre konut ve çatılı işyeri kiralarında kiraya veren sözleşme süresinin bitimine dayanarak sözleşmeyi sona erdiremez. Ancak, on yıllık uzama süresi sonunda kiraya veren, bu süreyi izleyen her uzama yılının bitiminde en az üç ay önce bildirimde bulunmak koşuluyla herhangi bir sebep göstermeksizin sözleşmeye son verebilir.
+6101 Sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanunun Geçici 2.maddesi uyarınca, bu Kanunun yürürlüğe girmesinden önce TBK’nın 347.maddesinin birinci fıkrasının son cümlesinde öngörülen kira sözleşmelerinden 10 yıllık uzama süresi dolmamış olmakla birlikte geri kalan süre beş yıldan daha kısa olanlar hakkında yürürlüğe girdiği tarihten itibaren 5 yıl, on yıllık uzama süresi dolmuş olanlar hakkında da yürürlüğe girdiği tarihten itibaren 2 yıl sonra uygulanacağı öngörülmüştür.
+Somut olayda: Davacının dayandığı 01.05.2007 başlangıç tarihli ve 6 ay süreli kira sözleşmesi hususunda taraflar arasında uyuşmazlık bulunmamaktadır. Bu durumda kiralanan TBK.nun konut ve çatılı işyeri kirası hükümlerine tabi olup, 6098 Sayılı Türk Borçlar Kanunu'nun yürürlüğe girdiği 01.07.2012 tarihinde 10 yıllık uzama süresi dolmamış olduğundan açılan dava süresinde değildir.
+HMK'nun 331/1 maddesi gereğince; davanın konusuz kalması sebebiyle davanın esası hakkında bir karar verilmesine gerek bulunmayan hâllerde, hâkim, davanın açıldığı tarihteki tarafların haklılık durumuna göre yargılama giderlerini takdir ve hükmeder.
+Mahkemece konusuz kalan davada yargılama gideri ve vekalet ücretine davacı ve davalının haklılık durumları gözetilerek karar verilmesi ve davacı tarafından açılan davanın süresinde olmadığından dava tarihi itibarıyla davacının dava açmakta haksız olduğundan yargılama giderlerinden davacı yerine davalının sorumlu tutulması doğru görülmemiş, bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince davalı yararına BOZULMASINA, ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içerisinde karar düzeltme yolu açık olmak üzere, 20.09.2017 tarihinde oybirliğiyle karar verildi.
