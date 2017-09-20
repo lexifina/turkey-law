@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2017/1766 E. , 2017/3086 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... A.Ş. ... Bölge Dökmegaz Satış Müdürlüğü arasındaki davadan dolayı ... 2. Asliye Hukuk Hakimliğince (Tük. Mah. Sıf.) verilen 28.06.2016 gün ve 2014/929-2016/527 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Taraflar arasındaki uyuşmazlık, dökme LPG ikmal ve ariyet tesis teslim sözleşmesi uyarınca, manometre adlı parçanın değişimi sırasında davacıya ait gazın boşaltılması nedeniyle, gazın tanka iadesi istemine ilişkin olup taraflar arasında eser sözleşmesi ilişkisi bulunmadığı, LPG gazı satım ilişkisinden kaynaklanmaktadır. Kararın temyizen incelenmesi görevi Yargıtay Yüksek 13. Hukuk Dairesi'ne aittir. Ne var ki uyuşmazlıkla ilgili Yargıtay Yüksek 13. Hukuk Dairesi görevsizlik kararı vererek dosyayı Dairemize göndermiş olmakla 6723 sayılı Danıştay Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 21/2. maddesi ile değişik 2797 sayılı Kanun'un 60/3. maddesi gereğince görevli dairenin belirlenmesi için dosyanın Hukuk İşbölümü İnceleme Kurulu'na gönderilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın Yargıtay Yüksek Hukuk İşbölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 20.09.2017 gününde oybirliğiyle karar verildi.
