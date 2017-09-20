@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2017/3064 E. , 2017/4448 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : ELATMANIN ÖNLENMESİ-ECRİMİSİL
+Taraflar arasındaki davadan dolayı ... 2.Asliye Hukuk Mahkemesinden verilen 25.02.2014 gün ve 2009/409 Esas 2014/176 sayılı kararın Yargıtayca incelenmesi davalılar vekili tarafından istenilmiş olmakla, dosya tetkik olunarak gereği düşünüldü.
+-KARAR-
+Dava, çaplı taşınmaza elatmanın önlenmesi ve ecrimisil isteklerine ilişkindir.
+Mahkemece, davalıların kira sözleşmesinin feshinden sonra taşınmazı boşaltmayarak zilyetliklerini haksız ve kötüniyetli olarak devam ettirdikleri gerekçesiyle elatmanın önlenmesine ve ecrimisil talebinin kısmen kabulüne karar verilmiştir.
+Karar davalılar tarafından ayrı ayrı temyiz edilmiş, Dairece “...davalıların vekillerine gerekçeli kararın usulüne uygun şekilde tebliğ edildiği, kararın davalı şirket vekilleri tarafından temyiz edildiği, fakat temyiz eden davalılar tarafından nispi temyiz harcı yatırılmadığının anlaşılması üzerine davalılara HMK 344. maddesine göre bir haftalık kesin süre verilerek muhtıra çıkarıldığı, muhtıranın davalı ... ... .... ve Tic. A.Ş. vekiline 17.09.2014 tarihinde tebliğ edildiği, diğer davalı ... ... ... Koll. Şti. ... ... ve Ortağı vekiline 27.05.2014 tarihinde tebliğ edildiği, söz konusu muhtıralara rağmen temyiz eden davalı ... ... .... ve Tic. A.Ş. tarafından nispi temyiz harcı yatırılmadığı, diğer davalı ... ... ... Koll. Şti. ... ... ve Ortağı vekili tarafından 05.06.2014 tarihinde verilen kesin süre geçtikten sonra ve eksik harç yatırıldığı anlaşılmaktadır. Hâl böyle olunca mahkemece, HUMK'un 434/3. maddesi doğrultusunda ek karar verilmesi bu kararın taraflara tebliği, temyiz edilmesi halinde dosyanın Yargıtaya gönderilmesi...” gerekçesiyle geri çevrilmiş, mahkemece 09.05.2017 tarihli ek karar ile temyiz isteminden vazgeçmiş sayılmalarına karar verilmiştir.
+Ne var ki, ek karar davalılara tebliğ edildiği halde, temyiz talebinde bulunulmamış, dosya sehven yeniden Daireye gönderilmiştir.
+Bu aşamada Dairece yapılacak herhangi bir işlem olmadığından, dosyanın yerel mahkemesine İADESİNE, ve Daire esasının bu şekilde kapatılmasına, 20.09.2017 tarihinde oybirliğiyle karar verildi.
