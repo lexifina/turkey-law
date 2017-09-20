@@ -1,0 +1,16 @@
+17. Ceza Dairesi 2016/14699 E. , 2017/10144 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Ceza verilmesine yer olmadığına
+TEBLİĞNAMEDEKİ İSTEK : Bozma
+
+Her ne kadar sanığın dava aşamasında zararı giderdiğinden bahisle, sanık hakkında 6352 sayılı Yasa'nın geçici 2/2 maddesi gereğince ceza tertibine yer olmadığı şeklinde karar verilmişse de kurum cevabi yazılarından ödenmediği anlaşılmakla yapılan incelemede;
+1-Sanık hakkında 24.12.2013 tarihli sayaç harici hattan kaçak su kullandığına dair kaçak tespit tutanağının düzenlenmesi karşısında; sanığın ikametinde kullanılan su sayacının tüketimi eksik gösterip göstermediği veya sayaca tüketim miktarının belirlenmesini engelleyecek şekilde müdahale edilip edilmediğinin tespit edilebilmesi için; sanığın suça konu yerde ne kadar süredir ikamet ettiğinin ve kaçak ya da usulsüz kullanımın ne zaman başladığının kesin olarak saptanması ve sanık suça konu yerde halen bulunmakta ise keşif yapılıp kullanılabilecek su miktarı belirlenmek suretiyle; bulunmuyor ise tespit tutanağında belirtilen tüketim değerlerine göre yine tespit tutanağında belirtilen sayaç endeksinin uyumlu olup olmadığı ve vergili cezasız usulsüz kullanım bedeli konusunda teknik bilirkişiden rapor alınarak sanığın tespit edilecek gerçek zararı giderip gidermediği (ödediğini iddia ettiği makbuzlarında araştırılarak) kesin olarak belirlenmeden eksik araştırma ile hüküm kurulması,
+2-Yargılamaya konu tutanak dışında aynı yerle ilgili olarak sanık hakkında başka tespit tutanaklarının da düzenlendiğinin iddia edildiği, gerçeğin şüpheye yer vermeyecek şekilde açığa çıkartılması, zincirleme suç hükümlerinin uygulama yeri bulunup bulunmadığının tespiti ile varsa mükerrer cezalandırılmanın önüne geçilmesi, bakımından, sanık hakkında açılan her bir dava dosyasının suç ve iddianame tarihleri tereddüte mahal bırakmayacak şekilde belirlenip, tutanaklar arasındaki süre de dikkate alındığında sanık hakkında 5237 sayılı TCK'nın 43. maddesinin uygulanması gerekebileceği nazara alınıp, kesinleşen dosyalardaki ceza miktarları mahsup edilerek TCK'nın 43. maddesinin uygulanması koşulları tartışılıp değerlendirilmeden sanık hakkında eksik inceleme ile yazılı şekilde karar verilmesi,
+Kabule göre de;
+3-5237 Sayılı TCK'nın 168/5.maddesinde; kamunun veya özel hukuk tüzel kişisinin uğradığı zararı, soruşturma tamamlanmadan önce tamamen tazmin etmesi halinde kamu davası açılmaz, düzenlemesinin getirildiği; bahsedilen zararın ise keşif yapılarak bilirkişi tarafından hesaplanacak vergili ve cezasız miktar olduğu, kanun koyucunun amacı doğrultusunda, sanığa soruşturma aşamasında bu yöntemle belirlenecek zararın miktarı, ödeme yeri ve süresi
+../...
+
+bildirildiği taktirde suça konu bedeli soruşturma aşamasında da ödeyebileceği anlaşılmakla; ihtarın soruşturma aşamasında sanığa yapılmadığı gözetildiğinde kurum zararını gideren sanık hakkında CMK'nın 223/8. maddesi uyarınca kovuşturma koşulu gerçekleşmediğinden düşme kararı verilmesi gerekirken yazılı şekilde ceza verilmesine yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, katılan ... vekilinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 20/09/2017 tarihinde oybirliğiyle karar verildi.
