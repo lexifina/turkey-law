@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/1898 E. , 2017/3090 K.
+
+"İçtihat Metni"Davacı ... İnt. Müh. ve Müt .Tic. A.Ş. ile davalı ... Bilgi İşlem Destek ve Dan. San. ve Tic. A.Ş., fer'i müdahiller 1-... Çözüm Bilgisayar ve Entegrasyon Hizm. Tic. A.Ş. 2-... Bilgi Sist. Tic. Ltd. Şti. arasındaki davadan dolayı ... 33. Asliye Ticaret Mahkemesince verilen 25.03.2014 gün ve 2011/277-2014/75 sayılı hükmü onayan Dairemizin 16.03.2017 gün ve 2016/5226-2017/1139 sayılı ilâmı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilâmının karar düzeltme isteyen tarafa 11.04.2017 gününde tebliğ edilmiş ve karar düzeltme dilekçesinin 11.05.2017 gününde kaydedilmiş olmasına göre HUMK.'nın 440. maddesindeki 15 günlük sürenin geçmiş bulunması nedeniyle dilekçenin REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davacıya geri verilmesine, 20.09.2017 gününde oybirliğiyle karar verildi.
