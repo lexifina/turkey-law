@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/1783 E. , 2017/9947 K.
+
+"İçtihat Metni" Nitelikli mala zarar verme suçundan sanık ... hakkında 01.05.2008 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve TCK.nun 152/2-a madde ve fıkrası uyarınca hükümlülüğüne dair; ELAZIĞ 1. Asliye Ceza Mahkemesinin 18.06.2014 gün ve 2014/435 esas, 2014/407 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, beraat kararı verilmesi; lehe hükümlerin uygulanması gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 20.09.2017 gününde oybirliğiyle karar verildi.
