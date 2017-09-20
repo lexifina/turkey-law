@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/14412 E. , 2017/18682 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK'nın 204/1, 53/1. maddeleri gereğince mahkumiyet, CMUK'nın 326/son maddesi uyarınca mahkumiyet
+
+Resmi belgede sahtecilik suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılanın yurtdışında yaşadığı, tatil için geldiği 2007 yaz aylarında, temyiz dışı sanık ...'a ait rent a car şirketinden araç kiraladığı ve parasını sanık ...'a peşin olarak ödediği, araca gelebilecek zararlar nedeniyle sözleşme ekinde sanık ...'ın teminat olarak katılana senet imzalattığı, katılanın kiraladığı aracın 10 gün olan süresi dolmadan bozulması üzerine sanık...'ın, sanık ...'ın kardeşi olan ve rent a car işi yapan ...'ın işyerinden katılana başka bir araç verdiği, katılanın bu aracı aralarındaki anlaşma gereğince 6 gün kullandıktan sonra sanık...'a iade ettiği, ancak teminat senedini almadan İngiltere'ye döndüğü, sanık ...'a kiralama işinin teminatı olarak verdiği ve katılanın yalnızca imzası bulunan senedin bedeli 15.250 TL, katılanın adı ise “..." şeklinde hatalı yazılıp diğer kısımları doldurulmak suretiyle, sanık ... tarafından Aksaray 1. İcra Dairesinin 2010/2683 sayılı dosyasında takibe konu edildiği iddia edilen olayda:sanığın savunması, katılan beyanı, tanık anlatımları ve dosya kapsamına göre mahkemenin suç vasfına ve sübuta yönelik kabulünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın suçun sabit olmadığı gerekçesine ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 20.09.2017 tarihinde oybirliğiyle karar verildi.
