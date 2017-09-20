@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2017/3238 E. , 2017/5971 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, rücuen tazminat, istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davalı işverenin işçisi sigortalının geçirdiği iş kazası sonucu yaralanmasıyla ilgili olayla alakalı, mahkemece hükme esas alınan oluşa uygun olamayan bilirkişi raporunda, davalı işveren % 85, yaralanan sigortalının ise % 15 kusurlu olduğu belirlenmiştir.
+Kusur raporlarının, 506 sayılı Yasa, 4857 sayılı Yasanın 77. ve İşçi Sağlığı ve İş Güvenliği Tüzüğünün 2 vd maddelerine uygun olarak düzenlenmesi gerekir. 4857 sayılı Yasanın 77. maddesi; “İşverenler işyerlerinde iş sağlığı ve güvenliğinin sağlanması için gerekli her türlü önlemi almak, araç ve gereçleri noksansız bulundurmak, işçiler de iş sağlığı ve güvenliği konusunda alınan her türlü önleme uymakla yükümlüdürler. İşverenler, işyerinde alınan iş sağlığı ve güvenliği önlemlerine uyulup uyulmadığını denetlemek, işçileri karşı karşıya bulundukları mesleki riskler, alınması gerekli tedbirler, yasal hak ve sorumlulukları konusunda bilgilendirmek ve gerekli iş sağlığı ve güvenliği eğitimini vermek zorundadırlar...” düzenlemesini içermektedir. Anılan düzenleme, işçiyi gözetim ödevi ve insan yaşamının üstün değer olarak korunması gereğinden hareketle; salt mevzuatta öngörülen önlemlerle yetinilmeyip, bilimsel ve teknolojik gelişimin ulaştığı aşama uyarınca alınması gereken önlemlerin de işveren tarafından alınmasını zorunlu kılmaktadır. İş kazasının oluşumuna etken kusur oranlarının saptanmasına yönelik incelemede; ihlal edilen mevzuat hükümleri, zararlı sonuçların önlenmesi için koşulların taraflara yüklediği özen ve dikkat yükümüne aykırı davranışın doğurduğu sonuçlar irdelenip, kusur aidiyet ve oranları gerekçeleriyle ortaya konulmalıdır.
+Yukarıdaki maddi ve hukuki olgular dikkate alınarak özellikle kazaya neden olan ustabaşı ile ilgili açılmış bir ceza davası veya tazminat davası bulunup bulunmadığı araştırılarak varsa bu davalarda alınan kusur raporları celp edilerek
+ustabaşının davranışlarının kazanın oluşumundaki etkisi ve kusur sorumluluğu olayda tartışılarak, olayın gerçekleştiği iş kolunda iş güvenliği bakımından uzman kişilerden oluşan bilirkişi heyetinden uygun bir kusur raporu alınarak sonucuna göre karar vermek gerekirken eksik inceleme ve araştırma ile yazılı şekilde hüküm tesisi isabetsizdir.
+Açıklanan sebeplerle taraf vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 20.09.2017 gününde oybirliğiyle karar verildi.
