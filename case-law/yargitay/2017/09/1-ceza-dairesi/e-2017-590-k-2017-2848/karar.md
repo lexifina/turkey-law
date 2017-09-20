@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2017/590 E. , 2017/2848 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme
+HÜKÜM : Hükümlü ...'ın 6459 sayılı kanundan faydalanmak isteğine ilişkin talebinin reddine
+
+TÜRK MİLLETİ ADINA
+
+Hükümlü ..., 13.06.1998 tarihinde maktül Sinan Temelterek’i kasten öldürmekten Develi Ağır Ceza Mahkemesinin 04/02/1999 tarih ve 1998/64 Esas 1999/91 Karar sayılı kararı ile 24 yıl 12 Ay hapis cezasına hükümlü iken, Niğde Ağır Ceza Mahkemesinin 12/07/2002 tarih ve 2002/463 D.İş. sayılı kararı ile 25/03/2002 tarihinden geçerli olmak üzere şartla tahliyesine karar verildiği, şartla tahliye edilen sanığın infaz dosyası Kayseri Cumhuriyet Başsavcılığında bihakkın tahliye tarihi olan 02/10/2023 tarihini beklemekte iken, sanık 17/05/2009 tarihinde başka bir suç işlediğinden, sanık hakkında Kayseri 2.Ağır Ceza Mahkemesinin 17/03/2011 tarih ve 2011/67 esas, 2011/83 karar sayılı ilamı ile 20 yıl hapis cezasına hükmolunduğu, Kayseri 1. Ağır Ceza Mahkemesinin 14.11.2012 tarih ve 2012/615 D.İş. sayılı kararı ile CGİK 107/12-13 maddeleri gereği şartla tahliyesi geri alındığı, sanığın 30.04.2013 tarihinde yürürlüğe giren 6459 sayılı Yasanın geçici 5. maddesi kapsamında uyarlama talebinde bulunduğu ve Kayseri 1. Ağır Ceza Mahkemesinin 06.06.2013 tarih 1998/64 E. 1999/91 K sayılı ek kararı ile talebin reddedildiği, hükümlünün 09.02.2015 tarihli itirazı üzerine Kayseri 2. Ağır Ceza Mahkemesinin 23.02.2015 tarihinde itirazı reddettiği, bu kez hükümlü vekilinin 02.12.2016 tarihli dilekçesi ile Kayseri 1. Ağır Ceza Mahkemesinin 06.06.2013 tarihli ek kararını temyiz ettiği anlaşılmakla yapılan incelemede:
+Hükümlü hakkında verilen koşullu salıverme kararının geri alınmasına ilişkin karar 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 107/15-son maddesi uyarınca temyizi kabil olmayıp, itiraz yasa yoluna tabi bulunduğundan, mahallince değerlendirme yapılması için dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 20.09.2017 tarihinde oybirliği ile karar verildi.
