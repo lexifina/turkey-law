@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/155 E. , 2017/3080 K.
+
+"İçtihat Metni"Davacılar 1-... 2-... ile davalılar 1-.... Proje İnşaat San. ve Tic. Ltd. Şti. 2-KSP (...) İnşaat Hafriyat Nakliye Tekstil Ltd. Şti. arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 31.03.2016 gün ve 2016/176-2016/290 sayılı hükmü onayan Dairemizin 09.11.2016 gün ve 2016/3608-2016/4616 sayılı ilâmı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere ve özellikle mahkemece dava tarihinin "05.09.2012" olması gerekirken, karar başlığına "02.03.2016" yazılmasının maddi hata olup, mahillinde düzeltilmesinin mümkün bulunmasına göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 261,00 TL para cezası ile bakiye 4,60 TL red harcının karar düzeltme isteyen davacılara yükletilmesine, 20.09.2017 gününde oybirliğiyle karar verildi.
