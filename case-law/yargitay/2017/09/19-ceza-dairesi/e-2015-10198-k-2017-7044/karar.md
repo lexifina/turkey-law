@@ -1,0 +1,21 @@
+19. Ceza Dairesi 2015/10198 E. , 2017/7044 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : 6831 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Uyap üzerinden sanık ve müdafiinin bahsetmiş olduğu Alaşehir Sulh Ceza Mahkemesinin 2012/1141 Esas, 2013/1337 Karar sayılı dosyasının incelenmesinde, sanığın dava konusu yerde yaptığı açma eyleminden ve hakkında açılan kamu davasından sonra, dava konusu yere iki adet bina inşa etmesi eyleminden dolayı 04.09.2012 tarihinde düzenlenen tutanak sonrası 13.12.2012 tarihli iddianame ile sanık hakkında işgal ve faydalanma eyleminden dava açılmış ve 6831 sayılı Kanun'un 93/1. maddesi gereğince mahkumiyet hükmü kurulmuş, sanığın temyizi üzerine hükmün düzeltilerek onanmasına karar verilmiş olduğunun görülmesi ve sanığın bu eyleminin Alaşehir Sulh Ceza Mahkemesinin 2012/398 Esas sayılı dosyasındaki açma suçundan yapılan yargılama konusundan farklı olup ayrı bir eylem nedeniyle kovuşturma yapılmış olması karşısında, tebliğnamenin (1) numaralı bozma düşüncesine iştirak edilmemiştir.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1)Sanık hakkında açma suçundan kurulan hükme ilişkin yapılan incelemede;
+Yükletilen suçun sanık tarafından işlendiğinin Kanun'a uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanun’da öngörülen suç tipine uyduğu,
+Anlaşılmış ve ileri sürülen başkaca temyiz nedenleri yerinde görülmediği gibi hükmü etkileyecek oranda hukuka aykırılığa da rastlanmamıştır.
+Ancak,
+Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nın 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş ve sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden hükmün tebliğnameye uygun olarak BOZULMASINA, bu aykırılık yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi uyarınca, hükümden TCK’nın 53. maddesinin uygulanmasına ilişkin bölümün çıkartılıp, yerine ''24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı iptal kararı da gözetilerek, kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak, TCK’nın 53. maddesinin uygulanmasına," ibaresinin yazılması suretiyle, başkaca yönleri kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+2)Sanık hakkında ağaç kesme suçundan kurulan hükme ilişkin yapılan incelemede;
+a)Mahallinde yapılan keşif sonucu düzenlenen bilirkişi raporunda suça konu emvalin yapraklı yakacak türden olduğunun belirtilmesi karşısında, sanık hakkında 6831 sayılı Kanunun 91/1-2. cümle gereği indirim yapılması gerektiğinin gözetilmemesi,
+b) Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nın 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Kanuna aykırı ve sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca tebliğnameye uygun olarak BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 20/09/2017 tarihinde oybirliğiyle karar verildi.
