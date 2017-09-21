@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/6659 E. , 2017/5844 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Ret
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak,
+Sakarya Cumhuriyet Başsavcılığı‘nın 06.06.2012 tarih ve 2012/3622 esas sayılı iddianamesi ile sanığın, 2008 takvim yılında sahte fatura kullandığı gerekçesiyle cezalandırılmasının talep edildiği, bir takvim yılında birden fazla mükelleften temin edilen sahte faturaların kullanılması eyleminin zincirleme olarak işlenen tek suçu oluşturacağı, sanık hakkında Dairemizin 2016/4942 E. sırasına kayıtlı Sakarya 3. Asliye Ceza Mahkemesinin 2010/393-2011/644 E. K sayılı kararı ile sanığın 2005, 2006, 2007, 2008 ve 2009 takvim yıllarında sahte fatura kullanmak suçundan mahkumiyetine karar verildiği, bu itibarla sanığın aynı takvim yılında başka mükelleflerden de temin ettiği sahte faturaları kullandığına ilişkin tespitin, yeni bir suçu oluşturmayıp, zincirleme suç içinde değerlendirilmesi gerekeceği cihetle, mükerrer yargılama yapılmaması ve eylemin zincirleme suç içinde kalıp kalmadığının değerlendirilmesi açısından; söz konusu dosyanın duruşmaya getirtilip incelenmesi, mümkün olması halinde davaların birleştirilmesi ile sanığın eylemlerinin zincirleme suç niteliğinde olup olmadığının belirlenmesi ve sonucuna göre hukuki durumunun takdir ve tayini gerektiği gözetilmeden mükerrer olduğu gerekçesi ile davanın reddine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 21.09.2017 gününde oybirliğiyle karar verildi.
