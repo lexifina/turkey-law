@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/4872 E. , 2017/3914 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ..., ..., ..., ... ve ... hakkında yapılan yargılama sırasında; Kayseri 1. Ağır Ceza Mahkemesiyle Doğubayazıt Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Doğubayazıt Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kayseri 1. Ağır Ceza Mahkemesinin 30/05/2017 gün ve 2017/349 E. 2017/249 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/09/2017 tarihinde oybirliğiyle karar verildi.
