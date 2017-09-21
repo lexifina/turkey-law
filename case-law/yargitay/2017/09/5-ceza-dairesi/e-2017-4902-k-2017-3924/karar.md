@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/4902 E. , 2017/3924 K.
+
+"İçtihat Metni"Kamu kurum ve kuruluşları vb. tüzel kişiliklerin araç olarak kullanılması suretiyle dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Antalya 1. Ağır Ceza Mahkemesiyle Ankara Batı 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara Batı 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 1. Ağır Ceza Mahkemesinin 07/07/2017 gün ve 2017/238 E. 2017/256 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/09/2017 tarihinde oybirliğiyle karar verildi.
