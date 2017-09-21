@@ -1,0 +1,24 @@
+22. Hukuk Dairesi 2017/40765 E. , 2017/18885 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı işçi, sağlık kuralları bakımından günde yedibuçuk saati aşmaması gereken işlerde çalıştırıldığını ileri sürerek toplu iş sözleşmesi uyarınca hesaplanacak fazla mesai ücretinin ödenmesine karar verilmesini istemiştir.
+Davalı Cevabının Özeti:
+Davalı işveren, davacının fiili çalışmasının yedibuçuk saat olduğunu, kendi isteği ile sekizbuçuk saat çalışmayı tercih ettiğini bu şekilde çalışması sebebiyle toplu iş sözleşmesi uyarınca verimliliği teşvik priminin ödendiğini, davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkeme Kararının Özeti:
+Mahkemece, bozma ilamına uyularak toplu iş sözleşmesi uyarınca hesaplama yapan bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalı vekili temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi 22. maddeye göre, ihtiyari dava arkadaşlığının bir türü olan seri davalar ister ayrı dava konusu yapılsın ister bir davada birleştirilsin toplamda yirmi dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam avukatlık ücretine, toplamda altmışbeş dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %70’i oranında avukatlık ücretine, toplamda yüzdoksan dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %60’ı oranında avukatlık ücretine, toplamda yüzdoksandan fazla açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %40’ı oranında avukatlık ücretine hükmedilir. Duruşmalı işlerde bu şekilde avukatlık ücretine hükmedilmesi için dosyaya ilişkin tüm duruşmaların aynı gün aynı mahkemede yapılması gerekir.
+Somut olayda; davaların seri dava olduğu, duruşmalarının aynı gün yapıldığı anlaşılmaktadır. Yukarıda yer verilen hüküm doğrultusunda vekalet ücretinin, tam vekalet ücretinin %70'i oranında hesaplanması gerekirken tam vekalet ücretine hükmedilmesi hatalıdır.
+Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.
+Sonuç:
+Temyiz konusu kararın hüküm fıkrasında yer alan “6-Davacı kendini vekille temsil ettirdiğinden A.A.Ü.T. gereğince hesaplanan 1.304,00 TL vekalet ücretinin davalıdan tahsili ile davacıya ödenmesine,” rakam ve sözcüklerinin silinerek yerine “6-Davacı kendini vekille temsil ettirdiğinden A.A.Ü.T. gereğince hesaplanan 912,80 TL vekalet ücretinin davalıdan tahsili ile davacıya ödenmesine, ,” rakam ve sözcüklerinin yazılarak hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 21.09.2017 gününde oybirliği ile karar verildi.
