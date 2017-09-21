@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/14072 E. , 2017/6596 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonunda, 24/05/2012 tarihli karar ile sanığın 2863 sayılı Kanunun 70, 5237 sayılı TCK'nın 62, 52/2, 50/1-a, 5271 sayılı CMK'nın 231/5. maddeleri uyarınca 10 ay hapis ve 100 TL adli para cezası ile cezalandırılmasına, sanık hakkındaki hükmün açıklanmasının geri bırakılmasına karar verildiği, anılan kararın 14/06/2012 tarihinde kesinleştiği, daha sonra sanığın, 24/02/2013 tarihinde basit yaralama ve hakaret suçlarını işlediği sabit kabul edilerek, Yalova 2. Sulh Ceza Mahkemesi'nin 25/04/2013 tarihli ilamı ile kesin nitelikte mahkumiyetine hükmedildiği, ihbar üzerine yeniden ele alınan dosyada, 5271 sayılı CMK'nın 231/11. maddesi uyarınca hükmün açıklanmasına karar verildiği anlaşılmakla;
+24/05/2012 tarihli karar ile sanığın 2863 sayılı Kanunun 70, 5237 sayılı TCK'nın 62, 52/2, 50/1-a, 5271 sayılı CMK'nın 231/5. maddeleri uyarınca 10 ay hapis ve 100 TL adli para cezası ile cezalandırılmasına, sanık hakkındaki hükmün açıklanmasının geri bırakılmasına karar verilmiş ise de; anılan kararın verilmesinden önceki aşamada davanın suçtan zarar gören Kültür ve Turizm İl Müdürlüğüne ihbar olunmaması ve gerekçeli kararın adı geçen kuruma tebliğ edilmemesi karşısında, 24/05/2012 tarihli hükmün açıklanmasının geri bırakılması kararının kesinleşmediği anlaşılmakla; belirtilen karar usulüne aykırı şekilde kesinleştirilip, sanığın denetim süresi içerisinde kasıtlı suç işlediği gerekçe gösterilerek, sanık hakkındaki hükmün açıklanmasına karar verilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, sair yönleri incelenmeyen hükmün isteme uygun olarak BOZULMASINA, 21/09/2017 tarihinde oybirliğiyle karar verildi.
