@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/4921 E. , 2017/3940 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 43. Asliye Ceza Mahkemesiyle Isparta 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 43. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Isparta 1. Asliye Ceza Mahkemesinin 07/02/2017 gün ve 2017/95 E. 2017/79 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/09/2017 tarihinde oybirliğiyle karar verildi.
