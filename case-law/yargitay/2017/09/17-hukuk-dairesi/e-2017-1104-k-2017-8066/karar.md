@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2017/1104 E. , 2017/8066 K.
+
+"İçtihat Metni"
+Asıl ve birleştirilen davalarda davacılar ..., ..., ..., ... ile asıl ve birleştirilen davalarda davalılar ..., ... aralarındaki dava hakkında ... 2. Asliye Hukuk Mahkemesinden verilen 04.04.2014 gün ve 2010/615 Esas-2014/198 Karar (birleştirilen davalar ... 2. Asliye Hukuk Mahkemesi 2012/663 Eesas-2012/626 Karar, 2013/731 Esas-2013/577 Karar) sayılı hükmün Dairenin 21.11.2016 gün ve 2014/14967 Esas-2016/10652 Karar sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalı ... Müdürlüğü vekili ve ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, ... ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 275,00 TL para cezasının davalılardan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 65,40 TL fazla alınan tashihi karar peşin harcının davalılara geri verilmesine, 21/09/2017 tarihinde oybirliğiyle karar verildi.
