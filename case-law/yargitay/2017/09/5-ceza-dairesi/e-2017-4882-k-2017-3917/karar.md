@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/4882 E. , 2017/3917 K.
+
+"İçtihat Metni"Terörizmin Finansmanının Önlenmesi Hakkındaki Kanuna muhalefet ve silahlı terör örgütüne üye olma suçlarından sanık ... hakkında yapılan yargılama sırasında; Uşak 2. Ağır Ceza Mahkemesiyle Kayseri 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kayseri 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Uşak 2. Ağır Ceza Mahkemesinin 14/06/2017 gün ve 2017/331 E. 2017/113 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/09/2017 tarihinde oybirliğiyle karar verildi.
