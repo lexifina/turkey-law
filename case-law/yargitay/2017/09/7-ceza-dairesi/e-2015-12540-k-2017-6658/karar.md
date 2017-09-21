@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2015/12540 E. , 2017/6658 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 5411 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık ... müdafiinin temyiz istemine yönelik yapılan incelemede;
+Anayasa Mahkemesi'nin, TCK.nun 53. maddesindeki hak yoksunluklarına ilişkin 24/11/2015 günlü Resmi Gazete'de yayımlanan 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+Adli para cezasının tayini yönünden; 5411 sayılı Yasanın 160/2. maddesinde yer alan "hükmolunacak adli para cezası miktarının bankanın uğradığı zararın üç katından ... olamayacağına" ilişkin düzenleme uyarınca, üç katı uygulamasında nitelikli zimmet kapsamında değerlendirilen eylemler nedeniyle oluşan ve tazmin edilmeyen zarar miktarının dikkate alınacağı, zararın bulunmaması halinde ise sadece gün adli para cezası tayin edilerek anılan maddedeki üç kat uygulamasının yapılamayacağı cihetle sanığın banka zararının tamamını soruşturmadan önce ödediği bu nedenle hakkında gün adli para cezası verilmesi ile yetinilmesi gerekirken banka zararının 3 katı üzerinden belirlenerek sanık hakkında fazla adli para cezasına hükmedilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi uyarınca mahkemenin asgari hadden hapis cezası tayin ettiği de gözetilerek; hükmün sanık hakkında adli para cezasının tayinine ilişkin 3. fıkrasındaki "Ancak 5411 sayılı Kanunun 160/2. maddesine göre adli para cezası bankanın uğradığı zararın 3 katından ... olamayacağından sanığın 15 YIL HAPİS VE 54.909,00 TL ADLİ PARA CEZASI İLE CEZALANDIRILMASINA," ibaresinin çıkarılması, 4. fıkradaki “...18.303 TL..." ibaresinin çıkarılması yerine "...1.000,00 TL..." ifadesinin getirilmesi, 5. fıkradaki "...15.352 TL..." ibaresinin çıkarılması yerine "...833,00 TL...", ifadesinin getirilmesi ve diğer kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+Sanık ... müdafiinin temyiz istemine yönelik yapılan incelemede ise;
+Zimmet suçunun konusunu oluşturan para miktarındaki değer azlığı karşısında; 5411 sayılı Kanun'un 160.maddesinin son fıkrasına göre, sanık hakkında tayin edilen cezada indirim yapılması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca hükmün BOZULMASINA, 21/09/2017 günü oybirliğiyle karar verildi.
