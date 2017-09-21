@@ -1,0 +1,13 @@
+14. Hukuk Dairesi 2017/3268 E. , 2017/6725 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 04.08.2014 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 13.01.2015 günlü hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesi istemine ilişkindir.
+Davacılar vekili, tarafların elbirliği halinde malik oldukları 4 adet taşınmaz üzerindeki ortaklığın öncelikle aynen taksim, olmadığı taktirde satış yoluyla giderilmesini talep etmiştir.
+Davalı ... taşınmazlarda herkesin kullandığı yerin belli olduğunu belirterek davanın reddini savunmuştur.Mahkemece, davanın kabulü ile dava konusu taşınmazlar üzerindeki ortaklığın satış yoluyla giderilmesine karar verilmiştir.Hükmü, davalı ... vekili temyiz etmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları, paylı mülkiyet veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan, iki taraflı, tarafları için benzer sonuçlar doğuran davalardır.
+Paydaşlığın satış suretiyle giderilmesine karar verilmesi halinde satışın nasıl yapılacağının ve satış bedelinin ne şekilde dağıtılacağının hüküm sonucunda gösterilmesi gerekir. Bunun yanısıra, yargılamada kendisini vekille temsil ettiren taraflar yararına vekalet ücretine hükmedilmelidir.
+Somut olayda mahkemece, satışın genel açık artırma yoluyla yapılacağının belirtilmesi ve yargılamada kendisini vekille temsil ettiren davalı ... yararına vekalet ücretine hükmedilmesi gerektiği gözetilmeksizin hüküm kurulması doğru görülmemiş ise de, belirtilen hususlar kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK'nın 438/7. maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hüküm sonucunun 4. bendinde yer alan "satışın" sözcüğünden sonra gelmek üzere "genel" sözcüğünün eklenmesine, ayrıca hüküm sonucuna 10. bent olarak "Yargılamada kendisini vekille temsil ettiren davalı ... yararına 1.100,00 TL vekalet ücretinin paydaşlardan tapudaki ve veraset ilamındaki payları oranında alınarak davalı ...'ya verilmesine" sözcüklerinin eklenmesine, hükmün değiştirilmiş ve DÜZELTİLMİŞ bu şekliyle ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 21.09.2017 tarihinde oybirliğiyle karar verildi.
