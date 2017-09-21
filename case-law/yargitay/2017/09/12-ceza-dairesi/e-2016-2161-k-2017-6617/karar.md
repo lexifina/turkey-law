@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/2161 E. , 2017/6617 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCKnın 89/1,89/2-b-e-son, 62, 50/1-a, 52. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+TCK'nın 52/4. maddesi gereğince, taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmının tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceği ihtarı yerine infazı kısıtlar biçimde ''taksitlerden birinin ödenmemesi halinde kalan cezanın tümden tahsiline, yasal ihtarlara rağmen ödenmeyen adli para cezasının HAPSE ÇEVRİLMESİNE 5275 Sayılı Yasanın 106/3. maddesi hükmü gözetilerek infazına karar verileceğinin sanığa ihtarına '' karar verilmesi;
+İsabetsiz olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükümden ''taksitlerden birinin ödenmemesi halinde kalan cezanın tümden tahsiline'' bölümü ile ''Yasal ihtarlara rağmen ödenmeyen adli para cezasının HAPSE ÇEVRİLMESİNE 5275 Sayılı Yasanın 106/3. maddesi hükmü gözetilerek infazına karar verileceğinin sanığa ihtarına'' bölümü çıkarılarak yerine ''TCK'nın 52/4. maddesi gereğince, taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmının tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına'' ibaresinin eklenmesi suretiyle sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 21.09.2017 tarihinde oybirliğiyle karar verildi.
