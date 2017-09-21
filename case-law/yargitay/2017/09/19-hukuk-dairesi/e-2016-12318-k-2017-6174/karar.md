@@ -1,0 +1,12 @@
+19. Hukuk Dairesi 2016/12318 E. , 2017/6174 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın usulden reddine yönelik olarak verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, müvekkilinin hazine kaynaklı krediyi davalılardan ...’a kullandırdığını, düzenlenen sözleşmeyi diğer davalıların da kefil sıfatıyla imzaladıklarını, davalı borçlunun kredinin kullandırılmasına ilişkin yönetmelik hükümlerini ihlal ettiğini bu nedenle kullandırılan kredinin muaccel hale geldiğini, alacağın tahsili için başlatılan icra takibine itiraz edildiğini ileri sürerek, itirazın iptalini talep ve dava etmiştir.
+Davalılar vekili, düzenlenen borç senedi sözleşmesinde her ne kadar 13.513.-TL yazılı ise de borçlu ...’a bu tutarda para ödenmediğini, kaldı ki ihtar üzerine de borçlarını ödediklerini herhangi bir borçlarının kalmadığını beyan ederek, davanın reddini istemişlerdir.
+Mahkemece taraflar arasında orman köylülerinin kalkındırılmalarına yönelik olarak 13/06/2012 tarihinde yayınlanan yönetmelik çerçevesinde kredi kullandırıldığı, kredinin beş taksitte ödenmesinin düzenlendiği, Yönetmeliğin 19. maddesine göre sözleşmeye aykırılık halinde borçluya, aykırılığın giderilmesi için 90 günlük süre verilmesi ve verilen süreye uyulmaması halinde tüm kredinin talep edilebileceği, davacının yönetmeliğin 19. maddesine uygun davranışta bulunmadığı ve borçlunun taahhütnamesi gereği 1. taksiti ödediği, takip tarihinden önce 12.380,61.-TL ödeme yaptığı, kredi alacağının tamamının muaccel olduğu, davalılar hakkında başlatılan ilamsız takipte ödeme emrinin borçlulara tebliğ edilmediği, takibe itiraz süresinin başlamadığı ve takibin durması söz konusu olmadığından, davacının itirazın iptali davası açmakta hukuki yararı bulunmadığı gerekçesiyle dava şartı yokluğundan davanın usulden reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 21/09/2017 gününde oybirliğiyle karar verildi.
