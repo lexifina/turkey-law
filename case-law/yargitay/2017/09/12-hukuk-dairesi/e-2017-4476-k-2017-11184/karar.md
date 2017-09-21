@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2017/4476 E. , 2017/11184 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile yapılan icra takibinde, borçlu icra mahkemesine başvurarak, takibin kesinleşmesinden önceki dönemde bonoların zamanaşımına uğradığını ileri sürmüş, mahkemece istem yerinde görülerek takibin durdurulmasına ve alacaklı aleyhine asıl alacağın %20'si oranında tazminata hükmedilmiştir.
+İİK.nun 169/a-6. maddesi; borçlunun itirazının icra mahkemesince esasa ilişkin nedenlerle kabulü halinde, kötü niyeti veya ağır kusuru bulunan alacaklının, takip konusu alacağın %20’sinden aşağı olmamak üzere tazminata mahkum edileceği hükmünü içermektedir.
+Somut olayda, mahkemece borçlunun zamanaşımı itirazı kabul edilerek, takibin durdurulmasına karar verildiğine ve zamanaşımı itirazı esasa ilişkin nedenlerden bulunmadığına göre alacaklının inkar tazminatı ile sorumlu tutulması isabetsiz olup, hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü .... İcra Hukuk Mahkemesi’nin 06/04/2017 tarih ve 2016/742 E.-2017/166 K. sayılı kararının hüküm bölümünün üçüncü bendinde yer alan tazminat ile ilgili bölümün karar metninden tamamen çıkartılmasına; kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 21/09/2017 gününde oybirliğiyle karar verildi.
