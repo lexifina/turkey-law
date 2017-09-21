@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2017/2182 E. , 2017/8660 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir.Ancak;
+Kuruma kaydı bulunmayan sayacın kullanıcı tarafından istenildiği zaman değiştirilmesi veya sayaca müdahale edilmesi mümkün olduğu da dikkate alındığında, faydalanma kastının bulunup bulunmadığı yönünden, sanığın işyerini ne kadar süre işlettiği ve suça konu sayacı hangi tarihten beri kullandığı araştırılıp tespit edildikten sonra işyerindeki kurulu güç ve kullanım süresine göre suç tarihine kadar sarf edilmesi gereken elektrik miktarının tutanakta belirtilen sayaç endeksi ile uyumlu olup olmadığı ve suça konu sayaca müdahale olup olmadığı hususlarında bilirkişi raporu alınması, sonucuna göre yapılan değerlendirmede sanığın yüklenen suçu işlediği sabit kabul edilirse, 02/07/2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazete'de yayımlanan ve 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un geçici 2/2. maddesi gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığın kurumun zararını giderip gidermediğinin katılan kurumdan yeniden sorularak, gidermediğinin tespiti halinde, bilirkişi tarafından vergi ve ceza hesaba katılmadan hesaplanacak olan tutar açıkça belirtilmek suretiyle sanığa "şikayetçi kurumun zararını gidermesi halinde 6352 sayılı Kanun'un geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine" dair bildirimde bulunularak ve ödeme için makul bir süre tanınarak sonucuna göre hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik kovuşturma ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan bu sebepten dolayı hükmün istem gibi BOZULMASINA, 21.09.2017 tarihinde oybirliğiyle karar verildi.
