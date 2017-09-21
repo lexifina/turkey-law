@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/15825 E. , 2017/10212 K.
+
+"İçtihat Metni"Nitelikli mala zarar verme suçundan sanık ... hakkında 27.04.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın bozulması üzerine 5237 sayılı TCK.nun 152/1-a madde ve fıkrası uyarınca hükümlülüğüne dair; ADANA 9. Asliye Ceza Mahkemesinin 09.06.2014 gün ve 2014/80 esas, 2014/387 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+1- Gerekçeli karar başlığında suç tarihinin 25.01.2006 yerine 31.05.2002 olarak yazılması ,
+2- Türkiye Cumhuriyeti Anayasası'nın 141/3, CMK.nun 34, 232. maddeleri uyarınca infaza esas olacak nitelikte iddia ve savunmada ileri sürülen görüşlerin yazılması, kanıtların tartışılarak değerlendirilmesi, hükme esas alınan ve reddedilen kanıtlar ile mahkemece ulaşılan kanaatin, sanığın suç oluşturduğu veya oluşturmadığı sabit görülen fiillerinin belirtilmesi ve bu fiillerin nitelendirilmesinin yapılıp sonucuna göre bir karar verilmesi gerekirken, açıklanmasına karar verilen önceki hükme atıfta bulunarak yazılı biçimde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 21.09.2017 gününde oybirliğiyle karar verildi.
