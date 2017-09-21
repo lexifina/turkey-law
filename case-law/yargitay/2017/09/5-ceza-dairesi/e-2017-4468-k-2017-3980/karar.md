@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/4468 E. , 2017/3980 K.
+
+"İçtihat Metni"Terör örgütü propagandası yapma suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; ... 4. Ağır Ceza Mahkemesiyle Bursa 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 4. Ağır Ceza Mahkemesinin 15/06/2017 gün ve 2017/19 E. 2017/8 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/09/2017 tarihinde oybirliğiyle karar verildi.
