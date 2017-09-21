@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2017/9976 E. , 2017/5860 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Bursa Kriminal Polis Laboratuvarı Müdürlüğü'nün 23.10.2007 tarihli uzmanlık raporuna göre "25.09.2006 ödeme tarihli 500 TL bedelli senet ile 15.08.2006 ödeme tarihli 1000 TL bedelli senedin ön yüzlerindeki ... adına atılı imzalar, arka yüzlerinde 1. ciranta konumunda bulunan ... şeklindeki yazılar ve altlarında atılı bulunan imzaların ... eli mahsulü olduğunun belirtilmesi ile suça konu senetlerin sanık tarafından düzenlendiği sabit olduğundan tebliğnamede bozma isteyen 1 nolu görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+A) Yargıtay İçtihadı Birleştirme Kurulu'nun 14.12.1992 tarih ve 1/5 ve Ceza Genel Kurulu'nun 24.03.1998 gün ve 51/106 sayılı kararlarında açıklandığı üzere; kambiyo senetlerinde yapılan sahteciliğin resmi belgede yapılmış sayılabilmesi için, ilgili kambiyo senedinin Türk Ticaret Kanununda öngörülen bütün unsurları taşıması gerekir. Yasal unsurları taşımayan bir kambiyo senedinde sahtecilik yapılması halinde fiil, özel belgede sahtecilik suçunu oluşturacaktır. Türk Ticaret Kanununun 688/6 ve 689/4. (suç ve karar tarihinden sonra yürürlüğe giren 6102 sayılı TTK'nun 776 ve 777.) maddeleri uyarınca bonoda tanzim yerinin, tanzim tarihinin ve borçlu adının yazılı bulunması zorunludur, tanzim edildiği yer gösterilmeyen bir bono tanzim edenin ad ve soyadı yanında yazılı olan yerde tanzim edilmiş sayılır. Düzenleme (keşide) yerinin hiçbir duraksamaya yer vermeyecek ve başka yerleşim yerlerini çağrıştırmayacak biçimde açık, net ve herkes tarafından anlaşılabilir şekilde gösterilmesi gerekir. Buna göre inceleme konusu dosya içerisinde suça konu bonoların düzenleme tarihini ihtiva etmemeleri nedeniyle suça konu senetlerin bono vasfını haiz olmayıp, özel belge niteliğinde oldukları gözetilmeden, suç vasfında yanılgı sonucu yazılı şekilde resmi belgede sahtecilik suçundan hüküm tesis edilmesi,
+B)Kabule göre de;
+1-5237 sayılı TCK’nun 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+2-Suça konu senetler hakkında bir karar verilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 21.09.2017 gününde oybirliğiyle karar verildi.
