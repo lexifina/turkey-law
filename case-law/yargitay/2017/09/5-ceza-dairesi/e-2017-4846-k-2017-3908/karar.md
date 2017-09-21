@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/4846 E. , 2017/3908 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında, Bursa 9. Ağır Ceza Mahkemesiyle Muş 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosyanın içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 9. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muş 2. Ağır Ceza Mahkemesinin 18/04/2017 gün ve 2017/4 E. 2017/1 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/09/2017 tarihinde oybirliğiyle karar verildi.
