@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/4889 E. , 2017/3918 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma, kamu kurum ve kuruluşlarının zararına dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında, Kocaeli 5. Ağır Ceza Mahkemesiyle Ankara 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosyanın içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kocaeli 5. Ağır Ceza Mahkemesinin 23/06/2017 gün ve 2017/18 E. 2017/41 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/09/2017 tarihinde oybirliğiyle karar verildi.
