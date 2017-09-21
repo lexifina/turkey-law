@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/4436 E. , 2017/3949 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; ... 9. Ağır Ceza Mahkemesiyle Erzincan Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 9. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erzincan Ağır Ceza Mahkemesinin 03/04/2017 gün ve 2017/141 E. 2017/73 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21/09/2017 tarihinde oybirliğiyle karar verildi.
