@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2015/4497 E. , 2017/2275 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen tapu iptali ve tescil davası sonucunda verilen hükmün bozulmasına ilişkin Dairemizin 10.03.2015 gün ve 2014/7831 Esas, 2015/1516 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davacılar vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü.
+- KARAR -
+Davacılar vekili, davacıların hissedarı oldukları ... İlçesi ...28848 ada 2 parselde kayıtlı arsa hissedarları ile davalı şirket arasında 28848 ada, 1, 7 ve 8 parsellerde bulunan arsalarla birleştirmek suretiyle inşaat yapılması için haricen gayrimenkul satış vaadi ve arsa payı karşılığı inşaat sözleşmesi yapıldığını, 2 no’lu parselin diğer paydaşları ve diğer parsellerin malikleriyle anlaşma sağlanamadığını, sözleşmenin geçersiz olduğunu ve ifa imkansızlığı bulunduğunu ileri sürerek, davalıya devredilen tapu kayıtlarının iptali ile müvekkilleri adına tescilini talep ve dava etmiştir.
+Davalı vekili; sözleşmenin geçerli olduğunu, davacıların müvekkilinin gerekli işlemleri yapması için belirlediği vekilleri azlettiğini savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve benimsenen bilirkişi raporuna göre; tarihsiz ve resmi şekilde yapılmayan sözleşmede arsa sahiplerinin imzalarının bulunmadığı, davalı şirket tarafından dava konusu taşınmazlar üzerinde herhangi bir inşaat faaliyetinin bulunmadığı, ayrıca sözleşmeye göre 28848 ada 1, 2, 7 ve 8 no’lu parsellerdeki hissedarlar ile sözleşme yapıldığının belirtildiği, davacıların hissesinin 28848 ada 2 no'lu parselde olduğu, bu parselde davacılar dışında birçok hissedarın bulunduğu, inşaat ruhsatının alınmadığı, sözleşmenin bu haliyle ifasının mümkün olmadığı gibi yapılan sözleşmede arsa sahiplerinin de imzası bulunmadığı, dolayısıyla sözleşmenin geçersiz olduğu gerekçesiyle, davanın kabulüne dair verilen karar, davalı vekilinin temyizi üzerine Dairemiz'in 10.03.2015 tarih,... Esas ve 2015/1516 karar sayılı ilamı ile bozulmuştur.
+Bu kez, davacılar vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin karar düzeltme isteminin REDDİNE, 7,80 TL harç ve takdiren 275,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 21.09.2017 tarihinde oybirliğiyle karar verildi.
