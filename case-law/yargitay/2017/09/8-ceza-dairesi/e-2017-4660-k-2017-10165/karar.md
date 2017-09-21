@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/4660 E. , 2017/10165 K.
+
+"İçtihat Metni"Nitelikli mala zarar verme suçundan sanık ... hakkında 29.03.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 152/1-a madde ve fıkrası uyarınca hükümlülüğüne dair; ANKARA 5. Asliye Ceza Mahkemesinin 29.03.2011 gün ve 2010/84 esas, 2011/204 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Hükümden sonra yürürlüğe giren 6545 sayılı Kanunun 65. maddesi ile mala zarar verme suçunu düzenleyen 152/1. maddesinde öngörülen cezanın üst sınırı "altı" yıldan "dört" yıla indirilmiş ise de; sanık hakkında anılan suç nedeni ile alt sınırdan ceza tayin edilmiş olması karşısında; bu husus sonuca etkili görülmediğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın bir sebebe dayanmayan temyiz itirazı yerinde görülmediğinden reddiyle hükmün ONANMASINA, 21.09.2017 gününde oybirliğiyle karar verildi.
