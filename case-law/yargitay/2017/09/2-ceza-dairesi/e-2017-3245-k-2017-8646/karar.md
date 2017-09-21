@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2017/3245 E. , 2017/8646 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1- Sanık hakkında konut dokunulmazlığının ihlali suçundan kurulan hüküm ile ilgili temyiz isteminin incelenmesinde;
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanık müdafiinin temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE,
+2-Sanık hakkında hırsızlık suçundan kurulan hüküm ile ilgili temyiz isteminin incelenmesinde;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanunun 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin sanığın uyuşturucu kullanması sebebiyle suç kastı bulunmadığına, suça konu eşyaların maddi değerinin düşük olması sebebiyle sanık hakkında 5237 sayılı TCK'nın 145. maddesinin uygulanmamasına, TCK'nın 62. maddesinin uygulanması gerektiğine ve dosya kapsamındaki deliller itibariyle suçun sübut bulmadığına yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+
+Tüm dosya içeriğine göre; sanığın müştekinin ikametinin kapısının önünden 2 çift ayakkabıyı çalması şeklinde gerçekleşen olayda, müştekinin beyanına göre, suça konu eşyaların değerinin 300 TL olduğu, suça konu eşyanın maddi değerinin az olmadığı ve sanık hakkında kurulan hükümde 5237 sayılı TCK'nın 145. madde uyarınca indirim yapılamayacağı; TCK'nın 34/2. maddesine göre, iradi olarak alınan uyuşturucunun cezai ehliyeti etkilemediği ve suç kastını ortadan kaldırmadığı, TCK'nın 62. maddesi uyarınca sanığın cezasından indirim yapılmamasına ilişkin gerekçesinin yeterli olduğu ve atılı suçun sanık tarafından işlendiğinin sabit olduğu anlaşılmakla; istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, 21/09/2017 gününde oybirliğiyle karar verildi.
