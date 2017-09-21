@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/4429 E. , 2017/3942 K.
+
+"İçtihat Metni"5607 sayılı Yasaya muhalefet suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Doğubayazıt 1. Asliye Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2 maddesine ve ... 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Doğubayazıt 1. Asliye Ceza Mahkemesinin 17/05/2017 gün ve 2013/1 E. 2017/219 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/09/2017 tarihinde oybirliğiyle karar verildi.
