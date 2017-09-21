@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/14468 E. , 2017/10186 K.
+
+"İçtihat Metni"Hükümlü veya tutuklunun kaçması suçundan sanık ... hakkında 24.05.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 292/1 madde ve fıkrası uyarınca hükümlülüğüne dair; KONYA 20. Asliye Ceza Mahkemesinin 26/11/2014 gün ve 2014/633 esas, 2014/203 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, incelenen dosya kapsamına göre sanığın, yerinde görülmeyen temyiz itirazlarının reddine, ancak:
+Sanık hakkında TCK.nun 292/1. maddesi uyarınca uygulama yapılırken bu hükme yollama yapan 5275 sayılı Kanunun 97/1. maddesi gösterilmeyerek CMK.nun 232/6. maddesine aykırı davranılması,
+Yasaya aykırı olup, bu hususun yeniden yargılama yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan hükmün 1. fıkrasında yer alan “eylemine uyan” ibaresinden sonra gelmek üzere “5275 sayılı Kanunun 97/1. maddesi yollamasıyla” ibaresinin karara eklenmesi suretiyle diğer yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 21.09.2017 tarihinde oybirliğiyle karar verildi.
