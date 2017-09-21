@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/6539 E. , 2017/10166 K.
+
+"İçtihat Metni"Genel güvenliği tehlikeye sokacak şekilde kasten silahla ateş etme suçundan sanık ... hakkında 27.01.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve TCK.nun 170/1-c. madde ve fıkrası uyarınca hükümlülüğüne dair; ÇANAKKALE 1. Asliye Ceza Mahkemesinin 12.02.2015 gün ve 2014/306 esas, 2015/53 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanığın atılı suçu görevi nedeniyle kendisine teslim edilen silahla işlediği gözetildiğinde TCK.nun 266. maddesi uyarınca cezasından arttırım yapılmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suç kastının bulunmadığına temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 21.09.2017 gününde oybirliğiyle karar verildi.
