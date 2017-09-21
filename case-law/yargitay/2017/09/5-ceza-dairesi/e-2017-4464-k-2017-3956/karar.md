@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/4464 E. , 2017/3956 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık, resmi ve özel belgede sahtecilik suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Turgutlu Ağır Ceza Mahkemesiyle Afyonkarahisar 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Afyonkarahisar 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Turgutlu Ağır Ceza Mahkemesinin 01/06/2017 gün ve 2017/110 E. 2017/70 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/09/2017 tarihinde oybirliğiyle karar verildi.
