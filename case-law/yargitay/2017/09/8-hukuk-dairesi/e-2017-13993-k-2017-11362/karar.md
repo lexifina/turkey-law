@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2017/13993 E. , 2017/11362 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonucunda Mahkemece verilen davanın reddine dair kararın davacılar tarafından temyiz edilmesi üzerine (Kapatılan) 18. Hukuk Dairesi'nin 11.05.2017 gün ve 2017/3989 Esas, 2017/6912 Karar sayılı ilamı ile onanmasına karar verilmişti. Davalı vekili tarafından süresinde kararın düzeltilmesi istenilmiş olmakla dosya incelendi gereği düşünüldü:
+K A R A R
+Davacı vekilinin karar düzeltme istemi üzerine dosyanın yeniden incelenmesi sonucunda;
+Mahkeme kararının onanmasına ilişkin ilamın sonunda duruşmalı inceleme neticesinde davacı idare lehine de vekalet ücreti takdir edilmesi gerektiği yapılan incelemede anlaşıldığından, davacı vekilinin karar düzeltme isteminin bu nedenle kabulüne, Dairemizin 2017/3989 Esas 2017/6912 Karar sayılı onama ilamında "onanmasına" kelimesinden sonra gelmek üzere “Yargıtay duruşmasının yapıldığı tarihte yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümleri uyarınca 1.480,00 TL Avukatlık Ücreti'nin davalılardan alınarak Yargıtay duruşmasında avukat marifetiyle temsil olunan davacıya verilmesine,” ibaresi yazılmak suretiyle ilamın bu şekilde düzeltilmesine, ilamdaki diğer hususların aynen muhafazasına, karar düzeltme harcının istek halinde karar düzeltme isteyene iadesine, 21.09.2017 gününde oybirliğiyle karar verildi.
