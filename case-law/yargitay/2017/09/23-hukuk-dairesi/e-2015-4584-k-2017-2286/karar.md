@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2015/4584 E. , 2017/2286 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen tapu iptali ve tescil davası sonucunda verilen hükmün bozulmasına ilişkin Dairemizin 09.12.2014 gün ve 5593 Esas, 7962 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davacı vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü.
+- KARAR -
+
+Davacı vekili, müvekkili ile davalıların murisi ... arasındaki 28.06.1975 tarihli adi yazılı sözleşme ve ... 1. Asliye Hukuk Mahkemesi'nin 1983/142 sayılı kararına göre müvekkiline hangi dükkanın ait olduğuna ilişkin karar verildiğini ve kararın kesinleştiğini, ... 2. Asliye Hukuk Mahkemesi'nin 1992/275 esas sayılı dosyasında da inşaatın müvekkili tarafından yapıldığı ve dükkan sahibinin ... olduğunun belirlendiğini, davalıların dava konusu taşınmazın tapusunu 16.07.2003 tarihinde aldıklarını, daha sonra tapudaki paylarını dahili davalı ...‘ya devrettiklerini ileri sürerek, sözleşmeye göre kendilerine düşen yerlerle ilgili dahili davalı adına kayıtlı tapunun iptali ile adına tescilini talep ve dava etmiştir.
+Davalılardan... ve ..., davacı ile arsa sahibi ... arasında imzalanan arsa payı karşılığı inşaat sözleşmesinin geçersiz olduğunu savunarak, davanın reddini istemişlerdir.
+Mahkemece, iddia, savunma, bilirkişi raporları ve dosya kapsamına göre; muris ... ile davacı arasındaki sözleşmenin geçerli olduğu, davacının sözleşme gereğince inşaatı yaptığı, yapılan inşaatın plansız, projesiz, ruhsatsız ve kaçak olduğu, bu nedenle davacı yüklenicinin sözleşme ile yüklendiği edimini yerine getirmiş sayılmayacağı ancak kesinleşmiş yargı kararlarına göre davacının mülkiyet hakkının bulunduğunun sabit hale gelmesi nedeniyle davanın zemin kat dükkan açısından kabulü ile dava konusu 2 parsel sayılı 150,00 m² yüzölçümlü dava konusu taşınmazda dahili davalı ... adına kayıtlı olan 70/150 paydan zemin kat dükkana tekabül eden 26,08/150 payın iptali ile davacı adına tesciline, fazlaya ilişkin talebin reddine dair verilen karar, davacı vekili, dahili davalı vekili ile davalı ...'ın temyizi üzerine Dairemiz'in 09.12.2014 tarih, 5593 esas ve 7962 karar sayılı ilamı ile bozulmuştur.
+Bu kez, davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme isteminin REDDİNE, 7,80 TL harç ve takdiren 275,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 21.09.2017 tarihinde oybirliğiyle karar verildi.
