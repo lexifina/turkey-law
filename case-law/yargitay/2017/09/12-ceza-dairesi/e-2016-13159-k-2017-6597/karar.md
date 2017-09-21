@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/13159 E. , 2017/6597 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 70,75, TCK'nın 62, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, cezanın miktarına ilişkin temyiz itirazlarının reddine, ancak;
+1) Dairemizin 14/04/2014 tarihli, 2015/4809 Esas, 2016/6416 Karar sayılı ilamı ile, “Dava konusu eserler üzerinde, üniversitelerin arkeoloji ve sanat tarihi kürsülerine mensup öğretim üyelerinden oluşan bilirkişi kuruluna inceleme yaptırılarak, mevcut durumları itibariyle bilim, kültür, din veya güzel sanatlarla ilgileri, tasnif ve tescile tabi, bildirim zorunluluğu olan, yani 2863 sayılı Kanun kapsamında korunması gerekli taşınır kültür varlıkları olup olmadıkları tespit edilerek sonucuna göre sanığa iadesine veya tescil ve tasnifi yapılmak üzere müzeye teslimine karar verilmesi yerine, dosyanın tarafı konumundaki ... Arkeoloji Müzesi'nde görev yapan bilirkişilerin hazırladığı rapor hükme esas alınmak suretiyle hüküm tesis edilmesi” yönünden hükmün bozulması karşısında, mahkemece yeniden yapılan yargılama sonunda bu husustaki eksiklik giderilmeden hüküm tesis edilmesi,
+2) Sanık hakkında hükmedilen adli para cezasının, 5237 sayılı TCK'nın 52/4. maddesi uyarınca taksitlendirilmesine karar verildikten sonra, taksitlerden birinin zamanında ödenmemesi halinde, geri kalan kısmın tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtarı ile yetinilmesi gerekirken, “taksitlerden birinin ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceğine” karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 21/09/2017 tarihinde oybirliğiyle karar verildi.
