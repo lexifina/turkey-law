@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2016/940 E. , 2017/6656 K.
+
+"İçtihat Metni"
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ve davalı tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1)Mahkemece hükme esas alınan memleket haritasının incelendiği bu haritanın yapımına esas hava fotoğrafı ile kadastro espit tarihinden 15-20 yıl öncesine ilişkin memleket haritası ve hava fotoğrafı incelenmemiştir.
+Açıklanan sebeplerle dava dosyasının keşfe katılan fen ve orman bilirkişilere verilerek keşifte uygulandığı bildirilen 1956 tarihli memleket haritasının oluşumuna esas hava fotoğrafı ile kadastro tespit tarihinden 15-20 yıl öncesine ilişkin memleket haritası ve hava fotoğrafı ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de memleket haritaları ve hava fotoğrafları ölçeğine bilgisayar ortamında veya benzeri programlar kullanılarak) çevrildikten sonra bu haritalar birbiri üzerine aplike edilmek suretiyle çekişmeli taşınmazların konumunun çevre parsellerle birlikte hava fotoğrafları üzerinde gösterilmesi, hava fotoğrafları üzerinde stereoskopik yöntemle üç boyutlu inceleme yapılarak dava konusu taşınmazların, o hava fotoğraflarında ne şekilde gözüktüğü, üzerinde bulunan bitki örtüsü, varsa ağaçların cinsi yaşı ve adedi, kapalılık oranı ile üzerinde tarımsal faaliyet yapılıp yapılmadığı, tasarruf edilen yerlerden olup olmadığı, tasarruf sınırları bulunup bulunmadığı, mezkur tarihlerde kullanıldığına ilişkin emareler bulunup bulunmadığı, kullanım varsa kullanım durumu hususlarında ayrıntılı anlatımı içeren müşterek imzalı, aplikeli ve açıklamalı ek rapor alınarak bu dosya arasına konulması,
+2)Dava konusu taşınmazlara komşu 121 ada 15, 17, 120, 122, 123, 60 ve 58 parsel, 107 ada 15, 30, 19, 10, 22 ve 21 parsel, 117 ada 66, 67 ve 83 parsel sayılı taşınmazların kadastro tutanağı, tapu kaydı ve davalı olanların dava dosyaları ile tespitlerine esas alınan belgelerin ilgili yerden istenerek dosya içerisine alınması
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun 302/4. ve Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 21/09/2017 günü oybirliğiyle karar verildi.
