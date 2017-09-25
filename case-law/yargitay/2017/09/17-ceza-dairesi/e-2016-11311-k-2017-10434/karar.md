@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2016/11311 E. , 2017/10434 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanık hakkında açıklanması geri bırakılan hükmün açıklanmasına esas alınan mahkumiyetin, kullanmak amacıyla uyuşturucu madde bulundurmak suçundan olması ve hükümden sonra 28/06/2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 68 maddesi ile değiştirilen TCK'nın 191 maddesi, aynı Kanun'un 85. maddesi ile 5320 sayılı Kanun'a eklenen geçici 7. maddenin 2. Fıkrası ve 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrası ve CMK'nın 223. maddesinin 8. Fıkrası karşısısında atılı suçla ilgili "hükmün açıklanmasının geri bırakılmasına" veya “davanın düşmesine” karar verilmesi gerekeceğinden, anılan ilamın 191. madde hükümleri çerçevesinde yeniden değerlendirme yapılmasında zorunluluk bulunması karşısında; hükmün açıklanmasına esas alınamayacağı gözetilmeden yazılı şekilde karar verilmesi,
+2-Anayasa'nın 141 ve 5271 sayılı CMK'nın 34, 230 ve 289 maddeleri uyarınca mahkeme kararlarının denetimine imkan verecek şekilde açık ve gerekçeli olması, gerekçe bölümünde mevcut delillerin tartışılması, değerlendirilmesi, reddedilen veya kanıtlama yönünden üstün tutulan delillerin neler olduğu ve nedenlerinin gösterilmesi, delillerle sonuç arasında bağ kurulması, bir başka deyişle eldeki delillerle neden bu sonuca varıldığının anlatılması gerektiği, tüm bunların ışığında ulaşılan kanaat, sanığın suç oluşturduğu kabul edilen eylemi, bunun yasal unsurları ve nitelendirmesi, uygulanacak kanun maddesi ve CMK’nın 230 maddesinde belirtilen diğer unsurların bulunması gerektiği gözetilmeden gerekçesiz yazılı şekilde karar verilmesi,
+3-Başka suçtan....Cezaevi'nde hükümlü olan ve ve duruşmalardan vareste tutulmaya dair bir talebi de bulunmayan sanığın, kısa kararın okunduğu oturuma getirtilmeyerek savunma hakkının kısıtlanması suretiyle 5271 sayılı CMK'nın 196. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ...'nun temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 25.09.2017 tarihinde oybirliğiyle karar verildi.
