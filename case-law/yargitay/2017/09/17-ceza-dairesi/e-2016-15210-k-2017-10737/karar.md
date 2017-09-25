@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2016/15210 E. , 2017/10737 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanıklar .... ve ...'in, 5237 sayılı Türk Ceza Kanunu'nun 142/2-h, 143/1, 62 ve 52. maddeleri uyarınca ayrı ayrı 5 yıl hapis ve 1.500,00 TL adli para cezaları ile cezalandırılmalarına dair Bismil Asliye Ceza Mahkemesinin 29/12/2015 tarih, 2015/763 Esas ve 2015/1131 sayılı Kararı aleyhine Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'nün 31/05/2016 gün ve 94660652-105-21-5006-2016-Kyb sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 14/06/2016 tarih ve 2016/242378 sayılı tebliğnamesiyle dairemize gönderilmiştir.
+MEZKUR İHBARNAMEDE:
+"Bismil Asliye Ceza Mahkemesince 5237 sayılı Türk Ceza Kanunu'nun 142/2-h, 143/1 ve 62. maddeleri gereğince sanıklar hakkında hükmedilen 5 yıl 2 ay 15 gün hapis cezasının süreli hapis cezası olmasına rağmen ve sadece kısa süreli hapis cezalarının para cezasına çevrilebileceği gözetilmeksizin, sanıklar haklarında hükmedilen 5 yıl 2 ay 15 gün hapis cezasının 2 ay 15 günlük kısmının anılan Kanun’un 52/2. maddesi gereğince 1.500,00 Türk Lirası adli para cezasına çevrilmesinde isabet görülmemiştir."
+Denilerek 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'nün 31/05/2016 gün ve 94660652-105-21-5006-2016-Kyb sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 14/06/2016 tarih ve 2016/242378 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+GEREĞİ GÖRÜŞÜLDÜ:
+Değerlendirmeler ışığında;
+Dosya kapsamına göre;
+Bismil Asliye Ceza Mahkemesince 5237 sayılı Türk Ceza Kanunu'nun 142/2-h, 143/1 ve 62. maddeleri gereğince sanıklar hakkında hükmedilen 5 yıl 2 ay 15 gün hapis cezasının süreli hapis cezası olmasına rağmen ve sadece kısa süreli hapis cezalarının para cezasına çevrilebileceği gözetilmeksizin, sanıklar haklarında hükmedilen 5 yıl 2 ay 15 gün hapis cezasının 2 ay 15 günlük kısmının anılan Kanun’un 52/2. maddesi gereğince 1.500,00 Türk Lirası adli para cezasına çevrilmesinde isabet görülmediğinden,
+5271 sayılı CMK'nın 309. maddesi uyarınca Bismil Asliye Ceza Mahkemesinin 29/12/2015 tarih, 2015/763 Esas ve 2015/1131 Karar sayılı kararının kanun yararına BOZULMASINA,
+Aynı yasanın 309/4-b maddesi uyarınca müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahal mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 25.09.2017 tarihinde oybirliğiyle karar verildi.
