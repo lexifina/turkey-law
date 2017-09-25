@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2017/3757 E. , 2017/5706 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : 3402 SY'NIN 41.MD.Sİ UYARINCA YAPILAN DÜZELTME İŞLEMİNİN İPTALİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro Müdürlüğü'nce 3402 sayılı Kadastro Kanunu'nun 41. maddesi uyarınca re’sen yapılan düzeltme işlemi sırasında...Köyü çalışma alanında bulunan ve tapuda davacı... İnşaat San.Tic. A.Ş. adına kayıtlı olan 1303 parsel sayılı 14.457,70 metrekare yüzölçümündeki taşınmaz, 13.990,66 metrekare yüzölçümlü olarak belirlenerek tapu kaydında düzeltme yapılmasına karar verilmiştir. Davacı... İnşaat San.Tic. A.Ş. vekili, Kadastro Müdürlüğünü hasım göstererek 41. madde uygulamasının iptaline karar verilmesi istemiyle Sulh Hukuk Mahkemesinde dava açmış, mahkemece yapılan yargılama sonucunda davanın mükerrer kadastro işleminden kaynaklandığı kabul edilmek suretiyle Asliye Hukuk Mahkemesine görevsizlik kararı verilmiştir. Asliye Hukuk Mahkemesinde yapılan yargılama sonucunda dava konusu taşınmazın uygulama kadastrosuna tabi tutulduğu ve taşınmazın Kadastro Mahkemesinde davalı olduğu kabul edilmek suretiyle Kadastro Mahkemesine görevsizlik kararı verilmiş; hüküm, davacı... İnşaat San.Tic. A.Ş. vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 25.09.2017 gününde oybirliği ile karar verildi.
