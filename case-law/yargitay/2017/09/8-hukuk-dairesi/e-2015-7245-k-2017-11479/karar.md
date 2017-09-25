@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2015/7245 E. , 2017/11479 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün davacı temsilcisi tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Davacı Maliye Hazinesi tarafından dava konusu 117 ada 2 parsel taşınmazın davalılar adına olan tapu kaydının iptali ile davacı Maliye ... adına tesciline karar verilmesi talep edilmiştir. Davalılar davanın reddini istemiştir. Mahkemece; davanın reddine karar verilmiştir. Hüküm, Davacı ... temsilcisi tarafından temyiz edilmiştir.
+Hüküm Sulh Hukuk Mahkemesi'nce verilmiştir. 6100 sayılı HMK'nun Geçici 3.maddesi yollamasıyla 1086 sayılı HUMK'nun değişik 437. maddesi hükmüne göre temyiz süresi 8 (sekiz) gündür. Aynı Kanunun 434. maddesinin 2. fıkrası hükmüne göre, temyiz isteği harca tabi değilse dilekçenin temyiz defterine kaydedildiği, harca tabi ise harcın yatırıldığı tarihte yapılmış sayılır, hükmü yer almaktadır. Somut olayda, Mahkemece verilen gerekçeli karar Tebligat Kanunu'na uygun bir biçimde taraflara tebliğ olmuştur. Temyize gelen davacı Maliye Hazinesine gerekçeli kararın 08.08.2014 tarihinde tebliğ edildiği dosya içerisinde yer alan tebligat parçası ve PTT yazısından anlaşılmıştır. Davacı Maliye Hazinesi temsilcisi tarafından verilen temyiz dilekçesi 28.08.2014 tarihinde havale edilmiştir. Yine Uyap sisteminden yapılan incelemede temyiz dilekçesinin gönderildiği tarih, evrakın oluşturulma tarihi ve havale tarihi 28.08.2014 olarak kaydedilmiştir.
+SONUÇ: Hükmün tebliğ tarihi ile temyiz dilekçesinin temyiz defterine kaydedildiği tarihe kadar sekiz günlük temyiz süresi geçmiş bulunmaktadır. Süresinden sonra yapılan temyiz istemi geçersiz olacaktır. Yukarıda açıklanan nedenlerle davacı Maliye Hazinesi temsilcisinin temyiz dilekçesinin süreden REDDİNE, HUMK'nun 440/III-1, 2, 3 ve 4. bentleri gereğince ilama karşı karar düzeltme yolu kapalı bulunduğuna, 25.09.2017 tarihinde oybirliğiyle karar verildi.
