@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5341 E. , 2017/4023 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olmak suçundan sanık ... hakkında yapılan yargılama sırasında; Şırnak 3. Ağır Ceza Mahkemesiyle Kocaeli 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şırnak 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kocaeli 5. Ağır Ceza Mahkemesinin 29/05/2017 gün ve 2017/126 E. 2017/15 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/09/2017 tarihinde oybirliğiyle karar verildi.
