@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2015/10710 E. , 2017/11461 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davacı-karşı davalının davasının reddine, davalılar-karşı davacıların davalarının kabulüne karar verilmiş olup hükmün davacı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+K A R A R
+
+Davacı-karşı davalı ... vekili, dava dilekçesinde, davalıların ortak murisi olan Mehmet ....'dan intikal eden dava dilekçesinde bildirdiği taşınmazları haricen satın aldığını, aralıksız ve çekişmesiz olarak bu yeri kullandığını, 20 yıllık zilyetlik süresini doldurması nedeni ile dava konusu taşınmazların tapu kayıtlarının iptali ile müvekkili adına tapuya kayıt ve tesciline, mahkemenin aksi kanaatte olması halinde müvekkili tarafından dikilen ağaç ve emek bedeli ile murise ödenen satın alımı bedeli olan, fazlaya ilişkin hakları saklı kalmak kaydı ile 10.000,00 TL'nin günün koşul değerine göre tazminiyle davalılardan alınarak müvekkiline ödenmesine karar verilmesini, davalılar-karşı davacılar ise; davacının taşınmazı yıllardır haksız yere kullandığını, hiç bir ödeme yapmadığını belirterek, davacının müdahalesinin meni ile fazlaya ilişkin hakları saklı kalmak kaydı 1.000,00 TL ecrimisil bedelinin faizi ile taraflarına ödenmesine karar verilmesini istemişlerdir. Mahkemece, davacı-karşı davalının davasının reddine, davalı-karşı davacıların davasının kabulüne karar verilmesi üzerine; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Ne var ki; davacı asil ... ..... 4. Asliye Hukuk Mahkemesi'ne sunduğu 09.08.2017 havale tarihli kimlik tespiti yapılan dilekçeyle temyizden feragat etmiş, dilekçe Dairemiz'e gönderilmiştir.
+Davacı asil yukarıda tarihi belirtilen dilekçesi ile temyiz talebinden feragat ettiğini bildirdiğinden adı geçenin temyiz isteğinin REDDİNE, taraflarca HUMK'nun 440/1. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 25.09.2017 tarihinde oybirliğiyle karar verildi.
