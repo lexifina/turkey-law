@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2015/17463 E. , 2017/6020 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, 09.02.2007 tarihli iş kazası sonucu yaralanan sigortalıya bağlanan sürekli iş göremezlik geliri, tedavi gideri nedeniyle meydana gelen Kurum zararının davalıdan tahsili istemine ilişkin olup, davanın yasal dayanağı 506 sayılı Yasanın 26. maddesidir.
+Dosya kapsamındaki kayıt ve belgelerden; Kurum müfettişi tarafından düzenlenen raporda; davalı işverenin %80, kazalı sigortalının %20 kusurlu olduğu, dosyadan alınan 04.08.2011 tarihli kusur raporunda; davalı işverenin 7/8, kazalı sigortalının 1/8 kusurlu olduğu, hükme esas alınan kusur raporunda; davalı işverenin %60, kazalı sigortalının %40 kusurlu olduğu tespitinin yapıldığı anlaşılmaktadır. Hükme esas alınan kusur raporunda, yukarıda belirtilen kusur raporları arasındaki çelişki giderilmemiştir. Mahkemece, raporlar arasındaki çelişki giderilerek karar verilmelidir.
+Kusur raporlarının, 5510 sayılı Yasanın 21., 4857 sayılı Yasanın 77. ve İşçi Sağlığı ve İş Güvenliği Tüzüğünün 2 vd maddelerine uygun olarak düzenlenmesi gerekir. 4857 sayılı Yasanın 77. maddesi; "İşverenler işyerlerinde iş sağlığı ve güvenliğinin sağlanması için gerekli her türlü önlemi almak, araç ve gereçleri noksansız bulundurmak, işçiler de iş sağlığı ve güvenliği konusunda alınan her türlü önleme uymakla yükümlüdürler. İşverenler, işyerinde alınan iş sağlığı ve güvenliği önlemlerine uyulup uyulmadığını denetlemek, işçileri karşı karşıya bulundukları mesleki riskler, alınması gerekli tedbirler, yasal hak ve sorumlulukları konusunda bilgilendirmek ve gerekli iş sağlığı ve güvenliği eğitimini vermek zorundadırlar..."
+düzenlemesini içermektedir. Anılan düzenleme, işçiyi gözetim ödevi ve insan yaşamının üstün değer olarak korunması gereğinden hareketle; salt mevzuatta öngörülen önlemlerle yetinilmeyip, bilimsel ve teknolojik gelişimin ulaştığı aşama uyarınca alınması gereken önlemlerin de işveren tarafından alınmasını zorunlu kılmaktadır. İş kazasının oluşumuna etken kusur oranlarının saptanmasına yönelik incelemede; ihlal edilen mevzuat hükümleri, zararlı sonuçların önlenmesi için koşulların taraflara yüklediği özen ve dikkat yükümüne ayrkırı davranışın doğurduğu sonuçlar, ayrıntılı olarak irdelenip, kusur aidiyet ve oranları gerekçeleriyle ortaya konulmalıdır.
+O hâlde, temyiz eden davacı Kurum vekilinin temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 25.09.2017 gününde oybirliğiyle karar verildi.
