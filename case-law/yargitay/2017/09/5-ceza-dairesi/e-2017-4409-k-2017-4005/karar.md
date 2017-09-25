@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/4409 E. , 2017/4005 K.
+
+"İçtihat Metni"Yaralama, ruhsatsız ateşli silahlarla mermileri satın alma, taşıma veya bulundurma ve konut dokunulmazlığını ihlal etme suçlarından sanık ... hakkında yapılan yargılama sırasında; Çorlu 6. Asliye Ceza Mahkemesiyle Çorlu 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Çorlu 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorlu 1. Ağır Ceza Mahkemesinin 29/06/2016 gün ve 2016/240 E. 2016/314 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/09/2017 tarihinde oybirliğiyle karar verildi.
