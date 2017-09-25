@@ -1,0 +1,13 @@
+3. Hukuk Dairesi 2017/4463 E. , 2017/12611 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki tahliye davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde davacı tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, davalı ile aralarında 05.09.2014 başlangıç tarihli 8 yıl süreli aylık 14.000.-TL bedelli kira sözleşmesi bulunduğunu, sözleşmenin başından bu yana kira bedellerini ödemeyen davalıya kira bedellerini ödemesi için ihtarname gönderildiğini, ancak kira bedellerinin ödenmediğini; yine sözlü olarak kira bedelinin aylık 14.000.-TL olması hususunda anlaşılmasına rağmen 62 yaşında olmasından faydalanan davalının kendisini aldattığını ve kira bedeli kısmına yıllık 14.000.-TL yazıldığını sonradan farkettiğini, edim ve kira bedeli arasında fahiş fark olduğunu belirterek kira sözleşmesinin iptalini ve kira bedellerini ödemeyen davalının temerrüt nedeni ile kiralanandan tahliyesine karar verilmesini talep etmiştir. Davalı iki yıllık kira bedelini peşin ödediğini ancak iade edildiğini davanın reddine karar verilmesini dilemiştir.
+Mahkemece yasal koşullar oluşmadığından davanın reddine karar verilmiştir.
+1-Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre davacının sair temyiz itirazlarının reddi gerekir.
+2-Davacının gabin, hile ve aldatma iddialarına ilişkin temyiz itirazlarının incelenmesine gelince;
+Davacı dava dilekçesinde kira bedeli hususunda davalı tarafından aldatıldığını iddia etmektedir. HMK'nun 203.maddesinin (ç) bendi gereği hukuki işlemlerde irade bozukluğu ile aşırı yararlanma iddiaları her türlü delille ispatlanabileceğinden davacının dava dilekçesinde bildirdiği gabin, hile ve aldatmaya ilişkin tüm delilleri toplanmalı, bildirilen tanıkları dinlenilmeli, gerekirse keşif yapılıp diğer delillerle birlikte değerlendirilerek sonucuna göre bir karar verilmesi gerekirken eksik araştırma ve inceleme ile karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirmiştir. SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle davacının sair temyiz itirazlarının REDDİNE, ikinci bentte açıklanan nedenlerle temyiz itirazları yerinde olup kabulü ile hükmün HUMK.nun 428. maddesi gereğince davacı yararına BOZULMASINA, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içerisinde karar düzeltme yolu açık olmak üzere, 25.09.2017 tarihinde oybirliğiyle karar verildi.
