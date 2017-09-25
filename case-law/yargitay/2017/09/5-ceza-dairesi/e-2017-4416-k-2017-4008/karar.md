@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/4416 E. , 2017/4008 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Pertek Asliye Ceza Mahkemesi ile Elazığ 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Elazığ 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Pertek Asliye Ceza Mahkemesinin 05/06/2017 gün ve 2017/42 E. 2017/74 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/09/2017 tarihinde oybirliğiyle karar verildi.
