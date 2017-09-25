@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/4356 E. , 2017/4057 K.
+
+"İçtihat Metni"Zimmet ve 1163 sayılı Kanuna aykırılık suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Kırıkkale Ağır Ceza Mahkemesiyle Elmalı Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Elmalı Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırıkkale Ağır Ceza Mahkemesinin 11/02/2017 gün ve 2017/63 E. 2017/39 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/09/2017 tarihinde oybirliğiyle karar verildi.
