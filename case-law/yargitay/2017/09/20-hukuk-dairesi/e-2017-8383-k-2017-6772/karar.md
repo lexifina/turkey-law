@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2017/8383 E. , 2017/6772 K.
+
+"İçtihat Metni"
+Taraflar arasındaki 3402 sayılı Kanunun 22/2-a maddesi gereğince yapılan yenileme kadastrosuna itiraz davasından dolayı yerel mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 05/12/2016 gün ve 2016/7612 E. - 2016/11731 K. sayılı ilâmıyla 3327 ada 1 sayılı parselin (B) harfli kısmına yönelik kararın bozulmasına, 3324 ada 1 sayılı parsel, 3323 ada 1 sayılı parsel ve 3327 ada 1 sayılı parselin (A) harfli kısmına yönelik kararın onanmasına karar verilmiş, süresi içinde davacı ... Yönetimi vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip, gereği düşünüldü:
+
+K A R A R
+
+Karar düzeltme incelemesi yapılabilmesi için;
+3324 ada 1 sayılı parsele uygulanan 1957 tarihli memleket haritasının dayanağını teşkil eden hava fotoğrafı ilgili yerden getirtilerek dosya arasına konulması, bundan sonra;
+Dava dosyasının, hükme esas alınan raporu düzenleyen fen/harita mühendisi ve orman bilirkişilerine birlikte verilerek; memleket haritaları ve hava fotoğrafları ölçeği kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ve hava fotoğrafları ölçeğine bilgisayar ortamından (Ned-Cad veya benzeri proğramlar kullanılarak) çevrildikten sonra bu haritalar dava konusu taşınmazlar ve komşu taşınmazları gösterecek şekilde birbiri üzerine aplike edilmek suretiyle çekişmeli taşınmazların konumunu çevre parsellerle birlikte 1957 tarihli memleket haritası ve bu haritanın dayanağını teşkil eden ve altlık olarak kullanılan hava fotoğrafları üzerinde gösterilmesi, 1957 yılı öncesine ait hava fotoğrafı ile bir örneği dosyada bulunun 1970 yılına ait hava fotoğraflarının stereoskop aleti vasıtasıyla üç boyutlu incelemesi yapılarak taşınmazın niteliği ile varsa üzerindeki bitki örtüsü, ağaçların cinsi, yaşı, dağılımı, kapalılık oranı, orman sayılan yerlerden olup olmadığı konusunda ayrıntılı müşterek imzalı ek rapor alınması ve rapor ekine haritaların tarihleri ile birlikte bu dosyaya eklenmesi,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun 302/4. maddesi ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın yerel mahkemeye gönderilmesine 25/09/2017 günü o ybirliğiyle karar verildi.
