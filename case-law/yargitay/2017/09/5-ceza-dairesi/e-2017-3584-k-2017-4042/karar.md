@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/3584 E. , 2017/4042 K.
+
+"İçtihat Metni"Suç işlemek amacıyla örgüt kurma ve 5607 sayılı Yasaya muhalefet suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; İzmir 1. Ağır Ceza Mahkemesiyle Beykoz 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Somut olayda; İzmir 1. Ağır Ceza Mahkemesiyle Beykoz 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının, Dairemizin 14/10/2014 gün ve 2014/8963 Esas, 2014/9711 Karar sayılı ilamıyla kesin olarak karara bağlandığı, ortada çözümü gerekli birleştirme ihtilafının bulunmadığı anlaşılmakla, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/09/2017 tarihinde oybirliğiyle karar verildi.
