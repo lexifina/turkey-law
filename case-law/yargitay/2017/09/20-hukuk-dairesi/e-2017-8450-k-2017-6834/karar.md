@@ -1,0 +1,22 @@
+20. Hukuk Dairesi 2017/8450 E. , 2017/6834 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Taraflar arasındaki davadahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeniyle yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dava kurum işleminin iptali istemine ilişkindir. Müdürlüğü olması ve Müdürlüğün
+ise iş mahkemelerinde açılacak her davanın dava tarihi itibari işin yapıldığı yer mahkemelerinde açılması gerektiği, buna aykırı yetki sözleşmelerinin geçerli olmadığı, davalı tarafından yetki itirazında bulunulmadığı, davacı işyerinin adresinin sınırları içerisinde kaldığı olduğu ayrı bir olmaması ve İlçeleri dahilindeki işyerleri ve sigortalılarından dolayı yapılan işlemlerin afından yapıldığı ancak bunun genel yetki verafından belirlenen yetki sınırlarını değiştirmeyeceği, 5521 sayılı Kanunun 5. maddesinde belirtilen yerler dışında yapılacak yetki sözleşmelerinin de geçerli olmaması ve bu hususun kamu düzenine ilişkin olması gerekçesiyle yetkisizlik kararı verilmiştir.
+5521 sayılı İş Mahkemeleri Kanununun 5. maddesinde, iş uyuşmazlıklarında yer itibari ile yetkili iş mahkemeleri belirlenmiştir. Buna göre, “iş mahkemelerinde açılacak her dava, açıldığı tarihte dava olunanın Türk Medenî Kanunu gereğince ikametgâhı sayılan yer mahkemesinde bakılabileceği gibi, işçinin işini yaptığı işyeri için yetkili mahkemede de bakılabilir. Bunlara aykırı sözleşme muteber sayılmaz.”
+İş mahkemelerinde yetki kuralı, Hukuk Muhakemeleri Kanununun yetki kurallarına uygun olup, buna ek olarak işin yapıldığı yer, yani işyeri mahkemeleri de yetkili kılınmıştır.
+Buna göre, iş ve sosyal güvenlikle ilgili davaların dava tarihinde davalının ikametgâhının bulunduğu veya işçinin işini yaptığı yerdeki iş mahkemesi veya iş davalarına bakmakla görevli asliye hukuk mahkemesinde açılması gerekmektedir.
+Türk Medenî Kanununun 19/1. maddesi uyarınca gerçek kişi yönünden “Yerleşim yeri", "Bir kimsenin sürekli kalma niyetiyle oturduğu yerdir.” Gerçek kişi işverenin başka bir yerde yerleşmek niyetiyle oturduğu kanıtlanmadığı takdirde, kural olarak nüfusta kayıtlı olduğu yerin ikametgâh sayılması gerekir.
+HMK'nın 14/1. maddesi uyarınca "Bir şubenin işlemlerinden doğan davalarda, o şubenin bulunduğu yer mahkemesi de yetkilidir."
+
+Diğer yandan Türk Medeni Kanununun 51. maddesi uyarınca “Tüzel kişinin yerleşim yeri, kuruluş belgesinde başka bir hüküm bulunmadıkça işlerinin yönetildiği yerdir."
+İş mahkemesinin yetkisi kamu düzeni ile ilgili olduğundan, davalı tarafça süresinde itiraz edilmese dahi hâkim tarafından kendiliğinden bu husus gözönünde bulundurulmalıdır. Bir başka anlatımla hâkim, davanın her aşamasında yetki itirazını dikkate alabileceği gibi, kendisi de re'sen yetkisizlik kararı verebilir.
+Yargıtay Hukuk Genel Kurulunun 16.04.2008 gün ve 2008/10-329 Esas - 2008/334 Karar numaralı ilâmında da "Davaya konu uyuşmazlık tüzel kişilere karşı açılacak davalarda genel yetkili mahkeme, tüzel kişilerin yerleşim yerinin, yani merkezinin bulunduğu yer mahkemesi olmakla birlikte, şube işlemleri nedeniyle açılacak dava, taraf olarak bağlı bulunulan merkez davalı gösterilerek, şubenin bulunduğu yerde de açılabilir. “Kurum adına işlem yapmaya yetkili bulunmak” şubenin tanımından ortaya çıkan bir sonuç olup, şubenin bulunduğu yer mahkemesinin yetkili olmasında tek başına yeterli değildir. Şubenin bulunduğu yer yetkisi, o şubenin yapmış olduğu işlemlerden, davacıya ait işlemlerin yürütülmesinden doğan uyuşmazlıklarda geçerli bulunmaktadır." görüşü benimsenmiştir.
+Somut uyuşmazlıkta, davacı tarafından adına tahakkuk ettirilen Müdürlüğü tarafından uygulanmış olan 15/01/2016 tarihli ve sayılı idari para cezasının, 05/11/2015 tarihli ve ve 10/02/2016 tarihli ve 69118142/2020101-0611482680034/827258 sayılı idari para cezasına itirazın reddine ilişkin davalı idare işleminin iptalinin talep edildiği anlaşılmıştır.
+Açıklanan yasal düzenlemeler çerçevesinde; eldeki davada yetkili mahkeme n şubenin bulunduğu yer mahkemesidir. reddine dair işleminden sonrasında davacı iş bu davayı açtığından, davacının işlemlerini yürüten şubenin bulunduğu yer mahkemesinin yetkili olduğu anlaşılmakla uyuşmazlığın İstanbul 19. İş Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda belirtilen nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince İstanbul 19. İş Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 25/09/2017 gününde oy birliğiyle karar verildi.
