@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/4399 E. , 2017/4001 K.
+
+"İçtihat Metni"İdari para cezasına itiraz üzerine yapılan yargılama sırasında; Kocaeli 2. Sulh Ceza Hakimliği, Kandıra Sulh Ceza Hakimliği, Aydın 2. Sulh Ceza Hakimliğiyle İstanbul Anadolu 4. Sulh Ceza Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Aydın 2. Sulh Ceza Hakimliğiyle Kandıra Sulh Ceza Hakimliği kararlarındaki gerekçeye göre, yerinde görülmeyen Kocaeli 2. Sulh Ceza Hakimliğinin 03/05/2017 gün ve 2017/2877 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/09/2017 tarihinde oybirliğiyle karar verildi.
