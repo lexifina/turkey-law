@@ -1,0 +1,19 @@
+21. Hukuk Dairesi 2016/5003 E. , 2017/6734 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, davalılardan işverene ait işyerinde geçen ve Kuruma bildirilmeyen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalılar vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+
+Davacı, 17.06.2008 – 22.02.2013 tarihleri arasında davalının evinde temizlik, yemek ve çocuk bakımı işlerinde geçen çalışmalarının tespitini istemiştir.
+Mahkemece; davacının davalı yanında 17.06.2008 – 17.06.2012 tarihleri arasında geçen çalışmalarının tespitine karar verilmiştir.
+Dosyadaki kayıt ve belgelerden; çocuk bakımı ve temizlik işlerinde çalıştığını beyan eden davacı adına davalı işveren tarafından düzenlenen işe giriş bildirgesi ve davalı Kurum'a bildirilen çalışma bulunmadığı, davalı işveren adına tescil edilen işyeri bulunup bulunmadığının araştırılmadığı, davacının sicil dosyasının iş bu dosya arasına alınmadığı, komşu işyeri tanıklarının mahkemece re'sen araştırılmadığı, davalı tarafından; davacının haftada 2-3 gün temizlik ve yemek işleri için eve geldiği, ancak ücretinin günlük olarak verildiğinin iddia edildiği, ancak; davalının eşinin banka hesabından davacı adına 30.04.2009 – 14.08.2009 tarihleri arasında “ maaş ödemesi ” adı altında para yatırıldığı anlaşılmaktadır.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/9. maddeleri bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir.
+Somut olayda; davacının çalışmalarının varlığı hususunda tereddüte mahal bırakmayacak derecede yeterli araştırma yapılmadan sonuca gidilmesi isabetsiz olmuştur.
+Mahkemece yapılacak iş; davalı Kurum'dan davacının sicil dosyasını istemek, davacıdan davalı yanında çalıştığı adresi sorarak bu adresten; zabıta marifeti ile komşu işyeri tanığı olarak, davacının talep ettiği dönemde davalıya ait evin bulunduğu apartmanın yönetici ve komşularını, ayrıca çevredeki esnaftan tanıklık yapabilecek kişileri tespit ederek dinlemek, yine talep edilen dönemde davacının ikamet ettiği adreste geçimini ne şekilde sağladığının tespiti amacı ile zabıta araştırması yaptırmak, talep edilen dönemde davalının anne-babası ve kayınpeder-kayınvalidesinin adreslerini tespit etmek, bu adreslerde de zabıta marifeti ile araştırma yaptırılarak; davalının anne-baba ile kayınvalide-kayınpederinin sağlık durumları, davalının çocuklarına bakıp bakmadıkları hususlarında araştırma yapılmasını istemek, davacı vekilinin delil olarak sunulduğunu beyan ettiği fotoğraf vb delilleri davacı vekilinden sormak, davalının her iki çocuğu için de doğum izni kullanıp kullanmadığını araştırmak, davacı tarafından; davalının iş çıkışı öğrenim görmek üzere bir okula gittiği beyan edildiğinden, davacının ve davalının bu hususta beyanlarını almak ve davalı bir öğrenim kurumuna öğrenci olarak devam ediyor ise ders programını araştırmak ve böylece toplanacak deliller değerlendirilmek sureti ile varılacak sonuca göre hüküm kurmaktan ibarettir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde davalıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz eden davalılardan ...'a iadesine, 25.09.2017 gününde oybirliğiyle karar verildi.
