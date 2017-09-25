@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/15531 E. , 2017/6060 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-.... Başkanlığı adına Av. ... 2-.....Büyükşehir Belediye Başkanlığı adına Av. ... 3-... ve 41 arkadaşı arasındaki dava hakkında ..... İş Mahkemesinden verilen 04.03.2016 günlü ve 2014/379-2016/74 sayılı hükmün, davacı vekili, davalı ... vekili ile ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ...,....., ..., ..., ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalılardan ...’ın yargılama sırasında 29.08.2015 tarihinde öldüğü anlaşıldığından, ölü davalı ...’ın mirasçılarının belirlenerek, hükmün mirasçıların tümüne tebliğ edilmesi, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmesini teminen GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 25.09.2017 gününde oybirliğiyle karar verildi.
