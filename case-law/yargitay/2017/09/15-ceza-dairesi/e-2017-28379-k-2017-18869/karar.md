@@ -1,0 +1,6 @@
+15. Ceza Dairesi 2017/28379 E. , 2017/18869 K.
+
+"İçtihat Metni"
+Sanıklar ... ve ... hakkında nitelikli dolandırıcılık suçundan açılan kamu davasının yapılan yargılaması sonucunda Karabük Ağır Ceza Mahkemesi’nin 22/01/2013 tarih ve 2012/98; 2013/3 E. K. sayılı ilamıyla kurulan mahkumiyet hükmünün sanıklar tarafından temyizi üzerine Dairemizce verilen 13/04/2017 tarih ve 2014/19927; 2017/9237 E. K. sayılı ilamda, sonuç ceza olarak, ''1 Yıl 10 Ay 15 gün'' hapis cezası yerine ''1 Yıl 10 Ay'' hapis cezası ibaresinin hataen yazıldığının tespit edilmesi nedeniyle, söz konusu maddi hatanın düzeltilmesi talebiyle Yargıtay Cumhuriyet Başsavcılığı’nın 2017/33069 sayılı tebliğnamesi daireye gönderilmekle, dosya incelenerek gereği düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığı’nın maddi hata dilekçesinde ileri sürülen düşünce yerinde görüldüğünden, talebin KABULÜNE,
+Dairemizin 13/04/2017 tarih ve 2014/19927; 2017/9237 E. K. sayılı ilamında yer alan, ''1 Yıl 10 Ay'' ibarelerinin çıkartılarak, yerine , ''1 Yıl 10 Ay 15 gün'' ibaresinin yazılması suretiyle maddi hatanın düzeltilmesine, ilamdaki diğer kısımların aynen bırakılmasına, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı’na TEVDİİNE, 25/09/2017 tarihinde oybirliğiyle karar verildi.
