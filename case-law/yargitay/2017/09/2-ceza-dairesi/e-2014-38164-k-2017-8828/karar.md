@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2014/38164 E. , 2017/8828 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığını bozma,
+mala zarar verme, iftira
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanık hakkında hırsızlık, işyeri dokunulmazlığını bozma, mala zarar verme suçlarından kurulan hükümler yönünden yapılan incelemede:
+Oluşa ve dosya kapsamına göre, işyeri dokunulmazlığını bozma suçunun birden fazla kişi tarafından birlikte işlendiğinin anlaşılması karşısında; sanığa işyeri dokunulmazlığını bozma suçundan verilen cezanın 5237 sayılı TCK'nın 119/1-c maddesi uyarınca artırılması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamış, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının ve 5271 sayılı CMK’nın 324/4 maddesinde atıfta bulunan 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun’un 106.maddesindeki terkin edilmesi gereken tutar olan 20 TL’den az olduğu halde (1.10TL) yargılama giderinin sanıktan tahsiline karar verilmiş ise de, toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıktan tahsili gereken yargılama giderinin yukarıda açıklanan terkin edilmesi gereken miktardan az olması halinde Devlet Hazinesi üzerinde bırakılmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA,
+2-Sanık hakkında iftira suçundan kurulan hükümler yönünden yapılan incelemeye gelince;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+İşlediği hırsızlık, işyeri dokunulmazlığını bozma, mala zarar verme suçlarından dolayı kolluk görevlilerince yakalanması üzerine kendisini, kaynı olduğunu söylediği... olarak tanıtıp, bu kimlik bilgileri ile yalan beyanda bulunmak suretiyle evrak tanzimine sebep olan, ancak soruşturma aşamasında kolluk görevlilerinin ismini daha önceden farklı olarak bilmesi nedeniyle sanığa sorduklarında gerçekte ... olduğunu, askerlikten kaçtığı için... ...'nin ismini kullandığını ifade eden sanığın eyleminin; gerçekte var olan kişinin kimlik bilgilerini kullanmış olması halinde Türk Ceza Kanunu'nun 268/1 maddesi aracılığıyla 267/1. maddesi kapsamında düzenlenen iftira suçunu oluşturacağı, sanığın bildirdiği kimlik bilgilerinin gerçekte olmayan kişiye ait olduğunun anlaşılması halinde ise, anılan Kanun'un 206/1. maddesi kapsamında değerlendirilmesi gerekeceği gözetilerek, sanığın kullandığı “Ali Çiftçi” adında birinin olup olmadığı araştırılarak nüfus kaydı da getirtilip sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik soruşturma ve inceleme sonucu yazılı biçimde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı istem gibi BOZULMASINA, 25.09.2017 gününde oybirliğiyle karar verildi.
