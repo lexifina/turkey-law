@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/4227 E. , 2017/5787 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "yapılan araştırma ve incelemenin yeterli olmadığı, dosyanın Asliye Hukuk Mahkemesinden devredilmiş olması nedeniyle mahkemece re'sen malik araştırması yapıldıktan sonra hüküm kurulması gerektiği belirtilerek bu nedenle davacının dayandığı tapu kaydının getirtilerek uygulanması, tarafların delil listesinde bildirdikleri tanıkların dinlenmesi, davacı tarafından taşınmazın davalıya devredilmesinin satışa dayalı olup olmadığının belirlenmesi ve sonucuna göre bir karar verilmesi" gereğine değinilmiştir. Mahkemece bozmaya uyularak yapılan yargılama sonunda davanın reddine, çekişmeli 257 ada 70 ve 258 ada 5 parsel sayılı taşınmazların davalı adına tapuya tesciline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 26.09.2017 gününde oybirliği ile karar verildi.
