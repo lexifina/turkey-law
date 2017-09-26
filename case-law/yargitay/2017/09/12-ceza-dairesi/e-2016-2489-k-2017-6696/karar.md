@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/2489 E. , 2017/6696 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62/1, 50, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin sair temyiz itirazlarının reddine, ancak;
+1-Sanığa verilen hapis cezasının adli para cezasına çevrilmesi sırasında adli para cezasının belirlenmesine esas alınan tam gün sayısının belirtilmemesi,
+2-Sanığa verilen taksitli adli para cezasının taksitlerinden birinin ödenmemesi halinde tamamının tahsil edilmesine ve ödenmeyen adli para cezasının hapse çevrilmesine karar verilmesi ,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün 5. ve 6. fıkrasının hükümden çıkarılarak yerine “sanığın kişilik ve sosyal özellikleri nazara alınarak, sanığa verilen hapis cezasının TCK'nın 50/1-a. maddesi gereğince adli para cezasına çevrilmesine, sanığa verilen adli para cezasının TCK'nın 52/3. maddesi gereğince 200 tam gün karşılığı adli para cezası olarak belirlenmesine, TCK'nın 52/2. maddesi gereğince sanığın ekonomik ve şahsi halleri gözönünde bulundurularak bir gün karşılığı adli para cezasının takdiren 20 tl olarak hesabıyla 4.000 tl adli para cezası ile cezalandırılmasına” ibaresinin eklenmesi yine hükmün 7. fıkrasının ve 8. fıkrasındaki “20 eşit aylık taksitlerle tahsiline” cümlesinden sonraki kısmın cümle sonuna kadar çıkarılarak yerine “taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtaratına” ibaresinin eklenmek suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 26/09/2017 tarihinde oybirliğiyle karar verildi.
