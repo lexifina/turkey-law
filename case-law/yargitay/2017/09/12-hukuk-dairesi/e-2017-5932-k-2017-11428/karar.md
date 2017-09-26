@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2017/5932 E. , 2017/11428 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine genel haciz yoluyla başlatılan ilamsız takipte, borçlunun icra mahkemesine başvurusunda, haczin kaldırılması şikayeti yanında, sair itiraz ve şikayetlerini de ileri sürerek icra takibinin iptalini istediği, mahkemece; yalnız haczin kaldırılması talebi yönünden değerlendirme yapılarak 14.03.2016 tarihli hacizlerin kaldırılmasına karar verildiği anlaşılmıştır.
+Somut olayda, haczin kaldırılması talebi dışında kalan sair taleplerin mahkemece değerlendirilmediği görülmüştür.
+6100 sayılı HMK'nun "Hükmün Kapsamı" başlığını taşıyan 297/2. maddesinde hükmün sonuç kısmında gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle taraflara yüklenen borç ve tanınan hakların sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gerektiği öngörülmüştür. Buna göre, şikayet dilekçesinde öne sürülen taleplerin ve dava nedenlerinin her birinin ayrı ayrı tartışılarak bunlar hakkında hangi sonuca ulaşıldığı ve verilen kararın ne olduğu hükümde birer birer açıklanıp gösterilmelidir.
+Mahkemece, öne sürülen tüm iddialar ayrı ayrı değerlendirilerek gerekçe oluşturulması gerekirken, bu hususun göz ardı edilerek HMK'nun 297/2. maddesine aykırı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26/09/2017 gününde oybirliğiyle karar verildi.
