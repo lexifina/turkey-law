@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/1134 E. , 2017/6082 K.
+
+"İçtihat Metni"
+... adına Av. ... ile .... Kurumu Başkanlığı adına Av..... arasındaki dava hakkında ... İş Mahkemesinden verilen 06.09.2016 günlü 2014/368 E. - 2016/494 K. sayılı hükmün, davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı Kurumun 2.204.720/11.02.2016 tarih ve sayılı yazısı ekindeki 03.02.2016 tarih ve 329 sayılı yazısından, sigortalının 13.06.1997 tarihinden itibaren ödemiş olduğu prim ödemelerinin, 4247 sayılı Prim Affı Kanunu kapsamında 01.02.1987 tarihinden başlayan sigortalılık süreleri ile birlikte 30.06.2007 tarihine kadar olan sürelerin prim borçlarını kapsadığı anlaşılmış ise de, yazı ekindeki 1479 sigortalı bilgilerinden, davacının 121,34 TL fazla ödemesinin bulunduğu anlaşılmakla, bu fazla ödemenin, 30.06.2007 tarihinden sonraki kaç günlük isteğe bağlı sigortalılık süresine karşılık geldiği davalı Kurumdan sorularak ikmal edilecek cevabi yazının gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 26/09/2017 gününde oybirliğiyle karar verildi.
