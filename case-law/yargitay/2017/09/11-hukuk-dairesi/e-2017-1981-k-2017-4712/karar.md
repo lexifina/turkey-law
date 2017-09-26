@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2017/1981 E. , 2017/4712 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Asliye Ticaret Mahkemesi’nce verilen 10/06/2015 gün ve 2014/1162-2015/343 sayılı kararı onayan Daire’nin 23/01/2017 gün ve 2015/12312-2017/448 sayılı kararı aleyhinde fer'i müdahiller ... ve ... vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/1II-1. maddesi uyarınca 01.01.2017 tarihinden itibaren karar düzeltme sınırı 13.900,00 TL'ye yükseltilmiştir.
+Dava değeri 11.430,00 TL olup, mahkemece davanın kabulüne dair verilen kararın davalı vekili ve fer'i müdahiller vekillerince temyiz edilmesi üzerine Dairemizin 23.01.2017 günlü ilamıyla onanması kararına karşın fer'i müdahil ... vekili ile feri müdahil ... vekili tarafından karar düzeltme isteminde bulunulmuş ise de, dava değerinin yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kaldığı anlaşıldığından ve fer'i müdahil sıfatıyla karar düzeltme isteminde bulunan ... ve ..., mülga HUMK'nın 57 ve yürürlükteki HMK'nın 66 ve devamı maddeleri uyarınca yanında katıldığı tarafla birlikte hareket etmek zorunda olup, mahkemece fer'i müdahil aleyhine de bir hüküm kurulmamış olup, fer'i müdahilin tek başına karar düzeltme hakkı bulunmadığından karar düzeltme dilekçesinin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle feri müdahiller ... ve ... vekillerinin karar düzeltme dilekçesinin REDDİNE, 26/09/2017 tarihinde oybirliğiyle karar verildi.
