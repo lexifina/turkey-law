@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2015/5312 E. , 2017/6854 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 16.06.2014 gününde verilen dilekçe ile tapu iptali ve tescil talebi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 12.11.2014 günlü hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, haricen satın almaya dayalı tapu iptali ve tescil isteğine ilişkindir.
+Mahkemece, husumet yönünden davanın reddine karar verilmiştir.
+Hükmü, davalı ... vekili temyiz etmitir.
+1-Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin "Görevsizlik, yetkisizlik, dava ön şartlarının yokluğu veya husumet nedeniyle davanın reddinde, davanın nakli ve açılmamış sayılmasında ücret" başlıklı 7. maddesinde;
+"(1) Görevsizlik veya yetkisizlik nedeniyle dava dilekçesinin reddine, davanın nakline veya davanın açılmamış sayılmasına ön inceleme tutanağı imzalanıncaya kadar karar verilmesi durumunda tarifede yazılı ücretin yarısına, ön inceleme tutanağı imzalandıktan sonra karar verilmesi durumunda tamamına hükmolunur. Şu kadar ki, davanın görüldüğü mahkemeye göre hükmolunacak avukatlık ücreti, tarifenin ikinci kısmının ikinci bölümünde yazılı miktarları geçemez.
+(2) Davanın dinlenebilmesi için kanunlarda öngörülen ön şartın yerine getirilmemiş olması ve husumet nedeniyle davanın reddine karar verilmesinde, davanın görüldüğü mahkemeye göre tarifenin ikinci kısmının ikinci bölümünde yazılı miktarları geçmemek üzere üçüncü kısımda yazılı avukatlık ücretine hükmolunur." hükmüne yer verilmiştir.
+Somut olayda; davanın husumet nedeniyle reddine karar verildiğine göre, kendisini vekille temsil ettiren davalı ... yararına hüküm tarihinde yürürlükte olan A.A.Ü.T'nin 7. maddesi gereğince 1.500,00 TL vekalet ücretine hükmedilmesi gerekirken dilekçe yazım ücreti şeklindeki yanılgılı gerekçeyle yazılı olduğu üzere karar verilmesi doğru görülmemiştir. Ancak bu husus kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK'nın 438/7 maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1. Bentte açıklanan nedenlerle davalı ... vekilinin sair temyiz itirazlarının reddine, 2. Bent uyarınca hüküm fıkrasının dördüncü bendi çıkartılarak yerine "4-Davalılardan ... kendisini vekille temsil ettirdiğinden karar tarihi itibariyle yürürlükte bulunan A.A.Ü.T.'nin 7. Maddesi uyarınca 1.500,00 TL vekalet ücretinin davacıdan alınarak davalı ...'a verilmesine," ibaresinin yazılmasına, hükmün HUMK'nun 438/7. Maddesi gereğince DEĞİŞTİRİLMİŞ ve DÜZELTİLMİŞ bu şekliyle ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 26.09.2017 tarihinde oybirliği ile karar verildi.
