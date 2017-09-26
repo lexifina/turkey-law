@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2015/5457 E. , 2017/5954 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Yargıtay Ceza Genel Kurulu’nun 30.03.1992 gün ve 80-98 sayılı ve 19.04.2005 gün ve 221-38 sayılı kararlarında ayrıntılı biçimde açıklandığı üzere, belgede sahtecilik suçlarında mağdurun rızası hukuka uygunluk nedeni sayılmaz ise de failde belgede sahtekârlıkta bulunmak kastına etki yapabileceği cihetle; suça konu çeklerde keşideci görünen ...’ın, aynı adreste faaliyet gösterdiği beyan edilen ...’ye çek keşide etme yetkisini içeren vekaletname verdiği, tanık olarak dinlenen ...’nin ise ifadesinde keşideci ... adına aldığı çekleri kullanması için sanığa verdiğini beyan ettiği, sanığın savunmalarında da bu şekilde başkaca çekler de düzenlediği ancak sonradan ödeme güçlüğüne düşüldüğü için bu çekin karşılıksız çıktığını savunması karşısında ; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından, ... adına daha önceden bu suretle düzenlenmiş ve ödenmiş çeklerin ve senetlerin olup olmadığı araştırılarak, sanığın başlangıçtan itibaren resmi belgede sahtecilik kastıyla hareket edip etmediği belirlenerek, ödemeden kaynaklanan güçlükler nedeniyle karşılıksız çıktığının anlaşılması halinde, senedin düzenlenmesi esanasında zarar verme bilinç ve iradesi bulunmayacağı gözetilerek, sonucuna göre sanığın hukuki durumunun takdir ve tayini yerine eksik inceleme ile yazılı şekilde karar verilmesi;
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 26.09.2017 tarihinde oybirliği ile karar verildi.
