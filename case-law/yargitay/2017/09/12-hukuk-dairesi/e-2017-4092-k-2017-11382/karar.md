@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2017/4092 E. , 2017/11382 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK'nun 134/2. maddesi hükmüne göre; "... ihalenin feshi talebi üzerine icra mahkemesi takip tarihinden itibaren yirmi gün içinde duruşma yapar ve taraflar gelmeseler bile icap eden kararı verir..."
+Somut olayda, ihalenin feshi şikayetinin taraflarca takip edilmemesi nedeniyle mahkemece 28.08.2014 tarihli duruşmada HMK'nun 150. maddesi uyarınca dosyanın işlemden kaldırılmasına, 22.10.2014 tarihinde davacı tarafından Uyap üzerinden yenileme talibinde bulunulmuş olmasına rağmen üç aylık yasal süre içerisinde yenileme harcının yatırılmayıp davanın yenilenmediği gerekçesiyle 19.12.2014 tarihinde HMK'nun 150. maddesine dayalı olarak davanın açılmamış sayılmasına karar verildiği görülmektedir. Bu uygulama İİK'nun 134/2. maddesinin yukarıda açıklanan hükmüne aykırıdır.
+O halde, mahkemece, taraflar gelmeseler bile şikayetin esasının incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken, somut olayda uygulanma imkanı bulunmayan HMK'nun 150. maddesi uyarınca "dosyanın işlemden kaldırılmasına" ve ikinci aşama olarak da, "davanın açılmamış sayılmasına" karar verilmesi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26.09.2017 gününde oybirliğiyle karar verildi.
