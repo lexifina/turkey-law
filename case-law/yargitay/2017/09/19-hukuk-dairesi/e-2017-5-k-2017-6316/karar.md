@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2017/5 E. , 2017/6316 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacılar vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde gelen olmadığından, incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacılar vekili, müvekkilleri hakkında icra takibine konu edilen senedin müvekkillerinin murisi tarafından, üzerine 2.500 TL yazılı, diğer kısımları boş bir şekilde teminat amaçlı olarak davalıya verildiğini, müvekkillerinin davalıya herhangi bir borcu bulunmamasına rağmen davalının bononun bedel hanesini 25.000 TL olarak tahrif ederek ve boş kısımlarını anlaşmaya aykırı olarak doldurarak, icra takibine giriştiğini, senedin tanzim tarihinin senedin dış bölümüne yazılmış olması nedeniyle kambiyo senedi vasfını yitirdiğini ileri sürerek müvekkillerinin davalıya borçlu olmadığının tespiti ile kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, senedin teminat senedi olduğu iddiasının doğru olmadığını, senet üzerinde tahrifat yapılmadığını, davacıların senedin anlaşmaya aykırı olarak doldurulduğunu yazılı olarak ispat etmesi gerektiğini, savunarak davanın reddini istemiştir.
+Mahkemece, yapılan yargılama ve tüm dosya kapsamına göre, davaya konu bononun teminat amaçlı verildiğine dair bir kayıt bulunmadığı, bedelsizlik iddiasının yazılı delille kanıtlanması gerektiği, ... C. Başsavcılığı'nın 2015/3537 sayılı dosyasında alınan Adli Tıp Raporu'nda bono üzerinde tahrifat bulgusuna rastlanmadığı ve imzanın davacılar murisi eli ürünü olduğunun belirtildiği gerekçesiyle davanın reddine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 26/09/2017 gününde oybirliğiyle karar verildi.
