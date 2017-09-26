@@ -1,0 +1,8 @@
+14. Ceza Dairesi 2017/6252 E. , 2017/4257 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Mahkumiyet, yargılamanın yenilenmesi isteminin kabule değer görülmemesi nedeniyle reddi
+
+İlk derece mahkemesince yargılamanın yenilenmesi isteminin kabule değer görülmemesinden dolayı reddine dair verilen Ek karar temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık hakkında kişiyi hürriyetinden yoksun kılma suçundan yapılan yargılama sonucunda atılı suçtan mahkumiyetine dair mahkemece verilen 02.07.2009 gün ve 2007/209 Esas, 2009/164 sayılı Kararın sanık müdafii tarafından temyiz edilmesi üzerine Dairemizin 19.02.2013 gün ve 2011/8804 Esas, 2013/1562 Karar sayılı ilamı ile hükmün onanmasına karar verilmesinin ardından hükümlü müdafii tarafından sunulan 10.11.2014 havale tarihli dilekçe ile eksik tahkikat yapıldığı gerekçesiyle yargılamanın yenilenmesi talebinde bulunulduğu ve yapılan değerlendirme neticesinde dilekçede bahsedilen hususların mahkeme ile temyiz incelemesinde değerlendirilerek hüküm kurulduğunun sabit olması nedeniyle, 5271 sayılı CMK'nın 311. maddesinde sayılan yargılamanın yenilenmesi hallerinin bulunmadığı gerekçesiyle mahkemece 319/1. madde gereğince yargılamanın yenilenmesi isteminin kabule değer görülmeyerek reddine dair verilen kararın aynı Kanunun 319/3. maddesine göre itirazı kabil nitelikte olup temyiz yeteneğinin bulunmadığı anlaşıldığından, hükümlü müdafiin temyiz isteminin CMK'nın 264/1. maddesi uyarınca itiraz kabulü ile gerekli karar mahallinde itiraz merciince verilmek üzere esası incelenmeyen dosyanın mahkemesine İADESİNE, 26.09.2017 tarihinde oybirliğiyle karar verildi.
