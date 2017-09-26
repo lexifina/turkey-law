@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/9600 E. , 2017/5921 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+5271 sayılı CMK'nun 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiilden ibaret olup iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı cihetle, Gaziantep Cumhuriyet Başsavcılığı'nın 10.01.2013 tarihli iddianamesi ile 2006 yılında sahte belge düzenleme suçundan kamu davası açıldığı, defter ve belgeleri gizleme suçundan açılmış bir kamu davası bulunmadığı, Gaziantep Vergi Dairesi Başkanlığı’nın 11.10.2011 tarihli mütalaası ve ekindeki 2011-2319/56 sayılı vergi kaçakçılık suçu raporuna uygun olarak Gaziantep Cumhuriyet Başsavcılığı’nın 26.01.2012 tarih, 2012/697 sayılı iddianamesi ile sanık hakkında 2006 yılı defter ve belgelerini, 09.02.2011 tarihli istek yazısına rağmen incelemeye sunmaması nedeniyle defter ve belgeleri gizleme suçundan açılan davanın Gaziantep 9. Asliye Ceza Mahkemesi’nin 2012/59-831 E.-K. Sayılı dosyası üzerinden yapılan yargılamada karara bağlandığı gözetilmeden, defter ve belgeleri incelemeye ibraz etmediği gerekçesiyle 213 sayılı Vergi Usul Kanununun 359/a-2. Maddesinde düzenlenen defter ve belgeleri gizleme suçundan mahkumiyet hükmü kurulması suretiyle 5271 sayılı CMK'nın 225. maddesine aykırı davranılması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca istem gibi BOZULMASINA, 26.09.2017 gününde oybirliğiyle karar verildi.
