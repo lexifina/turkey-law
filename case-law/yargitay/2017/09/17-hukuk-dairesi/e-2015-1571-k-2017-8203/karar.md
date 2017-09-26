@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2015/1571 E. , 2017/8203 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacılar vekili; 19/05/2008 tarihinde ... Caddesi üzerinde meydana gelen kazada; davalı ... yönetimindeki ... Plakalı aracın çarpmasına maruz kalan davacının ağır şekilde yaralandığı, kazaya davalı sürücünün neden olduğu, davacının kaza sonrası ... Eğitim ve Araştırma Hastanesinde tedavi edildiğini,davacının kaza nedeniyle maddi ve manevi zarara uğradığı, kulaklarında işitme kaybı oluştuğu belirtilerek, öncelikle kazaya neden olan aracın trafik kaydına ihtiyati tedbir konulmasına, davacının fazlaya ilişkin hakları saklı kalmak kaydıyla, 3.000,00 TL maddi, 15.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek faizi birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesi talep etmiştir.
+Davalılar vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre, maddi tazminat davasının kısmen kabulü ile, 350,00 TL maddi tazminatı 19/05/2008 kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen alınarak davacıya ödenmesine, fazlaya ilişkin talebin reddine, manevi tazminat davasının kısmen kabulü ile, 5.000,00 TL manevi tazminatın 19/05/2008 kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen alınarak
+davacıya ödenmesine, fazlaya ilişkin talebin reddine, karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 334,84 TL kalan onama harcının temyiz eden davalılardan alınmasına 26.9.2017 gününde oybirliğiyle karar verildi.
