@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2017/4234 E. , 2017/5760 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen kararın onanmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi ... tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu GEREĞİ GÖRÜŞÜLDÜ:
+1- Davalı murisi ... adına aynı çalışma alanı içerisinde kadastro sırasında zilyetlik nedeniyle belgesizden tespit edilen taşınmaz bulunup bulunmadığının Kadastro Müdürlüğünden sorularak varsa bu taşınmazlara ait kadastro tutanak örneklerinin (kesinleşip kesinleşmediklerini gösterir şekilde),
+2- Çekişmeli 103 ada 12 parsel sayılı taşınmaza komşu 13 parselin kadastro tespit tutanağının onaylı sureti ile kadastro tespitinde uygulanan kayıtların,
+3- Dava konusu 106 ada 6 ve 7 parsel sayılı taşınmazların tespitine esas olan ve 4753 ve 5618 sayılı Yasalara göre oluşturulan kadastro tutanağına göre 167 sayılı; fen bilirkişi raporuna göre ise 156 numaralı toprak tevzi parseli ile 103 ada 12 parsel sayılı taşınmazın tespitine esas olan ve 4753 ve 5618 sayılı Yasalara göre oluşturulan kadastro tutanağına göre 165; fen bilirkişi raporuna göre 361 parsel numaralı toprak tevzi parsellerinin dayanağı olan (Toprak Tevzii Komisyonunun 29M paftasında) belirtmelik tutanakları (okunaklı) ile belirtmelik tutanakların da varsa taşınmaza uygulanan tapu, vergi kayıtlarının tesisinden itibaren tüm tedavüllerinin ve diğer bilgi belgelerin ve ayrıca 156, 165, 167, 361 sayılı toprak tevzi parsellerine ilişkin toprak tevzi paftası ve tablendikatif cetvelinin Kadastro, Tapu, İl Tarım ve İl Özel İdare Müdürlüklerinden getirtilerek dosyaya konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 26.09.2017 gününde oybirliğiyle karar verildi.
