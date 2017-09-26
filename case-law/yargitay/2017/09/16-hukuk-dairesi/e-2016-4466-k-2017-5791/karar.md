@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/4466 E. , 2017/5791 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... ve ... vekili Avukat ... ile aleyhine temyiz istenilen ... vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Mahallesi çalışma alanında bulunan 134 ada 1 parsel sayılı 1.639.925,41 metrekare yüzölçümündeki taşınmaz kadim mera niteliğiyle sınırlandırılmıştır. Davacı ... ve davacı ..., taşınmazın bir bölümünün kazandırıcı zamanaşımı zilyetliği nedeniyle adlarına tescili istemiyle ayrı ayrı dava açmışlardır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazın tespit gibi mera vasfı ile sınırlandırılmasına ve özel siciline kaydına karar verilmiş; hüküm, davacı ... vekili, davacı ... ve katılma yoluyla davalı ... Belediyesi vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 1.350,00 TL vekalet ücretinin temyiz edenlerden alınarak, duruşmada kendisini vekil ile temsil ettiren davalı Hazineye verilmesine, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden ayrı ayrı alınmasına, 26.09.2017 gününde oybirliği ile karar verildi.
