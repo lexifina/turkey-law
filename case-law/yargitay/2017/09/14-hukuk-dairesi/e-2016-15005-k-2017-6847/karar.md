@@ -1,0 +1,10 @@
+14. Hukuk Dairesi 2016/15005 E. , 2017/6847 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 17.08.2012 gününde verilen dilekçe ile taşınmaz satış vaadi sözleşmesi ve muvazaa iddiasına dayalı tapu iptali ve tescil talebi üzerine yapılan muhakeme sonunda; davanın reddine dair verilen 25.03.2016 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı ... tarafından istenilmekle, tayin olunan 26.09.2017 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ...ile karşı taraftan davalı ... vekili Av. ..., davalı ... vekili Av. ... ile davalı ... Ltd. Şti. vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+KA R A R
+1-Dava konusu, eski 20 parsel sayılı imar uygulaması sonucu 2686 ada 2 parsel sayılı taşınmazın tapu kaydında ... lehine tapuya konulan 30.06.1999 tarih 3380 yevmiye nolu satış vaadi şerhinin terkinine dair 26.01.2011 tarih 1526 yevmiye nolu terkin işlemlerinin dayanağı olan belgelerin ve terkin işleminin kim tarafından yapıldığının ve aynı taşınmazda ... tarafından iktisaba dair 26.01.2011 tarih 1526 yevmiye nolu resmi senedin tapu idaresinden getirtilmesi,
+2-Davalılar ..., ..., ... ve ... Ltd. Şti.'nin tapuda iktisaplarına dair resmi senetlerin tapu idaresinden getirtilmesi,
+3-Dava konusu taşınmazın kök maliklerinden ...'dan mirasçılarına intikaline dair 30.07.2010 tarih 6291 yevmiye nolu resmi senedin tapu idaresinden getirtilmesi,
+4-Dava konusu eski 20 parsel sayılı taşınmazın tapu maliki ... ...'ın veraset ilamının ve 07.12.1993 tarih 57021 yevmiye nolu taşınmaz satış vaadi sözleşmesinin taraflarından ... kızı ...'ın veraset ilamının dosyaya eklendikten sonra Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 26.09.2017 tarihinde oybirliği ile karar verildi.
