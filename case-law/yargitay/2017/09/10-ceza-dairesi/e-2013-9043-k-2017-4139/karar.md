@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2013/9043 E. , 2017/4139 K.
+
+"İçtihat Metni"Mahkeme : . Asliye Ceza Mahkemesi
+Suç : Kenevir ekme
+Hüküm : Hükmün açıklanması suretiyle mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanığın, olayda ele geçirilen esrarı, yetiştirdiği kenevirlerden elde ettiğine ilişkin beyanının, “suçla ilgili kişi veya kişileri gizleme” ya da “daha az ceza alacağını sanma” gibi bir amaca dayanmış olabileceği; keneviri ektiğini belirttiği yerde araştırma yapıldığı, ancak kenevir kökü veya hasat artığı gibi maddi bulgu elde edilmediği bu durumlar karşısında atılı suçu işlediğine ilişkin soyut beyanı dışında kuşku sınırlarını aşan yeterli ve kesin delil bulunmadığı gözetilmeden sanık hakkında beraat yerine mahkûmiyet hükmü kurulması,
+Kanuna aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan hükmün BOZULMASINA, 26/09/2017 tarihinde oybirliğiyle karar verildi.
