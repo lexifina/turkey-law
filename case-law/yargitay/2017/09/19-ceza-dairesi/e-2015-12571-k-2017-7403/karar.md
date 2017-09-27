@@ -1,0 +1,20 @@
+19. Ceza Dairesi 2015/12571 E. , 2017/7403 K.
+
+"İçtihat Metni"MAHKEMESİ :Fikri ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Yerel Mahkemece asıl dosya olan 2011/368 Esas sayılı dosya ile birleştirilmesine karar verilen 2012/9 Esas ve 2012/87 Esas sayılı dava dosyalarında sanık ... hakkında ayrı ayrı dava açılmış olduğu anlaşılmakla sanık hakkında iki kez mahkumiyet hükmü kurulması gerekirken bir kez mahkumiyet hükmü kurulmuş; sanık ... hakkında ise birleştirilmesine karar verilen 2012/68 esas ve 2012/59 Esas sayılı kamu davalarına konu suçların işlendiği tarihler arasındaki zaman aralığı ve iddianame tarihleri açısından hukuki kesintinin gerçekleşmemiş olması karşısında, sanığın bir suç işleme kararının icrası kapsamında, değişik zamanlarda aynı mağdura karşı aynı suçu birden fazla işlediği anlaşıldığından, sanık hakkında TCK'nın 43/1. maddesi uyarınca uygulama yapılması gerekirken yapılmamış ise de, bu hususlar aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Sanık ... hakkında 5846 sayılı Kanun’un 71/1. maddesi uyarınca belirlenen cezadan aynı Kanun’un 81/13. maddesi uyarınca artırım yapılması sırasında hesap hatası yapılarak netice cezanın 1 yıl 6 ay 1 gün yerine 1 yıl 4 ay 10 gün olarak belirlenmesi suretiyle eksik ceza tayin edilmişse de, bu husus aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yükletilen suçun sanıklar tarafından işlendiğinin kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve Kanun 'da öngörülen suç tipine uyduğu,
+Cezaların kanuni bağlamda uygulandığı,
+Anlaşıldığından,
+1-Sanıklar ... ve ...’na ilişkin olarak ileri sürdüğü nedenler yerinde görülmemiş olmakla, tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKÜMLERİN ONANMASINA,
+2-Sanık ... hakkında kurulan hükümde ise;
+a)Sanık hakkında 5237 sayılı TCK'nın 58/7. maddesi uyarınca mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağının belirtilmesi ile yetinilmesi gerekirken, ayrıca denetimli serbestlik tedbiri süresinin de gösterilmesi,
+b)Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nın 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden hükmün BOZULMASINA, bozma sebebi 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi uyarınca,yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte bulunduğundan; tekerrüre ilişkin fıkradan "5275 sayılı Kanun'un 108/4. maddesi gereğince 1 yıl denetim süresi belirlenmesine" dair bölümün çıkartılması, hükümden TCK’nın 53. maddesinin uygulanmasına ilişkin bölümün çıkartılıp, yerine ''24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E , 2015/85 K. sayılı iptal kararı da gözetilerek, kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak, TCK’nın 53. maddesinin uygulanmasına," ibaresi yazılmak suretiyle başkaca yönleri kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 27/09/2017 tarihinde oybirliği ile karar verildi.
