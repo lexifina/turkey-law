@@ -1,0 +1,13 @@
+19. Hukuk Dairesi 2016/7633 E. , 2017/6334 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı dava şartı yokluğundan davanın usulden reddine yönelik olarak verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, davalının dava dışı bankadan çekmiş olduğu krediye müvekkilinin kefil olduğunu, davalının kredi borçlarını ödememesi nedeniyle müvekkili tarafından 57.272,00 TL ödeme yapıldığını, müvekkilinin davalıdan olan alacağının tahsili amacıyla ... 4. İcra Müdürlüğünün 2012/6389 sayılı dosyası ile başlattığı takipte davalının icra dairesinin yetkisine ve borca itiraz ettiğini, yetki itirazının haklı bulunarak ... 4. İcra Müdürlüğünün 2012/2420 sayılı dosyası ile davalıya yeniden ödeme emri tebliğ edildiğini, davalının kendisine gönderilen bu ödeme emrine itiraz ettiğini ileri sürerek itirazın iptaline ve icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, davacı tarafça yetkili ... 4. İcra Müdürlüğü tarafından müvekkiline ödeme emri gönderilmeden usule aykırı şekilde ... 3. Asliye Hukuk Mahkemesinin 2012/470 Esas sayılı dosyası ile itirazın iptali davası açıldığını ancak bu davanın davacının dava açmakta hukuki yararı bulunmadığından dava şartı yokluğu nedeniyle reddedildiğini, verilen ret kararı kesinleşmeden görülmekte olan davanın derdestlik şartlarına riayet edilmeden açıldığını savunarak, davanın usulden reddini istemiştir.
+Mahkemece, toplanan delillere göre, ... 3. Asliye Hukuk Mahkemesinin 2012/740 esas sayılı dava dosyasında davacı ve davalının aynı olduğu talep sonucunun ise ... 4. İcra Müdürlüğünün 2012/6389 esas sayılı takip dosyasında itirazın iptali olduğu mahkemece davanın usulden reddedildiği, davacı tarafından yapılan temyiz üzerine dosyanın Yargıtaya gittiği, dosya kesinleşmeden davacı vekilinin bu kez aynı icra dosyasına ilişkin itirazın iptali davası açtığı, dava tarihi itibariyle tarafları ve konusu aynı olan aynı talebe ilişkin henüz kesinleşmemiş ... 3. Asliye Hukuk Mahkemesinin 2012/740 esas sayılı dava dosyasının bulunduğu gerekçesiyle HMK'nın 114/1-(ı) maddesi gereğince davanın dava şartı yokluğundan usulden reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 27/09/2017 gününde oybirliğiyle karar verildi.
