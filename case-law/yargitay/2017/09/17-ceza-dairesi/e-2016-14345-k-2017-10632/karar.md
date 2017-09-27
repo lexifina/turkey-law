@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2016/14345 E. , 2017/10632 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Ayrıntısı Yargıtay Ceza Genel Kurulu'nun 17.05.2011 gün, 66-96 sayılı kararında da açıklandığı gibi, 01 Haziran 2005 tarihinden sonra gerçekleştirilen yasa değişiklikleri nedeniyle uyarlama yargılamasının tabi olacağı ilkelerin 5252 sayılı Yasa'nın 9. maddesine göre değil, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 98 ilâ 101. maddelerine göre belirlenmesi gerektiği, uyarlama yargılaması sonucunda verilen kararlara karşı başvurulabilecek yasa yolunun ise 5275 sayılı Yasa'nın 101/3. fıkrası uyarınca itiraz yasa yolu olduğu ancak hükmün kesinleşmesinden sonra yürürlüğe giren 5237 sayılı TCK hükümlerinin, hükümlü lehine uygulanıp uygulanmayacağı konusunda karar verilmiş olması durumunda bu kararın Yargıtay Ceza Genel Kurulu'nun 27.12.2005 tarih ve 2005/162-173 sayılı kararında belirtildiği gibi, 5252 sayılı Yasa'nın 9. maddesinin 1. fıkrasına göre, ister genel prensip uyarınca duruşmalı yargılamada, isterse ayrıksı yöntem olarak evrak üzerinde yapılan inceleme sonunda verilmiş bulunsun, sonraki lehe yasa nedeniyle yapılan uyarlama yargılamasında verilen kararlar hüküm niteliğinde olduklarından bu hükümlere karşı 1412 sayılı CMUK'nun 305. maddesinde belirtilen istisnalar dışında temyiz yasa yoluna başvurulabilecek olması karşısında, hükmün temyiz yasa yoluna açık olduğu anlaşılmakla;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, hükümlü ... ve müdafiinin temyiz nedenleri yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 27.09.2017 tarihinde oybirliği ile karar verildi.
