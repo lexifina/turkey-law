@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2016/2442 E. , 2017/4803 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+... olarak görülen davada ... 8. Asliye Ticaret Mahkemesi’nce verilen 01/12/2015 tarih ve 2015/820-2015/773 sayılı kararın Yargıtayca incelenmesi davacı tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı 07/04/2014 tarihinde şirkete ait arabada, şirkete ait 2010, 2011, 2012, 2013 yılı Aralık ayına kadar şirkete ait ticari defterlerin çalındığını ileri sürerek ticari defterlerin hükümsüz sayılmasına karar verilmesini talep ve dava etmiştir.
+Mahkemece, iddia, savunma, toplanan deliller ve tüm dosya kapsamına göre; davacı tarafından ... 10. Asliye Ticaret Mahkemesi'nin 2014/288 esas sayılı dosyasında aynı konuda 16/04/2014 tarihinde dava açıldığı ve dosyanın 2 kez takipsiz bırakıldığından davanın açılmamış sayılmasına ilişkin 07/09/2015 tarih 2015/576 sayılı kararın verildiği, karar içeriği itibariyle derdestlik durumunun sona erdiği ve yine açılmamış sayılma kararının içeriği itibariyle dava süresini kesici nitelikte bir durumun olamayacağı, bu haliyle işbu davada TTK'nın 82/7. maddesinde öngörülen 15 günlük hak düşümü süresinin geçtikten sonra davanın açıldığı gerekçesiyle davanın süreden reddine karar verilmiştir.
+Kararı, davacı temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacının tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacının bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2,20 TL temyiz ilam harcının temyiz edenden alınmasına, 27/09/2017 tarihinde oybirliğiyle karar verildi.
