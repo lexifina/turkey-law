@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/28707 E. , 2017/18986 K.
+
+"İçtihat Metni"
+Dolandırıcılık suçundan sanık ...’ın TCK'nın 157/1, 62/1, 52, 51/1-3-7 maddeleri gereğince verilen 1 yıl hapis 100 TL adli para cezasının ertelenmesine dair Tavas Asliye Ceza Mahkemesi'nin 20/06/2013 tarihli ve 2012/246-165 sayılı karar aleyhine vaki temyiz istemi üzerine hükmün onanması talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 19/06/2015 tarih ve 2013/397768 sayılı tebliğnamesiyle dairemize gönderilmiş, Dairemizin 24.05.2017 gün ve 2015/12548 E, 2017/11747 sayılı kararıyla reddine karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 sayılı CMK'nın 308.maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen süresinde temyiz yapıldığına dair düşünce yerinde görüldüğünden KABULÜNE,
+Dairemizin dolandırıcılık suçuna ilişkin 24.05.2017 gün ve 2015/12548 E, 2017/11747 sayılı temyiz isteminin reddine dair kararının KALDIRILMASINA,
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü
+Sanığa yüklenen dolandırıcılık suçu nedeniyle, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK’nın 253. ve 254. madde fıkraları gereğince uzlaştırma işlemleri için gereği yapılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini zorunluluğu,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 27.09.2017 tarihinde oybirliğiyle karar verildi.
