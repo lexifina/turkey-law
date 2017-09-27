@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2015/16278 E. , 2017/6744 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suçlar : Özel hayatın gizliliğini ihlal, şantaj
+Hükümler : 1- Şantaj suçundan dolayı TCK'nın 107/2-1, 52, 52/4, 53/1, 58. maddeleri gereğince mahkumiyet
+2- Görüntü veya seslerin kayda alınması suretiyle özel hayatın gizliliğini ihlal suçundan dolayı TCK'nın 134/1-1, 134/1-2, 53/1, 58. maddeleri gereğince mahkumiyet
+3- Görüntü veya seslerin ifşa edilmesi suretiyle özel hayatın gizliliğini ihlal suçundan dolayı TCK'nın 134/1-1, 53/1, 58. maddeleri gereğince mahkumiyet
+
+Özel hayatın gizliliğini ihlal ve şantaj suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin sübuta ilişkin sair temyiz itirazlarının reddine, ancak;
+1- Sanık ...'ın, mağdur ...'ın cinsel ve fiziksel mahremiyetine ilişkin müstehcen görüntülerini, mağdurdan habersiz ve onun rızasına aykırı şekilde mağdurun kayınpederine izlettiği ve mahkemenin kabulü de bu yönde olduğu halde, mağdurun özel hayatına ilişkin görüntülerini hukuka aykırı olarak ifşa eden sanık hakkında, görüntü veya seslerin ifşa edilmesi suretiyle özel hayatın gizliliğini ihlal suçundan dolayı TCK'nın 134/2. madde ve fıkrası gereğince mahkumiyet kararı verilmesi gerekirken, aynı Kanun'un 134/1. madde ve fıkrası gereğince hüküm kurulması suretiyle gerekçeyle hükmün karıştırılması,
+2- Sanık hakkında iddianame içeriğine göre TCK'nın 58. maddesinin uygulanması talep edilmediği ve sanığın istinabe mahkemesince savunmasının alındığı sırada adli sicil kaydı da okunmadığı halde, sanığa ek savunma hakkı verilmeden tekerrür hükümlerinin uygulanması suretiyle CMK'nın 226. maddesine aykırı davranılması,
+3- Sanık hakkında şantaj ve görüntü veya seslerin ifşa edilmesi suretiyle özel hayatın gizliliğini suçlarından kurulan hükümlerde temel cezalar asgari hadden uzaklaşılarak tayin edildiği ve hükmedilen cezaların TCK'nın 3/1. maddesi uyarınca işlenen fiillerin ağırlığıyla orantılı, adalet ve hakkaniyete uygun olduğu anlaşıldığı halde, aynı gerekçelere dayanılarak görüntü veya seslerin kayda alınması suretiyle özel hayatın gizliliğini ihlal suçundan dolayı temel cezanın asgari hadden belirlenmesi suretiyle çelişkiye neden olunması, kanuna aykırı,
+4- Sanık hakkında TCK'nın 53. maddesi tatbik edilirken, Anayasa Mahkemesinin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının gözetilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, aynı Kanun'un 326/son maddesi uyarınca ceza miktarları yönünden sanığın kazanılmış hakkının saklı tutulmasına, 27.09.2017 tarihinde oybirliğiyle karar verildi.
