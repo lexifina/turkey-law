@@ -1,0 +1,14 @@
+19. Hukuk Dairesi 2016/11357 E. , 2017/6321 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, müvekkilinin davalıya florid madeni sattığını, davalının bir kısım ödeme yapmasına rağmen kalan kısmı ödememesi üzerine bakiye alacağın tahsili için başlatılan icra takibine itiraz ettiğini belirterek, itirazın iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının müvekkiline sattığı madenin aralarındaki anlaşmaya aykırı olarak istenilen değerlerde olmadığını ve ayıplı olduğunu, malın ayıplı haline karşılık gelen bedelin davacıya ödendiğini, aralarındaki mail yazışmalarına göre ayıbı süresinde bildirdiklerini savunarak, davanın reddini talep etmiştir.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporlarına göre, davalının davacıdan satın aldığı malın (maden) aralarındaki sözlü anlaşmaya aykırı olarak istenilen değerde olmadığı, davalının davacıya yapmış olduğu ödemelerin teslim edilen düşük oranlı madenlere ilişkin ayıplı malların değerini karşıladığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından süresinde temyiz edilmiştir.
+Dava, satım sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir. TTK'nun 23. maddesi uyarınca, malın ayıplı olduğu teslim sırasında açıkça belli ise alıcı 2 gün içinde durumu satıcıya ihbar etmelidir. Ayıp açıkça belli değil ise, alıcı malı teslim aldıktan sonra 8 gün içinde incelemek veya incelettirmek ve bu inceleme sonucunda malın ayıplı olduğunun ortaya çıkması halinde hakkını korumak için durumu aynı süre içinde satıcıya ihbar ile yükümlüdür. Ayıbın, kullanma sonucu ortaya çıkan gizli bir ayıp olması halinde ise TBK'nun 223. maddesi uyarınca alıcı ayıbı öğrendiği tarih itibariyle hemen satıcıya bildirmelidir. Bu durumda, davalı tarafça yapılan ayıp ihbarının yasal süre içinde yapılıp yapılmadığının tespiti için öncelikle davalının, davaya konu mala ilişkin ayıbı hangi tarihte öğrendiğinin tespiti gerekir. Mahkemece, davalının malın ayıplı olduğunu öğrendiği tarih tespit edilerek, davacıya ayıpla ilgili süresinde ve usulüne uygun bir bildirim yapılıp yapılmadığı araştırıldıktan sonra yapılacak inceleme ve araştırma sonucuna göre anılan yasa maddeleri çerçevesinde bir karar verilmesi gerekirken eksik inceleme sonucu yazılı şekilde karar verilmesi doğru görülmemiş, hükmün bozulması gerekmiştir.
+SONUÇ : Hükmün yukarıda açıklanan sebeplerle BOZULMASINA, bozma sebebine göre davacı vekilinin diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına,peşin harcın istek halinde iadesine, 27/09/2017 gününde oybirliğiyle karar verildi.
