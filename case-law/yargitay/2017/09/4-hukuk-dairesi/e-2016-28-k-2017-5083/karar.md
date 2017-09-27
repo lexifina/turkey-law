@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2016/28 E. , 2017/5083 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 12/03/2015 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 14/07/2015 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.Dava, kişilik haklarına saldırıdan kaynaklanan manevi tazminat istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; karar, davalı tarafından temyiz edilmiştir.Mahkemece, 14/07/2015 tarihinde davanın kabulüne dair verilen karar, davalı tarafça temyiz edilmiş, ancak davacı vekili verdiği 12/06/2017 tarihli dilekçe ile dava dosyasından feragat ettiklerini bildirmiştir. Feragat, davacının talep sonucundan kısmen veya tamamen vazgeçmesidir (HMK/m.307) ve davanın her aşamasında nazara alınabilir. Niteliği gereği karşı tarafın kabulüne bağlı olmayan tek taraflı irade beyanı ile davayı sonuçlandıran ve kesin hükmün sonuçlarını doğuran bir usul işlemi olduğundan feragat beyanı doğrultusunda işlem yapılmak üzere kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre davalının temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 27/09/2017 gününde oybirliğiyle karar verildi.
