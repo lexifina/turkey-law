@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2017/4118 E. , 2017/8939 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Dairemizin 2014/34668 esas, 2017/5381 karar sayılı ve 10.05.2017 tarihli kararı ile sanık ...'in 22.12.2016 tarihli temyiz istemi ilgili ek tebliğname düzenlenerek Dairemize gönderilmesi; yine, katılan sıfatını alabilecek surette suçtan zarar gördüğü anlaşılan şikayetçi ...'e usulüne uygun şekilde gerekçeli kararın tebliğ edilmesi için dosyanın mahalline gönderilmesine karar verilmesine karşın; sanık ...'in temyiz istemi hakkında ek tebliğname düzenlenmediği ve şikayetçi ...'in kollukta alınan 13.03.2012 tarihli ifadesi sırasında bildirdiği adresler olan “Karşıyaka mah. ...sok. No: 2/2 Beldibi Marmaris Muğla” şeklindeki ikamet adresi ile “Siteler mah. Marmaris Muğla, (... Marmaris Palas Otel)” şeklindeki iş adresine gerekçeli karar tebliğ edilmeden şikayetçinin eski mernis adresine yapılan tebligat bila tebliğ iade edilince bu sefer şikayetçinin mernis adresine 7201 sayılı T.K.'nın 21/2. maddesine göre gerekçeli karar tebliğ edildiği ve yapılan bu tebliğ işlemi geçersiz olduğundan, mahallince; şikayetçi ...'e usulüne uygun olarak gerekçeli kararın tebliğ edilmesi (öncelikle şikayetçinin ifadesinde bildirdiği Karşıyaka mah. ... sok. No: 2/2 Beldibi Marmaris Muğla adresi ile Siteler mah. Marmaris Muğla, -Grand Yazıcı Marmaris Palas Otel adresine tebliğ yapılması, bu adreslere tebligat yapılamaması halinde güncel mernis adresine tebliğ yapılmak suretiyle), tebligat belgesi ve sunması halinde temyiz dilekçesi de eklendikten sonra
+
+Yargıtay Cumhuriyet Başsavcılığınca sanık ...'in temyiz istemi hakkında ve kararı temyiz etmesi halinde şikayetçi ...'in de temyiz istemi hakkında ek tebliğname düzenlendikten sonra incelenmek üzere iadesinin mahallince sağlanması için dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığı'na GÖNDERİLMESİNE, 27/09/2017 gününde oybirliğiyle karar verildi.
