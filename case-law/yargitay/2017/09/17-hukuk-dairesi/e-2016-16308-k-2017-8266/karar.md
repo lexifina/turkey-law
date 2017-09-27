@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2016/16308 E. , 2017/8266 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabul kısmen reddine dair verilen hükmün süresi içinde davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili dava dilekçesinde; davalı ...'nin sürücüsü olup diğer davalı...AŞ adına kayıtlı...plakalı aracın 19.04.2013 tarihinde kusurlu olduğu trafik kazasında müvekkili şirket tarafından kasko poliçesi ile sigortalı...AŞ'ye adına kayıtlı araçta kaza meydana geldiğini, dava dışı sigortalılarına hasar tazminatı ödendiğini, davalıların sigortası ... ... şirketinden 25.000,00 TL ödendiğini, kalan bakiye için davalılar hakkında dava açıldığını, davalı ...'nin olayda kusurlu olduğunu, kendilerinin sigortalıları şirketin TTK'nın 1472.maddesine göre halefi olduklarını, 8.420,00 TL'nin ödeme tarihi olan 26.06.2013 tarihinden itibaren yasal faiziyle tahsilini talep etmiştir.
+Davalılar vekili cevap dilekçesinde; müvekkillerinin bir borcunun olmadığını, aracın ... Genel ... şirketine zorunlu trafik sigortasıyla sigortalı olduğunu, bu zararla ilgilerinin olmadığını, görevli mahkemenin ticaret mahkemesi olduğunu, kusuru kabul etmediklerini, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, toplanan deliller ve bilirkişi raporuna göre, davacının davasının kısmen kabulü ile 5.750,00 TL'nin ödeme tarihi olan 26.06.2013 tarihinden itibaren yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, fazlaya ilişkin istemin reddine, dair karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, özellikle oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve maddi tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre, davalılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 294,58 TL kalan onama harcının temyiz eden davalılardan alınmasına 27/09/2017 gününde oybirliğiyle karar verildi.
