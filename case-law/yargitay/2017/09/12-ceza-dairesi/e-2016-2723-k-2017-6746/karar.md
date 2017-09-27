@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/2723 E. , 2017/6746 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Görüntü veya seslerin ifşa edilmesi suretiyle özel hayatın gizliliğini ihlal
+Hüküm : TCK'nın 135/2-1, 62/1, 53/1. maddeleri gereğince mahkumiyet
+
+Görüntü veya seslerin ifşa edilmesi suretiyle özel hayatın gizliliğini ihlal suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+İddianamedeki anlatım ve uygulanması istenen sevk maddeleri ile gerekçeli karar başlığı ve hükmün gerekçesine göre, sanık hakkında görüntü veya seslerin ifşa edilmesi suretiyle özel hayatın gizliliğini ihlal suçundan mahkumiyet kararı verildiği halde, temel ceza tayini sırasında, uygulanan kanun maddesi ve fıkrasının, “TCK'nın 134/2. madde ve fıkrası” yerine sehven “TCK nun 135/2-1.cümle maddesi” olarak yazıldığı belirlenerek yapılan incelemede:
+Sanık ...'ın, mağdur ... tarafından aralarındaki arkadaşlık ilişkisinin sona erdirilmesine tepki olarak, mağdurun bilgisi dahilinde çekilmiş fiziksel mahremiyetine ilişkin özel fotoğraflarını, facebook adlı sosyal paylaşım sitesinde, mağdurun rızası dışında yayımladığı iddia ve kabulüne konu olayda;
+Sanığa isnat edilen ve sübutu kabul edilen TCK'nın 134/2. madde ve fıkrasındaki görüntü veya seslerin ifşa edilmesi suretiyle özel hayatın gizliliğini ihlal suçunun, aynı Kanun'un 139/1. maddesi uyarınca soruşturulması ve kovuşturulması şikayete tabi olup, mağdurun, karar tarihinden sonra KDZ. Ereğli Ceza Mahkemeleri Ön Bürosu'na sunduğu 20.07.2017 havale tarihli ve ekine kimlik kartı fotokopisinin eklendiği kimlik tespiti içeren dilekçesinde sanığa yönelik şikayetinden vazgeçtiğini beyan etmesi karşısında, TCK'nın 73/6. madde ve fıkrası uyarınca, sanığın şikayetten vazgeçmeyi kabul edip etmediğine dair beyanı alınarak sonucuna göre sanığın hukuki durumunun takdir ve tayininde zorunluluk bulunması,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeksizin hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 27.09.2017 tarihinde oybirliğiyle karar verildi.
