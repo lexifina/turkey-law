@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2017/926 E. , 2017/11646 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Diğer temyiz itirazları yerinde görülmediğinden reddine, Ancak;
+5237 sayılı TCK'nin 50/6. maddesi seçenek tedbirlere uyulmaması halinde yapılacak uygulamayı düzenlemiş olup, seçenek yaptırım olan adli para cezasının yerine getirilmemesi halinde 5275 sayılı Kanununu 106/3. maddesi ile uygulama yapılacağı, seçenek tedbirlerin yasal süresi yerine getirilmeye başlanmaması ya da başlandığı halde devam edilmemesi halinde TCK'nin 50/6. maddesi uyarınca hükmü veren mahkemece hapis cezasının kısmen ya da tamamen infazına dair bir karar verileceği, adli para cezasının yerine getirilmemesi halinde ise 5275 sayılı Kanunun 106/3. maddesi gereğince Cumhuriyet savcısı tarafından hapis cezasına çevrileceği gözetilmeksizin, sanığa, hükmedilen adli para cezasının taksitlerden birinin süresinde ödenmemesi halinde 5275 Sayılı Kanun'un 106. maddesine göre ödenmeyen adli para cezasının hapse çevrilerek kamuya yararlı bir işte çalıştırılma şeklinde infazına karar verilebileceğine dair ihtarat yapılarak infazı kısıtlayacak şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA; ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK’un 322. maddesi gereğince, her iki mağdura karşı yaralamadan ayrı ayrı kurulan hükümlerin 5237 sayılı TCK'nin 52/4. maddesinin uygulanmasına ilişkin kısmından “... 6545 S.Y. ile değişik 5275 S.Y.nın 106. maddesine göre ödenmeyen adli para cezasının hapse çevrilerek kamuya yararlı bir işte çalıştırılma şeklinde” ibarelerinin çıkartılarak yerine “hüküm kesinleştikten sonra Cumhuriyet savcılığınca yapılan tebligata rağmen otuz gün içinde seçenek tedbirin gereklerinin yerine getirilmesine başlanmaması veya başlanıp da devam edilmemesi halinde, kısa süreli hapis
+cezasının tamamen veya kısmen” ibarelerinin eklenmesi ve diğer kısımların aynen bırakılması suretiyle hükümlerin DÜZELTİLEREK ONANMASINA; 27.09.2017 gününde oybirliğiyle karar verildi.
