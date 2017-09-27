@@ -1,0 +1,11 @@
+16. Ceza Dairesi 2017/861 E. , 2017/5085 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme
+Hüküm : TCK’nın 314/3 ve 220/6. maddeleri delaleti ile 314/2, 220/6, 62, 53, 58/9, 63 ve 3713 sayılı Kanunun 5. maddesi uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Temyiz dilekçesi içeriğinden temyiz isteminin mahkumiyet kararlarına yönelik olduğu gözetilerek yapılan incelemede;
+Manisa Cumhuriyet Başsavcılığının 25.03.2014 tarih ve 2014/3662 soruşturma numaralı iddianamesi ile sanık ... hakkında 18.05.2011 tarihinde işlediği 2911 sayılı Kanuna aykırılık ve silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçlarından kamu davası açıldığı, Manisa 2. Ağır Ceza Mahkemesinin 2014/121 esas ve 2015/326 karar sayılı kararı ile sanığın mahkumiyetine kararı verildiği, sanık tarafından temyiz edilen ve 2015/8777 esas numarası ile Dairemizde temyiz incelemesine tabi tutulan dosyada sanık ... yönünden “ceza verilmesine yer olmadığına karar verilmesi” gerekçesi ile bozma kararı verildiği, yargılamaya konu iş bu dosyadaki silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme eyleminin temadi eder nitelikte olduğu, ancak iş bu 2017/861 esas sayılı dosyadaki eylem ile 2015/8777 esas sayılı dosyadaki eylem arasında hukuki ve fiili kesintinin oluştuğu ve Dairemizin her iki dosyasının aynı gün temyiz incelemesine tabi tutulduğu belirlenerek yapılan incelemede;
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 K sayılı iptal kararının, TCK'nın 53. maddesinin uygulanması yönünden infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak yargılama sonunda, toplanan deliller karar yerinde incelenip sanıkların suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezaları azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanıklar müdafileri ile sanık ...’nin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 27.09.2017 tarihinde oybirliğiyle karar verildi.
