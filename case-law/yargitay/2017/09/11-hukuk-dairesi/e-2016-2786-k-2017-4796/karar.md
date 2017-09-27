@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2016/2786 E. , 2017/4796 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Hasımsız olarak görülen davada ... 3. Asliye Ticaret Mahkemesi’nce verilen 26/01/2016 tarih ve 2016/62-2016/36 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili tarafından Akbank ... Şubesi'nden alınan,... numaralı hesabından keşideli, ... seri nolu çek yaprağının çalınmak veya kaybedilmek suretiyle zayi olduğunu belirterek bu çekin iptaline karar verilmesini istemiştir.
+Mahkemece, çek hesabının davacıya ait olduğunun anlaşıldığı, TTK hükümlerine göre çek keşidecisinin zayi nedeniyle iptal davası açma hakkı bulunmadığı, zayi nedeniyle kıymetli evrakın iptalini isteme hakkının TTK 651/2. maddesi uyarınca iptal davasını açmakta hukuki menfaati bulunan kişi olan hamilde olduğu, keşidecinin iptal kararı almakta hiç bir hukuki yararı bulunmadığı, yine, HMK 114/e maddesi uyarınca davacının dava takip yetkisinin bulunması dava şartı olduğu, davacı keşidecinin, hamil adına bu davayı açma yetkisi, yani dava takip yetkisi olmadığı gerekçesiyle dava şartı gerçekleşmediğinden davanın HMK114/e, h ve 115/2. maddeleri uyarınca usulden reddine karar verilmiştir.
+Kararı davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2,20 TL temyiz ilam harcının temyiz edenden alınmasına, 27/09/2017 tarihinde oybirliğiyle karar verildi.
