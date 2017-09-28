@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2015/11706 E. , 2017/6155 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1- .... Müh. İnş. Mak. San. Tic. Ltd. Şti. 2- .... Vinç San. ve Tic. A.Ş. adına Av. ... 3- ... ve dahili davalılar ... mirasçıları 1- ... 2- ... 3- ... aralarındaki dava hakkında ...İş Mahkemesinden verilen 20.01.2015 günlü ve 2012/464-2015/42 sayılı hükmün davacı ve davalılardan .... Vinç San. ve Tic. A.Ş. avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü;
+
+7201 sayılı Tebligat Kanunu'nun 12. maddesine göre, tüzel kişilere tebligat yetkili temsilcilerine yapılır. Eldeki davada davalı “Mimas Müh. İnş. Ltd Şti’ne” yapılan gıyabi hüküm tebliğinin, davalı şirketin vekilliğinden çekilen avukatına yapıldığı anlaşılmakla, gıyabi hükmün davalı “... Müh. İnş. Ltd Şti’nin” Ticaret sicilinden faaliyet durumu sorularak, sicilde kayıtlı bulunan adresine mevzuat hükümlerine ve usûlüne uygun olarak tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi gereğince, Hukuk Usûlü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 28.09.2017 gününde oybirliğiyle karar verildi.
