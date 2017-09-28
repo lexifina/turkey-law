@@ -1,0 +1,17 @@
+3. Hukuk Dairesi 2017/2324 E. , 2017/12841 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki kira bedelnin tespiti davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hükmün, süresi içinde taraf vekillerince temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, davalı kiracının halen aylık 7.040 TL olarak ödediğini, kira bedelinin 15.07.2014 tarihinden itibaren aylık 9.750 TL olarak tespitine karar verilmesini talep etmiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece davanın kısmen kabulü ile aylık kira bedelinin 15.07.2014 tarihinden itibaren brüt 8.568 TL olarak tespitine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, davalının temyiz itirazları yerinde değildir.
+2-Davacının temyiz itirazlarına gelince;
+18.11.1964 gün ve 2/4 sayılı Y.İ.B.K. ve yerleşik Yargıtay uygulamalarına göre “hak ve nesafet” ilkesi uyarınca kira parasının tespitine karar verilirken öncelikle tarafların tüm delilleri varsa emsal kira sözleşmeleri aslı veya onaylı örnekleri dosyaya alınmalı, bilirkişi marifetiyle kiralanan taşınmaz ve taraf emsalleri tek tek görülüp incelenmeli, böylece elde edilen veriler somutlaştırılarak, dava konusu yer ile ayrı ayrı (konumu, çevresi, niteliği, kullanım şekli, kira başlangıç tarihi, kira süreleri vb.) kira parasına etki eden tüm nitelikleri karşılaştırılmalı, emsal kira bedellerinin niçin uygun emsal olup olmadığı somut gerekçelerle açıklanmalı, dava konusu taşınmazın yeniden kiraya verilmesi halinde getirebileceği kira parası belirlenmeli, mahkemece bu kira parası dikkate alınmak suretiyle hak ve nesafete; özellikle tarafların kira sözleşmesinden bekledikleri amaçlarına uygun makul bir kira parasına hükmedilmelidir.
+Hükme esas alınan 15.07.2009 başlangıç tarihli ve 1 yıl süreli kira sözleşmesi hususunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Kira sözleşmesinin başlangıç
+tarihi ve süresi dikkate alındığında kira bedelinin tesbitinin istendiği dönem hak ve nesafet dönemidir. Mahkemece, kira bedelinin tespiti için taşınmaz mahallinde keşif yapılmış; bilirkişi kurulunun raporunda, dava konusu taşınmazın boş olarak yeniden kiralanması halinde getirebileceği aylık kira parasının net 9.520 TL olabileceğini belirtmişlerdir. Mahkemece, bilirkişi raporuna itibar edilerek, mecurun kira bedelinin 15.07.2014 tarihinden itibaren aylık brüt 8.568-TL olarak tespitine karar verilmiştir. Davacı kiraya verenin harç ve vergiden muaf olduğu, vergi ve stopaj sorumlusu olmadığı dikkate alınarak bilirkişi kurulu tarafından net olarak belirlenen kira bedelinden mahkemece makul seviyede eski kiracılık nedeniyle hak ve nesafet indirimi yapılarak sonucuna göre net kira bedelinin tespitine karar verilmesi gerekirken yaklaşık % 28 oranında fazla indirim yapılması süretiyle yazılı şekilde brüt olarak kira bedelinin tespitine karar verilmesi doğru değildir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının temyiz itirazlarının reddine; ikinci bentte açıklanan nedenlerle hükmün davacı yararına BOZULMASINA, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 28.09.2017 tarihinde oybirliğiyle karar verildi
