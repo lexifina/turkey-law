@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2015/9679 E. , 2017/6111 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+5237 sayılı TCK’nun 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 18.06.2013 gün 2013/8-151/304 sayılı ilamında açıklandığı üzere, birden fazla tekerrüre esas alınabilecek hükümlülüğün bulunması halinde bunlardan en ağırının esas alınması gerektiği cihetle; Bakırköy 2. Asliye Ceza Mahkemesinin 12.11.2007 tarihli, 2006/402 Esas, 2007/728 Karar sayılı ilamının, tekerrüre esas alınan Büyükçekmece 12. Asliye Ceza Mahkemesinin 28.02.2013 tarihli, 2012/672 Esas, 2013/243 Karar sayılı ilamından daha ağır hükümlülük içerdiği gözetilmeden yazılı şekilde uygulama yapılması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA; ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı Yasa'nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından TCK'nın 58. maddesinin uygulanmasına ilişkin bölüm tümden çıkartılarak, yerine ''Sanığın, Bakırköy 2. Asliye Ceza Mahkemesinin 12.11.2007 tarihli, 2006/402 Esas, 2007/728 Karar sayılı 2yıl 11 ay hapis cezasına ilişkin geçmiş hükümlülüğünün tekerrüre esas olduğu anlaşılmakla, TCK'nın 58/6-7. maddeleri uyarınca verilen cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" ancak “sanığın tekerrür uygulaması açısından kazanılmış hakkı gözetilerek 5275 sayılı Yasa'nın 108/2. maddesi uyarınca infaza
+
+eklenmesi gereken süre yönünden Büyükçekmece 12. Asliye Ceza Mahkemesinin 28.02.2013 tarihli, 2012/672 Esas, 2013/243 Karar sayılı ilamı ile verilen 7000 tl adli para cezası miktarının dikkate alınmasına” ibaresi yazılmak suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.09.2017 tarihinde oybirliği ile karar verildi.
