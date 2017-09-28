@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2016/4922 E. , 2017/19073 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Sanık hakkında hırsızlık suçundan TCK'nın 142/1-a, 53, 54/1 maddeleri uyarınca mahkumiyet
+
+Hırsızlık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Birinci Başkanlık Kurulu'nun 20/01/2017 tarih ve 2017/1 sayılı kararının Yargıtay Ceza Daireleri işbölümünü düzenleyen II nolu bölümün, ortak hükümler başlığının 4. bendinin 2.fıkrasında, "Daha önce başka dairelerde görülmekte olup da dairesi değiştirilen dava dosyaları mevcut halleriyle ilgili daireye/dairelere gönderilir. Bu iş bölümünün yürürlüğe girmesinden önce Yargıtay incelemesinden geçmiş ya da geri çevirme kararına konu olan dosyaların, tekrar Yargıtay’a gelmesi halinde yada olağanüstü yasa yollarından kaynaklanan taleplerde inceleme bu iş bölümüne göre görevli daire/daireler tarafından yapılır” hükmüne yer verilmiştir.
+Osmaniye 1. Asliye Ceza Mahkemesinin 2009/264, 2013/366 sayılı 15/03/2013 tarihli dosyasında yapılan temyiz incelemesi üzerine; Yargıtay 15. Ceza Dairesi'nin 16/04/2015 tarih ve 2014/10017, 2015/23853 sayılı kararı ile sanık Kadir Ayaz hakkında hırsızlık ve mala zarar verme,sanık ... hakkında mala zarar verme suçlarından verilen mahkumiyet hükümlerinin onanarak kesinleştiği,sanık ... hakkında hırsızlık suçundan kurulan hükmün eksik inceleme yapıldığından bahisle bozularak mahalline gönderildiği, bu kez bozma üzerine yapılan yargılama sonucunda hırsızlık suçundan hüküm verilip temyiz edildiği ve Yargıtay Birinci Başkanlar Kurulunu'nun 20/10/2017 tarih ve 2017/1 sayılı kararının Ceza Daireleri iş bölümü ortak hüklümler A-4/2 son cümlesi gereği mala zarar verme suçlarında dairemiz görevi Yargıtay (8.) Ceza Dairesine devredilmiş olup tekrar Yargıtay'a gelen hırsızlık suçu ile ilgili görevimiz bulunmadığı anlaşılmakla;
+
+Temyizin kapsamına ve suçun niteliğine göre, Yargıtay Kanunu'nun Değişik 14. maddesi ve Yargıtay Birinci Başkanlık Kurulunun 20/01/2017 tarih ve 2017/1 sayılı kararı gereğince temyiz incelemesinin Yüksek (13.) Ceza Dairesi'nin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE ve dosyanın ilgili daireye TEVDİİNE, 28/09/2017 tarihinde oybirliğiyle karar verildi.
