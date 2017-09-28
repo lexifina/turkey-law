@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2016/10219 E. , 2017/10563 K.
+
+"İçtihat Metni"Mühürde sahtecilik suçundan sanık ... hakkında 25.06.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve CMK.nun 231/11. madde ve fıkrası uyarınca hükümlülüğüne dair; ANTALYA 10. Asliye Ceza Mahkemesinin 18.11.2014 gün ve 2014/550 esas, 2014/819 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 28.09.2017 gününde oybirliğiyle karar verildi.
