@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2016/7482 E. , 2017/8686 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacılar avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekilleri ..., vekili avukat... ile davalı ... Termal ve Turizm İşl. A.Ş. vekili avukat ...'ın gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, vasisi olduğu ...'nun kat karşılığı inşaat sözleşmesi gereğince müteahhit olarak inşaa ettiği otel binasını davalı şirkete sattığını ancak satış tarihinde demans hastası olduğundan yapılan satışın geçersiz olduğunu ileri sürerek, satışın iptali ile 500.000 TL. zarar tutarının ödetilmesine karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+6102 sayılı TTK'nın 4. maddesine göre bir davanın ticadi dava olabilmesi için uyuşmazlığın her iki tarafın ticari işletmesiyle ilgili hususlardan doğmuş bulunması veya anılan yasa maddesinde sayılan mutlak ticari davalardan sayılması gerekir. 5. maddesinde de, aksine hüküm bulunmadıkça, dava olunan şeyin değerine veya tutarına bakılmaksızın asliye ticaret mahkemesi tüm ticari davalar ile ticari nitelikteki çekişmesiz yargı işlerine bakmakla görevli olup, asliye ticaret mahkemeleri ile asliye hukuk mahkemeleri arasındaki ilişkinin görev ilişkisi olduğu düzenlenmiştir.
+Somut olayda, davacı ile davalının tacir olduğu ve yasa kapsamında davanın ticari dava olduğunun kabulü gerekir. 6102 Sayılı TTK' nın değişik 5. maddesi uyarınca asliye hukuk mahkemeleri ile asliye ticaret mahkemeleri arasındaki ilişki görev ilişkisine dönüştürülmüştür. Dava, 6335 sayılı Yasa ile değişik 6102 sayılı TTK'nın 5. maddesi hükmünün yürürlüğe girdiği 01/07/2012 tarihinden sonra 8.11.2013 tarihinde açılmıştır. Görev, 6100 sy. HMK'nın 1. maddesi hükmü gereği kamu düzenine ilişkin olduğundan mahkemece yargılamanın her safhasında kendiliğinden gözetilmelidir. Bu durumda asliye hukuk mahkemesince ticaret mahkemesinin görevli olduğundan bahisle göevsizlik kararı verilmesi gerekirken, mahkemece, ticari dava niteliğindeki davaya bakılamayacağı gözetilmeden yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozmayı gerektirir.
+2-Bozma nedenine göre, davacı tarafın diğer temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda açıklanan 1. bent gereğince temyiz olunan kararın BOZULMASINA, 2. bent gereğince davacı tarafın diğer temyiz itirazlarının incelenmesine yer olmadığına, 1480,00 TL duruşma avukatlık parasının davalıdan alınarak davacılara ödenmesine, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 28/09/2017 gününde oybirliğiyle karar verildi.
