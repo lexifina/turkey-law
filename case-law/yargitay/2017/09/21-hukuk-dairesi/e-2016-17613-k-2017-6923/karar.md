@@ -1,0 +1,21 @@
+21. Hukuk Dairesi 2016/17613 E. , 2017/6923 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Asıl ve birleşen davalar bakımından davacılar, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde asıl ve birleşen davaların kısmen kabulüne kabulüne karar vermiştir.
+Hükmün taraf vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+
+1 -Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlerle, temyiz kapsamı ve nedenlerine göre davalı vekilinin tüm, davacılar vekilinin ise aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2- Dava, 08/08/2009 tarihinde gerçekleşen iş kazasında sigortalı ...’ın vefatı nedeniyle anne, baba ve kardeşlerinin maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, davacı annenin maddi tazminat isteminin kısmen kabulüne, davacı babanın maddi tazminat isteminin reddine, davacı anne ve babanın her biri lehine 13.500 TL, davacı kardeşlerin her biri lehine 3.750 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiştir.
+Dosyadaki kayıt ve belgelerin incelenmesinden; Sigortalı ...’ın davalı şirkette çalışırken olay günü mikserdeki harç birikintilerini temizlemek için mikser içerisine girdiği esnada , operatörün mikseri çalıştırması neticesinde mikserin çalışması üzerine vefat ettiği, olayın SGK tarafından iş kazası olarak kabul edildiği, hükme esas bilirkişi kusur raporunda olayın meydana gelmesinde sigortalının % 20 oranında müterafik kusuru bulunduğunun belirtildiği anlaşılmaktadır.
+Gerek mülga B.K'nun 47 ve gerekse yürürlükteki 6098 sayılı T.B.K’nun 56. maddesi hükmüne göre Hakim: ölenin yakınlarına da manevi tazminat olarak uygun bir miktar paranın ödenmesine karar verebilir. Hakimin manevi zarar adı ile ölenin yakınlarına verilmesine karar vereceği para tutarı adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer bir fonksiyonu olan özgün bir nitelik taşır. Bir ceza olmadığı gibi, mamelek hukukuna ilişkin zararın karşılanmasını da amaç edinmemiştir. O halde, bu tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin Duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 26.06.1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararı’nın gerekçesinde takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden hakim bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
+Manevi tazminatın tutarını belirleme görevi hakimin takdirine bırakılmış ise de; hükmedilen tutarın uğranılan manevi zararla orantılı, duyulan üzüntüyü hafifletici olması gerekir.
+Hakimin bu takdir hakkını kullanırken, ülkenin ekonomik koşulları tarafların sosyal ve ekonomik durumları paranın satın alma gücü, tarafların kusur durumu olayın ağırlığı olay tarihi gibi özellikleri göz önünde tutması, bunun yanında olayın işverenin sağlığı ve güvenliği önlemlerini yeterince alınmamasından kaynaklandığı da gözetilerek gelişen hukuktaki yaklaşıma da uygun olarak tatmin duygusu yanında caydırıcılık uyandıran oranda manevi tazminat takdir edilmesi gerektiği açıkça ortadadır. ( HGK 23.6.2004, 13/291-370)
+Bu ilkeler gözetildiğinde, davacı anne ve baba yararına ayrı ayrı hüküm altına alınan 13.500,00 TL manevi tazminatın az olduğu açıktır.
+Mahkemece yukarıda açıklanan maddi ve hukuksal olgular dikkate alınmadan yazılı şekilde hüküm kurması usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul olunmalı ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz edenlerden davacılara iadesine, aşağıda yazılı temyiz harcının temyiz edenlerden davalıya yükletilmesine, 28/09/2017 gününde oybirliğiyle karar verildi.
