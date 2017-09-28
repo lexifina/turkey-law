@@ -1,0 +1,15 @@
+3. Hukuk Dairesi 2017/984 E. , 2017/12985 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK (TÜKETİCİ) MAHKEMESİ
+
+Taraflar arasındaki alacak davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içindeki kağıtlar okunup gereği düşünüldü.
+
+Y A R G I T A Y K A R A R I
+
+Davacı, davalı ... İnşaat Limited Şirketi yetkilisi olduğunu söyleyen davalı ... ile 60.000 TL karşılığında gayrimenkul satış sözleşmesi imzaladığını, 6.000 TL peşinat yatırdıktan sonra inşaat alanına gittiğinde gösterilen alanda herhangi bir inşaat faaliyeti görmediğini, sitenin yapılacağı arsanın halen davalı ...'nın üzerinde olduğunu ve arsa sahibinin başka bir müteahhit ile anlaşmış olduğunu belirterek ödediği paranın tahsilini talep ve dava etmiştir.
+Davalı ..., davacının peşinat yatırarak diğer davalılar ile gayrimenkul satış sözleşmesi imzaladığını, sözleşmenin yerine getirilmemesinden dolayı kendisine sorumluluk yüklenemeyeceğini, kendisinin bu satıştan haberi olmadığı gibi yeni anlaştığı müteahhitin de haberi olmadığını beyan ederek davanın reddini dilemiştir.
+Mahkemece; müteahhit inşaatı başka bir müteahhite devretmişse ilk müteahhitten adi yazılı sözleşme ile daire alan alıcılar bu haklarını ikinci müteahhite ve arsa sahibine karşı ileri sürebilmelidirler gerekçesi ile davanın kabulüne 6.000 TL’nin ödeme tarihi olan 16/09/2011 tarihinden işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsil edilerek davacıya verilmesine karar verilmiş, hüküm süresi içinde davalı ... vekili tarafından temyiz edilmiştir.
+Dava, harici satım sözleşmesine dayalı alacağın sebepsiz zenginleşme hükümleri gereği tahsiline ilişkindir.
+Somut uyuşmazlık, davacı tüketici ile davalı satıcı-yüklenici arasındaki konut satışından kaynaklanmakta olup, diğer davalı arsa sahibi yapılan harici satış sözleşmesinde taraf değildir. Yüklenici ile arsa sahibi arasında yapılan kat karşılığı inşaat sözleşmesine göre yüklenici kendisine düşen bağımsız bölümleri harici satış sözleşmesi ile satmış olup, yapılan satış sözleşmelerinde davalı arsa sahibi taraf olmadığı gibi arsa sahibinin sorumluluğu yüklendiğine dair delil de ibraz edilmemiştir. Bu durumda; zarardan sözleşmenin tarafı sorumlu olacağından arsa sahibine husumet yöneltilemez.
+O halde mahkemece, arsa sahibi hakkında açılan davanın husumetten reddine karar verilmesi gerekirken aksine düşüncelerle ve yazılı gerekçe ile davalı arsa sahibi ...’nın sorumlu tutulması usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince davalı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 28.09.2017 tarihinde oybirliğiyle karar verildi.
