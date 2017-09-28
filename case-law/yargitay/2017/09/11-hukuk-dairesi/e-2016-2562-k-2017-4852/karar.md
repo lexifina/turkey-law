@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2016/2562 E. , 2017/4852 K.
+
+"İçtihat Metni"MAHKEMESİ : ... FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 15/01/2015 gün ve 2014/134-2015/6 sayılı kararı onayan Daire’nin 16/11/2015 gün ve 2015/5089-2015/12061 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu’nun 5219 sayılı Kanun ile değişik 440/III-1. maddesi uyarınca 01/01/2015 tarihinden itibaren karar düzeltme sınırı 12.707,00 TL’ye yükseltilmiştir.
+Dava dilekçesinde davacılar ... için 7.000 TL, ... için 3.000 TL olmak üzere, toplam 10.000 TL maddi ve 50.000 TL manevi tazminatın faizi ile birlikte davalıdan tahsili istenmiş olup, mahkemece davanın kısmen kabulüne, 1.300 TL davacı ..., 1.300 TL davacı ... için olmak üzere, toplam 2.600 TL maddi tazminatın faiziyle birlikte davalıdan tahsiline, yine 1.500'er TL'den toplam 3.000 TL manevi tazminatın faiziyle birlikte davalıdan tahsiline karar verilmiştir. Mahkemece verilen kararın taraf vekillerince temyiz edilmesi üzerine Dairemizin 16/11/2015 günlü onama ilamına karşı davalı vekili tarafından karar düzeltme isteminde bulunulmuş ise de davada kabul edilen değerin yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kaldığı anlaşıldığından davalı vekilinin karar düzeltme dilekçesinin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcın isteği halinde karar düzeltme isteyene iadesine, 28/09/2017 tarihinde oybirliğiyle karar verildi.
