@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2015/20576 E. , 2017/8733 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, kurumun temizlik/güvenlik işlerinin yürütülmesi için ihale yolu ile hizmet alımları yapıldığını, işi ihale ile alan davalı yüklenici şirketin işçisi dava dışı ... tarafından ... 8. İş Mahkemesinin 2005/727 Esas sayılı dosyası ile açılan davanın kabul ile sonuçlandığını ve bu karara dayanılarak başlatılan icra takibi neticesinde 01.12.2010 tarihinde 15.351,15 TL'nin kurum tarafından ödendiğini, davalı şirket ile akdedilen sözleşme uyarınca işçilerin her türlü alacaklarından ihaleyi alan yüklenici firmanın sorumlu olacağını ileri sürerek 15.351,15 TL'nin ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalının sorumluluğu oranında rücuen tahsilini istemiştir.
+Davalı, davaya cevap vermemiştir.
+Mahkemece, davanın kısmen kabulü ile, 3.837,79 TL'nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline, fazlaya ilişkin isteminin reddine karar verilmiş; hüküm davacı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Dava, asıl işveren olan davacının davalı tarafından çalıştırılan işçinin açmış olduğu dava sonrasında ödemek zorunda kaldığı işçilik alacaklarının rücuen tahsili istemine ilişkindir. Hükme esas alınan bilirkişi raporunda, dava dışı işçiye ödenen kıdem ve ihbar tazminatı, izin ücreti, fazla mesai alacakları toplamının, işçinin çalıştığı toplam süreye bölünmek suretiyle, gün başına isabet eden miktar belirlenip, bu miktarın, dava dışı işçinin davalının yanında çalıştığı süre ile çarpımı sonucunda davalının sorumlu olduğu miktar tespit edilmiştir. Ne var ki feshe bağlı bir hak olan ihbar tazminatından son işveren sorumlu olup, son işveren dışındaki diğer işverenlerin ihbar tazminatından dolayı işçiye karşı herhangi bir sorumlulukları bulunmamaktadır. Somut olayda, davalının son işveren olduğu anlaşılmakla, ihbar tazminatının tamamından sorumlu olduğunun kabulü ile, sonucuna göre bir karar verilmesi gerekirken, mahkemece açıklanan bu hususun göz ardı edilmiş olması usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle temyiz edilen hükmün, davacı yararına BOZULMASINA, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 28/09/2017 gününde oybirliğiyle karar verildi.
