@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/4896 E. , 2017/4110 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Mersin 8. Asliye Ceza Mahkemesiyle Adana 24. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 24. Asliye Ceza Mahkemesinin 27/10/2016 gün ve 2016/792 E. 2016/812 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/09/2017 tarihinde oybirliğiyle karar verildi.
