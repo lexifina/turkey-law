@@ -1,0 +1,17 @@
+15. Ceza Dairesi 2017/38 E. , 2017/19077 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : Özel belgede sahtecilik suçundan TCK'nın 207/1, 53 maddeleri gereğince mahkumiyet
+Nitelikli dolandırıcılık suçundan TCK'nın 158/1-d, 52/2, 53, CMK'nın 307/4 maddeleri gereğince mahkumiyet
+
+Özel belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılana adına çıkartılmış sahte nüfus cüzdanını kullanarak Türk Telekom Müdürlüğünden katılan adına ... nolu hat alıp kullandığı, daha sonra da faturaları ödemediğinin iddia edildiği somut olayda,
+A) Sanık hakkında nitelikli dolandırıcılık suçundan kurulan mahkumiyet hükmüne yönelik yapılan temyiz talebinin incelenmesinde:
+Dosya kapsamınından sanığın katılan adına telefon hattı alıp borcunu ödemeyerek üzerine atılı nitelikli dolandırıcılık suçunu işlediğine ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında kazanılmış haklarının saklı tutulmasına hükmedilmesi sırasında uygulanan yasa maddesinin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 326-son maddesi yerine hatalı olarak 5271 sayılı CMK'nın 307/4 maddesinin gösterilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı yasanın 8. maddesi uyarınca uygulanması gereken CMUK'un 321. maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden yargılama yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hükmün fıkrasının sanığın kazanılmış haklarının saklı tutulmasına ilişkin kısmınından "CMK nun 307/4" ibaresinin çıkarılarak yerine "5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 326-son" ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+B) Sanık hakkında özel belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelik yapılan temyiz talebinin incelenmesinde:
+Suç tarihinden sonra 10/11/2008 gün ve 27050 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 2. fıkrasındaki "İşletmeci veya adına iş yapan temsilcisine abonelik kaydı sırasında abonelik bilgileri konusunda gerçek dışı belge ve bilgi verilemez" ve 5. fıkrasındaki "Gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükmü karşısında; özel hüküm niteliğinde bulunan ve lehe olan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki düzenleme gözetilerek sanığın eyleminin özel belgede sahtecilik suçu mu yoksa 5809 sayılı yasanın 56/2. maddesinde belirtilen suçu mu oluşturacağının mahkemesi tarafından tartışılması gerekirken yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, CMK'nın 326/son maddesi uyarınca ceza miktarı bakımından sanığın kazanılmış haklarının saklı tutulmasına 28/09/2017 tarihinde oybirliğiyle karar verildi.
