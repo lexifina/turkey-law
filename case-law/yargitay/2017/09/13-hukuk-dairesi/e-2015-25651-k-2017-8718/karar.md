@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2015/25651 E. , 2017/8718 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, davalı ile 28.09.2012 tarihli 11.500,00 TL bedelli devremülk sözleşmesi imzaladığını, sözleşme gereğince 30.09.2013 tarihinde anahtar teslim yapılacağı kararlaştırılmasına rağmen teslim edilmediğini belirterek sözleşmenin feshi ile ödediği 11.000,00 TL'nin davalıdan tahsilini talep etmiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, Davanın kısmen kabulü ile 10.000,00 TL'nin davalıdan alınarak davacıya verilmesine, Fazlaya ilişkin taleplerin reddine, Taraflar arasında düzenlenen 29/08/2012 tarihli gayrimenkul satış sözleşmesinin iptaline karar verilmiş; hüküm davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı aşağıdaki bent dışındaki sair temyiz itirazlarının reddi gerekir.
+2-Davacı, eldeki dava ile imzaladığı devremülk sözleşmesinin süresinde teslim edilmemesi nedeniyle sözleşmenin iptalini ve ödediği bedelin iadesini istemiş, mahkemece davanın kısmen kabulüne, karar verilmiştir. Mahkemece, reddedilen kısım için davalı kendisini vekille temsil ettirdiğinden davalı lehine 120,00 TL nispi vekalet ücretine hükmedilmiştir. Oysa ki karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi'nin 13.maddesine göre; “(1) Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için Tarifenin İkinci Kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla,) Tarifenin üçüncü kısmına göre belirlenir.” Buna göre davalı lehine reddedilen kısım (1.000,00 TL) üzerinden hesaplanan nispi vekalet ücretinin maktu ücretin altında kalması nedeniyle 750,00 TL maktu vekalet ücretine hükmedilmesi gerekirken, davalı lehine 120,00 TL nispi vekalet ücretine karar verilmiş olması usul ve yasaya aykırı olup bozmayı gerektirir.
+Ne var ki yapılan bu yanlışlıkların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması usulün 438/7 maddesi gereğidir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hüküm fıkrasının 6. bendinin ikinci satırında yer alan “120,00 TL nispi” rakam ve sözlerinin hükümden çıkartılarak yerine “750,00 TL maktu” rakam ve sözlerinin yazılmasına, hükmün düzeltilmiş bu şekliyle ONANMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 28/09/2017 gününde oybirliğiyle karar verildi.
