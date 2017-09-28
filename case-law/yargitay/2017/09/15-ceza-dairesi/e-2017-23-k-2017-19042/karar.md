@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/23 E. , 2017/19042 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK'nın 158/1-a, 62, 52/2, 53. maddeleri gereğince mahkumiyet
+
+Sanığın nitelikli dolandırıcılık suçundan mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Müşteki dolmuş durağında beklerken tanımadığı bir şahsın yanına geldiği, annesinin ölmesinden dolayı kendisine yüklü miktarda para kaldığını ve bu paraları fakir fukaraya dağıtmak istediğini söyleyerek müştekiden yardım istediği, müştekiyi Mevlüd okuttuklarını söylediği bir apartmanın önüne getirdiği, burada yanlarına gelen şahsı amcası olarak tanıttığı, yaşlı adamın genç olandan para getirmesini istediği, bir müddet sonra genç olan şahsın elinde paralarla aşağı indiğinde yaşlı olan şahsın “git 3000 TL değerinde dolar getir" dediği, bu esnada genç adamın müştekiye "kolunda bulunan 22 ayar bileziği yukarıda bulunan hocaya okutacağım” diyerek alıp yukarı çıktığı, bir müddet bekledikten sonra yanında bulunan adamın telefonunun çaldığı, arayan şahsın kendisini hocanın yukarı çağırdığını söylemesi üzerine, yukarıya çıkan müştekinin kimseyi görememesi üzerine tekrar aşağıya indiği, ancak kimseyi bulamadığı olayda, müştekinin olayla ilgili olarak Emniyet Müdürlüğü'nde kendisine yaptırılan teşhiste sanığı teşhis ettiği, müşteki beyanı, fotoğraf teşhis tutanağı ile dosya kapsamına göre nitelikli dolandırıcılık suçunun sanık tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabul ve uygulamasında bir isabetsizlik bulunmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın beraat etmesi gerektiğine dair temyiz itirazlarının reddiyle, hükmün ONANMASINA, 28/09/2017 tarihinde oybirliğiyle karar verildi.
