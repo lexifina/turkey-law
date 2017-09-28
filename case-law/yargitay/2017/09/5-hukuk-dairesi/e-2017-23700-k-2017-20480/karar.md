@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2017/23700 E. , 2017/20480 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 5.Hukuk Dairesince ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden hüküm kurulmuş bu karara karşı davalılar vekilince temyiz yoluna başvurulmasına dair verilen yukarıda gün ve sayıları yazılı kararın Yargıtay'ca incelenmesi, davalılar vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin verilen karara karşı davacı idare vekilince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince kabulü ile yeniden esas hakkında karar verilmesine ilişkin hüküm davalılar vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun kabulü ile, ... Asliye Hukuk Mahkemesinin 2015/261 E.-2016/271 K. sayılı kararı ortadan kaldırılarak, kısmen kapama kiraz bahçesi, kısmen sulu tarla niteliğindeki ... İli ... İlçesi ... Mahallesi ... ada ... parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca net gelir metodu ile net kiraz geliri esas alınarak bilimsel yolla değer biçilmesine ve taşınmazdaki ceviz ağaçlarının 3 yaşında olduğu ve 3 yaşındaki ceviz ağaçlarının verim çağına gelmediği kabul edilerek, bu kısmın zeminine sulu tarım arazisi olarak değer biçilip, İlçe Gıda Tarım ve Hayvancılık Müdürlüğü verilerine göre 3 yaşındaki ceviz fidanlarına maktuen değer biçilmesine ve alınan rapor uyarınca bedelinin davalı idareden tahsiline ilişkin olarak 6100 sayılı HMK'nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalılar vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 28/09/2017 gününde oybirliğiyle karar verildi.
