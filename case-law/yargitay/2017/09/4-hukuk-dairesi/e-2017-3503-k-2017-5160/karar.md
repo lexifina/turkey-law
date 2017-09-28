@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2017/3503 E. , 2017/5160 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Asıl ve birleşen davada davacı Maliye Hazinesi vekili Avukat ... ile Avukat ... tarafından, davalı ... aleyhine 26/08/2011 diğer davalı ... aleyhine 02/01/2012 gününde verilen dava dilekçesi ile alacağın istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl davanın husumet nedeni ile reddine; birleşen davanın kabulüne dair verilen 06/05/2014 günlü kararın Yargıtay’ca incelenmesi davalı ... vekili tarafından süresi içinde istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dairemizin 18/04/2017 tarih, 2017/497 esas ve 2017/2039 karar sayılı ilamıyla; birleşen dosyada davalı ... tarafından Avukat ...'a verilen vekaletnamenin dava dosyasına eklenmesi için dosyanın mahal mahkemesine geri çevrilmesine karar verildiği anlaşılmaktadır.Dairemizce yukarıda açıklanan şekilde işlem yapılmak üzere dosya geri çevrildiği halde; davalı vekili Avukat ...'un Avukat...'ye verdiği yetki belgesinin gönderildiği, yetki belgesine dayanak vekaletnamenin dosyaya ibraz edilmediği anlaşılmaktadır. Geri çevirme kararının dikkatlice okunarak gereğinin yerine getirilmesi amacıyla dosyanın yeniden geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Dosyanın gösterilen nedenle ve yukarıda bildirilen şekilde işlem yapılmak üzere mahal mahkemesine GERİ ÇEVRİLMESİNE 28/09/2017 gününde oybirliğiyle karar verildi.
