@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/6176 E. , 2017/10614 K.
+
+"İçtihat Metni"Suç uydurma suçundan sanık ... hakkında 26.02.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve TCK.nun 231/11. madde ve fıkrası uyarınca hükümlülüğüne dair; ŞANLIURFA 2. Asliye Ceza Mahkemesinin 20.05.2014 gün ve 2014/342 esas, 20014/669 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, lehe hükümler uygulanmadığına yönelik temyiz itirazının reddiyle hükmün ONANMASINA, 28.09.2017 gününde oybirliğiyle karar verildi.
