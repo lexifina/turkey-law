@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/30359 E. , 2017/19028 K.
+
+"İçtihat Metni"
+
+Mala zarar verme suçundan sanık ...’in, 5237 sayılı Türk Ceza Kanunu’nun 151/1 ve 52/2. maddeleri gereğince 2.400,00 Türk Lirası adli para cezası ile cezalandırılmasına dair Edirne 3. Asliye Ceza Mahkemesinin 06/12/2013 tarihli ve 2013/92 esas, 2013/576 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 03.07.2017 gün ve 94660652-105-42-3331-2017 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 18/07/2017 gün ve 2017/43317 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Sanığın müştekiye ait motosikletin plakasını okunmaması için katladığı, kontak kısmına giden kabloları kestiği ve ön sağ viranaj kısmını kırdığı, akabinde de hırsızlık suçunu işlediğinin kabulüyle, her iki suçtan da mahkumiyetine karar verilmiş ise de, hırsızlık suçunun konusunu oluşturan mala bu suçu işlemek amacıyla zarar verme eyleminin bir bütün olarak hırsızlık suçunu oluşturduğu, ayrıca mala zarar verme suçunu oluşturmayacağı gözetilmeden, yazılı şekilde mahkumiyet hükmü kurulmasında isabet görülmediğinden 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozma talebinin mala zarar verme suçuna ilişkin olması ve 2797 sayılı Yargıtay Kanunu'nun 6545 sayılı Kanun ile değişik 14. maddesi uyarınca, 27.01.2017 gün 29961 sayılı Resmi Gazetede yayımlanarak 01.02.2017 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulu'nun işbölümüne ilişkin 20.01.2017 tarih ve 2017/1 sayılı kararı ile Yargıtay Ceza Daireleri iş bölümü ortak hükümlerinin 4. maddesi gereğince, kanun yararına bozma istemini inceleme görevinin Yargıtay'ın 8. Ceza Dairesi'ne ait olduğu anlaşıldığından, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye TEVDİİNE, 28.09.2017 tarihinde oybirliğiyle karar verildi.
