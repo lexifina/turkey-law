@@ -1,0 +1,14 @@
+14. Hukuk Dairesi 2015/16691 E. , 2017/6983 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 05.11.2013 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 03.02.2015 günlü hükmün Yargıtayca incelenmesi bir kısım ... mirasçıları vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesi istemine ilişkindir.
+Davacı vekili, tarafların müştereken malik oldukları 1 adet taşınmaz üzerindeki ortaklığın satış yoluyla giderilmesini talep etmiştir.
+Davalı ... davanın reddini savunmuş, diğer davalılar davaya cevap vermemişlerdir.
+Mahkemece, davanın kabulü ile ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Hükmü, bir kısım ... mirasçıları vekili temyiz etmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar. HMK.'nun 27. maddesi hükmü uyarınca, davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi haklarıyla bağlı olarak hukuki dinlenilme hakkına sahiptirler. Hukuki dinlenilme hakkı, Anayasının 36. maddesinde ve Avrupa İnsan Hakları Sözleşmesinin 6. maddesinde düzenlenen adil yargılama hakkının en önemli unsurudur. Bu itibarla, paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir. Somut olaya gelince; tapu maliklerinden ...'ün dava tarihinden önce 1999 yılında vefat ettiği, buna rağmen dava dilekçesi ve tensip zaptı ekli duruşma gününü bildirir davetiyenin aynı yerde ikamet eden aynı isimli başka bir şahsa tebliğ edildiği, dava konusu taşınmazda ... adına kayıtlı 1/16 oranındaki payın ise dava tarihinden sonra 14.10.2014 tarihinde mirasçıları adına intikal gördüğü ve mirasçıların halen bu paya elbirliği halinde malik oldukları, muris ...'ün mirasçılık belgesine göre de mirasçılarının tapu kaydındaki şahıslarla aynı olduğu ancak mirasçılarının davaya katılımlarının sağlanmadığı anlaşılmaktadır.
+Bu durumda mahkemece, dava konusu taşınmazın güncel tapu kaydına göre tapu kayıt malikleri olan ... mirasçılarının davaya katılımları sağlandıktan sonra işin esasına girilerek karar verilmesi gerekirken taraf teşkili sağlanmaksızın yazılı şekilde karar verilmesi doğru görülmemiş, bu nedenle hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle bir kısım davalılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin yatırılan harcın istek halinde yatıranlara iadesine, 28.09.2017 tarihinde oybirliğiyle karar verildi.
