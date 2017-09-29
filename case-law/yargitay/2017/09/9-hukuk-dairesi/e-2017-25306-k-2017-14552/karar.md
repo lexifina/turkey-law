@@ -1,0 +1,13 @@
+9. Hukuk Dairesi 2017/25306 E. , 2017/14552 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : ...İŞ MAHKEMESİ
+
+Y A R G I T A Y K A R A R I
+
+Yukarıda tarih ve numarası yazılı mahkeme kararı kemyiz incelemesi için Dairemize gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşüp düşünüldü:
+Yargıtay Hukuk ve Ceza Dairelerinin görevleri 18/06/2014 tarihli 6545 sayılı Kanun'un 31. maddesi ile değiştirilen 2797 sayılı Yargıtay Kanunu'nun 14. maddesi gereğince Yargıtay Birinci Başkanlık Kurulu'nun 12/02/2016 tarih ve 1 sayılı kararı ile belirlenmiştir.
+İnceleme konusu karar, davacı işçinin davalı işveren nezdinde geçirdiği kazanın iş kazası nedeniyle maddi ve manevi tazminat talebine ilişkin olduğundan ve yukarıda sözü edilen Yargıtay Birinci Başkanlık Kurulu'nun iş bölümü kararına göre, belirgin biçimde Dairemizin inceleme alanı dışında kalmakta ve temyiz incelemesi Yargıtay 21. Hukuk Dairesinin görevine girmektedir.
+SONUÇ:
+Yukarıda açıklanan nedenlerle temyiz incelemesi Dairemizin görevine girmeyip Yargıtay 21 Hukuk Dairesi'nin görevine girdiğinden dava dosyasının 2797 sayılı Yargıtay Kanunu'nun 6723 sayılı Kanun ile değişik 60/3.maddesi gereğince Yargıtay 21.Hukuk Dairesine GÖNDERİLMESİNE 29.09.2017 tarihinde oybirliği ile karar verildi.
