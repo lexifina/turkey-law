@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2017/24850 E. , 2017/20626 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+2-Milli Eğitim Müdürlüğü Vek.Av....
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı ve davalılardan ... Büyükşehir Belediye Başkanlığı vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir.
+Karar, davacı ve davalılardan... Büyükşehir Belediyesi vekillerince temyiz edilmiştir.
+Mahkemece, uyulan bozma kararı gereğince hüküm kurulduğu belirtilmişse de, bozma gereği tam olarak yerine getirilmemiştir. Şöyle ki;
+1-Arsa niteliğindeki taşınmaza, emsal karşılaştırması yapılarak değer biçilirken, dava konusu taşınmaz ile emsalin zaruret olmadıkça, yakın bölgelerde ve benzer yüzölçümlü olması ve değerlendirme tarihine yakın özel amaçlı olmayan satışların emsal alınması gerekir.
+Dava tarihi 2011 yılı olduğuna göre değerlendirmenin bu tarihe göre yapılması emsal taşınmazın satış tarihinin de 2011 yılından önceki satış olması gerekirken 2012 satışı emsal alınıp değerlendirme 2014 yılına göre değerlendirme yapıldığından bilirkişi raporunun hükme esas alınması mümkün değildir.
+Bu nedenle, taraflara dava konusu taşınmaza yakın bölgeden, benzer yüzölçümlü ve yakın tarihli satışları bildirmeleri için imkan tanınması, lüzumu halinde resen emsal celbi yoluna gidilmesi ve yeniden oluşturulacak bilirkişi kurulu ile keşif yapıldıktan sonra dava konusu taşınmazın değerlendirme tarihi itibariyle; hükme esas alınan bilirkişi raporunda somut emsal kabul edilen taşınmazın ise bilirkişilerce değerlendirmeye esas alınan satış tarihi itibariyle fiili imar uygulaması sonucu oluşan imar parselleri mi, yoksa imar planına dahil olmakla birlikte olduğu gibi bırakılan kadastro parselleri mi olduklarının ilgili Belediye İmar Müdürlüğü ile Tapu Müdürlüğünden sorulup, değerlendirme tarihi olan 2011 yılında bilirkişi kurulunca emsal kabul edilecek taşınmazların, Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından belirlenen emlak vergisine esas olan m2 değerleri, ilgili Belediye Başkanlığı Emlak Vergi Dairesinden, emsal taşınmazların, bilirkişi raporunda belirtilen tarihteki satışına ilişkin alıcı, satıcı, satış tarihi, satış bedeli ve yüzölçümünü gösterir şekilde tapu kayıtları Tapu Müdürlüğünden istenip, Şehir Hali Hazır Haritası üzerinde dava konusu taşınmaz ile emsal kabul edilen taşınmazların birbirlerine olan mesafeleri ve bu taşınmazların ilçenin merkezi yerlerine (Adliye, Hükümet Konağı, Belediye Binası, ticari nitelikte olan yerler gibi) olan uzaklıkları fen bilirkişisine işaretlettirilip, dava konusu taşınmazın, emsal taşınmazlara göre üstünlük oranı yönünden bilirkişi kurulu raporu denetlenerek, sonucuna göre hüküm kurulması gerekirken, geçersiz bilirkişi raporu esas alınarak karar verilmesi,
+Kabule göre de;
+2-Reddedilen miktar üzerinden davalı idare lehine vekalet ücretine hükmedilmesi gerekirken, bozma öncesinde bu konuda hüküm kurulmuş olması sebebiyle yanlış gerekçe ile tekrar karar verilmesine yer olmadığına karar verilmesi,
+Doğru görülmemiştir.
+Davacı ve davalılardan...Büyükşehir Belediye Başkanlığı vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 02/10/2017 gününde oybirliğiyle karar verildi.
