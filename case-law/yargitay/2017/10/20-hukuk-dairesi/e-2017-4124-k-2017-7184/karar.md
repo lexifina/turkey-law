@@ -1,0 +1,9 @@
+20. Hukuk Dairesi 2017/4124 E. , 2017/7184 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Dava dilekçesinde, davalıların dava konusu taşınmazın müteaahhitleri olduğunu, daireleri 2004 yılından itibaren satmaya başladıklarını, ilk kat malikleri kurulu toplantısının 2005 yılında yapıldığını, bu toplantıda aidat bedelinin tespit edildiğini ve apartman yöneticisinin seçildiğini, böylece 2005 yılından itibaren davalıların satmadıkları daireler için aidat ve katkı payı ödeme zorunluluğunun doğduğunu, 2005 yılından itibaren taşınmazda zorunlu işlerin yapıldığını, bu işler için kat maliklerinden para toplandığını, davalıların hali hazırda kendilerine ait olan dairelere ilişkin aidat ödemediklerini, ödenmeyen apartman aidatı ve katkı payı bedelleri olan 5.000,00.-TL'nin, fazlaya ilişkin hakları saklı kalmak koşulu ile davalılardan, dava tarihinden itibaren aylık % 5 faizi ile birlikte tahsiline karar verilmesi istenilmiştir.
+Mahkemece açılan davanın kabulü ile davalılardan 5.000,00.-TL ortak gider ve katkı payının dava tarihinden itibaren % 5 yasal faizi ile birlikte tahsiline karar verilmiş, hüküm davalılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre,mahkemece davalıların sorumlu olduğu ortak gider alacağı tespit edilip yazılı olduğu şekilde davanın kabulüne karar verilmesinde bir isabetsizlik bulunmadığından, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 02/10/2017 günü oy birliği ile karar verildi.
