@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2015/2582 E. , 2017/4840 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacı, mirasbırakanları ...’un maliki olduğu 912,1033,999, 998,1270, 1228, 985, 1358, 2071, 2070, 1502, 1525,1803,1788,1834,1819,1753,2 ve 1512 parsel sayılı taşınmazları 05.04.2004 tarihinde davalı ...’e, 27 ve 608 parsel sayılı taşınmazları da davalı ...’a ölünceye kadar bakma akdi ile devrettiğini, temliklerin mirastan mal kaçırma amaçlı ve muvazaalı olduğunu ileri sürerek tapu kayıtlarının iptali ile miras payı oranında adına tesciline karar verilmesini istemiştir.
+Davalılar, akitten kaynaklanan yükümlülükleri yerine getirdiklerini bu nedenle temliklerin muvazaalı olmadığını belirterek davanın reddini savunmuşlardır.
+Mahkemece, davanın kabulüne ilişkin verilen karar Dairece, “...çekişme konusu taşınmazların davalılara temlikine dayanak resmi akitlerin getirtilmesi, ondan sonra hukuki ehliyetsizliğin kamu düzeni ile ilgili olduğu gözetilerek önemine binaen öncelikle incelenmesi, tarafların bu yönde bildirecekleri tüm delillerin toplanması, varsa miras bırakana ait sağlık kurulu raporları, hasta müşahade kayıtları, reçeteler vs. istenmesi, tüm dosyanın Adli Tıp Kurumuna gönderilmesi, akit tarihinde miras bırakanın ehliyetli olup olmadığı yönünde rapor alınması, ehliyetsiz olduğunun anlaşılması halinde pay oranında istekte bulunulamayacağından davanın reddedilmesi; murisin hukuki ehliyete haiz olduğunun anlaşılması halinde ise, muris muvazaası yönünden değerlendirme yapılarak hasıl olacak sonuca göre karar verilmesi gerekirken, eksik inceleme ile yetinilerek yazılı biçimde hüküm kurulması dava dışı mirasçı ...tarafından açılmış dava bulunmadığı ve davacı tarafından tüm mirasçılar adına tescil talep edilmediği halde, istek aşılarak mirasçı...'ye pay verilmek suretiyle iptal ve tescile karar verilmiş olması doğru değildir....” gerekçesiyle bozulmuş, bozmaya uyularak yapılan yargılama neticesinde davanın kabulüne karar verilmiştir.
+Karar, davalılar vekili tarafından süresinde temyiz edilmiş olmakla Tetkik Hâkimi ...’un raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+-KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davalıların temyiz itirazı yerinde değildir. Reddi ile usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 6.652.74.-TL. bakiye onama harcının temyiz eden davalılardan alınmasına, 02.10.2017 tarihinde oybirliğiyle karar verildi.
