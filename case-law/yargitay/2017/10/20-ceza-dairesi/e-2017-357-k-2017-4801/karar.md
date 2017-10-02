@@ -1,0 +1,19 @@
+20. Ceza Dairesi 2017/357 E. , 2017/4801 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suç : Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+1-Hakkında uyuşturucu madde ticareti yaptığına yönelik 30.09.2014 tarihinde ihbar bulunan ve yapılan araştırmalarda uyuşturucu sattığına ilişkin bilgi edinilen sanığın, olay tarihinde kolluk kuvvetleri tarafından bu bilgiye istinaden yakalandığı ve Gaziosmanpaşa Sulh Ceza Hakimliğinden alınan 29.09.2014 tarihli, 2014-1082 değişik iş sayılı "Genel önleme arama kararı"na istinaden yapılan aramada iç çamaşırında poşet içerisinde 15,2 gr amfetamin etken maddesi bulununan 65 adet tablet ve net ağırlığı 24,5 gr ADB FUBINACA olan uyuşturucu maddelerin ele geçtiği somut olayda;
+CMK'nın 161. maddesinin 2. fıkrası ve PVSK'nın Ek 6. maddeleri uyarınca edinilen bilgi veya alınan ihbar veya şikâyet üzerine veya kendiliğinden bir suçla karşılaşan kolluğun, olay yerinde kişilerin ve toplumun sağlığına, vücut bütünlüğüne veya malvarlığına zarar gelmemesi ve suçun delillerinin kaybolmaması ya da bozulmaması için gerekli acele tedbirleri aldıktan sonra durumu derhal Cumhuriyet savcısına bildirmesi ve Cumhuriyet savcısının talimatı doğrultusunda gerekli soruşturma işlemlerini yapması gereklidir.
+2559 sayılı PVSK'nın 9. maddesine göre "önleme araması", suç işlenmesinin veya bir tehlikenin önlenmesi için yapılan aramadır. Önleme aramasının muhatapları suç şüphesi altında olmayan kişilerdir.
+CMK'nın 116 ve 119. maddelerine göre "adli arama" ise, şüphelinin veya sanığın yakalanması ya da suç delillerinin elde edilmesi için yapılan aramadır. Somut bir suçun işlendiği şüphesi varsa önleme araması değil ancak adli arama yapılabilir.
+Adli arama kararı gerektiren bir olayda önleme araması kararına dayanılarak ya da koşullarına uygun olmayan arama kararı üzerine yapılan arama hukuka aykırıdır. Böyle bir arama sonucu bulunan deliller ya da suçun maddi konusu "hukuka aykırı yöntemlerle elde edilmiş" olacağından, Anayasa'nın 38. maddesinin 6. fıkrası ile CMK'nın 206. maddesinin 2. fıkrasının (a) bendi, 217. maddesinin 2. fıkrası, 230. maddesinin 1. fıkrasının (b) bendi ve 289. maddesinin 1. fıkrasının (i) bendi uyarınca hükme esas alınamaz.
+Somut olayda hakkında ihbar bulunan sanık, olay tarihinde kolluk görevlilerince yakalanmış, kimlik tespiti yapılmış, Cumhuriyet savcısına haber verilmeden CMK'nın 116, 117 ve 119. maddelerine uygun şekilde "adli arama kararı" ya da Cumhuriyet savcısının yazılı arama emri alınmadan, "önleme araması kararına" dayanılarak delil elde etmek amacıyla sanığın iç çamaşırında arama yapılması hukuka aykırıdır. Bu arama sonucu bulunan uyuşturucu madde ise hem "suçun maddi konusu" hem de "suçun delili" olup "hukuka aykırı olacağından; olayla ilgili adli arama kararı ya da yazılı adli arama emri bulunup bulunmadığının araştırılması, varsa aslı veya onaylı örneğinin getirtilmesi, sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ile hüküm kurulması,
+Kabule göre de;
+2-İstanbul Kriminal Polis Laboratuvarı tarafından tanık numune olarak alınan uyuşturucu maddenin müsaderesi konusunda karar verilmemesi,
+3-Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararı ile, 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanıkların durumunun yeniden belirlenmesinde zorunluluk bulunması,
+4-Dosya kapsamında yer alan sanığın üzerinde ele geçen 64 TL paranın, uyuşturucu madde satışından elde edildiğine ilişkin kesin ve yeterli delil bulunmadığı anlaşıldığı halde, yazılı şekilde müsaderesine karar verilmesi,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün BOZULMASINA, 02.10.2017 tarihinde oybirliğiyle karar verildi.
