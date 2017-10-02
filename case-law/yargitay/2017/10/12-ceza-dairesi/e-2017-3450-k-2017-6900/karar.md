@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2017/3450 E. , 2017/6900 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : İstinaf başvurusunun ESASTAN REDDİNE
+
+Davacının tazminat talebinin reddine ilişkin hüküm, İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 24/11/2016 tarih, 2016/164-2016/122 sayılı "istinaf başvurusunun esastan reddine" ilişkin kararı davacı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu'nun 142/1. maddesine göre, koruma tedbirleri nedeniyle tazminat taleplerinin kararın kesinleştiğinin ilgilisine tebliğinden itibaren üç ay ve her halde karar veya hükümlerin kesinleşme tarihini izleyen bir yıl içinde dava konusu edilebileceği, bu kapsamda dava dosyası incelendiğinde, tazminat talebinin dayanağı olan İstanbul 13. Asliye Ceza Mahkemesinin 21/09/2012 tarih, 2011/264 esas, 2012/1237 karar sayılı ceza dava dosyasında davacı hakkında verilen beraat hükmünün 24/11/2014 tarihinde kesinleştiği, buna karşın tazminat davasının bir yıllık hak düşürücü süreden sonra 06/04/2016 tarihinde açılmış olduğunun anlaşılması karşısında, süresinde açılmayan davanın reddine karar verilmesinde herhangi bir isabetsizlik görülmemiş, tebliğnamede bozma öneren düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin açılan davanın süresinde olduğuna ilişkin temyiz itirazlarının reddiyle, usul ve yasaya uygun İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesinin 24/11/2016 tarih, 2016/164-2016/122 sayılı istinaf başvurusunun esastan reddine ilişkin karara karşı yapılan temyiz isteminin isteme aykırı olarak CMK.nın 302/1. maddesi uyarınca ESASTAN REDDİNE, 02/10/2017 tarihinde oybirliğiyle karar verildi.
