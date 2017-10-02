@@ -1,0 +1,32 @@
+22. Hukuk Dairesi 2017/38511 E. , 2017/20270 K.
+
+"İçtihat Metni"BÖLGE ADLİYE
+MAHKEMESİ : ... 9. Hukuk Dairesi
+DAVA TÜRÜ : İŞE İADE
+İLK DERECE
+MAHKEMESİ : ... 7. İş Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraflar vekilleri tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı vekili; müvekkilinin 03.04.2015 tarihinde davalı işyerinde çalışmaya başladığını, iş sözleşmesinin sendikal nedenle feshedildiğini, sendikaya üye olan veya örgütlenen işçilerin peyder pey işten çıkartıldığını, sendikal örgütlenme çalışmalarında bulunan, içinde davacının da bulunduğu 8 işçinin 2016 yılı Şubat ayında işten çıkartıldığını beyanla davanın kabulünü talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili; davacının 2016 yılı başından itibaren veriminde düşüş olduğunu, davacının sendikaya üyeliğiyle ilgili işverenin bilgi sahibi olmadığını, sendikal nedenle fesih iddiasının doğru olmadığını, feshin geçerli nedene dayandığını beyanla davanın reddine karar verilmesini talep etmiştir.
+İlk Derece Mahkemesi Kararının Özeti:
+Mahkemece iş akdinin geçerli nedenle feshedildiğinin davalı işverence ispatlanamadığı, iş sözleşmesinin sendikal sebeplerle feshedildiği gerekçesiyle feshin geçersizliğine ve davacının işe iadesine, işe başlatmama tazminatının oniki aylık brüt ücret tutarı olarak ve çalıştırılmadığı süre için en çok dört aylık ücret ve diğer haklarının belirlenmesine karar verilmiştir.
+İstinaf Başvurusu:
+İlk Derece Mahkemesinin kararına karşı, davalı vekili istinaf başvurusunda bulunmuştur.
+Bölge Adliye Mahkemesi Kararının Özeti:
+Bölge Adliye Mahkemesince, işçinin bu savunmasının aksinin işveren tarafından ispatlanamadığı, sendika üyelerinin biri haricinde tüm üyelerin 2016 yılı Şubat ayı içerisinde sendikalı oldukları, üye olanların yarısından fazlasının aynı ay yahut takip eden ay içerisinde üyelikten ayrıldıkları, sendika üyeliğinden istifa eden işçilerin çalışmaya devam ettikleri, feshin sendikal nedenle gerçekleştiği, talebe göre işe başlatmama tazminatının davacının süresi içerisinde başvurusu ve davalı işverenin davacıyı işe başlatması veya başlatmaması şartına bağlı olmaksızın belirlenmesinin doğru olmadığı, bu tazminatın davacının talebi, fesih nedeni ve çalışma süresi dikkate alınarak işe başvuru ve başlatmama şartına bağlı olarak belirlenmesinin uygun olacağı gerekçeleri ile istinaf başvurusunun esastan reddine karar verilmiştir.
+Temyiz Başvurusu:
+Kararı, taraflar vekilleri temyiz etmiştir.
+Gerekçe:
+İşverence yapılan feshin sendikal sebebe dayanıp dayanmadığı hususu taraflar arasında uyuşmazlık konusudur.
+Sendikal tazminat 6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanunu'nun 25. maddesinde düzenlenmiş, işçilerin işe alınmalarının, belli bir sendikaya girmeleri veya girmemeleri veya belli bir sendikadaki üyeliği korumaları veya üyelikten istifa etmeleri şartına bağlı tutulamayacağı ilk fıkrada hükme bağlanmıştır. Sözü edilen maddenin ikinci fıkrasında ise, işverenin, sendika üyesi olan işçilerle sendika üyesi olmayan işçiler veya ayrı sendikalara üye olan işçiler arasında, çalışma şartları veya çalıştırmaya son verilmesi bakımından herhangi bir ayrım yapamayacağı kuralı getirilmiştir.
+İşverenin, 6356 sayılı Kanun'un 25. maddesinin beşinci fıkrası uyarınca iş sözleşmesini sendikal nedenlerle feshetmesi halinde işçi, 4857 sayılı Kanun'un 20 ve 21. madde hükümlerine göre dava açma hakkına sahiptir. İş sözleşmesinin sendikal nedenle feshedildiğinin tespit edilmesi hâlinde, 4857 sayılı Kanun'un 21. maddesine göre işçinin başvurusu, işverenin işe başlatması veya başlatmaması şartına bağlı olmaksızın sendikal tazminata karar verilir. Ancak işçinin işe başlatılmaması hâlinde, ayrıca 4857 sayılı Kanun'un 21. maddesinin birinci fıkrasında belirtilen tazminata hükmedilmez. İşçinin 4857 sayılı Kanun'un yukarıdaki hükümlerine göre dava açmaması ayrıca sendikal tazminat talebini engellemez.
+Dairemizce, sendikal tazminat davalarında ispat yükünün işçide olduğu hallerde, işyerinde çalışan ve sendikaya üye olan işçilerin sayısı, hangi tarihlerde üye oldukları, üyelikten çekilen işçilerin olup olmadığı, işyerinde çalışmakta olan işçilerin bulunup bulunmadığı, aynı dönemde yetki prosedürünün işletilip işletilmediği, işyerinde önceki dönemlerde toplu iş sözleşmelerinin bağıtlanıp bağıtlanmadığı, yeni işçi alınıp alınmadığı ve alınmışsa yeni işçilerin sendikalı olup olmadığı gibi hususlarla, işverence ekonomik veya teknolojik nedenlere dayalı bir fesih yoluna gidilmesi durumunda teknik yönden bu durumun araştırılması gibi ölçütler belirlenmiştir.
+İşçinin, feshin sendikal sebebe dayandığını iddia etmesi durumunda, bu iddiasını ispatla yükümlüdür. Somut olayda davacı iş sözleşmesinin sendikal sebeple feshedildiğini iddia etmiştir. İşverenin fesih sebebini ispatlayamaması feshin sendikal nedenle yapıldığını kanıtlamaz. Tanıklar davacı ile birlikte işten çıkarılan işçiler olup davalı ile husumetlidir. Mahkemece davacının üyesi olduğu sendikadan, yukarıda anılan hususların sorulduğu ancak sendika tarafından gönderilen cevabi yazıya göre sendikal feshe dair bazı noktaların yeterince aydınlanmadığı görülmektedir. Bu sebeple, Çalışma ve Sosyal Güvenlik Bakanlığı ve davalı işverenden işyerinde fesih tarihi ve sonrasında sendikaya üye olan, üyelikten çekilen, üyelikten çekilenlerden çalıştırılan, üye olup iş sözleşmesi feshedilen, sendikadan istifa eden işçi sayısı ve istifa tarihlerinin ve sendika üyesi olup işyerinde çalışması devam eden işçiler olup olmadığının sorularak feshin sendikal sebebe dayanıp dayanmadığı hususunun kuşkuya yer vermeyecek şekilde açıklığa kavuşturulması için belirtilen yönlerden gerekli araştırmaya gidilmeli ve toplanacak deliller dosya içeriği ile yeniden bir değerlendirmeye tabi tutularak sonucuna göre bir karar verilmelidir. Eksik incelemeyle yazılı şekilde hüküm kurulması hatalı olup bozmayı gerektirmiştir.
+
+Sonuç:
+Temyiz olunan İlk Derece Mahkemesi ile Bölge Adliye Mahkemesi kararlarının yukarıda yazılı sebeplerden dolayı BOZULMASINA, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine, bozma kararının bir örneğinin kararı veren Bölge Adliye Mahkemesine gönderilmesine, peşin alınan temyiz karar harcının istek halinde ilgiliye iadesine, 02/10/2017 tarihinde oybirliğiyle kesin olarak karar verildi.
