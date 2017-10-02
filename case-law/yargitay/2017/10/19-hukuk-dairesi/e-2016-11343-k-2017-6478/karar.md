@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2016/11343 E. , 2017/6478 K.
+
+"İçtihat Metni"Davacı – birleşen dava davalısı ... A.Ş. vek. Av. ... ile davalı – karşı davacı ...Ş vek.Av. ... arasında görülen teminat mektubunun iadesi ve tazminat davası hakkında... 2. Asliye Hukuk Mahkemesi'nden verilen 14/11/2014 gün ve 2011/79 E- 2014/446 K. sayılı hükmün tetkiksiz iadeye ilişkin Dairemizin 23.02.2016 gün ve 2015/9005 E. 2016/2996 K. sayılı ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Her ne kadar davalı-birleşen dosya davacısı ...vekilince Dairemizin 23.02.2016 gün ve 2015/9005 E. 2016/2996 K. sayılı ilamına karşı karar düzeltme isteminde bulunmuşsa da , karar düzeltme istenebilmesi için temyiz incelemesi sonucunda Yargıtayca verilmiş nihai bir karar bulunmasının gerekmesine, Dairemizin sözü edilen kararının ise “ dosyanın yerel mahkemesine tetkiksiz iadesi” kararı olup ortada nihai bir karar bulunmamasına göre somut olayda maddi hatadan da sözedilemeyeceğine göre talebin REDDİNE, peşin harcın istek halinde iadesine, 02/10/2017 gününde oybirliğiyle karar verildi.
