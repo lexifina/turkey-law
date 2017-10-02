@@ -1,0 +1,4 @@
+15. Ceza Dairesi 2017/25011 E. , 2017/19222 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçundan sanıklar ... ve ...’ın beraatlerine ilişkin İzmir 9. Ağır Ceza Mahkemesi'nin 30/03/2011 tarih, 2010/405; 2011/90 E. K. sayılı kararı kararı aleyhine o yer Cumhuriyet savcısının vaki temyiz istemi üzerine bozma talebine dayanılarak, Dairemizin 15/01/2014 tarih, 2012/10029; 2014/328 E. K. sayılı kararıyla hükmün bozulmasına karar verilmesinden sonra mahkemece bozmaya uyulmayarak daha önceki kararında direnildiği anlaşılmakla dosya incelenerek gereği düşünüldü;
+Dairemizin 15/01/2014 tarih, 2012/10029; 2014/328 E. K. sayılı bozması yerinde olup İzmir 9. Ağır Ceza Mahkemesince verilen 10/04/2014 tarih ve 2014/58; 2014/127 E. K. sayılı direnme kararı usul ve yasaya aykırı olduğundan temyiz talebinin incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığına TEVDİİNE, 02/10/2017 tarihinde oybirliği ile karar verildi.
