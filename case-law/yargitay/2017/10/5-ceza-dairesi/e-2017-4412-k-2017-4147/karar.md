@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/4412 E. , 2017/4147 K.
+
+"İçtihat Metni"5846 sayılı Yasaya muhalefet suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Silifke 3. Asliye Ceza Mahkemesiyle Bakırköy 2. Fikri ve Sınai Haklar Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 2. Fikri ve Sınai Haklar Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silifke 3. Asliye Ceza Mahkemesinin 11/11/2016 gün ve 2016/683 E. 2016/249 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/10/2017 tarihinde oybirliğiyle karar verildi.
