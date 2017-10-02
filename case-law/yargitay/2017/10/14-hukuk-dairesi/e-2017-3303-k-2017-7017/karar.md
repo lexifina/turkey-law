@@ -1,0 +1,21 @@
+14. Hukuk Dairesi 2017/3303 E. , 2017/7017 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı mahal mahkemesinden verilen hüküm bir kısım davalılar vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+_ K A R A R _
+I-Dairemizin 02.05.2017 tarihli mahalline iade kararının gereğinin tam olarak yerine getirilmediği anlaşıldığından bu defa mahalline iade kararımız daha dikkatlice okunarak ve yeni bir yazışmaya sebebiyet verilmeksizin en kısa zamanda yerine getirilerek;
+Davalılardan ...’ün bir kısım davalılar vekili Av. ...’e verdiği vekaletname örneğinin temin edilmesi, yok ise adı geçen davalıya gerekçeli kararın 7201 sayılı Tebligat Kanunu hükümlerine uygun olarak tebliği ile temyiz süresinin beklenmesi,
+II- A) 7201 sayılı Tebligat Kanununun;
+1- "Bilinen Adreste Tebligat" kenar başlıklı 10. maddesinin birinci ve ikinci fıkralarında, "Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır.
+Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.",
+2- "Tebliğ imkansızlığı ve tebellüğden imtina" kenar başlıklı 21. maddesinde, "Kendisine tebligat yapılacak kimse veya yukarıdaki maddeler mucibince tebligat yapılabilecek kimselerden hiçbiri gösterilen adreste bulunmaz veya tebellüğden imtina ederse, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir ve memurlarına imza mukabilinde teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirilir. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır.
+Gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır.
+Muhtar, ihtiyar heyeti azaları, zabıta amir ve memurları yukarıdaki fıkralar uyarınca kendilerine teslim edilen evrakı kabule mecburdurlar.",
+3- “Tebellüğ edecek şahsın hasım olması” kenar başlıklı 39. maddesinde;
+“Bu kanun hükümlerine göre kendilerine tebliğ yapılması caiz olan kimselerin o davada hasım olarak alakaları varsa muhatap namına kendilerine tebliğ yapılamaz.”,
+B) Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin;
+"Muhatabın geçici olarak başka yere gitmesi" kenar başlıklı 29. maddesinin birinci ve ikinci fıkrasında, "(1) 21, 22, 23, 25, 26 ve 27 nci maddelerde yazılı kişiler, tebliğ yapılacak olanın geçici olarak başka yere gittiğini belirtirlerse, tebliğ memuru, muhatabın hangi sebeple adresten geçici olarak ayrıldığını, beyanda bulunanın adı ve soyadı ile sıfatını tebliğ tutanağına yazar. Tebliğ tutanağını beyanda bulunana imzalattırır ve tebliğ edilecek evrakı beyanda bulunana verir. Bu kişiler, tebliğ evrakını kabule mecburdurlar.
+(2) Bu kişilerin beyanlarını imzadan kaçınmaları ve tebliğ evrakını kabul etmemeleri durumunda, tebliğ memuru bu hususu tutanağa yazar, imzalar ve tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti üyesinden birine ya da kolluk amir veya memurlarına imza karşılığında teslim eder ve teslim ettiği kişinin adresini içeren ihbarnameyi gösterilen adresin kapısına yapıştırır.",
+Hükümlerine yer verilmiştir.
+Somut olayda; gerekçeli kararın davalılardan ...’in davada yasal hasmı olan kızı Bala’ya tebliğ edildiği, yapılan tebliğin usulüne uygun olmadığı anlaşıldığından, adı geçen davalının adresine 7201 sayılı Tebligat Kanunu ve Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde gerekçeli kararın tebliği ile temyiz süresinin beklenmesi, daha sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 02.10.2017 tarihinde oybirliği ile karar verildi.
