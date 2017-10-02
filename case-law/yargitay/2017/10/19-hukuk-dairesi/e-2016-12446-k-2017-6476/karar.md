@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2016/12446 E. , 2017/6476 K.
+
+"İçtihat Metni"Asıl dava davacısı- birleşen dava davalısı ... A.Ş. vek. Av. ... ile asıl dava davalısı - birleşen dava davacısı... A.Ş. vek.Av. ... ve birleşen dava davalıları 1-... 2-... vek. Av. ... arasında görülen dava hakkında...(Kapatılan) 19.Asliye Ticaret Mahkemesinden verilen 17/06/2014 gün ve 2013/95 E. - 2014/185 K. sayılı hükmün onanmasına ilişkin Dairemizin 24/03/2016 gün ve 2016/842 E. - 2016/5358 K. sayılı ilamına karşı taraf vekilleri tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan taraf vekillerinin karar düzeltme isteminin REDDİNE, takdiren 275,00.'er-TL. para cezasının karar düzeltme isteyenlerden alınarak Hazineye gelir kaydedilmesine, 02/10/2017 gününde oybirliğiyle karar verildi.
