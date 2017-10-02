@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2014/8020 E. , 2017/4173 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İcbar suretiyle irtikap
+HÜKÜM : Görevi kötüye kullanma suçundan mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın eyleminin suç tarihi itibariyle 5237 sayılı TCK'nın 257/3. maddesinde düzenlenen "görevinin gereklerine uygun davranmak için çıkar sağlamaya teşebbüs suçunu" oluşturduğu, hükümden önce 19/12/2010 tarihinde yürürlüğe giren 6086 sayılı Kanunla, TCK'nın 257. maddenin 1 ve 2. fıkralarındaki ceza miktarı indirilmesine rağmen bu fıkraya atıfta bulunan ve sanığın eylemine uyan 3. fıkrada, aynı Kanunla yapılan değişiklik sonucu öngörülen yaptırımın aleyhe sonuç doğuracak şekilde 1 yıldan 3 yıla kadar hapis ve 5.000 güne kadar adli para cezasını gerektirdiği, yine hükümden sonra 28344 sayılı Resmi Gazete'de yayımlanarak 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı Kanunun 105/5-b maddesi ile de 5237 sayılı TCK'nın 257/3. madde ve fıkra hükmünün yürürlükten kaldırılmış olduğu ve bu suretle aynı Kanunun 87. maddesiyle değiştirilen TCK'nın 252/2. maddesinde düzenlenen suça dönüştüğü, bu durumun aleyhe sonuç doğurduğu, en lehe olan yasal düzenlemenin 6086 sayılı Yasayla yapılan değişiklikten önceki haliyle 5237 sayılı TCK'nın 257/3. maddesi olduğu buna göre cezalandırmanın anılan maddenin 1. fıkrası ile yapılacağı, 1. fıkrada sadece 1 yıldan 3 yıla kadar hapis cezası öngörüldüğü ve lehe yasanın buna göre belirlendiği nazara alındığında tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Bozmaya uyularak delilleri takdir ve gerekçesi gösterilmek suretiyle sanık hakkında verilen hüküm usul ve kanuna uygun olduğundan sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 02/10/2017 tarihinde oybirliğiyle karar verildi.
