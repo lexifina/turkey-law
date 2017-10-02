@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2016/15157 E. , 2017/10798 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız Yararlanma
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1)Suça konu kaçak elektrik kullanım tutanağının 21.08.2014 tarihinde düzenlenmiş olduğunun anlaşılması karşısında; gerekçeli karara suç tarihinin 29.07.2013 olarak yazılması, suretiyle CMK'nın 232/2-c maddesine aykırı davranılması,
+2)Sanık hakkında abonesiz elektrik kullandığına dair kaçak tespit tutanağının düzenlenmesi karşısında; sanığın meskeninde kullanılan elektrik sayacının tüketimi eksik gösterip göstermediği veya sayaca tüketim miktarının belirlenmesini engelleyecek şekilde müdahale edilip edilmediğinin tespit edilebilmesi için; sanığın suça konu yerde ne kadar süredir oturduğunun ve kaçak ya da usulsüz kullanımın ne zaman başladığının kesin olarak saptanması, tespit tutanağında belirtilen tüketim değerlerine göre yine tespit tutanağında belirtilen sayaç endeksinin uyumlu olup olmadığı ve usulsüz kullanım bedeli konusunda teknik bilirkişiden rapor alınmadan, eksik kovuşturma ile uygulama yapılması,
+3)Alınacak bilirkişi raporu sonucunda, sanığın karşılıksız yararlanma kastıyla hareket ettiğinin tespiti halinde, katılan kurumun normal tarifeye göre vergili ve cezasız gerçek zararının ne olduğunun bilirkişiye hesaplattırılarak, sanık hakkında kamu davası açılmadan önce katılan kurum tarafından talep edilen zararı soruşturma aşamasında tazmin eden sanık hakkında kamu davası açılamayacağından, CMK'nın 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle sanık hakkındaki kamu davasının düşürülmesi, zarar karşılanmıyor ise sanığa kaçak elektrik kullanım bedelini hükümden önce ödemesi halinde TCK'nın 168/5. maddesi uyarınca etkin pişmanlıktan yararlanabileceği hususu hatırlatılıp, talep etmesi halinde zararı gidermesi için kendisine makul bir süre verilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik kavuşturma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan .... vekilinin temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 02.10.2017 tarihinde oybirliğiyle karar verildi.
