@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5390 E. , 2017/4157 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olmak suçundan sanık ... hakkında yapılan yargılama sırasında; Samsun 4. Ağır Ceza Mahkemesiyle Kastamonu Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Samsun 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kastamonu Ağır Ceza Mahkemesinin 30/05/2017 gün ve 2017/199 E. 2017/105 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/10/2017 tarihinde oybirliğiyle karar verildi.
