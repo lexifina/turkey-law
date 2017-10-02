@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2017/3539 E. , 2017/6214 K.
+
+"İçtihat Metni"
+Hatice Kiraz adına Av. ... ile 1 adın ve dahili davalılar 1-... 2-... aralarındaki dava hakkında verilen 31.01.2017 günlü ve 2016/266-2017/55 sayılı hükmün, temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+7201 sayılı Tebligat Kanununun 12 inci maddesine göre, tüzel kişilere tebligat yetkili temsilcilerine yapılır.
+Bir ticaret şirketinin taraf bulunduğu bir dava devam ederken şirket tasfiye haline girerse, şirketin taraf ehliyeti son bulmaz. Zira, şirketin tüzel kişiliği tasfiye amacıyla sınırlı olmak üzere devam eder. Şirket davada taraf olarak kalmayı sürdürür; yalnız, şirket davada tasfiye memurları tarafından temsil edilir , aynı yönde görüş için. Ancak ortaklık, ticaret sicilinden kaydı silininceye kadar tüzel kişiliğini korur. Bu nedenle, gerek infisah gerekse fesih kararı, ortaklığın sonunu değil, tasfiye işlemlerinin başlangıcını ifade eder.
+Nitekim, Yargıtay Hukuk Genel Kurulu’nun 10.06.2009 gün ve 2009/11-173 E. -2009/247 K sayılı ve 14.3.2012 tarih ve E. 2011/12-850, K. 2012/147 sayılı ilamlarında da; iflas eden şirketin ticaret sicilinden kaydı silinmekle dava ve taraf ehliyetinin sona ereceği kabul edilmiştir.
+Her ne kadar davalı şirketin ihyasına yönelik2013/13 E., 2013/44 K. ve 06.11.2013 tarihli kararı mevcut ise de; Mahkemece şirket ortakları oldukları anlaşılan dahili davalılar ... ve ...'nın tasfiye memuru olup olmadıkları belirlenip tasfiye memuru olmaları halinde iş bu dahili davalılara gıyabi hükmün usulüne uygun olarak tebliğ edilerek; aksi halde tasfiye memurları belirlenip tasfiye memurlarına gıyabi hükmün usulüne uygun olarak tebliğ edilerek, temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesindeki düzenleme gereği, gerektiğinde (6100 sayılı Hukuk Muhakemeleri Kanunun Geçici 3. maddesinde yer alan 1086 sayılı Yasanın temyize ilişkin hükümlerin uygulanması gerektiğine ilişkin düzenleme
+./..
+
+gereğince) Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 02.10.2017 gününde oybirliğiyle karar verildi.
