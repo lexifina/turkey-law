@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2016/16842 E. , 2017/6482 K.
+
+"İçtihat Metni"Davacı... Ltd. Şti. vek. Av. ... ile davalılar 1- ...vek. Av. ... 2- ... A.Ş vek. Av. ... arasında görülen dava hakkında ... 1. Asliye Ticaret Mahkemesi’nden verilen 27/09/2016 gün 2016/770 E. - 2016/545 K. sayılı hükmün bozulmasına ilişkin Dairemizin 04/05/2016 gün ve2015/13823 E. - 2016/8190 K. sayılı ilamına karşı davacı vekili tarafından maddi hatanın düzeltilmesi talebinde bulunulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dairemizin 04.05.2016 gün 2015 /13823 Esas- 2016/8190 karar sayılı ilamı ile ... 1. Asliye Ticaret Mahkemesi’nden verilen 27/09/2016 gün 2016/770 Esas -2016/545 Kararının davalı ... A.Ş'nin temyiz itirazları yönünden bozulmasına karar verildiği ancak sehven davalı ... A.Ş'nin 28/10/2015 tarihli temyizden vazgeçme dilekçesinin işleme alınmadığı anlaşıldığından davacı vekilinin maddi hata düzeltim talebinin kabulüyle davalı... A.Ş’nin temyiz isteminin REDDİNE, peşin harcın istek halinde iadesine, 02/10/2017 gününde oybirliğiyle karar verildi.
