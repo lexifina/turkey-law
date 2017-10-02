@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2016/15682 E. , 2017/10819 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+I)Sanık ... hakkında karşılıksız yararlanma ve mühür bozma suçlarından verilen beraat kararlarının temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, katılan ... Genel Müdürlüğü vekilinin temyiz nedeni yerinde görülmemiş olduğundan reddiyle diğer yönleri usul ve kanuna uygun ve de takdire dayalı bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+II)Sanık ... hakkında üzerine yüklenen karşılıksız yararlanma suçundan verilen beraat kararının temyiz incelemesinde;
+Katılan kurumun 02.09.2014 havale tarihli cevabi yazısına göre, katılan kurumun suçtan doğan zararının tamamının giderdiği anlaşılması karşısında, 6352 sayılı Kanun’un 84. maddesi ile değişik 5237 sayılı TCK’nın 168/5. maddesinin ilk cümlesi uyarınca sanık hakkında dava açılmaması gerektiği halde, bu hükme aykırı olarak açılan davada, dava şartı gerçekleşmediğinden, 5237 sayılı TCK’nın 168/5. ve 5271 sayılı CMK’nın 223/8. maddesi uyarınca kamu davasının düşmesine ve karar kesinleştiğinde bir suretinin Adli Sicil Kanu’nun 6/2. maddesi uyarınca mahsus siciline kaydı için Adalet Bakanlığı Adli Sicil ve İstatistik Genel Müdürlüğü’ne gönderilmesi karar verilmesi gerektiği gözetilmeden, yazılı şekilde beraatine karar verilmesi,
+Bozmayı gerektirmiş, katılan ... Genel Müdürlüğü vekilinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenler tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi uyarınca halen yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, 5237 sayılı TCK'nın 168/5. ve 5271 sayılı CMK'nın 223/8. maddesi uyarınca sanık hakkında açılan kamu davasının kovuşturma şartının gerçekleşmemesi nedeniyle DÜŞMESİNE, TCK’nın 168/5. maddesinde düzenlenen etkin pişmanlıktan birinci kez yararlanan sanık hakkında verilen kararın kesinleşmesinden sonra bir suretinin Adli Sicil Kanunu'nun 6/2. maddesi uyarınca mahsus siciline kaydı için Adalet Bakanlığı Adli Sicil ve İstatistik Genel Müdürlüğü'ne mahkemesince GÖNDERİLMESİNE 02.10.2017 tarihinde oybirliği ile karar verildi.
