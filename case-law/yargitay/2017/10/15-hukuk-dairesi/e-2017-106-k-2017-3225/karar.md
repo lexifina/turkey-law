@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/106 E. , 2017/3225 K.
+
+"İçtihat Metni"Davacı ... Plastik ve Kalıp San. Tic. A.Ş. ile davalı ... Teknolojik İnş. Tur. Tarım Gıda San. ve Tic. A.Ş., birleşen 2011/175 Esas sayılı davada davacı ... Teknolojik İnş. Tur. Tarım Gıda San. ve Tic. A.Ş. ile davalı ... Plastik ve Kalıp San. Tic. A.Ş. arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince (Tic. Mah. Sıf.) verilen 12.02.2015 gün ve 2010/122-2015/70 sayılı hükmü onayan Dairemizin 13.10.2016 gün ve 2016/2146-4246 sayılı ilâmı aleyhinde davalı - birleşen dosya davacısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 261,00 TL para cezası ile bakiye 4,60 TL red harcının karar düzeltme isteyen davalı - birleşen dosya davacısına yükletilmesine, 02.10.2017 gününde oybirliğiyle karar verildi.
