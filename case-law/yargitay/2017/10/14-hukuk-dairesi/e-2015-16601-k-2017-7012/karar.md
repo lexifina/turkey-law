@@ -1,0 +1,22 @@
+14. Hukuk Dairesi 2015/16601 E. , 2017/7012 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki ortaklığın giderilmesi davasından dolayı mahal mahkemesinden verilen hüküm davalı ... vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+K A R A R
+I- 7201 sayılı Tebligat Kanununun;
+1- "Bilinen Adreste Tebligat" kenar başlıklı 10. maddesinin birinci ve ikinci fıkralarında, "Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır.
+Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.",
+2- "Tebliğ imkansızlığı ve tebellüğden imtina" kenar başlıklı 21. maddesinde, "Kendisine tebligat yapılacak kimse veya yukarıdaki maddeler mucibince tebligat yapılabilecek kimselerden hiçbiri gösterilen adreste bulunmaz veya tebellüğden imtina ederse, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir ve memurlarına imza mukabilinde teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirilir. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır.
+Gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır.
+Muhtar, ihtiyar heyeti azaları, zabıta amir ve memurları yukarıdaki fıkralar uyarınca kendilerine teslim edilen evrakı kabule mecburdurlar.",
+II- Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin;
+"Muhatabın adreste bulunmaması, ölmesi veya adresinden sürekli olarak ayrılması halinde yapılacak işlem" kenar başlıklı 30. maddesinde;
+“(1) Adres kayıt sistemindeki yerleşim yeri adresine meşruhat verilerek çıkarılan tebligatlar hariç olmak üzere, muhatap veya muhatap adına tebliğ yapılabilecek olanlardan hiçbiri gösterilen adreste sürekli olarak bulunmazsa, tebliğ memurunun, adreste bulunmama sebebini bilmesi muhtemel komşu, yönetici, kapıcı, muhtar, ihtiyar heyeti veya meclisi üyeleri, kolluk amir ve memurlarından araştırarak beyanlarını tebliğ mazbatasına yazıp imzalatması, imzadan çekinmeleri halinde bu durumu yazarak imzalaması gerekir.
+(2) Muhatap ölmüşse veya gösterilen adresten sürekli olarak ayrılmış ve yeni adresi de tebliğ memurunca tespit edilememişse tebligat evrakı, tebligatı çıkaran mercie geri gönderilir.
+(3) Yeni adres, tebliğ memuru tarafından tespit edilmişse bu adres, tebliğ mazbatasındaki mahsus yerine ve tebliğ evrakındaki adresin bulunduğu tarafa yazılır.
+(4) Yeni adres, tebliğ memurunun tevzi bölgesi dâhilinde bulunduğu takdirde tebligat o adrese yapılır. Yeni adres, aynı PTT merkezinin diğer bir tevzi bölgesinde veya başka bir PTT merkezinin mıntıkası içinde bulunursa, tebliğ evrakı yeni adreste tebliğinin temini için memur tarafından bağlı olduğu merkeze iade olunur.
+(5) 15 inci maddede yer alan hususlar göz önünde bulundurulduğunda tebligatın, tebliğ evrakında belirtilen tarihten önce yapılamayacağının anlaşılması veya yeni adresin yabancı bir ülkeye ait olması durumunda PTT merkezi tebliğ evrakını tebligatı çıkaran mercie geri gönderir.”,
+Hükümlerine yer verilmiştir.
+Somut olaya gelince; davalılardan ... için köy muhtarına yapılan gerekçeli karar tebliğinin yukarıdaki düzenlemeler dikkate alındığında usulüne uygun olmadığı anlaşılmakla, adı geçen davalıya 7201 sayılı Tebligat Kanunu ve Tebligat Kanunu’nun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde gerekçeli kararın tebliği ile temyiz süresinin beklenmesi,
+II- Davalılardan ...’ın Av....’a verdiği vekaletname örneği ile mirasbırakan ...’ın mirasçılarını gösterir mirasçılık belgesinin ilgililerinden temin edilmesi, daha sonra temyiz incelemesi yapılmak üzere fiziki dosya ile birlikte Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 02.10.2017 tarihinde oybirliği ile karar verildi.
