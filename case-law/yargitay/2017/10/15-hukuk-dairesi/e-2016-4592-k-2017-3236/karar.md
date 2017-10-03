@@ -1,0 +1,14 @@
+15. Hukuk Dairesi 2016/4592 E. , 2017/3236 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dava, davalıya ait taşınmaza konut ve bazı eklentilerin yapılmasına dair, yapıldığı belirtilen eser sözleşmesine dayalı açılmış bakiye iş bedeli alacağının tahsili istemine ilişkin olup, mahkemenin davanın reddine dair kararı davacı vekili tarafından temyiz edilmiştir.
+Dava, TBK'nın 470 ve devamı maddelerinde düzenlenen eser sözleşmesine dayalı olarak açılmıştır. Davacı yüklenici davalı ise iş sahibidir.
+6502 sayılı Tüketicinin Korunması Hakkında Kanun'un 3/1. maddesindeki tanımlara göre tüketici işlemi; mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi, tüketici, ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, sağlayıcı, kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla tüketiciye hizmet sunan ya da hizmet sunanın adına ya da hesabına hareket eden gerçek veya tüzel kişiyi ifade eder. Aynı Yasa'nın 73/1. maddesine göre tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğabilecek uyuşmazlıklara ilişkin davalarda tüketici mahkemeleri görevlidir.
+6502 sayılı Yasa ile eser sözleşmesi de bu yasa kapsamına alınmış olup depo ve araba park yeri yapıldığı belirtilen yerin niteliği de gözetildiğinde, ticari ve mesleki amaçlarla hareket etmeyen davalı iş sahibinin taraf olduğu eser sözleşmesi de tüketici işlemidir. Bu durumda davaya bakmaya tüketici mahkemesi görevli olduğundan, o yerde tüketici mahkemesi bulunması halinde bu mahkemede bakılmak üzere göreve ilişkin dava
+şartı yokluğu nedeniyle davanın usulden reddine karar verilmeli, bulunmaması halinde ise asliye hukuk mahkemesi tarafından tüketici mahkemesi sıfatıyla dava görülmelidir.
+Somut olayda, ... ilçesinde tüketici mahkemesi bulunmadığından tüketici mahkemesi sıfatıyla davaya bakılması gerekirken bu yönde işlem yapılmaksızın asliye hukuk mahkemesine açılan davada görev kuralları gözetilmeksizin esastan inceleme yapılarak yazılı şekilde karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda yazılı nedenlerle davacının temyiz itirazlarının kabulüne ve hükmün temyiz eden davacı yararına BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 03.10.2017 gününde oybirliğiyle karar verildi.
