@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/11824 E. , 2017/6063 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda ... Köyü çalışma alanında bulunan 101 ada 77, 78, 144, 102 ada 15 parsel sayılı sırasıyla 2.083.04, 1.447.34, 1.127.08 ve 3.952,52 metrekare yüzölçümündeki taşınmazlar bağışlama ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ... miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmış, yargılama sırasında ... ve arkadaşları taşınmazların murisleri...'den kaldığı iddiasıyla davaya katılmıştır. Mahkemece yapılan yargılama sonunda davacı ...'ın davasının reddine, müdahil davacılar ... ve arkadaşlarının davasının kabulüne, çekişmeli taşınmazların tespitlerinin iptali ile belirtilen payları oranında... mirasçıları adına tapuya tesciline karar verilmiş; hüküm, davacı ... vekili ile davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve yargılama sırasında ileri sürülmeyen sebeplerin temyiz sebebi olarak incelenmesi mümkün bulunmadığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden ayrı ayrı alınmasına, 03.10.2017 gününde oybirliği ile karar verildi.
