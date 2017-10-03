@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/1637 E. , 2017/6969 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5237 sayılı TCK'nın 89/1, 89/2-b, 62/1, 52/2-4, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın yerleşim yeri içinde, bölünmüş, tek yönlü ve iki şeritli yolun en sağ şeridinde park halindeki aracını geriye manevra yaparak 50 metre sürdükten sonra, karşıdan karşıya geçmekte olan katılana orta refüjün yakınında, aracının sol arka çamurluk kısmı ile çarpması neticesinde katılanın vücudunda kemik kırığı oluşacak şekilde yaralanması şeklinde gerçekleşen olayda, TCK'nın 22/3. maddesinde tanımlı bilinçli taksir koşullarının oluştuğu gözetilmeden yazılı şekilde eksik ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmolunan 9 ay karşılığı adli para cezasında TCK'nın 89/2-b maddesi uyarınca 1/2 oranında artırım yapıldıktan sonra, belirlenen 13 ay 15 gün gün karşılığı adli para cezasında TCK'nın 62/1. maddesi uyarınca 1/6 oranında indirim yapılırken 11 ay 7 gün karşılığı adli para cezası belirlenmesi gerekirken hesap hatası yapılarak 11 ay 27 gün adli para cezası belirlenmesi suretiyle fazla ceza tayini,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak; yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının, (1). Maddesinin üçüncü paragrafında yer alan "11 ay 27 gün" ibaresinin hükümden çıkarılarak yerine "11 ay 7 gün" ibaresinin yazılması, dördüncü fıkrasında yer alan "7.140 TL" ibaresinin hükümden çıkarılarak yerine "6.740 TL" ibaresinin yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 03/10/2017 tarihinde oybirliğiyle karar verildi.
