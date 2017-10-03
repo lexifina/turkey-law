@@ -1,0 +1,13 @@
+20. Ceza Dairesi 2017/6444 E. , 2017/4848 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Uyuşturucu madde ticareti yapma suçundan sanık ...'ın TCK'nun 188/3, 52/2-4, 53, 58, 54 ve 63. maddeleri uyarınca 12 yıl hapis ve 8.000 lira adli para cezası ile cezalandırılmasına, hak yoksunluğuna, taksitlendirmeye, hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine, mahsuba ve müsadereye ilişkin Aydın 1. Ağır Ceza Mahkemesince verilen 07.04.2015 tarih ve 19-103 sayılı hükmün, sanık müdafii tarafından temyiz edilmesi üzerine Dairemizin 29.02.2016 tarih ve 14905-1186 sayı ile hükmün bozulmasına karar verildiği, Yargıtay Cumhuriyet Başsavcılığı'nın 18.03.2016 tarih ve 176680 sayı ile itiraz kanun yoluna müracaat ettiği, Yargıtay Ceza Genel Kurulu'nun 14.02.2017 tarih 2016/20-731 esas 2017/62 karar sayılı kararı ile bozma kararının kaldırılmasına ve hükmün esasının incelenmesi için dosyanın tevdiine karar verildiği anlaşılmakla dosyanın incelenmesinde;
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile aşağıda belirtilen dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararı ile, 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, CMUK’nın 321. maddesi gereğince hükmün BOZULMASINA; ancak bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesi uyarınca giderilmesi mümkün bulunduğundan;
+TCK'nın 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ve yerine “Anayasa Mahkemesi'nin 08.10.2015 tarihli iptal kararından sonra oluşan durumuna göre, sanık hakkında, TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin yazılması suretiyle, hükmün DÜZELTİLEREK ONANMASINA, tutuklama koşullarında bir değişiklik bulunmamasına ve tutuklu kaldığı süreye göre sanık hakkındaki salıverilme isteğinin reddine, 03.10.2017 tarihinde oybirliğiyle karar verildi.
