@@ -1,0 +1,7 @@
+9. Hukuk Dairesi 2017/25025 E. , 2017/14760 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+DAVA :Taraflar arasındaki kıdem tazminatı, ihbar tazminatı ile genel tatil ücreti, hafta tatili ücreti, fazla mesai ücreti ve yıllık izin ücretinin davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hüküm süresi içinde duruşmalı olarak temyizen incelenmesi davalı avukatınca istenilmiş, dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 18/04/2017 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmiş, duruşma günü davalı adına avukat ... ile, karşı taraf adına avukat ... ... geldiler. Duruşmada hazır bulunan avukatın sözlü açıklamaları ve Tetkik Hakimi tarafından düzenlenen rapor dinlenildikten sonra, dosya incelenmiş ve Dairemizin 2015/17730 Esas 2017/6802 Karar gereğince eksikliklerin giderilmesi için dosya geri çevrilmiştir.
+İşlem tamamlandıktan sonra Tetkik Hâkimi tarafından düzenlenen rapor dinlendi, dosya incelendi , gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, tarafların yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, davacı yararına takdir edilen 1.480.00 TL. duruşma avukatlık parasının karşı tarafa yüklenmesine, aşağıda yazılı temyiz giderinin temyiz edenlere yükletilmesine, 03/10/2017 gününde oybirliğiyle karar verildi.
