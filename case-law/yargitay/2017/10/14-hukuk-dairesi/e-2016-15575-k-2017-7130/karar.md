@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2016/15575 E. , 2017/7130 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 26.11.2012 gününde verilen dilekçe ile tapu iptali ve tescil, olmadığı takdirde tazminat istenmesi üzerine yapılan muhakeme sonunda; davanın reddine dair verilen 23.06.2016 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı ... vekili tarafından istenilmekle, tayin olunan 03.10.2017 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... geldi. Karşı taraftan gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Mahkemece, Dairemizin bozma ilamı doğrultusunda araştırma ve inceleme yapılarak verilmiş olan karar usul ve yasaya uygun bulunduğundan ve özellikle dava; tapu iptali ve tescil mümkün olmadığı takdirde taşınmaz ve üzerindeki muhdesata ilişkin tazminat istemine ilişkin olup, davacının 21.09.2012 günlü "muvakiyetnamedir" başlıklı adi yazılı belgeye dayalı alacağa ilişkin ayrı bir dava açma hakkı bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 03.10. 2017 tarihinde oybirliği ile karar verildi.
