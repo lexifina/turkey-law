@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/6131 E. , 2017/6344 K.
+
+"İçtihat Metni"adına Av. ... ile ... adına Av. ... arasındaki dava hakkında i tarafından verilen 23.10.2014 günlü ve 2012/341 Esas 2014/402 Karar sayılı hükmün, temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davaya konu olan 2012/25716 sayılı ödeme emrinin arka sayfalarını da içerir şekilde onaylı ve okunaklı birer suretleri ile davacıya tebliğine ilişkin tebligat belgelerinin tamamının ve ayrıca davacının davalı Kuruma itirazı var ise, bu itirazın ve Kurumca itiraza verilen cevabi yazının tebliğ tarihini de belirtir belgeler ile birlikte Kurum'dan sorularak istenip eklenmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı Kurum avukatının temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 03.10.2017 gününde oybirliğiyle karar verildi.
