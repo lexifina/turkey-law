@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2016/1603 E. , 2017/6978 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 5271 sayılı CMK'nın 223/2-e maddesi uyarınca beraat
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hüküm, katılanlar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan ...'ın sevk ve idaresindeki aracın, katılanların beyanlarına göre, başka bir aracın sollama yaptığı esnada, sol tarafından temas ederek yoldan çıkmasına sebebiyet verip, yoldan çıkarak devrilen araç içinde bulunan katılanların basit tıbbi müdahale ile yaralanmaları şeklinde meydana gelen olayda; katılanların aracına temas ederek yoldan çıkmasına sebebiyet verdiği iddia olunan sanığa ait araç üzerinde 21/11/2014 tarihinde kaportacı bilirkişi marifetiyle yaptırılan incelemede, söz konusu aracın sağ arka çamurluğunun boyalı, sağ arka kapısının dış sacının değiştirilmiş ve devamla boyanmış, sağ ön kapısının boyanmış, sağ ön çamurluğunun boyanmış ve çekiçlenerek düzeltilmiş, ön kaputunun, sol ön çamurluğunun ve sol arka kapısının boyanmış olduğunun belirtildiği, bu tespitlerle birlikte araç üzerindeki boyama, değiştirme ve düzeltme işlemlerinin hangi tarihlerde yapıldığının tespitinin çok zor olduğunun da ayrıca belirtildiği göz önünde bulundurularak, tebliğnamede araç üzerinde yapılan boya ve değişim işlem tarihlerinin belirlenmesinin ardından sanığın hukuki durumunun takdir ve tayin edilmesi gerektiği yönünde bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanların kusur durumuna ve eksik inceleme ile hüküm kurulduğuna ilişkin temyiz itirazlarının reddi ile hükmün isteme aykırı olarak ONANMASINA, 03/10/2017 tarihinde oybirliğiyle karar verildi.
