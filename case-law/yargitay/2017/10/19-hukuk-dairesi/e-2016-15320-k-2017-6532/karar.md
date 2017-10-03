@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2016/15320 E. , 2017/6532 K.
+
+"İçtihat Metni"Davacı ... A.Ş. vek. Av. ... ile davalılar 1-... 2-... 3-... 4- ... vek. Av. ... arasındaki itirazın iptali davası hakkında ... Asliye Ticaret Mahkemesi'nden verilen 05/11/2015 gün ve 2013/403 E. - 2015/443 K. sayılı hükmün davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Dairemizin 15/07/2016 tarihli kararında davalılar vekili tarafından 31/05/2016 tarihli davayı kabul dilekçesi verildiği ancak davalı ... ve davalı ... adına dosyaya sunulan vekaletnamelerde davalılar vekilinin davayı kabul yetkisinin bulunmadığı anlaşıldığından belirtilen eksiklik giderildikten sonra tekrar gönderilmek üzere dosyanın yerel mahkemesine geri çevrilmesine karar verilmiş, davalılar vekili tarafından vekaletnamelerde "feragati davayı kabul" yetkisi bulunduğu yönündeki beyan dilekçesi ile dosyada mevcut olan vekaletnamelerin tekrar sunulması üzerine dosyanın Dairemize gönderildiği görülmüştür.
+Davalılar vekili tarafından sunulan vekaletnamelerdeki "feragati davayı kabul" yetkisi "davayı kabul" yetkisini kapsamadığından açıkça davayı kabul yetkisi bulunan vekaletname aslı veya onaylı suretinin eklenerek gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 03/10/2017 gününde oybirliği ile karar verilmiştir.
