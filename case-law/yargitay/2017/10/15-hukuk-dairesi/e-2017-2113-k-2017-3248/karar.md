@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2017/2113 E. , 2017/3248 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... vs. arasındaki davadan dolayı ... 2. Asliye Hukuk Hakimliğince verilen 04.10.2016 gün ve 2016/524-616 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dairemizin 07.03.2016 tarih, 2015/3760 Esas ve 2016/1478 Karar sayılı bozma ilâmına karşı yerel mahkemece direnilmesi üzerine, direnme kararı davacı vekili tarafından yasal süresi içerisinde temyiz edilmekle 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 45. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen geçici 4. maddenin 2. fıkrası hükmü gereğince Dairemize gönderilmekle, Dairemizce yapılan incelemede yukarıda tarih ve numarası yazılı bozma kararının doğru olduğu ve direnme kararının yerinde olmadığı düşünüldüğünden ve bozma ilâmında karşı oy bulunduğundan temyiz incelemesi yapılmak üzere dosyanın Yargıtay Yüksek Hukuk Genel Kurulu'na gönderilmesine, aynı maddenin 4. fıkrası gereğince karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın Yargıtay Hukuk Genel Kurulu Başkanlığı'na GÖNDERİLMESİNE, 03.10.2017 gününde oybirliğiyle karar verildi.
