@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2017/2091 E. , 2017/3247 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... Sağlık ve Sosyal Tesisler A.Ş. vs. arasındaki davadan dolayı ... 8. Asliye Hukuk Hakimliğince verilen 07.10.2016 gün ve 2016/256-2016/439 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay Yüksek 3. Hukuk Dairesi'nin 10.03.2015 tarih, 2014/17468 Esas ve 2015/3875 Karar sayılı bozma ilâmına yerel mahkemece direnilmesi üzerine, direnme kararı davacı vekili tarafından yasal süresi içerisinde temyiz edilmekle 24.11.2016 tarih ve 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 45. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanununa eklenen geçici 4. maddenin 2. fıkrası hükmü gereğince dosya Dairemize gönderilmekle, Dairemizce yapılan incelemede yukarıda tarih ve numarası yazılı bozma kararında karşı oy mevcut olup direnme kararının Yargıtay Yüksek Genel Kurulu'nca değerlendirilmesi düşünüldüğünden temyiz incelemesi yapılmak üzere dosyanın Yargıtay Yüksek Hukuk Genel Kurulu'na gönderilmesine, aynı maddenin 4. fıkrası gereğince karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın görevli Yargıtay Hukuk Genel Kurulu Başkanlığı'na GÖNDERİLMESİNE, 03.10.2017 gününde oybirliğiyle karar verildi.
