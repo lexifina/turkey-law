@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/9906 E. , 2017/6955 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62, 50/3, 50/1-d. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+TCK'nın 50/1-d maddesindeki "belirli yerlere gitmekten veya belirli etkinlikleri yapmaktan yasaklama" seçenek tedbirinin içeriği, Denetimli Serbestlik ve Yardım Merkezleri ile Koruma Kurulları Yönetmeliğinin 38/son maddesinde "belirli yerler ve etkinlikler; sanık veya hükümlünün suç işlemesinde, suça yönelmesinde ya da zararlı alışkanlıklar edinmesinde veya bağımlılık yapan maddeleri kullanmasında; çevresel, psikolojik, sosyal ve ekonomik etkisi bulunan ya da sanık veya hükümlünün yeniden suç işlemesine yol açan etkenleri tetikleyecek yerler veya etkinlikler" şeklinde açıklanmış olup, sanığın alkollü içki tüketimi yapılan (restoran, bar vb.) yerlere gitmekten, yasaklanması ile yetinilmesi gerekirken "alkol tüketilen yerlere gitmekten yasaklanması” şeklinde, içeriği anılan Yönetmelik kapsamına aykırı ve infaz kabiliyeti olmayan seçenek tedbire hükmedilemeyeceğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının 4. bendinde yer alan "ceza miktarı kadar” ibaresinden sonra gelen kısım çıkarılarak "sanığın alkollü içki tüketimi yapılan (restoran, bar vb.) yerlere gitmekten, yasaklanma" ibarelerinin yazılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 03.10.2017 tarihinde oybirliğiyle karar verildi.
