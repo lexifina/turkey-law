@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2016/609 E. , 2017/3013 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : TCK'nun 81/1, 35/2, 29, 62, 53, 63. maddeleri uyarınca 2 yıl 6 ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+O yer Cumhuriyet savcısının 17/04/2014 tarihli hükmü 22/04/2014 tarihinde bir haftalık yasal süre içinde temyiz ettiği anlaşıldığından, tebliğnamedeki temyizin reddi düşüncesine iştirak edilmemiş,
+Mağdurdan kaynaklanan ve haksız tahrik teşkil eden söz ve eylemlerin niteliği nedeniyle, 1/4'den 3/4'e kadar ceza indirimi ve öngören TCK'nun 29. maddesi uyarınca makul indirim yapılması yerine, çok daha vahim hallerde uygulanabilecek şekilde azami surette indirim yapılarak eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanık ...'ın, mağdur ...'u kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin, cezayı azaltıcı eleştiri nedeni saklı kalmak üzere, haksız tahrik ve takdiri indirim sebeplerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri ve düzeltme nedeni dışında bir isabetsizlik görülmediğinden, o yer Cumhuriyet savcısının suç vasfına, sanık müdafiinin suç vasfına, delillerin değerlendirilmesine, sübuta vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, 24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin sanık hakkında bu madde ile yaptığı uygulama yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasında yer alan 5237 sayılı TCK.nun 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünceye uygun olarak ONANMASINA, 03/10/2017 tarihinde oybirliğiyle karar verildi.
