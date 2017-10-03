@@ -1,0 +1,6 @@
+14. Hukuk Dairesi 2016/15178 E. , 2017/7131 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 20.05.2010 gününde verilen dilekçe ile tapu iptali ve tescil talebi üzerine bozma ilamına uyularak yapılan muhakeme sonunda; davanın reddine dair verilen 01.06.2016 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı ... vekili tarafından, duruşmasız olarak temyizi ise davalı ... İnşaat Tur.Tic.San.Ltd.Şti vekili tarafından istenilmekle, tayin olunan 03.10.2017 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... ile karşı taraftan davalı ... vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü: KA R A R
+Mahkemece uyulan Dairemizin bozma ilamı doğrultusunda hüküm kurulmuş olmasına göre yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 1.480 TL Yargıtay duruşma vekalet ücretinin davacıdan alınıp davalı ...'e verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 03.10.2017 tarihinde oybirliği ile karar verildi.
