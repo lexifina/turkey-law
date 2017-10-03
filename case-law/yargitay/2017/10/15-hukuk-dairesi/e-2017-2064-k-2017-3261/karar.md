@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/2064 E. , 2017/3261 K.
+
+"İçtihat Metni"Davacı ... San. ve Tic. Ltd. Şti. ile davalılar ... Prefabrik Mesken ve End. Yapı Elem. İnş. Taah. ve San. Tic. Ltd. Şti. vs. arasındaki davadan dolayı ... Bölge Adliye Mahkemesi 3. Hukuk Dairesince verilen 09.03.2017 gün ve 2017/155-172 sayılı hükmün Yargıtayca incelenmesi davalılar vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davalı ... Prefabrik Mesken ve End. Yapı Elem. İnş. Taah. ve San. Tic. Ltd. Şti. vekiline ... Bölge Adliye Mahkemesi 3. Hukuk Dairesi'nin 2017/155 Esas 2017/172 Karar sayılı 09.03.2017 tarihli kararının tebliğ edildiğine dair belge bulunmadığından adı geçen şirket vekilinin temyiz edilen kararın tebliğine dair tebligat parçasının kalemce araştırılarak dosyasına konulması, bulunmaması ya da çıkartılmamamış olması halinde tebliğ edilip temyiz süresinin geçmesi beklendikten ve temyizi halinde gerekli işlemler tamamlandıktan sonra Dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 03.10.2017 gününde oybirliğiyle karar verildi.
