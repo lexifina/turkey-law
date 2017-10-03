@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2016/2568 E. , 2017/4945 K.
+
+"İçtihat Metni"MAHKEMESİ : ... FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 27/11/2014 gün ve 2014/166-2014/138 sayılı kararı onayan Daire’nin 09/11/2015 gün ve 2015/5111-2015/11760 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Dairemizin 09.11.2015 tarihli onama ilamı davalı vekili Av....’e 31.12.2015 tarihinde tebliğ edilmiş olup, davalı vekili 04.01.2016 havale tarihli dilekçeyle vekillikten istifa ettiğini bildirerek tebligatı iade etmiştir. Mahkemece vekilin istifa dilekçesi ve Dairemizin onama ilamı davalı asile 12.01.2016 tarihinde tebliğ edilmiş ve davalı vekili Av. ... tarafından 26.01.2016 tarihinde karar düzeltme dilekçesi sunulmuştur. HUMK 440'ıncı maddesinde öngörülen 15 günlük karar düzeltme süresi onama ilamının davalı vekili Av....’e tebliğ edildiği 31.12.2015 tarihinde başlamış olup vekilin bu süre içinde vekillikten istifa etmesi sürenin yeniden başlaması sonucunu doğurmayacağından süresinde yapılmayan karar düzeltme dilekçesinin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcın isteği halinde karar düzeltme isteyene iadesine, 03/10/2017 tarihinde oybirliğiyle karar verildi.
