@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2017/2155 E. , 2017/3259 K.
+
+"İçtihat Metni"Davacı ... Kurumu ile davalı ... arasındaki davadan dolayı ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince verilen 01.06.2017 gün ve 2017/613-2017/751 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Taraflar arasındaki uyuşmazlık, proje destekleme sözleşmesinden kaynaklanmakta olup, eser sözleşmesinden doğan bir uyuşmazlık bulunmamaktadır. ... Bölge Adliye Mahkemesi'nin eser sözleşmesinden kaynaklanan ihtilâflara bakan 27. Hukuk Dairesi'nin görevsizlik kararı üzerine gönderilen 4. Hukuk Dairesi'nce de uyuşmazlığın, proje destekleme sözleşmesinden kaynaklandığı benimsenerek istinaf başvurusu incelenip esastan reddine karar verildiği anlaşılmaktadır. Bu halde ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nden verilen karara karşı temyiz itirazlarını inceleme görevi Yüksek 13. Hukuk Dairesi'ne aittir. Ancak anılan Dairece de Dairemize gönderme kararı verildiğinden, temyiz incelemesi yapmakla görevli Dairenin belirlenmesi için dosyanın Yargıtay Hukuk İşbölümü İnceleme Kurulu'na gönderilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın Yargıtay Yüksek Hukuk İşbölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 03.10.2017 gününde oybirliğiyle karar verildi.
