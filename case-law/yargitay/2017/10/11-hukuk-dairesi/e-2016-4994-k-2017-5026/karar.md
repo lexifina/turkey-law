@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2016/4994 E. , 2017/5026 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... 4. Asliye Hukuk Mahkemesi’nce verilen 14/12/2015 gün ve 2015/621-2015/936 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Davacı vekili, davalının başvurusu üzerine ... Tüketici Sorunları Hakem Heyeti tarafından verilen 22.06.2015 tarih, 2015/1135 sayılı karar ile davacının müvekkili bankadan kullandığı ticari kredi nedeniyle tahsil edilen 500,00 TL ücretin davalıya iadesine karar verildiğini, söz konusu kararın kullanılan kredinin ticari kredi olması ve hakem heyetinin görev alanı dahilinde bulunmaması nedeniyle hatalı olduğunu ileri sürerek bahsi geçen Tüketici Hakem Heyeti kararının iptaline karar verilmesini talep ve dava etmiş, mahkemece yapılan yargılama neticesinde görevsizlik kararı verilmiştir. 6502 Sayılı Yasanın 70. maddesi uyarınca mahkemece Tüketici Hakem Heyeti kararına itiraz üzerine Tüketici Mahkemesi tarafından verilen karar kesin nitelikte olup temyizi kabil değildir.
+HUMK'nın 432/4 maddesi ile 01.06.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca temyizi kabil olmayan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, Yargıtay tarafından da bir karar verilebileceği öngörüldüğünden, davacı vekilinin HUMK'nın 432/4'üncü maddesi uyarınca, temyiz isteminin reddine karar verilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle, temyiz eden davacı vekilinin temyiz isteminin hüküm tarihinde yürürlükte bulunan HUMK'nın 432/4'üncü maddesi uyarınca REDDİNE, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 04.10.2017 tarihinde oybirliğiyle karar verildi.
