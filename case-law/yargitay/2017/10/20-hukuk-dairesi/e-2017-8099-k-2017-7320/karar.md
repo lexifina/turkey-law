@@ -1,0 +1,7 @@
+20. Hukuk Dairesi 2017/8099 E. , 2017/7320 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi 16. Hukuk Dairesi
+
+Davacılar vekili tarafından ... Bölge Adliye Mahkemesi 16. Hukuk Dairesi başkan ve üyesi hakkında reddi hâkim yoluna başvurulmuştur. Reddi istenilen üye, davadan çekilmiştir. Reddi istenilen başkanında katılımıyla oluşan merci tarafından üyenin çekilme talebinin kabulüne, başkana ilişkin reddi hakim isteminin HMK'nun 41. maddesi uyarınca geri çevrilmesine karar verilmiş, geri çevirme kararının Yargıtayca incelenmesinin davacılar vekili tarafından istenilmesi üzerine ... Bölge Adliye Mahkemesi 16. Hukuk Dairesi 13.01.2017 tarihli ek kararla geri çevirmeye ilişkin kararların HMK'nun 41/3 maddesi uyarınca esas hükümle birlikte temyiz edilebileceği, davanın ilk derece mahkemesinde derdest olduğu gerekçesiyle temyiz talebinin reddine karar vermiş, davacılar vekili tarafından ek karar temyiz edilmiş olmakla dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, HUMK'nun 41.maddesi uyarınca verilen geri çevirme kararının, aynı kanunun 41/3 maddesi uyarınca uyuşmazlığın esasına ilişkin hüküm ile birlikte temyizi kabil olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan ek kararın ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 04/10/2017 gününde oy birliği ile karar verildi.
