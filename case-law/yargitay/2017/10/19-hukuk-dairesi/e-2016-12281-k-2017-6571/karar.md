@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2016/12281 E. , 2017/6571 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin davalı nezdindeki maaş hesabında halihazırda maaş haczi bulunmasına rağmen davalı bankaya olan borcu sebebiyle davalının müvekkili aleyhine icra takibi yapması yanında maaş hesabının bir kısmına da haksız şekilde bloke koyup kesinti yaptığını savunarak, bloke konulan miktarın davalıdan tahsili ile blokenin kaldırılmasına karar verilmesini dava ve talep etmiştir.
+Davalı vekili, icra dosyasına yatan bir para olmadığı için davanın öncelikle hukuki yarar yokluğundan reddine karar verilmesi gerektiğini, bunun yanı sıra taraflar arasındaki bankacılık sözleşme uyarınca davacının müvekkili nezdindeki borçlarının karşılanabilmesi için müvekkilinin takas, mahsup ve hapis hakkına sahip olduğunu savunarak, davanın reddini talep etmiştir.
+Mahkemece, toplanan deliller, alınan bilirkişi raporu ve yapılan yargılama uyarınca, taraflar arasında imzalanan kredi sözleşmesi ile davacının davalı bankadan kullandığı kredinin teminatı olarak banka nezdinde bulunan tüm alacakları, mevduat ve bloke hesapları üzerinde hapis, mahsup ve takas etme yetkisini davalı bankaya verdiği, borcun ödenmemesi sebebiyle teminat olarak bankaya sözleşme gereğince bu yetkinin verilmesinin haksız şart olarak nitelendirilemeyeceği zira davacının sözleşmenin her sayfasını ayrı ayrı imzalamış olup, serbest iradesi ile sözleşmenin şartlarına uygun olarak kredi borcu taksitlerinin bankadan aldığı maaştan kesilmesi için otomatik ödeme talimatı verdiği gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından süresinde temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 04/10/2017 gününde oybirliğiyle karar verildi.
