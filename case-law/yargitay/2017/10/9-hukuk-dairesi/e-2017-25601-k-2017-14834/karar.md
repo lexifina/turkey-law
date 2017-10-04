@@ -1,0 +1,10 @@
+9. Hukuk Dairesi 2017/25601 E. , 2017/14834 K.
+
+"İçtihat Metni" MAHKEMESİ :İŞ MAHKEMESİ
+Davacı vekili, müvekkilinin 10/07/2006 tarihinde davalı iş yerinde grafiker olarak çalışmaya başladığını, işe girdiği tarihten Mayıs 2008 tarihine kadar işveren tarafından sigortasının yapılmadığını, Mayıs 2008 tarihinde kısa bir süre sigorta yapıldığını, sonrasında işten çıkartılmış gibi gösterilerek sigortası işten çıkış tarihine kadar yatırılmadığını, müvekkilinin aylık olarak 2.500,00 TL maaş aldığını, maaşının çoğu zaman banka kanalıyla ödenmekle çoğu zaman da elden ödendiğini beyanla müvekkilinin 10/07/2006 tarihinden 28/10/2010 tarihine kadar davalı iş yerinde sigortalı olduğunun tespitine karar verilmesini talep ve dava etmiştir.
+Y A R G I T A Y K A R A R I
+Yukarıda tarih ve numarası yazılı mahkeme kararı Mahkemece temyiz incelemesi için Dairemize gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Yargıtay Hukuk ve Ceza Dairelerinin görevleri 18.06.2014 tarihli 6545 Sayılı Kanun'un 31. maddesiyle değiştirilen 2797 Sayılı Yargıtay Kanunu'nun 14. maddesi gereğince Yargıtay Birinci Başkanlık Kurulu'nun 20.01.2017 tarih ve 1 sayılı kararı ile belirlenmiştir.
+İnceleme konusu karar, hizmet tespiti talebine ilişkin olup, yukarıda sözü edilen Yargıtay Birinci Başkanlık Kurulu'nun iş bölümü kararına ve Yargıtay 10. Hukuk Dairesinin bozma kararının bulunmasına göre, belirgin biçimde Dairemizin inceleme alanı dışında kalmakta ve hizmet tespiti taleplerinin temyiz incelemesi Yargıtay 10. Hukuk Dairesi'nin görevine girmektedir.
+SONUÇ:
+Yukarıda açıklanan nedenlerle temyiz incelemesi Dairemizin görevine girmeyip Yargıtay 10. Hukuk Dairesi'nin görevine girdiğinden, dava dosyasının 2797 sayılı Yargıtay Kanunu'nun 6723 sayılı Kanun ile değişik 60/3. maddesi gereğince Yargıtay 10. Hukuk Dairesi'ne GÖNDERİLMESİNE, 04.10.2017 tarihinde oy birliğiyle karar verildi.
