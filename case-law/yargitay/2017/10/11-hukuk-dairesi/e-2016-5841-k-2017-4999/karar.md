@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2016/5841 E. , 2017/4999 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... 1. Asliye Ticaret Mahkemesi’nce verilen 02/12/2015 gün ve 2015/446 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Yargıtay İçtihatları Birleştirme Hukuk Genel Kurulu'nun 21.02.2014 tarih ve 2013/1 Esas, 2014/1 Karar sayılı ilamında; ilk derece mahkemelerince verilen ihtiyati tedbir taleplerinin reddi veya bu taleplerin kabulü halinde itiraz üzerine verilen kararların bölge adliye mahkemelerinin göreve başlama tarihine kadar istinaf yolu yerine temyiz yoluyla incelenemeyeceği öngörülmüştür. Yerel mahkemece verilen ihtiyati tedbir kararı istinaf mahkemelerinin göreve başlamasından önce verilmiş olmakla anılan İBK uyarınca temyizi kabil değildir. Temyizi kabil olmayan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün ve 1989/3 Esas, 1990/4 Karar sayılı İçtihadı Birleştirme Kararı uyarınca, Yargıtay tarafından da karar verilebileceğinden davacı vekilinin, mahkemenin 02.12.2015 tarihli ihtiyati tedbir talebinin reddine ilişkin ara kararına yönelik temyiz isteminin HUMK 432/4. madde hükmü uyarınca reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz istemlerinin REDDİNE, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 04/10/2017 tarihinde oybirliğiyle karar verildi.
