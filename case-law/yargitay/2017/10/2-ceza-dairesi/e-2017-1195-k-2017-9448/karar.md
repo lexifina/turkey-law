@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2017/1195 E. , 2017/9448 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanık hakkında 14.11.2006 tarihinde işlediği hırsızlık suçu nedeniyle 06.12.2006 tarihli iddianame ile dava açıldığı, Erdemli 1. Asliye Ceza Mahkemesince yapılan kovuşturma sonucunda 27.04.2007 gün ve 2006/330 E., 2007/125 K. sayılı karar ile sanığın TCK’nın 142/2-b ve 62. maddeleri uyarınca 2 yıl hapis, yine aynı Kanun’un 116/1 ve 62. maddeleri uyarınca 5 ay hapis cezası ile mahkûmiyetine karar verildiği, hükmün sanık müdafii tarafından temyizi üzerine 6. Ceza Dairesi tarafından yapılan temyiz incelemesi sonucunda 02.04.2013 gün ve 2010/8964 E., 2013/6786 K. sayılı ilam ile bozulmasına karar verildiği, bilahare bozma üzerine dosya 2014/367 esasa kaydedilmek ve bozmaya uyulmak suretiyle 21.01.2016 tarihinde yeniden mahkûmiyet kararı verilerek sanık müdafiinin temyizi üzerine dosya bu kez dairemize gönderilmiş ise de; UYAP’tan yapılan sorgulamada Erdemli 1. Asliye Ceza Mahkemesinin 27.04.2007 gün ve 2006/330 E., 2007/125 K. sayılı kararının Dairemizin 21.05.2014 gün ve 2014/9382 E., 2014/14164 K. sayılı ilamı ile de bozulmasına karar verildiğinin anlaşılması karşısında; sanık hakkında mükerrer mahkûmiyete neden olunmaması yönünden dairemizin bozma ilamı üzerine mahkemece dosyanın farklı bir esasa kaydedilerek herhangi bir işlem yapılıp yapılmadığı hususu araştırılarak buna ilişkin düzenlenecek tutanağın ya da varsa ilgili bilgi ve belgelerin dosyasına eklendikten sonra incelenmek üzere iadesinin sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 04.10.2017 gününde oybirliğiyle karar verildi.
