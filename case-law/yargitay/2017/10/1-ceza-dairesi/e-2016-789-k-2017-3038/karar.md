@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2016/789 E. , 2017/3038 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : 5237 sayılı TCK'nun 81/1, 35/2, 29, 62/1, 53/1, 63 ve CMUK'nun 326/son maddeleri uyarınca 3 yıl 1 ay 15 gün hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...’ın, mağdur ... ...’e yönelik kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin, haksız tahrik ve cezayı azaltıcı takdiri indirim sebeplerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, bozma üzerine verilen hükümde düzeltme nedenleri dışında bir isabetsizlik görülmediğinden sanık müdafiinin sanığın beraat etmesi gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Türkiye Cumhuriyeti Anayasasının 90. maddesi delaleti ile ülkemizin de taraf olduğu Avrupa İnsan Hakları Sözleşmesinin 6/3-c maddesi uyarınca, ayrıca Avrupa İnsan Hakları Mahkemesinin, sözleşmenin anılan maddesinde yer alan ücretsiz müdafii yardımından yararlanma koşullarından "Adaletin selametinin gerektirmesi'' kıstası ile ilgili yerleşmiş içtihatları da dikkate alınarak; sanık ...’ın CMK'nun 150/2. maddesi uyarınca kendisine atanan müdafii yardımından ücretsiz olarak faydalanma hakkı bulunduğu halde, yargılama giderleri arasında gösterilmesi ve 24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulama kanuna aykırı ise de bu hususlar yeniden yargılama yapılmasını gerektirmediğinden, CMUK'nun 322. maddesindeki yetkiye dayanılarak; hüküm fıkrasında yer alan 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde, ayrıca hüküm fıkrasının mahsus bölümünde yer alan 533,00 TL zorunlu müdafii ücretinin çıkartılmasına ve yargılama giderleri toplamının 101,00 TL olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün, tebliğnamedeki düşünceye uygun olarak ONANMASINA, 04/10/2017 gününde oybirliği ile karar verildi.
