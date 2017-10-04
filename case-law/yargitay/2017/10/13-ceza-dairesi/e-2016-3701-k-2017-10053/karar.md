@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2016/3701 E. , 2017/10053 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Sanığın adli sicil kayında yer alan İzmir 20. Asliye Ceza Mahkemesinin 2008/454 esas, 2009/282 karar sayılı 14.04.2009 tarihinde kesinleşen ve 21.09.2012 tarihinde infaz edilen 6 ay hapis cezası ile mahkumiyete ilişkin ilamın TCK'nın 58. maddesi uyarınca tekerrüre esas bulunduğu gözetilmeden, yazılı olduğu şekilde İzmir 17. Asliye Ceza Mahkemesinin 2008/177 Esas 2008/221 Karar sayılı 13.06.2008 tarihinde kesinleşen 21.10.2009 tarihinde infaz edilen, infaz tarihinin üzerinden 3 yıl geçmiş bulunan mahkumiyete ilişkin ilamın tekerrür uygulamasına esas alınması,
+2-Anayasa Mahkemesi'nin 08.10.2015 gün 2014/140 esas 2015/85 karar sayılı, 24.11.2015 günlü Resmi Gazete'de yayınlanan kısmi iptal kararı uyarınca TCK'nın 53. maddesinin 1. fıkra (b) bendinde düzenlenen seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına'' hükmünün iptal edilmesi nedeniyle uygulanamayacağının gözetilmesi zorunluluğu,
+Bozmayı gerektirmiş sanık ...'nun temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılamaya yapılmasını gerektirmediğinden 5320 sayılı yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasından ''TCK'nın 58. maddesinin uygulanmasına'' ilişkin bölümün çıkarılarak yerine İzmir 20. Asliye Ceza Mahkemesi'nin 2008/454 esas, 2009/282 karar sayılı ilamıyla 6 ay hapis cezasına mahkumiyeti ile mükerrir olduğu anlaşıldığından 5237 sayılı TCK'nın 58. maddesi uyarınca cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” cümlesinin eklenmesi ve hüküm fıkrasından TCK 53/1. maddesinin uygulanmasına ilişkin bölümden (b) bendinin çıkartılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 04.10.2017 tarihinde oybirliğiyle karar verildi.
