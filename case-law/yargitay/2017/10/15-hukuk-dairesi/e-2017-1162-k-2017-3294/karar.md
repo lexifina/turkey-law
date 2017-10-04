@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/1162 E. , 2017/3294 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... 2-Tasfiye Halinde ... Proje Dan. İnşv ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 10. Asliye Hukuk Hakimliğince verilen 03.02.2017 (ilk karar 11.02.2005) gün ve 2000/1220-2005/48 sayılı hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Heyetçe incelenmesine gerek görüldüğü ve gönderilen dosya ekleri arasında mavi klasör arkasında eski no 2008/294 üst tarafında da 2016/107 numaraları yazılı mavi klasör içerisinde en son 04.10.2010 tarihli o dosyanın davacı ... tarafından verilen dilekçe bulunduğu bundan sonraki dava sefahati ile ilgili belgelerin dosyada bulunmadığı anlaşıldığından; ... 10. Asliye Hukuk Mahkemesi'nin 2008/294 iken 2016/107 Esas numarasını alan dava dosyasının tamamının mahkeme hakiminin gözetiminde temini sağlandıktan sonra Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 04.10.2017 gününde oybirliğiyle karar verildi.
