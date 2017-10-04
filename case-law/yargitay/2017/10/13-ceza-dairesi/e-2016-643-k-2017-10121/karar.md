@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2016/643 E. , 2017/10121 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Sanık hakkında denetim süresinde işlediği ihbara konu Karşıyaka 4.Asliye Ceza Mahkemesinin 2013/458 E- 2013/555 K sayılı kararındaki mahkumiyetin TCK'nın 157/1 maddesinde düzenlenen dolandırıcılık suçuna ilişkin olması ve hükümden sonra 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın TCK'nın 157/1 maddesinde tanımı yapılan dolandırıcılık suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında;5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilip, hakkındaki hükmün açıklanıp açıklanamayacağının gözetilmesi gerektiği düşünülmeden yazılı şekilde karar verilmesi,
+Kabule görede;
+2-Sanığın oğluyla birlikte ... mağazasına giderek uydu alıcısını içeriden aldığı ve kasaya giderek daha önce satın aldığını, iade etmek istediğini beyan ettiği ancak müştekinin o anki araştırması ile sanığın gerçeği söylemediğinin anlaşılması karşısında eylemin dolandırıcılık suçunu oluşturduğu ve sanığın TCK'nın 157/1 maddesi gereğince cezalandırılması gerektiği gözetilmeden yazılı şekilde hırsızlık suçundan hüküm kurulması,
+Bozmayı gerektirmiş, sanık ...'un temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, ceza süresi bakımından 5320 sayılı Yasanın 8/1.maddesi yollamasıyla 1412 Sayılı CMUK.nun 326/son maddesi uyarınca kazanılmış hakkının gözetilmesine, 04.10.2017 tarihinde oybirliğiyle karar verildi.
