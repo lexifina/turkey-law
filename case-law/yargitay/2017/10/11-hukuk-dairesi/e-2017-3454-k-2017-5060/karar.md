@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2017/3454 E. , 2017/5060 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 14. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada ... Bölge Adliye Mahkemesi 14. Hukuk Dairesi’nce verilen 05/04/2017 tarih ve 2017/153-2017/146 sayılı kararın Yargıtayca incelenmesi davalılardan ... vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Dava, TTK'nın 547.maddesine dayalı olarak ek tasfiye işlemleri açısından sicilden terkin edilen limited şirketin yeniden sicile tescili (ihyası) isteminden ibarettir.
+Davanın açıldığı ... ... 1. Ticaret Mahkemesince 19.10.2016 gün ve 2016/474-807 sayılı olup davanın kabulüne ilişkin kararına karşı davalı tasfiye memuru ...’in istinaf başvurusu yerel mahkemece 17.01.2017 tarihli ek karar ile süreden reddedilmiş, bu karara karşı aynı davalının istinaf başvurusu ise ... 14. Bölge Adliye Mahkemesince reddedilerek yerel mahkemenin ek kararı onanmıştır.
+Bölge Adliye Mahkemesince verilen karar davalılardan ... vekili tarafından temyiz edilmiştir.
+Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına göre davalılardan ... vekilince yapılan istinaf başvurusunun HMK'nın 353/b-1 maddesi uyarınca Bölge Adliye Mahkemesince esastan reddine ilişkin kararın usul ve yasaya uygun olduğu kanısına varıldığından Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarda açıklanan nedenlerle, davalılardan ... vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. madddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının Bölge Adliye Mahkemesine gönderilmesine, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 04/10/2017 tarihinde kesin olarak oybirliğiyle karar verildi.
