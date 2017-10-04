@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2017/1101 E. , 2017/11170 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanığa 25.01.2016 tarihli celsede kurum zararını karşılaması için süre verilmesine rağmen, zararın karşılanıp karşılanmadığı katılan kurumdan sorularak kesin olarak belirlenmeden eksik kovuşturma ile hüküm kurulması,
+2-Kabule ve uygulamaya görede;
+28/06/2014 tarihinde Resmi Gazete'de yayınlanarak yürürlüğe giren 6545 sayılı Kanun’un 81. maddesi ile 5275 sayılı Kanun’un 106/3. maddesinde; "Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet Savcısı'nın kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir." düzenlemesi gereğince sanık hakkında hükmedilen 6.000,00 TL adli para cezasının ödenmemesi durumunda, hapse çevrilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...'in temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 04/10/2017 tarihinde oybirliğiyle karar verildi.
