@@ -1,0 +1,16 @@
+18. Ceza Dairesi 2015/40888 E. , 2017/10204 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişilerin huzur ve sükununu bozma
+HÜKÜM : Mahkumiyet
+
+KARAR
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede:
+1- CMK.nın 170. maddesinin 3, 4 ve 6. fıkraları uyarınca, iddianamede mağdur veya suçtan zarar görenlerin kimliği, yüklenen suç ve uygulanması gereken kanun maddeleri mevcut delillerle ilişkilendirilerek yüklenen suçu oluşturan olaylar gösterilmeli, aynı Kanunun 225. maddesine göre de, hüküm ancak iddianamede unsurları gösterilen suça ilişkin fiil ve faili hakkında verilmelidir. Ayrıntıları Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 21.02.2012 gün 4/570-51 sayılı Kararında açıklandığı üzere, soruşturma evresinde elde ettiği kanıtlardan ulaştığı sonuca göre iddianameyi hazırlamakla görevli iddia makamı, CMK.nın 225/1. maddesi uyarınca kovuşturma aşamasının sınırlarını belirlemektedir. Bu bakımdan iddianamede yüklenen suçun unsurlarını oluşturan fiil/fiillerin nelerden ibaret olduğunun hiçbir duraksamaya yer bırakmayacak biçimde açıklanması zorunludur. Böylelikle sanık, iddianameden üzerine atılı suçun ne olduğunu hiçbir kuşkuya yer vermeyecek şekilde anlamalı, buna göre savunmasını yapabilmeli ve kanıtlarını sunabilmelidir. İddianame, sanığa isnat edilen ve suç sayılan maddi fiilleri açıkça göstermeli, hukuki nitelendirmesi yapılan fiilin kanunda karşılığı olan suç ve cezası hakkında bilgi içermelidir. İsnat edilen suçun dayanağı olan maddi olaylar hakkında savunmasını yapabilecek şekilde sanığın bilgilendirilmemesi, Avrupa İnsan Hakları Sözleşmesinin adil yargılanma hakkına ilişkin 6/3-a maddesinin ihlaline de yol açacaktır.
+Bu açıklamalar ışığında Akşehir Cumhuriyet Başsavcılığınca düzenlenen iddianamede, sanığın kişilerin huzur ve sükun bozma eyleminin “şüpheli Yakup’un müşteki Serap’ın şikayet ettiği şekilde telefonuyla sürekli arayarak müşteki Serap’ı rahatsız ettiği TİB den gelen kayıtlardan anlaşılmakla” biçiminde açıklanması ve katılanlara yönelik bu suçtan açılmış bir kamu davası bulunmaması karşısında, iddianamedeki eylem ile bağlılık kuralı dikkate alınmayıp, dava açılmayan suçtan hükümlülük kararı verilerek Anayasanın 90., Avrupa İnsan Hakları Sözleşmesinin adil yargılanmayı düzenleyen 6. ve CMK.nın 225/1. maddelerine aykırı davranılması,
+2- Kabule göre de;
+a- Sonuç ceza olarak belirlenen 3 ay 3 gün hapis cezası günlüğü 20 TL den adli para cezasına çevrilirken 1860 TL yerine 2240 TL olarak hesaplanmak suretiyle fazla cezaya hükmedilmesi,
+b- 14.02.2013 tarihli duruşmada uygulanmasını kabul eden ve adli sicil kaydı bulunmayan sanık hakkında, CMK'nın 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendirilmemesi,
+Kanuna aykırı ve sanık ...’in temyiz nedenleri yerinde görüldüğünden, tebliğnamedeki isteme uygun olarak, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 04.10.2017 tarihinde oy birliğiyle karar verildi.
