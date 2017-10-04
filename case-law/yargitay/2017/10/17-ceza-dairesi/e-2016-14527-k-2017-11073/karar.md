@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2016/14527 E. , 2017/11073 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Ceza verilmesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Katılan kurumun cevabi yazısına göre, sanığın 13/12/2013 tarihinde yani soruşturma aşamasında, katılan kurumun suçtan doğan zararını giderdiğinin anlaşılması karşısında, 6352 sayılı Yasa'nın 84. maddesi ile değişik TCK'nın 168/5. maddesinin ilk cümlesi uyarınca sanık hakkında dava açılmaması gerektiği halde bu hükme aykırı olarak açılan davada, dava şartı gerçekleşmediğinden, 5237 sayılı TCK’nın 168/5 ve 5237 sayılı CMK'nın 223/8. maddesi uyarınca kamu davasının düşmesine ve karar kesinleştiğinde bir suretinin Adli Sicil Kanunu'nun 6. maddesine eklenen 2. fıkrası uyarınca mahsus siciline kaydı için Adalet Bakanlığı Adli Sicil ve İstatistik Genel Müdürlüğü'ne gönderilmesine karar verilemesi gerektiği gözetilmeden, yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısı'nın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının kovuşturma şartının gerçekleşmemesi nedeniyle 5237 sayılı TCK'nın 168/5. ve 5271 sayılı CMK'nın 223/8. maddesi gereğince DÜŞMESİNE, TCK'nın 168/5. maddesinde düzenlenen etkin pişmanlıktan birinci kez yararlanan sanık hakkında verilen kararın kesinleşmesinden sonra bir suretinin Adli Sicil Kanunu'nun 6/2. maddesi uyarınca mahsus siciline kaydı için Adalet Bakanlığı Adli Sicil ve İstatistik Genel Müdürlüğü'ne mahkemesince GÖNDERİLMESİNE, 04.10.2017 gününde oybirliği ile karar verildi.
