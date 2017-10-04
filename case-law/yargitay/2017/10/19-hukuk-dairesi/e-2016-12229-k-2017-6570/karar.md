@@ -1,0 +1,12 @@
+19. Hukuk Dairesi 2016/12229 E. , 2017/6570 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+K A R A R -
+Davacı vekili, müvekkilinin 28/06/2012 tarihinde davalı....A.Ş. şirketinden bir adet kamyon satın aldığını, kamyonu aldıktan kısa bir süre sonra aracın arızalanarak 2 kez servise gittiğini, motorun arıza sebebiyle sökülüp onarımın yapıldığını, aracın onarılmasına rağmen artık orjinalliğini kaybettiğini, üretim hatasından kaynaklanan bu ayıp neticesinde bedelden ayıplı mal sebebiyle indirim yapılmasına karar verilmesini talep ve dava etmiştir.
+Davalı ... A.Ş. vekili, ayıptan satıcının sorumlu olduğunu, müvekkilinin sorumlu olmadığını, araçtaki onarım sebebiyle aracın değerinin düşmeyeceğini savunarak, davanın reddini talep etmiştir.
+Davalı ... A.Ş. vekili, ayıbın TTK m.23'de belirtilen sürede bildirilmediğini, davacının seçimlik hakkını tamir yönünden kullandığını, tamirden sonra da aracı kullanmaya devam ettiğini savunarak, davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, yapılan yargılama ve benimsenen bilirkişi raporuna göre, aracın garanti kapsamında ayıbının giderildiği, keşif esnasında da ayıba ilişkin bir hususa rastlanılmadığı, bu sebeple bedelde indirim yapılmasını gerektirecek bir durum bulunmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Davacı, dava dilekçesinde her ne kadar araçtaki ayıp giderilmişse de aracın orjinalliğini kaybettiğini ve bu nedenle araçta değer kaybının meydana geldiğini belirterek bedelden semen indirimi talep etmiştir. Gerek bilirkişi gerekse de mahkemece araçtaki ayıbın giderilmesi nedeniyle araçta herhangi bir değer kaybı olup olmadığı yönünde görüş belirtilmemiş ve bu konu üzerinde durulmamıştır. Mahkemece, bilirkişi kurulundan onarım sebebiyle araçta değer kaybının oluşup oluşmadığı yönünde ek rapor alınarak ve bu husus üzerinde durularak bir karar verilmesi gerekirken eksik inceleme sonucu ve yetersiz bilirkişi raporuna dayalı olarak yazılı şekilde karar verilmesi bozmayı gerektirmiştir.
+SONUÇ : Yukarıda açıklanan sebeplerle hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 04/10/2017 gününde oybirliğiyle karar verildi.
