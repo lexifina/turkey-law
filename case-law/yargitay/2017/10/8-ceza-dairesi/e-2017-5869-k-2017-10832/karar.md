@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/5869 E. , 2017/10832 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 20.04.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; KÜTAHYA 2. Asliye Ceza Mahkemesinin 19.02.2015 gün ve 2014/783 esas, 2015/85 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanık hakkında suç tarihi itibariyle hükmolunan temel adli para cezasının, 5252 sayılı Yasanın 5/2. madde ve fıkrası uyarınca 450 TL olması gerektiği gözetilmeden, eksik ceza tayin edilmiş olması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Hükmün açıklanmasının geri bırakılması kararının kesinleşmesinden sonra denetim süresi içinde işlenen suçun TCK.nun 106/1-2 cümlede açıklanan sair tehdit suçu olup değişiklikten önce de uzlaşma kapsamında bulunması nedeniyle tebliğnamedeki düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir nedene dayanmayan temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 04.10.2017 gününde oybirliğiyle karar verildi.
