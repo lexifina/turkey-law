@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/14465 E. , 2017/7157 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 74/1, TCK'nın 62, 53, 54. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların mahkumiyetlerine ilişkin hüküm, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24/11/2015 günlü Resmi Gazete'de yayımlanan 08/10/2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ...'ın atılı suçu işlemediğine, sanık ...'in, hükmün usul ve yasaya ilişkin temyiz itirazlarının reddine, ancak;
+Kayseri 8. Sulh Ceza Mahkemesinin 07/10/2013 tarihli 2013/171 Değişik iş sayılı arama kararına istinaden, kardeş olan sanıkların birlikte ikamet ettikleri evde yapılan aramada, bağımsız bilirkişi raporu ile 2863 sayılı Kanun kapsamında kaldıkları tespit edilen 19 adet eser ele geçirildiği, sanık ...'ın eserleri yakalandığı tarihten 4 - 5 ay önce ...Kasabası, ... Mevkiindeki tarlasını sürdüğü sırada bulduğunu beyan ettiği, dosya kapsamında sanığın kazı yaptığına ve eserleri yaptığı kazılar sonucu bulduğuna dair delil bulunmadığından adı geçen sanığın 2863 sayılı Kanunun 67/1 maddesinde açıklanan “haber verme yükümlülüğüne aykırılık” suçundan mahkumiyetine karar verilmesi, sanık ...'in ise aşamalarda, ele geçirilen kültür varlıkları ile bir ilgisinin bulunmadığını, eserlerin sanık ...'a ait olduğunu beyan etmesi ve dosya kapsamında sanığın atılı suçtan mahkumiyetine yeterli delil bulunmadığı anlaşıldığından, sanık ...'in beraatine karar verilmesi gerektiği gözetilmeksizin yazılı şekilde hüküm tesis edilmesi,
+Kanuna aykırı olup, sanıkların temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince hükmün, isteme aykırı olarak BOZULMASINA, 05/10/2017 tarihinde oybirliğiyle karar verildi.
