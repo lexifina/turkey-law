@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/6234 E. , 2017/5084 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Asliye Ticaret Mahkemesi’nce verilen 23/06/2014 gün ve 2013/193-2014/90 sayılı kararı bozan Daire’nin 10/11/2015 gün ve 2014/16716-2015/11774 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili banka bünyesinde devren birleşen ...bank T.A.Ş ile ... Tic. Ltd. Şti. arasında genel kredi sözleşmeleri imzalandığını, davalıların sözleşmeleri müşterek borçlu müteselsil kefil sıfatıyla imzaladıklarını, sözleşmelere istinaden ... Tic. Ltd. Şti. lehine teminat mektupları verildiğini, kredi borcunun ödenmemesi üzerine ihtarname ile davalıların teminat mektubu komisyon alacakları ve ferileri ile teminat mektubu tazmin riskinden oluşan hesapların katedildiğini, müvekkili bankanın davalılardan toplam 13.355,43 TL alacaklı bulunduğunu, ayrıca muhatabı ... Havalimanı Gümrük Müdürlüğü olan 672 TL tutarlı mer'i teminat mektubu yönünden 24.06.2013 tarihi itibariyle gecikme zammı ile birlikte 9.900,78 TL alacağın bulunduğunu ileri sürerek bu bedellerin davalılar tarafından banka nezdinde açılacak hesaba depo edilmesine karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, davanın zamanaşımı nedeniyle reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizce bozulmuştur.
+Davacı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere ve mahkemece bozma ilamına uyulması halinde temlik sözleşmelerinin kapsamı değerlendirilecek olmasına göre davacı vekilinin karar düzeltme istemlerinin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekillinin karar düzeltme istemlerinin HUMK 442. maddesi uyarınca REDDİNE, davacıdan harç ve ceza alınmasına yer olmadığına, 05/10/2017 tarihinde oybirliğiyle karar verildi.
