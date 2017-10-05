@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2015/7274 E. , 2017/2570 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline şikayetin yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin reddine yönelik olarak verilen hükmün süresi içinde şikayetçi vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Şikayetçi vekili, ... İcra Müdürlüğü'nün 2010/411 sayılı dosyası ile...'dan alacaklı olduklarını, dosyada borçluya ait taşınmazın .... İcra Müdürlüğü'nün 2012/274 talimat sayılı dosyası üzerinden 31.07.2013 tarihinde 64.000,00 TL bedelle satıldığını ve bedelin .... İcra Müdürlüğü dosyasına aktarıldığını, taşınmaz satışından sonra düzenlenen 19.11.2013 tarihli sıra cetveline göre satış bedelinin tamamının şikayet olunan ... A.Ş. Bolu şubesine ödenmesine karar verildiğini, sıra cetvelinin 26.11.2013 tarihinde tebliğ edildiğini, alacaklı olduğunu iddia eden diğer bankanın ilk olarak 3.538,32 TL alacaklı olduğunu iddia ettiği ancak sonra tutarı arttırdığını ve bu alacağın muvazaalı olduğunu ileri sürerek, sıra cetveline itirazlarının kabulüne karar verilmesini talep etmiştir.
+Şikayet olunan vekili, borçlu....'ın bankalarından kullandığı kredilere karşılık taşınmazında ipotek tesis edildiğini, borçlu aleyhine başlatılan tüm takiplerin kesinleştiğini, muvazaalı bir işlemin söz konusu olmadığını savunarak şikayetin reddini istemiştir.
+Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; .... İcra Müdürlüğü'nün 2010/411 E. sayılı dosyasının incelendiği ve taşınmaz üzerinde şikayet olunan lehine ipotek olduğunun tespit edildiği, dosyaların tetkikinde şikayet olunanın 88.000,00 TL tutarında alacağı bulunduğu, ayrıca taşınmaz üzerinde başkaca hacizlerin de bulunduğu ancak nitelik gereği ipotek alacağının 1. sırada olduğu anlaşıldığından satış bedelinin öncelikli olarak ipotek alacaklısına ödenmesi gerektiği, alacak miktarının ihale bedelinden çok fazla olduğu gerekçesiyle, şikayetin reddine karar verilmiştir.
+Kararı, şiakyetçi vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, şikayetçi vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere, 05.10.2017 tarihinde oybirliğiyle karar verildi.
