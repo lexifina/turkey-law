@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2016/12350 E. , 2017/6658 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki ipoteğin fekki davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili ...'ın davalı bankadan 2012 tarihinde konut kredisi kullandığını ve borçlarını zamanında ödeyerek kredi borcunu 09/01/2015 tarihinde kapattığını, diğer müvekkil ...'in ise bu evi satın aldığını ancak davalı bankaca ipoteğin kaldırılmadığını ileri sürerek, ...ili, ... ilçesi, ...Mahallesi 16141 ada, 24L4 pafta 2 parselde kayıtlı taşınmaz üzerinde davalı bankanın koymuş olduğu ipoteğin fekkine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davaya konu ipoteğin müvekkili banka lehine davacı ...’ın doğmuş ve doğması muhtemel kefalet dahil her türlü borçları için tesis edildiğini, bunun resmi senede de açıkça yazıldığını, davacının ticari krediye devam eden kefilliği nedeniyle borcu olduğundan ipoteğin fekkedilmediğini belirterek, davanın reddini talep etmiştir.
+Mahkemece, davaya konu ipoteğin üst sınır ipoteği olduğu, davalı banka lehine davacı ...’ın doğmuş ve doğması muhtemel kefalet dahil her türlü borçları için üst sınır ipoteği tesis edildiği, bunun resmi senede de açıkça yazıldığı, bu durumun 4721 sayılı TMK'nun 851/1 ve 881. maddeleri hükmüne uygun olduğu, davacının ticari krediye devam eden kefilliği nedeniyle borcu olduğundan, ipoteğin fekkedilemeyeceği gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 05/10/2017 gününde oybirliğiyle karar verildi.
