@@ -1,0 +1,15 @@
+4. Hukuk Dairesi 2015/13993 E. , 2017/5468 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 01/04/2013 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 02/04/2015 günlü kararın Yargıtay’ca duruşmalı olarak incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulü ile miktar itibariyle duruşma isteminin reddine karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, kişilik haklarına saldırıya dayalı manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı, ... Barosu'na kayıtlı olarak çalışan bir avukat olduğunu, davalının içerik sağlayıcısı olduğu site üzerinden çeşitli tarihlerde yaptığı yayınlar ile kişilik haklarına saldırıda bulunduğunu, şahsına ait fotoğraflarını ve özgeçmişini izni olmadan paylaştığını belirterek manevi tazminat isteminde bulunmuştur.
+Davalı, davanın reddedilmesi gerektiğini savunmuştur.
+Mahkemece, davalının, davacıya ait fotoğrafları davacının izni olmadan kullanıldığı, davaya konu edilen yazılarda kullanılan ifadeler ile davacının mesleki açıdan kötülendiği ve kişilik haklarına saldırıda bulunulduğu gerekçesiyle manevi tazminat isteminin kısmen kabulüne karar vermiştir.
+Davaya konu yazıların içeriğinde kullanılan ve mahkemece tazminat verilmesine gerekçe sayılan ifadelerin bir kısmı davacının avukatlık mesleği nedeniyle eleştiri niteliğinde olup bir kısmı ise değer yargısını içermektedir. Avrupa İnsan Hakları Mahkemesi kararlarında da değer yargılarının kısıtlanamayacağına vurgu yapılmaktadır. Yazıların bütünü değerlendirildiğinde kullanılan sözler, kişilik haklarına saldırı niteliğinde kabul edilemez. Mahkemece belirtilen hususlar gözetilerek istemin tümden reddedilmesi gerekirken, yerinde olmayan gerekçeyle kısmen kabulüne karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenlerle davalı yararına BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının bu aşamada incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 05/10/2017 gününde oyçokluğuyla karar verildi.
+KARŞI OY YAZISI
+Dava, kişilik haklarına saldırıdan kaynaklanan manevi tazminat istemine ilişkindir.
+Mahkemece, davanın kısmen kabulüne dair verilen karar, Dairemiz çoğunluğunca davanın tümden reddine karar verilmesi gerektiği belirtilerek bozulmuştur.
+Dosya kapsamına, kararın dayandığı kanıtlar ile kanuna uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre, mahkemece davanın kısmen kabulüne ilişkin olarak verilen karar usul ve yasaya uygun olup, tazminat miktarına ilişkin görüşüm saklı kalmak kaydıyla davanın tümden reddi gerektiğine dair sayın çoğunluğun görüşüne ve bu yöndeki bozma kararına katılmıyorum. 05/10/2017
