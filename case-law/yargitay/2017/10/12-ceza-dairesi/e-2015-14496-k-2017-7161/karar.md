@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2015/14496 E. , 2017/7161 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 74/1-1. cümle, TCK'nın 51/1-3. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların mahkumiyetlerine ilişkin hüküm, katılan vekili ve sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihinde müşteki ...'ın tarlasında kazı yapıldığını öğrenmesi üzerine kolluk kuvvetlerine müracaat ederek, olaydan 1 yıl evvel köy muhtarı olan sanık ...'ın kepçe ile arazisinde kazı yaptırdığını, o tarihlerde sanık ...'nin, kepçenin ait olduğu şirketin kil aradığını, kendi arazisine baktıklarını, bir kez de müştekinin arazisine bakmak istediklerini söylediğini, sanık ...'nin bu beyanına itibar ederek şikayetçi olmadığını, olay tarihinde komşusu olan tanık ...'ın, kendisine hitaben 2013 yılının ekim kasım aylarında da arazisinin kazıldığını, kazı yapan 3 - 4 kişilik grubun yanında sanık ...'nin de bulunduğunu söylediğini, bu sebeple kazıların büyük bir ihtimalle kepçe vasıtasıyla muhtarın tanıdığı 3 - 4 kişilik grup tarafından yapılmış olabileceğini beyan ettiği, tanık Kibariye'nin aşamalarda, müşteki ...'nin tarlasını icar karşılığı ektiğini, tarlada kazı yapıldığına bizzat şahit olmadığını beyan ettiği, sanıkların da aşamalarda atılı suçlamayı kabul etmedikleri, tüm dosya kapsamından sanıkların kültür varlığı bulmak amacıyla müştekiye ait tarlada kazı yaptıklarına dair delil bulunmadığı anlaşılmakla, sanıkların beraati yerine yazılı şekilde mahkumiyetlerine dair hüküm tesis edilmesi,
+Kabule göre de;
+Kendisini vekil ile temsil ettiren katılan kurum lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, katılan vekili ve sanık ...'ın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, aynı Kanunun 325. maddesi uyarınca bozma ilamının temyiz isteminde bulunmamış olan sanık ...'a da SİRAYETİNE, 05/10/2017 tarihinde oybirliğiyle karar verildi.
