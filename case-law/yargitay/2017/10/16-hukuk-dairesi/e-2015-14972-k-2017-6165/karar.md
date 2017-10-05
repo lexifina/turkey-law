@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/14972 E. , 2017/6165 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "mahkemece, tespite esas alınan tapu kaydının oluşumuna esas Toprak Tevzi Komisyonu tarafından düzenlenen belirtmelik tutanakları ile varsa, belirtmelik tutanağına esas alınan kayıt ve belgeler ile tevzi parseline ilişkin haritanın getirtilmediği, Hazinenin dayanağı olan tapu kaydının kapsamının 3402 sayılı Yasa'nın 20/A maddesi uyarınca tevzi haritalarından yararlanılmak suretiyle saptanmadığı, 3402 sayılı Yasa'nın 46/1. maddesi uyarınca tapu kaydının oluştuğu tarihe kadar 3402 sayılı Yasa'nın 14. maddesinde öngörülen koşulların davacı taraf yararına gerçekleşip gerçekleşmediğinin araştırılmadığı belirtilerek, davacı taraf yararına 3402 sayılı Yasa'nın 14 ve 46/1. maddesinde belirtilen şartların oluşup oluşmadığının yöntemine uygun şekilde araştırılmak suretiyle belirlenmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli 128 ada 93 parsel sayılı taşınmazın kadastro tespitinin iptali ile davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,
+05.10.2017 gününde oybirliği ile karar verildi.
