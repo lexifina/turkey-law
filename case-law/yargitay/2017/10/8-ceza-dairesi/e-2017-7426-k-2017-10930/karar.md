@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/7426 E. , 2017/10930 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 14.02.2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; GAZİANTEP 8. Asliye Ceza Mahkemesinin 18.11.2016 gün ve 2016/221 esas, 2016/153 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak, yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Bozma kararından önce verilen 25.06.2008 tarihli hükümde sanık hakkında hükmolunan hapis cezasının adli para cezasına çevrildiği anlaşılmakla; aleyhe temyiz de olmaması karşısında, CMK.nun 326/son maddesine aykırı olarak kazanılmış hak gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 05.10.2017 gününde oybirliğiyle karar verildi.
