@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2016/1806 E. , 2017/7125 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK'nın 89/1, 62/1, 53/1-3, 51/3-7. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, katılan ... vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında, haklarında 10.04.2014 tarihinde katılma kararı verilen katılan ...'un “mağdur”, katılan ...'un ise, “müşteki” olarak yazılmış olması, mahallinde düzeltilmesi mümkün bir yazım yanlışlığı olarak görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan ... vekilinin tayin edilen cezaya, erteleme ve lehe olan hükümlerin uygulanmaması gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+1-5237 sayılı TCK'nın 53/1. maddesindeki hak yoksunluklarının taksirli suçlarda uygulama olanağı bulunmadığı gözetilmeden taksirle yaralama suçundan hüküm kurulurken anılan madde ile sanık hakkında hak yoksunluğuna hükmedilmesi,
+2-TCK'nın 51/7. maddesi uyarınca, sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin ve TCK'nın 51/8. maddesi gereğince denetim süresinin iyi halli olarak geçirilmesi halinde cezanın infaz edilmiş sayılacağının ihtarına hükümde yer verilmemesi,
+3-Hükmün yargılama giderlerine ilişkin 9. bendinde “yargılama giderinin sanıktan alınarak müştekiye verilmesine” diyerek CMK'nın 324/1 ve CMK'nın 325/1. maddelerine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün TCK’nın 53.maddesinin uygulanmasına ilişkin hüküm fıkrasının 3. bendinin hükümden çıkarılması, yine hüküm fıkrasının 7. bendinin hükümden çıkarılarak yerine, “TCK'nın 51/7. maddesi gereğince sanığın denetim süresi içerisinde kasten suç işlemesi durumunda ertelenen hapis cezasının kısmen veya tamamen infaz edileceği, aynı Kanun'un 51/8. maddesi gereğince denetim süresini iyi halli olarak geçirmesi durumunda cezasının infaz edilmiş sayılacağı hususunun sanığa bildirilmesine,” ibaresinin yazılması, hükmün 9. bendindeki “alınarak müştekiye verilmesine” ibaresinin hükümden çıkarılarak yerine, “tahsiline” ibaresinin yazılması suretiyle sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 05.10.2017 tarihinde oybirliğiyle karar verildi.
