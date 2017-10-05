@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/8806 E. , 2017/7146 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : 5271 sayılı CMK'nın 231/11. maddesi uyarınca hükmün açıklanması ile, 5237 sayılı TCK'nın 179/3-2, 62, 50/1-a, 52/2-4. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonunda, 09/04/2015 tarihli karar ile sanığın 5237 sayılı TCK'nın 179/3-2, 62, 5271 sayılı CMK'nın 231/5. maddeleri uyarınca 5 ay hapis cezası ile cezalandırılmasına, sanık hakkındaki hükmün açıklanmasının geri bırakılmasına karar verildiği, anılan kararın itiraz edilmeksizin 24/04/2015 tarihinde kesinleştiği, daha sonra sanığın, 11/10/2015 tarihinde trafik güvenliğini tehlikeye sokma suçunu işlediği sabit kabul edilerek, Ağrı 2. Asliye Ceza Mahkemesinin 25/11/2015 tarihli ilamı ile mahkumiyetine hükmedildiği, anılan mahkumiyet hükmünün temyiz edilmeksizin 15/01/2016 tarihinde kesinleştiği, yeniden ele alınan dosyada, 5271 sayılı CMK'nın 231/11. maddesi uyarınca hükmün açıklanmasına karar verildiği görülerek yapılan incelemede;
+Hükmün açıklanmasının geri bırakılması kararının kesinleşmesinden sonra, sanığın denetim süresi içinde kasıtlı bir suç işlemesi nedeniyle yeniden yapılan yargılamada, sanığa usulüne uygun şekilde çağrı kağıdı çıkarılıp, hükmün açıklanmasını gerektiren koşulların oluşup oluşmadığının duruşma açılarak değerlendirilmesi gerektiği gözetilmeksizin, 5271 sayılı CMK'nın 231/11. maddesine aykırı olarak, duruşma açılmadan tensiben karar verilmesi suretiyle sanığın savunma hakkının ihlal edilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, sair yönleri incelenmeyen hükmün, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince hükmün isteme aykırı olarak BOZULMASINA, aynı Kanunun 326/son maddesi gereğince ceza miktarı yönünden sanığın kazanılmış hakkının saklı tutulmasına, 05/10/2017 tarihinde oybirliğiyle karar verildi.
