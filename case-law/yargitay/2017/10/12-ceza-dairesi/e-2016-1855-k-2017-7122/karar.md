@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/1855 E. , 2017/7122 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK'nın 89/4, 62/1, 50/1-a, 52, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen cezanın alt ve üst sınırları arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken; sanığın tam kusurlu olarak biri nitelikli olmak üzere toplam 5 kişinin yaralanmasına sebebiyet verdiği somut olayda, sanığın taksirinin yoğunluğu ve meydana gelen zararın ağırlığı gözetilerek, alt sınırdan uzaklaşılıp, hak ve nesafete uygun bir ceza tayini yerine, yazılı şekilde eksik ceza tayini, aleyhe temyiz bulunmadığından bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin sübuta, hükmün açıklanmasının geri bırakılması hükümlerinin uygulanması gerektiğine, kararın usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddine, ancak;
+Ödenmeyen adli para cezasının hapse çevrileceği hususuna hükümde yer verilmemek suretiyle TCK'nın 52/4. maddesine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının 3. bendinin devamına "ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına" ibaresinin eklenmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 05/10/2017 tarihinde oybirliğiyle karar verildi.
