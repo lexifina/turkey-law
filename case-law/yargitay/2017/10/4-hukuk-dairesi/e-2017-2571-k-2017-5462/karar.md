@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2017/2571 E. , 2017/5462 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı .... vekili Avukat ... tarafından, davalı Maliye Bakanlığı aleyhine 15/07/2014 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın husumet yönünden reddine dair verilen 02/02/2017 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız el koyma nedeniyle açılan maddi ve manevi tazminat istemine ilişkindir. Mahkemece, davanın husumet yokluğu nedeniyle reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı, müşterisine satılan yakıt için taşıma yapılırken 23/07/2003 tarihinde jandarma görevlileri tarafından yakıta ve araçlara haksız olarak el konulduğunu belirterek maddi ve manevi tazminat talep etmiştir.
+Davalı, davanın reddine karar verilmesini savunmuştur.
+Mahkemece; davacı şirkete ait aracın kaçak akaryakıt taşıdığı iddiası ile Finike Jandarma Komutanlığınca el koyma işlemi yapıldığı, söz konusu araç ve yakıtın ... Gümrük Müdürlüğüne teslim edildiği, el konulan akaryakıtın Tasfiye İşletme Müdürlüğü tarafından 23/09/2014 tarihinde satıldığı, davacı tarafından Gümrük ve Ticaret Bakanlığı’nın hasım olarak gösterilmesi gerekirken Maliye Bakanlığı’nın hasım olarak gösterildiği gerekçesiyle davanın husumet yokluğu nedeniyle reddine karar verilmiştir.
+Dosya incelendiğinde, davacı şirkete ait araca kaçak akaryakıt taşıdığı iddiasıyla Finike Jandarma Komutanlığınca 23/07/2003 tarihinde el koyma işlemi yapıldığı, söz konusu araç ve yakıtın ... Gümrük Müdürlüğüne teslim edildiği, el konulan akaryakıtın Tasfiye İşletme Müdürlüğü tarafından 23/09/2014 tarihinde satıldığı anlaşılmaktadır.
+Davacı şirkete ait akaryakıta Jandarma Komutanlığınca el konulması ve el konulan akaryakıtın Tasfiye İşletme Müdürlüğü tarafından satılması, davalı Maliye Hazinesine husumet yöneltilemeyeceği anlamına gelmez. Maliye Hazinesinin genel bütçeye dahil idareleri davada temsil etme yetkisi vardır. Açıklanan nedenlerle davalıya husumet düşer.
+Mahkemece açıklanan yön gözetilerek, işin esasına girilip delillerin değerlendirilmesi ve varılacak sonuca göre bir karar verilmesi gerekirken, yerinde olmayan gerekçe ile davanın husumet yönünden reddedilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ : Temyiz edilen kararın açıklanan nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 05/10/2017 gününde oybirliğiyle karar verildi.
