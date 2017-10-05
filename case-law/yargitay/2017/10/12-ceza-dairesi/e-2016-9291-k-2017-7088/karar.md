@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2016/9291 E. , 2017/7088 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3 delaletiyle 179/2, 53, 58. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK.nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Niğde 1. Sulh Ceza Mahkemesinin 24.01.2014 tarih ve 2013/754 esas, 2014/78 sayılı ilamı ile kasten yaralama suçundan verilen 5 ay hapis cezasını içerir ilamın sonuçları açısından sanık bakımından en ağır cezayı içerdiği ve tekerrüre esas alınması gerektiği halde, sanık hakkında daha hafif cezayı içeren ilamın tekerrüre esas alınması suretiyle hüküm kurulması, aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kararın adil olmadığına, hapis cezasının ertelenmesi ve hükmün açıklanmasının geri bırakılması kararı verilmesi gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+Sanık hakkında tekerrür hükümleri uygulanırken tekerrüre esas ilamın esas ve karar numarası gösterilmesi gerekirken, sadece sabıka kaydında aynı suçtan ilamı bulunduğu şeklindeki açıklama ile yetinilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, (1) olarak numaralandırılan hüküm fıkrasının 3. bendinin çıkarılarak yerine" “sanık hakkında Niğde 4. Asliye Ceza mahkemesince 20.02.2015 tarih, 2014/610 esas, 2015/125 karar sayılı ilamının tekerrüre esas olduğu anlaşılmakla, TCK'nın 58/6. maddesi gereğince sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve
+cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” cümlesinin eklenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün isteme aykırı olarak DÜZELTİLEREK ONANMASINA, 05/10/2017 tarihinde oybirliğiyle karar verildi.
