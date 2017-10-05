@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2017/5500 E. , 2017/12032 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine ... haciz yolu ile başlatılan takipte; borçlunun, icra mahkemesine başvurusunda borca ve imzaya itirazlarını ileri sürerek takibin durdurulmasını talep ettiği, mahkemece; hak düşürücü süre nedeniyle istemin reddine karar verildiği anlaşılmaktadır.
+İİK'nun 168/1. maddesinin 3, 4 ve 5. bentleri hükmüne göre, borçlunun borçlu olmadığını veya borcun itfa edildiğini, mehil verildiğini, alacağın zamanaşımına uğradığını, imzaya itirazını ve takibin müstenidi olan senedin kambiyo senedi vasfına haiz olmadığına yönelik şikayetini yasal 5 günlük süresi içerisinde icra mahkemesine yapması zorunludur. Bu süre en geç ödeme emrinin, itiraz ya da şikayet edene tebliğinden sonra başlar. Bu süre, hak düşürücü süre niteliğinde olup mahkemece re'sen gözetilmelidir.
+Somut olayda, muteriz borçluya ait tebligat mazbatası icra müdürlüğü dosyasına dönmediğinden alınan ... müdürlüğü cevabına göre örnek 10 no'lu ödeme emrinin borçluya 21/01/2014 günü tebliğ edildiği; borçlunun İİK'nun 168. maddesi gereğince yasal 5 günlük itiraz süresi içerisinde 23/01/2014 günü yaptığı itirazının süresinde olduğu anlaşılmaktadır.
+O halde mahkemece, borçlunun imzaya ve borca itirazının esası incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken itirazın süre yönünden reddine karar verilmesi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 05/10/2017 gününde oybirliğiyle karar verildi.
