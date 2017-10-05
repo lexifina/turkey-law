@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/19743 E. , 2017/11901 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte, borçlunun takibe konu bononun bedel kısmında tahrifat yapıldığını ileri sürerek icra mahkemesine başvurduğu, mahkemece işin esasının incelenerek istemin reddine karar verildiği görülmektedir.
+İİK'nun 168/5. maddesi gereğince; kambiyo senetlerine mahsus haciz yolu ile yapılan takipte, borca itirazın ödeme emrinin tebliğinden itibaren beş gün içerisinde icra mahkemesine sunulması zorunludur. Bu süre, hak düşürücü nitelikte olup, mahkemece re'sen gözetilmelidir.
+Somut olayda, borçlunun icra mahkemesine başvusu borca itiraz niteliğinde olup, borçluya gönderilen ödeme emrinin 30/07/2015 tarihinde tebliğ edildiği, borçlunun ise, icra mahkemesine 17/08/2015 tarihinde başvurduğu görülmekte olup, itirazın İİK'nun 168/5. maddesinde düzenlenen yasal 5 günlük süreden sonra yapıldığı anlaşılmaktadır.
+O halde, mahkemece, borçlunun itirazının süre aşımı sebebiyle reddi gerekirken, işin esasının incelenerek yazılı gerekçe ile ret kararı verilmesi doğru değil ise de, sonuçta istem reddedildiğinden sonucu doğru mahkeme kararının onanması gerekmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 31,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 05/10/2017 gününde oybirliğiyle karar verildi.
