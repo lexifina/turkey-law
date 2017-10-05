@@ -1,0 +1,17 @@
+13. Hukuk Dairesi 2015/29880 E. , 2017/9204 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemes Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, davalı ile devre tatil sözleşmesi imzaladığını, 1.600,00 TL ödeme yaptığını, ancak devre tatil sözleşmesine konu tesisten hiç faydalanmadığını belirterek devre tatil sözleşmesinin iptalini, ödediği 1.600,00 TL'nin iadesini ve sözleşme nedeniyle imzalanan senetlerin iptalini talep etmiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece Davanın Kabulü ile, 21.08.2011 tarihli devre tatil üyelik sözleşmesinin İPTALİNE, davacı tarafından ödenen 1.600,00 TL'nin davalıdan tahsiline, sözleşme gereği imzalanan senetlerden dolayı davacının borçlu olmadığının tespitine, karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının sair temyiz itirazlarının reddi gerekir
+2-Davacı, davalı şirket elemanlarınca aldatıcı vaad ve taahhütler ile psikolojik baskı uygulayarak devre tatil sözleşmesini imzaladığını, ancak tatil hakkını hiç kullanmadığını ileri sürerek, sözleşmenin feshi ile ödemiş olduğu bedelin iadesi ve sözleşme nedeniyle imzalanan senetler nedeniyle borçlu olmadığının tespiti istemiyle eldeki davayı açmış, davalı şirket ise davanın reddini dilemiştir. Mahkemece, davaya konu sözleşmenin resmi şekilde yapılmadığı, ortada geçersiz bir sözleşme bulunduğu gerekçeleri ile davanın kabulüne karar verilmiştir. 4822 Sayılı Yasa ile değişik 4077 Sayılı TKHK'nun 8/1 maddesinde, “kapıdan satış, işyeri, fuar, panayır gibi satış mekânları dışında önceden mutabakat olmaksızın yapılan tecrübe ve muayene koşullu satışlardır.” şeklinde tanımlanmış olup davacının, davalı şirketin temsilcileri tarafından gezi amaçlı götürüldüğü sırada daha önceden düşünmediği ve devre tatil satın almak için de gitmediği halde, yapılan tanıtımlar üzerine hazırlıksız bulunduğu bir sırada imzalamış olduğu sözleşmenin, kapıdan satış şeklinde yapıldığının kabulü gerekir. Bu tip satışlar, tecrübe ve muayene koşullu satışlardan olduğundan cayma hakkı, ancak hizmetin ifasından sonra, başka bir ifade ile tatil hakkı kullanıldıktan sonra işlemeye başlayacak olup bu süre içinde sözleşme askıdadır.
+Davacının, sözleşmeye uygun kullanımı bulunmadığına göre bu durumda cayma hakkını kullanma süresi henüz başlamamış olup davacının cayma hakkını kullanması mümkündür. Hal böyle iken; mahkemece, süresinde cayma hakkının kullanıldığı değerlendirilerek sözleşmenin feshi ve ödenen bedelin iadesine karar verilmesi gerekirken, yanlış değerlendirme ile gerekçe ile yazılı şekilde hüküm tesisi, usul ve yasaya aykırı olup, bozmayı gerektirir.
+Ne var ki, yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması usulün 438/son maddesi gereğidir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle yerel mahkemenin kararının gerekçesi yönünden düzeltilerek ONANMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 05/10/2017 gününde oybirliğiyle karar verildi.
