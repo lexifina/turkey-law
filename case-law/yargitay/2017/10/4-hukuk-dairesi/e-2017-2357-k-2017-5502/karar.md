@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2017/2357 E. , 2017/5502 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki manevi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 06/12/2016 gün ve 2015/8561 - 2016/11920 sayılı ilamıyla onanmasına karar verilmiştir. Süresi içinde davalılar ... vasisi ..., ... ve diğerleri vekili tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’un 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Temyiz ilamında bildirilen gerektirici nedenler karşısında Hukuk Usulü Muhakemeleri Kanunu’nun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan karar düzeltme isteğinin reddine ve aynı kanunun 442/3. ve 4421 sayılı Kanunun 2. ve 4/b-1. maddeleri gereğince takdiren 271,00 TL para cezasının karar düzeltme isteyen davalılar ..., ..., ...'dan, 271,00 TL para cezasının da karar düzeltme isteyen davalı ...'dan alınarak hazineye gelir kaydedilmesine ve aşağıda yazılı ret karar harcının 65,40 TL'sinin davalılar ..., ..., ...'a, 65,40 TL'sinin de davalı ...'a yükletilmesine, peşin alınan harcın bundan mahsubuna 05/10/2017 gününde oybirliğiyle karar verildi.
