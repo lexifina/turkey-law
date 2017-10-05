@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2015/9768 E. , 2017/7291 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Müşteki ... adına hazine vekilinin temyiz talebine ilişkin yapılan incelemede;
+Açılan kamu davasının niteliğine göre suçtan doğrudan zarar görmeyen ...'nün davaya katılmasına karar verilmesi hukuken geçersiz olup, hükmü temyize hak vermeyeceğinden, ... adına hazine vekilinin temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan CMUK.nun 317. maddesi uyarınca REDDİNE,
+II- Sanığın yokluğunda verilen kararın, dosya kapsamına göre sanığın bilinen en son adresi olan ve yargılama aşamasında bildirilen adresine tebliğ edilmesi, bu adrese çıkartılacak tebligatın bila-tebliğ iade edilmesi halinde ise 6099 sayılı Yasa ile değişik 7201 sayılı Yasanın 21/2. maddesi uyarınca MERNİS adresine tebligat yapılması gerekirken, doğrudan MERNİS adresine 7201 sayılı Yasanın 21/2. maddesi uyarınca tebligat yapılması usulsüz olduğundan, temyizin süresinde olduğu anlaşılmakla, sanığın temyiz istemlerine ilişkin incelemede ;
+Anayasa Mahkemesi'nin, TCK.nun 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli ve 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+1- 01/03/2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip 5275 sayılı Yasa'nın 106. maddesinin 4. ve 9. fıkralarının yeniden düzenlenip yine 01/06/2014 tarihli 6545 sayılı Yasanın 81. maddesi ile 3. ve 8. fıkralarındaki değişiklikler ve 10. fıkrasının da yürürlükten kaldırılması karşısında, hükümde infaz yetkisini kısıtlayacak şekilde adli para cezasının ödenmemesi durumunda hapse çevrileceğinin belirtilmesi,
+2- Suça konu kaçak sigaraların 5237 sayılı TCK.nun 54. maddesi uyarınca müsaderesine karar verilmesi ile yetinilmesi gerekirken imhasına da karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi uyarınca, hükümden ödenmeyen adli para cezasının hapse çevrileceğine ilişkin kısmın çıkartılması, hüküm fıkrasından dava konusu eşyanın imhasına ilişkin kısmın çıkartılması ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 05/10/2017 tarihinde oybirliğiyle karar verildi.
