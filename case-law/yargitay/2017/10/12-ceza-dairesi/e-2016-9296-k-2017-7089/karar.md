@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/9296 E. , 2017/7089 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3 delaletiyle 179/2, 62, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. madde ve fıkralarında yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın 187 promil alkollü olarak araç kullanarak kazaya sebebiyet verdiği gözetilerek, alt sınır aşılarak hak ve nasafete uygun bir ceza yerine alt sınırdan ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kararın usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddine, ancak;
+Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm kısmında, sanığa hükmolunan kısa süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken, uygulanan Kanun maddesinin “TCK'nın 50/3. maddesi atfıyla aynı Kanunun 50/1-a maddesi” yerine, “TCK'nın 50/1-a maddesi” olarak gösterilmesi suretiyle CMK'nın 232/6. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden (A) olarak sınıflandırılan hüküm fıkrasının 3. bendinde yer alan “TCK’nın 50/1-a maddesi” ibaresinin “5237 sayılı TCK'nın 50/3. maddesi atfıyla aynı Kanunun 50/1-a maddesi” şeklinde düzeltilmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 05/10/2017 tarihinde oybirliğiyle karar verildi.
