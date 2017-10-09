@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2015/2276 E. , 2017/8774 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, davalının trafik sigortacısı olduğu aracın asli ve tam kusurlu olarak, davacıların eş ve babası...'ın kullandığı araca çarpması sonucu ...'in hayatını kaybettiğini, ... şirketine yapılan başvuru sonucu kısmi ödemede bulunulduğunu, mağduriyetin ödemenin çok üstünde olduğunu belirterek, fazlaya dair haklarını saklı tutmak suretiyle, her bir davacı için 2.000 TL olmak üzere toplam 4.000 TL destekten yoksun kalma tazminatının olay tarihinden itibaren işleyecek yasal faiziyle birlikte tahsilini istemiştir.
+Davalı ... şirketi vekili, sorumluluklarının sigortalının kusuru oranında ve poliçe limiti ile sınırlı bulunduğunu, dava konusu kaza nedeniyle davacılara aktüer bilirkişi hesabı sonucu 69.820 TL ödendiğini ve sorumluluklarının kalmadığını, talebin zamanaşımına uğradığını, davacı tarafından 05.07.2011 tarihinde ibraname imzalanıp, 28.07.2011 tarihinde ödemenin yapıldığını, bu tarihten itibaren 2 yıl içerisinde anlaşmanın geçersizliğini ileri sürebileceğini bu nedenle hak düşürücü sürenin geçirildiğini belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan delillere göre; 15.04.2011 tarihinde meydana gelen trafik kazası nedeniyle davacının 05.07.2011 tarihinde davalıyı ibra ettiği, 28.07.2011 tarihinde ödeme yapıldığı, davanın ise 12.02.2014 tarihinde açıldığı, ... 111. maddesi uyarınca ödemenin (ibranın) yapıldığı tarihten itibaren 2 yıl içinde ibranın iptali için dava açılmadığı gerekçesi ile, davanın zamanaşımı nedeniyle reddine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 6,20 TL kalan onama harcının temyiz eden davacılardan alınmasına 09/10/2017 gününde oybirliğiyle karar verildi.
