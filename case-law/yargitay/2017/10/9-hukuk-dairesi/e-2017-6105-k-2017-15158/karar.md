@@ -1,0 +1,7 @@
+9. Hukuk Dairesi 2017/6105 E. , 2017/15158 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İŞ MAHKEMESİ
+Y A R G I T A Y K A R A R I
+Davalı tarafından, davacının asıl işvereninin dava dışı Kahramanlı Nakliyat isimli bir firma olduğu ve davacının iş akdinin asıl işveren nezninde devam etmekte olması nedeniyle, davacının feshe bağlı hakları talep edemeyeceği iddia edilmiş ve mahkemece bu iddia kabul görmüş ise de, dosya arasında davalı ... ... ... Güvenlik Eğitim ve Koruma Hizmetleri Ltd. Şti. ile dava dışı ... Nakliyat isimli firma arasında yapıldığı belirtilen asıl-alt işverenlik sözleşme veya sözleşmeleri bulunmadığından davalı iddiası denetlenememektedir.
+Bu nedenle, davalı ... .. ... Güvenlik Eğitim ve Koruma Hizmetleri Ltd. Şti. ile dava dışı Kahramanlı Nakliyat isimli firma arasında yapıldığı belirtilen “güvenlik işi” ile ilgili alt işverenlik sözleşmesi veya davacının davalı şirkette çalıştığı 2009 ila 2014 yılları arasında yapılmış birden fazla sözleşme varsa sözleşmelerin, işin başlangıcı ve sona erme tarihlerini gösteren belgelerin ve ayrıca davacı vekili tarafından, davacının tüm çalışma süresi boyunca asıl işverenin ... Nakliyat firması olmadığı bu firmadan önce Gıda Toptancılar sitesinin asıl işveren olduğunu iddia edildiğinden bu firma veya şirket ile de, alt işverenlik sözleşmesi varsa bu sözleşmenin davalı şirketten temin edilip dosya arasına konulması için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 09/10/2017 gününde oybirliğiyle karar verildi.
