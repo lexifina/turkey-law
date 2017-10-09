@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2015/16572 E. , 2017/7352 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 04.06.2012 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kısmen kabulüne kısmen reddine dair verilen 27.11.2013 günlü hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, İİK'nın 121. maddesi uyarınca alınan yetki belgesine dayalı olarak açılan ortaklığın giderilmesi isteğine ilişkindir.
+Davacı vekili, davalılardan ...’in davacıya olan borcundan dolayı ... 2. İcra Müdürlüğünün 2010/2267 Esas sayılı dosyası ile takip başlatıldığını, borçlunun diğer davalılarla kayden paydaş olduğu ... Köyü 67 ve 896 parsel ile ... Mah. 281 ada 1, 35, 27, 28 parsel sayılı ve Yenice Mah. 158 ada 16 parsel sayılı taşınmazda borçlu adına kayıtlı hisseye alacak nedeniyle haciz konulduğunu ve İcra Mahkemesinden iş bu davayı açmak üzere yetki verildiğini ileri sürerek, dava konusu taşınmazlar üzerindeki ortaklığın satış yoluyla giderilmesine karar verilmesini talep etmiştir.
+Davalılar cevap dilekçesi sunmamıştır.
+Mahkemece, davanın kabulü ortaklığın satış yoluyla giderilmesine karar verilmiştir.
+Hükmü, davalı ... vekili temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve dosya kapsamına göre davalı ... vekilinin aşağıdaki bendlerin kapsamı dışında kalan temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Dava konusu 896 ve 67 parsel sayılı taşınmazların, satış bedelinin tapu kaydı ve veraset ilamındaki payları oranında dağıtılması gerekirken, mahkemece veraset ilamına göre dağıtılması doğru görülmemiş ise de bu husus kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK’nın 438/7 maddesi gereğince hüküm sonucunun aşağıdaki şekilde DÜZELTİLEREK ONANMASINA,
+3-Dava konusu 158 ada 16 parsel sayılı taşınmazda intifa hakkı sahibi olan ... davada taraf olarak yer almadığından, sağ ise kendisinin veya ölü ise usulüne uygun ibraz edilecek mirasçılık belgesine göre tespit edilecek mirasçılarının davaya dahil edilerek taraf teşkili sağlandıktan sonra işin esası hakkında bir karar verilmesi gerekirken, mahkemece yukarıda değinilen hususlar gözetilmeden yazılı şekilde hüküm kurulması doğru görülmemiş, bu sebeplede kararın BOZULMASI gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bent uyarınca hüküm sonucunun 1. Bendinde "satış bedelinin taraflara" cümlesinden sonra gelmek üzere "tapu kaydı ve" ibaresinin eklenmesine, hükmün bu kısmının HUMK'nun 438/7. maddesi gereğince DEĞİŞTİRİLMİŞ ve DÜZELTİLMİŞ bu şekliyle ONANMASINA, (3) numaralı bentte açıklanan nedenlerle 158 ada 16 parsel sayılı taşınmaz yönünden temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 09.10.2017 gününde oybirliği ile karar verildi.
