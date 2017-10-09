@@ -1,0 +1,12 @@
+9. Hukuk Dairesi 2015/29905 E. , 2017/15133 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İŞ MAHKEMESİ
+DAVA : Davacı, kıdem tazminatı ile ücret, fazla çalışma, ikramiye, yıllık izin ve asgari geçim indirimi alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir. Davalı vekili kararı temyiz etmiştir.
+Mahkemece, 31/10/2014 tarihli ek kararla; hükmün 15/07/2014 tarihinde yüze karşı verildiği ve temyiz harçlarının yatırılmadığı ve böylelikle 8 günlük temyiz süresinin geçirildiği gerekçesiyle temyiz isteminin reddine karar verilmiştir. Anılan bu ek karar da davacı vekili tarafından temyiz edilmiştir.
+Temyiz süresi içinde temyiz dilekçesi temyiz defterine kaydedilmiş, ancak temyiz harç ve giderleri yatırılmamış veya eksik yatırılmış ise, temyiz harç ve giderlerinin yatırılması veya tamamlanması için ilgili tarafa HUMK nun 434/3. maddesi gereği bir muhtıra ile 7 günlük kesin süre verilmesi gerekir. Mahkemece ilgili tarafa gönderilen temyiz harç ve giderlerinin yatırılması veya tamamlanmasına dair iş bu muhtıranın mutlaka müzekkere şeklinde yazılması ve muhtırada verilen kesin süre içinde temyiz harç ve giderlerinin yatırılmaması ya da tamamlanmaması halinde mahkeme kararının temyiz edilmemiş sayılacağına karar verileceğinin açıkça yazılması gerekir. Yine bu muhtırada yatırılması veya tamamlanması istenen temyiz harç ve giderleri kalem ve miktar olarak belirtilmeli, temyiz harç ve giderlerinin nereye yatırılacağı açıkça yazılmalıdır.
+Usulüne uygun muhtıraya rağmen, muhtırada belirtilen temyiz harç ve giderlerinin tamamlanmaması halinde mahkemece, temyiz talebinde bulunan tarafın temyiz talebi ile ilgili olarak; " ...mahkeme kararını temyiz etmemiş sayılmasına" şeklinde karar verilmelidir.
+Mahkemece, davacı vekilinin temyiz talebinin temyiz harç ve masraflarını ödenmesi için muhtıra çıkarılmadan reddedildiği ve Dairemizin geri çevirme kararı sonrasında çıkarılan muhtıra ile davacı vekilinin temyiz harç ve masraflarını yatırdığı anlaşıldığından, yerel mahkemenin 31/10/2014 tarihli EK KARARININ ORTADAN KALDIRILMASINA karar verilerek, dava dosyası için Tetkik Hâkimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, davacının yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 09/10/2017 gününde oybirliği ile karar verildi.
