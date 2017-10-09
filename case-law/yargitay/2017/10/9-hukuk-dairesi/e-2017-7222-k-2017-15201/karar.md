@@ -1,0 +1,7 @@
+9. Hukuk Dairesi 2017/7222 E. , 2017/15201 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK (İŞ) MAHKEMESİ
+Y A R G I T A Y K A R A R I
+Dosyanın incelenmesinde, temyizden feragat eden davalı vekili ...’ın vekaletnamesinin 31.12.2013 tarihine kadar geçerli ve süreli vekalet olduğu anlaşılmış, süre bitiminde adı geçen avukata yeniden vekaletname verildiğine ilişkin dosyada başkaca bir vekaletnameye rastlanmamıştır. Davalı vekili ...’ın süreli vekaletinin bitimi sonrasında davalı şirketten aldığı yeni vekaleti var ise bunun eklenmesi yoksa temyizden feragat yetkisini de içeren yeni vekaletin eklenip gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 09/10/2017 tarihinde oybirliğiyle karar verildi.
