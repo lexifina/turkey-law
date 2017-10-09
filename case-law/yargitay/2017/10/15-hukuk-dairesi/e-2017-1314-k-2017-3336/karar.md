@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/1314 E. , 2017/3336 K.
+
+"İçtihat Metni"Davacı ... İnş. San. A.Ş. ile davalı ... arasındaki davadan dolayı ... 8. Asliye Ticaret Mahkemesince verilen 11.12.2014 gün ve 2009/687-2014/771 sayılı hükmün Yargıtayca incelenmesi taraf vekillerince istenilmiş eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yerel mahkeme kararının ve temyiz dilekçesini tebellüğ eden Avukat ...'ın vekâletnamesi süreli olup dosyada en son 31.05.2006 tarihine kadar geçerli vekâletnamesi bulunduğundan adı geçen avukata bu tarihlerden sonra ve tebligatların yapıldığı tarihler itibariyle geçerli vekâletnamenin çıkartılacak meşruhatlı davetiyeyle uygun süre verilerek ibraz ettirilmesi, verilen süreye rağmen ibraz edilmemesi halinde mahkeme kararı ve davalının temyiz dilekçesinin davacı şirkete tebliğ edilip temyiz süresi geçmesi beklendikten, temyiz halinde gerekli işlemler tamamlandıktan sonra dosyanın Dairemize gönderilmek üzere dosyanın 2. kez mahalline GERİ ÇEVRİLMESİNE, 09.10.2017 gününde oybirliğiyle karar verildi.
