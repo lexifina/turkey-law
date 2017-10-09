@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5426 E. , 2017/4267 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma ve Terörizmin Finansmanının Önlenmesi Hakkındaki Kanuna muhalefet suçlarından sanık ... hakkında yapılan yargılama sırasında; Gaziantep 9. Ağır Ceza Mahkemesiyle Van 4. Ağır Ceza Mahkemesi ve Diyarbakır 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Van 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 9. Ağır Ceza Mahkemesinin 09/08/2017 gün ve 2017/83 E. 2017/11 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/10/2017 tarihinde oybirliğiyle karar verildi.
