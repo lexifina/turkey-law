@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/1353 E. , 2017/3327 K.
+
+"İçtihat Metni"Davacı ... Ziraat Organik Tarım Gıda Nakl. San. ve Tic. Ltd. Şti. ile davalılar 1-... ... Sanayi 2-... Proje Müh. Hav. Ist. Soğ. Doğalgaz Tic. Ltd. Şti. arasındaki davadan dolayı ... 2. Asliye Ticaret Mahkemesince verilen 20.01.2015 gün ve 2011/89-2015/19 sayılı hükmü onayan Dairemizin 05.04.2016 gün ve 2015/5101-2016/2115 sayılı ilâmı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış, eksiklik nedeniyle mahalline iade edilen dosya ikmâl edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 261,00 TL para cezası ile bakiye 4,60 TL red harcının karar düzeltme isteyen davacıya yükletilmesine, 09.10.2017 gününde oybirliğiyle karar verildi.
