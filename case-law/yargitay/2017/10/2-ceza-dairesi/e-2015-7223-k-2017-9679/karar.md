@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2015/7223 E. , 2017/9679 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme, işyeri dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+İşyeri dokunulmazlığının ihlali suçunun birden fazla kişi tarafından birlikte işlendiğinin anlaşılması karşısında, sanığa verilen cezanın 5237 sayılı TCK'nın 119/1-c maddesi uyarınca arttırılması gerektiğinin gözetilmemesi karşı temyiz olmadığından bozma nedeni yapılmamış; 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydında bulunan ve tekerrüre esas alınan Araklı Asliye Ceza Mahkemesinin 20/07/2007 tarihli ve 2006/237 esas, 2007/32 karar sayılı kararına konu suçu işlediği sırada sanığın on sekiz yaşını tamamlamadığı, 5237 sayılı TCK'nın 58/5. maddesi hükmüne göre anılan karar nedeniyle sanığın mükerrir sayılamayacağı ve sanığın suç tarihi itibari ile adli sicil kaydındaki diğer mahkumiyetlerinin de on sekiz yaşını tamamlamadığı dönemde işlenen suçlara ilişkin mahkumiyetler olduğu gözetilmeden, 5237 sayılı TCK'nın 58/6. maddesi gereğince sanık hakkında mükerrirlere özgü infaz rejiminin ve buna bağlı olarak denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün bu sebepten dolayı BOZULMASINA, ancak bu aykırılığın 1412 sayılı CMUK’nın 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından sanık hakkında 5237 sayılı TCK'nın 58. maddesinin uygulanmasına ilişkin bölümlerin çıkartılmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 09/10/2017 gününde oybirliğiyle karar verildi.
