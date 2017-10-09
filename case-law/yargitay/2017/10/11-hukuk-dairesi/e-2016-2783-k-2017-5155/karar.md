@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2016/2783 E. , 2017/5155 K.
+
+"İçtihat Metni"MAHKEMESİ : ...(KAPATILAN) 3.FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... (Kapatılan) 3.Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 12/05/2015 gün ve 2013/225-2015/99 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Karar tarihinde yürürlükte bulunan HUMK'nın 21/07/2004 tarihinde yürürlüğe giren 5219 sayılı Kanun ile değişik 427/2. maddesi hükmüne göre, miktar veya değeri 1.000,00 TL'ni geçmeyen taşınır mal ve alacak davalarına ilişkin nihai kararlar kesin olup, bu miktarın, karar tarihi itibariyle 2.080,00 TL olduğu, dava dilekçesinde 1.356,26 TL bakımından itirazın iptalinin talep edildiği, mahkemece davanın kısmen kabulü ile 724,15 TL için itirazın iptaline karar verildiği anlaşılmıştır. Bu itibarla, davacı tarafça talep edilen miktarın yukarıda anılan madde hükmüne göre temyiz sınırının altında kaldığı, kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01/06/1990 gün, 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da temyiz isteminin reddine karar verilebileceği hususları nazara alınarak davacı vekilinin temyiz isteminin reddine karar verilmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin miktardan REDDİNE, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 09/10/2017 tarihinde oybirliğiyle karar verildi.
