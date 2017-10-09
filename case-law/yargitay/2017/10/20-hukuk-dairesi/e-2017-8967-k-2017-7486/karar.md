@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2017/8967 E. , 2017/7486 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Taraflar arasındaki davada ... ... 27. Asliye Hukuk ve ... ... 20. İş Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, tedavi giderinin Sosyal Güvenlik Kurumundan tahsili istemiyle başlatılan icra takibine itirazın iptali istemine ilişkindir.
+... ... 27. Asliye Hukuk Mahkemesi tarafından, davanın SGK tarafından karşılanması gereken sağlık hizmet bedelinin tahsiline ilişkin olduğu ve 5510 sayılı Kanuna dayandığı gerekçesiyle görevsizlik kararı verilmiştir.
+... ... 20. İş Mahkemesince ise Yargıtay 10. Hukuk Dairesinin 07.02.2017 tarih, 2016/16481 - 2017/757 Esas-Karar sayılı olan bozma ilamına uyulmuş, davacı şirket tarafından yapılan tedavi giderinin tahsiline ilişkin uyuşmazlık sigorta sözleşmesinden kaynaklı olmakla, belirtilen uyuşmazlığın çözümünde 506, 1479, 2926 veya 5510 sayılı Kanunun uygulama yeri bulunmadığından, sözü edilen 101. madde hükümlerine göre sınırlı yetki ile donatılmış iş mahkemeleri görevli olmayacağı gerekçesiyle karşı görevsizlik yönünde hüküm kurulmuştur.
+6100 sayılı HMK'nın 22/2. maddesinde “İki mahkemenin aynı dava hakkında göreve veya yetkiye ilişkin olarak verdikleri kararlar kanun yoluna başvurulmaksızın kesinleştiği takdirde, görevli veya yetkili mahkeme, ilgisine göre bölge adliye mahkemesince veya Yargıtayca belirlenir.”
+6100 sayılı HMK'nın 23/2. maddesinde, “Yargıtayca verilen merci tayini kararları ile temyiz incelemesi sonucu kesinleşen göreve ve yetkiye ilişkin kararlar davaya ondan sonra bakacak mahkemeyi bağlar” hükümlerine yer verilmiştir.
+Somut olayda ... ... 20. İş Mahkemesince verilen red kararı Yargıtay 10. Hukuk Dairesince "davacı şirket tarafından yapılan tedavi giderinin tahsiline ilişkin uyuşmazlık sigorta sözleşmesinden kaynaklı olmakla, belirtilen uyuşmazlığın çözümünde 506, 1479, 2926 veya 5510 sayılı Kanunun uygulama yeri bulunmadığından, sözü edilen 101. madde hükümlerine göre sınırlı yetki ile donatılmış iş mahkemeleri görevli değildir" denilerek bozulmuştur. Bu durumda davaya bakma görevinin ... ... 27. Asliye Hukuk Mahkemesine ait olduğu özel dairenin kabulündedir. Özel Dairenin bozma kararının mahkemeleri bağlayıcılığı özelliği vardır. O halde uyuşmazlığın ... ... 27. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda belirtilen nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince ... ... 27. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 09/10/2017 gününde oy birliğiyle karar verildi.
