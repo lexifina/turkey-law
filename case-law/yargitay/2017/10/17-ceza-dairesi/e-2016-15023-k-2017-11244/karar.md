@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2016/15023 E. , 2017/11244 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Ceza verilmesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+5271 sayılı Ceza Muhakemesi Kanun'un 231/11. fıkrasında yer alan “Denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde, mahkeme hükmü açıklar. Ancak mahkeme, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkumiyet hükmü kurabilir.” şeklindeki düzenleme nazara alındığında, mahkemece ihbar sonrası duruşma açılarak sanığın duruşmaya çağrılması, diyecekleri sorulup, anılan fıkra uyarınca değerlendirme yapıldıktan sonra hüküm kurulması gerektiği gözetilmeden, duruşma açılmaksızın dosya üzerinden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan ... vekilinin temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 09.10.2017 tarihinde oybirliğiyle karar verildi.
