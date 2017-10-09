@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2015/10237 E. , 2017/12426 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün davacı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Borçlu vekili, 6552 sayılı Yasa'nın 38. maddesi ile 5502 sayılı Kanun'un 36. maddesinde yapılan değişiklik nedeniyle, alacaklı tarafından kuruma yazılı bir müracaat bulunmadan, doğrudan cebri icra yoluna başvurulamayacağını ileri sürerek icra takibinin iptaline karar verilmesini talep etmiştir.
+Mahkemece, 6552 sayılı yasa ile değişik 5502 Sayılı yasanın 36/2 md.sinde yapılan değişikliğin takip dayanağı ilamın kesinleşme tarihinden sonra yürürlüğe girdiği, ilamın icraca tahsilinde hükmün verildiği tarihte yürürlükte bulun kanun hükümlerinin uygulanması gerektiği, icra takibinde asıl olanın alacağın ödenmesi olduğu, bu güne kadar da borcun ödenmediği gerekçesiyle şikayetin reddine karar verilmiş, karar, borçlu vekili tarafından temyiz edilmiştir.
+11.09.2014 tarih ve 29116 (mükerrer) sayılı Resmi Gazete'de yayınlanarak yürürlüğe giren 6552 sayılı İş Kanunu ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılması ile Bazı Alacakların Yeniden Yapılandırılmasına Dair Kanun'un 38. Maddesiyle değişik 5502 sayılı Kanun'un 36/2. maddesi, "Kurumun taraf olduğu her türlü davalarda, Kurum aleyhine hükmedilen asıl alacak ile vekalet ücreti ve yargılama giderleri, alacaklı veya vekilinin Kuruma ödemeye dayanak makbuz ve belgelerle birlikte yazılı şekilde yapacağı müracaat üzerine bildireceği banka hesap numarasına, müracaat tarihinden itibaren otuz gün içinde ödenir. Bu süre geçmeden Kurum aleyhine cebri icra yollarına başvurulamaz. Belirtilen sürede ödeme yapılmaması halinde, söz konusu alacaklar genel hükümler dairesinde tahsil olunur.." hükmünü içermektedir. Anılan düzenlemede, ilamın adli yargı mahkemelerince verilip verilmediğine bakılmaksızın, Sosyal Güvenlik Kurumu aleyhine başlatılacak ilamlı takiplerde, öncelikle Kuruma müracaat zorunluluğu bulunmaktadır.
+Somut olayda, takibe 27.11.2014 tarihinde anılan Yasa'nın yürürlük tarihinden sonra başlanmış ve davacı Kuruma herhangi bir başvuruda bulunulmamıştır. Bu halde, Mahkemece, zikredilen yasal düzenleme uyarınca şikayetin kabulüne karar verilmesi gerekirken, yazılı gerekçe ile şikayetin reddine karar verilmesi doğru olmamıştır.
+SONUÇ: Yukarıda açıklanan nedenlerle, borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA; taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 09.10.2017 tarihinde oybirliğiyle karar verildi.
