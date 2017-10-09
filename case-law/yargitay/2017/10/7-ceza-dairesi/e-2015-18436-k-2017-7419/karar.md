@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2015/18436 E. , 2017/7419 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme,müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Gaziantep 1. Asliye Ceza Mahkemesi’nin 03/04/2012 gün ve 2012/134 esas, 2012/441 karar sayılı hükmünün, Yargıtay 7. Ceza Dairesi’nin 16.02.2015 gün ve 2014/15028 esas, 2015/9381 karar sayılı ilamıyla bozulduğu, bu bozmanın kaçak eşyaların taşınmasında kullanılan 27 J 5219 plakalı aracın iadesini de kapsadığı gözetilmeden, Mahkemece bozmadan sonra kurulan 09/06/2015 gün ve 2015/313 esas, 2015/737 karar sayılı hükümde 03/04/2012 tarihli ilk hükme atıfta bulunularak araça ilişkin iade kararının kesinleşmiş olması nedeniyle bu konuda yeniden karar verilmesine yer olmadığına karar verilmesi,
+2-01/03/2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan “yaptırım” ibaresinin “tedbir” olarak değiştirilip, 5275 sayılı Yasanın 106. maddesinin 4. ve 9. yine 18/06/2014 tarihli 6545 sayılı Yasanın 81. maddesi ile 3. ve 8. fıkralarındaki değişiklikler gözönüne alındığında, ayrıca 10. fıkrasının da yürürlükten kaldırılması karşısında, hükümde infaz yetkisini kısıtlayacak şekilde, verilen adli para cezasının ödenmemesi durumunda, ödenmeyen para cezasının hapis cezasına çevrilmesine karar verilmesi,
+Yasaya aykırı, ... vekili ve sanık ...’ın temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi uyarınca,
+"İyi niyetli üçüncü kişiye ait ... plakalı aracın sahibine iadesine, üzerinde bulunan şerhin kaldırılmasına", hususunun eklenmesi ile "yeniden karar verilmesine yer olmadığına" bölümünün karardan çıkartılmasına ve hüküm fıkrasının adli para cezasının taksitlendirilmesine ilişkin bölümden “ve ödenmeyen adlî para cezasının hapse çevrileceği hususunun sanığa ihtarına” ifadesinin çıkarılması ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 09.10.2017 günü oybirliğiyle karar verildi.
