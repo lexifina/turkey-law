@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2016/11316 E. , 2017/6699 K.
+
+"İçtihat Metni"Davacı ... (kendi adına asaleten ve vefat eden davacı ...'in mirascısı olarak) vek. Av. ... ile davalı Tasarruf Mevduatı Sigorta Fonu (eski ünvanı ...T.A.Ş.) vek. Av. ... arasında görülen dava hakkında ...(Kapatılan) ... 11. Asliye Ticaret Mahkemesinden verilen 06/05/2014 gün ve 2013/1 E. - 2014/191 K. sayılı hükmün onanmasına ilişkin Dairemizin 19/11/2015 gün ve 2014/19749 E. - 2015/15149 K. sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davacı vekilinin karar düzeltme isteminin REDDİNE, 4,60.-TL harç ve takdiren 275,00.-TL. para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 09/10/2017 gününde oybirliğiyle karar verildi.
