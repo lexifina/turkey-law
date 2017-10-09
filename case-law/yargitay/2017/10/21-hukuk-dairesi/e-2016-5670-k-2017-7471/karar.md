@@ -1,0 +1,16 @@
+21. Hukuk Dairesi 2016/5670 E. , 2017/7471 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+Davacı, sigorta başlangıç tarihinin 06/03/1986 olduğunun tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davalılardan Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+
+Davacı; sigorta başlangıç tarihinin 06.03.1986 olduğunun tespitine karar verilmesini istemiştir.
+Mahkemece; davacının davalı işveren nezdinde 06.03.1986 tarihinde 1 gün çalıştığının tespiti ile sigortalılık başlangıç tarihinin ise 18 yaşını ikmal ettiği 15.07.1986 tarihi olduğunun tespitine, sigortalılık başlangıcı yönünden fazlaya dair talebinin reddine, davacının 15.07.1986 – 22.07.1986 tarihleri arasındaki sürede aylık olarak asgari ücretin belirtilen gün karşılığı davalı işveren nezdinde sigorta kapsamına girecek şekilde hizmetinin bulunduğunun tespitine, davacının 18 yaşından önce ödenen sigorta primlerinin, prim ödeme gün sayısına dahil edilmesi gerektiğinin tespitine karar verilmiştir.
+Dosyadaki kayıt ve belgelerden; 15.07.1968 doğum tarihli davacı adına davalı işyerince 06.03.1986 tarihli işe giriş bildirgesi düzenlendiği, davalı tarafından; davacının 01.05.1986 – 22.07.1986 tarihleri arasında çalıştığına dair düzenlenen dönem bordrolarının delil olarak sunulduğu ve davacının çalışmalarının davalı Kurum'a bildirildiğinin beyan edildiği anlaşılmaktadır.
+Her ne kadar mahkemece davacının sigorta başlangıç tarihinin tespitine dair hüküm yerinde ise de; dava dilekçesinin hem konu hem de talep kısmında davacının sadece sigorta başlangıcının talep edildiğinin bildirilmesi, yargılama sırasında da hizmet tespiti talebine yönelik yazılı ya da sözlü bir beyan bulunmaması dikakate alındığında; mahkemece, davacının 15.07.1986 – 22.07.1986 tarihleri arasındaki hizmetlerinin tespitine de karar verilmesi, ayrıca; dava kısmen kabul edildiği halde davalı Kurum lehine vekalet ücretine hükmedilmemesi usul ve yasaya aykırı olup bozma nedenidir.
+.../...
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, HMK’nın geçici 3. maddesi delaletiyle HUMK'un 438/7. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle; hüküm fıkrasının 2, 3, 4 ve 5 numaralı maddeleri silinerek yerine; “Davacının davalı işveren nezdinde 06.03.1986 tarihinde 1 gün süre ile çalıştığının, sigorta başlangıç tarihinin 18 yaşını doldurduğu 15.07.1986 tarihi olduğunun ve bu 1 günlük çalışmanın 18 yaşını doldurmadan önceki döneme ait olması nedeniyle ödenen malüllük, yaşlılık ve ölüm sigortaları primlerinin prim ödeme gün sayısı hesabına eklenmesi gerektiğinin tespitine” rakam ve sözcüklerinin yazılmasına, ayrıca hüküm fıkrasına ayrı bir bend olarak; “Davalı Kurum kendisini vekil ile temsil ettirdiğinden hüküm tarihinde yürürlükte bulunan AAÜT gereğince 1.800,00 TL maktu vekalet ücretinin davacıdan alınarak davalı Kurum'a verilmesine” rakam ve sözcüklerinin eklenilmesine ve hükmün bu düzeltilmiş şekliyle ONANMASINA, 09.10.2017 gününde oybirliği ile karar verildi.
