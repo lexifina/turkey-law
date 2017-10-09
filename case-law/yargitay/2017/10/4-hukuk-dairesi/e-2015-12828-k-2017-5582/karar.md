@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2015/12828 E. , 2017/5582 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalı ... aleyhine 30/09/2011 gününde verilen dilekçe ile kasten insan öldürmeye teşebbüs ve kasten yaralama sonucu ölüme neden olmak eylemleri nedeniyle haksız eylem nedenine dayalı maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; manevi tazminat davasının kabulü ve maddi tazminat davasının reddi ile davacı ...'ın maddi tazminat davasının kısmen kabulü ve davacı ... davasının işlemden kaldırılması nedeniyle davanın açılmamış sayılmasına dair verilen 11/11/2014 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 09/10/2017 gününde oybirliğiyle karar verildi.
