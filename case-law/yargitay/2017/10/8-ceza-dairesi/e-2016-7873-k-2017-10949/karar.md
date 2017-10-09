@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2016/7873 E. , 2017/10949 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması, kişisel verileri hukuka aykırı olarak verme veya ele geçirme
+HÜKÜM : - Sanık ... hakkında banka veya kredi kartlarının kötüye kullanılması suçundan beraat, kişisel verileri hukuka aykırı olarak verme veya ele geçirme suçundan hükümlülük
+- Sanık ... hakkında banka veya kredi kartlarının kötüye kullanılması suçundan hükümlülük
+
+Gereği görüşülüp düşünüldü:
+Mahkemenin kabul ve uygulamasında bir isabetsizlik bulunmadığından tebliğnamedeki bozma düşüncesine iştirak edilmemiş, dosya kapsamına göre birden fazla mağdura ait kişisel verileri hukuka aykırı olarak ele geçirmeye çalışan sanık ... hakkında TCK.nun 136. ve 35. maddeleri uyarınca hükmolunacak cezadan aynı yasanın 43. maddesi uyarınca arttırım yapılması gerektiği gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık ... hakkında verileri hukuka aykırı olarak ele geçirmeye teşebbüs ve diğer sanık ... hakkında sahte banka kartının kötüye kullanılması suçlarından kurulan mahkumiyet hükümleri ile mahkemece kanıtlar değerlendirilip gerektirici nedenleri açıklanmak suretiyle sanık ... hakkında sahte üretilen banka kartının kötüye kullanılması suçundan kurulan beraat kararları usul ve yasaya uygun bulunduğundan, sanık ... müdafiinin lehe hükümlerin uygulanması gerektiğine, sanık ... müdafiinin suçun sabit olmadığına ve teşdiden ceza verilmemesi gerektiğine, katılan ... A.Ş. vekilinin ise sanık ... hakkında sahte üretilen banka kartının kötüye kullanılması suçundan mahkumiyet kararı verilmesi gerektiğine yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükümlerin ONANMASINA, 09.10.2017 gününde oybirliğiyle karar verildi.
