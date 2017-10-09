@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2015/14092 E. , 2017/5617 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı ... vekili Avukat ... tarafından, davalı ... Ticaret Odası ve ... aleyhine 12/06/2013 gününde verilen dilekçe ile 5362 sayılı Esnaf ve Sanatkarlar Meslek Kuruluşları Kanunundan kaynaklanan komisyon kararının iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 11/09/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, 5362 sayılı Esnaf ve Sanatkarlar Meslek Kuruluşları Kanunu’ndan kaynaklanan komisyon kararının iptali istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Davacı, ... Ticaret Odası’nca alınan karar gereğince ... ilinde satışa sunulan 250 gr. ekmeğin satış fiyatının 0,70 TL’den 0,80 TL’ye çıkarıldığını, 5362 sayılı Esnaf ve Sanatkarlar Meslek Kuruluşları Kanunu’nun 62. maddesi gereğince oluşturulan komisyona yaptığı itirazın reddedildiğini belirterek, komisyon kararının iptalini istemiştir.
+Mahkemece verilen kararın Asliye Ticaret Mahkemesi sıfatıyla verildiği, ancak kararın başlık kısmında bu hususun belirtilmemiş olmasına değinilmekle yetinilmiş, bozma nedeni yapılmamıştır. 5362 sayılı Esnaf ve Sanatkarlar Meslek Kuruluşları Kanunu’nun 62/son maddesi gereğince “Komisyon kararına karşı, ilgililer yazılı bildirim tarihinden itibaren on gün içinde ticari davaları görmeye yetkili mahkeme nezdinde itirazda bulunabilirler. Bu mahkemenin kararı kesin…” olup yerel mahkemece verilen kararın temyiz edilebilirliği bulunmadığından davacının temyiz dilekçesi reddedilmelidir.
+SONUÇ: Yukarıda gösterilen nedenle davacının temyiz dilekçesinin reddine ve peşin alınan harcın istek halinde geri verilmesine 09.10.2017 gününde oybirliğiyle karar verildi.
