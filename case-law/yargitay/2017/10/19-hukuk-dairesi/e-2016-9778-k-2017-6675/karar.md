@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2016/9778 E. , 2017/6675 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen kararın süresi içinde, davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili ile davalılardan ... ve dava dışı ... ve... adlı kişilerle akaryakıt istasyonu çalıştırmak üzere anlaştıklarını, ...den akaryakıt alımı için keşide tarihi boş, hamiline yazılı...Şubesinden alınmış 30.000,00.-TL tutarlı ... çek numaralı çeki ... ile dava dışı ...'a teslim ettiğini, ancak adı geçen kişilerin müvekkilini dolandırdığını, bunun üzerine savcılığa suç duyurusunda bulunduklarını, şikayetin takipsizlikle sonuçlandığını ileri sürerek, çek sebebiyle müvekkilinin davalılara borçlu olmadığının tespitine ve davalılar aleyhine tazminata karar verilmesini talep ve dava etmiştir.
+Davalılardan ... vekili, dava konusu çekin davacıya borç olarak elden verilen paralara karşılık davacı tarafça verildiğini savunarak, davanın reddini ve davacı aleyhine %40 kötüniyet tazminatına hükmedilmesini istemiştir.
+Davalı ... davaya cevap vermemiştir.
+Mahkemece, yapılan yargılama sonucunda, dava konusu çekte imza inkarında bulunulmadığı, bu nedenle çekten dolayı herhangi bir borcun olmadığını, çekin akaryakıt alımı için verildiğini davacının yazılı delil ile ispatlaması gerektiği, çek metninde bu konuda bir kayıt olmadığı, davacının iddiasını ispatlayamadığı, dava konusu çekin en son davalılardan ...'e ciro edildiği, yetkili hamilin ... olduğu, ...'in davalı sıfatının bulunmadığı, icra takibinin teminat karşılığında ihtiyati tedbiren durdurulmasına karar verildiği gerekçesiyle davanın reddine, % 40 kötüniyet tazminatının davacıdan alınarak davalı ...'e verilmesine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 09/10/2017 gününde oybirliğiyle karar verildi.
