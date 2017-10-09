@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2017/3797 E. , 2017/6226 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucunda .... Mahallesi çalışma alanında bulunan 156 ada 12 parsel sayılı 798,92 metrekare yüzölçümündeki taşınmaz kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı, taşınmaz ve üzerindeki 1 katlı kargir ev ve 3 katlı kargir evin 30 yıldır .... evladı ... ve ... evladı ...’ün müşterek kullanımında olduğu şerhi yazılarak bahçe vasfıyla Hazine adına tespit ve tescil edilmiş, bilahare 22.08.2013 tarihinde 6292 sayılı Kanun uyarınca satışı yapılarak ... adına tescil edilmiştir. Davacı ..., dava konusu 156 ada 12 parsel sayılı taşınmazın bir bölümünün kendi fiili kullanımında olduğunu iddia ederek, bu bölümün lehine kullanım şerhi verilen 156 ada 11 parsel sayılı taşınmaza eklenmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 09.10.2017 gününde oybirliği ile karar verildi.
