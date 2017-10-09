@@ -1,0 +1,14 @@
+19. Ceza Dairesi 2017/3655 E. , 2017/7810 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 1072 Sayılı Kanuna Aykırılık, Kumar Oynanması İçin Yer ve İmkan Sağlama
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1- Anayasanın 141, CMK’nın 34 ve 230. maddeleri uyarınca mahkeme kararlarının sanıkları, mağdurları, Cumhuriyet savcısını ve herkesi inandıracak ve Yargıtay denetimine imkan verecek biçimde olması gerekir. Yargıtay’ın gerekçelerde tutarlılık denetimini yapabilmesi için; kararın dayandığı tüm verilerin, bu veriler konusunda mahkemenin ulaştığı sonuçların, iddia, savunma ile mağdur ve tanık anlatımlarına ilişkin değerlendirmelerin, hangi anlatımın ne gerekçeyle diğerine üstün tutulduğunun açık olarak hükmün gerekçesine yansıtılması ve mahkemece ulaşılan vicdani kanı sonucunda sanığın hangi fiillerinin suç sayıldığı açıklandıktan sonra kabul edilen bu fiillerin hukuki nitelendirilmesinin yapılması, cezada artırım ve indirim gerektiren nedenlerin kanuni bağlamda tartışılması gerekirken, açıklanan bu hususlara uyulmayarak, hükmün açıklanmasının geri bırakılması kararına atıf yapılarak gerekçesiz hüküm kurulması,
+2-Sanık hakkında verilen hükmün açıklanmasının geri bırakılması kararlarına yönelik yapılan ihbar sonrasında alınan savunmasında CMK 147. maddedeki yasal hakları hatırlatılmadan, okunmuş ve hatırlatılmış ise de denetime olanak sağlayacak biçimde tutanağa geçirilmeden sorgusu yapılarak 5271 sayılı CMK'nın 147. ve 191/3-b maddelerine aykırı davranılmak suretiyle sanığın savunma hakkının kısıtlanması,
+3-Sanık hakkında verilen mahkumiyet kararlarının ertelenmediği anlaşılmasına karşı, sanık hakkında TCK'nın 53. maddesinde belirtilen hak yoksunluklarının uygulanmama gerekçesi olarak anılan Kanunun 53/4. maddesinin gösterilmesi,
+4-Sanığın daha önce hapis cezasına mahkum edilmemiş olması karşısında, Kumar Oynanması İçin Yer ve İmkan Sağlama suçundan neticeten hükmolunan bir ay hapis cezasının, TCK'nın 50/3. maddesi gereğince, aynı maddenin birinci fıkrasında yazılı seçenek yaptırımlardan birine çevrilmesi zorunluluğuna uyulmaması,
+Kanuna aykırı ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye uygun olarak HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca sair yönlerden incelenmeyen hükmün BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 09.10.2017 tarihinde oybirliğiyle karar verildi.
