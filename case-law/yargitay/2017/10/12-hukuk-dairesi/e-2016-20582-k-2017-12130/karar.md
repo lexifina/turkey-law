@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/20582 E. , 2017/12130 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takibe karşı borçlunun, usulsüz tebligat şikayeti ile birlikte, takip talebi ve ödeme emrinde icra dairesine ait banka adı, hesap numarası ve Iban numarası bulunmadığından, takip talebi ve ödeme emrinin usulüne uygun olmadığını ileri sürerek, ödeme emrinin iptali istemi ile icra mahkemesine başvurduğu, mahkemece, belirtilen eksikliklerin sonradan tamamlanabilir eksiklikler olduğu gerekçesi ile ödeme emrinin iptali isteminin reddine karar verildiği anlaşılmaktadır.
+6352 sayılı Yasanın 10.maddesi ile değişik İİK'nun 60/2. maddesi çerçevesinde, icra dairesine ait banka adının ve hesap bilgilerinin ödeme emrinde belirtilmesi zorunlu olup, sonradan tamamlanarak bu eksikliğin giderilmesi mümkün değildir.
+Somut olayda, ödeme emrinde, borçlu tarafından ödemelerin yapılacağı icra dairesine ait banka adı, hesap numarası ve Iban numarasının bulunmadığı görülmektedir.
+O halde mahkemece, yukarıda yazılı gerekçeyle şikayetin kabulü ile ödeme emrinin iptaline karar verilmesi gerekirken, yazılı gerekçe ile şikayetin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre borçlunun sair temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 09/10/2017 gününde oybirliğiyle karar verildi.
