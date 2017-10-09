@@ -1,0 +1,10 @@
+18. Ceza Dairesi 2017/3749 E. , 2017/10512 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4708 Sayılı İmar Kanununa muhalefet
+HÜKÜM : Beraat
+
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvuruların süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+İddianamede açıklanan eyleme, hükmedilen cezaya, Yargıtay Büyük Genel Kurulu'nca hazırlanan 20.01.2017 tarih 2017/1 sayılı iş bölümü kararına ve temyizin kapsamı ile tebliğname tarihine göre, işin incelenmesi Yüksek 19. Ceza Dairesinin görevine girdiğinden, dosyanın ilgili Daireye GÖNDERİLMESİNE, 09/10/2017 tarihinde oy birliğiyle karar verildi.
