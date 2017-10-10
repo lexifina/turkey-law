@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2017/14073 E. , 2017/12620 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu İptali ve Tescil
+
+K A R A R
+
+Dairemizin 16.01.2017 gün 2014/24674 Esas, 2017/244 Karar sayılı geri çevirme kararının 1. bendinde, gerekçeli kararın dahili davalı ...'e tebliğine ilişkin tebligat parçasının dosya içerisinde bulunmadığı belirtilerek; adı geçen davalıya yapılan tebligata ilişkin tebliğ belgelerinin araştırılarak dosyaya konulması, bulunmadığı takdirde tebligatın yapılıp yapılmadığının PTT'den sorgulanarak buna ilişkin belgenin dosyaya eklenmesi, hiç tebliğe çıkarılmamış ise bu noksanlığın yerine getirilmesinin istenildiği, ancak dahili davalıya gerekçeli kararın tebliğine ilişkin tebligat bilgilerinin dosya arasında bulunmadığı, geri çevirme kararının gereklerinin tam olarak yerine getirilmediği anlaşılmıştır.
+Hal böyle olunca; gerekçeli kararın dahili davalı ...'e tebliğine ilişkin tebligat parçası dosya içerisinde bulunmadığından, adı geçen davalıya yapılan tebligata ilişkin tebliğ belgelerinin araştırılarak dosyaya konulması, bulunmadığı takdirde tebligatın yapılıp yapılmadığının PTT'den sorgulanarak buna ilişkin belgenin dosyaya eklenmesi, hiç tebliğe çıkarılmamış ise adı geçene 7201 sayılı Tebligat Kanunu hükümleri uyarınca yöntemine uygun bir biçimde tebligat çıkarılması (adı geçenlere veya vefat etmişlerse nüfus kayıtlarına yahut veraset belgesine göre tespit edilecek mirasçılarına tebligat çıkartılması), 7201 sayılı Tebligat Kanunu'nun ilgili hükümleri uyarınca tebliğ edilerek kanun yolu sürelerinin beklenilmesi, yeni bir yazışmaya neden olunmaması için dosyanın Yargıtay’a gönderilmesinden önce getirtilen kayıtların Mahkeme Hakiminin denetiminden geçtikten sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi için Yerel Mahkeme'ye GERİ ÇEVRİLMESİNE, 10.10.2017 tarihinde oybirliğiyle karar verildi.
