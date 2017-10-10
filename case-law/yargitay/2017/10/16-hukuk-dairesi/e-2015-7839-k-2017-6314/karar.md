@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/7839 E. , 2017/6314 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 151 ada 5, 6, 7, 8, 9 ve 10 parsel sayılı sırasıyla 4.061.35, 2.274.25, 1.341.92, 870.98, 1.902.15, 955,30 metrekare yüzölçümündeki taşınmazlar Asliye Hukuk Mahkemesinde dava konusu olduklarından söz edilerek malik haneleri açık bırakılmak suretiyle tespit edilmiştir. Davacılar ..., ..., ... tarafından davalılar .. .. ve arkadaşları aleyhine Asliye Hukuk Mahkemesinde açılan tapu iptali ve tescil davası, davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Yargılama sırasında vefat eden davacı ... mirasçıları ...,... ve bir kısım davalılar mirasçıları davaya dahil edilmiştir. Kadastro Mahkemesinde, çekişmeli parsel tutanakları ile aktarılan dava dosyası birleştirilerek yapılan yargılama sonunda; davanın kısmen kabulüne, çekişmeli 151 ada 10 parsel sayılı taşınmazın..., 151 ada 5, 6, 8 parsel sayılı taşınmazların tarla vasfıyla ..., 151 ada 7, 9 parsel sayılı taşınmazların tarla vasfıyla .... adlarına tesciline karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 10.10.2017 gününde oybirliği ile karar verildi.
