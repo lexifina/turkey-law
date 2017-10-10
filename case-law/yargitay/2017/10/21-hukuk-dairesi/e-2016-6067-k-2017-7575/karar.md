@@ -1,0 +1,24 @@
+21. Hukuk Dairesi 2016/6067 E. , 2017/7575 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+Davacılar, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davacılar vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlerle temyiz edenin sıfatına, temyiz kapsam ve nedenlerine göre; davacıların aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine,
+2-Dava, sigortalının iş kazası sonucunda vefatı nedeniyle yakınlarının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, davalı ......'nin kusurunun bulunmadığından bahisle bu davalı açısından davanın reddine, davacı babanın maddi tazminat isteminin sübut bulmadığından bahisle reddine, diğer davalı açısından ise davacı annenin maddi tazminat isteminin kabulüne, tüm davacıların manevi tazminat istemlerinin kısmen kabulüne karar verilmiştir.
+Dosya kapsamındaki kayıt ve belgelerin incelenmesinden, davalı ....29/05/2009 tarihli sözleşme ile kendisine ait bir fabrika yapım işini ihbar olunan .... Şti.'ne verdiği, bu sözleşmede davalı Ağır Haddecilik....tarafından onaylanması, .. işçilerinden birini değiştirmesini istemesi durumunda Garanti İnş.... isteği yerine getirmek zorunda olması gibi olağan denetim sınırlarını aşan yetkiler tanındığı, ihbar olunan ........ de aldığı bu inşaat işinin çelik konstrüksüyon işlerini müteveffa sigortalının işvereni olan .....ne sözleşme ile verdiği anlaşılmaktadır.
+Yargılamaya konu ihtilafın sağlıklı biçimde çözülmesi için asıl işveren-alt işveren kavramlarının açıklanmasında fayda bulunmaktadır.
+
+4857 sayılı Kanun'un 2.maddesine göre bir iş sözleşmesine dayanarak çalışan gerçek kişiye işçi, işçi çalıştıran gerçek veya tüzel kişiye yahut tüzel kişiliği olmayan kurum ve kuruluşlara işveren, işçi ile işveren arasında kurulan ilişkiye iş ilişkisi denir.
+İş Kanunu'nun 2.maddesinin 7.fıkrasına göre bir işverenden, işyerinde yürüttüğü mal veya hizmet üretimine ilişkin yardımcı işlerinde veya asıl işin bir bölümünde işletmenin ve işin gereği ile teknolojik nedenlerle uzmanlık gerektiren işlerde iş alan ve bu iş için görevlendirdiği işçilerini sadece bu işyerinde aldığı işte çalıştıran diğer işveren ile iş aldığı işveren arasında kurulan ilişkiye asıl işveren-alt işveren ilişkisi denir. Bu ilişkide asıl işveren, alt işverenin işçilerine karşı o işyeri ile ilgili olarak bu Kanundan, iş sözleşmesinden veya alt işverenin taraf olduğu toplu iş sözleşmesinden doğan yükümlülüklerinden alt işveren ile birlikte sorumludur.
+4857 sayılı Kanun'un 2/7.maddesi ile işçilerin İş Kanunu'ndan, sözleşmeden ve toplu iş sözleşmesinden doğan hakları koruma-güvence altına alınmak istenmiştir. Aksi halde, 4857 sayılı Kanun'dan kaynaklanan yükümlülüklerinden kurtulmak isteyen işverenlerin işin bölüm veya eklentilerini muvazaalı bir biçimde başka kişilere vermek suretiyle yükümlülüklerinden kaçması mümkün olurdu.
+Asıl işveren ile alt işverenin birlikte sorumluluğu "müteselsil sorumluluktur". Asıl işveren, doğrudan bir hizmet sözleşmesi bulunmamakla birlikte İş Kanunu'nun 2. maddesinin 6. fıkrası gereğince alt işverenin işçilerinin iş kazası veya meslek hastalığı nedeniyle uğrayacakları maddi ve manevi zarardan alt işveren ile birlikte müteselsilen sorumludur. Bu nedenle meslek hastalığına veya iş kazasına uğrayan alt işverenin işçisi veya ölümü halinde mirasçıları tazminat davasını müteselsil sorumlu olan asıl işveren ve alt işverene karşı birlikte açabilecekleri gibi yalnızca asıl işverene veya alt işverene karşı da açabilirler.
+Öte yandan asıl işveren ile alt işveren arasında yapılan sözleşme ile iş kazası veya meslek hastalığına bağlı maddi ve manevi tazminat sorumluluğunun alt işverene ait olduğunun kararlaştırılması; bu sözleşmenin tarafı olmayan işçi veya mirasçıları bağlamaz.
+Yukarıda yapılan açıklamalar ışığında somut olaya bakıldığında, davalı ... Taah. .. arasında asıl işveren - alt işveren ilişkisi bulunmaktadır. Buna göre asıl işveren davalı..de hüküm altına alınan tazminatlardan diğer davalı ile birlikte müştereken ve müteselsilen sorumlu tutulması gerekirken ... hakkında davanın reddine karar verilmesi hatalı olmuştur.
+Mahkemece bu maddi ve hukuki olgular nazara alınmaksızın yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz edenlere iadesine
+10/10/2017 gününde oybirliğiyle karar verildi.
