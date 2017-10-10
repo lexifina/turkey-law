@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2017/1205 E. , 2017/12557 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanık hakkında hakaret suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 10.10.2017 gününde oybirliğiyle karar verildi.
+2) Sanık hakkında kasten yaralama suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Sanık hakkında, katılanı yaralama eyleminden dolayı 5237 sayılı TCK'nin 86/1 maddesi uyarınca tayin olunan 1 yıl 6 ay hapis cezası, TCK'nin 86/3-e maddesi uyarınca (1/2) oranında artırıldığında “1 yıl 15 ay hapis cezası” yerine, hesap hatası yapılarak ”2 yıl 3 ay hapis cezasına” karar verilmesi ve buna bağlı olarak verilen cezanın TCK'nin 87/3 maddesi uyarınca (1/6) oranında artırıldığında sonuç cezanın “1 yıl 19 ay 15 gün hapis cezası” yerine “2 yıl 7 ay 15 gün hapis cezası” olarak belirlenmek suretiyle sanık hakkında fazla ceza tayini,Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeple 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, kasten yaralama suçundan kurulan mahkumiyet hükmünün 5237 sayılı TCK'nin 86/3-e maddesinin uygulandığı kısmındaki "2 yıl 3 ay hapis cezası ile cezalandırılmalarına" ibaresinin karar metninden çıkarılarak yerine " 1 yıl 15 ay hapis cezası ile cezalandırılmasına" ibaresinin eklenmesi, kemik kırığı nedeniyle artırımın yapıldığı kısmındaki "2 yıl 7 ay 15 gün hapis cezası ile cezalandırılmalarına” ibaresinin karar metninden çıkarılarak yerine “1 yıl 19 ay 15 gün hapis cezası ile cezalandırılmasına” ibaresinin eklenmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 10.10.2017 gününde oybirliğiyle karar verildi.
