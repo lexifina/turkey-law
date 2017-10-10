@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/2605 E. , 2017/5182 K.
+
+"İçtihat Metni"MAHKEMESİ : ...FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 23/12/2014 gün ve 2012/261-2014/325 sayılı kararı onayan Daire’nin 30/11/2015 gün ve 2015/5689-2015/12748 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili Brn Yatak Baza Ev Tekstili İnş. San. Tic. Ltd. Şti. ile davalı şirketin tasarımları diğer müvekkili ...'e ait olan yatak ve karyola ürünlerinin davalının markası adı altında satılması konusunda anlaştıklarını, daha sonra sözleşmesel ilişkinin sona ermesine rağmen davalının söz konusu tasarımları üretmek ve satmak suretiyle endüstriyel tasarım hakkına tecavüzde bulunduğu gibi eyleminin haksız rekabet teşkil ettiğini ileri sürerek davalının eyleminin endüstriyel tasarım hakkına tecavüz ve haksız rekabet olduğunun tespitini, davalının kataloglarında gösterilen söz konusu tasarım ürünlerinin müvekkiline ait olduğunun tespitine, tecavüzün men'ine, ref'ine, ürünlerin toplatılarak imha edilmesine ve hükmün ilanına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın kabulüne dair verilen karar davalı vekilinin temyizi üzerine Dairemizin 30.11.2015 tarihli ilamı ile onanmıştır.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 4,60 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 275,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 10/10/2017 tarihinde oybirliğiyle karar verildi.
