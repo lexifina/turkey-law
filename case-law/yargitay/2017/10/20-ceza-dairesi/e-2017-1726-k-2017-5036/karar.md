@@ -1,0 +1,16 @@
+20. Ceza Dairesi 2017/1726 E. , 2017/5036 K.
+
+"İçtihat Metni"Yüksek Adalet Bakanlığı'nın, kullanmak için uyuşturucu madde bulundurma suçundan hükümlü ... hakkında Antalya (Kapatılan) 3. Sulh Ceza Mahkemesinin 08/11/2016 tarihinde 2008/1944 esas ve 2009/476 karar sayılı ile verilen kamu davasının düşürülmesine ilişkin ek kararın kanun yararına bozulmasına ilişkin talebi üzerine, Yargıtay Cumhuriyet Başsavcılığınca 15/05/2017 tarihli ihbar yazısı ekinde dosyanın dairemize gönderildiği anlaşıldı.
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Antalya (Kapatılan) 3. Sulh Ceza Mahkemesinin 05/05/2009 tarihli ve 2008/1944 esas ve 2009/476 karar sayılı kararıyla hükümlü hakkında vermiş olduğu TCK'nın 191/1. ve 62. maddeleri gereğince 10 ay hapis cezasına, ayrıca aynı Kanun'un 191/2-3-4-5. maddesi gereğince tedavi ve denetimli serbestlik tedbirine tabi tutulmasına ilişkin hükmün kesinleştiği; tedavi ve denetimli serbestlik tedbirinin gereklerini yerine getirmesi üzerine, Antalya (Kapatılan) 3. Sulh Ceza Mahkemesinin 08/11/2016 tarihli ve 2008/1944 esas ve 2009/476 karar sayılı ek karar ile hükümlünün tedavi ve denetimli serbestlik tedbirine uyduğu gerekçesiyle TCK'nın 191/5. maddesi gereğince açılan kamu davasının düşürülmesine karar verildiği anlaşılmıştır.
+Kanun yararına bozma talebi ve ihbar yazısında,
+"1-5237 sayılı Türk Ceza Kanunu’nun 191/7. maddesi uyarınca, sanığın tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması hâlinde mahkûm olduğu cezanın infaz edilmiş sayılacağı ve Cumhuriyet savcılığınca sadece yerine getirme fişi tanzim edilmesi gerektiği gözetilmeden, sanığın tedavi ve denetimli serbestlik tedbirine uyduğundan bahisle kamu davasının düşürülmesine karar verilmesinde,
+2-Sanık hakkında verilen 08/11/2016 tarihli düşme kararından önce, 28/06/2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun ile 5237 sayılı Kanun'un 191. maddesinde değişiklik yapıldığı cihetle, sanığın hukuki durumunun yeniden belirlenmesi gerektiği gözetilmeksizin yazılı şekilde karar verilmesinde,
+İsabet görülmemiştir."
+Denilerek, Antalya (Kapatılan) 3. Sulh Ceza Mahkemesinin 08/11/2016 tarihli kararının bozulması istenmiştir.
+Yapılan incelemede;
+1-Kanun yararına bozma incelemesine konu düşme kararından önce, 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesindeki düzenlemeler karşısında sanığın hukuki durumunun yeniden belirlenmesinde zorunluluk bulunması,
+2-Denetimli serbestlik tedbirinin gereklerine uygun davranması nedeniyle 5237 sayılı TCK’nın 191/7. maddesi gereğince hükümlünün cezasının infaz edilmiş sayılacağı gözetilmeden, davanın düşmesine karar verilmesi,
+Kanuna aykırı olup, kanun yararına bozma talebi yerinde görüldüğünden; Antalya (Kapatılan) 3. Sulh Ceza Mahkemesinin 08/11/2016 tarih ve 2008/1944 esas ve 2009/476 karar sayılı kararının 5271 sayılı CMK'nın 309. maddesinin 3. fıkrası gereğince kanun yararına BOZULMASINA, aynı Kanun'un 309. maddesinin 4. fıkrasının (a) bendi uyarınca gerekli işlemin yapılması için, dosyanın Adalet Bakanlığı'na iletilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na gönderilmesine,
+10/10/2017 tarihinde oybirliğiyle karar verildi.
