@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2016/12786 E. , 2017/6786 K.
+
+"İçtihat Metni"Davacılar 1-... Ltd. Şti. vek. Av. ... 2-... vek. Av. ... ile davalılar 1-... Ltd. Şti. vek. Av. ... 2- Müflis... A.Ş. İflas İdaresi Memuru: Av. ... arasında görülen dava hakkında...3. Asliye Ticaret Mahkemesinden verilen 25/09/2014 gün ve 2014/84 E. - 2014/226 K. sayılı hükmün onanmasına ilişkin Dairemizin 02/03/2016 gün ve 2015/10638 E. - 2016/3630 K. sayılı ilamına karşı davacı... Ltd. Şti. vek. Av. ... vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davacı ... Ltd. Şti. vek. Av. ... vekilinin karar düzeltme isteminin REDDİNE, 4,60.-TL harç ve takdiren 275,00.-TL. para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 10/10/2017 gününde oybirliğiyle karar verildi.
