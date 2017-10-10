@@ -1,0 +1,20 @@
+21. Hukuk Dairesi 2016/4876 E. , 2017/7615 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+Davacı, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde asıl ve birleşen davanın kısmen kabulüne karar vermiştir.
+Hükmün davacılar ve davalılardan ... vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+Dosyadaki yazılara, kararın dayandığı delillerle, kararın dayandığı kanuni gerektirici nedenler ile, temyiz kapsam ve nedenlerine göre davalı ...’in ve davacıların aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+1-Dava, iş kazası sonucu sigortalının vefatı nedeniyle hak sahibi yakınlarının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece maddi tazminat istemlerinin kabulüne, manevi tazminat istemlerinin ise kısmen kabulü ile; davacı anne ... için 3.317,86 TL maddi, takdiren 25.000,00 TL. manevi , baba ... için 3.569,62 TL. maddi, takdiren 25.000,00 TL manevi, , kardeşler ..., ..., ... ve ... için takdiren 5.000,00 er TL manevi tazminatın olay tarihi olan 18/10/2011 tarihinden itibaren işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen alınarak davacılara verilmesine karar verilmiştir.
+Dosya kapsamından 29/12/2015 tarihli kararda sair yönlerinde bir hata bulunmamakla birlikte, Avukatlık Asgari Ücret Tarifesinin 3/1.maddesinde; avukatlık ücretinin belirlenmesinde, avukatın emeği, çabası, işin önemi niteliği ve davanın süresi göz önünde tutulacağı; aynı maddenin 2.fıkrasında ise, müteselsil sorumluluk da dahil olmak üzere, birden fazla davalı aleyhine açılan davanın reddinde, ret sebebi ortak olan davalılar vekili lehine tek; ret sebebi ayrı olan davalılar vekili lehine ise, her ret sebebi için ayrı ayrı avukatlık ücretine hükmolunacağı belirtilmiştir. Anılan maddenin amacına ve içtihatı birleştirme kararına hakim olan ilke birlikte gözetildiğinde, birden fazla davacının birlikte dava açması ve tek vekille temsil edilmeleri halinde, davanın kabul edilen bölümü üzerinden davacılar yararına tek, ret sebebi ortak olan davalılar lehine tek vekalet ücretine hükmedilmelidir.
+Somut olayda; her bir davacı lehine kabul edilen kısımlar yönünden ayrı ayrı kabul, reddedilen kısımlar yönünden ayrı ayrı red vekalet ücreti hükmedilmesi hatalı olmuştur.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, HMK'nın geçici 3. maddesi delaletiyle HUMK’nun 438/7. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ : Yukarıda yapılan açıklama gereğince: Hüküm fıkrasının vekalet ücretlerinin tespitine ilişkin bentlerinin çıkartılarak yerine:
+“ Davacılar kendilerini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan A.A.Ü.T.’nin 10/1. maddesi gereğince manevi tazminat isteminin kabul edilen kısmı dikkate alınarak 8.050,00 TL vekalet ücretinin davalılardan müştereken ve müteselsilen alınarak alınarak davacılara verilmesine,”
+“ Davacılar kendilerini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan A.A.Ü.T.’nin 13/1. maddesi gereğince maddi tazminat isteminin kabul edilen kısmı dikkate alınarak 1800,00 TL. vekalet ücretinin davalılardan müştereken ve müteselsilen alınarak alınarak davacılara verilmesine,”
+“Davalılar kendilerini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan A.A.Ü.T.’nin 10/2-3. maddesi gereğince manevi tazminat isteminin reddedilen kısmı dikkate alınarak 8.050,00 TL vekalet ücretinin davacılardan müştereken ve müteselsilen alınarak alınarak davalılara verilmesine” hükümlerinin karara yazılmasına, kararın düzeltilmiş bu şekliyle ONANMASINA, fazla alınan temyiz harcının istek halinde temyiz edenlerden davacılara iadesine, aşağıda yazılı temyiz harcının temyiz edenlerden davalı ..... yükletilmesine,
+
+10/10/2017 gününde oy birliğiyle karar verildi.
