@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2017/3870 E. , 2017/6616 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, kesilen ölüm gelirinin kesildiği tarihten yeniden bağlanması istemine ilişkindir.
+Mahkemece, bozmaya uyularak ilamında belirtilen gerekçelerle davanın kabulüne, karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Eldeki davada mahkemece ilk kez verilen 05.05.2016 tarihli karar, Dairemizin bozma ilamı ile “...davacı hakkında yapılan tüm tahsisler ve bu arada davacının babasından mahkeme kararı gereğince hak kazandığı ölüm aylığı bakımından, davacı hakkında 506 sayılı Yasanın 92’nci maddesinin uygulanması gerekip gerekmediği hususu üzerinde durulması” gereğine işaret edilerek, bozulmuştur.
+Mahkemenin, Yargıtay Dairesince verilen bozma kararına uyması sonunda, kendisi için o kararda gösterilen şekilde inceleme ve araştırma yaparak, yine, o kararda belirtilen hukuki esaslar gereğince hüküm verme yükümlülüğü doğar. “Usuli kazanılmış hak” olarak tanımlayacağımız bu olgu; mahkemeye, hükmüne uyduğu Yargıtay bozma kararında belirtilen çerçevede işlem yapma ve hüküm kurma zorunluluğu getirdiği gibi, mahkemenin kararını bozmuş olan Yargıtay Hukuk Dairesince; sonradan, ilk bozma kararı ile benimsemiş olduğu esaslara usuli kazanılmış hakka aykırı bir şekilde, ikinci bir bozma kararı verilememektedir (09.05.1960 gün ve 21/9 sayılı Yargıtay İçtihadı Birleştirme Kararı, Hukuk Genel Kurulu’nun 12.07.2006 gün, 2006/9-508 E., 2006/521 sayılı kararı)
+Yargıtay tarafından bozulan bir hükmün bozma kararının kapsamı dışında kalmış olan kısımları kesinleşir. Bozma kararına uymuş olan mahkeme kesinleşen bu kısımlar hakkında yeniden inceleme yaparak karar veremez. Bir başka anlatımla, kesinleşmiş bu kısımlar, lehine olan taraf yararına usuli kazanılmış hak oluşturur. (04.02.1959 gün ve 13/5 sayılı
+Eldeki davada ise, bozmaya uyulmuş ise de, bozma gereklerinin tam olarak yerine getirildiğini söylemek mümkün olmayıp, mahkemece ilk dosyadan (eşinden) bağlanan gelir ile kesinleşen karar gereği babasından hak kazanılan aylığın mukayesesi ile sonucuna göre az olana 506 sayılı Yasanın 92. maddesinin tatbiki gereğinin, dikkate alınması gerekirken yazılı şekilde karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+Mahkemece, bu maddî ve hukukî olgular göz önünde tutulmaksızın yanılgılı değerlendirme ile yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davalı Kurum avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 10.10.2017 gününde oybirliğiyle karar verildi.
