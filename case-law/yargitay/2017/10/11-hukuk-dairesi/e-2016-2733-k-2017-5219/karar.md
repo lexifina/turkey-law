@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/2733 E. , 2017/5219 K.
+
+"İçtihat Metni"MAHKEMESİ : ... FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 16/12/2015 tarih ve 2013/44-2015/184 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili; müvekkilinin “POLY-N” markasının sahibi olduğunu, “NZN” markasında da münhasır lisansla hak sahibi olduğunu, davalının haksız olarak bu markaları birleştirerek “POLY-NZN” şeklinde ürünlerinde kullandığını, davalının bu eyleminin haksız rekabet ve markaya tecavüzü olduğunu ileri sürerek haksız rekabetin tespitini ve önlenmesini, tecavüze konu ürünlerin toplanmasını, imha edilmesini, internetteki tecavüzlü kullanımın kaldırılmasını, 10.000 TL manevi tazminatın tahsilini ve kararın ilanını talep etmiştir.
+Davalı vekili; marka tecavüzü ve haksız rekabet bulunmadığını, davacının belirttiği sözcüklerin marka olamayacağını, davacı markalarının hükümsüzlüğü için dava açıldığını ileri sürerek davanın reddini talep etmiştir.
+Mahkemece iddia, savunma ve tüm dosya kapsamına göre; davalının davacıya ait markayı aynı değilse de, karıştırmaya neden olabilecek benzer biçimde kullandığı, ayrıca bu markanın yanına "-NZN" ibaresini eklediği ve bu ibareyi de markasal biçimde öne çıkartığı, davalının, "POLY-NZN" şeklindeki kullanımının haklı bir nedene dayanmadığı gerekçesiyle davanın kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 653,90 TL temyiz ilam harcının temyiz edenden alınmasına, 10/10/2017 tarihinde oybirliğiyle karar verildi.
