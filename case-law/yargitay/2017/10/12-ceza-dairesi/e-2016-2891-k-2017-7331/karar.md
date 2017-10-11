@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2016/2891 E. , 2017/7331 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 53/6. maddeleri gereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1)Katılanlar vekilinin temyiz itirazlarının incelenmesinde;
+Katılanlar ve vekilinin yokluğunda verilen 21/10/2012 günlü kararın, katılanlar vekiline 02/12/2014 tarihinde usulünce tebliğ edildiği, ancak katılanlar vekilinin hükmü CMUK’un 310/1. maddesinde öngörülen yasal bir haftalık süre geçtikten sonra 12/01/2015 tarihinde temyiz ettiğinin anlaşılması karşısında; 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 317. maddesi gereğince temyiz isteminin REDDİNE,
+2)Sanık müdafiinin temyiz itirazlarının incelenmesine gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin eksik incelemeye, kusura ve teşdiden hüküm kurulmasına ilişkin temyiz itirazlarının reddine, ancak;
+1-5237 sayılı TCK'nın 50. maddesinin sanık hakkında uygulanıp uygulanmamasına karar verilirken, sanığın kişiliği, sosyal ve ekonomik durumu, suçun işlenmesindeki özellikler nazara alınarak, dosyaya yansıyan bilgi ve kanıtlar isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle takdir hakkının kullanılması gerektiği, dosya içeriğine göre; sabıkası olmayan, dosyaya yansıyan olumsuz bir davranışı bulunmayan, yargılama sırasındaki davranışları lehine değerlendirilerek cezasında TCK'nın 62. maddesi gereğince indirim yapılan, lehe hükümlerin uygulanması talebinde bulunan sanık hakkında TCK'nın 50/1-a-4 maddesinin uygulanıp uygulanmayacağı kararda tartışılmadan, yazılı şekilde hüküm kurulması,
+2-5237 sayılı TCK'nın 53/6. maddesinde, belli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkumiyet hâlinde, üç aydan az ve üç yıldan fazla olmamak üzere, bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebileceği düzenlendiği; incelemeye konu olayda sanığın işveren vekili sıfatıyla işyerinde gerekli iş güvenliği önlemlerini almaması sebebiyle kusurlu bulunması karşısında, sanığın kusur durumuna ve ilgili maddede öngörülen yaptırımın amacına aykırı şekilde sanığa ait sürücü belgesinin geri alınmasına karar verilmesi,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin bu sebepden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 11/10/2017 tarihinde oybirliğiyle karar verildi.
