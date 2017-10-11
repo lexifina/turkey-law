@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2016/2106 E. , 2017/7613 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalılar Hazine ile Orman Yönetimi ve davacılardan ... tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesinin yapılabilmesi için;
+1) Mahkemece tespit tarihinden geriye doğru 15-20 yıl öncesine ait memleket haritaları ile hava fotoğraflarının getirtilmesi, sonrasında dava dosyası hükme esas raporları sunan fen ve orman bilirkişilerine verilerek, keşif sırasında uygulanan 1951 tarihli hava fotoğrafları ile tespitten 15-20 yıl öncesine ait hava fotoğrafları ve memleket haritalarının ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de memleket haritaları ve hava fotoğrafları ölçeğine 1/5000 ölçekte bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli (A) harfli taşınmazın çevre parsellerle birlikte memleket haritaları ve hava fotoğrafları üzerinde gösterilmesi, hava fotoğraflarının stereoskop vasıtasıyla üç boyutlu incelemesi yapılarak, taşınmaz üzerindeki bitki örtüsünü oluşturan unsurların tek tek sayı olarak tarif edildiği, ağaçların cinsi, ortalama yaşı, kapalılık oranı, dağılım oranı, hakim ağaç türü, kullanım şekli ve niteliğinin detaylı olarak incelendiği müşterek imzalı, krokili ek rapor alınması,
+2) Çekişmeli (A) harfli taşınmaza komşu parsellerin kadastro tespit tutanaklarının, davalı iseler dava dosyalarının, itirazsız veya hükmen kesinleşmiş iseler tapu kayıtlarının ve kadastro tespitine esas dayanak tapu ve vergi kayıtlarının bulundukları yerlerden getirtilmesi dosya arasına konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 11/10/2017 günü oybirliğiyle karar verildi.
