@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2016/1121 E. , 2017/3167 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : TCK'nun 86/1, 86/3-e, 87/1-d-son, 29, 62, 53. maddeleri uyarınca 3 yıl 1 ay 15 gün hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+1- a)- Sanığın mağduru hayati tehlike geçirecek şekilde bıçakla yaraladığı olayda bozma ilamında açıkça belirtildiği gibi, TCK’nun 61. maddesi uyarınca, aynı kanunun 86/1 maddesi uygulanırken alt sınırdan uzaklaşılarak makul bir ceza verilmesi gerektiğinin gözetilmemesi karşı temyiz bulunmadığından,
+b) TCK’nun 87/1-d maddesi uygulanırken ceza bir kat artırılmadan doğrudan 87/1-son maddesi uyarınca 5 yıla çıkarılması ise sonuca etkili görülmediğinden bozma nedeni yapılmamıştır.
+2-Toplanan deliller karar yerinde incelenip, sanık ...'ın mağdur ...'na yönelik kasten yaralama suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, haksız tahrike ve takdire ilişen cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma ilamına uyularak verilen hükümde eleştiri ve düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin haksız tahrikin derecesine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle,
+a)- 24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri de nazara alındığında mahkemenin bu madde ile yaptığı uygulama yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden hüküm fıkrasında yer alan sanık hakkında 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde,
+b)- Türkiye Cumhuriyeti Anayasasının 90. maddesi son fıkrası ve Avrupa İnsan Hakları Sözleşmesinin 6/3-c maddesi uyarınca, 5271 sayılı CMK’nun 150, 234. ve 239. maddeleri ile 5320 sayılı Kanunun 13. maddesine dayanılarak hazırlanan Ceza Muhakemesi Kanunu Gereğince Müdafii ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usul ve Esaslarına İlişkin Yönetmeliğin 8. maddesi gereğince, baro tarafından görevlendirilen zorunlu müdafii ücretinin sanıktan alınmasına hükmedilemeyeceği, bu ücretlerin Adalet Bakanlığı bütçesinde bu amaçla ayrılan ödenekten karşılanacağı gözetilmeksizin, yazılı şekilde tahsiline karar verilmesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasında yer alan 498,00 TL'lik zorunlu müdafii ücretinin çıkarılmasına ve yargılama giderleri toplamının "75,00 TL" olarak,
+Değiştirilmesine karar verilmek suretiyle, CMUK'nun 322. maddesi uyarınca DÜZELTİLEN, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 11/10/2017 gününde oybirliği ile karar verildi.
