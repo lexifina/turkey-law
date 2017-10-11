@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2017/1819 E. , 2017/6816 K.
+
+"İçtihat Metni" Davacı ... Bankası A.Ş. vek. Av. ... ile davalı ... vek. Av. ... aralarındaki itirazın iptali davası hakkında... Asliye Ticaret Mahkemesinden verilen 02.07.2015 gün ve 2014/407 E. - 2015/540 K. sayılı hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili Av. ... ile davalı vekili Av. ...'nin gelmiş oldukları görülmekle duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+K A R A R -
+Davanın temelini oluşturan icra takibinin dayanağı olarak gösterilen 02.09.2008 tarihli 69.000 TL limitli Genel Kredi Sözleşmesinin aslının veya tüm sayfalarını gösterir okunaklı tasdikli örneğinin incelenebilmesi için dosya içine konulduktan sonra yeniden gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 11/10/2017 gününde oybirliğiyle karar verildi.
