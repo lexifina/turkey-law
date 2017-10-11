@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2016/9718 E. , 2017/7380 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suçlar : Özel hayatın gizliliğini ihlal, Hakaret
+Hüküm : Beraat
+
+Özel hayatın gizliliğini ihlal ve hakaret suçlarından sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan vekili olarak temyiz eden Avukat ...’nun, katılanın hazır bulunduğu herhangi bir duruşmaya vekil sıfatıyla katılan ile birlikte katılmadığı ve katılan adına düzenlenmiş vekaletnamesi veya yetki belgesi dosyada bulunmadığı gibi, katılanın 15.07.2014 tarihli Savcılık sorgu ve savunmalarından önce müdafii istemediğini beyan etmesi karşısında, adı geçen avukatın katılan ... adına temyiz tarihini de kapsayan vekaletnamesinin veya yetki belgesinin olup olmadığı araştırılarak, tespiti halinde dosya içerisine konulması, tespit edilememesi halinde katılana hükmü temyiz etmesi için Avukat ...'na sözlü muvafakat verip vermediğinin ve yapılan temyize rızasının olup olmadığının sorularak muvafakat etmesi halinde temyiz talebiyle ilgili inceleme yapılmak üzere dosyanın geri gönderilmesi, katılanın temyize muvafakat etmemesi halinde ise yokluğunda verilen 11.02.2015 tarihli kararın başvurulabilecek kanun yolu, süresi, mercii ve şekli de belirtilmek suretiyle yöntemine uygun olarak katılana tebliği sağlanarak tebellüğ belgesi ile katılan tarafından sunulması halinde temyiz dilekçesinin dosyaya eklenmesi ve katılanın temyiz istemi ile ilgili ek tebliğname düzenlenmesinden sonra gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.10.2017 tarihinde oybirliğiyle karar verildi.
