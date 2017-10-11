@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/19832 E. , 2017/20017 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Her iki sanık hakkında TCK'nın 157/1, 52/2, 53/1 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetlerine dair hükümler sanıklar tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Suç tarihinde sanıkların aynı suçu işleme konusunda müşterek hareketi müştekiyi arayıp polis memuru olduklarını kuyumcudan yapılan bir alış veriş veya işlemde kimlik fotokopilerinin ele geçirildiğini kendisine yardımcı olacaklarını söyleyerek kişisel bilgilerini ve ev adresini kendisine söyleyerek tamamen güvenini kazandıktan sonra kendisini bankaya yönlendirdikleri bu süre içerisinde düşünmesini engellemek amacıyla telefonla oyaladıkları, sanıklardan bir tanesinin müştekiye kendisinden parayı alacak kişiyi komiser yardımcısı olarak tanıtıp tarif ettikten sonra diğer sanığın 40.000TL para dolu çantayı yine kendisini polis olarak tanıtıp müştekiden alarak olay yerinden ayrıldığı iddia olunan olayda; sanığın kendisini kamu görevlisi olarak tanıtması karşısında eylemin 5237 sayılı TCK'nın 158/1-L maddesinde öngörülen nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı olup, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu nedenle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış haklarının saklı tutulmasına, 11.10.2017 tarihinde oybirliğiyle karar verildi.
