@@ -1,0 +1,16 @@
+1. Ceza Dairesi 2016/878 E. , 2017/3205 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, 6136 sayılı Yasaya aykırılık
+HÜKÜM : TCK'nun 81/1, 35/2, 29, 62, 58 ve 53. maddeleri uyarınca 3 yıl 9 ay hapis cezası, 6136 sayılı Yasanın 13/1, TCK'nun 62, 52, 58 ve 53. maddeleri uyarınca 10 ay hapis cezası, 500 TL adli para cezası.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...’ün müşteki ...'ye yönelik eylemi ile 6136 sayılı Yasaya aykırı davranma suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde 6136 sayılı Yasaya aykırı davranma suçunun niteliği tayin, her iki suç yönünden takdire, sanığın müşteki ...'ye yönelik eylemi yönünden tahrike ilişkin cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, sanığın savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre sanığın üzerine atılı 6136 sayılı Yasaya aykırı davranma suçu yönünden düzeltme nedeni dışında bir isabetsizlik görülmediğinden, sanık müdafiinin 6136 sayılı Yasaya aykırı davranma suçu itibariyle bir nedene dayanmayan ve yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1) Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı Kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu maddeyle yaptığı uygulamanın hukuka aykırı olduğu anlaşıldığından ve bu husus yeniden yargılama yapılmasını gerektirmediğinden, 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında 6136 sayılı Yasaya aykırı davranma suçu nedeniyle verilen mahkumiyet hükmünde yer alan 5237 sayılı TCK'nun
+53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK’nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmelerine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünceye uygun olarak ONANMASINA,
+2) Sanık hakkında müşteki ...'ye yönelik eylemi nedeniyle verilen mahkumiyet hükmünün yapılan incelemesinde:
+a)Dosyaya sunulan bilirkişi raporu ile olayı anlatan temsili fotoğrafa göre görüş ve atışla ilgili bir olumsuzlukla karşılaşmayan sanığın ateş ettiği yer, müştekinin bulunduğu yer, sanık ile müşteki arasındaki altı buçuk metrelik yakın mesafe, merminin isabet ettiği yer ile sanığın aksi ispat edilemeyen savunmasına göre kaçan müştekinin ardından havaya ateş etmesi birlikte değerlendirildiğinde ulaşılan kanaate, savunmaya, tüm dosya içeriğine,
+olayın oluş ve gelişimine göre sanığın eylemleriyle dış dünyaya yansıyan kastının müştekiyi öldürme veya yaralama olmadığı, sanığın eyleminin bir bütün olarak silahla tehdit suçunun unsurlarını oluşturduğu gözetilmeden suçun hukuki nitelendirilmesinde hataya düşülerek yazılı şekilde karar verilmesi,
+b)Anayasa Mahkemesinin 08.10.2015 tarih. 2014/140 esas ve 2015/85 sayılı Kararı ile 5237 sayılı TCK’nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu maddeyle yaptığı uygulamanın hukuka aykırı olduğunun anlaşılması.
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 11/10/2017 gününde oybirliği ile karar verildi.
