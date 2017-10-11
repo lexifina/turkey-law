@@ -1,0 +1,4 @@
+19. Ceza Dairesi 2016/13436 E. , 2017/8017 K.
+
+"İçtihat Metni"Davacı vekili, 13.05.2016 havale tarihli dilekçesi ile yerel mahkemece verilen beraat ve tazminatın reddine ilişkin kararın Dairemizce onanmasına dair 11.04.2016 gün ve 2015/26977 esas-2016/14845 karar sayılı ilamına karşı karar düzeltme talebinde bulunduğundan, Yargıtay Cumhuriyet Başsavcılığı tarafından Dairemize gönderilen dosya incelenerek gereği görüşüldü:
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanun'un 442. maddesi uyarınca 270,00 TL para cezası ile 65,40 TL red harcının karar düzeltme isteğinde bulunandan alınmasına, 11.10.2017 gününde oybirliği ile karar verildi.
