@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2015/7518 E. , 2017/9895 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Katılan ... ve ... hakkında 26/03/2014 tarihli duruşmada, katılma kararı verildiği halde gerekçeli karar başlığında, katılan yerine müşteki sıfatı ile gösterilmeleri mahallinde düzeltilmesi mümkün yazım hatası olarak kabul edilmiş, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanması ve hüküm tarihine kadar yapılan yargılama gideri toplamı, 5271 sayılı CMK'nın 324/4 maddesinde atıfta bulunulan 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutar olan 20 TL'den az olduğu halde yargılama giderinin sanıktan tahsiline karar verilmiş ise de; hüküm kesinleşinceye kadar yapılacak yargılama giderlerinin de toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıktan tahsili gereken yargılama giderinin yukarıda açıklanan terkin miktarından az olması halinde Devlet Hazinesi üzerinde bırakılmasının infaz aşamasında değerlendirilmesi mümkün görülmüş, dosya kapsamına göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-Müştekinin 26/08/2013 tarihli beyanından eylemin saat 20.00-21.00 arasında gerçekleştiğinin, UYAP'tan alınan güneşin doğuş ve batış çizelgesine göre suç tarihi olan 25/08/2013 tarihinde yaz saati uygulamasına göre güneşin batış saatinin 19.50 olduğu, gece sayılan zaman diliminin ise saat 20.50'de başladığı dikkate alındığında, hırsızlık suçunun sanık lehine gündüz sayılan
+
+zaman dilimi içerisinde işlendiğinin kabul edilmesi gerektiği gözetilmeden ve gece vakti işlendiğine ilişkin kanıtlar denetime olanak verecek biçimde karar yerinde gösterilip tartışılmadan, sanık hakkında kurulan hükümde 5237 sayılı TCK'nın 143/1. maddesi uyarınca artırım yapılması suretiyle fazla ceza tayin edilmesi,
+2-02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, sanığın eylemine uyan 5237 sayılı TCK'nın 141/1. maddesinde düzenlenen hırsızlık suçunun uzlaştırma kapsamına alındığı nazara alınarak, uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, 11/10/2017 tarihinde oybirliğiyle karar verildi.
