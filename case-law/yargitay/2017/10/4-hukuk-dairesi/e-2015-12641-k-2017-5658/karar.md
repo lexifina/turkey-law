@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2015/12641 E. , 2017/5658 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 24/02/2014 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 06/02/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, yedieminlik görevinin suistimal edilmesi nedeniyle uğranılan zararın giderilmesi istemine ilişkindir. Mahkemece, istemin kısmen kabulüne karar verilmiş; hüküm, davacı ve davalı tarafından temyiz edilmiştir.
+Davacı, dava dışı borçlular hakkında ... 2. İcra Müdürlüğünün 2010/6852 esas sayılı takip dosyasında icra takibi yapıldığını ve takip dosyasında haczedilen 763 adet ayakkabının yediemin olarak davalıya teslim edildiğini, fakat 20/01/2014 tarihinde malların teslim alınması için yediemin deposuna gidildiğinde haczedilen ayakkabıların bir kısmının kaybolduğu, bir kısmının ise telef olduğunun anlaşıldığını ve malların bu haliyle teslim alınmasının mümkün olmadığını belirterek, uğradığı zararın giderilmesini istemiştir.
+Davalı ise, iddiaların yerinde olmadığını belirterek davanın reddedilmesi gerektiğini savunmuştur.
+Mahkemece, istemin kısmen kabulüne karar verilmiştir.
+Dosya içeriğinden; davalı hakkında ... 6. Asliye Ceza Mahkemesinin 2014/696 esas sayılı dava dosyasında, muhafaza görevini kötüye kullanmak suçundan kamu davası açıldığı ve yargılamanın halen devam ettiği anlaşılmaktadır.
+6098 sayılı TBK'nın 74. maddesi (818 sayılı BK'nın 53. maddesi) uyarınca hukuk hakimi, ceza mahkemesinin beraat kararı ile bağlı değil ise de hem ilmi, hem de kökleşmiş yargı kararlarında ceza mahkemesince belirlenen maddi olgunun hukuk hakimini bağlayacağı kabul edilmektedir. Dava konusu olayın özelliği nedeniyle ceza mahkemesindeki davanın sonuçlanıp kesinleşmesi beklenmeli ve ondan sonra tüm kanıtlar birlikte değerlendirilerek varılacak sonuca uygun bir karar verilmelidir. Mahkemece açıklanan yönler gözetilmeyerek, yerinde olmayan gerekçeyle yazılı biçimde karar verilmiş olması, usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenle taraflar yararına BOZULMASINA, bozma nedenine göre tarafların diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve taraflardan peşin alınan harçların istek halinde geri verilmesine 11/10/2017 gününde oybirliğiyle karar verildi.
