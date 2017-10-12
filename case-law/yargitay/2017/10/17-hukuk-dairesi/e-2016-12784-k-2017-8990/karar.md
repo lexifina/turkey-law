@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2016/12784 E. , 2017/8990 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... vekili ile davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu aracın 31/07/2008 tarihinde yaya müvekkiline çarparak yaralanmasına sebep olduğunu ileri sürerek fazlaya ilişkin dava ve talep hakları saklı kalmak kaydı ile 25.000,00 TL maddi tazminatın davalılardan (davalı ... yönünden dava tarihinden itibaren işleyecek yasal faizi ile birlikte) müteselsilen, 70.000,00 TL manevi tazminatın davalı ...’dan olay tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilini talep ve dava etmiş, ıslah dilekçesiyle maddi tazminat talebini 28.532,21 TL’ye yükseltmiştir.
+Davalılar, davanın reddini savunmuştur.
+Yapılan yargılama sonucu davanın kısmen kabulüne dair verilen hüküm, Dairemizin 24/11/2014 tarih 2013/12490 Esas 2014/16690 Karar sayılı ilamı ile bozulmuştur. Mahkemece, uyulmasına karar verilen bozma ilamı, toplanan delillere göre; 28.532,21 TL maddi tazminatın davalılardan davalı ... şirketi yönünden dava tarihinden davalı ... yönünden olay tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline, 15.000,00 TL manevi tazminatın davalı ...’dan olay tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmiş; hüküm, davalı ... vekili ile davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, manevi tazminatın takdirinde TBK'nun 56 (eski BK 47) maddesindeki özel haller dikkate alınarak hak ve nesafet kuralları çerçevesinde karar verilmesinde bir usulsüzlük bulunmamasına göre, davalı ... vekili ile davacı vekilinin yerinde olmayan tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 224,60 TL fazla alınan peşin harcın temyiz eden davacıya geri verilmesine, aşağıda dökümü yazılı 2.717,68 TL kalan onama harcının temyiz eden davalı ...'dan alınmasına 12/10/2017 gününde oybirliği ile karar verildi.
