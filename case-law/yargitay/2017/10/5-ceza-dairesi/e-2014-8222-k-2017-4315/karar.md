@@ -1,0 +1,14 @@
+5. Ceza Dairesi 2014/8222 E. , 2017/4315 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet, denetim görevinin ihmali
+HÜKÜM : Mahkumiyet, hükmün açıklanmasının geri bırakılması
+
+Mahalli mahkemece bozma üzerine verilen hükümler temyiz edilmekle dosya incelendi;
+CMK'nın 260/1. maddesine göre rüşvet suçundan katılan sıfatını alabilecek surette zarar görmüş olan Hazinenin kanun yoluna başvurma hakkının bulunması ve tüm hükümlerin vekili tarafından temyiz edilmesi karşısında 3628 sayılı Yasanın 18. maddesinin verdiği yetkiye dayanılarak sadece rüşvet suçu yönünden katılma talebinin KABULÜNE, sanıklar ..., ..., ... hakkında denetim görevinin ihmali suçundan verilen hükümlerin açıklanmasının geri bırakılmasına dair kararların CMK'nın 231/12. maddesi karşısında itiraza tabi olup temyizinin mümkün bulunmadığı, aynı Kanunun 264. maddesi hükmüne göre temyiz istemlerinin itiraz mahiyetinde kabul edilerek merciince değerlendirilip reddedildiğinden inceleme dışı bırakılmasına, incelemenin katılan Hazine vekilinin vekalet ücretine yönelik temyiz itirazları ile sanık ... müdafiin zimmet suçundan verilen mahkumiyet hükmüne yönelik temyiz itirazıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Suç tarihindeki ekonomik koşullar ve paranın satın alma gücü nazara alındığında, zimmete geçirildiği kabul edilen paranın değerinin azlığı nedeniyle TCK'nın 249. maddesi uyarınca sanık hakkında tayin olunan cezadan indirim yapılması gerektiğinin nazara alınmaması,Suçun zincirleme olarak işlenmesine karşın sanık hakkında TCK'nın 43. maddesinin uygulanmaması suretiyle eksik cezaya hükmolunması,
+Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren TCK'nın 53. maddesiyle ilgili iptal kararının gözetilmesi zorunluluğu,
+5237 sayılı TCK'nın 53/1-a maddesindeki hak ve yetkiyi kötüye kullanmak suretiyle atılı suçu işleyen sanık hakkında aynı Kanunun 53/5. madde ve fıkrası gereğince, cezanın infazından sonra başlamak üzere, hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafiin ve katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı ve TCK 53/5. maddesi yönünden sanığın kazanılmış hakkının saklı tutulmasına, 12/10/2017 tarihinde oybirliğiyle karar verildi.
