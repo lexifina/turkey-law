@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2016/5752 E. , 2017/5324 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Asliye Hukuk Mahkemesi’nce verilen 03/03/2016 tarih ve 2015/1540-2016/213 sayılı kararın duruşmalı olarak incelenmesi davalı tarafından istenmiş olup, duruşma için belirlenen 10.10.2017 günü başkaca gelen olmadığı yoklama ile anlaşılıp hazır bulunan davalı asil ... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili nezdinde sigortalı emtianın davalı taşıyıcı tarafından nakliyesi sırasında meydana gelen tek taraflı trafik kazası neticesinde hasarlandığını, sigortalının zararının karşılandığını, davalının sigortalıya ödenen tutarın rücuen tahsili için başlatılan takibe haksız olarak itiraz ettiğini ileri sürerek, itirazın iptalini, takibin devamını, davalı aleyhine % 20'den az olmamak üzere icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalı, yetki itirazında bulunmuş, davanın esastan da reddini istemiştir.
+Mahkemece, davalı taşımacının mecburi yön ve trafiğe kapalı yol levhalarını dikkate almayarak giriş yaptığı yolda kaza yaptığı, tam kusurlu olduğu gerekçesi ile itirazın iptaline ve takibin 31.072,91 TL asıl alacak üzerinden devamına karar verilmiştir.
+Kararı, davalı temyiz etmiştir.
+1- Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Dava rücuen tazminat istemine ilişkin olup, mahkemece yazılı gerekçe ile davanın kabulüne karar verilmiştir.
+6102 sayılı TTK'nın 882 nci maddesi uyarınca, zıya veya hasar sebebiyle taşıyıcının sorumluluğu, gönderinin net olmayan ağırlığının her bir kilogramı için 8.83 Özel Çekme Hakkı ile sınırlıdır. Mahkemece anılan yasa hükmü uyarınca sınırlı sorumluluğa ilişkin herhangi bir değerlendirme yapılmadan yazılı şekilde karar verilmesi doğru görülmemiş, davalının temyiz itirazlarının kabulü ile hükmün temyiz eden davalı yararına bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalının sair temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 12/10/2017 tarihinde oybirliğiyle karar verildi.
