@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2016/6940 E. , 2017/6880 K.
+
+"İçtihat Metni" Asıl ve birleşen davada davacı ... Ltd. Şti. birleşen dosya davacıları 1-... 2- ... 3- ... vek. Av.... ile asıl ve birleşen dava davalısı .... vek. Av. ... arasında görülen dava hakkında ...8. Asliye Ticaret Mahkemesinden verilen 20/02/2014 gün ve 2010/760 E.-2014/82 K. sayılı hükmün onanmasına ilişkin Dairemizin 22/10/2015 gün ve 2014/16063 E.-2015/13397 K. sayılı ilamına karşı davacılar (asıl ve birleşen davaların) vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davacılar (asıl ve birleşen davaların) vekilinin karar düzeltme isteminin REDDİNE, 4,60.-TL harç ve takdiren 275,00.-TL. para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 12/10/2017 gününde oybirliğiyle karar verildi.
