@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/7846 E. , 2017/6488 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Mahallesi çalışma alanında bulunan 112 ada 38 parsel sayılı 893,44 metrekare yüzölçümündeki taşınmaz Asliye Hukuk Mahkemesinde dava konusu olmasına rağmen kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit edilmiştir. Davacı ... tarafından davalı ... Müdürlüğü, ... İnşaat Ltd. Şti. ve arkadaşları aleyhine Asliye Hukuk Mahkemesinde açılan el atmanın önlenmesi davası, davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Tespit malik.... taşınmazın davacı eşi adına tesciline muvafakat etmiştir. Kadastro Mahkemesinde, çekişmeli parsel tutanağı ile aktarılan dava dosyası birleştirilerek yapılan yargılama sonunda davanın kabulüne, çekişmeli 112 ada 38 parsel sayılı taşınmazın davacı ... adına tesciline, davalıların dava konusu taşınmaza el atmalarının önlenmesine karar verilmiş; hüküm, davalı ... Müdürlüğü vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, temyiz karar harcı peşin yatırıldığından harç alınmasına yer olmadığına, 12.10.2017 gününde oybirliği ile karar verildi.
