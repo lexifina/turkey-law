@@ -1,0 +1,8 @@
+1. Hukuk Dairesi 2016/17859 E. , 2017/5339 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYEUKUKAHKEMESİ
+DAVAÜRÜ :APUPTALİEESCİL
+
+araflarrasındakiavadanolayıltusliyeukukahkemesindenerilen8.04.2014üne010/213sas014/533ararayılıhükmünnanmasınalişkinlan9.06.2016üne16643-7032ayılıararınüzeltilmesiüresindedavacılarekiliarafındanstenilmişlmakla,osyancelendiereğiörüşülüpüşünüldü:
+KARAR-
+KarardüzeltmeilekçesindeazılıedenlerHUMK'un40.maddesindeösterilenörthaldeniçbirineymamaktadır.uedenle,100ayılıasanıngeçici.maddesiollamasıylaararüzeltmesteğininEDDİNE,davacılardansulün442/3.addesie421ayılıasaereğinceakdiren61.00'er.-TLaraezasıe92ayılıarçlaranunuyarıncaakiyealan.60.-TLararüzeltmearcınınlınmasına,17.10.2017arihindeybirliğiyleararverildi.
