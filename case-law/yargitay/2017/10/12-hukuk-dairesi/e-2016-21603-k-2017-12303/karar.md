@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/21603 E. , 2017/12303 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Bonoya dayalı olarak kambiyo senetlerine özgü haciz yoluyla başlatılan icra takibinde, borçlular vekilinin dayanak senedin teminat senedi olduğunu iddia ederek takibin iptali istemiyle icra mahkemesine başvurduğu, mahkemece, dosya üzerinde inceleme yapılarak itirazın reddine karar verildiği görülmektedir.
+İİK'nun 169/a-1. maddesinde; "İcra mahkemesi hakimi, itiraz sebeplerinin tahkiki için iki tarafı en geç otuz gün içinde duruşmaya çağırır. Hakim, duruşma sonucunda borcun olmadığının veya itfa veya imhal edildiğinin resmi veya imzası ikrar edilmiş bir belge ile ispatı halinde itirazı kabul eder...." hükmü yer almaktadır.
+Somut olayda, borçlular vekilinin icra mahkemesine başvurusu, İİK'nun 168/5 ve 169. maddeleri kapsamında borca itiraz niteliğinde olup, itirazın incelenmesi aynı Kanunun 169/a maddesi gereğince duruşmalı olarak yapılmalıdır.
+O halde, mahkemece, borca itiraz hakkında duruşma açılıp, tarafların beyanları tesbit edildikten sonra, borçluya itirazlarını ispat, alacaklıya ise bu hususta savunma hakkı tanınarak, tarafların varsa gösterecekleri deliller toplanmak suretiyle oluşacak sonuca göre karar verilmesi gerekirken, evrak üzerinde ve eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçluların temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre borçluların sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12/10/2017 gününde oybirliğiyle karar verildi.
