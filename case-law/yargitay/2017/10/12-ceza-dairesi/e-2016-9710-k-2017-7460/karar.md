@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/9710 E. , 2017/7460 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2,62/1, 50/1-a, 52. maddeleri ile CMK'nın 231.maddesi gereğince mahkumiyet hükmünün açıklanması
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Aydın (Kapatılan) 1. Sulh Ceza Mahkemesince 01/10/2013 tarihinde sanık hakkında TCK'nın 179/3-2, 62/1, 50/1-a, 52. maddeleri gereğince 25 gün hapis cezasından ibaret mahkumiyet hükmünün açıklanmasının geri bırakılmasına karar verildiği, söz konusu kararın 22.10.2013 tarihinde kesinleştiği, denetim süresi içinde sanığın yeniden kasıtlı bir suç işlemesi nedeniyle Aydın 5. Asliye Ceza Mahkemesi tarafından sanık hakkında TCK'nın 86/2, 86/3-A, 62/1, 52/2-4. maddeleri gereğince 3.000.-TL adli para cezasına hükmolunduğu, bu ikinci suçtan kurulan mahkumiyet hükmünün suç tarihinin 02/10/2014 olduğunun anlaşıldığı, bunun üzerine mahkemece ilk hükme yönelik dosya yeniden ele alınarak, hükmün açıklanmasına dair kararını kapsayan dosyanın incelenmesinde;
+Daha önce hapis cezasına mahkum edilmemiş bulunan sanık hakkında tayin edilen 25 gün hapis cezasının TCK’nın 50/3. maddesi uyarınca aynı maddenin 1. fıkrasında yazılı seçenek yaptırımlardan birine çevrilmesinin zorunlu olduğu, hükmün açıklanması halinde de bu zorunluluğun devam ettiği anlaşılmakla; sanık hakkında hükmedilen 25 gün hapis cezasının, 5237 sayılı Türk Ceza Kanununun 50. maddesi uyarınca adli para cezasına çevrilmesinde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, eksik incelemeye, savunma hakkının kısıtlandığına ve kararın hukuka aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA; 12.10.2017 tarihinde oybirliğiyle karar verildi.
