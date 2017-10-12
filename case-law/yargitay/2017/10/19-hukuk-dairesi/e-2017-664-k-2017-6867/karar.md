@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2017/664 E. , 2017/6867 K.
+
+"İçtihat Metni" Davacı ...vek. Av. ... ile davalılar 1- ... 2- ... vek. Av... aralarındaki itirazın iptali davası hakkında ... 15. Asliye Ticaret Mahkemesinden verilen 27.12.2012 gün ve 2010/604 E. - 2012/349 sayılı hüküm 15.07.2013 tarih 2013/8401 E. 2013/12856 K. sayılı karar ile onanmıştır. Mahkemece 20.09.2013 tarihinde verilen ek karar ile hükmün temyiz edilmemiş sayılmasına yönelik karar verilmiş bu kararın davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Mahkemece, davalılar vekiline temyiz harcı ve masraflarını yatırması için tebligat yapıldığı halde verilen süre içerisinde temyiz harcı ve masraflarının yatırılmadığı görülmekle; davalıların temyiz talebinden vazgeçmiş ve mahkeme kararının temyiz edilmemiş sayılmasına karar verilmiş, hüküm davalılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 12/10/2017 gününde oybirliğiyle karar verildi.
