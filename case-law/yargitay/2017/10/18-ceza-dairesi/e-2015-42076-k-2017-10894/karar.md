@@ -1,0 +1,12 @@
+18. Ceza Dairesi 2015/42076 E. , 2017/10894 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Mahkumiyet
+
+KARAR
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede;
+CMK'nın 231/11. maddesinde, sanığın “denetim süresi içinde yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde mahkeme hükmü açıklar” şeklinde düzenlemeye yer verildiği, buna göre denetim süresi içinde yeni bir suç işlendiğinin ancak kesinleşmiş mahkumiyet hükmü ile belirlenebileceği, somut olayda sanık hakkında hakaret suçundan 17/02/2010 tarihinde verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararın 07/05/2010 tarihinde kesinleşmesinden sonra, sanığın denetim süresi içinde, 22/08/2011 tarihinde işlediği “kullanmak için uyuşturucu veya uyarıcı madde satın alma” suçundan dolayı Sultanbeyli 2. Sulh Ceza Mahkemesi'nin 13/12/2012 tarih, 2012/930 Esas, 2012/1478 sayılı kararı ile sanığın TCK'nın 191/1 ve 62. maddeleri uyarınca 10 ay hapis cezası ile cezalandırılmasına, sanık hakkında hükmolunan cezanın TCK’nın 51. maddesi kapsamında ertelenmesine karar verildiği, bu kararın 19/12/2012 tarihinde kesinleşmesi üzerine, hükmün açıklanması için 15/03/2013 tarihinde ihbarda bulunulduğu, bunun üzerine mahkemece 05/03/2014 tarih, 2009/136 Esas, 2010/106 sayılı karar ile CMK'nın 231/11. maddesi gereğince hüküm açıklanmış ise de, mahkemenin açıkladığı hüküm tarihinden sonra, 18/06/2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 85. maddesi ile 5320 sayılı Kanun'a eklenen geçici 7. madde ile yapılan değişiklikler kapsamında, ihbar olunan hükümde uyarlama yargılamasının yapılıp yapılmadığı araştırılarak, yapılmış ise neticesine göre CMK'nın 231/5. maddesi gereğince sanık hakkında hukuki sonuç doğuran ve hükmün açıklanmasına esas oluşturan kesinleşmiş bir mahkumiyet hükmü niteliğinde bulunması halinde dosyanın yeniden ele alınıp hükmün açıklanmasına karar verilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ...’nın temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden, başkaca yönleri incelenmeksizin HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 12/10/2017 tarihinde oy birliğiyle karar verildi.
