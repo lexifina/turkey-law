@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/6633 E. , 2017/5301 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 11. Asliye Ticaret Mahkemesi’nce verilen 09/12/2014 gün ve 2014/353-2014/401 sayılı kararı bozan Daire’nin 09/02/2016 gün ve 2015/3161-2016/1198 sayılı kararı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacılar vekili, müvekkillerinin davalı şirkette ayrı ayrı %16,67 oranında payları bulunduğunu, 29.08.2012 tarihinde genel kurulun toplanması için karar alındığını, genel kurul çağrısının posta yoluyla yapılmadığını, toplantıdan sonra rüçhan haklarını kullanıp kullanmayacaklarına dair gönderilen ihtarname ile haberdar olduklarını, genel kurulda sermayenin 17.500.000 TL'den 58.500.000 TL'ye çıkartılmasına karar verildiğini, yönetim kurulu üyelerinin kendi ibralarında oy kullandıklarını, sermayenin artırılmasının objektif iyiniyet kurallarına aykırı olduğunu, şirketin sermaye artırımına ihtiyacı bulunmadığını ileri sürerek, genel kurulda alınan tüm kararların iptalini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, davanın kısmen kabulüne, genel kurulun sermaye artırımına ilişkin hükmünün iptaline dair verilen kararın davalı vekilince temyizi üzerine karar Dairemizce bozulmuştur.
+Davacılar vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacılar vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacılar vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 4,60 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 275,00 TL para cezasının karar düzeltilmesini isteyenlerden alınarak Hazine'ye gelir kaydedilmesine, 12/10/2017 tarihinde oybirliğiyle karar verildi.
