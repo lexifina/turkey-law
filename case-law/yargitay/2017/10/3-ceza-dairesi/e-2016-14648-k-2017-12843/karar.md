@@ -1,0 +1,20 @@
+3. Ceza Dairesi 2016/14648 E. , 2017/12843 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Hükmün açıklanmasının geri brakılması, mahkumiyet, beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Katılan sanık ...'ün 22.05.2014 havale tarihli süre tutum dilekçesinde hakkında kurulan mahkumiyet hükmünü temyiz ettiğini açıkça belirttiği ve 20.06.2014 havale tarihli gerekçeli temyiz dilekçesi içeriğinden hakkında kasten yaralama suçundan kurulan mahkumiyet hükmünü sanık sıfatıyla temyiz ettiği anlaşılmakla, katılan sanık ...'nın sanık sıfatıyla temyiz isteminde bulunduğu kabul edilerek yapılan incelemede;
+1) Sanık ... hakkında katılan ...'a yönelik kasten yaralama suçundan kurulan hükme ilişkin temyiz itirazlarının incelenmesinde;
+5271 sayılı CMK'nin 231/12. maddesi gereğince “Hükmün açıklanmasının geri bırakılması kararına itiraz edilebilir” hükmü gereğince kararın temyiz kabiliyeti olmadığından ve ancak itiraz yolu açık bulunduğundan itiraz merciince karar verilmek üzere dosyanın incelenmeksizin mahalline İADESİNE,
+2) Sanık ... hakkında katılan ...'a yönelik kasten yaralama suçundan kurulan beraat hükmüne ilişkin temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre katılanın temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+3) Sanık ... hakkında katılan ...'a yönelik kasten yaralama suçundan kurulan mahkumiyet hükmüne, sanık ... hakkında kamu görevlisine karşı görevinden dolayı hakaret suçundan ve katılan ...'e yönelik kasten yaralama suçundan kurulan mahkumiyet hükümlerine ilişkin temyiz itirazlarının incelenmesinde; Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+a) Kamu görevlisine karşı görevinden dolayı hakaret suçlarında; temel cezanın doğrudan TCK'nin 125/3-a maddesi gereğince tayini yerine aynı Kanun'un 125/1. maddesi ile belirlenip daha sonra arttırım yapılmış olması,
+b) Katılan ...'ın sanık ... ve diğer polis memurlarına hakaret ettiği gerekçesiyle sanık ...'nın cezasından katılanın eyleminin haksızlık içeriği de dikkate alınarak TCK'nin 29. maddesi uyarınca (1/4) oranında indirim uygulanması gerekirken (1/2) oranında haksız tahrik indirimi uygulanmak suretiyle eksik ceza tayini,
+c) İlk haksız hareketin polis memurlarına hakaret eden ve katılan ...'ı yaralayan sanık ... tarafından gerçekleştirildiği gözetilmeden, sanık ... hakkında kamu görevlisine karşı görevinden dolayı hakaret suçundan TCK'nin 129/1. maddesi ve kasten yaralama suçundan TCK'nin 29. maddesi uyarınca indirim uygulanmak suretiyle eksik ceza tayini,
+d) Sanık ...'nın adli sicil kaydında tekerrüre esas mahkumiyet hükmü olduğu halde, sanık ... hakkında 5237 sayılı TCK'nin 58/6. maddesi gereğince tayin olunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi gerektiğinin gözetilmemesi,
+e) 10.04.2014 tarihli celsede lehine olan hükümlerin uygulanmasını talep eden sanık ... hakkında, hükmedilen kısa süreli hapis cezalarının 5237 sayılı TCK'nin 50. maddesinde öngörülen seçenek tedbirlerden birine çevrilip çevrilmeyeceği hususunun karar yerinde tartışılmaması,
+f) Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas-2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanıkların hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'nın ve katılan sanık ...'ın temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin bu sebeplerden dolayı 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, CMUK 326/son uyarınca sanık ...'ın kazanılmış hakkının saklı tutulmasına, 16.10.2017 gününde oybirliğiyle karar verildi.
