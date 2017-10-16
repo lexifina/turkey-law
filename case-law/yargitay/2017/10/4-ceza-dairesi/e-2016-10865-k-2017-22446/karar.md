@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2016/10865 E. , 2017/22446 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, genel güvenliğin kasten tehlikeye sokulması, 6136 sayılı Kanuna aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Müşteki ...'ın 22.04.2008 tarihli beyanında katılma talebinde bulunduğu ancak bu konuda bir karar verilmediği ve müşteki ...'ın yokluğunda verilen Ankara 18. Asliye Ceza Mahkemesi'nin 05.05.2009 tarih, 2008/147 E. ve 2009/569 K. sayılı hükmün açıklanmasının geri bırakılmasına dair kararın da müşteki ...'a tebliğ edilmediği görülmekle, kesinleşmenin usulüne uygun olmadığı, bu suretle de denetim sürelerinin başlamadığı ve yeni suçun denetim süresi içerisinde işlendiğinden bahsedilemeyeceği gözetilmeden, hükmün açıklanmasına karar verilmesi,
+2-Hükmün açıklanmasına neden olan kasıtlı suçun, TCK'nın 106/1-1. cümlesi uyarınca hükmolunan tehdit olması, 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümlerinin yeniden düzenlenmesi ve TCK'nın 106/1-1. cümlesi kapsamındaki tehdit suçunun uzlaştırma kapsamına alınması karşısında, tehdit suçu yönünden, uyarlama yargılaması yapılıp yapılmadığı araştırılarak, anılan hüküm yönünden uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı tespit edilip sonucuna göre, açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesi zorunluluğu,
+3-Sanığın, eşi olan müşteki ... ve kayınpederi olan müşteki ... ile tartışıp silahını müştekilere doğrultması ve ayrıca havaya doğru silahla ateş etmesi eylemlerinden ötürü TCK'nın 44. maddesinde düzenlenen fikri içtima hükmü uyarınca en ağır cezayı gerektiren silahla tehdit suçundan hükümlülük kararı verilmesi gerekirken, ayrıca TCK'nın 170/1-c maddesindeki genel güvenliğin kasten tehlikeye sokulması suçundan da mahkumiyet hükmü kurulması,
+4-Sanığın savunmasında, eşi olan müşteki ...'ın kendisine hakaret etmesi üzerine silahını çıkardığını belirtmesi karşısında, olayın çıkış sebebi ve gelişimi üzerinde durularak sonucuna göre müşteki ...'a yönelik eylemi nedeniyle TCK'nın 29. maddesindeki haksız tahrik hükmünün sanık hakkında uygulanma olanağının tartışılmaması,
+Bozmayı gerektirmiş ve sanık ... müdafiinin temyiz nedenleri yerinde görüldüğünden HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 16/10/2017 tarihinde oybirliğiyle karar verildi.
