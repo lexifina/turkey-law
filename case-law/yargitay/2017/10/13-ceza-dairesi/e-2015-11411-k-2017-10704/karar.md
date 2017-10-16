@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2015/11411 E. , 2017/10704 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1- Dosya ve duruşma tutanakları içeriğine, kararın dayandığı gerekçeye, takdire, iddiaya dayanak alınan tespit tutanağında enerjisi kesilen sayaçtan elektrik kullanılması dışında, sayaca, yapılan tüketimi kaydetmesine engel olacak bir müdahalede bulunulduğuna, eksik kayda, tüketimin düşürülmesine veya sayacın kullanıcı tarafından sıklıkla değiştirilerek kullanıldığına dair hiçbir tespit yer almaması ve soruşturma evresinde de karşılıksız yararlanmayı ortaya koyan delil toplanmadığının anlaşılması karşısında; sanığın atılı suçtan beraati yerine mahkumiyetine karar verilmesi,
+Kabüle göre de,
+2- Akçakale Asliye Ceza Mahkemesi' nin 2012/804 Esas sayılı dosyasına konu 24/04/2010 tarihli tutanak içeriği gözetildiğinde, sanık hakkında yargılamaya konu tutanak dışında başka tespit tutanaklarının da düzenlendiğinin anlaşıldığı, gerçeğin şüpheye yer vermeyecek şekilde açığa çıkartılması, zincirleme suç hükümlerinin uygulama yerinin tespiti ile varsa mükerrer cezalandırılmanın önüne geçilmesi, 6352 sayılı Kanun'un geçici 2. maddesi ile getirilen düzenleme yönünden haksız yere hak kaybına uğranmasının önlenmesi bakımından, sanık hakkında açılan başkaca davalar da varsa araştırılıp, her bir dava dosyasının suç ve iddianame tarihleri, kesinleşip kesinleşmedikleri tereddüte mahal bırakmayacak şekilde belirlenip, tutanaklar arasındaki süre dikkate alındığında sanık hakkında 5237 sayılı TCK'nın 43. maddesinin uygulanması gerekebileceği nazara alınarak öncelikle birleştirme olanağı varsa dosyalar birleştirilerek, birleştirme olanağı mümkün olmadığı taktirde dava dosyalarının bu davayı ilgilendiren delillerinin onaylı örneklerinin dosya içine konulması sağlanarak TCK'nın 43. maddesinin uygulanması koşullarının tartışılıp değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 16/10/2017 tarihinde oybirliği ile karar verildi.
