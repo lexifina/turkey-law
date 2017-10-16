@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/18994 E. , 2017/6814 K.
+
+"İçtihat Metni"... adına Av. ... ile 1- ... adına Av...., 2-... arasındaki dava hakkında ....l 17. İş Mahkemesinden verilen 24.03.2015 tarih 2013/253 E, 2015/399 K sayılı hükmün, temyizen incelenmesi davalı Kurum vekili tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü:
+Davacı tarafından, 30.09.2011 tarihinden iş kazasının olduğu tarih ve sonrasında gerçekleşen sigortasız çalışmalarının ve iş kazasının tespiti talep edilmiştir. Hizmet tespitine ilişkin davanın tefrikine karar verilmiştir. Tefrik edilen hizmet tespiti talebine ilişkin davanın görüldüğü mahkeme ve esas numarası belirlenip, dava dosyasının istenilerek celbi ile gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 16.10.2017 gününde oybirliğiyle karar verildi.
