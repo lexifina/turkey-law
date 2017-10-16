@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2016/3105 E. , 2017/5355 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki limited şirket pay devrine ilişkin ön sözleşmenin geçersizliği ve sözleşme gereğince verilen bonoların iptali istemli davada mahkemece verilen davanın kabulüne dair kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş olmakla, dava dosyası Dairemize gönderilmiş olup, aşamada davacı vekilinin ibraz ettiği 30.12.2015 tarihli dilekçe ile tarafların anlaşması nedeniyle davadan feragat ettiğini bildirdiği gözlenmiş olmakla dosya re’sen ele alındı, gereği görüşülüp düşünüldü:
+Uyuşmazlık üzerinde serbestçe tasarruf edilebilir niteliktedir. Davadan feragat karar kesinleşinceye değin yapılabilir ve yapıldığı anda kesin hüküm etkisi yaratır. Davacı vekilinin usulen tevsik olunan davadan feragate ilişkin beyanının, HMK’nın 74 ve 307 vd. maddeleri uyarınca sonuç doğurucu nitelikte olduğu anlaşılmış, Yargıtay İBK’nın 11.04.1940 gün ve 70 sayılı ve HGK’nın 21.11.1981 gün ve 1981/2-551 sayılı kararları uyarınca, öncelikle, davacı yanın davadan feragatine ilişkin bir hüküm verilmesini teminen yerel mahkeme kararının bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı yanın davadan feragatine yönelik bir karar verilmek üzere yerel mahkeme kararının BOZULMASINA, bozma sebep ve şekline göre davacı yan vekilinin temyiz isteminin bu aşamada incelenmesine yer olmadığına, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 16/10/2017 tarihinde oybirliğiyle karar verildi.
