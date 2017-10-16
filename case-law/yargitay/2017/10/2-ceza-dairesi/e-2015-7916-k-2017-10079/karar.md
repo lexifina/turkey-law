@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2015/7916 E. , 2017/10079 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığa ait adli sicil kaydında yazılı olan ve tekerrür esas alınan Menderes Asliye Ceza Mahkemesince verilmiş 11.05.2011 karar tarihli, 2010/494 esas, 2011/494 karar sayılı mahkumiyetine konu suçun 5237 sayılı TCK'nın 141/1. maddesinde yazılı hırsızlık suçuna ait olduğu ve CMK'nın 253. maddesinde 6763 sayılı Kanun ile yapılan değişiklik sonrası uzlaşma kapsamına alınan bu suçtan dolayı uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekkerrür hükümlerinin uygulanması gerekeceği, ancak sanığın adli sicil kaydında yer alan İzmir 5. Asliye Ceza Mahkemesinin 2012/1977 esas, 2012/1972 karar sayılı mahkumiyetinin tekerrüre esas olduğu belirlenerek bu mahkumiyetin tekerrüre esas alınması lüzumu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK’nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan 5237 sayılı TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün hüküm fıkrasından çıkarılmasına, ''İzmir 5. Asliye Ceza Mahkemesinin 15.01.2013 tarihinde kesinleşen 2012/1977 esas, 2012/1972 karar sayılı kararı ile sanığa silahlı tehdit suçundan verilen erteli 5 ay hapis cezası nedeni ile sanığın mükerrir olduğu anlaşıldığından 5237 sayılı TCK'nın 58/6. maddesi gereğince cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına'' karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 16.10.2017 gününde oybirliğiyle karar verildi.
