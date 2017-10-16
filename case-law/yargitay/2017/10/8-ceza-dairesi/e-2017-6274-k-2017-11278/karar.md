@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2017/6274 E. , 2017/11278 K.
+
+"İçtihat Metni"
+6136 sayılı Yasaya aykırılık ve genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme suçlarından sanık ... hakkında 31.03.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1 ile 5237 sayılı TCK.nun 170/1-c madde ve fıkraları uyarınca hükümlülüğüne dair; İZMİR 16. Asliye Ceza Mahkemesinin 30.04.2015 gün ve 2015/134 esas, 2015/340 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Sanık hakkında 6136 sayılı Yasaya aykırılık ve genel güvenliği kasten tehlikeye sokmak suçlarından 31.03.2011 günü verilen hükmün açıklanmasının geri bırakılması kararının sanığın yüzüne karşı verildiği hükümde temyiz süresinin kararın tebliğinden itibaren" başlayacağı belirtildiği ve 31.03.2011 tarihli hükmün açıklanmasının geriye bırakılması kararının sanığa tebliğ edilmediği ve hükmün açıklanmasının geri bırakılmasına ilişkin kararın bu nedenle kesinleşmediği, dolasıyla denetim süresi de başlamamış olduğundan sonradan işlenen kasıtlı suçun CMK.nun 231/11 madde ve fıkrası kapsamında denetim süresi içinde işlendiğinin kabul edilemeyecek olması cihetiyle hükmün açıklanması koşullarının oluşmadığı gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 16.10.2017 gününde oybirliğiyle karar verildi.
