@@ -1,0 +1,26 @@
+10. Hukuk Dairesi 2015/19698 E. , 2017/6829 K.
+
+"İçtihat Metni".....
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı Kurum avukatınca temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Davacı Kurum, 28.04.2013 tarihli iş kazasında vefat eden sigortalının hak sahiplerine bağlanan gelirler ve yapılan masrafların rücuan tahsilini talep etmiş olup, davanın yasal dayanağı olay tarihinde yürürlükte bulunan ve 01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'dur.
+5510 sayılı Kanun'un iş kazası ve meslek hastalığı ile hastalık bakımından işverenin sorumluluğunu düzenleyen 21'inci madde hükmü, sigortalıya ya da ölümü halinde hak sahiplerine bağlanan gelirler ile yapılan harcama ve ödemelerin işverenden rücuan tahsili koşulları düzenlenmiş olup; işverenin sorumluluğu için, zarara uğrayanın sigortalı olması, zararı meydana getiren olayın iş kazası veya meslek hastalığı niteliğinde bulunması, zararın meydana gelmesinde işverenin kastının veya sigortalının sağlığını koruma ve iş güvenliği mevzuatına aykırı bir hareketinin ve bu hareket ile meydana gelen iş kazası ve meslek hastalığı arasında illiyet bağının bulunması gerekir. Buradan, işverenin, işçilerin sağlığını koruma ve iş güvenliğine ilişkin mevzuatın kendisine yüklediği, objektif olarak mümkün, olan tüm tedbirleri alma yükümlülüğünü yerine getirmemesi ve bu nedenle iş kazası veya meslek hastalığı şeklinde sosyal sigorta riskinin gerçekleşmesi halinde, kusur esasına göre meydana gelen zararlardan Sosyal Güvenlik Kurumu'na karşı rücuan sorumlu olduğu sonucu çıkarılmaktadır.
+
+Olay tarihinde yürürlükte olan 5510 sayılı Kanun'un 12. maddesi hükmüne göre alt işveren, bir işte veya bir işin bölüm veya eklentisinde işverenden iş alan ve kendi adına sigortalı çalıştıran 3. kişidir.
+Asıl işveren alt işveren ilişkisinin varlığı için, öncelikle, işin başka bir işverenden alınmış olması, bir başka ifade ile asıl işverinin işverenlik sıfatına sahip olması, asıl işyeri ya da işyerinden sayılan yerlerde kendi adına işçi çalıştırıyor olması gerekir.
+İşin belirli bir bölümünde değil de tamamının bir bütün halinde ya da bölümlere ayrılarak başkalarına devredildiği, işten bu yolla tamamen el çekildiği, sigortalı çalıştırılmadığı için işveren sıfatının haiz olunmadığı durumda ise, bunları devralan kişiler alt işveren, devredenler de asıl işveren olarak nitelendirilemeyecektir.
+Alt işveren sıfatının kazanılmasında diğer koşullar ise, asıl işverenden istenilen işin, asıl iş, ya da, işyeriyle ilgili işin bir bölümünde veya işyeri eklentilerinde alınmış olması ve bu işte işi alanın kendi işçilerinin çalıştırılması ve bu nedenle de işveren sıfatına sahip olunmasıdır.
+Dosya kapsamında mahkemece, davalı .... ile davalı ..arasındaki ilişkinin niteliği, asıl işverenlik-alt işverenlik ilişkisi bulunup, bulunmadığı araştırılıp, irdelenmemiştir.
+
+Mahkemece, açıklanan hususlar çerçevesinde öncelikle davalı ... ile davalı .. arasındaki hukuki ilişki ve asıl işverenlik-alt işverenlik sıfatları irdelenip, belirlenmeli ve olayın gerçekleştiği iş kolunda iş güvenliği bakımından uzman kişilerden oluşan bilirkişi heyetinden bu çerçevede yeniden uygun bir kusur raporu alınmalı, varılacak sonuca göre karar verilmelidir.
+2-Davalı ..... vekili ile davalı ....müdürünün yargılandığı ve haklarında hükmün açıklanmasının geri bırakılmasına karar verildiği anlaşılan ceza dosyasında hükme esas alınan kusur raporu ile eldeki davada hükme esas alınan kusur raporu arasında çelişki ortaya çıkmakla, İşçi Sağlığı ve İş Güvenliği ile iş kazasının vuku bulduğu iş kolunda uzman bilirkişi heyetinden kusur oran ve aidiyeti konusunda yeniden rapor alınarak, ortaya çıkan çelişki de giderilmeli ve hasıl olacak sonuca göre hüküm kurulması gerekirken, eksik araştırma ve yanılgılı değerlendirme sonucu, yazılı şekilde hüküm tesisi, usul ve yasaya aykırı olup bozma nedenidir.
+Yukarıdaki yasal düzenleme ve açıklamalar ışığında dava değerlendirildiğinde, öngörülen ilkeler gereğince uzman bilirkişi heyetinden yeniden yöntemince rapor aldırılarak davalıların kusur oranına göre sorumluluğu belirlendikten sonra elde edilecek sonuca göre hüküm kurulmalıdır.
+3-Kabule göre de; Mahkemece hükme esas alınan kusur raporunda asıl işveren .... kusurunun olmadığı, ancak alt işverenin kusurundan müteselsilen sorumlu olduğunun belirtildiğinin anlaşılması karşısında, davalı....'nin de davalı ... ... ile birlikte müteselsilen sorumlu tutulması gerekirken, davalı .... yönünden davanın reddine karar verilmesi hatalı olup bozmayı gerektirir.
+
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, mahkemece eksik inceleme ve yanılgılı değerlendirme sonucu, karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davacı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 16.10.2017 gününde oybirliğiyle karar verildi.
+
+......
