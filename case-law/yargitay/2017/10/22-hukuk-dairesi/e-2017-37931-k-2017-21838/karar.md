@@ -1,0 +1,26 @@
+22. Hukuk Dairesi 2017/37931 E. , 2017/21838 K.
+
+"İçtihat Metni"BÖLGE ADLİYE
+MAHKEMESİ : ... 5. Hukuk Dairesi
+DAVA TÜRÜ : İŞE İADE
+İLK DERECE
+MAHKEMESİ : KONYA 1. İŞ MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraflar vekilleri tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin iş sözleşmesinin haklı ve geçerli sebep olmadan işverence feshedildiğini ileri sürerek feshin geçersizliğine, işe iadesine ve sendikal tazminata hükmedilmesini istemiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, müvekkilinin davacının iş sözleşmesini görev ve sorumluluğu altındaki işlere gereken dikkat ve özeni göstermediği, hedef gerçekleştirme oranlarının beklenen seviyenin altında olması sebebi ile geçerli sebeple feshettiğini, haksız ve hukuki dayanaktan yoksun açılan davanın reddini savunmuştur.
+Mahkeme Kararının Özeti:
+Mahkemece davanın kabulü ile 16.dönem ... 5/c madde hükmü ile yönetici 1 ve 2 kapsam dışı personel olarak belirlenip davacı; yönetici 2 görev tanımı ile çalıştığından sendikal tazminattan yararlanabilmesinin mümkün olmadığı gerekçesiyle sendikal tazminatın reddine hükmedilmiştir.
+Temyiz:
+Karar, taraflar vekilleri tarafından temyiz edilmiştir.
+Gerekçe:
+İşverence yapılan feshin sendikal sebebe dayanıp dayanmadığı hususu taraflar arasında uyuşmazlık konusudur.
+Sendikal tazminat 6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanunu'nun 25. maddesinde düzenlenmiş, işçilerin işe alınmalarının, belli bir sendikaya girmeleri veya girmemeleri veya belli bir sendikadaki üyeliği korumaları veya üyelikten istifa etmeleri şartına bağlı tutulamayacağı ilk fıkrada hükme bağlanmıştır. Sözü edilen maddenin ikinci fıkrasında ise, işverenin, sendika üyesi olan işçilerle sendika üyesi olmayan işçiler veya ayrı sendikalara üye olan işçiler arasında, çalışma şartları veya çalıştırmaya son verilmesi bakımından herhangi bir ayrım yapamayacağı kuralı getirilmiştir.
+İşverenin, 6356 sayılı Kanun'un 25. maddesinin beşinci fıkrası uyarınca iş sözleşmesini sendikal sebeplerle feshetmesi halinde işçi, 4857 sayılı İş Kanunu'nun 18, 20 ve 21. madde hükümlerine göre dava açma hakkına sahiptir. İş sözleşmesinin sendikal sebeple feshedildiğinin tespit edilmesi hâlinde, 4857 sayılı Kanun'un 21. maddesine göre işçinin başvurusu, işverenin işe başlatması veya başlatmaması şartına bağlı olmaksızın sendikal tazminata karar verilir. Ancak işçinin işe başlatılmaması hâlinde, ayrıca 4857 sayılı Kanun'un 21. maddesinin birinci fıkrasında belirtilen tazminata hükmedilmez. İşçinin 4857 sayılı Kanun'un yukarıdaki hükümlerine göre dava açmaması ayrıca sendikal tazminat talebini engellemez.
+Dairemizce, sendikal tazminat davalarında ispat yükünün işçide olduğu hallerde, iş yerinde çalışan ve sendikaya üye olan işçilerin sayısı, hangi tarihlerde üye oldukları, üyelikten çekilen işçilerin olup olmadığı, iş yerinde çalışmakta olan işçilerin bulunup bulunmadığı, aynı dönemde yetki prosedürünün işletilip işletilmediği, iş yerinde önceki dönemlerde toplu iş sözleşmelerinin bağıtlanıp bağıtlanmadığı, yeni işçi alınıp alınmadığı ve alınmışsa yeni işçilerin sendikalı olup olmadığı gibi hususlarla, işverence ekonomik veya teknolojik sebeplere dayalı bir fesih yoluna gidilmesi durumunda teknik yönden bu durumun araştırılması gibi ölçütler belirlenmiştir.
+Somut olayda mahkemece; işyerinde uygulanan 16.Dönem ....m.5/c hükmü ile davacının da yönetici 2 görev tanımı ile kapsam dışı personel olduğu belirlendiğinden sendikal tazminat alamayacağı tespit edilmiştir. Kapsam dışı personel olmak sendikal sebebin varlığı halinde sendikal tazminat almaya engel olmayıp kanuni bir hakkın sözleşme ile kaldırılması yönünde yorum yapılması hatalıdır. O halde öncelikle yapılacak sendikal sebebin varlığının incelenmesidir. Mahkemece davacının üyesi olduğu sendikadan, yukarıda anılan hususların sorulduğu ancak sendika tarafından gönderilen cevabi yazıya göre sendikal feshe dair bazı hususların yeterince aydınlanmadığı görülmektedir. Bu sebeple Çalışma ve Sosyal Güvenlik Bakanlığı, sendika ve davalı işverenden işyerinde 2015 yılında sendikaya üye olan, üyelikten çekilen, üyelikten çekilenlerden çalıştırılan, üye olup iş sözleşmesi feshedilen, sendikadan istifa eden işçi sayısı ve istifa tarihlerinin ve işyerinde çalışması devam eden işçiler olup olmadığı; ayrıca iş yerinde kapsam dışı çalışna personel olup olmadığı ve bu işçilerinin kaçının sendikalı olduğu sendikaya üyelik ya da ayrılma tarihlerinın sorularak feshin sendikal sebebe dayanıp dayanmadığı hususunun kuşkuya yer vermeyecek şekilde açıklığa kavuşturulması için belirtilen yönlerden gerekli araştırmaya gidilmeli ve toplanacak deliller dosya içeriği ile yeniden bir değerlendirmeye tabi tutularak sonucuna göre bir karar verilmelidir. Eksik incelemeyle yazılı şekilde hüküm kurulması hatalı olup bozmayı gerektirmiştir
+SONUÇ: Hükmün yukarıda açıklanan sebeple BOZULMASINA, peşin alınan temyiz harcının istek olması halinde ilgiliye iadesine, 16/10/2017 tarihinde oybirliği ile karar verildi.
