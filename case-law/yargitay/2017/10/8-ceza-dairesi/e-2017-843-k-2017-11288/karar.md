@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2017/843 E. , 2017/11288 K.
+
+"İçtihat Metni"
+6136 sayılı Yasaya aykırılık ve kasten yaralama suçlarından sanık ... hakkında 03.02.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 15/1 ile 5237 sayılı TCK.nun 86/2. madde ve fıkraları uyarınca hükümlülüğüne dair; KOZAN Ağır Ceza Mahkemesinin 06.05.2014 gün ve 2014/76 esas, 2014/126 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+I- Sanık hakkında kasten yaralama suçundan tayin edilen adli para cezasının nevi ve miktarına göre hüküm, 6217 sayılı Yasanın 26. maddesi ile eklenen, 5320 sayılı Yasanın geçici 2. maddesi uyarınca kesin nitelikte olup temyizi olanaklı olmadığından sanık müdafinin temyiz isteğinin CMUK.nun 317. maddesi uyarınca REDDİNE,
+II- Sanık hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan hükme yönelik temyiz incelemesinde;
+Kozan Ağır Ceza Mahkemesi'nin 03.02.2009 gün, 2007/294 esas, 2009/22 sayılı kararı ile sanık hakkında 6136 sayılı Yasaya aykırılık suçundan hükmün açıklanmasının geri bırakılmasına karar verilip bu kararın kesinleşmesinin ardından, sanığın denetim süresi içerisinde kasıtlı suç işlediğinden bahisle hükmün açıklanmasına karar verilmiş ise de; dosya içerisinde soruşturma evrakının bulunmadığı ve UYAP ortamında da kayıtlı bulunmadığı anlaşılmakla, denetime olanak sağlayacak şekilde Kozan Ağır Ceza Mahkemesi'nin 2007/294 esas sayılı dosyasının aslının veya onaylı suretinin denetime olanak verecek şekilde getirtilmeden, eksik araştırma ile hüküm kurulması,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 16.10.2017 gününde oybirliğiyle karar verildi.
