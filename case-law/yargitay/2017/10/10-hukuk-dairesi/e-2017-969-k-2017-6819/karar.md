@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2017/969 E. , 2017/6819 K.
+
+"İçtihat Metni" Sosyal Güvenlik Kurumu Başkanlığı adına Av. .... ile ..... Meyve ve Gıda San. A.Ş adına Av. ... arasındaki dava hakkında .... (....) 1. Asliye Hukuk (İş) Mahkemesinden verilen 02.06.2015 tarih 2014/886 E, 2015/532 K sayılı hükmün, temyizen incelenmesi davalı Kurum vekili tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü:
+Dosya kapsamında bulunan 15 Şubat 2012 tarih 2956.133 sayılı idari para cezası itiraz komisyon kararında, itirazın konusu kısmında belirtilen 03.02.2012 tarihli 2275825, 2275627, 2276010, 2275734, 2275920 varide numaraları ile Kuruma intikal eden itiraz dilekçeleri ve bu itiraz dilekçeleri hakkında verilen komisyon kararları ve komisyon kararlarının davacıya tebliğine ilişkin bilgi ve belgelerin celbi ile gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 16.10.2017 gününde oybirliğiyle karar verildi.
