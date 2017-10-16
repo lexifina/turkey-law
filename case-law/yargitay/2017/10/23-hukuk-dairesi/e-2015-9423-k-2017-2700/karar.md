@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2015/9423 E. , 2017/2700 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen kooperatif üyeliğinin tespiti davası sonucunda verilen hükmün onanmasına ilişkin Dairemizin 11.09.2015 tarih ve 2015/6116 E., 2015/5799 K. sayılı ilamının karar düzeltme yoluyla incelenmesi davalı vekilince istenilmekle, dosya incelendi, gereği görüşüldü.
+- KARAR -
+Davacılar vekili, müvekkillerinden ...'in sahip olduğu iki üyelik payından birini bedeli karşılığında diğer müvekkili ...'e satıp devrettiğini, taraflar arasında hazırlanan devir sözleşmesinin davalı kooperatife sunularak ...'ün üyeliğinin kabulünün talep edildiğini, ancak davalı kooperatif yönetim kurulunun 11.03.2014 tarih ve 19 sayılı kararı ile üye arttırılmasının değil azaltılmasının teşvik edildiği ve her bir üyeye bir konut düşmeyeceği gerekçesiyle üyeliğe kabul talebinin reddedildiğini, kooperatifin anasözleşmesine göre üyeliğe engel bir hükmün bulunmadığını, müvekkili ...'in sahip olduğu iki paydan birini diğer davacıya devrettiğini, üye sayısında artış olsa da haklarda artış olmayacağını, talebin reddi gerekçesinin ve yönetim kurulu kararının hatalı olduğunu ileri sürerek, davalı kooperatif yönetim kurulunun 11.03.2014 tarih ve 19 sayılı kararının iptali ile müvekkili ...'ün davalı kooperatife üye olduğunun tespitini talep ve dava etmiştir.
+Davalı kooperatif vekili, müvekkili kooperatifin amacının her üyeye bir konut düşecek şekilde inşaat yapmak olduğunu, kooperatifin önceki genel kurul kararlarında üye sayısının arttırılması değil azaltılması konusunda ilke kararı alındığını, davacıların yaptığı devir işleminin muvazaalı olduğunu, davacıların diğer bazı üyelerle birlikte taşınmazı şirketleştirip satmak ve ranta dönük yeni kararlar alabilecek yönetim teşkili sağlamayı amaçladıklarını savunarak, davanın reddini istemiştir.
+Mahkemece, davanın kabulüne dair verilen karar, davalı vekilinin temyizi üzerine, Dairemizin 11.09.2015 tarih ve 2015/6116 E., 2015/5799 K. sayılı ilamı ile onanmıştır.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme isteminin REDDİNE, 7,80 TL harç ve takdiren 275,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 16.10.2017 tarihinde oybirliğiyle karar verildi.
