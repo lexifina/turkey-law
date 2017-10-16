@@ -1,0 +1,16 @@
+4. Hukuk Dairesi 2015/15272 E. , 2017/5886 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... A.Ş. ve ... aleyhine 27/10/2014 gününde verilen dilekçe ile basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 15/07/2015 günlü kararın Yargıtay’ca incelenmesi davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Davalılardan ... A.Ş.’nin temyiz itirazlarının incelenmesinde:
+Dava, basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Davacı, ... Gazetesi’nin 28/07/2014 tarihli nüshasında yayınlanan "Prostat için ABD'ye gitti" başlıklı haberde yer verilen " ... ın masraflarını TBMM karşılayacak" şeklindeki haberin gerçek olmadığını, söz konusu haberin kişilik değerlerine saldırı teşkil ettiğini belirterek, uğradığı manevi zararın giderilmesini istemiştir.
+Davalılar, davanın reddi gerektiğini savunmuştur.
+Mahkemece, söz konusu başlıkta belirtilen haberin gerçek olduğu, ancak masrafların TBMM tarafından karşılanması olayının gerçek olmadığı, bu durumun davacının kişilik haklarını ihlal ettiği gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+03/10/2016 tarih ve 675 sayılı Olağanüstü Hâl Kapsamında Bazı Tedbirlerin Alınması Hakkında Kanun Hükmünde Kararname'nin ''Dava ve takip usulü'' başlıklı 16/1. maddesinde 20/7/2016 tarihli ve 2016/9064 sayılı Bakanlar Kurulu Kararıyla ülke genelinde ilan edilen olağanüstü hal kapsamında yürürlüğe konulan kanun hükmünde kararnameler gereğince kapatılan kurum, kuruluş, özel radyo ve televizyonlar, gazete, dergi, yayınevi ve dağıtım kanalları ile bunların sahibi gerçek veya tüzel kişiler aleyhine 17/8/2016 tarihinden önce açılan davalar ile bu kapsamda Hazine ile Vakıflar Genel Müdürlüğüne husumet yöneltilen davalarda mahkemelerce, 15/8/2016 tarihli ve 670 sayılı Olağanüstü Hal Kapsamında Alınması Gereken Tedbirler Hakkında Kanun Hükmünde Kararnamenin 5 inci maddesi uyarınca dava şartı yokluğu nedeniyle ret kararı verileceği düzenlenmiştir.
+Davalı şirketin bu kapsamda anılan Kanun Hükmünde Kararnamelere ekli listede belirtilen şirketler arasında olduğu anlaşıldığından mahkemece, belirtilen madde gereği karar verilmek üzere kararın bozulması gerekmiştir.
+2-Davalılardan ...’ın temyiz itirazlarına gelince:
+Dava konusu edilen yayının içeriği bir bütün olarak değerlendirildiğinde, basın özgürlüğü kapsamında olduğu anlaşılmaktadır. Şu durumda davanın bu davalı yönünden tümden reddine karar verilmesi gerekirken yazılı şekilde hüküm tesisi doğru değildir. Kararın bu nedenle de bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (1) no'lu bentte gösterilen nedenlerle davalılardan ... A.Ş. yönünden, (2) no'lu bentte gösterilen nedenlerle davalılardan ... yönünden BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 16/10/2017 gününde oybirliğiyle karar verildi.
