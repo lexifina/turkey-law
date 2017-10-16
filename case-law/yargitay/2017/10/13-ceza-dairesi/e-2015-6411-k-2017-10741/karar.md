@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2015/6411 E. , 2017/10741 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkındaki Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği hususu gözetilerek, dosya içerisinde bulunan 10/04/2014 tarihli tahsilat makbuzundan 600, 00 TL değerindeki bedelin ödenmiş olduğunun anlaşılması karşısında; ödemeye ilişkin söz konusu evrak eklenip katılan kurumdan sanığın kurum zararını giderip gidermediği sorularak, gidermediğinin tespiti halinde, öncelikle bilirkişiden normal tarifeye göre (vergiler dahil cezasız) kurum zararının belirlenmesine esas olmak üzere rapor aldırılıp, sanığın ödediği bedelin geçerli olduğunun ve bilirkişi tarafından hesaplanan bedeli karşıladığının tespit edilmesi durumunda; sanık hakkında ceza verilmesine yer olmadığına karar verilmesi, ardından karşılamadığının tespit edilmesi durumunda ise sanığa “bilirkişi tarafından normal tarifeye göre tespit edilecek vergiler dahil cezasız kaçak kullanım bedeline (ödenen kısım çıkarıldıktan sonra kalan bölüm) ilişkin zarar miktarını gidermesi halinde 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+Kabüle göre de;
+Kendisini vekille temsil ettiren katılan lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince maktu vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 16/10/2017 tarihinde oybirliği ile karar verildi.
