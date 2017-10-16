@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2016/12713 E. , 2017/9066 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki konut sigortasından kaynaklanan rücuen tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı görev yönünden reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili; davacı şirkete konut ... poliçesi ile sigortalı, dava dışı ...’e konutta 28.03.2013 tarihinde apartmanın ortak temiz su tesisatından sızan sular nedeniyle hasar meydana geldiğini, davalı kat maliki olarak hasardan sorumlu olduğunu, davacının sigortalısına 16.04.2013 tarihinde 1.907,00 TL hasar bedelinin ödediğini belirterek şimdilik 1.907,00 TL hasar bedelinin ödeme tarihinden itibaren faiziyle birlikte davalıdan ve davaya daha sonra dahil edilecek diğer kat maliklerinden müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Mahkemece, dosya üzerinden yapılan inceleme sonucu davanın görev yönünden reddine, karar kesinleştiğinde ve talep halinde dosyanın görevli ... ... Nöbetçi Asliye Ticaret Mahkemesi'ne gönderilmesine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+1-Dava, konut ... sözleşmesinden kaynaklanan rücuen tazminat istemine ilişkindir.
+Davacı ... şirketi bu davayı sigortalısının halefi olarak açtığına göre, görevli mahkemenin tayininde sigortalı ile davalı arasındaki ilişkinin hukuki mahiyeti nazara alınır. ... İçtihadı Birleştirme Genel Kurulu'nun 22.03.1944 tarihli 37 Esas ve 9 Karar sayılı kararında bu husus “sigortacının sorumlu kişi aleyhine açacağı dava ... poliçesinden doğan bir dava değildir. Bu nedenle dava, aynen sigortalı kimsenin sorumlu kişiye karşı açmış olduğu bir dava gibidir. Sigortalının muhtelif mahkemelerde dava açma hakkı varsa aynı hak sigortacının halefiyet hakkına dayanan rücu davası için de söz konusudur” şeklinde vurgulanmaktadır.
+Dava; kat mülkiyeti kurulmuş olan ana taşınmazda apartmanın ortak temiz su tesisatından akan suların sigortalı konuta sızması sonucu meydana gelen hasar nedeniyle sigortacı tarafından ödenen hasar bedelinin davalıdan tahsili istemine ilişkindir.
+634 sayılı Kat Mülkiyeti Kanunu'nun 19. maddesinde her kat malikinin ana gayrimenkule ve diğer bağımsız bölümlere, kusuru ile verdiği zarardan dolayı diğer kat maliklerine karşı sorumlu olduğu hüküm altına alınmıştır. Aynı kanunun Ek 1. maddesinde kat mülkiyetinden kaynaklanan her türlü uyuşmazlığın değerine bakılmaksızın sulh hukuk mahkemesinde çözümleneceği öngörülmüş olmakla, uyuşmazlığın sulh hukuk mahkemesinde çözümlenmesi gerekmektedir.
+Bu nedenle mahkemece işin esasına girilerek sonucuna göre bir karar verilmesi gerekirken yazılı şekilde görevsizlik kararı verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine, 16/10/2017 gününde oybirliğiyle karar verildi.
