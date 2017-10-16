@@ -1,0 +1,28 @@
+22. Hukuk Dairesi 2015/17367 E. , 2017/21806 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin iş sözleşmesini haklı nedenle feshettiğini ileri sürerek, ödenmeyen fazla çalışma, yıllık izin ve ulusal bayram ve genel tatil ücretlerinin davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, davacının iş sözleşmesinin İş Kanunu 25/2-e maddesi gereğince haklı sebeple feshedildiğini, tüm ödemelerinin banka kanalı ile yapıldığını savunarak davanın reddini istemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, yapılan yargılama sonucunda davanın kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalı vekili temyiz etmiştir.
+Gerekçe:
+Taraflar arasında çözümlenmesi gereken ilk uyuşmazlık ... Batı 1. Asliye Ceza Mahkemesi'nin 2015/141 esas sayılı dava dosyasının eldeki dava için bekletici mesele yapılması gerekip gerekmediği konusundadır.
+6100 sayılı Hukuk Muhakemeleri Kanunu 165/1. maddesi uyarınca, bir davada hüküm verilebilmesi başka bir davaya, idari makamın tespitine veya dava konusuyla ilgili bir hukuki ilişkinin mevcut olup olmadığına kısmen veya tamamen bağlı ise mahkemece o davanın sonuçlanmasına veya idari makamın kararına kadar yargılama bekletilebilir.
+Öncelikle, ceza mahkemesi kararlarının hukuk davasına etkisi, eş söyleyişle; ceza mahkemesinin hangi kararlarının hukuk mahkemelerini bağlayacağı konusu üzerinde durulmasında yarar vardır:
+Ceza mahkemesi kararlarının hukuk mahkemesine (davasına) etkisi, hukukumuzda mülga 818 sayılı Borçlar Kanunu’nun (818 sayılı BK.) 53.maddesinde düzenlenmiş olup; hukuk hakimi, ceza mahkemesinin kesinleşmiş kararları karşısında ilke olarak bağımsız kılınmıştır.
+Bu ilke, ceza kurallarının kamu yararı yönünden bir yasağın yaptırımını; aynı uyuşmazlığı kapsamına alan hukuk kurallarının ise, kişi ilişkilerinin Medeni Hukuk alanında düzenlenmesi ve özellikle tazmin koşullarını; öngörmesi esasına dayanmaktadır.
+Mülga 818 sayılı Borçlar Kanunu’nun “Ceza Hukuku İle Medeni Hukuk Arasında Münasebet” başlıklı 53. maddesinde: “Hakim, kusur olup olmadığına yahut haksız fiilin faili temyiz kudretini haiz bulunup bulunmadığına karar vermek için ceza hukukunun mesuliyete dair ahkamiyle bağlı olmadığı gibi, ceza mahkemesinde verilen beraat karariyle de mukayyet değildir. Bundan başka ceza mahkemesi kararı, kusurun takdiri ve zararın miktarını tayin hususunda dahi hukuk hakimini takyit etmez.” hükmü yer almaktadır (6098 sayılı Türk Borçlar Kanunu'nun 74.maddesi hükmü de paralel bir düzenlemeyi içermektedir.).
+Bu açık hüküm karşısında, ceza mahkemesince verilen, beraat kararı, kusur ve derecesi, zarar tutarı, temyiz gücü ve yükletilme yeterliği, illiyet gibi esasların hukuk hakimini bağlamayacağı konusunda duraksama bulunmamaktadır. Ancak, hemen belirtilmelidir ki, gerek öğretide ve gerekse Yargıtay’ın yerleşmiş içtihatlarında, ceza hakiminin tespit ettiği maddi olaylarla ve özellikle “fiilin hukuka aykırılığı” konusu ile hukuk hakiminin tamamen bağlı olacağı kabul edilmektedir. Diğer bir anlatımla, maddi olayları ve yasak eylemlerin varlığını saptayan ceza mahkemesi kararı, taraflar yönünden kesin delil niteliğini taşır.
+Vurgulamakta yarar vardır ki, hukuk usulü bir şekil hukukudur. Davanın açılması, itirazların ileri sürülmesi, tanıkların ve diğer delillerin bildirilmesi belirli süre koşullarına bağlı kılındığı gibi, ikinci tanık listesi verilememesi, iddia ve savunmanın genişletilmesi yasağı gibi, yargılamanın süratle sonuçlandırılması gayesi ile belirli kısıtlamalar getirilmiştir. Bunun sonucunda, hukuk hakimi şekli gerçeği arayacak, maddi gerçek öncelikli hedef olmayacaktır. Ancak ceza hakimi bunun tersine öncelikli hedef olarak maddi gerçeğe ulaşmaya çalışacaktır. O halde ceza mahkemesinin maddi nedensellik bağını (illiyet ilişkisi) tespit eden kesinleşmiş hükmünün hukuk hakimini bağlamasına, mülga 818 sayılı Borçlar Kanunu’nun 53.maddesi bir engel oluşturmaz.
+Yargıtayın yerleşik uygulamasına ve öğretideki genel kabule göre, maddi olgunun tespitine ilişkin ceza mahkemesi kararı hukuk hakimini bağlar. Ceza mahkemesinde bir maddi olayın varlığı ya da yokluğu konusundaki kesinleşmiş kabule rağmen, aynı konunun hukuk mahkemesinde yeniden tartışılması olanaklı değildir.
+Somut olayda; rot balans ustası olarak çalışan davacının iş sözleşmesini davalı işveren tarafından hırsızlıkla suçlanması ve istifaya zorlanması üzerine 09.01.2014 tarihinde, İş Kanunu 24/II- c maddesi gereğince haklı sebeple feshettiği anlaşılmaktadır. Feshe konu olay ile ilgili olarak davacı hakkında ... Batı 1. Asliye Ceza Mahkemesi'nin 2015/141 esas sayılı dava dosyası ile nitelikli hırsızlık suçundan kamu davası açılmış ve yargılama sonucunda davacının 1 yıl hapis ve 5 gün adli para cezası ile cezalandırılmasına karar verilmiştir. Dosya içeriğinden, söz kararın henüz kesinleşmediği görülmektedir. Buna göre, davacı hakkında ... Batı 1. Asliye Ceza Mahkemesi'nin 2015/141 esas 2016/131 karar sayılı dosyası ile verilen mahkumiyet kararının kesinleşmesi beklenmeli, oluşacak sonuç dairesinde bir karar verilmelidir. Eksik inceleme ile yazılı şekilde karar verilmesi hatalı olup bozmayı gerektirmiştir.
+Sonuç: Hükmün yukarıda açıklanan sebepten BOZULMASINA, bozma sebebine göre, davalının diğer temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 16.10.2017 tarihinde oybirliği ile karar verildi.
