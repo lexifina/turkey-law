@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/15231 E. , 2017/6563 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Mahallesi çalışma alanında bulunan 285 ada 5 parsel sayılı 435 metrekare yüzölçümündeki taşınmaz tapu kaydı, harici taksim ve ifraz nedeniyle ... adına tespit edilmiştir. İtirazı komisyonca reddedilen davacı Hazine, taşınmazın devletin hüküm ve tasarrufu altında bulunan yerlerden olduğunu, tespite esas tapu kayıtlarının taşınmaza uymadığını ve davalı lehine zilyetlikle iktisap koşullarının oluşmadığını öne sürerek dava açmıştır. Yargılama sırasında ..., haricen satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın adına tescili istemiyle davaya katılmıştır. Mahkemece yapılan yargılama sonunda davacı Hazinenin davasının reddine, dava konusu ... İli ... İlçesi ... Mahallesi, ... Yolu Mevkii 280 ada 5 parsel numaralı taşınmazın tespit tutanağında belirtilen miktar ve niteliği ile müdahil davacı ... adına tapuya tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 16.10.2017 gününde oybirliğiyle karar verildi.
