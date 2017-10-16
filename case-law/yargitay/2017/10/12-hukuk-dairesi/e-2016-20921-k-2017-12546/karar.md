@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/20921 E. , 2017/12546 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine özgü haciz yoluyla başlatılan takibin kesinleşmesinden sonra borçlunun zamanaşımı nedeniyle icranın geri bırakılması istemiyle icra mahkemesine başvurduğu, mahkemece; istemin süreden reddedildiği görülmektedir.
+Takibin kesinleşmesinden önceki döneme ilişkin zamanaşımı itirazı İİK'nun 168/3. maddesine göre 5 günlük süreye tâbi ise de, takibin kesinleşmesinden sonraki devrede borcun zamanaşımına uğradığına ilişkin şikayet, İİK'nun 170/b maddesinin göndermesi ile uygulanması gereken aynı Kanun'un 71/2 ve 33/a maddeleri gereğince bir süreye tabi olmayıp, iddianın yerinde olduğunun belirlenmesi halinde icranın geri bırakılmasına karar verilmesi gerekir.
+Somut olayda; örnek 10 numaralı ödeme emri borçluya tebliğ edilmiş ve takip kesinleşmiş olmakla, 31.03.2016 tarihinde icra mahkemesine yapılan başvuruda ileri sürülen zamanaşımı iddiası, icra takibinin kesinleşmesinden sonraki döneme ilişkin olup, takipten önceki döneme yönelik bir zamanaşımı itirazı yoktur.
+O halde mahkemece, takibin kesinleşmesinden sonraki döneme ilişkin zamanaşımı itirazının süresiz şikayete tâbi olduğu gözetilerek, işin esasının incelenmesi gerekirken, yazılı gerekçeyle istemin süre aşımı nedeniyle reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 16/10/2017 gününde oybirliğiyle karar verildi.
