@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/19772 E. , 2017/6828 K.
+
+"İçtihat Metni"adına Av. ... ile 1-... adına Av. ... 2-. adına Av. ... 3-... 4-... 5-... aralarındaki dava hakkında Mahkemesinden verilen 22/04/2015 günlü ve 2014/205-2015/203 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalılardan ile ... vekillerince gerekçeli karar tebliğinin yapılmadığı anlaşılmıştır.
+Mahkemece; gerekçeli kararın davalılardanile ... vekillerine Tebligat Kanunun 12. ve 13. maddelerine uygun olarak, bu maddeler uyarınca tebliğ mümkün olmazsa, Tebligat Kanunu 35. maddesi hükmüne göre yukarıda belirtilen esaslar dahilinde yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra, gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 16/10/2017 gününde oybirliğiyle karar verildi.
