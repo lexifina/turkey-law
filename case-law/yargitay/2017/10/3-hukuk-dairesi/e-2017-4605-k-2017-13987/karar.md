@@ -1,0 +1,16 @@
+3. Hukuk Dairesi 2017/4605 E. , 2017/13987 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki kira bedelinin tespiti davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hükmün, süresi içinde davacı tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, davalı ile aralarında 01.03.2011 başlangıç tarihli bir yıl bir ay süreli kira sözleşmesi bulunduğunu, emsalleri karşısında çok düşük kalan kira bedelinin 01.04.2013 tarihinden itibaren brüt 10.000.-TL olarak tespitine karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulü ile, ... Atatürk mah.,Çiftlik sok., no: 9A adresindeki mecurun 01.04.2013 tarihinden itibaren aylık kirasının brüt 2.123.10.-TL olarak tespitine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+1- Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Davacının, lehine hükmedilen vekalet ücretine yönelik temyiz itirazlarına gelince;
+Avukatlık Asgari Ücret Tarifesinin 9. maddesine göre kira tespiti davalarında tespit olunan kira bedeli farkının bir yıllık tutarı üzerinden tarifenin üçüncü kısmı gereğince hesaplanacak miktarın tamamı, vekalet ücreti olarak hükmolunur. Halen ödenmekte olan aylık kira bedeli ile hüküm altına alınan miktar arasındaki farkın bir yıllık tutarı üzerinden davacı yararına, davada talep edilen aylık kira bedeli ile hüküm altına alınan aylık kira bedeli arasındaki farkın bir yıllık tutarı üzerinden de davalı yararına vekalet ücreti takdir edilmesi gerekirken yazılı şekilde hüküm tesisi doğru değil ise de bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden yargılama yapılmasında fayda görülmediğinden hüküm fıkrasında davacı lehine takdir edilen vekalet ücreti ile ilgili " Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre davanın kabul edilen bölümü için 750.-TL ücreti vekaletin davalıdan alınarak davacıya verilmesine " ifadesinin yerine “ Karar tarihinde
+yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince 897.26-TL nisbi vekalet ücretinin davalıdan alınarak davacıya verilmesine” ibaresi eklenmek sureti ile hükmün 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 438.maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile onanmasına karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının diğer temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle temyiz olunan kararın 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca davacı yararına DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istek halinde temyiz edene iadesine 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 16/10/2017 tarihinde oybirliğiyle karar verildi.
