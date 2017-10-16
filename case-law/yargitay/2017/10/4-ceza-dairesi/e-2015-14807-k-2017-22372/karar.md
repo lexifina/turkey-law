@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2015/14807 E. , 2017/22372 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Hakaret suçundan hüküm kurulurken, TCK'nın 50/1-d maddesi uyarınca, belirli yerlere gitmekten veya belirli etkinlikleri yapmaktan yasaklanma tedbiri süresinin, hükmolunan hapis cezasından fazla olamayacağının gözetilmemesi,
+2-Kısa süreli hapis cezasının TCK'nın 50/1-d maddesinde yer alan “belirli yerlere gitmekten veya belirli etkinlikleri yapmaktan yasaklanma” seçenek yaptırımına çevrilebilmesi için, hükmedilen seçenek yaptırımın, işlenen suçla bağlantılı olması, ayrıca suç işlemeye yönelten sosyal, psikolojik veya çevresel etkenlerle sanık arasındaki bağı ortadan kaldırarak, sanığın yeniden suç işlemesini önlemeye yönelik olması gerektiği gözetilmeden, verilen hapis cezalarının gerçekleştirilen eylemle herhangi bir bağlantısı bulunmayan “ 5 ay süreyle açık hava toplantılarına katılmaktan yasaklanma ” tedbirine çevrilmesi,
+3-5275 sayılı Kanunun 108/2. maddesi uyarınca mükerrirlere özgü infaz rejiminin ancak hapis cezalarında uygulanabileceği gözetilmeden, hükmolunan seçenek tedbirler hakkında tekerrür hükümlerinin uygulanmasına karar verilmesi,
+4-02/12/2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaştırma hükümlerinin yeniden düzenlenmesi, sanığa isnat edilen TCK'nın 106/1. maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunması, hakaret suçunun ise, suç tarihi itibariyle 5271 sayılı CMK’nın 253/3-son cümlesi uyarınca tehditle birlikte işlenmesi nedeniyle uzlaşma kapsamında bulunmadığının anlaşılması ve yeni düzenleme karşısında, hakaret suçu yönünden de uzlaştırma önerisinde bulunulmasının gerektiği anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu’nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'nın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin HÜKÜMLERİN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yeniden hüküm kurulurken 5320 sayılı Kanun'un 8. maddesi gereğince yürürlükte olan 1412 sayılı CMUK'nın 326/son maddesi uyarınca kazanılmış hakkın saklı tutulmasına, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 16/10/2017 tarihinde oybirliğiyle karar verildi.
