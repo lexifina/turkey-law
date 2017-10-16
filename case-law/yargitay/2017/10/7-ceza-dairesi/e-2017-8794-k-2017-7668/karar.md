@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2017/8794 E. , 2017/7668 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Beraat, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- ... vekilinin temyiz talebine ilişkin yapılan incelemede;
+Açılan kamu davasının niteliğine göre suçtan doğrudan zarar görmeyen ...'nun davaya katılmasına karar verilmesi hukuken geçersiz olup, hükmü temyize hak vermeyeceğinden, ... vekilinin temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan CMUK.nun 317. maddesi uyarınca REDDİNE,
+II-Katılan ... Müdürlüğü vekilinin temyizine yönelik yapılan incelemede ise;
+18.03.2014 tarihli Kararlı Arama ve El Koyma Tutanağı'nda, dosyada tanık olarak ifadesine başvurulan ...'ın kira sözleşmesi ibraz ettiğinin belirtildiği, bu tutanağın ekindeki kira sözleşmesi ve nüfus cüzdan fotokopisine göre, kiracının dosyamız sanığı ... gözükmesi, tanık ...'ın soruşturma aşamasındaki anlatımında suça konu sigaraların ele geçirildiği iş yerinin sanık ... adına kayıtlı olduğunu, iş hanında sigara ve içki satıldığını, kira sözleşmelerinin başka şahıslar adına düzenlendiğini söylemesi karşısında; tanık ... tekrar çağırılarak; 18.03.2014 tarihli tutanak ekindeki kira sözleşmesi aslı getirtilip, sanık ...'in yazı ve imza örnekleri de temin edildikten sonra, imza ve yazı incelemesi yaptırılması, tutanak ekindeki kira sözleşmesi ile kimlik fotokopisini, kendisinin polislere verip vermediğini, kimlik fotokopisindeki fotoğraftaki kişi ile sanığın aynı kişi olup olmadığının sorulması, tanık ... tarafından 18.12.2014 tarihli duruşmada sunulan, 01.01.2013 başlangıç tarihli kira sözlemesinde ismi geçen ... ve hakkında mahkemece suç duyurusunda bulunulan ...'nın celp edilip dinlenilmesi, gerektiğinde bu şahıs hakkında dava açılmasının sağlanmasından sonra bu dosya ile birleştirilerek sanığın hukuki durumunun tayin ve takdiri yerine, 01.01.2013 başlangıç tarihli kira sözleşmesi ve ekindeki nüfus cüzdan fotokopisine dayanılarak dosya kapsamına uymayan yetersiz gerekçe ve eksik inceleme ile yazılı şekilde hüküm kurulması;
+Yasaya aykırı, katılan ... Müdürlüğü vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 16/10/2017 günü oybirliğiyle karar verildi.
