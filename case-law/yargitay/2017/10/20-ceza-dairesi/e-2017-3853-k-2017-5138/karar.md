@@ -1,0 +1,10 @@
+20. Ceza Dairesi 2017/3853 E. , 2017/5138 K.
+
+"İçtihat Metni"Mahkeme : Sulh Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Anayasa'nın 40/2, 5271 sayılı CMK'nın 34/2, 231/2 ve 232/6. maddeleri uyarınca, hükümde başvurulacak kanun yolu, mercii, başvuru şekli, süresi ve bu sürenin ne zaman başlayacağının açıkça ve ilgiliyi yanıltmayacak biçimde gösterilmesi gerektiği halde, sanığın yüzüne karşı verilen mahkemenin 15.05.2007 tarih – 2007/245 esas ve 2007/293 karar sayılı ilamında " sanığın yüzüne karşı CMK. 223/8-son cümle gereğince tefhim ve tebliğden itibaren 7 gün içerisinde " itirazı kabil olacağı bildirildiği halde gerekçeli kararın sanığa tebliğ edilmediği anlaşıldığından ilk kararın usulüne uygun şekilde kesinleşmediği, buna bağlı olarak Mahkemenin daha sonra yapmış olduğu işlemlerin hukuki geçerliliğinin bulunmadığı ve "yok" hükmünde olduğu anlaşıldığından, sanığın 25.03.2010 havale tarihli temyiz dilekçesinin 15.05.2007 - 2007/245 esas ve 2007/293 karar sayılı tedavi ve denetimli serbestlik tedbiri uygulanmasına ilişkin karara yönelik itiraz dilekçesi niteliğinde olduğu kabul edilerek yapılan incelemede;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 20.03.2012 tarihli ve 2011/785-2012/101 sayılı kararında açıklandığı üzere; “kullanmak için uyuşturucu veya uyarıcı madde satın alma, kabul etme veya bulundurma” suçundan dolayı, TCK'nın 191. maddesinin 2. fıkrası gereğince verilen “tedavi ve/veya denetimli serbestlik tedbiri uygulanmasına” ilişkin kararın, sözü edilen fıkraya 6217 sayılı Kanunla eklenen cümlenin yürürlüğe girdiği 14.04.2011 tarihinden önce ya da sonra verilip verilmediğine bakılmaksızın, temyiz değil itiraz kanun yoluna tabi olması nedeniyle, itirazla ilgili gerekli kararın yetkili ve görevli itiraz merciince verilmesi için, bu suçla ilgili olarak dosyanın kararın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 16.10.2017 tarihinde oybirliğiyle karar verildi.
