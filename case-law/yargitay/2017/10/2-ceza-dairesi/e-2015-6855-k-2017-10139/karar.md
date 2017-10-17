@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2015/6855 E. , 2017/10139 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1- Sanık hakkında konut dokunulmazlığını bozma suçundan 15.06.2011 tarihinde verilen mahkumiyet hükmünün Dairemizin 26.09.2013 tarihli kararı ile onandığı halde, 25.12.2013 tarihinde aynı suçtan yeniden mahkumiyet hükmü kurulması hukuken geçersiz ve yok hükmünde olduğundan, o yer Cumhuriyet Savcısı'nın ve sanığın konusu bulunmayan temyiz istemlerinin 5320 sayılı Kanun'un 8/1. maddesinin yollaması ile CMUK'nın 317. maddesi uyarınca REDDİNE,
+2- Hırsızlık suçundan kurulan hükme yönelik sanık tarafından yapılan temyiz itirazlarının incelemesinde;
+TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında değerlendirilmesi mümkün görülmüş, dosya içeriğinde göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbirinin ne şekilde uygulanacağı, süresi ve bu hususta karar verecek merci 5275 sayılı CGTİHK'nun 108.maddesinde düzenlenmiş olup, aynı maddenin 5. fıkrası ile tekerrür dolayısıyla belirlenen denetim süresinde koşullu salıverilmeye ilişkin hükümlerin uygulanacağı belirtilmiştir. Bu nedenle, denetimli serbestlik tedbirinin süresinin infaz aşamasında 5275 sayılı Kanun hükümleri uyarınca belirlenmesinin gerektiği gözetilerek, 5237 sayılı TCK'nın 58/7. maddesi gereğince sanık hakkında mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağının belirtilmesiyle yetinilmesi gerekirken, infazı kısıtlar biçimde sanık hakkında üç yıl süreyle denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 1412 sayılı CMUK'nın 321.maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından sanık hakkında tekerrür hükümlerinin uygulanmasıyla ilgili kısımda yer alan ''3 yıl" ibaresinin çıkartılmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 17.10.2017 tarihinde oybirliğiyle karar verildi.
