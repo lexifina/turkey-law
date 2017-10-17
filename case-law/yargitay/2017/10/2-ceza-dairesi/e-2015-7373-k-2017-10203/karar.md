@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2015/7373 E. , 2017/10203 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir.Ancak;
+Dosya içeriğine göre; sanığın adli sicil kaydında yer alan ilamlardan en ağırı olan Üsküdar 3. Asliye Ceza Mahkemesinin 26/12/2006 tarih 2006/400-945 sayılı ilama konu 3 yıl hapis cezasının tekerrüre esas alınması gerektiği gözetilmeden 8 ay 10 gün cezası içeren Üsküdar 4.Asliye Ceza Mahkemesinin 2007/73 Esas 2008/195 Karar sayılı ilamının tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK’nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun’un 322. maddesine göre düzeltilmesi mümkün olduğundan;hüküm fıkrasından TCK'nın 58. maddesine ilişkin kısmın çıkarılarak, yerine TCK’nın 58/6. maddesi gereğince Üsküdar 3. Asliye Ceza Mahkemesinin 26/12/2006 tarih 2006/400-945 sayılı ilamına konu 3 yıl hapis cezasına ilişkin mahkumiyet kararının mükerrirliğe esas alınarak, sanık hakkında mükerrirlere özgü infaz rejiminin ve infazdan sonra denetimli serbestlik tedbirinin uygulanmasına, ancak karşı temyiz bulunmaması nedeniyle 1412 sayılı CMUK'nın 326/son maddesi uyarınca sanığın kazanılmış hakkı korunarak, 5275 sayılı Kanun'un 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek sürenin, sanık hakkında tekerrüre esas alındığı belirtilen Üsküdar 4.Asliye Ceza Mahkemesinin 2007/73 Esas 2008/195 Karar sayılı kararındaki ceza süresine göre belirlenmesine karar verilmesi suretiyle, diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 17/10/2017 gününde oybirliğiyle karar verildi.
