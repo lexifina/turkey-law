@@ -1,0 +1,9 @@
+21. Hukuk Dairesi 2016/14293 E. , 2017/7908 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle, davalılardan ....açılan davanın reddine, 34.101,72 TL maddi ve manevi tazminatın yasal faiziyle birlikte diğer davalılardan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davalılardan İ.... vekilince duruşmalı, ... vekilince de duruşmasız olarak istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 17/10/2017 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılardan İşkaya İnşaat San. Ltd. Şti. vekili Avukat ... .... ... vekili Avukat ... ile davacı vekili Avukat .....geldiler. Diğer davalı adına gelen olmadı. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle, davalılardan .... firması olması nedeniyle tüzel kişiliğinin bulunmaması gözetildiğinde davalı sıfatının bu ünvan ile işyerini işleten ...'a ait olması dikkate alındığında karar başlığında ve hüküm kısmında davalılar arasında ....ayrı bir davalı olarak belirtilmesi hatalı ise de, temyiz kapsam ve nedenlerine göre, davalılardan .....e ... vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle sonucu itibariyle doğru olan hükmün ONANMASINA, Davacı yararına takdir edilen 1.480,00TL duruşma Avukatlık parasının karşı tarafa yükletilmesine, aşağıda yazılı temyiz harcının temyiz edene yükletilmesine,
+
+17/10/2017 gününde oybirliğiyle karar verildi.
