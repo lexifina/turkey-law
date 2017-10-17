@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2017/8187 E. , 2017/7887 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan yargılaması sonunda kurulan 03/05/2017 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davacılar ... ve arkadaşları vekili Av. ... tarafından istenilmekle, tayin olunan 17/10/2017 günü için yapılan tebligat üzerine, temyiz eden davalı Hazine vekili Av. ... ... ve davalı ... Yönetimi vekili Av. ... ... ... ... geldi, karşı taraftan başka gelen olmadı, açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra, gelenin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. İş karara bırakıldı. Daha sonra dosya içindeki tüm belgeler incelenip, gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1)Dava konusu taşınmazın bulunduğu yere ait dava tarihi olan 2006 yılından 20 yıl (1986'lı yıllara) öncesine ilişkin ve 1950 tarihinde çekilen hava fotoğrafları ve sonra çekilen tüm hava fotoğrafları ilgili yerlerden getirtildikten sonra;
+Dava dosyasının hükme dayanak alınan raporu düzenleyen orman ve fen bilirkişilere verilerek, hava fotoğrafı ile kadastro paftası ölçekleri eşitlenip birbiri üzerine aplike edilerek taşınmazın ve çevre taşınmazların tüm hava fotoğrafları üzerinde gösterilmesi ve hava fotoğrafları stereoskopik aleti ile üç boyutlu olarak incelemeye tâbi tutularak çekişmeli taşınmazın niteliği, tasarruf sınırlarının olup olmadığının kullanılan yerlerden olup olmadığı ile kullanım durumunun, bitki örtüsü bulunup bulunmadığı, bitki örtüsü varsa niteliğinin açıklandığı ek rapor alınarak dosyaya eklenmesi,
+2) Çekişmeli taşınmazın bulunduğu yörede imar planı bulunup bulunmadığının; varsa askı ilan tarihleri ile itirazsız kesinleştiği tarihin belediye başkanlığından sorulması ve 1/1000 ölçekli planın getirtilerek, çekişmeli taşınmazın bu plandaki konumunun gösterildiği ek raporun fen bilirkişiden alınarak dosyaya eklenmesi,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun 302/4. maddesi ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 17/10/2017 günü oybirliğiyle karar verildi.
