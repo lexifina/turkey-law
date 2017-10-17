@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2016/3514 E. , 2017/7594 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme, trafik güvenliğini tehlikeye sokma
+Hüküm : a) Taksirle öldürme suçu bakımından; TCK'nın 85/2, 22/3, 62, 53/6. maddeleri uyarınca mahkumiyet
+b)Trafik güvenliğini tehlikeye sokma suçu bakımından; TCK'nın 179/3-2, 62, 53/1, 58. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme ve trafik güvenliğini tehlikeye sokma suçlarından sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddine ancak;
+1) Sanığın sevk ve idaresindeki araç ile 220 promil alkollü olarak seyir halindeyken, kendisine yanan kırmızı ışıkta durmayarak mağdur ...'ın sevk ve idaresindeki araca çarpması neticesinde ... ve ...'nun hayatını kaybettiği olayda; sanık hakkında TCK'nın 85/2. maddesi uyarınca temel cezanın belirlenmesinde alt sınırdan uzaklaşılmasında bir isabetsizlik görülmemekle, teşdidin derecesinde yanılgıya düşülerek alt sınırdan fazla uzaklaşılarak yazılı şekilde ceza tayini,
+2) Sanığın 220 promil alkollü olarak sevk ve idare ettiği araçla ölümlü trafik kazasına neden olması eyleminde trafik güvenliğini tehlikeye sokma ve taksirle öldürme suçlarının oluştuğu; ancak, TCK'nın "Trafik güvenliğini tehlikeye sokma" başlıklı 179. maddesinin 3. fıkrasında alkol veya uyuşturucu madde etkisiyle emniyetli bir şekilde araç sevk ve idare edemeyecek olan kişinin araç kullanma hâlinin suç olarak düzenlendiği, anılan maddede belirtilen suçun tehlike suçu olduğu, somut olayda ise iki kişinin ölmüş ve iki kişinin yaralanmış olması nedeniyle zarar suçunun oluştuğu, tehlike suçunun meydana gelen netice ile zarar suçuna dönüşmüş olması karşısında, sanığın taksirle öldürme suçundan cezalandırılması, trafik güvenliğini tehlikeye sokma suçundan ise hüküm kurulmasına yer olmadığına karar verilmesi gerekirken, sanık hakkında taksirle öldürme ve trafik güvenliğini tehlikeye sokma suçlarından ayrı ayrı mahkumiyet hükmü kurulması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 17/10/2017 tarihinde oybirliğiyle karar verildi.
