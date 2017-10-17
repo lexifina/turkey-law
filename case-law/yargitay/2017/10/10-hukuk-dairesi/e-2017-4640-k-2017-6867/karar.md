@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2017/4640 E. , 2017/6867 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... aralarındaki dava hakkındaen verilen 10.12.2014 günlü ve 2012/526 E. - 2014/808 K. sayılı hükmün temyiz yolu ile incelenmesi davacı Kurum avukatı ve davalı ... tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü:
+Önceki geri çevirme kararımızda davalının temyizi bakımından harç eksikliğinin tamamlanması ile meslek hastalığına yakalanan kazalı sigortalının Kurumdaki şahsi sicil dosyasının celbi gerektiğinin belirtilmesine rağmen, mahkemece bu karar gereğinin yerine getirilmediği, harç eksikliği tamamlanmış ise de, Kurum sigortalısı ... yerine davalı ... ile ilgili birtakım sigortalılık belgelerinin gönderildiği anlaşılmaktadır.
+Mahkemece, yeni bir geri çevirmeye meydan vermeyecek şekilde meslek hastalığına tutulan sigortalı ...’ın çalıştığı tüm işyerlerini ve işyerlerinin niteliklerini gösterir şekilde işverenlere ait bilgileri de içerir sigortalılık hizmet cetveli ile şahsi dosyasındaki diğer belgelerin onaylı ve okunaklı birer suretlerinin davacı kurumdan temin edildikten sonra, gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 17/10/2017 gününde oybirliğiyle karar verildi.
