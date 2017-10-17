@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2016/3301 E. , 2017/5452 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davada ... ... 2. Asliye Ticaret Mahkemesi’nce verilen 16.12.2015 gün ve 2010/1012-2015/1056 sayılı hükmün Yargıtayca incelenmesi davalı karşı davacı vekili tarafından temyiz süresi içerisinde temyiz dilekçesi verilmiş ancak temyiz yoluna başvuru sırasında yatırılması gereken harçların yatırılmamış olduğu anlaşılmıştır. Mahkemece bu eksikliğin giderilmesi için ilgili tarafa yedi günlük kesin süre verilmiş olmasına ve bu hususun tebliğ edilmiş olmasına rağmen eksiklik giderilmediğinden 26.02.2016 tarihli ek kararla davalı karşı davacının temyiz isteminden vazgeçmiş sayılmasına karar verildiği anlaşılmıştır. Davacı karşı davalı vekili ise süresi içerisinde katılma yoluyla temyiz isteminde bulunmuştur. Ancak katılma yoluyla temyiz isteminde bulunduğu tarafın temyiz isteminden vazgeçmiş sayılmasına karar verildiği gözetildiğinde davacı karşı davalının da temyiz istemini inceleme olanağı kalmamış bu nedenle davacı karşı davalının temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı karşı davalı vekilinin temyiz isteminin REDDİNE, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 17/10/2017 tarihinde oybirliğiyle karar verildi.
