@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/10295 E. , 2017/7560 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62/1, 50/1-a, 52/4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+CMK’nın 231. maddesindeki “hükmün açıklanmasının geri bırakılması” düzenlemesi için öngörülen koşulların, dosyaya yansıyan bilgi ve kanıtlarla birlikte, denetime olanak verecek şekilde, somut gerekçeler gösterilmek suretiyle değerlendirildikten sonra, sanık hakkında “hükmün açıklanmasının geri bırakılması”na ilişkin düzenlemenin uygulanıp uygulanmayacağına karar verilmesi gerektiği; suç tarihi itibari ile sabıkası bulunmayan, duruşma tutanaklarına yansıyan herhangi bir olumsuz davranışı bulunmayan, hakkında belirlenen cezada takdiri indirim uygulanan sanık hakkında "Suçun işleniş şekli, olayın özellikleri, sanığın yargılama sürecinden ve tüm dosya kapsamından edinilen suç işleme konusundaki eğilimi nazara alınarak, yeniden suç işlemekten çekineceği hususunda mahkememizde olumlu vicdani kanaat oluşmadığından ve cezanın önleyici ve islah edici gayesinin infazı ile sağlanacağı kanaatine varıldığından 5728 Sayılı Yasa ile değişik 5271 sayılı Ceza Muhakemesi Yasasının 231. maddesinin 5. fıkrası gereğince, takdiren sanık hakkında Hükmün Açıklanmasının Geri Bırakılması Hükümlerinin Uygulanmasına yer olmadığına" şeklindeki dosya kapsamıyla uyuşmayan, yasal olmayan ve yetersiz gerekçeyle sanık hakkında hükmün açıklanmasının geri bırakılmasının uygulanmaması,
+Kabule göre de;
+Sanığın suç tarihinde idaresindeki araçla kavşağa geldiğinde arkasından seyreden başka bir aracın kendisine çarpması sonucu meydana gelen maddi hasarlı trafik kazası sebebiyle yapılan ölçümde 199 promil alkollü olduğunun tespiti karşısında, alt sınırdan uzaklaşmak suretiyle ceza tayininde bir isabetsizlik bulunmamakla birlikte teşdidin derecesinde yanılgıya düşülerek alt sınırdan fazla uzaklaşmak suretiyle ceza tayini,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün, isteme aykırı olarak BOZULMASINA; 17/10/2017 tarihinde oybirliğiyle karar verildi.
