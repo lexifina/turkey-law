@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2017/2304 E. , 2017/13004 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair
+
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Uzun süreli hapis cezası ertelenen sanık hakkında kendi alt soyu üzerindeki TCK'nin 53/1-c maddesinde belirtilen hak yoksunluklarının uygulanmaması gerektiği gözetilmemiş ise de; bu husus Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edildiği de nazara alınarak, infaz aşamasında dikkate alınabileceğinden, bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında 5237 sayılı TCK'nin 86/1. maddesi gereğince hükmolunan 2 yıl hapis cezasına TCK'nin 87/3. maddesine göre 1/4 oranında artırım yapılırken ''2 yıl 6 ay'' yerine hesap hatası yapılarak ''2 yıl 6 ay 2 gün'' hapis cezasına hükmedilmesi, bu cezadan TCK'nin 29. maddesi gereği 1/4 oranında indirim yapılırken “1 yıl 10 ay 15 gün” yerine “1 yıl 10 ay 19 gün” hapis cezasına hükmedilmesi, yine bu cezadan TCK’nin 62. maddesi gereği 1/6 oranında indirim yapıldığında “1 yıl 6 ay 22 gün” yerine “1 yıl 6 ay 25 gün” hapis cezasına hükmedilmesi suretiyle sanığa fazla ceza tayin edilmesi,
+Bozmayı gerektirmiş, katılan vekilinin ve o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme uygun BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hüküm fıkrasının TCK'nin 87/3 maddesinin uygulandığı paragrafından “2 yıl 6 ay 2 gün” ibaresinin çıkarılarak “2 yıl 6 ay” ibaresinin eklenmesi, TCK'nin 29. maddesinin uygulandığı paragrafından “1 yıl 10 ay 19 gün” ibaresinin çıkarılarak “1 yıl 10 ay 15 gün” ibaresinin eklenmesi, TCK'nin 62. maddenin uygulandığı paragrafından “1 yıl 6 ay 25 gün” ibaresinin çıkartılarak yerine “1 yıl 6 ay 22 gün” ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 17.10.2017 gününde oybirliğiyle karar verildi.
