@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2015/9337 E. , 2017/6916 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, ödeme emirlerinin iptali ve aylıklardan yapılan kesintilerin iadesi istemine ilişkindir.
+Mahkemece, ilâmında belirtilen gerekçelerle, davanın kabulüne karar verilmiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+6183 sayılı Kanunun “Ödeme emri” başlıklı 55. maddesinin ilk fıkrasında; kamu alacağını vadesinde ödemeyenlere, yedi gün içinde borçlarını ödemeleri veya mal bildiriminde bulunmaları gereğinin bir ödeme emri ile tebliğ olunacağı; “Ödeme emrine itiraz” başlığını taşıyan 58. maddesinin birinci fıkrasında; kendisine ödeme emri tebliğ olunan kişinin, böyle bir borcu olmadığı veya kısmen ödediği veya zamanaşımına uğradığı hakkında tebliğ tarihinden itibaren yedi gün içinde itirazda bulunabileceği belirtilmiştir.
+Diğer taraftan 6183 sayılı Kanunun 54. maddesi hükmü uyarınca da süresinde ödenmeyen amme alacağı tahsil dairesince cebren tahsil olunur. Amme borçlusunun borcuna yetecek miktarda mallarının haczedilerek paraya çevrilmesi de maddede belirtilen cebren tahsil şekillerinden birisidir. Bu bağlamda, borçtan dolayı cebren tahsile geçmeden önce anılan Kanunun 55. maddesi hükmünde öngörülen bilgilerin tümünü içeren bir ödemeye çağrı yazısının “ödeme emri” nin tebliğ edilmesi yasal zorunluluktur. Bir başka ifade ile kamu alacağı için “ödeme emri” çıkarılmadan ve icra takibi kesinleştirilmeden haciz uygulanması ve diğer cebren tahsil yollarına başvurulması kanuna aykırıdır.
+Dosyanın incelenmesinde, 2001/5-2002/5 dönemleri arasına ilişkin borç nedeniyle davacının maaşına ihtiyati haciz konulduğu, davacının adresine ulaşılamayınca 10.12.2010 tarihinde ilanen yapılan tebliğ ile 2002/9 dönemine ait ödeme emirlerinin tebliğ edildiği, mahkemece, usulüne uygun ödeme emri tebliğ edilmediğinden davanın süresinde açıldığı ve zamanaşımı geçtiğinden bahisle 2002/9 dönemine ilişkin ödeme emirlerinin iptaline karar verildiği anlaşılmış ise de, ihtiyati
+hacze dayanak borç ve ödeme emirleri ile davaya konu ödeme emirleri belirlenip sonucuna göre hüküm kurulması gerekirken, yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedendir.
+O hâlde, davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm sair yönler incelenmeksizin bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 24.10.2017 gününde oybirliğiyle karar verildi.
