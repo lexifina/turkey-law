@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2013/9429 E. , 2017/4835 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suç : İnfaz kurumuna veya tutukevine yasak eşya sokma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanığın eyleminin tamamlandığı gözetilmeden teşebbüs aşamasında kaldığının kabulü ile yazılı şekilde eksik ceza tayini, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile eleştiri dışında yaptırımların, doğru biçimde belirlendiği anlaşıldığından; sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 17/10/2017 tarihinde oybirliğiyle karar verildi.
