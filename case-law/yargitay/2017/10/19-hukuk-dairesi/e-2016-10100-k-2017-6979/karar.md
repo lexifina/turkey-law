@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2016/10100 E. , 2017/6979 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı vekili ve davalılar tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+K A R A R -
+Davacı vekili, taraflar arasındaki ticari ilişki nedeniyle davalıların aldıkları malların karşılığı müvekkiline takibe konu çeki verdiklerini, çek bedelinin ödememesi nedeniyle davalılar aleyhine ilamsız takip yapıldığını, itiraz üzerine takibin durduğunu ileri sürerek, davalıların itirazlarının iptaline, icra inkar tazminatına karar verilmesini talep ve dava etmiştir.Davalılar, davacıdan alınan tekstil ürünlerinin, bedelinin ödendiğini savunarak, davanın reddini istemişlerdir.Mahkemece toplanan delillere göre, davalıların çeki ödeme defilerini yazılı belge ile ispatlayamadıkları gerekçesiyle davanın kısmen kabulüne karar verilmiş, hüküm davacı vekili ve davalılar tarafından temyiz edilmiştir.Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekili ve davalıların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harçlarının temyiz edenlerden alınmasına, 17/10/2017 gününde oybirliğiyle karar verildi.
