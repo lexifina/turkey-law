@@ -1,0 +1,13 @@
+3. Hukuk Dairesi 2017/2411 E. , 2017/14024 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki tahliye davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+
+Davacı, davalının kiracı olduğu taşınmazın 25/02/2014 tarihinde satın aldığını, dava konusu taşınmaza konut olarak ihtiyacı olduğunu belirterek kiralananın tahliyesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulü ile kiralananın tahliyesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+6098 sayılı TBK’nun 350/1. maddesi hükmüne göre ihtiyaç iddiasına dayalı olarak açılacak tahliye davalarının belirli süreli sözleşmelerde sürenin sonunda, belirsiz süreli sözleşmelerde bu kanunun 328. maddesinde fesih bildirimi için öngörülen sürelere uyularak belirlenecek tarihten başlayarak bir ay içinde açılması gerekir. TBK’nun 353. maddesi uyarınca kiraya veren, daha önce veya en geç davanın açılması için öngörülen sürede dava açacağını kiracıya yazılı olarak bildirmişse dava, bildirimi takip eden uzayan bir kira yılı sonuna kadar açılabilir. Dava açma süresi kamu düzenine ilişkin olup, davalı ileri sürmese bile mahkemece kendiliğinden göz önünde bulundurulması gerekir.
+Davaya dayanak 20/09/2012 başlangıç tarihli, bir yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Davacı, 17/06/2014 tarihinde keşide ettiği, 18/06/2014 tarihinde tebliğ olunan ihtarname ile ihtiyaç iddiası ve tahliye istemini bildirerek 05/09/2014 tarihinde işbu davayı açmıştır. Kira sözleşmesi, yıldan yıla yenilenerek, davanın açıldığı tarihe nazaran 20/09/2014 tarihinde dönem sona ermiştir. Bu durumda dönem bitmeden 05/09/2014 tarihinde açılan dava süresinde değildir. Davanın sözleşme süre bitimini beklenmeden açılması sebebiyle süre yönünden davanın reddine karar verilmesi gerekirken işin esasının incelenerek tahliye kararı verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince davalı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 17.10.2017 tarihinde oybirliğiyle karar verildi.
