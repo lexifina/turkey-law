@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2016/15998 E. , 2017/7620 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 22.02.2011 gününde verilen dilekçe ile suya müdahalenin meni ecrimisil talebi üzerine yapılan muhakeme sonunda; davanın kısmen kabulüne dair verilen 21.04.2016 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili ve davalı vekili tarafından istenilmekle, tayin olunan 10.10.2017 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... ve Av. ... Tuna geldiler. Karşı taraftan gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Mahkeme kararı ve dayandığı gerekçeler, yapılan yargılamaya, toplanan delillere ve dosya içeriğine uygun olduğu gibi özellikle dava tarihinin grekçeli kararda 30.06.2012 tarihli olarak yanlış yazılması mahallinde düzeltilebilecek maddi hata olduğunun anlaşılmasına göre yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden davalı tarafa yükletilmesine, davacı harçtan muaf olduğundan harç alınmasına yer olmadığına, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 17.10.2017 tarihinde oybirliği ile karar verildi.
