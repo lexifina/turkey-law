@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2015/13181 E. , 2017/7728 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Sanığın usulünce sorgusu yapılıp, savunması alınmadan, yargılama sonlandırılıp sanığın kaçakçılık suçundan mahkumiyetine karar verilmesi suretiyle CMK.nun 147. ve 191. maddelerine aykırı davranılması,
+2-Suçtan doğrudan zarar gören ve davaya katılma hakkı bulunan malen sorumlu ...'ın CMUK.nun 257/2. maddesi uyarınca davadan haberdar edilip, katılma imkanı tanınmadan, müsadere konusunda beyanı alınmadan ve aracın iyiniyetli 3. kişiye ait olup olmadığı hususu araştırılarak karar yerinde tartışılmadan eksik inceleme sonucu yazılı şekilde hüküm kurulması,
+3-4926 sayılı Kaçakçılıkla Mücadele Kanununda atılı eylemin müeyyidesi adli para cezasını, 5607 sayılı Kaçakçılıkla Mücadele Kanununda ise hürriyeti bağlayıcı cezanın yanında adli para cezasını da içermekte olduğu, kısa süreli hürriyeti bağlayıcı cezanın adli para cezasına veya diğer seçenek yaptırımlara çevrilmesi halinde verilen sonuç ceza itibarıyla 5607 sayılı Yasanın sanık lehine olabileceği gözetilerek;
+Davaya konu olayda suç tarihinde yürürlükte bulunan 4926 sayılı Kaçakçılıkla Mücadele Kanunu ile suç tarihinden sonra 31.03.2007 tarihinde yürürlüğe giren 5607 sayılı Kaçakçılıkla Mücadele Kanununun ilgili bütün hükümleri uygulanarak elde edilecek sonuçların birbiriyle karşılaştırılması ve karar yerinde tartışılması suretiyle lehe olan Yasanın belirlenmesi ve sonucuna göre hüküm kurulması gerekirken, yalnızca 4926 sayılı Yasa ve 5607 sayılı Yasa hükümlerinin soyut olarak karşılaştırılması ile yetinilerek yazılı şekilde karar verilmesi,
+4-Adli sicil kaydında sabıkası bulunmayan sanığa "eşyanın ithalinde öngörülen ... vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarı olan miktarın kamu zararı olduğunun bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunu'nun 231/9. fıkrası da gözetilerek bir karar verilmesi gerekirken, sorgusu yapılmayan sanığa kamu zararı bildirilmeden “ CMK.nun 231/6-c maddesinde belirtilen suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi şartının gerçekleşmediği “ biçimindeki gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 17/10/2017 günü oybirliğiyle karar verildi.
