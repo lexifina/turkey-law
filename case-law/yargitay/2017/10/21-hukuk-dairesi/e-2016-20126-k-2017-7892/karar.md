@@ -1,0 +1,21 @@
+21. Hukuk Dairesi 2016/20126 E. , 2017/7892 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, maaşından yapılan kesinti işleminin iptaline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+
+Dava, davacının 1997/12-1998/8 dönemlerine ilişkin prim ve gecikme zammı borçları nedeniyle maaşından yapılan kesintinin iptali istemine ilişkindir.
+Mahkemece, hükümde yazılı şekilde davanın kabulüne karar verilmiştir.
+Davanın yasal dayanağı 506 sayılı Yasa'nın 80/5, 80/12 ve 6183 sayılı Yasa'nın 35 ve 58. maddeleri ile İİK'nun 72. maddesidir. 506 sayılı Yasa'nın 80/5.maddesine göre “Kurumun, süresi içinde ödenmeyen prim ve diğer alacaklarının tahsilinde, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 51 inci, 102 nci ve 106 ncı maddeleri hariç diğer maddeleri uygulanır. Kurum, 6183 sayılı Yasa'nın uygulanmasında Maliye Bakanlığı, diğer kamu kurum ve kuruluşları ve mercilere verilen yetkileri kullanır.
+Davanın yasal dayanağını oluşturan 6183 sayılı Kanun'un 58. maddesinde ödeme emrine karşı dava açma süresi 7 gün ile sınırlandırmıştır. İtiraz davası için öngörülen 7 günlük sürenin hak düşürücü nitelikte olduğu konusunda kuşku bulunmamaktadır (Yargıtay Hukuk Genel Kurulunun 10.4.2001 gün ve 2002/21-201-297 ve 24.3.2004 gün ve 2004/10164-170 sayılı Kararları). Hak düşürücü süre, niteliği itibariyle bir itiraz olup sonuçlarını kendiliğinden meydana getirir, resen gözönünde tutulmalıdır.
+Ödeme emrinin iptali istemine ilişkin olarak anılan maddeye dayalı olarak açılacak dava “menfi tespit” niteliğinde olup,”böyle bir borcu olmadığı” veya “kısmen ödendiği” veya “zamanaşımına uğradığı” iddiaları dışında başka bir itiraz nedeni ileri sürülemeyecektir.
+Kamu alacağına ilişkin olarak anılan madde kapsamında öngörülen menfi tespit davası dışında, yeni ve ayrı bir menfi tespit davası açılmasına anılan kanun hükümleri cevaz vermemektedir. Zira, tahsil edilmesi istenen alacak, kamu alacağı niteliğinde imtiyazlı olup sürüncemede kalması önlenerek, hızla tahsili sağlanmak istenmektedir. 6183 sayılı Kanunda, İcra ve İflas Kanununun 72. maddesine koşut bir hükme yer verilmemiş bulunması karşısında, Yasada öngörülen 7 günlük itiraz süresini geçiren kamu alacağı borçlusu, aynı konuda yeni bir menfi tespit, istirdat davası açamayacaktır (Yargıtay Hukuk Genel Kurulunun 26.04.2006 gün ve 2006/21-198 Esas, 249 Karar sayılı Kararı).
+Ancak, 6183 sayılı Kanun'un 79/4. maddesi menfi tespit davası açılabileceğine izin vermiş olmakla birlikte bu yol, üçüncü kişiler bakımındandır. Bu olanak, kamu alacağı borçluları yönünden tanınmamıştır.( Yargıtay Hukuk Genel Kurulunun 03.10.2007 gün ve 2007/21-623 Esas, 2007/717 Karar sayılı kararı da aynı yöndedir.) Herhangi bir nedenle itiraz süresininin geçirilmesi halinde üçüncü kişi, haciz bildirisinin tebliğinden itibaren bir yıl içinde genel mahkemelerde menfi tespit davası açmak ve haciz bildirisinin tebliğ edildiği tarih itibariyle amme borçlusuna borçlu olmadığını veya malın elinde bulunmadığını ispat etmek zorundadır.
+Somut olayda, davacıya 2013/060062 sayılı takip dosyası ile 114636 sicil sayılı ... - ... işyerinin 1998/1-1998/8. aylar arası prim borcu ve 2013/060063 saylı takip dosyası ile aynı işyerinin 1998/1-1998/8. aylar arası EKP borçları nedeniyle takip başlatıldığı, ödeme emirlerinin davacıya 16/05/2014 tarihinde tebliğ edildiği anlaşılmış olmakla, Mahkemece eksik araştırma ve inceleme ile takip konusunun zamanaşımına uğradığı ve davacıya herhangi bir ödeme emri tebliğ edilmediğinden bahisle davanın yazılı şekilde kabulüne karar verilmesi hatalı olmuştur.
+Yapılacak iş, davacının maaşına konulan haczin hangi takip dosyaları nedeniyle gerçekleştiğini davalı Kurumdan sormak ve yukarıda anlatılan yasal düzenlemeler çerçevesinde takibin kesinleşip kesinleşmediği ve davanın hak düşümü süresinde açılıp açılmadığını tespit edip sonucuna göre karar vermekten ibarettir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 17/10/2017 gününde oybirliğiyle karar verildi.
