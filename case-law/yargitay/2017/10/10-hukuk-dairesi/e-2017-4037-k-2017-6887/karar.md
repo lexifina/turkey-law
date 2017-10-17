@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2017/4037 E. , 2017/6887 K.
+
+"İçtihat Metni"
+Dava, tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın reddine karar verilmiştir.
+Hükmün, davacı ile davalılardan Kurum vekilleri tarafından temyiz edilmesi üzerine temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1- Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre davacı vekilinin tüm temyiz itirazlarının reddi gerekir.
+2- Davalı Kurum vekilinin temyiz itirazına gelince, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 3. maddesinin 2. fıkrasında; müteselsilen sorumlu olanlar aleyhine açılan davanın reddinde, red sebebi ortak olan davalılar vekili lehine tek, red sebebi ayrı olan davalılar vekili lehine ise her red sebebi için ayrı ayrı avukatlık ücretine hükmolunacağı belirtilmiştir. Dava dosyası incelendiğinde, red sebebi farklı olduğu halde, “1.500,00 TL vekalet ücretinin davacıdan alınarak her iki davalıya ayrı ayrı 750,00 TL olarak verilmesine” şeklinde hüküm kurulmak suretiyle anılan madde hükmüne aykırı karar verildiği belirgin olup, dosyayı temyiz eden davalı Kurum lehine 1.500,00 TL vekalet ücretine hükmedilmesi gerekirken, yazılı şekilde kararı verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi, yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438.maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hükmün (IV) nolu paragrafının silinerek yerine, “Karar tarihinde yürürlükte bulunan avukatlık asgari ücret tarifesine göre 1.500,00 TL vekalet ücretinin davacıdan alınarak davalı Kuruma verilmesine, yine 750,00 TL vekalet ücretinin davacıdan alınarak davalı Çay İşletmeleri Genel Müdürlüğüne verilmesine,” ibaresinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 17/10/2017 gününde oybirliğiyle karar verildi.
