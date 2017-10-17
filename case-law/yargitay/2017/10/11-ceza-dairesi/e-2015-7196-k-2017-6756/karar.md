@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2015/7196 E. , 2017/6756 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : Mahkumiyet
+
+1-Sanık hakkında resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı TCK’nın 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezaları artırıcı sebebin bulunmadığı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2-Sanık hakkında başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesine gelince;
+a)TCK'nın 268. maddesindeki "başkalarına ait kimlik veya kimlik bilgilerinin kullanılması" suçunun oluşabilmesi için, failin işlediği bir suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla hareket etmesinin gerektiği, kardeşine ait kimlik bilgilerini kullanarak nüfus idaresinden nüfus cüzdanı aldığı kardeşinin şikayeti sonucunda anlaşılan sanığın, daha önce işlemiş olduğu suçlar nedeniyle Bakırköy 21. Asliye Ceza Mahkemesi ve Fatih 2. Sulh Ceza Mahkemesince hakkında arama kararları düzenlenildiğinden kendisini suç ve takipten kurtarmak suça konu belgeyi aldığının iddia olunması, ancak somut olayda bu belgeyi kullanarak kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemediği, başkasının kimliğini ya da kimlik bilgilerini kullanarak kendisini suçsuz, kimliğini ya da kimlik bilgilerini kullandığı gerçek kişiyi ise işlemediği bir suçun faili olarak göstermediği cihetle; 5237 sayılı TCK'nın 268. maddesinde düzenlenen suçun unsurlarının oluşmadığı gözetilmeden, sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+b) Kabule göre de; 5237 sayılı TCK'nın 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 17.10.2017 tarihinde oybirliğiyle karar verildi.
