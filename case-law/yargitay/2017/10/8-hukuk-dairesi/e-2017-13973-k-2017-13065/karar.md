@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2017/13973 E. , 2017/13065 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+KARAR
+
+Dairemizin 28.03.2017 tarih 2017/9182 Esas, 2017/4437 Karar sayılı geri çevirme kararında, dava konusu 113 ada 32 parsel sayılı taşınmaza ait tapu kaydının ilk oluşturulduğu tarihten itibaren tüm geldi ve gittileriyle, intikal görmüş ise taşınmazdaki hisselerin intikaline ilişkin resmi senetler, akit tabloları ve varsa dayanağı belgeler ile birlikte o yer Tapu Müdürlüğü'nden, taşınmaza ait kadastro tutanaklarının tüm sayfalarının onaylı ve okunaklı suret ya da fotokopilerinin ve varsa dayanağı tapu ve vergi kayıtlarının tüm tedavülleriyle birlikte ilgili merciilerden getirtilerek dosya arasına alınması istenildiği halde; tapu kayıtları ve tescile esas Gezici Kadastro Mahkemesi'nin 956/253 E, 957/093 ... sayılı dosya fotokopisinin dosya arasına alındığı görülmüş ise de, dava konusu taşınmaza ilişkin tapulama/kadastro tutanağının dosya arasında bulunmadığı, geri çevirme kararının gereklerinin tam olarak yerine getirilmediği anlaşılmıştır.
+Hal böyle olunca; dava 113 ada 32 parsel sayılı taşınmaza ait ait kadastro tutanaklarının tüm sayfalarının onaylı ve okunaklı suret ya da fotokopilerinin ve varsa dayanağı tapu ve vergi kayıtlarının tüm tedavülleriyle birlikte ilgili merciilerden getirtilerek dosya arasına alınması, yeni bir yazışmaya neden olunmaması için dosyanın Yargıtay'a gönderilmesinden önce getirtilen kayıtların Mahkeme Hakiminin denetiminden geçtikten sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi için Yerel Mahkeme'ye GERİ ÇEVRİLMESİNE, 17.10.2017 tarihinde oybirliğiyle karar verildi.
