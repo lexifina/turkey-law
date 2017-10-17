@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/29156 E. , 2017/20573 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret, tehdit
+HÜKÜM : TCK'nın 125/1, 43, 52/2, 52/4 maddeleri gereğince mahkumiyet
+TCK'nın 106/1-2 cümle, 43, 52/2, 52/4 maddeleri gereğince mahkumiyet
+
+Sanık hakkında hakaret ve tehdit suçlarından mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Başkanlar Kurulunun 16/01/2016 tarih ve (1) sayılı kararı ile hazırlanıp Yargıtay Büyük Genel Kurulunca 12.02.2016 tarihinde onaylanan ve 26/02/2016 tarihli Resmi Gazete'de yayımlanarak 01.03.2016 tarihinde yürürlüğe giren Yargıtay Ceza Dairelerinin görevlerini düzenleyen (II) numaralı bölümün ortak hükümler başlığının 7. bendinde, "Ceza Dairelerinin görevlerinin belirlenmesinde, mahkumiyet kararlarında mahkeme hükmündeki, mahkumiyet dışındaki kararların temyiz incelemesinde ise dava açan belgedeki nitelenen suç esas alınır” , 9. bendinde ise “Birden fazla suçun yer aldığı hükümlerin temyiz incelemesi, incelemeye konu suçlardan yaptırımı en ağır olanına bakmakla görevli dairece yapılır. Çeşitli suçlara ilişkin açılan davalardan en ağırı belirlenirken de suçun temel şekline göre hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır, üst sınırların eşit olması halinde ise alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu kabul edilir. Hapis cezası ile birlikte öngörülen adli para cezaları ise, her iki suça ilişkin hapis cezalarının alt ve üst sınırlarının eşit olması halinde nazara alınır” hükümlerine yer verilmiştir.
+İncelenen dosya içeriğine göre; temyiz incelemesine konu suçlardan "hakaret" suçunun cezası, suç tarihi itibarıyla yürürlükte bulunan 5237 sayılı TCK'nın 125/1 maddesinde 3 aydan 2 yıla kadar hapis; “tehdit” suçunun cezası ise aynı Kanun'un 106/1-2.cümlesi uyarınca 6 aya kadar hapis cezasından ibaret olduğu gözetildiğinde;
+Mahkeme kararındaki nitelendirmeye göre, Yargıtay Kanunu'nun Değişik 14. maddesi gereğince temyiz incelemesi Yüksek (18.) Ceza Dairesi'nin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 17/10/2017 tarihinde oybirliği ile karar verildi.
