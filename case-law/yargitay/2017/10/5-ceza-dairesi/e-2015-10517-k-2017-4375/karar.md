@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2015/10517 E. , 2017/4375 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet, denetim görevinin ihmali suretiyle zimmete neden olma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1163 sayılı Kooperatifler Kanununun Ek 2/son maddesi gereğince ilgili Bakanlığın kooperatifler ve üst kuruluşlarının yönetim ve denetim kurulu üyeleri ile memurları hakkında görevlerine ilişkin olarak işledikleri suçlardan dolayı açılan kamu davalarına katılma talebinde bulunma hakkına sahip olduğu, ayrıca 3628 sayılı Yasanın 17 ve 18. maddelerine göre Hazinenin de zimmet suçunun zarar göreni olduğu, bu sıfatının gereği olarak CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip oldukları davaya katılma ve öteki haklarını kullanabilmeleri için Maliye Bakanlığı Baş Hukuk Müşavirliği ve Muhakemat Genel Müdürlüğü ile Bilim Sanayi ve Teknoloji Bakanlığının duruşmadan haberdar edilmesi gerektiği, ancak dosyada, adı geçen Bakanlığın ve Hazinenin duruşmadan haberdar edildiklerine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; evvela davanın ve hükmün ilgili Bakanlık ile Hazineye bildirildiğini gösteren bilgi ve belgeler var ise dosya içine konulması, aksi halde anılan tebligat noksanlıklarının giderilmesi ile tebellüğ belgelerinin, verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükümlerin temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlendikten sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/10/2017 tarihinde oybirliğiyle karar verildi.
