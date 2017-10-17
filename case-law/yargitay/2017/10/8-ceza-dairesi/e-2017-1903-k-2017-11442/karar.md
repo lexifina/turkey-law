@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2017/1903 E. , 2017/11442 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli mala zarar verme
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+1- Sanık tarafından, Konya Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 22.06.1992 tarih ve 1359 sayılı kararı ile 1. derece doğal sit alanı olarak tescilli sınırlar dahilinde yer alan, Eber Gölü'nün kıyısındaki kamışların yakılması iddiasıyla kamu malına yakarak zarar verme suçundan dava açılmış ise de; İlgili Kurul kararı ile anılan kararın ilan edildiğine dair tutanaklar Çay Kaymakamlığı, Çay Belediyesi, Afyon İl Kültür ve Turizm Müdürlüğü'nden araştırılarak dosya arasına alınıp, sanığın atılı suçu, ilan yapıldıktan sonra işlediğinin tespit edilmesi halinde sanık tarafından gerçekleştirildiği iddia olunan eylemin 2863 sayılı Kanunun 65. maddesi kapsamında değerlendirilmesi gerektiği gözetilmeksizin, kamu malına zarar verme suçundan hüküm tesis edilmesi,
+2- Kabul ve uygulamaya göre de; 28.06.2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 65. maddesiyle 5237 sayılı TCK.nun 152/1 maddesinde yapılan değişikliğe göre, öngörülecek ceza miktarının üst sınırının altı yıldan dört yıla indirilmesi, TCK.nun 152/2-son maddesinde yapılan değişiklik neticesinde ise, mala zarar verme suçunun yakarak, yakıcı veya patlayıcı madde kullanılarak işlenmiş olması halinde, “verilecek ceza iki katına kadar artırılır” cümlesi, “bir katına kadar arttırılır” şeklinde değiştirilmiş olması ve sanık hakkında hüküm kurulurken alt sınırdan uzaklaşılarak ceza tertip edilmesi karşısında söz konusu kanun değişikliklerine göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. ve 326/son maddeleri uyarınca BOZULMASINA, 17.10.2017 gününde oybirliğiyle karar verildi.
