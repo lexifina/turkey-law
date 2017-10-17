@@ -1,0 +1,8 @@
+13. Ceza Dairesi 2017/3574 E. , 2017/10836 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, kamu malına zarar verme, suç işlemek amacıyla örgüt kurma, suç örgütüne üye olma, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜMLER : Beraat, mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ... müdafii ile sanık ... tarafından verilen 14.10.2015 tarihli temyiz dilekçelerine ilişkin; yine katılan Kuruma yönelik olarak, sanık ... hakkında 11.07.2007 tarihli, sanık ... hakkında ise 25.10.2008 tarihli hırsızlık eylemlerine ilişkin verilen “beraat” kararları ile sanıklar ..., ..., ..., ..., ..., ... ve ... hakkında “kamu malına zarar verme” suçuna ilişkin verilen “beraat” kararları hakkında katılan Kurumun temyizini kapsayacak şekilde tebliğnamede görüş sunulmadığı; öte yandan, her ne kadar tebliğnamede sair temyiz istemlerinin reddine karar verilmesinin ardından, o yer Cumhuriyet Savcısının temyizinin vekalet ücretine ilişkin olarak yerinde olduğunun belirtilmesi suretiyle kararın düzeltilerek onanması talep edilmiş ise de, o yer Cumhuriyet Savcısının sanıklar hakkında özellikle “suç işlemek amacıyla örgüt kurma” suçundan verilen beraat kararına yönelik temyiz istemi ile katılan Kurum vekilinin temyiz istemi de gözetildiğinde, temyiz edenlerin sıfatına bakılarak, her bir sanık ve suç için ayrı ayrı değerlendirme yapılmak suretiyle açıklayıcı şekilde tebliğnamede görüş sunulması gerektiğinden; belirtilen eksiklikleri kapsayacak şekilde ek tebliğnamenin düzenlenmesinin ardından incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 17.10.2017 gününde oy birliğiyle karar verildi.
