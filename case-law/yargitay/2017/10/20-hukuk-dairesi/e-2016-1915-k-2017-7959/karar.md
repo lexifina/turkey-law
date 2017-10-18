@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2016/1915 E. , 2017/7959 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... Yönetimi, 3402 sayılı Kanunun 4. maddesini değiştiren 5304 sayılı Kanunun 3. maddesi hükmü gereğince ... köyünde yapılan ve kısmî olarak askıya çıkartılan orman kadastrosu sırasında dava dilekçesine ekli 1 nolu krokide (A) harfi ile gösterilen taşınmazın orman sınırları dışında bırakıldığını, oysa bu yerin orman sayılan yerlerden olduğunu ileri sürerek ve Hazineyi hasım göstererek tesbitin iptali ve çekişmeli yerin orman niteliği ile Hazine adına tescilini istemiştir.
+Mahkemece, dava konusu taşınmazın 222 ada 5 parsel altında, belgesizden, tarla niteliği ile temyize konu dava nedeniyle yüzölçümü hanesi boş bırakılmak suretiyle davalı gerçek kişi adına tesbit tutanağının düzenlendiği belirlenmiş, kişi davaya dahil edilmiştir.
+Mahkemece yapılan yargılama sonucunda davanın kabulü ile dava konusu 222 ada 5 parsel sayılı taşınmazın kadastro tesbitinin iptali ile dosyada mevcut kadastro teknik bilirkişisi ... ... 19/10/2015 tarihli raporunda belirttiği üzere 1.6728,86 m2 yüzölçümüyle tamamının bitişiğindeki 101 ada 1 parsel sayılı Devlet ormanı ile birleştirilmek suretiyle tapuya orman vasfı ile Hazine adına tesbit ve tesciline karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava, kısmi ilan süresinde açılan kadastro tespitine itiraz istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede orman kadastrosu 3402 sayılı Kanunun 5304 sayılı kanunla değişik 4. maddesine göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılan yerlerden olduğu gibi eylemli biçimde orman olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince Hazineden harç alınmasına yer olmadığına 18/10/2017 günü oy birliğiyle karar verildi.
