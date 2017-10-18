@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/29478 E. , 2017/20670 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : TCK 158/1-f, 62, 52/2-4, 53/1, 204/1, 62/1 maddeleri gereği mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık hakkında verilen mahkumiyet hükümleri sanık tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Yokluğunda verilen hükme dair gerekçeli kararın, ilk önce sanığın aşamalarda bildirdiği son adresine tebliğ edilmesi gerekirken mernis adresine tebliğe çıkarıldığı, ‘’adresin kapalı’’ olduğundan bahisle Tebligat Kanunu 21/2 maddesi gereği muhtara tebliğ yapıldığı, son adrese tebliğ yapılmaksızın doğrudan mernis adresine yapılan 30.04.2014 tarihli tebligatın usule aykırı olduğu anlaşılmakla, sanığın temyiz isteminin öğrenme üzerine ve süresinde olduğu kabul edilerek yapılan temyiz itirazlarının incelemesinde;
+Sanık ...'ın katılana ait....Petrol Ürünleri şirketinden madeni yağ alıp karşılığında 14.01.2011 keşide tarihli 19800 TL'lik sahte çeki bu özelliğini bilerek katılana verip, belgede sahtecilik yapmak sureti ile katılanı dolandırdığı oluş ve dosya kapsamından anlaşılmakla mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+5237 sayılı TCK'nın 158/1-son maddesine göre adli para cezası tayin edilirken, suçtan elde edilen haksız menfaatin iki katından az olmayacak şekilde asgari bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç, gün sayısı ile bir gün karşılığı aynı Kanunun 52. maddesi uyarınca 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezası belirlenmesi gerekirken, sanık hakkında çek meblağının yani menfaat miktarının 19800TL olması gözardı edilip 1000 günden başlatılmak sureti ile neticeden 16600TL olarak eksik adli para cezasına hükmedilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın temyiz itirazlarının reddi ile hükümlerin ONANMASINA, 18.10.2017 tarihinde oybirliğiyle karar verildi.
