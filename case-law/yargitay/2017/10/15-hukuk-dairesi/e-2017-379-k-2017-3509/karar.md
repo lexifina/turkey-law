@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/379 E. , 2017/3509 K.
+
+"İçtihat Metni"Davacı ... Etüd Müş. Müh. A.Ş.-Prokar İnş. San. Tic. Ltd. Şti. İş Ortaklığını Oluşturan Şirketler 1-... Etüd Müş. Müh. A.Ş. 2-... İnş. Taah. Tur. Tic. ve San. Ltd. Şti. ile davalı ... Beton Elemanları İnş. Tur. Petrol San. ve Tic. A.Ş. arasındaki davadan dolayı ... 7. Asliye Ticaret Mahkemesince verilen 31.03.2015 gün ve 2014/752-2015/145 sayılı hükmü onayan Dairemizin 07.12.2016 gün ve 2015/5435-2016/5052 sayılı ilâmı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezasının karar düzeltme isteyen davalıya yükletilmesine, 18.10.2017 gününde oybirliğiyle karar verildi.
