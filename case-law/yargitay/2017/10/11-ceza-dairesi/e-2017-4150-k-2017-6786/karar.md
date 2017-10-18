@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/4150 E. , 2017/6786 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+.... İnşaat Nakliyat Turizm Gıda Sanayi ve Ticaret Limited Şirketinin yetkilisi olan sanığın şirket borcuna karşılık .... İnşaat adlı şirket'e verdiği çekteki imzanın sanığa ait olmadığından, suça konu belgeyi sahte olarak düzenleyip kullandığı anlaşıldığından bahisle resmi belgede sahtecilik suçundan açılan kamu davasında;sanığın ....İnşaat adlı şirket ile olan ticari ilişkileri nedeniyle değişik tarih ve tutarlarda çeki düzenlerken yanlışlıkla suça konu çek'i boş olarak diğer çekler arasında verdiğini, olay ortaya çıkınca anladığını,suça konu 35.000.-TL.lik çek ile ilgili alışverişlerinin bulunmadığını beyan etmesi,.... İnşaat yetkilisinin savunmayı doğrulamamsı karşısında;gerçeğin kuşkuya yer vermeyecek biçimde tespiti bakımından; sanığın yetkilisi olduğu şirket ile ..... İnşaat'a ait ticari defter ve belgeler üzerinde bilirkişi incelemesi yaptırılarak suça konu çekin şirket kayıtlarına ne şekilde girdiği, fatura, fiş, makbuz gibi belgeler düzenlenip düzenlenmediği,çek bedeli tutarında alışverişe ilişkin kayıt bulunup bulunmadığının araştırılmasından sonra sanığın ticari ilişki kurduğu kişileri zarara uğratmak amacıyla kendi yerine başkasına imza attırmış olabileceği de gözetilerek sonucuna göre sanığın hukuki durumunun tayin ve takdir edilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 18.10.2017 tarihinde oybirliğiyle karar verildi.
