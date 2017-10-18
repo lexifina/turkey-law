@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2017/4993 E. , 2017/7023 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile .... Petrol Ürünleri Gıda Tur. San. ve Tic. Ltd. Şti. adına Av.....arasındaki dava hakkında .... (....) Asliye Hukuk (İş) Mahkemesi'nden verilen 20/10/2016 günlü ve 2015/6-2016/181 sayılı hükmün, davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Sigortalıya ait sürekli iş göremezlik tespit kararında 16.07.2010 tarihinde kontrol muayenesi öngörüldüğünden, sigortalının kontrol muayenesi sonucunda iş göremezlik oranında bir değişiklik olup olmadığı sorularak değiştiği takdirde, değişen ilk peşin değer cetveli Kurumdan celbedilerek, gelir kesildiği takdirde fiili ödeme miktarı sorularak cevabi yazı gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 18.10.2017 gününde oybirliği ile karar verildi.
