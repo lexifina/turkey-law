@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/380 E. , 2017/3510 K.
+
+"İçtihat Metni"Davacı ... İnşaat ve Sanayi Tic. Ltd. Şti. ile davalı ..., birleşen 2011/15 Esas sayılı davada davacı ... İnşaat ve Sanayi Tic. Ltd. Şti. ile davalı ... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince (Tic. Mah. Sıf.) verilen 12.05.2015 gün ve 2011/14-2015/266 sayılı hükmü bozan Dairemizin 19.10.2016 gün ve 2016/1286-4315 sayılı ilâmı aleyhinde asıl ve birleşen dosya davacısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 261,00 TL para cezası ile bakiye 4,60 TL red harcının karar düzeltme isteyen asıl ve birleşen dosya davacısına yükletilmesine, 18.10.2017 gününde oybirliğiyle karar verildi.
