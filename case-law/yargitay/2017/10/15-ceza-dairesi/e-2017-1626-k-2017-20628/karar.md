@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/1626 E. , 2017/20628 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Güveni kötüye kullanma suçundan sanığın beraatına ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, katılan şirkette gemi inşa mühendisi olarak çalıştığı dönemde, kendisine kullanmak üzere laptop bilgisayar teslim edildiği, sanığın 10/04/2010 tarihinde şirketten ayrılmasına rağmen kendi uhdesinde bulunan bilgisayarı 14.10.2010 tarihinde güvenlik şefine teslim ettiği, dizüstü bilgisayar üzerinde yaptırılan bilirkişi incelemesi neticesinde, bilgisayarın teslim edilmeden önce 13/10/2010 tarihinde formatlandığı; sanığın bu şekilde bilgisayar içerisindeki ticari sır niteliğindeki bilgi ve belgeleri kopyaladıktan sonra format attırmak suretiyle çalışmaya başladığı rakip şirkette bu bilgileri kullandığı iddia edilen olayda; Sanığın savunması, katılan beyanı, tanık anlatımları, bilirkişi raporu ve dosya kapsamına göre, sanığa kullanmak üzere teslim edilen bilgisayarın içeriğinde katılana ait ticari sır niteliğinde bilgi ve belgelerin varlığı konusunda, sanığa teslim anında veya çalıştığı dönemde yapılmış bir tespit olmadığı, sanığında bu bilgisayarı katılana teslim etmesi karşısında; sanığın atılı suçu işlediğine dair her türlü şüpheden uzak kesin ve inandırıcı delil olmadığı anlaşıldığından sanığın beraatına yönelik mahkemenin kabulünde bir isabetsizlik görülmemiş olup bu nedenle tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılama sonunda, yüklenen suçun unsurlarının oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, beraat hükmünün kanuna aykırı olduğuna ve eylemin suç teşkil ettiğine ilişkin temyiz itirazlarının reddiyle hükmün ONANMASINA, 18.10.2017 tarihinde oybirliğiyle karar verildi.
