@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2015/13191 E. , 2017/7634 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Verileri hukuka aykırı olarak verme veya ele geçirme
+Hüküm : TCK'nın 136/1, 35/2, 53/1-2-3, 58/1-7, 54. maddeleri gereğince mahkumiyet
+
+Verileri hukuka aykırı olarak verme veya ele geçirme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın ikrarı içeren savunması dikkate alınmaksızın hüküm kurulmasının isabetsiz olduğuna ilişkin sair temyiz itirazlarının reddine, ancak;
+1- Sanığın, önceden hazırladığı düzenek sayesinde ATM'ye para çekmek amacıyla gelen mağdura ait banka kartının sıkışmasını sağlayıp, yardım etme bahanesiyle yanına yaklaştığı mağdurdan, ATM cihazındaki 2 tuşuna iki parmağıyla basıp, şifresini yazmasını isteyerek, mağdurun şifresini öğrenmeye çalıştığı esnada, durumdan şüphelenen mağdurun görevlilere haber vereceğini söylemesi ve ATM'den ayrılmaması üzerine hızla uzaklaştığı olayda,
+Mağdura ait banka kartını zilyetliğine geçiremeyen ve TCK'nın 245/1. madde ve fıkrasındaki banka veya kredi kartlarının kötüye kullanılması suçunun icra hareketleri olan kartla veya kart bilgileri kullanılarak para çekme, alışverişte kullanma ya da bunlara teşebbüs etme biçiminde herhangi bir eylemi bulunmayan sanığın, ATM cihazına yerleştirdiği düzenekle ekonomik değer taşıdığından kuşku bulunmayan menkul mal niteliğindeki mağdura ait banka kartını ele geçirmeye yönelik fiilinin TCK'nın 141/1. madde ve fıkrasındaki hırsızlık suçuna teşebbüs olarak nitelendirilmesi gerektiği gözetilmeden, suç vasfında yanılgıya düşülüp, aynı Kanun'un 136/1. madde ve fıkrasındaki verileri hukuka aykırı olarak verme veya ele geçirme suçundan dolayı yazılı şekilde mahkumiyet hükmü kurulması, kanuna aykırı,
+2- Sanık hakkında TCK'nın 53. maddesi tatbik edilirken, Anayasa Mahkemesinin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının gözetilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 18.10.2017 tarihinde oybirliğiyle karar verildi.
