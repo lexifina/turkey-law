@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2016/1734 E. , 2017/3389 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : 5237 sayılı TCK'nun 81/1, 35/2, 29, 62, 63 ve 54, 53/1-2-3. maddeleri uyarınca 3 yıl 9 ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Sanığın bıçakla mağdurun hayati öneme haiz bölgelerinde 5 adet yaraya sebebiyet verdiği, bu yaralardan en az birinin hayati tehlike oluşturduğu olayda, sanık hakkında teşebbüs nedeniyle 5237 sayılı TCK'nun 35. maddesi uyarınca indirim yapılırken, meydana gelen zarar ve tehlikenin ağırlığı dikkate alınarak alt ve üst sınırlar arasında makul bir oranda ceza verilmesi gerekirken yazılı şekilde alt sınırdan ceza verilmesi ile mağdurdan sadır olup sanığa yönelen haksızlık içeren eylemlerin niteliği ve derecesi ile sanığın eylemini icra şekli dikkate alınarak 5237 sayılı TCK'nun 29. maddesi uyarınca indirim yapılırken asgari seviyeden uzaklaşılmaması gerektiğinin gözetilmemesi neticesinde eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanık ...'in mağdur ...'a yönelik kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişkin cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında isabetsizlik görülmediğinden, sanık müdafiinin eylemin hukuki niteliğinin kasten yaralama suçu olduğuna yönelen ve yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu maddeyle yaptığı uygulamanın hukuka aykırı olduğu anlaşıldığından ve bu husus yeniden yargılama yapılmasını gerektirmediğinden, 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında yer alan 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünceye uygun olarak ONANMASINA, 18.10.2017 günü oybirliği ile karar verildi.
