@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2015/13759 E. , 2017/6001 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... İletişim San. ve Tic. Ltd. Şti. aleyhine 10/10/2012 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 17/03/2015 günlü kararın Yargıtay’ca incelenmesi taraflar vekillerince istenilmekle süresinde olduğu anlaşılan davacının temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Karar, taraflarca temyiz edilmiştir. Davalı vekiline gerekçeli karar 21/07/2015 tarihinde, davacının temyiz dilekçesi ise 29/09/2015 tarihinde tebliğ edilmiştir. HUMK'nun 432/1. maddesinde yazılı onbeş günlük ve 427/4 ve 433/2. maddelerinde belirlenen on günlük süreleri geçirdikten sonra 12/10/2015 tarihinde temyiz ettiğine göre davalının temyiz istemi reddedilmelidir.
+2-Davacının temyiz itirazları yönünden; dosyadaki yazılara, kararın dayandığı kanıtlara yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (1) nolu bentte gösterilen nedenle davalının temyiz dilekçesinin reddine ve (2) nolu bentte gösterilen nedenle davacının temyiz itirazlarının reddiyle hükmün ONANMASINA ve aşağıda yazılı onama harcının davacıya yükletilmesine 18/10/2017 gününde oybirliğiyle karar verildi.
