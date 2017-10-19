@@ -1,0 +1,18 @@
+21. Hukuk Dairesi 2016/11967 E. , 2017/7982 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+Davacı, davalılardan işverene ait işyerinde geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davalılar vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+
+Dava, davacının 22/04/2004-24/12/2005 ve Şubat 2009-Ağustos 2012 tarihleri arasında davalı işverene ait iş yerinde geçen ve Kuruma bildirilmeyen sigortalı çalışmalarının tespiti istemine ilişkindir.
+Mahkemece, davanın kısmen kabulü ile hükümde yazılı şekilde karar verilmiştir.
+6100 sayılı HMKnun 65. maddesinde asli müdahale, 66. maddesinde ise feri müdahale düzenlenmiştir. Asli Müdahale; bir yargılamanın konusu olan hak veya şey üzerinde kısmen ya da tamamen hak iddia eden üçüncü kişinin, hüküm verilinceye kadar bu durumu ileri sürerek, yargılamanın taraflarına karşı aynı mahkemede dava açmasıdır. Feri müdahale ise üçüncü kişinin, davayı kazanmasında hukuki yararı bulunan taraf yanında ve ona yardımcı olmak amacıyla, tahkikat sona erinceye kadar, ferî müdahil olarak davada yer almasıdır. Feri müdahil, her ne kadar davada bir taraf yanında yer alsa ve yargılamaya ilişkin tüm işlemler kendisine tebliğ edilmiş olsa da, hüküm, ancak taraflar hakkında verilir. Dolayısıyla davada taraf sıfatı bulunmayan feri müdahilin temyiz hakkı da yoktur.
+11/09/2014 tarihinde yürürlüğe giren 6552 sayılı Kanunun 64. maddesi ile 5521 sayılı İş Mahkemeleri Kanununun 7. maddesine eklenen fıkra ile; “Hizmet akdine tabi çalışmaları nedeniyle zorunlu sigortalılık sürelerinin tespiti talebi ile işveren aleyhine açılan davalarda, dava Kuruma resen ihbar edilir. İhbar üzerine davaya davalı yanında ferî müdahil olarak katılan Kurum, yanında katıldığı taraf başvurmasa dâhi kanun yoluna başvurabilir. Kurum, yargılama sonucu verilecek kararı kesinleştikten sonra uygulamakla yükümlüdür.” hükmü getirilmiştir.
+6552 sayılı Kanunun 64. maddesi ile 5521 sayılı İş Mahkemeleri Kanununun 7. maddesine eklenen fıkra ile yapılan değişiklik ile, doğrudan, sigortasız çalıştıran işveren davalı gösterilecek olup, açılan dava üzerine mahkeme resen davayı ihbar suretiyle Sosyal Güvenlik Kurumu’na bildirecektir. Mahkemenin ihbarı üzerine ise Kurum, davalının yanında feri müdahil olarak davaya katılacak ancak, 6100 sayılı HMK'nın 66. maddesinde düzenlenen feri müdahillik müessesesinden farklı olarak, yanında davaya katıldığı taraftan bağımsız bir şekilde kanun yollarına başvurabilecektir. Öte yandan, 6552 sayılı Kanun'un 64. maddesi ile 5521 sayılı İş Mahkemeleri Kanununun 7. maddesine eklenen fıkra ile 6100 sayılı HMK'nın 61. maddesinde düzenlenen davanın ihbarından farklı bir şekilde, hizmet tespit davaları için davanın ihbarı taraflara değil resen mahkemeye bırakılmıştır.
+Somut olayda, 6552 sayılı Yasanın yürürlüğe girmesinden sonra 12/01/2015 tarihinde açılan davada, 6552 sayılı Kanunun 64. maddesi ile 5521 sayılı İş Mahkemeleri Kanununun 7. maddesine eklenen fıkra gereğince davanın Kuruma mahkemece resen ihbar edilerek Kurumun feri müdahil olarak davalı işveren yanında davaya katılmasının sağlanması gerekirken davalı kabul edilerek hüküm kurulmuş olması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, sair yönlerin incelenmesine şimdilik yer olmadığına, temyiz harcının istek halinde davalılardan ... iadesine,
+19/10/2017 gününde oybirliğiyle karar verildi.
