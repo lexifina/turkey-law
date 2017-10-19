@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2016/2879 E. , 2017/5549 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 7. Asliye Ticaret Mahkemesi'nce verilen 23/12/2014 gün ve 2014/72 - 2014/492 sayılı kararı düzeltilerek onayan Daire'nin 16/09/2015 gün ve 2015/3168 - 2015/9332 sayılı kararı aleyhinde fer'i müdahiller ... ve ... vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Fer'i müdahil sıfatıyla karar düzeltme isteminde bulunan ... ve ..., mülga HUMK 57. ve HMK'nın 66 ve devamı maddeleri uyarınca yanında katıldığı tarafla birlikte hareket etmek zorunda olup, tek başına karar düzeltme hakkı bulunmadığından karar düzeltme dilekçelerinin bu nedenle reddi gerektiği gibi Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/1II-1'inci maddesi uyarınca 01.01.2015 tarihinden itibaren karar düzeltme sınırı 12.707,00 TL'ye yükseltilmiş olmasına ve somut olayda ise 6.500,00 TL'nin hüküm altına alınmasına, bu miktarın yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kalmasına göre Dairemizin 16.09.2015 tarihli kararına yönelik karar düzeltme istemlerinin bu yönden de reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle fer'i müdahiller ... ve ... vekillerinin karar düzeltme dilekçelerinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyene ihbar olunan ...'a iadesine, 19/10/2017 tarihinde oybirliğiyle karar verildi.
