@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5517 E. , 2017/4400 K.
+
+"İçtihat Metni"Resmi belge düzenlenmesinde yalan beyan suçundan sanık ... hakkında yapılan yargılama sırasında; ... 37. Asliye Ceza Mahkemesiyle ... 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 37. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 11. Asliye Ceza Mahkemesinin 24/02/2017 gün ve 2017/120 E. 2017/105 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/10/2017 tarihinde oybirliğiyle karar verildi.
