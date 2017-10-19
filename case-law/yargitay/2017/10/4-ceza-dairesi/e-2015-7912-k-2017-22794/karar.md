@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2015/7912 E. , 2017/22794 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇLAR : Hakaret, kasten yaralama, tehdit
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, sanık ... hakkında verilen hükmün açıklanmasının geri bırakılmasına dair kararın, sanık müdafiinin itirazı üzerine Sapanca Asliye Ceza Mahkemesi'nin 13.02.2014 Tarih ve 2014/28 D.İş sayısı ile itirazın reddine dair hükme bağlandığı, söz konusu hükmün 25.02.2014 tarihinde sanık müdafiine tebliğ edildiği, bu hükme karşı herhangi bir temyiz talebinde bulunulmadığı görülmekle, temyiz talebinin ... hakkındaki mahkumiyet hükümlerine yönelik yapıldığı belirlenerek, dosya görüşüldü
+I-Hakaret ve kasten yaralama eyleminden verilen kararda öngörülen cezaların nitelik ve niceliğine göre, verildiği tarih itibariyle hükümlerin temyiz edilemez olduğu anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca o yer Cumhuriyet savcısının ve sanık ... müdafiinin tebliğnameye uygun olarak, TEMYİZ İSTEĞİNİN REDDİNE,
+II- Tehdit eyleminden kurulan mahkumiyet hükmüne yönelik temyize gelince,
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1) Müştekiler hakkında sanığı dolandırdıklarından bahisle kamu davasının açılmış olması ve olay günü müştekilerin, sanığı şikayetten vazgeçirmek amacıyla konuşmak için geldikleri, ancak sanığın, şikayetten vazgeçmek istemediğini belirtmesi nedeniyle tartışma yaşandığı dikkate alındığında; olayın çıkış sebebi ve gelişimi üzerinde durularak sonucuna göre TCK'nın 29. maddesindeki haksız tahrik hükmünün uygulanma olanağının tartışılmaması,
+2) 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK'nın 106/1. maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunduğu anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısı ve sanık ... müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, bir numaralı bozma nedeni hariç diğer yönleri incelenmeksizin HÜKMÜN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 19/10/2017 tarihinde oybirliğiyle karar verildi.
