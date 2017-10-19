@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2014/8780 E. , 2017/4387 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Rüşvet verme
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Devriye görevi ifa eden polis memurlarının park halindeki araçta alkollü içki tüketildiğini görmeleri üzerine kimlik kontrolü yaptığı sırada sanığın hakkında adli veya idari bir işlem yapılacağını sanarak kimliğini verirken 30 TL parayı da bitişik vaziyette uzatmak suretiyle rüşvet vermeye teşebbüs ettiği iddiasıyla açılan kamu davasında yüklenen suçtan beraatine karar verilmiş ise de;
+5237 sayılı TCK'nın, 05/07/2012 günü yürürlüğe giren 6352 sayılı Yasa ile yapılan değişiklikten önceki rüşveti tanımlayan 252/3. maddesinde "rüşvet, bir kamu görevlisinin görevinin gereklerine aykırı olarak bir işi yapması veya yapmaması için kişiyle vardığı anlaşma çerçevesinde bir yarar sağlamasıdır." denilerek sadece nitelikli rüşvete yer verilmesi, kamu görevlisinin yapması gereken işi yapması ya da yapmaması gereken işi yapmaması için yarar sağlamasının veya kişilerin bu şekildeki iş için kamu görevlisine çıkar temin etmelerinin rüşvet tanımından çıkarılması, görevin gereklerine aykırı olarak bir işin yapılması veya yapılmaması için rüşvet teklifinde bulunulması durumunda suçun icra hareketleri başlamış olacağından rüşvete teşebbüs, haklı hususun temini için rüşvet önerilmesi halinde ise kamu görevlisinin şeref ve saygınlığına saldırı niteliğinde olması sebebiyle aynı Yasanın 125/3. maddesinde düzenlenen kamu görevlisine hakaret suçunu oluşturacağından, sübutu kabul edilen eylemin kamu görevlisine görevinden dolayı hakaret suçu kapsamında değerlendirilmesi gerekeceği gözetilmeden suç niteliğinde yanılgıya düşülerek yazılı şekilde hüküm kurulması,
+Kanuna aykırı, O yer Cumhuriyet Savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 19/10/2017 tarihinde oybirliğiyle karar verildi.
