@@ -1,0 +1,17 @@
+3. Hukuk Dairesi 2017/15162 E. , 2017/14232 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında istirdat davasının mahkemece yapılan yargılaması sonucunda, davanın konusuz kaldığından bahisle karar verilmesine yer olmadığına yönelik olarak verilen hükmün, süresi içinde taraf vekillerince temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+
+Davacı, davalı şirketin, düzenlediği faturalar ile hukuka aykırı olarak kayıp-kaçak, dağıtım, sayaç okuma, perakende satış hizmeti ve iletim bedeli adı altında fazladan ücret tahsil ettiğini ileri sürerek; fazlaya ilişkin hakkı saklı kalmak üzere, şimdilik 3.500.00.- TL bedelin işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiş; 26/01/2016 tarihli dilekçesi ile de talebini 42.812.00 .- TL'ye yükseltmiştir.
+Davalı, davacının süresi içinde itiraz etmediği faturaların içeriğini kabul etmiş sayılacağını, ayrıca kayıp-kaçak vb bedelinin ilgili mevzuat çerçevesinde abonelere yansıtıldığını ve uygulanmasının yasal bir zorunluluk olduğunu savunarak, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne dair verilen hükmün davalı tarafça temyizi üzerine, Dairemizin 12.12.2016 tarih, 2016/5371 esas, 2016/14377 karar sayılı ilamı ile, "... 6446 sayılı Elektrik Piyasası Kanunu'nun 17., geçici 19. ile 20. maddelerinin, somut olaya etkisinin bulunup bulunmadığının yerel mahkemece tartışılıp değerlendirildikten sonra sonucuna uygun bir karar verilmesi gerektiği..." gerekçesiyle hükmün bozulmasına karar verilmiştir.
+Bozma üzerine yeniden yapılan yargılama sonucunda mahkemece, 6719 sayılı kanunun 21. Maddesi ile 6446 sayılı Elektrik Piyasası Kanunu'nun 17. Maddesine eklenen 10. Fıkra hükmü ve 6719 sayılı Kanunun 26. maddesi ile 6446 sayılı Elektrik Piyasası Kanunu'na eklenen geçici 20. Maddesi hükümlerine istinaden davanın konusuz kalması nedeniyle, karar verilmesine yer olmadığına karar verilmiş, hüküm taraflarca temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, tarafların sair temyiz itirazlarının reddi gerekir.
+2-Davacının yargılama giderine ilişkin temyiz itirazına gelince;
+Dosya kapsamında davacı tarafından yapılan toplam yargılama giderinin 88,00 TL olmasına karşın mahkemece hükmün 3. bendinde " Davacı tarafından yapılan toplam 44,50TL yargılama giderinin davalıdan alınarak davacıya ödenmesine," karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+Ne var ki, yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması HUMKnun 438/7. maddesi gereğidir.
+
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle tarafların sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenle temyiz olunan hükmün 3. bendinde yer alan " Davacı tarafından yapılan toplam 44,50 TL yargılama giderinin davalıdan alınarak davacıya ödenmesine" ifadesinin yerine " Davacı tarafından yapılan toplam 88,00 TL yargılama giderinin davalıdan alınarak davacıya ödenmesine” ifadesinin yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içerisinde karar düzeltme yolu açık olmak üzere, 19.10.2017 tarihinde oybirliğiyle karar verildi.
