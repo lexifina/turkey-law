@@ -1,0 +1,20 @@
+1. Hukuk Dairesi 2015/1385 E. , 2017/5578 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : ELATMANIN ÖNLENMESİ VE ECRİMİSİL
+
+Taraflar arasında görülen elatmanın önlenmesi ve ecrimisil davası sonunda yerel mahkemece davanın kısmen kabulüne ilişkin olarak verilen karar davalılar Cahit ve Celalettin tarafından yasal süre içerisinde temyiz edilmiş olmakla; dosya incelendi, Tetkik Hakimi ...' in raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+-KARAR-
+Dava, çaplı taşınmaza el atmanın önlenmesi ve ecrimisil isteklerine ilişkindir.
+Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Dosya içeriği ve toplanan delillerden, davanın,5.000.00 TL. ecrimisil miktarı üzerinden harç ödenmek suretiyle açıldığı, el atmanın önlenmesi yönünden harç yatırılmadığı gibi, yargılama sırasında da bu yönden harç ikmali yapılmadığı anlaşılmaktadır.
+Hemen belirtilmelidir ki; iddianın içeriği ve ileri sürülüş biçiminden, davanın taşınmaz malın aynına yönelik olduğu ve konusunu oluşturan hakkın para ile değerlendirilmesinin mümkün bulunduğu; böyle bir davada, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 120/1. ve 492 sayılı Harçlar Kanunu'nun 16. maddeleri uyarınca dava değerinin ve buna göre alınacak harcın, el atılan yerin değeri ile talep edilen ecrimisil toplamından ibaret olacağı kuşkusuzdur (4.3.1953 tarihli ve 10/2 sayılı İBK).
+Bilindiği üzere, 492 sayılı Harçlar Kanunu, harcın alınmasını veya tamamlanmasını tarafların isteklerine bırakmayıp, anılan hususun (temyiz edenin sıfatına bakılmaksızın) mahkemece kendiliğinden gözetileceğini düzenlemiş ve buyurucu nitelikteki 32. maddesinde, yargı işlemlerinden alınacak harçlar ödenmedikçe müteakip işlemlerin yapılamayacağını öngörmüştür.
+Bu durumda, öncelikle davada ileri sürülen isteklerden el atmanın önlenmesi isteği ile ilgili olarak keşfen saptanan dava değeri üzerinden davacıların payına karşılık gelen meblağ esas alınarak peşin harcın alınması, bu zorunluluk yerine getirildiği takdirde davaya devam edilmesi gerekirken, anılan husus gözardı edilerek elatmanın önlenmesi yönünden hüküm kurulması doğru değildir.
+Öte yandan, dava açıldıktan sonra da sınırlayıcı bir neden bulunmadığı takdirde dava konusu malın veya hakkın üçüncü kişilere devredilebilmesi tasarruf serbestisi kuralının bir gereği, hak sahibi veya malik olmanın da doğal bir sonucudur. Usul Hukukumuzda da ayrık durumlar dışında dava konusu mal veya hakkın davanın devamı sırasında devredilebileceği kabul edilmiş, 6100 sayılı HMK’nun 125. maddesinde dava konusunun taraflarca üçüncü kişiye devir ve temliki halinde yapılacak usuli işlemler düzenlenmiştir. 6100 sayılı HMK’nun 125/2. maddesinde; dava açıldıktan sonra davacı, dava konusunu (müddeabihi) bir başkasına temlik ettiği takdirde; devralmış olan kişinin, görülmekte olan davada davacının yerine geçeceği ve davanın kaldığı yerden devam edeceği hükmüne yer verilmiştir.
+Bu usul kuralının kendiliğinden (re'sen) gözetilmesi gerektiği de açıktır.
+Nitekim, somut olayda,davacı paydaşlardan ...’un çekişme konusu 30 parsel sayılı taşınmazdaki ½ payını yargılamanın devamı sırasında 12.03.2013 tarihinde satış suretiyle dava dışı üçüncü kişi ...’e temlik ettiği kayden sabittir.
+Hal böyle olunca, dava konusu 30 sayılı parselde pay temlik olan yeni paydaşın HMK'nun 125/2 maddesi uyarınca davacı sıfatıyla davada yer almasının sağlanması,ondan sonra işin esası hakkında bir hüküm kurulması gerekirken değinilen yön üzerinde durulmaksızın sonuca gidilmiş olması da isabetsizdir.
+Kabule göre de; ıslah harcı alınmadan davacıların ıslahla talep ettikleri miktar esas alınmak suretiyle ecrimisile hükmedilmiş olması da doğru görülmemiştir.
+Davalılar ... ve ...’in temyiz itirazları açıklanan nedenden ötürü yerindedir. Kabulü ile, hükmün (6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla) 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 428. maddesi uyarınca BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 19/10/2017 tarihinde oybirliğiyle karar verildi.
