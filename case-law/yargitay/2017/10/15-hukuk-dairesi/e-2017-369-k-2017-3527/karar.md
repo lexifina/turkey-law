@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/369 E. , 2017/3527 K.
+
+"İçtihat Metni"Davacı ... Mobilya İnş. Nak. ve Dek. Tic. Ltd. Şti. ile davalı ... İnş. Tur. Of. A.Ş. (Eski ünvanı:... Ayakkabı Giyim Paz. A.Ş.) arasındaki davadan dolayı ... 7. Asliye Ticaret Mahkemesince verilen 30.04.2015 gün ve 2011/795-2015/303 sayılı hükmü bozan Dairemizin 24.10.2016 gün ve 2011/735-4361 sayılı ilâmı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 261,00 TL para cezası ile bakiye 4,60 TL red harcının karar düzeltme isteyen davacıya, 275,00 TL para cezasının karar düzeltme isteyen davalıya yükletilmesine, 19.10.2017 gününde oybirliğiyle karar verildi.
