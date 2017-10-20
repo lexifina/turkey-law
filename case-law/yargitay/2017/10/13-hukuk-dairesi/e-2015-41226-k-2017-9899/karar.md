@@ -1,0 +1,8 @@
+13. Hukuk Dairesi 2015/41226 E. , 2017/9899 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda dökümü yazılan 3,70 TL kalan harcın temyiz edenden alınmasına, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 20/10/2017 gününde oybirliğiyle karar verildi.
