@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2016/12653 E. , 2017/10482 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, yapılan duruşmaya, toplanan delillere, mahkemenin soruşturma sonuçlarına uygun oluşan kanaat ve takdirine göre diğer itirazlar yerinde görülmemiştir. Ancak;
+1-Sanığın adli sicil kaydında bulunan tekerrüre esas nitelikte üç farklı kararın bulunmasına karşın, 5275 sayılı Kanun'un 108/2. maddesi gözetilerek, en ağır cezaya ilişkin Kartal 7. Asliye Ceza Mahkemesinin 05/12/2006 tarih ve 157 – 453 sayılı mahkumiyeti içeren kararın tekerrüre esas alınması gerekirken, adli sicil kaydında yazılı olan üç mahkumiyet kararının da tekerrüre esas alınması,
+2-Suça konu bir kısım eşyaların ele geçirildiği ve suçta kullanılan ancak dosya dışı başka bir müştekiye ait olduğu tespit edilen çalıntı araçta ele geçirilen ve adli emanetin 2008/1316 sırasında kayıtlı 2 adet tornavidanın olayların oluş şekli itibariyle suçta kullanıldıklarının anlaşılması ancak diğer ele geçen eşya ve materyallerin ise suçta kullanıldıklarına ilişkin delil bulunmaması ancak olayların aydınlatılması için sonrasında delil olarak değerlendirilebilecekleri gözetilerek dosyada delil olarak saklanmalarına karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK’nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, sanığın Kartal 7. Asliye Ceza Mahkemesinin 05/12/2006 tarih ve 157 – 453 sayılı mahkumiyeti içeren kararın tekerrüre esas alınmasına, tekerrür hükümlerinin uygulandığı diğer iki kararın hükümden çıkarılmasına, yine müsaderesine karar verilen adli emanetin 2008/1316
+sırasında kayıtlı 2 adet tornavi dışındaki diğer eşya ve materyaller ile adli emanetin 2008/1413, 2009/52 ve 2009/106 sırasında kayıtlı eşya ve materyallerin dosyada delil olarak saklanmasına karar verilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 23/10/2017 gününde oybirliğiyle karar verildi.
