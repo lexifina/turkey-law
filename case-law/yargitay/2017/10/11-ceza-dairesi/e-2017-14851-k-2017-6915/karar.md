@@ -1,0 +1,4 @@
+11. Ceza Dairesi 2017/14851 E. , 2017/6915 K.
+
+"İçtihat Metni"Yargıtay Cumhuriyet Başsavcılığı’nın 29.09.2017 tarih ve KD-2017/42834 sayılı karar düzeltme talebinde, Dairemizin Sivas 1. Ağır Ceza Mahkemesi’nin 17.05.2012 tarih ve 2009/139 Esas, 2012/107 Karar sayılı kararına ilişkin 03.10.2016 tarih ve 2016/10547 Esas, 2016/6633 Karar sayılı ilamında “hükmün sanık ve müdafiinin yokluğunda verildiği halde yüzüne karşı verildiği” şeklindeki yazıma ilişkin maddi hatanın düzeltilmesinin talep edildiği anlaşılmıştır.
+Yargıtay Cumhuriyet Başsavcılığı’nın maddi hatanın düzeltilmesi niteliğindeki karar düzeltme talebi yerinde olduğundan, kabulü ile Dairemizin 03.10.2016 tarih ve 2016/10547 Esas, 2016/6633 Karar sayılı ilamındaki “yüzüne” ibaresinin "yokluğunda" olarak yazılması suretiyle maddi hatanın düzeltilmesine, ilamdaki diğer hususların aynen muhafaza edilmesine, 23.10.2017 tarihinde oybirliğiyle karar verildi.
