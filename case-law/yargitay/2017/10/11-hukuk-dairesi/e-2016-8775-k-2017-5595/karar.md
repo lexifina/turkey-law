@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2016/8775 E. , 2017/5595 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Hasımsız olarak görülen davada Adıyaman 1. Asliye Hukuk Mahkemesi’nce verilen 25/02/2016 tarih ve 2015/1072-2016/166 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili; müvekkili şirkete ait işyerinde 23/07/2014 tarihinde yangın çıktığını ve yangın sebebiyle büyük maddi hasar ve zayiat meydana geldiğini, ayrıca yangın sırasında işyerinde bulunan müvekkili şirkete ait tüm ticari belge ve defterlerin zayi olduğunu ileri sürerek şirketin 2008 yılı ve sonrasına ait A serisi 102251 - 102350 seri numaralar arası 2 cilt gelir faturası koçanı ile 2011 yılı ve sonrasına ait A serisi 56451 - 56600 seri numaralar arası 3 cilt gelir faturası koçanının zayi olduğuna dair belge verilmesini talep etmiştir.
+Mahkemece, tüm dosya kapsamına göre; davacı tarafından aynı belgelere ilişkin zayi belgesi verilmesi istemli 04/08/2014 tarihli ilk davanın açılmamış sayılmasına karar verildiği ve kararın kesinleştiği, zayi tarihinin 23/07/2014 olduğu ve işbu davanın 25/11/2015 tarihinde açıldığı, bu nedenle 6102 sayılı TTK’nın 82/7. maddesinde öngörülen onbeş günlük dava açma süresinin geçtiği gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2,20 TL temyiz ilam harcının temyiz edenden alınmasına, 23/10/2017 tarihinde oybirliğiyle karar verildi.
