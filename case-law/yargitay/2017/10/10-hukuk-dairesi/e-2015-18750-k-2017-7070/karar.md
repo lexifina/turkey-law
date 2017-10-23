@@ -1,0 +1,19 @@
+10. Hukuk Dairesi 2015/18750 E. , 2017/7070 K.
+
+"İçtihat Metni".......
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ve davalı ... vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dava; 01.05.2010 tarihinde meydana gelen iş kazası nedeniyle vefat eden sigortalının hak sahiplerine bağlanan peşin değerli gelirler ile cenaze masraflarından oluşan kurum zararının, davalılardan müştereken ve müteselsilen tahsili istemine ilişkin olup, davanın yasal dayanağı olay tarihinde yürürlükte bulunan ve 01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu’nun 12., 21. ve 23.maddeleridir.
+5510 sayılı Kanun'un iş kazası ve meslek hastalığı ile hastalık bakımından işverenin sorumluluğunu düzenleyen 21'inci madde hükmü, sigortalıya ya da ölümü halinde hak sahiplerine bağlanan gelirler ile yapılan harcama ve ödemelerin işverenden rücuan tahsili koşulları düzenlenmiş olup; işverenin sorumluluğu için, zarara uğrayanın sigortalı olması, zararı meydana getiren olayın iş kazası veya meslek hastalığı niteliğinde bulunması, zararın meydana gelmesinde işverenin kastının veya sigortalının sağlığını koruma ve iş güvenliği mevzuatına aykırı bir hareketinin ve bu hareket ile meydana gelen iş kazası ve meslek hastalığı arasında illiyet bağının bulunması gerekir. Buradan, işverenin, işçilerin sağlığını koruma ve iş güvenliğine ilişkin mevzuatın kendisine yüklediği, objektif olarak mümkün olan tüm tedbirleri alma yükümlülüğünü yerine getirmemesi ve bu nedenle iş kazası veya meslek hastalığı şeklinde sosyal sigorta riskinin gerçekleşmesi halinde, kusur esasına göre meydana gelen zararlardan Sosyal Güvenlik Kurumu'na karşı rücuan sorumlu olduğu sonucu çıkarılmaktadır.
+Olay tarihinde yürürlükte olan 5510 sayılı Kanun'un 12. maddesi hükmüne göre alt işveren, bir işte veya bir işin bölüm veya eklentisinde işverenden iş alan ve kendi adına sigortalı çalıştıran 3. kişidir.
+Asıl işveren alt işveren ilişkisinin varlığı için, öncelikle, işin başka bir işverenden alınmış olması, bir başka ifade ile asıl işverinin işverenlik sıfatına sahip olması, asıl işyeri ya da işyerinden sayılan yerlerde kendi adına işçi çalıştırıyor olması gerekir.
+İşin belirli bir bölümünde değil de tamamının bir bütün halinde ya da bölümlere ayrılarak başkalarına devredildiği, işten bu yolla tamamen el çekildiği, sigortalı çalıştırılmadığı için işveren sıfatının haiz olunmadığı durumda ise, bunları devralan kişiler alt işveren, devredenler de asıl işveren olarak nitelendirilemeyecektir.
+Alt işveren sıfatının kazanılmasında diğer koşullar ise, asıl işverenden istenilen işin, asıl iş, ya da, işyeriyle ilgili işin bir bölümünde veya işyeri eklentilerinde alınmış olması ve bu işte işi alanın kendi işçilerinin çalıştırılması ve bu nedenle de işveren sıfatına sahip olunmasıdır.
+Eldeki davada, davalı ...’ın diğer davalı ...nin alt işvereni mi yoksa ustabaşı olarak mı çalıştığının belirlenerek davalı ...’ın sorumluluğunun buna göre tespitine yönelik olayın meydana geldiği iş kolunda uygun bir kusur raporu aldırılmak suretiyle sonucuna göre bir karar verilmesi gerekirken yazılı şekilde karar verilmesi, usul ve yasaya aykırıdır.
+Mahkemece, açıklanan maddi ve hukuki esaslar gözetilmeksizin, eksik araştırma ve inceleme ile yanılgılı değerlendirme sonucu yazılı biçimde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı Kurum vekili ile davalı ... vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ...'a iadesine, 23.10.2017 gününde oybirliğiyle karar verildi.
+
+.....
