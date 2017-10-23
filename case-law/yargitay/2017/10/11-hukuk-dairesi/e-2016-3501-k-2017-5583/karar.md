@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/3501 E. , 2017/5583 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 2. FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce bozmaya uyularak verilen 22/12/2015 tarih ve 2015/212-2015/312 sayılı kararın Yargıtayca incelenmesi taraf vekilleri tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, taraflar arasında müvekkili adına tescilli TSE markasının kullanımına ilişkin bir sözleşme ve verilmiş bir izin bulunmadığı halde davalının bu markayı ürünlerinde kullandığını, davalının bu eyleminin marka hakkına tecavüz ve haksız rekabet teşkil ettiğini ileri sürerek tecavüzün durdurulmasını, 6.500 TL maddi, 32.500 TL manevi tazminatın tahsilini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin TSE belgesine sahip olduğunu, bu markayı ürünlerinde kullanabileceğini savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma, uyulan bozma ilamı, bilirkişi raporu ve tüm dosya kapsamına göre, davalının, TSE markasını kullanmak için yaptığı sözleşmenin feshedildiği, davalının bu kabloların sözleşmenin feshinden önce üretildiği hususunda bir delilinin bulunmadığını beyan ettiği, böylece markaya tecavüz ve haksız rekabet eyleminin sabit olduğu gerekçesiyle davanın kısmen kabulüne, 6.500 TL maddi, 5.000 TL manevi tazminatın davalıdan tahsiline karar verilmiştir.
+Kararı, taraf vekilleri temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, taraf vekillerinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2,20 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, aşağıda yazılı bakiye 589,18 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, 23/10/2017 tarihinde oybirliğiyle karar verildi.
