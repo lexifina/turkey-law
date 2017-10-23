@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/15229 E. , 2017/6786 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Mahallesi çalışma alanında bulunan 266 ada 5 parsel sayılı 600,46 metrekare yüzölçümündeki taşınmaz tapu kaydı nedeniyle ... adına tespit edilmiştir. İtirazı komisyonca reddedilen davacı Hazine, taşınmazın devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu, tespite esas tapu kaydının taşınmaza uymadığı ve davalının zilyetlikle iktisap koşullarını taşımadığını öne sürerek dava açmıştır. Yargılama sırasında ... ve arkadaşları, taşınmazı....ten 2009’da satın aldıkları ve üzerinde evleri bulunduğu iddiasına dayanarak adlarına tescili istemiyle davaya katılmışlardır. Mahkemece yapılan yargılama sonunda davacı Hazinenin davasının reddine, dava konusu 266 ada 5 parsel numaralı taşınmazın tespit gibi tesciline, müdahil davacılar ...., .....ve ...'ın dava dilekçesinin görev yönünden reddine, mahkemenin görevsizliğine, ... Asliye Hukuk Mahkemesi'nin görevli olduğuna karar verilmiş; hüküm, davacı Hazine temsilcisi ve müdahil ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden müdahilden alınmasına, 23.10.2017 gününde oybirliği ile karar verildi.
