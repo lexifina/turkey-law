@@ -1,0 +1,10 @@
+13. Ceza Dairesi 2015/7819 E. , 2017/11188 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Hakkında sayaçsız elektrik kullandığına dair tutanak düzenlenen sanığın suça konu iş yerini arkadaşı ...'ın çalıştırdığını savunması, söz konusu 20/03/2010 tarihli tutanak tanzimi sırasında da ... isimli kişinin huzurda bulunması karşısında, sanığın beyanı doğrultusunda araştırma yapılıp ... isimli kişilerin beyanlarına başvurulmak suretiyle suça konu iş yerinin suç tarihinde kimin sorumluluğunda bulunduğu hususu kesin bir biçimde tespit edilip sonucuna göre suç duyurusunda bulunularak kamu davası açılması halinde dava dosyalarının birleştirilerek yapılacak yargılama sonucunda sanığın hukuki durumunun tespiti gerekirken eksik inceleme ve araştırma sonucu yazılı şekilde karar verilmesi,
+2-02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkındaki Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği hususu gözetilerek, sanığa “bilirkişi tarafından hesaplanan 501,31 TL değerindeki tüketim bedeline ilişkin zarar miktarını gidermesi halinde 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ...'in temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle 1412 sayılı CMUK’un 321. maddesi uyarınca, tebliğnameye uygun olarak BOZULMASINA, 23/10/2017 tarihinde oybirliği ile karar verildi.
