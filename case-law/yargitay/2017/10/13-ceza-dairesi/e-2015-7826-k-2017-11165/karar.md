@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2015/7826 E. , 2017/11165 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Karşılıksız yararlanma, mühür bozma
+HÜKÜMLER : Beraat (mühür bozma), ceza verilmesine yer olmadığına (karşılıksız yararlanma)
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I- Sanık hakkında mühür bozma suçundan kurulan hüküm yönünden yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre katılan vekilinin temyiz itirazı yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+II- Sanık hakkında karşılıksız yararlanma suçundan kurulan hüküm yönünden yapılan incelemeye gelince;
+1- 6352 sayılı kanunun yürürlüğe girmesinden sonra işlenen karşılıksız yararlanma suçları yönünden, 5237 sayılı TCK'nın 168. maddesinin aynı Kanun ile eklenen 5. fıkrasında, zararın soruşturma tamamlanmadan giderilmesi halinde kamu davasının açılamayacağının öngörülmesi ve katılan kurumun 10/06/2013 havale tarihli cevabi yazısına göre sanığın kaçak kullanım bedelini soruşturma tamamlanmadan ödemesi karşısında, kovuşturma koşulu gerçekleşmediğinden sanık hakkında 5271 sayılı CMK'nın 223/8. maddesi uyarınca düşme kararı verilmesi gerekirken yazılı şekilde sanığın cezalandırılmasına yer olmadığına karar verilmesi,
+2- 5237 sayılı TCK'nın 168/5. maddesi ve 6352 sayılı Yasanın 103. maddesi ile 5352 sayılı Adli Sicil Kanununun 6. maddesine eklenen 2. fıkrası uyarınca adli sicilde bunlara mahsus sisteme kaydı işlemlerinin mahkemesince yerine getirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından sanığın cezalandırılmasına yer olmadığına dair 1 numaralı hüküm kaldırılarak yerine “kovuşturma koşulu gerçekleşmediğinden 5271 sayılı CMK'nın 223/8. maddesi uyarınca sanık hakkında açılan kamu davasının DÜŞÜRÜLMESİNE” ve “Karar kesinleştiğinde bir suretinin Adli Sicil Kanunu'nun 6/2. maddesi uyarınca mahsus siciline kaydı için Adalet Bakanlığı Adlî Sicil ve İstatistik Genel Müdürlüğüne gönderilmesine” ilişkin bölümlerin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün tebliğnameye aykırı olarak DÜZELTİLEREK ONANMASINA, 23/10/2017 tarihinde oybirliği ile karar verildi.
