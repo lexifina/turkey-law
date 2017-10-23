@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2016/3178 E. , 2017/8199 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalı ... Yönetimi tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Çekişmeli taşınmazın bulunduğu alanı kapsayan 1969 tarihli hava fotoğrafları ile 1971 tarihli memleket haritaları ve bu tarihten daha eski tarihli hava fotoğrafları ve bu fotoğraflara dayanılarak üretilmiş orijinal renkli memleket haritaları bulunduğu yerden getirtilerek dosya içine konulduktan sonra, dava dosyası hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek orijinal-renkli memleket haritalarının ve hava fotoğraflarının ölçeğini kadastro paftası ölçeğine, yine kadastro paftasının ölçeğini de memleket haritası ve hava fotoğrafları ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, dava konusu taşınmaz ve komşu taşınmazların konumunun memleket haritaları ve hava fotoğrafları üzerinde gösterilerek üç boyutlu olarak incelemesi yapılarak taşınmazın niteliğinin, kullanım durumunun, ne şekilde görüldüğünün, tasarruf sınırlarının ve belirgin olup olmadığının, hava fotoğrafları üzerindeki bitki örtüsünün, cinsi, yaşı, sayısı, dağılımı ve kapalılık oranını belirtir şekilde ayrıntılı ve bilimsel verileri içerir müşterek imzalı ek rapor alınması,
+2) Çekişmeli taşınmaza komşu ... köyü 138 ada 1 ve 2 parsel sayılı taşınmaza ait kadastro tutanaklarının, tutanaklar kesinleşmiş ise tapu kayıt örneklerinin ve tapu kayıtları mahkeme kararı sonucu oluşmuş ise mahkeme karar örneklerinin temin edilmesi,
+3) ... Asliye Hukuk Mahkemesinin 2011/116 Esas sayılı dava dosyasının bulunduğu yerden getirtilip bu dosya içine konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 23/10/2017 günü oybirliğiyle karar verildi.
