@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5391 E. , 2017/4448 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Kütahya 3. Ağır Ceza Mahkemesiyle İzmir 15. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Bursa Bölge Adliye Mahkemesinin 05/09/2017 tarihinde faaliyete geçmesi nedeniyle ihtilafın meydana geldiği tarihte aynı bölge adliye mahkemesi yargı çevresinde bulunan Kütahya 3. Ağır Ceza Mahkemesiyle İzmir 15. Ağır Ceza Mahkemesi arasında meydana gelen yetki uyuşmazlığının çözüm yeri CMK'nın 17. maddesi uyarınca ortak yüksek görevli İzmir Bölge Adliye Mahkemesi ceza dairesi olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/10/2017 tarihinde oybirliğiyle karar verildi.
