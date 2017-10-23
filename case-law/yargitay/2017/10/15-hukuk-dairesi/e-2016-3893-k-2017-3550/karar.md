@@ -1,0 +1,13 @@
+15. Hukuk Dairesi 2016/3893 E. , 2017/3550 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davalı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili gelmedi. Davalı vekili Avukat ... geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davalı avukatı dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan bakiye iş bedeline ilişkin başlatılan takibe yapılan itirazın iptâli, takibin devamı ve %20 icra inkâr tazminatının davalıdan tahsili istemine ilişkin olup, mahkemece davanın kabulüne dair verilen karar, davalı vekilince süresinde temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Davacı davasında, davalıdan olan alacağı ile ilgili olarak icra takibine geçtiğini, ancak takibe itiraz edildiğini belirterek, itirazın iptâline karar verilmesini istemiş, mahkemece yargılama yapılıp bilirkişiden asıl ve ek rapor da alınarak dava kabul edilmiştir. Alacağın varlığı ile miktarı yapılan yargılamada alınan bilirkişi raporuyla saptanmış olup likid olamayacağından ve davalı; takip öncesi işlemiş faizle ilgili itirazında haksız sayılamayacağından davacı yararına icra inkâr tazminatına hükmedilmesi doğru olmamıştır. Kararın bu nedenle bozulması gerekir. Ancak bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın 6100 sayılı HMK’nın geçici 3. maddesi yollaması ile HUMK’nın 438/VII. maddesi gereği düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2. bent uyarınca mahkeme kararının hüküm fıkrasının ilk maddesindeki
+“Hükmolunan esas alacağın takdiren %20'si oranındaki icra inkâr tazminatının davalıdan alınarak davacıya verilmesine,” cümlesinin karardan çıkarılarak, yerine "Davacının koşulları oluşmayan icra inkâr tazminat talebinin reddine," cümlesinin yazılmasına, kararın değiştirilmiş bu haliyle DÜZELTİLEREK ONANMASINA, 1.480,00 TL duruşma vekâlet ücretinin davacıdan alınarak Yargıtay'daki duruşmada vekille temsil olunan davalıya verilmesine, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 23.10.2017 gününde oybirliğiyle karar verildi.
