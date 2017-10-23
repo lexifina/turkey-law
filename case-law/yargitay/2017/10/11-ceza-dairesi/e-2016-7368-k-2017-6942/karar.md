@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/7368 E. , 2017/6942 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Yokluğunda verilen hükmün sanığın MERNİS adresinde Tebligat Kanunu‘nun 21/2. maddesi uyarınca mahalle muhtarına 30.09.2013 tarihinde tebliğ edilmesine karşın, evrakta tebliğe ilişkin ihbarnamenin kapıya yapıştırıldığına dair kayıt bulunmadığı, bu nedenle tebligatın usulsüz olduğu ve 27.11.2013 tarihli tutanak ile öğrenme üzerine verilen 29.11.2013 tarihli temyiz dilekçesinin süresinde olduğu kabul edilerek yapılan incelemede gereği görüşüldü;
+Sanığın atılı dolandırıcılık eylemlerini kamu kurumu niteliğindeki Emniyet Müdürlüğü Trafik Tescil Büro Amirliğinin maddi varlıklarından sayılan "sahte plaka ve araç trafik tescil belgesi tanzim etmek suretiyle" işlediğinin iddia ve kabul olunması karşısında, suçların sübutu halinde atılı dolandırıcılık eyleminin, 5237 sayılı TCK’nın 158/1-d. maddesinde öngörülen “kamu kurumunun vasıta olarak kullanılması suretiyle dolandırıcılık” suçunu oluşturup oluşturmayacağı ve aradaki bağlantı nedeniyle resmi belgede sahtecilik suçuna ilişkin delillerin takdirinin de üst dereceli ağır ceza mahkemesine ait olduğu gözetilip görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hükümler kurulması,Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca istem gibi BOZULMASINA, 23.10.2017 tarihinde oybirliğiyle karar verildi.
