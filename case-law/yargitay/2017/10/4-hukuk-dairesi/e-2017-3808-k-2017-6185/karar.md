@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2017/3808 E. , 2017/6185 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 30/12/2004 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 11/11/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, hırsızlık ve yakarak mala zarar verme eylemlerine dayalı maddi tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı vekili 11/11/2015 günlü karar duruşmasına, ... Asliye Hukuk Mahkemesi ve Kadastro Mahkemesinde duruşması olduğundan bahisle mesleki mazereti nedeniyle katılamayacağını bildirir dilekçe göndermiş olup, mahkemece davacı vekilinin mazeretinin kabulüne karar verildiği halde, taraf vekilinin yokluğunda yargılamaya devam edilerek esas hakkında karar verilmiştir. Halbuki, davacı vekilinin mazereti kabul edildiğine göre, yeni duruşma günü ve saati bildirilerek, usulün davacı vekiline tanıdığı hakların kullanılmasına olanak sağlanmalıdır.
+Hukuk Muhakemeleri Kanunu’nun 27. maddesi “Davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahiptirler. Bu hak; yargılama ile ilgili olarak bilgi sahibi olunmasını, açıklama ve ispat hakkını, mahkemenin, açıklamaları dikkate alarak değerlendirmesini ve kararların somut ve açık olarak gerekçelendirilmesini içerir” hükmünü düzenlemektedir.
+Mahkemece açıklanan yön gözetilmeyerek, davacı tarafın iddia ve savunma hakkı ihlal edilerek yazılı biçimde karar verilmiş olması usul ve yasaya uygun düşmediğinden, kararın bozulması gerekmiştir.
+SONUÇ : Temyiz edilen kararın yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre davacının diğer temyiz itirazlarının bu aşamada incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 23/10/2017 gününde oybirliğiyle karar verildi.
