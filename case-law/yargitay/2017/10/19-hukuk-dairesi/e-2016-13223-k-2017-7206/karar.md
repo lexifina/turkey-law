@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2016/13223 E. , 2017/7206 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalı ... vek. Av. ... arasındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 26/11/2014 gün ve 2013/48 E. - 2014/368 K. sayılı hükmün bozulmasına ilişkin Dairemizin 20/01/2016 gün ve 2015/5134 E. - 2016/392 K. sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+K A R A R -
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davacı vekilinin karar düzeltme isteminin REDDİNE, 4,60 -TL harç ve takdiren 275,00 -TL.para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 23/10/2017 gününde oybirliğiyle karar verildi.
