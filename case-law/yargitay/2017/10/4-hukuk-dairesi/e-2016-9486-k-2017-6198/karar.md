@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2016/9486 E. , 2017/6198 K.
+
+"İçtihat Metni"MAHKEMESİ : . Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ...tarafından, davalı ...A.Ş. aleyhine 10/08/2015 gününde verilen dilekçe ile basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 10/05/2016 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Davacı vekili; ... Gazetesi’nin 04/07/2015 tarihli nüshasında yayınlanan “Kuzene Verilen ... .’da Kriz Çıkardı” başlıklı haber ile müvekkilinin kişilik haklarına saldırıda bulunulduğunu belirterek, uğradığı manevi zararın giderilmesini istemiştir.
+Davalı, davanın reddi gerektiğini savunmuştur.
+Mahkemece, dava konusu haberin, basın özgürlüğü kapsamında kaldığı gerekçesiyle davanın reddine karar verilmiştir.
+03/10/2016 tarih ve 675 sayılı Olağanüstü Hâl Kapsamında Bazı Tedbirlerin Alınması Hakkında Kanun Hükmünde Kararname'nin ''Dava ve takip usulü'' başlıklı 16/1. maddesinde 20/7/2016 tarihli ve 2016/9064 sayılı Bakanlar Kurulu Kararıyla ülke genelinde ilan edilen olağanüstü hal kapsamında yürürlüğe konulan kanun hükmünde kararnameler gereğince kapatılan kurum, kuruluş, özel radyo ve televizyonlar, gazete, dergi, yayınevi ve dağıtım kanalları ile bunların sahibi gerçek veya tüzel kişiler aleyhine 17/8/2016 tarihinden önce açılan davalar ile bu kapsamda Hazine ile ... Genel Müdürlüğüne husumet yöneltilen davalarda mahkemelerce, 15/8/2016 tarihli ve 670 sayılı Olağanüstü Hal Kapsamında Alınması Gereken Tedbirler Hakkında Kanun Hükmünde Kararnamenin 5'inci maddesi uyarınca dava şartı yokluğu nedeniyle ret kararı verileceği düzenlenmiştir.
+Davalı ...A.Ş.'nin bu kapsamda anılan Kanun Hükmünde Kararname'ye ekli listede belirtilen şirketler arasında olduğu anlaşıldığından, dava hakkında 675 sayılı Kanun Hükmünde Kararname'nin 16. maddesi kapsamında değerlendirme yapılmak üzere kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 23/10/2017 gününde oybirliğiyle karar verildi.
