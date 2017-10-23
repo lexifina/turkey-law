@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2016/12565 E. , 2017/7207 K.
+
+"İçtihat Metni"Davacılar 1... T.A.Ş. Genel Müd.(... ) 2-... A.Ş.(temlik alan) vek. Av.... ile davalılar 1-... 2-... 3-... vek. Av. ... ile ihbar olunanlar 1... Yapı Kooperatifi vek. Av. ... 2-... 3-... 4-... 5-... 6-... 7-... arasında görülen dava hakkında ... 1. Asliye Ticaret Mahkemesinden verilen 16/10/2012 gün ve 2005/434 E. - 2012/518 K. sayılı hükmün onanmasına ilişkin Dairemizin 24/12/2015 gün ve 2015/8889 E. - 2015/17623 K. sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davacı vekilinin karar düzeltme isteminin REDDİNE, 65,40-TL harç ve takdiren 275,00-TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 23/10/2017 gününde oybirliğiyle karar verildi.
