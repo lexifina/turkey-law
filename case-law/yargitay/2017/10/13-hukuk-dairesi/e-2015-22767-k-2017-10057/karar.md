@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2015/22767 E. , 2017/10057 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Tüketici Mahkemesi
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı vekili, müvekkilinin davalıdan 17/10/2014 tarihinde 66.591,29 TL bedelle satın aldığı aracın ilk günden beri muhtelif zamanlarda ani hız kaybı ve durma gibi arıza çıkardığını aracın aynı şikayetle 3 kez servise götürüldüğünü son olarak 24/10/2014 tarihinde aracın müvekkiline teslim edildiğini, müvekkilinin araca olan güvenini kaybettiğini ileri sürerek aracın ayıpsız misli ile değiştirilmesine karar verilmesini istemiştir.
+Davalı, davacının şikayetlerinin ücretsiz onarım ile giderildiğini, araçta tekrarlı ve çözülemeyen bir arıza olmadığını davacının seçimini ücretsiz onarım hakkından yana kullanmış olduğunu belirterek davanın reddine karar verilmesini dilemiştir.
+Mahkemece, yapılan yargılama toplanan deliller hükme esas alınan bilirkişi raporu ve tüm dosya kapsamına göre; Davacının aracı 17/10/2014 tarihinde aldığı ve arızaların 21/10/2014 tarihine kadar birden fazla kere ortaya çıktığı tüketici seçimlik haklarından onarım hakkını kullansa bile aynı arızanın tekrar etmesi durumunda 11. maddede yazılı diğer seçimlik haklarını kullanabileceği gerekçesiyle davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Davacı 6502 sayılı yasanın 11. maddesi uyarınca ücretsiz onarım hakkını talep etmiş ve kullanmış olup hükme esas alınan bilirkişi raporunda da vasıtada herhangi bir bir arızanın olmadığı test sürüşü ile anlaşılmıştır. Hal böyle olunca; davacı onarım hakkını kullandığına ve seçimlik hakkını bu şekilde tükettiğine göre sonradan aracın ayıpsız misli ile değiştirilmesine yönelik bir diğer seçimlik hakkını kullanamaz. Açıklanan bu hususlar dikkate alınmadan yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine,2. bentte açıklanan nedenlerle temyiz edilen hükmün davalı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere, 23/10/2017 gününde oybirliğiyle karar verildi.
