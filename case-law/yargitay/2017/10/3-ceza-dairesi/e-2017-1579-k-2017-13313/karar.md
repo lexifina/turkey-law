@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2017/1579 E. , 2017/13313 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanık ... hakkında mala zarar verme suçundan kurulan mahkumiyet hükmüne ilişkin temyiz itirazlarının incelenmesinde;
+Tayin edilen adli para cezasının tür ve miktarına göre, hükmün 1412 sayılı CMUK’un 305/1. maddesi gereğince temyizi mümkün bulunmadığından, sanığın temyiz isteminin 6217 sayılı Kanun'un 26/1. maddesi ile 5320 sayılı Kanun'a eklenen geçici 2. maddesi gözetilerek CMUK’un 317. maddesi uyarınca istem gibi REDDİNE,
+2) Sanıklar hakkında kasten yaralama suçundan kurulan mahkumiyet hükümlerine ilişkin temyiz itirazlarının incelenmesinde;
+a) UYAP sisteminden alınan güncel nüfus kayıt örneğine göre, sanık ...'in mahkemenin hüküm tarihinden sonra, temyiz inceleme tarihinden önce 12.07.2017 tarihinde öldüğünün anlaşılması karşısında, sanık hakkında açılan kamu davası ile ilgili olarak 5237 sayılı TCK'nin 64/1. maddesinin değerlendirilmesinde zorunluluk bulunması,
+b) Suç tarihinde uzlaşma kapsamında olmayan mala zarar verme suçu ile birlikte işlenmesi nedeniyle 5271 sayılı CMK'nin 253/3. maddesi uyarınca TCK'nin 86/1. maddesinde düzenlenen kasten yaralama suçunun uzlaşmaya tabi olmadığı ancak mala zarar verme suçunun 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. maddesine göre uzlaşma kapsamında kalması nedeniyle TCK'nin 86/1. maddesinde düzenlenen kasten yaralama suçunun da uzlaşma kapsamında olacağı gözetilerek; sanık ... ile katılan arasında 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaştırma işlemi yapılması için dosyanın uzlaştırma bürosuna gönderilmesi, uzlaştırma girişiminin başarısızlıkla sonuçlanması halinde yargılamaya devamla hüküm kurulması lüzumu,
+
+Kabule göre de;
+c) 28.06.2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 81. maddesi ile 5275 sayılı Kanunun 106/3. maddesinde; “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” şeklindeki düzenlemeye aykırı olarak, sanık ... hakkındaki hükümde infaz yetkisini kısıtlayacak şekilde verilen adli para cezasının ödenmemesi durumunda hapse çevrileceğine karar verilmesi,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görüldüğünden, sanık ... hakkında diğer yönleri incelenmeyen hükmün ve sanık ... hakkındaki hükmün bu sebeplerden dolayı 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 23.10.2017 gününde oybirliğiyle karar verildi.
