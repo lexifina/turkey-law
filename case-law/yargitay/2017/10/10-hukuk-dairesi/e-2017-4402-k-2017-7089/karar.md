@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2017/4402 E. , 2017/7089 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, trafik kazası sonucu ölen sigortalının hak sahiplerine bağlanan aylık ve cenaze giderinin davalılardan müteselsilen tahsili istemine ilişkindir.
+Mahkemece, bozmaya uyarak ilâmında belirtildiği şekilde, davanın kabulüne karar verilmiştir.
+Hükmün, davalı ... şirketi vekilince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dava, hukuki nitelikçe trafik kazası sonucu ölen sigortalının hak sahiplerine bağlanan aylık ve yapılan ödemelerin 1479 sayılı Kanunun 63. maddesi kapsamında davalılardan müteselsilen tahsili istemine ilişkin olup, mahkemece, davalı ...'ın tam kusurlu olduğu gerekçesiyle yazılı şekilde davanın kabulüne karar verilmiştir.
+Davanın yasal dayanağı 1479 sayılı Yasanın 63. maddesidir. Anılan maddenin ikinci fıkrasının, ikinci cümlesine göre; Kurumun sigortalıya veya hak sahiplerine yaptığı Kanunda sayılan yardımların tutarı için üçüncü kişilere, istihdam edenlere ve diğer sorumlulara rücu etme hakkı bulunmaktadır. Bu hak, rücu edilecek kişilerin sorumlulukları, üçüncü kişinin suç sayılan hareketi ile Kanunda belirtilen yardımların yapılmasını gerektiren bir halin doğması ve sigortalı yada hak sahiplerine yardım yapılması koşuluna bağlanmıştır.
+Diğer yandan, zorunlu mali sorumluluk sigortası; “Motorlu bir aracın karayolunda işletilmesi sırasında bir kimsenin ölümüne veya yaralanmasına, bir şeyin zarara uğramasına neden olması halinde, o aracı işletenin, zarara uğrayan üçüncü kişilere karşı olan mali ve hukuki sorumluluğunu belli limitler dahilinde güvence altına almak” üzere oluşturulmuştur. Dolayısıyla sigorta şirketinin, zorunlu mali mesuliyet sigortası kapsamında Kurumun rücu alacağından sorumluluğu; kaza tarihi itibariyle geçerli olan poliçede yazılı
+nedeniyle poliçe limiti dahilinde, sigortalı ya da hak sahiplerine ödeme yapıldığının geçerli belgelerle kanıtlanması durumunda, sigorta şirketinin mükerrer ödeme ile karşı karşıya bırakılmaması bakımından, ödediği miktar oranında tazmin sorumluluğundan kurtulduğunun kabulü gereklidir. Sigorta şirketinin sorumluluğu poliçe kapsamıyla olmakla birlikte zarar ile de sınırlıdır.
+Mahkemece, davalılardan sigorta şirketinin sigortalıya ödeme yaptığı anlaşılmakla, Kurum zararı ile yapılan ödemeler ve poliçe limiti mukayese edilerek sonucuna göre karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme sonucunda yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+O hâlde, davalı .... vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ....'ne iadesine, 23.10.2017 gününde oybirliğiyle karar verildi.
