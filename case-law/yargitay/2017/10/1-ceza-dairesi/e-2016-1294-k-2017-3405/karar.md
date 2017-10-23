@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2016/1294 E. , 2017/3405 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : TCK'nun 81/1, 35/2, 29/1, 62/1 maddeleri uyarınca 5 yıl 7 ay 15 gün hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+1)Oluşa ve dosya içeriğine göre, sanığın olaydan kısa bir süre önce tartışmış olduğu mağduru evinden getirmiş olduğu 44 cm uzunluğundaki baltanın sapı ile göğüs bölgesine birden fazla vurmak suretiyle yaraladığı, almış olduğu darbelerin etkisi ile kalbi duran mağdurun yapılan tıbbi müdahale ile hayata döndürüldüğü olayda; teşebbüs nedeniyle 9 yıldan 15 yıla kadar hapis cezası öngören TCK'nun 35. maddesi ile yapılan uygulama sırasında meydana gelen zarar ve tehlikenin ağırlığı birlikte gözetilerek makul bir ceza tayini yerine yazılı şekilde 9 yıl hapis cezasına hükmolunması suretiyle eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2)Toplanan deliller karar yerinde incelenip, sanık ...'nın mağdur ...'e yönelik kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, kusurluluğu etkileyen sebeplerden haksız tahrikin nitelik ve derecesi ile takdiri indirim sebebi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümde eleştiri ve düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin suç niteliğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı Kararı ile TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulama kanuna aykırı ise de, bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK'nun 322. maddesinin tanıdığı yetkiye dayanılarak hüküm fıkrasının mahsus bölümünde yer alan TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek TCK'nun 53/1-2-3. maddesinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 23/10/2017 gününde oybirliği ile karar verildi.
