@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/721 E. , 2017/3537 K.
+
+"İçtihat Metni"Davacı ... Beton Elemanları Ür. San. ve Tic. A.Ş. ile davalı ... İnş. Müh. Taah. Tur. San. Tic. Ltd. Şti., birleşen 2010/489 Esas sayılı davada davacı ... İnş. Müh. Taah. Tur. San. Tic. Ltd. Şti. ile davalı ... Beton Elemanları Ür. San. ve Tic. A.Ş. arasındaki davadan dolayı ... 9. Asliye Ticaret Mahkemesince verilen 09.07.2015 gün ve 2010/447-2015/477 sayılı hükmü bozan Dairemizin 07.12.2016 gün ve 2015/5403-2016/5051 sayılı ilâmı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezasının karar düzeltme isteyen davacı-birleşen dosya davalısına, 275,00 TL para cezasının karar düzeltme isteyen davalı-birleşen dosya davacısına yükletilmesine, 23.10.2017 gününde oybirliğiyle karar verildi.
