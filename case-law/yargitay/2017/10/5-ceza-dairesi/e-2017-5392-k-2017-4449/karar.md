@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5392 E. , 2017/4449 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Yozgat Ağır Ceza Mahkemesiyle Tokat 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Yozgat Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tokat 2. Ağır Ceza Mahkemesinin 31/05/2017 gün ve 2017/119 E. 2017/7 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/10/2017 tarihinde oybirliğiyle karar verildi.
