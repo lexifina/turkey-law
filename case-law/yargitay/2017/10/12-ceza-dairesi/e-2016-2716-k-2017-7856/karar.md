@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2016/2716 E. , 2017/7856 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Karar tarihi : 25/12/2014
+Suç : Taksirle öldürme
+Hüküm : TCK'nun 85/2, 62, 52/2, 52/4, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Oluşa ve kabule göre; yönetimindeki otomobille seyir halindeyken, kendisine yanan kırmızı ışığı gördüğünde durmak için frene basan, ancak yerleşim yeri hız limitleri üzerinde bir hızla seyretmesi nedeniyle duramayıp, kırmızı ışıkta geçerek kazaya neden olan sanık hakkında bilinçli taksir koşullarının oluştuğu gözetilmeksizin tayin olunan cezasının TCK'nın 22/3. maddesi uyarınca arttırılmaması aleyhe temyiz bulunmadığından bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında hükmolunan uzun süreli hapis cezasının adli para cezasına çevrilmesine dayanak teşkil eden uygulama maddesinin gösterilmemesi sureti ile CMK'nın 232/6. maddesine aykırı davranılması,
+2-Sanık hakkında hükmedilen hapis cezasının adli para cezasına çevrilmesi esnasında, adli para cezasının belirlenmesine esas tam gün sayısının belirlenmemesi suretiyle TCK‘nın 52/3. maddesine aykırı davranılması,
+3-Hükmedilen adli para cezası taksitlerinden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceği hususuna hükümde yer verilmemek suretiyle TCK'nın 52/4. maddesine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 2. fıkrasının (d) bendinin başına "Sanığa verilen 2 yıl 6 ay hapis cezasının sanığın kişiliği, sosyal ve ekonomik durumu ve suçun işlenmesindeki özellikler nazara alınarak TCK‘nın 50/4 ve 50/1-a. maddesi gereğince adli para cezasına çevrilmesine; TCK‘nun 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 910 tam gün olarak belirlenmesine" ibarelerinin eklenmesine, hükmün 2. fıkrasının (e) bendinin devamına "taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına" ibaresinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24/10/2017 tarihinde oybirliğiyle karar verildi.
