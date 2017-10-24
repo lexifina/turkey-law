@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/8041 E. , 2017/7229 K.
+
+"İçtihat Metni"dına Av. ... ile ... arasındaki dava hakkkındsıfatıyla verilen 10.03.2015 gün ve 2014/692-2015/118 Karar sayılı Hükmün temyizen incelenmesi davacı kurum avukatı tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Dosya arasından, uyuşmazlığı aydınlatmaya yeterli belgelerin bulunmadığı anlaşılmakla,
+Davalının kurumca iptal edildiği anlaşılan aylığına ilişkin tüm belgeleri içerir 2105821927 sayılı Tahsis dosyasının onaylı ve okunaklı bir sureti ile aylığın kesilmesi ve borç tahakkuku ile ilgili belgelerin davacı kurumdan sorularak celbi ile, davalının davacı Kuruma olan borcu kabule ve yeniden bağlanacak aylığından kesinti yoluyla tahsiline dair dilekçesinin bulunup bulunmadığı hususu ile Kurumca yapılan işlemlere dair tüm belgelerin onaylı birer suretlerinin dosyası arasına celbi sonrasında temyiz itirazlarının incelenmesi için gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 24.10.2017 gününde oybirliğiyle karar verildi.
