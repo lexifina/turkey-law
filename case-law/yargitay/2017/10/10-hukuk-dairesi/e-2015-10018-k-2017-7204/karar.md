@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2015/10018 E. , 2017/7204 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, davacının prim tahsilatında hazine tarafından karşılanması gereken tutarın iadesi istemine ilişkindir.
+Mahkemece, hükümde belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Somut olay incelendiğinde, prim bedellerinden beş puanlık kısmının Hazinece karşılanması gerektiğinden bahisle sehven yatırılan toplam 4710,77 TL nin, kuruma başvuru tarihinden işleyecek yasal faiziyle iadesi istenilmiş, mahkemece, bilirkişi raporu doğrultusunda, 2008/10-11-12 aylara ilişkin primlerde 5 puanlık hazine katkısından yararlanma hakkı bulunduğundan bahisle yazılı şekilde hüküm kurulmuş ise de; davanın yasal dayanağı olan 5510 sayılı Kanunun 81. Maddesinin (ı) bendi kapsamında araştırma yapılmadığı anlaşılmıştır.
+Davanın yasal dayanağı 5510 sayılı Kanunun 81. maddesinin (ı) bendi olup ilgi bentte “(Ek bend:15.05.2008-5763 S.K./24.mad) bu Kanunun 4 üncü maddesinin birinci fıkrasının (a) bendi kapsamındaki sigortalıları çalıştıran özel sektör işverenlerinin, bu maddesinin birinci fıkrasının (a) bendine göre malullük, yaşlılık ve ölüm sigortaları primlerinden, işveren hissesinin beş puanlık kısmına isabet eden tutar Hazinece karşılanır. İşveren hissesine ait primlerin Hazinece karşılanabilmesi için, işverenlerin çalıştırdıkları sigortalılarla ilgili olarak bu Kanun uyarınca aylık prim ve hizmet belgelerinin yasal süresi içerisinde Sosyal Güvenlik Kurumuna vermeleri, sigortalıların tamamına ait sigorta primlerinin sigortalı hissesine isabet eden tutarı ile Hazinece karşılanmayan işveren hissesine ait tutarı yasal süresinde ödemeleri, Sosyal Güvenlik Kurumuna prim, idari para cezası ve bunlara ilişkin gecikme cezası ve gecikme zammı borcu bulunmaması şarttır.” hükmüne yer verilmiştir.
+Belirtilen açıklamalar ve yasal mevzuat kapsamında, davacının söz konusu şartları taşıyıp taşımadığı davalı Kurumdan dayanak bilgi ve belgeleri ile birlikte sorulup, sonucuna göre karar verilmesi gerekirken, yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 24.10.2017 gününde oy birliğiyle karar verildi.
