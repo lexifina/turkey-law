@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2016/10705 E. , 2017/7896 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : 5271 sayılı CMK'nın 231/11. maddesi uyarınca 5237 sayılı TCK'nın 179/3-2, 62, 53/1. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanunu'nun 179/2-3, 62/1, 53. maddeleri gereğince 2 ay 15 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Antalya 15. Asliye Ceza Mahkemesinin 25/07/2012 tarihli ve 2012/695 esas, 2012/959 sayılı kararının 14/08/2012 tarihinde kesinleşmesini müteakip sanığın denetim süresi içerisinde 15/06/2014 tarihinde trafik güvenliğini tehlikeye sokma suçunu işlediği ve Antalya 22. Asliye Ceza Mahkemesi’nin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 16/12/2014 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair aynı Mahkemenin 13/03./2015 tarihli ve 2015/1 esas, 2015/213 sayılı kararını kapsayan dosya incelendi.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin verilen kararın usul ve yasaya aykırı olduğunavilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 24/10/2017 tarihinde oybirliğiyle karar verildi.
