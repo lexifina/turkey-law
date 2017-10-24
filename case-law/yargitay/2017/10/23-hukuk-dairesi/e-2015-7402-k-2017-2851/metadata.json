@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "23. Hukuk Dairesi",
+  "chamber_as_listed": "23. Hukuk Dairesi",
+  "esas_no": "2015/7402",
+  "karar_no": "2017/2851",
+  "decision_date": "2017-10-24",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=393664400",
+  "source_id": "393664400",
+  "source_sha256": "00314c6af99b7a0368ed1a8cb76b8371bbf3791bdfb294cdd319e7ea54b02592",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:393664400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
