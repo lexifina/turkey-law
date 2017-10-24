@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/21262 E. , 2017/12981 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Borçlunun usulsüz tebligat şikayeti ile icra mahkemesine yaptığı başvuru üzerine, mahkemece, şikayet kabul edilerek ödeme emri tebligatının iptaline, öğrenme tarihi olan 05.12.2014 tarihinin tebliğ tarihi olarak tespitine karar verilmiştir.
+7201 sayılı Tebligat Kanununun 32.maddesi gereğince, tebliğ usulüne aykırı yapılmış olsa bile, muhatabı tebliğ işleminden haberdar olmuş ise geçerli sayılır. Muhatabın beyan ettiği öğrenme tarihi, tebliğ tarihi olarak kabul edilir.
+Somut olayda; borçluya yapılan ödeme emri tebligatının usulsüzlüğü kabul edildiğine göre, Tebligat Kanununun 32. maddesi gereğince borçlunun bildirdiği öğrenme tarihinin tebliğ tarihi olarak kabulü gerekmektedir. Borçlu, öğrenme tarihi bildirmemişse en geç icra mahkemesine başvuru tarihi tebliğ tarihi olarak belirlenmelidir.
+Mahkemece, borçlunun öğrenme tarihine göre tebliğ tarihinin düzeltilmesi ile yetinilmesi gerekirken, ayrıca ödeme emri tebligatının iptali yönünde de hüküm kurulması isabetsiz olup, kararın belirtilen nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından bu kısım hüküm fıkrasından çıkartılmak suretiyle kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile İstanbul 8. İcra Hukuk Mahkemesi’nin 09.02.2016 tarih ve 2014/1779 E.-2016/105 K. sayılı kararının hüküm bölümünün ödeme emrinin iptaline ilişkin 2. bendinin tamamen silinerek karar metninden çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 24/10/2017 gününde oybirliğiyle karar verildi.
