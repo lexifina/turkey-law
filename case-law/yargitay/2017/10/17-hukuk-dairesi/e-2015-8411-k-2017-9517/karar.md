@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2015/8411 E. , 2017/9517 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalılar tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı borçlu...'un alacaklılarından mal kaçırmak amacıyla adına kayıtlı araçlarını diğer davalılara sattığını belirterek tasarrufların iptalini talep etmiştir.
+Davalılar, ayrı ayrı verdikleri cevap dilekçelerinde yetkili mahkemenin ikametgahları olan ... Mahkemesi olduğunu belirtmişlerdir.
+Mahkemece, davalıların yakın akraba olmaları nedeni ile tasarrufların İİK'nun 278/3-1 maddesi gereğince iptali gerektiğinden bahisle davanın kabulüne karar verilmiş; hüküm, davalılar tarafından temyiz edilmiştir.
+Dava İİK 277 ve devamı maddeleri gereğince açılmış tasarrufun İptali istemine ilişkindir.
+İptal davaları için yasada özel bir düzenleme öngörülmediğinden davanın HMK'nun 6.maddesi gereğince davalının davanın açıldığı tarihteki yerleşim yeri mahkemesinde açılması gerekir. Aynı Yasanın 7/1 maddesi gereğince de davalı birden fazla ise dava bunlardan birinin yerleşim yeri mahkemesinde açılabilir. İptal davaları ayni hakka değil kişisel hakka dayanan davalardan olduğundan davanın konusu taşınmaz bile olsa HMK'nun 12 maddesinin uygulanma imkanı yoktur. İİK'nun 282 maddesi gereğince davalı borçlu ile borçlu ile doğrudan veya dolaylı işlem yapan 3.kişiler arasında zorunlu dava arkadaşlığı bulunduğundan ve zorunlu dava arkadaşları usul işlemlerini birlikte yapmak zorunda olduklarından yetki itirazının davalılarca birlikte ileri sürülmesi yasa gereğidir. Yalnız bir davalı tarafından ileri sürülen yetki itirazı hukuki sonuç doğurmaz. HMK’nun 60.maddesine göre ise zorunlu dava arkadaşları birlikte hareket etmek zorundadır. Ancak duruşmaya gelmiş olan dava arkadaşlarının yapmış oldukları usul işlemleri, usulüne uygun olarak davet edildiği halde duruşmaya gelememiş olan dava arkadaşları bakımından da hüküm ifade eder.
+Somut olayda, davalıların ikametgahları ... olup davalı üçüncü kişiler ... ve ... ayrı ayrı süresi içinde yetki itirazında bulunmuş, davalı borçlu tarafından yapılmış yetki itirazı süresinde değil ise de davalı borçlu ilk duruşmaya katılmadığından onun yönünden de geçerli olmuştur.
+Bu durumda mahkemece, yetki itirazının kabulü ile dosyanın görevli ... Asliye Hukuk Mahkemesine gönderilmesine karar verilmesi gerekirken esastan karar vermesi usul ve yasaya aykırıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle davalıların temyiz itirazlarının kabulü ile sair yönler incelenmeksizin hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalılara geri verilmesine 24.10.2017 gününde oybirliğiyle karar verildi.
