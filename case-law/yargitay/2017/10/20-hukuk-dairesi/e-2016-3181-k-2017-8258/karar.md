@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2016/3181 E. , 2017/8258 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... ... ve arkadaşları kayyımı olan Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+... ilçesi, ... mevkii 2155 parsel sayılı taşınmaz, 4660 m2 yüzölçümüyle tarla niteliği ile davalılar adına tapuda kayıtlıdır.
+Davacı ... Yönetimi, çekişmeli taşınmazın kesinleşen orman sınırları içinde kaldığı, öncesi itibarıyla ve halen orman sayılan yer olduğu iddiasıyla, tapu kaydının iptali ile orman niteliği ile Hazine adına tapuya tesciline, el atmanın önlenmesine karar verilmesi istemiyle dava açmış, mahkemece, davanın kısmen kabulüne, taşınmazın tapu kaydının iptali ile orman niteliği ile Hazine adına tesciline, el atmanın önlenmesi isteminin reddine karar verilmiş, hüküm davalı ... ... ve arkadaşları kayyımı olan Hazine vekili tarafından temyiz edilmiştir.
+Dava, orman savına dayalı olarak açılan tapu kaydının iptali, tescil, el atmanın önlenmesi istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 3116 sayılı Kanun hükümlerine göre 1944 yılında yapılıp 1949 yılında ilan edilerek kesinleşen orman kadastrosu, 1950 yılında 5653 sayılı Kanun hükümlerine göre yapılan makiye ayırma işlemi, 1965 yılında arazi kadastrosu, 1982 yılında kesinleşen 6831 sayılı Kanunun 1744 sayılı Kanun ile değişik 2. madde uygulaması, 23/08/1991 tarihinde kesinleşen 6831 sayılı Kanunun 3302 sayılı Kanun ile değişik aplikasyon ve 2/B madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırma sonucunda çekişmeli taşınmazın orman tahdidi içinde kalan ve tamamı eylemli orman olan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince Hazineden harç alınmasına yer olmadığına 24/10/2017 gününde oy birliği ile karar verildi.
