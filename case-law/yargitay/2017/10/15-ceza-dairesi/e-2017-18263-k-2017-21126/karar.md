@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/18263 E. , 2017/21126 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 5237 sayılı TCK'nın 157/1, 62, 52/2, 53. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanık hakkında verilen mahkumiyet hükümleri sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanığın, kendisini Cumhuriyet Savcısı olarak tanıtarak menfaat temin etmesi şeklinde iddia ve kabul edilen eyleminin, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 14. maddesi ile 5237 sayılı TCK'nın 158/1. maddesine eklenen (l) bendi kapsamında kaldığı ve delillerin takdiri ile değerlendirme yetki ve görevinin üst dereceli ağır ceza mahkemesine ait olduğu anlaşılmış ise de; halen geçerliliğini sürdüren 10.06.1942 gün 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ile Yargıtay Ceza Genel Kurulu’nun 23.05.2000 gün ve 111-117; 27.12.2011 gün ve 2010/1-158-2011/296 sayılı kararlarında da vurgulandığı üzere merci tayini kararları kesin olup, tekrar değerlendirme konusu yapılamayacağı, somut olaya ilişkin yapılan yargılama sırasında da, Şanlıurfa 3. Ağır Ceza Mahkemesi ile Birecik Asliye Ceza Mahkemesi arasında çıkan görev uyuşmazlığı sonucunda, Yargıtay 5. CD’nin 03.12.2013 tarih ve 2013/15977-2013/11642 sayılı ilamıyla Birecik Asliye Ceza Mahkemesinin görevsizlik kararının kaldırılmasına karar verildiği belirlendiğinden, bu kapsamda yapılan incelemede;
+Sanığa yüklenen dolandırıcılık suçu hakkında, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaştırma işlemleri için gereği yapılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini zorunluluğu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 24/10/2017 tarihinde oybirliğiyle karar verildi.
