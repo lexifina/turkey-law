@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2016/1326 E. , 2017/3447 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Ağır Ceza Mahkemesi
+SUÇ : Yağma amacıyla öldürme, nitelikli yağma
+HÜKÜM : 1-Yağma amacıyla öldürme suçundan; TCK.nun 82/1-h, 62, 53. maddeleri uyarınca; müebbet hapis cezası,
+2-Nitelikli yağma suçundan; TCK.nun 149/1-a-h, 62, 53. maddeleri uyarınca; 10 yıl hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ... hakkında maktule ...'e yönelik bir suçun işlenmesini kolaylaştırmak amacıyla kasten nitelikli öldürme ve maktule ve mağdur ...'e yönelik konutta yağma suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezaları azaltıcı takdiri indirim sebebi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedenleri dışında bir isabetsizlik görülmediğinden, sanık ve müdafiinin sübuta, eksik incelemeye, delillerin takdirine, etkin pişmanlığa, vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, 24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı Kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin sanık hakkında bu madde ile yaptığı uygulamalar ve mahkemenin gerekçe ve hüküm kısmında sanık hakkında konutta yağma suçunun sübut bulduğu söylendiği halde yazılı biçimde hüküm kısmında 149/1-a, h. maddesinin belirtilmesi yasaya aykırı ise de, bu hususlar yeniden yargılamayı gerektirmediğinden, CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkralarında yer alan 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümlerin "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde, yine hüküm fıkrasının 2 numaralı bendinde yer alan "149/1-a, h" ifadesinin çıkartılarak "149/1-d" olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN kısmen re'sen de temyize tabii hükümlerin tebliğnamedeki düşünceye kısmen uygun olarak ONANMASINA, 24/10/2017 tarihinde oybirliğiyle karar verildi.
