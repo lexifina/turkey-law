@@ -1,0 +1,19 @@
+5. Hukuk Dairesi 2016/10917 E. , 2017/23038 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Vek.Av....
+2-... vd.Vek.Av.... ....
+3-... vd.Vek.Av....
+4-... vd.Vek.Av....
+5-... vd.Vek.Av....
+6-... Vek.Av....
+7-... vd.
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davada karar verilmesine yer olmadığına dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı ......vd. tarafından verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, konusuz kalan dava hakkında karar verilmesine yer olmadığına karar verilmiş; hüküm, davalı ... ... vd. tarafından temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, konusuz kalan dava hakkında karar verilmesine yer olmadığına karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı ... ...vd.'nin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 24/10/2017 gününde oybirliğiyle karar verildi.
