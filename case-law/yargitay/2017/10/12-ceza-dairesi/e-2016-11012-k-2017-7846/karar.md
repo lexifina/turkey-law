@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/11012 E. , 2017/7846 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : 5237 sayılı TCK'nın 179/3-2, 62, 50/1-a, 52/2. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, alkol tespitinin usulüne uygun yapılmadığına ilişkin sair temyiz itirazlarının reddine, ancak;
+1- Daha önce hapis cezasına mahkum edilmemiş bulunan sanık hakkında tayin edilen 25 gün hapis cezasının adli para cezasına çevrilmesine karar verilirken, 5237 sayılı TCK'nın 50/3. maddesi delaletiyle 50/1-a maddesinin dayanak gösterilmesi gerektiğinin gözetilmemesi,
+2- Ödenmeyen adli para cezasının hapse çevrileceği ihtarına hükümde yer verilmemek suretiyle 5237 sayılı TCK'nın 52/4. maddesine muhalefet edilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının (3) numaralı bendinde yer alan “TCK 50/1-a” ibaresi hükümden çıkarılarak yerine, “TCK'nın 50/3. maddesi delaletiyle 50/1-a” ibaresinin ve aynı bendin sonuna da, “ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına” cümlesinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24/10/2017 tarihinde oybirliğiyle karar verildi.
