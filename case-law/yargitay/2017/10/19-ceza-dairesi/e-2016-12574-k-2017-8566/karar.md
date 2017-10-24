@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2016/12574 E. , 2017/8566 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+2004 Sayılı İcra İflas Kanunu'nun 44. maddesinin 1. fıkrasında, ''Ticareti terk eden bir tacir 15 gün içinde keyfiyeti kayıtlı bulunduğu ticaret siciline bildirmeye ve bütün aktif ve pasifi ile alacaklılarının isim ve adreslerini gösteren bir mal beyanında bulunmaya mecburdur. Keyfiyet Ticaret Sicili Memurluğunca ticaret sicili ilanlarının yayınlandığı gazete'de ve alacaklıların bulunduğu yerlerde de mutat ve münasip vasıtalarla ilan olunur. İlan masraflarını ödemiyen tacir beyanda bulunmamış sayılır'' ve aynı Kanun'un 337/a maddesinin 1. fıkrasında, ''44'üncü maddeye göre mal beyanında bulunmayan veya beyanında mevcudunu eksik gösteren veya aktifinde yer almış malı veya yerine kaim olan değerini haciz veya iflas sırasında göstermeyen veya beyanından sonra bu malları üzerinde tasarruf eden borçlu, bundan zarar gören alacaklının şikâyeti üzerine, üç aydan bir yıla kadar hapis cezası ile cezalandırılır.'' hükümleri yer almaktadır.
+Sanığın temyiz dilekçesinde aynı eylem nedeniyle şikayet üzerine Antalya 2. İcra Ceza Mahkemesinin 2013/1430 Esas sayılı dosyasından yargılanması sonucu beraat ettiğini ileri sürmesi karşısında anılan dava dosyasının getirtilip incelenerek sonucuna göre sanığın hukuki durumunun tayini zorunluluğu
+Kabule göre de;
+19/09/2012 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle Ceza Muhakemesi Kanunu'nun 253. maddesinde değişiklik yapılarak madde içeriğinden "etkin pişmanlık hükümlerine yer verilen suçlar ile" ibaresinin çıkarılması nedeniyle özel bir etkin pişmanlık hükmü olan 2004 sayılı İcra ve İflas Kanunu'nun 354. maddesinin aynı Kanun'un 337/a maddesinde düzenlenen suç yönünden uzlaşma kurumunun uygulanmasına engel teşkil etmemesi, suçun işlenmesinden sonra fail ile
+mağdur arasındaki çekişmeyi bir uzlaştırmacının girişimiyle kısa zamanda tarafların özgür iradeleriyle ve adli merciler daha fazla meşgul edilmeden sonuçlandırmayı amaçlayan uzlaşmanın soruşturma ve kovuşturmalarda mutlaka öncelikle uygulanması zorunlu bir maddi ceza ve ceza muhakemesi hukuku kurumu olması ve İcra ve İflas Kanunu'nun 354. maddesinin yerine geçip anılan maddenin uygulanmasını ortadan kaldırmaması karşısında, sanık hakkında 6763 sayılı Kanun'un 34. maddesiyle değişik CMK'nın 253, 254. maddelerinin uygulanması zorunluluğu,
+Bozmayı gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 24/10/2017 tarihinde oybirliğiyle karar verildi.
