@@ -1,0 +1,15 @@
+1. Ceza Dairesi 2016/1625 E. , 2017/3475 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Tasarlayarak öldürme, 6136 sayılı Kanuna muhalefet, mala zarar verme
+HÜKÜM : 1- 6136 sayılı Kanunun 15/1, TCK.nun 62/1, 52/2, 53/1 maddeleri uyarınca 8 ay 10 gün hapis ve 2000 TL adli para cezası,
+2- TCK.nun 151/1, 62/1, 53/1 maddeleri uyarınca 10 ay hapis cezası,
+3- TCK.nun 82/1-a, 62/1, 53/1 maddeleri uyarınca müebbet hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+1- Toplanan deliller karar yerinde incelenip, sanık ...'in, mala zarar verme, 6136 sayılı Yasaya muhalefet suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç nitelikleri tayin, takdire ilişkin cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, verilen hükümlerde düzeltme nedeni dışında bir isabetsizlik görülmediğinden, sanık ve sanık müdafinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, 24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı Kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulama yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkralarında yer alan 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3 maddelerinin tatbikine" şeklinde, değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, re'sen de temyize tabi hükmün tebliğnamedeki düşünce gibi ONANMASINA,
+2- Sanık ...'in maktule yönelik eyleminden kurulan hüküm yönünden yapılan incelemede;
+Dairemizin yerleşik uygulamasına göre tasarlamadan söz edilebilmesi için; failin, bir kimsenin vücut bütünlüğü veya yaşam hakkına karşı eylemde bulunmaya sebatla ve koşulsuz olarak karar vermiş olması, düşünüp planladığı suçu işlemeden önce makul bir süre geçmesine ve ulaştığı ruhi sükûnete rağmen bu kararından vazgeçmeyip sebat ve ısrarla fiilini icraya başlaması ve gerçekleştirmeyi planladığı fiili, belirlenmiş kurgu dâhilinde icra etmesi gerekmekte olup, somut olayda sanığın öldürme kararını aynı gün öğleden sonra verdiği, öldürme kararını verdiği an ile icraya başladığı zaman aralığında ruhsal dinginliğe ulaşıldığını kabule elverişli makul sürenin geçtiğinin kabul edilemeyeceği halde, TCK’nun 81. maddesi uyarınca cezalandırılması gerektiği gözetilmeden, yanılgılı değerlendirme sonucu tasarlama hükümlerinin ayrıca uygulanması,
+Anayasa Mahkemesinin 08.10.2015 tarih ve 2015/85 sayılı Kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri dikkate alındığında, sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmekle, sanık hakkında kurulan hükmün tebliğnamedeki düşünce hilafına BOZULMASINA, 24/10/2017 gününde oybirliği ile karar verildi.
