@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/1802 E. , 2017/21194 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Sanıklar hakkında ayrı ayrı TCK'nın 158/1-f- son, 62, 52 ve 53. maddeleri gereğince, TCK'nın 204/1, 62 ve 53. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından, sanıkların mahkumiyetlerine ilişkin hükümler, sanık ... ... ile sanık ... müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü,
+Sanıkların, ... İnşaat şirketi hesabından keşide edilmiş suça konu 13.500 TL bedelli lehtarı önce ... Mühendislik şirketi yazılı olan, ancak daha sonra bu lehtarın üstünün çizilerek... Boya şirketi yazılan çeki, katılan ... Boya şirketine ait sahte kaşe ile ciro edip, alınan araç karşılığında sanık ... tarafından katılan ...’e verildiği, sanıkların bu surette nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediği iddia ve kabul olunan somut olayda,
+Gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından, öncelikle sanıkların karşılaştırmaya esas yazı, rakam ve imza örneklerinin temin edilerek, çekin ön yüzündeki yazı-rakam ve imza ile çekin arka kısmında ilk ciranta olarak el ile yazılmış ... Boya Ltd. Şti. yazılarının hangi sanık tarafından yazılmış olduğuna ilişkin olarak bilirkişi raporu alınması, ayrıca yine...İnşaat Turizm Gıda İhtiyaç Maddeleri Ltd Şti yetkilisi ...’ın tanık sıfatıyla beyanının alınması, alınacak beyanında özellikle sanık ...’e şirketi temsil etmesi veya çek keşide etmesi için yazılı veya sözlü yetki verip vermediği hususlarının sorulması ve toplanan tüm delillerin sonucuna göre sanıkların hukuki durumunun tayin ve takdirinin gerektiği gözetilmeden eksik incelemeyle yazılı şekilde sanıklar hakkında mahkumiyet hükmü verilmesi,
+Bozmayı gerektirmiş, sanık ... ... ile sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 24/10/2017 tarihinde oybirliğiyle karar verildi.
