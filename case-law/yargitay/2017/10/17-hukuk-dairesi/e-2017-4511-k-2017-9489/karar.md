@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2017/4511 E. , 2017/9489 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, müvekkilin maliki olduğu un fabrikasının davalı şirket nezdinde Yangın Sigortası Poliçesi ile sigortalı olduğunu, yağan yağmur nedeniyle oluşan taşkın neticesinde fabrika deposundaki buğdayların hasarlandığını, hasar miktarının 5.094.193,44 TL olduğunu belirterek 5.094.193,44 TL hasar bedelinin 23.01.2012 tarihinden itibaren işleyecek ticari temerrüt faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı ... şirketi vekili,sigortalanan işyerinde sel hadisesinin meydana gelmediğinin açık olduğunu, gerçekten bir zarar var ise de bunun emtianın nem oranının ve dolayısıyla kızışmanın artması ile gerçekleştiğini, Yangın Sigortası Genel Şartları’nın A.4.4. maddesi uyarınca bu şekilde meydana gelen hasarın teminat kapsamı dışında olduğunu, su basması olayının gerçekten yaşandığı kabul edilse dahi davacı ... ettirenin Yangın Sigortası Poliçe Genel Şartları’nın B.1/1.2 uyarınca gerekli kurtarma ve yardım önlemlerini almadığını ve bu yükümlülüklerini ihlal ettiğini, bunun yanı sıra Yangın Sigortası Poliçe Genel Şartları’nın B.1/1.7 maddesinde yer alan araştırma ve inceleme yapılmasına izin verme yükümlülüğünü ihlal ettiğini belirterek davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne, 5.094.193,44 TL tazminatın 05.04.2012 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline, davacıya avans olarak ödenen 1.004.348,08 TL'nin infazda nazara alınarak toplam alacak miktarından mahsubuna, karar verilmiş; hüküm, davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 260.988,27 TL kalan onama harcının temyiz eden davalıdan alınmasına 24/10/2017 gününde oybirliğiyle karar verildi.
