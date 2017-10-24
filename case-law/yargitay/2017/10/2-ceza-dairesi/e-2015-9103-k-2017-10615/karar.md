@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2015/9103 E. , 2017/10615 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+TCK'nın 51/2. maddesinde yer alan "Cezanın ertelenmesi, mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi koşuluna bağlı tutulabilir. Bu durumda koşul gerçekleşinceye kadar cezanın infaz kurumunda çektirilmesine devam edilir. Koşulun yerine getirilmesi halinde, hakim kararıyla hükümlü infaz kurumundan derhal salıverilir" hükmünün, aynı zamanda etkin pişmanlık başlığı altında, TCK'nın 168. maddesi gereğince cezadan indirim nedeni olduğu, yasal bir indirim nedeninin aynı zamanda hapis cezasının infaz edilmiş sayılmasını gerektirecek şekilde erteleme koşulu olarak belirlenmesinin mümkün bulunmadığı, aksine uygulamanın soruşturma sırasında zararı tamamen ve rızaen tazmin eden sanık aleyhine sonuç doğuracağı dolayısıyla kanuna uygun olmadığı gözetilmeden sanık hakkında belirlenen hapis cezasının tazmin koşulu ile ertelenmesine karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamış, kısa süreli olmayan hapis cezası ertelenen sanık hakkında, mahkumiyetinin yasal sonucu olarak 5237 sayılı TCK'nın 53. maddesinde sayılan hak yoksunluklarının uygulanmamasına karar verilmiş ise de, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün ONANMASINA, 24/10/2017 gününde oy birliğiyle karar verildi.
