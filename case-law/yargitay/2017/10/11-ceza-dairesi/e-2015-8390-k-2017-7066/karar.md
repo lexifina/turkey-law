@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2015/8390 E. , 2017/7066 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yargıtay Ceza Genel Kurulunun 29/04/2014 tarih ve 2014/12-89 Esas, 2014/226 Karar sayılı ilamında da belirtildiği üzere, 7201 sayılı Tebligat Kanunu'nun 35. maddesine göre, yapılan tebliğatın geçerli olabilmesi için, ilgilinin kendisine veya adına tebliğ yapılabilecek kimselere belirtilen adreste kanunun gösterdiği usullere göre önceden tebliğ yapılmış olmasının gerektiği; somut durumda ise, sanık ...'nün sorgusunda belirttiği adrese daha önceden yapılmış bir tebligat bulunmadığı, sanığa gerekçeli kararın T.K. 35. maddesine göre tebliğine ilişkin 10.08.2009 tarihli tebligatın geçersiz olduğu, anlaşıldığından; sanık müdafiinin temyiz isteminin süresinde olduğunun kabulü ile yapılan incelemede;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Sanık hakkında tekerrüre esas alınan 3167 sayılı Kanunun 16/1 maddesi uyarınca verilen mahkumiyetine ilişkin eyleminin hükümden sonra 31.01.2012 tarih ve 28193 sayılı Resmi Gazete'de yayımlanarak 03.02.2012 tarihinde yürürlüğe giren 6273 sayılı Çek Kanununda Değişiklik Yapılmasına Dair Kanun ile suç olmaktan çıkarılması karşısında TCK'nın 58. maddesinin uygulanma olanağının kalmaması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından 5237 sayılı TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 25.10.2017 tarihinde oybirliğiyle karar verildi.
