@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2016/3746 E. , 2017/8349 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalılar Hazine ve Orman Yönetimi tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+Dava kadastrodan önceki hukukî nedene dayalı tapu iptal ve tescil davası olduğundan; kadastro tespit tarihi olan 2008 yılının 20 yıl öncesine ait hava fotoğrafları ve bu hava fotoğraflarından üretilen memleket haritalarının bulunduğu yerden getirtildikten sonra dava dosyası, raporları hükme dayanak yapılan fen, ziraat ve orman bilirkişilerine verilerek; hava fotoğraflarının ve memleket haritalarının ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de hava fotoğrafı ve meleket haritası ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita ve hava fotoğrafları komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazların konumunu çevre parsellerle birlikte hava fotoğrafları ve harita üzerinde gösterilmesi ayrıca hava fotoğrafları, kadastro paftası ile çakıştırılıp stereoskop aletiyle incelenerek, davaya konu taşınmazın üzerinde neler gözüktüğünü (bitki örtüsü, ağaçların cinsi, sayısı, yaşı, kapalılık oranı vb), orman sayılan yerlerden olup olmadığını, orman sayılan yerlerden değil ise kullanım durumunu, kullanım varsa ne olarak kullanıldığını, tasarruf sınırlarını belirtir şekilde müşterek imzalı krokili ek rapor alınıp dosyaya konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun 302/4. maddesi ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın yerel mahkemeye gönderilmesine 25/10/2017 günü oy birliğiyle karar verildi.
