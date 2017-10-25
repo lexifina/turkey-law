@@ -1,0 +1,25 @@
+22. Hukuk Dairesi 2015/18292 E. , 2017/22824 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : TESPİT
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraflar vekilleri tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, kısa çalışma ödeneğinin iadesine yönelik kurum işleminin iptali ile davalı kuruma borçlu olmadığının tespitine karar verilmesini talep etmiştir.
+Davalı vekili, davacı şirketin kısa çalışma ödeneği şartlarını yerine getirmediğinin anlaşılması üzerine ödenen meblağın geri iadesinin istendiğini savunarak, davanın reddini istemiştir.
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davacının davalı kuruma kısmen borçlu olmadığının tespitine karar verilmiştir.
+Hüküm taraf vekillerince temyiz edilmiştir.
+Uyuşmazlık, taraflar arasındaki ilişkinin 4857 sayılı İş Kanunu kapsamında değerlendirilip değerlendirilemeyeceği ve bu bağlamda iş mahkemesinin görevi noktasında toplanmaktadır.
+4857 sayılı İş Kanunu'nun 1. maddesinin ikinci fıkrası gereğince, 4. maddedeki istisnalar dışında kalan bütün işyerlerine, işverenler ile işveren vekillerine ve işçilerine, çalışma konularına bakılmaksızın bu Kanunun uygulanacağı belirtilmiştir.
+5521 sayılı İş Mahkemeleri Kanunu'nun 1. maddesine göre ise, iş mahkemelerinin görevi “İş Kanununa göre işçi sayılan kimselerle işveren veya işveren vekilleri arasında iş akdinden veya iş Kanununa dayanan her türlü hak iddialarından doğan hukuk uyuşmazlıklarının çözülmesi”dir. İşçi sıfatını taşımayan kişinin talepleriyle ilgili davanın, iş mahkemesi yerine genel görevli mahkemelerde görülmesi gerekir.
+Dava konusu ihtilafın yasal dayanağı 4447 sayılı Yasa'nın Ek 1. maddesidir. Sözü edilen bu yasa maddesinde,”Genel ekonomik, sektörel veya bölgesel kriz ile zorlayıcı sebeplerle işyerindeki haftalık çalışma sürelerinin geçici olarak önemli ölçüde azaltılması veya işyerinde faaliyetin tamamen veya kısmen geçici olarak durdurulması hallerinde, işyerinde üç ayı aşmamak üzere kısa çalışma yapılabilir.
+Bu Kanuna göre sigortalı sayılan kişileri hizmet akdine tabi olarak çalıştıran işveren, kısa çalışma talebini, derhal gerekçeleri ile birlikte Türkiye İş Kurumuna, varsa toplu iş sözleşmesi tarafı sendikaya bir yazı ile bildirir. Talebin uygunluğunun belirlenmesine ilişkin usul ve esaslar, ilgili kurum ve kuruluşların da görüşü alınarak Çalışma ve Sosyal Güvenlik Bakanlığınca çıkarılacak yönetmelikle belirlenir.
+Kısa çalışma halinde İşsizlik Sigortası Fonundan kısa çalışma ödeneği ödenir. İşçinin kısa çalışma ödeneğine hak kazanabilmesi için, hizmet akdinin feshi hariç işsizlik sigortası hak etme koşullarını yerine getirmesi gerekir.
+Günlük kısa çalışma ödeneği; sigortalının son oniki aylık prime esas kazançları dikkate alınarak hesaplanan günlük ortalama brüt kazancının %60’ıdır. Bu şekilde hesaplanan kısa çalışma ödeneği miktarı, 4857 sayılı Kanunun 39 uncu maddesine göre 16 yaşından büyük işçiler için uygulanan aylık asgari ücretin brüt tutarının %150’sini geçemez. Kısa çalışma ödeneğinden yararlananlara ait sigorta primlerinin aktarılması ve sağlık hizmetlerinin sunulmasına ilişkin işlemler 5510 sayılı Kanunda belirtilen esaslar çerçevesinde yürütülür. Kısa çalışma ödeneği olarak yapılan ödemeler başlangıçta belirlenen işsizlik ödeneği süresinden düşülür.
+Zorlayıcı sebeplerle kısa çalışma yapılması halinde, kısa çalışma ödeneği ödemeleri 4857 sayılı Kanun'un 24. maddesinin (III) numaralı bendinde ve aynı Kanun'un 40. maddesinde öngörülen bir haftalık süreden sonra başlar.
+Bu maddede yer alan kısa çalışma ödeneğinin süresini altı aya kadar uzatmaya ve işsizlik ödeneğinden mahsup edilip edilmeyeceğini belirlemeye Bakanlar Kurulu yetkilidir.
+İşverenin hatalı bilgi ve belge vermesi nedeniyle yapılan fazla ödemeler, yasal faizi ile birlikte işverenden tahsil edilir.”
+Somut olayda davacı şirket işveren, davalı ise Türkiye İş Kurumudur. Taraflar arasındaki uyuşmazlık 4857 sayılı İş Kanunu'ndan değil 4447 sayılı Kanundan kaynaklanmaktadır. 4447 sayılı Yasa'nın Ek 1. maddesinde “Kısa Çalışma ve Kısa Çalışma Ödeneği” kullandırılması ile ilgili çıkan ihtilafların iş mahkemesinde görüleceğine dair bir hüküm bulunmamaktadır. Yine davanın tarafları arasında işçi işveren ilişkisi de bulunmamaktadır. Bu haliyle davanın iş mahkemesi yerine genel görevli mahkemelerde görülmesi gerekir. Davanın görevsizlik nedeniyle reddine karar verilmesi gerekirken işin esasına girilerek karar verilmesi isabetsizdir. Görev hususu kamu düzenine ilişkin olup dava şartı olduğundan bu husus re'sen nazara alınmalı ve karar bozulmalıdır.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı sebeple BOZULMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, bozma sebebine göre tarafların diğer temyiz itirazlarının incelenmesine yer olmadığına, 25.10.2017 tarihinde oybirliğiyle karar verildi.
