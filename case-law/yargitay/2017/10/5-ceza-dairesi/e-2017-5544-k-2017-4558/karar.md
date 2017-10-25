@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5544 E. , 2017/4558 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 11. Ağır Ceza Mahkemesiyle Afyonkarahisar 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine göre yerinde görülmeyen Afyonkarahisar 1. Ağır Ceza Mahkemesinin 09/06/2017 gün ve 2017/299 E. 2017/241 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/10/2017 tarihinde oybirliğiyle karar verildi.
