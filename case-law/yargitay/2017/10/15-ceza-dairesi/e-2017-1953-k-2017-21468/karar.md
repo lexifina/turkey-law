@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/1953 E. , 2017/21468 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanıkların beraatine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıkların ... Sigorta Aracılık Hizmetleri Limited Şirketi yetkilisi oldukları ve 07/05/2007 tarihli Acentelik Sözleşmesi ile ... Sigorta A.Ş acentesi olarak çalışmaya başladıkları, senet, çek veya açık hesapla sigorta işlemleri yaptıkları halde, katılan şirkete prim borçlarını ödemedikleri iddia edildiği olayda; mahkeme tarafından aldırılan bilirkişi raporunda;sanıkların sahibi olduğu şirketin katılan şirkete 74.470.35 TL sigorta prim borcunun bulunduğunun tespit edildiği, ancak sanıkların sigorta poliçe primlerini müşterilerden tahsil edemedikleri ve bu sebeple katılan firmaya yatıramadıkları, bu hususun sanıklar tarafından tutulan cari kayıtlarla tespit edildiği ancak kebir ve yevmiye defterlerinin teslim edilmemesi sebebiyle karşılaştırma yapılamadığının belirtilmesi karşısında; gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından sanıklara ait defter ve belgelerinin temin edilerek bunlar üzerinde alanında uzman bilirkişi heyeti marifetiyle yapılacak inceleme sonucunda; sanıkların tahsil edemedikleri prim miktarlarının kesin olarak tespit edilmesi neticesinde uhdelerinde katılan firmaya ait para bulunup bulunmadığının belirlenmesi ile sanıkların hukuki durumunun tayin ve tespiti gerekirken eksik inceleme ile yazılı şekilde beraat hükmü verilmesi;
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA 25.10.2017 tarihinde oybirliğiyle karar verildi.
