@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2016/1905 E. , 2017/12417 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1)Ziraat bilirkişisinden rapor alınmadan doğrudan elektrik bilirkişisinden rapor alındığının anlaşılması karşısında; suç tarihinde sulama yapılan alan ve tarladaki ekili ürünün cinsinin tespitinden sonra, ziraatçi ve elektrikçi bilirkişiler marifetiyle tutanağa konu olan tarlada keşif yapılarak, ziraatçi bilirkişiden tarlanın yüzölçümü, ekilen ürünlerin hangi sürelerde ve ne kadar sulanma ihtiyacının olduğu, başlangıçtan hasat dönemi sonuna kadar kaç defa sulandığına ilişkin ayrıntılı rapor aldırılıp, ziraatçi bilirkişinin raporu doğrultusunda uzman elektrikçi bilirkişiden de, suç tarihine kadar kurulu güce ve arazide yürütülen tarımsal faaliyete göre tüketilmesi gereken elektrik miktarının tespiti için ek rapor alınarak,
+2)Alınacak bilirkişi raporu sonucunda, sanığın karşılıksız yararlanma kastıyla hareket ettiğinin tespiti halinde, katılan kurumun normal tarifeye göre vergili ve cezasız gerçek zararının ne olduğunun bilirkişiye hesaplattırılarak, sanık hakkında kamu davası açılmadan önce katılan kurum tarafından talep edilen zararı soruşturma aşamasında tazmin eden sanık hakkında kamu davası açılamayacağından, CMK'nın 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle sanıklar hakkındaki kamu davasının düşürülmesi, zarar karşılanmıyor ise sanıklara kaçak elektrik kullanım bedelini hükümden önce ödemeleri halinde TCK'nın 168/5. maddesi uyarınca etkin pişmanlıktan yararlanabilecekleri hususu hatırlatılıp, talep etmeleri halinde zararı gidermeleri için kendilerine makul bir süre verilerek sonucuna göre sanıkların hukuki durumunun değerlendirilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, Üst Cumhuriyet Savcısı'nın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 25/10/2017 tarihinde oybirliğiyle karar verildi.
