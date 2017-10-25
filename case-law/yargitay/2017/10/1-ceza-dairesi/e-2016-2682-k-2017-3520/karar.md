@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2016/2682 E. , 2017/3520 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme
+HÜKÜM : Sanık hakkında kasten öldürme suçundan beraat-direnme.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... hakkında maktule ...’ya yönelik eylemleri nedeniyle yapılan yargılama sonunda sanık hakkında kasten öldürme suçundan beraatine dair Kahramanmaraş 2. Ağır Ceza Mahkemesinin 23.10.2009 tarih 2009/105E, 2009/173 K. sayılı hükmü katılan müdafii tarafından temyizi üzerine, Dairemizin 26.12.2013 tarih, 2011/4633 esas ve 2013/8177 karar sayılı Kararı ile “... ve... soyadlı ailelerin çocukları arasında cep telefonundan yüksek sesle müzik dinleme nedeniyle çıkan tartışmanın kavgaya dönüşmesi üzerine, olaya dahil olan her iki ailenin yakınları arasında taşlı ve sopalı kavganın meydana geldiği, sanıklardan... ve...’in av tüfekleri ile karşı gruptakilere hedef gözeterek ateş ettikleri, sesler üzerine olay yerine gelen maktul ... ve oğlu mağdur ...’ün kendilerine doğru taş atılması üzerine evlerine doğru kaçtıkları sırada, sanık ...’nin yaklaşık 50 metre mesafeden maktül ve mağdura doğru 9’luk tabir edilen iri saçma taneleri içeren av tüfeği fişekleri ile birden fazla ateş ederek maktül ve mağdurun yaralanmasına neden olduğu, maktül ...'ın aldığı yaralar sonucu vefat ettiği anlaşılmakla; sanık ...’nin eylemine uyan kasten öldürme suçundan cezalandırılması yerine, yazılı şekilde beraatine karar verilmesi,” gerekçesiyle oybirliği ile bozulduğu, bozma kararı üzerine yerel mahkemece önceki hükümde direnilmesine karar verildiği görülmekle; 6763 sayılı Ceza Muhakemesi Kanununun 36. maddesiyle değişik 5271 sayılı CMK’nun 307. maddesi ve aynı Kanunun 38. maddesi ile değişik 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanuna eklenen geçici 10. maddesi uyarınca, Cumhuriyet savcısının temyizi üzerine yapılan incelemede,
+Dairemizce verilen bozma kararı usul ve yasaya uygun olup yerel mahkemenin direnme gerekçesi yerinde görülmediğinden dosyanın direnme konusunda karar verilmek üzere Yargıtay Ceza Genel Kuruluna gönderilmesi amacıyla Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25/10/2017günü oybirliği ile karar verildi.
