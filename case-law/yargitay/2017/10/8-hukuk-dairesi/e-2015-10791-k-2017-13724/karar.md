@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2015/10791 E. , 2017/13724 K.
+
+"İçtihat Metni"MAHKEMESİ:İcra Hukuk Mahkemesi
+DAVATÜRÜ:Şikayet
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davacı tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+KARAR
+Takibe konu ara karar, ihtiyati tedbir kararı olup, bu kararın infazı ile ilgili istek İİK'nun 25/a maddesine göre infaz edilemez. Bu tür kararlarda tedbirin infazı için mahkemesince icra müdürlüğü veya yazı işleri müdürü veya bir başka adliye görevlisi infaz memuru olarak tayin edilir. 6100 sayılı HMK'nun 394.madde (HUMK. m. 101) ve bunu izleyen maddeler uyarınca mahkemece verilen ihtiyati tedbir kararlarının esasına ve infazına yönelik şikayetlere de tedbir kararını veren mahkemece (somut olayda Aile Mahkemesi'nce) bakılması zorunludur. Bu durumda, ilgilinin ihtiyati tedbir kararının yerine getirilmesini infaz memurundan istemesi gerekirken ilamlı icra takibi yoluna başvurulması ve icra emrinin tebliği hukuken mümkün değildir. Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Mahkeme kararının İİK'nun 366. ve HUMK'nun 428. maddeleri uyarınca ONANMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 27,70 TL peşin harcın onama harcına mahsubu ile kalan 3,70 TL'nin temyiz edenden alınmasına, 25.10.2017 tarihinde oybirliğiyle karar verildi.
