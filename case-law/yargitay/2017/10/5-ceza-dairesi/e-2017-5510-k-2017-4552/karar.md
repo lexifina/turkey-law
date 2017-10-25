@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5510 E. , 2017/4552 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve banka veya kredi kartlarının kötüye kullanılması suçlarından sanık ... hakkında yapılan yargılama sırasında; İstanbul 5. Ağır Ceza Mahkemesiyle Samsun 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Samsun 1. Ağır Ceza Mahkemesinin 28/04/2017 gün ve 2017/284 E. 2017/184 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/10/2017 tarihinde oybirliğiyle karar verildi.
