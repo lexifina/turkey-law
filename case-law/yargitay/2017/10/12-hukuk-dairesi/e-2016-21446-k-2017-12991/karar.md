@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2016/21446 E. , 2017/12991 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-Alacaklının temyiz itirazlarının incelenmesinde;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA),
+2-Borçluların temyiz itirazlarının incelenmesinde;
+Alacaklı tarafından kambiyo senetlerine mahsus icra yolu ile başlatılan takipte, borçlular ... ve ... Gıda ve Tarım Ürünleri İth. İhr. Tic. ve San. Ltd. Şti.'nin icra mahkemesine başvurusunda; takip konusu bonolarda ihtilaf vukuunda ... mahkemelerinin yetkili kılındığının açıkça belirtildiğini, ayrıca borçlu şirketin ticaret siciline kayıtlı bulunduğu adresin ... ili olması sebebiyle icra takibinin ... İcra Müdürlüğünde yapılması gerektiğini ileri sürerek yetkiye ilişkin itirazda bulundukları, mahkemece, muhatap banka, çekin keşide yeri ve borçlunun ikametgahının ... olduğu anlaşıldığından yetki itirazının kabulüne karar verildiği görülmektedir.
+Somut olayda, takip ... ve .... Gıda ve Tarım Ürünleri İth. İhr. Tic. ve San. Ltd. Şti hakkında başlatılmış olup her iki borçlu birlikte yetki itirazında bulunmuştur. Mahkeme tarafından verilen kararda, sadece borçlulardan ... gösterilmiş ve hüküm kısmında da onunla ilgili yetki itirazı kabul edilmiştir. Diğer borçlu ... Gıda ve Tarım Ürünleri İth. İhr. Tic. ve San. Ltd. Şti hakkında ise yetki itirazı ile ilgili olumlu olumsuz bir hüküm kurulmamıştır.
+O halde mahkemece, şikayet eden bu borçlu şirket yönünden de yetki itirazı incelenip olumlu olumsuz bir karar verilmek üzere hükmün bozulması gerekmiştir.
+SONUÇ : Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre sair temyiz itirazların şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 25/10/2017 gününde oybirliğiyle karar verildi.
