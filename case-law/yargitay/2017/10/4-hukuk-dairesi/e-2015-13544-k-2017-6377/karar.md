@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2015/13544 E. , 2017/6377 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 14/10/2014 gününde verilen dilekçe ile hakaret etmek suretiyle kişilik haklarına saldırı nedenine dayalı manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair 27/05/2015 günlü kararın davalı tarafından temyizi üzerine temyiz talebinin reddine ilişkin 08/09/2014 günlü ek kararın Yargıtay’ca incelenmesi davalı tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Karar davalıya 31/07/2015 tarihinde tebliğ edilmiş, davalı 08/09/2015 tarihinde sunduğu dilekçesi ile hükmü temyiz etmiş, mahkemece 08/09/2015 tarihli ek karar ile davalının süresinde olmayan temyiz talebi reddedilmiş, ek karar davalıya 14/09/2015 tarihinde tebliğ edilmiş olup, davalı tarafından 22/09/2015 tarihinde ek karar temyiz edilmiştir. HUMK.nun 432/5. maddesi uyarınca ek kararın tebliğinden itibaren 7 günlük yasal temyiz süresinin geçtiği anlaşılmaktadır. Bu nedenle temyiz dilekçesinin REDDİNE ve peşin alınan harcın istek halinde geri verilmesine 25/10/2017 gününde oybirliğiyle karar verildi.
