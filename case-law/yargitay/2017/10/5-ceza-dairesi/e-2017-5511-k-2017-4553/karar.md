@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5511 E. , 2017/4553 K.
+
+"İçtihat Metni"İcra İflas Kanununa muhalefet kapsamında rehin alacaklısına zarar verme suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Konya 4. İcra Ceza Mahkemesiyle İzmir 2. İcra Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 2. İcra Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 4. İcra Ceza Mahkemesinin 18/07/2017 gün ve 2017/521 E. 2017/957 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/10/2017 tarihinde oybirliğiyle karar verildi.
