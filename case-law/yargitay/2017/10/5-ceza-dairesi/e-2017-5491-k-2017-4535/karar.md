@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5491 E. , 2017/4535 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 5. Ağır Ceza Mahkemesiyle Kahramanmaraş 1. Ağır Ceza Mahkemesi ve Elbistan Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 5. Ağır Ceza Mahkemesi ile Kahramanmaraş 1. Ağır Ceza Mahkemesi kararlarındaki gerekçelere göre, yerinde görülmeyen Elbistan Ağır Ceza Mahkemesinin 14/08/2017 gün ve 2017/133 E. 2017/173 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/10/2017 tarihinde oybirliğiyle karar verildi.
