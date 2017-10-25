@@ -1,0 +1,17 @@
+15. Ceza Dairesi 2017/1837 E. , 2017/21344 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : 1-TCK’nun 204/1, 62/1, 53/1. maddeleri uyarınca mahkumiyet
+2-TCK’nun 158/1-f-son, 62/1, 52/2-4, 53/1, 58/6 maddeleri uyarınca mahkumiyet
+
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, katılandan aldığı mallar karşılığı ciro ederek verdiği 5.500.TL bedelli çekin tamamen sahte olduğunun anlaşıldığı, sanığın bu şekilde resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işlediği iddia edilen olayda:
+1-Sanık hakkında resmi belgede sahtecilik suçundan verilen mahkumiyet hükmüne yönelik yapılan temyiz incelemesinde:
+Sanığın savunması, katılan beyanı, bilirkişi raporu ve dosya kapsamına göre sanığın tamamen sahte olarak düzenlenmiş çekle mal almak suretiyle atılı suçu işlediği anlaşıldığından sanığın mahkumiyetine yönelik mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın suç kastı olmadığına ve sübuta ermediğine yönelik temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2-Sanık hakkında nitelikli dolandırıcılık suçundan verilen mahkumiyet hükmüne yönelik yapılan temyiz incelemesinde:
+Sanığın savunması, katılan beyanı, bilirkişi raporu ve dosya kapsamına göre sanığın tamamen sahte olarak düzenlenmiş çekle mal alarak menfaat temin etmek suretiyle atılı suçu işlediği anlaşıldığından sanığın mahkumiyetine yönelik mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5237 Sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f), (j) ve (k) bentlerinde belirtilen nitelikli hallerde suçtan elde edilen haksız menfaati belli ise; TCK'nın 52. madde hükmü de gözetilmek sureti ile haksız menfaatin iki katından az olmayacak şekilde temel adli para cezası aynı Kanun'un 61. maddesi uyarınca gün olarak belirlenerek artırım ve indirimler gün üzerinden yapıldıktan sonra, ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı 52/2. madde hükmü gereğince 20-100 TL arasında takdir edilecek miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerekirken doğrudan elde edilen haksız menfaatin iki katı esas alınmak suretiyle fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin ''11.000. TL'', ''9.166. TL'' ibarelerinin çıkartılması yerine sırası ile ''550 gün'',''458 gün adli para cezası ile cezalandırılmasına, aynı yasanın 52 maddesi gereğince günlüğü 20,00.TL den hesap edilerek sanığın 9.160.TL adli para cezasıyla cezalandırılmasına” terimlerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 25.10.2017 tarihinde oybirliği ile karar verildi.
