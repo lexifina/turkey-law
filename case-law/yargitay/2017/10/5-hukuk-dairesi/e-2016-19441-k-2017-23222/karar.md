@@ -1,0 +1,19 @@
+5. Hukuk Dairesi 2016/19441 E. , 2017/23222 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının tahsili istemine ilişkindir.
+Mahkemece davanın kısmen kabul kısmen reddine karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor ve yapılan inceleme hüküm kurmaya elverişli değildir. Şöyle ki;
+1-) Dava konusu ... Mahallesi 33 ada 2, 3, 4 ve 9 parsel sayılı taşınmazlar arsa niteliğindedir. Kamulaştırma Kanunu'nun kıymet takdir esaslarını belirten 11.maddesinin 1.fıkrasının arsalara ilişkin (g) bendi uyarınca, arsaların bedelinin değerlendirme gününden önceki özel amacı olmayan emsal satışlara göre hesaplanması zorunludur.
+Bu itibarla, emsal satışların değerlendirme tarihindeki karşılıklarının fiyat artış endekslerinin uygulanması suretiyle tespiti, bundan sonra emsal ile dava konusu taşınmazın eksik ve üstün yönlerinin neler olduğu ve oranları açıklanmak suretiyle değer biçilmesi gerekir.
+Dosyada yer alan ... Belediye Başkanlığının 02.04.2015 tarihli yazısında dava konusu taşınmazların imar parseli olduğu ve imar uygulama planı içinde düzenleme ortaklık payı düşüldüğü bildirilmesine rağmen, aynı belediyenin 21.03.2016 tarihli yazısında dava konusu taşınmazlardan düzenleme ortaklık payı alınmadığı belirtilmiştir.
+Hükme esas alınan bilirkişi raporunda dava konusu taşınmazlardan imar düzenleme ortaklık payı kesintisinin yapılıp yapılmadığı hususunda yukarıda sözü edilen belediye yazıları arasındaki çelişki giderilmeden düzenleme ortaklık payı indirimi yapılmadığı gibi, emsal olarak incelenen taşınmaz ile dava konusu taşınmazın arasında
+8 kat fark olduğu belirtilerek değer biçilmiş olup, aralarında bu kadar fark olan taşınmazın dava konusu taşınmaza emsal alınacak nitelikte olmadığından alınan rapor hüküm kurmaya elverişli değildir.
+Bu durumda; taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re'sen emsal celbi yoluna gidilmesi, dava konusu taşınmazın, değerlendirme tarihi itibariyle, emsal alınacak taşınmazın ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere olan mesafesini de gösterir krokisi fen bilirkişisine işaretlettirilip, dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu ile mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+2-Davacıların paylarına düşen irtifak hakkı karşılığının hatalı hesaplanması ve gerekçeli kararın hüküm kısmında dava konusu her bir taşınmazdaki davacılara ait payların tapu kayıtlarından farklı gösterilmesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 25/10/2017 gününde oybirliğiyle karar verildi.
