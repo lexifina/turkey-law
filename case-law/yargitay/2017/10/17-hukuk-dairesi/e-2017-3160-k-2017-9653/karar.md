@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2017/3160 E. , 2017/9653 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+-K A R A R-
+
+Mahkemece verilen karar davalı .... vekilince temyiz edilmiştir. Davalı .... vekiline gerekçeli karar tebliğ edilmiş, davalı vekilinin temyiz dilekçesi havale edilmiş ve maktu temyiz harcı yatırılmıştır. Ancak temyiz harç ve masraflarının eksik yatırıldığı anlaşılmakla, mahkemece 12/05/2017 tarihli muhtırayla davalı ... vekiline tebliğden itibaren bir haftalık kesin süre içinde eksik temyiz harcının yatırılması gerektiği, aksi takdirde temyiz talebinden vazgeçmiş sayılacağına karar verileceği ihtar edilmiştir. İşbu ihtarın 23/05/2017 tarihinde davalı ... vekiline tebliğ edildiği halde muhtırada belirtilen temyiz harcı davalı .... vekili tarafından verilen 1 haftalık kesin süre içinde değil de kesin süreden sonra 02.06.2017 tarihinde yatırılmıştır.
+1086 sayılı HUMK'nın 434/son maddesi “Temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Bunların eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren hakim veya mahkeme başkanı tarafından verilecek yedi günlük kesin süre içinde tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen süre içinde harç ve giderler tamamlanmadığı takdirde, mahkeme kararın temyiz edilmemiş sayılmasına karar verir. Bu kararın da temyiz edilmesi halinde 432'nci maddenin son fıkrası hükmü kıyasen uygulanır.” hükmündedir. Yani temyiz harç ve masraflarının yasal süresi içinde tamamlanmadığının tespiti durumunda mahkemece temyiz isteminden vazgeçilmiş sayılacağına dair bir karar verilmesi gerekir. Dosyanın tetkikinden davalı
+... şirketi vekiline çıkartılan muhtıra sonrası harç ve masrafların süresinde tamamlanıp tamamlanmadığı tespit edilmek suretiyle bir karar verilmediği anlaşılmakla, muhtıra, tebligat ve belgeler değerlendirilmek suretiyle bir karar verilmesi, ardından mahkeme kararının taraflara usulüne uygun olarak tebliğ edilerek, bu kararın temyiz edilmesi durumunda ise temyiz istemlerinin incelenebilmesi için iade edilmek üzere dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 26/10/2017 tarihinde oybirliğiyle karar verildi.
