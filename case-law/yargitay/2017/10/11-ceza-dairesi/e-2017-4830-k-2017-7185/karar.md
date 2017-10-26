@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/4830 E. , 2017/7185 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 43. maddesi uyarınca; “bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi ya da aynı suçun birden fazla kişiye karşı tek bir fiille işlenmesi” durumunda zincirleme suç hükümlerinin uygulanması mümkün olup, sanığın müşteki adına sahte olarak düzenlediği 30.07.2009 düzenleme tarihli suça konu üç adet bonoyu kredi borcuna karşılık bankaya teminat olarak verdiği olayda; bonoların aynı anda mı yoksa farklı zamanlarda mı bankaya verildiği konusunda bir delil bulunmaması karşısında, gerçeğin kuşkuya yer vermeyecek bir biçimde belirlenebilmesi için müşteki adına düzenlenen sahte senetlerin bankaya aynı anda mı yoksa farklı tarihlerde mi verildiği hususu araştırıldıktan sonra sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, senetlerin aynı tarihte verilmiş olmaları halinde zincirleme suça ilişkin hükümlerin uygulanamayacağı gözetilmeden eksik inceleme ile yazılı şekilde hüküm kurulması, Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 26.10.2017 tarihinde oybirliğiyle karar verildi.
