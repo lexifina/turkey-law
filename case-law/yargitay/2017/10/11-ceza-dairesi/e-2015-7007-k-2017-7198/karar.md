@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2015/7007 E. , 2017/7198 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+1-Dolandırıcılık suçundan kurulan mahkumiyet hükümlerine yönelik sanıkların temyiz itirazlarının incelenmesinde;
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 03.03.1998 gün ve 6/8-69 sayılı kararında da açıklandığı üzere, önceden doğmuş bir borç için hileli davranışlarda bulunulması halinde borç, kandırıcı nitelikteki davranışlar sonucu doğmayacağından dolandırıcılık suçunun oluşmayacağı cihetle somut olayda; suça konu senedin gönderilen mallara karşılık olarak, katılana verildiği tüm dosya kapsamından anlaşılmakla, dolandırıcılık suçunun unsurlarının oluşmadığı gözetilmeden ve önceden doğan borç karşılığı senedin alındığı kabul edildiği halde, sanıklar hakkında beraat yerine mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA,
+2-Resmi belgede sahtecilik suçundan kurulan mahkumiyet hükümlerine yönelik sanıkların temyiz itirazlarının incelenmesinde;
+a)Suça konu senet aslının dosyada bulunmaması ve mahkemece duruşma esnasında inceleme yapılmadığının anlaşılması karşısında, belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri hakime ait olduğu cihetle, suça konu senet aslı celp edilerek incelenmek suretiyle özelliklerinin duruşma tutanağına yazılması ve denetime olanak verecek şekilde dosya içine konulması, unsurlarının tam olduğu ve aldatıcılık niteliği bulunduğunun belirlenmesi halinde, sanıkların ve tanık ...’in resmi kurumlardan temin edilecek imza ve yazı örnekleri getirtilip, huzurda alınan yazı ve imza örnekleri ile birlikte suça konu senet üzerindeki yazı rakam ve imzaların kimin eli ürünü olduğu hususunda bilirkişi incelemesi yaptırılıp, sanıkların hukuki durumlarının takdir ve tayini yerine eksik araştırma ile yazılı şekilde mahkumiyet kararı verilmesi,
+b)Kabule göre de; sanıklar hakkında yasal ve yeterli gerekçe gösterilmeden CMK’nın 231/6. maddesindeki hususlar tartışılmadan soyut olarak “takdiren” sözcüğüne dayanılarak 5728 sayılı Kanunla değişik CMK’nın 231. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 26.10.2017 tarihinde oybirliği ile karar verildi.
