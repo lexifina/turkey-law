@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2017/4627 E. , 2017/4563 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma, zimmet
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanıklar hakkında zimmet suçundan iddianame ile kamu davası açıldığı, 3628 sayılı Yasanın 17 ve 18. maddelerine göre Hazine ve ilgili Bakanlığın bu suçun zarar göreni olduğu, bu sıfatlarının gereği olarak CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip oldukları davaya katılma ve öteki haklarını kullanabilmeleri için Maliye Bakanlığı Baş Hukuk Müşavirliği ve Muhakemat Genel Müdürlüğü ve Gıda Tarım ve Hayvancılık Bakanlığının duruşmadan haberdar edilmeleri gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre de kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek; hükümlerin bildirilmesinin gerektiği ve ancak dosyada ilgili Bakanlığın duruşmadan haberdar edildiğine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; evvela davanın Gıda Tarım ve Hayvancılık Bakanlığına haber verildiğini ve hükümlerin tebliğ edildiğini gösteren bilgi ve belgeler var ise dosya içine konulması, aksi halde anılan tebligat noksanlığının giderilmesi ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükümlerin temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlendikten sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/10/2017 tarihinde oybirliğiyle karar verildi.
