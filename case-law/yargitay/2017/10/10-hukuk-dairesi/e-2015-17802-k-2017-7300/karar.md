@@ -1,0 +1,24 @@
+10. Hukuk Dairesi 2015/17802 E. , 2017/7300 K.
+
+"İçtihat Metni"
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı Kurum vekili ve davalılardan ... vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki belgeler okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davacı Kurum vekilinin temyiz itirazlarının reddine,
+2-Davalılardan ... vekilinin temyiz itirazlarının incelenmesine gelince;
+5510 sayılı Kanunun başlığını taşıyan 4. bölümünde 25 – 42. maddeler yer almakta olup 32. maddede, ölüm sigortasından sağlanan haklardan birisinin, hak sahiplerine ölüm aylığı bağlanması olduğu açıklanmış, “Uzun vadeli sigorta kolları bakımından üçüncü kişinin sorumluluğu” başlıklı 39. maddenin 1. fıkrasında da, üçüncü bir kişinin kastı nedeniyle malûl veya vazife malûlü olan sigortalıya veya ölümü durumunda hak sahiplerine, bu Kanun uyarınca bağlanacak aylığın başladığı tarihteki ilk peşin sermaye değerinin yarısı için Kurumca zarara sebep olan üçüncü kişilere rücû edileceği belirtilmiştir.
+Sigortalının iş kazasına bağlı olmaksızın ölümü durumunda hak sahiplerine, diğer koşulların da varlığı durumunda uzun vadeli nitelikteki ölüm sigortasından ölüm aylığı bağlanabilecektir. Aylık bakımından Kurum'un rücû hakkı 39/1. maddede düzenlenmiş olup 21/4. maddeden en belirgin farkı, 21/4. maddede rücû alacağından sorumluluk kusura dayalı iken 39/1. maddede kasıt koşulu söz konusudur.
+Diğer taraftan, 04.06.1958 gün 15/6 sayılı Yargıtay İçtihadı Birleştirme kararında da vurgulandığı üzere, bir davada dayanılan maddi vakıaları açıklamak tarafların, bu olguları hukuki olarak nitelendirmek, uygulanacak yasa maddelerini belirlemek ve doğru olarak yorumlayıp uygulamak da hakimin görevidir. Diğer bir deyişle; bir davada maddi olayı anlatmak taraflara, hukuki nitelendirmeyi yapmak hakime aittir (Hukuk Usulü Muhakemeleri Kanunu "HUMK." madde 76, Hukuk Muhakemeleri Kanunu "HMK." madde 33).
+Somut olayda, davaya konu trafik kazası sonucu vefat eden sigortalının haksahiplerine, 5510 sayılı Kanunun 32. maddesi kapsamında uzun vadeli sigorta kollarından olan ölüm sigortasından ölüm aylığı bağlandığı anlaşılmakta olup, bu
+./..
+
+yönde davanın yasal dayanağının 5510 sayılı Kanunun 39. maddesinin birinci fıkrası olduğu belirgindir.
+Bu yönde, 5237 sayılı Türk Ceza Kanununun "Kast" başlıklı 21. maddesi; "Suçun oluşması kastın varlığına bağlıdır. Kast, suçun kanuni tanımındaki unsurların bilerek ve istenerek gerçekleştirilmesidir." düzenlemesini içermektedir. Buna göre, Kanunun suç saydığı bir eylem dolayısıyla kişinin cezalandırılabilmesi için, kural olarak eylemin kasten işlenmiş olması gerekir. Kastın unsurları ise:
+1)Öngörme Unsuru; Failin kasten hareket etmiş sayılabilmesi için, sonuç alt unsuru da dahil olmak üzere yasal tanımda yer alan tüm unsurları öngörmüş, yani onları bilmiş olması gerekir.
+2)İsteme (irade) Unsuru; Bir şeyin bilinmiş olması, o şeyin aynı zamanda istenmiş olduğunu göstermez.Yani, öngörme, aynı zamanda isteme anlamına gelmez.Bu nedenle, failin kasten hareket ettiğini söyleyebilmek için, başta kanunda tanımlanan sonuç alt unsuru olmak üzere, öngördüğü tüm hususları aynı zamanda istemiş olması gerekir.
+Failin öngördüğü ile istediği arasında uygunluk varsa, yani öngördüğü sonuca ulaşmak için iradesini harekete geçirmişse, kastı oluşmuş sayılır ve bundan sorumlu tutulu
+5510 sayılı Kanunun 39. maddesinin birinci fıkrası hükmüne göre; Kurumun rücu hakkı, üçüncü kişinin sadece kasıtlı fiili haline özgülenmiştir. Yasanın açık ve buyurucu hükmüne göre; üçüncü kişi, kasta dayanmayan fiili sonucunda sigortalının malül kalmasına veya ölümüne neden olmuş ise, sigortalıya veya hak sahiplerine bağlanan aylıkların ilk peşin değerinin yarısından sorumlu tutulması mümkün değildir.
+Yapılan açıklamalar çerçevesinde somut olayda; davalının sevk ve idaresindeki motosikletle seyir halinde iken sigortalının sevk ve idaresindeki motosikletin şerit tecavüzü yapması neticesi meydana gelen kazada, davalının eyleminde; Kurumun rücu hakkının var olması için şart olan kast unsuru bulunmadığının belirgin olmasına göre, davanın tümden reddine karar verilmesi gerekirken, yanılgılı değerlendirme sonucu yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup bozma sebebidir.
+Kuşkusuz, hükmü temyiz etmeyen davalı hakkında davacı Kurum lehine oluşan usuli kazanılmış hak durumu gözetilmelidir.
+O hâlde, davalılardan ... vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli hüküm bozulmalıdır.
+SONUÇ : Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, temyiz harcının istek halinde davalılardan ...'a iadesine, 26.10.2017 günü oy birliğiyle karar verildi.
