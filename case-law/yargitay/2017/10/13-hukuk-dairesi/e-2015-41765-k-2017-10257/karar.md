@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2015/41765 E. , 2017/10257 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki tanıma ve tenfiz davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, ... ... Cumhuriyeti ... ... .... Eyalet Mahkemesi 12. Hukuk Dairesinin 2-12 O 384/09 numaralı dosyasında verilen 12/08/2011 tarihli kararının ve yargılama masraflarına dair masraf tespit kararının Türkiye'de tenfizine karar verilmesini talep etmiştir.
+Davalı, yabancı mahkemede açılan davadan haberdar olmadığını, bu konuda kendilerine herhangi bir tebligat yapılmadığını savunarak davanın reddini dilemiştir.
+Mahkemece, davanın ve kararın 1965 tarihli Adli ve Gayrı Adli evrakın yabancı memleketlerde tebliğine ilişkin sözleşme uyarınca Adalet bakanlığı aracılığı ile usulüne uygun şekilde davalı yana tebliğ olduğu, kesinleşme ve Apostille şerhli aslı ve usulüne uygun olarak onaylanmış gerekçeli, kesinleşme şerhli Türkçe tercümesinin dava dosyasına sunulduğu gerekçesiyle, davanın kabulüne ... ... Cumhuruyeti ... ... ... Eyalet Mahkemesi 12 Hukuk dairesinin 02/12O38409 nolu 12/08/2011 tarihli kararın tenfizine karar verilmiş, karar davalı tarafından temyiz etmiştir.
+1-Dava, yabancı mahkeme kararının tenfizi istemine ilişkindir. Davacı, davalıdan olan alacaklarının tahsili amacıyla Frankfurt Am Main mahkemesinde açılan davanın lehine sonuçlandığını ileri sürerek, söz konusu davaya ilişkin kesinleşen kararın tenfizine karar verilmesini talep etmiş, mahkemece yapılan yargılama sonunda davanın kabulü ile yabancı mahkeme kararının tenfizine karar verilmiştir. Ancak tenfizi talep olunan kararın davalıya tebliğ edilip edilmediği, tebliğ edilmişse kime, ne şekilde tebliğ edildiği, nasıl kesinleştiği, kararın tercümesinden anlaşılamadığından, Adalet Bakanlığı aracılığıyla yapılan tebligatlar araştırılıp Lahey Konvansiyonu hükümleri de değerlendirilerek sonuca göre karar verilmesi gerekirken, yazılı şekilde eksik inceleme ile karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+2-Bozma nedenine göre davalının diğer temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA, 2. bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere, 26/10/2017 gününde oybirliğiyle karar verildi.
