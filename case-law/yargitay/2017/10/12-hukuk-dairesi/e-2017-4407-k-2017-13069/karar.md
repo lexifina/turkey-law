@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2017/4407 E. , 2017/13069 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 27/02/2017 tarih, 2016/11743 Esas - 2017/2786 Karar sayılı Daire ilamının müddeti içinde tashihen tetkikinin davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İhalenin 29.01.2015 günü yapıldığı, şikayetçi alacaklının ihaleye alacağa mahsuben olduğunu belirtmeden katılarak, 05.02.2015 günü ihale bedelini herhangi bir itirazi kayıt olmaksızın yatırdığı, 02.03.2015 günü icra müdürlüğünce düzenlenen sıra cetvelinin ise, şikayet tarihi olan 09.03.2015 günü henüz kesinleşmediği, buna göre bu aşamada itirazi kayıt olmadan yatırılan ihale bedelinin geri istenemeyeceği tabiidir.
+Düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında karar düzeltme isteği yerinde görülmediği gibi HUMK'nun 440. maddesinde yazılı dört halden hiç birine de uymadığından İİK'nun 366. ve HUMK'nun 442. maddeleri uyarınca (REDDİNE), takdiren 275,00 TL para cezasının karar düzeltme isteyenden alınmasına, 65,40 TL karar düzeltme harcından, evvelce alınan harç varsa mahsubu ile eksik harcın karar düzeltme isteyenden tahsiline, 26/10/2017 gününde oybirliğiyle karar verildi.
