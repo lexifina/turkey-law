@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2016/11591 E. , 2017/7194 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanıklar hakkında TCK'nın 202/2. maddesi gereğince açılan kamu davasında; Mustafakemalpaşa Asliye Ceza Mahkemesi'nin 17.09.2009 tarih 2007/176 Esas, 2009/562 Karar sayılı kararı ile sanıkların TCK'nın 204. maddesi uyarınca 3'er yıl hapis cezası ile cezalandırılmasına karar verildiği, sanıklar tarafından kararın temyiz edilmesi üzerine Dairemizin 02.10.2014 tarihli, 2014/17854 Esas, 2014/16190 Karar sayılı kararı ile mahkumiyet kararının düzeltilerek onanmak suretiyle kesinleştiği, sanık ... müdafiinin 15.04.2016 havale tarihli dilekçesi ile karara karşı CMK'nın 308. maddesi gereğince Yargıtay Cumhuriyet Başsavcılığı'na itiraz yoluna gidilmesini talep ettiği, Yargıtay Cumhuriyet Başsavcılığı'nın 14.07.2016 tarihli KD-2016/231424 sayılı yazısı ile hükmün esasına etkili bir hususun inceleme dışı bırakılmadığı gerekçesiyle 5271 sayılı Yasanın 308. maddesi uyarınca karara itirazı gerektirir maddi ve hukuki bir sebep bulunmadığından itiraz yoluna gidilmediğini belirttiği halde, sehven yeniden dairemize gönderilen dosyanın esasa kaydedildiğinin anlaşılması karşısında, incelenmeksizin mahalline gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, esasın bu şekilde kapatılmasına, 26.10.2017 tarihinde oybirliğiyle karar verildi.
