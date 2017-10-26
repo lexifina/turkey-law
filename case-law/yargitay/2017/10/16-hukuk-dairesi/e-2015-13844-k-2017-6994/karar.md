@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/13844 E. , 2017/6994 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında... Köyü çalışma alanında bulunan 141 ada 2 parsel sayılı 2.715,33 metrekare yüzölçümündeki taşınmaz, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak davalı ... adına tespit ve tescil edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmaz içerisindeki binanın bulunduğu kısmın tapusunun iptali ve adına tapuda kayıtlı 141 ada 3 parsel sayılı taşınmaz ile birleştirilerek tesciline karar verilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiştir. Hükmün, davacı tarafından temyiz edilmesi üzerine 16.05.2013 tarihinde karar onanmıştır. Bu kez davacı tarafından 09.07.2014 tarihinde "taşınmazın gerçek durumunu bilen tanıklarının bulunduğu" iddiasıyla yargılamanın yenilenmesi talebinde bulunulmuş, mahkemece yapılan yargılama sonucunda talebin reddine karar verilmiştir. Hüküm davacı ... tarafından temyiz edilmiştir.
+İstek, yargılamanın yenilenmesine ilişkin bulunmaktadır. Hukuk Muhakemeleri Kanunu'nun 375. maddesinde yargılamanın yenilenmesi nedenleri sınırlı olarak belirtilmiştir. İleri sürülen hususlar bu nedenlerden hiçbirine uymamaktadır. Hükümde açıklanan diğer gerekçelere göre de temyiz itirazları yerinde olmadığından reddi ile usul ve Yasaya uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 26.10.2017 gününde oybirliği ile karar verildi.
