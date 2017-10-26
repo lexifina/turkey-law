@@ -1,0 +1,13 @@
+15. Hukuk Dairesi 2017/1534 E. , 2017/3626 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı bozmaya uyularak verilen hükmün temyizen tetkiki taraf vekillerince istenmiş ve temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan alacak istemine ilişkin olup, mahkemece yapılan yargılama sonunda davanın reddine dair verilen karar, taraf vekillerince temyiz edilmiştir. Davacı yüklenici, davalı ise iş sahibidir.
+1-Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın şümulü dışında kalarak kesinleşmiş olan cihetlere ait temyiz itirazlarının incelenmesinin artık mümkün bulunmamasına göre davacının tüm temyiz itirazlarının reddi gerekmiştir.
+2-Davalı yüklenici vekilinin müvekkili lehine hükmedilen vekâlet ücretine yönelik temyiz itirazına gelince:
+Davacı 21.782,14 TL alacağın tahsilini talep etmiş, mahkemece davanın esastan reddine karar verilmiştir. Kararın verildiği 2017 yılında yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin “Tarifelerin üçüncü kısmına göre ücret” başlıklı 13 üncü maddesindeki “Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için Tarifenin İkinci Kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla ... Tarifenin üçüncü kısmına göre belirlenir.” düzenlemesi uyarınca reddine karar verilen miktar üzerinden Tarifenin İkinci Kısmının Üçüncü Bölümünde belirtilen oranlarda nispi vekâlet ücretine hükmedilmesi gerekirken İkinci Bölümde belirtilen maktu vekâlet ücretine hükmedilmesi doğru olmamıştır. Kararın bu nedenle bozulması gerekir ise de, bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden kararın, 6100 sayılı HMK’nın geçici 3. maddesi yollaması ile HUMK'nın 438/VII. maddesi gereği düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının tüm temyiz itirazlarının reddine, 2. bent uyarınca davalının temyiz itirazının kabulüyle mahkeme kararının hüküm fıkrasının 4 nolu bendindeki “1.980,00 TL maktu vekâlet ücretinin” ibaresinin karardan çıkarılarak yerine “2.613,85 TL nispi vekâlet ücretinin” ibaresinin yazılmasına, kararın değiştirilmiş bu hali ile DÜZELTİLEREK ONANMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 26.10.2017 gününde oybirliğiyle karar verildi.
