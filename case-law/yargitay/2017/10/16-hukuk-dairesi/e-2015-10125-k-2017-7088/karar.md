@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/10125 E. , 2017/7088 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "davacılar taşınmazların kök murisleri....'dan kendilerine kaldığını iddia ettiği, davalı taraf ise taşınmazların davacı taraf ile miras ilişkisi bulunmayan babası....'den kaldığını savunduğu halde taşınmazların öncesinde kime ait olduğunun yeterince açıklığa kavuşturulmadığı açıklanarak; mahallinde daha önce dinlenen yerel bilirkişi ve taraf tanıkları huzuruyla yeniden keşif yapılması, taşınmazların başında dinlenecek yerel bilirkişi ve taraf tanıklarından taşınmazların öncesinde kime ait olduğu, kimden kime intikal ettiği, tarafların kök murisi .....’ya ait ise mirasçıları arasında usulüne uygun taksim edilip edilmediği hususlarında maddi olaylara dayalı bilgi alınması, bundan sonra toplanacak tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, çekişmeli taşınmaların tespit gibi tescillerine karar verilmiş; hüküm, davacılar ... ve müşterekleri tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacılardan alınmasına, 28.10.2017 gününde oybirliği ile karar verildi.
