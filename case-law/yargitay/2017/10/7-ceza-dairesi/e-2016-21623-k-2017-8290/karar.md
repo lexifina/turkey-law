@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2016/21623 E. , 2017/8290 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık ... müdafiinin temyizine yönelik yapılan incelemede;
+Sanık hakkında UYAP kayıtlarının incelenmesi sonucunda Dairemizde aynı gün incelenen 2014/31387 Esas sırasına kayıtlı, Van 1. Asliye Ceza Mahkemesi'nin 2012/121 Esas ve 2013/667 Karar sayılı dosyasında suç tarihinin 24/02/2012, iddianame düzenleme tarihinin ise 14/03/2012 olduğu gözetilerek sanığın eylemlerinin aynı suç işleme kararının icrası kapsamında kalıp kalmadığı, aralarında hukuki kesinti olup olmadığı ve TCK.nun 43/1. maddesinin uygulanıp uygulanmayacağının belirlenmesi bakımından, anılan dosyanın temyiz incelemesine konu bu dosya ile gerektiğinde birleştirildikten sonra tüm deliller birlikte değerlendirilerek sonucuna göre hüküm kurulması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA,
+Sanık ... müdafiinin ve sanık ...'ın temyizine yönelik yapılan incelemede ise;
+Doğubayazıt I. Asliye Ceza Mahkemisi'nin 2012/113 Esas, 2013/39 Karar sayılı dosyasının Dairemizin 24.11.2016 ve 2014/30796 Esas, 2016/10574 Karar sayılı ilamı ile Düzeltilerek Onandığı anlışılmakla;
+01/03/2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip 5275 sayılı Yasanın 106. maddesinin 4. ve 9. fıkralarının yeniden düzenlenip yine 01/06/2014 tarihli 6545 sayılı Yasanın 81. maddesi ile 3. ve 8. fıkralarındaki değişiklikler ve 10. fıkrasının da yürürlükten kaldırılması karşısında, hükümde infaz yetkisini kısıtlayacak şekilde adli para cezasının ödenmemesi durumunda tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceğinin belirtilmesi,
+Anayasa Mahkemesi'nin, TCK.nun 53. maddesindeki hak yoksunluklarına ilişkin 24/11/2015 günlü Resmi Gazete'de yayımlanan 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı gözönünde bulundurularak hüküm oluşturulmasının gerekmesi,
+Yasaya aykırı, sanık ... müdafiinin ve sanık ...'ın temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi uyarınca, hükümden adli para cezasının taksitlendirilmesine ilişkin bentlerin sonundan taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmının tamamının tahsil edileceğine ve ödenmeyen adli para cezasının hapse çevrileceğine ilişkin kısmın çıkartılması ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 26/10/2017 tarihinde oybirliğiyle karar verildi.
