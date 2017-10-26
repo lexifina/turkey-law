@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/517 E. , 2017/3648 K.
+
+"İçtihat Metni"Davacı ... Teks. San. ve Tic. Ltd. Şti. ile davalı ... İplik Dokuma San. ve Tic. A.Ş., birleşen 2009/73 Esas sayılı davada davacı ... İplik Dokuma San. ve Tic. A.Ş. ile davalı ... Teks. San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 2. Asliye Ticaret Mahkemesince verilen 11.06.2015 gün ve 2008/412-2015/550 sayılı hükmü düzelterek onayan Dairemizin 23.11.2016 gün ve 2016/1942-4784 sayılı ilâmı aleyhinde davacı - birleşen dosya davalısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezasının karar düzeltme isteyen davacı - birleşen dosya davalısına yükletilmesine, 26.10.2017 gününde oybirliğiyle karar verildi.
