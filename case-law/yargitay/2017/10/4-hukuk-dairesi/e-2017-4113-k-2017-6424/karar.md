@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2017/4113 E. , 2017/6424 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... Kastelli tarafından, davalılar ... ve Spor Genel Müdürlüğü aleyhine 02/11/2012 gününde verilen dilekçe ile ana statüye aykırı Plates Eğitmenliği talimatının ve buna göre verilen sertifikaların iptali ile eğitim seminerlerinin durdurulmasının istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın konusuz kaldığından karar verilmesine yer olmadığına dair verilen 24/03/2016 günlü kararın Yargıtay’ca incelenmesi davacı vekili ile davalı ... vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 31,40 TL'sini davacıya, 31,40 TL'sinin de temyiz eden davalı ... Federasyonuna yükletilmesine 26/10/2017 gününde oybirliğiyle karar verildi.
