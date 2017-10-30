@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2015/8037 E. , 2017/11562 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Düşme
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Karşılıksız yararlanma suçu bakımından özel bir etkin pişmanlık düzenlemesi olan 5237 sayılı TCK'nın 168/5. maddesi gereğince ve kanun koyucunun amacı doğrultusunda katılan kurumun uğradığı zararı, suç tutanağı ile belirlenmiş veya belirlenecek olan vergili ve cezasız tutarı, ödemesi halinde hakkında kamu davası açılamayacağı hususu, ödeme süresi ve yeri soruşturma merciince sanığa bildirilmeden, bildirime ilişkin belge denetime esas şekilde dosyaya konmadan, sanığa dava açılmasını engelleme imkanı tanınmadan kamu davası açılması karşısında; bunun iddianamenin iadesi sebebi olduğu gözetilmeden kabul edilip yapılan yargılamada, katılan kurumun 18/02/2014 tarihli cevabi yazısı ve ekindeki evrak içeriğinden sanık hakkında tahakkuk ettirilen kaçak elektrik bedelinin 14/02/2014 tarihi itibariyle taksitlendirildiğinin ve peşinat olarak 479,79 TL değerindeki bedelin ödenmiş olduğunun anlaşılması karşısında; öncelikle bilirkişiden normal tarifeye göre (vergiler dahil cezasız) kurum zararının belirlenmesine esas olmak üzere rapor aldırılıp, sanığın ödediği bedelin bilirkişi tarafından hesaplanan bedeli karşıladığının tespit edilmesi durumunda; sanık hakkında düşme kararı verilmesi, ardından karşılamadığının tespit edilmesi durumunda ise sanığa kaçak elektrik kullanım bedelini (ödenen kısım çıkarıldıktan sonra kalan bölüm) hükümden önce ödemesi halinde TCK'nın 168/5. maddesi uyarınca etkin pişmanlıktan yararlanabileceği hususu hatırlatılıp, talep etmesi halinde zararı gidermesi için kendisine süre verilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kabüle göre de,
+2-5237 sayılı TCK'nın 168/5.maddesi ve 6352 sayılı yasanın 103. maddesi ile 5352 sayılı Adli Sicil Kanununun 6. maddesine eklenen 2. fıkrası uyarınca adli sicilde bunlara mahsus sisteme kaydı işlemlerinin mahkemesince yerine getirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 30/10/2017 tarihinde oybirliği ile karar verildi.
