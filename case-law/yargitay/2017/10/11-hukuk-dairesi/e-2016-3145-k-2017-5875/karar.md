@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/3145 E. , 2017/5875 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 5. Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 26/11/2015 tarih ve 2015/609-2015/801 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin de ortağı olduğu davalı şirketin 29.04.2011 tarihinde yapılan genel kurulunda yönetim ve denetim kurullarının ibra edilmesi, kâr payının tamamen dağıtılmaması ve yönetim kurulu üyelerine TTK'nin 334 ve 335.maddeleri uyarınca izin verilmesine ilişkin alınan kararların yasa, anasözleşme ve iyiniyet kurallarına aykırı olduğunu ileri sürerek, anılan genel kurul kararlarının iptalini dava ve talep etmiştir.
+Davalı vekili, dava konusu alınan kararlarda hukuka aykırılığın sözkonusu olmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, Dairemizin bozma ilamına uyularak, tüm dosya kapsamına göre, kâr payının nispi müktesep hak olduğu ve Mülga TTK’nin 469/2. maddesinin TTK’nin 385. maddeyi bertaraf eden bir hüküm olmayıp, gerektiğinde uygulanması mümkün istisnai bir nitelik taşıdığı, pay sahibinin yeterli oranda kâr payı üzerinde müktesep hakkı bulunduğu, dolayısı ile istisnai hakların sakınılarak kullanılması gerektiği ilkesi çerçevesinde kâr payının dağıtılmamasına ilişkin genel kurul kararının iyiniyetli olmadığı gerekçesiyle, davanın kısmen kabulü ile 29/04/2011 tarihli genel kurul toplantısında alınan 4 no'lu kararın iptaline, sair hususlar kesinleşmekle karar verilmesine yer olmadığına karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2,20 TL temyiz ilam harcının temyiz edenden alınmasına, 30/10/2017 tarihinde oybirliğiyle karar verildi.
