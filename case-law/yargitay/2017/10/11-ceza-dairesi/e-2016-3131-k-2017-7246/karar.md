@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/3131 E. , 2017/7246 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Beraat
+
+Sanık hakkında "2006 takvim yılında sahte fatura kullanmak" suçundan açılan kamu davasında sanığın üzerine atılı suçlamaları kabul etmemesi karşısında; gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından; sahte olduğu iddia olunan faturaları düzenleyen şirketler hakkında karşıt inceleme raporları düzenlenip düzenlenmediği ve bu faturaları düzenleyen şirket yetkilileri hakkında dava açılıp açılmadığının araştırılması, açıldığının tespiti halinde birleştirilmesi, mümkün olmadığı takdirde, dava dosyaları getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına alınması, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile faturaları düzenleyen mükellefin yeterli üretimi, mal girişi ya da stoku olup olmadığı da araştırılıp, karşılaştırmalı bilirkişi incelemesi yaptırılmasından sonra sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1.maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321.maddesi uyarınca BOZULMASINA, 30.10.2017 tarihinde oybirliğiyle karar verildi.
