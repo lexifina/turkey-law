@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "4. Hukuk Dairesi",
+  "chamber_as_listed": "4. Hukuk Dairesi",
+  "esas_no": "2017/3238",
+  "karar_no": "2017/6535",
+  "decision_date": "2017-10-30",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=394653600",
+  "source_id": "394653600",
+  "source_sha256": "dc9cb92a989d9e2fa4e7cc5b2076bc5bfe799076d8de126b404f4b1f1b303ce2",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:394653600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
