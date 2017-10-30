@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2014/9810 E. , 2017/4604 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+S.S. Nilüfer Konut Yapı Kooperatifinin önceki yönetim kurulu başkanı olan sanığın, yönetim kurulunun değişmesi ve 23/08/2008 tarihinde başkanlıktan ayrılmasına rağmen kooperatife ait kayıt ve defterlerin tamamını kooperatif başkanı olarak seçilen katılana teslim etmediği, ayrıca defter ve kayıtların usulüne uygun tutulmadığı iddia olunan olayda, sanık müdafiin 08/02/2012 havale tarihli dilekçesinde belirttiği kooperatife ait defter ve kayıtların içerisinde olduğu iddia olunan ... 2. Asliye Ticaret Mahkemesinin 2005/147 Esas sayılı dosyası ile kooperatif aleyhine açılan tüm davaların araştırılarak dosyaların celp edilmesi, adli emanette kooperatife ait defter ve belgelerin bulunup bulunmadığının sorulması, defter ve belgelerin temin edilmesinden sonra dosyanın kül halinde uzman bilirkişi heyetine tevdii ile sanığın defter ve kayıtların tutulması konusunda ilgili mevzuat hükümlerine göre sorumluluğunun olup olmadığı, usulüne uygun davranıp davranmadığı, kayıtların denetime elverişli şekilde oluşturulup oluşturulmadığı hususlarında rapor alındıktan sonra sonucuna göre sanığın eylemi nedeniyle okjektif cezalandırma şartı olan kişi mağduriyeti, kamu zararı ve menfaat sağlanması unsurlarının oluşup oluşmadığı hususu denetime imkan verecek şekilde gerekçeleriyle karar yerinde gösterilmesi suretiyle bir hüküm kurulması gerektiği gözetilmeden eksik inceleme ve yetersiz gerekçelerle yazılı şekilde beraat kararı verilmesi,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 30/10/2017 tarihinde oybirliğiyle karar verildi.
