@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2016/4004 E. , 2017/5822 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... 2. Asliye Ticaret Mahkemesi’nce verilen 26/01/2016 gün ve 2015/573-2016/93 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Karar tarihinde yürürlükte bulunan HUMK 21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Kanun ile değişik 427/2. maddesi hükmüne göre, miktar veya değeri 1.000,00 TL'yi geçmeyen taşınır mal ve alacak davalarına ilişkin nihai kararlar kesindir. Bu miktar, karar tarihi olan 26.01.2016 tarihi itibariyle 2.190,00 TL'dir. Davacı vekili, müvekkilinden masraf adı altında haksız kesilen 2.225,00 TL alacağın davalıdan tahsilini talep etmiş olup, mahkemece, yapılan yargılama sonunda, 1.575,00 TL’nin davalıdan tahsiline karar verilmiştir. Bu durumda, mahkemece kabul edilen miktar, yukarıda anılan madde hükmüne göre temyiz sınırının altında kalmaktadır. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün, 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da temyiz isteminin reddine karar verilebileceğinden, davalı vekilinin temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz isteminin REDDİNE, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 30/10/2017 tarihinde oybirliğiyle karar verildi.
