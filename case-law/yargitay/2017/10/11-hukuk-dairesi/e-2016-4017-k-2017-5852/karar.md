@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2016/4017 E. , 2017/5852 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... 3. Asliye Hukuk Mahkemesi’nce verilen 20/01/2016 gün ve 2015/492-2016/21 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Karar tarihinde yürürlükte bulunan HUMK 21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Kanun ile değişik 427/2. maddesi hükmüne göre, miktar veya değeri 1.000,00 TL'yi geçmeyen taşınır mal ve alacak davalarına ilişkin nihai kararlar kesindir. Bu miktar, karar tarihi olan 20.01.2016 tarihi itibariyle 2.190,00 TL'dir. Davacı vekili, müvekkilinin 1.462,41 TL asıl alacağına istinaden icra takibi başlattığını, davalının itirazı üzerine itirazın iptali ve inkar tazminatı istemine ilişkin olup, mahkemece yukarıda açıklandığı üzere davanın kısmen kabulüne karar verilmiştir. Bu durumda, mahkemece kabul edilen miktar, yukarıda anılan madde hükmüne göre temyiz sınırının altında kalmaktadır. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün, 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da temyiz isteminin reddine karar verilebileceğinden, davalı vekilinin temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz isteminin REDDİNE, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 30/10/2017 tarihinde oybirliğiyle karar verildi.
