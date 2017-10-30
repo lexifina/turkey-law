@@ -1,0 +1,11 @@
+19. Ceza Dairesi 2016/2683 E. , 2017/8879 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : 7201 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi,kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yerel Mahkeme tarafından Selçuklu İlçe Nüfus Müdürlüğüne yazılan 05/12/2013 tarihli müzekkerede, sanık ...'ın MERNİS adresi olarak bildirdiği "Sancak Mahallesi Ödül Sokak Gülşehir Sitesi No... ve Sancak Mahallesi Ödül Sokak Gülşehir Sitesi No:... Selçuklu/ Konya" adresinde 2009 - 2013 yılları arasında kimlerin oturduğu, bu adresi kimlerin MERNİS adresi olarak bildirdiği, İcra Müdürlüğünce Ödeme Emri ile Yenileme Emrinin gönderildiği 22/02/2012 tarihi ile hacze gidilen 08/10/2012 tarihlerinde bu adreste kimlerin oturduğu ve buna ilişkin belgelerin mahkemeye ibrazının istendiği, Nüfus Müdürlüğünce gönderilen cevabi yazıda ise, belirtilen adreste 10/07/2008 tarihinden itibaren... ve ailesinin oturduğunun tespit edildiği bildirilerek,... tarafından yapılan beyan belgesinin gönderildiğinin görüldüğü, sanık ...'ın ise savunmasında, 2007-2008 yılları arasında bu adreste oturmasına rağmen işlerinin kötü gitmesi, babasını kaybetmesi ve aile fertleri ile arasının bozulması üzerine bu adresten taşınmak zorunda kaldığı şeklindeki savunması göz önüne alındığında, 2007-2008 yılları arası sanığın MERNİS adresi olarak bu adresi gösterip göstermediği ve sanığın bu dönemde anılan adreste oturup oturmadığı zabıta aracılığıyla tespit edilmeden, eksik kovuşturma ile yetinilerek sanık hakkında yazılı şekilde 7201 sayılı Kanun uyarınca mahkumiyet kararı verilmesi,
+Kanuna aykırı ve sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye aykırı olarak HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 30/10/2017 tarihinde oybirliğiyle karar verildi.
