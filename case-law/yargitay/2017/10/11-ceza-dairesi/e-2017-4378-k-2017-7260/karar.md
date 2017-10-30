@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/4378 E. , 2017/7260 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında sahte araç muayenesi yaptığı iddiasıyla resmi belgede sahtecilik suçundan açılan kamu davasında; UYAP sisteminde yapılan araştırmada, sanığın benzer nitelikteki fiilleri nedeniyle derdest ve kesinleşen dosyalarının bulunduğu anlaşılmakla, ayrıntıları Yargıtay Ceza Genel Kurulu'nun 22.04.2014 tarih ve 2013/11-397-2014/202 sayılı kararında açıklandığı üzere, belgelerde sahtecilik suçunun hukuki konusunun kamu güveni olduğu ve suç tarihleri de dikkate alınarak, sanığın eylemlerinin her biri yenilenen kastla işlenmiş ayrı suçları mı, yoksa bir suç işleme kararıyla kanunun aynı hükmünü kısa zaman aralıkları içerisinde, birkaç kez ihlal etmek suretiyle zincirleme biçimde işlenmiş tek suçu mu oluşturduğunun değerlendirilmesi açısından, UYAP üzerinde ve sair surette tespit edilebilecek benzer suçlara ilişkin dosyalar araştırılarak, mümkünse mevcut dava ile birleştirilmesi, aksi halde özetlerinin duruşma tutanağına geçirilip, bu davayı ilgilendiren onaylı örneklerinin intikal ettirilmesi, zincirleme suç hükümlerinin uygulanma olanağının bulunup bulunmadığının tartışılması, kesinleşmiş hükmün zincirleme suç kapsamında kaldığının anlaşılması halinde, tayin olunacak cezadan kesinleşmiş önceki cezanın mahsup edilmesi gerektiği gözetilmeden, eksik araştırma sonucu yazılı şekilde karar verilmesi,
+2-Sahte araç muayene işleminin yapıldığı, “29.07.2009“ olan suç tarihinin, gerekçeli karar başlığında “16.08.2010“ olarak yanlış gösterilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 30.10.2017 tarihinde oybirliği ile karar verildi.
