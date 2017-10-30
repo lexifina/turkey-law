@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2016/4684 E. , 2017/8095 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddi
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+5271 sayılı CMK'nın 141 ve devamı maddelerinde koruma tedbirleri nedeni ile tazminat davasının açılma koşulları ve süresi düzenlenmiş olup, anılan kanunun 142/1. maddesinde karar veya hükümlerin kesinleştiğinin ilgilisine tebliğinden itibaren üç ay ve her halde hükümlerin kesinleşme tarihini izleyen bir yıl içinde tazminat isteminde bulunulabileceğinin hüküm altına alındığı, tazminat talebinin dayanağı olan Siirt Ağır Ceza Mahkemesinin 18.05.2011 tarih, 2011/23 Esas – 2011/110 Karar sayılı beraat hükmünün 22.06.2011 tarihinde kesinleştiği ve kesinleşme şerhli beraat hükmünün 08.07.2011 tarihinde davacıya (sanığa) tebliğ edildiği ancak beraat hükmü içeriğinde CMK'nın 141/2. ve 232/6. maddelerinde belirtildiği şekilde ilgiliye ayrıntılı olarak tazminat hakkının bulunduğu, başvuru merci ve süresi hatırlatılmadığı gibi kesinleşen hükmün tebliğinde de dava hakkının kullanma süresine ilişkin bir açıklamaya yer verilmediği dikkate alınarak, tazminat davasının 20.02.2012 tarihinde ve CMK'nın 142/1. maddesinde öngörülen 1 yıllık süre içinde açıldığı gözetilerek esas hakkında bir karar verilmesi gerekirken, tazminat davasının CMK'nın 142/1. maddesinde öngörülen 3 aylık süre içinde açılmadığından bahisle davanın reddine karar verilmesi,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 30.10.2017 tarihinde oybirliğiyle karar verildi.
