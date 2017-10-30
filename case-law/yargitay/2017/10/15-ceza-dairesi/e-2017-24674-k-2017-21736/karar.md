@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/24674 E. , 2017/21736 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK 157/1, 52, 53, 58 maddeleri gereği mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın katılana kendisinin Sosyal Güvenlik Kurumunda çalıştığını söyleyerek katılanın emekli olup olmadığını sorduğu, katılanın 2009 yılında emekli olduğunu söylemesi üzerine sanığın intibak yasası çıktığını ve 2005 yılından emekli olduğu döneme kadar 6830 TL alacağının olduğunu ve isterse bu parayı alabileceğini söyleyip SGK amblemi olan bir dilekçe doldurup katılana verdiği ve masraf adı altında katılandan para aldığı, sanığın bu şekilde dolandırıcılık suçunu işlediği iddia olunan olayda;
+Sanığın kendisini SGK çalışanı olarak tanıtıp, katılana SGK amblemi olan evrakı vererek haksız menfaat sağladığı şeklinde isnat olunan eylemde, kamu kurum ve kuruluşlarından Sosyal Güvenlik Kurumunun maddi varlığı olan belgenin kullanılmış olması nedeniyle eylemin TCK'nın 158/1-d maddesinde düzenlenen kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçunun ve hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 14.maddesi ile değişik 5237 sayılı TCK'nın 158/1.maddesine eklenen (L) bendi kapsamında öngörülen nitelikli dolandırıcılık suçunun oluşup oluşmayacağına ilişkin delillerin takdiri ve değerlendirme yetki ve görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerektiği zorunluluğu;
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış haklarının saklı tutulmasına, 30/10/2017 tarihinde oybirliğiyle karar verildi.
