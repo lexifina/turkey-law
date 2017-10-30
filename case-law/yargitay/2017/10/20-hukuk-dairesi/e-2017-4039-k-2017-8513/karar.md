@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2017/4039 E. , 2017/8513 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı dava dilekçesi ile davaya konu sitede gerçekleştirilen 29/05/2013 tarihli yönetim kurulu kararı ile haksız şekilde yönetim kurulu üyeliğinden çıkarılıp yedek üyeliğe gönderildiğini, yerine de davalılardan ...'ın seçildiğini, tüm bu hukuka aykırılıklar sebebiyle 29/05/2013 tarihli yönetim kurulu kararının iptali ile 2013/5. aydan itibaren yöneticilik maaşının davalılardan tahsiline karar verilmesini talep ve dava etmiş, mahkemece 634 sayılı Kat Mülkiyeti Kanununun 33/1 maddesine göre kat malikleri kurulunca verilen karara karşı dava açılabileceği belirtilmiş olup, yönetim kurulunca alınan kararların iptali için doğrudan mahkemeye başvurulacağına ilişkin hüküm bulunmadığından bu kararlara karşı öncelikle kat malikleri kurulunca başvurularak gerekli değerlendirme yapılması gerektiği, doğrudan doğruya yönetim kurulu kararının iptalinin istenmesinin mümkün olmadığı gerekçesi ile davanın reddine karar verilmiştir.
+Dava 29.05.2013 tarihinde yapılan yönetim azil kararının iptali ile Mayıs-Ocak itibari ile biriken yöneticilik maaşının faiziyle birlikte tahsiline ve yeniden göreve iade talebidir.
+Kat Mülkiyeti Kanununun 33. maddesinin 1. fıkrasında, kat malikleri kurulunca verilen karara razı olmayanların mahkemeye başvurarak hakimin müdahalesini isteyebileceği hükme bağlanmış olup, yönetim kurulunca alınan kararların iptali için doğrudan mahkemeye başvurulacağı konusunda bir düzenlemeye yer verilmediğinden, bu kurulun kararlarına karşı niteliği gereği öncelikle kat malikleri kuruluna başvurularak bu kurulca gerekli değerlendirmenin yapılıp karara bağlanmasından sonra bu karar hakkında mahkemeye başvurabileceği gözetilmeden, doğrudan 29.05.2013 tarihli yönetim kurulu kararlarının iptaline ilişkin istemde bulunulduğundan bu istemin reddine dair karar verilmesinde usul ve yasaya aykırı bir yön bulunmamaktadır.
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 30/10/2017 gününde oy birliği ile karar verildi.
