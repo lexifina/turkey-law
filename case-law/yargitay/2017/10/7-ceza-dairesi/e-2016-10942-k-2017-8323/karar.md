@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2016/10942 E. , 2017/8323 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Sanık ... hakkında kamu davasının TCK.nun 64/1.maddesi uyarınca düşürülmesine; Sanıklar ..., ... ve ... haklarında 5607 sayılı Kanuna Muhalefetten Beraatlerine; Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... haklarında hükümlülük, erteleme, müsadere, araçların iadesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık ... hakkında 06.08.2009 tarihli 1. olay ve 08.09.2009 tarihli 6. olay nedeniyle 5607 sayılı Yasaya muhalefet suçundan açılan kamu davalarında zamanaşımı içerisinde hüküm kurulabileceği gözetilerek yapılan incelemede;
+I) Suç tarihi ve ele geçirilen eşyanın niteliğine göre suçtan doğrudan zarar görmeyen Gümrük Müdürlüğü'nün davaya katılmasına karar verilmesi hukuken geçersiz olup, hükmü temyize hak vermeyeceğinden, Gümrük Müdürlüğü adına .... vekilinin temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan CMUK.nun 317 . maddesi uyarınca REDDİNE,
+II) Sanık ...'ya gerekçeli kararın usulüne uygun olarak 17/06/2014 de tebliğ edildiği, CMUK.nun 310/1. maddesinde öngörülen bir haftalık süre geçtikten sonra 26/06/2014 de hükmü temyiz ettiğinden, temyiz inceleme talebinin 5320 sayılı Kanun'un 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 317.maddesi uyarınca REDDİNE,
+III) Sanıklar hakkında suç işlemek amacıyla örgüt kurma ve 5607 sayılı Yasaya aykırılık suçları nedeniyle yürütülen Mersin Cumhuriyet Başsavcılığı'nın 2009/27723 sayılı soruşturma dosyasının akibetinin araştırılıp, soruşturma dosyasının celbi ile derdest davanın bulunması halinde, dava dosyasının getirtilip, gerektiğinde birleştirilmesi, hüküm kurulmuş ise onaylı örneğinin dosya arasına alınarak sonucuna göre, sanıkların hukuki durumunun takdir ve tayini gerekirken eksik inceleme ve araştırmayla yazılı şekilde mahkumiyet kararı verilmesi,
+Bozmayı gerektirmiş, sanıklar ..., ..., ... ve ... müdafii ile sanıklar ..., ..., ..., ...'ün ve 22.08.2009 günü ele geçirilen her biri 400'er gramlık 28 paket çaya ilişkin ... İdaresi vekilinin, temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca, sair yönleri incelenmeksizin BOZULMASINA, 30.10.2017 günü oybirliğiyle karar verildi.
