@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2015/10081 E. , 2017/8330 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere, aracın iadesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Sanıkların temyizine göre yapılan incelemede;
+01.03.2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasanın 106. maddesinin 4. ve 9., yine 18.06.2014 tarihli 6545 sayılı Yasanın 81. maddesi ile 3. ve 8. fıkralarındaki değişiklikler ve 10. fıkrasının yürürlükten kaldırılmış olması göz önüne alındığında, hükümde infaz yetkisini kısıtlayacak şekilde, verilen ödenmeyen adli para cezasının hapse çevrileceğinin belirtilmesi,
+24.11.2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK.nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, sanıkların temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi gereğince, hüküm fıkrasından "ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına" kısmının çıkartılması ile hükümden TCK.nun 53. maddesinin uygulanmasına ilişkin bölümün çıkarılması, yerine “24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK.nun 53/1-2-3. madde ve fıkralarının tatbikine,” ifadesinin eklenmesi diğer hususların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+II) Suçta kullanılan nakil aracının iadesine yönelik yapılan temyiz incelemesinde;
+Araç maliki olduğu belirtilen ...'nın adresi tespit edilip malen sorumlu sıfatı ile duruşmadan haberdar edilmeden yokluğunda yargılama yapılarak hüküm verildiği gözetilerek; nakil aracının kayden maliki dinlenerek ve aracın iyi niyetli 3. kişiye ait olup olmadığı değerlendirilip tartışılarak sonucuna göre nakil aracının müsaderesi ya da iadesine yönünde bir karar verilmesi gerekirken eksik inceleme ve araştırma sonucu yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 30.10.2017 günü oybirliğiyle karar verildi.
