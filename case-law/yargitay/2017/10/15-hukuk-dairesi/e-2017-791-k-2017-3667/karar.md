@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/791 E. , 2017/3667 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... Oto İnş. San. Tic. Ltd. Şti. arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 14.09.2012 gün ve 2010/191-2012/331 sayılı hükmü düzelterek onayan Dairemizin 11.01.2017 gün ve 2016/4508-2017/104 sayılı ilâmı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezasının karar düzeltme isteyen davacıya yükletilmesine, 492 sayılı Harçlar Kanunu'nun 13/j maddesi gereğince davacıdan harç alınmasına yer olmadığına, HUMK’nın 442. maddesi hükmünce 275,00 TL para cezasının karar düzeltme isteyen davalıya yükletilmesine, 30.10.2017 gününde oybirliğiyle karar verildi.
