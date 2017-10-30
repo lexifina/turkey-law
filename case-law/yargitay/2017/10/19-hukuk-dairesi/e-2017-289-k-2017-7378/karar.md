@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2017/289 E. , 2017/7378 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki birleşen itirazın iptali davalarının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı asıl davanın kısmen kabulüne kısmen reddine, birleşen davanın reddine yönelik olarak verilen hükmün asıl davacı ve asıl davalılar vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+1-Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davacı vekilinin yerinde olmayan bütün temyiz itirazlarının reddine karar verilmiştir.2- Davalılar ... ve ...Ltd. Şti. yönünden takipten sonra, davadan önce yapılan ödemeler bakımından dava açılmasında hukuki yarar bulunmadığı ve HMK 'unun 114. maddesinde dava şartları arasında sayılan hukuki yararın yargılamanın her safhasında resen gözetilmesi gerektiğinden yazılı şekilde hüküm kurulması doğru görülmemiştir.SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacının tüm temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle hükmün davalılar ... ve ... Ltd.Şti yararına BOZULMASINA, peşin harçların istek halinde iadesine, 30/10/2017 gününde oybirliğiyle karar verildi.
