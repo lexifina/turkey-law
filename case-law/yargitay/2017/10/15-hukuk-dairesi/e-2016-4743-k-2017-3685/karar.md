@@ -1,0 +1,15 @@
+15. Hukuk Dairesi 2016/4743 E. , 2017/3685 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanmakta olup, mahkemece davanın kabulüne dair verilen hüküm, davalı vekilince temyiz olunmuştur.
+Davanın açıldığı tarihte yürürlükte bulunan 6502 sayılı Tüketicnin Korunması Hakındaki Kanun'un amaç başlıklı 1. maddesinde, "Bu Kanun'un amacı; kamu yararına uygun olarak tüketicinin sağlık ve güvenliği ile ekonomik çıkarlarının koruyucu, zararlarını tazmin edici, çevresel tehlikelerden korunmasını sağlayıcı, tüketiciyi aydınlatıcı ve bilinçlendirici önlemleri almak, tüketicilerin kendilerinin korucuyu girişimlerini özendirmek ve bu konulardaki politikaların oluşturulmasında gönüllü örgütlenmelerini teşvik etmeye ilişkin hususları düzenlemektir. Tanım başlıklı 3. maddesinin (ı) sağlayıcı; Kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki amaçlarla tüketiciye hizmet sunan ya da hizmet sunanın adına ya da hesabına hareket eden gerçek veya tüzel kişiyi, (k) Tüketici; Ticari-veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, (l) Tüketici işlemi; Mal veya hizmet piyasalarında Kamu tüzel kişileri de dahil omak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzer sözleşmeler de dahil olmak üzere her türlü sözleşme ve hukuki işlemi." düzenlemeleri bulunmaktadır. Bir hukuki işlemin tüketici işlemi sayılabilmesi için yukarıda belirtilen tanımlara uygun olması gerekir. Açıklanan hususlar gözetildiğinde eser sözleşmesi ilişkisinin de Tüketicinin Korunması Hakkındaki Kanun kapsamında kalabilmesi için eser sözleşmesi ilişkisi yanında bir tarafın satıcı-sağlayıcı olmasının yanında diğer tarafın da nihai tüketici olması diğer bir anlatımla ticari veya mesleki olmayan amaçlarla hareket etmesi zorunludur.
+Somut olayda davacı yüklenici (sağlayıcı) ise de, davalı iş sahibinin nihai tüketim amacı olduğundan sözedilemez. İş sahibi maliki bulunduğu binanın tamamına sahip olup, yatırım ya da mesleki amaçla hareket ettiği anlaşılmaktadır.
+Bu nedenle görevli mahkeme genel mahkeme olup, tüketici mahkemesinin görevli olduğundan sözedilemez.
+Bu durumda, mahkemece ara kararıyla “genel mahkeme” sıfatıyla bakılıp karar verilmesi gerekirken, yazılı şekilde karar verilmesi doğru olmamış, kararın bozulması uygun bulunmuştur.
+Bozma sebebine göre diğer temyiz itirazları incelenmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA, bozma sebebine göre diğer temyiz itirazlarının incelenmesine yer olmadığına, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 30.10.2017 gününde oybirliğiyle karar verildi.
