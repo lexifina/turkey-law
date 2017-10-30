@@ -1,0 +1,17 @@
+12. Hukuk Dairesi 2016/21621 E. , 2017/13226 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden Daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+1) Borçluların temyiz itirazlarının incelenmesinde;
+Tarafların iddia ve savunmalarına, dosya içeriğindeki bilgi ve belgelere ve kararın gerekçesine göre borçluların temyiz itirazlarının (REDDİNE);
+2) Alacaklının temyiz itirazlarına gelince;
+Sair temyiz itirazları yerinde değilse de;
+Alacaklı tarafından kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte, borçlular vekili, yasal süre içerisinde icra mahkemesine başvurarak, sair şikayeti yanında, takibe konu bonolardaki imzaların müvekkillerine ait olmadığı gibi, bonoların da zamanaşımına uğradığını ileri sürerek takibin iptalini talep etmiştir.
+Mahkemece, takibe konu bonolardan birinin zamanaşımına uğradığı gerekçesiyle bu bono yönünden takibin iptaline, diğer bonolar yönünden, aval veren borçlu ...’in imzaya itirazının reddine, keşideci borçlu ...’in imzaya itirazının kabulü ile, söz konusu bonolar yönünden takibin durdurulmasına, durdurulan asıl alacak miktarı olan 29.900 TL üzerinden alacaklı aleyhine tazminat ve para cezasına hükmedildiği görülmüştür.
+a) Borçluların, icra mahkemesine başvurusu İ.İ.K.’nun 169/a maddesinin 4. fıkrası kapsamında zamanaşımı itirazı olup, borca itiraz hakkında uygulanması gereken İİK'nun 169/a maddesinin 5. fıkrasında; "İtirazın kabulü kararı ile takip durur" hükmüne yer verilmiştir.
+Mahkemece, borçluların vekilinin borca (zamanaşımı) itirazı kısmen kabul edildiğine göre, İİK’nun 169/a-5. maddesi uyarınca, kısmen kabul edilen borca itiraz yönünden, takibin durdurulmasına karar verilmesi gerekirken, “takibin iptali” yönünde hüküm tesisi isabetsizdir.
+b) İİK'nun 170/3. maddesine göre; icra mahkemesi, 68/a maddesinin 4. fıkrasına göre yapacağı inceleme sonunda, inkar edilen imzanın borçluya ait olmadığına kanaat getirirse itirazın kabulüne karar verir. İnkar edilen imzanın borçluya ait olduğu anlaşılırsa ve itiraz ile birlikte takip İİK'nun 170/2. maddesine göre durdurulmuşsa, borçlu sözü edilen senede dayanan takip konusu alacağın %20' sinden aşağı olmamak üzere inkar tazminatına ve takip konusu alacağın %10'u oranında para cezasına mahkum edilir ve itiraz reddedilir.
+Somut olayda, mahkemece, teminat karşılığında takibin geçici olarak durdurulmasına karar verildiği, borçlular tarafından teminatın yatırılması üzerine 19.09.2014 tarihinde takibin geçici olarak durdurulduğu anlaşılmaktadır.
+İİK'nun 170/3. maddesi gereğince, takibin muvakkaten durdurulması halinde tazminata ve para cezasına hükmedilebileceğinden, somut olayda da bu şart gerçekleştiğinden, alacaklı lehine, borçlu ... aleyhine, imza itirazının reddine karar verilen kısım yönünden (29.900,00 TL üzerinden), tazminat ve para cezasına hükmolunması gerekirken, bu konuda olumlu olumsuz bir karar verilmemesi de doğru bulunmamıştır.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 30/10/2017 gününde oybirliğiyle karar verildi.
