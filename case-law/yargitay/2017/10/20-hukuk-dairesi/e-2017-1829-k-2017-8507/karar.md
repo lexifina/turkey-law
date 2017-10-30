@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2017/1829 E. , 2017/8507 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi bir kısım davalı asiller tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı dava dilekçesi ile, 5494 parsel sayıda kayıtlı taşınmazda kat irtifakı 39 numaralı bağımsız bölümün maliki olduğunu, taşınmazda kat irtifakının 1977 yılında kurulduğunu, ancak taşınmaz üzerinde irtifakın kurulması sırasında verilen plana göre yapılması gereken yapının bu güne kadar tamamlanamadığını ve bundan sonra da tamamlanmasının mümkün olmadığını, bu nedenlerle; ... ili, ... ilçesi, ... mah. ... mevkiinde bulunan ve tapuda 26 pafta, 5494 parsel sayıda kayıtlı taşınmaz üzerindeki kat irtifakının iptaline, kaldırılmasına ve kat irtifakının tapu kaydından terkin edilmesine karar verilmesini istemiş, mahkemece projesine uygun hale getirilmesi konusunda ise kat irtifakı sahiplerinin uzlaşmaya varamadıkları, projenin uygun duruma getirilmesinin olanaksız olduğu ve dolayısıyla hak sahiplerine mahkemece belli bir süre verilmesinin de sonucu değiştirmeyeceği gerekçesiyle davanın kabulüne karar verilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla, yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+İnfazda tereddüt yaratmamak adına 1. fıkranın sonuna “davaya konu olan ... ili, ... ilçesi, ... mahallesi, 5494 parselde kayıtlı taşınmaz üzerindeki kat irtifakının sone ermesine ve kat irtifakının tapu kütüğünden kaydının silinmesine” cümlesinden sonra gelmek üzere “kat irtifakının sona erdirilerek müşterek mülkiyet hükümleri uyarınca paydaşlar adına taşınmazın tesciline” cümlesinin eklenmesi suretiyle düzeltilmesine ve hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK'nın 438/7 maddesine göre düzeltilmiş bu şekliyle ONANMASINA, temyiz harcının istek halinde iadesine 30/10/2017 gününde oy birliği ile karar verildi.
