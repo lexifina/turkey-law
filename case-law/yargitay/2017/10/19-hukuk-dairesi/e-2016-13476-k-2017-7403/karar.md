@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2016/13476 E. , 2017/7403 K.
+
+"İçtihat Metni" Davacı ... San. ve Tic. Ltd. Şti. vekili Av. ... ile davalı .... vekili Av. ... aralarındaki itirazın iptali davası hakkında ... 2.Asliye Ticaret Mahkemesi'nden verilen 05.05.2016 gün ve 2014/345 esas 2016/404 karar sayılı hükmün taraf vekillerince temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+- K A R A R -
+Hükmü temyiz eden davalı vekili tarafından Harçlar Kanununa göre nisbi temyiz harcı yatırılması gerekirken, maktu temyiz harcı yatırılması nedeniyle eksik harcın tamamlanması için muhtıra çıkarılarak HUMK’un 434/3 maddesi uyarınca işlem yapıldıktan sonra, ayrıca davalı vekili tarafından dosyasına ibraz edilen vekaletnamenin süreli vekaletname olduğu ve süresinin 31/12/2010 tarihinde dolduğu, bu tarihten sonrası için vekaletin devam ettiğine dair dosyada bilgi bulunmadığı anlaşılmaktadır. Davalıyı temsil eden avukata yeni vekaletname verilmiş ise temin edilerek gönderilmesi, verilmemiş ise gereği yapıldıktan sonra temyiz incelemesi yapılabilmesi için gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 30/10/2017 gününde oybirliğiyle karar verildi.
