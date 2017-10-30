@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2017/7784 E. , 2017/12109 K.
+
+"İçtihat Metni"
+6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 11.04.2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; İSTANBUL ANADOLU 18. Asliye Ceza Mahkemesinin 25.10.2016 gün ve 2016/268 esas, 2016/523 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Dosyada mevcut 25.07.2008 tarihli ekspertiz raporunda, incelemeye konu ses ve gaz fişeği atabilen tabancanın incelenmesinde, imal özelliklerini koruyup korumadığı, namlusu üzerinde tadilat yapılıp yapılmadığı hususunda düşünce bildirilmemiş olduğundan, suça konu tabancanın orijinal halini koruyup korumadığı, orijinal üretim tabanca var ise karşılaştırmalı inceleme de yapılarak orijinal halinde değişiklik meydana getirilip silah vasfı kazandırılıp kazandırılmadığı hususunda, İstanbul Kriminal Polis Laboratuvarından ek rapor alınıp sonucuna göre sanığın, hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik araştırma ile yazılı biçimde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 30.10.2017 gününde oybirliğiyle karar verildi.
