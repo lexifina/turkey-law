@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2017/3182 E. , 2017/6614 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 31/05/2010 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 08/02/2017 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddi gerekir.
+2-Davalının diğer temyiz itirazlarına gelince;
+Dava, itirazın iptali istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm; davalı vekili tarafından temyiz edilmiştir.
+Davacı vekili, davalı tarafından davacı ... Birliğine ödenmeyen sulama bedeli için ... İcra Müdürlüğü’nün 2008/1529 esas sayılı dosyası ile ilamsız icra takibi başlattığını, davalının itirazı ile takibin durduğunu belirterek, itirazın iptali ile haksız itiraz nedeniyle icra inkâr tazminatına karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddi gerektiğini savunmuştur.
+Mahkemece, itirazın kısmen iptali ile takibin devamına, alacağın %20'si oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.
+İcra takibine konu edilen alacak kalemlerindeki miktarlar alınan bilirkişi raporu ile belirlenmiştir. Uyuşmazlığın çözümü yargılamayı gerektirdiğinden ve tazminat tutarı belirgin (likid) olmadığından, olayda uygulama yeri bulunmayan İcra ve İflas Kanunu'nun 67/2. maddesi gereğince davalının icra inkar tazminatı ile sorumlu tutulmasına yasal olanak bulunmamaktadır. Yerel mahkemece, açıklanan yön gözetilmeyerek, davalının icra inkar tazminatı ile de sorumlu tutulmuş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) no'lu bentte açıklanan nedenlerle hüküm fıkrasının üçüncü bendinde yer alan icra inkar tazminatına ilişkin "Alacağın %20 si oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine" sözcük dizisinin hüküm fıkrasından çıkarılmasına, davalı vekilinin diğer temyiz itirazlarının (1) no'lu bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 31/10/2017 gününde oybirliğiyle karar verildi.
