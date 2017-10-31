@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2015/23800 E. , 2017/12868 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Susuz ilçesi'nden çalınan katılanlara ve müştekiye ait 7 adet düvenin... ilçesi'nde sanıklar... ve temyize gelmeyen sanık ...'ın zilyetliğindeyken ele geçirilerek katılanlara ve müştekiye teslim edildiği olayda, sanık ...'un aşamalardaki savunmalarında ve temyize gelmeyen sanık ...'ın soruşturma aşamasındaki ifadelerinde ''suça konu hayvanları kendilerine ... ve tanımadıkları bir şahsın getirdiklerini'' beyan ettikleri, ... hakkında hırsızlık suçu yönünden yetkisizlik kararı verilerek dosyanın Susuz Cumhuriyet Başsavcılığı'na gönderildiği, ... hakkında hırsızlık suçundan kamu davası açıldığı ve davanın Kars 2. Asliye Ceza (Susuz Kapatılan Asliye Ceza) Mahkemesi'nin 2012/380 Esas numaralı dosyası üzerinden yürütüldüğünün anlaşılması karşısında; dava karara bağlanmamış ise kanıtların birlikte değerlendirilmesi açısından CMK'nın 8 ve 11. maddeleri gereğince bu dosya ile birleştirilmesi, karara bağlanmış ise dava dosyasının aslının ya da onaylı örneğinin denetime imkan sağlayacak şekilde dava dosyası içine konulmak sureti ile, sanık ...'ın savunması ve tüm deliller birlikte değerlendirilip tartışılarak, sonucuna göre, sanık ...'un hukuki durumunun takdir ve tayini gerekirken, eksik kovuşturma ile yargılama sonucu yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ...'un temyiz itirazları bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün bu nedenle tebliğnameye aykırı olarak BOZULMASINA, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 326/son maddesi uyarınca sanığın kazanılmış hakkının gözetilmesine, 31/10/2017 gününde oybirliğiyle karar verildi.
