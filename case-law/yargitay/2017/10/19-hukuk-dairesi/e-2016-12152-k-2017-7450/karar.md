@@ -1,0 +1,14 @@
+19. Hukuk Dairesi 2016/12152 E. , 2017/7450 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+K A R A R -
+Davacı vekili, davalının müvekkili ile akdedilen kredi kartı üyelik sözleşmesi ile tahsis edilen kredi kartından muhtelif zamanlarda 2.816,23 TL tutarında harcama yaptığını, davalının ödeme yapmaması üzerine icra takibine geçildiğini, itiraz üzerine takibin durduğunu ileri sürerek, davalının itirazının iptaline, takibin devamına, icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı, davanın reddini istemiştir.
+Mahkemece toplanan delillere, bilirkişi raporuna göre, davalıya 6502 sayılı Yasa'nın 28/1. maddesinde belirtilen ve 30 gün ödeme süresi şartına uygun ihtarname gönderilmediğinden davalı kredi kartı borcundan dolayı kendisine icra takibi yapılamayacağı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava kredi kartı kullanımından kaynaklanan borcun tahsili için girişilen icra takibine vaki itirazın iptali istemine ilişkindir.
+1-28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkındaki Kanun'un 3/1-k maddesinde “tüketici” ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişi olarak, 3/1-1 maddesinde ise “tüketici işlemi” mal veya hizmet piyasalarında kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki amaçlarla hareket veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan eser, taşıma, simsarlık, sigorta, vekalet, bankacılık ve benzeri sözleşmeler de dahil olmak üzere her türlü sözleşme ve hukuki işlem olarak ifade edilmiştir.
+Yine anılan Yasanın 73/1. maddesinde, tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğabilecek uyuşmazlıklara ilişkin davalarda tüketici mahkemelerinin görevli olduğu, 83/2. maddesinde ise taraflardan birini tüketicinin oluşturduğu işlemler ile ilgili diğer kanunlarda düzenleme olmasının bu işlemin tüketici işlemi sayılmasını ve bu Kanunun göreve ve yetkiye ilişkin hükümlerinin uygulanmasını engellemeyeceği hükme bağlanmıştır. Bu düzenlemelere göre, dava tarihi itibariyle tüketici mahkemesinin görevli olduğu gözetilmeden genel mahkeme sıfatıyla yargılamaya devam olunarak hüküm verilmesi usul ve yasaya aykırıdır.
+2-Kabule göre, uyuşmazlık bireysel kredi kartından kaynaklanmakta olup 5464 sayılı Yasa hükümlerine göre sonuçlandırılması gerekirken mahkemece Tüketici Kanunu uygulanmak suretiyle yazılı şekilde ihtar aranması doğru olmamış, mahkeme kararının bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) ve (2) nolu bentlerde açıklanan nedenlerle mahkeme kararının BOZULMASINA, peşin harcın istek halinde iadesine, 31/10/2017 gününde oybirliğiyle karar verildi.
