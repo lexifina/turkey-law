@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "15. Daire",
+  "chamber_as_listed": "Danıştay 15. Daire Başkanlığı",
+  "esas_no": "2012/9646",
+  "karar_no": "2017/6154",
+  "decision_date": "2017-10-31",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=379376900",
+  "source_id": "379376900",
+  "source_sha256": "8c990e233294f712d9c8594b7cc2f79601ae9a486f43d82d453d4bc05c0c576d",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:379376900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
