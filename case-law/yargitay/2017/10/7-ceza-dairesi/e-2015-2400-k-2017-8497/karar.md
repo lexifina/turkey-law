@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2015/2400 E. , 2017/8497 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı Kanuna muhalefet
+HÜKÜM : Beraat, iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+20.06.2011 tarihli arama tutanağına göre, olay günü Konya-Afyonkarahisar karayolu Kapaklı mevkiinde faaliyet gösteren sanığa ait akaryakıt istasyonunda yapılan marker denetiminde ihbara konu krokide kaçak akarkayıt satışı için bağlantılı olduğu gösterilen pompada yapılan ulusal marker ölçümünde ''geçersiz''' olduğu sonucu alınması üzerine pompanın bulunduğu yer kazılarak bulunan ve iddianameye konu olan 1 numaralı tanktan 12.550kg akaryakıt ele geçtiği, Tübitak Mam 25.07.2011 tarihli raporuna göre numunenin gazyağı olduğu ve teknik düzenlemelere aykırı olduğunun belirtildiği, sonradan mahkemece sanığın ibraz ettiği şahit numune bakımından aldırılan 15.03.2012 tarihli Tübitak Mam raporuyla numunenin ... tarafından gazyağı için yayınlanan standartlara uygun olduğunun bildirilmesi karşısında, belirtilen rapor suretleri yeniden TÜBİTAK kurumuna gönderilmek süretiyle her iki rapordaki analiz için gönderilen maddenin aynı olup olmadığı, aldırılan teknik analiz raporlarının neden farklı olduğu, sanıktan şahit numune teslim alınırken ilk teslimdeki şahit numune özelliklerini taşıyıp taşımadığının, mahkemece gönderilmeden önce incelenip incelenmediği de araştırılarak sanığın hukuki durumunun tayin ve takdiri gerekirken eksik inceleme ile yazılı şekilde sanığın beraatine karar verilmesi,
+Yasaya aykırı, katılan ... vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Kanunun 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMK.nun 321. maddesi uyarınca hükmün BOZULMASINA, 31.10.2017 tarihinde oybirliğiyle karar verildi.
