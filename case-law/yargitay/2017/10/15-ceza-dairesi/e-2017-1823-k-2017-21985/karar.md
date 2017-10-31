@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/1823 E. , 2017/21985 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıkların beraatine ilişkin hükümler, katılan ... vekili ve katılan ... tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Katılan ...'ye ait ipotekli evin sanık ... tarafından alınması konusunda tarafların 37.500 TL ye haricen anlaştıkları ve sanığın, ...nin talebi üzerine 20.000 TL kadar para verdiği ,bunun karşılığında da tapu devri sırasında iade edilmek üzere kefili diğer katılan ... olan bir senet aldığı , ancak tapu devrine rağmen senedi iade etmediği gibi diğer sanık ... ile birlikte senet üzerinde ''2007'' olan yılı ''2009'' ve ''20.00 TL'yi'' ise ''20.000 TL'' şeklinde tahrif ederek, icra takibi başlattıkları iddia edilen olayda;
+Senedin düzenleme tarihinin 2009 yılı olduğu ve bedelinin 20.000 TL olduğu konusunda iki taraf arasında bir ihtilaf bulunmadığı gibi katılanların; senedin tarih kısmının verdikleri zamanda boş olduğunu ve sanıklar tarafından doldurulmuş olduğunu beyan ettikleri, ayrıca sanıkların; evdeki ipotekten kaynaklı borçları katılanların ödememesi nedeniyle bankaya kendilerinin ödediklerini savunmaları, katılanın senedin dayanağı olan borcun ödendiğine dair soyut beyanlarından başkaca delil bulunmaması, tanık beyanları, tapu senedi, banka yazıları, oluş ve tüm dosya kapsamına göre taraflar arasındaki meselenin hukuki mahiyette olması nedeniyle olayda nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarının unsurlarının oluşmadığından bahisle verilen mahkemenin beraate ilişkin hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suçun unsurlarının oluşmadığı ve hukuki ihtilaf içerdiği gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılanın ... vekili ve katılan ...'nin beraat hükümlerinin kanuna aykırı olduğuna ve eylemin suç teşkil ettiğine ilişkin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 31/10/2017 tarihinde oybirliğiyle karar verildi.
