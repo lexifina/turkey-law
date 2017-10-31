@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2017/2373 E. , 2017/3711 K.
+
+"İçtihat Metni"Davacı .... ile davalı ... Belediye Başkanlığı arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 14.09.2017 gün ve 2016/827-2017/228 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dairemizin 14.10.2015 tarih, 2015/1755 Esas ve 2015/5006 Karar sayılı ilâmına yerel mahkemece direnilmesi üzerine, direnme kararı davacı vekili tarafından yasal süresi içerisinde temyiz edilmiş olup, dava dosyası 24.11.2016 tarih ve 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 45. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanununa eklenen geçici 4. maddenin 2. fıkrası hükmü gereğince Dairemize gönderilmekle, Dairemizce yapılan incelemede yukarıda tarih ve numarası yazılı bozma kararında karşı oy mevcut olup direnme kararının Yargıtay Yüksek Genel Kurulu'nca değerlendirilmesi düşünüldüğünden temyiz incelemesi yapılmak üzere dosyanın Yargıtay Yüksek Hukuk Genel Kurulu'na gönderilmesine, aynı maddenin 4. fıkrası gereğince karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın Yargıtay Hukuk Genel Kurulu'na GÖNDERİLMESİNE, 31.10.2017 gününde oybirliğiyle karar verildi.
