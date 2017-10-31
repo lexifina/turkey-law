@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/10696 E. , 2017/8108 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : CMK'nın 231/11. maddesi uyarınca hükmün açıklanması ile TCK'nın 179/3-2, 62, 53/1. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanunu'nun 179/2-3, 62/1. maddeleri gereğince 2 ay 15 gün gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Şarkikaraağaç Asliye Ceza Mahkemesinin 29/05/2013 tarihli ve 2013/41 esas, 2013/186 sayılı kararının 29/06/2013 tarihinde kesinleşmesini müteakip sanığın denetim süresi içerisinde 31/12/2013 tarihinde kumar oynanması için yer ve imkan sağlama sokma suçunu işlediği ve Şarkikaraağaç Asliye Ceza Mahkemesi’nin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 05/06/2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair aynı mahkemenin 05/01/2016 tarihli ve 2015/221 esas, 2016/2 sayılı kararını kapsayan dosya incelendi.
+05/01/2016 tarihli kararın gerekçesinin olayla ilgili olmadığı anlaşılmakla, 01/03/2016 tarihli ek karar ile bu hususun düzeltilmiş ve gerekçenin olaya uygun şekilde belirtilmiş olduğu anlaşılmakla, bu husus bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen temyiz itirazının reddi ile hükmün isteme uygun olarak ONANMASINA, 31/10/2017 tarihinde oybirliğiyle karar verildi.
