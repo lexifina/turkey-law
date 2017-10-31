@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2017/2563 E. , 2017/7469 K.
+
+"İçtihat Metni"Davacı ... A.Ş. vek. Av.... ile davalılar 1-... A.Ş. vek. Av. ... 2-... Ltd. Şti. aralarındaki menfi tespit davası hakkında ... 3. Asliye Ticaret Mahkemesinden verilen 10/05/2016 gün ve 2015/430 E. - 2016/322 K. sayılı hükmün davalı ... AŞ vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek. Av. ... ile davalılardan ... A.Ş. vek. Av...'ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan taraf vekillerinin sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+K A R A R -
+Davalılardan... Ltd. Şti. yerel mahkemece hüküm verildikten sonra iflas etmiştir. Bu durumda iflas eden şirketin temsil yetkileri iflas idaresine geçmiş olup, adı geçen şirketin iflas idaresi yetkilileri tespit edilerek kararın iflas idaresine tebliğ edildikten sonra temyiz süresi beklenerek yeniden gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 31/10/2017 gününde oybirliğiyle karar verildi.
