@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2016/11017 E. , 2017/6579 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 14/05/2014 gününde verilen dilekçe ile kişilik haklaranı saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 17/02/2016 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, kişilik haklarına saldırı nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacı vekili ve davalı tarafından temyiz edilmiştir.
+Davacı, ... ilçesinde avukat olarak görev yaptığını, davalının hakkında avukatlık yapamayacak durumda olduğu iddiası ile ... Sulh Hukuk Mahkemesinden kısıtlanması için talepte bulunduğunu, yargılama sonucunda talebin reddine karar verildiğini beyanla, bu nedenle kişilik haklarının saldırıya uğradığını iddia ederek, manevi zararının tazmini isteminde bulunmuştur.
+Davalı, davanın reddedilmesi gerektiğini savunmuştur.
+Mahkemece, dava konusu ihbar dilekçesinde yer alan beyanların kişilik haklarına saldırı teşkil ettiği gerekçesi ile davanın kısmen kabulüne karar verilmiştir.
+Dosya kapsamından, tarafları ve konusu aynı olan ... Asliye Hukuk Mahkemesinin 2014/536 esas ve 2015/345 karar sayılı hükmün temyiz incelemesi neticesinde, Dairemizin 2015/13263 esas ve 2017/5680 karar sayılı ilamı ile onandığı, ancak henüz kesinleşmediği anlaşılmaktadır. Şu durumda, manevi tazminatın tekliği ve bölünmezliği ilkesi gereğince anılan dava dosyasının kesinleşmesi beklenilmeli ve ondan sonra tüm deliller birlikte değerlendirilerek varılacak sonuca uygun bir karar verilmelidir. Mahkemece açıklanan yönler gözetilmeden, yazılı biçimde karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenlerle davalı yararına BOZULMASINA, bozma nedenine göre davacının tüm, davalının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve davalıdan peşin alınan harcın istek halinde geri verilmesine 31/10/2017 gününde oybirliğiyle karar verildi.
