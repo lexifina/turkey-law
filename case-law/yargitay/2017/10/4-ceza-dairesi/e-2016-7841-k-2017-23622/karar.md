@@ -1,0 +1,10 @@
+4. Ceza Dairesi 2016/7841 E. , 2017/23622 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede:
+Eyleme ve yükletilen suça yönelik katılan ...’un temyiz iddiaları yerinde görülmediğinden, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA, 31/10/2017 tarihinde oybirliğiyle karar verildi.
