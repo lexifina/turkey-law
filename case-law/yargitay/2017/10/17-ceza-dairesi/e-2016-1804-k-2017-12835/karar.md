@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2016/1804 E. , 2017/12835 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Yargılamaya konu tutanak dışında aynı yere ilişkin aynı sanık hakkında, 17.02.2014 tarihli tutanağında düzenlendiği dosya tetkikinden anlaşılmakla; gerçeğin şüpheye yer vermeyecek şekilde açığa çıkartılması, zincirleme suç hükümlerinin uygulama yeri bulunup bulunmadığının tespiti ile varsa mükerrer cezalandırılmanın önüne geçilmesi bakımından, 17.02.2014 tarihli tutanağa ilişkin açılmış dava olup olmadığı, açılmış dava var ise söz konusu dava dosyasının getirtilerek suç ve iddianame tarihleri tereddüde mahal bırakmayacak şekilde belirlenip, tutanaklar arasındaki sürede dikkate alınarak sanık hakkında 5237 sayılı TCK'nın 43. maddesinin uygulanıp uygulanmayacağı husunda araştırma yapılmamış olması,
+2-Sanık hakkında aparatın kırılarak vanadan kaçak su kullanıldığına dair tutanak düzenlenmesi karşısında; mahallinde keşif yapılıp, normal kullanıma göre tüketilebilecek ortalama su miktarı ve cezasız kaçak kullanım bedeli bilirkişiye hesaplattırıldıktan sonra, vergili ve cezasız gerçek zarar bedelini ödemesi halinde 5271 Sayılı CMK'nın 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle kamu davasının düşürüleceğine, zarar karşılanmıyor ise kaçak su kullanım bedelinin hükümden önce ödenmesi halinde TCK'nın 168/5. maddesi uyarınca etkin pişmanlıktan yararlanabileceği hususu sanığa hatırlatılıp, talep etmesi halinde zararı gidermesi için kendisine süre verilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi zorunluluğu,
+3-TCK’nın 50/1-f maddesi gereğince kısa süreli hapis cezasının kamuya yaralı işle çalışma seçenek tedbirine çevrildiği, TCK'nın 50/5. maddesi uyarınca asıl mahkûmiyeti çevrilen tedbir olduğu gözetilmeksizin, TCK'nın 53. maddesi uyarınca belli haklardan yoksun bırakılmasına karar verilmiş olması,
+Bozmayı gerektirmiş, sanık ...'in temyiz nedeni bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle 1412 sayılı CMUK’nun 321. maddesi uyarınca tebliğnameye aykırı olarak BOZULMASINA, CMUK'nun 326/son maddesi gereği ceza yönünden kazanılmış hakkın saklı tutulmasına, 31.10.2017 tarihinde oybirliğiyle karar verildi.
