@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/17218 E. , 2017/7352 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Mahallesi çalışma alanında bulunan 74 ada 51 parsel sayılı 985 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ölü olduğu beyanlar hanesinde gösterilerek ... adına tespit ve 07.10.1969 tarihinde tescil edildikten sonra imar uygulaması nedeniyle ifrazı sonucunda 02.05.2001 tarihinde 90 ada 4 ve 5 parsel sayılı taşınmazlar oluşmuş, 28.07.2011 tarihinde intikalen ..., ..., ... ve ... adlarına tescil edilmiştir. Davacı ..., irsen intikal, taksim, satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak 22.08.2011 tarihinde tapu iptal ve tescil istemiyle dava açmıştır. Yargılama sırasında vefat eden davalı ... mirasçıları ... ve müşterekleri davaya dahil edilmişlerdir. Mahkemece yapılan yargılama sonunda davanın 3402 sayılı Kadastro Kanunu'nun 12/3 maddesi uyarınca hak düşürücü süre yönünden reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 31.10.2017 gününde oybirliği ile karar verildi.
