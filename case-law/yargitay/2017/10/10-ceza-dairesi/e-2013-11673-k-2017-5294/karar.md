@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2013/11673 E. , 2017/5294 K.
+
+"İçtihat Metni"Mahkeme : Asliye Ceza Mahkemesi
+Suç : Kenevir ekme
+Hüküm : Hükmün açıklanması suretiyle mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık hakkında Mahkemece 08.09.2011 tarih 2011/260 esas ve 2011/473 karar sayılı ilam ile hükmün açıklanmasının geri bırakılmasına karar verildiği ve bu kararın 06.10.2011 tarihinde kesinleştiği, denetim süresi içinde sanığın işlediği kullanmak için uyuşturucu madde bulundurma suçu nedeniyle sanık hakkında Ödemiş Sulh Ceza Mahkemesi'nce 15.01.2013 tarih 2012/1524 esas ve 2013/42 sayılı karar ile “kullanmak için uyuşturucu madde bulundurma” suçundan 1 yıl hapis cezası ile birlikte tedavi ve denetimli serbestlik tedbiri uygulanmasına karar verilerek incelemeye konu olan dosyaya hükmün açıklanması yönünden değerlendirilmek üzere ihbarda bulunulduğu ve ihbar üzerine Mahkemece hükmün açıklanmasına karar verilmiş ise de, 6545 sayılı Yasa'nın 85. maddesi ile 5320 sayılı Yasa'ya eklenen geçici 7/2. maddesinde ''Bu kanun yürürlüğe girdiği tarih itibariyle Türk Ceza Kanunu'nun 191'inci maddesinde tanımlanan suç nedeniyle yürütülen kovuşturmalarda, hakkında daha önce denetimli serbestlik veya tedavi tedbiri uygulanmayan kişilerle ilgili olarak 191'inci madde hükümleri çerçevesinde hükmün açıklanmasının geri bırakılmasına karar verilir.'' hükmü getirildiğinden, mahkûmiyet kararı verilmeden önce doğrudan tedavi ve denetimli serbestlik tedbiri uygulanmamış olması nedeniyle, denetim süresi içinde işlendiği bildirilen bu suça ilişkin hükümle ilgili olarak uyarlama yapılıp, hükmün açıklanmasının geri bırakılmasına karar verilmesi gerekmekte olup, denetim süresinde suç işlemediği, yükümlülüklere ve yasaklara uyduğu taktirde davanın düşmesine hükmolunması ihtimali bulunduğundan, uyarlamaya tabi bu mahkûmiyetin hükmün açıklanmasını gerektirir nitelikte olmadığının kabulünde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün BOZULMASINA, 31.10.2017 tarihinde oybirliğiyle karar verildi.
