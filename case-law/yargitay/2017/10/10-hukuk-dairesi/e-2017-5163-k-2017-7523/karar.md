@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/5163 E. , 2017/7523 K.
+
+"İçtihat Metni"adına Av. ... ile .... adına Av. ... aralarındaki dava hakkında verilen 25/05/2017 günlü ve 2017/85-2017/182 sayılı hükmün, taraflar avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+12.01.2004 tarihli iş kazasına bağlı olarak, 06.10.2004 tarihi itibariyle sürekli iş göremezlik oranı %58 olarak belirlenen sigortalıya, 23.05.2005 onay tarihli 89.932,58 TL. peşin sermaye değerli gelir bağlanmışken; kontrol muayenesi sonucu oranın %11,1’e düştüğü belirgin olmakla, baştan itibaren %11, 1 oranı üzerinden bağlanacak peşin sermaye değerli gelir ile, yüksek işgöremezlik oranı ile düşen işgöremezlik oranı arasındaki fark işgöremezlik nedeniyle ödenen fark gelir miktarının, ayrı ayrı belirtilmek suretiyle davacı Kurumdan sorulup, ikmal olunacak evraklar ile birlikte gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 31.10.2017 gününde oybirliğiyle karar verildi.
