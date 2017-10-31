@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2016/5150 E. , 2017/11800 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığını ihlal, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hırsızlık suçuna konu eşyaların önem ve değeri, meydana gelen zararın ağırlığı dikkate alınarak 5237 sayılı TCK'nın 61. maddesi uyarınca temel ceza belirlenirken alt sınırdan hüküm kurulması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Sanığın adli sicil kayında yer alan Tekirdağ 1. Asliye Ceza Mahkemesinin 2006/254 esas, 2006/319 karar sayılı 21/12/2011 tarihinde kesinleşen 2 yıl hapis cezası olan mahkumiyete ilişkin ilamın TCK'nın 58. maddesi uyarınca tekerrüre esas bulunduğu gözetilmeden, yazılı olduğu şekilde Bakırköy 9. Asliye Ceza Mahkemesinin 2004/818 Esas 2005/214 Karar sayılı 09/09/2005 tarihinde kesinleşen 10/03/2009 tarihinde infaz edilen, infaz tarihinin üzerinden 3 yıl geçmiş bulunan mahkumiyete ilişkin ilamın tekerrür uygulamasına esas alınması,
+2-Anayasa Mahkemesi'nin 08.10.2015 gün 2014/140 esas 2015/85 karar sayılı, 24.11.2015 günlü Resmi Gazete'de yayınlanan kısmi iptal kararı uyarınca TCK'nın 53. maddesinin 1. fıkra (b) bendinde düzenlenen seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına'' hükmünün iptal edilmesi nedeniyle uygulanamayacağının gözetilmesi zorunluluğu,
+Bozmayı gerektirmiş sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükümlerin açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılamaya yapılmasını gerektirmediğinden 5320 sayılı yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkralarından ''TCK'nın 58. maddesinin uygulanmasına'' ilişkin bölümün çıkarılarak yerlerine Tekirdağ 1. Asliye Ceza Mahkemesinin 2006/254 esas, 2006/319 karar sayılı ilamıyla 2 yıl hapis cezasına mahkumiyeti ile mükerrir olduğu anlaşıldığından 5237 sayılı TCK'nın 58. maddesi uyarınca cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” cümlesinin eklenmesi ve hüküm fıkralarından TCK 53/1. maddesinin uygulanmasına ilişkin bölümlerden (b) bendinin çıkartılması suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 31/10/2017 tarihinde oybirliği ile karar verildi.
