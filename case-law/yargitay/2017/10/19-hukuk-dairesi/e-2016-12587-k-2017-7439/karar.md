@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2016/12587 E. , 2017/7439 K.
+
+"İçtihat Metni" Davacı-birleşen dava davalısı... Ltd. Şti. vek. Av. ... ile davalı-birleşen davada davacı ... A.Ş vek. Av. ... aralarındaki asıl itirazın iptali ve birleşen alacak davaları hakkında...4. Asliye Ticaret Mahkemesi'nden verilen 17/06/2013 gün ve 2014/828 E. - 2016/73 K. sayılı hükmün davalı-birleşen davada davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R -
+Birleşen davalar bağımsızlığını korur. Bu kuraldan hareketle her dava bakımından ayrı ayrı temyiz harcı ve temyiz başvuru harcının yatırılması gerekmektedir. Hükmü temyiz eden davalı-birleşen davada davacı vekili tarafından kısmen kabul edilen birleşen dava yönünden Harçlar Kanununa göre maktu temyiz harcı ve temyiz başvuru harcı yatırılması gerekirken yatırılmamış olması sebebiyle eksik harcın tamamlanması için muhtıra çıkarılarak HUMK'un 434/3 maddesi uyarınca işlem yapıldıktan sonra gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 31/07/2017 gününde oybirliğiyle karar verildi.
