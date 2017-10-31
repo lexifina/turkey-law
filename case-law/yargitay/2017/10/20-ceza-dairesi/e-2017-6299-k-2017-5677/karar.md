@@ -1,0 +1,15 @@
+20. Ceza Dairesi 2017/6299 E. , 2017/5677 K.
+
+"İçtihat Metni"Yüksek Adalet Bakanlığı’nın, 22.12.2016 tarihli yazısı ile kullanmak için uyuşturucu madde bulundurma suçundan hükümlü ... hakkında Çarşamba Sulh Ceza Mahkemesinin 03.08.2009 tarih, 2008/432 esas ve 2008/749 karar sayılı ilamı ile verilen kamu davasının düşürülmesine ilişkin ek kararın kanun yararına bozulmasına ilişkin talebi üzerine, Yargıtay Cumhuriyet Başsavcılığı’nca 11/01/2017 tarihli ihbar yazısı ekinde dosyanın dairemize gönderildiği anlaşıldı.
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A) Konuyla İlgili Bilgiler:
+1- Çarşamba Sulh Ceza Mahkemesinin 23.10.2008 tarih, 2008/432 esas ve 2008/749 karar sayılı ilamıyla hükümlü hakkında vermiş olduğu TCK'nın 191/1. maddesi gereğince 10 ay hapis cezasına, ayrıca aynı Kanun'un 191/2. maddesi gereğince tedavi ve denetimli serbestlik tedbirine tabi tutulmasına ilişkin hükmün kesinleştiği;
+2- Hükümlünün tedavi ve denetimli serbestlik tedbirinin gereklerini yerine getirmesi üzerine, Çarşamba Sulh Ceza Mahkemesinin 03.08.2009 tarih, 2008/432 esas ve 2008/749 karar sayılı ek kararı ile hükümlünün tedavi ve denetimli serbestlik tedbirine uyduğu gerekçesiyle TCK'nın 191/5. maddesi gereğince açılan kamu davasının düşürülmesine karar verildiği, anlaşılmıştır.
+B) Kanun Yararına Bozma Talebi:
+Kanun yararına bozma talebi ve ihbar yazısında, «5237 sayılı Türk Ceza Kanunu’nun 191/7. maddesi uyarınca, sanıkların tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranmaları hâlinde mahkûm oldukları cezanın infaz edilmiş sayılacağı ve Cumhuriyet savcılığınca sadece yerine getirme fişi tanzim edilmesi gerektiği gözetilmeden, sanıkların tedavi ve denetimli serbestlik tedbirine uyduğundan bahisle kamu davasının düşürülmesine karar verilmesinde isabet görülmemiştir.» denilerek, Çarşamba Sulh Ceza Mahkemesinin 03.08.2009 tarih, 2008/432 esas ve 2008/749 karar sayılı ek kararının bozulması istenmiştir.
+C) Konunun Değerlendirilmesi:
+Tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranan hükümlülerin hüküm tarihinde yürürlükte olan TCK'nın 191. maddesinin 7. fıkrası gereğince, mahkûm olduğu cezaların infaz edilmiş sayılması yerine davalarının düşürülmesine karar verilmesi yasaya aykırı olduğundan, kanun yararına bozma talebi yerindedir.
+D) Karar :
+Tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması nedeniyle hükümlülerin cezalarının infaz edilmiş sayılacağı gözetilmeden, davaların düşürülmesine karar verilmesi yasaya aykırı olup, kanun yararına bozma talebi yerinde görüldüğünden;
+Çarşamba Sulh Ceza Mahkemesinin 03.08.2009 tarih, 2008/432 esas ve 2008/749 karar sayılı ilamı ile verilen kamu davasının düşürülmesine ilişkin ek kararın 5271 sayılı CMK'nın 309. maddesinin 3. fıkrası gereğince kanun yararına BOZULMASINA, aynı Kanun'un 309. maddesinin 4. fıkrasının (a) bendi uyarınca gerekli işlemin yapılması için, dosyanın Adalet Bakanlığı'na iletilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na gönderilmesine, 31.10.2017 tarihinde oybirliğiyle karar verildi.
