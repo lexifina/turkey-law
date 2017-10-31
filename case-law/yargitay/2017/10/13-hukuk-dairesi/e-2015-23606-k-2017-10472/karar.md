@@ -1,0 +1,8 @@
+13. Hukuk Dairesi 2015/23606 E. , 2017/10472 K.
+
+"İçtihat Metni"
+
+Türkiye ... Fabrikaları A.Ş. vekili avukat ... ile 1- ..., 2- ... vekili avukat ... aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 20/03/2015 gün ve 2014/25-2015/64 sayılı hükmün taraflar avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+KARAR
+Temyiz eden davacıdan peşin temyiz harcının alındığına dair dosyada herhangi bir bilgi ve belgeye rastlanmamıştır. 26.1.1985 günlü, 1984/5 esas ve 1985/1 sayılı Y.İ.B kararı uyarınca temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmemiş olduğundan harca tabi olmasına rağmen harç alınmadan temyiz defterine kayıt edilen temyiz dilekçesi hakkında HUMK.nun 434/3 maddesi uyarınca işlem yapılması gerekir.
+SONUÇ: Anılan usul hükmü uyarınca işlem yapılmak üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 31/10/2017 gününde oybirliğiyle karar verildi.
