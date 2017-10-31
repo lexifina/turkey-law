@@ -1,0 +1,8 @@
+14. Hukuk Dairesi 2016/16435 E. , 2017/7896 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 14.01.2014 gününde ve birleştirilen dosyada davacı şirket vekili tarafından 06.02.2014 gününde verilen dilekçeler ile asıl davada elatmanın önlenmesi, kal ve ecrimisil, birleştirilen davada temliken tapu iptali ve tescil talebi üzerine yapılan muhakeme sonunda; asıl davanın kabulüne, birleştirilen davanın reddine dair verilen 05.05.2016 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı ve birleştirilen dosyanın davacısı ... Elektrik Üretim A.Ş. vekili, duruşmasız olarak temyizi ise davacılar ve birleştirilen dosyanın davalıları vekili tarafından istenilmekle, tayin olunan 31.10.2017 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... ile karşı taraftan davacılar vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 1480 TL Yargıtay duruşma vekalet ücretinin davalı ve birleştirilen dosyanın davacısı ...den alınarak davacı ve birleştirilen dosyanın davalılarına verilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere,
+31.10.2017 tarihinde oybirliği ile karar verildi.
