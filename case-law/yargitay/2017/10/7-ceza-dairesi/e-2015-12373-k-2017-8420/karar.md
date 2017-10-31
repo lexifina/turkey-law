@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2015/12373 E. , 2017/8420 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere, tasfiye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Katılan ... İdaresi vekilinin temyizi üzerine yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliğine göre suçtan doğrudan zarar görmeyen .... İdaresinin davaya katılma ve hükmü temyize yetkisi bulunmadığı gibi katılmasına karar verilmesi de hükmü temyiz yetkisi vermeyeceğinden,....İdaresi vekilinin vaki temyiz talebinin 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 317. maddesi gereğince REDDİNE,
+II-Sanığın temyizi üzerine yapılan incelemede;
+1- Sanığa dava konusu eşyanın bilirkişi tarafından belirlenen ve daha düşük olan Cif değeri esas alınarak gümrük idaresince hesaplanan "eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarı” olan miktarın kamu zararı olduğunun bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanununun 231/9. fıkrası da gözetilerek bir karar verilmesi gerekirken, usulüne uygun zarar bildirimi yapılmaksızın zararın giderilmediğinden bahisle yasal olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2-Mahkemece teşdit ve temel cezanın belirlenmesindeki gerekçede, TCK.nun 61. maddesindeki bir kısım ifadeler yazılmış olmakla beraber, somut olayla ilişkilendirilebilecek hususiyetin bulunmadığı, özellikle kaçak eşyanın miktarı, suçun işlenişinde bir özelliğin bulunmayışı, suç konusunun önem ve değerine göre, cezaların şahsiliği ve uygulamada birliğin sağlanması bakımından, benzer olaylarla mukayese edildiğinde, daha çok miktarda kaçakçılık yapanlarla daha az miktarda kaçakçılık yapanlar arasında hakkaniyete uygun, adil bir ceza tayin edebilmek bakımından, 160 karton sigara kaçakçılığı yapan sanığın cezasının dosya içeriğine uygun düşmeyen gerekçeyle asgari hadden uzaklaşılarak ceza tayini,
+3-01.03.2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasanın 106. maddesinin 4. ve 9., yine 18.06.2014 tarihli 6545 sayılı Yasanın 81. maddesi ile 3. ve 8. fıkralarındaki değişiklikler ve 10. fıkrasının yürürlükten kaldırılmış olması göz önüne alındığında, hükümde infaz yetkisini kısıtlayacak şekilde, verilen adli para cezasının ödenmemesi durumunda hapse çevrileceğinin belirtilmesi,
+4- Dava konusu eşyanın müsaderesi yerine söz konusu eşyanın müsaderesine ve tasfiyesine hükmedilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarlarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 31.10.2017 tarihinde oybirliğiyle karar verildi.
