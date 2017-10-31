@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/10294 E. , 2017/8133 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 50/4, 50/1-a. maddeleri gereğince mahkumiyet
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın beraatine karar verilmesi gerektiğine yönelik sair temyiz itirazlarının reddine, ancak;
+1-Sanığa verilen hapis cezasının adli para cezasına çevrilmesi sırasında adli para cezasının belirlenmesine esas alınan tam gün sayısının belirtilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi,
+2-Sanığa verilen adli para cezasının ödenmemesi halinde, ödenmeyen adli para cezasının hapis cezasına çevrileceğine yönelik ihtaratın yapılmaması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün 3. fıkrasının hükümden çıkarılarak yerine “sanığın kişilik ve sosyal özellikleri nazara alınarak, sanığa verilen hapis cezasının TCK'nın 50/1-a. maddesi gereğince adli para cezasına çevrilmesine, sanığa verilen adli para cezasının TCK'nın 52/3. maddesi gereğince 30 tam gün karşılığı adli para cezası olarak belirlenmesine, TCK'nın 52/2. maddesi gereğince sanığın ekonomik ve şahsi halleri gözönünde bulundurularak bir gün karşılığı adli para cezasının takdiren 20 TL olarak hesabıyla 600 TL adli para cezası ile cezalandırılmasına, TCK'nın 52/4. maddesi gereğince ödenmeyen adli para cezasının hapse çevrileceğinin, sanığa ihtarına” ibaresinin eklenmek suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün, DÜZELTİLEREK ONANMASINA, 31/10/2017 tarihinde oybirliğiyle karar verildi.
