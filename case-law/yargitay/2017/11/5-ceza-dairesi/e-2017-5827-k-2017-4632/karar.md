@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5827 E. , 2017/4632 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve suç ortakları haklarında yapılan yargılama sırasında; Çorlu 2. Ağır Ceza Mahkemesiyle Kayseri 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çorlu 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kayseri 1. Ağır Ceza Mahkemesinin 16/05/2017 gün ve 2017/323 E. 2017/222 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/11/2017 tarihinde oybirliğiyle karar verildi.
