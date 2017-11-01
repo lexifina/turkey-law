@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2016/22678 E. , 2017/24125 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun l0.maddesine dayanan kamulaştırma ve irtifak hakkı bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davası ile birleştirilen kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın asıl davanın kabulüne birleştirilen davanın konusuz kalması nedeniyle reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı (davalı) idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Asıl dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun l0.maddesine dayanan kamulaştırma ve irtifak hakkı bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili, birleştirilen dava ise kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece, asıl davanın kabulüne, birleştirilen davanın konusuz kalması nedeniyle reddine karar verilmiş; hüküm, davacı-(birleştirilen dava davalısı) vekili tarafından temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, asıl davanın kabulüne, birleştirilen davanın konusuz kalması nedeniyle reddine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Asıl dava ve birleştirilen davada davacılar ile vekilleri aynı şahıslar olduğundan hükmedilen toplam bedel üzerinden maktu olarak tek vekalet ücretine hükmedilmesi gerekirken yazılı şekilde hüküm kurulması,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Davacı lehine takdir edilen vekalet ücretine ilişkin birleştirilen 2015/96 Esas sayılı 2015/95 Esas ve 2015/94 Esas sayılı davalarla ilgili 4.paragrafların hükümden çıkartılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 01/11/2017 gününde oybirliğiyle karar verildi.
