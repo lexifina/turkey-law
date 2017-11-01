@@ -1,0 +1,14 @@
+3. Hukuk Dairesi 2017/5733 E. , 2017/15083 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki kiralananın tahliyesi davasının mahkemece yapılan yargılaması sonucunda, davanın karar verilmesine yer olmadığına yönelik olarak verilen hükmün, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı; ihtiyaç nedeniyle kiralananın tahliyesine karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece; davacı ve davalı vekillerinin beyanları doğrultusunda davalı taşınmazı tahliye ettiğinden karar verilmesine yer olmadığına, davacı vekili yararına 900,00 TL vekalet ücretinin davalıdan tahsiline karar verilmiş, hüküm süresi içerisinde davalı tarafça vekalet ücreti yönünden temyiz edilmiştir.
+Hukuk Muhakemeleri Kanununun esastan sonuçlanmayan davada yargılama gideri başlıklı 331. maddesine göre; “Davanın konusuz kalması sebebiyle davanın esası hakkında bir karar verilmesine gerek bulunmayan hâllerde, hâkim, davanın açıldığı tarihteki tarafların haklılık durumuna göre yargılama giderlerini takdir ve hükmeder.”
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 6. maddesine göre “Anlaşmazlık, davanın konusuz kalması, feragat, kabul, sulh veya herhangi bir nedenle; ön inceleme tutanağı imzalanıncaya kadar giderilirse, Tarife hükümleriyle belirlenen ücretlerin yarısına, ön inceleme tutanağı imzalandıktan sonra giderilirse tamamına hükmolunur. Bu madde yargı mercileri tarafından hesaplanan akdi avukatlık ücreti sözleşmelerinde uygulanmaz.” hükmü yer almaktadır.
+Dosyanın incelenmesinde; davalı vekilinin 18/02/2016 tarihli ön inceleme aşamasında işyerinin boşaltıldığını beyanla mahkeme huzurunda davacı vekiline anahtar teslimi yapıldığı, böylelikle ön inceleme tutanağı imzalanıncaya kadar uyuşmazlığın konusuz kalması nedeniyle sona erdiği anlaşılmaktadır.
+O halde; mahkemece; karar tarihinde yürürlükte bulunan AAÜT uyarınca davacı lehine belirlenen ücretlerin yarısı oranında vekalet ücretine hükmedilmesi gerekirken, yanılgılı değerlendirme ile yazılı şekilde vekalet ücretine hükmedilmesi doğru görülmemiştir. Ne var ki yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması HUMK .436/2 maddesi gereğidir.
+SONUÇ: Yukarıda nedenlerle temyiz olunan kararın vekalet ücretine ilişkin hüküm fıkrasında yer alan “900,00 TL” rakamının hükümden çıkarılarak yerine “450,00 TL” rakamının yazılması suretiyle hükmün düzeltilmesine ve hükmün düzeltilmiş bu şekli ile ONANMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 01/11/2017 tarihinde oybirliği ile karar verildi.
