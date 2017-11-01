@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/8709 E. , 2017/5971 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Ticaret Mahkemesi’nce verilen 15/06/2015 tarih ve 2014/1279-2015/467 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili; davalı aleyhine faturaya davalı olarak icra takib yapıldığını, ancak davalının itirazı üzerine takibin durduğunu ileri sürerek, itirazın iptali ile inkar tazminatına hükmedilmesini talep etmiştir.
+Davalı; kendi talepleri üzerine 05/12/2012'de davacının komisyon kararıyla sözleşmenin fesih olduğunu ve TSE belgelerinin iptal edildiğini, fesihten önceki tüm borçlarını ödediklerini, takibe konu faturanın 13/08/2013 tarihli olduğunu, bu hizmeti almadıklarını savunarak davanın reddini talep etmiştir.
+Mahkemece; incelenen tüm dosya kapsamına göre; davalının talebi üzerine davacının komisyon kararıyla 05/12/2012 tarihinde aralarındaki sözleşmesinin fesih olmasına rağmen davacı tarafça davalının ürettiği baretlere TSE belgesi verilmesi amacıyla deneylerin 20/07/2013 ve 31/07/2013 tarihlerinde yapıldığı, davacının kendi iç işleyişinde iletişimsizlik olduğu, davacının bu deneyleri yaptırmaması gerektiği, davalının deney yapma talebinin olmadığı gibi aralarında sözleşme de olmadığı, faturaya dayalı hizmetin davalı tarafından alınmadığının anlaşıldığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2,20 TL temyiz ilam harcının temyiz edenden alınmasına, 01/11/2017 tarihinde oybirliğiyle karar verildi.
