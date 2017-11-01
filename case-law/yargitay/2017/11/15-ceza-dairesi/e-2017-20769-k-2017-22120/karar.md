@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/20769 E. , 2017/22120 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK157/1, 39, 62, 52/2, 51. maddeleri gereği mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine dair hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Müştekinin telefondan arandığı, görüştüğü kişinin kendisini komiser olarak tanıtarak yanında savcı olduğunu söylediği kişinin başının belada olduğu, kimlik numarası ile Burdur'da yasa dışı pkk adına işlem yapıldığını, bankalardaki hesaplarının boşaltıldığını, telefonu kapatarak bankaya gitmesini, 15 metre kala haber vermesini, "yönlendirelim" dediklerini, bankaya varmak üzere iken haber verdiğinde bankadan para çekmesini, Garanti Bankası'na verdikleri hesap numarasına para yatırmasının istendiğini, Yapı Kredi bankası hesabından 2.695 TL para çektiğini, yanındaki paralarla birlikte Garanti Bankası Bonus kartında bahsedilen hesaba ilkin 1220 TL, ardından 2 650 TL olmak üzere toplamda 3870 TL para yatırıldığı iddia olunan olayda; sanığın kendisini kamu görevlisi olarak tanıtması karşısında eylemin 5237 sayılı TCK'nın 158/1-L maddesinde öngörülen nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu nedenle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış haklarının saklı tutulmasına, 01/11/2017 tarihinde oybirliğiyle karar verildi.
