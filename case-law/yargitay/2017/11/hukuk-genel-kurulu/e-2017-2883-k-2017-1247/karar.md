@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2017/2883 E. , 2017/1247 K.
+
+"İçtihat Metni"
+
+Taraflar arasındaki “tapu iptali ve tescil” davasından dolayı, bozma üzerine direnme yoluyla Ankara 7. Asliye Hukuk Mahkemesinden verilen 10.09.2014 gün ve 2014/381 E., 2014/419 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 24.05.2017 gün ve 2017/1-1552 E., 2017/969 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davalı vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün kâğıtlar okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulunun bozma kararında yer alan açıklamalara göre 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanununa eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİN, aynı kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1. maddeleri gereğince takdiren 270,00-TL para cezasının karar düzeltme isteyenlerden alınarak Hazineye gelir kaydedilmesine, 492 sayılı Harçlar Kanunu uyarınca 65,40-TL karar düzeltme harcı peşin alındığından başka harç alınmasına yer olmadığına, 01.11.2017 gününde oy birliği ile kesin olarak karar verildi.
