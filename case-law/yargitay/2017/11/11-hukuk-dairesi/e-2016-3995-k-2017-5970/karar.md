@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/3995 E. , 2017/5970 K.
+
+"İçtihat Metni"MAHKEMESİ : İZMİR FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 27/01/2016 tarih ve 2014/125-2016/19 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili davalı şirkete ait 2000/07732 tescil nolu markasının 556 sayılı KHK’nın 14. maddesi uyarınca kullanmama nedeniyle hükümsüzlüğüne karar verilmesini talep etmiştir.
+Davalı vekili davanın haksız ve yersiz olduğunu, markanın kesintisiz olarak emtialarında, tanıtım ve broşürlerinde, ambalaj ve faturalarında kullanılmış olduğunu savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma, toplanan deliller ve tüm dosya kapsamına göre; davalı tarafın, markanın esas unsurunu ciddi surette kullandığının üretim ve satışlarla ilgili tespitlerde anlaşıldığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava, kullanmama nedenine dayalı markanın hükümsüzlüğü istemine ilişkin olup, mahkemece yazılı şekilde iptal davasının reddine karar verilmiştir. Ancak, 24.07.2014 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 09.04.2014 tarih 2013/147 esas ve 2014/75 karar sayılı kararı ile 556 sayılı KHK’nin 42/1-c maddesinin iptaline; karar tarihinden sonra ise 06.01.2017 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 14.12.2016 tarihli 2016/148 esas ve 2016/189 karar sayılı kararı ile 556 sayılı KHK’nin 14. maddesinin iptaline karar verildiğinden sonucu itibariyle doğru olan kararın bu değişik gerekçeyle onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının reddi ile sonucu itibariyle doğru olan hükmün açıklanan değişik bu gerekçe ile ONANMASINA, aşağıda yazılı bakiye 2,20 TL temyiz ilam harcının temyiz edenden alınmasına, 01/11/2017 tarihinde oybirliğiyle karar verildi.
