@@ -1,0 +1,12 @@
+3. Hukuk Dairesi 2017/5760 E. , 2017/15077 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki kiracılık sıfatının tespiti davasının mahkemece yapılan yargılaması sonucunda, davanın açılmamış sayılmasına yönelik olarak verilen hükmün, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı, 15.11.2010 başlangıç tarihli kira sözleşmesi ile dava konusu taşınmazda kiracı olduğunu, sözleşme devam ederken davalı idarenin dava konusu kantin işletmesi için ihale kararı aldığını öğrendiğini, bu nedenle kira ilişkisinin devam ettiğinin tespiti ile mahkemenin kira bedeli konusunda sözleşmenin eski haliyle devam edemeyeceği kanaatinde olması halinde kira bedelinin tespitine karar verilmesini talep etmiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın, işlemden kaldırıldığı 16/12/2015 tarihinden itibaren üç aylık yasal süre içinde yenilenmediği gerekçesiyle davanın H.M.K.'nun 150. maddesi uyarınca davanın açılmamış sayılmasına karar verilmiş, hüküm davalı vekili tarafından vekalet ücretine hasren temyiz edilmiştir.
+Hüküm tarihinde yürürlükte olan 6100 sayılı Hukuk Muhakemeleri Kanunun 331. maddesinde; ‘’...davanın açılmamış sayılmasına karar verilen hâllerde yargılama giderleri davacıya yükletilir.'' ve A.A.Ü.T'nin 7. maddesinde "... davanın açılmamış sayılmasına ön inceleme tutanağı imzalanıncaya kadar karar verilmesi durumunda tarifede yazılı ücretin yarısına, ön inceleme tutanağı imzalandıktan sonra karar verilmesi durumunda tamamına hükmolunur. Şu kadar ki, davanın görüldüğü mahkemeye göre hükmolunacak avukatlık ücreti ikinci kısmın ikinci bölümde yazılı miktarları geçemez" hükmü bulunmaktadır. Mahkemece, davanın açılmamış sayılmasına karar verildiğine göre, yargılama sırasında kendisini vekil ile temsil ettiren davalı yararına Avukatlık Asgari Ücret Tarifesinin 7.maddesine göre vekalet ücreti takdiri gerekirken bu hususta hüküm kurulmaması doğru görülmemiş, bozmayı gerektirmiştir.
+-2-
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK'nun 440. maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 01.11.2017 tarihinde oybirliğiyle karar verildi .
