@@ -1,0 +1,11 @@
+3. Hukuk Dairesi 2017/15807 E. , 2017/15109 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK (TİCARET)MAHKEMESİ
+
+Taraflar arasındaki alacak davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde davacı vekili ve davalı ... Elektrik Enerjisi Toptan Satış A.Ş. vekili tarafından temyiz edilmesi üzerine; dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Kural olarak tebliğ, muhatabın kendisine yapılır.
+7201 Sayılı Tebligat Kanununun hükmi şahıslara ve ticarethanelere tebligatı düzenleyen 12. maddesinde; hükmi şahıslara tebliğin, salahiyetli mümessillerine, bunlar birden ziyade ise, yalnız birine yapılacağı, bir ticarethanenin muamelelerinden doğan ihtilaflarda, ticari mümessiline yapılan tebliğin muteber olduğu düzenlenmiştir. Aynı yasanın hükmi şahısların memur ve müstahdemlerine tebligatı düzenleyen 13. maddesinde ise; hükmi şahıslar namına kendilerine tebliğ yapılacak kimseler herhangi bir sebeple mütat iş saatlerinde iş yerinde bulunmadıkları veya o sırada evrakı bizzat alamıyacak bir halde oldukları takdirde tebliğ,orada hazır bulunan memur veya müstahdemlerinden birine yapılacağı düzenlenmiştir.
+Bu bağlamda; muhatap adına tebliği kabule kanunen yetkili kişilere tebliğat evrakının verilmesi Tebligat Kanunu'nun 20. maddesi gereğince ancak muhatabın tebliğin yapılacağı sırada orada bulunmaması halinde sözkonusu olur. Bu halde muhatabın o sırada orada bulunmaması sebebiyle kabule kanunen yetkili kişiye tebliğin yapıldığı tutanakta gösterilmelidir.
+Davalı ... Elektrik Enerjisi Toptan Satış A.Ş.'ne gerekçeli karar ve temyiz dilekçelerini, adreste o anda bulunan bir şirket çalışanının tebliğ aldığı, tebligata muhatap şirketin yetkilisinin kim olduğu, tebligatın niçin çalışana yapıldığı hususlarının yazılmadığı, bu durumun 7201 sayılı yasanın 12. ve 13.maddesine uygun olmadığı anlaşılmaktadır.
+Davalı şirkete Tebligat Kanununun 12. ve 13 . maddesine uygun şekilde; gerekçeli kararın ve davacının temyiz dilekçesinin tebliğinin sağlanarak; temyiz süresi beklendikten sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 01.11.2017 gününde oybirliğiyle karar verildi.
