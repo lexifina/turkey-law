@@ -1,0 +1,23 @@
+10. Ceza Dairesi 2014/13891 E. , 2017/5324 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suçlar : a) Uyuşturucu madde ticareti yapma
+b) Kulanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+A) Sanık ... hakkında ''uyuşturucu madde ticareti yapma'' suçundan verilen mahkûmiyet hükmünün incelenmesi:
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+B) Sanık ... hakkında ''uyuşturucu madde ticareti yapma'' suçundan verilen mahkûmiyet hükmünün incelenmesi:
+Sanığın 23/12/2013 tarihinde saat 13.15'te hakkında kullanmak için uyuşturucu madde bulundurma suçundan hükmün açıklanmasının geri bırakılması kararı verilen ...'de ele geçirilen uyuşturucu maddenin satışını yaptıktan sonra aynı gün saat 16.15 sıralarında evinde yapılan aramada 16 paket daha uyuşturucu maddenin ele geçirildiği, ...'a satışını yaptığı uyuşturucu maddeler ile evinde ele geçirilen uyuşturucu maddelerin aynı bütünün parçaları olduğu, bu nedenle tek olan eylemlerinin bir suç oluşturduğu; diğer sanık ...'nin sanığın kendisine daha önce temin ettiğini beyan ettiği uyuşturucu maddelerin ise ele geçirilip uyuşturucu veya uyarıcı niteliğinin saptanamadığı anlaşıldığından koşulları oluşmadığı halde cezasının TCK’nın 43. maddesi gereğince arttırılması, Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan hükmün BOZULMASINA,
+C) Sanık ... hakkında ''kullanmak için uyuşturucu madde bulundurma'' suçundan verilen mahkûmiyet hükmünün incelenmesi:
+Kendisinde herhangi bir uyuşturucu ya da uyarıcı madde ele geçirilemeyen, suç tarihinde uyuşturucu madde kullanmadığı kan tahlili raporu ile de tespit edilen, daha önce kullandığını söylediği maddelerin ise ele geçmemesi nedeniyle bu nitelikte olup olmadığı tespit edilemeyen, sanığın, soyut ikrarı dışında atılı suçu işlediğini somut bir olgu olarak ortaya koyan, her türlü şüpheden uzak, yeterli ve kesin delil bulunmadığı gözetilmeden, beraati yerine mahkûmiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA,
+D) Sanık ... hakkında ''kullanmak için uyuşturucu madde bulundurma'' suçundan verilen mahkûmiyet hükmünün incelenmesi:
+Mevcut belge ve deliller, hükümden sonra 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrası ve aynı Kanun'un 85. maddesi ile eklenen 5320 sayılı Kanun'un geçici 7. maddesinin, olaya tatbik kabiliyeti bulunup bulunmadığının tesbiti açısından yeterli görülmediğinden, öncelikle, sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan dolayı başka dava olup olmadığı, varsa sanığın bu suçu diğer davaya konu olan suç nedeniyle verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işleyip işlemediği belirlendikten sonra;
+a) Sanık bu suçu, daha önce işlediği suçtan dolayı yapılan kovuşturma aşamasında hükmolunan tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş ise, 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasında öngörülen “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlâl nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz” hükmü uyarınca, ikinci suçtan açılan bu davanın kovuşturma şartının ortadan kalkması nedeniyle, CMK'nın 223. maddesinin 8. fıkrası uyarınca “davanın düşmesine” ,
+b) Sanık hakkında aynı suçtan açılmış başka dava yoksa veya sanık bu suçu daha önce işledikleri suçtan dolayı verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş değilse, bu suç nedeniyle tedavi ve/veya denetimli serbestlik tedbiri uygulanmamış olan sanık hakkında, 6545 sayılı Kanun'un 68. maddesi ile değişik TCK'nın 191. maddesi ve aynı Kanun'un 85. maddesi ile eklenen 5320 sayılı Kanun'un geçici 7. maddesinin 2. fıkrası uyarınca, 191. madde hükümleri çerçevesinde “hükmün açıklanmasının geri bırakılmasına”,
+Karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin hükmün BOZULMASINA,
+01/11/2017 tarihinde oybirliğiyle karar verildi.
