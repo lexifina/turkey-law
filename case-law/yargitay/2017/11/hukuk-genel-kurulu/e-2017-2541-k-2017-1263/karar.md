@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2017/2541 E. , 2017/1263 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki "alacak" davasından dolayı, bozma üzerine direnme yoluyla Ordu 3. Asliye Hukuk Mahkemesinden verilen 26.06.2015 gün ve 2015/224 E.- 2015/384 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulu'ndan çıkan 02.11.2016 gün, 2015/15-3534 Esas, 2016/1001 Karar sayılı kararın, karar düzeltme yoluyla incelenmesi davacı ... vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulunun bozma kararında yer alan açıklamalara göre 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanununa eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 270 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine; 492 sayılı Harçlar Kanunu uyarınca eksik yatırılan 4,60 TL ilam harcının karar düzeltme talep edenden alınmasına, 01.11.2017 gününde oybirliğiyle karar verildi.
