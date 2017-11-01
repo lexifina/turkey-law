@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2017/2819 E. , 2017/1243 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki “alacak” davasından dolayı bozma üzerine direnme yoluyla İstanbul 28. Asliye Ticaret Mahkemesinden verilen 29.04.2014 gün ve 2014/76 E., 2014/107 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 26.04.2017 gün ve 2017/11-82 E., 2017/856 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davalı ... Sigorta AŞ vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma ilamında yer alan açıklamalara göre 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanununa eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 270 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, gerekli karar düzeltme harcı peşin alındığından başkaca harç alınmasına yer olmadığına, 01.11.2017 gününde oybirliği ile kesin olarak karar verildi.
