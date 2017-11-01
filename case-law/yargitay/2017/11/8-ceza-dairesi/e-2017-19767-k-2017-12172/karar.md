@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2017/19767 E. , 2017/12172 K.
+
+"İçtihat Metni"
+6136 sayılı Yasaya aykırılık, trafik güvenliğini tehlikeye sokma, evi terk eden çocuğun, ailesini ve yetkili makamları durumdan haberdar etmeksizin yanında tutma suçlarından sanık ... hakkında 09.04.2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. 5237 sayılı TCK.nun 234/3, 179/2. maddeleri ve fıkraları uyarınca hükümlülüğüne dair; MİHALLIÇÇIK Asliye Ceza Mahkemesinin 16.12.2014 gün ve 2014/30 esas, 2014/93 karar sayılı hükümlerinin süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+CMK.nun 231/11. maddesine göre hükmün açıklanmasına yönelik kararda; Türkiye Cumhuriyeti Anayasa'sının 141/3, CMK.nun 34 ve 230. maddeleri ve Ceza Genel Kurulu'nun 18.11.2014 gün, 2013/8-830 esas ve 2014/502 sayılı kararı uyarınca hükmün gerekçesinde, iddia ve savunmada ileri sürülen görüşlerin yazılması, kanıtların tartışılarak değerlendirilmesi, hükme esas alınan ve reddedilen kanıtlar ile mahkemece ulaşılan kanaatin, sanığın suç oluşturduğu veya oluşturmadığı sabit görülen fiilin belirtilmesi ve bu fiilin nitelendirilmesinin yapılması suretiyle infazı kabil bir hüküm kurulması gerekirken, gerekçesiz olarak hükmün açıklanması geri bırakılan karara atıf yapılmak suretiyle hükümler kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 321. maddesi gereğince BOZULMASINA, 01.11.2017 gününde oybirliğiyle karar verildi.
