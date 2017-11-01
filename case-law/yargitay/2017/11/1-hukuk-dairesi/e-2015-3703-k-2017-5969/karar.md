@@ -1,0 +1,14 @@
+1. Hukuk Dairesi 2015/3703 E. , 2017/5969 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ-TESCİL-TAZMİNAT-TENKİS
+
+Taraflar arasında görülen davada;
+Davacılar, mirasbırakanları ... ve ...’in paydaş oldukları 4626 ada 2 parsel sayılı taşınmazı 25.12.2012 tarihinde ölünceye kadar bakma akdi ile davalıya muvazaalı olarak temlik ettiklerini, mirasbırakanların kendilerinden önce 2009 yılında ölen kızları ...’dan olma davacı torunlarından mal kaçırma amacıyla bu işlemin yapıldığını, davalının gerçekte mirasbırakanlara bakmadığı gibi mirasbırakanın da özel bakıma ihtiyaçlarının olmadığını, davalının ...’da yaşadığını ileri sürerek ölünceye kadar bakma akdi ile davalıya temlik edilen çekişme konusu taşınmazın tapu kaydının iptali ile miras payları oranında davacılar adına tesciline olmadığı taktirde tenkisine karar verilmesini istemişler, 27/08/2013 tarihli ıslah dilekçesiyle çekişme konusu taşınmazın davalı tarafça dava tarihinden üç gün önce dava dışı kişiye satılmış olması nedeniyle iptal tescil talebini tazminata dönüştürmüş, fazlaya ilişkin haklar saklı kalmak üzere taşınmazın devir tarihindeki gerçek değerinin faiziyle birlikte davacıların miras payları oranında davalıdan tahsiline olmadığı taktirde tenkisine karar verilmesini istemişlerdir.
+Davalı; muris ...’in şeker hastası olup uzun yıllar tedavi gördüğünü, ayak parmaklarının kesilmiş ve gözlerinin son yıllarda göremez olduğunu, muris ...’nin ise 2009 yılından beri siroz tedavisi gördüğünü ve ölümünden 6-7 ay öncesi yatalak duruma düştüğünü, murislere bakan kimse olmadığı için ...’dan murislerinin yanına geldiğini sık sık onları hastaneye götürerek tedavilerini yaptırdığını, murislerin teklifi üzerine çekişme konusu taşınmazın ölünceye kadar bakma şartı ile kendisine temlik edildiğini, temlikten önce murislerine bakmaya başladığını, ölünceye kadar bakma sözleşmesinin ivazlı ve sağlararası bir işlem olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece; davalının anne ve babası olan murislerine karşı bakım borcunu yerine getirdiği, ölünceye kadar bakma sözleşmesinin muvazaalı olarak kabul edilemeyeceği, ivazlı akitlerde tenkis hükümlerinin uygulanamayacağı gerekçesiyle sübut bulmayan davanın reddine karar verilmiştir.
+Karar, davacılar vekili tarafından süresinde temyiz edilmiş; olmakla, Tetkik Hakimi ...’un raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+
+-KARAR-
+
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; davacıların temyiz itirazı yerinde değildir. Reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı 3.70.-TL bakiye onama harcının temyiz eden davacılardan alınmasına, 01.11.2017 tarihinde oybirliğiyle karar verildi.
