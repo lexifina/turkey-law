@@ -1,0 +1,16 @@
+4. Ceza Dairesi 2016/9201 E. , 2017/23726 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret, kasten yaralama
+HÜKÜMLER : Mahkumiyet, ceza verilmesine yer olmadığı, hükmün açıklanmasının geri bırakılması, temyiz isteğinin reddi
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanık ... hakkında tehdit ve kasten yaralama suçlarından verilen hükümlerin açıklanmasının geri bırakılması kararına ilişkin katılan sanık ...'ın temyiz isteminin incelenmesinde;
+5271 sayılı CMK'nın 231. maddesinin 5. fıkrasına göre verilen hükmün açıklanmasının geri bırakılmasına ve 5 yıl denetim süresi belirlenmesine ilişkin kararın aynı Kanun maddesinin 12. fıkrası uyarınca itiraza tabi olduğu, bu kararların temyizi mümkün olmadığı ve 5271 sayılı CMK'nın 264. maddesine göre de Kanun yolunun ve merciin belirlenmesinde yanılma başvuranın hakkını ortadan kaldırmayacağından katılan sanık ...'ın temyiz dilekçesi itiraz niteliğinde kabul edilerek bu konuda karar vermeye yer olmadığına, itirazın merciince incelenmesi için hükmün isteme uygun olarak incelenmeksizin karar mahkemesine GERİ GÖNDERİLMESİNE,
+2-Katılan sanık ... hakkında kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik temyiz isteminin incelenmesine dair 21/02/2016 tarihli ek karara ilişkin 15/03/2016 tarihli temyizinin incelenmesinde;
+Katılan sanık tarafından ek karara yönelik temyiz dilekçesinin süresi içinde verilmediği anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca Katılan sanık ...'ın tebliğnameye uygun olarak, TEMYİZ İSTEĞİNİN REDDİNE,
+3-Sanık ... hakkında tehdit ve hakaret, sanık ... hakkında hakaret suçlarından kurulan hükümlere yönelik temyize gelince;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve katılan sanık ...'a isnat edilen TCK'nın 106/1. maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunduğu, katılan sanık ... ile sanık ...'e isnat edilen hakaret suçları yönünden ise uzlaşma önerisinin yapıldığı tarihte CMK'nın 253/3 maddesinde engel bulunduğu gözetilerek, yeni düzenleme karşısında bu suçlar yönünden de uzlaşma önerisinde bulunulması gerektiği anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre katılan sanık ... ile sanık ...'in hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan sanık ...'ın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin HÜKÜMLERİN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 01/11/2017 tarihinde oybirliğiyle karar verildi.
