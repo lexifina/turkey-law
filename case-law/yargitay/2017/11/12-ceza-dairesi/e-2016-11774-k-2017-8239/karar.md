@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/11774 E. , 2017/8239 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Özel hayatın gizliliğini ihlal
+Hüküm : TCK'nın 134/1-2. Cümle, 53/1. maddeleri gereğince mahkumiyet
+
+Özel hayatın gizliliğini ihlal suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizce verilen 17.02.2016 tarih ve 2015/15045 Esas, 2016/2341 sayılı karara, Ankara 8. Asliye Ceza Mahkemesi'nin 02/06/2016 tarih ve 2016/855 Esas, 2016/935 karar sayılı kararı ile direnilmekle, 5271 sayılı CMK'nın 307. maddesinin 3. fıkrasında, 24/11/2016 tarih ve 6763 sayılı Kanunun 36. maddesi ile yapılan değişiklik uyarınca direnme konusu değerlendirildi;
+Yapılan yargılama sonunda, Ankara 8. Asliye Ceza Mahkemesinin 15/07/2015 tarih ve 2015/1815 Esas, 2015/706 karar sayılı karar ile sanığın mahkumiyetine hükmedildiği, anılan kararın sanık müdafii tarafından temyizi üzerine, Dairemizin 17.02.2016 tarih ve 2015/15045 Esas, 2016/2341 sayılı ilamı ile “Sanık hakkında 20/12/2012 tarihinde verilen ilk hükümde, “Sanığın duruşmadaki iyi hali, lehine, taktiri tahfif nedeni sayılarak tayin edilen cezaları TCY 62. maddesi uyarınca takdiren 1/6 oranında indirilerek” gerekçesine dayanılarak TCK’nın 62. maddesi uygulanırken, sanık müdafiinin temyizi üzerine dairemizin 02/02/2015 tarihli bozma ilamı sonrasında, sanığın, dosyaya yansıyan kişiliğinde bir değişiklik bulunmamasına rağmen, mahkemece “Cezanın sanığın geleceği üzerindeki olası etkisi de dikkate alınarak TCK'nın 62. maddesi sanık hakkında uygulanmamıştır”denilmek suretiyle dosya kapsamıyla bağdaşmayan gerekçelerle, sanık hakkında TCK’nın 62. maddesinin uygulanmasına yer olmadığına karar verilmesi” nedeniyle bozma kararı verildiği, Ankara 8. Asliye Ceza Mahkemesinin 02/06/2016 tarih ve 2016/855 Esas, 2016/935 karar sayılı karar ile de, dairemizin bozma kararına direnilerek sanık hakkında TCK'nın 62. maddesi uygulanmaksızın mahkumiyete hükmedildiği anlaşılmakla;
+Gereği düşünüldü:
+Ankara 8. Asliye Ceza Mahkemesi'nin 02/06/2016 tarih ve 2016/855 Esas, 2016/935 karar sayılı DİRENME KARARININ YERİNDE OLMADIĞINA, dosyanın Yargıtay Ceza Genel Kurulu'na gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.11.2017 tarihinde oybirliği ile karar verildi.
