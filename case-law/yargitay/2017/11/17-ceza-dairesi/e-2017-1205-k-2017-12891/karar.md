@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2017/1205 E. , 2017/12891 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Suçtan zarar gören ...'nün katılma talebi üzerine yargılamanın ilk celsesinde davaya katılan sıfatıyla kabulüne karar verildiği bu sebeple katılan sıfatı ile temyiz yetkisini kazanmış olduğu anlaşılmakla yapılan incelemede:
+1)Ziraat bilirkişisinden rapor alınmadan doğrudan elektrik bilirkişisinden rapor alındığının anlaşılması karşısında; suç tarihinde sulama yapılan alan ve tarladaki ekili ürünün cinsinin tespitinden sonra, ziraatçi ve elektrikçi bilirkişiler marifetiyle tutanağa konu olan tarlada keşif yapılarak, ziraatçi bilirkişiden tarlanın yüzölçümü, ekilen ürünlerin hangi sürelerde ve ne kadar sulanma ihtiyacının olduğu, başlangıçtan hasat dönemi sonuna kadar kaç defa sulandığına ilişkin ayrıntılı rapor aldırılıp, ziraatçi bilirkişinin raporu doğrultusunda uzman elektrikçi bilirkişiden de, suç tarihine kadar kurulu güce ve arazide yürütülen tarımsal faaliyete göre tüketilmesi gereken elektrik miktarının tespiti için ek rapor alınarak,
+2)Alınacak bilirkişi raporu sonucunda, katılan kurumun normal tarifeye göre vergili ve cezasız gerçek zararının ne olduğunun bilirkişiye hesaplattırılarak, sanıklar hakkında kamu davası açılmadan önce katılan kurum zararını soruşturma aşamasında tazmin eden sanıklar hakkında kamu davası açılamayacağından, CMK'nın 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle sanıklar hakkındaki kamu davasının düşürülmesi, zarar karşılanmıyor ise sanıklara kaçak elektrik kullanım bedelini hükümden önce ödemeleri halinde TCK'nın 168/5. maddesi uyarınca etkin pişmanlıktan yararlanabilecekleri hususu hatırlatılıp, talep etmeleri halinde zararı gidermeleri için kendilerine makul bir süre verilerek sonucuna göre, sanıkların hukuki durumunun değerlendirilmesi gerekirken eksik kovuşturma ile beraatine karar verilmesi,
+Bozmayı gerektirmiş, katılan ... vekilinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 01/11/2017 tarihinde oybirliğiyle karar verildi.
