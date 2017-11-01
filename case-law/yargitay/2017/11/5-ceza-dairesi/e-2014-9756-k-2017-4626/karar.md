@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2014/9756 E. , 2017/4626 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Eylemin ihmali davranışla görevi kötüye kullanma olarak kabulü ile mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Serbest muhasebeci olan sanığın katılanın muhasebeciliğini yaptığı halde vergi dairesine vermesi gereken 13 adet vergi beyannamesini vermeyerek görevinin gereğini yapmama ve hareketsiz kalma biçimindeki menfi ve pasif davranışlarının TCK'nın 257/2. maddesine uyan ihmal suretiyle görevi kötüye kullanma suçunu oluşturması nedeniyle, aynı Kanunun 257/1. maddesindeki suçun oluştuğuna ilişkin tebliğnamedeki düşünceye iştirak edilmemiş, sanığın 15/06/2010 tarihli ek savunmasında açıkça zararı karşılamak istemediğini beyan etmesi karşısında CMK’nın 231. maddesi hükümlerinin gerekçede tartışılmaması bozma nedeni sayılmamış, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Hükümden sonra 19/12/2010 tarihinde yürürlüğe giren 6086 sayılı Kanunun 1. maddesi ile TCK'nın 257/1-2. madde-fıkralarında yer alan "kazanç" sözcüğünün "menfaat" olarak değiştirilmesi ve bu fıkralarda öngörülen cezaların alt ve üst sınırlarının da indirilmesi karşısında TCK'nın 7/2. madde-fıkrasındaki "suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur" hükmü nazara alınarak, sanığın hukuki durumunun değerlendirilmesi gerektiğinin gözetilmemesi,
+Suçun 5237 sayılı TCK'nın 53/1-e maddesindeki hak ve yetkinin kötüye kullanılması suretiyle işlendiği kabul edilmesine rağmen, sanık hakkında aynı Yasanın 53/5. madde ve fıkrası gereğince cezanın infazından sonra başlamak üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi,Kanuna aykırı, O yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 01/11/2017 tarihinde oybirliğiyle karar verildi.
