@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5848 E. , 2017/4652 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Sivas 3. Ağır Ceza Mahkemesiyle Hatay 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hatay 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sivas 3. Ağır Ceza Mahkemesinin 24/08/2017 gün ve 2017/226 E. 2017/77 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/11/2017 tarihinde oybirliğiyle karar verildi.
