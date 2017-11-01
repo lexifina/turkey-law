@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2017/16013 E. , 2017/13897 K.
+
+"İçtihat Metni"
+Basit yaralama suçundan sanık ...'ün, 5237 sayılı Türk Ceza Kanunu’nun 86/2 ve 52/2. maddeleri gereğince 3.000,00 Türk Lirası adli para cezası ile cezalandırılmasına dair Eskişehir 4. Asliye Ceza Mahkemesinin 06/04/2017 tarihli ve 2016/1268 esas, 2017/541 sayılı kararına karşı Adalet Bakanlığı'nın 19.09.2017 tarih ve 2017/8496 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 02.10.2017 tarih ve 2017/55246 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre; 5271 sayılı Ceza Muhakemesi Kanunu'nun 225/1. maddesi gereğince, hükmün ancak iddianamede unsurları gösterilen suça ilişkin fiil ve fail hakkında verilebileceği cihetle, sanık hakkında basit yaralama suçundan cezalandırılma talebini içerir bir iddianame bulunmadığı gözetilmeden, yazılı şekilde karar verilmesinde, isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığı'nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; Eskişehir 4. Asliye Ceza Mahkemesinin 06/04/2017 tarihli ve 2016/1268 esas, 2017/541 sayılı kararının 5271 sayılı CMK'nin 309/4.maddesinin (d) bendi gereğince kanun yararına BOZULMASINA; sanık ...’ün mağdur ....’ı yaralama eyleminden kurulan mahkumiyete ilişkin cezanın kaldırılmasına, buna ilişkin A-2 no’lu paragrafın hükümden çıkartılmasına, hükmün diğer kısımlarının aynen bırakılmasına, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 01.11.2017 gününde oybirliğiyle karar verildi.
