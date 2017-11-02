@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5766 E. , 2017/4683 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Dursunbey Asliye Ceza Mahkemesiyle Balıkesir 2. Asliye Ceza Mahkemesi ve Şanlıurfa 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Balıkesir 2. Asliye Ceza Mahkemesi ile Şanlıurfa 9. Asliye Ceza Mahkemesi kararlarındaki gerekçeye göre, yerinde görülmeyen Dursunbey Asliye Ceza Mahkemesinin 15/06/2016 gün ve 2016/62 E. 2016/252 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/11/2017 tarihinde oybirliğiyle karar verildi.
