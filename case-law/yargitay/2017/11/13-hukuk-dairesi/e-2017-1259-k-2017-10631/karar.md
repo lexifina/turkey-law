@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2017/1259 E. , 2017/10631 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalılar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı şirketten 22.05.2015 tarihli sözleşme ile devre mülk satın aldığını, satış bedeli olarak 16.000,00.-TL ödediğini, sözleşme konusu taşınmazın inşasının sözleşmede belirtilen tarihler içerisinde tamamlanmadığını, defalarca sözleşmeden caymak istediğini davalıya bildirdiğini, ancak herhangi bir cevap alamadığını belirterek 22.05.2015 tarihli devre mülk sözleşmesinin iptali ile ödenen 16.000,00.-TL nin ödeme tarihinden itibaren işleyecek avans faizi ile birlikte tahsilini istemiştir.
+Davalı, cevap vermemiştir.
+Mahkemece, Davanın KABULÜ ile 22/05/2015 tarih ve İD103344 sayılı devre mülk satış vaadi sözleşmesinin iptaline, 16.000,00-TL'nin dava tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dava, davacı tarafından imzalanan devremülk satış sözleşmesinin iptali ve ödenen bedelin iadesine ilişkindir. Taraflar arasında 22.05.2015 tarihli devremülk satış sözleşmesi imzalanmıştır. Dava konusu yapılan sözleşme incelendiğinde tapuda pay devrini içeren bir sözleşme olduğu anlaşılmaktadır. Söz konusu taşınmazın tapusunun davacıya verildiği görülmüştür. Mahkemece, devri gerçekleştirilen tapunun bulunmasına rağmen sözleşmenin iptaline ilişkin hüküm kurulup, söz konusu taşınmazın tapusunun davacı üzerinde bırakıldığı anlaşılmaktadır. Her ne kadar taşınmaz devrini içeren sözleşmenin adi yazılı şekilde yapılması geçersiz ise de taşınmazın tapusunun verilmesi ile geçersiz olan sözleşme geçerlilik kazanacaktır. Bu durumda mahkemece, davalı tarafından tapunun davacıya devredildiği anlaşıldığından yapı kullanma izin belgesinin olup olmadığı ve devremülk satış sözleşmesinin feshine ilişkin koşulların oluşup oluşmadığı araştırılarak taraf delilleri toplanıp sonucuna göre bir karar verilmesi gerekirken yazılı şekilde ve eksik inceleme ile davanın kabulüne karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+2-Bozma nedenine göre davalının birinci bent kapsamı dışında kalan sair itirazlarının incelenmesine bu aşamada gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan hükmün davalı yararına BOZULMASINA, ikinci bentte açıklanan nedenlerle davalının sair itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 02/11/2017 gününde oybirliğiyle karar verildi.
