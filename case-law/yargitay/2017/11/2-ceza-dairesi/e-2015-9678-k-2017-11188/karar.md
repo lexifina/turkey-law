@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2015/9678 E. , 2017/11188 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, başkasına ait kimlik bilgilerinin kullanılması suretiyle iftira
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın park halinde bulunan vincin depo kapağını açarak depodan mazot çalması şeklindeki eyleminin 5237 sayılı TCK'nın 142/1-e maddesinde düzenlenen suçu oluşturduğu gözetilmeden, aynı Kanun'un 142/1-b maddesi uygulanmak suretiyle hüküm kurulması, her iki bentteki hapis cezalarının alt ve üst sınırlarının aynı olduğu gözetildiğinde sonuca etkili görülmediğinden; 05.01.2013 tarihli kolluk tutanağına göre, vincin mazot deposundan mazot aktığının ve yere de mazot döküldüğünün belirtilmesi sebebiyle müştekinin tasarruf olanağının kaybolması sonucu eylemin tamamlandığının anlaşılması karşısında, eylemin teşebbüs aşamasında kaldığı belirtilerek 5237 sayılı TCK'nın 35. maddesi uygulanmak suretiyle eksik ceza tayini; adli sicil kaydına göre, tekerrüre esas teşkil eden mahkumiyeti bulunan sanık hakkında hükmolunan hapis cezasının 5237 sayılı TCK'nın 58/6-7. maddesi uyarınca, mükerrirlere özgü infaz rejimine göre çektirilmesine ve mükerrir hakkında cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi gerektiğinin gözetilmemesi karşı temyiz olmadığından bozma nedeni yapılmamış; 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA, 02/11/2017 gününde oybirliğiyle karar verildi.
