@@ -1,0 +1,16 @@
+8. Hukuk Dairesi 2017/6122 E. , 2017/14423 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Nüfusta Soyadı Değiştirilmesi İstemli
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün davacı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Dava dilekçesinde, davacının "...." olan soyadının ...." olarak değiştirilmesi istenmiş, mahkemece dava dilekçesinde ileri sürülen sebeplerin soyadının değiştirilmesi için haklı sebep sayılamayacağı gerekçesi ile davanın reddine dair verilen karar davacı vekili tarafından temyiz edilmiştir.
+Dava, 4721 sayılı Türk Medeni Kanununun 27. maddesine göre, haklı sebebe dayalı adın ve soyadın değiştirilmesi istemine ilişkindir.
+4721 sayılı TMKnın 27. maddesinde; adın değiştirilmesinin, ancak haklı sebeplere dayanılarak hakimden istenebileceği, değişikliğin nüfus siciline kayıt ve ilan olunacağı, adın değişmekle kişisel durumda değişme olmayacağı, bu değişiklikten zarar görenlerin, bunu öğrendiği günden başlayarak bir yıl içinde değiştirme kararının kaldırılmasını dava edebileceği hükme bağlanmıştır. Hangi hallerin haklı sebep teşkil ettiği konusu her davadaki özel koşullara göre mahkemece belirlenecektir. Bu belirleme yapılırken objektif koşullardan çok değiştirme isteminde bulunanın mahkemeye sunacağı özel nedenlerin dikkate alınması gerekir. Bu özel ve kişiye özgü nedenler; istemde bulunanın kişiliği, sosyal statüsü, aile ilişkileri de gözönünde bulundurularak hakim tarafından değerlendirilmelidir. Ad ve soyadı kişiliğin ayrılmaz bir unsurudur. Kişi bununla anılır ve tanınır ve tanımlanır. Ad veya soyadı niteliği gereği onu taşıyan kişi tarafından benimsendiğinde anlam taşır. Adını benimsemeyen kişiliği ile özdeşleşmeyen kimsenin, adını değiştirmek istemesi en doğal hakkıdır. Böyle bir durumda, ad değiştirme istemlerini içeren davalarda davacının tercih ve arzusunun ön planda tutulması ve öncelikle dikkate alınması gerekir.
+Türk Medeni Kanununun öngördüğü "haklı sebep" bu kapsam içinde değerlendirildiğinde hakimin bu konudaki takdiri ileri sürülen sebebin ve yeni alınmak istenen ad veya soyadının toplum değerlerine ve kanunun buyurucu hükümlerine ters düşmeyen, özellikle başkalarına veya çevreye zarar vermeyen, incitmeyen nitelikte bulunduğunun tespiti gerekir. Yargıtay uygulamalarında, kişinin toplum içerisinde bilinip tanındığı soyadı ile anılmayı ve onu kayden de taşımayı istemesinin haklı sebep teşkil edeceği kabul edilmiştir.
+
+Mahkemece; yukarıda açıklanan ilkeler doğrultusunda, davacının dilekçesinde dayandığı sebepler ile tarafların göstereceği deliller toplanıp, tanıklar dinlendikten sonra davacının isteminin haklı sebebe dayanıp dayanmadığının denetime elverişli biçimde dosyaya yansıtılması ile oluşacak sonuca göre bir karar verilmesi yerine, uygun bulunmayan gerekçeyle davanın reddine karar verilmesi doğru görülmemiştir.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle 6100 sayılı HMK'nın Geçici 3. maddesi ve 1086 sayılı HUMKnun 428. maddesi gereğince BOZULMASINA, taraflarca HUMKnun 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve peşin harcın istek halinde temyiz edene iadesine 02.11.2017 gününde oybirliğiyle karar verildi.
