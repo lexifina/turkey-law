@@ -1,0 +1,13 @@
+3. Hukuk Dairesi 2017/2974 E. , 2017/15134 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki kiralananın tahliyesi davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı; davaya konu taşınmazı 23.01.2015 tarihinde satın aldığını, işyeri olarak kiralanana ihtiyacı olduğunu, davalıya ihtarname tebliğ edildiğini belirterek davalının kiralanandan tahliyesini istemiştir.
+Davalı vekili davanın reddini savunmuştur.
+Mahkemece davanın 6 aylık yasal süre dolmadan açıldığı, süresinde açılmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Konut ya da çatılı işyeri niteliğindeki bir taşınmazı iktisap eden kimse dilerse eski malik ile kiracı arasında yapılmış sözleşmeye dayanarak sözleşmenin sonunda bir ay içinde, dilerse TBK’nun 351. maddesi uyarınca edinme günü de dahil olmak üzere edinme tarihinden başlayarak bir ay içinde durumu kiracıya yazılı olarak bildirmek koşuluyla edinme tarihinden itibaren altı ay sonra ihtiyaç nedeniyle tahliye davası açabilir. Davanın altı ayın sonunda hemen açılması şart olmayıp sözleşme sonuna kadar açılması mümkündür. Ancak edinmeyi izleyen bir ay içerisinde bildirimin tebliği zorunlu olup bunun sonradan giderilmesi mümkün değildir. Açılacak davada tahliyeye karar verilebilmesi için ihtiyacın varlığının kanıtlanması gerekir.
+Olayımıza gelince; eski malik ile davalı arasında uyuşmazlık bulunmayan kira sözleşmesi 01.04.2012 başlangıç tarihli ve bir yıl sürelidir. Davacı dava dilekçesi ve 02.02.2015 tarihli ihtarname ile eski malik ile yapılan kira sözleşmesine dayanmış olmakla, dilerse sözleşmenin sonunda bir ay içerisinde tahliye davası açabilir. Bu durumda 22.04.2015 tarihinde açılan dava süresinde olup, mahkemece davanın esastan incelenmesi gerekirken süresinde açılmadığı gerekçesiyle davanın reddine karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir.
+-2-
+SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içerisinde karar düzeltme yolu açık olmak üzere, 02.11.2017 tarihinde oybirliğiyle karar verildi.
