@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2016/12831 E. , 2017/7623 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi ( Tic. Mah. Sıf. )
+Taraflar arasındaki alacak davasının yapılan yargılaması sırasında verilen ihtiyati haciz kararına itiraz üzerine kararda yazılı nedenlerden dolayı itirazın reddine yönelik olarak verilen kararın süresi içinde ihtiyati haciz kararına itiraz eden vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+İhtiyati haciz talep eden vekili, mahkemenin 2015/336 E. sayılı dosyasında alınan .../04/2016 tarihli bilirkişi raporu ile müvekkilinin ihtiyati hacze itiraz edenden (davalıdan) 43.123,88.-TL alacağı olduğunun tespit edildiğini, (davalının) ihtiyati hacze itiraz edenin mallarını kaçırma amacıyla elinde bulunan taşınır ve taşınmaz malları için .... kişilerle satış pazarlığı içinde olduğunu öğrendiklerini belirterek, ihtiyati haciz talebinde bulunmuş, mahkemece ihtiyati haciz talebinin kabulüne karar verilmiştir.
+İhtiyati hacze itiraz eden vekili, sevk irsaliyeleri üzerindeki imzalar konusunda, imza örnekleri toplanarak imza incelemesi yapılmadan, yetersiz bilirkişi raporuna istinaden ihtiyati haciz kararı verildiğini belirterek, ihtiyati haciz kararının kaldırılmasını talep etmiştir.
+Mahkemece, ihtiyati haciz talep edenin irsaliyeli faturaları dosyaya sunduğu, bilirkişi incelemesi yaptırıldığı, borçlunun alacağın rehinle temin edilmiş olduğuna ilişkin delil sunmadığı, yetkiye ve teminata ilişkin itirazlarının bulunmadığı, İ.İ.K.’nun 257. maddesi uyarınca yaklaşık ispat ölçülerine göre ihtiyati haciz kararı verildiği gerekçesiyle itirazın reddine karar verilmiş, karar ihtiyati hacze itiraz eden vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, ihtiyati hacze itiraz eden vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 02/.../2017 gününde oybirliğiyle karar verildi.
