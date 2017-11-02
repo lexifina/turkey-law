@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2015/9025 E. , 2017/7428 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVALILAR : ..., ...
+DAVA TÜRÜ : KADASTRO
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "tescil hükmü ile oluşan ve tespite esas alınan 05.10.1966 tarih ve 30 sıra numaralı davalı dayanağı tapu kaydının tescil krokisinin 3402 sayılı Yasa’nın 20. maddesi gereği uygulanarak kapsamının tayin edilmesi, kayıt kapsamı dışında kalan bölüm var ise bu bölüm için tapu kaydının oluştuğu tarih ile tespit günü arasında iktisabı sağlayan 20 yıllık sürenin dolmadığı göz önüne alınarak Hazine adına tescile karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kısmen kabulüne, ... Köyünde kain çekişmeli 71 parsel sayılı taşınmazın tamamı 64 pay kabul edilerek tespit maliki ... mirasçıları adlarına payları hüküm fıkrasında gösterilmek suretiyle tesciline, çekişmeli 76 parsel sayılı taşınmazın iki kısma ifrazı ile 06.02.2015 hakim havale tarihli fen bilirkişisi ...'in raporunun ekindeki krokide belirtildiği üzere (A) harfi ile gösterilen 29.400,00 metrekare yüzölçümlü taşınmaz kısmın, yeni parsel numarası verilerek, Hazine adına tapuya kayıt ve tesciline, (A) harfi ile gösterilen kısımdan geri kalan 64.600,00 metrekare yüzölçümlü taşınmaz kısmın, aynı parsel numarası ile ve taşınmazın tamamı 1856 pay kabul edilerek tespit maliki ... mirasçıları adlarına payları hüküm fıkrasında gösterilmek suretiyle tesciline, karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 02.11.2017 gününde oybirliği ile karar verildi.
