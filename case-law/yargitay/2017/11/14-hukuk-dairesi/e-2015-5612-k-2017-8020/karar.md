@@ -1,0 +1,12 @@
+14. Hukuk Dairesi 2015/5612 E. , 2017/8020 K.
+
+"İçtihat Metni"
+Davacı vekili tarafından, davalı aleyhine 26.11.2012 gününde verilen dilekçe ile ipoteğin kaldırılması talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 10.06.2014 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı Hazine vekili, 807 ada 19 parsel sayılı taşınmazın Asliye Hukuk Mahkemesi'nin 22.02.2011 tarih ve 2009/347 Esas - 2011/38 Karar sayılı ilamı ile davacı Hazine adına tescil edildiğini, taşınmaz kaydında 01.06.1914 tarihli ve 5 yevmiye sayılı 40.00 ETL tutarlı bir ipotek şerhi bulunduğunu, ipoteğin niteliği itibariyle ve sürenin dolması ile hükümsüz kaldığını ileri sürerek kaldırılmasını istemiştir.
+Davalı vekili, ipotek bedelinin depo edilmesini talep etmiştir.
+Mahkemece davanın kabulüne karar verilmiştir.
+Hükmü davalı vekili temyiz etmiştir.
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre davalı vekilinin temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+Ancak, temyiz edenin sıfatı da dikkate alınmak suretiyle; 807 ada 19 parsel sayılı taşınmaza ait tapu kaydının incelenmesinde, dava konusu ve kaldırılması istenen ipotek kaydında ipoteğin süreli olduğuna ilişkin bir açıklamanın bulunmadığı anlaşılmasına rağmen mahkemece "ipoteğin bir yıl süre ile konulmuş olduğu ve bu sürenin de dolmuş olduğu anlaşılmakla" gerekçesi ile karar verilmiş olması doğru değil ise de, bu husus bozmayı ve yeniden yargılamayı gerektirmediğinden, belirtilen gerekçenin, kararın gerekçe bölümünden ve hükümden çıkartılması suretiyle gerekçe ve hükmün düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davalı vekilinin temyiz itirazları yerinde görülmediğinden reddine, gerekçeli kararın 2. sayfasında gerekçe bölümünün son paragrafında sondan 2. satırda yer alan "ipoteğin 1 yıl süre ile konulmuş olduğu ve bu sürenin de dolmuş olduğu anlaşılmakla" sözlerinin gerekçeden çıkarılmasına, yine hükmün ilk bendinde bulunan "1 yıl süreli" ve "süresi dolmuş olduğundan" sözlerinin hükümden çıkarılmasına, hükmün gerekçe ve hüküm bölümlerinin bu şekilde DÜZELTİLEREK ONANMASINA, Harçlar Kanununun 13/j maddesi gereğince Hazineden harç alınmasına yer olmadığına, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 02.11.2017 tarihinde oybirliği ile karar verildi.
