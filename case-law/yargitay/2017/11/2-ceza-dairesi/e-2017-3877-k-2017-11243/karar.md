@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2017/3877 E. , 2017/11243 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Dairemizin 12.05.2014 tarih 2014/1191-12793 E-K sayılı bozma ilamı üzerine mahkemesince bozma ilamına uyulmasına karar verildiği halde bozma ilamının gereklerinin yerine getirilmediği belirlenerek yapılan incelemede;
+24.09.2011 tarihli kaçak elektrik tespit tutanağında, kuruma kaydı olmayan sayaçtan abonesiz olarak tüketim yapıldığının belirtilmesi karşısında, kuruma kaydı bulunmayan sayacın kullanıcı tarafından istenildiği zaman değiştirilmesinin mümkün olduğu da dikkate alındığında, karşılıksız yararlanma kastının bulunup bulunmadığı yönünden, sanığın suça konu adreste hangi tarihler arasında oturduğu, sayacı ne kadar süredir kullandığı araştırılarak kaçak kullanım süresi belirlendikten sonra, kayıtlı olmayan sayacın kullanıldığı süreye ve evdeki kurulu güce göre kaçak elektrik tespit tutanağında belirtilen endeks değerinin uyumlu olup olmadığı ve sayaca herhangi bir müdahalenin bulunup bulunmadığı konusunda bilirkişiden rapor alınıp, sanığın karşılıksız yararlanma kastıyla hareket ettiğinin tespiti halinde sanığa, 02/07/2012 tarihinde kabul edilip 28344 sayılı Resmi Gazete'de yayımlanan ve 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı Kanun'un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri gereğince bilirkişi tarafından hesaplanacak olan kurumun cezasız ve vergisiz gerçek zararını gidermesi halinde, 6352 sayılı Yasa'nın geçici 2/2. maddesi gereğince ceza verilmesine yer olmadığına karar verileceğine dair bildirimde bulunularak sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik inceleme ve araştırma sonucunda yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK’nın 321. maddesi gereğince istem gibi BOZULMASINA, 02.11.2017 tarihinde oybirliğiyle karar verildi.
