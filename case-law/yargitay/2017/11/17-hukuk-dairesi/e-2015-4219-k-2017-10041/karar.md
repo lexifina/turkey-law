@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2015/4219 E. , 2017/10041 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı ... vekili ile davalı ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, 20/01/2007 tarihinde gerçekleşen kazada davalı ...'ın sevk ve idaresindeki diğer davalı ...'a ait ...plakalı aracın yaya olan davacının babasına çarpması nedeni ile ...’nin vefat ettiğini belirterek 30.000 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsilini istemiştir.
+Davalılar, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davanın tam kabulüne karar verilmiş; hüküm, davalı ... vekili ile davalı ... tarafından temyiz edilmiştir.
+1-)Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı ... vekili ile davalı ...’nin aşağıdaki bendin kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddi gerekmiştir.
+2-)Hakim, manevi tazminata 6098 Sayılı TBK 56. madde (eski Borçlar Kanunu’nun 47. maddesi) hükmüne göre, özel durumları göz önünde tutarak adalete uygun olarak hükmeder. Manevi tazminat, zarara uğrayanda, manevi huzuru gerçekleştirecek ve tazminata benzer bir fonksiyonu da olan özgün bir nitelik taşır. Manevi tazminat bir ceza olmadığı gibi, mamelek hukukuna ilişkin zararın karşılanmasını da amaç edinmemiştir. Zarar görenin zenginleşmemesi, zarar sorumlusunun da fakirleşmemesi gerekmektedir. Takdir edilecek miktar, mevcut halde elde edilmek istenen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. Bu durumda hükmedilen manevi tazminat miktarı, somut olayın özellikleri, kaza tarihi, tarafların ekonomik ve sosyal durumları, olayın meydana gelmesindeki etkiler gibi hususlar birlikte değerlendirilerek belirlenmelidir. Somut olayda; olayın oluş şekli, kaza tarihi bir arada değerlendirildiğinde davacı için hükmedilen manevi tazminat miktarları bir miktar fazladır.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ... vekili ile davalı ...’nin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalı ... vekili ile davalı ...’nin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalılara geri verilmesine 02.11.2017 gününde oybirliğiyle karar verildi.
