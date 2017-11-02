@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/14360 E. , 2017/7416 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+I- Sanık ... hakkında 2006 yılında gerçeğe aykırı “C- Arazi Bilgileri Formu” düzenlemek suretiyle resmi belgede sahtecilik suçundan verilen beraat hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II- Sanıklar ..., ..., ..., ..., ... ve ... hakkında 2003, 2004 ve 2005 yıllarında gerçeğe aykırı “C- Arazi Bilgileri Formu” düzenlemek suretiyle resmi belgede sahtecilik suçundan verilen beraat hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen "resmi belgede sahtecilik" suçunun 01.06.2005 tarihinde yürürlüğe giren ve sanıklar lehine olan 5237 sayılı TCK'nın 204/1. maddesinde öngörülen cezasının üst sınırı itibarıyla tabi olduğu aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 2005 yılında yapılan en son başvuru tarihinin 16.09.2005 olduğu gözetilerek, suçun işlendiği tarihlerden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkında açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nun 66/1-e, 67/4 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 02.11.2017 tarihinde oybirliği ile karar verildi.
