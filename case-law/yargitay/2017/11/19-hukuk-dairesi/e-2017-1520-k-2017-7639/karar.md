@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2017/1520 E. , 2017/7639 K.
+
+"İçtihat Metni"
+Davacı-karşı davalı ... ile davalı-karşı davacı ... Dış Tic. ve Pazarlama Ltd. Şti. arasında görülen davalar hakkında ... .... Asliye Ticaret Mahkemesi’nden verilen 25.03.2016 gün, 2008/333 E.-2016/208 K. sayılı hükümlerin taraf vekillerince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı-karşı davalı vekili Av. ... ... ... ile davalı-karşı davacı vekili şirket yetkilisi ... .... ... ve vekili Av. ... ... gelmiş olduğundan duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçelerinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+(...) Heyetçe incelenmesine gerek görülen dava dilekçesinde bahsi geçen sözleşmenin feshine dair davacı-karşı davalı tarafça çekilen ihtarname ile davalı-karşı davacı tarafça çekilen ihtarnamelerin ve yine dava tarihinden önce taraflarca çekilen dava konusu ile ilgili ihtarnamelerin tebliğ şerhli, okunaklı onaylı bir suretlerinin eklenerek,
+(...) Öte yandan dava dosyasına ek tüm evrakın gönderilip gönderilmediği anlaşılamadığından, kalemde kontrol yapılarak, dava dosyasına ek başkaca belge, bilgi, klasör bulunması halinde bunların da eklenerek birlikte gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 02/.../2017 gününde oybirliğiyle karar verildi.
