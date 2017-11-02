@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2015/3870 E. , 2017/10063 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalının trafik sigortacısı olduğu araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada müvekkilinin desteğinin öldüğünü açıklayıp 7.235,75 TL'nin temerrüt tarihinden itibaren yasal faiz ile tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre, davanın kısmen kabulü ile 5.562,97 TL'nin 08.12.2012 tarihinden itibaren yasal faizi ile tahsiline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
+Davalı ... kazaya neden olan aracın trafik sigortacısıdır. 2918 sayılı ....nun 99/1. maddeleri ile Zorunlu Mali Sorumluluk ... Poliçesi Genel Şartları`nın B.2. maddesi uyarınca rizikonun, bilgi ve belgeleri ile birlikte sigortacıya ihbar edildiği tarihten itibaren 8 iş günü içinde sigortanın tazminatı ödeme yükümlülüğü bulunmakta, bu sürenin sonunda ödememe halinde temerrüt gerçekleşmektedir. Somut uyuşmazlıkta, davalı ... şirketine kazanın, 29.11.2010 tarihinde ihbar edildiği anlaşıldığından davalı ... şirketinin 09.12.2010 tarihinde temerrüde düştüğünün kabul edilmesi gerekirken yazılı şekilde karar verilmesi doğru değil, bozma sebebi ise de bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3/2.maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7 maddesi uyarınca hükmün düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasının 2.bendindeki “08.12.2012” ibaresinin hükümden çıkartılarak yerine “09.12.2010” ibaresinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 2.11.2017 gününde oybirliğiyle karar verildi.
