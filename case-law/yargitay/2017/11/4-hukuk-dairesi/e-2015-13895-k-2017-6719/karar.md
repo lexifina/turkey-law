@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2015/13895 E. , 2017/6719 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Davacı...Genel Müdürlüğüne izafeten... Orman İşletme Müdürlüğü vekili Avukat ... tarafından, davalı ... aleyhine 07/03/2011 gününde verilen dilekçe ile zararın tazminin istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 19/06/2014 günlü kararın Yargıtay’ca incelenmesi davalı vasisi tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.Dava, kurum zararının tazmini istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; hüküm davalı vasisi tarafından temyiz edilmiştir.Dosya kapsamından; uyuşmazlığın çözümünde incelenmesi gerekli görülen ... Sulh Hukuk Mahkemesinin 2013/139 esas sayılı dosyanın ve ... Asliye Ceza Mahkemesinin 2010/681 esas sayılı dosyasını eklenerek gönderilmesi için geri çevirme kararı verilmesi gerekmiştir.SONUÇ: Dosyanın yukarıda gösterilen şekilde işlem yapılmak üzere GERİ ÇEVRİLMESİNE 02/11/2017 gününde oybirliğiyle karar verildi.
