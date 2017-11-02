@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2016/3043 E. , 2017/8315 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 22/3, 62, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+1- 28/12/2010 tarih 2009/121 esas, 2010/157 karar sayılı ilamda TCK'nın 85/2. maddesi uyarınca belirlenen temel cezanın 4 yıl 6 ay olduğu, söz konusu kararın sadece sanık tarafından temyiz edildiği, dosyada yeni bir durum ve delilin de ortaya çıkmamasına rağmen, temel cezanın bozma ilamı sonrası 5 yıl olarak belirlenmesi,
+2- TCK'nın 22/3. maddesinde "Kişinin öngördüğü neticeyi istememesine karşın, neticenin meydana gelmesi hâlinde bilinçli taksir vardır; bu hâlde taksirli suça ilişkin ceza üçte birden yarısına kadar artırılır." açık hükmüne rağmen, mahkemece sanık hakkında TCK.85/2. maddesine göre belirlenen temel cezadan TCK'nın 22/3. maddesi uyarınca 1/3 oranında artırım yapılması yerine, 1/2 oranında indirim yapılması,
+3- "Meydana gelen olayda, sanığın eşi, kardeşi ve kardeşinin eşinin ölmesi, sanık için meydana gelen zararın ağırlığı dikkate alındığında, sanığın münhasıran kişisel ve ailevi durumu bakımından artık bir cezanın hükmedilmesini gereksiz kılacak derecede mağdur olduğu, eylemin bilinçli taksirle gerçekleşmesi nedeniyle sanık hakkında TCK'nın 22/6. maddesinin 2. cümlesinin ailenin tüm fertlerinin olay nedeniyle hayatlarını kaybettiği bu durumun sanık açısından yarattığı ağır sonuç nazara alınmak suretiyle en üst sınırdan indirimi gerektiğinin uygulamada gözetilmesinde zorunluluk bulunması" şeklindeki bozma ilamı dikkate alınmadan, sanığın cezasından TCK'nın 22/6. maddesi uyarınca indirim yapılmaması suretiyle, sanık hakkında fazla cezaya hükmedilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının gözetilmemesi 02/11/2017 tarihinde oybirliğiyle karar verildi.
