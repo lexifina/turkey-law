@@ -1,0 +1,17 @@
+8. Hukuk Dairesi 2015/11490 E. , 2017/14468 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı Seferoğlu Grup vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+... A R A R
+
+Davacı alacaklı vekili; dava konusu vincin borçlunun adresinden haciz mahalline kaçırıldığını, yapılan satışların muvazaalı olduğunu, hacze konu mahcuzun borçluya ait olduğunu açıklayarak davanın kabulü ile istihkak iddiasının reddine karar verilmesini talep ve dava etmiştir.
+Davalı 3.kişi vekili; dava konusu vincin dava dışı.....'den satın alındığını, alacaklıdan mal kaçırma veya muvazaalı satışın söz konusu olmadığını, müvekkili şirket ile dava dışı..... veya borçlu şirket arasında organik bağ bulunmadığını belirterek davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkemece; davalı 3.kişiye araç satışı yaptığı iddia edilen dava dışı .....nin bir yetkilisi ile borçlu şirketin yetkilisinin aynı kişi olduğu, bu şirketlerin birlikte hareket ederek muvazaalı işlemler yaptıkları, aralarında organik bağ bulunduğu, davalı 3. kişi şirketin iddialarının hayatın olağan akışına aykırı olduğu, haczedilen kule vincin kendilerine ait olduğunu yeterli, güçlü ve inandırıcı delillerle ispat edemedikleri gerekçesi ile davanın kabulüne karar verilmiş, hüküm davalı 3.kişi vekili tarafından temyiz edilmiştir.
+Dava, alacaklının İİK’nun 99. maddesine dayalı istihkak iddiasının reddi talebine ilişkindir.
+Haczin 3. kişinin Ticaret Sicilde kayıtlı iş yeri adresinde yapıldığına, haciz sırasında borçlu hazır olmadığı gibi, borçluya ait herhangi bir belge bulunmadığına göre, mülkiyet karinesi davacı 3. kişi lehine olup mülkiyet karinesinin aksinin davacı alacaklı tarafından inandırıcı ve güçlü delillerle ispat edilmesi gerekir.
+Davalı 3.kişi, haczedilen vinci internet sitesindeki ilan üzerine dava dışı .... satın aldıklarını, vincin bedelinin bir kısmının davalı 3.kişi şirket ortağı.... adına kayıtlı aracın dava dışı........ ne devredilerek ödendiğini, ayrıca 65.000 USD’ nin dava dışı ....etkilisi Bülent Karanfile elden ödendiğini, borcun ödendiğine dair ibraname alındığını iddia etmiş olup, buna ilişkin fatura, araç satış sözleşmesi ve banka dekontu sunmuştur. Davacı alacaklı vekili, yapılan satışların ve ödemelerin muvazaalı olduğunu iddia etmiştir. Davalı alacaklının sunduğu deliller ile, Mahkemenin de kabulünde olduğu üzere borçlu ile dava dışı ... arasında organik bağ olduğu kabul edilse dahi, davacı alacaklı vekili tarafından, davalı 3.kişi ile borçlu şirketin veya dava dışı ..... arasında organik bağ bulunduğuna dair herhangi bir bilgi veya belge dosyaya sunulmamış olup, davacı alacaklı, 3.kişi lehine olan karinenin aksini yeterli ve güçlü delillerle ispat edememiştir.
+O halde, Mahkemece bu maddi ve hukuki olgular gözönüne alınarak, davanın reddi yerine oluşa ve dosya içeriğine uygun düşmeyen gerekçe ile kabulüne yönelik hüküm kurulması doğru olmamıştır.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı 3.kişi vekilinin temyiz itirazlarının kabulüyle hükmün İİK'nun 366 ve HUMK'nun 428. maddesi gereğince BOZULMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin harcın istek halinde temyiz edene iadesine, 02.11.2017 tarihinde oybirliğiyle karar verildi.
