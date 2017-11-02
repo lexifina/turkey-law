@@ -1,0 +1,11 @@
+16. Ceza Dairesi 2017/1984 E. , 2017/5222 K.
+
+"İçtihat Metni"Mahkemesi :Ağır ceza Mahkemesi
+Suç : Silahlı terör örgütüne yardım etme
+Hüküm : TCK'nın 220/7, 314/3 maddeleri delaletiyle 314/2, 3713 sayılı Kanunun 5, 62, 53, 58/9. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Bozmaya uyularak yapılan yargılama sonunda toplanan deliller karar yerinde incelenerek, sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde aşağıdaki hususlar dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine; ancak,
+1-Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 K. sayılı iptal kararı ile TCK'nın 53. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+2-Eylemi gerçekleştiren sanığın, örgütün hiyerarşik yapısına dahil olmaksızın fiili gerçekleştirdiği kabul edilmesine rağmen örgüt mensupları hakkında uygulama imkanı bulunan TCK'nın 58/9. maddesinin uygulanması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususların aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hükümdeki TCK'nın 53. maddesinin uygulanmasına ilişkin kısmın bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 Esas, 2015/85 Karar sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53/1. maddesinin sanık hakkında uygulanmasına" ibaresinin eklenmesi ve TCK'nın 58/9. maddesinin uygulanmasına ilişkin kısmın bütünüyle çıkarılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02.11.2017 tarihinde oybirliğiyle karar verildi.
