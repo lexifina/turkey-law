@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2016/12360 E. , 2017/10065 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+
+Davacılar vekili; müvekkillerinin murisinin davalıya trafik sigortalı aracın sürücüsü iken gerçekleşen kazada öldüğünü açıklayıp toplam 100.000,00 TL maddi tazminatın tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece yapılan yargılama neticesinde tüm dosya kapsamına göre davanın kabulü ile davacılardan ... için 42.662,00 TL,... için 27,672,00 TL ve ... için 29.666,00 TL olmak üzere toplam 100.000,00 TL maddi tazminatın tahsiline karar verilmiş; hüküm, davalı vekilince temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, bozma ilamı uyarınca araştırma yapılmasına mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, özellikle oluşa uygun olarak düzenlenen aktüerya bilirkişisi raporunda belirtilen destek tazminatına ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına, davacıların ölenin salt mirasçısı sıfatıyla değil, destekten yoksun kalan üçüncü kişi sıfatıyla dava açtıklarına, ölüm nedeniyle doğrudan davacılar üzerinde doğan destekten yoksunluk zararının oluşumundaki kusurun davacılara yansıtılamayacağına; dolayısıyla araç sürücüsünün tam kusurlu olmaları halinde, desteğinden yoksun kalan davacıları etkilemeyeceğine; 2918 sayılı Karayolları Trafik Kanunu ve Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları’na göre, aracın zorunlu mali sorumluluk sigortacısı davalı ..., işletenin üçüncü kişilere verdiği zararları teminat altına aldığına ve olayda sürücü tam kusurlu olsa bile, destekten yoksun kalan davacılar da zarar gören üçüncü kişi konumunda bulunduğundan, davalı ... şirketinin sorumlu olacağına (HGK'nun 15.6.2011 gün ve 2011/17-142 esas-411 karar, HGK'nun 22.2.2012 gün 2011/17-787 esas 2012/92 karar,HGK.nun 16.1.2013 gün ve 2013/17-1491 Esas 2013/74 Karar sayılı ilamları uyarınca) göre davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 5.093,80 TL kalan onama harcının temyiz eden davalıdan alınmasına, 02/11/2017 gününde oybirliğiyle karar verildi.
