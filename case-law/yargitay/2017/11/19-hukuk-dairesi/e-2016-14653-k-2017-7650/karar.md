@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2016/14653 E. , 2017/7650 K.
+
+"İçtihat Metni" Davacı ... Tic. Ltd. Şti. vek. Av. ... ile davalı ... İnş. Tur. Teks. Plas. San. Dış Tic. Ltd. Şti. vek. Av. ... arasında görülen dava hakkında ... .... Asliye Ticaret Mahkemesi’nden verilen ....04.2015 gün, 2014/558 E.- 2015/361 K. sayılı hükme karşı davacı vekilinin temyiz başvurusunun süreden reddine ilişkin Dairemizin 26.02.2016 gün, 2015/12284 E.-2016/3201 K. sayılı ilamına karşı davacı vekilince süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekilinin hükme yönelik temyiz isteminin, yasal sürede yapılmadığından dolayı, HUMK.nun 432.maddesi uyarınca reddine ilişkin Dairemiz kararına karşı, istemin süresinde olduğu ileri sürülerek başvuruda bulunulması üzerine yapılan incelemede, davacı vekilinin temyiz isteminin süresinde olmadığı anlaşılmakla, talebin REDDİNE, ...,60.-TL harç ve takdiren 275,00.-TL. para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 02/.../2017 gününde oybirliğiyle karar verildi.
