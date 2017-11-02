@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2016/1823 E. , 2017/13081 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanık hakkında mevzuata uygun olarak kesilen elektriği yükümlülüklerini yerine getirmeden ve müşteki kurumun izni olmadan kullanmak suretiyle kaçak elektrik kullandığından bahisle kaçak tespit tutanağının düzenlenmesi karşısında; sanığın suça konu meskende ne kadar süredir oturduğunun ve kaçak kullanımın ne zaman başladığının kesin olarak saptanması, sanık halen bu adreste oturuyorsa keşif yapılıp kaçak kullanım ve kurulu güç belirlenmek suretiyle, oturmuyorsa tespit tutanağında belirtilen tüketim değerlerine göre yine tespit tutanağında belirtilen sayaç endeksinin uyumlu olup olmadığı ve usulsüz kullanım bedeli konusunda teknik bilirkişiden rapor alınmadan eksik kovuşturma ile uygulama yapılması,
+2-Alınacak bilirkişi raporu sonucunda, katılan kurumun normal tarifeye göre vergili ve cezasız gerçek zararının ne olduğunun bilirkişiye hesaplattırılarak, sanık hakkında kamu davası açılmadan önce katılan kurum tarafından talep edilen zararı soruşturma aşamasında tazmin eden sanık hakkında kamu davası açılamayacağından, CMK'nın 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle sanık hakkındaki kamu davasının düşürülmesi, zarar karşılanmıyor ise sanığa kaçak elektrik kullanım bedelini hükümden önce ödemesi halinde TCK'nın 168/5. maddesi uyarınca etkin pişmanlıktan yararlanabileceği hususu hatırlatılıp, talep etmesi halinde, zararı gidermesi için kendisine makul bir süre verilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik kovuşturma ile beraat kararı verilmesi,
+Bozmayı gerektirmiş, katılan .... vekilinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 02/11/2017 tarihinde oybirliğiyle karar verildi.
