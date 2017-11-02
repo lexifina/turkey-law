@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2017/5754 E. , 2017/4671 K.
+
+"İçtihat Metni"
+Terör örgütü propagandası yapma suçundan sanık ... hakkında yapılan yargılama sırasında; Kars Ağır Ceza Mahkemesiyle Erzurum 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İnceleme konusu olayda yetki ihtilafı meydana getiren, Kars Ağır Ceza Mahkemesince verilen kararın, 5253 sayılı Adli Yargı İlk Derece Mahkemeleriyle Bölge Adliye Mahkemelerinin Kuruluş Görev ve Yetkileri Hakkında Kanunun 25 ve geçici 2. maddeleri uyarınca kurulan ve yargı çevreleri belirlenen Bölge Adliye mahkemelerinin tüm yurtta göreve başlama tarihi olan 20/07/2016 tarihinden önceye ait olmasına ve bu itibarla uyuşmazlığı çözme görevinin CMK'nın 17/1 maddesi uyarınca Dairemize ait bulunmasına göre;
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Erzurum 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kars Ağır Ceza Mahkemesinin 30/09/2014 gün ve 2014/440 E. 2014/393 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/11/2017 tarihinde oybirliğiyle karar verildi.
