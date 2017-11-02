@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2017/1477 E. , 2017/8798 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki ortak alana el atmanın önlenmesi ve eski hale getirme davasından dolayı yerel mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Kapatılan 18. Hukuk Dairesinin 23/02/2016 gün ve 2016/796 E. 2016/2924 K. sayılı ilâmıyla onanmasına karar verilmiş, süresi içinde davalı tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip gereği düşünüldü:
+
+K A R A R
+
+Yargıtay ilâmında usûl ve kanuna aykırı yön bulunmamakta olup, karar düzeltme dilekçesinde yazılı sebepler HUMK m. 440/I’de belirtilen dört hâlden hiçbirine uymamaktadır.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı Kanunun geçici 3. maddesinin ve 5235 sayılı Kanunun geçici 2. maddesinin göndermesiyle uygulanmasına devam edilen HUMK’nın 440/I. maddesinde sayılan sebeplerden hiçbirisine uymayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442. maddesi uyarınca takdiren 275.00.- TL para cezası ile Harçlar Kanunu uyarınca 65.40.- TL ret harcının düzeltme isteyenden alınmasına 02/11/2017 günü oy birliğiyle karar verildi.
