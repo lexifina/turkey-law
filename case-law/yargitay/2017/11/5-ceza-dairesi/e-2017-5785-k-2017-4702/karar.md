@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5785 E. , 2017/4702 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu veya uyarıcı madde satın alma, kabul etme bulundurma veya kullanma suçundan sanık ... hakkında yapılan yargılama sırasında; Osmaniye 6. Asliye Ceza Mahkemesiyle İstanbul Anadolu 40. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 40. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Osmaniye 6. Asliye Ceza Mahkemesinin 24/07/2017 gün ve 2017/367 E. 2017/334 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/11/2017 tarihinde oybirliğiyle karar verildi.
