@@ -1,0 +1,17 @@
+11. Ceza Dairesi 2015/7673 E. , 2017/7437 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik, görevi kötüye kullanma
+HÜKÜM : Sanık ... hakkında resmi belgede sahtecilik ve nitelikli dolandırıcılık suçundan mahkumiyet
+Sanık ... hakkında görevi kötüye kullanma suçundan beraat
+Sanıklar ... ve ... hakkında görevi kötüye kullanma suçundan mahkumiyet
+
+1-Sanıklar ... ve ... hakkında "görevi kötüye kullanma" suçundan verilen hükmün açıklanmasının geri bırakılmasına dair kararlara yönelik sanıkların temyiz itirazlarının incelenmesinde;
+5271 sayılı CMK'nın 231. maddesine göre verilen ve davayı sonuçlandırıcı nitelikte olmayan "hükmün açıklanmasının geri bırakılmasına" ilişkin karara karşı aynı Kanun'un 231/12 maddesine göre itiraz yolu açık olup temyiz olanağı bulunmadığı, hükmün açıklanmasının geri bırakılması kararlarına karşı yapılan itirazın Niğde Ağır Ceza Mahkemesi'nce incelenerek 06.11.2013 tarih ve 2013/930 değişik iş sayılı karar ile reddedilerek kesinleştiği anlaşılmakla; dosyanın incelenmeksizin mahalline İADESİNE,
+2-Sanık ... hakkında "görevi kötüye kullanma" suçundan kurulan beraat hükmüne yönelik katılan ... vekili ve katılan ... vekilinin temyiz itirazlarının incelenmesinde;
+Elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek kabul ve takdir kılınmış olduğundan katılan ... vekili ve katılan ... vekilinin temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+3-Sanık ... hakkında "resmi belgede sahtecilik" suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafiinin temyiz itirazlarının incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+4-Sanık ... hakkında "nitelikli dolandırıcılık" suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafiinin temyiz itirazlarının incelenmesinde;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak; temel ceza belirlenirken hapis cezası asgari hadden uygulandığı halde, hapis cezası yanında hükmolunan adli para cezasına esas alınan birim gün sayısının ayrıca gerekçe gösterilmeksizin alt sınırdan uzaklaşılarak tayini suretiyle çelişkiye neden olunması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA; ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin; “120 gün”, “100 gün” ve “2000 TL” ibareleri çıkartılarak yerine sırasıyla "5 gün, 4 gün ve 80 TL" ibareleri yazılmak suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02.11.2017 tarihinde oybirliği ile karar verildi.
