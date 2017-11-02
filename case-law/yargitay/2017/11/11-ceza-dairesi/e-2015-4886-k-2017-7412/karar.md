@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2015/4886 E. , 2017/7412 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Yargıtay Ceza Genel Kurulunun 30.03.1992 gün ve 80/98 sayılı kararında da belirtildiği üzere, belgede sahtecilik suçlarında önceden verilen rıza üzerine borçlu yerine onun imzasının atılmasında zarar verme bilinç ve iradesi ile hareket edilmediğinden suç kastından söz edilemeyeceği, rızanın açık veya zımni olabileceği cihetle; sanığın, suça konu çek arkasında, yetkisi olmadığı halde ..... Mobilya Şti.’nin kaşesini kullanıp cirolamak suretiyle resmi belgede sahtecilik suçunu işlediği iddiasıyla açılan kamu davasında, sanığın suçlamayı kabul etmeyerek, çek tahsil etme yetkisinin bulunduğunu, benzer şekilde bir çok çek arkasına şirket kaşesini basıp ciro yaptığını, şirket yetkililerinin de bu durumu bildiğini savunması karşısında; suç kastının tayini, savunmanın doğruluğu ve gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından, sanığın savunmasında belirttiği ..... ve ........’ın tanık sıfatıyla dinlenip, sanığın daha önce benzer şekilde başka çeklerde ciro yapıp yapmadığının sorulması, sanık tarafından .... Mobilya Şti. kaşesini kullanıp ciro yaptığı başka çekler olup olmadığı araştırılıp gerektiğinde suça konu çek keşidecisi şirket yetkilisinin de tanık olarak dinlenmesi ve sonucuna göre sanığın hukuki durumunun takdir ve tayini yerine eksik araştırmayla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 02.11.2017 tarihinde oybirliğiyle karar verildi.
