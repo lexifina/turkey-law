@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2016/12311 E. , 2017/24212 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 2942 sayılı Kamulaştırma Kanununun 12/6. maddesine dayanan baraj için yapılan kamulaştırma sonucu çevrenin sosyal, ekonomik ve yerleşme düzeninin bozulması nedeniyle, taşınmazdan ekonomik ve sosyal yönden yararlanma olanağı kalmadığı iddiasına dayanan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü: - K A R A R –
+Dava, 2942 sayılı Kamulaştırma Kanununun 12/6. maddesine dayanan baraj için yapılan kamulaştırma sonucu çevrenin sosyal, ekonomik ve yerleşme düzeninin bozulması nedeniyle, taşınmazdan ekonomik ve sosyal yönden yararlanma olanağı kalmadığı iddiasına dayanan taşınmaz bedelinin tahsiline ilişkindir.
+Mahkemece, davaya bakmanın idari yargının görevi dahilinde olduğundan bahisle, yargı yolunun caiz olmaması nedeniyle dava dilekçesinin usulden reddine karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
+2942 sayılı Kamulaştırma Kanununun 12. maddesinin 5. fıkrasındaki "baraj inşası için yapılan kamulaştırmalar sonucunda kamulaştırma sahasına mücavir taşınmaz mallar, çevrenin sosyal, ekonomik veya yerleşme düzeninin bozulması hallerinde sahiplerinin yazılı başvurusu üzerine kamulaştırmaya tabi tutulur" hükmü ile aynı maddenin son fıkrasındaki" Bu maddenin uygulanmasından doğacak anlaşmazlıklar adli yargıda çözümlenir" hükmü uyarınca açılan bu davanın taşınmazın bulunduğu yer Asliye Hukuk Mahkemesinde görüleceğinden işin esasına girilerek, karar verilmesi gerekirken, yazılı şekilde görevsizlik kararı verilmesi,
+Doğru görülmemiştir.
+Davacı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 02/11/2017 gününde oybirliğiyle karar verildi.
