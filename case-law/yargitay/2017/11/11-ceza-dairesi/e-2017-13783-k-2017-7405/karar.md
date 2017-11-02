@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/13783 E. , 2017/7405 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+Bursa Cumhuriyet Başsavcılığının 02.08.2010 tarihli iddianamesi ile, sanık ...'nın 2004, 2005, 2006 ve 2007 takvim yıllarında sahte ve muhteviyatı itibariyle yanıltıcı belge (poliçe) düzenlemek suretiyle vergi ziyaına sebebiyet verdiği iddiasıyla 213 sayılı VUK'nun 359/b-1. maddesi uyarınca cezalandırılması istemiyle kamu davası açıldığı, bu davaya konu sigorta poliçeleri nedeniyle sanık hakkında aynı zamanda, Bursa Cumhuriyet Başsavcılığının 24.05.2008 tarihli iddianamesi ile özel belgede sahtecilik ve dolandırıcılık suçlarından cezalandırılması istemiyle açılan kamu davasının yargılaması sonucunda, Bursa 4. Ağır Ceza Mahkemesinin 03.07.02104 tarih ve 2012/343-2014/267 esas ve karar sayılı kararı ile sanığın beraatine karar verildiği ve hükmün temyizi üzerine dosyanın Yüksek Yargıtay 15. Ceza Dairesinin 2017/27719 esasına kayıtlı ve temyiz incelemesinde olduğunun anlaşılması karşısında, mükerrer yargılamaya sebebiyet verilmemesi açısından, Bursa 4. Ağır Ceza Mahkemesinin 2012/343-2014/267 esas ve karar sayılı dava dosyası getirtilip incelenerek, mümkünse davaların birleştirilmesi, değil ise bu davayı ilgilendiren delillerin onaylı örneklerinin dosya arasına konulmasından sonra sanığın hukuki durumunun belirlenmesi gerekirken eksik soruşturma sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin, bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 02.11.2017 tarihinde oybirliği ile karar verildi.
