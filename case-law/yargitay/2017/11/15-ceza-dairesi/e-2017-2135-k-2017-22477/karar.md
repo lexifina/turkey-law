@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/2135 E. , 2017/22477 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın katılan ...Tic. A.Ş.’de satış temsilcisi ve tahsilat görevlisi olarak çalıştığı, tahsilat yaptığı zaman şirket adına makbuz kesmesi gerekirken makbuz kesmediği ve katılan şirket adına satış yapılan bir kısım iş yerlerinden toplamda 10.420,00 TL almasına rağmen, katılan şirkete teslim etmediği, bu şekilde sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen olayda; yargılama aşamasında alınan bilirkişi raporunun yoruma dayalı ve teknik kayıtlara dayanmadan alınması nedeniyle yetersiz olması karşısında gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından; katılan şirket tarafından kayıt altına alınan defter ve belgelerin dosyaya celbi sağlandıktan sonra, temin edilen bu kayıt ve belgeler ile birlikte ibraz edilen makbuzlarda incelenerek, makbuzlara karşı herhangi bir itiraz olduğunda değerlendirilmek suretiyle, dosyanın üç kişilik uzman bilirkişi heyetine teslimi ile dava konusu edilen iddialara ilişkin ayrıntılı ve denetime elverişli olacak şekilde bilirkişi raporu alınarak, sanığın uhdesinde para olup olmadığı var ise miktarının ne olduğunun belirlenmesi ile sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden, eksik ve yetersiz bilirkişi raporu ile yazılı şekilde hüküm tesisi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükmün BOZULMASINA, 06/11/2017 tarihinde oybirliğiyle karar verildi.
