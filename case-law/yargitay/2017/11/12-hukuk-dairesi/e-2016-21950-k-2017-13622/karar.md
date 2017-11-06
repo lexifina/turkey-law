@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2016/21950 E. , 2017/13622 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden Daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1) Borçlunun temyiz itirazlarının incelenmesinde;
+Tarafların iddia ve savunmalarına, dosya içeriğindeki bilgi ve belgelere ve kararın gerekçesine göre borçlunun temyiz itirazlarının (REDDİNE);
+2) Alacaklının temyiz itirazlarının incelenmesinde;
+Sair temyiz itirazları yerinde değilse de;
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte, borçlu vekili icra mahkemesine başvurusunda; dayanak senedin teminat senedi olduğunu iddia ederek takibin iptalini talep ettiği, mahkemece talebin kabulü ile takibin iptaline karar verildiği görülmüştür.
+Somut olayda, takibe konu senedin, taraflar arasında 20/05/2015 tarihinde düzenlenen belgeye dayalı olarak teminat amacıyla verildiği iddia edilmiş olup, borçlunun başvurusu, bu hali ile İcra ve İflas Kanunu’nun 168/5. maddesine dayalı borca itiraz niteliğindedir. Bu durumda, itiraz hakkında İİK'nun 169/a maddesinin uygulanması gerekmekte olup, anılan maddenin 5. fıkrasında; “İtirazın kabulü kararı ile takip durur” hükmüne yer verilmiştir.
+O halde mahkemece, İİK'nun 169/a-5. maddesi uyarınca borçlu hakkındaki takibin durdurulmasına karar verilmesi gerekirken, başvurunun İİK’nun 170/a maddesi kapsamında şikayet olarak vasıflandırılarak takibin iptali yönünde hüküm tesisi isabetsiz olup, mahkeme kararının belirtilen nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi, yeniden yargılama yapılmasını zorunlu kılmadığından, kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... İcra Hukuk Mahkemesi'nin 15/01/2016 tarih ve 2015/445 E. - 2016/12 K. sayılı kararının hüküm bölümünün birinci bendinde yer alan, "İcra İflas Kanunu'nun 170/a maddesi gereğince ... İcra Müdürlüğü'nün 2015/7907 Esas sayılı dosyada takibin davacı yönünden iptaline," şeklindeki cümlenin karar metninden çıkarılmasına, yerine "İtirazın Kabulü ile; İİK'nun 169/a-5. maddesi gereğince davacı borçlu hakkındaki takibin durdurulmasına" cümlesinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 06.11.2017 gününde oybirliğiyle karar verildi.
