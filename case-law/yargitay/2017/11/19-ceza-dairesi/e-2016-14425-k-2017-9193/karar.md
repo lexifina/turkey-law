@@ -1,0 +1,9 @@
+19. Ceza Dairesi 2016/14425 E. , 2017/9193 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5809 Sayılı Kanuna Aykırılık
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Sanığa yükletilen 5809 sayılı Kanun’a aykırılık suçundan zarar görmesi nedeniyle davaya katılma ve duruşmadan haberdar edilme hakkı bulunan ancak duruşmaya çağrılmayan Bilgi Teknolojileri ve İletişim Kurumu'na gıyabında verilen kararın tebliğ olunması gerektiği,
+Anlaşıldığından, anılan kuruma gerekçeli kararın tebliği yapılarak temyiz dilekçesi verdiği takdirde ek tebliğnamede düzenlenerek dairemize gönderilmek üzere, incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13/11/2017 tarihinde oybirliğiyle karar verildi.
