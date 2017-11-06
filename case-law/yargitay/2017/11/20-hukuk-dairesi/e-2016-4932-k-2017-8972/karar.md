@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2016/4932 E. , 2017/8972 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili, dava dilekçesinde tapuda davalı adına kayıtlı bulunan ve kesinleşen orman sınırları içerisinde kalan dava konusu... ili, ... ilçesi,... köyü ... ada ... parsel sayılı taşınmaz ile ilgili olarak 3402 sayılı Kadastro Kanununun 22/a maddesi kapsamında yapılan çalışmaları sonucunda, kesinleşmiş orman sınırlarına tecavüz edildiğinin tespit edildiğini, dava konusu taşınmazın dava dilekçesine ekli krokide gösterilen bölümünün kesinleşmiş orman sınırları içerisinde kaldığını ileri sürerek, davalıların müdahalesinin men'i ile taşınmazın dava dilekçesine ek krokide gösterilen bölümünün orman vasfı ile Hazine adına tapuya tesciline karar verilmesini talep ve dava etmiştir.
+Mahkemece yapılan yargılama sonucu davacının davasının kabulü ile... ili, ... ilçesi,... köyü ... ada ... parselin davalıların murisi ... olan adına tapu kaydının iptali ile orman olarak Hazine adına kayıt ve tesciline karar verilmiş, hüküm davalılar vekili tarafından temyiz edilmiştir.
+Dava, kesinleşen orman kadastrosu sınırları içinde kalan taşınmazın tapu kaydının iptali ve tescil ile müdahalenin men’i istemine ilişkindir.
+Yörede orman tahdit çalışmaları 6831 sayılı Kanun kapsamında yapılmış olup 20/07/1964 tarihinde ilân edilmek suretiyle 20/07/1965 tarihinde kesinleşmiş, ayrıca 6831 sayılı Orman Kanununun 1744 sayılı Kanunla değişik 2/B maddesi kapsamında yapılan uygulama çalışmaları 1976 yılında yapılmış, daha sonra 2896 sayılı Kanuna göre yapılan aplikasyon ve 2/B çalışması, 1988 tarihinde 3302 ve 3373 sayılı Kanunlara göre yapılarak kesinleşen sınırlama dışı kalmış ormanların kadastrosu ve 2/B madde uygulaması vardır. Taşınmazın ilk tesis kadastrosu ise 1987 yılında yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın orman tahdidi içinde kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanunun 16. maddesi ile 3402 sayılı Kanuna eklenen 36/A maddesi gereğince davalılardan onama harcı alınmasına yer olmadığına ve alınan temyiz harcının istek halinde iadesine 06/11/2017
