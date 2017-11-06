@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/2874 E. , 2017/22446 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet Nedeniyle Güveni Kötüye Kullanma
+HÜKÜM : TCK’nun 155/2, 43, 62/1, 52, 51 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın katılanın yönetim kurulu başkanı olduğu sitenin müdürü olarak ücret karşılığı çalıştığı, site yönetimine ait kasada olması gereken 19.744,08 TL.’nin olmadığı, site tarafından kıdem tazminatı karşılığı olarak banka hesabına yatırılan 5.000,00 TL nin ticari deftere gider olarak yazılarak, ayrıca aynı kıdem tazminatı için ödeme yapılırken tekrar 5.000,00 TL mükerrer gider yazıldığı, parayı da kıdem tazminatı karşılığı ayrılan paradan ödediği, 4.967,67 TL sigorta giderini gider yazarak mükerrer ödeme yaptığı, site hesabından keşide edilen ödeme tarihleri gelmeyen 3 adet çeki ödenmediği halde nakit ödeme yapılmış gibi işleme tabi tutarak, 7.256,81 TL'yi uhdesinde tuttuğu, böylece toplam 31.968,56 TL parayı katılan site yönetimine vermesi gerekirken mal edinerek hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen olayda; sanık savunmaları, katılan beyanları ve bilirkişi raporları ve dosya kapsamına göre sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın sorumluluğun kendisinde olmadığına ve hatalı değerlendirme yapıldığına, katılan vekilinin erteleme hükümlerinin hatalı olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 06/11/2017 tarihinde oybirliğiyle karar verildi.
