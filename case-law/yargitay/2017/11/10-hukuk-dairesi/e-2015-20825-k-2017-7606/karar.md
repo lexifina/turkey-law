@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2015/20825 E. , 2017/7606 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava maluliyet oranının tespiti istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davacı ve davalı Kurum vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosya kapsamındaki kayıt ve belgelerden; Kurum sağlık Kurulu raporu ile davalı ...’un % 25,2 oranında meslekte kazanma gücü kaybına uğradığının tespit edildiği, itiraz üzerine Yüksek Sağlık Kurulu tarafından % 23 oranında, Yüksek Sağlık Kurulu tarafından yapılan tespite de itiraz edilince ... 3. İhitasas Kurulu tarafından % 20,2 oranında meslekte kazanma gücü kaybı olduğu tespit edilmiştir. ... 3. İhtisas Kurulu tarafından tespit edilen orana da itiraz olmasına rağmen dosyanın ... Genel Kuruluna gönderilip rapor alınmadığı anlaşılmaktadır.
+Sürekli iş göremezlik ve malullük halinin belirlenmesinde izlenecek yolun ne olduğu 01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Kanunun “Sağlık Raporlarının Usul ve Esasları”na dair 95. maddesinde hükme bağlanmıştır. Buna göre, kurum sağlık tesisleri tarafından raporlara dayanılarak verilen kararlara karşı ilgililerin S.S. Yüksek Sağlık Kuruluna itiraz hakları mevcuttur. Söz konusu kurulun raporlarının Kurumu bağlayacağı diğer ilgililer yönünden bağlayıcı olmayıp, ... Başkanlığı veya Tıp Fakültelerinin ilgili ana bilim dalı konseylerinden Sosyal Sigorta Sağlık İşlemleri Tüzüğü çerçevesinde inceleme ve araştırma yapılmasını isteyebilecekleri 28.06.1976 tarih ve 6/4 sayılı Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu kararının gereğidir.
+Sosyal Sigorta Yüksek Sağlık Kurulu raporu ile ... Kurumu İhtisas Dairesi raporu arasında çelişki ortaya çıkması durumunda, Yargıtay Hukuk Genel Kurulunun 06.10.2010 gün ve 10-390 / 449 sayılı kararında da belirtildiği şekilde, çelişkinin ... Kanunu'nun 15. maddesi gereği ... Genel Kurulunca giderilmesi gereklidir. Çelişkinin Yüksek Sağlık Kurulu ile Tıp Fakültelerinin ilgili ana bilim dalından alınan sağlık kurulu arasında çıkması halinde de, amacın
+uyuşmazlığı en geniş katılımlı bir kurul kararı ile sona erdirmek, yeni çelişkilerin ortaya çıkıp uyuşmazlığı çözümsüzlüğe itmeyi engellemek olduğu dikkate alındığında, ... Genel Kuruluna başvurulmalı ve alınacak raporla uyuşmazlık sona erdirilmelidir.
+Yukarıda belirtilen açıklamalar kapsamında; ... Genel Kurulundan çelişkiyi giderecek ve başlangıcı belirtecek şekilde rapor alınmalı sonucuna göre karar verilmelidir.
+O hâlde, davacı ve davalı Kurum vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 06.11.2017 gününde oybirliğiyle karar verildi.
