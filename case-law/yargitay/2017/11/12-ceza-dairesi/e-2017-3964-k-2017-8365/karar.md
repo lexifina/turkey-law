@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/3964 E. , 2017/8365 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Sanıklar hakkında 2863 sayılı Kanunun 65/b, 5237 sayılı TCK'nın 62, 51, 52/2-4, 53/1. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların mahkumiyetine ilişkin hüküm, sanıklar müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Koşulları oluşmadığı halde sanıklar hakkında tayin edilen hapis cezasının ertelenmesi, temyiz eden tarafın sıfatı dikkate alınarak bozma nedeni yapılmamıştır.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre sanıklar müdafinin, yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 53/1-c maddesinde belirtilen güvenlik tedbirinin, aynı maddenin 3. fıkrası uyarınca cezası ertelenen hükümlü hakkında sadece kendi alt soyu üzerindeki yetkileri bakımından uygulanamayacağı gözetilmeden, yazılı şekilde hüküm tesisi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasının (4) numaralı bendinin, “Sanığın kasten işlemiş olduğu suçtan dolayı hapis cezasına mahkumiyetinin kanuni sonucu olarak, TCK'nın 53. maddesinin (1) numaralı fıkrasının (a), (d) ve (e) bentlerindeki hakları kullanmaktan aynı Kanun'un 53/2. maddesi gereğince hapis cezasının infazı tamamlanıncaya kadar yoksun bırakılmasına, sanığın cezası ertelendiğinden, TCK'nın 53/3. maddesi uyarınca, aynı Kanunun 53/1-c maddesinde belirtilen kişisel hak yoksunluğunun, sadece kendi alt soyu üzerindeki yetkileri bakımından kanunen uygulanmasına yer olmadığına, TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendindeki hak yoksunlukları açısından ise, Anayasa Mahkemesi'nin 24/11/2015 günlü Resmi Gazete'de yayımlanan 08/10/2015 tarihli, 2014/140 Esas, 2015/85 Karar sayılı iptal kararının gözetilmesine” şeklinde düzeltilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 06/11/2017 tarihinde oybirliğiyle karar verildi.
