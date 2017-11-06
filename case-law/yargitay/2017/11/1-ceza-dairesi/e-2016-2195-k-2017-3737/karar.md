@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2016/2195 E. , 2017/3737 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yaralama
+HÜKÜM : TCK'nun 81/1,35, 29, 62, 53. maddeleri uyarınca 4 yıl 7 ay hapis cezası.
+
+Sanıktan ele geçen ve İstanbul Kriminal Polis Laboratuvarı Müdürlüğünün 30.08.2010 tarihli raporu ile 6136 sayılı Yasanın 4. maddesi uyarınca yasak nitelikte olduğu belirtilen sustalı çakı benzeri bıçak ile ilgili olarak herhangi bir kamu davası açılmamış ise de; bu hususta zamanaşımı süresi içerisinde dava açılması mümkün görülmüştür.
+Mağdur ...'dan kaynaklanan ve sanığın babasına yönelen hakaret ve basit yaralamadan ibaret haksız fiil niteliğindeki eylemlerin niteliği, ulaştığı boyut dikkate alındığında, haksız tahrik nedeniyle 1/4'ten 3/4 oranına kadar indirim öngören TCK'nun 29. maddesi ile yapılan uygulama sırasında, asgari orana yakın bir indirim yapılması yerine yazılı şekilde 1/2 oranında indirim yapılması suretiyle eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanık ...’ın mağdur katılan ...’a yönelik olan kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, eleştiri nedeni saklı kalmak üzere haksız tahrik ve cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri ve düzeltme nedenleri dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+a) Teşebbüs ve haksız tahrik nedeniyle yapılan uygulamalar sırasında, uygulama maddelerinin gösterilmemesi,
+b)24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 Esas ve 2015/85 sayılı Kararı ile 5237 sayılı TCK'nun
+53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulama,
+Yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasında yer alan 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün “Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine", sanık ... hakkında hüküm ibaresinden önce gelmek üzere TCK'nun 35. maddesi uyarınca takdiren, haksız tahrik nedeniyle yapılan uygulamanın bulunduğu bölümde takdiren ibaresinden önce gelmek üzere TCK'nun 29. maddesi uyarınca ibarelerinin eklenmesi şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, 06/11/2017 gününde oybirliği ile karar verildi.
