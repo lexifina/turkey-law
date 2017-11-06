@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5817 E. , 2017/4777 K.
+
+"İçtihat Metni"Silahlı terör örgütü kurma veya yönetme ve Terörizmin Finasmanının Önlenmesi Hakkındaki Kanuna muhalefet suçlarından sanık ... hakkında yapılan yargılama sırasında; Bursa 9. Ağır Ceza Mahkemesiyle Nevşehir 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 9. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Nevşehir 2. Ağır Ceza Mahkemesinin 23/05/2017 gün ve 2017/139 E. 2017/35 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/11/2017 tarihinde oybirliğiyle karar verildi.
