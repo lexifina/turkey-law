@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5795 E. , 2017/4755 K.
+
+"İçtihat Metni"Haksız gözaltı nedeniyle tazminat talebi üzerine yapılan yargılama sırasında; İstanbul 20. Ağır Ceza Mahkemesiyle Isparta 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Isparta 2. Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan İstanbul 20. Ağır Ceza Mahkemesince verilen yetkisizlik kararı üzerine dosyanın Silivri Ağır Ceza Mahkemesine gönderilmesi yerine Dairemize gönderildiği, Silivri Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 06/11/2017 tarihinde oybirliğiyle karar verildi.
