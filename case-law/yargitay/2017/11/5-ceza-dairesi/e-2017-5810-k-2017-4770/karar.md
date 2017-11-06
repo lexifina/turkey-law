@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5810 E. , 2017/4770 K.
+
+"İçtihat Metni"Firar suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 28. Asliye Ceza Mahkemesiyle Ömerli Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 28. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ömerli Asliye Ceza Mahkemesinin 30/05/2017 gün ve 2017/31 E. 2017/33 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/11/2017 tarihinde oybirliğiyle karar verildi,
