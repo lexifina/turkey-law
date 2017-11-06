@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2017/1231 E. , 2017/3703 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+Silahlı terör örgütüne üye olma suçundan tutuklu ...'nin, eğitim ve iyileştirme faaliyetlerinden yararlandırılmamasına dair Osmaniye 1 Nolu T Tipi Kapalı Ceza İnfaz Kurumu İdare Gözlem Kurulu Başkanlığının 09/08/2016 tarihli ve 2016/2330 sayılı kararına karşı tutuklu tarafından yapılan şikâyetin reddine ilişkin Osmaniye İnfaz Hâkimliğinin 06/10/2016 tarihli ve 2016/2572 esas, 2016/2537 sayılı kararına yönelik itirazın kabulü ile anılan kararın kaldırılmasına ilişkin Osmaniye 2. Ağır Ceza Mahkemesinin 21/10/2016 tarihli ve 2016/1006 değişik iş sayılı kararı ile ilgili olarak;
+Dosya kapsamına göre; Adalet Bakanlığı Ceza ve Tevkifevleri Genel Müdürlüğünün 28/07/2016 tarihli ve 89122 sayılı "Ceza infaz kurumlarımızda Fetö terör örgütünden bulunanlara ilişkin olarak, ikinci bir talimata kadar psikolog görüşmeleri hariç olmak üzere her hangi bir eğitim ve iyileştirme faaliyeti (vaiz görüşmeleri dahil) verilmemesi uygun görülmüştür. " şeklindeki yazısında ve Yargıtay 9. Ceza Dairesinin 12/07/2007 tarihli ve 2007/930 esas, 2007/919 sayılı kararında belirtildiği üzere terör ve organize suç örgütü üyelerinin bulunduğu yüksek güvenlikli ceza infaz kurumlarında örgütsel bağların devam ettirilmesinin engellenmesi bakımından idarenin bir kısım tedbirler almasının kurum içi disiplinin sağlanması için gerekli olması karşısında, itirazın reddi yerine yazılı şekilde kabulüne karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 09/04/2017 gün ve 94660652-105-80-13627-2016-Kyb sayılı yazılı istemlerine müsteniden Yargıtay Cumhuriyet Başsavcılığının tebliğnamesi ile Dairemize ihbar ve dava evrakı gönderilmekle, incelenerek gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+Kanun yararına bozma talebine dayanılarak Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamedeki bozma isteği incelenen dosya
+
+kapsamına göre yerinde görüldüğünden, Osmaniye 2. Ağır Ceza Mahkemesinin 21/10/2016 tarihli ve 2016/1006 değişik iş sayılı kararının 5271 sayılı CMK'nun 309. maddesi uyarınca KANUN YARARINA BOZULMASINA, diğer işlemlerin yapılabilmesi için dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06/11/2017 gününde oybirliğiyle karar verildi.
