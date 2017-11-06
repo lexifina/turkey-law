@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2017/8609 E. , 2017/8869 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasından dolayı yerel mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 22.03.2017 gün ve 2015/13599 - 2017/2261 sayılı ilâmıyla onanmasına karar verilmiş, süresi içinde davacılar vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip gereği düşünüldü:
+
+K A R A R
+
+Karar düzeltme incelemesi yapılabilmesi için;
+Dava konusu ... ili, ...ilçesi, ...beldesi esik...parsel (yeni163 ada... parsel) sayılı taşınmazın yörede 766 sayılı Kanuna göre 1973 yılında yapılan tapulamada ...,...ve ... adlarına yapılan genel arazi kadastro tespitine, Orman Yönetimi ve İbrahim Sarıtosun'un itirazı üzerine ... Bölge Tapu Müdürlüğünce 766 sayılı Tapulama Kanununun 29. maddesi uyarınca yetkisizlik kararı verilerek tapulama tespit tutanak aslı ve ekleri ...Tapulama Mahkemesine aktarılmış, ...Tapulama Mahkemesinin 1980/163 Esasına kayıt edilerek yapılan yargılama sonunda 22.10.1982 gün ve 1982/70 sayılı kararı ile ... Bölge Tapulama Müdürlüğüne gönderilmesine ve mahkemenin görevsizliğine karar verildiği, dosya içerisinde bulunan ilamın fotokopisinden anlaşılmaktadır.
+Ayrıca, ...Tapu Müdürlüğünün 25.12.2013 gün ve 3814 sayılı yazısında ... ili, ...ilçesi, ...köyü...parsel sayılı taşınmazın çıkartılan tapu kaydında halen davalı olduğu ve hangi mahkemede davalı olduğunun bilinmediği, taşınmazın niteliği ve yüzölçümü yazılmadan davalıdır şerhini içeren kayıt gönderilmiştir.
+Bu durumda adı geçen...parsel sayılı taşınmazın kadastro tespit tutanağının ...Tapulama Mahkemesinin görevsizlik kararı ile ... Tapulama Müdürlüğüne gönderildiği anlaşıldığından, bundan sonra aşamalara ilişkin evrak-ı müsbitenin tapu müdürlüğünden sorulması, varsa ... Tapulama Müdürlüğünün komisyon karar örneğinin, bundan sonra tapulama mahkemesinde dava açılmışsa buna ilişkin dava dosyasının esas ve karar numarasının belirlenerek müdürlük arşivinden dosyanın çıkartılması, mahkeme ile yapılan yazışma defterinden hangi dosyaya gönderildiğinin ve açılan davanın sonuçlanıp sonuçlanmadığının belirlenmesi, tapu kaydının hangi nedenle davalı olarak açık bırakıldığının nedeninin saptanması, alınacak cevabi yazının, bulunacak dava dosyası ile birlikte bu dosya içerisine konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın yerel mahkemeye gönderilmesine 06/11/2017 günü oybirliğiyle karar verildi.
