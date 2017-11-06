@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2017/3549 E. , 2017/7618 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, hükümde belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalılardan ... İnşaat Taah. Müh. İnş. Malz. Makine Elektrik Elektronik Sağlık Malz. Turizm Nakliyat Madencilik Otomotiv ve ... Tem. İşleri İth. İhr. ve San. Ltd. Şti. ile ... Sigorta A.Ş. vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davacı, iş kazası sonucu 29.08.2010 tarihinde vefat eden sigortalının hak sahiplerine bağlanan peşin değerli gelirlerin 5510 sayılı Kanunun 21. ve 76. maddeleri uyarınca rücuan tazminine karar verilmesini istemiş, mahkemece davanın kabulüne karar verilmiştir.
+Ancak, davalı ... İnşaat Taah. Müh. İnş. Malz. Makine Elektrik Elektronik Sağlık Malz. Turizm Nakliyat Madencilik Otomotiv ve ...aryakıt Tem. İşleri İth. İhr. ve San. Ltd. Şti. vekilinin davaya konu olayın iş kazası olmadığına ilişkin itirazı bulunmakla; bu itirazlar nedeniyle öncelikle davalı işverene davaya konu kazanın “iş kazası” olup olmadığına dair sigortalının hak sahiplerine ve Sosyal Güvenlik Kurumuna husumet yönelteceği tespit davası açması için süre verilmesi ve açılacak davanın bekletici mesele yapılması, olayın iş kazası olduğunun tespiti halinde, sonucuna göre karar verilmesi gerekmektedir.
+Mahkemenin, yukarıda açıklanan maddi ve hukuki olgular doğrultusunda değerlendirme yaparak, elde edilecek sonuca göre bir karar vermesi gerekirken, eksik araştırma ve incelemeyle yanılgılı değerlendirmeye dayalı olarak, yazılı şekilde hüküm kurması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalılardan ... İnşaat Taah. Müh. İnş. Malz. Makine Elektrik Elektronik Sağlık Malz. Turizm Nakliyat Madencilik Otomotiv ve ...aryakıt Tem. İşleri İth. İhr. ve San. Ltd. Şti. ile ... Sigorta A.Ş. vekillerin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ... İnşaat Taah. Müh. İnş. Malz. Makine Elektrik Elektronik Sağlık Malz. Turizm Nakliyat Madencilik Otomotiv ve ...aryakıt Tem. İşleri İth. İhr. ve San. Ltd. Şti. ile ... Sigorta A.Ş.'ye iadesine, 06/11/2017 gününde oy birliğiyle karar verildi.
