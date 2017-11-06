@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2016/4462 E. , 2017/8903 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacılar vekili ve asli müdahiller vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+1) Dosya kapsamından çekişmeli taşınmazın bulunduğu yerde, 3116 sayılı Kanuna göre yapılarak 1949 yılında kesinleşen orman kadastrosu, daha sonra 1969 yılında yapılan Istıranca Vakıf Ormanlarının tahdidi ile 09.06.1993 tarihinde ilân edilerek kesinleşen evvelce sınırlaması yapılmış ormanların aplikasyonu ve 6831 sayılı Kanunun 2/B madde uygulaması yapıldığı anlaşılmakta olup bahsi geçen çalışmalara ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilân tutanakları ile her bir tahdite ilişkin olmak üzere taşınmazın bulunduğu yerin orman tahdit haritasında ilgili sınır noktalarıyla gösterir ilk orman tahdit haritası, aplikasyon ve orman rejimi dışına çıkarma haritalarının orijinalinden çekilmiş renkli fotokopi örneklerinin bulundukları yerlerden getirtilmesi,
+2) Bahsi geçen çalışmalar dışında dosya kapsamına yansımayan başkaca çalışma bulunup bulunmadığı Orman Yönetiminden sorularak eğer var ise tespit edilecek diğer çalışmalara ilişkin işe başlama, çalışma , işi bitirme ve sonuçlarının askı ilân tutanakları ile her bir tahdite ilişkin olmak üzere taşınmazın bulunduğu yerin orman tahdit haritasında ilgili sınır noktalarıyla gösterir ilk orman tahdit haritası, aplikasyon ve orman rejimi dışına çıkarma haritalarının orijinalinden çekilmiş renkli fotokopi örneklerinin bulundukları yerlerden getirtilmesi,
+3) Yukarıdaki bendlerde belirtilen evraklar getirtildikten sonra dava dosyasının, raporları hükme dayanak yapılan orman ve fen bilirkişilerine verilerek; her iki köyde kesinleşmiş orman kadastrosu, aplikasyon ve orman rejimi dışına çıkarma haritaları ile tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek değişik açı ve uzaklıklarda olan, en az 6 ya da 7 orman tahdit sınır (OTS) noktası görülecek biçimde dava konusu taşınmazın ve komşu taşınmazların orman kadastrosu, aplikasyon ve orman rejimi dışına çıkarma hattına göre konumu, orman kadastro haritasındaki sınır noktaları ile 1/5000 ve 1/10000 ölçekli kadastro paftası üzerinde ayrı renkli kalemlerle gösterir şekilde müşterek imzalı rapor kendilerinden alınarak dosya içine konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 06/11/2017 günü oybirliğiyle karar verildi.
