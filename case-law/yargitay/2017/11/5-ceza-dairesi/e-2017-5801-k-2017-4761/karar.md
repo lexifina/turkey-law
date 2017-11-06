@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5801 E. , 2017/4761 K.
+
+"İçtihat Metni"Firar suçundan sanık ... hakkında yapılan yargılama sırasında; Tunceli Asliye Ceza Mahkemesiyle Elazığ 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Elazığ 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tunceli Asliye Ceza Mahkemesinin 03/08/2017 gün ve 2017/224 E. 2017/263 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/11/2017 tarihinde oybirliğiyle karar verildi.
