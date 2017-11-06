@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/4991 E. , 2017/7626 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... vasisi ... aralarındaki dava hakkında ...31. İş Mahkemesi tarafından verilen 31.12.2014 günlü ve 2013/87-2014/515 sayılı hükmün, temyizen incelenmesi davacı kurum vekili tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı ...'ın infazının halen devam ettiğinin anlaşılması karşısında, öncelikle ilgili infaz savcılığından adı geçen davalının şartla tahliye tarihi sorulup açıklığa kavuşturulduktan sonra, şartla tahliyesi gerçekleşmiş ise davalının süresi içinde vermiş olduğu 28.04.2015 tarihli temyiz dilekçesi harçlandırılmamış olduğundan, temyiz harcının yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilmesi ve çıkartılan muhtıraya rağmen temyiz harcının tamamlanmaması halinde temyiz isteğinin reddi hususunda bir karar verilerek yöntemince tebliğ edildikten sonra, bu ek karar yönünden de temyiz süresi geçtikten sonra dosyanın gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 06.11.2017 gününde oybirliğiyle karar verildi.
