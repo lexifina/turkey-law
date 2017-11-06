@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5798 E. , 2017/4758 K.
+
+"İçtihat Metni"Hükümlü veya tutuklunun kaçması suçundan sanık ... hakkında yapılan yargılama sırasında; Sivas 1. Asliye Ceza Mahkemesiyle Erzurum 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Erzurum 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sivas 1. Asliye Ceza Mahkemesinin 08/05/2017 gün ve 2017/352 E. 2017/262 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/11/2017 tarihinde oybirliğiyle karar verildi.
