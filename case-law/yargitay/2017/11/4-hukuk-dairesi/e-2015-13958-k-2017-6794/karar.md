@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2015/13958 E. , 2017/6794 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı... A.Ş. vekili Avukat ... tarafından, davalılar ... Bakanlığı ve ... Bakanlığı aleyhine 22/01/2014 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 10/02/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı ... vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız el koymadan kaynaklanan tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; karar, davacı vekili ve davalı ... vekili tarafından temyiz edilmiştir.Dosyanın incelenmesinde; haksız el koymadan kaynaklanan tazminat talebine dayanak oluşturan ceza dosyasının dosya içerisinde bulunmadığı anlaşılmıştır. Temyiz incelemesine esas olmak üzere, ... 1. Ağır Ceza Mahkemesinin 2000/298 esas ve 2003/109 karar sayılı dosyasının dosya içine alınması için geri çevrilmesi gerekmiştir.SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemesine, GERİ ÇEVRİLMESİNE 06/11/2017 gününde oybirliğiyle karar verildi.
