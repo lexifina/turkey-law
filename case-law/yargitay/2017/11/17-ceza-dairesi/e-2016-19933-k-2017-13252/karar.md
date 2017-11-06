@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2016/19933 E. , 2017/13252 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat, ceza verilmesine yer olmadığına
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+İddianamede suç tarihinin 24/03/2014-24/09/2014 arası olarak düzenlenmiş olduğunun anlaşılması karşısında; gerekçeli kararda suç tarihinin yalnızca 24/03/2014 olarak yazılması, mahallinde düzeltilebilir yazım hatası olarak değerlendirilmiştir.
+1)Sanık ... hakkında karşılıksız yararlanma suçundan verilen beraat kararının temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, katılan ... vekilinin temyiz nedeni yerinde görülmemiş olduğundan reddiyle, diğer yönleri usul ve kanuna uygun ve de takdire dayalı bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+2)Sanık ... hakkında karşılıksız yararlanma suçundan verilen ceza verilmesine yer olmadığına kararının temyiz incelemesinde;
+Katılan kurumun cevabi yazısına göre, sanığın 20/10/2014 tarihinde katılan kurumun suçtan doğan zararının giderdiği anlaşılması karşısında 6352 sayılı Kanun’un 84. maddesi ile değişik 5237 sayılı TCK’nın 168/5. maddesinin ilk cümlesi uyarınca sanık hakkında dava açılmaması gerektiği halde, bu hükme aykırı olarak açılan davada, dava şartı gerçekleşmediğinden, 5237 sayılı TCK’nın 168/5. ve 5271 sayılı CMK’nın 223/8. maddesi uyarınca kamu davasının düşmesine ve karar kesinleştiğinde bir suretinin Adli Sicil Kanu’nun 6/2. maddesi uyarınca mahsus siciline kaydı için Adalet Bakanlığı Adli Sicil ve İstatistik Genel Müdürlüğü’ne gönderilmesine karar verilmesi gerektiği gözetilmeden, ceza verilmesine yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, katılan ... vekilinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi uyarınca halen yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, 5237 sayılı TCK'nın 168/5. ve 5271 sayılı CMK'nın 223/8. maddesi uyarınca sanık hakkında açılan kamu davasının kovuşturma şartının gerçekleşmemesi nedeniyle DÜŞMESİNE, TCK’nın 168/5. maddesinde düzenlenen etkin pişmanlıktan birinci kez yararlanan sanık hakkında verilen kararın kesinleşmesinden sonra bir suretinin Adli Sicil Kanunu'nun 6/2. maddesi uyarınca mahsus siciline kaydı için Adalet Bakanlığı Adli Sicil ve İstatistik Genel Müdürlüğü'ne mahkemesince GÖNDERİLMESİNE 06.11.2017 tarihinde oybirliği ile karar verildi.
