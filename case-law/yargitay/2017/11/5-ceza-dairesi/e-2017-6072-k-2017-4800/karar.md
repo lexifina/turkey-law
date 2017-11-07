@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6072 E. , 2017/4800 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Isparta 1. Ağır Ceza Mahkemesiyle Ankara 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Isparta 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 5. Ağır Ceza Mahkemesinin 28/06/2017 gün ve 2017/327 E. 2017/261 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/11/2017 tarihinde oybirliğiyle karar verildi.
