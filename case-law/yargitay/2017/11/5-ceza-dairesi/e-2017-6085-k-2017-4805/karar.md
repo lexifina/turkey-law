@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6085 E. , 2017/4805 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık, başkasına ait banka veya kredi kartının kötüye kullanılması ve kişisel verileri hukuka aykırı olarak ele geçirme suçlarından sanık ... hakkında yapılan yargılama sırasında; Bakırköy 2. Ağır Ceza Mahkemesiyle Muğla 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Muğla 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 2. Ağır Ceza Mahkemesinin 03/10/2017 gün ve 2017/338 E. 2017/242 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/11/2017 tarihinde oybirliğiyle karar verildi.
