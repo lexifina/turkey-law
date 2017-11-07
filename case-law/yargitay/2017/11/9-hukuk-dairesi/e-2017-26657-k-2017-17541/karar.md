@@ -1,0 +1,11 @@
+9. Hukuk Dairesi 2017/26657 E. , 2017/17541 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 32. HUKUK DAİRESİ
+
+Y A R G I T A Y K A R A R I
+
+Yukarıda tarih ve numarası yazılı mahkeme kararı Mahkemece temyiz incelemesi için Dairemize gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Yargıtay Hukuk ve Ceza Dairelerinin görevleri 18.06.2014 tarihli 6545 Sayılı Kanun'un 31. maddesiyle değiştirilen 2797 Sayılı Yargıtay Kanunu'nun 14. maddesi gereğince Yargıtay Birinci Başkanlık Kurulu'nun 20.01.2017 tarih ve 1 sayılı kararı ile belirlenmiştir.
+İnceleme konusu karar, işveren tarafından Sosyal Güvenlik Kurumu aleyhine açılan prim teşvikinden yararlanma talebi ile ilgili olup yukarıda sözü edilen Yargıtay Birinci Başkanlık Kurulu'nun işbölümü kararına göre Dairemizin inceleme alanı dışında kalmakta olup, kararının temyiz incelemesi Yargıtay 10. Hukuk Dairesi'nin görevine girmektedir.
+SONUÇ:
+Yukarıda açıklanan nedenlerle temyiz incelemesi Dairemizin görevine girmeyip Yargıtay 10. Hukuk Dairesi'nin görevine girdiğinden dosyanın Yargıtay 10. Hukuk Dairesi'ne GÖNDERİLMESİNE, 07.11.2017 tarihinde oybirliğiyle karar verildi.
