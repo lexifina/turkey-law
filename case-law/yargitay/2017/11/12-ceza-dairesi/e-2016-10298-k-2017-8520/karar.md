@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2016/10298 E. , 2017/8520 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62, 531-2-3, 58/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanığın sevk ve idaresindeki araç ile seyir halinde iken, dönemeçlere yaklaşırken hızını azaltmayarak, direksiyon hakimiyetini kaybedip maddi hasarlı trafık kazasına karıştığı olayda; kazadan sonra alkolmetre ile yapılan ölçümde sanığın 0.51 promil alkollü olduğunun tespit edildiği anlaşılmakla; 2918 sayılı Karayolları Trafik Kanununun 48/7. maddesindeki "hususi otomobil sürücüleri bakımından 0,50 promilin, diğer araç sürücüleri bakımından 0,20 promilin üzerinde alkollü olan sürücülerin trafik kazasına sebebiyet vermesi halinde, ayrıca TCK'nın ilgili hükümlerinin uygulanacağı" şeklindeki düzenleme karşısında, sanığın beraatine karar verilmesi gerektiğinden bahisle bozma talep eden görüşe iştirak edilmemiştir.
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın incelemeye ilişkin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında verilen hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken,tekerrüre esas alınan ilamın kararda gösterilmemesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün 5 ile numaralandırılan fıkrasındaki “sanığa verilen hapis cezasının” ibaresinden sonra gelmek üzere
+“Antalya 1. Ağır Ceza Mahkemesinin 30.08.2011 tarihinde yerine getirmeli 1998/320 esas, 2001/283 karar sayılı ilamı ile verilen 6 yıl 3 ay hapis cezası sebebiyle mükerrir olduğundan” ibaresinin eklenmek suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 07/11/2017 tarihinde oybirliğiyle karar verildi.
