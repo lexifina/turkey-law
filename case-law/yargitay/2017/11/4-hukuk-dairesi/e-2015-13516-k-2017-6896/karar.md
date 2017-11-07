@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2015/13516 E. , 2017/6896 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... aleyhine 26/06/2013 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 12/05/2015 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız fiilden kaynaklı manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm davalı vekili tarafından temyiz edilmiştir.
+Davacı, ... Y 1. ... Komutanlığı ... ... Taburu 1. ... ... Bölük Komutanı olarak dört yıldır görev yaptığını, bölüğünde askerlik hizmetini yapmakta olan P. Çvş. ...’ın .... P. Tb’u binasına dışarıdan koşarak gelmesi nedeniyle Kurm. Alb. ...’ nun görüp Başaran’ı ve bölük komutanı olan davacıyı odasına çağırıp "Bu asker nasıl bu kadar cesaretli bu kadar rahat olabiliyor,sen bu adamdan para mı alıyorsun yüzbaşım" diyerek kendisine suç isnadında bulunduğunu, kişilik haklarına yapılan bu onur kırıcı saldırı nedeniyle zarara uğradığını belirterek manevi tazminat isteminde bulunmuştur.
+Davalı, davanın reddi gerektiğini savunmuştur.
+Mahkemece, davalının yargılamaya konu sözleri ile davacının yanında astı olduğu halde onun onurunu rencide ederek, amirlik nüfuzunu kırdığını, astının yanında onu küçük düşürdüğü, bu suretle davacının kişilik haklarına saldırı niteliği taşıyan bu eylemi nedeniyle manevi zararın oluştuğu kanaatine varılarak davanın kısmen kabulüne karar verilmiştir.
+Davacının kendisine karşı davalı tarafından söylediği ileri sürülen sözler; askerlik hizmetinin bir disipline bağlı olduğunu belirten ve davacının disiplini sağlayamamasını eleştirir nitelikte söylenmiş ifadelerdir. Davacının kişilik haklarına saldırı niteliği taşımamaktadır. Açıklanan nedenlerle davanın tümden reddine karar verilmesi gerekirken yazılı gerekçe ile kısmen kabulüne hükmedilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 07.11.2017 gününde oybirliğiyle karar verildi.
