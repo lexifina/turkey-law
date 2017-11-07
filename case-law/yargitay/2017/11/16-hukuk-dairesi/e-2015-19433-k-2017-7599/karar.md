@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/19433 E. , 2017/7599 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "mevzuatımızda, kadastro öncesi nedenlere dayanarak hakkında tutanak düzenlenmeyen yerler hakkında açılacak davalarla ilgili süre öngörülmediğine ve davalara ilişkin yasalarda ayni haklar, yasal kısıtlama yok ise nitelikleri gereği her zaman ve herkese karşı ileri sürülebileceğine göre mahkemece işin esasına girilip iddia ve savunma doğrultusunda inceleme ve araştırma yapılarak ulaşılacak sonuca göre bir karar verilmesi gereğine ayrıca birleşen dosyanın davalıları ... ve ...'nin karar başlığında gösterilmemesinin de isabetsizliğine" değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 07.11.2017 gününde oybirliği ile karar verildi.
