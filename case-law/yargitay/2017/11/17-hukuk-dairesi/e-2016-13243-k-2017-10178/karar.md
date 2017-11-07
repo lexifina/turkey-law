@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2016/13243 E. , 2017/10178 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı ... vekili ve süresi dışında davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili; davalıya belediyeye ait diğer davalının idaresindeki aracın davacıya ait araca çarpması sonucu davacıya ait araçta hasar meydana geldiğini belirterek, araçtaki değer kaybı ve araç mahrumiyeti bedeli olarak fazlaya ilişkin hakları saklı kalmak kaydı ile 1.000,00-TL tazminatın kaza tarihinden itibaren faizi ile birlikte davalılardan tahsiline karar verilmesini talep etmiş, 16.02.2015 tarihinde ıslah ile talebini 14.300,00 TL'ye yükseltmiştir.Davalı ... vekili davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre; davacının davasının kabulüne, 14.300,00-TL tazminatın kaza tarihi olan 16.10.2013 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsil edilerek davacıya verilmesine, karar verilmiş; hüküm, davalı ... vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+1-Davalı ... vekilinin temyiz itirazları yönünden yapılan incelemede;
+Mahkeme hükmü davalıya 16.04.2015 tarihinde tebliğ edilmiş, temyiz dilekçesi, 6100 sayılı HMK'nın geçici 3/2 maddesi yollaması ile HUMK'nun 432.maddesinde öngörülen 15 günlük yasal süre geçirildikten sonra sonra 24/06/2016 tarihinde harç yatırılarak temyiz defterine kaydedilmiştir. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün ve 3/4 Sayılı İçtihadı Birleştirme Kararı uyarınca, Yargıtayca da bu yolda karar verilebileceğinden, süresinden sonra yapılan temyiz isteminin reddi gerekmiştir.
+2-Davalı ... vekilinin temyiz itirazları yönünden yapılan incelemede;
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi gerekmiştir.
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı ... vekilinin temyiz dilekçesinin (isteminin) süre yönünden REDDİNE, (2) numaralı bentte açıklanan nedenlerle, davalı ... vekilinin tüm temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda dökümü yazılı 808,43 TL kalan onama harcının temyiz eden davalı ...'ndan alınmasına, peşin alınan harcın istek halinde temyiz eden davalı ...'e geri verilmesine 07/11/2017 gününde oybirliğiyle karar verildi.
