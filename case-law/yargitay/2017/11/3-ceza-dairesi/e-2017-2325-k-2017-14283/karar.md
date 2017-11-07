@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2017/2325 E. , 2017/14283 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanık ...'un mağdur ...'e yönelik yaralama suçundan verilen mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2) Sanık ...'ın mağdur ...'e yönelik yaralama suçundan verilen mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+Sanık ... ve sanık ...'nin aynı fikir ve eylem birliği içerisinde mağdur ...'e saldırdıkları, her iki sanığın da mağduru kemik kırığı oluşacak şekilde yaraladıkları, her ne kadar mağdurda meydana gelen kemik kırığına neden olan yaralanmanın sanık ...'nin eylemi sonucunda gerçekleştiği kabul edilerek, kemik kırığının oluşması şeklinde meydana gelen ağır neticeden sanık ... sorumlu tutulmamış ise de; sanık ... ve sanık ...'nin aynı suç işleme kararının icrası kapsamında iştirak halinde eylemlerini gerçekleştirmeleri nedeniyle, TCK'nin 37/1 maddesi gereğince sanık ...'ın meydana gelen ağır neticeden sorumlu tutulması gerektiği gözetilmeden, sanık ... hakkında TCK'nin 86/1, 86/3-e, 87/3 maddeleri yerine yazılı şekilde TCK'nin 86/1 maddesine göre hüküm kurulması suretiyle sanık hakkında eksik ceza tayini,
+
+Kabule göre de;
+28/06/2014 tarihinde Resmi Gazete'de yayınlanarak yürürlüğe giren 6545 sayılı Kanun’un 81. maddesi ile 5275 sayılı Kanun’un 106/3. maddesinde; “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” şeklindeki düzenlemeye aykırı olarak, hükümde infaz yetkisini kısıtlayacak şekilde, verilen adli para cezasının ödenmemesi durumunda hapse çevrileceğine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca CMUK 326/son maddesi gereğince ceza süresi yönünden kazanılmış hakkı saklı tutulmak suretiyle BOZULMASINA; 07.11.2017 gününde oybirliğiyle karar verildi.
