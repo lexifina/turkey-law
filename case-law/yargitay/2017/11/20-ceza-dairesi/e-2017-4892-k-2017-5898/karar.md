@@ -1,0 +1,12 @@
+20. Ceza Dairesi 2017/4892 E. , 2017/5898 K.
+
+"İçtihat Metni"Mahkeme : Çocuk Mahkemesi
+Suç : Kullanmak için uyuşturucu veya uyarıcı madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+1) Kullanmak için uyuşturucu madde bulundurma suçundan dolayı tedavi ve denetimli serbestlik tedbirinin gereklerine sanığın uymadığının bildirilmesi üzerine, Mahkemece duruşma açılarak sanığa, "tedavi ve denetimli serbestlik tedbirine uymadığının iddia edilmesi nedeniyle, duruşmaya gelip bu konuda beyanda bulunması veya diyeceklerini duruşma gününe kadar yazılı olarak bildirmesi gerektiği, mazeretsiz olarak duruşmaya gelmediği ve diyeceklerini yazılı olarak bildirmediği takdirde tedavi ve denetimli serbestlik tedbirinin gereklerine uymadığı kabul edilerek hakkında hüküm kurulacağı" uyarısını içeren davetiye tebliğ edilmesi gerektiği halde ''hakkınızda verilen kararın bozulmuş olması nedeniyle duruşmaya gelerek bozma ilamına karşı beyanda bulunmanız, duruşmaya gelmediğiniz takdirde yokluğunuzda duruşmaya devam edilerek hüküm kurulacağı ihtar olunur '' şeklinde ihtar içeren davetiye tebliği ile yetinilerek, yukarıda belirtilen nitelikle davetiye tebliğ edilmeden veya sanık dinlenmeden sanığın yokluğunda ve savunma hakkı kısıtlanarak tedavi ve denetimli serbestlik tedbirine uymadığından bahisle hakkında mahkûmiyet hükmü kurulması,
+Kabule göre;
+2-) 28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Kanunla yapılan değişiklikle, TCK'nın 191. maddesinin 4. fıkrasının (a) bendinde yer alan, "kişinin, erteleme süresi zarfında; kendisine yüklenen yükümlülüklere veya uygulanan tedavinin gereklerine uygun davranmamakta ısrar etmesi hâlinde, hakkında kamu davası açılır" hükmü gereğince sanığa... Denetimli Serbestlik Şube Müdürlüğünün 11.07.2011 tebliğ tarihli uyarı davetnamesi ile 10 gün içerisinde adı geçen müdürlüğe gelmesi konusunda ihtarda bulunulduğu; ancak sanığın yasal sürede müraacat etmemesi üzerine, sanığa tekrar yeni bir süre verilerek başvuru yapması konusunda ihtarat gönderilmediğinin anlaşılması karşısında; sanığın ilk ihtarata uymamasının, kendisine yüklenen yükümlülüklere uygun davranmamakta ısrar etmesi olarak kabul edilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, bozma nedenleri dışında diğer yönleri incelenmeksizin hükmün BOZULMASINA 07/11/2017 tarihinde oybirliğiyle karar verildi.
