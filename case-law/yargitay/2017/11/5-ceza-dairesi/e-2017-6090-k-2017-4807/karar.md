@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6090 E. , 2017/4807 K.
+
+"İçtihat Metni"Haksız tutuklama nedeniyle tazminat talebi üzerine yapılan yargılama sırasında; Burhaniye Ağır Ceza Mahkemesiyle Bergama Ağır Ceza Mahkemesi ve Silivri Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Burhaniye Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bergama Ağır Ceza Mahkemesinin 28/04/2017 gün ve 2017/83 E. 2017/79 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/11/2017 tarihinde oybirliğiyle karar verildi.
