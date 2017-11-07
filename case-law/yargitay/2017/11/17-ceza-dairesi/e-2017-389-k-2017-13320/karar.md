@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2017/389 E. , 2017/13320 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Davanın düşmesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Katılma istemi karara bağlanmayan şikayetçi kurum vekilinin 5271 sayılı CMK'nın 260. maddesinin 1. fıkrası uyarınca hükmü temyize hakkı bulunduğu anlaşılmakla; dilekçe ile usulüne uygun olarak yaptığı katılma istemi hakkında mahkemece olumlu ya da olumsuz bir karar verilmeyen ve suçtan zarar gördüğü açıkça anlaşılan şikayetçi kurum vekilinin katılma isteminin 5271 sayılı CMK'nın 237. maddesinin 2. fıkrası uyarınca kabulüne karar verilerek yapılan incelemede;
+5352 sayılı Adli Sicil Kanunu'nun 6. maddesine, 6352 sayılı Kanun'un 103. maddesiyle eklenen 2. fıkrasındaki "karşılıksız yararlanma suçunda etkin pişmanlıktan yararlanması dolayısıyla şüpheli, sanık veya hükümlü hakkında verilen kararlar adli sicilde bunlara mahsus bir sisteme kaydedilir" şeklindeki düzenleme uyarınca TCK'nın 168/5. madde-fıkrasında düzenlenen etkin pişmanlıktan birinci kez yararlanan sanık hakkında verilen kararın kesinleşmesinden sonra adli sicile kaydedilmek üzere Adli Sicil ve İstatistik Genel Müdürlüğü'ne bildirimde bulunulması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, katılan ... vekilinin ve o yer Cumhuriyet Savcısı'nın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasına TCK'nın 168/5. madde-fıkrasında düzenlenen etkin pişmanlıktan birinci kez yararlanan sanık hakkında verilen kararın kesinleşmesinden sonra adli sicile kaydedilmek üzere 5352 sayılı Kanun'un 6/2. maddesi uyarınca mahkemesince bildirimde bulunulması şeklinde eklenmesine karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün tebliğnameye aykırı olarak DÜZELTİLEREK ONANMASINA, 07.11.2017 tarihinde oybirliği ile karar verildi.
