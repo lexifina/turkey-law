@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2017/6801 E. , 2017/14330 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) Çaycuma Sulh Ceza Mahkemesinin 27/01/2012 tarih ve 2011/547 E. 2012/34 K. sayılı kararı ile sanık hakkında kasten yaralama suçundan hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın 24.04.2012 tarihinde kesinleşmesinden sonra denetim süresi içinde Çaycuma Sulh Ceza Mahkemesi'nin 19/09/2013 tarih 2013/73 Esas- 2013/703 Karar sayılı ilamıyla TCK'nin 106/1-1 cümle gereğince 3.000 TL. adli para cezası ile cezalandırılmasına karar verildiği, kararın 12.11.2013 tarihinde kesinleştiği anlaşılmakla; sanığın denetim süresi içinde işlediği ve ihbara konu 5237 sayılı TCK'nin 106/1-1. cümlesi maddesinde tanımlanan tehdit suçunun, 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nin 253. maddesi ile uzlaşma kapsamına alındığı anlaşılmakla; söz konusu ilamın akıbetinin mahkemesinden sorularak sonucuna göre, kararın açıklanma koşullarının oluşup oluşmadığının değerlendirilmesinde zorunluluk bulunması,
+2) Kabule göre, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı iptal kararı da gözetilerek 5237 sayılı TCK'nin 53/1. maddesinde belirtilen hakları kullanmaktan yoksun bırakılmasına karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 07.11.2017 gününde oybirliğiyle karar verildi.
