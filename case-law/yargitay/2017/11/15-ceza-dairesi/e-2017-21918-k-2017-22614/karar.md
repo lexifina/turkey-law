@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/21918 E. , 2017/22614 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 52/2, 52/4, 53, 58. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan ...'in sahibinden.com isimli internet sitesinde ... marka satılık ve takas yapılabilecek bir telefon ilanı gördüğü, ilandaki telefon numarasını arayarak kendisini ... ismiyle tanıtan sanık ile görüştüğü, katılanın kendisinde bulunan ve yurtdışından getirdiği henüz pasaport kaydı yapılmayan ... marka cep telefonu ile sanıkta bulunan telefonu takas yapmak hususunda anlaştıkları ve birbirlerine adreslerini verdikleri, katılanın kendisinde bulunan telefonu göndermesine rağmen sanığın göndermiş olduğu kargodan piyasa değeri 10 TL olan 5110 marka cep telefonu çıktığı, bu suretle sanığın dolandırıcılık suçunu işlediğinin iddia ve kabul olunması karşısında, sanığın eylemini internet aracılığı ile gerçekleştirmesi karşısında; eylemin temas ettiği TCK'nın 158/1-f maddesinde düzenlenen bilişim sistemlerinin araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delilleri takdiri ve değerlendirme yetki ve görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerektiği zorunluluğu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı kanunun 326/son maddesi uyarınca ceza miktarı yönünden kazanılmış hakkın saklı tutulmasına, 07/11/2017 tarihinde oybirliği ile karar verildi.
