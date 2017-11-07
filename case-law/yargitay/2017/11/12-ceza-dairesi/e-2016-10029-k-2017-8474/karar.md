@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/10029 E. , 2017/8474 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : CMK’nın 231/11. maddesi uyarınca hükmün açıklanması ile TCK'nın 179/3-2, 62/1, 53/1. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 179/3-2, 62/1, 53/1. maddeleri gereğince 6 ay 20 gün hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair Ceyhan 2.Sulh Ceza Mahkemesi'nin 08.11.2012 tarih, 2011/166 esas, 2012/773 karar sayılı kararının 04.12.2012 tarihinde kesinleştiği, sanığın denetim süresi içinde 07.03.2014 tarihinde aynı suçu işlediği ve işlediği kasıtlı suçtan sanığın mahkumiyetine karar verildiği ve bu kararın 13.06.2014 tarihinde kesinleşmesiyle, 5 yıllık denetim süresi içerisinde sanığın kasten suç işlediği gerekçesiyle yapılan ihbar üzerine CMK'nın 231/11. maddesi gereğince hükmün açıklanmasına ilişkin Ceyhan 5. Asliye Ceza Mahkemesinin 04.02.2015 tarih ve 2014/385 esas, 2015/122 karar sayılı kararını kapsayan dosya incelendi:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın hükmün açıklanmasının geri bırakılması ve lehe hükümlerin uygulanması gerektiğine, cezanın fazla olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 07.11.2017 tarihinde oybirliğiyle karar verildi.
