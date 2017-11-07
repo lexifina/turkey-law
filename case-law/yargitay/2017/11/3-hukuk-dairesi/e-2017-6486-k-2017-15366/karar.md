@@ -1,0 +1,12 @@
+3. Hukuk Dairesi 2017/6486 E. , 2017/15366 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki kiralananın tahliyesi davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı, kira bedellerinin ödenmemesi nedeniyle davalı hakkında takip başlatıldığını, davalıya örnek 13 ödeme emri gönderildiğini, davalının usulüne uygun yapılan tebligata rağmen borcu ödemediğini, takibe itiraz da etmediğini belirterek tahliyesine karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulü ile davalının kiralanandan tahliyesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Davacı, 27/01/2015 tarihinde haciz istekli olarak düzenlenen ilamsız icra takibindeki takip talebine dayalı olarak davalının tahliyesini talep etmiştir. Tahliye isteği bulunmayan takip talepnamesine dayalı olarak icra müdürülüğünce davalıya 13 örnek nolu ödeme emri gönderilmiş ise de tahliye talebi olmadan otuz gün süreli ödeme emrinin düzenlenmesi hukuki sonuç doğurmaz. Davacı tahliye isteminde bulunabilmesi için takip talepnamesinde tahliye talebinin bulunması zorunludur. Bu nedenle, Mahkemece ödeme emrinin temerrüde esas alınamayacağı gözetilerek karar verilmesi gerekirken yazılı şekilde tahliye kararı verilmesi doğru değildir.
+Öte yandan, davalı vekili, temyiz dilekçesinde, kiralananın tahliye edildiğini beyan etmiştir. Dava konusu taşınmazın tahliye edilmesi halinde dava konusuz kalacağından, Mahkemece, kiralananın tahliye edilip edilmediği üzerinde de durularak sonucuna göre dava açıldıktan sonra tahliye gerçekleşmiş ise dava konusu kalmadığından karar verilmesine yer olmadığına ve davadaki haklılık durumuna göre yargılama giderleri ve vekalet ücretinin takdiri gerektiğinden hükmün bozulmasına karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince davalı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içerisinde karar düzeltme yolu açık olmak üzere, 07.11.2017 tarihinde oybirliğiyle karar verildi.
