@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5966 E. , 2017/4832 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma ve anayasal düzeni ortadan kaldırmaya teşebbüs etme suçlarından sanık ... hakkında yapılan yargılama sırasında; Mersin 8. Ağır Ceza Mahkemesiyle Gaziantep 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 8. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 8. Ağır Ceza Mahkemesinin 07/06/2017 gün ve 2017/206 E. 2017/36 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/11/2017 tarihinde oybirliğiyle karar verildi.
