@@ -1,0 +1,11 @@
+19. Ceza Dairesi 2017/3303 E. , 2017/9387 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6831 Sayılı Kanuna Aykırılık
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi,kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Davanın dayanağını oluşturan suç tutanağı, tanık ...'nin sanıklardan ...'a ait olan ... plakalı aracı sanık ... yönetiminde ve diğer sanıklar araç içindeyken Yaylacılar mevkiinde gördüğünü, aracın evinin önünden geçtiğini ve kasasındaki ağaçların tomruk şeklinde olduğunu beyan etmesi, tanıklar ... ve ...'nin üç sanığı kamyonete benzer bir araç içerisinde gördüklerini, kamyonetin kasasında kalın kütük niteliğinde odun parçaları olduğu beyan etmeleri, tanık ...'ün sanık ... yönetimindeki araçta 2-3 kişi daha olduğunu, aracın suça konu emvallerin elde edildiği mevkiiye çıkarken kasasının boş olduğunu, daha sonra araç ile aynı mevkiiden inerlerken aracın kasasında kızılağaç odunları gördüğünü beyan etmesi, soruşturma aşamasında 18.10.2011 tarihinde düzenlenen tutanak ve sanık ...'ın kovuşturma aşamasında alınan beyanı ile ... plakalı aracın sanık ...'a ait olduğunun tespit edilmesi, suç tutanağında ağaçların yeni kesilmiş olduğuna dair tespit ile mahallinde yapılan keşif sonucu alınan bilirkişi raporlarında dava konusu yerin orman kadastrosu sınırları içinde olduğunun belirlenmesi karşısında sanığın tanımadığı bir kimsenin aracına emval yükleyip kendi evi önüne dökmesinin hayatın olağan akışına uygun olmadığı gözetilerek sanıkların sübut bulan atılı suçlardan mahkumiyetleri yerine yerinde görülmeyen gerekçelerle yazılı şekilde beraatlerine karar verilmesi,
+Kanuna aykırı ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye uygun olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 08/11/2017 tarihinde oybirliğiyle karar verildi.
