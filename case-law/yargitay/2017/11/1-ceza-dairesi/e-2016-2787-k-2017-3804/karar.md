@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2016/2787 E. , 2017/3804 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, ruhsatsız ateşli silahlarla mermileri satın alma veya taşıma veya bulundurma
+HÜKÜM : TCK'nun 81/1, 29/1, 62/1, 53/1. maddeleri uyarınca 16 yıl 6 ay hapis cezası, 6136 sayılı Yasanın 13/1, TCK.nun 62, 52/2, 53/1. maddeleri uyarınca 1 yıl 10 ay hapis ve 880 TL adli para cezası.
+
+TÜRK MİLLETİ ADINA
+
+1- Hak ve yetkisi bulunmadığından, katılan vekilinin duruşmalı inceleme ve 6136 sayılı Yasaya muhalefet suçundan kurulan hükme yönelik temyiz talebinin CMUK'nun 317 ve 318. maddeleri uyarınca REDDİNE karar verilmiştir.
+2- Toplanan deliller, karar yerinde incelenip, sanık ...'nın maktul ...'e yönelik kasten öldürme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, haksız tahrike ve takdire ilişen cezaları azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yasal savunmaya haksız tahrik ve takdiri indirimin derecesine katılan vekilinin suç vasfına, haksız tahrike, eksik incelemeye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, 24.11.2015 tarihli Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı Kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulamalar yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasında yer alan 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümlerin "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3 maddelerinin tatbikine" şeklinde, değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, kısmen re'sen de temyize tabi hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 08/11/2017 gününde oybirliği ile karar verildi.
