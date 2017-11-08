@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2017/2932 E. , 2017/1301 K.
+
+"İçtihat Metni"MAHKEMESİ :Aile Mahkemesi
+
+Taraflar arasındaki “tapu iptali ve tescil” davasından dolayı, bozma üzerine direnme yoluyla Gebze 1.Aile Mahkemesince verilen 06.03.2014 gün ve 2014/89 E.- 2014/291 K. sayılı kararının bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 03.05.2017 gün ve 2017/2-1602 E., 2017/888 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davalı ... tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma ilamında yer alan açıklamalara göre 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanununa eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 270 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, gerekli karar düzeltme harcı peşin alındığından başka harç alınmasına yer olmadığına, 08.11.2017 gününde oybirliği ile kesin olarak karar verildi.
