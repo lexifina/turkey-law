@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2015/13473 E. , 2017/6966 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ..., ... ve ölü davalı... aleyhine 07/10/2010 ve 20/06/2011 günlerinde verilen dilekçeler ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; dava ve birleşen davanın kısmen kabulüne dair verilen 26/12/2014 günlü kararın Yargıtay’ca incelenmesi dahili davalı ... vekili ile davalı ve birleşen dava davalısı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.Dava, basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, taraflarca temyiz edilmiştir.Uyuşmazlığın çözümünde incelenmesi gerekli görülen davaya konu yayının yapıldığı 23/06/2010 tarihli ...’da ... Gazetesi nüshasının eklenerek gönderilmek üzere dosyanın geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 08/11/2017 gününde oybirliğiyle karar verildi.
