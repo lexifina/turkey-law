@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2017/4639 E. , 2017/14367 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Bozma ilamına uyularak yapılan yargılama sırasında, sanığın adli sicil kaydına konu, TCK'nin 142/1-f maddesinde düzenlenen elektrik enerjisi hakkında hırsızlık suçuna ilişkin, Çorum 4. Asliye Ceza Mahkemesi'nin 19.06.2009 tarih ve 2008/414 Esas - 2009/362 Karar sayılı ilamının yeniden ele alınmadığının mahkemesince bildirilmesi nedeniyle zararın giderilmediği anlaşılmakla, söz konusu ilamın tekerrüre esas olduğu anlaşılmış ise de; sanık hakkında hükmedilen kısa süreli hapis cezasının TCK'nin 50/1-a maddesi gereğince takdiren adli para cezasına çevrilmiş olması karşısında, sonuç cezanın türüne göre sanık hakkında TCK'nin 58. maddesinin uygulanmaması isabetli olduğundan, bu husus bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+28/06/2014 tarihinde Resmi Gazete'de yayınlanarak yürürlüğe giren 6545 sayılı Kanun’un 81. maddesi ile 5275 sayılı Kanun’un 106/3. maddesinde; “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” şeklindeki düzenlemeye aykırı olarak, hükümde infaz yetkisini kısıtlayacak şekilde, verilen adli para cezasının ödenmemesi durumunda hapse çevrileceğine karar verilmesi,
+
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK'un 322. maddesi gereğince, hükmün taksitlendirmeye ilişkin fıkrasından "ve ödenmeyen adli para cezasının hapse çevrileceği" ibaresi çıkartılarak hükmün DÜZELTİLEREK ONANMASINA, 08.11.2017 gününde oybirliğiyle karar verildi.
