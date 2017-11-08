@@ -1,0 +1,9 @@
+17. Hukuk Dairesi 2015/4700 E. , 2017/10282 K.
+
+"İçtihat Metni"MAHKEMESİ:Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R-
+Davacı vekili; 27/02/2013 tarihinde meydana gelen trafik kazasında müvekkilinin yaralandığını, oluşan kazada müvekkilinin bir kusurunun bulunmadığını, karşı tarafın kusurlu olduğunu, kusurlu aracın kaza tarihinde davalı ... şirketi bünyesinde sigortalı olduğunu, açıklanan nedenlerle şimdilik 5.000,00 TL'nin davalıdan alınarak davacıya verilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili; ... plakalı aracın kaza tarihinde müvekkili şirket nezdinde sigortalı olduğunu, müvekkilinin sigortalısının kusuru oranında sorumlu olduğunu, ilgili yerlerden gerekli raporların alınması gerektiğini, açıklanan nedenlerle davanın reddine karar verilmesini talep etmiştir.
+Mahkemece iddia, savunma, toplanan deliller ve benimsenen bilirkişi raporuna göre, davacının davasının kabulü ile; 12.634,36 TL tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinden tahsili ile davacıya ödenmesine, dair karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, özellikle oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının,maluliyete ilişkin uzman bilirkişi raporunun ve maddi tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 647,05 TL kalan onama harcının temyiz eden davalıdan alınmasına 8.11.2017 gününde oybirliğiyle karar verildi.
