@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2016/16672 E. , 2017/24281 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede,
+1-Müşteki ...’nın, hükümden sonra 23.02.2015 havale tarihli şikayetten vazgeçme dilekçesi verdiğinin anlaşılması karşısında, takibi şikayete bağlı hakaret suçu yönünden sanığa vazgeçmeye karşı diyecekleri sorularak, sonucuna göre hukuki durumunun belirlenmesi zorunluluğu,
+2-Sanığın, müştekinin telefonuna mesaj göndererek "... beklemediğin bir yerde karşına çıkarım utanırsın, sen istersin ben o zaman nazik olmam, yeniden peşine düşerim ..., sıra sana geldi.., yenge ve çocukların hariç neyin varsa talibim ve alacağım" şeklindeki sözlerle tehdit ettiğinin kabul edilmesi karşısında, sanığın eyleminin TCK'nın 106/1-2. cümlesinde düzenlenen sair tehdit suçunu oluşturup oluşturmadığının tartışıldıktan sonra müştekinin şikayetinden vazgeçmesi de dikkate alınarak sonucuna göre karar verilmesi gerektiği gözetilmeden, eksik inceleme ve yetersiz gerekçeyle yazılı şekilde hüküm kurulması,
+3-Kabule göre de;
+a) Sanığın tekerrüre esas alınan, adli sicil kaydındaki ilama konu TCK'nın 86/2. maddesine uyan suçun, hükümden sonra yürürlüğe giren 6763 sayılı Kanun'un 34.maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaştırma kapsamına alındığının anlaşılması karşısında, anılan hükme ilişkin uyarlama yargılaması yapılıp yapılmadığı araştırılarak sonucuna göre tekerrür hükümlerinin uygulanıp uygulanmayacağının yeniden değerlendirilmesi zorunluluğu,
+b) 02/12/2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesiyle değişik 5271 sayılı CMK’nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaştırma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK’nın 106/1. maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunduğu, hakaret suçu yönünden ise, uzlaşma önerisinin yapıldığı tarihte 5271 sayılı CMK’nın 253/3. maddesinde engel bulunduğu gözetilerek, yeni düzenleme karşısında bu suç yönünden de uzlaşma önerisinde bulunulması gerektiği anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu’nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması;
+Bozmayı gerektirmiş, sanık ...’in temyiz itirazları bu nedenle yerinde görülmüş olduğundan, (1) ve (2) nolu bozma nedenleri dışında diğer yönleri incelenmeksizin HÜKÜMLERİN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 08/11/2017 tarihinde oybirliğiyle karar verildi.
