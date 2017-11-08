@@ -1,0 +1,11 @@
+23. Hukuk Dairesi 2015/2471 E. , 2017/3145 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki sözleşmenin tapuya tescili davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacılar vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacılar vekili, davalılar ile müvekkilleri arasında düzenleme şeklinde taşınmaz mal satış vaadi ve kat karşılığı inşaat sözleşmesi yapıldığını, sözleşme tapuya şerh edilmiş olmakla birlikte davalıların 5 yıl geçtiği gerekçesiyle tapuya müracaat ederek şerhi kaldırdıklarını, imar durumunda yaşanan sıkıntılar sebebiyle bunca zaman beklemek zorunda kalındığını ileri sürerek, taraflar arasındaki sözleşmenin tapuya şerhine karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, aradan geçen 5 yıllık süre içinde herhangi bir işlem yapılmadığı için tapudaki şerhin kaldırıldığını, şerhin süresinin 5 yıl olduğunu, 5 yıllık süre geçtiği için yapılan terkin işleminde herhangi bir usulsüzlük bulunmadığını belirterek, davanın reddini savunmuştur.
+Mahkemece iddia, savunma, dosya kapsamına ve tapu kayıtlarına göre, dava dışı iki kişinin sözleşmenin tarafı olmadığı, TMK'nın 692. maddesi uyarınca kat karşılığı inşaat sözleşmelerinin geçerli olabilmeleri için tüm tapu maliklerince yapılması gerektiği, 5 yıllık süre içinde kat irtifakının tapuya tescil ettirmemiş olması yüzünden davalı arsa sahiplerinin tapu kayıtlarındaki şerhi terkin ettirmelerinde herhangi bir usulsüzlük bulunmadığı, bununla birlikte tüm paydaşları tarafından yapılmamış bir sözleşmenin tapuya şerhinin de istenemeyeceği belirtilerek, davanın reddine karar verilmiştir.
+Kararı, davacılar vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılar vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 08.11.2017 tarihinde oybirliğiyle karar verildi.
