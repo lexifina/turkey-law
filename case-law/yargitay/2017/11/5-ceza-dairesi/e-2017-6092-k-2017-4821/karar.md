@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6092 E. , 2017/4821 K.
+
+"İçtihat Metni"Cumhurbaşkanına hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Ankara 16. Asliye Ceza Mahkemesiyle Bakırköy 16. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 16. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 16. Asliye Ceza Mahkemesinin 15/12/2016 gün ve 2016/682 E. 2016/634 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/11/2017 tarihinde oybirliğiyle karar verildi.
