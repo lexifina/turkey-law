@@ -1,0 +1,7 @@
+Hukuk Genel Kurulu 2017/2888 E. , 2017/1299 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+(Fikri ve Sınai Haklar Hukuk Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki “markaya tecavüzün tespiti ile önlenmesi ve maddi-manevi tazminat” davasından dolayı bozma üzerine direnme yoluyla Gaziantep 3. Asliye Hukuk Mahkemesince (Fikri ve Sınai Haklar Hukuk Mahkemesi sıfatıyla) verilen 06.03.2014 gün ve 2014/45 E., 2014/149 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 03.05.2017 gün ve 2017/11-81 E., 2017/886 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davalı vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma ilamında yer alan açıklamalara göre 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 270,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, karar düzeltme harcı peşin alındığından başka harç alınmasına yer olmadığına, 08.11.2017 gününde oybirliği ile kesin olarak karar verildi.
